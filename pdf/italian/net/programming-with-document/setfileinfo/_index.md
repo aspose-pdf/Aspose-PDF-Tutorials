@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta informazioni file nel file PDF
 
 ## Introduzione
@@ -135,11 +129,3 @@ La documentazione completa per Aspose.PDF può essere trovata [Qui](https://refe
 
 ### Cosa succede se ho bisogno di supporto?
 Se hai domande o hai bisogno di assistenza, puoi visitare il [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

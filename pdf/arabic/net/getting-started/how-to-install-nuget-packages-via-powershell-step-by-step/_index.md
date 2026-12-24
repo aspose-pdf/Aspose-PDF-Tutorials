@@ -22,13 +22,6 @@ title: كيفية تثبيت حزم NuGet عبر PowerShell – خطوة بخط�
 url: /ar/net/getting-started/how-to-install-nuget-packages-via-powershell-step-by-step/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تثبيت حزم nuget عبر PowerShell – خطوة بخطوة
 
 هل تساءلت يومًا **كيفية تثبيت nuget** الحزم دون فتح Visual Studio؟ أنت لست وحدك. في العديد من خطوط CI أو على الأجهزة الجديدة، أسرع طريقة هي الانتقال إلى PowerShell—يفضل *run powershell as admin*—وترك مدير الحزم يقوم بعمله.
@@ -155,8 +148,3 @@ Install-Package MyCompany.Logging -Source https://nuget.mycompany.local/api/v2
 الخطوات التالية؟ جرّب إضافة عدة حزم إلى سكريبت واحد، استكشف معامل `-Scope` لتثبيت محلي لمشروع، أو اجمع هذه الأوامر مع `Invoke-Expression` لبناء مثبت خفيف لفريقك. وإذا واجهت مشكلة، تذكر خطوة **how to verify package**—رؤية الإصدار في `Get-Package` غالبًا ما تكون أسرع طريقة لاكتشاف المشكلة.
 
 استمتع باستخدام PowerShell! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

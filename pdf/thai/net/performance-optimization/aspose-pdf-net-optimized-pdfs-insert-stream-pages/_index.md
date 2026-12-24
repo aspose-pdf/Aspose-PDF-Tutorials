@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การจัดการ PDF อย่างมีประสิทธิภาพใน .NET โดยใช้ Aspose.PDF
 ## การเพิ่มประสิทธิภาพการทำงาน
 **URL SEO ปัจจุบัน:** aspose-pdf-net-optimized-pdfs-insert-stream-pages
@@ -179,11 +172,3 @@ A5: การใช้ `using` คำชี้แจงเพื่อให้�
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose.PDF ฟรี](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

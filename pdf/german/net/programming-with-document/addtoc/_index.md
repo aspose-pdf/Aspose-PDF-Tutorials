@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhaltsverzeichnis zur PDF-Datei hinzufügen
 
 ## Einführung
@@ -161,11 +155,3 @@ Ja, Sie können Hyperlinks verwenden, um Inhaltsverzeichniseinträge mit externe
 
 ### Unterstützt Aspose.PDF mehrstufige Inhaltsverzeichnisse?  
 Ja, Aspose.PDF unterstützt mehrstufige Inhaltsverzeichnisse für komplexe Dokumente mit Unterabschnitten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

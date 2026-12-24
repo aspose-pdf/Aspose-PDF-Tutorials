@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi sang BMP
 
 ## Giới thiệu
@@ -47,7 +41,6 @@ using System;
 
 Điều đầu tiên chúng ta sẽ làm là xác định đường dẫn đến tài liệu PDF của mình. Điều này làm cho phần còn lại của quá trình trở nên trơn tru như bơ. Chúng ta sẽ sử dụng một biến đơn giản để lưu trữ thư mục nơi tệp của bạn được đặt.
 
-
 ```csharp
 // Đường dẫn đến thư mục tài liệu.
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -59,7 +52,6 @@ Bằng cách xác định `dataDir`, chúng tôi đang cho chương trình biế
 
 Bây giờ chúng ta đã xác định đường dẫn tệp của mình, hãy tải tài liệu PDF vào bộ nhớ bằng Aspose.PDF `Document` đối tượng. Đối tượng này sẽ cho phép chúng ta thao tác với PDF và chuyển đổi nó thành định dạng hình ảnh.
 
-
 ```csharp
 // Mở tài liệu
 Document pdfDocument = new Document(dataDir + "AddImage.pdf");
@@ -70,7 +62,6 @@ Document pdfDocument = new Document(dataDir + "AddImage.pdf");
 ## Bước 3: Lặp qua các trang PDF
 
 PDF có thể có nhiều trang, đúng không? Vì vậy, chúng ta cần lặp qua từng trang và chuyển đổi chúng thành hình ảnh BMP. Theo cách này, chúng ta có được một hình ảnh riêng cho mỗi trang.
-
 
 ```csharp
 for (int pageCount = 1; pageCount <= pdfDocument.Pages.Count; pageCount++)
@@ -85,7 +76,6 @@ Chúng tôi đang sử dụng một cách đơn giản `for` vòng lặp chạy 
 
 Tiếp theo, đối với mỗi trang, chúng ta cần tạo một `FileStream` sẽ xử lý tệp BMP đầu ra. Mỗi hình ảnh sẽ được đặt tên động, dựa trên số trang.
 
-
 ```csharp
 using (FileStream imageStream = new FileStream("image" + pageCount + "_out" + ".bmp", FileMode.Create))
 {
@@ -99,7 +89,6 @@ Cái này `using` câu lệnh tạo ra một tập tin có tên `imageX_out.bmp`
 
 Trước khi chuyển đổi PDF sang BMP, chúng ta cần xác định độ phân giải của hình ảnh đầu ra. Chúng ta sẽ đặt thành 300 DPI (Dots Per Inch), cung cấp sự cân bằng tốt giữa chất lượng hình ảnh và kích thước tệp.
 
-
 ```csharp
 // Tạo đối tượng Resolution
 Resolution resolution = new Resolution(300);
@@ -110,7 +99,6 @@ MỘT `Resolution` đối tượng xác định DPI cho hình ảnh. DPI cao hơ
 ## Bước 6: Tạo thiết bị BMP
 
 Bây giờ đến phần ma thuật! Chúng tôi tạo ra một `BmpDevice` đối tượng lấy độ phân giải của chúng ta làm tham số. Thiết bị này chịu trách nhiệm chuyển đổi trang PDF thành hình ảnh BMP.
-
 
 ```csharp
 // Tạo thiết bị BMP với các thuộc tính được chỉ định
@@ -123,7 +111,6 @@ Các `BmpDevice` là một tiện ích Aspose.PDF xử lý các trang PDF và ch
 
 Khi mọi thứ đã được thiết lập xong, đã đến lúc chuyển đổi trang PDF thành hình ảnh BMP và lưu nó vào `FileStream`. Bước này là nơi mọi hành động diễn ra!
 
-
 ```csharp
 // Chuyển đổi một trang cụ thể và lưu hình ảnh vào luồng
 bmpDevice.Process(pdfDocument.Pages[pageCount], imageStream);
@@ -134,7 +121,6 @@ Các `Process` phương pháp chuyển đổi trang hiện tại (`pdfDocument.P
 ## Bước 8: Đóng luồng
 
 Sau khi hình ảnh BMP đã được lưu, điều cần thiết là phải đóng `FileStream` để đảm bảo rằng tất cả dữ liệu được ghi vào tệp và tài nguyên được giải phóng đúng cách.
-
 
 ```csharp
 // Đóng luồng
@@ -163,11 +149,3 @@ Bạn có thể sử dụng Aspose.PDF với một số hạn chế trong phiên
 
 ### Tôi có thể xử lý các tệp PDF được mã hóa như thế nào?
 Aspose.PDF có thể mở các tệp PDF được mã hóa miễn là bạn cung cấp đúng mật khẩu khi tải tài liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

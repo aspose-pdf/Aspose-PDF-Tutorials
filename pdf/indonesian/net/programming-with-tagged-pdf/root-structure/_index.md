@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Struktur Akar
 
 ## Perkenalan
@@ -165,11 +159,3 @@ Membuat PDF yang diberi tag menggunakan Aspose.PDF untuk .NET tidaklah serumit y
 
 5. Apakah Aspose.PDF kompatibel dengan semua versi .NET?  
    Ya, Aspose.PDF untuk .NET kompatibel dengan .NET Core dan .NET Framework.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

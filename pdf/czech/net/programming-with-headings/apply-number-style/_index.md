@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použít styl čísla v souboru PDF
 
 ## Zavedení
@@ -177,11 +171,3 @@ Rozhodně! Styly nadpisů si můžete přizpůsobit úpravou vlastností, jako j
 
 ### Jak získám dočasnou licenci pro Aspose.PDF?  
 Dočasné povolení můžete získat od [zde](https://purchase.aspose.com/temporary-license/) otestovat Aspose.PDF bez omezení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

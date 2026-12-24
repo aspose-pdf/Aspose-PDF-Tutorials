@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية حذف صفحات من ملف PDF باستخدام Aspose.PDF .NET: دليل شامل
 
 ## مقدمة
@@ -145,11 +138,3 @@ using Aspose.Pdf;
 - **نسخة تجريبية مجانية**:ابدأ بإصدار تجريبي لأغراض الاختبار من [هذا الرابط](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**:تقدم بطلب للحصول على وصول موسع بدون تكلفة [هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:انضم إلى المناقشة على موقعنا [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10) للحصول على المساعدة ومشاركة المعرفة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

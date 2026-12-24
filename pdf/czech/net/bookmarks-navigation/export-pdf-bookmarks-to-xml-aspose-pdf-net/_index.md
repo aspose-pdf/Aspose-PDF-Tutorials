@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak exportovat záložky PDF do XML pomocí Aspose.PDF .NET: Podrobný návod
 
 ## Zavedení
@@ -175,11 +168,3 @@ Dalšími kroky budou experimentování s různými metodami dostupnými v Aspos
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu byste nyní měli být připraveni efektivně exportovat záložky z PDF do XML pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

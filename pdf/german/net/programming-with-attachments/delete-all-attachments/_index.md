@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle Anhänge in der PDF-Datei löschen
 
 ## Einführung
@@ -128,11 +122,3 @@ Eine umfassende Dokumentation finden Sie auf Aspose.PDF für .NET [Hier](https:/
 
 ### Wie erhalte ich Unterstützung, wenn Probleme auftreten?
 Sie können Hilfe von der Aspose-Community auf deren [Support-Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

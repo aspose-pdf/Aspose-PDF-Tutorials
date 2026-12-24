@@ -22,10 +22,6 @@ title: Tạo PDF có chữ ký trong C# – Hướng dẫn từng bước
 url: /vi/net/programming-with-security-and-signatures/create-signed-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có Chữ ký trong C# – Hướng dẫn Từng bước
 
 Bạn đã bao giờ cần **tạo PDF có chữ ký** từ một ứng dụng .NET chưa? Bạn không phải là người duy nhất—các công ty liên tục yêu cầu PDF không thể bị thay đổi cho hợp đồng, hoá đơn hoặc báo cáo pháp lý. Tin tốt là với Aspose.Pdf, bạn có thể thực hiện chỉ trong vài dòng code, và sẽ nhận được một chữ ký pháp lý có thể xác minh trong bất kỳ trình xem PDF nào.
@@ -224,8 +220,3 @@ Tiếp theo, hãy khám phá **cách ký PDF với cơ quan thời gian** hoặc
 Hãy thử—ký một hợp đồng mẫu, xác minh trong Adobe Acrobat, rồi tích hợp mã vào quy trình của bạn. Nếu gặp khó khăn, hãy để lại bình luận bên dưới hoặc tham khảo tài liệu chính thức của Aspose để biết thêm ví dụ.
 
 Chúc lập trình vui vẻ, và chúc PDF của bạn luôn không thể bị thay đổi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

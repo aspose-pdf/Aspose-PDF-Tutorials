@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drehen Sie Text mithilfe von Absätzen in einer PDF-Datei
 
 ## Einführung
@@ -180,11 +174,3 @@ Absolut! Sie erreichen uns unter [Aspose-Unterstützung](https://forum.aspose.co
 
 ### Wie kann ich eine temporäre Lizenz für Aspose.PDF erhalten?
 Sie können eine temporäre Lizenz erwerben bei [Asposes Website](https://purchase.aspose.com/temporary-license/) um alle Funktionen der Bibliothek auszuprobieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

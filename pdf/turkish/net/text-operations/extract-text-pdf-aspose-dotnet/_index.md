@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET ile PDF'den Metin Çıkarma
 
 Dijital çağda, PDF belgelerinden metin çıkarmak finans, yayıncılık ve hukuk hizmetleri gibi sektörlerde yaygın bir gerekliliktir. İster faturalarla, ister raporlarla veya el yazmalarıyla çalışın, bu eğitim metni etkili bir şekilde çıkarmak için Aspose.PDF for .NET'i kullanmanızda size rehberlik edecektir.
@@ -145,11 +138,3 @@ Daha fazla okuma ve araçlar için:
 - **Ücretsiz Deneme**: [Ücretsiz Denemelerle Başlayın](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans**: [Geçici Lisanslar için Başvuruda Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

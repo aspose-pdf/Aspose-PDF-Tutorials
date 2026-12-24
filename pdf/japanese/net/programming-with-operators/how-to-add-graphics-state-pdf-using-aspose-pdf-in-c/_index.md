@@ -32,10 +32,6 @@ title: C#でAspose.PDFを使用してPDFにグラフィックスステートを�
 url: /ja/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF を使用した C# で graphics state pdf を追加する方法
 
 不透明度やブレンドモードを制御するために **add graphics state pdf** が必要な場合、このガイドで正確な手順を示します。Aspose.PDF を使用すると、ページのリソース辞書を編集し、数行のコードでカスタム graphics state を注入できます。
@@ -196,8 +192,3 @@ pdfDocument.Save(outputPath);
 - [Aspose.Pdf を使用した PDF へのスタンプ追加方法 – ステップバイステップガイド](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
 - [Aspose.PDF for .NET を使用した PDF への画像追加方法：ステップバイステップガイド](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
 - [Aspose.PDF .NET を使用した PDF からのグラフィック除去方法：完全ガイド](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

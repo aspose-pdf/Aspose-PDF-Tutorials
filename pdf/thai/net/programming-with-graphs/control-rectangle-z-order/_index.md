@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ควบคุมลำดับ Z ของสี่เหลี่ยมผืนผ้าในไฟล์ PDF
 
 ## การแนะนำ
@@ -147,11 +141,3 @@ doc1.Save(dataDir);
 
 ### ฉันสามารถรับใบอนุญาตชั่วคราวสำหรับ Aspose.PDF ได้หรือไม่?
 แน่นอนครับ! สามารถสมัครขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

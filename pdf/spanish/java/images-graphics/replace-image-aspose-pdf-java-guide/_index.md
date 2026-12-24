@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo reemplazar una imagen en un PDF con Aspose.PDF para Java: guía paso a paso
 
 ## Introducción
@@ -160,11 +155,3 @@ Has aprendido a reemplazar eficientemente una imagen en un PDF con Aspose.PDF pa
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Siguiendo esta guía, podrás gestionar reemplazos de imágenes en archivos PDF sin problemas. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

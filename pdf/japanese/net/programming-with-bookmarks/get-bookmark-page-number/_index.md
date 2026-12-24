@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のブックマークページ番号を取得する
 
 ## 導入
@@ -121,11 +115,3 @@ Aspose.PDF for .NET は、開発者がプログラムによって PDF ドキュ�
 
 ### 問題が発生した場合はどうすればよいですか?
 何か問題が発生した場合には、 [Aspose サポートフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

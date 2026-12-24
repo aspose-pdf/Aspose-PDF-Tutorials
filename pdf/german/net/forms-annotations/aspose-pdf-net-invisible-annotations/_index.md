@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen und verwalten Sie unsichtbare Anmerkungen in PDFs mit Aspose.PDF .NET
 
 ## Einführung
@@ -178,11 +171,3 @@ Versuchen Sie, diese Konzepte in Ihren Projekten zu implementieren, um zu sehen,
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser Anleitung sind Sie in der Lage, unsichtbare Anmerkungen in Ihre PDF-Verarbeitungsaufgaben mit Aspose.PDF für .NET zu integrieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

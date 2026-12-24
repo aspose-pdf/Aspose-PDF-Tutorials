@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir des pages PDF en PNG avec Aspose.PDF .NET : guide étape par étape
 
 ## Introduction
@@ -171,11 +164,3 @@ Prêt à l'essayer ? Adoptez cette solution dès aujourd'hui et découvrez comm
 - **Soutien**: [Forum de soutien communautaire Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ce guide est conçu pour simplifier et optimiser votre expérience avec Aspose.PDF. Lancez-vous, explorez et commencez à convertir dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

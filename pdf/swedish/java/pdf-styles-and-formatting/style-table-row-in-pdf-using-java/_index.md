@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stilisera tabellrader i PDF med Java
-
 
 ## Introduktion till Aspose.PDF för Java
 
@@ -134,11 +127,3 @@ Ja, du kan formatera enskilda rader i en PDF-tabell med Aspose.PDF för Java gen
 ### Var kan jag hitta fler resurser för Aspose.PDF för Java?
 
 För omfattande dokumentation och ytterligare resurser, besök [här](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

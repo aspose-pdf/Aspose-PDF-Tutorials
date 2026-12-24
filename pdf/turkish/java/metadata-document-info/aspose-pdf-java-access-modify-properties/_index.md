@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF ile PDF Özelliklerine Nasıl Erişilir ve Bunlar Nasıl Değiştirilir
 
 ## giriiş
@@ -260,11 +255,3 @@ PDF özelliklerini anlamak ve değiştirmek çeşitli senaryolarda son derece ya
 Bu kılavuz, Aspose.PDF for Java kullanarak PDF özelliklerine erişme ve bunları değiştirme sürecinde size yol göstermiştir. Bu yeteneklerden yararlanarak, uygulamalarınızın PDF dosyalarıyla etkileşimini geliştirebilir ve kullanıcılar için daha özelleştirilmiş bir deneyim sağlayabilirsiniz.
 
 Daha fazla araştırma için Aspose.PDF'nin kapsamlı belgelerini inceleyip projelerinize fayda sağlayabilecek ek özellikleri keşfetmeyi düşünebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

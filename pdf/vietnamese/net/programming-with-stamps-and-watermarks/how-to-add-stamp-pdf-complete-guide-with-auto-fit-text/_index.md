@@ -47,10 +47,6 @@ title: Cách thêm dấu PDF – Hướng dẫn chi tiết với tính năng t�
 url: /vi/net/programming-with-stamps-and-watermarks/how-to-add-stamp-pdf-complete-guide-with-auto-fit-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm stamp PDF – Hướng dẫn đầy đủ với Auto‑Fit Text
 
 Câu hỏi “cách thêm stamp PDF” thường xuất hiện khi bạn cần chú thích một tài liệu mà không muốn mở trình soạn thảo GUI. Bạn đã bao giờ cố gắng thả một nhãn dài lên trang PDF và thấy nó tràn ra ngoài cạnh chưa? Trong tutorial này, chúng ta sẽ giải quyết vấn đề đó bằng **Aspose.PDF for .NET** và chỉ cho bạn cách **tự động điều chỉnh kích thước phông chữ để vừa**.
@@ -199,8 +195,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách thêm Text Stamp vào PDF bằng Aspose.PDF for .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
 - [Cách thêm và căn chỉnh Text Stamp trong PDF bằng Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [Cách thêm Image Stamp vào PDF bằng Aspose.PDF for .NET: Hướng dẫn toàn diện](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

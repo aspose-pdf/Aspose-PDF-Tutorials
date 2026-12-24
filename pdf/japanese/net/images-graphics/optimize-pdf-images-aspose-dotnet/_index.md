@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF 画像を最適化する方法
 
 ## 導入
@@ -186,11 +179,3 @@ PDF 画像を最適化するときは、次の点を考慮してください。
 - **無料トライアル**： [Aspose PDF 無料トライアル](https://releases.aspose.com/pdf/net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

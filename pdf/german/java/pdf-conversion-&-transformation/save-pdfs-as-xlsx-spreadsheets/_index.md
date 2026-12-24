@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speichern Sie PDFs als XLSX-Tabellen
-
 
 Aspose.PDF für Java ist eine leistungsstarke API, die es Entwicklern ermöglicht, PDF-Dokumente in Java-Anwendungen zu bearbeiten. In dieser Schritt-für-Schritt-Anleitung erfahren Sie, wie Sie mit Aspose.PDF für Java PDFs in XLSX-Tabellen konvertieren. Diese Konvertierung ist äußerst nützlich, wenn Sie tabellarische Daten aus PDF-Dateien extrahieren müssen, um sie in Excel weiter zu analysieren oder zu bearbeiten. Wir begleiten Sie durch den gesamten Prozess – von der Einrichtung Ihrer Java-Umgebung über das Schreiben des Codes bis hin zum Speichern der PDF-Daten in einer XLSX-Datei.
 
@@ -91,11 +84,3 @@ Ja, Sie können das Erscheinungsbild und die Formatierung der XLSX-Datei anpasse
 ### Gibt es Einschränkungen bei der Konvertierung von PDF in XLSX?
 
 Die Konvertierungsgenauigkeit kann je nach Komplexität und Struktur des PDF-Dokuments variieren. Es ist wichtig, die konvertierte Datei zu überprüfen und gegebenenfalls Anpassungen vorzunehmen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

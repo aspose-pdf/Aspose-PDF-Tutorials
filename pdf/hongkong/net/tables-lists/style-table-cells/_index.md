@@ -61,23 +61,11 @@ og_description: 使用 Aspose.Pdf for .NET 快速為 PDF 中的表格儲存格�
 og_image_alt: 指南說明如何使用 Aspose.Pdf for .NET 為 PDF 中的表格儲存格設定背景色、邊框與內距
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Pdf for .NET 自訂 PDF 中表格儲存格的背景、邊框與內距
 在本教學中，您將看到如何產生 PDF 文件、加入兩欄表格，並精確控制每個儲存格的外觀。透過設定背景色、定義邊框與調整內距，您可以讓表格資料更突出且更具質感。範例使用 Aspose.Pdf Document 與 Table 類別示範各種樣式設定。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -115,12 +103,3 @@ A: 可以，建立帶有特定 `BorderSide` 的 `BorderInfo`（例如 `new Borde
 
 **Q: 在上述程式碼之後，如何為表格新增第三列？**  
 A: 使用 `Row newRow = dataTable.Rows.Add();` 實例化新 `Row`，然後像先前的列一樣向 `newRow.Cells` 新增儲存格。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

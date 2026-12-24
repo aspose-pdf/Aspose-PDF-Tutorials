@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort oanvända teckensnitt i PDF-fil
 
 ## Introduktion
@@ -151,11 +145,3 @@ Det kan ske, beroende på vilka teckensnitt som tas bort och hur textfragment er
 
 ### Finns det en alternativ metod för att ta bort oanvända teckensnitt?
 Aspose.PDF för .NET är mycket effektivt för detta ändamål, även om andra bibliotek eller verktyg kan erbjuda liknande funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

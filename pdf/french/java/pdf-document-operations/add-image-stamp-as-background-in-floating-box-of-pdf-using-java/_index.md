@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un tampon d'image comme arrière-plan dans une zone flottante d'un PDF à l'aide de Java
-
 
 ## Introduction aux tampons d'image
 
@@ -114,11 +107,3 @@ Bien sûr ! Vous pouvez ajouter des tampons texte à côté des tampons image p
 ### Où puis-je trouver plus d'exemples et de documentation pour Aspose.PDF pour Java ?
 
 Vous pouvez trouver une documentation complète et des exemples sur la page de documentation Aspose.PDF pour Java : [ici](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

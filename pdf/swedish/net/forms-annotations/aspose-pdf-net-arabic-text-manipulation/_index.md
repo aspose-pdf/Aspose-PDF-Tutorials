@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra PDF-formulärmanipulation i .NET med arabisk text med hjälp av Aspose.PDF
 
 ## Introduktion
@@ -179,11 +172,3 @@ Redo att omsätta dessa färdigheter i praktiken? Implementera den här lösning
 - **Supportforum**: [Gå med i Aspose-gemenskapen](https://forum.aspose.com/c/pdf/10)
 
 Nu när du har utrustat dig med kunskapen för att arbeta med PDF-filer i .NET kan du börja implementera dessa kraftfulla funktioner i dina projekt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

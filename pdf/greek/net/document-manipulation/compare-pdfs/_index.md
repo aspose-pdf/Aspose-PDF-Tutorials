@@ -74,23 +74,11 @@ og_description: Δημιουργήστε ένα επισημασμένο diff PD
 og_image_alt: Οδηγός που δείχνει πώς να συγκρίνετε δύο PDF και να παράγετε ένα diff PDF που επισημαίνει τις αλλαγές χρησιμοποιώντας το Aspose.PDF for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συγκρίνετε PDF και δημιουργήστε ένα επισημασμένο έγγραφο Diff χρησιμοποιώντας το Aspose.PDF
 Αυτό το σεμινάριο δείχνει πώς να χρησιμοποιήσετε το Aspose.Pdf.Comparison για να συγκρίνετε δύο αρχεία PDF και να δημιουργήσετε ένα diff PDF που επισημαίνει καθαρά τις διαφορές. Θα μάθετε πώς να φορτώνετε τα αρχικά και τροποποιημένα έγγραφα, να εκτελείτε τη σύγκριση και να αποθηκεύετε το παραγόμενο αρχείο diff. Ο κώδικας βήμα‑βήμα δείχνει τη διαδικασία για τη δημιουργία μιας οπτικής αναφοράς σύγκρισης.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -128,12 +116,3 @@ A: `TextPdfComparer.CompareFlatDocuments(sourceDoc, targetDoc, compareOpts, outp
 
 **Q: Πρέπει να απελευθερώσω (dispose) χειροκίνητα τα αντικείμενα `Document`;**  
 A: Οι δηλώσεις `using` καλούν αυτόματα το `Dispose` τόσο για το `sourceDoc` όσο και για το `targetDoc` όταν λήγει το μπλοκ, επομένως δεν απαιτείται επιπλέον κώδικας απελευθέρωσης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

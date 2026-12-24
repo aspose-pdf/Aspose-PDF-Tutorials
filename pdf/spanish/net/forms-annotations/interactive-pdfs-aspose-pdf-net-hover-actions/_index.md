@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creación de archivos PDF interactivos con Aspose.PDF .NET: Implementación de acciones al pasar el cursor para una mayor interacción
 
 ## Introducción
@@ -199,11 +192,3 @@ Siguiendo esta guía, ha aprendido a aprovechar Aspose.PDF para .NET para crear 
 
 3. **¿Cuáles son algunos problemas comunes al agregar interactividad a los archivos PDF?**
    - Los problemas comunes incluyen la ubicación incorrecta de los elementos o acciones que no se activan debido a propiedades mal configuradas. Asegúrese de que todas las coordenadas y configuraciones coincidan con el diseño del documento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

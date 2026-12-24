@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elementos de estructura en línea en PDF usando Java
-
 
 ## Introducción a los elementos de estructura en línea en PDF usando Java
 
@@ -220,11 +213,3 @@ Los PDF accesibles benefician a los usuarios con discapacidades al brindarles ca
 ### ¿Cómo puedo crear hipervínculos en un PDF?
 
 Para crear hipervínculos en un PDF, utilice Aspose.PDF para Java para crear un `LinkAnnotation` y asócielo con el texto o elemento deseado. Especifique la URL o acción de destino para el hipervínculo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

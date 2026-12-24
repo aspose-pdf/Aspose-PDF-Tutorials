@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOM을 사용하여 HTML 추가
 
 ## 소개
@@ -145,11 +139,3 @@ Console.WriteLine("\nHTML using DOM added successfully.\nFile saved at " + dataD
 
 ### 어떤 유형의 HTML 태그가 지원되나요?
 대부분의 표준 HTML 태그는 다음과 같습니다. `<p>`, `<b>`, `<i>`, `<table>`등이 지원되므로 다양한 콘텐츠 유형에 유연하게 사용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

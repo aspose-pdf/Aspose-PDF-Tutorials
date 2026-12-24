@@ -21,10 +21,6 @@ title: Lägg till transparens i PDF med Aspose PDF i C# – Steg‑för‑steg�
 url: /sv/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till transparens i PDF med Aspose PDF i C# – Komplett handledning
 
 Har du någonsin funderat **hur man lägger till transparens i PDF**‑filer utan att kämpa med låg‑nivå PDF‑syntax? Du är inte ensam. Många utvecklare behöver ett snabbt sätt att göra former eller text halvtransparent – tänk vattenstämplar, överlagrade grafik eller subtila UI‑tips i ett dokument.  
@@ -241,8 +237,3 @@ När du öppnar `ExtGStateAdded.pdf` visas en blå rektangel vid (100, 500) me
 
 ### Fungerar detta med äldre PDF‑visare?
 De flesta moderna visare (Adobe Reader, Foxit, Chrome) stödjer de grundläggande `ca`/`CA`‑opacitetsnycklarna. Mycket gamla läsare kan ignorera dem och rendera formen helt opak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

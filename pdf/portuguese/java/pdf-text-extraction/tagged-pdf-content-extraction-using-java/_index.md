@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extração de conteúdo PDF marcado usando Java
-
 
 PDFs marcados são estruturados de forma a torná-los acessíveis a pessoas com deficiência e também auxiliam na extração automatizada de conteúdo. Neste guia passo a passo, exploraremos como extrair conteúdo de PDFs marcados usando Java e a biblioteca Aspose.PDF para Java. Forneceremos exemplos de código-fonte para tornar o processo claro e acessível.
 
@@ -93,7 +86,6 @@ Compile seu projeto Java e execute-o. O conteúdo extraído do PDF será exibido
 
 Extrair conteúdo de PDFs marcados usando Java e Aspose.PDF para Java é essencial para diversas aplicações, incluindo conformidade de acessibilidade e análise de dados. Seguindo este guia passo a passo e utilizando o código-fonte fornecido, você pode incorporar facilmente a extração de conteúdo de PDF marcado em suas aplicações Java.
 
-
 ## Perguntas frequentes
 
 ### O que é um PDF marcado?
@@ -110,11 +102,3 @@ Extrair conteúdo de PDFs marcados usando Java e Aspose.PDF para Java é essenci
 
 ### Onde posso encontrar mais informações sobre o Aspose.PDF para Java?
    Consulte a documentação da API em [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) para obter informações detalhadas e exemplos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

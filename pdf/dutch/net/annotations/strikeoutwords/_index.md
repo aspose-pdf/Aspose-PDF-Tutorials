@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Woorden doorhalen
 
 ## Invoering
@@ -178,11 +172,3 @@ U kunt de dikte van de doorhaallijn aanpassen door de `Border` eigendom van de `
 ### Is er een manier om het doorhalen ongedaan te maken nadat ik het document heb opgeslagen?
 
 Zodra het document is opgeslagen, is de doorhaling permanent. Als u de originele tekst zonder doorhaling wilt behouden, kunt u overwegen een back-up van het originele document te maken voordat u wijzigingen aanbrengt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

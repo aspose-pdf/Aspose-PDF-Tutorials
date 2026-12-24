@@ -76,23 +76,11 @@ og_description: Ασφαλίστε το PDF σας με κρυπτογράφησ
 og_image_alt: Στιγμιότυπο οθόνης που δείχνει κώδικα Aspose.PDF for .NET που κρυπτογραφεί ένα PDF και απενεργοποιεί την εκτύπωση.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κρυπτογράφηση PDF χωρίς δικαίωμα εκτύπωσης χρησιμοποιώντας Aspose.PDF
 Αυτό το σεμινάριο δείχνει πώς να ανοίξετε ένα υπάρχον PDF με Aspose.PDF for .NET, να εφαρμόσετε κρυπτογράφηση AES‑256 χωρίς να χορηγήσετε κανένα δικαίωμα—απενεργοποιώντας ουσιαστικά την εκτύπωση—να αποθηκεύσετε το ασφαλισμένο έγγραφο και να επιβεβαιώσετε την προστασία ανοίγοντάς το με τον κωδικό προβολής. Ακολουθήστε τον κώδικα βήμα‑βήμα για να διασφαλίσετε ότι το PDF σας δεν μπορεί να εκτυπωθεί μετά την κρυπτογράφηση.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-no-print" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -133,12 +121,3 @@ A: Ανοίξτε το προστατευμένο αρχείο με τον κω�
 
 **Q: Τι σφάλμα ρίχνεται αν το `original.pdf` δεν υπάρχει, και πώς πρέπει να το διαχειριστώ;**  
 A: Ο κώδικας ελέγχει το `File.Exists(sourceFile)` και γράφει σφάλμα στο `Console.Error` πριν επιστρέψει, αποτρέποντας το `FileNotFoundException` να ριχθεί από τον κατασκευαστή `Document`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء جداول يمكن الوصول إليها في ملفات PDF المُعلَّمة باستخدام Aspose.PDF لـ .NET
 
 **مقدمة**
@@ -223,12 +216,3 @@ bool isPdfUaCompliance = document.Validate(
 
 ## موارد
 - [توثيق Aspose.PDF](https://docs.aspose.com/pdf/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

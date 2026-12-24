@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET के साथ सुलभ PDF निर्माण में महारत हासिल करना: स्टाइल्ड टेबल्स के साथ टैग किए गए PDF तैयार करना
 
 ## परिचय
@@ -156,11 +149,3 @@ for (int colIndex = 0; colIndex < 3; colIndex++) {
 
 ## कीवर्ड अनुशंसाएँ:
 ["एक्सेसिबल टैग्ड पीडीएफ", "Aspose.PDF .NET", "पीडीएफ में स्टाइल्ड टेबल्स", "पीडीएफ/यूए अनुपालन", "संरचित पीडीएफ निर्माण"]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Implementing document modifications and numbering in .NET
 url: /net/document-manipulation/how-to-save-modified-pdf-and-add-bates-numbering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementing document modifications and numbering in .NET
 
 If you need to **save modified PDF** files after applying legal‑style Bates numbering, the solution is right here. This tutorial walks you through loading a PDF document in C#, adding Bates numbers, inserting a custom shape, and finally **saving the modified PDF** with Aspose.PDF. Whether you’re preparing case files or automating document workflows, you’ll get a complete, runnable example.
@@ -250,8 +246,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [How to Add Shape to PDF with Aspose.PDF in C# – Step‑by‑Step Guide](/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

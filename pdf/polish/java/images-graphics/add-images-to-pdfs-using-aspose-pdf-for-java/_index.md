@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie integracji obrazów w plikach PDF: przewodnik krok po kroku dotyczący korzystania z Aspose.PDF dla języka Java
 
 ## Wstęp
@@ -212,11 +207,3 @@ W tym przewodniku opisano, jak dodawać obrazy do istniejących lub nowych dokum
 
 4. **Jak radzić sobie z wyjątkami podczas pracy z Aspose.PDF?**
    - Użyj bloków try-catch do zarządzania wyjątkami IOExceptions lub innymi wyjątkami, które mogą wystąpić podczas operacji na plikach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

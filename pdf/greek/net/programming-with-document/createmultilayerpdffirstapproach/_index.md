@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αρχείου PDF πολλαπλών επιπέδων Πρώτη προσέγγιση
 
 ## Εισαγωγή
@@ -160,11 +154,3 @@ pdf.Save(dataDir + "CreateMultiLayerPdf_out.pdf");
 
 ### Υπάρχει τρόπος να κάνω προεπισκόπηση του PDF πριν το αποθηκεύσω;  
 Το ίδιο το Aspose.PDF δεν παρέχει λειτουργία προεπισκόπησης, αλλά μπορείτε να ανοίξετε το αποθηκευμένο αρχείο σε οποιοδήποτε πρόγραμμα προβολής PDF για να ελέγξετε την έξοδο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

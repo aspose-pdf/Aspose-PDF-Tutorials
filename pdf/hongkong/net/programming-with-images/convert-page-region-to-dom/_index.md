@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將頁面區域轉換為 DOM
 
 ## 介紹
@@ -149,11 +143,3 @@ Aspose.PDF 支援 .NET Framework、.NET Core 和 .NET Standard。查看文件以
 
 ### 如果遇到問題，如何獲得支援？  
 您可以透過以下方式獲得支持 [Aspose 論壇](https://forum.aspose.com/c/pdf/10)，您可以在其中提出問題並與其他用戶分享見解。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

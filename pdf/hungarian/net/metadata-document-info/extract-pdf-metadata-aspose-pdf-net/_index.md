@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dokumentuminformációk kinyerése az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -192,11 +185,3 @@ A5: Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezzel az átfogó útmutatóval minden szükséges eszközzel felkészülhetsz arra, hogy az Aspose.PDF for .NET fájlt felhasználd a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

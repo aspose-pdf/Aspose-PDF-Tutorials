@@ -5,23 +5,11 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Manipulasi Dokumen PDF untuk Aspose.PDF .NET
 
 Kuasai manipulasi dokumen PDF dengan tutorial Aspose.PDF .NET kami yang terperinci. Panduan langkah demi langkah ini menunjukkan cara bekerja dengan struktur dokumen, memodifikasi PDF yang ada, membagi dan menggabungkan dokumen, menambah dan menghapus halaman, serta mengatur konten PDF Anda secara terprogram. Setiap tutorial mencakup contoh kode C# yang berfungsi, catatan implementasi, dan praktik terbaik untuk membantu Anda membangun aplikasi yang secara efisien memanipulasi dokumen PDF dengan kode yang bersih dan mudah dikelola.
 
 ## Tutorial yang Tersedia
-
-{{< tutorial-card link="./compare-pdfs/" title="Bandingkan PDF dan Hasilkan Dokumen Diff yang Disorot Menggunakan Aspose.PDF untuk .NET" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-forms/" title="Bandingkan Form PDF dan Hasilkan JSON & Visual Diff Menggunakan Aspose.Pdf untuk .NET" imgSrc="./compare-pdf-forms/images/thumb.png" >}}
-
-{{< tutorial-card link="./exclude-areas/" title="Bandingkan PDF sambil Mengabaikan Area Spesifik menggunakan Aspose.Pdf untuk .NET" imgSrc="./exclude-areas/images/thumb.png" >}}
 
 ### [Tambahkan Cap Tanggal & Waktu ke PDF Menggunakan Aspose.PDF untuk .NET](./aspose-pdf-net-date-time-stamps-annotations/)
 Pelajari cara menambahkan cap tanggal dan waktu atau anotasi secara efisien ke dalam dokumen PDF Anda menggunakan Aspose.PDF for .NET. Tingkatkan pengelolaan dokumen dengan langkah-langkah yang mudah diikuti ini.
@@ -43,7 +31,6 @@ Pelajari cara menambahkan pemisah halaman dalam dokumen PDF menggunakan Aspose.P
 
 ### [Tambahkan Persegi Panjang & Konfigurasikan Halaman PDF dengan Aspose.PDF .NET: Panduan Lengkap](./aspose-pdf-net-add-rectangles-configure-pages/)
 Kuasai cara menambahkan persegi panjang dan mengonfigurasi halaman dalam PDF menggunakan Aspose.PDF untuk .NET. Ikuti panduan ini untuk mempelajari teknik manipulasi dokumen secara efektif.
-
 
 ### [Aspose.PDF .NET: Mengatur Margin PDF & Menyesuaikan Header/Footer](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
 Kuasai seni pengaturan margin halaman dan kustomisasi header/footer di PDF Anda dengan Aspose.PDF untuk .NET. Ikuti panduan terperinci ini untuk meningkatkan konsistensi tata letak dokumen.
@@ -270,7 +257,6 @@ Pelajari cara membuat tajuk PDF dinamis dengan tabel dan gambar menggunakan Aspo
 ### [Menguasai Penggabungan PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap](./mastering-pdf-concatenation-aspose-net-guide/)
 Pelajari cara menggabungkan beberapa file PDF dengan mudah menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup pengaturan, penggabungan, dan penanganan file yang rusak.
 
-
 ### [Menguasai Manipulasi PDF: Panduan Lengkap Menggunakan Aspose.PDF untuk .NET](./aspose-pdf-net-manipulation-guide/)
 Pelajari cara memanipulasi PDF secara efisien dengan Aspose.PDF untuk .NET. Dari pengaturan hingga fitur lanjutan, panduan ini mencakup semua yang Anda butuhkan untuk otomatisasi dokumen.
 
@@ -330,7 +316,6 @@ Pelajari cara menggabungkan beberapa lapisan dalam file PDF menggunakan Aspose.P
 ### [Cara menyimpan PDF yang dimodifikasi dan menambahkan penomoran Bates dalam C#](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 Pelajari cara menyimpan PDF yang telah diubah dan menambahkan penomoran Bates secara otomatis menggunakan Aspose.PDF untuk .NET dengan C#.
 
-
 ## Sumber Daya Tambahan
 
 ### [Cara Memperbaiki PDF di C# – Memperbaiki File PDF Rusak dengan Cepat](./how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/)
@@ -344,16 +329,6 @@ Pelajari cara menghapus font dari file PDF secara programatis menggunakan Aspose
 ### [Cara Menghapus Font Tersemat pada PDF – Panduan Langkah demi Langkah C#](./how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/)
 Pelajari cara menghapus font tersemat dari file PDF menggunakan Aspose.PDF untuk .NET dengan contoh kode C# yang jelas.
 
-
 ## Sumber Daya Tambahan
 ### [Ratakan Lapisan PDF di C# – Panduan Ekspor & Ekstrak](./flatten-pdf-layers-in-c-export-extract-guide/)
 Pelajari cara meratakan lapisan PDF, mengekspor dan mengekstrak konten menggunakan Aspose.PDF untuk .NET dengan C#.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

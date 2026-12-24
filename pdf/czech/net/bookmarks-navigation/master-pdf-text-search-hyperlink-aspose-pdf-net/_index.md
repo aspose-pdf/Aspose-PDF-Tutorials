@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí textového vyhledávání v PDF a hypertextových odkazů s Aspose.PDF pro .NET
 
 ## Zavedení
@@ -180,11 +173,3 @@ Zvládli jste základy vyhledávání textu a přidávání hypertextových odka
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Udělejte další krok ve správě PDF ještě dnes a implementujte tyto výkonné funkce s Aspose.PDF pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

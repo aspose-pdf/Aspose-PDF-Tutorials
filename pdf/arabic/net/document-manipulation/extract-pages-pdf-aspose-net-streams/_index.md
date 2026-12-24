@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخراج الصفحات من ملف PDF باستخدام Streams في .NET مع Aspose.PDF
 
 ## مقدمة
@@ -157,12 +150,3 @@ pdfEditor.Extract(inputStream, pagesToExtract, outputStream);
 - **منتدى الدعم**: [دعم Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 نأمل أن يكون هذا الدليل مفيدًا. إذا كانت لديك أي أسئلة أو كنت بحاجة إلى مزيد من المساعدة، فلا تتردد في التواصل معنا عبر منتدى الدعم. نتمنى لك برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

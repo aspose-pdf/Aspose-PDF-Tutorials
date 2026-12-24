@@ -7,12 +7,6 @@ weight: 140
 url: /net/programming-with-tagged-pdf/setup-language-and-title/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setup Language And Title
 
 ## Introduction
@@ -164,7 +158,6 @@ And just like that, your creation is finalized and stored away! Consider this as
 
 Creating tagged PDFs with Aspose.PDF for .NET is not just about coding; it's about making your documents accessible and friendly for all readers. You’ve learned how to set titles, languages, and even add several multilingual paragraphs to your PDF. With these skills, you're well on your way to producing inclusive digital content. 
 
-
 ## FAQ's
 
 ### What is a tagged PDF?
@@ -181,11 +174,3 @@ While you can try it for free, a license is required for production use. Conside
 
 ### Where can I find more information on Aspose.PDF?
 You can find comprehensive documentation and support for Aspose.PDF [here](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

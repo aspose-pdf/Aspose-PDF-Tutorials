@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ में समूहीकृत चेक बॉक्स
 
 ## परिचय
@@ -166,11 +160,3 @@ PDF दस्तावेज़ों में समूहीकृत चे�
 
 ### क्या छवियों को रेडियो बटन के रूप में उपयोग करना संभव है?
 हां, Aspose.PDF आपको सेटिंग करके रेडियो बटन के रूप में कस्टम छवियों का उपयोग करने की अनुमति देता है `Appearance` प्रत्येक रेडियो बटन विकल्प की संपत्ति.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

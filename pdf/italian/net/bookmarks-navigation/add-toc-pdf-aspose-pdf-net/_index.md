@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la manipolazione dei PDF: come aggiungere un indice utilizzando Aspose.PDF .NET
 
 ## Introduzione
@@ -169,12 +162,3 @@ Pronti a provarlo? Consultate le risorse qui sotto per maggiori informazioni.
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Inizia a implementare queste soluzioni oggi stesso e porta la tua gestione dei documenti a un livello superiore!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhalte mithilfe von Textersetzung neu anordnen
 
 ## Einführung
@@ -138,11 +132,3 @@ Aspose.PDF bietet auch verschiedene Methoden zur Bildbearbeitung.
 
 ### Wie erhalte ich Support für Aspose.PDF?
 Hilfe finden Sie auf deren [Support-Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

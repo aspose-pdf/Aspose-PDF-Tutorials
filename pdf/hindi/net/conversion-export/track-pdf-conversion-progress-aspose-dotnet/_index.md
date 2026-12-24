@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF रूपांतरण प्रगति को कैसे ट्रैक करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -173,11 +166,3 @@ Aspose.PDF का उपयोग करते समय इष्टतम प�
 - **सहायता**प्रश्नों और सहायता के लिए, यहां जाएं [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 अब जब आपके पास आवश्यक सभी जानकारी है, तो अपनी दस्तावेज़ प्रसंस्करण क्षमताओं को बढ़ाने के लिए Aspose.PDF की प्रगति ट्रैकिंग को अपनी परियोजनाओं में एकीकृत करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

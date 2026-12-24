@@ -78,11 +78,6 @@ url: /el/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να διαγράψετε σελιδοδείκτες σε PDF χρησιμοποιώντας το Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -264,17 +259,8 @@ A: Επισκεφθείτε την επίσημη [τεκμηρίωση Aspose](
 **Δοκιμάστηκε με:** Aspose.PDF for Java 25.3  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Ανάκτηση σελιδοδεικτών PDF Java με Aspose.PDF – Πλήρης Οδηγός](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Πώς να δημιουργήσετε σελιδοδείκτες PDF και να διαχειριστείτε την πλοήγηση χρησιμοποιώντας το Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Πώς να ενημερώσετε σελιδοδείκτες PDF χρησιμοποιώντας το Aspose.PDF for Java API: Οδηγός βήμα‑βήμα](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

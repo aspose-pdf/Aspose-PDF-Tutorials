@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengubah Ukuran Isi Halaman PDF dengan Aspose.PDF untuk .NET
 
 Selamat datang di panduan lengkap tentang mengubah ukuran konten halaman PDF menggunakan Aspose.PDF untuk .NET. Baik Anda ingin menyederhanakan alur kerja dokumen atau sekadar membuat PDF terlihat lebih profesional, memahami cara menyesuaikan margin konten adalah kuncinya. Dalam tutorial ini, kami akan memandu Anda melalui proses ini langkah demi langkah, memastikan Anda memperoleh kejelasan dan keyakinan dalam menerapkan perubahan ini.
@@ -182,11 +175,3 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur lain Aspose.PDF atau mengi
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Terima kasih telah mengikuti panduan ini tentang mengubah ukuran konten PDF dengan Aspose.PDF untuk .NET. Jika Anda memiliki pertanyaan atau memerlukan bantuan lebih lanjut, jangan ragu untuk menghubungi kami melalui forum dukungan. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

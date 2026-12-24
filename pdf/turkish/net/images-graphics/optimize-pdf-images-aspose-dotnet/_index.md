@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF Görüntülerini Nasıl Optimize Edebilirsiniz
 
 ## giriiş
@@ -186,11 +179,3 @@ Yürütme hızını değerlendirmek için bu eğitimde gösterildiği gibi zaman
 - **Ücretsiz Deneme**: [Aspose PDF Ücretsiz Deneme](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Flatten PDF Annotations Using Aspose.PDF for .NET: A Comprehensive Guide
 ## Introduction
 Struggling with cluttered PDFs filled with annotations is a common challenge for many professionals. This comprehensive tutorial will show you how to use Aspose.PDF for .NET to seamlessly flatten all annotations in a PDF document, ensuring your files are clean, professional, and ready for final distribution.
@@ -122,11 +115,3 @@ Next steps include experimenting with other features offered by Aspose.PDF, such
 - [Free Trial Download](https://releases.aspose.com/pdf/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

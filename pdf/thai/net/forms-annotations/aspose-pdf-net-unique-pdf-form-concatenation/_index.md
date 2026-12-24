@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเชื่อมโยงแบบฟอร์ม PDF ที่มี ID ฟิลด์เฉพาะโดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -170,11 +163,3 @@ Install-Package Aspose.PDF
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 การใช้ Aspose.PDF สำหรับ .NET จะช่วยให้คุณจัดการแบบฟอร์ม PDF ได้อย่างมีประสิทธิภาพและมั่นใจได้ถึงความถูกต้องของข้อมูลในทุกแอปพลิเคชัน ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

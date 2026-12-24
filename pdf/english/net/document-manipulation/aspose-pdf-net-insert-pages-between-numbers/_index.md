@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Insert Pages in PDF Using Aspose.PDF for .NET: A Comprehensive Guide to Seamless Document Manipulation
 
 ## Introduction
@@ -166,12 +159,3 @@ Next steps include exploring additional features provided by Aspose.PDF, such as
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Start implementing this powerful PDF manipulation feature today and take your document management to the next level!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

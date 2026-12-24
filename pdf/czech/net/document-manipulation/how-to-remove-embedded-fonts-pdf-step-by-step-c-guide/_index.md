@@ -46,10 +46,6 @@ title: Jak odstranit vložená písma z PDF – krok za krokem průvodce v C#
 url: /cs/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odstranit vložená písma PDF – Kompletní C# tutoriál
 
 Už jste se někdy zamysleli nad **how to remove embedded fonts PDF** soubory, které neustále rostou? Nejste v tom sami. V mnoha projektech – například automatizovaných generátorech reportů nebo dávkových zpracovacích řetězcích – mohou tyto skryté fontové proudy přidávat megabajty bez dobrého důvodu. Dobrá zpráva? Několika řádky C# a Aspose.Pdf můžete tato písma čistě odstranit a výsledek bude štíhlejší, přenosnější dokument.
@@ -231,8 +227,3 @@ Máte jiný scénář? Možná potřebujete ponechat některá písma a odstrani
 - [Odstranit písma z PDF pomocí Aspose.PDF pro .NET&#58; Snížení velikosti souboru a zlepšení výkonu](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [Jak vložit a podmnožovat písma v PDF pomocí Aspose.PDF pro .NET – Kompletní průvodce](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [Jak odstranit všechny přílohy z PDF pomocí Aspose.PDF .NET&#58; Kompletní průvodce](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

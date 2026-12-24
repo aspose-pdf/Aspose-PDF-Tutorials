@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excluir marcadores de PDF usando Aspose.PDF para .NET: um guia completo
 
 ## Introdução
@@ -187,12 +180,3 @@ Pronto para colocar esse conhecimento em prática? Experimente implementá-lo em
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
 
 Embarque em sua jornada de gerenciamento de PDF com o Aspose.PDF para .NET e simplifique seus fluxos de trabalho de documentos como nunca antes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

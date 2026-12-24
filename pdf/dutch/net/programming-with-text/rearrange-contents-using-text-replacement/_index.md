@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhoud opnieuw ordenen met behulp van tekstvervanging
 
 ## Invoering
@@ -138,11 +132,3 @@ Aspose.PDF biedt ook verschillende methoden voor het bewerken van afbeeldingen.
 
 ### Hoe krijg ik ondersteuning voor Aspose.PDF?
 U kunt hulp vinden op hun [ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

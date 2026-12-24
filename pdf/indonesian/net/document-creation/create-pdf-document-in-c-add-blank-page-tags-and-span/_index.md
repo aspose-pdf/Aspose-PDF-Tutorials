@@ -23,10 +23,6 @@ title: Buat Dokumen PDF di C# – Tambahkan Halaman Kosong, Tag, dan Span
 url: /id/net/document-creation/create-pdf-document-in-c-add-blank-page-tags-and-span/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen PDF di C# – Tambahkan Halaman Kosong, Tag, dan Span
 
 Pernah membutuhkan untuk **create pdf document** di C# tetapi tidak yakin harus mulai dari mana? Anda bukan satu-satunya—banyak pengembang mengalami hal yang sama ketika pertama kali mencoba menghasilkan PDF secara programatis. Kabar baiknya, dengan Aspose.Pdf Anda dapat membuat PDF dalam beberapa baris, **add blank page**, menambahkan beberapa tag, dan bahkan **how to create span** elemen untuk aksesibilitas yang sangat detail.
@@ -207,8 +203,3 @@ Setiap topik tersebut dibangun di atas fondasi yang baru saja kami letakkan, jad
 ---
 
 *Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah dan saya akan membantu menyelesaikannya.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení záložek z dokumentů PDF
-
 
 ## Zavedení
 
@@ -121,11 +114,3 @@ Ano, Aspose.PDF pro Javu může pro určité případy použití vyžadovat plat
 ### Kde mohu získat další dokumentaci a podporu?
 
 Komplexní dokumentaci a podporu pro soubor Aspose.PDF pro Javu naleznete na adrese [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

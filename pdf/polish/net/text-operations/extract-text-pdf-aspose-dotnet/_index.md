@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wyodrębnij tekst z pliku PDF za pomocą Aspose.PDF dla .NET
 
 erze cyfrowej wyodrębnianie tekstu z dokumentów PDF jest powszechnym wymogiem w takich branżach jak finanse, wydawnictwa i usługi prawne. Niezależnie od tego, czy pracujesz z fakturami, raportami czy manuskryptami, ten samouczek przeprowadzi Cię przez proces używania Aspose.PDF dla .NET w celu wydajnego wyodrębniania tekstu.
@@ -145,11 +138,3 @@ Dalsze informacje i narzędzia:
 - **Bezpłatna wersja próbna**: [Rozpocznij korzystanie z bezpłatnych wersji próbnych](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa**: [Złóż wniosek o licencje tymczasowe](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

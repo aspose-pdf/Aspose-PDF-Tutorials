@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มคำอธิบายเครื่องมือลงในข้อความ PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -186,11 +179,3 @@ document.Save(outputFile);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 เริ่มบูรณาการคุณลักษณะเหล่านี้เข้าในแอปพลิเคชัน PDF ของคุณ และปรับปรุงประสบการณ์ผู้ใช้ด้วย Aspose.PDF สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

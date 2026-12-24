@@ -23,10 +23,6 @@ title: C# ile Bates Numaralandırmalı PDF Belgesi Oluşturma – Tam Kılavuz
 url: /tr/net/programming-with-stamps-and-watermarks/create-pdf-document-with-bates-numbering-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Bates Numaralandırmalı PDF Belgesi Oluşturma
 
 C#'ta **PDF belgesi oluşturma** ihtiyacı hiç duydunuz mu ve bir Bates numarasını eklemenin nasıl yapılacağını saçınızı yolmak istemeden merak ettiniz mi? Tek başınıza değilsiniz—hukuk firmaları, mahkemeler ve hatta bazı kurumsal uyum ekipleri bu bulmacayla her gün karşılaşıyor. İyi haber? Birkaç satır Aspose.Pdf kodu ile yepyeni bir PDF oluşturabilir, üzerine boş bir sayfa ekleyebilir ve tek bir akıcı adımda uygun bir Bates numarası damgalayabilirsiniz.
@@ -176,8 +172,3 @@ Bunu daha da ileri götürmeye hazırsanız, şunları düşünün:
 - `pdfDocument.Encrypt(...)` ile güvenlik (parola koruması) ekleme.
 
 Denemekten, şeyleri kırmaktan ve yorumlarda soru sormaktan çekinmeyin. İyi kodlamalar, ve PDF'lerinizin her zaman mükemmel damgalanmasını dileriz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

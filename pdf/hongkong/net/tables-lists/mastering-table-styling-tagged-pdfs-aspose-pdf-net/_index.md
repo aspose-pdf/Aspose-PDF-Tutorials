@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 掌握標籤 PDF 中的表格樣式：綜合指南
 ## 介紹
 建立具有視覺吸引力且易於存取的 PDF 文件至關重要，尤其是在處理表格等複雜資料時。製作既美觀又符合無障礙標準的樣式表可能具有挑戰性。本教學將指導您使用 Aspose.PDF for .NET 在帶有標籤的 PDF 中建立樣式表格單元格 - 這是一個旨在使此任務變得簡單而高效的強大工具。
@@ -189,11 +182,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ## 結論
 本指南提供了使用 Aspose.PDF for .NET 在標記 PDF 中設定表格樣式的全面方法。透過遵循這些步驟，您可以增強 PDF 文件的美觀性和可訪問性，確保符合 PDF/UA 等行業標準。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

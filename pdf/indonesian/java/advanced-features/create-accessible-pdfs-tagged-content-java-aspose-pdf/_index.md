@@ -57,11 +57,6 @@ url: /id/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menandai PDF: Membuat PDF yang Dapat Diakses di Java Menggunakan Aspose.PDF
 
 Membuat dokumen **PDF yang dapat diakses** sangat penting untuk memastikan semua pengguna, termasuk mereka yang mengandalkan teknologi bantu, dapat membaca dan berinteraksi dengan konten Anda. Dalam tutorial ini Anda akan belajar **cara menandai PDF** dengan struktur logis, menghasilkan tabel bergaya, mengatur bahasa dokumen, dan menambahkan teks alternatif sehingga pembaca layar menafsirkan PDF dengan benar.
@@ -288,17 +283,8 @@ Anda kini memiliki panduan lengkap langkah‑demi‑langkah **cara menandai PDF*
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat PDF yang Dapat Diakses dengan Gambar Menggunakan Aspose.PDF untuk Java: Panduan Lengkap Membuat PDF Berlabel](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Buat Tabel Berlabel yang Dapat Diakses dalam PDF Menggunakan Aspose.PDF untuk Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [Buat dan Kelola PDF Berlabel Menggunakan Aspose.PDF untuk Java: Tingkatkan Aksesibilitas dalam Dokumen Anda](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

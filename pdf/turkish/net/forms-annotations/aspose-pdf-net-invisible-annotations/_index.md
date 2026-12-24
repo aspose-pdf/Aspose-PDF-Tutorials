@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak PDF'lerde Görünmez Açıklamalar Oluşturun ve Yönetin
 
 ## giriiş
@@ -178,11 +171,3 @@ Bu kavramları projelerinize uygulayarak iş akışınızı nasıl iyileştirebi
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzla, Aspose.PDF for .NET'i kullanarak PDF işleme görevlerinize görünmez ek açıklamalar eklemek için donanımlı olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

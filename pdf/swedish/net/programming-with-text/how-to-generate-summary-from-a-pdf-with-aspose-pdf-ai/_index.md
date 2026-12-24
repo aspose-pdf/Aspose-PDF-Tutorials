@@ -52,10 +52,6 @@ title: Hur man genererar en sammanfattning från en PDF med Aspose.Pdf.AI
 url: /sv/net/programming-with-text/how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar sammanfattning från en PDF med Aspose.Pdf.AI
 
 Att generera en sammanfattning från en PDF är ett vanligt behov när du måste extrahera kärnan i långa rapporter, kontrakt eller forskningsartiklar. Denna guide visar dig **how to generate summary** med Aspose.Pdf.AI:s summary copilot, och omvandlar vilken PDF som helst till ett koncist plain‑text‑ eller PDF‑dokument. Du kommer också att lära dig **how to summarize pdf**‑filer, **convert pdf to summary**, och **create summary copilot**‑objekt som sköter det tunga arbetet åt dig.
@@ -241,8 +237,3 @@ Känn dig fri att ändra temperatur, chunk‑storlek eller utdataformat för att
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man konverterar PDF till sammanfattning med Aspose.Pdf.AI i C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

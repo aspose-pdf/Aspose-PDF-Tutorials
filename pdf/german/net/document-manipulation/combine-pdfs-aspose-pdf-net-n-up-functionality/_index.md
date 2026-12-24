@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meistern Sie die Kunst des Kombinierens von PDFs mit Aspose.PDF für .NET
 
 ## Einführung
@@ -175,12 +168,3 @@ Bereit zum Ausprobieren? Entdecken Sie unsere Ressourcen und beginnen Sie noch h
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Wir hoffen, dass dieses Tutorial Ihnen hilft, die Kunst des Kombinierens von PDFs mit Aspose.PDF für .NET zu meistern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

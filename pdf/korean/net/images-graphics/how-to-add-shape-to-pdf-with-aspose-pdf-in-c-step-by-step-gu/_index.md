@@ -43,10 +43,6 @@ title: C#에서 Aspose.PDF를 사용하여 PDF에 도형 추가하는 방법 –
 url: /ko/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.PDF를 사용하여 PDF에 도형 추가하는 방법 – 완전 가이드
 
 저수준 바이트 스트림을 직접 다루지 않고도 **PDF에 도형을 추가하는 방법**이 궁금하셨나요? 실제 애플리케이션에서는 특정 영역을 강조하거나, 조항에 밑줄을 긋거나, 서명 필드를 위한 경계 상자를 그려야 할 때가 많습니다. 좋은 소식은 Aspose.PDF가 이를 아주 쉽게 만들어 준다는 점입니다. 이 가이드에서는 C#으로 PDF 문서를 로드하고, 사각형을 그린 뒤 결과를 저장하는 과정을 단계별로 보여드립니다.
@@ -261,8 +257,3 @@ Happy coding, and may your PDFs always look exactly how you intend!
 - [Aspose.PDF로 PDF 문서 만들기 – 페이지 추가, 도형 삽입 및 저장](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Aspose.PDF for .NET을 사용한 PDF 페이지 번호 추가 및 사용자 지정 | 문서 조작 가이드](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Aspose.PDF for .NET으로 PDF에 하이퍼링크 추가하기: 종합 가이드](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การออกใบอนุญาต Aspose.PDF สำหรับ .NET
 
 บทช่วยสอน "Licensing Aspose.PDF for .NET" อธิบายอย่างละเอียดถึงวิธีจัดการใบอนุญาตในการใช้ Aspose.PDF for .NET บทช่วยสอนเหล่านี้จะแนะนำคุณเกี่ยวกับวิธีการอัปโหลดและนำใบอนุญาตไปใช้ รวมถึงการใช้ไฟล์ใบอนุญาตภายนอกหรือห่วงโซ่ใบอนุญาตแบบฝังตัว นอกจากนี้ คุณจะได้เรียนรู้วิธีตรวจสอบสถานะใบอนุญาตและจัดการข้อยกเว้นใบอนุญาต ทรัพยากรเหล่านี้จะช่วยให้คุณเข้าใจประเด็นสำคัญในการจัดการใบอนุญาต Aspose.PDF for .NET ในโครงการของคุณ
@@ -24,11 +18,3 @@
 | [โหลดใบอนุญาตจากวัตถุสตรีม](./load-license-from-stream-object/) | เรียนรู้วิธีโหลดใบอนุญาตจากวัตถุสตรีมใน Aspose.PDF สำหรับ .NET ด้วยคู่มือทีละขั้นตอนที่ครอบคลุมนี้ -  
 | [ใบอนุญาตที่ปลอดภัยในไฟล์ PDF](./secure-license/) | เรียนรู้วิธีรักษาความปลอดภัยใบอนุญาต Aspose.PDF ของคุณในไฟล์ PDF ด้วยคู่มือทีละขั้นตอนนี้ ปลดล็อกคุณสมบัติขั้นสูงและรับรองการปฏิบัติตามข้อกำหนดได้อย่างง่ายดาย -  
 | [ตั้งค่าใบอนุญาตการใช้ทรัพยากรแบบฝังตัว](./set-license-using-embedded-resource/) | ปลดล็อกพลังของ Aspose.PDF สำหรับ .NET ด้วยคู่มือที่ครอบคลุมนี้ เรียนรู้การตั้งค่าใบอนุญาต จัดการ PDF และอื่นๆ อีกมากมาย |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

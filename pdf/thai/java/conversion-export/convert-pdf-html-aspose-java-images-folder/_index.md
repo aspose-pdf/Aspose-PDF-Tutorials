@@ -62,12 +62,6 @@ url: /th/java/conversion-export/convert-pdf-html-aspose-java-images-folder/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใบอนุญาต Aspose PDF Java – แปลง PDF เป็น HTML พร้อมรูปภาพ
 
 ## บทนำ
@@ -249,11 +243,3 @@ pdfDocument.save(outputDir + "resultant.html", saveOptions);
 - [แปลง PDF เป็น HTML ใน Java พร้อมรูป PNG ฝังด้วย Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [แปลง PDF เป็น HTML พร้อมทรัพยากรฝังโดยใช้ Aspose.PDF for Java](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 - [แปลง PDF เป็น HTML หลายหน้าโดยใช้ Aspose.PDF for Java: คู่มือเต็ม](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

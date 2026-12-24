@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการลบคำอธิบายประกอบเฉพาะใน PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -149,11 +142,3 @@ Aspose.PDF สามารถบูรณาการกับระบบกา
 - **ซื้อ**:ซื้อลิขสิทธิ์ได้ที่ [หน้าสั่งซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:ทดลองใช้ Aspose.PDF ด้วยเวอร์ชันทดลองใช้งานหรือขอใบอนุญาตชั่วคราว
 - **สนับสนุน**: เข้าร่วมชุมชนและรับความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

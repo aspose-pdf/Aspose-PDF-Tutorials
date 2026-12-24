@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie PDFs mit Tabellen und Optionsfeldern mit Aspose.PDF .NET
 ## Schritt-für-Schritt-Anleitung
 ### Einführung
@@ -150,11 +143,3 @@ A: Stellen Sie sicher, dass die Dateipfade korrekt sind, und prüfen Sie, ob es 
 - **Temporäre Lizenz**: [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 Beginnen Sie noch heute mit der Implementierung dieser Funktionen in Ihre Projekte und schöpfen Sie das volle Potenzial der PDF-Bearbeitung mit Aspose.PDF für .NET aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So wählen Sie mit Aspose.PDF .NET einen RadioButton in PDF aus
 
 ## Einführung
@@ -133,11 +126,3 @@ A5: Obwohl es keine strikte Begrenzung gibt, kann die Leistung bei sehr großen 
 - **Kostenlose Testversion**: Testen Sie es mit der verfügbaren kostenlosen Testversion [Hier](https://releases.aspose.com/pdf/net/).
 - **Temporäre Lizenz**: Anfrage für Entwicklungszwecke bei [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/).
 - **Support-Forum**: Nehmen Sie an Diskussionen teil oder suchen Sie Hilfe im [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

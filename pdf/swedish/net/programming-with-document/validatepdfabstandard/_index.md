@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validera PDF AB-standarden
 
 ## Introduktion
@@ -20,7 +14,6 @@
 dagens snabba digitala värld spelar PDF-efterlevnadsstandarder en avgörande roll för att säkerställa digitala dokuments livslängd, tillgänglighet och tillförlitlighet. Om du arbetar med PDF-filer regelbundet har du förmodligen stött på PDF/A-standarden, som är utformad för att arkivera elektroniska dokument på ett sätt som bevarar deras innehåll och utseende på lång sikt. Men hur validerar man om en PDF uppfyller denna standard?
 
 Med Aspose.PDF för .NET är det enklare än du tror att validera en PDF för PDF/A-kompatibilitet. Låt oss dyka ner i hur du kan validera en PDF mot PDF/A-standarden på bara några få rader kod. 
-
 
 ## Förkunskapskrav
 
@@ -106,11 +99,3 @@ Ja, du behöver en licens för att utnyttja Aspose.PDFs fulla potential. Du kan 
 
 ### Vad händer om min PDF inte klarar PDF/A-valideringen?
 Om din PDF inte klarar valideringen kommer XML-resultatfilen att ge information om de specifika problemen. Du kan sedan ändra dokumentet i enlighet därmed med Aspose.PDFs kraftfulla redigeringsfunktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

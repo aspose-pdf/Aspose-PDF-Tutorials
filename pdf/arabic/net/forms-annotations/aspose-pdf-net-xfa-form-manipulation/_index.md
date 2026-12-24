@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع نماذج XFA باستخدام Aspose.PDF .NET: دليل شامل
 
 في ظلّ العالم الرقميّ الحالي، تُعدّ إدارة نماذج PDF بكفاءة أمرًا بالغ الأهمية للشركات والمطوّرين. يتطلّب تعقيد XFA (هندسة نماذج XML) في ملفات PDF أدوات فعّالة لاستخراج أسماء الحقول، وتعيين القيم، وحفظ التحديثات. سيرشدك هذا الدليل إلى كيفية استخدام Aspose.PDF لـ .NET لتبسيط هذه المهام، وتعزيز إنتاجيتك.
@@ -186,11 +179,3 @@ A4: استخدم NuGet Package Manager للبحث عن "Aspose.PDF" وتثبيت
 - **نسخة تجريبية مجانية**: [ابدأ تجربة مجانية](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**: [التقدم بطلب للحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [دعم Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

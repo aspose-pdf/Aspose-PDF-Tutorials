@@ -49,10 +49,6 @@ url: /vi/java/document-creation/create-professional-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt kích thước trang PDF tùy chỉnh với Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -310,12 +306,3 @@ A: Hoàn toàn; gọi `document.convertToPdfA()` trước khi lưu để tạo c
 - [Làm chủ việc tạo và tùy chỉnh PDF với Aspose.PDF cho Java: Tạo PDF tùy chỉnh một cách dễ dàng](/pdf/java/document-creation/aspose-pdf-java-create-custom-pdfs/)
 - [Cách thêm số trang vào PDF bằng Aspose.PDF cho Java: Hướng dẫn đầy đủ](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
 - [Hướng dẫn toàn diện: Tạo và định dạng PDF với Aspose.PDF cho Java](/pdf/java/document-creation/create-style-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

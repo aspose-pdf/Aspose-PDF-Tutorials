@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать пунктирные линии в PDF-файлах с помощью Aspose.PDF для .NET: пошаговое руководство
 
 ## Введение
@@ -170,11 +163,3 @@ doc.Save(dataDir + "DashLength_out.pdf");
 - **Форум поддержки:** [Поддержка Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Не стесняйтесь изучать эти ресурсы для получения более подробной информации и поддержки, продолжая работу с Aspose.PDF для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

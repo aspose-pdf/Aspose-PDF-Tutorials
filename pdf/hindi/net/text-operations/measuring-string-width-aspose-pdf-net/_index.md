@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF में स्ट्रिंग की चौड़ाई कैसे मापें: फ़ॉन्ट और टेक्स्टस्टेट उपयोग पर एक गाइड
 
 ## परिचय
@@ -199,11 +192,3 @@ A5: Aspose.PDF .NET के कई संस्करणों का समर�
 - **सहायता**: [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 आज ही .NET के लिए Aspose.PDF के साथ अपनी यात्रा शुरू करें और PDF में टेक्स्ट को संभालने के तरीके में क्रांतिकारी बदलाव लाएं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

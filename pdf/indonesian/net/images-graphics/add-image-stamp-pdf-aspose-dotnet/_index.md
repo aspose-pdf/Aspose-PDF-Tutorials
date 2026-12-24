@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Cap Gambar ke Dokumen PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -177,11 +170,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memanfaatkan Aspose.PD
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan memanfaatkan sumber daya ini, Anda dapat lebih meningkatkan pemahaman dan kemampuan Anda dengan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

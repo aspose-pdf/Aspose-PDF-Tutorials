@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Buat & Validasi PDF yang Ditandai untuk Aksesibilitas dengan Aspose.PDF untuk .NET
 
 Membuat dokumen PDF yang mudah diakses sangat penting untuk kompatibilitas pembaca layar, memenuhi standar aksesibilitas seperti PDF/UA. Panduan ini akan membantu Anda menggunakan Aspose.PDF untuk .NET guna membuat PDF yang diberi tag dan memvalidasi kepatuhannya, sehingga meningkatkan aksesibilitas dokumen.
@@ -180,11 +173,3 @@ Jelajahi fitur-fitur canggih Aspose.PDF atau integrasikan fungsi-fungsi ini dala
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Gunakan PDF yang mudah diakses dan buat konten Anda mudah dipahami secara universal dengan Aspose.PDF untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

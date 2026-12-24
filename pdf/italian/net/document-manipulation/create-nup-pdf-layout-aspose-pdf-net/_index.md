@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare un layout PDF N-up utilizzando Aspose.PDF .NET
 
 ## Introduzione
@@ -162,11 +155,3 @@ Per approfondire la conoscenza delle funzionalità di Aspose.PDF, valuta la poss
 - **Supporto**: Ottieni aiuto dalla community sul forum Aspose [Qui](https://forum.aspose.com/c/pdf/10). 
 
 Inizia subito a implementare i tuoi layout PDF N-up e semplifica i processi di gestione dei documenti con Aspose.PDF per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

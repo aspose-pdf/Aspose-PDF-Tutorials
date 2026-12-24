@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Html'den Dönüştürdükten Sonra Köprü Bağlantılarını Kaldır
 
 ## giriiş
@@ -171,11 +165,3 @@ Evet, Aspose PDF'ye dönüştürme için çeşitli dosya formatlarını destekle
 
 ### Aspose.PDF for .NET'i nereden indirebilirim?
 Bunu şuradan indirebilirsiniz: [indirme bağlantısı](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

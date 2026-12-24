@@ -7,12 +7,6 @@
 "weight": 530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst en afbeelding als alinea in PDF-bestand
 
 ## Invoering
@@ -172,11 +166,3 @@ Ja, met Aspose.PDF kunt u hyperlinks in tekstfragmenten toevoegen. Controleer de
 
 ### Kan ik het lettertype en de stijl van de tekst aanpassen?  
 Absoluut! Je kunt eenvoudig lettertypen, kleuren en andere stijlkenmerken van de tekstfragmenten aanpassen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 從現有 PDF 中刪除表格
-
 
 ## 介紹
 
@@ -97,11 +90,3 @@ Aspose.PDF for Java 為處理 PDF 提供了強大的功能。但是，PDF 中表
 ### 在哪裡可以取得更多有關 Aspose.PDF for Java 的資源和文件？
 
 您可以在以下位置找到 Aspose.PDF for Java 的綜合文件和資源 [這裡](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

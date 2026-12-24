@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用して既存のPDFドキュメントに表を追加する
-
 
 ## Javaを使用して既存のPDF文書に表を追加する方法の紹介
 
@@ -144,11 +137,3 @@ Aspose.PDF for Javaは以下からダウンロードできます。 [ここ](htt
 ### PDF ドキュメント内の既存のテーブルからデータを抽出できますか?
 
 はい、Aspose.PDF for Java を使用して PDF ドキュメント内の既存のテーブルからデータを抽出できます。抽出方法と例については、ドキュメントをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

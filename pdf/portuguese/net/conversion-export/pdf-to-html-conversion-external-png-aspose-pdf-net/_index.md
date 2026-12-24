@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertendo documentos PDF para HTML usando Aspose.PDF .NET: Salvar imagens como PNGs externos
 
 ## Introdução
@@ -170,12 +163,3 @@ Os próximos passos incluem experimentar diferentes configurações ou integrar 
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este guia, você estará preparado para converter PDFs em HTML com imagens externas usando o Aspose.PDF para .NET de forma eficaz. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

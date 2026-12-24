@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Redaksi Halaman
 
 ## Perkenalan
@@ -155,11 +149,3 @@ Ya, Aspose.PDF dapat digunakan untuk tujuan komersial, tetapi Anda perlu membeli
 
 ### Di mana saya dapat menemukan dukungan untuk masalah Aspose.PDF?
 Anda dapat menemukan dukungan dan mengajukan pertanyaan di forum dukungan Aspose di [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

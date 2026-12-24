@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 快速縮小影像
 
 ## 介紹
@@ -188,11 +182,3 @@ Aspose.PDF for .NET 是一個強大的程式庫，可讓開發人員以程式設
 
 ### 如果我遇到問題，如何獲得支援？
 如有任何疑問或問題，請訪問 [Aspose PDF 支援論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

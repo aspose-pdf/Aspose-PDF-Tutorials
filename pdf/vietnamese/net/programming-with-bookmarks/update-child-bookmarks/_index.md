@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cập nhật dấu trang con trong tệp PDF
 
 ## Giới thiệu
@@ -133,11 +127,3 @@ Có, Aspose cung cấp giấy phép tạm thời mà bạn có thể có đượ
 
 ### Tôi có thể mua Aspose.PDF cho .NET ở đâu?
 Bạn có thể mua Aspose.PDF cho .NET từ trang web của họ [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มสตริง HTML โดยใช้ DOM ใน Java
-
 
 # การแนะนำ
 ในบทช่วยสอนนี้ เราจะมาเรียนรู้วิธีการเพิ่มสตริง HTML ลงในเอกสาร PDF โดยใช้ไลบรารี Aspose.PDF สำหรับ Java Aspose.PDF เป็นเครื่องมือที่มีประสิทธิภาพสำหรับการทำงานกับไฟล์ PDF ในแอปพลิเคชัน Java การเพิ่มเนื้อหา HTML ลงใน PDF อาจมีประโยชน์ในสถานการณ์ที่คุณต้องการรวมข้อความแบบไดนามิกหรือจัดรูปแบบในเอกสาร PDF ของคุณ เราจะแนะนำคุณตลอดกระบวนการด้วยตัวอย่างโค้ด ดังนั้นมาเริ่มกันเลย
@@ -89,11 +82,3 @@ pdfDocument.save("output.pdf");
 
 ### ฉันสามารถเพิ่มรูปภาพพร้อมกับเนื้อหา HTML ลงใน PDF ได้หรือไม่
    ใช่ คุณสามารถใส่รูปภาพไว้ในเนื้อหา HTML ได้ และ Aspose.PDF จะแสดงผลรูปภาพเหล่านั้นในเอกสาร PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

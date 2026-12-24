@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment extraire le texte en surbrillance d'un PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -203,11 +196,3 @@ R : Utilisez NuGet pour installer le package, puis ajoutez les directives using
 - **Soutien**: [Forum communautaire Aspose](https://forum.aspose.com/c/pdf/10)
 
 Commencez à implémenter ces fonctionnalités dès aujourd'hui et exploitez toute la puissance de la manipulation PDF avec Aspose.PDF pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 'Confidential watermark PDF with Aspose: Add a Text Stamp to First Page'
 url: /net/programming-with-stamps-and-watermarks/confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Confidential watermark PDF – How to Add a Text Stamp on the First Page
 
 Ever needed a **confidential watermark PDF** but weren’t sure how to slap a label onto just the first page? You’re not alone—many developers wrestle with “How do I add a confidential label without messing up the layout?”  
@@ -248,8 +244,3 @@ You now have a solid, production‑ready way to **add a confidential label** as 
 * Integrate the code into an ASP.NET Core API so users can upload PDFs and receive watermarked versions on the fly.
 
 Give it a try, tweak the dimensions, and let the **add text stamp pdf** technique become a staple in your document‑security toolbox. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

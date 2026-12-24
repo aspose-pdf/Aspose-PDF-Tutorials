@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 建立帶有標記影像的 PDF
-
 
 ## 使用 Aspose.PDF for Java 在 Java 中建立標記影像的 PDF 簡介
 
@@ -103,11 +96,3 @@ Aspose.PDF for Java 是一個商業庫，它附帶試用版。但是，要獲得
 ### 在哪裡可以找到更多有關 Aspose.PDF for Java 的文件？
 
 您可以在以下位置找到有關 Aspose.PDF for Java 的全面文檔 [Aspose 文件網站](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

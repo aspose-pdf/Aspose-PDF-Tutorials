@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 將 PDF 文件中的 RGB 顏色轉換為 CMYK 顏色
 
 ## 介紹
@@ -206,11 +201,3 @@ for (int j = 1; j <= contents.size(); j++) {
 
 **Q：這個轉換過程有什麼限制嗎？**
 答：由於顏色模型之間的差異，顏色表現中的一些細微差別可能無法完美保留。使用您的特定文件進行測試以獲得最佳結果。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

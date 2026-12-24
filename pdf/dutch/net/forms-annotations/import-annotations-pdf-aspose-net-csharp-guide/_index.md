@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Handleiding voor het importeren van annotaties in PDF's met Aspose.PDF .NET en C#
 
 ## Invoering
@@ -156,11 +149,3 @@ Klaar om aan de slag te gaan? Implementeer deze technieken in uw projecten en zi
 - [Gratis proefversie](https://releases.aspose.com/pdf/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

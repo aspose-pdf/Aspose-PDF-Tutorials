@@ -49,12 +49,6 @@ url: /tr/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java ile PDF'ye Gömülü Dosya Ekleme – Geliştirici Rehberi
 
 ## Giriş
@@ -264,9 +258,3 @@ Artık Aspose.PDF for Java kullanarak **add embedded file to PDF** işlemini nas
 - [Aspose.PDF for Java Kullanarak PDF'lerden Gömülü Dosyaları Nasıl Çıkarılır: Kapsamlı Rehber](/pdf/java/attachments-embedded-files/extract-embedded-files-pdf-aspose-java-guide/)
 - [Aspose.PDF Java'yi Ustalaştırın: PDF'lerde Gömülü Dosyalara Erişim ve Yönetim](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [Aspose.PDF Java Kullanarak PDF Portföyünden Gömülü Dosyaları Nasıl Çıkarılır](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

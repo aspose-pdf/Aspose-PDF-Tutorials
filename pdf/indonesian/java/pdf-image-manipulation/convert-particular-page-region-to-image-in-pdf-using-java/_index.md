@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Wilayah Halaman Tertentu ke Gambar dalam PDF menggunakan Java
-
 
 ## Pengantar untuk Mengonversi Wilayah Halaman Tertentu ke Gambar dalam PDF menggunakan Java
 
@@ -97,11 +90,3 @@ Aspose.PDF untuk Java menyediakan berbagai fitur, termasuk pembuatan PDF, manipu
 ### Apakah ada persyaratan lisensi untuk menggunakan Aspose.PDF untuk Java?
 
 Ya, Aspose.PDF untuk Java adalah pustaka komersial, dan Anda memerlukan lisensi yang valid untuk menggunakannya dalam aplikasi produksi. Anda dapat memperoleh lisensi dari situs web Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

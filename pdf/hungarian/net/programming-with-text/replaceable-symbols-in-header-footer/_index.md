@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cserélhető szimbólumok a fejlécben és a láblécben
 
 ## Bevezetés
@@ -213,11 +207,3 @@ Igen, az Aspose.PDF lehetővé teszi különböző fejlécek és láblécek mega
 
 ### Hogyan tudom beállítani a fejléc és a lábléc pozícióját?  
 A fejlécek és láblécek pozíciójának szabályozásához módosíthatja a margókat és az igazítási tulajdonságokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

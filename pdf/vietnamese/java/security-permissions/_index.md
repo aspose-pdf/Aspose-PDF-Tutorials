@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về Bảo mật và Quyền PDF cho Aspose.PDF Java
 
 Hướng dẫn về bảo mật và quyền của chúng tôi trình bày cách bảo vệ tài liệu PDF bằng Aspose.PDF cho Java. Các hướng dẫn từng bước này hướng dẫn bạn cách triển khai bảo vệ bằng mật khẩu, áp dụng chữ ký số, cấu hình quyền tài liệu, biên tập nội dung nhạy cảm và kiểm soát quyền truy cập vào tệp PDF của bạn theo chương trình. Mỗi hướng dẫn bao gồm các ví dụ mã Java hoàn chỉnh cho các tình huống bảo mật phổ biến, giúp bạn xây dựng các ứng dụng duy trì tính bảo mật và toàn vẹn của tài liệu.
@@ -44,11 +39,3 @@ Hướng dẫn mã cho Aspose.PDF Java
 - [Tải xuống Aspose.PDF cho Java](https://releases.aspose.com/pdf/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

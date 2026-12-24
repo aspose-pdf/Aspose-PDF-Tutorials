@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thay thế phông chữ trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -216,11 +209,3 @@ A: Chắc chắn rồi, từ việc thêm hình mờ đến việc ghép tài li
 - **Ủng hộ**: [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và nâng cao khả năng triển khai Aspose.PDF cho .NET của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger la licence à partir du fichier
 
 ## Introduction
@@ -111,11 +105,3 @@ Assurez-vous que le chemin d'accès au fichier de licence est correct et que vot
 
 ### Est-il possible d'appliquer une licence mesurée ?  
 Oui, Aspose.PDF prend en charge les licences à la consommation, ce qui vous permet de payer uniquement pour les ressources que vous consommez. Vous pouvez configurer ce système de la même manière en initialisant le `Metered` classe et réglage des clés.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

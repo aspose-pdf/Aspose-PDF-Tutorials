@@ -6,12 +6,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmering med PDF-sidor
 
 Dokumentationen "Programmering med PDF-sidor" för Aspose.PDF för .NET innehåller steg-för-steg-handledningar som hjälper dig att bemästra manipulering och hantering av sidor i en PDF-fil. Du lär dig hur du lägger till, tar bort, extraherar och ordnar om sidor, samt hur du konfigurerar sidegenskaper som storlek, orientering och marginaler. Dessa handledningar guidar dig genom praktiska exempel och ger dig kunskapen för att arbeta effektivt med PDF-sidor i dina .NET-applikationer.
@@ -19,18 +13,6 @@ Dokumentationen "Programmering med PDF-sidor" för Aspose.PDF för .NET innehål
 Handledningarna innehåller steg-för-steg-instruktioner, detaljerade kodexempel och tydliga förklaringar för att göra det enkelt att förstå. Oavsett om du är nybörjare eller en erfaren utvecklare, kommer dessa resurser att hjälpa dig att bemästra PDF-sidmanipuleringsfunktionerna som erbjuds av Aspose.PDF för .NET, vilket öppnar upp nya möjligheter för dina applikationsutvecklingsprojekt.
 
 ## Handledningar
-
-{{< tutorial-card link="./rotate-pdf-page/" title="Rotera en enskild PDF-sida 180 grader med Aspose.PDF for .NET" imgSrc="./rotate-pdf-page/images/thumb.png" >}}
-
-{{< tutorial-card link="./split-pdf/" title="Dela PDF efter sida tio med Aspose.Pdf for .NET" imgSrc="./split-pdf/images/thumb.png" >}}
-
-{{< tutorial-card link="./rotate-pages/" title="Rotera varje PDF‑sida 180° med Aspose.Pdf för .NET" imgSrc="./rotate-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-pages/" title="Jämför PDF‑sidor sida‑för‑sida med Aspose.Pdf för .NET" imgSrc="./compare-pdf-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdfs/" title="Jämför PDF‑filer med olika sidstorlekar med Aspose.PDF för .NET" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/" title="Redigera PDF‑sidresurser med Aspose.PDF i C#" imgSrc="./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/images/thumb.png" >}}
 
 | Titel | Beskrivning |
 | --- | --- | 
@@ -58,12 +40,3 @@ Handledningarna innehåller steg-för-steg-instruktioner, detaljerade kodexempel
 | [Lägg till Bates-nummerering i C# – Steg‑för‑steg‑guide](./add-bates-numbering-in-c-step-by-step-guide/) | Lär dig hur du lägger till Bates‑nummerering i en PDF med C# i en detaljerad steg‑för‑steg‑guide. |
 | [Lägg till tom sida i PDF med Aspose.PDF – Komplett guide](./add-blank-page-pdf-with-aspose-pdf-complete-guide/) | Steg-för-steg-guide för att lägga till en tom sida i en PDF med Aspose.PDF för .NET. |
 | [Lägg till Bates-nummerering i PDF med Aspose – steg‑för‑steg‑guide](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Lär dig hur du lägger till Bates-nummerering i en PDF med Aspose i en detaljerad steg‑för‑steg‑guide. |
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

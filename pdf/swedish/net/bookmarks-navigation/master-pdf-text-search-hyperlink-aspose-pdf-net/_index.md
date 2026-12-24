@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra PDF-textsökning och hyperlänkning med Aspose.PDF för .NET
 
 ## Introduktion
@@ -180,11 +173,3 @@ Du har bemästrat grunderna i att söka text och lägga till hyperlänkar i PDF-
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Ta nästa steg i din PDF-hanteringsresa idag genom att implementera dessa kraftfulla funktioner med Aspose.PDF för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

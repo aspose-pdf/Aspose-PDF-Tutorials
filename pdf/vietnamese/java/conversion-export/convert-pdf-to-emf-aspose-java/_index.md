@@ -62,11 +62,6 @@ url: /vi/java/conversion-export/convert-pdf-to-emf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng Dẫn Chuyển Đổi PDF sang EMF Sử Dụng Aspose.PDF cho Java: Hướng Dẫn Toàn Diện
 
 ## Giới Thiệu
@@ -226,12 +221,3 @@ Bạn đã nắm vững cách **convert pdf to emf** bằng Aspose.PDF cho Java.
 - [Chuyển đổi PDF sang PNG bằng Aspose.PDF cho Java – Hướng Dẫn Toàn Diện](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)  
 - [Chuyển đổi PDF sang JPEG bằng Aspose.PDF cho Java: Hướng Dẫn Từng Bước](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)  
 - [Triển khai Giấy phép Định mức trong Aspose.PDF cho Java: Hướng Dẫn Từng Bước](/pdf/java/getting-started/implement-metered-license-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

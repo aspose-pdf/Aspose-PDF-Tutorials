@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionando diferentes cabeçalhos em um arquivo PDF
 
 ## Introdução
@@ -149,11 +143,3 @@ Você pode usar `VerticalAlignment.Center` para isso, garantindo que esteja perf
 
 ### Onde posso encontrar mais informações sobre o Aspose.PDF?  
 Você pode conferir o [documentação](https://reference.aspose.com/pdf/net/) para guias e exemplos detalhados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

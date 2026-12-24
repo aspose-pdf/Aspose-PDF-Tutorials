@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác PDF: Thêm chú thích SWF bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -234,11 +227,3 @@ Bạn đã sẵn sàng nâng cao kỹ năng PDF của mình chưa? Hãy bắt đ
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu tích hợp nội dung đa phương tiện động vào tệp PDF của bạn ngay hôm nay với Aspose.PDF cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

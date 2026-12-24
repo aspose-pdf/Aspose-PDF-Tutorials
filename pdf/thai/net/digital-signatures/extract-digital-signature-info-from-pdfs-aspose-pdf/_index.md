@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการดึงข้อมูลลายเซ็นดิจิทัลจากไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -238,11 +231,3 @@ if (!string.IsNullOrEmpty(sigName))
 - [ฟอรั่มการสนับสนุนชุมชน](https://forum.aspose.com/c/pdf/10)
 
 เมื่อทำตามคำแนะนำนี้แล้ว คุณจะพร้อมแล้วที่จะดึงข้อมูลและตรวจสอบลายเซ็นดิจิทัลในเอกสาร PDF ด้วยความมั่นใจโดยใช้ Aspose.PDF สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizace nastavení tiskárny pomocí Aspose.PDF .NET pro vylepšený tisk PDF
 
 Už vás nebaví ručně upravovat nastavení tiskárny pokaždé, když tisknete PDF? Tato komplexní příručka vám ukáže, jak automatizovat proces tisku pomocí výkonné knihovny Aspose.PDF pro .NET. Naučte se, jak snadno konfigurovat automatickou změnu velikosti, automatické otáčení stránek, specifikovat tiskárny a optimalizovat vykreslování písem.
@@ -153,11 +146,3 @@ Jste připraveni převzít kontrolu nad svými tiskovými procesy? Ponořte se h
 - Bezplatná zkušební verze: [Zkušební verze Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - Dočasná licence: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - Podpora: [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

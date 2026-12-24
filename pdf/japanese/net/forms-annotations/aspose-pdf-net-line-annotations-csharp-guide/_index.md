@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET で線注釈をマスターする: 包括的な C# ガイド
 
 C#を使ってPDFから線注釈のプロパティを抽出・管理するのに苦労していませんか？Aspose.PDF for .NETのパワーを最大限に活用するための包括的なガイドをご覧ください。このチュートリアルでは、線注釈を効率的に読み取り、縮尺比、単位ラベル、変換係数、分数区切りなどのプロパティを活用する方法を解説します。環境設定、機能の実装、実用的なアプリケーションの検討、パフォーマンスの最適化方法についても解説します。
@@ -160,11 +153,3 @@ Aspose.PDF は、ドキュメントの変換、編集、結合など、幅広い
 - **無料トライアル**： [無料トライアルから始めましょう](https://releases.aspose.com/pdf/net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラムに参加する](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

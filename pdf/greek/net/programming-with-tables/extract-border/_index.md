@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή περιγράμματος σε αρχείο PDF
 
 ## Εισαγωγή
@@ -42,7 +36,6 @@ using Aspose.Pdf.Annotations;
 ```
 
 Τώρα που καλύψαμε τα βασικά, ας προχωρήσουμε στον οδηγό βήμα προς βήμα όπου θα αναλύσουμε κάθε μέρος του κώδικα για να το εξηγήσουμε λεπτομερώς.
-
 
 ## Βήμα 1: Φόρτωση του εγγράφου PDF
 
@@ -77,7 +70,6 @@ System.Drawing.Color strokeColor = System.Drawing.Color.FromArgb(0, 0, 0);
 - Ο πίνακας ορίζει τον τρόπο με τον οποίο θα μετασχηματιστούν τα γραφικά. Χρειαζόμαστε έναν πίνακα αντιστροφής επειδή τα PDF και .NET έχουν διαφορετικά συστήματα συντεταγμένων.
 
 ## Βήμα 3: Επεξεργασία περιεχομένων PDF
-
 
 Το αρχείο PDF είναι μια σειρά από εντολές σχεδίασης και πρέπει να επεξεργαστούμε καθεμία από αυτές τις εντολές για να αναγνωρίσουμε και να εξαγάγουμε τις πληροφορίες περιγράμματος.
 
@@ -172,11 +164,3 @@ bitmap.Save(dataDir, ImageFormat.Png);
 
 ### Μπορώ να αποθηκεύσω την έξοδο σε μορφή διαφορετική από PNG;  
 Ναι, απλώς αλλάξτε το `ImageFormat.Png` σε άλλη υποστηριζόμενη μορφή, όπως π.χ. `ImageFormat.Jpeg`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Customize PDF Display Settings with Aspose.PDF for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -185,11 +178,3 @@ A: Yes, always manage resources carefully to prevent memory leaks by disposing o
 - **Support**: [Aspose Forums](https://forum.aspose.com/c/pdf/10)
 
 Feel free to experiment with these settings and explore how they can enhance your PDFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

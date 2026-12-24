@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj pole formularza w dokumencie PDF za pomocą Java
-
 
 ## Wstęp
 
@@ -217,11 +210,3 @@ Aby wyodrębnić dane przesłane za pomocą formularza PDF, musisz obsłużyć p
 ### Czy mogę dynamicznie generować formularze PDF na podstawie danych wprowadzonych przez użytkownika?
 
 Tak, możesz dynamicznie generować formularze PDF na podstawie danych wejściowych użytkownika, używając Aspose.PDF dla Java. W zależności od danych wejściowych użytkownika lub logiki aplikacji możesz tworzyć dokumenty PDF z różnymi polami formularzy i układami. Ta elastyczność umożliwia generowanie niestandardowych formularzy dostosowanych do konkretnych potrzeb lub scenariuszy użytkownika.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

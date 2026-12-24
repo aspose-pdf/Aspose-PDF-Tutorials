@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF ドキュメントにデジタル署名する方法
 
 ## 導入
@@ -188,11 +181,3 @@ PDF 処理能力を次のレベルに引き上げる準備はできましたか?
    - はい、バッチ処理技術を使用して複数の PDF ファイルをループし、署名プロセスを繰り返し適用することができます。
 3. **署名検証中にさまざまな種類のアクセス権限をどのように処理すればよいですか?**
    - 使用 `DocMDPAccessPermissions` 署名された文書を検証する際に、さまざまな権限レベルを指定して確認します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

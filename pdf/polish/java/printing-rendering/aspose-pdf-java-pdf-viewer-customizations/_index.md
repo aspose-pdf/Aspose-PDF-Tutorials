@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.PDF Java w celu dostosowania rozszerzonej przeglądarki PDF
 ## Wstęp
 W dzisiejszym cyfrowym krajobrazie efektywne zarządzanie prezentacjami dokumentów jest kluczowe zarówno dla firm, jak i osób prywatnych. Niezależnie od tego, czy przygotowujesz prezentację, czy udostępniasz dokumenty online, zadbanie o to, aby Twoje pliki PDF były atrakcyjne wizualnie i przyjazne dla użytkownika, może mieć ogromne znaczenie. Ten przewodnik zagłębia się w to, jak możesz wykorzystać moc Aspose.PDF Java, aby bez wysiłku dostosować ustawienia przeglądarki PDF. Od centrowania okien dokumentów na ekranie po ustawianie wskazówek dotyczących czytania, ten samouczek wyposaży Cię w praktyczne umiejętności ulepszania plików PDF.
@@ -224,11 +219,3 @@ Aspose.PDF Java oferuje szereg funkcji dostosowywania, które można zastosować
 3. **Dokumenty e-commerce**Wyświetlaj tytuły dokumentów na pasku tytułu, aby ułatwić ich rozpoznanie.
 
 Postępując zgodnie z tym przewodnikiem, możesz wykorzystać Aspose.PDF Java do stworzenia dostosowanego środowiska przeglądania plików PDF, które spełni Twoje specyficzne potrzeby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

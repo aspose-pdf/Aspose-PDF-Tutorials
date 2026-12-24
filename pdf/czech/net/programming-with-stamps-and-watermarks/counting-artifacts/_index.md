@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Počítání artefaktů v souboru PDF
 
 ## Zavedení
@@ -122,11 +116,3 @@ Můžete se podívat na Aspose's [dokumentace](https://reference.aspose.com/pdf/
 
 ### Jak si zakoupím licenci pro Aspose.PDF?  
 Licenci pro Aspose.PDF si můžete zakoupit od jejich [stránka nákupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

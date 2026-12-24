@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 DOM을 사용하여 HTML 문자열 추가
-
 
 # 소개
 이 튜토리얼에서는 Aspose.PDF for Java 라이브러리를 사용하여 PDF 문서에 HTML 문자열을 추가하는 방법을 살펴보겠습니다. Aspose.PDF는 Java 애플리케이션에서 PDF 파일을 다루는 강력한 도구입니다. PDF에 HTML 콘텐츠를 추가하는 기능은 PDF 문서에 동적 텍스트나 서식 있는 텍스트를 포함하려는 경우에 유용합니다. 코드 예제를 통해 과정을 안내해 드리겠습니다. 바로 시작해 보겠습니다.
@@ -89,11 +82,3 @@ pdfDocument.save("output.pdf");
 
 ### PDF에 HTML 콘텐츠와 함께 이미지를 추가할 수 있나요?
    네, HTML 콘텐츠에 이미지를 포함할 수 있으며, Aspose.PDF는 이를 PDF 문서로 렌더링합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

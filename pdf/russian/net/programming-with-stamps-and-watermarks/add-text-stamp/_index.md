@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить текстовый штамп в файл PDF
 
 ## Введение
@@ -165,11 +159,3 @@ Aspose.PDF в первую очередь ориентирован на .NET, н
 
 ### Где я могу найти поддержку по Aspose.PDF?
 Поддержка Aspose.PDF доступна на их сайте [форум поддержки](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

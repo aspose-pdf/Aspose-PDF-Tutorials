@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekst zoeken en extraheren met behulp van reguliere expressies met Aspose.PDF voor Java
 
 ## Invoering
@@ -174,11 +169,3 @@ Hoewel Aspose.PDF krachtig is, kunnen sommige complexe lay-outs of niet-standaar
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Experimenteer vandaag nog met Aspose.PDF voor Java en stroomlijn uw PDF-verwerkingstaken!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

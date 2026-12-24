@@ -51,11 +51,6 @@ url: /nl/java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe PDF-bladwijzers toe te voegen in Java met Aspose.PDF
 
 Het programmatisch toevoegen van PDF-bladwijzers stelt je in staat een statisch document om te zetten in een interactieve, gemakkelijk te navigeren bron. In deze gids leer je **hoe PDF-bladwijzers toe te voegen** met Aspose.PDF voor Java, een inhoudsopgave (TOC) te maken, viewer‑voorkeuren te bewerken en het bijgewerkte bestand op te slaan — allemaal zonder handmatige bewerking of tools van derden.
@@ -181,11 +176,3 @@ A: Eén licentie dekt alle applicaties op dezelfde machine, maar controleer de l
 - [Hoe PDF-bladwijzers bij te werken met Aspose.PDF voor Java API: Een stapsgewijze gids](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Een inhoudsopgave (TOC) maken in PDF's met Aspose.PDF voor Java: Een ontwikkelaarsgids](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [PDF-bladwijzers ophalen met Java en Aspose.PDF – Volledige gids](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

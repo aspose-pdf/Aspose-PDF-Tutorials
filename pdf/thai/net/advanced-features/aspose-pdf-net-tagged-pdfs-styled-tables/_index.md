@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้าง PDF ที่สามารถเข้าถึงได้ด้วย Aspose.PDF .NET: การสร้าง PDF ที่แท็กด้วยตารางสไตล์
 
 ## การแนะนำ
@@ -156,11 +149,3 @@ for (int colIndex = 0; colIndex < 3; colIndex++) {
 
 ## คำแนะนำคีย์เวิร์ด:
 ["PDF ที่แท็กไว้อย่างเข้าถึงได้", "Aspose.PDF .NET", "ตารางสไตล์ใน PDF", "การปฏิบัติตาม PDF/UA", "การสร้าง PDF ที่มีโครงสร้าง"]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

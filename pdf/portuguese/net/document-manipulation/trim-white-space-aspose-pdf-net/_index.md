@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como remover espaços em branco de PDFs usando Aspose.PDF para .NET: um guia completo
 
 ## Introdução
@@ -197,11 +190,3 @@ R: O Aspose oferece uma versão de teste que inclui todos os recursos com alguma
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Experimente implementar a solução hoje mesmo e tenha um processamento de PDF otimizado com o Aspose.PDF para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

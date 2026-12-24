@@ -7,12 +7,6 @@ weight: 180
 url: /net/programming-with-document/getfileinfo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get File Info In PDF File
 
 ## Introduction
@@ -120,11 +114,3 @@ Yes, you can get a free trial from the [Aspose website](https://releases.aspose.
 
 ### Where can I find support for Aspose.PDF?
 You can find support and ask questions on the [Aspose forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

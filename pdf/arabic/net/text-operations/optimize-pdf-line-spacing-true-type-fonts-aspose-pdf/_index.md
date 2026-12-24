@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تباعد الأسطر في ملفات PDF باستخدام خطوط TrueType باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -169,12 +162,3 @@ Aspose.PDF هي مكتبة قوية لمعالجة ملفات PDF تتيح لل�
 - **نسخة تجريبية مجانية:** [التحميل هنا](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة:** [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [دعم مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

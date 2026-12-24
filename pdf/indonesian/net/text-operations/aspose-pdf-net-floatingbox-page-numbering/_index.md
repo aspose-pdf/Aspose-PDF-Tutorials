@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Penomoran Halaman dalam PDF Menggunakan FloatingBox dengan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -173,12 +166,3 @@ Untuk informasi lebih lanjut dan fitur lanjutan:
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Tutorial ini telah membekali Anda dengan pengetahuan untuk menyempurnakan dokumen PDF Anda menggunakan fitur-fitur canggih Aspose.PDF. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

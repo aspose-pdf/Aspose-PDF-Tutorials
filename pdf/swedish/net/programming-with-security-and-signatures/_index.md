@@ -6,12 +6,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmering med säkerhet och signaturer
 
 Handledningen Programmering med säkerhet och signaturer guidar dig genom säkerhets- och signaturfunktioner för PDF-dokument. Du lär dig hur du skyddar dina PDF-filer med lösenord, lägger till digitala signaturer och verifierar integriteten hos signerade dokument.
@@ -19,8 +13,6 @@ Handledningen Programmering med säkerhet och signaturer guidar dig genom säker
 Handledningen ger dig en detaljerad översikt över metoder och tekniker för att säkerställa dina PDF-filers konfidentialitet och äkthet. Du lär dig hur du hanterar digitala certifikat, lägger till säkerhetsbehörigheter, tillämpar säkerhetspolicyer och mer. Med hjälp av dessa handledningar kommer du att kunna säkra dina PDF-dokument på ett tillförlitligt och professionellt sätt.
 
 ## Handledningar
-
-{{< tutorial-card link="./encrypt-pdf/" title="Kryptera PDF med användar‑ och ägarlösenord med Aspose.PDF för .NET" imgSrc="./encrypt-pdf/images/thumb.png" >}}
 
 | Titel | Beskrivning |
 | --- | --- | 
@@ -84,10 +76,3 @@ Handledningen ger dig en detaljerad översikt över metoder och tekniker för at
 | [Hämta inbäddade signaturer PDF i C# – Komplett guide](./get-embedded-signatures-pdf-in-c-complete-guide/) | Lär dig hur du hämtar inbäddade signaturer från PDF-filer med Aspose.Pdf för .NET i C#. |
 | [Skapa signaturalternativ i C# – komplett guide till digital signering](./create-signature-options-in-c-full-guide-to-digital-signing/) | Lär dig hur du skapar signaturalternativ och signerar PDF-dokument digitalt med Aspose.Pdf för .NET. |
 | [Validera PDF‑signatur i C# – komplett Aspose.Pdf‑guide](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) | Lär dig hur du validerar PDF‑signaturer i C# med en komplett Aspose.Pdf‑guide. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Como Verificar a Assinatura Digital de PDF em C# – Guia Completo
 url: /pt/net/programming-with-security-and-signatures/how-to-check-pdf-digital-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Verificar a Assinatura Digital de PDF em C# – Guia Completo
 
 Já se perguntou **como verificar a assinatura digital de PDF** em um projeto .NET sem perder a cabeça? Você não está sozinho—desenvolvedores precisam constantemente de uma forma confiável de validar PDFs assinados, especialmente quando a conformidade está em jogo. Neste tutorial vamos percorrer um método direto, pronto para produção, usando Aspose.Pdf para C# que informa instantaneamente se uma assinatura está íntegra ou comprometida.
@@ -261,17 +257,10 @@ Neste guia respondemos **como verificar a assinatura digital de PDF** usando Asp
 
 Qual será o próximo passo na sua jornada de aprendizado? Experimente adicionar suporte a múltiplas assinaturas no mesmo arquivo, ou explore a verificação de timestamps para validação de longo prazo. Você também pode olhar
 
-
 ## O que Você Deve Aprender a Seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [How to Extract Images from PDF Signature Fields using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

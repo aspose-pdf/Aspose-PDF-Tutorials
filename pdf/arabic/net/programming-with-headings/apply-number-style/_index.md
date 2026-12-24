@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق نمط الأرقام في ملف PDF
 
 ## مقدمة
@@ -177,11 +171,3 @@ Console.WriteLine("\nNumber style applied successfully in headings.\nFile saved 
 
 ### كيف أحصل على ترخيص مؤقت لـ Aspose.PDF؟  
 يمكنك الحصول على ترخيص مؤقت من [هنا](https://purchase.aspose.com/temporary-license/) لاختبار Aspose.PDF دون قيود.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

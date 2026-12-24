@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java'da Ustalaşma: PDF Belgelerinde Tablo Ekleme ve Ayarlama
 
 ## giriiş
@@ -195,11 +190,3 @@ A: API'leri kullanarak verileri doğrudan veritabanlarından veya elektronik tab
 
 **S: Toplu işlemlerde tablo oluşturmayı otomatikleştirmenin bir yolu var mı?**
 C: Evet, Aspose.PDF Java kütüphanelerini kullanarak bu görevleri yazabilir ve otomatikleştirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

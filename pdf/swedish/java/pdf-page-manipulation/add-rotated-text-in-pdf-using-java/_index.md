@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till roterad text i PDF med Java
-
 
 ## Introduktion
 
@@ -122,11 +115,3 @@ Förbättra dina PDF-dokument genom att enkelt lägga till roterad text tack var
 
 ### 5. Finns det andra bibliotek för att arbeta med PDF-filer i Java?
    Ja, flera bibliotek, som iText och PDFBox, finns tillgängliga för PDF-hantering i Java. Varje bibliotek har sina unika funktioner och möjligheter, så välj det som bäst passar ditt projekts behov.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

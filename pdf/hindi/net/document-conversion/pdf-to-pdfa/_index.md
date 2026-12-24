@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ से पीडीएफए
 
 ## परिचय
@@ -117,7 +111,6 @@ Console.WriteLine("\nPDF file converted to PDF/A-1b compliant PDF.\nFile saved a
 
 और अब आपके पास यह है - .NET के लिए Aspose.PDF का उपयोग करके PDF को PDF/A अनुरूप दस्तावेज़ में बदलने के लिए एक सरल, चरण-दर-चरण मार्गदर्शिका। कोड की कुछ ही पंक्तियों के साथ, आप यह सुनिश्चित कर सकते हैं कि आपकी फ़ाइलें एक अनुरूप प्रारूप में संरक्षित हैं जो समय की कसौटी पर खरी उतरती हैं।
 
-
 ## अक्सर पूछे जाने वाले प्रश्न
 
 ### पीडीएफ/ए क्या है?
@@ -134,11 +127,3 @@ Console.WriteLine("\nPDF file converted to PDF/A-1b compliant PDF.\nFile saved a
 
 ### मुझे Aspose.PDF के लिए समर्थन कहां मिल सकता है?
 किसी भी सहायता के लिए कृपया निःसंकोच यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

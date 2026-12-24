@@ -7,12 +7,6 @@ weight: 150
 url: /net/programming-with-document/flattenannotation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flatten Annotation In PDF File
 
 ## Introduction
@@ -125,11 +119,3 @@ You can get a free trial by visiting [here](https://releases.aspose.com/).
 
 ### Can I revert flattened annotations back to interactive?
 No, once annotations are flattened, they become part of the static content and cannot be reverted to their interactive form.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

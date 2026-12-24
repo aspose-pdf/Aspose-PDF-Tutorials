@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파일에서 라이센스 로드
 
 ## 소개
@@ -111,11 +105,3 @@ Aspose.PDF for .NET에서 파일의 라이선스를 로드하는 것은 간단�
 
 ### 미터링 라이센스를 적용할 수 있나요?  
 네, Aspose.PDF는 사용량에 따른 리소스 요금만 지불하는 계량형 라이선스를 지원합니다. `Metered` 클래스와 키 설정.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak XML Verileriyle PDF Form Doldurma İşlemini Otomatikleştirme
 
 ## giriiş
@@ -159,11 +152,3 @@ Uygulamalarınızı geliştirmeye hazır mısınız? Bu çözümü uygulayın ve
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET ile XML veri aktarımını PDF formlarına uygulamak basittir ve üretkenliği büyük ölçüde artırabilir. Bugün denemeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

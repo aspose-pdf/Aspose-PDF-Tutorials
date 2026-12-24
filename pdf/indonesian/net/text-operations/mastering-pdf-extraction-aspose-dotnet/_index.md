@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Ekstraksi PDF dengan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -238,11 +231,3 @@ Anda kini telah menguasai cara mengekstrak teks dan gambar dari PDF menggunakan 
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda untuk menangani PDF secara efisien dengan Aspose.PDF untuk .NET dan tingkatkan kemampuan pemrosesan data Anda ke tingkat berikutnya!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestandsinfo ophalen in PDF-bestand
 
 ## Invoering
@@ -120,11 +114,3 @@ Ja, u kunt een gratis proefperiode krijgen van de [Aspose-website](https://relea
 
 ### Waar kan ik ondersteuning vinden voor Aspose.PDF?
 U kunt ondersteuning vinden en vragen stellen op de [Aspose-forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

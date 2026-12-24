@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Update PDF Link Annotations with Aspose.PDF for .NET: Step-by-Step Guide
 
 ## Introduction
@@ -161,12 +154,3 @@ A: Common issues include incorrect indexing of pages/annotations and file paths 
 - **Support Forum**: [Ask Questions](https://forum.aspose.com/c/pdf/10)
 
 By following this comprehensive guide, you should be well-equipped to handle link annotations in PDFs using Aspose.PDF for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

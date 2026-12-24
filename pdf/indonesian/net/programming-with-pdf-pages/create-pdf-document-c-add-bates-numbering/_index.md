@@ -24,10 +24,6 @@ title: Buat Dokumen PDF C# – Tambahkan Penomoran Bates
 url: /id/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Dokumen PDF C# – Tambahkan Penomoran Bates
 
 Pernah membutuhkan **create PDF document C#** dan kemudian menandai setiap halaman dengan pengenal unik untuk keperluan hukum atau arsip? Anda bukan satu-satunya—firma hukum, pengadilan, bahkan korporasi besar terus bertanya, “Bagaimana cara menambahkan nomor Bates ke PDF saya secara otomatis?” Kabar baiknya, dengan beberapa baris kode Anda dapat menghasilkan PDF, menaburkan nomor Bates di setiap halaman, dan menyimpan hasilnya tanpa pernah membuka editor.
@@ -187,8 +183,3 @@ Siap untuk langkah selanjutnya? Cobalah menggabungkan ini dengan fitur **waterma
 Selamat coding, dan semoga PDF Anda selalu bernomor dengan sempurna! 
 
 ![Tangkapan layar penampil PDF yang menampilkan create pdf document c# dengan nomor Bates yang diterapkan](image-placeholder.png "create pdf document c# dengan nomor Bates")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

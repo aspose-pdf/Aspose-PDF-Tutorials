@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar la redacción de PDF con Aspose.PDF .NET: una guía completa para el manejo seguro de documentos
 
 En la era digital, la gestión segura de la información confidencial es fundamental, especialmente al trabajar con documentos PDF que contienen datos confidenciales. Si alguna vez se ha enfrentado al reto de redactar áreas específicas de un PDF sin alterar su estructura ni formato, esta guía es para usted. Al aprovechar Aspose.PDF .NET, puede implementar eficientemente funciones de redacción que garanticen la seguridad y el cumplimiento normativo de sus documentos.
@@ -185,11 +178,3 @@ Los próximos pasos podrían incluir la automatización de procesos de redacció
 - [Acceso de prueba gratuito](https://releases.aspose.com/pdf/net/)
 - [Información sobre la licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

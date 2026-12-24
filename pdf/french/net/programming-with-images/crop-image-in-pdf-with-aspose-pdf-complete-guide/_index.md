@@ -43,10 +43,6 @@ title: Recadrer une image dans un PDF avec Aspose.PDF – Guide complet
 url: /fr/net/programming-with-images/crop-image-in-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recadrer une image dans un PDF avec Aspose.PDF – Guide complet
 
 Vous vous êtes déjà demandé comment **crop image in PDF** sans sortir un éditeur graphique ? Vous n'êtes pas le seul. Dans de nombreux rapports, factures ou e‑books, vous avez besoin d'une simple tranche d'une image—peut‑être le coin du logo ou un fragment de graphique—et vous voulez l'insérer directement dans le PDF.  
@@ -257,8 +253,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment définir la taille d’une image dans un PDF avec Aspose.PDF pour .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
 - [Comment ajouter un tampon d’image à un PDF avec Aspose.PDF pour .NET : guide complet](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Comment extraire les informations d’image des PDF avec Aspose.PDF pour .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

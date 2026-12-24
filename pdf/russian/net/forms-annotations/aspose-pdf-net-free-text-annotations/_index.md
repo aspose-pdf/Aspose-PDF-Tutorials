@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение аннотаций PDF с помощью Aspose.PDF .NET: добавление свободного текста в ваши документы
 
 ## Введение
@@ -184,11 +177,3 @@ public static void AddFreeTextAnnotation()
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы на верном пути к улучшению PDF-документов с помощью бесплатных текстовых аннотаций с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแยกหน้าเฉพาะจาก PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -186,11 +179,3 @@ Aspose.PDF สามารถรวมเข้ากับ:
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 เราหวังว่าคุณจะพบว่าคู่มือนี้มีประโยชน์ ขอให้สนุกกับการเขียนโค้ด และเพลิดเพลินไปกับการสำรวจฟีเจอร์อันทรงพลังของ Aspose.PDF สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

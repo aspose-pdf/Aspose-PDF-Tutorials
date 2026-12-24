@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment extraire les signets d'un PDF avec Aspose.PDF .NET : Guide du développeur
 
 ## Introduction
@@ -174,11 +167,3 @@ Prêt à aller plus loin ? Implémentez cette solution dans vos projets dès au
 - **Forum d'assistance**: [Poser des questions ou signaler des problèmes](https://forum.aspose.com/c/pdf/10)
 
 Lancez-vous dès aujourd’hui dans votre voyage vers la maîtrise de l’extraction de signets PDF !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

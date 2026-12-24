@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على العلامة المائية من ملف PDF
 
 ## مقدمة
@@ -121,11 +115,3 @@ Console.WriteLine(artifact.Subtype + " " + artifact.Text + " " + artifact.Rectan
 
 ### هل Aspose.PDF متوافق مع .NET Core؟
 نعم، يعد Aspose.PDF متوافقًا مع كل من .NET Framework و.NET Core، مما يجعله متعدد الاستخدامات لأنواع مختلفة من المشاريع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 如何在 C# 中驗證 PDF 簽名 – 完整指南
 url: /zh-hant/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中驗證 PDF 簽名 – 完整指南
 
 有沒有想過在 .NET 專案中 **如何驗證 pdf 簽名** 而不至於抓狂？你並不是唯一有此疑問的人。在許多受規範限制的行業中，已簽署的 PDF 是最終依據，因此確認簽名仍然可信不只是可有可無——而是必須的。  
@@ -239,8 +235,3 @@ dotnet run
 歡迎自行實驗、加入日誌，甚至打造 UI 介面呈現 Console 輸出。基礎已在你的工具箱中，未來的可能性無限。
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

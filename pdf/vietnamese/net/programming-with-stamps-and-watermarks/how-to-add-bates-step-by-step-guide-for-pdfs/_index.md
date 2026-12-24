@@ -23,10 +23,6 @@ title: Cách Thêm Mã Bates – Hướng Dẫn Từng Bước Cho PDF
 url: /vi/net/programming-with-stamps-and-watermarks/how-to-add-bates-step-by-step-guide-for-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Bates – Hướng Dẫn PDF Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách thêm bates** vào một PDF pháp lý mà không làm hỏng văn bản có thể tìm kiếm không? Bạn không phải là người duy nhất. Ở nhiều công ty luật và dự án e‑discovery, số Bates là một chân trang bắt buộc, nhưng bạn cũng muốn nó vô hình đối với các công cụ OCR. Bài hướng dẫn này sẽ chỉ cho bạn **cách thêm bates** bằng Aspose.Pdf cho .NET, và trong quá trình thực hiện chúng ta sẽ đề cập tới **add bates number pdf**, **add custom stamp pdf**, **add invisible watermark pdf**, và thậm chí **add page footer pdf** trong một giải pháp gọn gàng.
@@ -218,8 +214,3 @@ Chúng tôi đã trình bày **cách thêm bates** vào PDF từ đầu đến c
 Bước tiếp theo? Hãy thử thay thế stamp văn bản bằng stamp hình ảnh, thử nghiệm các loại artifact khác, hoặc tích hợp logic này vào dịch vụ xử lý hàng loạt tự động gắn số Bates cho mọi tài liệu trong một thư mục. Khả năng là vô hạn, và giờ bạn đã có nền tảng vững chắc để phát triển.
 
 Chúc lập trình vui vẻ, và chúc PDF của bạn luôn được đánh số hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi i caratteri inutilizzati nel file PDF
 
 ## Introduzione
@@ -151,11 +145,3 @@ Potrebbe, a seconda dei font rimossi e del modo in cui vengono sostituiti i fram
 
 ### Esiste un metodo alternativo per rimuovere i font inutilizzati?
 Aspose.PDF per .NET è molto efficiente per questo scopo, anche se altre librerie o strumenti potrebbero offrire funzionalità simili.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

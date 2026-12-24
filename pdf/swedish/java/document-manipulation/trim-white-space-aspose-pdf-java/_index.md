@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trimma vitt utrymme runt PDF-sidor med Aspose.PDF för Java
 ## Introduktion
 För mycket vitt utrymme i PDF-dokument kan leda till ineffektiv användning av utrymme, särskilt vid utskrift eller digital visning. **Aspose.PDF för Java**, kan du enkelt trimma dessa onödiga marginaler för att förbättra dina dokuments professionalism och kompakthet.
@@ -114,11 +109,3 @@ Att trimma vitt utrymme runt sidor i PDF-dokument med Aspose.PDF för Java förb
 - **Gratis provperiod**Börja med en gratis provperiod för att utforska funktioner på [Aspose Gratis Testperioder](https://releases.aspose.com/pdf/java/)
 - **Tillfällig licens**Ansök om tillfällig licens via [Aspose tillfälliga licenser](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Få hjälp från Aspose-communityn med deras [Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 포트폴리오에서 파일 추출
 ## 소개
 PDF 포트폴리오에 포함된 파일을 추출하는 데 어려움을 겪고 계신가요? PDF에 포함된 송장, 이미지, 문서 등 적절한 도구 없이는 이러한 파일을 관리하는 것이 번거로울 수 있습니다. 이 종합 가이드에서는 C#에서 PDF 작업을 간소화하는 강력한 라이브러리인 Aspose.PDF for .NET을 사용하여 이러한 파일을 효율적으로 추출하는 방법을 안내합니다. Aspose.PDF의 기능을 활용하면 워크플로를 간소화하고 귀중한 시간을 절약할 수 있습니다.
@@ -149,12 +142,3 @@ A: 물론입니다. 코드를 수정하여 디렉토리 내의 여러 PDF 파일
 - **지원 포럼:** [Aspose PDF 지원](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 통해 Aspose.PDF for .NET을 효과적으로 활용하고 문서 처리 작업을 간소화할 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

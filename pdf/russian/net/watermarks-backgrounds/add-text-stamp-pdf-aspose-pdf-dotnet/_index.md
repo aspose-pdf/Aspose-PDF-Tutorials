@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить текстовый штамп в PDF с помощью Aspose.PDF .NET: подробное руководство
 
 ## Введение
@@ -167,12 +160,3 @@ Install-Package Aspose.PDF
 - **Бесплатная пробная версия**: [Попробуйте бесплатную версию](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

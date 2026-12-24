@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF に DOM を使用して JavaScript を追加する
-
 
 ## 導入
 
@@ -126,11 +119,3 @@ PDFビューアやスクリプトの複雑さによっては、PDFでのJavaScri
 ### PDF 用のより高度な JavaScript の例はどこで見つかりますか?
 
 PDF 内の JavaScript に関連する高度な例とユースケースについては、Aspose.PDF for Java のドキュメントを参照してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

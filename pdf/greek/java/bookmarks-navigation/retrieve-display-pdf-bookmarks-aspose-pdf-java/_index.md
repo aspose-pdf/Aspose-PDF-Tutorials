@@ -53,11 +53,6 @@ url: /el/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να Ανακτήσετε Σελιδοδείκτες PDF Java με το Aspose.PDF for Java
 
 ## Εισαγωγή
@@ -230,8 +225,3 @@ A: Χρησιμοποιήστε `outlineItem.setTitle("New Title")` και στ�
 - [Ανάκτηση και Αποθήκευση Μεταδεδομένων PDF με το Aspose.PDF for Java](/pdf/java/metadata-document-info/aspose-pdf-java-metadata-extraction-saves/)
 - [Πώς να Δημιουργήσετε Σελιδοδείκτες PDF και να Διαχειριστείτε την Πλοήγηση Χρησιμοποιώντας το Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Πώς να Εισάγετε Σελιδοδείκτες σε PDF Χρησιμοποιώντας το Aspose.PDF for Java](/pdf/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

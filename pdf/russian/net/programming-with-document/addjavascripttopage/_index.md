@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить Java-скрипт в PDF-файл
 
 ## Введение
@@ -135,11 +129,3 @@ Console.WriteLine("\nJavaScript added successfully to the PDF.\nFile saved at " 
 
 ### Могу ли я запускать действия JavaScript на основе ввода данных пользователем в PDF-файле?
 Да, вы можете привязать JavaScript к полям формы, чтобы инициировать действия на основе пользовательского ввода.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

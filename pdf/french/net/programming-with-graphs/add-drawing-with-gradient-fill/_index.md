@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un dessin avec un remplissage dégradé
 
 ## Introduction
@@ -139,11 +133,3 @@ Vous pouvez acheter la bibliothèque Aspose.PDF via leur [lien d'achat](https://
 
 ### Que faire si j'ai besoin d'aide pour utiliser Aspose.PDF ?
 Si vous rencontrez des problèmes, vous pouvez demander de l'aide sur le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

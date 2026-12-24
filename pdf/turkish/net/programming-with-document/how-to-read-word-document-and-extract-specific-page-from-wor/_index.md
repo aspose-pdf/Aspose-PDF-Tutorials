@@ -24,10 +24,6 @@ title: Word Belgesini Okuma ve Belirli Bir Sayfayı Word'ten Çıkarma – C# Re
 url: /tr/net/programming-with-document/how-to-read-word-document-and-extract-specific-page-from-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesini Okuma ve Word'den Belirli Bir Sayfayı Çıkarma – Tam C# Öğreticisi  
 
 Programlı olarak **how to read word document** nasıl yapılacağını hiç merak ettiniz mi ve sadece ihtiyacınız olan kısmı çekmek mi istiyorsunuz? Belki bir dava‑yönetim sistemi geliştiriyorsunuz ve yasal bir özetin 2. sayfasından bir Bates numarası almanız gerekiyor. Bu senaryoda **extract specific page from word** işlemini, dosyanın tamamını her seferinde belleğe yüklemeden yapmanız gerekir.  
@@ -209,8 +205,3 @@ namespace WordPageExtractor
 
 * **Pro ipucu:** Bir toplu işlemde birçok belge işliyorsanız, tekrar eden lisans kontrollerinden kaçınmak için tek bir `Annotation` lisans örneğini yeniden kullanın.  
 * **Dikkat edilmesi gereken:** Gizli bölümler (ör. dipnotlar) içeren Word dosyaları  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

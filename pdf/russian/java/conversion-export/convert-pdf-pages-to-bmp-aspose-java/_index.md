@@ -67,11 +67,6 @@ url: /ru/java/conversion-export/convert-pdf-pages-to-bmp-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как конвертировать PDF в BMP с помощью Aspose.PDF для Java: Полное руководство
 
 ## Введение
@@ -296,11 +291,3 @@ A: Посетите официальную документацию Aspose по 
 - [Как обрезать страницы PDF и конвертировать их в изображения с помощью Aspose.PDF для Java](/pdf/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/)
 - [Извлечение определённых страниц из PDF с помощью Aspose.PDF для Java: Полное руководство](/pdf/java/document-manipulation/extract-specific-page-aspose-pdf-java/)
 - [Руководства по конвертации и экспорту PDF с Aspose.PDF Java](/pdf/java/conversion-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

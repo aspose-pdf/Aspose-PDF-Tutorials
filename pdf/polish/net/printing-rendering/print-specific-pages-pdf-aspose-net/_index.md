@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak drukować określone strony z pliku PDF za pomocą Aspose.PDF dla .NET w języku C#
 
 ## Wstęp
@@ -179,12 +172,3 @@ Poznaj inne funkcje programu Aspose.PDF, takie jak edycja i scalanie dokumentów
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Zapoznaj się z tymi zasobami, aby pogłębić swoją wiedzę i zwiększyć możliwości drukowania plików PDF za pomocą Aspose.PDF dla platformy .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

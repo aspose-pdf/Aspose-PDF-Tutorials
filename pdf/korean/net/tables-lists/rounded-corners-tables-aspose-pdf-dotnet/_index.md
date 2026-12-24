@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.PDF를 사용하여 표에 둥근 모서리를 구현하는 방법: 포괄적인 개발자 가이드
 
 ## 소개
@@ -169,11 +162,3 @@ Aspose.PDF가 제공하는 기능에 대해 계속 알아보려면 설명서를 
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 지금 당장 Aspose.PDF for .NET을 사용하여 문서 처리 워크플로를 개선하는 기술을 구현해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

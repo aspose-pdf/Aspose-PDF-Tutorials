@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Просмотр расширенных закладок в PDF-файлах
-
 
 ## Введение
 
@@ -90,11 +83,3 @@ pdfDocument.save("output.pdf");
 ### Существует ли пробная версия Aspose.PDF для Java?
 
 Да, вы можете попробовать бесплатную ознакомительную версию Aspose.PDF для Java, прежде чем принять решение о покупке.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

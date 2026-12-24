@@ -31,10 +31,6 @@ title: Aspose.Pdf ile PDF Nasıl Kırpılır – Tam Adım Adım Kılavuz
 url: /tr/net/security-permissions/how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'yi Aspose.Pdf ile Kırpma – Tam Adım‑Adım Kılavuz
 
 Hiç **PDF'yi nasıl kırpılır** dosyalarını terlemeden yapabileceğinizi merak ettiniz mi? İster bir sözleşmeden kişisel kimlik bilgilerini temizliyor olun, ister paylaşmadan önce gizli tabloları silmek isteyin, PDF'den hassas verileri kaldırma ihtiyacı birçok geliştirici için günlük bir gerçektir.  
@@ -241,8 +237,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Aspose.PDF for .NET ile PDF Açıklamaları Nasıl Kaldırılır: Tam Kılavuz](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
 - [Aspose.PDF for Java ile PDF'lerden Belirli Meta Verileri Nasıl Kaldırılır: Kapsamlı Kılavuz](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
 - [Aspose.PDF .NET ile PDF'den Tüm Ekleri Nasıl Kaldırılır: Kapsamlı Kılavuz](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

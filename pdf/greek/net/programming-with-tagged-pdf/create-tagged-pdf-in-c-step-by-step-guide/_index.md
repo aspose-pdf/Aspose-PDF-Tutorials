@@ -24,10 +24,6 @@ title: Δημιουργία PDF με ετικέτες σε C# – Οδηγός �
 url: /el/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Tagged PDF σε C# – Οδηγός Βήμα‑βήμα
 
 Αν χρειάζεστε να **create tagged PDF** γρήγορα, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Αντιμετωπίζετε δυσκολίες με την προσθήκη μιας παραγράφου σε PDF ενώ διατηρείτε το έγγραφο προσβάσιμο; Θα περάσουμε από κάθε γραμμή κώδικα, θα εξηγήσουμε γιατί κάθε μέρος είναι σημαντικό, και θα καταλήξουμε με ένα έτοιμο‑για‑εκτέλεση παράδειγμα που μπορείτε να ενσωματώσετε στο έργο σας.
@@ -242,8 +238,3 @@ paragraph.Segments.Add(tf);
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να συνδυάσετε αυτήν την προσέγγιση με πίνακες, εικόνες ή προσαρμοσμένα heading tags για να δημιουργήσετε μια πλήρως δομημένη αναφορά. Ή εξερευνήστε το *PdfConverter* της Aspose για να μετατρέψετε υπάρχοντα PDFs σε tagged εκδόσεις αυτόματα.
 
 Καλό κώδικα, και εύχομαι τα PDFs σας να είναι τόσο όμορφα **και** προσβάσιμα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

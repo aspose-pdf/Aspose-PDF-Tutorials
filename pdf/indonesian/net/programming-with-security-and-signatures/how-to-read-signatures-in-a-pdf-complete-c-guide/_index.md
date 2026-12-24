@@ -25,10 +25,6 @@ title: Cara Membaca Tanda Tangan dalam PDF – Panduan Lengkap C#
 url: /id/net/programming-with-security-and-signatures/how-to-read-signatures-in-a-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca Tanda Tangan dalam PDF – Panduan Lengkap C#
 
 Pernah perlu **membaca tanda tangan** dari sebuah file PDF tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—para pengembang sering menemui kebuntuan saat mencoba mengambil informasi tanda tangan digital untuk validasi atau keperluan audit. Kabar baiknya, dengan beberapa baris C# Anda dapat mengambil setiap nama tanda tangan yang tertanam dalam dokumen yang ditandatangani, dan Anda akan melihat persis bagaimana cara kerjanya secara real time.
@@ -233,8 +229,3 @@ Kami telah membahas **cara membaca tanda tangan** dari PDF menggunakan C#. Denga
 Siap untuk langkah selanjutnya? Cobalah mengekstrak byte sertifikat sebenarnya, menyematkan nama penandatangan di UI, atau memasukkan hasil validasi ke dalam alur kerja otomatis. Pola yang sama dapat diskalakan—cukup ganti output konsol dengan tujuan apa pun yang dibutuhkan aplikasi Anda.
 
 Selamat coding, semoga PDF Anda selalu tetap ditandatangani dengan aman!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

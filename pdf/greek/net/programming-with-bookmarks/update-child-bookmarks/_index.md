@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενημέρωση θυγατρικών σελιδοδεικτών σε αρχείο PDF
 
 ## Εισαγωγή
@@ -133,11 +127,3 @@ Console.WriteLine("\nChild bookmarks updated successfully.\nFile saved at " + da
 
 ### Πού μπορώ να αγοράσω το Aspose.PDF για .NET;
 Μπορείτε να αγοράσετε το Aspose.PDF για .NET από τον ιστότοπό τους [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

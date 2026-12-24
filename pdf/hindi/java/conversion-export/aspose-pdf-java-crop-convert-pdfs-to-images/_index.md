@@ -52,11 +52,6 @@ url: /hi/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF पृष्ठ को छवि में बदलें और Aspose.PDF Java के साथ क्रॉप करें
 
 यदि आपको **PDF पृष्ठ को छवि में बदलना** है और साथ ही एक विशिष्ट क्षेत्र को क्रॉप करना है, तो आप सही जगह पर हैं। यह गाइड आपको PDF पृष्ठ से एक आयत को क्रॉप करने और फिर उस क्षेत्र को Aspose.PDF for Java का उपयोग करके उच्च‑रिज़ॉल्यूशन BMP छवि के रूप में रेंडर करने की प्रक्रिया दिखाता है। अंत तक, आपके पास एक पुन: उपयोग योग्य स्निपेट होगा जिसे आप किसी भी दस्तावेज़‑प्रोसेसिंग पाइपलाइन में शामिल कर सकते हैं।
@@ -226,17 +221,8 @@ A: पहले पृष्ठ को इमेज में रेंडर �
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Extract PDF Page Image to BMP with Aspose.PDF for Java](/pdf/java/conversion-export/convert-pdf-pages-to-bmp-aspose-java/)
 - [Convert PDF to HTML in Java with Embedded PNG Images using Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [Convert PDF to PNG Using Aspose.PDF for Java – A Comprehensive Guide](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

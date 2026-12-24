@@ -62,10 +62,6 @@ title: كيفية إضافة وسوم الوصول إلى ملفات PDF باس�
 url: /ar/net/programming-with-tagged-pdf/how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة وسوم إمكانية الوصول إلى PDF باستخدام Aspose.PDF
 
 إذا كنت بحاجة إلى **إضافة وسوم إمكانية الوصول إلى ملفات PDF**، يوضح لك هذا الدليل حلاً كاملاً باستخدام Aspose.PDF لـ .NET. سواءً كنت تُعد مستندات قانونية أو كتبًا إلكترونية أو تقارير يجب أن تتوافق مع معيار PDF/UA، ستتعلم كيفية إنشاء PDF مُوسوم يمكن لقارئات الشاشة تفسيره.
@@ -258,8 +254,3 @@ namespace PdfTagger
 - [إنشاء ملفات PDF مُوسومة باستخدام Aspose.PDF لـ .NET: دليل كامل لتعزيز إمكانية الوصول وبنية المستند](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [إنشاء وإدارة ملفات PDF مُوسومة باستخدام Aspose.PDF لـ .NET: تعزيز إمكانية الوصول وتحسين محركات البحث](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: تعزيز إمكانية وصول PDF عبر الوسم](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

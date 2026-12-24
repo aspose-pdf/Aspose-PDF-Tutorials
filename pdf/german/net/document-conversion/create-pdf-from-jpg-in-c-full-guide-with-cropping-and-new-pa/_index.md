@@ -24,10 +24,6 @@ title: PDF aus JPG in C# erstellen – Vollständige Anleitung mit Zuschneiden u
 url: /de/net/document-conversion/create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF aus JPG in C# erstellen – Vollständige Anleitung mit Zuschneiden und neuen Seiten
 
 Haben Sie jemals **PDF aus JPG erstellen** müssen, waren sich aber nicht sicher, wie Sie nur den Teil behalten, den Sie tatsächlich benötigen? Sie sind nicht allein. In vielen Apps – denken Sie an Rechnungen, Quittungen oder Fotobücher – müssen Entwickler ein Bild in ein PDF umwandeln und dabei die unerwünschten Ränder entfernen.
@@ -254,8 +250,3 @@ Probieren Sie es aus: Ändern Sie die Zuschneidelogik, experimentieren Sie mit A
 - **Mehrere PDFs zusammenführen** mit `pdfDocument.Pages.AddRange(otherDoc.Pages);`.  
 
 Jedes dieser Themen baut auf den Grundlagen auf, die Sie gerade gemeistert haben, sodass Sie gut gerüstet sind, sie zu erkunden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

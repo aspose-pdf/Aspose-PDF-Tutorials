@@ -24,10 +24,6 @@ title: Tambahkan Penomoran Bates ke PDF dengan C# – Panduan Lengkap
 url: /id/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdfs-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Penomoran Bates ke PDF dengan C# – Panduan Lengkap
 
 Pernah membutuhkan untuk **add bates numbering** ke PDF tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—tim hukum, auditor, dan siapa pun yang menangani kumpulan dokumen besar sering mengalami hambatan ini. Kabar baiknya? Dengan beberapa baris C# Anda dapat secara otomatis menempelkan stempel pada setiap halaman dengan identifier khusus, dan Anda juga akan belajar **how to add custom page numbers** sepanjang proses.
@@ -217,8 +213,3 @@ Kami baru saja membahas cara **add bates numbering** ke PDF menggunakan C#. Deng
 Langkah selanjutnya? Coba gabungkan ini dengan pemroses batch yang menelusuri folder PDF, atau bereksperimen dengan prefix berbeda untuk setiap tipe kasus. Anda juga dapat mengeksplorasi penggabungan beberapa PDF setelah penomoran—berguna untuk membangun bundel kasus yang komprehensif.
 
 Ada pertanyaan tentang kasus pinggir, atau ingin melihat cara menanamkan nomor di footer alih-alih header? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@ weight: 14
 url: /java/pdf-page-manipulation/how-to-add-drawing-with-transparent-color-in-pdf-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Drawing with Transparent Color in PDF using Java
-
 
 ## Introduction
 
@@ -111,11 +104,3 @@ You can specify the desired file path and name when calling the `save` method on
 ### Where can I find more information and documentation for Aspose.PDF for Java?
 
 You can refer to the Aspose.PDF for Java documentation at [here](https://reference.aspose.com/pdf/java/) for comprehensive information on using the API, including detailed code examples and guides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

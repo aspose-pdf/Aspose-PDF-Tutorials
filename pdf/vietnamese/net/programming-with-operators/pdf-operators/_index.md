@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toán tử PDF
 
 ## Giới thiệu
@@ -202,11 +196,3 @@ Tài liệu có sẵn [đây](https://reference.aspose.com/pdf/net/).
 
 ### Tôi phải làm gì nếu gặp sự cố khi sử dụng Aspose.PDF?
 Nếu bạn gặp bất kỳ vấn đề nào, bạn có thể tìm kiếm sự trợ giúp từ cộng đồng Aspose trên [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

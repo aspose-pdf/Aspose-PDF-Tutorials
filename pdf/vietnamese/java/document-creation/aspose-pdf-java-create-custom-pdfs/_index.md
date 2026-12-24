@@ -75,10 +75,6 @@ url: /vi/java/document-creation/aspose-pdf-java-create-custom-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ việc tạo và tùy chỉnh PDF với Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -289,11 +285,3 @@ Bạn hiện đã có nền tảng vững chắc để **create PDF java** các 
 - [Tạo PDF chuyên nghiệp bằng Aspose.PDF cho Java: Hướng dẫn toàn diện](/pdf/java/document-creation/create-professional-pdfs-aspose-pdf-java/)
 - [Hướng dẫn toàn diện: Tạo và định dạng PDF với Aspose.PDF cho Java](/pdf/java/document-creation/create-style-pdfs-aspose-pdf-java/)
 - [Cách thêm số trang vào PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 中添加超链接：综合指南
 
 ## 介绍
@@ -179,11 +172,3 @@ A：访问特定页面的注释集合并使用 `Delete` 注释对象上的方法
 - **支持论坛**： [Aspose PDF 支持](https://forum.aspose.com/c/pdf/10)
 
 探索这些资源，加深您的理解，并充分发挥 Aspose.PDF for .NET 的潜力。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

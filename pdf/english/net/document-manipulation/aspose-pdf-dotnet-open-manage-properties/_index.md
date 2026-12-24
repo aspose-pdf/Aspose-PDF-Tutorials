@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering PDF Management: Open and Manage Document Properties with Aspose.PDF for .NET
 
 ## Introduction
@@ -171,11 +164,3 @@ For further exploration, consider integrating these features with other systems 
 - **Free Trial**: Try out Aspose.PDF with a [free trial](https://releases.aspose.com/pdf/net/).
 - **Temporary License**: Request a temporary license from [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/).
 - **Support**: Join the community and seek help at [Aspose Forum]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

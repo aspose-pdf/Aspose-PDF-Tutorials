@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη στοιχείου δομής σε στοιχείο
 
 ## Εισαγωγή
@@ -199,11 +193,3 @@ Console.WriteLine(String.Format("PDF/UA compliance: {0}", isPdfUaCompliance));
 
 ### Πώς μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.PDF;
 Μπορείτε να αγοράσετε μια άδεια χρήσης απευθείας από τον ιστότοπο της Aspose [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

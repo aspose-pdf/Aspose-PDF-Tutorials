@@ -34,10 +34,6 @@ title: วิธีแปลง PDF เป็นสรุปด้วย Aspose.
 url: /th/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง PDF เป็นสรุปด้วย Aspose.Pdf.AI ใน C#
 
 หากคุณต้องการ **แปลง PDF เป็นสรุป** อย่างรวดเร็ว คู่มือนี้จะแสดงวิธีแก้ปัญหาที่สมบูรณ์และสามารถรันได้ คุณจะได้เห็นวิธี **สรุป PDF ขนาดใหญ่** เอกสาร, **บันทึกสรุปเป็น PDF**, และ **สร้าง summary copilot** ด้วย Aspose.Pdf.AI SDK สำหรับ .NET
@@ -190,8 +186,3 @@ Summary PDF saved to: C:\Path\To\PdfSummaryDemo\summary_out.pdf
 - [วิธีแปลงไฟล์ MHT เป็น PDF ด้วย Aspose.PDF สำหรับ .NET - คู่มือขั้นตอนโดยละเอียด](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
 - [วิธีแปลงไฟล์ CGM เป็น PDF ด้วย Aspose.PDF สำหรับ .NET](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
 - [วิธีแปลงไฟล์ CGM เป็น PDF ด้วย Aspose.PDF สำหรับ .NET: คู่มือสำหรับนักพัฒนา](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

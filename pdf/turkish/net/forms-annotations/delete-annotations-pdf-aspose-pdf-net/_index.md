@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'deki Belirli Açıklamalar Nasıl Silinir
 
 ## giriiş
@@ -149,11 +142,3 @@ Daha derinlere dalmaya hazır mısınız? Bu teknikleri bugün bir sonraki proje
 - **Satın almak**: Lisans satın al [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme ve Geçici Lisans**:Aspose.PDF'i deneme sürümleriyle deneyin veya geçici lisanslar talep edin.
 - **Destek**: Topluluğa katılın ve yardım alın [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

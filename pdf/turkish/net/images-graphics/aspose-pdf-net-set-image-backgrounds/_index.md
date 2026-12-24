@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF'lerde Görüntü Arka Planlarını Ayarlama
 
 ## giriiş
@@ -177,11 +170,3 @@ PDF'lerinizi daha da özelleştirmek için metin düzenleme veya filigran ekleme
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/pdf/net/)
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

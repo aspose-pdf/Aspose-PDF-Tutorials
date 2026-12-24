@@ -32,10 +32,6 @@ url: /vi/java/document-creation/
 weight: 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu PDF với Aspose.PDF cho Java
 
 Aspose.PDF for Java là một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi tệp PDF một cách lập trình. Trong tổng quan này, bạn sẽ khám phá cách **tạo PDF** từ đầu, từ mẫu và từ các định dạng nguồn khác đồng thời tùy chỉnh bố cục và giao diện.
@@ -90,11 +86,3 @@ Learn how to create, tag, and structure accessible PDFs in Java using Aspose.PDF
 - [Tạo và Tùy chỉnh Bảng PDF với Aspose.PDF cho Java&#58; Hướng dẫn đầy đủ](/pdf/java/tables-lists/create-customize-tables-aspose-pdf-java/)
 - [Cách Tạo Tệp Đính kèm PDF Nhúng với Aspose.PDF cho Java - Hướng dẫn dành cho Nhà phát triển](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Cách Chuyển Đổi Hình ảnh sang PDF bằng Aspose.PDF cho Java - Hướng dẫn toàn diện](/pdf/java/conversion-export/convert-images-pdf-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

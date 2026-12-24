@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere un timbro immagine al piè di pagina di un PDF utilizzando Aspose.PDF .NET
 
 ## Introduzione
@@ -170,12 +163,3 @@ Ti invitiamo a provare a implementare questa soluzione nei tuoi progetti e a sco
 - **Forum di supporto:** [Supporto della community Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Intraprendi il tuo viaggio per migliorare i tuoi documenti PDF con Aspose.PDF per .NET e sfrutta subito le sue potenti funzionalità!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من منطقة الصفحة في ملف PDF
 
 ## مقدمة
@@ -131,11 +125,3 @@ tw.Close();
 
 ### كيف يمكنني استخراج النص من ملف PDF مشفر؟
 سيتعين عليك فك تشفير ملف PDF أولاً عن طريق توفير كلمة المرور الصحيحة، ثم المتابعة باستخراج النص.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

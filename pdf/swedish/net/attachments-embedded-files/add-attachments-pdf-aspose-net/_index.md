@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till bilagor till PDF-filer med Aspose.PDF för .NET i C#
 
 I den digitala världen är effektiv dokumenthantering avgörande för både personligt och professionellt bruk. Utvecklare möter ofta utmaningar när de lägger till bilagor till PDF-filer utan att förlita sig på tredjepartsprogramvara som Adobe Acrobat. Den här handledningen visar hur man programmatiskt lägger till bilagor till en PDF-fil med hjälp av Aspose.PDF för .NET-biblioteket i C#, vilket effektiviserar din dokumenthanteringsprocess.
@@ -160,12 +153,3 @@ Nästa steg inkluderar att experimentera med andra dokumentmanipulationer och ut
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Den här guiden bör fungera som en omfattande utgångspunkt för alla som vill förbättra sina PDF-hanteringsfunktioner med hjälp av Aspose.PDF i .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Tüm Yer İşaretlerini Sil
 
 ## giriiş
@@ -114,11 +108,3 @@ Kesinlikle! Yeni yer imlerini kullanarak ekleyebilirsiniz. `Outlines` eskileri s
 
 ### Aspose.PDF hakkında daha fazla dokümanı nerede bulabilirim?
 Kapsamlı belgeleri şurada bulabilirsiniz: [Aspose web sitesi](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

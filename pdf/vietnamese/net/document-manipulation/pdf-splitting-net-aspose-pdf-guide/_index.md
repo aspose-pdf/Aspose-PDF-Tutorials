@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn toàn diện về việc tách PDF trong .NET bằng Aspose.PDF
 
 Trong thời đại kỹ thuật số, việc quản lý tài liệu hiệu quả là rất quan trọng đối với cả doanh nghiệp và cá nhân. Cho dù bạn đang xử lý các báo cáo mở rộng hay dữ liệu phân đoạn, việc học cách chia tệp PDF thành các phần nhỏ hơn có thể cải thiện đáng kể năng suất. Hướng dẫn này sẽ hướng dẫn bạn cách xử lý luồng tệp và chia trang trong PDF bằng Aspose.PDF .NET.
@@ -148,11 +141,3 @@ Sẵn sàng nâng cao kỹ năng quản lý tài liệu của bạn lên một t
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình trở thành chuyên gia xử lý PDF ngay hôm nay với Aspose.PDF cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

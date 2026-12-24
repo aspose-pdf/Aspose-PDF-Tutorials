@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.PDF를 사용하여 PDF에 양식 필드 추가: 포괄적인 가이드
 
 ## 소개
@@ -200,11 +193,3 @@ Aspose.PDF for .NET을 사용하여 PDF 문서에 다양한 유형의 양식 필
 
 **질문 4: 기존 콘텐츠를 수정하지 않고 프로그래밍 방식으로 양식 필드를 추가할 수 있나요?**
 - 네, 기존 내용을 변경하지 않고도 양식 필드를 추가할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

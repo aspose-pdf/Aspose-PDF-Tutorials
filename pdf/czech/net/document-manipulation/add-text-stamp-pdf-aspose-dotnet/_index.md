@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat textové razítko do PDF souborů pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -175,12 +168,3 @@ Nyní jste se naučili, jak přidat textové razítko do PDF pomocí Aspose.PDF 
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 S touto příručkou jste nyní vybaveni k vylepšení svých PDF dokumentů textovými razítky pomocí Aspose.PDF pro .NET. Přejeme vám hodně štěstí při programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

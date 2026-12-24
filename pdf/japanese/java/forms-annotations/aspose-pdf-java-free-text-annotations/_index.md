@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用して PDF にフリーテキスト注釈を追加する方法
 
 ## 導入
@@ -202,11 +197,3 @@ class SavePDF {
 
 **第4四半期**大きな PDF ファイルを効率的に処理するにはどうすればよいですか?
 **A4**: ドキュメントをチャンク単位で処理し、リソースを迅速に解放することで、メモリ使用量を最適化します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

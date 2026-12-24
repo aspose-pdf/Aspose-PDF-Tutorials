@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vervang alle tekst in het PDF-bestand
 
 ## Invoering
@@ -170,11 +164,3 @@ Het Aspose communityforum is een geweldige plek voor hulp. Je kunt er terecht [S
 
 ### Zijn er kosten verbonden aan het gebruik van Aspose.PDF na de proefperiode?
 Ja, Aspose.PDF is een betaald product. U kunt de aankoopopties bekijken. [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Éléments de structure de bloc de texte dans PDF avec Java
-
 
 ## Introduction aux éléments de structure de bloc de texte dans PDF avec Java
 
@@ -94,11 +87,3 @@ Vous pouvez formater du texte dans un bloc de texte à l'aide d'Aspose.PDF pour 
 ### Où puis-je trouver plus de ressources et de documentation pour Aspose.PDF pour Java ?
 
 Vous pouvez accéder à une documentation et à des ressources complètes pour Aspose.PDF pour Java à l'adresse [ici](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

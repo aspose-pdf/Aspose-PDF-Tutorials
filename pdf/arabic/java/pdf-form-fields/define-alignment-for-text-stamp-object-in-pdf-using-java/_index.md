@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد محاذاة كائن ختم النص في PDF باستخدام Java
-
 
 ## مقدمة
 
@@ -117,11 +110,3 @@ textStamp.setHorizontalAlignment(HorizontalAlignment.Center);
 ### هل هناك أي خيارات محاذاة متقدمة متاحة؟
 
 نعم، يوفر Aspose.PDF لجافا خيارات محاذاة متقدمة، بما في ذلك توسيط طوابع النص أفقيًا ورأسيًا، ومحاذاة حواف محددة، والمزيد. استعرض الوثائق للاطلاع على أمثلة مفصلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

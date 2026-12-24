@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kiểm tra và quản lý mật khẩu PDF bằng Aspose.PDF cho Java
 
 Bạn có đang xử lý các tài liệu PDF an toàn trong quy trình kinh doanh của mình hay cần tự động kiểm tra quyền truy cập không? Hướng dẫn toàn diện này sẽ chỉ cho bạn cách sử dụng Aspose.PDF cho Java để xác định xem PDF có được bảo vệ bằng mật khẩu hay không, truy xuất thông tin chi tiết về bảo mật và xác định mật khẩu chính xác từ một mảng.
@@ -174,11 +169,3 @@ Bước tiếp theo, hãy cân nhắc tích hợp các tính năng này vào cá
 - [Dùng thử miễn phí](https://releases.aspose.com/pdf/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF दस्तावेज़ को कैसे लोड और पुनरावृत्त करें और लिंक कैसे निकालें
 
 आज के डिजिटल युग में, PDF फ़ाइलों से जानकारी को कुशलतापूर्वक प्रबंधित करना और निकालना व्यवसायों और डेवलपर्स दोनों के लिए आवश्यक है। यह व्यापक ट्यूटोरियल आपको चरण-दर-चरण बताएगा कि कैसे एक PDF दस्तावेज़ लोड करें, इसके पृष्ठों के माध्यम से पुनरावृति करें, और .NET के लिए Aspose.PDF का उपयोग करके हाइपरलिंक एनोटेशन निकालें।
@@ -170,12 +163,3 @@ public static void ExtractLinkAnnotations(Page page)
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड का पालन करके, आपने .NET के लिए Aspose.PDF का उपयोग करके PDF दस्तावेज़ों को प्रभावी ढंग से प्रबंधित करने के कौशल से खुद को सुसज्जित किया है। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

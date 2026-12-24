@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengecilkan Gambar Dalam File PDF
 
 ## Perkenalan
@@ -161,11 +155,3 @@ Aspose.PDF menawarkan versi uji coba gratis, tetapi penggunaan berkelanjutan mem
 
 ### Di mana saya dapat menemukan dukungan atau dokumentasi lebih lanjut?  
 Anda dapat menemukan sumber daya yang luas di [Halaman dokumentasi PDF Aspose](https://reference.aspose.com/pdf/net/) dan mengajukan pertanyaan tentang [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

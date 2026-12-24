@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak een gecentreerde tekststempel in PDF's met Aspose.PDF voor Java
 
 ## Invoering
@@ -189,11 +184,3 @@ Klaar om je PDF's te verbeteren? Begin vandaag nog met het implementeren van dez
 - Gratis proefperiode: [Probeer Aspose PDF voor Java](https://releases.aspose.com/pdf/java/)
 - Tijdelijke licentie: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - Steun: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

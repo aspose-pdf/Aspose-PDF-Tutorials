@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντικατάσταση πρώτης εμφάνισης
 
 ## Εισαγωγή
@@ -154,11 +148,3 @@ Console.WriteLine("\nText replaced successfully.\nFile saved at " + dataDir);
 
 ### Πού μπορώ να βρω περισσότερα παραδείγματα χρήσης του Aspose.PDF;
 Ελέγξτε το [Σελίδα μαθήματος Aspose](https://releases.aspose.com/pdf/net/) για εκτενή παραδείγματα και αποσπάσματα κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

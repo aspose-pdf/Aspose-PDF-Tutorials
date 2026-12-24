@@ -7,14 +7,7 @@ weight: 10
 url: /java/pdf-styles-and-formatting/inline-structure-elements-in-pdf-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inline Structure Elements in PDF using Java
-
 
 ## Introduction to Inline Structure Elements in PDF using Java
 
@@ -220,11 +213,3 @@ Accessible PDFs benefit users with disabilities by providing features like scree
 ### How can I create hyperlinks in a PDF?
 
 To create hyperlinks in a PDF, use Aspose.PDF for Java to create a `LinkAnnotation` and associate it with the desired text or element. Specify the target URL or action for the hyperlink.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

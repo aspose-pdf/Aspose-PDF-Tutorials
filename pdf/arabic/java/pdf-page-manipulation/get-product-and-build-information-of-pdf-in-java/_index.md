@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على معلومات المنتج وبناء PDF في Java
-
 
 ## مقدمة للحصول على معلومات المنتج وبناء ملف PDF في Java
 
@@ -116,11 +109,3 @@ Aspose.PDF لجافا مكتبة قوية، ولكن كأي برنامج آخر�
 ### هل برنامج Aspose.PDF لـ Java مناسب لملفات PDF الصغيرة والكبيرة؟
 
 نعم، يُعد Aspose.PDF لجافا مناسبًا لمعالجة ملفات PDF الصغيرة والكبيرة. يوفر أساليب فعّالة للتعامل مع مستندات PDF بأحجام مختلفة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

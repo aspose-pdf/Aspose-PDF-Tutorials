@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में टेक्स्ट और छवियों का पता कैसे लगाएं: एक व्यापक गाइड
 
 ## परिचय
@@ -183,11 +176,3 @@ Aspose.PDF विभिन्न प्रारूपों जैसे DOCX, 
 - **मुफ्त परीक्षण**: 30-दिन के परीक्षण के साथ आरंभ करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/pdf/net/).
 - **अस्थायी लाइसेंस**अपनी परीक्षण अवधि बढ़ाने के लिए अस्थायी लाइसेंस के लिए आवेदन करें।
 - **सहायता**: समुदाय में शामिल हों [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10) सहायता और चर्चा के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

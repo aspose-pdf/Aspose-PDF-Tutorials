@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle Lesezeichen in der PDF-Datei löschen
 
 ## Einführung
@@ -114,11 +108,3 @@ Absolut! Sie können neue Lesezeichen hinzufügen mit dem `Outlines` Eigenschaft
 
 ### Wo finde ich weitere Dokumentation zu Aspose.PDF?
 Eine umfassende Dokumentation finden Sie auf der [Aspose-Website](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: วนซ้ำคอลเลกชัน C# – คู่มือง�
 url: /th/net/programming-with-operators/iterate-collection-c-simple-guide-to-loop-over-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วนซ้ำคอลเลกชัน C# – วิธีวนรายการด้วยตัวอย่างลูป foreach
 
 เคยต้องการ **iterate collection C#** แต่ไม่แน่ใจว่าโครงสร้างใดให้โค้ดที่สะอาดที่สุด? คุณไม่ได้อยู่คนเดียว ในหลายโครงการเรามักเขียนลูป `for` ที่ยืดยาวเพียงเพื่อพิมพ์สตริงไม่กี่ตัว—เสียเวลาและทำให้อ่านยาก ข่าวดีคือ? ลูป `foreach` เพียงหนึ่งลูปสามารถดึงชื่อทุกอย่างจากอ็อบเจ็กต์และ **display string list** ได้ในไม่กี่วินาที
@@ -216,8 +212,3 @@ System.Threading.Tasks.Parallel.ForEach(signatureNames, name =>
 - การใช้ `IAsyncEnumerable<T>` สำหรับสตรีมแบบอะซิงโครนัส
 
 ลองทำดูและคุณจะเห็นว่า `foreach` มีความยืดหยุ่นแค่ไหน. มีคำถามเกี่ยวกับกรณีขอบหรือประสิทธิภาพ? แสดงความคิดเห็นด้านล่างและขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

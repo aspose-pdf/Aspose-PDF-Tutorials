@@ -24,10 +24,6 @@ title: PDF controleren op handtekeningen – Hoe handtekeningen weergeven in C# 
 url: /nl/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF controleren op handtekeningen – Complete C# gids
 
 Heb je ooit **een PDF moeten controleren op handtekeningen** maar wist je niet welke API‑aanroep ze daadwerkelijk zou onthullen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur wanneer een contract of rapport binnenkomt met een onbekende digitale handtekening en ze moeten de aanwezigheid programmatisch verifiëren.  
@@ -277,8 +273,3 @@ Volgende stappen kunnen zijn:
 - Deze logica combineren met PDF‑rendering om ondertekende velden in een UI te markeren.
 
 Probeer het, pas de code aan voor jouw scenario, en laat de handtekeningen voor zich spreken. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

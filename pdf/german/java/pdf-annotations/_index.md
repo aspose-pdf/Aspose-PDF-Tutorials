@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Anmerkungen
-
 
 PDF-Anmerkungen verleihen statischen Dokumenten Leben und machen sie dynamisch und interaktiv. In unserer umfassenden Tutorial-Reihe, unterstützt von Aspose.PDF für Java, lernen Sie, wie Sie Ihren PDF-Dateien Anmerkungen hinzufügen. Ob Hervorhebung wichtiger Punkte, Hinzufügen von Kommentaren oder Einbetten von Multimedia-Elementen – diese Tutorials vermitteln Ihnen die Fähigkeiten, Ihr Publikum mit angereicherten PDFs zu begeistern.
 
@@ -41,11 +34,3 @@ Erfahren Sie, wie Sie mit Aspose.PDF für Java spezifische Anmerkungen aus PDFs 
 Entdecken Sie die Möglichkeiten der Schwärzung vertraulicher Inhalte in PDFs mit Aspose.PDF für Java.
 ### [Text mithilfe von Anmerkungen durchstreichen](./strike-through-text-using-annotations/)
 Erfahren Sie, wie Sie mit Aspose.PDF für Java durchgestrichene Textanmerkungen zu PDF-Dokumenten hinzufügen. Folgen Sie unserer Schritt-für-Schritt-Anleitung zur präzisen Dokumentbearbeitung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

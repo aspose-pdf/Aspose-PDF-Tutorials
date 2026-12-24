@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić załączniki PDF za pomocą Aspose.PDF dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -189,11 +182,3 @@ Aspose.PDF obsługuje różne integracje, w tym usługi w chmurze, takie jak AWS
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, powinieneś być dobrze wyposażony do obsługi załączników PDF przy użyciu Aspose.PDF dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

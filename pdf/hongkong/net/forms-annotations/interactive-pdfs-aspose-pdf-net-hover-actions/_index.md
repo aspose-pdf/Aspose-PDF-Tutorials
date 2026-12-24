@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 建立互動式 PDF：實現懸停操作以增強參與度
 
 ## 介紹
@@ -199,11 +192,3 @@ document.Save(@"YOUR_DOCUMENT_DIRECTORY\TextBlock_HideShow_MouseOverOut_out.pdf"
 
 3. **在 PDF 中添加互動性時有哪些常見問題？**
    - 常見問題包括元素定位不正確或由於屬性配置錯誤而導致操作未觸發。確保所有座標和設定都根據您的文件佈局進行驗證。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

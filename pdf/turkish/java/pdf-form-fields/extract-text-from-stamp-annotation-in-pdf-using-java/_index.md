@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'deki Damga Açıklamasından Metin Çıkarma
-
 
 ## Java kullanarak PDF'deki Damga Açıklamasından Metin Çıkarmaya Giriş
 
@@ -115,11 +108,3 @@ Java için Aspose.PDF, çeşitli boyutlardaki PDF belgelerini işlemek üzere ta
 ### Aspose.PDF for Java için ek kaynaklara ve belgelere nasıl erişebilirim?
 
 Kapsamlı belgeler ve ek kaynaklar için Java belgeleri için Aspose.PDF'i ziyaret edin [Burada](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

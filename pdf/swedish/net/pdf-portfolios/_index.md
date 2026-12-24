@@ -5,12 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-portfölj och pakethandledningar för Aspose.PDF .NET
 
 Bemästra skapandet av PDF-portföljer med våra detaljerade Aspose.PDF-handledningar för .NET-utvecklare. Dessa omfattande guider visar hur man skapar PDF-portföljer som innehåller flera filer, anpassar portföljlayouter och navigering, extraherar och manipulerar inbäddade dokument och implementerar avancerade portföljfunktioner programmatiskt. Varje handledning ger fungerande C#-kodexempel för att bygga sofistikerade dokumentpaket som kombinerar flera filer till en enda, navigerbar PDF-behållare, perfekt för att distribuera relaterade dokument som en sammanhängande enhet.
@@ -30,11 +24,3 @@ Lär dig hur du hanterar och optimerar PDF-portföljer effektivt med Aspose.PDF 
 - [Ladda ner Aspose.PDF för nätet](https://releases.aspose.com/pdf/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

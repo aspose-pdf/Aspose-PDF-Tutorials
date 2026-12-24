@@ -61,10 +61,6 @@ title: Aspose.PDF を使用して PDF にアクセシビリティ タグを追�
 url: /ja/net/programming-with-tagged-pdf/how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF を使用して PDF にアクセシビリティ タグを追加する方法
 
 PDF ファイルに **アクセシビリティ タグを追加** する必要がある場合、このガイドでは Aspose.PDF for .NET を使用した完全なソリューションをご紹介します。法的文書、電子書籍、または PDF/UA 準拠が必要なレポートを作成する場合でも、スクリーンリーダーが解釈できるタグ付き PDF の作成方法を学べます。
@@ -257,8 +253,3 @@ namespace PdfTagger
 - [Aspose.PDF for .NET でタグ付き PDF を作成: アクセシビリティとドキュメント構造を強化する完全ガイド](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Aspose.PDF for .NET でタグ付き PDF を作成・管理: アクセシビリティと SEO を強化](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: タグ付けによる PDF アクセシビリティの向上](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

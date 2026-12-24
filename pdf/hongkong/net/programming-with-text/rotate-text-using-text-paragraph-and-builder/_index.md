@@ -7,12 +7,6 @@
 "weight": 410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用文字段落和生成器在 PDF 檔案中旋轉文字
 
 ## 介紹
@@ -161,11 +155,3 @@ Aspose.PDF 也允許您處理圖片！您可以使用以下方式新增圖像 `I
 
 ### 如何取得 Aspose.PDF 的臨時授權？
 您可以從 [臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

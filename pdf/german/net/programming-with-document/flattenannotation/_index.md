@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anmerkungen in PDF-Dateien reduzieren
 
 ## Einführung
@@ -125,11 +119,3 @@ Sie können eine kostenlose Testversion erhalten, indem Sie [Hier](https://relea
 
 ### Kann ich abgeflachte Anmerkungen wieder auf interaktiv zurücksetzen?
 Nein, sobald Anmerkungen abgeflacht sind, werden sie Teil des statischen Inhalts und können nicht in ihre interaktive Form zurückversetzt werden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中插入空白页
 
 ## 介绍
@@ -127,7 +121,6 @@ System.Console.WriteLine("\nEmpty page inserted successfully.\nFile saved at " +
 
 就这样！您已成功使用 Aspose.PDF for .NET 向 PDF 文档添加了一个空白页。无论您是要自动化文档、添加分隔符，还是只是在运行中修改 PDF，Aspose.PDF 都能为您提供简单高效的操作方法。
 
-
 ## 常见问题解答
 
 ### 我可以一次插入多页吗？
@@ -144,11 +137,3 @@ System.Console.WriteLine("\nEmpty page inserted successfully.\nFile saved at " +
 
 ### 如何不受限制地测试代码？
 您可以请求 [临时执照](https://purchase.aspose.com/temporary-license/) 用于测试目的的 Aspose.PDF 的完整功能版本。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

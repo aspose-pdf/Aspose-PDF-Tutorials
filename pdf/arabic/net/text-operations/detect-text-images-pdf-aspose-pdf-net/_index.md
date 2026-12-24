@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية اكتشاف النصوص والصور في ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -183,11 +176,3 @@ else
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مدتها 30 يومًا في [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/pdf/net/).
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت لتمديد فترة الاختبار الخاصة بك.
 - **يدعم**:انضم إلى المجتمع على [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10) للحصول على المساعدة والمناقشات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

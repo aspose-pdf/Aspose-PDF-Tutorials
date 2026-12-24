@@ -7,12 +7,6 @@
 "weight": 470
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البحث عن أجزاء النص في صفحة ملف PDF
 
 ## مقدمة
@@ -42,7 +36,6 @@ using System;
 ```
 
 وبعد أن وضعنا الأساسيات في مكانها الصحيح، فلننتقل مباشرة إلى الدليل خطوة بخطوة.
-
 
 ## الخطوة 1: تحميل مستند PDF
 
@@ -161,11 +154,3 @@ Foreground Color : System.Drawing.Color [Black]
 
 ### هل هذه الطريقة قابلة للتطبيق على ملفات PDF المشفرة؟
 نعم، طالما قمت بإلغاء قفل ملف PDF باستخدام كلمة المرور الصحيحة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

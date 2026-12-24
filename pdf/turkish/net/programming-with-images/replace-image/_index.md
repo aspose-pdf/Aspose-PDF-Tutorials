@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Resmi Değiştir
 
 ## giriiş
@@ -146,11 +140,3 @@ PDF'nin parola korumalı veya şifreli olmadığından emin olmanız gerekir. Ak
 
 ### Aspose.PDF'yi diğer dillerle kullanabilir miyim?
 Aspose.PDF öncelikli olarak .NET içindir, ancak Java veya Python gibi diğer programlama dilleri için de sürümleri mevcuttur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -80,23 +80,11 @@ og_description: Aspose.Pdf for .NET का उपयोग करके कस�
 og_image_alt: Aspose.Pdf for .NET का उपयोग करके PDF में तालिका सेल्स के पृष्ठभूमि रंग, बॉर्डर और पैडिंग को स्टाइल करने का मार्गदर्शक।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET के साथ PDFs में Table Cell की पृष्ठभूमि, बॉर्डर और पैडिंग को कस्टमाइज़ करें।
 इस ट्यूटोरियल में आप देखेंगे कि कैसे एक PDF दस्तावेज़ बनाएं, दो‑स्तंभ वाली तालिका जोड़ें, और प्रत्येक सेल की उपस्थिति को सटीक रूप से नियंत्रित करें। पृष्ठभूमि रंग सेट करके, बॉर्डर परिभाषित करके, और पैडिंग समायोजित करके आप तालिका डेटा को प्रमुख बना सकते हैं और इसे पॉलिश्ड दिखा सकते हैं। उदाहरण में प्रत्येक स्टाइलिंग विकल्प को दर्शाने के लिए Aspose.Pdf Document और Table क्लासों का उपयोग किया गया है।
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -134,12 +122,3 @@ A: हाँ, एक विशिष्ट `BorderSide` के साथ `Border
 
 **Q: दिखाए गए कोड के बाद तालिका में तीसरी पंक्ति कैसे जोड़ूँ?**  
 A: `Row newRow = dataTable.Rows.Add();` के साथ एक नया `Row` इंस्टैंसिएट करें और फिर `newRow.Cells` में सेल्स जोड़ें, जैसे पहले की पंक्तियों में किया था।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

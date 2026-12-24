@@ -20,10 +20,6 @@ title: 使用 Aspose 從 PDF 中移除字型 – 步驟指南
 url: /zh-hant/net/document-manipulation/remove-font-from-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PDF 中移除字型 – 完整 C# 教學
 
 有沒有曾經需要**從 PDF 中移除字型**，因為它們會讓文件尺寸變大，或是你根本沒有相應的授權？你並不是唯一遇到這種情況的人。在許多企業工作流程中，當字型仍然嵌入時，PDF 的負載會不必要地增大，而將其剝除可以為最終檔案減少數兆位元組。
@@ -250,8 +246,3 @@ foreach (Page page in pdfDocument.Pages)
 我們剛剛示範了一種簡潔、可投入生產的方式，使用 Aspose.Pdf for .NET **從 PDF 中移除字型**。透過載入文件、存取頁面資源、使用 `DictionaryEditor`，最後儲存結果，你即可在數秒內刪除不需要的字型資料。同樣的模式也能讓你**編輯 PDF 資源**、**刪除 PDF 字型**，甚至在整個文件集合中**移除嵌入字型**。
 
 在範例檔案上試試看，調整迴圈以涵蓋所有頁面，你會立即看到尺寸縮減，而文字仍可閱讀。對於邊緣案例有疑問或需要字型替代的協助嗎？在下方留言——祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

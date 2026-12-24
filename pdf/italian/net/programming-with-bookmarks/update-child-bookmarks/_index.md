@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiorna i segnalibri figlio nel file PDF
 
 ## Introduzione
@@ -133,11 +127,3 @@ Sì, Aspose fornisce una licenza temporanea che puoi ottenere [Qui](https://purc
 
 ### Dove posso acquistare Aspose.PDF per .NET?
 È possibile acquistare Aspose.PDF per .NET dal loro sito web [Qui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

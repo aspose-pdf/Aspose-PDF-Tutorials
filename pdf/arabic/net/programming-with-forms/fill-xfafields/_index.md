@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # املأ حقول XFA
 
 ## مقدمة
@@ -131,11 +125,3 @@ Console.WriteLine("\nXFA fields filled successfully.\nFile saved at " + dataDir)
 
 ### هل يمكنني تخصيص قيم الحقل بشكل ديناميكي؟
 نعم، يمكنك تعيين قيم الحقول برمجيًا استنادًا إلى إدخال المستخدم أو سجلات قاعدة البيانات أو المصادر الديناميكية الأخرى.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

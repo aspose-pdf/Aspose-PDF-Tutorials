@@ -7,18 +7,11 @@ weight: 170
 url: /net/programming-with-document/getdocumentwindow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Document Window
 
 # Introduction
 
 Are you working with PDFs and want more control over how they appear when opened? Whether it’s hiding the menu bar or resizing the window to fit the first page, Aspose.PDF for .NET gives you all the tools you need to customize how a PDF behaves when opened in a viewer. In this tutorial, we’re going to break down how to retrieve and manipulate document window settings in Aspose.PDF for .NET.
-
 
 # Prerequisites
 
@@ -184,11 +177,3 @@ Absolutely, you can hide scroll bars by setting the `HideWindowUI` property to `
 
 ### Can I center the document window when opened?
 Yes, you can control this by setting the `CenterWindow` property.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

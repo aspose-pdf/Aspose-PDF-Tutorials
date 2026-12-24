@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Radyo Düğmesi Başlığını Ayarla
 
 ## giriiş
@@ -156,11 +150,3 @@ Aspose.PDF çeşitli .NET sürümlerini destekler. Belirli .NET sürümünüzle 
 
 ### Diğer form alanlarını da benzer şekilde düzenleyebilir miyim?
 Evet, benzer teknikler PDF belgelerindeki diğer form alanlarına da uygulanabilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

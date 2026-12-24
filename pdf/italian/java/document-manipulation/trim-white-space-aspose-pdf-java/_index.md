@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ritaglia lo spazio vuoto attorno alle pagine PDF con Aspose.PDF per Java
 ## Introduzione
 L'eccesso di spazio bianco nei documenti PDF può portare a un utilizzo inefficiente dello spazio, soprattutto quando vengono stampati o visualizzati digitalmente. Con **Aspose.PDF per Java**, puoi facilmente tagliare questi margini non necessari per migliorare la professionalità e la compattezza dei tuoi documenti.
@@ -114,11 +109,3 @@ Ritagliare lo spazio vuoto attorno alle pagine nei documenti PDF utilizzando Asp
 - **Prova gratuita**: Inizia con una prova gratuita per esplorare le funzionalità di [Prove gratuite di Aspose](https://releases.aspose.com/pdf/java/)
 - **Licenza temporanea**: Richiedi una licenza temporanea tramite [Licenze temporanee Aspose](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: Ottieni assistenza dalla comunità Aspose su [Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

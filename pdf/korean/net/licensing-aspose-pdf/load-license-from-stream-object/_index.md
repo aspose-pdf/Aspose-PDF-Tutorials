@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스트림 객체에서 라이센스 로드
 
 ## 소개
@@ -128,11 +122,3 @@ Console.WriteLine("License set successfully.");
 
 ### 라이센스가 성공적으로 적용되었는지 어떻게 확인할 수 있나요?  
 일반적으로 출력 문서에 워터마크가 없는지 확인하면 라이선스가 성공적으로 적용되었는지 알 수 있습니다. 또한, `SetLicense` 이 메서드는 성공하면 예외를 발생시키지 않습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में हाइपरलिंक जोड़ें
 
 ## परिचय
@@ -159,11 +153,3 @@ document.Save(dataDir);
 
 ### मैं और अधिक Aspose.PDF ट्यूटोरियल कहां पा सकता हूं?  
 आप अधिक ट्यूटोरियल यहां पा सकते हैं [प्रलेखन](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

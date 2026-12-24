@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 접근 가능한 PDF 생성 마스터하기: 스타일이 지정된 표를 사용하여 태그가 지정된 PDF 작성
 
 ## 소개
@@ -156,11 +149,3 @@ for (int colIndex = 0; colIndex < 3; colIndex++) {
 
 ## 키워드 추천:
 ["접근 가능한 태그가 지정된 PDF", "Aspose.PDF .NET", "PDF의 스타일이 지정된 표", "PDF/UA 규정 준수", "구조화된 PDF 생성"]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

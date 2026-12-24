@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master PDF Creation and Manipulation with Aspose.PDF for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -228,11 +221,3 @@ Aspose.PDF for .NET offers myriad possibilities across various industries:
 1. **Financial Reporting**: Generate detailed financial reports using nested tables and repeating columns in PDFs.
 2. **Automated Invoice Generation**: Create complex invoices with dynamic data entries and table layouts.
 3. **Dynamic Report Creation**: Design and generate custom reports that require programmatically managed content within PDF documents.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

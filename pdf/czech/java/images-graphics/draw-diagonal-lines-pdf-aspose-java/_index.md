@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak kreslit diagonální čáry přes stránku PDF pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -176,11 +171,3 @@ Naučili jste se, jak používat Aspose.PDF pro Javu k vytváření PDF dokument
 - **Stáhnout**Získejte nejnovější verzi z [Centrum vydání Aspose](https://releases.aspose.com/pdf/java/).
 - **Nákup a zkušební verze**Navštivte [Nákup Aspose](https://purchase.aspose.com/buy) pro licence a zkušební verze.
 - **Podpora**Zapojte se do diskusí nebo vyhledejte pomoc na [Fóra Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

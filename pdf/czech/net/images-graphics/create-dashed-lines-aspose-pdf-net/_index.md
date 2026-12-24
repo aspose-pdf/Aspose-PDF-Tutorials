@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit přerušované čáry v PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -170,11 +163,3 @@ tomto tutoriálu jste se naučili, jak vytvářet přerušované čáry v PDF po
 - **Fórum podpory:** [Podpora PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Neváhejte si prohlédnout tyto zdroje, kde naleznete podrobnější informace a podporu při další práci s Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

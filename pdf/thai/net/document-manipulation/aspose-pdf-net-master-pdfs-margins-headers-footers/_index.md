@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET: ตั้งค่าระยะขอบ PDF และปรับแต่งส่วนหัว/ส่วนท้าย
 
 ## การแนะนำ
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### บทสรุป
 คู่มือนี้อธิบายรายละเอียดเกี่ยวกับการตั้งค่าระยะขอบหน้า การเพิ่มส่วนหัว/ส่วนท้าย และการปรับแต่งตารางใน PDF โดยใช้ Aspose.PDF สำหรับ .NET หากทำตามขั้นตอนเหล่านี้ คุณจะสามารถปรับปรุงเค้าโครงเอกสารและปรับปรุงการนำเสนอเนื้อหา PDF ของคุณได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

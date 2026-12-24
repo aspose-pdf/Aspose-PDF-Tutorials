@@ -46,10 +46,6 @@ url: /cs/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit označený PDF pomocí Aspose.PDF pro Java
 
 V tomto tutoriálu se naučíte **jak vytvořit označený PDF** soubory pomocí Aspose.PDF pro Java. Označování přidává logickou strukturu, kterou mohou interpretovat čtečky obrazovky, což vám umožní splnit požadavky PDF/UA, nastavit jazyk PDF a vložit záhlaví a odstavce pro plně přístupný dokument. Projděme si proces krok za krokem.
@@ -214,10 +210,3 @@ A: Navštivte [oficiální dokumentaci Aspose](https://reference.aspose.com/pdf/
 - [Vytvořit a spravovat označené PDF pomocí Aspose.PDF pro Java: Zlepšení přístupnosti ve vašich dokumentech](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Vytvořit přístupné PDF s obrázky pomocí Aspose.PDF pro Java: Kompletní průvodce tvorbou označených PDF](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Vytvořit přístupné označené tabulky v PDF pomocí Aspose.PDF pro Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

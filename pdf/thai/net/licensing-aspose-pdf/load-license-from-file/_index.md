@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดใบอนุญาตจากไฟล์
 
 ## การแนะนำ
@@ -111,11 +105,3 @@ Console.WriteLine("License set successfully.");
 
 ### สามารถสมัครใบอนุญาตแบบมิเตอร์ได้หรือไม่?  
 ใช่ Aspose.PDF รองรับการอนุญาตใช้งานแบบมิเตอร์ ซึ่งช่วยให้คุณจ่ายเฉพาะทรัพยากรที่คุณใช้เท่านั้น ซึ่งสามารถตั้งค่าในลักษณะเดียวกันได้โดยเริ่มต้น `Metered` การจัดชั้นเรียนและการตั้งค่าคีย์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

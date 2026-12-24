@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF könyvjelzők
-
 
 A PDF-dokumentumok manipulálása terén a könyvjelzők felbecsülhetetlen értékű funkciók a navigáció és a felhasználói élmény javítása érdekében. Az Aspose.PDF for Java segítségével oktatóanyagaink végigvezetnek az interaktív PDF-könyvjelzők létrehozásának művészetén, amelyek nemcsak informatívvá, hanem könnyen hozzáférhetővé is teszik dokumentumait. Ezekben az oktatóanyagokban gyakorlati tapasztalatot szerezhet könyvjelzők létrehozásában, hierarchiájuk meghatározásában és a PDF-fájlokon belüli adott tartalomhoz való kapcsolásában.
 
@@ -40,11 +33,3 @@ Ismerje meg, hogyan tekintheti meg a kibontott könyvjelzőket PDF-ekben az Aspo
 Ebben az átfogó útmutatóban megtudhatja, hogyan lehet hatékonyan PDF könyvjelzőket lekérni az Aspose.PDF for Java használatával.
 ### [Könyvjelzők frissítése PDF-ekben](./update-bookmarks-pdfs/)
 Tanulja meg, hogyan frissítheti hatékonyan PDF könyvjelzőit az Aspose.PDF for Java használatával. Lépésről lépésre útmutatónk leegyszerűsíti a folyamatot.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

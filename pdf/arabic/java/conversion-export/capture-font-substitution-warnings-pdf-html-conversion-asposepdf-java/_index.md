@@ -74,10 +74,6 @@ url: /ar/java/conversion-export/capture-font-substitution-warnings-pdf-html-conv
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل PDF إلى HTML: التقاط تحذيرات استبدال الخطوط باستخدام Aspose.PDF for Java
 
 ## مقدمة
@@ -226,11 +222,3 @@ pdfDoc.save("YOUR_OUTPUT_DIRECTORY/getWarningForFontSubstitution.html\
 - [تحويل PDF إلى HTML مع استبدال الخطوط باستخدام Aspose.PDF for Java](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
 - [pdf إلى html java – تحويل PDF إلى HTML مع الموارد المضمنة باستخدام Aspose.PDF for Java](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 - [تحويل PDF إلى HTML متعدد الصفحات باستخدام Aspose.PDF for Java: دليل كامل](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

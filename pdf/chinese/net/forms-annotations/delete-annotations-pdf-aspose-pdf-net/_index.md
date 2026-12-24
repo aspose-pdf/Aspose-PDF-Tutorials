@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 删除 PDF 中的特定注释
 
 ## 介绍
@@ -149,11 +142,3 @@ Aspose.PDF 可以与文档管理系统集成，实现跨平台的无缝注释处
 - **购买**：购买许可证 [Aspose 购买页面](https://purchase.aspose.com/buy)
 - **免费试用和临时许可证**：试用 Aspose.PDF 的试用版或申请临时许可证。
 - **支持**：加入社区并获得帮助 [Aspose 论坛](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 자식 북마크 업데이트
 
 ## 소개
@@ -133,11 +127,3 @@ Aspose 포럼을 방문하면 지원을 받을 수 있습니다. [여기](https:
 
 ### .NET용 Aspose.PDF는 어디서 구매할 수 있나요?
 Aspose.PDF for .NET은 해당 웹사이트에서 구매할 수 있습니다. [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

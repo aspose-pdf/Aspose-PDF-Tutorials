@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเปลี่ยนค่ากำหนดของโปรแกรมอ่าน PDF โดยใช้ Aspose.PDF สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -176,11 +171,3 @@ contentEditor.save(outputDir + "/ChangePreference_output.pdf");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถปรับเปลี่ยนการตั้งค่าโปรแกรมอ่าน PDF โดยใช้ Aspose.PDF สำหรับ Java ได้อย่างสะดวก ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creare annotazioni di riga con Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -204,11 +197,3 @@ Ora hai imparato a creare annotazioni di riga utilizzando Aspose.PDF per .NET. S
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguendo questa guida completa, sarai pronto a implementare annotazioni di riga utilizzando Aspose.PDF per .NET nei tuoi progetti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

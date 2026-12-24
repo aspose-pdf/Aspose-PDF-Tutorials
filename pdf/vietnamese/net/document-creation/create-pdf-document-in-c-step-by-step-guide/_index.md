@@ -23,10 +23,6 @@ title: Tạo tài liệu PDF trong C# – Hướng dẫn từng bước
 url: /vi/net/document-creation/create-pdf-document-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu PDF trong C# – Hướng dẫn từng bước
 
 Bạn đã bao giờ cần **tạo tài liệu pdf** trong C# nhưng không chắc bắt đầu từ đâu chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn hỏi cách tạo PDF nhanh chóng cho hoá đơn, báo cáo hoặc biểu mẫu tương tác. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ hoàn chỉnh, có thể chạy được, cho bạn thấy cách thêm trang vào pdf, liên kết các trường qua các trang, và cuối cùng **lưu pdf c#** vào đĩa.
@@ -243,8 +239,3 @@ namespace PdfDemo
 
             // Step 6: Save the PDF document
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

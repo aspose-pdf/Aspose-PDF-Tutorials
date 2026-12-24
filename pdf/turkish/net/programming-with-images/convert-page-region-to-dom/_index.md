@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sayfa Bölgesini DOM'a Dönüştür
 
 ## giriiş
@@ -149,11 +143,3 @@ Kapsamlı eğitimleri ve örnekleri şu adreste bulabilirsiniz: [belgeleme](http
 
 ### Sorun yaşarsam nasıl destek alabilirim?  
 Desteğe şu şekilde erişebilirsiniz: [Aspose forumu](https://forum.aspose.com/c/pdf/10)Sorularınızı sorabileceğiniz ve diğer kullanıcılarla fikirlerinizi paylaşabileceğiniz bir yer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

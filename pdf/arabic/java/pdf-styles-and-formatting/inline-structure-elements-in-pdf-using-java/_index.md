@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عناصر البنية المضمنة في PDF باستخدام Java
-
 
 ## مقدمة إلى عناصر البنية المضمنة في PDF باستخدام Java
 
@@ -220,11 +213,3 @@ textFragment.getTextState().setStructureElement(inlineTextElement);
 ### كيف يمكنني إنشاء ارتباطات تشعبية في ملف PDF؟
 
 لإنشاء ارتباطات تشعبية في ملف PDF، استخدم Aspose.PDF لـ Java لإنشاء `LinkAnnotation` واربطه بالنص أو العنصر المطلوب. حدد عنوان URL أو الإجراء المستهدف للرابط التشعبي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

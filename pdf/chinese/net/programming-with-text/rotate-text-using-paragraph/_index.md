@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 PDF 文件中的段落旋转文本
 
 ## 介绍
@@ -180,11 +174,3 @@ Aspose.PDF for .NET 是一个功能强大的库，允许开发人员直接在 .N
 
 ### 如何获得 Aspose.PDF 的临时许可证？
 您可以从 [Aspose的网站](https://purchase.aspose.com/temporary-license/) 尝试该库的全部功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

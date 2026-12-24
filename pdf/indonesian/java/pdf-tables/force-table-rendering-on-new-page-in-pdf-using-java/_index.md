@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memaksa Rendering Tabel di Halaman Baru dalam PDF menggunakan Java
-
 
 ## Pengantar tentang Force Table Rendering pada Halaman Baru di PDF menggunakan Java
 
@@ -132,11 +125,3 @@ Ya, Aspose.PDF untuk Java cocok untuk pembuatan PDF skala besar dan menawarkan f
 ### Bisakah saya memaksakan jeda halaman pada titik tertentu dalam dokumen PDF?
 
 Ya, Anda dapat memaksa jeda halaman pada titik tertentu dalam dokumen PDF dengan memanipulasi `IsInNewPage` properti seperti yang ditunjukkan dalam artikel ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

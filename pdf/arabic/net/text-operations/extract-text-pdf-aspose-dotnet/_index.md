@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # استخراج النص من ملف PDF باستخدام Aspose.PDF لـ .NET
 
 في العصر الرقمي، يُعدّ استخراج النصوص من مستندات PDF مطلبًا شائعًا في قطاعات مثل المالية والنشر والخدمات القانونية. سواءً كنت تعمل على الفواتير أو التقارير أو المخطوطات، سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.PDF لـ .NET لاستخراج النصوص بكفاءة.
@@ -145,11 +138,3 @@ using (TextWriter tw = new StreamWriter(dataDir))
 - **نسخة تجريبية مجانية**: [ابدأ بالتجارب المجانية](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**: [التقدم بطلب للحصول على تراخيص مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

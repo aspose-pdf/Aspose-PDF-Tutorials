@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till innehållsförteckning till PDF-fil
 
 ## Introduktion
@@ -161,11 +155,3 @@ Ja, du kan använda hyperlänkar för att länka innehållsförteckningsposter t
 
 ### Stöder Aspose.PDF innehållsförteckningar på flera nivåer?  
 Ja, Aspose.PDF stöder innehållsförteckningar på flera nivåer för komplexa dokument med underavsnitt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

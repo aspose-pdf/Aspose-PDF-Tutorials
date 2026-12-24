@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren Sie PDF in HTML mit Schriftartenersetzung
-
 
 In dieser Schritt-für-Schritt-Anleitung erfahren Sie, wie Sie ein PDF-Dokument mit Schriftartenersetzung mithilfe von Aspose.PDF für Java in HTML konvertieren. Die Schriftartenersetzung ist eine wichtige Funktion bei PDF-Dokumenten, die Schriftarten verwenden, die in HTML nicht ohne Weiteres verfügbar sind. Nach Abschluss dieses Tutorials können Sie nahtlose Konvertierungen durchführen und gleichzeitig die Integrität des Dokuments wahren.
 
@@ -120,11 +113,3 @@ Obwohl die Schriftartenersetzung eine wertvolle Funktion ist, entspricht sie mö
 ### Ist Aspose.PDF für Java für groß angelegte PDF-zu-HTML-Konvertierungen geeignet?
 
 Ja, Aspose.PDF für Java eignet sich sowohl für kleine als auch für große PDF-zu-HTML-Konvertierungen. Seine robuste Leistung und die Anpassungsmöglichkeiten machen es zu einer zuverlässigen Wahl für verschiedene Projekte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

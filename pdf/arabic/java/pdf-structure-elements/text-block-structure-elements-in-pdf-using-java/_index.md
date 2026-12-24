@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عناصر بنية كتلة النص في PDF باستخدام Java
-
 
 ## مقدمة إلى عناصر بنية كتلة النص في PDF باستخدام Java
 
@@ -94,11 +87,3 @@ for (com.aspose.pdf.Page page : pdfDocument.getPages()) {
 ### أين يمكنني العثور على المزيد من الموارد والوثائق الخاصة بـ Aspose.PDF لـ Java؟
 
 يمكنك الوصول إلى الوثائق والموارد الشاملة لـ Aspose.PDF لـ Java على [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

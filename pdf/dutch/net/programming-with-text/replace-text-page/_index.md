@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstpagina in PDF-bestand vervangen
 
 ## Invoering
@@ -145,11 +139,3 @@ Om tekst te verwijderen, vervangt u deze eenvoudigweg door een lege tekenreeks (
 
 ### Ondersteunt de Aspose.PDF-bibliotheek het vervangen van tekst in met een wachtwoord beveiligde PDF's?
 Ja, maar u moet het PDF-bestand ontgrendelen door het wachtwoord in te voeren voordat u de tekstvervanging uitvoert.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 在 PDF 中建立和填滿矩形：逐步指南
 
 ## 介紹
@@ -183,11 +176,3 @@ A5：堅持使用標準 PDF 功能並在各種檢視器（如 Adobe Reader、Fox
 ## 資源
 - **文件:** [Aspose.PDF .NET文檔](https://reference.aspose.com/pdf/net/)
 - **下載庫：** [發佈 Aspose.PDF for .NET](https://releases.aspose.com/pdf/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تغيير كلمة مرور ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -187,11 +180,3 @@ Console.WriteLine("\nPDF file password changed successfully.\nFile saved at " + 
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 بفضل هذا الدليل الشامل، أصبحتَ الآن جاهزًا للتعامل مع تغييرات كلمة مرور ملفات PDF باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

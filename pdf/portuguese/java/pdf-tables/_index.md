@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelas em PDF
-
 
 No mundo dos documentos PDF, as tabelas são essenciais para apresentar dados de forma eficaz. Com o Aspose.PDF para Java, dominar a arte de trabalhar com tabelas em PDF nunca foi tão fácil. Nossos tutoriais abrangentes guiarão você pelo processo de criação, formatação e aprimoramento de tabelas em seus arquivos PDF, aproveitando ao máximo o poder do Java. Seja você um desenvolvedor que busca aprimorar suas habilidades de geração de documentos ou simplesmente deseja criar tabelas em PDF bem estruturadas, estes tutoriais o equiparão com o conhecimento e as ferramentas para atingir seus objetivos.
 
@@ -37,11 +30,3 @@ Aprenda como ocultar bordas de células estendidas em PDF usando Java com o tuto
 Aprenda a manipular tabelas em PDF usando Java com o Aspose.PDF para Java. Este guia passo a passo aborda extração, modificação e muito mais sobre tabelas para um processamento eficaz de PDFs.
 ### [Remover tabelas de PDF existente usando Java](./remove-tables-from-existing-pdf-using-java/)
 Aprenda a remover tabelas de PDFs facilmente usando Java com o Aspose.PDF para Java. Guia passo a passo para remoção eficiente de tabelas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

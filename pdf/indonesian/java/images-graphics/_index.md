@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Gambar dan Grafik PDF dengan Aspose.PDF untuk Java
 
 Temukan cara menyempurnakan dokumen PDF dengan elemen visual menggunakan tutorial Java Aspose.PDF kami yang komprehensif. Panduan langkah demi langkah ini mengajarkan Anda cara menyisipkan, mengekstrak, dan memanipulasi gambar, membuat dan memodifikasi grafik vektor, menerapkan transparansi dan efek, serta bekerja dengan ruang warna. Setiap tutorial menyediakan contoh kode Java praktis untuk operasi grafik umum, membantu Anda membuat dokumen PDF yang kaya secara visual yang secara efektif menggabungkan teks dan elemen grafik.
@@ -83,11 +78,3 @@ Pelajari cara memuat dan memproses gambar secara efisien dalam dokumen PDF mengg
 - [Unduh Aspose.PDF untuk Java](https://releases.aspose.com/pdf/java/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

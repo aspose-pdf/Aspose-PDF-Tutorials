@@ -7,12 +7,6 @@ weight: 10
 url: /net/programming-with-links-and-actions/add-hyperlink/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Hyperlink In PDF File
 
 ## Introduction
@@ -159,11 +153,3 @@ You can obtain a temporary license by visiting [this link](https://purchase.aspo
 
 ### Where can I find more Aspose.PDF tutorials?  
 You can find more tutorials in the [documentation](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

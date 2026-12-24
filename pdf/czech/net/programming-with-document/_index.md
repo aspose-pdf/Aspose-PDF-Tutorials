@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programování s dokumentem
 
 Zdroj obsahuje návody k programování s funkcí dokumentů v knihovně Aspose.PDF pro .NET. Jedná se o podrobný návod, který vysvětluje, jak programově vytvářet a manipulovat s dokumenty PDF pomocí knihovny Aspose.PDF pro .NET. Návody pokrývají širokou škálu témat, včetně přidávání textu, obrázků, tabulek a grafů do dokumentů PDF, práce se záložkami, odkazy a anotacemi, přidávání bezpečnostních a digitálních podpisů do dokumentů a optimalizace velikosti a kvality dokumentů PDF. Návody jsou neocenitelným zdrojem pro vývojáře, kteří chtějí programově pracovat s dokumenty PDF pomocí knihovny Aspose.PDF pro .NET.
@@ -63,11 +57,3 @@ Zdroj obsahuje návody k programování s funkcí dokumentů v knihovně Aspose.
 | [Otevřít PDF soubor C# – Jak opravit poškozený PDF během několika minut](./open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/) | Naučte se, jak rychle opravit poškozený PDF soubor pomocí Aspose.PDF pro .NET v C#. |
 | [Jak číst dokument Word a extrahovat konkrétní stránku z Wordu – průvodce C#](./how-to-read-word-document-and-extract-specific-page-from-wor/) | Naučte se, jak pomocí Aspose.Words pro .NET načíst dokument Word a extrahovat konkrétní stránku v C#. |
 | [Jak vytvořit prázdný PDF slovník pomocí Aspose.PDF v C#](./how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/) | Naučte se, jak vytvořit prázdný PDF slovník pomocí Aspose.PDF pro .NET v jazyce C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

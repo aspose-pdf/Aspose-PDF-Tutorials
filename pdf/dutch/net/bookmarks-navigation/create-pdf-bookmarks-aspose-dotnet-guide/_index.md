@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-bladwijzers maken in .NET met Aspose.PDF: een complete handleiding
 
 ## Invoering
@@ -166,11 +159,3 @@ A5: Bezoek de officiële [Aspose.PDF .NET-documentatie](https://reference.aspose
 - **Gratis proefperiode:** [Probeer Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forum Ondersteuning](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

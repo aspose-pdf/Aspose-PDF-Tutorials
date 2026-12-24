@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกหน้าว่างในไฟล์ PDF
 
 ## การแนะนำ
@@ -127,7 +121,6 @@ System.Console.WriteLine("\nEmpty page inserted successfully.\nFile saved at " +
 
 เพียงเท่านี้ คุณก็สามารถเพิ่มหน้าว่างในเอกสาร PDF สำเร็จแล้วโดยใช้ Aspose.PDF สำหรับ .NET ไม่ว่าคุณจะกำลังสร้างเอกสารอัตโนมัติ เพิ่มตัวคั่น หรือเพียงแค่ปรับเปลี่ยน PDF ในขณะนั้น Aspose.PDF ก็มีวิธีการง่ายๆ และมีประสิทธิภาพในการดำเนินการดังกล่าว
 
-
 ## คำถามที่พบบ่อย
 
 ### ฉันสามารถแทรกหลายหน้าในครั้งเดียวได้ไหม?
@@ -144,11 +137,3 @@ System.Console.WriteLine("\nEmpty page inserted successfully.\nFile saved at " +
 
 ### ฉันจะทดสอบโค้ดโดยไม่มีข้อจำกัดได้อย่างไร
 คุณสามารถร้องขอได้ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) สำหรับเวอร์ชันที่มีฟังก์ชันครบถ้วนของ Aspose.PDF เพื่อวัตถุประสงค์ในการทดสอบ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

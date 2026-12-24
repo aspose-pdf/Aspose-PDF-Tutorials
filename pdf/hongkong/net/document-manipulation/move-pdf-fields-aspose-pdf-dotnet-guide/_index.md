@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF 在 .NET 中移動 PDF 表單欄位：逐步指南
 
 ## 介紹
@@ -189,12 +182,3 @@ formEditor.Save(outputDir + "/MoveFormField_out.pdf");
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 透過掌握這些技能，您就可以輕鬆處理 PDF 操作任務。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

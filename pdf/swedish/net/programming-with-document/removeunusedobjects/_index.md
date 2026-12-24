@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort oanvända objekt i PDF-filen
 
 ## Introduktion
@@ -120,11 +114,3 @@ När du har sparat den optimerade PDF-filen kan du inte återställa ändringarn
 
 ### Krävs en licens för att använda Aspose.PDF för .NET?
 Ja, Aspose.PDF för .NET kräver en licens för att låsa upp alla funktioner. Du kan få en [tillfällig licens](https://purchase.aspose.com/temporary-license/) eller köp en fullständig licens [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta segnalibro all'inizio della pagina PDF
-
 
 ## Introduzione all'impostazione del segnalibro all'inizio della pagina PDF
 
@@ -106,11 +99,3 @@ Aspose.PDF per Java è compatibile con Java 1.6 o versioni successive. Assicurat
 ### Dove posso trovare altri tutorial su Aspose.PDF per Java?
 
 Ulteriori tutorial e documentazione su Aspose.PDF per Java sono disponibili sul sito web di Aspose. Inoltre, è possibile consultare la documentazione di Aspose.PDF per saperne di più sulle sue funzionalità e sul suo utilizzo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

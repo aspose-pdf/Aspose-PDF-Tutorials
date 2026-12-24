@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatunk hozzá képbélyegzőt egy PDF láblécéhez az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -170,12 +163,3 @@ Javasoljuk, hogy próbálja meg megvalósítani ezt a megoldást a projektjeiben
 - **Támogatási fórum:** [Aspose PDF közösségi támogatás](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el PDF dokumentumai fejlesztésének útját az Aspose.PDF for .NET segítségével, és használja ki a hatékony funkcióit még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

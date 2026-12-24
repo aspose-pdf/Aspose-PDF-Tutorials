@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF にページ スタンプを追加する方法
 
 今日のデジタル環境において、PDFドキュメントをプログラムで変更することは、企業や開発者にとって不可欠です。透かし、ロゴ、スタンプなどを追加することで、ドキュメント全体の一貫性を確保できます。このチュートリアルでは、PDF操作のための堅牢なライブラリであるAspose.PDF for .NETを使用して、ページスタンプを追加する方法を説明します。
@@ -154,11 +147,3 @@ PDFの結合やテキストの抽出など、Aspose.PDF for .NETの追加機能�
 - **無料トライアル**： [Aspose 無料トライアル](https://releases.aspose.com/pdf/net/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

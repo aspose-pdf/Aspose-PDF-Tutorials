@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Load and Iterate Through a PDF Document and Extract Links Using Aspose.PDF for .NET
 
 In today's digital age, efficiently managing and extracting information from PDF files is essential for businesses and developers alike. This comprehensive tutorial will guide you step-by-step on how to load a PDF document, iterate through its pages, and extract hyperlink annotations using Aspose.PDF for .NET.
@@ -175,12 +168,3 @@ A: Use try-catch blocks around your code and log error details for troubleshooti
 - **Support Forum**: [Aspose Support](https://forum.aspose.com/c/pdf/10)
 
 By following this guide, you've equipped yourself with the skills to manage PDF documents effectively using Aspose.PDF for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

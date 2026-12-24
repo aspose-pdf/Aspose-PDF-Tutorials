@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خط الرسم
 
 ## مقدمة
@@ -155,11 +149,3 @@ Console.WriteLine("\nLine drawn successfully across the page.\nFile saved at " +
 
 ### ماذا لو أردت إضافة أسطر إلى ملف PDF موجود بدلاً من إنشاء ملف جديد؟
 يمكنك تحميل ملف PDF موجود باستخدام `Document` وبعد ذلك استخدم طرقًا مماثلة لإضافة أسطر إلى الصفحات الموجودة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Aspose ile PDF'yi Etiketleme – PDF Erişilebilirlik Etiketleri İçin T
 url: /tr/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose ile PDF Etiketleme – PDF Erişilebilirlik Etiketleri İçin Tam Kılavuz
 
 Hiç **PDF'yi nasıl etiketleyeceğinizi** merak ettiniz mi, ekran okuyucularının bir kitap gibi okuyabilmesi için? Yalnız değilsiniz—birçok geliştirici PDF'leri erişilebilir hâle getirmeye çalışırken hangi API çağrılarının mantıksal yapıyı oluşturduğunu bilmediği için bir duvara çarpıyor. Bu öğreticide, Aspose ile PDF dosyalarını nasıl etiketleyeceğinizi, öğe sırasını nasıl ayarlayacağınızı ve bir başlık PDF öğesi ekleyeceğinizi adım adım gösteren pratik bir uçtan uca örnek üzerinden ilerleyeceğiz. Sonunda, uyumluluk kontrolleri için hazır, tamamen etiketlenmiş bir belgeye sahip olacaksınız.
@@ -246,8 +242,3 @@ Daha fazla sorunuz mu var? Yorum bırakın ya da ileri seviye etiketleme senaryo
 ![how to tag pdf example](/images/how-to-tag-pdf.png "Screenshot showing a tagged PDF outline – how to tag pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm cột lặp lại trong tài liệu PDF
 
 ## Giới thiệu
@@ -185,11 +179,3 @@ Có, Aspose.PDF cho .NET hỗ trợ thêm nhiều loại nội dung khác nhau, 
 
 ### Tôi có thể tùy chỉnh thêm cách bố trí bảng không?
 Chắc chắn rồi! Aspose.PDF cung cấp các tính năng mở rộng để tùy chỉnh kiểu bảng, bao gồm đường viền, khoảng đệm, căn chỉnh và nhiều tính năng khác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

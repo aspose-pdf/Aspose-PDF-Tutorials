@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beskär en PDF-sida och konvertera den till en bild med Aspose.PDF för .NET
 
 ## Introduktion
@@ -175,11 +168,3 @@ För vidare utforskning och stöd:
 - **Supportforum:** [Aspose Community Forums](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden kan du effektivt utnyttja Aspose.PDF för att förbättra dina dokumentbehandlingsuppgifter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

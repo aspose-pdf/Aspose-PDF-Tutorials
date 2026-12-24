@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit stempelannotatie in PDF extraheren met Java
-
 
 ## Inleiding tot het extraheren van tekst uit stempelannotaties in PDF met behulp van Java
 
@@ -115,11 +108,3 @@ Aspose.PDF voor Java is ontworpen voor PDF-documenten van verschillende groottes
 ### Hoe kan ik toegang krijgen tot aanvullende bronnen en documentatie voor Aspose.PDF voor Java?
 
 Voor uitgebreide documentatie en aanvullende bronnen, bezoek de Aspose.PDF voor Java-documentatie op [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

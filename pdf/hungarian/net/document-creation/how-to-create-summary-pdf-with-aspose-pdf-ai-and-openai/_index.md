@@ -37,10 +37,6 @@ title: Hogyan készítsünk összefoglaló PDF-et az Aspose.Pdf.AI és az OpenAI
 url: /hu/net/document-creation/how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk összefoglaló PDF-et az Aspose.Pdf.AI és az OpenAI segítségével
 
 Ha **automatikusan szeretnél összefoglaló PDF** fájlokat létrehozni, az Aspose.Pdf.AI egyszerűvé teszi a feladatot. Ez a bemutató végigvezet a OpenAI API kulcs beállításán, az összefoglalás konfigurálásán és egy PDF‑összefoglaló generálásán C#‑ban. A végére tudni fogod, **hogyan kell PDF dokumentumokat összefoglalni**, **hogyan kell összefoglaló fájlokat létrehozni**, és **hogyan kell biztonságosan beállítani az OpenAI API kulcsot**.
@@ -251,16 +247,9 @@ class Program
 
 **Várható kimenet**
 
-
-
 ## Mit tanulj meg legközelebb?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Hogyan hozd létre az OpenAI klienst és generálj PDF‑összefoglalót C#‑ban](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Összefoglaló PDF készítése az Aspose.Pdf.AI API-val C#‑ban – lépésről‑lépésre útmutató](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

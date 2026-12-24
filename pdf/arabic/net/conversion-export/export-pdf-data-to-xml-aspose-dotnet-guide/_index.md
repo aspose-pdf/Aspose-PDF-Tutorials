@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تصدير بيانات نموذج PDF إلى XML باستخدام Aspose.PDF لـ .NET
 ## مقدمة
 هل ترغب في تحويل بيانات PDF إلى XML؟ سواءً كان هدفك أتمتة سير العمل، أو دمج البيانات في قواعد البيانات، أو تحسين إمكانية الوصول إليها، فإن تصدير بيانات PDF إلى XML يُعدّ مهمةً بالغة الأهمية. سيوضح لك هذا الدليل الشامل كيفية تحقيق ذلك باستخدام Aspose.PDF لـ .NET، وهي مكتبة قوية مُصممة خصيصًا لمعالجة ملفات PDF بسلاسة.
@@ -162,11 +155,3 @@ form.Dispose();
 - **نسخة تجريبية مجانية**: [جرب Aspose](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**: [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

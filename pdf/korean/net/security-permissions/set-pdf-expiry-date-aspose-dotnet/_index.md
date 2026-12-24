@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 만료 날짜를 설정하는 방법(C# 튜토리얼)
 
 ## 소개
@@ -196,12 +189,3 @@ Console.WriteLine(\nPDF expiry date setup successfully.\nFile saved at " + dataD
 - **지원 포럼:** [Aspose PDF 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 튜토리얼이 도움이 되었기를 바랍니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

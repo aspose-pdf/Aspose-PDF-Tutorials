@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une info-bulle au champ de formulaire PDF avec Java
-
 
 ## Introduction à l'ajout d'info-bulle à un champ de formulaire PDF avec Java
 
@@ -101,11 +94,3 @@ Les info-bulles sont une fonctionnalité PDF standard et sont prises en charge p
 ### Puis-je ajouter des info-bulles à des éléments non liés au formulaire dans un PDF ?
 
 Non, les info-bulles sont généralement associées aux champs de formulaire dans les documents PDF. Si vous devez ajouter des info-bulles à des éléments hors formulaire, vous devrez peut-être explorer d'autres techniques d'édition PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

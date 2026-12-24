@@ -22,10 +22,6 @@ title: สร้างเอกสาร PDF ด้วย C# – คู่มื
 url: /th/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร PDF ด้วย C# – คู่มือเพิ่มหมายเลข Bates
 
 เคยสงสัยไหมว่า **สร้างเอกสาร PDF ด้วย C#** ที่มีตัวระบุเฉพาะบนทุกหน้าอย่างไร? นั่นเป็นปัญหาที่พบบ่อยเมื่อคุณต้องติดตามไฟล์กฎหมาย การยื่นศาล หรือชุด PDF ใด ๆ ที่ต้องค้นหาได้ด้วยหมายเลข ข่าวดีคือ ด้วย Aspose.PDF คุณสามารถเพิ่มหมายเลข Bates ได้ด้วยไม่กี่บรรทัดของโค้ด—ไม่ต้องแก้ไขด้วยมือ
@@ -205,8 +201,3 @@ var pdfDocument = new Document("protected.pdf", new LoadOptions { Password = "my
 ใช้พื้นฐานนี้ไปทดลอง: ลองเปลี่ยนคำนำหน้าตามแผนก, เชื่อมต่อการนับข้ามหลายไฟล์, หรือฝัง QR code ควบคู่กับหมายเลข Bates เพื่อเพิ่มความสามารถในการติดตาม ไม่จำกัดแค่ที่นี่เมื่อคุณมีเวิร์กโฟลว์หลักแล้ว
 
 หากคุณพบว่าคู่มือนี้เป็นประโยชน์ อย่าลืมแชร์, แสดงความคิดเห็น, หรือสำรวจคู่มืออื่น ๆ ของเราที่เกี่ยวกับการจัดการ PDF ด้วย C# ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

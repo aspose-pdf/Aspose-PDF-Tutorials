@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF dokumentum metaadatainak beállítása az Aspose.PDF for .NET használatával: Fejlesztői útmutató
 
 ## Bevezetés
@@ -148,12 +141,3 @@ Megtanulta, hogyan állíthat be PDF dokumentumok adatait az Aspose.PDF for .NET
 - **Támogatási fórum**: [Kérdések feltevése](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével felkészült leszel arra, hogy az Aspose.PDF használatával PDF metaadat-kezelést valósíts meg .NET alkalmazásaidban. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

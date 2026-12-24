@@ -51,10 +51,6 @@ title: Perbandingan Visual PDF di C# – Panduan Lengkap Membandingkan Dua PDF
 url: /id/net/document-manipulation/visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visual PDF Diff di C# – Panduan Lengkap untuk Membandingkan Dua PDF
 
 Pernah bertanya-tanya bagaimana cara menghasilkan **visual pdf diff** tanpa harus membuka setiap file secara manual? Anda bukan satu-satunya—para pengembang terus-menerus membutuhkan cara yang dapat diandalkan untuk menemukan perubahan tata letak, penyesuaian teks, atau pembaruan grafis di seluruh versi PDF.  
@@ -249,8 +245,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Cara Menyorot Teks dalam PDF Menggunakan Aspose.PDF .NET: Panduan Komprehensif](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
 - [Enkripsi dan Dekripsi PDF Menggunakan Aspose.PDF untuk .NET: Amankan Dokumen Anda dengan Mudah](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

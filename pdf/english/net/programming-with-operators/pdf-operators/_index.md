@@ -7,12 +7,6 @@ weight: 20
 url: /net/programming-with-operators/pdf-operators/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Operators
 
 ## Introduction
@@ -202,11 +196,3 @@ The documentation is available [here](https://reference.aspose.com/pdf/net/).
 
 ### What should I do if I face issues while using Aspose.PDF?
 If you encounter any problems, you can seek help from the Aspose community on their [support forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

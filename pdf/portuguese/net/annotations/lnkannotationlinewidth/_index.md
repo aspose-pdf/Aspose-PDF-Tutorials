@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Largura da linha de anotação lnk
 
 ## Introdução
@@ -156,11 +150,3 @@ Com certeza! Você pode adicionar quantas anotações quiser em uma única pági
 
 ### Como faço para remover uma anotação de tinta de um PDF?  
 Você pode remover uma anotação usando o `doc.Pages[1].Annotations.Delete(a1)` método, onde `a1` é seu objeto de anotação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 50
 url: /net/programming-with-graphs/create-filled-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Filled Rectangle
 
 ## Introduction
@@ -179,11 +173,3 @@ You can buy Aspose.PDF by visiting the purchase page [here](https://purchase.asp
 
 ### What types of shapes can I create with Aspose.PDF?
 You can create various shapes, including rectangles, circles, lines, and more, using the Aspose.PDF library.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

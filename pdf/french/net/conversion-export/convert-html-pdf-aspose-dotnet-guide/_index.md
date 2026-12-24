@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guide complet pour la conversion de HTML en PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -193,11 +186,3 @@ A5 : Absolument. Aspose.PDF permet des personnalisations supplémentaires aprè
 - **Télécharger:** Obtenez la dernière version à partir de [Sorties d'Aspose](https://releases.aspose.com/pdf/net/)
 - **Achat:** Pour plus d'informations, visitez [Page d'achat d'Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit :** Essayez Aspose.PDF avec un essai gratuit sur [Page produit d'Aspose](https://products.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

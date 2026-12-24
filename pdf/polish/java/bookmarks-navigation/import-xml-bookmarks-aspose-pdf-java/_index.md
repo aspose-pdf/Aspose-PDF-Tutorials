@@ -63,11 +63,6 @@ url: /pl/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać zakładki do plików PDF przy użyciu Aspose.PDF dla Javy
 
 ## Wprowadzenie
@@ -246,17 +241,8 @@ A: Po zapisaniu otwórz PDF w dowolnym przeglądarce i sprawdź panel zakładek;
 **Tested With:** Aspose.PDF for Java v25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak tworzyć zakładki PDF i zarządzać nawigacją przy użyciu Aspose.PDF dla Javy](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Eksportowanie zakładek PDF do XML przy użyciu Aspose.PDF dla Javy: Kompletny przewodnik](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [Tworzenie spisu treści PDF w Javie – Zakładki i nawigacja Aspose.PDF](/pdf/java/bookmarks-navigation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

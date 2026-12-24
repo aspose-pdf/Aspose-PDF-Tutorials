@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hình ảnh trong tiêu đề
 
 ## Giới thiệu
@@ -153,11 +147,3 @@ Chắc chắn rồi! `ImageStamp` Lớp này hỗ trợ nhiều định dạng k
 
 ### Làm thế nào để chèn văn bản cùng với hình ảnh vào tiêu đề?
 Bạn có thể sử dụng `TextStamp` lớp học kết hợp với `ImageStamp` để chèn cả văn bản và hình ảnh vào tiêu đề.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

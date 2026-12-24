@@ -57,10 +57,6 @@ title: 如何在 C# 中使用 Aspose.PDF 验证 PDF 签名
 url: /zh/net/programming-with-security-and-signatures/how-to-validate-pdf-signatures-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PDF 在 C# 中验证 PDF 签名
 
 如果您需要 **如何验证 pdf** 文件中的数字签名，本指南提供了完整、可直接运行的解决方案。您将学习如何 **verify pdf digital signature**、获取特定签名对象，并在验证后提取有用信息——全部使用 Aspose.PDF for .NET 库。
@@ -234,8 +230,3 @@ Hash algorithm used: Sha3_256
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step‑By‑Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

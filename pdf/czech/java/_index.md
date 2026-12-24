@@ -40,12 +40,6 @@ url: /cs/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte PDF v Javě – Přidejte anotace pomocí Aspose.PDF
 
 Pokud chcete **přidávat anotace do PDF** souborů programově, jste na správném místě. V tomto průvodci si projdeme, proč je Aspose.PDF pro Javu špičkovou volbou pro manipulaci s PDF, ukážeme vám, jak rychle začít, a nasměrujeme vás na podrobné tutoriály, které pokrývají vše od vytváření PDF až po aplikaci digitálních podpisů.
@@ -222,17 +216,8 @@ Learn to implement layers, portfolios, accessibility features, and advanced PDF 
 ### [Optimalizace výkonu](./performance-optimization/)
 Step-by-step tutorials for optimizing memory usage, improving processing speed, and handling large PDF files with Aspose.PDF for Java.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak přidat volné textové anotace do PDF pomocí Aspose.PDF pro Javu: Komplexní průvodce](/pdf/java/forms-annotations/aspose-pdf-java-free-text-annotations/)
 - [Jak přidat odkazy a volné textové anotace do PDF pomocí Aspose.PDF pro Javu](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
 - [Tutoriály manipulace s PDF dokumenty pro Aspose.PDF Java](/pdf/java/document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

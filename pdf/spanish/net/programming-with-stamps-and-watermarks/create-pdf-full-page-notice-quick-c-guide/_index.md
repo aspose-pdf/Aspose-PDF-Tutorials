@@ -24,10 +24,6 @@ title: Crear aviso de página completa en PDF – Guía rápida de C#
 url: /es/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear aviso de página completa en PDF – Guía rápida de C#
 
 ¿Necesitas **crear PDF full-page notice** rápidamente? En este tutorial te guiaremos para añadir una gran superposición de texto a cualquier página PDF usando C#.  
@@ -192,8 +188,3 @@ Ahora sabes **how to create PDF full-page notice** usando C# y Aspose.PDF, y has
 ¿Listo para el próximo desafío? Prueba combinar esta técnica con datos dinámicos: extrae el texto del aviso de una base de datos, aplica colores diferentes por departamento, o genera un lote de PDFs estampados en paralelo. Las posibilidades son infinitas, y el mismo patrón que acabas de aprender te será útil.
 
 Si encontraste útil esta guía, dale un pulgar arriba, compártela con tus compañeros, o deja un comentario con tus propias variantes. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

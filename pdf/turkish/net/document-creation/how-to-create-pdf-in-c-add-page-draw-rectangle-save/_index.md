@@ -23,10 +23,6 @@ title: C#'ta PDF Nasıl Oluşturulur – Sayfa Ekle, Dikdörtgen Çiz ve Kaydet
 url: /tr/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF Oluşturma – Tam Programlama Rehberi
 
 C# kodunuzdan doğrudan **how to create PDF** dosyalarını oluşturmayı hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede—faturalar, raporlar veya basit sertifikalar gibi—anında bir PDF oluşturmanız, yeni bir sayfa eklemeniz, şekiller çizmeniz ve sonunda **save PDF to file** yapmanız gerekir.  
@@ -225,8 +221,3 @@ Aspose.Pdf ile bir PDF oluşturmanın tüm yaşam döngüsünü ele aldık: **ho
 Deneyin, dikdörtgen boyutlarını ayarlayın, biraz metin ekleyin ve PDF'inizin canlandığını izleyin. Eğer tuhaflıklarla karşılaşırsanız, Aspose forumları ve dokümantasyonu harika yardımcılardır, ancak çoğu günlük senaryo burada gösterilen desenlerle halledilir.  
 
 Kodlamaktan keyif alın, ve PDF'leriniz her zaman hayal ettiğiniz gibi render olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -19,15 +19,6 @@ title: C# में PDF ट्रांसपैरेंसी संपाद�
 url: /hi/net/advanced-features/edit-pdf-transparency-in-c-step-by-step-guide/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF पारदर्शिता संपादित करें – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी **PDF पारदर्शिता संपादित** करने की ज़रूरत पड़ी है लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं—कई डेवलपर्स को यह समस्या आती है जब वे पूरे फ़ाइल को पुनः लिखे बिना PDF के कुछ हिस्सों को अर्ध‑पारदर्शी बनाना चाहते हैं। अच्छी खबर? Aspose.Pdf के साथ आप रिसोर्स डिक्शनरी में सीधे opacity और blend modes को समायोजित कर सकते हैं, फिर **संशोधित PDF** फ़ाइलें कुछ ही लाइनों के कोड में **save** कर सकते हैं।
@@ -181,8 +172,3 @@ pdfDocument.Save("YOUR_DIRECTORY/output.pdf");
 ---
 
 *कोडिंग का आनंद लें! यदि आपको कोई समस्या आती है, तो नीचे टिप्पणी छोड़ने में संकोच न करें या गहरी जानकारी के लिए Aspose.Pdf API रेफ़रेंस देखें।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт данных листа Excel в таблицу
 
 ## Введение
@@ -201,11 +195,3 @@ pdfDocument.Save(dataDir + "Exceldata_toPdf_table.pdf");
 
 ### Как добавить больше страниц в PDF-файл?
 Вы можете использовать `pdfDocument.Pages.Add()` чтобы добавить столько страниц, сколько вам нужно.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

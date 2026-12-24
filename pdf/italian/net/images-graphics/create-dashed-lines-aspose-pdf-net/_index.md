@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare linee tratteggiate nei PDF utilizzando Aspose.PDF per .NET: una guida passo passo
 
 ## Introduzione
@@ -170,11 +163,3 @@ In questo tutorial, hai imparato a creare linee tratteggiate nei PDF utilizzando
 - **Forum di supporto:** [Supporto PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Sentiti libero di esplorare queste risorse per informazioni più dettagliate e supporto mentre continui a lavorare con Aspose.PDF per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

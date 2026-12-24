@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να σχεδιάσετε διαγώνιες γραμμές σε μια σελίδα PDF με το Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -176,11 +171,3 @@ doc.save(outputDir + "Line_Across_Page.pdf");
 - **Λήψη**: Αποκτήστε την τελευταία έκδοση από [Κέντρο Απελευθέρωσης Aspose](https://releases.aspose.com/pdf/java/).
 - **Αγορά & Δοκιμή**: Επίσκεψη [Αγορά Aspose](https://purchase.aspose.com/buy) για άδειες και δοκιμές.
 - **Υποστήριξη**Συμμετέχετε σε συζητήσεις ή ζητήστε βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

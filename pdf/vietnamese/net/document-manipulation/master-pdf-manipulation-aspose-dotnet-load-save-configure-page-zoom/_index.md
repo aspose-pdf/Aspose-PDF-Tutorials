@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thao tác PDF dễ dàng: Hướng dẫn Aspose.PDF .NET
 
 Trong thời đại kỹ thuật số, việc xử lý các tệp PDF là điều cần thiết trong nhiều ngành công nghiệp khác nhau, từ xuất bản học thuật đến tài liệu pháp lý. Với Aspose.PDF cho .NET, bạn có thể dễ dàng tải, lưu và điều chỉnh cài đặt hiển thị của tài liệu. Hướng dẫn này sẽ hướng dẫn bạn cách tải và lưu tệp PDF, trích xuất kích thước trang và cấu hình thu phóng trang bằng Aspose.PDF cho .NET.
@@ -163,12 +156,3 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy tìm hiểu sâu hơn về t
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình với Aspose.PDF cho .NET và thay đổi cách bạn xử lý PDF trong ứng dụng của mình!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

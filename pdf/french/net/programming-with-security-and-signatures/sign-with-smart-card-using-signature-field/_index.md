@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Signer avec une carte à puce en utilisant le champ de signature
 
 ## Introduction
@@ -197,11 +191,3 @@ Vous pouvez utiliser le `PdfFileSignature` classe dans Aspose.PDF pour vérifier
 
 ### Où puis-je trouver plus de documentation sur Aspose.PDF ?
 Vous pouvez vérifier le [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/) pour plus de détails et d'exemples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

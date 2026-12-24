@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Éléments de structure d'illustration dans un PDF à l'aide de Java
-
 
 # Éléments de structure d'illustration dans un PDF à l'aide de Java
 
@@ -124,11 +117,3 @@ Si vous avez des questions ou avez besoin d'aide supplémentaire, n'hésitez pas
    Consultez la documentation de l'API Aspose.PDF pour Java pour une multitude d'exemples et de ressources.
    
 Vous êtes désormais prêt à créer des documents PDF attrayants et informatifs avec Java et Aspose.PDF. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

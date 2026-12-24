@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 将文本和图像添加到 PDF：综合指南
 
 在数字时代，创建动态且视觉吸引力十足的 PDF 文档对各行各业都至关重要。无论是法律文件还是营销手册，开发人员通常都需要使用 C# 以编程方式添加文本片段和内联图像。使用 Aspose.PDF for .NET，您可以精准轻松地实现这一点。
@@ -185,11 +178,3 @@ doc.Save(Path.Combine(outputDir, "InlineTextAfterImage_out.pdf"));
 - **支持论坛**： [获取帮助](https://forum.aspose.com/c/pdf/10)
 
 有了这些资源和新学到的知识，您就能更好地提升 .NET 应用程序中的 PDF 处理能力。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

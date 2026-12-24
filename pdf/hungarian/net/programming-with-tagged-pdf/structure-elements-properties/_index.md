@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szerkezeti elemek tulajdonságai PDF fájlban
 
 ## Bevezetés
@@ -172,11 +166,3 @@ Igen! Felteheti kérdéseit a [Aspose támogatói fórum](https://forum.aspose.c
 
 ### Hogyan tudhatok meg többet az Aspose.PDF használatáról?
 Nézd meg a [dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatásért és további funkciókért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

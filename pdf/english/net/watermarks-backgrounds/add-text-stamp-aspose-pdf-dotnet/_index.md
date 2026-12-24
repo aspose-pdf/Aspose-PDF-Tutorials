@@ -12,13 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET
 
 ## Introduction
@@ -195,11 +188,3 @@ Process files sequentially and utilize `using` statements for automatic resource
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 With this guide, you're well-equipped to start adding and aligning text stamps in your PDF documents using Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

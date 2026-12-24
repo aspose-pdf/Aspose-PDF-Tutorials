@@ -5,21 +5,11 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF for .NET 建立 PDF 文件教學課程
 
 我們的文件建立教學為在 .NET 中以程式設計方式產生 PDF 檔案提供了全面的指導。請依照這些逐步指南，了解如何從頭開始建立 PDF 文件、使用範本、從其他格式轉換以及實作文件級屬性。這些實用教學包括各種文件建立場景的完整程式碼範例，可協助您在 .NET 應用程式中建立強大的 PDF 生成功能。
 
 ## 可用教程
-
-
-
-{{< tutorial-card link="./create-pdf-x-3-document/" title="使用 Aspose.Pdf for .NET 建立具三頁的 PDF/X‑3 文件" imgSrc="./create-pdf-x-3-document/images/thumb.png" >}}
 
 ### [如何使用 Aspose.PDF for .NET 建立 PDF/X‑1 文件](./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/)
 了解如何使用 Aspose.PDF for .NET 建立 PDF/X‑1 文件。
@@ -89,7 +79,6 @@ Aspose.PDF Net 程式碼教學
 ### [在 C# 中建立 PDF 文件 – 完整的記憶體內生成指南](./create-pdf-document-in-c-full-guide-to-in-memory-generation/)
 了解如何在 C# 中使用 Aspose.PDF 於記憶體內即時產生 PDF 文件，涵蓋設定、內容加入與儲存。
 
-
 ### [使用 Aspose.PDF 建立 PDF 文件 – 完整 C# 指南](./create-pdf-document-with-aspose-pdf-full-c-guide/)
 了解如何使用 Aspose.PDF 於 C# 完整建立 PDF 文件，涵蓋設定、內容加入與儲存等步驟。
 ### [使用 Aspose.PDF for .NET 建立 PDF 文件（C#） – 逐步指南：新增空白頁面並繪製矩形](./create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/)
@@ -125,11 +114,3 @@ Aspose.PDF Net 程式碼教學
 - [下載 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

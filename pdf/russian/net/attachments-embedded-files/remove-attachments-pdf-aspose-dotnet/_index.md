@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как удалить все вложения из PDF-файла с помощью Aspose.PDF .NET
 
 ## Введение
@@ -147,11 +140,3 @@ contentEditor.Save("YOUR_OUTPUT_DIRECTORY\DeleteAllAttachments_out.pdf");
 - **Бесплатная пробная версия**: Тестируйте функции с помощью бесплатной пробной версии на [Бесплатная пробная версия Aspose](https://releases.aspose.com/pdf/net/).
 - **Временная лицензия**: Получите временный доступ через [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Обратитесь за помощью и поделитесь отзывами о [Форум Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

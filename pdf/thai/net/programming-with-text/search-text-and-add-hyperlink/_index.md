@@ -7,12 +7,6 @@
 "weight": 450
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ค้นหาข้อความและเพิ่มไฮเปอร์ลิงก์
 
 ## การแนะนำ
@@ -172,11 +166,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ช
 
 ### ฉันจะขอใบอนุญาตชั่วคราวสำหรับ Aspose.PDF ได้อย่างไร  
 คุณสามารถขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

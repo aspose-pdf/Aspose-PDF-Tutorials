@@ -24,10 +24,6 @@ title: Menambahkan Tanda Tangan Digital pada PDF di C# – Panduan Lengkap
 url: /id/net/digital-signatures/add-digital-signature-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Tanda Tangan Digital PDF di C# – Panduan Lengkap
 
 Pernahkah Anda perlu **add digital signature PDF** dalam proyek .NET tetapi tidak yakin harus mulai dari mana? Anda bukan satu-satunya – banyak pengembang mengalami hal yang sama ketika pertama kali mencoba menandatangani PDF dengan sertifikat. Kabar baik? Ini cukup sederhana setelah Anda memiliki semua komponen yang tepat, dan Anda akan dapat **sign PDF with certificate** dalam hanya beberapa baris kode.
@@ -204,8 +200,3 @@ Anda baru saja belajar cara **add digital signature PDF** di C# menggunakan sert
 Siap untuk langkah selanjutnya? Cobalah menandatangani PDF dalam sebuah web API sehingga pengguna dapat mengunggah dokumen dan menerima salinan yang ditandatangani secara instan, atau jelajahi layanan timestamping untuk menyematkan sumber waktu terpercaya ke dalam tanda tangan Anda. Kedua topik tersebut secara alami memperluas konsep **sign PDF with certificate** dan **create PKCS7 detached signature** yang dibahas di sini.
 
 Ada pertanyaan atau menemukan kendala? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

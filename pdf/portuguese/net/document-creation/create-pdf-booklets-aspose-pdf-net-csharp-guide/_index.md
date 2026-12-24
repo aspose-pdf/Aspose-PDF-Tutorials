@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar livretos em PDF com Aspose.PDF .NET em C#: guia passo a passo
 
 ## Introdução
@@ -182,11 +175,3 @@ Para leitura adicional e recursos:
 - **Fórum de Suporte**: [Comunidade Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este tutorial, você estará preparado para criar livretos em PDF profissionais usando o Aspose.PDF para .NET em seus projetos em C#. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java を使用して PDF 署名から画像を抽出する: 包括的なガイド
 
 Javaを使用してPDF文書内の署名フィールドから画像を自動的に抽出することで、契約書、法務文書、その他電子署名を含むあらゆるフォームの管理におけるワークフロー効率を大幅に向上させることができます。この包括的なガイドでは、JavaでAspose.PDFライブラリを活用して、これらの埋め込まれた画像を効率的に抽出する方法を解説します。
@@ -169,11 +164,3 @@ JavaでAspose.PDFを使用してPDF署名から画像を抽出することは、
 - [無料試用版](https://releases.aspose.com/pdf/java/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose コミュニティフォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

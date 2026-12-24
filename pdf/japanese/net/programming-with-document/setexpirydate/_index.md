@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルに有効期限を設定する
 
 ## 導入
@@ -142,11 +136,3 @@ Aspose.PDFを購入するには、 [購入ページ](https://purchase。aspose.c
 
 ### Aspose.PDF の一時ライセンスを取得できますか?
 はい、一時ライセンスを申請できます [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

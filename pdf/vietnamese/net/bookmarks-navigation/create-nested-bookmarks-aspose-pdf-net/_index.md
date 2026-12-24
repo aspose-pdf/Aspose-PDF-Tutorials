@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo dấu trang lồng nhau bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -196,11 +189,3 @@ Tạo dấu trang lồng nhau bằng Aspose.PDF cho .NET là một cách mạnh 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy thoải mái liên hệ trên diễn đàn hỗ trợ nếu bạn có thêm câu hỏi hoặc cần trợ giúp. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

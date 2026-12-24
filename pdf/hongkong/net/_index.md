@@ -5,82 +5,22 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET視覺化教學課程
 Aspose.PDF for .NET Visual Tutorials 提供了全面的、逐步的指南，幫助開發人員掌握使用 C# 進行 PDF 處理。無論您需要建立、編輯、轉換或操作 PDF，這些教學都會提供清晰的解釋和實用的程式碼範例。透過專注於現實場景，他們使複雜的 PDF 任務變得簡單而有效率。  
 
 每個教程涵蓋在 .NET 中處理 PDF 的基本方面，包括文字和圖像處理、表單填寫、註釋、安全性和數位簽名。無論您是初學者還是經驗豐富的開發人員，這些指南都將提高您的技能並簡化您的 PDF 開發工作流程。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [使用 Aspose.PDF for .NET 在 PDF 中建立圖表](./graphs/)
 了解如何使用 Aspose.PDF for .NET 在 PDF 中建立和自訂圖形。使用 C# 程式碼範例輕鬆新增折線圖、長條圖和圓餅圖。
 
-{{< tutorial-card link="./graphs/add-drawing/" title="使用 Aspose.PDF 建立具有透明圖形的 PDF" imgSrc="./graphs/add-drawing/images/thumb.png" >}}
-
-{{< tutorial-card link="./graphs/control-rectangle-z-order/" title="在 .NET 中使用矩形建立和自訂 PDF" imgSrc="./graphs/control-rectangle-z-order/images/thumb.png" >}}
-
-{{< tutorial-card link="./graphs/create-rectangle-with-alpha-color/" title="在 Aspose.PDF 中建立帶有矩形和 Alpha 顏色的 PDF" imgSrc="./graphs/create-rectangle-with-alpha-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./graphs/drawing-line/" title="使用 Aspose.PDF for .NET 在 PDF 中繪製對角線" imgSrc="./graphs/drawing-line/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [使用 Aspose.PDF for .NET 從 PDF 產生影像](./images/)
 了解如何使用 Aspose.PDF for .NET 從 PDF 檔案產生影像。使用 C# 輕鬆將 PDF 頁面高品質轉換為 JPEG、PNG 或 BMP。
 
-{{< tutorial-card link="./images/extract-image/" title="使用 Aspose.PDF 在 C# 中從 PDF 中擷取影像" imgSrc="./images/extract-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./images/resize-image/" title="使用 Aspose.PDF for .NET 最佳化 PDF 影像" imgSrc="./images/resize-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./images/set-image-size/" title="使用 Aspose.PDF 建立和修改包含影像的 PDF" imgSrc="./images/set-image-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./images/shrink-image/" title="在 Aspose.PDF 中透過壓縮影像來優化 PDF" imgSrc="./images/shrink-image/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.PDF for .NET 中的綜合表格教學](./tables/)
 透過逐步教學和程式碼範例了解如何使用 Aspose.PDF for .NET 在 PDF 文件中建立、格式化和操作表格。
 
-{{< tutorial-card link="./tables/add-table/" title="使用 Aspose.PDF for .NET 將表格新增至現有 PDF" imgSrc="./tables/add-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/insert-page-break/" title="使用 Aspose.PDF 建立帶有表格和分頁的 PDF" imgSrc="./tables/insert-page-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/render-table/" title="使用 Aspose.PDF for .NET 建立帶有表格的 PDF" imgSrc="./tables/render-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/set-border/" title="使用 Aspose.PDF 建立帶有雙邊框表格的 PDF" imgSrc="./tables/set-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/text-alignment-for-table-row-content/" title="建立帶有表格行內容文字對齊的 PDF" imgSrc="./tables/text-alignment-for-table-row-content/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.PDF for .NET 中的文字處理綜合教學課程](./text/)
 透過逐步教學和程式碼範例了解如何使用 Aspose.PDF for .NET 在 PDF 文件中建立、格式化和操作表格。
-
-{{< tutorial-card link="./text/add-text/" title="使用 Aspose.PDF 為 PDF 文件新增文本" imgSrc="./text/add-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/add-text-border/" title="使用 Aspose.PDF 在 PDF 文件中建立帶有邊框的樣式文本" imgSrc="./text/add-text-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/add-transparent-text/" title="使用 Aspose.PDF 在 PDF 中建立透明文字效果" imgSrc="./text/add-transparent-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/add-underline-text/" title="使用 Aspose.PDF 在 PDF 中新增底線文本" imgSrc="./text/add-underline-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/create-multi-column/" title="使用 Aspose.PDF for .NET 建立多列 PDF" imgSrc="./text/create-multi-column/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/multicolumn-paragraphs/" title="使用 Aspose.PDF 在 PDF 中建立多列段落" imgSrc="./text/multicolumn-paragraphs/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 教學
 |標題 |描述 |
@@ -103,11 +43,3 @@ Aspose.PDF for .NET Visual Tutorials 提供了全面的、逐步的指南，幫�
 | [使用印章和浮水印進行編程](./programming-with-stamps-and-watermarks/) Aspose.PDF for .NET 的「使用印章和浮水印進行程式設計」教學課程教您如何為 PDF 文件添加安全性和個人化元素。 |
 | [使用標籤的 PDF 進行編程](./programming-with-tagged-pdf/) |請參閱 Aspose.PDF for .NET 的「使用標記 PDF 進行程式設計」教學課程，以掌握標記 PDF 的操作和產生。 |
 | [使用文字進行程式設計](./programming-with-text/) |檢視 Aspose.PDF for .NET 的「使用文字程式設計」教學課程，它將引導您完成 PDF 文件中的進階文字操作。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření hlavních tagovaných PDF souborů pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -189,11 +182,3 @@ Optimalizace výkonu při práci s Aspose.PDF:
 - **Optimalizace velikostí obrázků**Používejte obrázky vhodné velikosti, abyste zkrátili dobu načítání a velikost souborů.
 ## Závěr
 Vytváření tagovaných PDF souborů pomocí Aspose.PDF pro .NET je se správným vedením jednoduché. Nastavením vlastností dokumentu, přidáním odkazů a vložením obrázků můžete vytvářet přístupné dokumenty optimalizované pro vyhledávače. Pokračujte v objevování možností Aspose.PDF ponořením se do jeho komplexní dokumentace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

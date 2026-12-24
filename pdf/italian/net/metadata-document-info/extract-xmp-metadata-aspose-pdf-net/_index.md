@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come estrarre i metadati XMP dai PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -205,11 +198,3 @@ Pronti a mettere in pratica le vostre nuove conoscenze? Approfondite la document
 - [Prova gratuita](https://releases.aspose.com/pdf/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

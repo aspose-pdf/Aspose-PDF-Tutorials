@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как удалить поля формы PDF с помощью Aspose.PDF в .NET: пошаговое руководство
 
 ## Введение
@@ -195,11 +188,3 @@ A5: Убедитесь, что ваш файл лицензии правильн
 - **Поддерживать**: [Форум сообщества Aspose](https://forum.aspose.com/c/pdf/10)
 
 Не стесняйтесь изучать и использовать Aspose.PDF для .NET для расширения возможностей управления PDF-файлами!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

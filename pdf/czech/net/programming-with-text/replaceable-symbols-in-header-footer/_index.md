@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyměnitelné symboly v záhlaví a zápatí
 
 ## Zavedení
@@ -213,11 +207,3 @@ Ano, Aspose.PDF umožňuje zadat různé záhlaví a zápatí pro liché a sudé
 
 ### Jak upravím pozice záhlaví a zápatí?  
 Okraje a vlastnosti zarovnání můžete upravit pro kontrolu polohy záhlaví a zápatí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

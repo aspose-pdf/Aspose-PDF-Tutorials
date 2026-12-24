@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMPメタデータを取得する
 
 ## 導入
@@ -155,11 +149,3 @@ PDF 内に存在する限り、標準メタデータ プロパティとカスタ
 
 ### Aspose.PDF for .NET を使用してバッチ PDF メタデータ抽出を処理できますか?
 はい、Aspose.PDF for .NET はバッチ処理をサポートしており、ループで複数の PDF を処理し、各ファイルからメタデータを抽出できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

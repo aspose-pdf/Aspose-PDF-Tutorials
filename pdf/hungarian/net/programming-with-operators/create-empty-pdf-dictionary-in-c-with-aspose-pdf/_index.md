@@ -47,10 +47,6 @@ title: Üres PDF szótár létrehozása C#‑ban az Aspose.Pdf segítségével
 url: /hu/net/programming-with-operators/create-empty-pdf-dictionary-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres PDF szótár létrehozása C#-ban az Aspose.Pdf segítségével
 
 Ha **üres PDF szótár** objektumokat kell létrehoznod PDF fájlokkal dolgozva, ez az útmutató pontosan megmutatja, hogyan teheted ezt C#-ban az Aspose.Pdf könyvtár használatával. Akár egy egyedi grafikai állapotot építesz, új erőforrást adsz hozzá, vagy egy sablont készítesz későbbi felhasználásra, az alábbi lépések egy teljes, futtatható megoldást nyújtanak.
@@ -268,8 +264,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan hozzunk létre szaggatott vonalakat PDF‑ekben az Aspose.PDF for .NET segítségével: Lépésről‑lépésre útmutató](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Hogyan távolítsunk el grafikákat PDF‑ekből az Aspose.PDF .NET segítségével: Teljes útmutató](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [Hogyan hozzunk létre több rétegű PDF‑eket az Aspose.PDF for .NET segítségével: Átfogó útmutató](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

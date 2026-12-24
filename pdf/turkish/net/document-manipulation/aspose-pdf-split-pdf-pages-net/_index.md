@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET ile PDF Sayfalarını Ayrı Dosyalara Bölme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -144,11 +137,3 @@ Bu işlevselliği daha büyük uygulamalara entegre ederek veya düzenli PDF iş
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kaynaklarla, Aspose.PDF'nin güçlü özelliklerini projelerinizde daha fazla keşfetmek ve uygulamak için iyi bir donanıma sahip olursunuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

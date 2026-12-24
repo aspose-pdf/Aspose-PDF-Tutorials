@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استخراج الخطوط من ملفات PDF باستخدام Aspose.PDF Java: دليل شامل
 
 ## مقدمة
@@ -138,11 +133,3 @@ A3: فكر في معالجة الملف في أجزاء أصغر أو تحسين
 - **نسخة تجريبية مجانية:** [نسخة تجريبية مجانية من Aspose.PDF](https://releases.aspose.com/pdf/java/)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

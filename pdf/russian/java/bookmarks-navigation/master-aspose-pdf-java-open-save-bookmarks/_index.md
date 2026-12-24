@@ -40,11 +40,6 @@ url: /ru/java/bookmarks-navigation/master-aspose-pdf-java-open-save-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Открыть PDF Java и создать закладки с Aspose.PDF for Java
 
 В этом руководстве вы узнаете, как **open PDF Java** файлы, **save PDF Java** документы и **generate PDF with bookmarks** с помощью Aspose.PDF for Java. Независимо от того, создаёте ли вы систему управления контентом, генератор электронных книг или портал юридических документов, эти шаги дают вам полный контроль над навигацией PDF и выводом.
@@ -235,17 +230,8 @@ A: Посетите [Aspose Documentation](https://reference.aspose.com/pdf/java
 **Tested With:** Aspose.PDF 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как создать PDF закладки и управлять навигацией с помощью Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Как удалить закладки в PDF с помощью Aspose.PDF for Java](/pdf/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/)
 - [Aspose PDF Java Руководство: Как управлять действиями открытия PDF – Продвинутый гид](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

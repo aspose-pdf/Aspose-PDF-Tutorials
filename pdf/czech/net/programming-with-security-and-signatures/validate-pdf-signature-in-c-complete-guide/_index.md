@@ -24,10 +24,6 @@ title: Ověření PDF podpisu v C# – Kompletní průvodce
 url: /cs/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověření PDF podpisu v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **ověřit PDF podpis**, ale nevedeli jste, kde začít? Nejste v tom sami. V mnoha podnikových aplikacích musíme prokázat, že PDF skutečně pochází od důvěryhodného zdroje, a nejjednodušší způsob je zavolat Certificate Authority (CA) z C#.
@@ -255,8 +251,3 @@ Právě jsme **ověřili PDF podpis** v C# od začátku do konce, zahrnuli jsme 
 Neváhejte experimentovat – vyměňte zástupnou URL CA za skutečný endpoint, vyzkoušejte PDF s více podpisy nebo zkombinujte tuto logiku s webovým API, které ověřuje nahrané soubory za běhu. Možnosti jsou neomezené a nyní máte pevný, citovatelný základ, na kterém můžete stavět.
 
 Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

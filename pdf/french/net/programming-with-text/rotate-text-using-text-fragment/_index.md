@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Faire pivoter le texte à l'aide d'un fragment de texte dans un fichier PDF
 
 ## Introduction
@@ -175,11 +169,3 @@ Non, vous pouvez ajouter autant de fragments de texte que nécessaire. Assurez-v
 
 ### Puis-je modifier des fragments de texte après les avoir ajoutés ?
 Oui, une fois qu'un fragment de texte est ajouté, vous pouvez toujours mettre à jour ses propriétés ou le supprimer de la page.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

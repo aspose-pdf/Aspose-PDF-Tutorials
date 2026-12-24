@@ -19,10 +19,6 @@ title: 加入 ICC 配置檔並將 PDF 轉換為 PDF/X‑4 – C# 指南
 url: /zh-hant/net/document-conversion/add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新增 ICC 配置檔並將 PDF 轉換為 PDF/X‑4 – C# 指南
 
 有沒有想過如何在將 PDF 轉換為 PDF/X‑4 檔案的同時 **add ICC profile**？你並不孤單——許多開發人員在需要正確色彩空間的列印就緒 PDF 時，都會遇到這個問題。好消息是，只要幾行 C# 程式碼，就能同時 **add ICC profile** 並 **convert PDF to PDF/X‑4**，一次完成。
@@ -187,8 +183,3 @@ namespace PdfX4Converter
 對色彩管理、PDF/X‑4 驗證或批次轉換有更多問題嗎？在下方留言，我們祝你編程愉快！ 
 
 ![add icc profile to PDF/X‑4 conversion](image.png "add icc profile example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

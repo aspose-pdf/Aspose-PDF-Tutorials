@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать из RGB в оттенки серого
 
 ## Введение
@@ -127,11 +121,3 @@ Aspose.PDF для .NET требует лицензию. Вы можете пол
 ### Каковы преимущества преобразования PDF-файлов в оттенки серого?
 
 Преобразование PDF-файлов в оттенки серого сокращает расход чернил при печати, уменьшает размер файла и создает профессиональный, минималистичный вид.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

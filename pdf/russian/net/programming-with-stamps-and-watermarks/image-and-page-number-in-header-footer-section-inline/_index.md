@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изображение и номер страницы в разделе верхнего и нижнего колонтитула
 
 ## Введение
@@ -166,11 +160,3 @@ The `Save` Метод записывает конечный PDF-файл в ук
 
 ### Нужна ли мне лицензия для использования Aspose.PDF для .NET?
 Да, Aspose.PDF требует лицензию для использования в производстве, но вы можете начать с [бесплатная пробная версия здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

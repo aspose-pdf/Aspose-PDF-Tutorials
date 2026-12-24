@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στοιχεία Δομής Εικονογράφησης
 
 ## Εισαγωγή
@@ -141,11 +135,3 @@ document.Save(dataDir + "IllustrationStructureElements.pdf");
 
 ### Είναι δυνατή η τροποποίηση του στοιχείου σχήματος μετά τη δημιουργία του PDF;
 Μόλις αποθηκευτεί το PDF, δεν μπορείτε να το τροποποιήσετε απευθείας, αλλά μπορείτε να ανοίξετε ξανά το έγγραφο, να κάνετε αλλαγές και να το αποθηκεύσετε ξανά χρησιμοποιώντας το Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

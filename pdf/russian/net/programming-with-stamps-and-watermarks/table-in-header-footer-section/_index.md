@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Таблица в разделе «Заголовок и нижний колонтитул»
 
 ## Введение
@@ -257,11 +251,3 @@ Aspose.PDF для .NET — это мощная библиотека, котор�
 
 ### Могу ли я создавать таблицы в других разделах PDF-файла?
 Конечно! Вы также можете создавать таблицы в нижних колонтитулах и в основных разделах; просто выполните аналогичные шаги.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Illusztrációs szerkezeti elemek
 
 ## Bevezetés
@@ -141,11 +135,3 @@ Igen, az Aspose.PDF egy fizetős könyvtár, de letöltheted [ideiglenes engedé
 
 ### Lehetséges módosítani az ábra elemet a PDF létrehozása után?
 A PDF mentése után közvetlenül nem módosíthatja, de újra megnyithatja a dokumentumot, módosításokat végezhet, és ismét mentheti az Aspose.PDF segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

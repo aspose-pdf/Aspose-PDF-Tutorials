@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PDF sang sách điện tử EPUB
-
 
 ## Giới thiệu về Chuyển đổi PDF sang Sách điện tử EPUB
 
@@ -111,11 +104,3 @@ Có, bạn có thể chuyển đổi hàng loạt nhiều tệp PDF sang EPUB b�
 ### Có hỗ trợ kỹ thuật cho Aspose.PDF dành cho Java không?
 
 Có, Aspose cung cấp hỗ trợ kỹ thuật tuyệt vời. Bạn có thể liên hệ với nhóm hỗ trợ của họ nếu bạn gặp bất kỳ vấn đề nào hoặc có câu hỏi về thư viện.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

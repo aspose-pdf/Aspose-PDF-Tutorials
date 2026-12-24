@@ -38,23 +38,11 @@ og_description: 몇 줄의 Aspose.PDF for .NET 코드만으로 PDF의 세 번째
 og_image_alt: Aspose.PDF for .NET을 사용하여 PDF의 세 번째 페이지를 180도 회전하는 코드를 보여주는 가이드.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET을 사용하여 단일 PDF 페이지를 180도 회전하기
 이 튜토리얼에서는 Aspose.PDF for .NET을 사용하여 PDF 문서의 세 번째 페이지를 180도 회전하는 방법을 배웁니다. 예제는 PDF를 로드하고, 3페이지를 선택한 뒤 회전을 적용하고, 업데이트된 파일을 저장하는 과정을 단계별로 보여줍니다. 이 방법을 사용하면 나머지 페이지의 방향은 그대로 두고 특정 페이지만 뒤집을 수 있습니다.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pdf-page" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -92,12 +80,3 @@ A: 회전은 메모리 상의 `PdfDocument`에만 적용됩니다. 변경 사항
 
 **Q: 페이지가 회전된 후 주석이나 양식 필드는 어떻게 되나요?**  
 A: SDK는 주석 및 양식 필드의 위치를 자동으로 재계산하여 새로운 방향에 맞게 올바르게 정렬되도록 합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

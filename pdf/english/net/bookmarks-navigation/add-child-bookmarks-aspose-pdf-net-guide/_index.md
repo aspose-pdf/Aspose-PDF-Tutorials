@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add a Child Bookmark in PDFs Using Aspose.PDF for .NET
 
 ## Introduction
@@ -158,11 +151,3 @@ Ready to enhance your PDFs? Try implementing these changes in your next project!
 - [Free Trial Access](https://releases.aspose.com/pdf/net/)
 - [Temporary License Information](https://purchase.aspose.com/temporary-license/)
 - [Support Forums](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

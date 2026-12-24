@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sesuaikan Pengaturan Tampilan PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -180,11 +173,3 @@ A: Ya, selalu kelola sumber daya dengan hati-hati untuk mencegah kebocoran memor
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Jangan ragu untuk bereksperimen dengan pengaturan ini dan menjelajahi bagaimana pengaturan ini dapat menyempurnakan PDF Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

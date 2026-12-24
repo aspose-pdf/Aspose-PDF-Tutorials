@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-jegyzetek lapítása Aspose.PDF for .NET használatával: Átfogó útmutató
 ## Bevezetés
 zsúfolt, jegyzetekkel teli PDF-ekkel való küzdelem gyakori kihívást jelent sok szakember számára. Ez az átfogó oktatóanyag bemutatja, hogyan használhatja az Aspose.PDF for .NET-et a PDF-dokumentumokban található összes jegyzet zökkenőmentes összeolvasztására, biztosítva, hogy fájljai tiszták, professzionálisak és végleges terjesztésre készek legyenek.
@@ -117,11 +110,3 @@ Next steps include experimenting with other features offered by Aspose.PDF, such
 - [Free Trial Download](https://releases.aspose.com/pdf/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

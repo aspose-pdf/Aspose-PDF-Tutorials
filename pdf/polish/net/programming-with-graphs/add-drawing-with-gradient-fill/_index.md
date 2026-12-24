@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj rysunek z wypełnieniem gradientowym
 
 ## Wstęp
@@ -139,11 +133,3 @@ Bibliotekę Aspose.PDF można kupić za ich pośrednictwem [link do zakupu](http
 
 ### Co zrobić, jeśli będę potrzebował pomocy w korzystaniu z Aspose.PDF?
 Jeśli napotkasz jakiekolwiek problemy, możesz szukać pomocy na [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

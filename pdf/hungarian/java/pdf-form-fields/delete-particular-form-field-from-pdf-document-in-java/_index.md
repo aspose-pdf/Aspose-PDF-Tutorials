@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Törölje az adott űrlapmezőt a PDF dokumentumból Java-ban
-
 
 ## Bevezetés egy adott űrlapmező törléséhez PDF dokumentumból Java-ban az Aspose.PDF for Java használatával
 
@@ -94,11 +87,3 @@ Igen, elrejtheti az űrlapmezőket a láthatóság tulajdonságuk „hamis” é
 ### Hol találok további forrásokat és dokumentációt az Aspose.PDF for Java-hoz?
 
 Az Aspose.PDF for Java fájlhoz átfogó dokumentációt és további forrásokat a következő weboldalon talál: [Aspose.PDF Java API referenciákhoz](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

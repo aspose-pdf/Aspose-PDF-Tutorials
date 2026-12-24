@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm HTML bằng DOM
 
 ## Giới thiệu
@@ -145,11 +139,3 @@ Chắc chắn rồi! Bạn có thể lặp lại quá trình tạo và thêm `Ht
 
 ### Những loại thẻ HTML nào được hỗ trợ?
 Hầu hết các thẻ HTML chuẩn như `<p>`, `<b>`, `<i>`, `<table>`và các định dạng khác được hỗ trợ, giúp linh hoạt cho nhiều loại nội dung khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

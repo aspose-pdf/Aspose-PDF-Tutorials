@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So führen Sie mehrere PDFs effizient mit Aspose.PDF für .NET zusammen
 
 ## Einführung
@@ -172,11 +165,3 @@ Sind Sie bereit, Ihre PDF-Zusammenführungsaufgaben selbst in die Hand zu nehmen
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit diesen Ressourcen sind Sie bestens gerüstet, um alle Herausforderungen beim Zusammenführen von PDFs mit Aspose.PDF für .NET zu meistern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

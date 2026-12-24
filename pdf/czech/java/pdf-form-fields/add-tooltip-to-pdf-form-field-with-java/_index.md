@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání popisku do pole formuláře PDF pomocí Javy
-
 
 ## Úvod do přidání popisku do pole formuláře PDF v Javě
 
@@ -101,11 +94,3 @@ Popisky jsou standardní funkcí PDF a jsou podporovány většinou moderních p
 ### Mohu přidat popisky k prvkům PDF, které nejsou formulářem?
 
 Ne, popisky jsou obvykle spojeny s poli formulářů v dokumentech PDF. Pokud potřebujete přidat popisky k prvkům, které nejsou formuláři, možná budete muset prozkoumat jiné techniky úprav PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

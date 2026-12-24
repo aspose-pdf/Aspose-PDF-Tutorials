@@ -25,10 +25,6 @@ title: PowerShell ile bir NuGet Paketi Kurulumunu Nasıl Doğrularsınız
 url: /tr/net/getting-started/how-to-verify-installation-of-a-nuget-package-with-powershel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # NuGet Paketi Kurulumunu PowerShell ile Doğrulama
 
 PowerShell'de bir NuGet paketinin kurulumunu doğrulamak, Windows yöneticileri için yaygın bir görevdir. Paketin gerçekten sisteminize gelip gelmediğini hiç merak ettiyseniz, bu rehber size kurulumun nasıl doğrulanacağını tam olarak gösterir—tahmine gerek kalmaz.  
@@ -186,8 +182,3 @@ Artık PowerShell kullanarak herhangi bir NuGet paketinin **kurulumu nasıl doğ
 Sırada ne var? `Aspose.PDF` yerine başka bir kütüphane deneyin, `-Scope CurrentUser` ile oynayın veya yeni bir iş istasyonu için birden fazla paketi toplu olarak kuran bir betik yazın. Ve eğer tuhaflıklarla karşılaşırsanız, yukarıdaki sorun giderme ipuçlarını—özellikle sağlayıcı ve execution‑policy kontrollerini—hatırlayın.  
 
 İyi betikler, ve kurulumlarınız her zaman doğrulanabilir olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

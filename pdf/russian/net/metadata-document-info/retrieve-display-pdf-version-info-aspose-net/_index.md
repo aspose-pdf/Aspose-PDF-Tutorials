@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как получить и отобразить информацию о версии PDF с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -163,12 +156,3 @@ cvar assemblyVersion = BuildVersionInfo.AssemblyVersion;
 - [Форум поддержки и сообщества](https://forum.aspose.com/c/pdf/10)
 
 С этим всеобъемлющим руководством вы хорошо подготовлены к управлению информацией о версиях в ваших приложениях .NET с помощью Aspose.PDF. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

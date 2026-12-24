@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 從 PDF 中刪除超連結的指南
 
 ## 介紹
@@ -202,11 +195,3 @@ A5：請在保存前仔細檢查註釋是否已正確識別和刪除，並確保
 - **免費試用：** [開始](https://releases.aspose.com/pdf/net/)
 - **臨時執照：** [暫時獲得](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [提出問題](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

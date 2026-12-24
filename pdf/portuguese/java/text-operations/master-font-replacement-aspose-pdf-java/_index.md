@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como substituir fontes em PDFs usando Aspose.PDF para Java: um guia completo
 
 ## Introdução
@@ -171,11 +166,3 @@ Experimente implementar esta solução em seus projetos e explore as funcionalid
 - **Teste gratuito:** [Obtenha uma avaliação gratuita do Aspose](https://releases.aspose.com/pdf/java/)
 - **Licença temporária:** [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie i zarządzanie niewidocznymi adnotacjami w plikach PDF za pomocą Aspose.PDF .NET
 
 ## Wstęp
@@ -178,11 +171,3 @@ Spróbuj wdrożyć te koncepcje w swoich projektach i zobacz, jak mogą usprawni
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Dzięki temu przewodnikowi będziesz w stanie włączyć niewidoczne adnotacje do zadań przetwarzania plików PDF przy użyciu Aspose.PDF dla platformy .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

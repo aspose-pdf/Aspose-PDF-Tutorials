@@ -80,11 +80,6 @@ url: /ar/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تصدير علامات PDF إلى XML باستخدام Aspose.PDF for Java
 
 ## مقدمة
@@ -265,17 +260,8 @@ PdfBookmarkEditor هي فئة مساعدة في Aspose.PDF تقوم بقراءة
 **تم الاختبار مع:** Aspose.PDF 24.11 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [دروس Aspose PDF Java - توسيع علامات PDF باستخدام Aspose.PDF](/pdf/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/)
 - [استرجاع علامات PDF Java باستخدام Aspose.PDF – دليل كامل](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [كيفية تحديث علامات PDF باستخدام Aspose.PDF for Java: دليل خطوة بخطوة](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

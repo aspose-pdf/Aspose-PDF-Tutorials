@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meerdere TIFF-afbeeldingen naar één PDF converteren met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -164,11 +157,3 @@ A5: Controleer de pagina-afmetingen en zorg ervoor dat ze overeenkomen met de re
 - **Ondersteuningsforum**: [Aspose PDF Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Veel plezier met coderen en maak uw documentbeheerproces efficiënter met Aspose.PDF voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

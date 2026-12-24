@@ -59,11 +59,6 @@ url: /el/java/bookmarks-navigation/extract-hyperlinks-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαίδευση Aspose PDF Java – Εξαγωγή Συνδέσμων PDF από Σελίδες
 
 ## Εισαγωγή
@@ -232,11 +227,3 @@ A: Μετά την εξαγωγή, χρησιμοποιήστε `HttpURLConnecti
 - [Προσθήκη συνδέσμου σε PDF με Aspose.PDF for Java – Γρήγορος Οδηγός](/pdf/java/bookmarks-navigation/link-pdfs-aspose-pdf-java/)
 - [Πώς να Δημιουργήσετε Σελιδοδείκτες PDF και να Διαχειριστείτε την Πλοήγηση Χρησιμοποιώντας το Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Εξαγωγή Εικόνων από Αρχεία PDF Χρησιμοποιώντας το Aspose.PDF for Java: Οδηγός Βήμα‑Βήμα](/pdf/java/images-graphics/extract-images-pdf-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

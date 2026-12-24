@@ -5,12 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس PDF حول المحفظة والحزمة لـ Aspose.PDF .NET
 
 أتقن إنشاء ملفات PDF مع دروسنا التعليمية المفصلة حول Aspose.PDF لمطوري .NET. توضح هذه الأدلة الشاملة كيفية إنشاء ملفات PDF تحتوي على ملفات متعددة، وتخصيص تخطيطات الملفات والتنقل فيها، واستخراج المستندات المضمنة ومعالجتها، وتطبيق ميزات متقدمة لملفات الأعمال برمجيًا. يوفر كل درس أمثلة عملية على أكواد C# لبناء حزم مستندات متطورة تجمع ملفات متعددة في حاوية PDF واحدة سهلة التنقل، مثالية لتوزيع المستندات ذات الصلة كوحدة متكاملة.
@@ -30,11 +24,3 @@
 - [تنزيل Aspose.PDF للشبكة](https://releases.aspose.com/pdf/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

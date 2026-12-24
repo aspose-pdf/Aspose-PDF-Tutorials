@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekstrak Gambar dari PDF Menggunakan Aspose.PDF .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -180,11 +173,3 @@ Untuk eksplorasi dan dukungan lebih lanjut:
 - **Unduh Versi Terbaru**: [Rilis Aspose untuk PDF .NET](https://releases.aspose.com/pdf/net/)
 - **Beli Lisensi**: [Beli Produk Aspose](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Dapatkan Uji Coba Aspose.PDF Gratis](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

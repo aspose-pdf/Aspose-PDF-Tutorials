@@ -47,10 +47,6 @@ title: Δημιουργία κενού λεξικού PDF σε C# με το Aspo
 url: /el/net/programming-with-operators/create-empty-pdf-dictionary-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κενής λεξικού PDF σε C# με Aspose.Pdf
 
 Αν χρειάζεστε να **create empty PDF dictionary** αντικείμενα ενώ εργάζεστε με αρχεία PDF, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε σε C# χρησιμοποιώντας τη βιβλιοθήκη Aspose.Pdf. Είτε δημιουργείτε μια προσαρμοσμένη κατάσταση γραφικών, προσθέτετε έναν νέο πόρο ή προετοιμάζετε ένα πρότυπο για μελλοντική χρήση, τα παρακάτω βήματα σας παρέχουν μια πλήρη, εκτελέσιμη λύση.
@@ -266,8 +262,3 @@ class Program
 - [Πώς να Δημιουργήσετε Διακεκομμένες Γραμμές σε PDF χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Πώς να Αφαιρέσετε Γραφικά από PDF χρησιμοποιώντας το Aspose.PDF .NET: Πλήρης Οδηγός](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [Πώς να Δημιουργήσετε Πολυεπίπεδα PDF χρησιμοποιώντας το Aspose.PDF για .NET: Εκτενής Οδηγός](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

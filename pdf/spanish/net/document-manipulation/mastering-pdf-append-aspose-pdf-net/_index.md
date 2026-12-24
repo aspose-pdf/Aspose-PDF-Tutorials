@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo anexar archivos PDF con Aspose.PDF en .NET
 
 ## Introducción
@@ -158,11 +151,3 @@ Consulte los detalles del mensaje de error para obtener pistas sobre qué salió
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Siguiendo esta guía completa, ya deberías tener los conocimientos y las habilidades necesarias para anexar archivos PDF eficazmente con Aspose.PDF para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

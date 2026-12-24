@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 在.NET中使用Aspose.PDF擷取頁面
 
 ## 介紹
@@ -154,12 +147,3 @@ pdfEditor.Extract("path/to/your/input.pdf", pagesToExtract, "path/to/output/extr
 - **支援論壇**： [Aspose 社區支持](https://forum.aspose.com/c/pdf/10)
 
 立即開始使用 Aspose.PDF for .NET 簡化文件工作流程！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

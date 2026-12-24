@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать страницы закладок в PDF-файле с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -160,11 +153,3 @@ Aspose.PDF предназначен для эффективной обработ
 - **Бесплатная пробная версия**: [Начать бесплатную пробную версию](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Форум сообщества Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeeldingen uit PDF's extraheren met Aspose.PDF voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -170,12 +163,3 @@ We moedigen u aan om deze oplossingen te implementeren en het volledige potentie
 - [Aankoop Aspose.PDF](https://purchase.aspose.com/buy)
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/pdf/net/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

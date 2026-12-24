@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF का उपयोग करके डबल-बॉर्डर वाली तालिका के साथ PDF बनाएं
 
 यह उदाहरण दर्शाता है कि .NET के लिए Aspose.PDF का उपयोग करके PDF दस्तावेज़ कैसे बनाया जाता है, जिसमें सेल के ऊपर और नीचे की तरफ डबल बॉर्डर वाली तालिका होती है। अपने अनुप्रयोगों में इस सुविधा को सहजता से लागू करने के लिए चरण-दर-चरण निर्देशों का पालन करें।
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/set-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## स्थापना निर्देश
 .NET के लिए Aspose.PDF के साथ आरंभ करने के लिए, कृपया इन स्थापना निर्देशों का पालन करें:
@@ -46,11 +34,3 @@
 ## अधिक जानकारी के लिए:  
 [.NET दस्तावेज़ीकरण के लिए Aspose.PDF](https://docs.aspose.com/pdf/net/)  
 [.NET API संदर्भ के लिए Aspose.PDF](https://reference.aspose.com/pdf/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

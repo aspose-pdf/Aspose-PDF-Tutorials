@@ -5,23 +5,11 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriais de manipulação de documentos PDF para Aspose.PDF .NET
 
 Domine a manipulação de documentos PDF com nossos tutoriais detalhados do Aspose.PDF .NET. Estes guias passo a passo demonstram como trabalhar com a estrutura de documentos, modificar PDFs existentes, dividir e mesclar documentos, adicionar e remover páginas e organizar seu conteúdo PDF programaticamente. Cada tutorial inclui exemplos práticos de código C#, notas de implementação e práticas recomendadas para ajudar você a criar aplicativos que manipulam documentos PDF de forma eficiente com código limpo e de fácil manutenção.
 
 ## Tutoriais disponíveis
-
-{{< tutorial-card link="./compare-pdfs/" title="Compare PDFs e Gere um Documento Diff Destacado Usando Aspose.PDF para .NET" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-forms/" title="Compare Formulários PDF e Gere JSON & Diff Visual Usando Aspose.Pdf para .NET" imgSrc="./compare-pdf-forms/images/thumb.png" >}}
-
-{{< tutorial-card link="./exclude-areas/" title="Comparar PDFs Ignorando Áreas Específicas Usando Aspose.Pdf para .NET" imgSrc="./exclude-areas/images/thumb.png" >}}
 
 ### [Adicionar carimbos de data e hora a PDFs usando Aspose.PDF para .NET](./aspose-pdf-net-date-time-stamps-annotations/)
 Aprenda a adicionar carimbos de data e hora ou anotações aos seus documentos PDF com eficiência usando o Aspose.PDF para .NET. Aprimore o gerenciamento de documentos com estas etapas fáceis de seguir.
@@ -43,7 +31,6 @@ Aprenda a adicionar quebras de página em documentos PDF usando o Aspose.PDF par
 
 ### [Adicionar retângulos e configurar páginas PDF com Aspose.PDF .NET: um guia completo](./aspose-pdf-net-add-rectangles-configure-pages/)
 Domine a adição de retângulos e a configuração de páginas em PDFs usando o Aspose.PDF .NET. Siga este guia para aprender técnicas de manipulação de documentos com eficácia.
-
 
 ### [Aspose.PDF .NET: Definir margens de PDF e personalizar cabeçalhos/rodapés](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
 Domine a arte de definir margens de página e personalizar cabeçalhos/rodapés em seus PDFs com o Aspose.PDF para .NET. Siga este guia detalhado para aprimorar a consistência do layout do documento.
@@ -276,7 +263,6 @@ Aprenda a criar cabeçalhos PDF dinâmicos com tabelas e imagens usando o Aspose
 ### [Dominando a concatenação de PDF com Aspose.PDF para .NET: um guia completo](./mastering-pdf-concatenation-aspose-net-guide/)
 Aprenda a concatenar vários arquivos PDF perfeitamente usando o Aspose.PDF para .NET. Este guia aborda a configuração, a concatenação e o tratamento de arquivos corrompidos.
 
-
 ### [Dominando a manipulação de PDF: um guia completo para usar o Aspose.PDF para .NET](./aspose-pdf-net-manipulation-guide/)
 Aprenda a manipular PDFs com eficiência com o Aspose.PDF para .NET. Da configuração aos recursos avançados, este guia aborda tudo o que você precisa para a automação de documentos.
 
@@ -297,7 +283,6 @@ Aprenda a mover e reposicionar campos de formulários PDF sem esforço com o Asp
 
 ### [Manipulação de PDF simplificada: Guia Aspose.PDF .NET para carregar, salvar e ampliar configuração](./master-pdf-manipulation-aspose-dotnet-load-save-configure-page-zoom/)
 Domine a manipulação de PDF com o Aspose.PDF para .NET. Aprenda a carregar, salvar, extrair dimensões e configurar o zoom com eficiência.
-
 
 ### [Substituir a primeira ocorrência de texto em PDF usando Aspose.PDF para .NET - Um guia completo](./replace-first-text-occurrence-aspose-pdf-net/)
 Aprenda a substituir a primeira ocorrência de texto em um PDF usando o Aspose.PDF para .NET. Este guia aborda configuração, exemplos de código e aplicações práticas.
@@ -349,12 +334,5 @@ Aprenda a remover todo o texto de um PDF com eficiência usando o Aspose.PDF .NE
 ### [Como censurar PDF em C# – Ocultar texto e remover conteúdo PDF](./how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/)
 Aprenda a censurar PDFs, ocultando texto e removendo conteúdo usando Aspose.PDF para .NET em C#.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 ### [Como reparar PDF em C# – Corrija arquivos PDF corrompidos rapidamente](./how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/)
 Aprenda a reparar arquivos PDF corrompidos usando C# e Aspose.PDF, restaurando documentos de forma rápida e confiável.

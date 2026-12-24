@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Dấu trang để Bắt đầu Trang PDF
-
 
 ## Giới thiệu về Đặt Dấu trang để Bắt đầu Trang PDF
 
@@ -106,11 +99,3 @@ Aspose.PDF for Java tương thích với Java 1.6 trở lên. Đảm bảo môi 
 ### Tôi có thể tìm thêm hướng dẫn về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể tìm thêm hướng dẫn và tài liệu về Aspose.PDF cho Java trên trang web Aspose. Ngoài ra, bạn có thể khám phá tài liệu Aspose.PDF để tìm hiểu chi tiết về khả năng và cách sử dụng của nó.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

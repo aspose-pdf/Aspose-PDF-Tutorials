@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 헤더 푸터의 교체 가능한 기호
 
 ## 소개
@@ -213,11 +207,3 @@ Aspose.PDF for .NET을 사용하여 머리글과 바닥글의 기호를 바꾸�
 
 ### 헤더와 푸터 위치를 어떻게 조정합니까?  
 여백과 정렬 속성을 조정하여 머리글과 바닥글의 위치를 제어할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

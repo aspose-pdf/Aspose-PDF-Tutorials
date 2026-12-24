@@ -7,12 +7,6 @@ weight: 20
 url: /net/programming-with-text/add-and-search-hidden-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add And Search Hidden Text In PDF File
 
 ## Introduction
@@ -167,11 +161,3 @@ You can access the documentation [here](https://reference.aspose.com/pdf/net/).
 
 ### How can I get support if I encounter issues?  
 For support, you can visit the Aspose forums [here](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

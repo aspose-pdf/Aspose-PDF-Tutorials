@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java útmutató: Elforgatott szöveg elsajátítása PDF-ekben a továbbfejlesztett dokumentumtervezés érdekében
 
 **Javítsa dokumentumtervezését elforgatott szövegrészletek létrehozásával és formázásával PDF-ekben az Aspose.PDF for Java segítségével. Ez a teljes útmutató végigvezeti Önt a folyamaton, a beállítástól a megvalósításig.**
@@ -160,11 +155,3 @@ A5: Győződjön meg arról, hogy a fájlelérési utak helyesek, és az olyan e
 - **Ingyenes próbaverzió:** [Aspose.PDF Ingyenes próbaverziók](https://releases.aspose.com/pdf/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

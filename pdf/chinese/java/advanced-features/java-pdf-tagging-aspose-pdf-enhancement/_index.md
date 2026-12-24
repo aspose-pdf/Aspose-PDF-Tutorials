@@ -144,13 +144,6 @@ url: /zh/java/advanced-features/java-pdf-tagging-aspose-pdf-enhancement/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # 使用 Aspose.PDF 实现 Java PDF 标记：提升可访问性
 
 ## 介绍
@@ -366,10 +359,3 @@ document.save(outputDir + "/TextBlockStructureElements.pdf");
 - [使用 Aspose.PDF for Java 创建和管理标记 PDF：提升文档可访问性](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [使用 Aspose.PDF 在 Java 中创建带标记内容的可访问 PDF](/pdf/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspose-pdf/)
 - [如何使用 Aspose.PDF Java 检查 PDF 可访问性以符合 PDF/UA-1 标准](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

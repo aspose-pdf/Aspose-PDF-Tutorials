@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF 内のテキストを回転する方法: ステップバイステップガイド
 
 ## 導入
@@ -190,11 +183,3 @@ A5: よくある問題としては、位置ずれや予期せぬ回転などが�
 - **サポート**： [Aspose PDF フォーラム](https://forum.aspose.com/c/pdf/10)
 
 このガイドに従うことで、Aspose.PDF for .NET を使って PDF ドキュメント内のテキストを自信と創造性を持って回転させることができるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

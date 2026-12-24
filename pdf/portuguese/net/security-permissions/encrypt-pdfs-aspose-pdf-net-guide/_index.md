@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Criptografar arquivos PDF usando Aspose.PDF .NET: um guia completo sobre segurança e permissões
 
 ## Introdução
@@ -185,11 +178,3 @@ Pronto para dar o próximo passo? Experimente implementar esses recursos em seus
 - **Apoiar**: Junte-se à discussão em [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este guia, você estará bem equipado para proteger seus arquivos PDF usando o Aspose.PDF para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ค้นหาข้อความและวาดรูปสี่เหลี่ยมผืนผ้า
 
 ## การแนะนำ
@@ -60,7 +54,6 @@ using Aspose.Pdf.Facades;
 ```
 
 ทำให้การเข้าถึงคลาสและวิธีการภายในไลบรารี Aspose.PDF สำหรับงานของคุณง่ายยิ่งขึ้น
-
 
 ตอนนี้คุณได้ตั้งค่าทุกอย่างเรียบร้อยแล้ว มาแบ่งกระบวนการค้นหาข้อความใน PDF และวาดรูปสี่เหลี่ยมผืนผ้ารอบๆ ข้อความเป็นขั้นตอนที่จัดการได้
 
@@ -200,11 +193,3 @@ Aspose.PDF สำหรับ .NET ได้รับการออกแบบ
 
 ### ฉันจะดาวน์โหลด Aspose.PDF สำหรับ .NET ได้ที่ไหน
 คุณสามารถดาวน์โหลดไลบรารีได้จากเว็บไซต์ Aspose [ที่นี่](https://releases-aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

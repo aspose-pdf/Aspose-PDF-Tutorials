@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir XML en PDF en C# avec Aspose.PDF pour .NET : guide complet
 
 ## Introduction
@@ -178,12 +171,3 @@ Prêt à l'utiliser ? Essayez-le dans votre prochain projet et simplifiez votre
 - **Essai gratuit**: Commencez par un essai gratuit [ici](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**: Postulez-y [maintenant](https://purchase.aspose.com/temporary-license/)
 - **Soutien**:Rejoignez la conversation dans le [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

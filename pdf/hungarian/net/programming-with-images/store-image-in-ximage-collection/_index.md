@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép tárolása az XImage gyűjteményben
 
 ## Bevezetés
@@ -169,11 +163,3 @@ Segítséget kérhetsz az Aspose közösségtől [itt](https://forum.aspose.com/
 
 ### Van mód tömörítést alkalmazni a PDF-hez hozzáadott képekre?
 Igen, képek PDF-hez adásakor megadhatja a képszűrő típusát, hogy tömörítési módszereket, például a Flate-et használjon.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

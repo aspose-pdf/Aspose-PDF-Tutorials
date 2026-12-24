@@ -7,12 +7,6 @@ weight: 100
 url: /net/programming-with-bookmarks/update-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Update Bookmarks In PDF File
 
 ## Introduction
@@ -127,11 +121,3 @@ To add new bookmarks, you can create a new instance of `OutlineItemCollection` a
 
 ### Do I need a license to use Aspose.PDF for .NET?  
 Yes, you’ll need a license for production use. However, you can get a [temporary license](https://purchase.aspose.com/temporary-license/) for development purposes or use the [free trial](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

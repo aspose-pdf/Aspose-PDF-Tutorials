@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo añadir anotaciones a archivos adjuntos en archivos PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -160,12 +153,3 @@ Para seguir explorando, considere integrar esta solución con otros sistemas o e
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Embárquese en su viaje con Aspose.PDF para .NET y desbloquee el potencial de la manipulación dinámica de PDF!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

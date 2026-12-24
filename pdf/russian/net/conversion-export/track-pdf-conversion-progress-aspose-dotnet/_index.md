@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как отслеживать ход преобразования PDF-файла с помощью Aspose.PDF для .NET: пошаговое руководство
 
 ## Введение
@@ -173,11 +166,3 @@ A: Убедитесь, что ваш `CustomProgressHandler` правильно 
 - **Поддерживать**Если у вас есть вопросы или вам нужна помощь, посетите [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Теперь, когда у вас есть вся необходимая информация, интегрируйте отслеживание хода выполнения Aspose.PDF в свои проекты, чтобы расширить возможности обработки документов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

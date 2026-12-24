@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come impostare le proprietà di stampa fronte-retro nei PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -174,11 +167,3 @@ Per esempi più dettagliati e funzionalità avanzate, visitare il [Documentazion
 - **Supporto:** [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10)
 
 Intraprendi il tuo viaggio per padroneggiare le manipolazioni PDF con Aspose.PDF per .NET e migliora subito le tue capacità di gestione dei documenti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

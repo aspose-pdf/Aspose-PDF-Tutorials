@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء ملفات PDF مع حدود نصية باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 إنشاء مستندات PDF احترافية ومخصصة أمرٌ أساسي في تطوير البرمجيات. يرشدك هذا البرنامج التعليمي إلى كيفية إنشاء مستند PDF من الصفر باستخدام **Aspose.PDF لـ .NET**، مع التركيز على إضافة نص مع حدود إلى صفحات PDF الخاصة بك.
@@ -178,11 +171,3 @@ document.Save(outputDir + "PDFWithTextBorder_out.pdf");
 - **نسخة تجريبية مجانية:** [جرب Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة:** [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

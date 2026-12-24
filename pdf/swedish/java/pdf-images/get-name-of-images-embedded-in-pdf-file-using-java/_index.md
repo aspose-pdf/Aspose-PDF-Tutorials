@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta namn på bilder inbäddade i PDF-fil med hjälp av Java
 
 ## Introduktion
@@ -106,11 +100,3 @@ Om du stöter på problem eller har frågor om hur du använder Aspose.PDF för 
 ### Är Aspose.PDF för Java gratis att använda?
 
 Aspose.PDF för Java är ett kommersiellt bibliotek med en gratis provperiod tillgänglig. Du kan utforska dess funktioner under provperioden och överväga att köpa en licens för fortsatt användning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

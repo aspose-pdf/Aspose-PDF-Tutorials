@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alinea's met meerdere kolommen in een PDF-bestand
 
 ## Invoering
@@ -174,11 +168,3 @@ De documentatie vindt u hier [hier](https://reference.aspose.com/pdf/net/).
 
 ### Is er een proefversie beschikbaar voor Aspose?  
 Ja, u kunt een gratis proefversie downloaden [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

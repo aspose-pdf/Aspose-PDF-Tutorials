@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crie e gire texto em PDFs usando Aspose.PDF .NET: um guia completo para desenvolvedores
 
 ## Introdução
@@ -221,11 +214,3 @@ Neste tutorial, você aprendeu a criar e manipular texto em PDFs usando o Aspose
 - **Documentação**: Explore a documentação abrangente da API em [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/).
 - **Download**: Obtenha a versão mais recente da biblioteca em [Downloads do Aspose](https://downloads.aspose.com/pdf/net).
 - **Fórum de Suporte**: Participe de discussões e faça perguntas sobre [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

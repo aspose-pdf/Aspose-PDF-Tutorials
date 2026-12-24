@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear un folleto PDF con Aspose.PDF para .NET: guía paso a paso
 
 ## Introducción
@@ -174,12 +167,3 @@ R: Si bien Aspose.PDF es sólido, los documentos extremadamente grandes pueden r
 - **Apoyo:** [Foros de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ahora, implementa estas técnicas en tus proyectos .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

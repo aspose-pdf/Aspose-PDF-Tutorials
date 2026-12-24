@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odstranit anotace PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce
 
 ## Zavedení
@@ -153,12 +146,3 @@ A5: I když přímý náhled není součástí této funkce, můžete programov�
 - **Fórum podpory**: [Ptejte se](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu můžete vylepšit proces správy dokumentů a plně využít potenciál Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: 在 C# 中為 PDF 加上浮水印 – Aspose 完整指南
 url: /zh-hant/net/programming-with-stamps-and-watermarks/add-watermark-pdf-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中加入 PDF 水印 – Aspose 完整指南
 
 有沒有曾經需要在報告、合約或發票上 **add watermark PDF**，卻不知從何入手？你並不孤單。在許多專案中，這個需求會在 PDF 產生後立即出現，而在 C# 中最快的解決方式就是使用 Aspose.Pdf 的 `TextStamp`。  
@@ -272,8 +268,3 @@ Document pdfDocument = new Document(sourcePath, loadOptions);
 準備好迎接下一個挑戰了嗎？試著將此技巧與 **add text stamp pdf** 結合於動態產生的發票，或探索 **load pdf document c#** 以在加印章前合併多個 PDF。可能性無窮，只要掌握了此處的基礎，你就能自信地處理 .NET 中任何與 PDF 相關的工作。
 
 有任何問題，或發現了巧妙的捷徑嗎？在下方留言吧——我很喜歡聽到開發者如何進一步運用這些程式碼。祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

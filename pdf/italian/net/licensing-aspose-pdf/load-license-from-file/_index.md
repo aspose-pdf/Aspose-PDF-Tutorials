@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carica licenza dal file
 
 ## Introduzione
@@ -111,11 +105,3 @@ Assicurati che il percorso del file di licenza sia corretto e che il file sia ac
 
 ### È possibile richiedere una licenza a consumo?  
 Sì, Aspose.PDF supporta le licenze a consumo, che consentono di pagare solo per le risorse utilizzate. Questa impostazione può essere impostata in modo simile inizializzando `Metered` classe e impostazione delle chiavi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

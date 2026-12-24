@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة صورة في ملف PDF
 
 ## مقدمة
@@ -181,11 +175,3 @@ pdfDocument.Save(dataDir);
 
 ### هل يسمح Aspose.PDF بإضافة الصور بكميات كبيرة إلى صفحات متعددة؟  
 نعم، يمكنك التنقل بين الصفحات في مستند وإضافة صور إلى صفحات متعددة باستخدام نفس النهج.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

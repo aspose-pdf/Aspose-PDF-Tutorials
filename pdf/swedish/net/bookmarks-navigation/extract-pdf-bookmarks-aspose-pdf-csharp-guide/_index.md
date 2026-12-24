@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahera PDF-bokmärken med Aspose.PDF i C#: En steg-för-steg-guide
 
 ## Introduktion
@@ -161,12 +154,3 @@ Aspose.PDF stöder flera plattformar via .NET Standard och diverse andra språk 
 - **Gratis provperiod**: [Testa Aspose.PDF gratis](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

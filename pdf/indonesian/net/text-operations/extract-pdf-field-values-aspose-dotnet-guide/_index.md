@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ekstrak Nilai Bidang PDF dengan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -178,11 +171,3 @@ Siap untuk memulai? Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/p
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda untuk menguasai manipulasi PDF dengan Aspose.PDF untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

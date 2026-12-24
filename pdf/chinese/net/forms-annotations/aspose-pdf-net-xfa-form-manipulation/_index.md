@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.PDF .NET 进行 XFA 表单操作：综合指南
 
 在当今的数字环境中，高效管理 PDF 表单对于企业和开发人员至关重要。PDF 中 XFA（XML 表单架构）的复杂性需要有效的工具来提取字段名称、设置值并保存更新。本指南将指导您使用 Aspose.PDF for .NET 简化这些任务，从而提高您的工作效率。
@@ -186,11 +179,3 @@ A5：两种平台均受支持，但性能可能会根据具体项目需求和配
 - **免费试用**： [开始免费试用](https://releases.aspose.com/pdf/net/)
 - **临时执照**： [申请临时执照](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose PDF 支持](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

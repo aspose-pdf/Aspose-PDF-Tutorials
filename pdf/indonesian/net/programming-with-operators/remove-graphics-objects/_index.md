@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Objek Grafik Dalam File PDF
 
 ## Perkenalan
@@ -159,11 +153,3 @@ Ya, Aspose.PDF mendukung berbagai fitur manipulasi gambar, termasuk mengekstrak,
 ### Bagaimana cara menghubungi dukungan untuk Aspose.PDF?
 
 Untuk dukungan teknis, kunjungi [Forum Dukungan Aspose.PDF](https://forum.aspose.com/c/pdf/10) untuk mendapatkan bantuan dari tim.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

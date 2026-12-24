@@ -20,10 +20,6 @@ title: 保存文档为PDF – 如何添加椭圆并将DOCX转换为PDF
 url: /zh/net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保存文档 PDF – 如何添加椭圆并将 DOCX 转换为 PDF
 
 是否曾经在修改 Word 文件后需要 **save document pdf**，但不确定如何在最终的 PDF 上放置形状？你并不孤单。在许多项目中——发票、合同或设计模型——你必须 **convert docx to pdf** *并且* 在生成的文件上绘制图形。
@@ -193,8 +189,3 @@ Console.WriteLine("DOCX successfully exported to PDF.");
 随意调整坐标、将椭圆替换为其他形状，或链接多个页面。当你将 **convert docx to pdf** 与程序化绘图相结合时，可能性无限。
 
 有疑问吗？留下评论，或查阅库的官方文档以获取更深入的自定义。祝编码愉快，尽情享受全新风格的 PDF！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

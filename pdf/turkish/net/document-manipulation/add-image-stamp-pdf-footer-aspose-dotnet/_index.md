@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak PDF'nin Altbilgisine Resim Damgası Nasıl Eklenir
 
 ## giriiş
@@ -170,12 +163,3 @@ Bu çözümü projelerinize uygulamayı denemenizi ve Aspose.PDF'in sunabileceğ
 - **Destek Forumu:** [Aspose PDF Topluluk Desteği](https://forum.aspose.com/c/pdf/10)
 
 PDF belgelerinizi Aspose.PDF for .NET ile geliştirme yolculuğunuza çıkın ve güçlü özelliklerinden hemen yararlanın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: إنشاء عنصر Span في Word باستخدام C# – د�
 url: /ar/net/programming-with-text/create-span-element-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء عنصر Span في Word باستخدام C# – دليل كامل
 
 هل احتجت يوماً إلى **إنشاء عنصر span** داخل مستند Word لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يستكشفون أول مرة معالجة Word برمجيًا. في هذا الدليل سنستعرض **كيفية إضافة span**، وتحديد موقعه بدقة، وحتى إرفاق علامة مخصصة، كل ذلك باستخدام كود C# نظيف.
@@ -211,8 +207,3 @@ class Program
 - [إضافة عنصر هيكل إلى عنصر في PDF باستخدام Java](/pdf/english/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
 - [كيفية إضافة نص إلى ملفات PDF باستخدام Aspose.PDF for Java: دليل شامل](/pdf/english/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
 - [كيفية إضافة طوابع نصية إلى ملفات PDF باستخدام Aspose.PDF for Java](/pdf/english/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

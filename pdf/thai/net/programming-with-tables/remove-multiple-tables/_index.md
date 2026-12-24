@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบตารางหลายรายการออกจากเอกสาร PDF
 
 ## การแนะนำ
@@ -136,11 +130,3 @@ pdfDocument.Save(dataDir + "Table2_out.pdf");
 
 ### ฉันจะติดตั้ง Aspose.PDF สำหรับ .NET ได้อย่างไร?
 คุณสามารถติดตั้ง Aspose.PDF ผ่าน NuGet ใน Visual Studio หรือดาวน์โหลดจาก [หน้าวางจำหน่าย Aspose](https://releases-aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

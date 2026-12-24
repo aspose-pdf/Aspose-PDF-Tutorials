@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása címkézett képpel Java-ban
-
 
 ## Bevezetés a címkézett képpel ellátott PDF létrehozásához Java nyelven az Aspose.PDF for Java használatával
 
@@ -103,11 +96,3 @@ Igen, számos más könyvtár is létezik a PDF-fájlok Java-ban történő keze
 ### Hol találok további dokumentációt az Aspose.PDF for Java-hoz?
 
 Az Aspose.PDF for Java átfogó dokumentációját itt találja: [Aspose dokumentációs weboldal](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

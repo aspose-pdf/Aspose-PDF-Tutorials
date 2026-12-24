@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szöveg és láthatatlan megjegyzések hozzáadása PDF-ekhez az Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -170,11 +165,3 @@ V: Igen, az Aspose.PDF a szövegen túlmutató interaktív tartalomtípusokat is
 - **Támogatási fórum:** [Aspose PDF Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezzel az útmutatóval most már felkészülhetsz arra, hogy az Aspose.PDF segítségével fejlett PDF-jegyzetkészítési lehetőségekkel fejlesszd Java-alkalmazásaidat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

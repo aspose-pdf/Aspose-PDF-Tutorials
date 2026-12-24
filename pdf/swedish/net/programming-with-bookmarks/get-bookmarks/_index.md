@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta bokmärken i PDF-filen
 
 ## Introduktion
@@ -114,11 +108,3 @@ Du kan ansöka om en tillfällig licens [här](https://purchase.aspose.com/tempo
 
 ### Är det möjligt att köpa Aspose.PDF?
 Ja, du kan köpa Aspose.PDF från deras webbplats [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

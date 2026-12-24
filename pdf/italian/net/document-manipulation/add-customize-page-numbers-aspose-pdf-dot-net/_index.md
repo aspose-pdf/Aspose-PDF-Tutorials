@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere e personalizzare i numeri di pagina nei documenti PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -194,11 +187,3 @@ Pronti a iniziare? Implementate questa soluzione oggi stesso!
 - **Supporto:** [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10)
 
 Integrando queste tecniche nel tuo flusso di lavoro, puoi garantire che i tuoi documenti PDF siano professionali e facili da consultare. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

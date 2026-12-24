@@ -35,10 +35,6 @@ title: Cách lưu PDF đã chỉnh sửa và thêm đánh số Bates trong C#
 url: /vi/net/document-manipulation/how-to-save-modified-pdf-and-add-bates-numbering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu PDF đã chỉnh sửa và thêm số Bates trong C#
 
 Nếu bạn cần **lưu PDF đã chỉnh sửa** sau khi áp dụng số Bates theo phong cách pháp lý, giải pháp nằm ngay tại đây. Hướng dẫn này sẽ chỉ cho bạn cách tải tài liệu PDF trong C#, thêm số Bates, chèn một hình dạng tùy chỉnh, và cuối cùng **lưu PDF đã chỉnh sửa** bằng Aspose.PDF. Dù bạn đang chuẩn bị hồ sơ vụ án hay tự động hoá quy trình tài liệu, bạn sẽ nhận được một ví dụ đầy đủ, có thể chạy được.
@@ -246,8 +242,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Cách thêm hình dạng vào PDF với Aspose.PDF trong C# – Hướng dẫn từng bước](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Tạo tài liệu PDF với Aspose.PDF – Thêm trang, hình dạng & Lưu](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

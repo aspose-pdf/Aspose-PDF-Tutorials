@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení skriptu Java
 
 ## Zavedení
@@ -147,11 +141,3 @@ Podporu můžete získat prostřednictvím jejich [forum](https://forum.aspose.c
 
 ### Existuje způsob, jak otestovat Aspose.PDF bez nutnosti zakoupení?  
 Ano! Aspose poskytuje [bezplatná zkušební verze](https://releases.aspose.com/) otestovat funkce knihovny před provedením nákupu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

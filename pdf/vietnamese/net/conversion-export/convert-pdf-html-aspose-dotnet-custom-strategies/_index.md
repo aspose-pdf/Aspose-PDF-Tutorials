@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn toàn diện: Chuyển đổi PDF sang HTML bằng Aspose.PDF .NET với các chiến lược tùy chỉnh
 
 ## Giới thiệu
@@ -229,11 +222,3 @@ Sẵn sàng để tiến xa hơn? Hãy thử triển khai giải pháp này vào
    - Kiểm tra tài liệu Aspose.PDF để biết mẹo khắc phục sự cố và diễn đàn cộng đồng để được hỗ trợ.
 5. **Có cách nào để xem trước mã HTML đã chuyển đổi trước khi lưu không?**
    - Mặc dù không có chế độ xem trước trực tiếp, bạn có thể lưu kết quả tạm thời và xem chúng trong trình duyệt web để xác thực.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

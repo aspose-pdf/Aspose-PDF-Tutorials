@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 서명 정보 추출
 
 ## 소개
@@ -148,11 +142,3 @@ Aspose.PDF for .NET을 사용하여 PDF 문서에서 디지털 서명과 관련 
 
 ### 추출된 인증서의 세부 정보를 어떻게 볼 수 있나요?
 인증서가 다음과 같이 저장되면 `.cer` 이 파일은 인증서 뷰어를 사용하여 열거나 추가 검사를 위해 시스템 인증서 저장소로 가져올 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

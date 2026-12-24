@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create and Manage Invisible Annotations in PDFs Using Aspose.PDF .NET
 
 ## Introduction
@@ -185,11 +178,3 @@ Try implementing these concepts in your projects to see how they can improve you
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 With this guide, you're equipped to incorporate invisible annotations into your PDF processing tasks using Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

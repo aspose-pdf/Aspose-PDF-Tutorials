@@ -7,12 +7,6 @@
 "weight": 410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst roteren met behulp van tekstparagraaf en builder in PDF-bestand
 
 ## Invoering
@@ -161,11 +155,3 @@ Ja, u kunt ondersteuning vinden en uw vragen stellen op de [Aspose Forum](https:
 
 ### Hoe krijg ik een tijdelijke licentie voor Aspose.PDF?
 Voor testdoeleinden kunt u een tijdelijke licentie verkrijgen bij de [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

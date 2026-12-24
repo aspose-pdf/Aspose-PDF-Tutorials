@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekstrak Informasi Halaman PDF dan Merender Gambar Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -243,12 +236,3 @@ A: Ya, Anda dapat menentukan rentang halaman saat memuat dokumen dan mengulangi 
 
 **T: Format gambar apa yang didukung oleh Aspose.PDF untuk .NET?**
 J: Format umum seperti PNG, JPEG, BMP, dan TIFF didukung. Periksa dokumentasi resmi untuk daftar lengkapnya.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

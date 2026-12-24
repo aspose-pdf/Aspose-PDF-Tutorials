@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java를 사용하여 PDF에서 이미지 추출 및 나열: 포괄적인 가이드
 
 ## 소개
@@ -167,11 +162,3 @@ A5: Aspose.PDF는 널리 사용되는 Java 프레임워크와 원활하게 작�
 - **지원하다**: [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10)
 
 지금 Aspose.PDF로 여정을 시작하고 Java로 PDF 처리 작업을 제어해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

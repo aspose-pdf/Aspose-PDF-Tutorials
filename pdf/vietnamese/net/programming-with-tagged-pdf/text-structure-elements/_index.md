@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Các thành phần cấu trúc văn bản trong tệp PDF
 
 ## Giới thiệu
@@ -165,11 +159,3 @@ Việc sử dụng nội dung được gắn thẻ có thể cải thiện hiệ
 
 ### Tôi có thể tạo tệp PDF bằng các ngôn ngữ lập trình khác bằng Aspose không?  
 Có, Aspose cung cấp thư viện cho nhiều ngôn ngữ lập trình khác nhau bao gồm Java, Python, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

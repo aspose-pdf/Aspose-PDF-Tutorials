@@ -53,10 +53,6 @@ title: PDF aláírásnevek lekérése Aspose.PDF segítségével C#‑ban
 url: /hu/net/programming-with-security-and-signatures/retrieve-pdf-signature-names-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF aláírásnevek lekérése Aspose.PDF segítségével C#-ban
 
 Valaha szükséged volt **PDF aláírásnevek lekérésére**, de nem tudtad, melyik API hívást kellene használnod? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába aláírt PDF-ekkel dolgozva. A jó hír? Az Aspose.PDF for .NET segítségével C#-ban betölthetsz egy PDF dokumentumot, és néhány sorban kiolvashatod az összes aláírásmező nevét.
@@ -251,8 +247,3 @@ Nyugodtan kísérletezz, módosítsd a konzol kimenetet, vagy integráld a logik
 - [Extract Digital Signature Info from PDFs with Aspose.PDF](/pdf/english/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

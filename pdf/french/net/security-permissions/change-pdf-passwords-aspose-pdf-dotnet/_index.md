@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment modifier les mots de passe PDF avec Aspose.PDF pour .NET : sécurisez facilement vos documents
 
 ## Introduction
@@ -154,11 +147,3 @@ Prêt à l'essayer ? Mettez en œuvre ces étapes dans vos propres projets dès
 - **Essai gratuit :** [Démarrer l'essai gratuit](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

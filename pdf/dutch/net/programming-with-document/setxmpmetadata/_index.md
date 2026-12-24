@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMPMetadata instellen in PDF-bestand
 
 ## Invoering
@@ -109,7 +103,6 @@ Met deze regel wordt een bericht in de console weergegeven waarin staat dat de m
 
 En voilà! In een paar eenvoudige stappen hebben we geleerd hoe je XMP-metadata in een PDF-bestand instelt met Aspose.PDF voor .NET. Dit is een geweldige manier om extra informatie aan je PDF-bestanden toe te voegen, of het nu gaat om de aanmaakdatum, een aangepaste eigenschap of andere metadata die belangrijk is voor je document.
 
-
 ## Veelgestelde vragen
 
 ### Wat zijn XMP-metadata in een PDF-bestand?  
@@ -126,11 +119,3 @@ Als het bestandspad onjuist is, geeft het programma een foutmelding met de meldi
 
 ### Kan ik de metagegevens van een versleutelde PDF wijzigen?  
 Als het PDF-bestand versleuteld is, moet u het eerst ontsleutelen voordat u de metagegevens kunt wijzigen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

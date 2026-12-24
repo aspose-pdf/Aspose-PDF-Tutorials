@@ -24,19 +24,6 @@ title: PDF-handtekening verifiëren in C# – Complete programmeergids
 url: /nl/net/programming-with-security-and-signatures/verify-pdf-signature-in-c-complete-programming-guide/
 ---
 
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-handtekening verifiëren in C# – Complete programmeergids
 
 Heb je ooit **een PDF-handtekening** direct moeten **verifiëren**? In veel bedrijfsprocessen kan een gebroken of verlopen digitale zegel de verwerking stilleggen, dus weten hoe je programmatic een PDF‑authenticiteit controleert is cruciaal. Deze tutorial leidt je stap voor stap door het verifiëren van een PDF‑handtekening met Aspose.Pdf in C#, en onderweg laten we ook zien hoe je **PDF digitale handtekening kunt valideren** en de **status van een PDF‑handtekening** kunt **controleren** zonder je IDE te verlaten.
@@ -227,8 +214,3 @@ Je weet nu hoe je **een PDF‑handtekening** in C# kunt **verifiëren** met Aspo
 Klaar voor de volgende stap? Probeer deze verificatielogica te integreren in een web‑API die geüploade PDF‑bestanden met gecompromitteerde handtekeningen afwijst, of onderzoek hoe je ondertekenaar‑details kunt extraheren voor audit‑logboeken. Beide scenario’s bouwen voort op dezelfde kernconcepten die je nu beheerst.
 
 Veel programmeerplezier, en moge je PDF‑bestanden veilig ondertekend blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

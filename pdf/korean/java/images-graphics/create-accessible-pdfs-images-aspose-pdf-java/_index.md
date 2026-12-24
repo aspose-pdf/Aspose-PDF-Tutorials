@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java를 사용하여 이미지가 포함된 접근 가능한 PDF를 만드는 방법
 
 ## 소개
@@ -176,11 +171,3 @@ A5: 포럼에 가입하고, 피드백을 제공하고, 경험과 솔루션을 �
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 지금 당장 Aspose.PDF for Java로 여정을 시작하고, 접근 가능한 콘텐츠를 만드는 방식을 바꿔보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

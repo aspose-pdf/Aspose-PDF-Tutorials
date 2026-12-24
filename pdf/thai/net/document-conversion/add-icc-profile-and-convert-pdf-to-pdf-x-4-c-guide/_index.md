@@ -21,10 +21,6 @@ title: เพิ่มโปรไฟล์ ICC และแปลง PDF เป
 url: /th/net/document-conversion/add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่ม ICC profile และแปลง PDF เป็น PDF/X‑4 – คู่มือ C#
 
 เคยสงสัยไหมว่า **เพิ่ม ICC profile** ให้กับ PDF พร้อมแปลงเป็นไฟล์ PDF/X‑4 ได้อย่างไร? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องการให้ PDF ที่พร้อมพิมพ์มี colour space ที่ถูกต้อง ข่าวดีคือด้วยไม่กี่บรรทัดของ C# คุณสามารถ **เพิ่ม ICC profile** และ **แปลง PDF เป็น PDF/X‑4** ได้ในขั้นตอนเดียวอย่างราบรื่น
@@ -189,8 +185,3 @@ namespace PdfX4Converter
 มีคำถามเพิ่มเติมเกี่ยวกับ colour management, การตรวจสอบ PDF/X‑4, หรือการแปลงเป็นชุดไหม? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
 
 ![เพิ่ม ICC profile ไปยังการแปลง PDF/X‑4](image.png "ตัวอย่างการเพิ่ม ICC profile")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

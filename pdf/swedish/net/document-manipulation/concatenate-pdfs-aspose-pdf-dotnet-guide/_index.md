@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man sammanfogar PDF-filer med Aspose.PDF för .NET: En omfattande guide
 
 ## Introduktion
@@ -169,11 +162,3 @@ Redo att testa det? Implementera den här lösningen idag och upplev hur enkelt 
 - [Gratis provversion](https://releases.aspose.com/pdf/net/)
 - [Tillfällig licensinhämtning](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

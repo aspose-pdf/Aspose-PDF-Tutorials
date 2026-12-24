@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML mit DOM hinzufügen
 
 ## Einführung
@@ -145,11 +139,3 @@ Absolut! Sie können den Vorgang des Erstellens und Hinzufügens wiederholen `Ht
 
 ### Welche Arten von HTML-Tags werden unterstützt?
 Die meisten Standard-HTML-Tags wie `<p>`, `<b>`, `<i>`, `<table>`und andere werden unterstützt, wodurch es flexibel für verschiedene Inhaltstypen ist.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

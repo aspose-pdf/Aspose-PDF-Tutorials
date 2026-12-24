@@ -23,10 +23,6 @@ title: Aspose PDF 教程：在 C# 中将 PDF 转换为 PDF/X‑4
 url: /zh/net/document-conversion/aspose-pdf-tutorial-convert-pdf-to-pdf-x-4-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose PDF 教程：在 C# 中将 PDF 转换为 PDF/X‑4
 
 有没有想过如何使用 Aspose 将普通 PDF 转换为 PDF/X‑4 文件而毫不费力？你并不是唯一的——开发者经常需要一种可靠的方式来 **load PDF document C#**‑style（加载 PDF 文档 C# 方式），进行转换，然后 **save the converted PDF**（保存转换后的 PDF）以供后续工作流使用。在本指南中，我们将通过一个完整且可运行的示例来演示这一过程，使用最新的 Aspose.Pdf for .NET。
@@ -217,8 +213,3 @@ Aspose.Pdf 会对文件进行流式处理，因此内存使用保持在适度水
 现在你已经掌握了基础，可以扩展该方案——批量处理数十个文件、嵌入自定义元数据，或将转换集成到 Web API 中。可能性无限，而 Aspose.Pdf 为你提供了快速实现的工具。
 
 对使用 Aspose 进行 PDF 处理还有更多疑问吗？留下评论，查阅官方 Aspose 文档，或尝试上面的代码。祝转换愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

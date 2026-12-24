@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Adicionar texto e anotações invisíveis em PDFs usando Aspose.PDF para Java
 
 ## Introdução
@@ -170,11 +165,3 @@ R: Sim, o Aspose.PDF suporta vários tipos de conteúdo interativo em anotaçõe
 - **Fórum de suporte:** [Fórum de Suporte do Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Com este guia, você agora está preparado para aprimorar seus aplicativos Java com recursos avançados de anotação em PDF usando o Aspose.PDF. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

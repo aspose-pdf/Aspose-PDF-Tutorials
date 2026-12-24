@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF의 모든 북마크를 확장하는 방법
 
 오늘날 디지털 환경에서는 문서를 효과적으로 관리하는 것이 매우 중요하며, 특히 여러 개의 북마크가 포함된 PDF 파일을 다룰 때는 더욱 그렇습니다. 이 튜토리얼에서는 Aspose.PDF for .NET을 사용하여 모든 북마크를 손쉽게 확장하고 시간을 절약하며 워크플로우를 간소화하는 방법을 안내합니다.
@@ -150,11 +143,3 @@ doc.Save("YOUR_OUTPUT_DIRECTORY/BookmarksPageView_out.pdf");
 - [무료 체험판](https://releases.aspose.com/pdf/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

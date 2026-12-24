@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กล่องคอมโบ
 
 ## การแนะนำ
@@ -131,11 +125,3 @@ Console.WriteLine("\nCombobox field added successfully.\nFile saved at " + dataD
 
 ### ฉันต้องมีใบอนุญาตเพื่อใช้ Aspose.PDF สำหรับ .NET หรือไม่?
 แม้ว่า Aspose.PDF สำหรับ .NET จะเสนอให้ทดลองใช้งานฟรี แต่คุณจะต้องมีใบอนุญาตที่ถูกต้องจึงจะใช้งานได้เต็มรูปแบบ คุณสามารถรับ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อทดสอบคุณสมบัติทั้งหมด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

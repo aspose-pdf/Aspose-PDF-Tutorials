@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gelabelde PDF-inhoudsextractie met behulp van Java
-
 
 Gelabelde PDF's zijn zo gestructureerd dat ze toegankelijk zijn voor mensen met een beperking en dat ze ook helpen bij geautomatiseerde extractie van inhoud. In deze stapsgewijze handleiding onderzoeken we hoe u inhoud uit gelabelde PDF's kunt extraheren met behulp van Java en de Aspose.PDF voor Java-bibliotheek. We geven broncodevoorbeelden om het proces duidelijk en toegankelijk te maken.
 
@@ -93,7 +86,6 @@ Compileer je Java-project en voer het uit. De geëxtraheerde, getagde inhoud van
 
 Het extraheren van inhoud uit getagde PDF's met Java en Aspose.PDF voor Java is essentieel voor diverse toepassingen, waaronder toegankelijkheidsnaleving en data-analyse. Door deze stapsgewijze handleiding te volgen en de meegeleverde broncode te gebruiken, kunt u eenvoudig extractie van getagde PDF-inhoud integreren in uw Java-toepassingen.
 
-
 ## Veelgestelde vragen
 
 ### Wat is een getagde PDF?
@@ -110,11 +102,3 @@ Het extraheren van inhoud uit getagde PDF's met Java en Aspose.PDF voor Java is 
 
 ### Waar kan ik meer informatie vinden over Aspose.PDF voor Java?
    Raadpleeg de API-documentatie op [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) voor gedetailleerde informatie en voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

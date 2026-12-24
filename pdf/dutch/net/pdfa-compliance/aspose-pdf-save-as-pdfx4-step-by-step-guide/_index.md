@@ -52,10 +52,6 @@ title: 'Aspose.pdf opslaan als pdfx4: stapsgewijze handleiding'
 url: /nl/net/pdfa-compliance/aspose-pdf-save-as-pdfx4-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.pdf opslaan als pdfx4: stap‑voor‑stap gids
 
 Als je **aspose.pdf opslaan als pdfx4** nodig hebt, laat deze tutorial de exacte code zien die je kunt copy‑paste in een .NET‑project. Een PDF naar PDF/X‑4 converteren is gebruikelijk wanneer een printer of een pre‑press‑workflow een standaard‑conform bestand vereist, en Aspose.Pdf maakt de conversie triviaal.
@@ -225,8 +221,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [pdfx4 conversietutorial – stel PDF‑standaard in en converteer PDF met Aspose](/pdf/english/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
 - [Aspose PDF-conversie in C#: Laden, converteren naar PDF/X-4, opslaan](/pdf/english/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將附件新增至 PDFA
 
 ## 介紹
@@ -131,11 +125,3 @@ PDF/A 是針對存檔和長期保存而最佳化的 PDF 版本。與標準 PDF �
 
 ### 可以從 PDF 文件中刪除附件嗎？  
 是的，您可以使用 Aspose.PDF 從 PDF 文件中刪除附件，方法是訪問 `EmbeddedFiles` 收集並刪除特定的 `FileSpecification`。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

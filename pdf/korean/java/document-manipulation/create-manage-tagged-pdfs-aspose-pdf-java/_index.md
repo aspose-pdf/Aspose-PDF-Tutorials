@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 태그가 지정된 PDF 만들기 및 관리: 문서의 접근성 향상
 
 ## 소개
@@ -195,11 +190,3 @@ Aspose.PDF for Java를 사용하여 태그가 지정된 PDF를 만드는 것은 
 
 ## 자원
 - [Aspose.PDF 문서](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

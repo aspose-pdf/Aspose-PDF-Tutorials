@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como remover imagens vinculadas a anotações em PDFs usando Aspose.PDF para Java
 
 ## Introdução
@@ -183,11 +178,3 @@ Para continuar explorando os recursos do Aspose.PDF, considere explorar outros r
 - [Documentação](https://reference.aspose.com/pdf/java/)
 - [Baixar Biblioteca](https://releases.aspose.com/pdf/java/)
 - [Licença de compra](https://www.aspose.com/purchase-pdf.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

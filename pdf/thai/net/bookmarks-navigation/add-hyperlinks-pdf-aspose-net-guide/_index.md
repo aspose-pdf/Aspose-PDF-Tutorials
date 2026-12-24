@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มไฮเปอร์ลิงก์ในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -179,11 +172,3 @@ A: แม้จะทรงพลัง แต่ก็ต้องคำนึ�
 - **ฟอรั่มสนับสนุน**- [รองรับ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและใช้ประโยชน์จากศักยภาพทั้งหมดของ Aspose.PDF สำหรับ .NET สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

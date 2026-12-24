@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าสิทธิ์ในไฟล์ PDF
 
 ## การแนะนำ
@@ -137,11 +131,3 @@ Aspose.PDF รองรับอัลกอริทึมต่างๆ ร�
 
 ### มี Aspose.PDF เวอร์ชันทดลองใช้งานหรือไม่  
 ใช่ คุณสามารถรับเวอร์ชันทดลองใช้งานฟรีได้จาก [ทดลองใช้ Aspose PDF ฟรี](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

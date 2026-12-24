@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ek Bilgilerini Al
 
 ## giriiş
@@ -127,11 +121,3 @@ Aspose topluluk forumundan destek alabilirsiniz [Burada](https://forum.aspose.co
 
 ### PDF'e hangi tür dosyaları yerleştirebilirim?
 PDF formatı tarafından desteklendiği sürece, resimler, belgeler ve elektronik tablolar dahil olmak üzere çeşitli dosya türlerini gömebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

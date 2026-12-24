@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XFAProperties प्राप्त करें
 
 ## परिचय
@@ -133,12 +127,3 @@ Console.WriteLine("\nXFA fields properties retrieved successfully.\nFile saved a
 
 ### क्या कोई अस्थायी लाइसेंस उपलब्ध है?
 हां, आप Aspose.PDF के लिए अस्थायी लाइसेंस का अनुरोध कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

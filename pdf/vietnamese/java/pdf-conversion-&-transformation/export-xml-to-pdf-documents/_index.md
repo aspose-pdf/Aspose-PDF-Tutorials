@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất XML sang Tài liệu PDF
-
 
 ## Xuất XML sang Tài liệu PDF bằng Aspose.PDF cho Java
 
@@ -87,11 +80,3 @@ Có, Aspose.PDF for Java cung cấp các tính năng mã hóa và bảo mật đ
 ### Tôi có thể chuyển đổi các tệp XML có cấu trúc phức tạp sang PDF không?
 
 Chắc chắn rồi! Aspose.PDF for Java có thể xử lý các tệp XML có cấu trúc phức tạp. Bạn có thể ánh xạ các thành phần XML thành các thành phần PDF và tạo các bố cục PDF tùy chỉnh cao.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

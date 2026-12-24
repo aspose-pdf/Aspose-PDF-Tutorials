@@ -47,10 +47,6 @@ title: Comment supprimer les polices incorporées d’un PDF – Guide C# étape
 url: /fr/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment supprimer les polices intégrées d’un PDF – Tutoriel complet en C#
 
 Vous vous êtes déjà demandé **comment supprimer les polices intégrées PDF** qui font gonfler la taille des fichiers ? Vous n’êtes pas seul. Dans de nombreux projets – pensez aux générateurs de rapports automatisés ou aux pipelines de traitement par lots – ces flux de polices cachés peuvent ajouter des mégaoctets sans raison valable. Bonne nouvelle : avec quelques lignes de C# et Aspose.Pdf, vous pouvez éliminer ces polices proprement, et le résultat est un document plus léger et plus portable.
@@ -229,14 +225,8 @@ Avec ces connaissances, vous pouvez réduire la taille des PDF à la volée, am�
 
 Vous avez un autre cas d’usage ? Peut‑être devez‑vous conserver certaines polices tout en en supprimant d’autres, ou vous vous interrogez sur les options de licence **Aspose.Pdf**. Consultez la documentation officielle d’Aspose ou posez vos questions dans les commentaires – bon codage !
 
-
 ## Tutoriels associés
 
 - [Unembed Fonts in PDFs Using Aspose.PDF for .NET&#58; Reduce File Size and Improve Performance](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [How to Embed and Subset Fonts in PDFs Using Aspose.PDF for .NET - A Comprehensive Guide](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [How to Remove All Attachments from a PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

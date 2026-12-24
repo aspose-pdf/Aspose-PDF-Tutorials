@@ -25,10 +25,6 @@ title: Como adicionar selo ao PDF com Aspose.Pdf – Guia passo a passo
 url: /pt/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Adicionar Carimbo a PDF com Aspose.Pdf – Guia Passo a Passo
 
 **Como adicionar carimbo** a um PDF é uma necessidade comum quando você quer marcar, certificar ou simplesmente anotar um documento. Já se perguntou a maneira mais fácil de colocar um carimbo PDF sem lutar com gráficos de baixo nível? Neste tutorial vamos percorrer uma solução completa, pronta‑para‑executar, que não só mostra **como adicionar carimbo**, mas também explica *por que* cada linha é importante.
@@ -213,8 +209,3 @@ Agora você sabe **como adicionar carimbo** a um PDF usando Aspose.Pdf, como **c
 Pronto para o próximo passo? Experimente carimbar todas as páginas em um loop, experimente diferentes fontes, ou combine carimbos de imagem e texto para criar um selo com aparência profissional. O céu é o limite, e com Aspose.Pdf você tem um motor confiável sob o capô.
 
 Se encontrou algum obstáculo, deixe um comentário ou consulte a documentação do Aspose.Pdf para opções de personalização mais avançadas. Boa carimbagem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

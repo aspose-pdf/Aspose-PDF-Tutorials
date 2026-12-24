@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit prvek tabulky
 
 ## Zavedení
@@ -192,11 +186,3 @@ Soulad s PDF/UA zajišťuje, že dokument je přístupný i uživatelům se zdra
 
 ### Jak otestuji shodu s PDF/UA v Aspose.PDF?
 Můžete použít `Validate` metoda pro kontrolu, zda dokument splňuje standardy PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

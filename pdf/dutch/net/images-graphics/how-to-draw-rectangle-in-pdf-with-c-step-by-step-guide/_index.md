@@ -24,10 +24,6 @@ title: Hoe een rechthoek tekenen in PDF met C# – Stapsgewijze handleiding
 url: /nl/net/images-graphics/how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een rechthoek te tekenen in PDF met C# – Stapsgewijze handleiding
 
 Heb je je ooit afgevraagd **how to draw rectangle** in een PDF zonder te worstelen met low‑level PDF‑syntax? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een begrenzingsvak, een markeergebied of een eenvoudig decoratief element in een gegenereerd document moeten visualiseren. Het goede nieuws? Met Aspose.Pdf for .NET is het proces een eitje.
@@ -224,8 +220,3 @@ We hebben **how to draw rectangle** in een PDF behandeld met Aspose.Pdf voor C#.
 Vervolgens kun je **draw shape on pdf** verkennen buiten rechthoeken—denk aan cirkels, polylijnen, of zelfs aangepaste SVG‑paden. Of duik in tekstweergave, afbeelding‑invoeging, en PDF‑formuliermanipulatie om volledige rapporten te bouwen. De Aspose.Pdf‑bibliotheek biedt een rijke API, en met de hier behandelde basisprincipes ben je klaar om te experimenteren.
 
 Veel plezier met coderen, en moge je PDF’s er altijd precies uitzien zoals jij ze voor ogen hebt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

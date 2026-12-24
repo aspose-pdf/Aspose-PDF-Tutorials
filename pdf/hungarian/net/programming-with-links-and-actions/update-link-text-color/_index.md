@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hivatkozás szövegszínének frissítése PDF fájlban
 
 ## Bevezetés
@@ -139,11 +133,3 @@ Igen, a szín mellett számos tulajdonságot módosíthatsz, például a betűm�
 
 ### Hogyan tudom visszaállítani a változtatásokat, ha valami rosszul sül el?  
 Mindig ajánlott a módosított dokumentumot új fájlként menteni, az eredetit változatlanul hagyva. Így szükség esetén bármikor visszaállíthatja az eredetit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके टैग की गई PDF बनाएं और प्रबंधित करें
 
 ## परिचय
@@ -189,11 +182,3 @@ Aspose.PDF के साथ काम करते समय इष्टतम 
 - **अस्थायी लाइसेंस:** [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 
 अपनी दस्तावेज़ प्रबंधन क्षमताओं को बढ़ाने के लिए आज ही इन समाधानों को लागू करने का प्रयास करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

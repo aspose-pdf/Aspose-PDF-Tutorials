@@ -51,10 +51,6 @@ title: كيفية ضبط خيارات ترقيم بايتس في C# – دليل
 url: /ar/net/programming-with-stamps-and-watermarks/how-to-set-bates-numbering-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط خيارات ترقيم بايتس في C# – دليل كامل
 
 إذا كنت تحتاج إلى **كيفية ضبط خيارات ترقيم بايتس** في C#، فإن هذا الدليل يشرح لك الخطوات الدقيقة. ستتعلم كيفية تكوين رقم البداية، إضافة بادئة، وتطبيق الترقيم أثناء تحويل مستند Word إلى PDF باستخدام GroupDocs API.
@@ -245,8 +241,3 @@ viewer.View(viewOptions); // OCR step
 - [إضافة ترقيم بايتس PDF في C# – دليل كامل](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [كيفية إضافة وتخصيص أرقام الصفحات في PDFs باستخدام Aspose.PDF for .NET | دليل معالجة المستندات](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [كيفية إضافة تذييل طابع نصي في PDFs باستخدام Aspose.PDF for .NET: دليل خطوة بخطوة](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

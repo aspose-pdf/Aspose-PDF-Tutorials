@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan dan Menyesuaikan Nomor Halaman dalam Dokumen PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -194,11 +187,3 @@ Siap untuk memulai? Terapkan solusi ini hari ini!
 - **Mendukung:** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan menggabungkan teknik-teknik ini ke dalam alur kerja Anda, Anda dapat memastikan bahwa dokumen PDF Anda profesional dan mudah dinavigasi. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

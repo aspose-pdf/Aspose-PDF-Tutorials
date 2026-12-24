@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Déterminer le saut de ligne dans un fichier PDF
 
 ## Introduction
@@ -108,11 +102,3 @@ Oui, vous pouvez trouver du soutien via le [Forum PDF Aspose](https://forum.aspo
 
 ### Puis-je essayer Aspose.PDF avant de l'acheter ?
 Bien sûr ! Vous pouvez demander un [essai gratuit](https://releases.aspose.com/) pour tester les fonctionnalités de la bibliothèque.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

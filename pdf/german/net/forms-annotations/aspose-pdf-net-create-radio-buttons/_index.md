@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie interaktive PDF-Optionsfelder mit Aspose.PDF für .NET
 ## Formulare und Anmerkungen
 ### So erstellen und konfigurieren Sie Optionsfelder in PDFs mit Aspose.PDF für .NET
@@ -200,11 +193,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie PDF-Dokumente mit Optionsfeldern m
    - Ja, Aspose.PDF ermöglicht detaillierte Anpassungsoptionen für Ränder, Größen und Layouts.
 4. **Gibt es eine Begrenzung für die Anzahl der Optionsfeldfelder, die ich hinzufügen kann?**
    - Obwohl es aufgrund der Dokumentgröße und -komplexität praktische Einschränkungen gibt, unterstützt Aspose.PDF umfangreiche Formularkonfigurationen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

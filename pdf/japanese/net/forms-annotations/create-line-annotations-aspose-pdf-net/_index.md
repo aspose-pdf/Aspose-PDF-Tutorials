@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET で線注釈を作成する: 総合ガイド
 
 ## 導入
@@ -204,11 +197,3 @@ Aspose.PDF for .NET を使って線注釈を作成する方法を学習しまし
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/pdf/10)
 
 この包括的なガイドに従うことで、プロジェクトで Aspose.PDF for .NET を使用して線注釈を実装できるようになります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

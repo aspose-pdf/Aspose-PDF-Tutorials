@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Anleitung zum Entfernen von Hyperlinks aus PDFs mit Aspose.PDF für .NET
 
 ## Einführung
@@ -202,11 +195,3 @@ A5: Überprüfen Sie vor dem Speichern noch einmal, ob die Anmerkungen richtig i
 - **Kostenlose Testversion:** [Erste Schritte](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz:** [Vorübergehend erhalten](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Fragen stellen](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

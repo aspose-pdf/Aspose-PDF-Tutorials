@@ -7,12 +7,6 @@ weight: 390
 url: /net/programming-with-document/validatepdfastandard/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validate PDF Files A Standard
 
 ## Introduction
@@ -96,11 +90,3 @@ Yes, you can download a free trial from the [Aspose website](https://releases.as
 
 ### Where can I get support for Aspose.PDF?
 You can find support and ask questions on the [Aspose forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

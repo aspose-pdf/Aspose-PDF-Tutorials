@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tags HTML dentro da tabela em arquivo PDF
 
 ## Introdução
@@ -159,11 +153,3 @@ Se o conteúdo ultrapassar a célula, a tabela será ajustada automaticamente, m
 
 ### Posso adicionar mais de uma tabela a um documento PDF?  
 Sim, você pode adicionar várias tabelas a um documento PDF simplesmente repetindo as etapas para adicionar tabelas, cada uma em uma nova página ou seção do PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

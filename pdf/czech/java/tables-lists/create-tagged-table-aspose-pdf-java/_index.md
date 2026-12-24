@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvářejte přístupné tagované tabulky v PDF pomocí Aspose.PDF pro Javu
 
 Vytváření přístupných dokumentů je klíčové pro zajištění toho, aby všichni uživatelé bez ohledu na své schopnosti mohli efektivně interagovat s vaším obsahem. Tento tutoriál vás provede vytvářením a konfigurací tabulek v tagovaných PDF souborech pomocí výkonné knihovny Aspose.PDF pro Javu. Dodržováním těchto kroků se naučíte, jak vylepšit přístupnost dokumentů a zároveň využít robustní funkce knihovny Aspose.PDF.
@@ -233,11 +228,3 @@ document.save("AccessibleTaggedTable.pdf");
 ## Závěr
 
 Díky tomuto tutoriálu jste se naučili, jak vytvářet přístupné tagované tabulky v PDF pomocí Aspose.PDF pro Javu. Tento proces nejen zlepšuje použitelnost vašich dokumentů, ale také zajišťuje soulad se standardy přístupnosti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

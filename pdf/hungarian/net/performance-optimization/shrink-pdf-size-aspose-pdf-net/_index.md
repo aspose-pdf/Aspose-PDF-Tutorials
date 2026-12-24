@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF méretének csökkentése az Aspose.PDF for .NET használatával: lépésről lépésre útmutató
 
 **Optimalizálja PDF fájljait könnyedén az Aspose.PDF for .NET segítségével**
@@ -130,11 +123,3 @@ Fedezze fel az Aspose.PDF további funkcióit az átfogó dokumentációjának e
 - [Ingyenes próbaverzió](https://releases.aspose.com/pdf/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

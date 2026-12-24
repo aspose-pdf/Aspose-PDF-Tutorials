@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar elemento de tabela
 
 ## Introdução
@@ -192,11 +186,3 @@ A conformidade com o PDF/UA garante que o documento seja acessível a usuários 
 
 ### Como posso testar a conformidade com PDF/UA no Aspose.PDF?
 Você pode usar o `Validate` método para verificar se o documento está em conformidade com os padrões PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.PDF .NET: การตั้งค่า URL ปุ่มส่ง PDF ใน C#
 
 ## การแนะนำ
@@ -172,11 +165,3 @@ form.Save("path/to/SetSubmitButtonURL_out.pdf");
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 ใช้พลังของ Aspose.PDF สำหรับ .NET เพื่อปรับปรุงเวิร์กโฟลว์เอกสารของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

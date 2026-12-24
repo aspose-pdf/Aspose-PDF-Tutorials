@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So rufen Sie PDF-Anhangsinformationen mit Aspose.PDF für .NET ab
 
 ## Einführung
@@ -161,11 +154,3 @@ Versuchen Sie, die Lösung in Ihrem nächsten Projekt zu implementieren, um aus 
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser Anleitung sind Sie nun in der Lage, PDF-Anhänge mit Aspose.PDF für .NET effektiv zu verarbeiten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

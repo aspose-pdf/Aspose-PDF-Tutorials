@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHT PDF-be
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Segítségért tekintse meg az Aspose támogatási fórumot. Megtalálja [itt](h
 
 ### Használhatom az Aspose.PDF-et más fájlformátumokhoz is.
 Abszolút! Az Aspose.PDF számos formátumot támogat, beleértve a HTML-t, a DOCX-et és egyebeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

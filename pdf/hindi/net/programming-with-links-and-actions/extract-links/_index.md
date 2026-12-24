@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # लिंक को पीडीएफ फाइल में निकालें
 
 ## परिचय
@@ -151,11 +145,3 @@ Aspose.PDF एक व्यावसायिक उत्पाद है, ल�
 
 ### मैं Aspose.PDF के लिए अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूं?
 यदि आपको अस्थायी लाइसेंस की आवश्यकता है, तो आप इसके माध्यम से अनुरोध कर सकते हैं [जोड़ना](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

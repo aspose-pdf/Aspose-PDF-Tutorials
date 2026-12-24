@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF Kullanarak Görüntülerle Erişilebilir PDF'ler Oluşturun
 
 **Erişilebilirlik Özellikleriyle Etiketli PDF Oluşturmaya Yönelik Tam Kılavuz**
@@ -122,11 +117,3 @@ Aspose.PDF'nin daha fazla özelliğini keşfetmek için şuraya göz atın: [kap
 - [Aspose Topluluk Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu takip ederek, Java için Aspose.PDF ile erişilebilir ve profesyonel PDF belgeleri oluşturma yolunda iyi bir mesafe kat etmiş olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

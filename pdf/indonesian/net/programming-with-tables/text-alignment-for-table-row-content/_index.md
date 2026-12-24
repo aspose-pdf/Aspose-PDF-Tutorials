@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penyelarasan Teks Untuk Konten Baris Tabel
 
 ## Perkenalan
@@ -144,11 +138,3 @@ Ya, Aspose.PDF dapat diintegrasikan secara mulus ke dalam aplikasi web yang berj
 
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.PDF?
 Untuk pertanyaan atau masalah apa pun, Anda dapat menghubungi dukungan komunitas Aspose [Di Sini](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

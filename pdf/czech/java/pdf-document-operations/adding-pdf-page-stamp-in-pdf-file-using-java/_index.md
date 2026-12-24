@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání razítka stránky PDF do souboru PDF pomocí Javy
-
 
 ## Úvod do přidávání razítka stránky PDF do souboru PDF pomocí Javy
 
@@ -128,11 +121,3 @@ Aspose.PDF pro Javu je komerční knihovna, ale můžete si ji vyzkoušet s bezp
 ### Kde najdu další dokumentaci a příklady?
 
 Komplexní dokumentaci a příklady naleznete na stránce s dokumentací k souboru Aspose.PDF pro Javu: [zde](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

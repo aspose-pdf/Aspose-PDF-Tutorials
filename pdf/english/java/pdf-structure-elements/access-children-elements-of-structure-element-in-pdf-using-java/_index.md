@@ -7,14 +7,7 @@ weight: 10
 url: /java/pdf-structure-elements/access-children-elements-of-structure-element-in-pdf-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Access Children Elements of Structure Element in PDF using Java
-
 
 ## Introduction to Access Children Elements of Structure Element in PDF using Java
 
@@ -125,11 +118,3 @@ You can automate PDF document processing in Java by using libraries like Aspose.
 ### Where can I find more examples and resources for working with Aspose.PDF for Java?
 
 For additional examples, documentation, and resources on using Aspose.PDF for Java, visit the [Aspose.PDF for Java documentation](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

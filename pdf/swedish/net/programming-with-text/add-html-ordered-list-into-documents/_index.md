@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till HTML-ordnad lista i dokument
 
 ## Introduktion
@@ -139,11 +133,3 @@ Nej, när biblioteket väl är installerat fungerar det offline.
 
 ### Var kan jag hitta stöd för Aspose.PDF?
 Du kan söka support och interagera med andra användare på [Aspose Supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

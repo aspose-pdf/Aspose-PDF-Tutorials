@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.PDF Java 处理 PDF 注释：综合指南
 
 ## 介绍
@@ -181,11 +176,3 @@ public class PDFHandler {
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 踏上使用 Java 中的 Aspose.PDF 掌握 PDF 操作的旅程，释放文档管理解决方案的全部潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

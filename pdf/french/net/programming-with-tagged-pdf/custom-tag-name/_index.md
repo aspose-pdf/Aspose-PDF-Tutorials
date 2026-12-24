@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nom de balise personnalisé
 
 ## Introduction
@@ -223,11 +217,3 @@ Oui, vous pouvez contacter l'assistance via [le forum Aspose](https://forum.aspo
 
 ### Où puis-je trouver la documentation détaillée d'Aspose.PDF ?  
 La documentation complète peut être trouvée [ici](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

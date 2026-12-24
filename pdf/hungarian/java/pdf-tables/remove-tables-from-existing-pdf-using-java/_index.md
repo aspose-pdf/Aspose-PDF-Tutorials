@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatok eltávolítása meglévő PDF-ből Java használatával
-
 
 ## Bevezetés
 
@@ -97,11 +90,3 @@ Igen, az Aspose.PDF for Java különböző méretű és összetettségű PDF dok
 ### Hol találok további forrásokat és dokumentációt az Aspose.PDF for Java-hoz?
 
 Az Aspose.PDF for Java fájl átfogó dokumentációját és forrásait itt találja: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

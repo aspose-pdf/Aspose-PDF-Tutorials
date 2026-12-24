@@ -55,10 +55,6 @@ title: Comment vérifier la signature numérique d’un PDF en C# – Guide comp
 url: /fr/net/programming-with-security-and-signatures/how-to-check-pdf-digital-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment vérifier la signature numérique PDF en C# – Guide complet
 
 Vous vous êtes déjà demandé **comment vérifier la signature numérique PDF** dans un projet .NET sans vous arracher les cheveux ? Vous n'êtes pas le seul—les développeurs ont constamment besoin d'une méthode fiable pour valider les PDF signés, surtout lorsque la conformité est en jeu. Dans ce tutoriel, nous parcourrons une méthode simple, prête pour la production, utilisant Aspose.Pdf pour C# qui vous indique instantanément si une signature est intacte ou compromise.
@@ -271,8 +267,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment extraire les informations de signature PDF en utilisant Aspose.PDF .NET : guide étape par étape](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Comment extraire les images des champs de signature PDF en utilisant Aspose.PDF pour .NET : guide étape par étape](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [Tutoriel sur la signature numérique Aspose Pdf Net](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

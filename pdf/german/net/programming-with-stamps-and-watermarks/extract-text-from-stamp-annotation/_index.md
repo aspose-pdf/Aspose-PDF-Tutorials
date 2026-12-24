@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Stempelanmerkung extrahieren
 
 ## Einführung
@@ -128,11 +122,3 @@ Aspose.PDF für .NET bietet eine breite Palette an Funktionen, darunter Textbear
 
 ### Ist Aspose.PDF für .NET kostenlos?  
 Aspose.PDF für .NET bietet eine kostenlose Testversion an. Um jedoch alle Funktionen nutzen zu können, müssen Sie eine Lizenz erwerben. Sie können auch eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

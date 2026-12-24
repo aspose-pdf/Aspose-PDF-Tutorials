@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo abrir y extraer archivos incrustados de un PDF con Aspose.PDF .NET
 
 ## Introducción
@@ -182,12 +175,3 @@ A5: Sí, es ampliamente compatible, pero siempre verifique la compatibilidad de 
 - **Foro de soporte:** [Soporte para PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Embárquese hoy mismo en su viaje con Aspose.PDF para .NET y agilice sus procesos de gestión de documentos!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

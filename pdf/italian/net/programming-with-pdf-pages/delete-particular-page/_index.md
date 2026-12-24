@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elimina una pagina specifica nel file PDF
 
 ## Introduzione
@@ -60,7 +54,6 @@ Ora apriamo il file PDF per poterlo manipolare. È qui che avviene la magia! Asp
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 Stiamo usando il `Document` classe da Aspose.PDF per aprire il file PDF. Assicurati di sostituire `"DeleteParticularPage.pdf"` Con il nome del tuo file PDF effettivo. Questo codice legge il PDF e lo prepara per la modifica.
 
 ## Passaggio 3: Elimina una pagina specifica
@@ -71,7 +64,6 @@ Ora arriva la parte che aspettavi: eliminare la pagina! Specificherai quale pagi
 // Elimina una pagina specifica
 pdfDocument.Pages.Delete(2);
 ```
-
 
 In questa linea, il `Delete` il metodo viene chiamato su `Pages` raccolta di `pdfDocument`Stiamo eliminando la seconda pagina passando `2` come argomento. Puoi cambiarlo con il numero di pagina che preferisci. E in un attimo, la pagina è sparita!
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 Qui salviamo il PDF modificato con un nuovo nome: `"DeleteParticularPage_out.pdf"`In questo modo, non sovrascriverai il PDF originale. Naturalmente, sentiti libero di scegliere un nome o un percorso diverso, se preferisci.
 
 ## Passaggio 5: conferma il successo
@@ -95,7 +86,6 @@ Infine, aggiungeremo un breve messaggio per farci sapere che tutto ha funzionato
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 Questa riga visualizza un messaggio di conferma sulla console. Informa che la pagina è stata eliminata correttamente e indica la posizione del file PDF salvato. Consideratela una bella pacca sulla spalla!
 
@@ -121,11 +111,3 @@ Puoi utilizzare una prova gratuita o richiederne una [licenza temporanea](https:
 
 ### Posso ripristinare una pagina eliminata?
 Una volta eliminata una pagina e salvato il file, non è possibile ripristinarlo. Assicurati di avere un backup del documento originale, se necessario.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

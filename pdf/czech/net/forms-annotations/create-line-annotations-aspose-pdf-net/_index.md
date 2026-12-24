@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření anotací čar pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -204,11 +197,3 @@ Nyní jste se naučili, jak vytvářet anotace řádků pomocí Aspose.PDF pro .
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto komplexního průvodce byste měli být dobře vybaveni k implementaci anotací řádků pomocí Aspose.PDF pro .NET ve vašich projektech.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

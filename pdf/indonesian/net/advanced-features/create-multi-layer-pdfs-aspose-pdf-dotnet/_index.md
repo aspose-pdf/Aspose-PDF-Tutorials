@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat PDF Multi-Layer Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -170,11 +163,3 @@ Siap untuk menyelami lebih dalam? Mulailah bereksperimen hari ini!
 - **Uji Coba Gratis**: Uji fitur dengan uji coba di [Uji Coba Gratis Aspose](https://releases.aspose.com/pdf/net/)
 - **Lisensi Sementara**: Dapatkan lisensi sementara dari [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**:Kunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET PDF 附件和嵌入文件教程
 
 通过我们面向 .NET 开发人员的详细 Aspose.PDF 教程掌握 PDF 附件功能。这些分步指南演示了如何添加、提取和管理文件附件、嵌入字体和图像等资源、处理链接内容以及以编程方式创建复合文档。每个教程都提供了实用的 C# 代码示例，展示如何实现包含来自不同来源的嵌入内容的丰富 PDF 文档，并使用补充材料和资源增强您的文档。
@@ -57,11 +51,3 @@
 - [下载 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

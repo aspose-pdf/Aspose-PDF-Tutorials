@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le signet au début de la page PDF
-
 
 ## Introduction à la définition d'un signet au début d'une page PDF
 
@@ -106,11 +99,3 @@ Aspose.PDF pour Java est compatible avec Java 1.6 ou version ultérieure. Assure
 ### Où puis-je trouver plus de tutoriels Aspose.PDF pour Java ?
 
 Vous trouverez d'autres tutoriels et documentations sur Aspose.PDF pour Java sur le site web d'Aspose. Vous pouvez également consulter la documentation d'Aspose.PDF pour en savoir plus sur ses fonctionnalités et son utilisation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

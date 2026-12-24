@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání polí z oblasti v souboru PDF
 
 ## Zavedení
@@ -169,11 +163,3 @@ Aspose.PDF je primárně zaměřen na aplikace .NET, ale lze jej použít s jak�
 
 ### Kde najdu dokumentaci a podporu?
 Podrobnou dokumentaci naleznete [zde](https://reference.aspose.com/pdf/net/) a připojte se ke komunitě a podpořte ji [zde](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

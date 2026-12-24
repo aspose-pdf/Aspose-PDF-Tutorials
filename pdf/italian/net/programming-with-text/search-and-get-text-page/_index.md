@@ -7,12 +7,6 @@
 "weight": 430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cerca e ottieni la pagina di testo nel file PDF
 
 ## Introduzione
@@ -141,11 +135,3 @@ Sì, Aspose.PDF consente di estrarre immagini oltre al testo. Seleziona [documen
 
 ### Cosa succede se ho bisogno di ulteriore aiuto o supporto?  
 Puoi sempre ottenere aiuto dal [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers het bewerken van PDF-formulieren met Aspose.PDF voor Java
 
 ## Invoering
@@ -171,11 +166,3 @@ Je beheerst nu het laden, wijzigen en opslaan van PDF-formulieren met Aspose.PDF
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met het verbeteren van uw Java-applicaties met Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

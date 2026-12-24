@@ -7,12 +7,6 @@
 "weight": 530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の段落としてのテキストと画像
 
 ## 導入
@@ -172,11 +166,3 @@ Aspose.PDF for .NET を使えば、テキストと画像をインライン段落
 
 ### テキストのフォントやスタイルをカスタマイズできますか?  
 もちろんです！テキストフラグメントのフォント、色、その他のスタイルプロパティを簡単にカスタマイズできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

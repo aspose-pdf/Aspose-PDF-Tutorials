@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # بنية الجذر
 
 ## مقدمة
@@ -165,11 +159,3 @@ document.Save(dataDir + "TaggedPdfDocument.pdf");
 
 5. هل Aspose.PDF متوافق مع كافة إصدارات .NET؟  
    نعم، Aspose.PDF لـ .NET متوافق مع .NET Core و.NET Framework.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Avancerade Regex-sökningar i PDF-filer med Aspose.PDF .NET: En omfattande guide
 
 ## Introduktion
@@ -206,11 +199,3 @@ Utforska mer om Aspose.PDF och förbättra dina kunskaper:
 - **Gratis provperiod:** [Kom igång med en gratis provperiod](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens:** [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose Support Community](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

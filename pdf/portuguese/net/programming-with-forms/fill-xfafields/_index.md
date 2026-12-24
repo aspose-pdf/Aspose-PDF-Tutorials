@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preencher campos XFA
 
 ## Introdução
@@ -131,11 +125,3 @@ Você pode facilmente percorrer vários PDFs em seu código e aplicar a mesma l�
 
 ### Posso personalizar os valores dos campos dinamicamente?
 Sim, você pode definir valores de campo programaticamente com base na entrada do usuário, registros de banco de dados ou outras fontes dinâmicas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

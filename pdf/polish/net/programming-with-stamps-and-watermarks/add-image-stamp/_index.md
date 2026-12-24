@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj pieczątkę obrazkową do pliku PDF
 
 ## Wstęp
@@ -141,11 +135,3 @@ Możesz ustawić `Rotate` własność `ImageStamp` obiekt, aby obrócić obraz p
 
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.PDF?  
 Możesz zapoznać się z pełną dokumentacją i referencjami API [Tutaj](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

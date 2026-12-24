@@ -6,12 +6,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmieren mit Tabellen
 
 Die Tutorials zum Programmieren mit Tabellen führen Sie durch die wesentlichen Konzepte und Techniken für die Arbeit mit Tabellen in Aspose.PDF. Diese Tutorials helfen Ihnen, Tabellen zu erstellen und anzupassen, Zellen hinzuzufügen, Stile festzulegen und Daten zu formatieren. Sie lernen außerdem, Zellen zusammenzuführen und zu teilen, Spalten- und Zeilenüberschriften hinzuzufügen und Berechnungen auf Tabellendaten anzuwenden. Anschauliche Codebeispiele und Schritt-für-Schritt-Erklärungen helfen Ihnen, die Tabellenbearbeitung in Aspose.PDF für .NET schnell zu meistern.
@@ -42,11 +36,3 @@ Egal, ob Sie Anfänger oder erfahrener Entwickler sind, die Tutorials zur Tabell
 | [Tisch mit abgerundeten Ecken im PDF-Dokument](./rounded-corner-table/) | Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.PDF für .NET eine schöne Tabelle mit abgerundeten Ecken in Ihren PDF-Dokumenten erstellen. |  
 | [Rahmen in PDF zur Tabelle festlegen](./set-border/) | Erfahren Sie in unserer Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.PDF für .NET Rahmen in einer PDF-Tabelle festlegen. Optimieren Sie ganz einfach das Erscheinungsbild Ihres Dokuments. |  
 | [Textausrichtung für Tabellenzeileninhalte](./text-alignment-for-table-row-content/) Erfahren Sie, wie Sie mit Aspose.PDF für .NET Text in Tabellenzeilen ausrichten. Schritt-für-Schritt-Anleitung mit Codebeispielen zum Erstellen professioneller PDF-Dokumente. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

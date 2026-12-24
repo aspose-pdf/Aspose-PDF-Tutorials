@@ -7,12 +7,6 @@ weight: 100
 url: /net/programming-with-forms/flatten-forms/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flatten Forms In PDF Document
 
 ## Introduction
@@ -122,11 +116,3 @@ You can find comprehensive documentation on Aspose.PDF for .NET [here](https://r
 
 ### What if I encounter issues?
 If you run into any problems, feel free to reach out for support on the [Aspose forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

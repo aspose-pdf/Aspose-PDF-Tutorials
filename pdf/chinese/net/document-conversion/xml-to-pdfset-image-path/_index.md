@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML 转 PDFSet 图像路径
 
 ## 介绍
@@ -140,11 +134,3 @@ Aspose.PDF for .NET 是一款付费产品，但您可以使用 [免费试用](ht
 
 ### 我可以将 Aspose.PDF 与其他编程语言一起使用吗？
 Aspose.PDF 适用于多个平台，包括 Java，但 .NET 版本是专为 C# 和 VB.NET 设计的。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

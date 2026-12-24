@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создайте профессиональный PDF-документ с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -203,12 +196,3 @@ Aspose.PDF для .NET предлагает множество приложен�
 
 ## Ресурсы
 - **Документация**: [Документация Aspose.PDF для .NET](https://reference.aspose.com/pdf/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

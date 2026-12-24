@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从流对象加载许可证
 
 ## 介绍
@@ -128,11 +122,3 @@ Console.WriteLine("License set successfully.");
 
 ### 我如何检查许可证是否申请成功？  
 通常，您可以通过检查输出文档中是否有水印来判断许可证是否已成功应用。此外， `SetLicense` 如果方法成功，则不会抛出异常。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

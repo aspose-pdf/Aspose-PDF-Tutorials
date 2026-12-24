@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie adnotacji linii za pomocą Aspose.PDF .NET: kompleksowy przewodnik po języku C#
 
 Masz problemy z wyodrębnianiem i zarządzaniem właściwościami adnotacji wierszy z plików PDF przy użyciu języka C#? Zanurz się w tym kompleksowym przewodniku na temat wykorzystania mocy Aspose.PDF dla .NET. Ten samouczek przeprowadzi Cię przez efektywne czytanie adnotacji wierszy, wykorzystując ich właściwości, takie jak współczynnik skali, etykieta jednostki, współczynnik konwersji i separator ułamków. Dowiedz się, jak skonfigurować środowisko, wdrożyć funkcje, poznać praktyczne zastosowania i zoptymalizować wydajność.
@@ -160,11 +153,3 @@ Aspose.PDF obsługuje szeroką gamę funkcji, w tym konwersję dokumentów, edyc
 - **Bezpłatna wersja próbna**: [Zacznij od bezpłatnego okresu próbnego](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Dołącz do forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

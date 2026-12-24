@@ -7,12 +7,6 @@
 "weight": 480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoektekst met DotNet Regex
 
 ## Invoering
@@ -160,11 +154,3 @@ U kunt ondersteuning krijgen via de [Aspose PDF Forum](https://forum.aspose.com/
 
 ### Is er een proefversie beschikbaar voor Aspose.PDF?
 Ja, u kunt een gratis proefversie downloaden van de [Aspose Releases-pagina](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

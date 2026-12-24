@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में दिनांक और समय टिकट जोड़ें
 
 ## परिचय
@@ -182,11 +175,3 @@ document.Save(outputDir);
 .NET के लिए Aspose.PDF को एकीकृत करने से आप PDF दस्तावेज़ों में दिनांक स्टैम्पिंग और एनोटेशन सुविधाएँ जोड़ सकते हैं, जिससे कार्यक्षमता में वृद्धि होती है। ये उपकरण डेटा अखंडता में सुधार करते हैं और दस्तावेज़ प्रबंधन को सुव्यवस्थित करते हैं।
 
 विभिन्न कॉन्फ़िगरेशन के साथ प्रयोग करें और अपनी विशिष्ट आवश्यकताओं को पूरा करने के लिए Aspose.PDF द्वारा प्रदान की गई अतिरिक्त सुविधाओं का पता लगाएं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

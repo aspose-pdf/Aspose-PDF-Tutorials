@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti il modulo XFA dinamico in AcroForm standard in PDF
-
 
 ## Introduzione alla conversione del modulo XFA dinamico in AcroForm standard in formato PDF
 
@@ -94,11 +87,3 @@ Assolutamente! Puoi convertire più moduli XFA in un singolo documento PDF utili
 ### Dove posso scaricare Aspose.PDF per Java?
 
 È possibile scaricare la libreria Aspose.PDF per Java da [questo collegamento](https://releases.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

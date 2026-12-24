@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Stempel dan Mengonfigurasi Properti Dokumen dalam PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -182,11 +175,3 @@ Langkah selanjutnya dapat mencakup penjelajahan kemampuan manipulasi dokumen lai
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis di [Uji Coba Gratis Aspose](https://releases.aspose.com/pdf/net/).
 - **Lisensi Sementara**: Dapatkan lisensi sementara untuk evaluasi dari [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**Butuh bantuan? Kunjungi forum dukungan Aspose di [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 管理 PDF 元数据：全面的开发人员指南
 
 ## 介绍
@@ -170,11 +163,3 @@ Console.WriteLine("File information setup successfully.\nFile saved at " + outpu
 - **支持**：访问社区支持 [Aspose PDF 论坛](https://forum。aspose.com/c/pdf/10).
 
 迈出掌握 Aspose.PDF for .NET 的下一步，并立即增强您的文档管理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

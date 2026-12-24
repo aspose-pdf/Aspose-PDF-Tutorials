@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-bladwijzers maken en bewerken met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -184,11 +177,3 @@ A: Optimaliseer bestandspaden en ga efficiënt om met geheugen met `using` verkl
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 
 Begin vandaag nog met het beheersen van PDF-bladwijzerbeheer met Aspose.PDF voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

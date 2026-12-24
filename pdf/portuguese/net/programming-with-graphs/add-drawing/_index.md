@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar desenho em arquivo PDF
 
 ## Introdução
@@ -180,11 +174,3 @@ A documentação está disponível em [Site de documentação do Aspose](https:/
 ### Como obtenho suporte para o Aspose.PDF para .NET?
 
 Para obter suporte, você pode visitar o [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

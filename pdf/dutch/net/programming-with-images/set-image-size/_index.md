@@ -7,18 +7,11 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingsgrootte instellen in PDF-bestand
 
 ## Invoering
 
 Werken met PDF's is een veelvoorkomende vereiste voor veel applicaties, en de mogelijkheid om elementen in een PDF-bestand te bewerken kan cruciaal zijn. Of u nu een rapportgenerator bouwt of dynamische inhoud aan uw PDF toevoegt, het bepalen van de grootte van afbeeldingen in uw document is een essentiële functie. In deze tutorial laten we u zien hoe u de afbeeldingsgrootte in een PDF-bestand instelt met Aspose.PDF voor .NET. Deze krachtige bibliotheek biedt uitgebreide controle over PDF-inhoud en we leggen het stap voor stap uit om u te laten zien hoe eenvoudig het is. Aan het einde kunt u met vertrouwen afbeeldingen vergroten of verkleinen en begrijpt u hoe deze functionaliteit uw PDF-workflows kan verbeteren.
-
 
 ## Vereisten
 
@@ -166,11 +159,3 @@ Aspose.PDF werkt voornamelijk met punten, maar u kunt ook andere eenheden, zoals
 
 ### Hoe plaats ik een afbeelding op een specifieke locatie op de pagina?  
 U kunt de `Image.LowerLeftX` En `Image.LowerLeftY` Eigenschappen om de afbeelding op de pagina te positioneren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí řádkování PDF s fonty TrueType pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -169,12 +162,3 @@ Optimalizujte efektivní správu zdrojů, ukládání písem do mezipaměti a za
 - **Bezplatná zkušební verze:** [Stáhnout zde](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence:** [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Podpora komunity Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

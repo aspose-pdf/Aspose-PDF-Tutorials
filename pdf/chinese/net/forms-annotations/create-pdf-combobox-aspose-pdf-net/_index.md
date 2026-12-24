@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 创建 PDF 组合框字段：全面的开发人员指南
 
 ## 介绍
@@ -167,11 +160,3 @@ doc.Save(dataDir);
 - **免费试用**：从免费试用开始测试 Aspose.PDF 的功能
 - **临时执照**：获得不受限制的扩展访问权限
 - **支持**：在社区论坛中获取帮助并讨论问题
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

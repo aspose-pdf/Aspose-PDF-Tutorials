@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit prvek struktury poznámky
 
 ## Zavedení
@@ -162,11 +156,3 @@ Soulad s PDF/UA zajišťuje, že PDF soubory jsou přístupné i osobám se zdra
 
 ### Kde mohu získat podporu pro Aspose.PDF?
 Pro podporu navštivte [Fórum Aspose](https://forum.aspose.com/c/pdf/10) kde se můžete ptát a sdílet své zkušenosti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

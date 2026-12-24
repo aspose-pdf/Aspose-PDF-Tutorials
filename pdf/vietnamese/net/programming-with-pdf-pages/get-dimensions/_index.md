@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận Kích thước Trang PDF
 
 ## Giới thiệu
@@ -104,7 +98,6 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 Bây giờ, kích thước trang sẽ được cập nhật dựa trên hướng mới. Giống như xoay ảnh trên điện thoại của bạn – đột nhiên, chiều rộng trở thành chiều cao và ngược lại.
 
-
 ## Phần kết luận
 
 Xin chúc mừng! Bạn đã học thành công cách lấy và sửa đổi kích thước của trang PDF bằng Aspose.PDF cho .NET. Bây giờ, bạn có thể tải PDF, kiểm tra kích thước trang và thậm chí xoay trang nếu cần.
@@ -127,11 +120,3 @@ Kích thước trang chỉ thay đổi kích thước của canvas, không phả
 
 ### Tôi có thể tìm thêm thông tin về Aspose.PDF cho .NET ở đâu?
 Bạn có thể ghé thăm [tài liệu ở đây](https://reference.aspose.com/pdf/net/) để biết thông tin chi tiết hơn và các trường hợp sử dụng nâng cao.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

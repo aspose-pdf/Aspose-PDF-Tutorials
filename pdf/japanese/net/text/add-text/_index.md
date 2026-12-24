@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET で PDF ドキュメントにテキストを追加する
 
 Aspose.PDF for .NETは、Adobe Acrobatに依存せずにPDFドキュメントを作成、変更、変換できる強力なPDF処理APIです。この例では、正確な位置、カスタムフォント、カラープロパティを使用して、既存のPDFドキュメントにスタイル付きテキストを追加する方法を紹介します。Aspose.PDFライブラリは、シンプルで直感的なプログラミングインターフェイスを備え、PDFドキュメント内のテキスト操作のための包括的な機能を提供します。
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/add-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## インストール手順
 
@@ -46,11 +34,3 @@ PM> Install-Package Aspose.PDF
 ## 追加リソース
 - [Aspose.PDF for .NET ドキュメント](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF for .NET API リファレンス](https://reference.aspose.com/pdf/net/)
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

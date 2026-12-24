@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποίηση συμπλήρωσης φόρμας PDF με δεδομένα XML χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -159,11 +152,3 @@ using Aspose.Pdf.Facades;
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Η εφαρμογή της εισαγωγής δεδομένων XML σε φόρμες PDF με το Aspose.PDF για .NET είναι απλή και μπορεί να βελτιώσει σημαντικά την παραγωγικότητα. Ξεκινήστε να πειραματίζεστε σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

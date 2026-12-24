@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取 PDF 文件中的页数
 
 ## 介绍
@@ -119,11 +113,3 @@ Console.WriteLine("Number of pages in document = " + doc.Pages.Count);
 
 ### 我需要许可证才能使用 Aspose.PDF for .NET 吗？  
 你可以尝试一下 [免费试用](https://releases.aspose.com/)，但要获得完整功能，您需要许可证。您还可以获取 [临时执照](https://purchase.aspose.com/temporary-license/) 用于评估目的。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

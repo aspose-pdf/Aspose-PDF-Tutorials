@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programování s razítky a vodoznaky
-
 
 Výukové programy „Programování s razítky a vodoznaky“ pro .NET od Aspose.PDF vás provedou kroky k přidání razítek a vodoznaků do vašich PDF dokumentů. Naučíte se, jak přizpůsobit razítka, aplikovat textové a grafické vodoznaky a spravovat jejich umístění a vzhled. Tyto výukové programy vám pomohou snadno a efektivně přidat do vašich PDF souborů vrstvu zabezpečení a identifikace.
 
@@ -47,10 +40,3 @@ Výukové programy „Programování s razítky a vodoznaky“ pro .NET od Aspos
 | [Jak nastavit možnosti Batesova číslování v C# – kompletní průvodce](./how-to-set-bates-numbering-options-in-c-complete-guide/) Naučte se nastavit možnosti Batesova číslování v PDF pomocí Aspose.PDF pro .NET v C#. |  
 
 | [Přidat Batesovo číslování PDF – Kompletní průvodce s Aspose](./add-bates-numbering-pdf-complete-guide-with-aspose/) | Naučte se, jak přidat Batesovo číslování do PDF souborů pomocí Aspose.PDF pro .NET v tomto podrobném průvodci. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

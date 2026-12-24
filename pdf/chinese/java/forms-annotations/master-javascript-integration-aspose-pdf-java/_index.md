@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 掌握 PDF 中的 JavaScript 集成
 
 ## 介绍
@@ -174,11 +169,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/afterPrintingAndSaving.pdf");
 
 ## 结论
 在本教程中，您学习了如何使用 Aspose.PDF for Java 在 PDF 文档中实现动态功能。从在不同文档级别添加 JavaScript 操作，到通过格式化和验证增强表单字段，这些功能可以显著提升 PDF 的交互性和功能性。为了进一步探索 Aspose.PDF 的潜力，您可以尝试其他功能，例如数字签名或加密。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET을 위한 고급 PDF 기능 튜토리얼
 
 .NET 개발자를 위한 포괄적인 Aspose.PDF 튜토리얼을 통해 고급 PDF 기능을 살펴보세요. 이 상세한 가이드는 PDF 레이어 및 선택적 콘텐츠 그룹 구현, PDF 포트폴리오 및 패키지 생성, 태그 및 구조를 통한 접근성 향상, 그리고 특수 PDF 기능 활용 방법을 다룹니다. 각 튜토리얼은 정교한 PDF 기능을 위한 C# 코드 예제를 제공하여 PDF 사양의 고급 기능을 최대한 활용하는 문서 솔루션을 구축하는 데 도움을 줍니다.
@@ -65,7 +59,6 @@ Aspose.PDF for .NET을 사용하여 PDF/UA-1 표준에 따라 접근 가능한 P
 ### [Aspose.PDF .NET을 사용하여 접근 가능한 PDF 생성 마스터하기: 스타일이 지정된 표를 사용하여 태그가 지정된 PDF 작성](./aspose-pdf-net-tagged-pdfs-styled-tables/)
 Aspose.PDF for .NET을 사용하여 접근성이 뛰어나고 스타일이 적용된 태그가 지정된 PDF 문서를 만드는 방법을 알아보세요. 구조화된 표와 향상된 접근성을 갖춘 규격에 맞는 PDF를 만드는 방법을 마스터하세요.
 
-
 Aspose.PDF를 사용하여 PDF에 OCR을 적용하고 텍스트를 추출하는 방법을 단계별로 안내합니다.
 
 ### [C#에서 PDF 투명도 편집 – 단계별 가이드](./edit-pdf-transparency-in-c-step-by-step-guide/)
@@ -86,11 +79,3 @@ Aspose.Pdf.AI를 활용해 PDF 요약을 생성하고, 단계별 C# 구현 방�
 - [Net용 Aspose.PDF 다운로드](https://releases.aspose.com/pdf/net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

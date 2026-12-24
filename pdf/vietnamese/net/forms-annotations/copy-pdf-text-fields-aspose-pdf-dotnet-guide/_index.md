@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách sao chép trường văn bản PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -167,11 +160,3 @@ Hãy bắt đầu tự động hóa quy trình làm việc PDF của bạn bằn
 - **Dùng thử miễn phí**: Kiểm tra các tính năng của Aspose.PDF với bản dùng thử miễn phí tại [Dùng thử miễn phí Aspose](https://releases.aspose.com/pdf/net/).
 - **Giấy phép tạm thời**: Nộp đơn xin giấy phép tạm thời để khám phá đầy đủ các khả năng.
 - **Ủng hộ**:Tham gia thảo luận trên [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được trợ giúp và lời khuyên.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

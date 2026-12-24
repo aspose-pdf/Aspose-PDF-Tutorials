@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi nhiều hình ảnh TIFF thành một tệp PDF duy nhất bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -164,11 +157,3 @@ A5: Kiểm tra kích thước trang của bạn và đảm bảo chúng khớp v
 - **Diễn đàn hỗ trợ**: [Diễn đàn cộng đồng Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Chúc bạn viết mã vui vẻ và quản lý tài liệu hiệu quả hơn với Aspose.PDF cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

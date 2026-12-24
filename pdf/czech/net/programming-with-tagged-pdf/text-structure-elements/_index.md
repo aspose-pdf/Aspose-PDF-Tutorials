@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prvky textové struktury v souboru PDF
 
 ## Zavedení
@@ -165,11 +159,3 @@ Používání tagovaného obsahu efektivně zlepšuje přístupnost PDF tím, ž
 
 ### Mohu s Aspose vytvářet PDF soubory v jiných programovacích jazycích?  
 Ano, Aspose nabízí knihovny pro různé programovací jazyky včetně Javy, Pythonu a dalších.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

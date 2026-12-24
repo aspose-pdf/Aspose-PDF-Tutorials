@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.PDF का उपयोग करके PDF में लिंक और मुक्त टेक्स्ट एनोटेशन कैसे जोड़ें
 
 ## परिचय
@@ -200,11 +195,3 @@ Aspose.PDF के साथ काम करते समय, इष्टतम
 ## संसाधन
 - **दस्तावेज़ीकरण:** [जावा संदर्भ के लिए Aspose.PDF](https://reference.aspose.com/pdf/java/)
 - **डाउनलोड करना:** [नवीनतम रिलीज़](https://releases.aspose.com/PDF/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

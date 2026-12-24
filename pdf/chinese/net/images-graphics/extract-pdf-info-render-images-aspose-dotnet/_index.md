@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 提取 PDF 页面信息并渲染图像
 
 ## 介绍
@@ -243,12 +236,3 @@ using (Bitmap bitmap = new Bitmap(595, 842))
 
 **问：Aspose.PDF for .NET 支持哪些图像格式？**
 答：支持 PNG、JPEG、BMP 和 TIFF 等常见格式。完整列表请参阅官方文档。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

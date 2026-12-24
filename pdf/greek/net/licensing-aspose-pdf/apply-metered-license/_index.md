@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση παραμέτρων κλειδιών άδειας χρήσης με μετρητή σε αρχείο PDF
 
 ## Εισαγωγή
@@ -117,12 +111,3 @@ Console.WriteLine(doc.Pages.Count);
 
 ### Μπορώ να κάνω εναλλαγή μεταξύ διαφορετικών τύπων αδειών χρήσης στο Aspose.PDF;  
 Ναι, το Aspose.PDF σάς επιτρέπει να κάνετε εναλλαγή μεταξύ διαφορετικών τύπων αδειών χρήσης (όπως κανονική και με ογκώδη άδεια χρήσης) διαμορφώνοντας τα κατάλληλα κλειδιά άδειας χρήσης στην εφαρμογή σας.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

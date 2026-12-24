@@ -68,11 +68,6 @@ url: /pl/java/digital-signatures/suppress-signature-location-pdf-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ukrywanie lokalizacji podpisu w PDF przy użyciu Javy i Aspose.PDF
 
 ## Wprowadzenie
@@ -272,12 +267,3 @@ A: Nie. Pola wizualne są niezależne od podstawowego skrótu kryptograficznego;
 - [Utwórz i podpisz PDF przy użyciu Aspose.PDF for Java: Kompletny przewodnik po cyfrowych podpisach w Javie](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [Opanuj cyfrowe podpisy w PDF przy użyciu Aspose.PDF for Java: Kompleksowy przewodnik](/pdf/java/digital-signatures/master-digital-signatures-pdf-java-guide/)
 - [Jak dodać datę wygaśnięcia do PDF przy użyciu Aspose.PDF Java dla bezpieczeństwa dokumentów](/pdf/java/document-manipulation/aspose-pdf-java-expires-pdf-javascript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

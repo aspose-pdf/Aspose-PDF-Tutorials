@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hinzufügen von Listenelementen zu PDF-Formularen mit Aspose.PDF .NET: Eine vollständige Anleitung
 ## Einführung
 Im digitalen Zeitalter ist die Erweiterung von PDF-Formularen durch dynamische Listenoptionen unerlässlich, um Dokumenten-Workflows zu automatisieren, Umfrageformulare zu aktualisieren oder die Interaktivität zu erhöhen. Diese Anleitung zeigt Ihnen, wie Sie mit Aspose.PDF für .NET Listenelemente zu einem bestehenden PDF-Formular hinzufügen.
@@ -138,11 +131,3 @@ Bereit, es auszuprobieren? Implementieren Sie diese Lösungen in Ihrem nächsten
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 Erkunden Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und Ihre Fähigkeiten mit Aspose.PDF für .NET zu erweitern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

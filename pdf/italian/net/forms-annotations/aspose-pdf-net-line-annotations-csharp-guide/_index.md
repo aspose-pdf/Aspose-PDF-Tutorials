@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le annotazioni di riga con Aspose.PDF .NET: una guida completa a C#
 
 Hai difficoltà a estrarre e gestire le proprietà delle annotazioni di riga dai PDF utilizzando C#? Scopri questa guida completa su come sfruttare la potenza di Aspose.PDF per .NET. Questo tutorial ti guiderà nella lettura efficiente delle annotazioni di riga, sfruttandone proprietà come rapporto di scala, etichetta di unità, fattore di conversione e separatore di frazione. Scopri come configurare il tuo ambiente, implementare funzionalità, esplorare applicazioni pratiche e ottimizzare le prestazioni.
@@ -160,11 +153,3 @@ Aspose.PDF supporta un'ampia gamma di funzionalità, tra cui la conversione, la 
 - **Prova gratuita**: [Inizia con una prova gratuita](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea**: [Ottenere una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Unisciti al forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

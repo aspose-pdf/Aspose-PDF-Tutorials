@@ -22,10 +22,6 @@ title: Ubah Opasitas PDF dengan Aspose.PDF – Panduan Lengkap C#
 url: /id/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Opacity PDF – Tutorial Praktis C#
 
 Pernah membutuhkan untuk **mengubah opacity PDF** tetapi tidak yakin panggilan API mana yang harus digunakan? Anda tidak sendirian; spesifikasi PDF menyembunyikan penyesuaian graphic‑state di balik beberapa kamus yang hampir tidak pernah disentuh oleh pengembang.  
@@ -202,8 +198,3 @@ Kami telah membahas semua yang Anda perlukan untuk **mengubah opacity PDF** deng
 Selanjutnya, Anda mungkin ingin menjelajahi penyesuaian graphics state yang lebih maju seperti **set stroke opacity**, **menyesuaikan lebar garis**, atau bahkan **menerapkan gambar soft‑mask**. Semua itu hanya beberapa entri kamus lagi, berkat fleksibilitas spesifikasi PDF dan API .NET Aspose.
 
 Memiliki kasus penggunaan lain—mungkin Anda perlu **mengedit sumber daya PDF** untuk watermark atau perubahan warna? Polanya tetap sama: temukan atau buat kamus yang relevan, tambahkan pasangan kunci/nilai Anda, dan simpan. Selamat coding, dan nikmati kontrol baru atas tampilan PDF Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

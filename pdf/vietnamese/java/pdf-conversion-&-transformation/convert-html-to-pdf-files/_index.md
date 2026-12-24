@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi tệp HTML sang PDF
-
 
 ## Giới thiệu về Chuyển đổi tệp HTML sang PDF
 
@@ -108,11 +101,3 @@ Bạn có thể thiết lập lề trang trong PDF bằng Aspose.PDF cho Java b�
 ### Có bất kỳ hạn chế nào khi chuyển đổi HTML sang PDF không?
 
 Mặc dù Aspose.PDF for Java rất linh hoạt, các trang web phức tạp với nội dung động có thể yêu cầu cấu hình bổ sung để chuyển đổi tối ưu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

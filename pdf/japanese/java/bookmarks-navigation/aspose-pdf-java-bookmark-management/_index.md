@@ -74,11 +74,6 @@ url: /ja/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用して PDF のブックマークを削除する方法
 
 ## はじめに
@@ -260,17 +255,8 @@ A: 詳細な API リファレンスや追加サンプルは、公式の [Aspose 
 **テスト環境:** Aspose.PDF for Java 25.3  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.PDF を使用した Java の PDF ブックマーク取得 – 完全ガイド](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Aspose.PDF for Java を使用した PDF ブックマークの作成とナビゲーション管理](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Aspose.PDF for Java API を使用した PDF ブックマークの更新 – ステップバイステップガイド](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

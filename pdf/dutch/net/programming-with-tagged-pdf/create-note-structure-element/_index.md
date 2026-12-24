@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Notitiestructuurelement maken
 
 ## Invoering
@@ -162,11 +156,3 @@ PDF/UA-compliance zorgt ervoor dat PDF's toegankelijk zijn voor mensen met een b
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.PDF?
 Voor ondersteuning, bezoek de [Aspose-forum](https://forum.aspose.com/c/pdf/10) waar u vragen kunt stellen en uw ervaringen kunt delen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

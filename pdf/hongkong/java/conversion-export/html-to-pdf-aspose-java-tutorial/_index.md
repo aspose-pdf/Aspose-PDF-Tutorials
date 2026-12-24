@@ -52,11 +52,6 @@ url: /zh-hant/java/conversion-export/html-to-pdf-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 將 HTML 轉換為 PDF – 指南
 
 ## 簡介
@@ -222,17 +217,8 @@ A: Aspose.PDF 不會執行 JavaScript；請確保任何動態內容在轉換前�
 **測試環境：** Aspose.PDF for Java 24.11  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [How to Convert XSL-FO to PDF Using Aspose.PDF for Java: A Step-by-Step Guide](/pdf/java/conversion-export/convert-xslfo-to-pdf-aspose-java-guide/)
 - [Convert PDF to Multipage HTML Using Aspose.PDF for Java: A Complete Guide](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [How to Escape HTML Tags and Special Characters Using Aspose.PDF for Java | Text Operations Tutorial](/pdf/java/text-operations/escape-html-tags-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

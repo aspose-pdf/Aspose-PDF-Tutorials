@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-bildmanipulation
-
 
 Inom PDF-dokumenthantering spelar bilder en avsevärd roll. Med Aspose.PDF för Java kan du låsa upp en värld av möjligheter för PDF-bildmanipulation. I vår serie handledningar guidar vi dig genom komplikationerna med att manipulera bilder i PDF-filer med Java. Oavsett om du vill extrahera, redigera, ersätta eller optimera bilder, kommer dessa handledningar att utrusta dig med kunskapen och den praktiska erfarenheten för att effektivt uppnå dina mål.
 
@@ -49,11 +42,3 @@ Lär dig hur du identifierar färgade eller svartvita bilder i PDF-filer med Asp
 Lär dig hur du ersätter bilder i PDF-filer med Java med hjälp av Aspose.PDF för Java. Steg-för-steg-guide med kodexempel för sömlös bildersättning.
 ### [Ställa in DPI eller PPI för bilder i PDF med Java](./setting-dpi-or-ppi-of-images-in-pdf-using-java/)
 Optimera PDF-bildkvaliteten med vår steg-för-steg-guide om hur du ställer in DPI/PPI i PDF med Java. Lär dig hur du förbättrar dina dokument för tryck och digital visning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

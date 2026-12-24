@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将图像设置为 PDF 文件中的页面背景
 
 ## 介绍
@@ -126,11 +120,3 @@ Aspose.PDF 没有严格的限制，但要注意文件的大小和尺寸，以确
 
 ### 我可以在背景上添加文字或其他内容吗？
 是的，背景图像保留在后面，允许您在其上添加文本、表格或其他元素，就像 Photoshop 中的图层一样。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

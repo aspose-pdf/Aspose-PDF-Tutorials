@@ -45,11 +45,6 @@ url: /fr/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment développer les signets dans un PDF avec Aspose.PDF pour Java
 
 Si vous avez déjà ouvert un PDF volumineux et dû cliquer manuellement dans le volet du plan, vous savez à quel point cela peut être frustrant. Dans ce **tutoriel Aspose PDF Java**, nous vous montrerons **comment développer automatiquement les signets** afin que les lecteurs voient la table des matières complète dès l’ouverture du fichier. Vous apprendrez à charger un PDF, configurer le mode de page du visualiseur, développer chaque entrée du plan et enregistrer le résultat — le tout en quelques lignes de code Java.
@@ -197,12 +192,3 @@ R5 : Absolument. Procurez‑vous une licence sur la [page d’achat Aspose](ht
 - [Comment créer des signets PDF et gérer la navigation avec Aspose.PDF pour Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Comment mettre à jour les signets PDF avec Aspose.PDF pour Java : guide étape par étape](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Récupérer les signets PDF Java avec Aspose.PDF – Guide complet](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

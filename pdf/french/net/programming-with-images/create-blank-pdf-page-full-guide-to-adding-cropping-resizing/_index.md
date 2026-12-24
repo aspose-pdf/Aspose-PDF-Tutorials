@@ -25,10 +25,6 @@ title: Créer une page PDF vierge – Guide complet pour ajouter, recadrer et re
 url: /fr/net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une page PDF vierge – Tutoriel complet en C#
 
 Vous avez déjà eu besoin de **créer une page PDF vierge** puis d’y déposer une image, sans savoir par où commencer ? Vous n’êtes pas seul. Dans de nombreuses applications réelles — factures, catalogues produits, générateurs de rapports rapides — vous finirez par avoir besoin d’une toile PDF vierge, d’y placer une image, éventuellement de la recadrer, puis d’ajuster sa taille.  
@@ -263,8 +259,3 @@ Ensuite, vous pourrez explorer l’ajout d’annotations texte, la génération 
 Vous avez une variante qui vous intrigue ? Laissez un commentaire, et continuons la discussion. Bon codage !  
 
 ![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

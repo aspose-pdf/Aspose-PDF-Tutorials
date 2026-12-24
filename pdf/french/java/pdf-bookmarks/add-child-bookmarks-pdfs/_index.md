@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des signets enfants aux PDF
-
 
 ## Introduction à l'ajout de signets enfants aux fichiers PDF
 
@@ -199,11 +192,3 @@ Outre les actions « GoTo », vous pouvez ajouter des actions telles que des a
 ### Aspose.PDF pour Java est-il adapté aux projets commerciaux ?
 
 Oui, Aspose.PDF pour Java convient aux projets personnels et commerciaux et offre une large gamme de fonctionnalités pour la manipulation et la génération de PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

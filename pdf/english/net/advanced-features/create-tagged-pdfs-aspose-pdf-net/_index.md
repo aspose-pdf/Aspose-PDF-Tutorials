@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create Tagged PDFs Using Aspose.PDF for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -199,12 +192,3 @@ Ready to start creating more accessible PDFs? Implement the solution today!
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Start creating more accessible, structured PDF documents with Aspose.PDF today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

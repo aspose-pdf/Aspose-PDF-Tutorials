@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Halaman Ke EMF
 
 ## Perkenalan
@@ -157,11 +151,3 @@ Aspose.PDF mendukung banyak bahasa, termasuk C#, Java, Python, dan banyak lagi.
 
 ### Di mana saya dapat menemukan dukungan untuk Aspose.PDF?
 Anda dapat menemukan dukungan komunitas di [forum dukungan](https://forum.aspose.com/c/pdf/10), tempat Anda dapat mengajukan pertanyaan dan berinteraksi dengan pengguna lain.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

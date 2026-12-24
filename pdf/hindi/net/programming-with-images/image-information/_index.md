@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में छवि जानकारी
 
 ## परिचय
@@ -150,7 +144,6 @@ else if (opDo != null)
 
 बधाई हो! आपने अभी-अभी .NET के लिए Aspose.PDF का उपयोग करके PDF फ़ाइल से छवि जानकारी निकालने का एक कार्यशील उदाहरण बनाया है। यह क्षमता उन डेवलपर्स के लिए अविश्वसनीय रूप से उपयोगी हो सकती है जिन्हें रिपोर्टिंग, डेटा निष्कर्षण या यहां तक कि कस्टम PDF व्यूअर जैसे विभिन्न अनुप्रयोगों के लिए PDF दस्तावेज़ों का विश्लेषण या हेरफेर करने की आवश्यकता होती है। 
 
-
 ## अक्सर पूछे जाने वाले प्रश्न
 
 ### Aspose.PDF लाइब्रेरी क्या है?
@@ -167,11 +160,3 @@ Aspose.PDF लाइब्रेरी .NET अनुप्रयोगों �
 
 ### मैं Aspose के लिए समर्थन कैसे प्राप्त कर सकता हूँ?
 आप सहायता फ़ोरम तक पहुँच सकते हैं [यहाँ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

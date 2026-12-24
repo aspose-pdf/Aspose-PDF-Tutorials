@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa hình ảnh khỏi tệp PDF bằng Java
-
 
 Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách xóa hình ảnh khỏi tệp PDF bằng ngôn ngữ lập trình Java với sự trợ giúp của Aspose.PDF cho Java. Aspose.PDF là một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với các tệp PDF theo chương trình, khiến nó trở thành lựa chọn lý tưởng cho nhiệm vụ này.
 
@@ -162,11 +155,3 @@ Chắc chắn rồi! Bạn có thể tự động hóa quá trình xóa hình �
 ### Có bất kỳ hạn chế nào khi xóa hình ảnh bằng Aspose.PDF cho Java không?
 
 Mặc dù Aspose.PDF for Java là một công cụ mạnh mẽ để làm việc với PDF, nhưng điều quan trọng là phải nhận thức được những hạn chế tiềm ẩn. Một số tệp PDF phức tạp có hình ảnh được mã hóa hoặc nén có thể gây ra thách thức khi xóa hình ảnh. Hãy đảm bảo kiểm tra tài liệu và tham khảo hỗ trợ của Aspose cho các trường hợp cụ thể.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

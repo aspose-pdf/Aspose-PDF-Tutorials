@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw pustą stronę do pliku PDF
 
 ## Wstęp
@@ -127,7 +121,6 @@ Po uruchomieniu skryptu na konsoli powinien zostać wyświetlony ten komunikat.
 
 I to wszystko! Udało Ci się dodać pustą stronę do dokumentu PDF za pomocą Aspose.PDF dla .NET. Niezależnie od tego, czy automatyzujesz dokumenty, dodajesz separatory, czy po prostu modyfikujesz pliki PDF w locie, Aspose.PDF zapewnia prosty i wydajny sposób, aby to zrobić.
 
-
 ## Najczęściej zadawane pytania
 
 ### Czy mogę wstawić kilka stron jednocześnie?
@@ -144,11 +137,3 @@ Tak, Aspose.PDF obsługuje zarówno .NET Framework, jak i .NET Core.
 
 ### Jak mogę przetestować kod bez ograniczeń?
 Możesz poprosić o [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) aby uzyskać w pełni funkcjonalną wersję Aspose.PDF do celów testowych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Platta ut anteckningar i PDF-fil
 
 ## Introduktion
@@ -125,11 +119,3 @@ Du kan få en gratis provperiod genom att besöka [här](https://releases.aspose
 
 ### Kan jag återställa tillplattade anteckningar till interaktiva?
 Nej, när annoteringar har förenklats blir de en del av det statiska innehållet och kan inte återställas till sin interaktiva form.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

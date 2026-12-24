@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java: Πώς να ορίσετε και να λάβετε επίπεδα ζουμ PDF για βελτιωμένη παρουσίαση εγγράφων
 
 ## Εισαγωγή
@@ -185,11 +180,3 @@ A4: Μπορείτε να ξεκινήσετε με μια δωρεάν δοκι
 - **Λήψη Aspose.PDF**: Αποκτήστε την τελευταία έκδοση από [Aspose Κυκλοφορίες](https://releases.aspose.com/pdf/java/).
 - **Αγορά και Δωρεάν Δοκιμή**: Ξεκινήστε με μια δοκιμαστική έκδοση ή αγοράστε μια άδεια χρήσης μέσω [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy).
 - **Υποστήριξη**Συμμετέχετε σε συζητήσεις και λάβετε βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

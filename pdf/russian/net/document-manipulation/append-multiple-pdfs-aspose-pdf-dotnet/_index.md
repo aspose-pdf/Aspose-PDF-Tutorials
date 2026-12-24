@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как эффективно объединить несколько PDF-файлов с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -172,11 +165,3 @@ pdfEditor.Append(dataDir + "/input3.pdf", sourceFiles, 1, 1, outputPath);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Имея в своем распоряжении эти ресурсы, вы будете хорошо подготовлены к решению любых задач по слиянию PDF-файлов с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

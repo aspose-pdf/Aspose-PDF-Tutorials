@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como converter o tamanho de página de um PDF para A4 usando o Aspose.PDF .NET
 
 ## Introdução
@@ -141,11 +134,3 @@ Agora você aprendeu a atualizar as dimensões de páginas em PDF usando o Aspos
 - [Acesso de teste gratuito](https://releases.aspose.com/pdf/net/)
 - [Aquisição de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF'lerdeki Yer İşareti Başlıkları ve Stilleri Nasıl Güncellenir
 ## giriiş
 Yer imlerini özelleştirerek PDF belgelerinizin görsel çekiciliğini artırın. Aspose.PDF for .NET ile yer imi başlıklarını güncellemek ve italik ve kalın gibi stiller uygulamak sorunsuzdur. Bu eğitim, PDF yer imlerini verimli bir şekilde güncellemek için Aspose.PDF'yi kullanmanızda size rehberlik eder.
@@ -141,11 +134,3 @@ C5: Dosya işlemleri sırasında oluşan hataları zarif bir şekilde yönetmek 
 - **Ücretsiz Deneme:** [Aspose.PDF Ücretsiz Denemeler](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans:** [Geçici Lisans Başvurusu Yapın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose PDF Forumuna katılın](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

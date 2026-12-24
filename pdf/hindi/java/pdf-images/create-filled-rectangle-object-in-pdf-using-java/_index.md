@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में भरा हुआ आयत ऑब्जेक्ट बनाएं
-
 
 ## जावा का उपयोग करके पीडीएफ में भरा हुआ आयत ऑब्जेक्ट बनाने का परिचय
 
@@ -113,11 +106,3 @@ Aspose.PDF for Java एक व्यावसायिक लाइब्रे�
 ### मैं Java के लिए Aspose.PDF का उपयोग करते हुए और अधिक उदाहरण कहां पा सकता हूं?
 
 आप Aspose वेबसाइट पर Java के लिए Aspose.PDF का उपयोग करने के तरीके के बारे में अधिक उदाहरण और विस्तृत दस्तावेज़ पा सकते हैं [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

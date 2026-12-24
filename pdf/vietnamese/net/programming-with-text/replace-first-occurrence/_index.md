@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay thế lần xuất hiện đầu tiên
 
 ## Giới thiệu
@@ -154,11 +148,3 @@ Chắc chắn rồi! Bạn có thể thao tác nhiều thuộc tính của một
 
 ### Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF ở đâu?
 Kiểm tra [Trang hướng dẫn Aspose](https://releases.aspose.com/pdf/net/) để có nhiều ví dụ và đoạn mã mở rộng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

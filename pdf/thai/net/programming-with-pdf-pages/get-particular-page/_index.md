@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับหน้าเฉพาะ
 
 ## การแนะนำ
@@ -142,11 +136,3 @@ Aspose.PDF ต้องมีใบอนุญาตจึงจะใช้ง
 
 ### จำนวนหน้าที่ฉันสามารถแยกออกมาได้มีจำกัดหรือไม่?  
 ไม่ ไม่มีการจำกัดจำนวนหน้าที่คุณสามารถแยกออกมาหรือใช้งานได้ ตราบใดที่ใบอนุญาตของคุณรองรับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

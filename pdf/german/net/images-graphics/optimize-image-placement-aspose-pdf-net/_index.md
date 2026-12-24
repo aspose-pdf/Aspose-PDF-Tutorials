@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bildplatzierungsoptimierung mit Aspose.PDF für .NET meistern
 
 ## Einführung
@@ -185,12 +178,3 @@ Integrieren Sie Aspose.PDF-Funktionen in größere Projekte oder experimentieren
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Begeben Sie sich mit Aspose.PDF für .NET auf die Reise zur Optimierung der Bildplatzierung in PDFs. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

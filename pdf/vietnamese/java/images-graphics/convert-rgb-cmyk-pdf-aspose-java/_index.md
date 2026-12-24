@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi màu RGB sang CMYK trong tài liệu PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -206,11 +201,3 @@ A: Xác minh rằng tất cả các cài đặt màu được chuyển đổi th
 
 **H: Quá trình chuyển đổi này có hạn chế gì không?**
 A: Một số sắc thái trong biểu diễn màu sắc có thể không được bảo toàn hoàn hảo do sự khác biệt giữa các mô hình màu. Hãy thử nghiệm với các tài liệu cụ thể của bạn để có kết quả tốt nhất.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

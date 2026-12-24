@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'ye Resim Ekleme
-
 
 ## Java kullanarak PDF'ye Resim Eklemeye Giriş
 
@@ -118,11 +111,3 @@ Java için Aspose.PDF, PNG, JPEG, GIF ve BMP dahil olmak üzere çok çeşitli r
 ### PDF sayfasındaki belirli yerlere resim ekleyebilir miyim?
 
 Evet, 4. Adımda gösterildiği gibi, üst ve sol kenar boşluklarını ayarlayarak görüntünün PDF sayfasındaki tam konumunu belirleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

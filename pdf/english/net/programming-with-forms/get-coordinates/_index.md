@@ -7,12 +7,6 @@ weight: 120
 url: /net/programming-with-forms/get-coordinates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get PDF Form Field Coordinates
 
 ## Introduction
@@ -153,11 +147,3 @@ Aspose.PDF is compatible with .NET Framework and .NET Core applications. For spe
 
 ### Where can I get support for Aspose.PDF?
 You can find support and ask questions in the Aspose [support forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

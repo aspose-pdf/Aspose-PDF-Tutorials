@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提取PDF文件中的全部文本
 
 ## 介绍
@@ -147,11 +141,3 @@ Aspose.PDF 专注于文本提取。如果您的 PDF 包含图像，您可能需�
 
 ### 我可以将提取的文本保存为哪些格式？
 您可以将文本保存为各种格式，例如 `.txt`， `.docx`，甚至直接存入数据库。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

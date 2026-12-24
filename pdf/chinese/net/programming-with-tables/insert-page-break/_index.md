@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中插入分页符
 
 ## 介绍
@@ -160,11 +154,3 @@ PDF 中的分页符不会创建可见的行。它们只是将内容移动到新�
 
 ### 是否可以动态管理 PDF 布局？  
 是的，Aspose.PDF 提供了各种工具来动态管理布局，包括处理分页符、边距等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

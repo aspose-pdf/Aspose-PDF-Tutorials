@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立表元素
 
 ## 介紹
@@ -192,11 +186,3 @@ PDF/UA 合規性確保殘疾使用者可以存取該文檔，並遵守國際無�
 
 ### 如何在 Aspose.PDF 中測試 PDF/UA 合規性？
 您可以使用 `Validate` 方法來檢查文件是否符合 PDF/UA 標準。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

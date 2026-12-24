@@ -7,12 +7,6 @@ weight: 20
 url: /net/programming-with-pdf-pages/concatenate-pdf-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Concatenate PDF Files
 
 ## Introduction
@@ -117,7 +111,6 @@ In any application, feedback is important. This message confirms that the mergin
 
 Congratulations! You’ve just learned how to concatenate PDF files using Aspose.PDF for .NET! This powerful library makes tasks like merging documents straightforward and efficient. Whether you're streamlining your workflow or preparing documents for sharing, knowing how to manipulate PDFs programmatically will undoubtedly come in handy.
 
-
 ## FAQ's
 
 ### What is Aspose.PDF for .NET?  
@@ -134,11 +127,3 @@ Absolutely! You can get support from the [Aspose forum](https://forum.aspose.com
 
 ### Can I get a temporary license for Aspose.PDF?  
 Yes, Aspose offers a temporary license that you can request [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

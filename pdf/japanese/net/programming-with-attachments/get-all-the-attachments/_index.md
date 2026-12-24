@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のすべての添付ファイルを取得する
 
 ## 導入
@@ -160,11 +154,3 @@ Asposeフォーラムを通じてサポートを受けることができます [
 
 ### ドキュメントはどこにありますか?
 Aspose.PDF for .NETのドキュメントは以下にあります。 [ここ](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Управление закладками PDF с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -151,11 +144,3 @@ Document pdfDocument = new Document(Path.Combine(dataDir, "GetBookmarks.pdf"));
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы сможете эффективно интегрировать управление закладками PDF в свои приложения .NET с помощью Aspose.PDF. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come evitare tag HTML e caratteri speciali utilizzando Aspose.PDF per Java
 
 ## Introduzione
@@ -149,11 +144,3 @@ Per migliorare le tue competenze con Aspose.PDF per Java, esplora funzionalità 
 - **Acquisto o prova gratuita**Scopri di più sull'acquisizione di una licenza tramite [Acquisto Aspose](https://purchase.aspose.com/buy) e iniziare con un [Prova gratuita](https://releases.aspose.com/pdf/java/).
 
 Se hai domande, contattaci tramite [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabella di rendering nel documento PDF
 
 ## Introduzione
@@ -181,11 +175,3 @@ Sì, la versione di prova potrebbe presentare alcune limitazioni, come la filigr
 
 ### Dove posso trovare maggiori informazioni sulle funzionalità di Aspose.PDF?  
 Puoi esplorare la documentazione completa disponibile [Qui](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni informazioni sull'allegato
 
 ## Introduzione
@@ -127,11 +121,3 @@ Puoi ottenere supporto dal forum della community Aspose [Qui](https://forum.aspo
 
 ### Quali tipi di file posso incorporare in un PDF?
 È possibile incorporare vari tipi di file, tra cui immagini, documenti e fogli di calcolo, purché siano supportati dal formato PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

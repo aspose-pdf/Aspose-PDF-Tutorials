@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod obrázku do PDF pomocí Javy
-
 
 ## Zavedení
 
@@ -99,11 +92,3 @@ Aspose.PDF pro Javu nestanovuje přísná omezení velikosti obrázku, který lz
 ### Mohu vygenerovaný PDF dokument chránit heslem?
 
 Ano, do vygenerovaného PDF dokumentu můžete přidat ochranu heslem pomocí Aspose.PDF pro Javu. Pokyny k přidání bezpečnostních prvků do PDF dokumentů naleznete v dokumentaci ke knihovně.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

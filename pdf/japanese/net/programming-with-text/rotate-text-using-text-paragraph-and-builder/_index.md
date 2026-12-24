@@ -7,12 +7,6 @@
 "weight": 410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルでテキスト段落とビルダーを使用してテキストを回転する
 
 ## 導入
@@ -161,11 +155,3 @@ Aspose.PDFでは画像の操作も可能です。画像を追加するには `Im
 
 ### Aspose.PDF の一時ライセンスを取得するにはどうすればよいですか?
 テスト目的の臨時ライセンスは、 [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

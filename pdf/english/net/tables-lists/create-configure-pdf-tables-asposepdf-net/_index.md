@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create and Configure PDF Tables Using Aspose.PDF for .NET
 
 ## Introduction
@@ -151,11 +144,3 @@ Ready to take your PDF handling skills to the next level? Try implementing these
 - **Download Aspose.PDF**: https://releases.aspose.com/pdf/net/
 - **Purchase Licenses**: https://purchase.aspose.com/buy
 - **Free Trial and Temporary License**: https://releases.aspose.com/pdf/net/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

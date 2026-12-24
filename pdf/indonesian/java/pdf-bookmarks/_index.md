@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penanda PDF
-
 
 Dalam ranah manipulasi dokumen PDF, bookmark merupakan fitur yang sangat berharga untuk meningkatkan navigasi dan pengalaman pengguna. Dengan Aspose.PDF untuk Java, tutorial kami akan memandu Anda melalui seni membuat bookmark PDF interaktif yang membuat dokumen Anda tidak hanya informatif tetapi juga sangat mudah diakses. Dalam tutorial ini, Anda akan memperoleh pengalaman langsung dalam membuat bookmark, menentukan hierarkinya, dan menautkannya ke konten tertentu dalam PDF Anda.
 
@@ -40,11 +33,3 @@ Pelajari cara melihat bookmark yang diperluas dalam PDF menggunakan Aspose.PDF u
 Pelajari cara mengambil bookmark PDF secara efisien menggunakan Aspose.PDF untuk Java dalam panduan komprehensif ini.
 ### [Memperbarui Bookmark dalam PDF](./update-bookmarks-pdfs/)
 Pelajari cara memperbarui bookmark PDF secara efisien menggunakan Aspose.PDF untuk Java. Panduan langkah demi langkah kami menyederhanakan prosesnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

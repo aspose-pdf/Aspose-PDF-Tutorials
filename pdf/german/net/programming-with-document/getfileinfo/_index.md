@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dateiinformationen in PDF-Datei abrufen
 
 ## Einführung
@@ -120,11 +114,3 @@ Ja, Sie können eine kostenlose Testversion erhalten von der [Aspose-Website](ht
 
 ### Wo finde ich Unterstützung für Aspose.PDF?
 Sie finden Unterstützung und können Fragen stellen auf der [Aspose-Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XPS konvertálása PDF-be az Aspose.PDF .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -144,12 +137,3 @@ Készen állsz az indulásra? Kísérletezz különböző típusú dokumentumok 
 - **Támogatási fórum**: [Aspose PDF-támogatás](https://forum.aspose.com/c/pdf/10)
 
 Kezdje útját még ma az Aspose.PDF segítségével, és egyszerűsítse dokumentumkonvertálási folyamatait!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

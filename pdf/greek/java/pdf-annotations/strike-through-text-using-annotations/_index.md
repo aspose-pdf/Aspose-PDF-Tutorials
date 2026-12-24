@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή κειμένου χρησιμοποιώντας σχολιασμούς
-
 
 ## Εισαγωγή στη διαγραφή κειμένου με χρήση σχολίων
 
@@ -103,11 +96,3 @@ pdfDocument.save("output.pdf");
 ### Πού μπορώ να βρω περισσότερους πόρους και τεκμηρίωση για το Aspose.PDF για Java;
 
 Για ολοκληρωμένη τεκμηρίωση και περαιτέρω πόρους, επισκεφθείτε τη σελίδα τεκμηρίωσης Aspose.PDF για Java: [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

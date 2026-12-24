@@ -24,10 +24,6 @@ title: Добавление цифровой подписи в PDF на C# – �
 url: /ru/net/digital-signatures/add-digital-signature-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление цифровой подписи в PDF на C# – Полное руководство
 
 Когда‑то вам нужно было **добавить цифровую подпись PDF** в проект .NET, но вы не знали, с чего начать? Вы не одиноки – многие разработчики сталкиваются с тем же препятствием, когда впервые пытаются подписать PDF сертификатом. Хорошая новость? Всё довольно просто, как только у вас есть нужные компоненты, и вы сможете **sign PDF with certificate** всего в несколько строк кода.
@@ -204,8 +200,3 @@ Aspose.PDF стримит документ, поэтому потреблени�
 Готовы к следующему шагу? Попробуйте подписывать PDF в веб‑API, чтобы пользователи могли загружать документ и мгновенно получать подписанную копию, или изучите сервисы тайм‑стемпинга, чтобы внедрить доверенный источник времени в подписи. Оба направления естественно расширяют концепции **sign PDF with certificate** и **create PKCS7 detached signature**, рассмотренные здесь.
 
 Есть вопросы или возникли сложности? Оставляйте комментарий, и happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

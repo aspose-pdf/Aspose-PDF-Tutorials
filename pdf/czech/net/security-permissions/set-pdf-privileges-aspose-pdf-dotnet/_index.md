@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit oprávnění PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -199,11 +192,3 @@ Jste připraveni uvést své nové dovednosti do praxe? Implementujte toto řeš
 - **Bezplatná zkušební verze**: [Aspose.PDF Bezplatná zkušební verze](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose pro PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

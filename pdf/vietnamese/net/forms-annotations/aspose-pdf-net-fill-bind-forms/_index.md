@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.PDF cho .NET: Cách điền và đóng gói biểu mẫu PDF hiệu quả
 
 ## Giới thiệu
@@ -190,11 +183,3 @@ Với Aspose.PDF cho .NET, việc điền và đóng các biểu mẫu PDF trở
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình của bạn với Aspose.PDF cho .NET và thay đổi cách bạn xử lý PDF trong các ứng dụng của mình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

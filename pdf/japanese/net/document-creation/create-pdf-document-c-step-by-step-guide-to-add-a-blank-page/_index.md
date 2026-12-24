@@ -22,10 +22,6 @@ title: C#でPDFドキュメントを作成 – 空白ページを追加し、矩
 url: /ja/net/document-creation/create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF ドキュメントを作成 – 完全ガイド
 
 レポート機能のために **C# で PDF ドキュメントを作成** したいけど、どこから始めればいいか分からないことはありませんか？ 多くのプロジェクトで最初の壁は、空白のページ PDF を取得し、矩形などのシンプルなグラフィックを描くことです。
@@ -170,8 +166,3 @@ namespace PdfRectangleDemo
 ---
 
 *Happy coding!* 問題があれば遠慮なくコメントしてください。基本をマスターすれば、複雑な PDF の生成も簡単です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

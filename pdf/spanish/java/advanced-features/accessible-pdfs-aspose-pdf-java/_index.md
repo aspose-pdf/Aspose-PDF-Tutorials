@@ -76,10 +76,6 @@ url: /es/java/advanced-features/accessible-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo etiquetar PDF en Java con Aspose.PDF – guía completa
 
 En este tutorial exhaustivo aprenderás **cómo etiquetar PDF** documentos usando Aspose.PDF para Java, creando archivos totalmente accesibles que cumplen con los requisitos de accesibilidad PDF de WCAG. Recorreremos la configuración del título del PDF, la definición del idioma del documento y la construcción de un **PDF etiquetado** con estructuras correctas de encabezados (H1‑H6) y párrafos para que los lectores de pantalla puedan navegar tus archivos sin esfuerzo. Al final también sabrás cómo **añadir texto alternativo pdf** a imágenes y **añadir párrafo pdf java** para producir contenido rico y accesible.
@@ -311,10 +307,3 @@ R: Absolutamente. La API es compatible con versiones anteriores de JDK 8 y fun
 - [Create Accessible Tagged PDFs with Aspose.PDF for Java: Step-by-Step Guide](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [Create Accessible PDFs with Images Using Aspose.PDF for Java: A Complete Guide to Tagged PDF Creation](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Create and Manage Tagged PDFs Using Aspose.PDF for Java: Enhance Accessibility in Your Documents](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

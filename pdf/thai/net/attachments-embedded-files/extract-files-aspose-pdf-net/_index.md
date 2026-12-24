@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ดึงไฟล์จาก PDF Portfolio โดยใช้ Aspose.PDF สำหรับ .NET
 ## การแนะนำ
 คุณกำลังประสบปัญหาในการแยกไฟล์ที่ฝังอยู่ในพอร์ตโฟลิโอ PDF หรือไม่ ไม่ว่าจะเป็นใบแจ้งหนี้ รูปภาพ หรือเอกสารที่ซ่อนไว้ภายใน PDF การจัดการไฟล์เหล่านี้อาจยุ่งยากหากไม่มีเครื่องมือที่เหมาะสม คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณถึงวิธีการแยกไฟล์เหล่านี้อย่างมีประสิทธิภาพโดยใช้ Aspose.PDF สำหรับ .NET ซึ่งเป็นไลบรารีอันทรงพลังที่ช่วยลดความซับซ้อนในการทำงานกับ PDF ใน C# ด้วยการใช้ประโยชน์จากความสามารถของ Aspose.PDF คุณจะปรับกระบวนการทำงานของคุณให้มีประสิทธิภาพและประหยัดเวลาอันมีค่าได้
@@ -149,12 +142,3 @@ A: แน่นอน คุณสามารถปรับเปลี่ย�
 - **ฟอรั่มการสนับสนุน:** [รองรับ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ด้วยคู่มือนี้ คุณจะพร้อมแล้วที่จะใช้งาน Aspose.PDF สำหรับ .NET และปรับปรุงงานประมวลผลเอกสารของคุณ สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

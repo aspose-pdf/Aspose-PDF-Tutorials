@@ -10,12 +10,6 @@ url: /hu/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása Aspose.PDF vizuális oktatóanyagokkal  
 
 Az Aspose.PDF vizuális oktatóanyagok gyakorlati módot biztosítanak a **PDF létrehozásához Aspose.PDF‑vel** gyorsan, legyen szó számlák, jelentések vagy interaktív űrlapok készítéséről. Ezek a lépésről‑lépésre útmutatók egyértelmű magyarázatokat, nagy felbontású képernyőképeket és azonnal futtatható C# kódrészleteket egyesítenek, így a valós üzleti problémák megoldására koncentrálhat a PDF alacsony szintű részleteivel való küzdelem helyett.  
@@ -36,41 +30,16 @@ PDF létrehozása az Aspose.PDF‑vel a `Document` osztály példányosításáv
 
 Az Aspose.PDF for .NET vizuális oktatóanyagok átfogó, lépésről‑lépésre útmutatókat nyújtanak a fejlesztőknek a PDF feldolgozás elsajátításához C#‑ban. Akár PDF‑et kell létrehozni, szerkeszteni, konvertálni vagy manipulálni, ezek az oktatóanyagok egyértelmű magyarázatokat és gyakorlati kódpéldákat kínálnak. A valós helyzetekre fókuszálva egyszerűvé és hatékonnyá teszik a bonyolult PDF feladatokat.  
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## [Grafikonok létrehozása PDF‑ben az Aspose.PDF for .NET használatával](./net/graphs/)
 
 Ismerje meg, hogyan hozhat létre és testreszabhat grafikonokat PDF‑ben az Aspose.PDF for .NET használatával. Vonalkép, oszlopdiagram és kördiagram hozzáadása egyszerűen C# kódrészletekkel.  
 
-{{< tutorial-card link="./net/graphs/add-drawing/" title="Create a PDF with Transparent Graphs Using Aspose.PDF" imgSrc="./net/graphs/add-drawing/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/graphs/control-rectangle-z-order/" title="Create and Customize PDF with Rectangles in .NET" imgSrc="./net/graphs/control-rectangle-z-order/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/graphs/create-rectangle-with-alpha-color/" title="Create PDF with Rectangles & Alpha Colors in Aspose.PDF" imgSrc="./net/graphs/create-rectangle-with-alpha-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/graphs/drawing-line/" title="Draw Diagonal Lines in PDF Using Aspose.PDF for .NET" imgSrc="./net/graphs/drawing-line/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
 ## Vonal rajzolása PDF‑ben
 Egyenes vagy átlós vonalak rajzolása gyakori igény űrlapok, aláírások és vizuális útmutatók esetén. A „Draw Diagonal Lines” (Átlós vonalak rajzolása) oktatóanyag bemutatja a pontos API hívásokat, amelyekkel precíz vonalobjektumokat adhatunk bármely PDF oldalhoz.  
 
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Képek generálása PDF‑ből az Aspose.PDF for .NET használatával](./net/images/)
 
 Ismerje meg, hogyan generálhat képeket PDF‑fájlokból az Aspose.PDF for .NET használatával. PDF oldalakat könnyedén konvertálhat JPEG, PNG vagy BMP formátumba C#‑ban, magas minőségben.  
-
-{{< tutorial-card link="./net/images/extract-image/" title="Extract Images from PDF in C# using Aspose.PDF" imgSrc="./net/images/extract-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/images/resize-image/" title="Optimize PDF Images with Aspose.PDF for .NET" imgSrc="./net/images/resize-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/images/set-image-size/" title="Create and Modify a PDF with Images Using Aspose.PDF" imgSrc="./net/images/set-image-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/images/shrink-image/" title="Optimize PDF by Compressing Images in Aspose.PDF" imgSrc="./net/images/shrink-image/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
 
 ## Képek kinyerése PDF‑ből
 Az „Extract Images” (Képek kinyerése) oktatóanyag bemutatja, hogyan lehet raszteres eszközöket kinyerni meglévő PDF‑ekből, ami hasznos technika tartalomújrafelhasználáshoz vagy migrációs projektekhez.  
@@ -81,46 +50,16 @@ Ha kisebb fájlokra vagy gyorsabb megjelenítésre van szükség, a „Resize Im
 ## PDF képek tömörítése
 Tárolási korlátokkal rendelkező környezetekben a „Shrink Image” (Kép zsugorítása) oktatóanyag bemutatja a tömörítési beállításokat, amelyek jelentősen csökkentik a PDF méretét anélkül, hogy észrevehető vizuális minőségromlás következne be.  
 
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Átfogó táblázat oktatóanyagok az Aspose.PDF for .NET‑ben](./net/tables/)
 
 Ismerje meg, hogyan hozhat létre, formázhat és manipulálhat táblázatokat PDF dokumentumokban az Aspose.PDF for .NET használatával, lépésről‑lépésre oktatóanyagok és kódpéldák segítségével.  
 
-{{< tutorial-card link="./net/tables/add-table/" title="Add Table to an Existing PDF Using Aspose.PDF for .NET" imgSrc="./net/tables/add-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/tables/insert-page-break/" title="Create a PDF with Tables and Pagination Using Aspose.PDF" imgSrc="./net/tables/insert-page-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/tables/render-table/" title="Create a PDF with Tables using Aspose.PDF for .NET" imgSrc="./net/tables/render-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/tables/set-border/" title="Create PDF with Double-Bordered Table using Aspose.PDF" imgSrc="./net/tables/set-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/tables/text-alignment-for-table-row-content/" title="Create a PDF with Text Alignment for Table Row Content" imgSrc="./net/tables/text-alignment-for-table-row-content/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
 ## Táblázat hozzáadása PDF‑hez
 A táblázatok elengedhetetlenek jelentésekhez és számlákhoz. Ez a szakasz összegyűjti a táblázatokkal kapcsolatos oktatóanyagokat, egy helyen biztosítva a hivatkozást a táblázatok hozzáadásához, formázásához és oldaltöréséhez PDF‑ekben.  
 
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Átfogó szövegkezelési oktatóanyagok az Aspose.PDF for .NET‑ben](./net/text/)
 
 Ismerje meg, hogyan hozhat létre, formázhat és manipulálhat szöveget PDF dokumentumokban az Aspose.PDF for .NET használatával, lépésről‑lépésre oktatóanyagok és kódpéldák segítségével.  
-
-{{< tutorial-card link="./net/text/add-text/" title="Adding Text to PDF Documents with Aspose.PDF" imgSrc="./net/text/add-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/add-text-border/" title="Creating Styled Text with Borders in PDF Documents using Aspose.PDF" imgSrc="./net/text/add-text-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/add-transparent-text/" title="Creating Transparent Text Effects in PDF with Aspose.PDF" imgSrc="./net/text/add-transparent-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/add-underline-text/" title="Adding Underlined Text in PDF with Aspose.PDF" imgSrc="./net/text/add-underline-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/create-multi-column/" title="Create a Multi-Column PDF Using Aspose.PDF for .NET" imgSrc="./net/text/create-multi-column/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/multicolumn-paragraphs/" title="Multi-Column Paragraphs in PDF using Aspose.PDF" imgSrc="./net/text/multicolumn-paragraphs/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 Itt találhatók néhány hasznos forrás linkjei:
 - [Első lépések](./net/getting-started/)
@@ -152,9 +91,8 @@ Itt találhatók néhány hasznos forrás linkjei:
 
 ## Aspose.PDF feldolgozó API Java‑hoz
 
-{{% alert color="primary" %}}
-Mesteri szintre emelheti az Aspose.PDF for Java használatát átfogó oktatóanyagokkal. PDF‑ek létrehozása, szerkesztése és optimalizálása egyszerűen. Emelje fejlesztői PDF‑készségeit még ma!  
-{{% /alert %}}
+> [!NOTE]
+> Mesteri szintre emelheti az Aspose.PDF for Java használatát átfogó oktatóanyagokkal. PDF‑ek létrehozása, szerkesztése és optimalizálása egyszerűen. Emelje fejlesztői PDF‑készségeit még ma!  
 
 Itt találhatók néhány hasznos forrás linkjei:
 - [Első lépések](./java/getting-started/)	
@@ -212,11 +150,3 @@ Itt találhatók néhány hasznos forrás linkjei:
 **Last Updated:** 2026-02-14  
 **Tested With:** Aspose.PDF 24.11 for .NET & Aspose.PDF 24.11 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

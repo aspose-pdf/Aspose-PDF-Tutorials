@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή επισημασμένου κειμένου σε αρχείο PDF
 
 ## Εισαγωγή
@@ -120,11 +114,3 @@ foreach (TextFragment tf in collection)
 
 ### Υποστηρίζει το Aspose.PDF άλλες πλατφόρμες εκτός από το .NET;  
 Ναι, το Aspose.PDF υποστηρίζει επίσης Java και άλλες πλατφόρμες, προσφέροντας παρόμοια λειτουργικότητα σε διαφορετικά περιβάλλοντα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Come aggiungere un timbro a PDF con Aspose.Pdf – Guida passo‑passo
 url: /it/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere un timbro a PDF con Aspose.Pdf – Guida passo‑passo
 
 **Come aggiungere un timbro** a un PDF è una necessità comune quando si vuole marchiare, certificare o semplicemente annotare un documento. Ti sei mai chiesto qual è il modo più semplice per inserire un timbro PDF senza combattere con grafica a basso livello? In questo tutorial percorreremo una soluzione completa, pronta all'uso, che non solo mostra **Come aggiungere un timbro** ma spiega anche *perché* ogni riga è importante.
@@ -211,8 +207,3 @@ Ora sai **come aggiungere un timbro** a un PDF usando Aspose.Pdf, come **posizio
 Pronto per il passo successivo? Prova a timbrare ogni pagina in un ciclo, sperimenta con diversi font, o combina timbri immagine e testo per creare un sigillo dall'aspetto professionale. Il cielo è il limite, e con Aspose.Pdf hai un motore affidabile sotto il cofano.
 
 Se hai incontrato problemi, lascia un commento o consulta la documentazione di Aspose.Pdf per opzioni di personalizzazione più approfondite. Buona timbratura!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

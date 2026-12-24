@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية طباعة صفحات محددة من ملف PDF باستخدام Aspose.PDF لـ .NET في C#
 
 ## مقدمة
@@ -179,12 +172,3 @@ namespace PdfPrintingExample
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
 
 استكشف هذه الموارد لتعميق فهمك وتعزيز قدرات طباعة PDF باستخدام Aspose.PDF لـ .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

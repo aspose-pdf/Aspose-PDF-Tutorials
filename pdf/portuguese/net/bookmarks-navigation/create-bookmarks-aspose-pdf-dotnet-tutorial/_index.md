@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar marcadores em PDFs usando Aspose.PDF para .NET: um guia passo a passo
 
 ## Introdução
@@ -180,11 +173,3 @@ Para leitura adicional e recursos:
 - **Opções de compra:** [Comprar licença Aspose](https://purchase.aspose.com/buy)
 - **Teste gratuito e licença temporária:** [Experimente o Aspose PDF para .NET](https://releases.aspose.com/pdf/net/), [Informações sobre licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** [Suporte à Comunidade Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

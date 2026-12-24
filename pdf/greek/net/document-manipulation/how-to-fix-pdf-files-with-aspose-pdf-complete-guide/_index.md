@@ -31,10 +31,6 @@ title: Πώς να διορθώσετε αρχεία PDF με το Aspose.Pdf �
 url: /el/net/document-manipulation/how-to-fix-pdf-files-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διορθώσετε αρχεία PDF με το Aspose.Pdf – Πλήρης Οδηγός
 
 Το να διορθώσετε αρχεία PDF που αρνούνται να ανοίξουν μπορεί να είναι πραγματική πηγή άγχους, ειδικά όταν το έγγραφο είναι κρίσιμο για την επιχείρηση. Ευτυχώς, με το Aspose.Pdf για .NET μπορείτε να ανοίξετε κατεστραμμένα PDF, να τα επισκευάσετε και να αποκτήσετε ένα καθαρό αντίγραφο χωρίς καμία δυσκολία. Σε αυτό το tutorial θα σας δείξουμε **πώς να διορθώσετε PDF** βήμα προς βήμα, από τη φόρτωση του κατεστραμμένου αρχείου μέχρι την αποθήκευση μιας επισκευασμένης έκδοσης που θα αποδεχτεί οποιοσδήποτε αναγνώστης PDF.
@@ -204,8 +200,6 @@ IsPdfValid(outputPath);
 
 Παρακάτω είναι το πλήρες πρόγραμμα που ενσωματώνει όλες τις βέλτιστες πρακτικές που συζητήσαμε. Αντιγράψτε‑και‑επικολλήστε το σε ένα νέο έργο κονσόλας και τρέξτε το – θα δείτε έξοδο στην κονσόλα που υποδεικνύει επιτυχία ή αποτυχία.
 
-
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -213,8 +207,3 @@ IsPdfValid(outputPath);
 - [Πώς να Επισκευάσετε Αρχεία PDF – Πλήρης Οδηγός C# με Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
 - [Πώς να Συγχωνεύσετε Αρχεία PDF Χρησιμοποιώντας το Aspose.PDF για .NET&#58; Συνεκτική Ροή και Διατήρηση Λογικής Δομής](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
 - [Πώς να Προσθέσετε Αρχεία PDF Χρησιμοποιώντας το Aspose.PDF για .NET&#58; Ένας Πλήρης Οδηγός](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

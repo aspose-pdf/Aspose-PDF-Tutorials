@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แบ่งหน้า PDF ออกเป็นไฟล์แต่ละไฟล์ด้วย Aspose.PDF .NET
 
 ## การแนะนำ
@@ -199,12 +192,3 @@ inputStream.Close();
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 คู่มือนี้มุ่งหวังที่จะมอบความรู้ในการจัดการ PDF อย่างมีประสิทธิภาพให้กับคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

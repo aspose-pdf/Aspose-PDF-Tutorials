@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lista alla bilagor i PDF-dokument
-
 
 ## Introduktion till att lista alla bilagor i PDF-dokument
 
@@ -102,11 +95,3 @@ Aspose.PDF för Java kan hantera PDF-filer i olika storlekar, men prestandan kan
 ### Var kan jag hitta fler resurser och dokumentation för Aspose.PDF för Java?
 
 Du hittar omfattande dokumentation och resurser för Aspose.PDF för Java på [här](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz wymiary strony PDF
 
 ## Wstęp
@@ -104,7 +98,6 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 Teraz wymiary strony zostaną zaktualizowane na podstawie nowej orientacji. To jak obracanie zdjęcia w telefonie – nagle szerokość staje się wysokością i odwrotnie.
 
-
 ## Wniosek
 
 Gratulacje! Udało Ci się nauczyć, jak pobierać i modyfikować wymiary strony PDF za pomocą Aspose.PDF dla .NET. Teraz powinieneś być w stanie załadować plik PDF, sprawdzić wymiary strony, a nawet obrócić stronę, jeśli to konieczne.
@@ -127,11 +120,3 @@ Wymiary strony zmieniają tylko rozmiar płótna, nie zawartość. Jednak zmiana
 
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.PDF dla .NET?
 Możesz odwiedzić [dokumentacja tutaj](https://reference.aspose.com/pdf/net/) aby uzyskać bardziej szczegółowe informacje i zaawansowane przypadki użycia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

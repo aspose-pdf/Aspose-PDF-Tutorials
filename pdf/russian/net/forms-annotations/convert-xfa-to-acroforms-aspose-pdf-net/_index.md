@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Преобразование форм XFA в AcroForms с помощью Aspose.PDF для .NET: полное руководство
 
 ## Введение
@@ -158,12 +151,3 @@ A: Да, Aspose.PDF поддерживает различные типы пол�
 - **Поддерживать:** [Форум сообщества Aspose](https://forum.aspose.com/c/pdf/10)
 
 Начните свой путь к освоению работы с PDF-файлами с помощью Aspose.PDF для .NET и измените способ обработки преобразований форм в своих проектах!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,14 +6,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programowanie z obrazami
-
 
 Samouczki „Programowanie z obrazami” Aspose.PDF for .NET przeprowadzą Cię przez kroki manipulowania obrazami i zarządzania nimi w dokumentach PDF. Dowiedz się, jak wstawiać, wyodrębniać, zmieniać rozmiar i edytować obrazy, aby tworzyć wizualnie bogate dokumenty PDF. Te samouczki krok po kroku zawierają przejrzyste przykłady kodu i szczegółowe wyjaśnienia, które pomogą Ci opanować funkcje związane z obrazami Aspose.PDF for .NET. Popraw swoje umiejętności programowania PDF dzięki tym praktycznym samouczkom i wzbogacaj swoje dokumenty o atrakcyjne i pouczające obrazy.
 
@@ -51,11 +44,3 @@ Samouczki „Programowanie z obrazami” Aspose.PDF for .NET przeprowadzą Cię 
 | [Przechowuj obraz w kolekcji XImage](./store-image-in-ximage-collection/) | Dowiedz się, jak przechowywać obrazy w kolekcji XImage przy użyciu Aspose.PDF dla platformy .NET, korzystając z tego kompletnego przewodnika krok po kroku. |  
 | [Utwórz pustą stronę PDF – Kompletny przewodnik po dodawaniu, przycinaniu i zmianie rozmiaru obrazów](./create-blank-pdf-page-full-guide-to-adding-cropping-resizing/) | Dowiedz się, jak utworzyć pustą stronę PDF i dodawać, przycinać oraz zmieniać rozmiar obrazów przy użyciu Aspose.PDF dla .NET. |
 | [Przycinanie obrazu w PDF za pomocą Aspose.PDF – Kompletny przewodnik](./crop-image-in-pdf-with-aspose-pdf-complete-guide/) | Dowiedz się, jak przyciąć obraz w pliku PDF przy użyciu Aspose.PDF dla .NET w tym szczegółowym przewodniku krok po kroku. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

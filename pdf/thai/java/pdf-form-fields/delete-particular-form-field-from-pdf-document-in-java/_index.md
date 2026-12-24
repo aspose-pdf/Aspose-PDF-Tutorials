@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบฟิลด์ฟอร์มเฉพาะจากเอกสาร PDF ใน Java
-
 
 ## การแนะนำการลบฟิลด์ฟอร์มเฉพาะจากเอกสาร PDF ใน Java โดยใช้ Aspose.PDF สำหรับ Java
 
@@ -94,11 +87,3 @@ pdfDocument.save("output.pdf");
 ### ฉันสามารถหาทรัพยากรและเอกสารเพิ่มเติมสำหรับ Aspose.PDF สำหรับ Java ได้ที่ไหน
 
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมและแหล่งข้อมูลเพิ่มเติมสำหรับ Aspose.PDF สำหรับ Java ได้ที่เว็บไซต์: [เอกสารอ้างอิง Aspose.PDF สำหรับ Java API](https://reference-aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

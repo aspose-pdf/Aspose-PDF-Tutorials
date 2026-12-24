@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Yapı Elemanları Özellikleri
 
 ## giriiş
@@ -172,11 +166,3 @@ Evet! Sorularınızı şurada sorabilirsiniz: [Aspose destek forumu](https://for
 
 ### Aspose.PDF ile çalışma hakkında daha fazla bilgi nasıl edinebilirim?
 Şuna bir göz atın: [belgeleme](https://reference.aspose.com/pdf/net/) Ayrıntılı rehberlik ve ek özellikler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

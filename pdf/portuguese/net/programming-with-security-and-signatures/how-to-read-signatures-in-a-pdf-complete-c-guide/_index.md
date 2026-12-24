@@ -24,10 +24,6 @@ title: Como Ler Assinaturas em um PDF – Guia Completo em C#
 url: /pt/net/programming-with-security-and-signatures/how-to-read-signatures-in-a-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Ler Assinaturas em um PDF – Guia Completo em C#
 
 Já precisou **ler assinaturas** de um arquivo PDF, mas não sabia por onde começar? Você não está sozinho—desenvolvedores frequentemente se deparam com dificuldades ao tentar extrair informações de assinatura digital para validação ou auditoria. A boa notícia é que, com algumas linhas de C#, você pode recuperar todos os nomes de assinatura incorporados em um documento assinado, e verá exatamente como funciona em tempo real.
@@ -232,8 +228,3 @@ Cobremos **como ler assinaturas** de um PDF usando C#. Instalando o Aspose.PDF, 
 Pronto para o próximo passo? Tente extrair os bytes reais do certificado, incorporar o nome do assinante em uma UI ou alimentar o resultado da validação em um fluxo de trabalho automatizado. O mesmo padrão escala—basta substituir a saída do console pelo destino que sua aplicação precisar.
 
 Feliz codificação, e que seus PDFs estejam sempre assinados com segurança!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

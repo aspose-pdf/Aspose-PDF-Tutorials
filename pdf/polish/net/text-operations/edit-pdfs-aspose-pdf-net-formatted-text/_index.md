@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak edytować pliki PDF za pomocą Aspose.PDF dla .NET: łatwe dodawanie sformatowanego tekstu
 
 ## Wstęp
@@ -179,11 +172,3 @@ A5: Tak, obsługuje tworzenie oprogramowania międzyplatformowego z wykorzystani
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/pdf/10)
 
 Wykorzystaj potencjał Aspose.PDF dla .NET i zmień sposób, w jaki obsługujesz pliki PDF w swoich projektach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

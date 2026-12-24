@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS-ből PDF-be
 
 ## Bevezetés
@@ -119,11 +113,3 @@ Támogatást találhatsz és kérdéseket tehetsz fel a következő címen: [Asp
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.PDF fájlhoz?
 Ideiglenes engedélyt kérhet a [vásárlási oldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

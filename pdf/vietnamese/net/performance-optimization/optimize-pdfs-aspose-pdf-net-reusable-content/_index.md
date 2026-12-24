@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa tài liệu PDF bằng cách sử dụng nội dung trang có thể tái sử dụng của Aspose.PDF .NET
 
 ## Giới thiệu
@@ -191,11 +184,3 @@ Sẵn sàng thử thách tiếp theo chưa? Hãy thử tối ưu hóa PDF ngay h
 - **Dùng thử miễn phí**: [Nhận bản dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

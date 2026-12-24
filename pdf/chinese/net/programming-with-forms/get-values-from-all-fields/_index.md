@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取 PDF 文档中所有字段的值
 
 ## 介绍
@@ -108,11 +102,3 @@ Aspose.PDF for .NET 是一个库，允许开发人员在 .NET 应用程序中创
 
 ### 如果我需要支持怎么办？
 如果您有任何疑问或需要帮助，可以访问 Aspose 支持论坛 [这里](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

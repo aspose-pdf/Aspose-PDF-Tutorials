@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Hyperlinks in PDFs Using Aspose.PDF for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -184,11 +177,3 @@ A: While powerful, be mindful of licensing costs for commercial applications and
 - **Support Forum**: [Aspose PDF Support](https://forum.aspose.com/c/pdf/10)
 
 Explore these resources to deepen your understanding and harness the full potential of Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

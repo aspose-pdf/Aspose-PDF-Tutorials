@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # पीडीएफ हेरफेर आसान बना दिया: Aspose.PDF .NET गाइड
 
 डिजिटल युग में, अकादमिक प्रकाशन से लेकर कानूनी दस्तावेज़ीकरण तक, विभिन्न उद्योगों में PDF फ़ाइलों को संभालना आवश्यक है। .NET के लिए Aspose.PDF के साथ, आप आसानी से अपने दस्तावेज़ों की डिस्प्ले सेटिंग लोड, सेव और एडजस्ट कर सकते हैं। यह ट्यूटोरियल आपको .NET के लिए Aspose.PDF का उपयोग करके PDF लोड करने और सेव करने, पेज आयाम निकालने और पेज ज़ूम कॉन्फ़िगर करने में मार्गदर्शन करेगा।
@@ -163,12 +156,3 @@ Aspose.PDF के साथ काम करते समय, इन प्र�
 - **सहयता मंच**: [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF के साथ अपनी यात्रा शुरू करें और अपने अनुप्रयोगों में PDF को संभालने के तरीके को बदलें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

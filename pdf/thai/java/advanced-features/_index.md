@@ -49,10 +49,6 @@ url: /th/java/advanced-features/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF layers java – คุณลักษณะขั้นสูงของ Aspose.PDF
 
 หากคุณกำลังมองหา **การสร้าง PDF layers ใน Java** คุณมาถูกที่แล้ว ศูนย์รวมนี้รวบรวมบทแนะนำ Aspose.PDF for Java ที่ครอบคลุมที่สุด ซึ่งพาคุณผ่านเทคนิค PDF ขั้นสูง—from optional content groups (layers) ไปจนถึงการตรวจสอบความสามารถในการเข้าถึง PDF/UA, portfolios, และอื่น ๆ ไม่ว่าคุณจะสร้างเอกสารแบบโต้ตอบ, PDF ที่เข้าถึงได้, หรือแพคเกจ rich‑media คู่มือเหล่านี้ให้โค้ด Java ที่พร้อมรันและคำอธิบายทีละขั้นตอน Aspose.PDF รองรับ **รูปแบบไฟล์เข้าและออกกว่า 50+** ทำให้คุณทำงานกับเอกสารเกือบทุกประเภทโดยยังคงแอปพลิเคชันของคุณเบาอยู่
@@ -157,10 +153,3 @@ PDF layers ช่วยฝังหลายเวอร์ชันของเ
 - [แปลง PDF เป็น HTML และเรนเดอร์ Layers ด้วย Aspose.PDF Java](/pdf/java/advanced-features/aspose-pdf-java-layer-rendering-guide/)
 - [Aspose PDF Java Tutorial: วิธีควบคุม PDF Open Actions – คู่มือขั้นสูง](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [วิธีตรวจสอบการเข้าถึง PDF ด้วย Aspose.PDF Java สำหรับการปฏิบัติตาม PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

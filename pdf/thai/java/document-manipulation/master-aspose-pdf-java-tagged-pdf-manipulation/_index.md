@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการ PDF ที่มีแท็กใน Java ด้วย Aspose.PDF
 
 ## การแนะนำ
@@ -191,11 +186,3 @@ document.save(dataDir + "/ModifiedTaggedPDF.pdf");
 - [ดาวน์โหลดเวอร์ชั่นล่าสุด](https://releases.aspose.com/pdf/java/)
 - [ซื้อการสมัครสมาชิก](https://purchase.aspose.com/buy)
 - [ข้อมูลทดลองใช้ฟรี](https://releases.aspose.com/pdf/java/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

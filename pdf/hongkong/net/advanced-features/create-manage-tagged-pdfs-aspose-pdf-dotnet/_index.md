@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 建立和管理帶有標籤的 PDF
 
 ## 介紹
@@ -189,11 +182,3 @@ document.Save(outputDirectory + "/TaggedPDFContent.pdf");
 - **臨時執照：** [在此請求](https://purchase.aspose.com/temporary-license/)
 
 立即嘗試實施這些解決方案來增強您的文件管理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: PDF 파일 복구 방법 – Aspose.Pdf와 함께하는 완전한 C# 가�
 url: /ko/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일 복구 방법 – Complete C# Guide with Aspose.Pdf
 
 PDF 파일이 열리지 않거나 주석 오류를 발생시킬 때 **how to repair pdf** 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다—개발자들은 문서 파이프라인을 자동화하면서 깨진 PDF를 자주 마주합니다. 이번 튜토리얼에서는 PDF를 복구하고 디지털 서명을 추출하며, 문서를 PDF/X‑4 로 변환하고, 모든 서명을 나열한 뒤 **save processed pdf** 파일을 생산 환경에 바로 사용할 수 있도록 하는 실용적인 솔루션을 단계별로 살펴보겠습니다.
@@ -242,8 +238,3 @@ A: Load the source into a `MemoryStream`, perform all operations on the stream, 
 PDF 조작, 라이선스, 엣지 케이스 처리 등에 대해 더 궁금한 점이 있으면 아래 댓글을 남기거나 Aspose 포럼에 새 이슈를 열어 주세요. Happy coding, and may your PDFs always stay healthy! 
 
 ![how to repair pdf example](/images/repair-pdf.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Jak přidat razítko do PDF pomocí Aspose.Pdf – krok za krokem
 url: /cs/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat razítko do PDF pomocí Aspose.Pdf – krok za krokem průvodce
 
 **Jak přidat razítko** do PDF je běžná potřeba, když chcete dokument označit, certifikovat nebo jen poznamenat. Přemýšleli jste někdy, jaký je nejjednodušší způsob, jak umístit razítko PDF bez boje s nízkoúrovňovou grafikou? V tomto tutoriálu projdeme kompletní, připravené řešení, které nejen ukazuje **Jak přidat razítko**, ale také vysvětluje *proč* je každý řádek důležitý.
@@ -209,8 +205,3 @@ Nyní víte, **how to add stamp** do PDF pomocí Aspose.Pdf, jak **place stamp P
 Připraveni na další krok? Zkuste razítkovat každou stránku ve smyčce, experimentujte s různými fonty nebo kombinujte obrázek a textové razítko pro vytvoření profesionální pečeti. Možnosti jsou neomezené a s Aspose.Pdf máte spolehlivý motor pod kapotou.
 
 Pokud narazíte na problémy, zanechte komentář nebo si prohlédněte dokumentaci Aspose.Pdf pro podrobnější možnosti přizpůsobení. Šťastné razítkování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

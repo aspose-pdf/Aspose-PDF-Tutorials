@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PDF 轉換為 DOC 或 DOCX 格式
-
 
 ## 1. 簡介
 
@@ -87,11 +80,3 @@ Aspose.PDF for Java 是一個商業庫，但它提供了免費試用版供評估
 ### 在哪裡可以找到 Aspose.PDF for Java 的文件？
 
 您可以在以下位置找到 Aspose.PDF for Java 的文檔 [這裡](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

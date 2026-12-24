@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแยกข้อความจากหน้าเฉพาะใน PDF โดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -190,11 +183,3 @@ File.WriteAllText(outputDir + "/output_out.txt", text);
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: Как установить ICC в Aspose PDF – Полное руко
 url: /ru/net/pdfa-compliance/how-to-set-icc-in-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как установить icc в Aspose PDF – Полное руководство C#
 
 Когда‑то задумывались **как установить icc** при конвертации PDF‑файлов с помощью Aspose PDF? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужен файл PDF/X‑1A, соответствующий требованиям печати, а отсутствие ICC‑профиля обычно является причиной.
@@ -254,8 +250,3 @@ Aspose допускает только один output intent в файле PDF/
 - [Как настроить лицензию Aspose.PDF через Embedded Resource в .NET](/pdf/english/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
 - [Как отслеживать прогресс конвертации PDF с Aspose.PDF для .NET: пошаговое руководство](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
 - [Как установить XMP‑метаданные в PDF с помощью Aspose.PDF](/pdf/english/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

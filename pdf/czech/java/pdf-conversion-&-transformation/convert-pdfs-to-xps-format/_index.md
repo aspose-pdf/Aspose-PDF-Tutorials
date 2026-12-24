@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod PDF do formátu XPS
-
 
 ## Úvod do převodu PDF do formátu XPS
 
@@ -112,11 +105,3 @@ Ano, výstup převodu XPS si můžete přizpůsobit a ovládat tak aspekty, jako
 ### Existují nějaká omezení pro převod PDF do XPS?
 
 Omezení se mohou lišit v závislosti na vaší licenci a složitosti dokumentu PDF. Konkrétní informace o omezeních naleznete v dokumentaci a licenčních podmínkách.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

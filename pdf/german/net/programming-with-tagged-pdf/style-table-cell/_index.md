@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stiltabellenzelle
 
 ## Einführung
@@ -190,11 +184,3 @@ Absolut! Sie können verschiedene Schriftarten angeben, indem Sie `TextState` Ob
 
 ### Wie lade ich Aspose.PDF für .NET herunter?  
 Sie können es herunterladen von der [Veröffentlichungsseite](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

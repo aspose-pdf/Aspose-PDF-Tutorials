@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Redimensionar páginas PDF usando Aspose.PDF Java: um guia do desenvolvedor para gerenciamento automatizado de layout
 
 ## Introdução
@@ -196,11 +191,3 @@ A2: Você pode escolher redimensionar todas as páginas ou páginas específicas
 
 **T3: Como lidar com exceções durante o processamento de PDF?**
 A3: Use blocos try-catch em seu código para lidar com possíveis erros e fornecer mensagens informativas para solução de problemas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

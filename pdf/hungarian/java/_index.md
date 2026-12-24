@@ -40,12 +40,6 @@ url: /hu/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Java létrehozása – Megjegyzések hozzáadása az Aspose.PDF segítségével
 
 Ha **meg szeretnél jegyzeteket hozzáadni PDF** fájlokhoz programozottan, jó helyen jársz. Ebben az útmutatóban bemutatjuk, miért a Aspose.PDF for Java a legjobb választás a PDF-manipulációhoz, gyorsan elindítunk, és a mélyreható oktatóanyagokra mutatunk, amelyek mindent lefednek a PDF-ek létrehozásától a digitális aláírások alkalmazásáig.
@@ -222,17 +216,8 @@ Tanulj meg rétegeket, portfóliókat, hozzáférhetőségi funkciókat és fejl
 ### [Performance Optimization](./performance-optimization/)
 Lépésről‑lépésre útmutatók memóriahasználat optimalizálásához, feldolgozási sebesség javításához és nagy PDF‑fájlok kezeléséhez az Aspose.PDF for Java‑val.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [How to Add Free Text Annotations to PDFs Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/java/forms-annotations/aspose-pdf-java-free-text-annotations/)
 - [How to Add Link and Free Text Annotations in PDFs Using Aspose.PDF for Java](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
 - [PDF Document Manipulation Tutorials for Aspose.PDF Java](/pdf/java/document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

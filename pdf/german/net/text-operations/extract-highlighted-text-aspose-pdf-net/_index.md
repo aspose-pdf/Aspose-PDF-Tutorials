@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So extrahieren Sie hervorgehobenen Text aus PDFs mit Aspose.PDF für .NET
 
 ## Einführung
@@ -203,11 +196,3 @@ A: Verwenden Sie NuGet, um das Paket zu installieren, und fügen Sie dann die er
 - **Unterstützung**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Beginnen Sie noch heute mit der Implementierung dieser Funktionen und nutzen Sie die volle Leistung der PDF-Bearbeitung mit Aspose.PDF für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

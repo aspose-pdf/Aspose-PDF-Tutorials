@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como recuperar propriedades de páginas PDF usando Aspose.PDF para .NET (guia passo a passo)
 
 ## Introdução
@@ -207,12 +200,3 @@ Pronto para implementar o que aprendeu? Mergulhe mais fundo explorando o [Docume
 - **Fórum de Suporte**: [Faça perguntas no fórum](https://forum.aspose.com/c/pdf/10)
 
 Com essas ferramentas e conhecimento, você estará bem equipado para gerenciar propriedades de páginas PDF com eficiência usando o Aspose.PDF para .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XFAFields'ı Doldur
 
 ## giriiş
@@ -131,11 +125,3 @@ Kodunuzdaki birden fazla PDF arasında kolayca geçiş yapabilir ve her belgedek
 
 ### Alan değerlerini dinamik olarak özelleştirebilir miyim?
 Evet, kullanıcı girdisine, veritabanı kayıtlarına veya diğer dinamik kaynaklara göre alan değerlerini programatik olarak ayarlayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

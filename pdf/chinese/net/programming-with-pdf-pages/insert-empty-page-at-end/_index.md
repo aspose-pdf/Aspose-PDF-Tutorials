@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在末尾插入空白页
 
 ## 介绍
@@ -133,11 +127,3 @@ Aspose.PDF 提供免费试用，但长期使用需要许可证。您可以查看
 
 ### 我可以在哪里获得 Aspose.PDF 的支持？
 您可以在 Aspose 支持论坛上提问 [这里](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

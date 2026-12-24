@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中添加表格
 
 ## 介绍
@@ -144,11 +138,3 @@ doc.Save(dataDir);
 
 ### 我可以将表格添加到 PDF 中的特定页面吗？
 绝对！而不是 `Pages[1]`，您可以指定要插入表格的任意页码。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

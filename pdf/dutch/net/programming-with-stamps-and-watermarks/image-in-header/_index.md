@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding in koptekst
 
 ## Invoering
@@ -153,11 +147,3 @@ Absoluut! De `ImageStamp` klasse ondersteunt verschillende formaten zoals JPG, P
 
 ### Hoe voeg ik tekst samen met de afbeelding in de header in?
 Je kunt de `TextStamp` klasse in combinatie met `ImageStamp` om zowel tekst als afbeeldingen in de header in te voegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

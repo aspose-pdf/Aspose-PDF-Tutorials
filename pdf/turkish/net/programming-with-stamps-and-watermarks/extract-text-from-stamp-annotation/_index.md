@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Damga Açıklamasından Metin Çıkar
 
 ## giriiş
@@ -128,11 +122,3 @@ Aspose.PDF for .NET, metin düzenleme, form alanı işleme, belge dönüştürme
 
 ### Aspose.PDF for .NET ücretsiz mi?  
 Aspose.PDF for .NET ücretsiz deneme sunar, ancak tüm özelliklere erişmek için bir lisans satın almanız gerekir. Ayrıca bir lisans için başvuruda bulunabilirsiniz. [geçici lisans](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Hyperlink dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -179,11 +172,3 @@ A: Meski hebat, perhatikan biaya lisensi untuk aplikasi komersial dan pastikan k
 - **Forum Dukungan**: [Dukungan Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan memanfaatkan potensi penuh Aspose.PDF untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من ختم التوضيح في PDF باستخدام Java
-
 
 ## مقدمة لاستخراج النص من شرح الختم في PDF باستخدام Java
 
@@ -115,11 +108,3 @@ for (StampAnnotation stampAnnotation : pdfDocument.getPages().get_Item(1).getAnn
 ### كيف يمكنني الوصول إلى الموارد والوثائق الإضافية لـ Aspose.PDF لـ Java؟
 
 للحصول على وثائق شاملة وموارد إضافية، قم بزيارة ملف Aspose.PDF الخاص بوثائق Java على [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

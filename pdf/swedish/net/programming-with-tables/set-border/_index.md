@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange kantlinje i PDF till tabell
 
 ## Introduktion
@@ -184,11 +178,3 @@ Ja! Du kan skapa och lägga till så många tabeller som du behöver på samma s
 
 ### Finns det något sätt att tillämpa stilar på tabellcellerna?  
 Visst! Du kan ställa in olika egenskaper som bakgrundsfärg, textstil och justering på `Cell` objekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

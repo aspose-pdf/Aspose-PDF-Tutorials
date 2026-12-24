@@ -29,10 +29,6 @@ title: كيفية تحرير ملف PDF معلم باستخدام Aspose.Pdf –
 url: /ar/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل PDF الموسوم باستخدام Aspose.Pdf – دليل شامل
 
 هل تساءلت يومًا **كيف يمكن تعديل ملفات PDF الموسومة** دون كسر الهيكل؟ ربما تحتاج إلى إدراج ملاحظة مخفية، تعديل وسوم إمكانية الوصول، أو ببساطة إعادة تموضع قطعة من النص للامتثال. مهما كان السبب، فأنت في المكان الصحيح. في هذا الدرس سنستعرض مثالًا عمليًا باستخدام **Aspose.Pdf**، نُظهر لك أساسيات *تحرير PDF الموسوم* مع الحفاظ على تدفق المستند المنطقي.
@@ -216,8 +212,3 @@ class TaggedPdfEditor
 - [كيفية إنشاء PDFs موسومة مع صور في .NET باستخدام Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
 - [كيفية إنشاء PDFs موسومة باستخدام Aspose.PDF for .NET: دليل متقدم](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [كيفية إنشاء PDFs موسومة باستخدام Aspose.PDF for .NET: تحسين إمكانية الوصول](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

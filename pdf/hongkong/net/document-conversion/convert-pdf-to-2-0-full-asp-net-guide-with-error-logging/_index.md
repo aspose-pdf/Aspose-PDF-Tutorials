@@ -53,10 +53,6 @@ title: 將 PDF 轉換為 2.0 – 完整 ASP.NET 指南與錯誤紀錄
 url: /zh-hant/net/document-conversion/convert-pdf-to-2-0-full-asp-net-guide-with-error-logging/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PDF 轉換為 2.0 – 完整 ASP.NET 教學
 
 有沒有想過 **如何將 PDF** 檔案轉換為最新的 PDF 2.0 標準而不失真？如果你在 ASP.NET 應用程式中處理大量文件，答案就在這裡。在本指南中，我們將示範如何將 PDF 轉換為 2.0，然後升級為 PDF/A‑4 相容性，將任何轉換過程中的問題記錄到 XML 日誌，最後 **將 PDF 文件** 儲存到磁碟——全部使用 Aspose.Pdf。
@@ -253,8 +249,3 @@ A: 將 `PdfProcessor` 注入為服務，在 Action 中呼叫 `ConvertAndSave()`�
 - [How to Convert PDF to XML Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step-by-Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
 - [How to Convert PDF to TIFF Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

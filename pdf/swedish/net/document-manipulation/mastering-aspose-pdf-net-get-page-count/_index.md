@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man räknar sidor i en PDF med Aspose.PDF för .NET
 
 ## Introduktion
@@ -179,11 +172,3 @@ I den här handledningen har du lärt dig hur du räknar sidor i ett PDF-dokumen
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Med den här omfattande guiden är du nu väl rustad för att enkelt hantera sidräkning i PDF-format med Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

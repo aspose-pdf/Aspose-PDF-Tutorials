@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extraer imágenes de secuencias PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -180,11 +173,3 @@ R: Sí, puedes manipular imágenes utilizando bibliotecas .NET como System.Drawi
 - **Foro de soporte:** [Soporte para PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Explora estos recursos para obtener información más detallada y asistencia. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,11 +68,6 @@ url: /pt/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Controlar o Comportamento de Abertura de PDF com Aspose PDF Java – Guia Avançado
 
 Controlar como um PDF se comporta ao ser aberto—conhecido como **PDF open behavior**—pode melhorar drasticamente a experiência do usuário final. Neste **aspose pdf java tutorial** você aprenderá a carregar um PDF, remover sua ação de abertura padrão e salvar o resultado usando **Aspose.PDF for Java**. Seja construindo um visualizador personalizado, um pipeline de relatórios automatizado ou uma plataforma de e‑learning, dominar o comportamento de abertura de PDF lhe dá controle preciso sobre a apresentação do documento.
@@ -238,17 +233,8 @@ A: Apache PDFBox e iText podem manipular ações de abertura, mas podem exigir m
 **Testado com:** Aspose.PDF for Java 25.3  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Tutorial Aspose.PDF Java: Abrir, Carregar PDFs e Acessar Metadados XMP de Forma Eficaz](/pdf/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/)
 - [Criar um Sumário (TOC) em PDFs Usando Aspose.PDF for Java: Guia do Desenvolvedor](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Como Criptografar PDFs Usando AES-256 com Aspose.PDF for Java: Guia Passo a Passo](/pdf/java/security-permissions/encrypt-pdf-aes-256-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

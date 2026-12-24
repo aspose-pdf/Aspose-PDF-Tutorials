@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # लिंक एनोटेशन जोड़ें
 
 ## परिचय
@@ -160,11 +154,3 @@ Aspose.PDF .NET अनुप्रयोगों में PDF दस्ता�
 
 ### यदि मुझे सहायता की आवश्यकता हो तो क्या करना चाहिए?
 यदि आपको कोई समस्या आती है, तो आप सहायता ले सकते हैं [सहयता मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

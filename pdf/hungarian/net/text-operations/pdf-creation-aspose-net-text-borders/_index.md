@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-ek létrehozása szövegkerettel az Aspose.PDF for .NET használatával: Átfogó útmutató
 
 A professzionális és testreszabott PDF dokumentumok létrehozása elengedhetetlen a szoftverfejlesztésben. Ez az oktatóanyag végigvezeti Önt a PDF dokumentum nulláról történő létrehozásán a következő segítségével: **Aspose.PDF .NET-hez**a PDF-oldalakhoz szegéllyel ellátott szöveg hozzáadására összpontosítva.
@@ -178,11 +171,3 @@ Készen állsz a mélyebb elmélyülésre? Próbáld meg megvalósítani a megol
 - **Ingyenes próbaverzió:** [Próbáld ki az Aspose.PDF-et](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély:** [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose Közösség](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

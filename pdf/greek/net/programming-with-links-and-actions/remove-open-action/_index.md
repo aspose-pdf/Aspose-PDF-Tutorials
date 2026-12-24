@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατάργηση ανοιχτής ενέργειας
 
 ## Εισαγωγή
@@ -132,11 +126,3 @@ Console.WriteLine("\nOpen action removed successfully.\nFile saved at " + dataDi
 
 ### Πού μπορώ να βρω υποστήριξη αν αντιμετωπίσω κάποιο πρόβλημα;
 Επισκεφθείτε το φόρουμ του Aspose για υποστήριξη σε θέματα που σχετίζονται με PDF [εδώ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

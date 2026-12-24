@@ -48,10 +48,6 @@ title: Jak vyhledávat PDF pomocí Aspose.Pdf – Kompletní C# průvodce
 url: /cs/net/text-operations/how-to-search-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vyhledávat v PDF pomocí Aspose.Pdf – Kompletní průvodce v C#
 
 Už jste se někdy zamýšleli **jak vyhledávat v PDF** souborech konkrétní výrazy, aniž byste načítali celý dokument do paměti? Nejste v tom sami. V mnoha reálných projektech – například při automatizovaném zpracování faktur nebo při auditech shody – potřebujete rychlý a spolehlivý způsob, jak najít text v PDF.  
@@ -268,8 +264,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak extrahovat text ze specifických oblastí v PDF pomocí Aspose.PDF pro .NET](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
 - [Jak extrahovat zvýrazněný text z PDF pomocí Aspose.PDF pro .NET](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
 - [Jak extrahovat metadata PDF pomocí Aspose.PDF pro .NET (C# tutoriál)](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

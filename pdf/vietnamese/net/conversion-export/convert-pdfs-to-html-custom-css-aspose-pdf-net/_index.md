@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi PDF sang HTML tương tác với CSS tùy chỉnh bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -207,11 +200,3 @@ Khi làm việc với các tệp PDF lớn, hãy cân nhắc những điều sau
 Hướng dẫn này hướng dẫn bạn các bước để chuyển đổi PDF thành HTML tương tác bằng Aspose.PDF .NET. Bạn đã học cách dọn dẹp các thư mục đích, khởi tạo và cấu hình cài đặt chuyển đổi tài liệu của mình và áp dụng các chiến lược CSS tùy chỉnh để có bản trình bày web hoàn chỉnh.
 
 Sẵn sàng để tiến xa hơn? Khám phá các tính năng bổ sung của Aspose.PDF và cân nhắc tích hợp các giải pháp này vào các hệ thống rộng hơn như nền tảng CMS hoặc các trang web thương mại điện tử.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

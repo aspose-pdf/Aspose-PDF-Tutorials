@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea y personaliza PDF con rectángulos
 
 Esta guía muestra cómo crear un documento PDF con Aspose.PDF para .NET, incorporando rectángulos de colores con diferentes índices Z para controlar su superposición. Siga las instrucciones paso a paso para añadir formas a su PDF y guardarlo, optimizando así la capacidad de generación de PDF de su aplicación.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/graphs/control-rectangle-z-order" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Instrucciones de instalación
 1. Asegúrese de tener configurado el entorno de desarrollo .NET (como Visual Studio).
@@ -36,11 +24,3 @@ Esta guía muestra cómo crear un documento PDF con Aspose.PDF para .NET, incorp
 ## Para obtener documentación detallada, visite:  
 - [Documentación de Aspose.PDF para .NET](https://docs.aspose.com/pdf/net/)  
 - [Referencia de API para Aspose.PDF para .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

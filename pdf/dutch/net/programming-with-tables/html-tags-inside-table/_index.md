@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-tags in tabel in PDF-bestand
 
 ## Invoering
@@ -159,11 +153,3 @@ Als de inhoud de cel overschrijdt, wordt de tabel automatisch aangepast. U kunt 
 
 ### Kan ik meer dan één tabel aan een PDF-document toevoegen?  
 Ja, u kunt meerdere tabellen aan een PDF-document toevoegen door de stappen voor het toevoegen van tabellen te herhalen, elke tabel op een nieuwe pagina of sectie van het PDF-document.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

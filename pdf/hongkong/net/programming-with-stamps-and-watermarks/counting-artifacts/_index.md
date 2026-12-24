@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF檔案中的文物計數
 
 ## 介紹
@@ -122,11 +116,3 @@ Aspose.PDF 是一款商業產品，但您可以免費試用試用版。
 
 ### 如何購買 Aspose.PDF 的授權？  
 您可以從他們的 [購買頁面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

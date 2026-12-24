@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF dokumentumok optimalizálása az Aspose.PDF .NET újrafelhasználható oldaltartalmának használatával
 
 ## Bevezetés
@@ -191,11 +184,3 @@ Készen állsz a következő kihívásra? Próbáld ki a PDF optimalizálását 
 - **Ingyenes próbaverzió**: [Ingyenes próbalicenc beszerzése](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

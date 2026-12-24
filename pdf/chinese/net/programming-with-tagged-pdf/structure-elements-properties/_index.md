@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 文件中的结构元素属性
 
 ## 介绍
@@ -172,11 +166,3 @@ Aspose.PDF for .NET 是一个库，允许开发人员以编程方式创建、操
 
 ### 我如何才能了解有关使用 Aspose.PDF 的更多信息？
 查看 [文档](https://reference.aspose.com/pdf/net/) 以获得深入指导和附加功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

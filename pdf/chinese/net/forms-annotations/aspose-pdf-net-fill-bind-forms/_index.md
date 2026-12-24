@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.PDF for .NET：如何高效地填写和绑定 PDF 表单
 
 ## 介绍
@@ -190,11 +183,3 @@ pdfForm.Save(dataDir + "/BoundForm_out.pdf");
 - **支持论坛**： [Aspose PDF 支持](https://forum.aspose.com/c/pdf/10)
 
 踏上 Aspose.PDF for .NET 之旅，改变您在应用程序中处理 PDF 的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

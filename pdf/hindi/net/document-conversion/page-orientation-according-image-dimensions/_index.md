@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि आयामों के अनुसार पृष्ठ अभिविन्यास
 
 ## परिचय
@@ -149,11 +143,3 @@ doc.Save(dataDir + "SetPageOrientation_out.pdf");
 
 ### मैं Aspose का उपयोग करके किस प्रकार की फ़ाइलों को PDF में परिवर्तित कर सकता हूँ?
 Aspose.PDF फ़ाइल स्वरूपों की एक विस्तृत श्रृंखला का समर्थन करता है, जिसमें चित्र, वर्ड दस्तावेज़, एक्सेल स्प्रेडशीट आदि शामिल हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tárgyak számlálása PDF fájlban
 
 ## Bevezetés
@@ -122,11 +116,3 @@ Megnézheted Aspose-t [dokumentáció](https://reference.aspose.com/pdf/net/) to
 
 ### Hogyan vásárolhatok licencet az Aspose.PDF fájlhoz?  
 Az Aspose.PDF licencét megvásárolhatja a következő helyről: [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

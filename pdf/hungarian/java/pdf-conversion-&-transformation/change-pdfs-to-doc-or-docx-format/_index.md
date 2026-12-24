@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF fájlok DOC vagy DOCX formátumba konvertálása
-
 
 ## 1. Bevezetés
 
@@ -87,11 +80,3 @@ Igen, az Aspose.PDF for Java különféle kimeneti formátumokat támogat, bele�
 ### Hol találom az Aspose.PDF for Java dokumentációját?
 
 Az Aspose.PDF for Java dokumentációját itt találja: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

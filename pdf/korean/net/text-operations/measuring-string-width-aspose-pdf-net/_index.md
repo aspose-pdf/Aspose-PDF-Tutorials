@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.PDF에서 문자열 너비를 측정하는 방법: 글꼴 및 TextState 사용 가이드
 
 ## 소개
@@ -199,11 +192,3 @@ A5: Aspose.PDF는 이전 버전과 최신 버전을 포함하여 다양한 .NET 
 - **지원하다**: [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10)
 
 지금 Aspose.PDF for .NET으로 여정을 시작하고 PDF에서 텍스트를 처리하는 방식을 혁신해보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

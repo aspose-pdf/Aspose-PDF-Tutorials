@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 북마크 업데이트
 
 ## 소개
@@ -127,11 +121,3 @@ Console.WriteLine("\nBookmarks updated successfully.\nFile saved at " + dataDir)
 
 ### Aspose.PDF for .NET을 사용하려면 라이선스가 필요합니까?  
 네, 프로덕션 용도로는 라이선스가 필요합니다. 하지만 [임시 면허](https://purchase.aspose.com/temporary-license/) 개발 목적으로 또는 사용 [무료 체험](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

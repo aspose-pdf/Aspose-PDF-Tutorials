@@ -46,11 +46,6 @@ url: /ar/java/digital-signatures/custom-pdf-digital-signatures-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية توقيع ملفات PDF باستخدام توقيعات رقمية مخصصة باستخدام Aspose.PDF for Java
 
 ## المقدمة
@@ -185,16 +180,8 @@ pdfDoc.save("signed_output.pdf");
 **تم الاختبار مع:** Aspose.PDF for Java 25.3  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء وتوقيع ملفات PDF باستخدام Aspose.PDF for Java: دليل كامل للتوقيعات الرقمية في جافا](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [إتقان التوقيعات الرقمية في ملفات PDF باستخدام Aspose.PDF for Java: دليل شامل](/pdf/java/digital-signatures/master-digital-signatures-pdf-java-guide/)
 - [دروس التوقيعات الرقمية لملفات PDF لـ Aspose.PDF Java](/pdf/java/digital-signatures/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xác thực PDF/A bằng Aspose.PDF cho .NET trong C#
 
 ## Giới thiệu
@@ -165,11 +158,3 @@ Sẵn sàng để nâng cao kỹ năng của bạn hơn nữa? Hãy tham gia [T�
 - **Dùng thử miễn phí:** [Hãy thử Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời:** [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

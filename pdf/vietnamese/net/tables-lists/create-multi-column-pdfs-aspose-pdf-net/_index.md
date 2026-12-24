@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo tài liệu PDF nhiều cột bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -187,11 +180,3 @@ Tạo PDF nhiều cột bằng Aspose.PDF cho .NET rất đơn giản khi bạn 
 - [Nhận bản dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

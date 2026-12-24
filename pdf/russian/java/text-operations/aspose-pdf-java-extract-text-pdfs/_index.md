@@ -6,17 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Извлечение текста из PDF-файлов с помощью Aspose.PDF Java: полное руководство разработчика
 
 ## Введение
 
 Вам надоело вручную извлекать текст из PDF-файлов? Автоматизация этого процесса может сэкономить время и уменьшить количество ошибок, особенно с большими документами. С **Aspose.PDF для Java**, вы можете легко и оптимизированно извлекать текст из определенных страниц или всего документа.
-
 
 В этом руководстве мы рассмотрим, как использовать Aspose.PDF для Java для эффективного извлечения текста из файлов PDF. К концу этого руководства вы будете знать:
 - Как настроить среду с помощью Aspose.PDF для Java.
@@ -200,11 +194,3 @@ text_stream.close();
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/pdf/java/)
 
 Не стесняйтесь изучать эти ресурсы дальше, развивая свои навыки работы с PDF с помощью Aspose.PDF для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 塗りつぶされた長方形を作成する
 
 ## 導入
@@ -179,11 +173,3 @@ Aspose.PDFは購入ページから購入できます。 [ここ](https://purchas
 
 ### Aspose.PDF ではどのような種類の図形を作成できますか?
 Aspose.PDF ライブラリを使用すると、長方形、円、線など、さまざまな図形を作成できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

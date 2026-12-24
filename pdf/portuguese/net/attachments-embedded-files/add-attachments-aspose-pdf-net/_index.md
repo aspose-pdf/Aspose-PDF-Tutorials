@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar anexos a PDFs usando Aspose.PDF .NET: um guia completo para desenvolvedores
 
 ## Introdução
@@ -160,12 +153,3 @@ R: Transmita dados em vez de carregar arquivos inteiros na memória ao lidar com
 - **Fórum de Suporte e Comunidade**: [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Esperamos que este guia tenha sido útil. Mergulhe no Aspose.PDF .NET, aprimore seus recursos de processamento de PDF e simplifique seus fluxos de trabalho com documentos hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

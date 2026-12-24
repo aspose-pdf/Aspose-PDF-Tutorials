@@ -6,12 +6,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用表格进行编程
 
 表格编程教程将指导您了解在 Aspose.PDF 中使用表格的基本概念和技巧。这些教程将帮助您了解如何创建和自定义表格、添加单元格、设置样式以及格式化数据。您还将学习如何合并和拆分单元格、添加列标题和行标题以及对表格数据进行计算。清晰的代码示例和分步讲解将帮助您快速掌握 Aspose.PDF for .NET 中的表格操作。
@@ -42,11 +36,3 @@
 | [PDF文档中的圆角表格](./rounded-corner-table/) 通过本分步指南了解如何使用 Aspose.PDF for .NET 在 PDF 文档中创建漂亮的圆角表格。|  
 | [将 PDF 中的边框设置为表格](./set-border/) 学习如何使用 Aspose.PDF for .NET 在 PDF 表格中设置边框，并遵循我们的分步指南。轻松提升文档外观。|  
 | [表格行内容的文本对齐](./text-alignment-for-table-row-content/) 了解如何使用 Aspose.PDF for .NET 对齐表格行中的文本。循序渐进的指南，结合代码示例，帮助您创建专业的 PDF 文档。|  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแทนที่รูปภาพในเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -148,12 +141,3 @@ A5: ปัญหาทั่วไป ได้แก่ เส้นทาง�
 - **สนับสนุน**- [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/pdf/10)
 
 ด้วยคู่มือนี้ คุณจะพร้อมรับมือกับการแทนที่รูปภาพใน PDF ได้อย่างมืออาชีพแล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

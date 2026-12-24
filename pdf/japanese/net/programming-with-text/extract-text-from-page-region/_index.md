@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルのページ領域からテキストを抽出する
 
 ## 導入
@@ -131,11 +125,3 @@ PDFドキュメント内の特定の領域からテキストを抽出するこ�
 
 ### 暗号化された PDF からテキストを抽出するにはどうすればよいですか?
 まず正しいパスワードを入力して PDF を復号化し、その後テキストの抽出を続行する必要があります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

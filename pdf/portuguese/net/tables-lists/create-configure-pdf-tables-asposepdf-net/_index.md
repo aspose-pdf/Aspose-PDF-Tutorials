@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar e configurar tabelas PDF usando Aspose.PDF para .NET
 
 ## Introdução
@@ -146,11 +139,3 @@ Pronto para levar suas habilidades de manipulação de PDF para o próximo níve
 - **Baixar Aspose.PDF**: https://releases.aspose.com/pdf/net/
 - **Licenças de compra**: https://purchase.aspose.com/buy
 - **Teste gratuito e licença temporária**: https://releases.aspose.com/pdf/net/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

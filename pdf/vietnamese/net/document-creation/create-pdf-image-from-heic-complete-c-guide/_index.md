@@ -51,10 +51,6 @@ title: Tạo ảnh PDF từ HEIC – Hướng dẫn C# toàn diện
 url: /vi/net/document-creation/create-pdf-image-from-heic-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Ảnh PDF từ HEIC – Hướng Dẫn Toàn Diện C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo ảnh PDF** từ một tệp HEIC mà không phải rối bời? Bạn không phải là người duy nhất. Trong nhiều ứng dụng ưu tiên di động, camera tạo ra HEIC, nhưng các hệ thống cũ vẫn cần một PDF truyền thống. Hướng dẫn này sẽ chỉ cho bạn cách **chuyển đổi HEIC sang PDF**, thêm ảnh vào một trang PDF mới, và cuối cùng **tạo PDF từ ảnh** bằng Aspose.Pdf.
@@ -286,8 +282,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Thêm Header Ảnh vào PDF Sử Dụng Aspose.PDF cho .NET&#58; Hướng Dẫn Từng Bước](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [Cách Thêm Ấn Ảnh vào PDF Sử Dụng Aspose.PDF cho .NET&#58; Hướng Dẫn Từng Bước](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Thêm Ấn Ảnh vào Chân Trang PDF Sử Dụng Aspose.PDF .NET&#58; Hướng Dẫn Từng Bước](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

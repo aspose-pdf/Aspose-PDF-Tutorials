@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में छवियों की पहचान करें
 
 ## परिचय
@@ -155,11 +149,3 @@ PDF फ़ाइलों में छवियों की पहचान �
 
 ### क्या मैं छवियों को निकालने और उन्हें दूसरे प्रारूप में परिवर्तित करने के लिए Aspose.PDF का उपयोग कर सकता हूं?  
 हां, आप छवियों को निकाल सकते हैं और उन्हें विभिन्न प्रारूपों जैसे PNG, JPEG आदि में सहेज सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

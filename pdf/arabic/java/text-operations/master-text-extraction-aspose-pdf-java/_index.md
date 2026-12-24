@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استخراج النصوص في ملفات PDF باستخدام Aspose.PDF Java
 
 في عصرنا الرقمي، تُعدّ معالجة ملفات PDF بكفاءة أمرًا بالغ الأهمية للشركات والأفراد على حد سواء. سواء كنت مطورًا تسعى لأتمتة معالجة المستندات أو تحتاج إلى استخراج معلومات محددة من ملفات PDF، فإن استخدام الأدوات المناسبة يُحدث فرقًا كبيرًا. يُركز هذا البرنامج التعليمي على الاستفادة من Aspose.PDF لـ Java للبحث عن النصوص واستخراجها من مستندات PDF، وهي مهمة أساسية في العديد من مهام سير العمل.
@@ -145,11 +140,3 @@ for (TextFragment textFragment : (Iterable<TextFragment>) textFragmentCollection
 - **التوثيق:** استكشف الدليل الشامل في [وثائق Aspose](https://reference.aspose.com/pdf/java/).
 - **تحميل:** ابدأ باستخدام Aspose.PDF من [هنا](https://releases.aspose.com/pdf/java/).
 - **شراء:** فكر في شراء ترخيص للوصول دون انقطاع إلى [شراء Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

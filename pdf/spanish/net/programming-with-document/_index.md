@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programación con documentos
 
 Este recurso incluye tutoriales sobre la programación con la función de documentos de la biblioteca Aspose.PDF para .NET. Es una guía detallada que explica cómo crear y manipular documentos PDF mediante programación utilizando la biblioteca Aspose.PDF para .NET. Los tutoriales abarcan una amplia gama de temas, como la adición de texto, imágenes, tablas y gráficos a documentos PDF, el uso de marcadores, enlaces y anotaciones, la incorporación de seguridad y firmas digitales a los documentos, y la optimización del tamaño y la calidad de los documentos PDF. Los tutoriales son un recurso invaluable para los desarrolladores que desean trabajar con documentos PDF mediante programación utilizando la biblioteca Aspose.PDF para .NET.
@@ -63,11 +57,3 @@ Este recurso incluye tutoriales sobre la programación con la función de docume
 | [Cómo leer un documento Word y extraer una página específica de Word – Guía C#](./how-to-read-word-document-and-extract-specific-page-from-wor/) Aprenda a leer documentos Word y extraer una página específica usando C# y Aspose.Words. Guía paso a paso con ejemplos de código.  
 | [Crear diccionario PDF vacío con Aspose.PDF en C#](./how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/) | Aprenda a crear un diccionario PDF vacío con Aspose.PDF para .NET en C#. |
 | [Cómo crear un diccionario PDF vacío y editar recursos PDF con Aspose.PDF en C#](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) | Aprenda a crear un diccionario PDF vacío y modificar sus recursos usando Aspose.PDF para .NET en C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

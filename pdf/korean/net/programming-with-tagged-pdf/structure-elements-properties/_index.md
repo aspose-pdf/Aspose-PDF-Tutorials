@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 구조 요소 속성
 
 ## 소개
@@ -172,11 +166,3 @@ Aspose.PDF는 일부 제한 사항이 있지만 무료로 사용할 수 있습�
 
 ### Aspose.PDF 작업에 대해 자세히 알아보려면 어떻게 해야 하나요?
 확인해 보세요 [선적 서류 비치](https://reference.aspose.com/pdf/net/) 자세한 안내와 추가 기능을 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

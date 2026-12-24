@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη στοιχείου δομής σε στοιχείο σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στην προσθήκη στοιχείου δομής σε στοιχείο σε PDF χρησιμοποιώντας Java
 
@@ -125,11 +118,3 @@ pdfDocument.close();
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.PDF για Java;
 
 Μπορείτε να αποκτήσετε πρόσβαση στην τεκμηρίωση για το Aspose.PDF για Java στη διεύθυνση [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

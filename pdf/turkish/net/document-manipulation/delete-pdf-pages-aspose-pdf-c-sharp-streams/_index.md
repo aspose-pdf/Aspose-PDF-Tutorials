@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF ve C# Streams Kullanarak PDF Sayfalarını Silin: Eksiksiz Bir Kılavuz
 .NET için Aspose.PDF'de ustalaşmak, PDF dosyalarını etkili bir şekilde yönetmenizi ve düzenlemenizi sağlar. Bu kılavuz, C#'ta akışları kullanarak belirli sayfaları nasıl sileceğinizi gösterecektir. İster dosya boyutlarını küçültmek, ister belgeleri düzene sokmak isteyin, bu eğitim size yardımcı olacaktır.
 
@@ -156,11 +149,3 @@ Aspose.PDF özelliklerini keşfetmeye devam etmek veya daha fazla yardım almak 
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET'in güçlü özelliklerini kullanarak PDF düzenleme yolculuğunuza güvenle başlayın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

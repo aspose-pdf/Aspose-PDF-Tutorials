@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Integrace s databází v souboru PDF
 
 ## Zavedení
@@ -164,7 +158,6 @@ Na závěr celého procesu je vždycky příjemné mít potvrzovací zprávu, kt
 Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDir);
 ```
 
-
 ## Závěr
 
 tady to máte! Naučili jste se, jak bezproblémově integrovat data z databáze do PDF souboru pomocí Aspose.PDF pro .NET. Dodržováním těchto kroků můžete vytvářet dynamické dokumenty, které jsou nejen funkční, ale i vizuálně přitažlivé. Takže až budete příště potřebovat generovat zprávy nebo jakýkoli dokument, který vyžaduje strukturovaná data, vzpomeňte si na tento tutoriál.
@@ -185,11 +178,3 @@ Dočasná licence vám umožňuje používat software se všemi odemčenými fun
 
 ### Je formát dat v PDF přizpůsobitelný?
 Ano! Aspose.PDF nabízí různé možnosti přizpůsobení tabulek, včetně formátování buněk, písem, barev a dalších.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

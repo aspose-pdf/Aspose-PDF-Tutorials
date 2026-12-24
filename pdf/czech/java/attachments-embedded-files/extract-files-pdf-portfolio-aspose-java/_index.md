@@ -66,11 +66,6 @@ url: /cs/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat vložené soubory PDF z PDF portfolia pomocí Aspose.PDF Java
 
 ## Úvod
@@ -295,17 +290,8 @@ A5: Rozhodně! Ujistěte se, že při komerčním použití dodržujete licenčn
 **Testováno s:** Aspose.PDF 25.3 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak vytvořit vložené přílohy PDF pomocí Aspose.PDF pro Java – Průvodce vývojáře](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Jak efektivně odstranit PDF přílohy pomocí Aspose.PDF pro Java](/pdf/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/)
 - [Tutoriál Aspose PDF Java: Přístup a správa vložených souborů v PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

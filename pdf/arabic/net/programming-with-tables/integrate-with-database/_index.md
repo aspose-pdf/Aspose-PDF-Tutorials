@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التكامل مع قاعدة البيانات في ملف PDF
 
 ## مقدمة
@@ -164,7 +158,6 @@ doc.Save(dataDir);
 Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDir);
 ```
 
-
 ## خاتمة
 
 ها قد انتهيت! لقد تعلمت كيفية دمج البيانات من قاعدة بيانات بسلاسة في ملف PDF باستخدام Aspose.PDF لـ .NET. باتباع هذه الخطوات، يمكنك إنشاء مستندات ديناميكية، ليس فقط عملية، بل جذابة بصريًا أيضًا. لذا، في المرة القادمة التي تحتاج فيها إلى إنشاء تقارير أو أي مستند يتطلب بيانات منظمة، تذكر هذا البرنامج التعليمي.
@@ -185,11 +178,3 @@ Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDi
 
 ### هل تنسيق البيانات قابل للتخصيص في ملف PDF؟
 نعم! يوفر Aspose.PDF خيارات تخصيص متنوعة للجداول، بما في ذلك تنسيق الخلايا والخطوط والألوان وغيرها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

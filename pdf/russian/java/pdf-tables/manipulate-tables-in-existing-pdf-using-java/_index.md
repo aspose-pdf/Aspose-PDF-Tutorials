@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление таблицами в существующем PDF-файле с помощью Java
-
 
 ## Введение в управление таблицами в существующих PDF-файлах с использованием Java
 
@@ -140,11 +133,3 @@ pdfDocument.save("modified_document.pdf");
 ### Поддерживает ли Aspose.PDF для Java экспорт таблиц PDF в другие форматы?
 
 Да, Aspose.PDF для Java поддерживает экспорт таблиц PDF в другие форматы, такие как Excel и CSV. Вы можете преобразовать данные таблиц в эти форматы для дальнейшего анализа или обработки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

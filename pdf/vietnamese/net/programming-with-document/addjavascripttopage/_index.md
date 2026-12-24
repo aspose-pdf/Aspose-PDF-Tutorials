@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Java Script vào tệp PDF
 
 ## Giới thiệu
@@ -135,11 +129,3 @@ Hầu hết các hành động JavaScript sẽ hoạt động trong trình xem P
 
 ### Tôi có thể kích hoạt các hành động JavaScript dựa trên thông tin người dùng nhập vào tệp PDF không?
 Có, bạn có thể liên kết JavaScript với các trường biểu mẫu để kích hoạt các hành động dựa trên dữ liệu nhập của người dùng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

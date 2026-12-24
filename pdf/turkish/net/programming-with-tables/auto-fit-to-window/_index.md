@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pencereye Otomatik Uyum
 
 ## giriiş
@@ -166,11 +160,3 @@ Arka plan rengi, metin hizalaması ve yazı tipi ayarları gibi özellikleri kul
 
 ### Bu tabloyu PDF dışındaki formatlara aktarmak mümkün müdür?  
 Kesinlikle! Aspose.PDF, HTML, DOCX ve daha fazlası gibi çeşitli formatlara aktarımı destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter destino do hiperlink PDF usando Java
-
 
 ## Introdução
 
@@ -93,11 +86,3 @@ Você pode modificar ou remover hiperlinks acessando as anotações de link e su
 ### Onde posso encontrar mais documentação sobre Aspose.PDF para Java?
 
 Você pode encontrar documentação detalhada para Aspose.PDF para Java em [aqui](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

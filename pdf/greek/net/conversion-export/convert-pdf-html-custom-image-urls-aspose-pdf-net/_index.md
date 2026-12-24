@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να μετατρέψετε PDF σε HTML με προσαρμοσμένες διευθύνσεις URL εικόνων χρησιμοποιώντας το Aspose.PDF .NET
 
 ## Εισαγωγή
@@ -192,11 +185,3 @@ document.Save("output.html", options);
    - Ναι, χρησιμοποιώντας το `CustomResourceSavingStrategy`μπορείτε να ορίσετε προσαρμοσμένη λογική για την αποθήκευση και την αναφορά εικόνων στα αρχεία HTML που έχετε μετατρέψει.
 3. **Είναι δυνατή η χρήση του Aspose.PDF για .NET με άλλες γλώσσες ή πλατφόρμες;**
    - Ενώ αυτό το σεμινάριο εστιάζει σε C# και .NET, το Aspose.PDF είναι διαθέσιμο για πολλαπλές γλώσσες προγραμματισμού και πλατφόρμες όπως Java, Python, PHP, κ.λπ., προσφέροντας παρόμοιες δυνατότητες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

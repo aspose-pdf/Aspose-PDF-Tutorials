@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specificare la pagina durante la visualizzazione
 
 ## Introduzione
@@ -174,11 +168,3 @@ Puoi controllare il [documentazione](https://reference.aspose.com/pdf/net/) per 
 
 ### È disponibile una versione di prova gratuita di Aspose.PDF per .NET?
 Sì! Puoi scaricare una versione di prova gratuita di Aspose.PDF. [Qui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

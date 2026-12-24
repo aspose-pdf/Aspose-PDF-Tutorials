@@ -7,12 +7,6 @@ weight: 370
 url: /net/programming-with-document/unembedfonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unembed Fonts And Optimize PDF Files
 
 ## Introduction
@@ -136,11 +130,3 @@ You can unembed fonts, compress images, remove unused objects, and more to optim
 
 ### Where can I buy Aspose.PDF for .NET?
 You can purchase a license from the [Aspose purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

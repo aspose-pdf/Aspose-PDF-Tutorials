@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में डुप्लेक्स प्रिंट गुण कैसे सेट करें
 
 ## परिचय
@@ -174,11 +167,3 @@ using (PdfContentEditor editor = new PdfContentEditor())
 - **सहायता:** [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF के साथ पीडीएफ हेरफेर में महारत हासिल करने के लिए अपनी यात्रा शुरू करें और आज अपने दस्तावेज़ हैंडलिंग क्षमताओं को बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

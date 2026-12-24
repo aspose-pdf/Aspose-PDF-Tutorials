@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gyermekkönyvjelzők beszerzése PDF fájlban
 
 ## Bevezetés
@@ -132,11 +126,3 @@ Vásárolhatsz egy licencet az Aspose.PDF-hez [itt](https://purchase.aspose.com/
 
 ### Mi van, ha támogatásra van szükségem?
 Ha bármilyen kérdése van, vagy segítségre van szüksége, látogasson el az Aspose támogatási fórumára [itt](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

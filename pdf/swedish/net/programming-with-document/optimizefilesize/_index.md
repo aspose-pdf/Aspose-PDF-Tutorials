@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimera filstorleken i PDF-filen
 
 ## Introduktion
@@ -137,11 +131,3 @@ Du kan komma åt dokumentationen [här](https://reference.aspose.com/pdf/net/).
 
 ### Hur får jag support för Aspose.PDF?
 Om du behöver hjälp kan du besöka Asposes supportforum [här](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

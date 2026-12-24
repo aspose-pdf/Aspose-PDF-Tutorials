@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบแถวตารางใน PDF โดยใช้ Java
-
 
 ## บทนำสู่ Aspose.PDF สำหรับ Java
 
@@ -134,11 +127,3 @@ Aspose.PDF สำหรับ Java เป็นไลบรารี Java ที
 ### ฉันสามารถหาแหล่งข้อมูลเพิ่มเติมสำหรับ Aspose.PDF สำหรับ Java ได้ที่ไหน
 
 สำหรับเอกสารประกอบที่ครอบคลุมและทรัพยากรเพิ่มเติม โปรดไปที่ [ที่นี่](https://reference-aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

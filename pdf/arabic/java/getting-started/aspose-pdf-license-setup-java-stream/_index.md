@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إعداد ترخيص Aspose.PDF باستخدام Stream في Java
 
 ## مقدمة
@@ -185,11 +180,3 @@ try {
 - **منتدى الدعم:** [دعم مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
 
 يهدف هذا البرنامج التعليمي إلى تزويدك بأساس متين للعمل مع Aspose.PDF لجافا، مما يضمن كفاءة مشاريعك وسهولة صيانتها. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

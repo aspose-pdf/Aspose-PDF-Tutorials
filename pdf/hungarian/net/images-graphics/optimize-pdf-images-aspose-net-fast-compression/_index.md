@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gyors képzsugorítás PDF-ekben az Aspose.PDF .NET segítségével: Átfogó útmutató
 ## Bevezetés
 Küszködsz a túlméretezett PDF-fájlokkal, amelyek betöltése egy örökkévalóságig tart, vagy túl sok tárhelyet foglalnak? Ez az útmutató bemutatja az Aspose.PDF for .NET erejét, egy olyan könyvtárat, amelyet a PDF-kezelés egyszerűsítésére terveztek a képméretek hatékony csökkentésével. A gyors tömörítési technikákkal jelentősen csökkentheted a fájlméretet, miközben megőrzöd a kiváló képminőséget.
@@ -120,11 +113,3 @@ Ezután fedezze fel az Aspose.PDF könyvtár további fejlett funkcióit, amelye
 - **Vásárlás**: Teljes hozzáférésért vásároljon licencet [itt](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**Kezdésként ideiglenes jogosítványt kell felvenni [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Csatlakozz a beszélgetésekhez és kérj segítséget a [Aspose Fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesine Javascript Ekle Kaldır
 
 ## giriiş
@@ -148,11 +142,3 @@ Evet, mevcut bir PDF'yi yükleyebilir, JavaScript'ine erişebilir, kodu değişt
 
 ### JavaScript'i kaldırmak PDF içeriğinin geri kalanını etkiler mi?
 Hayır, JavaScript'i kaldırmak yalnızca betiği etkiler. PDF'in içeriği değişmeden kalır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

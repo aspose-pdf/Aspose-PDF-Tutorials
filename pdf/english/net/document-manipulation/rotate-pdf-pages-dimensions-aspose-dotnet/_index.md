@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rotate PDF Pages & Retrieve Dimensions Using Aspose.PDF for .NET
 
 ### Introduction
@@ -126,7 +119,6 @@ Rotate the PDF page by 90 degrees and check how dimensions change due to rotatio
 ### Performance Considerations
 When working with PDFs, consider the following to optimize performance:
 
-
 ### Conclusion
 By understanding these core functionalities, you can enhance your document management processes significantly.
 
@@ -142,7 +134,6 @@ By understanding these core functionalities, you can enhance your document manag
 3. **How do I handle licensing issues with Aspose.PDF?**
    - Start with a free trial, then obtain a temporary or full license based on your needs.
 
-
 5. **How do I integrate Aspose.PDF into existing systems?**
    - Use the NuGet package and follow integration guidelines specific to your system architecture.
 
@@ -155,12 +146,3 @@ By understanding these core functionalities, you can enhance your document manag
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Feel free to explore these resources for more detailed information and support as you work with Aspose.PDF in your projects.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

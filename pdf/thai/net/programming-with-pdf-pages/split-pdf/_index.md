@@ -46,23 +46,11 @@ og_description: บทแนะนำสั้น ๆ เพื่อแยก P
 og_image_alt: คู่มือแสดงวิธีแยก PDF หลังหน้าที่สิบโดยใช้ Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยก PDF หลังหน้าที่สิบโดยใช้ Aspose.Pdf
 การแยก PDF เป็นเอกสารแยกต่างหากสามารถทำให้การกระจายและการประมวลผลง่ายขึ้น บทแนะนำนี้จะพาคุณผ่านการใช้ Aspose.Pdf for .NET เพื่อแยก PDF ทันทีหลังหน้าที่สิบโดยสร้างไฟล์สองไฟล์ที่แตกต่างกัน ทำตามโค้ดขั้นตอนต่อขั้นตอนเพื่อดึงหน้าสิบหน้าแรกและหน้าที่เหลือด้วยเพียงไม่กี่บรรทัดของ C#
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/split-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -100,12 +88,3 @@ A: ใช่, Aspose.Pdf จะคงวัตถุระดับหน้า�
 
 **Q: ฉันควรตั้งชื่อไฟล์ผลลัพธ์สำหรับสองส่วนที่สร้างจากการแยกอย่างไร?**  
 A: หลังจากเรียก `Split` คุณจะได้ออบเจ็กต์ `PdfDocument` สองตัว; คุณต้องเรียก `Save(\"FirstPart.pdf\")` กับออบเจ็กต์แรกและ `Save(\"SecondPart.pdf\")` กับออบเจ็กต์ที่สอง, โดยกำหนดชื่อไฟล์ที่แตกต่างกันด้วยตนเอง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

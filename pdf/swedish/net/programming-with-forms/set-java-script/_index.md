@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in Java-skript
 
 ## Introduktion
@@ -147,11 +141,3 @@ Du kan få stöd via deras [forum](https://forum.aspose.com/c/pdf/10) för event
 
 ### Finns det ett sätt att testa Aspose.PDF utan att köpa?  
 Ja! Aspose erbjuder en [gratis provperiod](https://releases.aspose.com/) att testa bibliotekets funktioner innan man bestämmer sig för ett köp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

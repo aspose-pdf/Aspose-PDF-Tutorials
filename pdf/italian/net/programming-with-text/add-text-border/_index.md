@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi bordo testo nel file PDF
 
 ## Introduzione
@@ -161,11 +155,3 @@ Assolutamente! Puoi ottenere supporto visitando il [Forum di supporto di Aspose]
 
 ### Cosa succede se ho bisogno di una licenza temporanea?
 Aspose fornisce un [licenza temporanea](https://purchase.aspose.com/temporary-license/) opzione per gli sviluppatori che hanno bisogno di valutare la libreria per un periodo di tempo limitato.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

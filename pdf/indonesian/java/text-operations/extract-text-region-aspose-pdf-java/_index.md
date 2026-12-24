@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Teks dari Wilayah Tertentu PDF Menggunakan Aspose.PDF untuk Java
 
 Di era digital saat ini, mengekstrak informasi tertentu dari dokumen secara efisien sangat penting untuk berbagai proses bisnis dan tugas otomatisasi. Salah satu tantangan umum yang dihadapi pengembang adalah mengekstrak teks secara tepat dari area tertentu dalam dokumen PDF menggunakan Java. Panduan lengkap ini akan membantu Anda menerapkan fungsi ini dengan Aspose.PDF untuk Java—pustaka tangguh yang dirancang untuk menangani operasi PDF yang rumit dengan lancar.
@@ -161,11 +156,3 @@ Siap menerapkan apa yang telah Anda pelajari? Cobalah menerapkan teknik-teknik i
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengintegrasikan Aspose.PDF untuk Java ke dalam aplikasi Anda, Anda dapat membuka kemampuan hebat untuk menyederhanakan tugas pemrosesan dokumen. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

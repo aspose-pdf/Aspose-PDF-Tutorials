@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มสารบัญลงในไฟล์ PDF
 
 ## การแนะนำ
@@ -161,11 +155,3 @@ Console.WriteLine("\nTOC added successfully to an existing PDF.\nFile saved at "
 
 ### Aspose.PDF รองรับ TOC หลายระดับหรือไม่  
 ใช่ Aspose.PDF รองรับ TOC หลายระดับสำหรับเอกสารที่มีความซับซ้อนพร้อมหัวข้อย่อย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

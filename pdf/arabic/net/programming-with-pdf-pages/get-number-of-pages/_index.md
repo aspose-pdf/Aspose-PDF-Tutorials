@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على عدد الصفحات في ملف PDF
 
 ## مقدمة
@@ -114,11 +108,3 @@ Aspose.PDF هي مكتبة .NET توفر ميزات قوية لإنشاء مست
 
 ### هل يمكنني التقدم بطلب للحصول على ترخيص مؤقت؟
 بالتأكيد! يمكنك طلب ترخيص مؤقت لتجربة جميع ميزات Aspose.PDF بزيارة [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

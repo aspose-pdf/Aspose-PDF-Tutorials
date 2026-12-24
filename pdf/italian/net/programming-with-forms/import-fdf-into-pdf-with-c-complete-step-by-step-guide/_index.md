@@ -42,10 +42,6 @@ title: Importa FDF in PDF con C# – Guida completa passo‑passo
 url: /it/net/programming-with-forms/import-fdf-into-pdf-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importare FDF in PDF con C# – Guida Completa Passo‑per‑Passo
 
 Ti sei mai chiesto come **importare FDF in PDF** senza aprire manualmente Acrobat? Non sei l’unico. In molti flussi di lavoro aziendali ricevi un file FDF che contiene valori inseriti dall’utente e devi inserire quei valori direttamente in un modulo PDF compilabile. La buona notizia? Con poche righe di C# e la libreria Aspose.PDF per .NET puoi automatizzare l’intero processo—senza interfaccia grafica.
@@ -207,17 +203,10 @@ Happy coding! 🚀
 
 ![Diagram showing the import fdf into pdf workflow: PDF template → FDF data → Aspose.PDF library → Filled PDF output](alt="import fdf into pdf workflow diagram")
 
-
 ## Cosa Dovresti Imparare Dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑per‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to Import XFDF Data into PDFs Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
 - [How to Import PDF Form Data Using C# and Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
 - [Export PDF Data to FDF Using Aspose.PDF for Java&#58; A Comprehensive Guide](/pdf/english/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

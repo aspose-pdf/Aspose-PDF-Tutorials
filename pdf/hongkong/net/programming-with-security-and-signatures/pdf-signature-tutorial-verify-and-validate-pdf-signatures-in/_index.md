@@ -20,10 +20,6 @@ title: PDF 簽署教學 – 在 C# 中驗證與確認 PDF 簽名
 url: /zh-hant/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 簽章教學 – 在 C# 中驗證與驗證 PDF 簽章
 
 有沒有想過要 **檢查收到的 PDF 簽章是否有效**？或許你曾盯著一份已簽署的文件，心想「這真的是由正確的權威簽署嗎？」這是常見的痛點，尤其在需要自動化合規檢查時更是如此。在本 **pdf signature tutorial** 中，我們將示範一個 **digital signature example**，完整說明如何 **verify pdf signature** 與 **validate pdf signature**，並向憑證授權中心（CA）伺服器查詢——不再需要猜測。
@@ -242,8 +238,3 @@ validationContext.CrlFilePath = "path/to/crl.pem";
 盡情實驗吧——換掉 CA URL、嘗試不同的簽章名稱，甚至自行簽署 PDF 觀察完整流程。若遇到問題，程式碼中的註解會指引方向，社群也隨時可供搜尋。
 
 祝開發順利，願你的 PDF 永遠防篡改！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

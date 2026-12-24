@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elementos de estrutura em linha em PDF usando Java
-
 
 ## Introdução aos elementos de estrutura em linha em PDF usando Java
 
@@ -220,11 +213,3 @@ PDFs acessíveis beneficiam usuários com deficiências ao fornecer recursos com
 ### Como posso criar hiperlinks em um PDF?
 
 Para criar hiperlinks em um PDF, use Aspose.PDF para Java para criar um `LinkAnnotation` e associe-o ao texto ou elemento desejado. Especifique a URL de destino ou a ação para o hiperlink.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 'C#에서 PDF 최적화하기: 빈 페이지 추가, HTML 내보내기, �
 url: /ko/net/performance-optimization/how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 최적화 방법 – 빈 페이지 추가, HTML 내보내기, 서명
 
 .NET 프로젝트에서 품질을 희생하지 않고 **PDF를 최적화하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 무거운 PDF를 압축하거나, 추가 페이지를 삽입하거나, 디지털 서명을 추가해야 할 때 난관에 부딪히곤 합니다—그리고 여전히 브라우저에 HTML 버전을 제공해야 합니다.  
@@ -201,8 +197,3 @@ class Program
         var signature = new PdfFileSignature(pdfDocument);
         var pkcs7 = new PKCS7Detached("YOUR_DIRECTORY/mycert.pfx", "pwd", DigestHashAlgorithm.Sha3_256
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

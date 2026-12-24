@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Преобразование PDF-документов в HTML с помощью Aspose.PDF .NET: сохранение изображений как внешних PNG-файлов
 
 ## Введение
@@ -170,12 +163,3 @@ doc.Save(YOUR_OUTPUT_DIRECTORY + "/SaveImages_out.html", saveOptions);
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы будете готовы эффективно конвертировать PDF-файлы в HTML с внешними изображениями с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C#でPDF署名を検証する – 完全ガイド
 url: /ja/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF 署名を検証する – 完全ガイド
 
 PDF 署名を **validate PDF signature** したいと思ったことはありますか？でもどこから始めればいいか分からない…という方は多いです。多くのエンタープライズアプリでは、PDF が信頼できる発行元からのものであることを証明しなければならず、最もシンプルな方法は C# から証明機関（CA）を呼び出すことです。
@@ -252,8 +248,3 @@ C# で **validated PDF signature** を最初から最後まで実装しました
 自由に試してみてください—プレースホルダーの CA URL を実際のエンドポイントに置き換えたり、複数署名の PDF を試したり、このロジックをアップロードをリアルタイムで検証する Web API と組み合わせたり。可能性は無限大です。これで堅実で引用に値する基盤が手に入りました。
 
 コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

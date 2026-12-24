@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF'yi Kullanarak PDF'lerden Metin Bölümlerini Çıkarma: Adım Adım Kılavuz
 
 ## giriiş
@@ -201,11 +196,3 @@ Bu çözümü projelerinizden birinde uygulamayı deneyin! Sorularınız varsa v
 
 5. **PDF işleme uygulamamın performansını nasıl artırabilirim?**  
    Bellek kullanımını optimize edin, işlemleri toplu olarak gerçekleştirin ve mümkünse eşzamansız işlemleri göz önünde bulundurun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

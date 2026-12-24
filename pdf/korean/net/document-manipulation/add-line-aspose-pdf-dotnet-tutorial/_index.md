@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 선 객체를 추가하는 방법: 단계별 가이드
 시각적으로 매력적인 PDF 문서를 만들려면 선이나 도형과 같은 그래픽 요소를 추가하는 것이 일반적입니다. 이 단계별 가이드는 Aspose.PDF for .NET을 사용하여 PDF 파일에 선 객체를 만들고 추가하는 방법을 안내하며, 사용자 지정 그래픽으로 문서를 효율적으로 개선할 수 있도록 도와줍니다.
 
@@ -143,11 +136,3 @@ A: 방문하세요 [공식 문서](https://reference.aspose.com/pdf/net/) 포괄
 - **무료 체험**: https://releases.aspose.com/pdf/net/
 - **임시 면허**: https://purchase.aspose.com/temporary-license/
 - **지원하다**: https://forum.aspose.com/c/pdf/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

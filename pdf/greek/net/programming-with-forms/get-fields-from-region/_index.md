@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη πεδίων από περιοχή σε αρχείο PDF
 
 ## Εισαγωγή
@@ -169,11 +163,3 @@ foreach (Field field in fields)
 
 ### Πού μπορώ να βρω τεκμηρίωση και υποστήριξη;
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση [εδώ](https://reference.aspose.com/pdf/net/) και γίνετε μέλος της κοινότητας για υποστήριξη [εδώ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

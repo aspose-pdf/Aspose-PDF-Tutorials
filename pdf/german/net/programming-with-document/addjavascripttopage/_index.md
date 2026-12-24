@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-Skript zur PDF-Datei hinzufügen
 
 ## Einführung
@@ -135,11 +129,3 @@ Die meisten JavaScript-Aktionen funktionieren in PDF-Viewern, die interaktive PD
 
 ### Kann ich JavaScript-Aktionen basierend auf Benutzereingaben im PDF auslösen?
 Ja, Sie können JavaScript an Formularfelder binden, um Aktionen basierend auf Benutzereingaben auszulösen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

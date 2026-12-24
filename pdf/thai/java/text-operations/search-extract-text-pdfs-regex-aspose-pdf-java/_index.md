@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการค้นหาและแยกข้อความโดยใช้นิพจน์ทั่วไปด้วย Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -174,11 +169,3 @@ Aspose.PDF รองรับการเปิดไฟล์ PDF ที่เ�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
 
 ทดลองใช้ Aspose.PDF สำหรับ Java วันนี้ และปรับปรุงงานการประมวลผล PDF ของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

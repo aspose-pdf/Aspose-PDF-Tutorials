@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 PDF에서 투명한 모양 만들기
 
 ## 소개
@@ -217,11 +212,3 @@ Aspose.PDF for Java를 사용하여 PDF에 투명한 도형을 만드는 방법�
 - **무료 체험**: [Aspose.PDF를 사용해 보세요](https://releases.aspose.com/pdf/java/)
 - **임시 면허**: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

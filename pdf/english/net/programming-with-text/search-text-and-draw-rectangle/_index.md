@@ -7,12 +7,6 @@ weight: 460
 url: /net/programming-with-text/search-text-and-draw-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Search Text And Draw Rectangle
 
 ## Introduction
@@ -60,7 +54,6 @@ using System;
 ```
 
 This makes it easier to access classes and methods within the Aspose.PDF library for your tasks.
-
 
 Now that you have everything set up let’s break down the process of searching for text in a PDF and drawing a rectangle around it into manageable steps.
 
@@ -206,11 +199,3 @@ You can visit the Aspose support forum for help regarding any issue or query you
 
 ### Where do I download Aspose.PDF for .NET?
 You can download the library from the Aspose website, [here](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

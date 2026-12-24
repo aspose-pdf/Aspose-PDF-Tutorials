@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como excluir itens de lista de PDFs usando Aspose.PDF para .NET: um guia passo a passo
 
 ## Introdução
@@ -172,12 +165,3 @@ R5: Certifique-se de que o caminho da sua licença esteja correto e que você o 
 - **Apoiar**: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Embarque em sua jornada para dominar o Aspose.PDF para .NET explorando esses recursos e aprimorando suas capacidades de manuseio de documentos!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

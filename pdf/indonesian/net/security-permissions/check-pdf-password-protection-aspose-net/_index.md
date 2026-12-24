@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memeriksa apakah PDF dilindungi kata sandi menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -169,11 +162,3 @@ Kami mendorong Anda untuk mencoba menerapkan solusi yang dibahas di sini dan mel
 - **Uji Coba Gratis**:Mulai uji coba Anda di [Unduhan Gratis Aspose](https://releases.aspose.com/pdf/net/)
 - **Lisensi Sementara**:Ajukan permohonan melalui [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: Bergabunglah dalam diskusi komunitas di [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

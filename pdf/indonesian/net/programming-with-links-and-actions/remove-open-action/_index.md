@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Tindakan Terbuka
 
 ## Perkenalan
@@ -132,11 +126,3 @@ Buka berkas PDF yang tersimpan, dan periksa apakah ada tindakan yang ditetapkan 
 
 ### Di mana saya dapat menemukan dukungan jika saya menghadapi masalah?
 Kunjungi forum Aspose untuk mendapatkan dukungan mengenai masalah terkait PDF [Di Sini](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

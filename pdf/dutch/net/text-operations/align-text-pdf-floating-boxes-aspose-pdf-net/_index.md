@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoofdtekstuitlijning in zwevende PDF-vakken met Aspose.PDF voor .NET
 
 ## Invoering
@@ -199,12 +192,3 @@ Om verder te ontdekken wat Aspose.PDF te bieden heeft, kunt u overwegen om in de
 - **Steun:** Voor hulp kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Met deze handleiding bent u goed toegerust om tekstuitlijning in zwevende kaders te implementeren met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

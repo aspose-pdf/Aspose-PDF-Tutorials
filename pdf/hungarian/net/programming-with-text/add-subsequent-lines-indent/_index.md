@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Következő sorok behúzásának hozzáadása a PDF fájlban
 
 ## Bevezetés
@@ -150,11 +144,3 @@ Nincs szigorú korlát, de az olvashatóság érdekében ajánlott a behúzást 
 
 ### Kombinálhatom ezt más szövegformázási lehetőségekkel?  
 Igen! Kombinálhatod a `SubsequentLinesIndent` tulajdonságot más szövegformázási lehetőségekkel, például betűmérettel, színnel és igazítással kombinálva még jobban testreszabhatja a szöveget.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

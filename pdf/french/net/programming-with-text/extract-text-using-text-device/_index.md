@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte à l'aide d'un périphérique texte
 
 ## Introduction
@@ -149,11 +143,3 @@ Aspose.PDF propose deux modes : Brut et Pur. Le mode Brut tente de conserver la
 
 ### Aspose.PDF pour .NET est-il compatible avec .NET Core ?
 Oui, Aspose.PDF pour .NET est entièrement compatible avec .NET Core et .NET Framework.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

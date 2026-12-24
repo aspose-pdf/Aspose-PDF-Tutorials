@@ -33,10 +33,6 @@ title: Como inicializar o cliente OpenAI e resumir PDF com IA
 url: /pt/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como inicializar o cliente OpenAI e resumir PDF com IA
 
 Se você precisa **inicializar o cliente OpenAI** em um projeto .NET e **resumir PDF com IA**, este guia fornece uma solução completa e executável. Você aprenderá como configurar o cliente, criar um copiloto de resumo, extrair um resumo conciso de um PDF e, finalmente, **converter o resumo para PDF** — tudo com código claro e explicações.
@@ -209,8 +205,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Extract & Convert PDF Regions to Images with Aspose.PDF](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak łączyć formularze PDF z unikalnymi identyfikatorami pól za pomocą Aspose.PDF .NET
 
 ## Wstęp
@@ -170,11 +163,3 @@ Następnym krokiem jest zapoznanie się z bardziej zaawansowanymi funkcjami Aspo
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Wykorzystując Aspose.PDF dla .NET, możesz usprawnić procesy zarządzania formularzami PDF i zapewnić dokładność danych w różnych aplikacjach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizace PDF dokumentů pomocí opakovaně použitelného obsahu stránek Aspose.PDF .NET
 
 ## Zavedení
@@ -191,11 +184,3 @@ Jste připraveni přijmout další výzvu? Zkuste optimalizovat PDF ještě dnes
 - **Bezplatná zkušební verze**: [Získejte bezplatnou zkušební licenci](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

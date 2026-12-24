@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 从 PDF 中提取水印
 
 ## 介绍
@@ -155,11 +148,3 @@ foreach (Artifact artifact in pdfDocument.Pages[1].Artifacts)
 - **免费试用**： [免费试用 Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose PDF 论坛](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

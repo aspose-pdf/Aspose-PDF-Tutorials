@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # معالجة ملفات PDF في Java: تحميل الحقول واستخراجها باستخدام Aspose.PDF في Java
 ## مقدمة
 أدر مستندات PDF بسهولة داخل تطبيقات Java الخاصة بك عن طريق استخراج بيانات محددة، أو أتمتة معالجة النماذج، أو الوصول إلى المحتوى بطريقة منظمة. سيوضح لك هذا الدليل كيفية الاستفادة من إمكانات Aspose.PDF لـ Java، مما يجعل هذه المهام سلسة.
@@ -131,11 +126,3 @@ Field[] fields = form.getFieldsInRect(rectangle);
 - [التقدم بطلب للحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 باستخدام Aspose.PDF، يمكنك تبسيط مهام معالجة ملفات PDF بشكل ملحوظ في تطبيقات Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

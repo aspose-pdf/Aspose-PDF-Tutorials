@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οριζόντια και κάθετα κουμπιά επιλογής
 
 ## Εισαγωγή
@@ -141,11 +135,3 @@ Console.WriteLine("\nHorizontally and vertically laid out radio buttons successf
 
 ### Πού μπορώ να αγοράσω το Aspose.PDF για .NET;
 Μπορείτε να αγοράσετε το Aspose.PDF για .NET από το [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

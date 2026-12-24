@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất các đoạn văn bản PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -219,11 +214,3 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có kỹ năn
    - Có bản dùng thử miễn phí, nhưng để có đầy đủ chức năng, hãy cân nhắc mua giấy phép hoặc xin giấy phép tạm thời.
 5. **Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.PDF ở đâu?**
    - Ghé thăm chính thức [Tài liệu Aspose](https://docs.aspose.com/pdf/java/) và diễn đàn cộng đồng để biết thêm thông tin và trợ giúp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo imprimir páginas específicas de un PDF usando Aspose.PDF para .NET en C#
 
 ## Introducción
@@ -179,12 +172,3 @@ Explore otras funciones de Aspose.PDF, como la edición o fusión de documentos,
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Explore estos recursos para profundizar su comprensión y mejorar sus capacidades de impresión de PDF con Aspose.PDF para .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

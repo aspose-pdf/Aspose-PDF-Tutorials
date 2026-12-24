@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách nhúng phông chữ vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -177,11 +170,3 @@ Sẵn sàng thử chưa? Hãy áp dụng các bước này vào dự án của b
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Việc triển khai nhúng phông chữ vào PDF của bạn bằng Aspose.PDF cho .NET có thể cải thiện đáng kể độ tin cậy của tài liệu và chất lượng trình bày. Hãy tìm hiểu các tài nguyên ở trên để khám phá thêm về thư viện mạnh mẽ này!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

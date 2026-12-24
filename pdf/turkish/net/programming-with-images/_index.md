@@ -6,14 +6,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntülerle Programlama
-
 
 Aspose.PDF for .NET'in "Resimlerle Programlama" eğitimleri, PDF belgelerinizdeki resimleri düzenleme ve yönetme adımlarında size yol gösterir. Görsel açıdan zengin PDF belgeleri oluşturmak için resimleri nasıl ekleyeceğinizi, çıkaracağınızı, yeniden boyutlandıracağınızı ve düzenleyeceğinizi öğrenin. Bu adım adım eğitimler, Aspose.PDF for .NET'in resimle ilgili özelliklerinde ustalaşmanıza yardımcı olmak için net kod örnekleri ve derinlemesine açıklamalar sunar. Bu pratik eğitimlerle PDF programlama becerilerinizi geliştirin ve belgelerinizi çekici ve bilgilendirici resimlerle zenginleştirin.
 
@@ -51,11 +44,3 @@ Aspose.PDF for .NET'in "Resimlerle Programlama" eğitimleri, PDF belgelerinizdek
 | [Resmi XImage Koleksiyonunda Sakla](./store-image-in-ximage-collection/) | Bu kapsamlı adım adım kılavuzda, .NET için Aspose.PDF'yi kullanarak XImage koleksiyonunda görüntülerin nasıl depolanacağını öğrenin. |  
 | [Boş PDF Sayfası Oluştur – Görüntü Ekleme, Kırpma ve Yeniden Boyutlandırma Tam Kılavuzu](./create-blank-pdf-page-full-guide-to-adding-cropping-resizing/) | Aspose.PDF for .NET kullanarak boş bir PDF sayfası oluşturun ve görüntü ekleme, kırpma ve yeniden boyutlandırma işlemlerini öğrenin. |  
 | [Aspose.PDF ile PDF'de Görüntüyü Kırpma – Tam Kılavuz](./crop-image-in-pdf-with-aspose-pdf-complete-guide/) | Aspose.PDF for .NET kullanarak PDF dosyalarındaki görüntüleri nasıl kırpacağınızı adım adım öğrenin. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

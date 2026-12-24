@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo convertir PDF a EPUB con Aspose.PDF para .NET: Guía del desarrollador
 
 ## Introducción
@@ -151,11 +144,3 @@ En este tutorial, explicamos cómo convertir un documento PDF a formato EPUB con
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Feliz conversión! Si tienes más preguntas, explora los recursos y únete a las discusiones de la comunidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập quyền trong tệp PDF
 
 ## Giới thiệu
@@ -137,11 +131,3 @@ Aspose.PDF hỗ trợ nhiều thuật toán khác nhau, bao gồm AES-128, AES-2
 
 ### Có phiên bản dùng thử của Aspose.PDF không?  
 Có, bạn có thể nhận được phiên bản dùng thử miễn phí từ [Dùng thử miễn phí Aspose PDF](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

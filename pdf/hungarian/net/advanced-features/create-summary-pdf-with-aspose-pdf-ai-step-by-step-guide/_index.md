@@ -48,10 +48,6 @@ title: Összefoglaló PDF létrehozása az Aspose.Pdf.AI-val – lépésről‑l
 url: /hu/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Összefoglaló PDF létrehozása az Aspose.Pdf.AI-val – lépésről lépésre útmutató
 
 Ha **összefoglaló PDF-et** kell létrehoznod egy meglévő dokumentumból, az Aspose.Pdf.AI egyszerűvé teszi ezt. Ez az útmutató megmutatja, hogyan **összefoglalhatod a PDF-et AI-val**, hogyan szerezheted meg a sima szöveges összefoglalót, és hogyan mentheted el az eredményt új PDF-fájlként.
@@ -274,8 +270,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [Hogyan hozz létre OpenAI klienst és generálj PDF összefoglalót C#-ban](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Hogyan konvertálj PDF-et összefoglalóvá az Aspose.Pdf.AI-val C#-ban](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 載入 PDF 文件 C# – 完整指南：閱讀與列出簽名
 url: /zh-hant/net/programming-with-security-and-signatures/load-pdf-document-c-complete-guide-to-reading-and-listing-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 載入 PDF 文件 C# – 如何讀取與列出所有數位簽章
 
 有沒有曾經只為了看看是誰簽署了文件而 **load PDF document C#**？也許您在審核合約或建立阻止未簽署檔案的工作流程。無論情況如何，痛點都相同：您手上有一個 PDF，想要 **read PDF signatures**，卻不想自己寫半成品的解析器。
@@ -254,8 +250,3 @@ class Program
 ![載入 pdf document c# 範例的主控台輸出顯示簽章名稱](image-placeholder.png "載入 pdf document c# 主控台輸出")
 
 *圖片說明文字：載入 pdf document c# 主控台輸出顯示簽章名稱清單*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

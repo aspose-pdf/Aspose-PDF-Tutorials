@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกเนื้อหา PDF ที่แท็กโดยใช้ Java
-
 
 PDF ที่ติดแท็กมีโครงสร้างที่ทำให้ผู้พิการสามารถเข้าถึงได้และยังช่วยในการแยกเนื้อหาโดยอัตโนมัติ ในคู่มือทีละขั้นตอนนี้ เราจะสำรวจวิธีแยกเนื้อหาจาก PDF ที่ติดแท็กโดยใช้ Java และไลบรารี Aspose.PDF สำหรับ Java เราจะให้ตัวอย่างโค้ดต้นฉบับเพื่อทำให้ขั้นตอนชัดเจนและเข้าถึงได้
 
@@ -93,7 +86,6 @@ public class TaggedPDFExtractor {
 
 การแยกเนื้อหาจาก PDF ที่แท็กโดยใช้ Java และ Aspose.PDF สำหรับ Java ถือเป็นสิ่งสำคัญสำหรับแอปพลิเคชันต่างๆ รวมถึงการปฏิบัติตามข้อกำหนดด้านการเข้าถึงและการวิเคราะห์ข้อมูล โดยปฏิบัติตามคำแนะนำทีละขั้นตอนนี้และใช้โค้ดต้นฉบับที่ให้มา คุณสามารถรวมการแยกเนื้อหา PDF ที่แท็กลงในแอปพลิเคชัน Java ของคุณได้อย่างง่ายดาย
 
-
 ## คำถามที่พบบ่อย
 
 ### PDF ที่แท็กคืออะไร?
@@ -110,11 +102,3 @@ public class TaggedPDFExtractor {
 
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.PDF สำหรับ Java ได้ที่ไหน
    ดูเอกสาร API ได้ที่ [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) สำหรับข้อมูลโดยละเอียดและตัวอย่าง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

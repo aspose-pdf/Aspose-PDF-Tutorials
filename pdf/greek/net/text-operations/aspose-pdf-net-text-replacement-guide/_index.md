@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με την αντικατάσταση κειμένου σε PDF με το Aspose.PDF .NET: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -171,11 +164,3 @@ A5: Επισκεφθείτε τα φόρουμ Aspose στη διεύθυνση 
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Ξεκινήστε με τη δωρεάν δοκιμαστική περίοδο ή υποβάλετε αίτηση για προσωρινή άδεια χρήσης [εδώ](https://releases.aspose.com/pdf/net/) ή [εδώ](https://purchase.aspose.com/temporary-license/)
 
 Ελπίζουμε να βρήκατε αυτόν τον οδηγό χρήσιμο. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

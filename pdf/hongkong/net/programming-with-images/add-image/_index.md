@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 檔案中新增圖像
 
 ## 介紹
@@ -181,11 +175,3 @@ pdfDocument.Save(dataDir);
 
 ### Aspose.PDF 是否允許將影像批次新增至多個頁面？  
 是的，您可以循環遍歷文件中的頁面並使用相同的方法將圖像新增至多個頁面。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

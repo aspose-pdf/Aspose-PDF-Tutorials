@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Image et numéro de page dans la section En-tête/Pied de page
 
 ## Introduction
@@ -165,11 +159,3 @@ Oui, vous pouvez facilement personnaliser le texte et le format du pied de page 
 
 ### Le support technique est-il disponible ?
 Oui, Aspose propose une assistance dédiée via son forum. Vous pouvez nous contacter pour obtenir de l'aide. [ici](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

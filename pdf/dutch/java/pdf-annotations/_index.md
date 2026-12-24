@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-annotaties
-
 
 PDF-annotaties blazen statische documenten nieuw leven in en maken ze dynamisch en interactief. In onze uitgebreide reeks tutorials, mogelijk gemaakt door Aspose.PDF voor Java, ontdekt u de kunst van het toevoegen van annotaties aan uw PDF-bestanden. Of het nu gaat om het markeren van belangrijke punten, het toevoegen van opmerkingen of het insluiten van multimedia-elementen, deze tutorials geven u de vaardigheden om uw publiek te boeien met behulp van verrijkte PDF's.
 
@@ -41,11 +34,3 @@ Leer hoe u specifieke annotaties uit PDF's kunt extraheren met Aspose.PDF voor J
 Ontdek de kracht van het redigeren van gevoelige inhoud in PDF's met Aspose.PDF voor Java.
 ### [Doorhalen van tekst met behulp van annotaties](./strike-through-text-using-annotations/)
 Leer hoe u doorgehaalde tekstannotaties aan PDF-documenten kunt toevoegen met Aspose.PDF voor Java. Volg onze stapsgewijze handleiding voor nauwkeurige documentbewerking.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

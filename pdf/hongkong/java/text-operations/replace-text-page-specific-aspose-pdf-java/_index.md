@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 替換特定 PDF 頁面上的文字：綜合指南
 
 ## 介紹
@@ -201,11 +196,3 @@ public class ReplaceTextOnSpecificPage {
 - **購買許可證：** 透過以下方式保護您的許可證 [購買頁面](https://purchase。aspose.com/buy).
 - **免費試用和臨時許可證：** 透過免費試用探索功能或取得臨時許可證 [Aspose 免費試用](https://releases.aspose.com/pdf/java/) 和 [臨時執照](https://purchase。aspose.com/temporary-license/).
 - **支持：** 加入社群或尋求協助 [Aspose PDF 論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

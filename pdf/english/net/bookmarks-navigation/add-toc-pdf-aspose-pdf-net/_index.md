@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering PDF Manipulation: How to Add a Table of Contents Using Aspose.PDF .NET
 
 ## Introduction
@@ -174,12 +167,3 @@ Ready to try it out? Head over to the resources below for more information.
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Start implementing these solutions today and take your document management to the next level!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

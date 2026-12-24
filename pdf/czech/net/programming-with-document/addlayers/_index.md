@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání vrstev do souboru PDF
 
 ## Zavedení
@@ -157,11 +151,3 @@ Ano, máte přístup k bezplatné zkušební verzi [zde](https://releases.aspose
 
 ### Kde najdu podporu pro Aspose.PDF?
 O pomoc můžete požádat na fóru podpory Aspose. [zde](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

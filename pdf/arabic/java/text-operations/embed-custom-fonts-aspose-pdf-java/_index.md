@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تضمين الخطوط المخصصة في ملفات PDF باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -162,11 +157,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/EmbedFonts.pdf");
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/pdf/java/)
 
 لمزيد من المساعدة، انضم إلى المجتمع على [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10).برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

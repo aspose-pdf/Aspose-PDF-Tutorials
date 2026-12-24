@@ -47,10 +47,6 @@ title: C#에서 PKCS7 분리 서명자 생성 – 완전 가이드
 url: /ko/net/programming-with-security-and-signatures/create-pkcs7-detached-signer-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PKCS7 Detached Signer 만들기 – 완전 가이드
 
 C#에서 **PKCS7 detached signer**를 만들어야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 보안 문서 워크플로를 구축하거나 법적 PDF에 대한 규정 준수 디지털 서명이 필요하든, PKCS7 detached signer를 마스터하는 것은 모든 .NET 개발자에게 필수적인 기술입니다.
@@ -205,15 +201,8 @@ openssl pkcs7 -inform DER -in SignedDocument.p7s -print_certs -noout
 
 아래는 완전한 복사‑붙여넣기 가능한 프로그램 예제입니다. .NET 6+ 및 최신 Aspose.Pdf for .NET 패키지와 함께 컴파일됩니다.
 
-
-
 ## 관련 튜토리얼
 
 - [Aspose.PDF Java로 인터랙티브 PDF 양식 만들기: 종합 가이드](/pdf/english/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [Aspose Pdf Net으로 커스텀 PDF 스탬프 만들기](/pdf/hindi/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
 - [Aspose Pdf Dot Net으로 PDF에 커스텀 테이블 만들기](/pdf/hindi/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

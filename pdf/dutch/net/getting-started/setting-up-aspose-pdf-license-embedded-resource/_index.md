@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u een Aspose.PDF-licentie instelt via een ingebedde bron in .NET
 
 ## Invoering
@@ -183,12 +176,3 @@ Je hebt nu de basisprincipes van het instellen van een embedded resourcelicentie
 - **Gratis proefperiode**: [Aspose gratis proefperiode](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

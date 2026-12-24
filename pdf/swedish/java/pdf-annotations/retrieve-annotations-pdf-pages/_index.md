@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta anteckningar från PDF-sidor
-
 
 ## Introduktion
 
@@ -90,11 +83,3 @@ Ja, Aspose.PDF för Java är lämpligt för både personligt bruk och företagsb
 ### Kan jag automatisera hämtningsprocessen för annoteringar med Aspose.PDF för Java?
 
 Ja, du kan automatisera processen för att hämta anteckningar med Aspose.PDF för Java. Du kan skapa skript eller program som programmatiskt hämtar anteckningar från PDF-dokument, vilket gör det till ett värdefullt verktyg för dokumentbehandlingsarbetsflöden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

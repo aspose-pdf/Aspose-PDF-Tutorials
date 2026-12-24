@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF에 JavaScript 함수를 추가 및 제거하는 방법
 
 ## 소개
@@ -188,12 +181,3 @@ A5: 주로 상호작용을 위한 것이지만, JavaScript를 사용하여 PDF �
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET에 대한 이해를 높이고 기술을 향상시켜 줄 다음 자료들을 살펴보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มและปรับแต่งหมายเลขหน้าในเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -194,11 +187,3 @@ testDocument.Close();
 - **สนับสนุน:** [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 การนำเทคนิคเหล่านี้มาใช้ในเวิร์กโฟลว์ของคุณจะช่วยให้มั่นใจได้ว่าเอกสาร PDF ของคุณจะมีความเป็นมืออาชีพและใช้งานง่าย ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

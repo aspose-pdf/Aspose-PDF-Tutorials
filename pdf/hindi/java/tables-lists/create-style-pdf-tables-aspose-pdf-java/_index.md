@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.PDF का उपयोग करके PDF टेबल कैसे बनाएं और स्टाइल करें
 
 ## परिचय
@@ -188,11 +183,3 @@ Aspose.PDF का उपयोग करके जावा में पीड�
    - अपनी डेटा संरचनाओं को अनुकूलित करने और लूप के भीतर परिचालनों को न्यूनतम करने पर विचार करें।
 3. **क्या बहुभाषी पीडीएफ के लिए समर्थन है?**
    - हां, Aspose.PDF एकाधिक भाषाओं का समर्थन करता है; सुनिश्चित करें कि पाठ एन्कोडिंग सही ढंग से सेट की गई है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

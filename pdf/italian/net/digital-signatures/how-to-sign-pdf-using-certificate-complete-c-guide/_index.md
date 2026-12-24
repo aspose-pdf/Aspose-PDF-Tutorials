@@ -41,10 +41,6 @@ title: Come firmare PDF con certificato – Guida completa C#
 url: /it/net/digital-signatures/how-to-sign-pdf-using-certificate-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come Firmare PDF con Certificato – Guida Completa in C#
 
 Ti sei mai chiesto **come firmare pdf usando certificato** senza impazzire con strumenti da riga di comando poco chiari? Non sei il solo. Molti sviluppatori devono inserire una firma digitale affidabile in un PDF—pensate a contratti, fatture o report di conformità—e vogliono un modo pulito e programmatico per farlo.  
@@ -263,7 +259,6 @@ Hai domande o uno scenario complesso? Lascia un commento qui sotto, e buon codin
 
 ![come firmare pdf usando certificato](/images/how-to-sign-pdf-using-certificate.png "come firmare pdf usando certificato")
 
-
 ## Cosa Dovresti Imparare Dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -271,8 +266,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Digitally Sign PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
 - [How to Digitally Sign PDFs with Timestamps using Aspose.PDF .NET | Security & Permissions Guide](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
 - [Digitally Sign a PDF with Custom Appearance Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

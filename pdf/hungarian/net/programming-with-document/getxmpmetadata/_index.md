@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMP metaadatok beszerzése
 
 ## Bevezetés
@@ -155,11 +149,3 @@ A PDF fájlban található szabványos és egyéni metaadat-tulajdonságokat is 
 
 ### Használhatom az Aspose.PDF for .NET-et kötegelt PDF metaadatok kinyerésére?
 Igen, az Aspose.PDF for .NET támogatja a kötegelt feldolgozást, lehetővé téve több PDF fájl egy ciklusban történő kezelését és metaadatok kinyerését minden fájlból.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

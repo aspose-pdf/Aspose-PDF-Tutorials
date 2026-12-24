@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar sidnumrering i PDF-filer med FloatingBox med Aspose.PDF för .NET
 
 ## Introduktion
@@ -173,12 +166,3 @@ För mer information och avancerade funktioner:
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Den här handledningen har utrustat dig med kunskapen för att förbättra dina PDF-dokument med hjälp av Aspose.PDFs kraftfulla funktioner. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

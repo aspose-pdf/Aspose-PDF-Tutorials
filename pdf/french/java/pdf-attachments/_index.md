@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pièces jointes PDF
-
 
 Les pièces jointes PDF sont une fonctionnalité précieuse pour améliorer le contenu et l'interactivité de vos documents PDF. Dans notre série de tutoriels, optimisés par Aspose.PDF pour Java, nous vous guiderons dans la gestion simplifiée des pièces jointes PDF. Que vous souhaitiez ajouter des fichiers, des images ou d'autres données à vos PDF, ou extraire des pièces jointes de documents existants, ces tutoriels vous donneront les compétences nécessaires pour le faire efficacement.
 
@@ -35,11 +28,3 @@ Apprenez à supprimer les pièces jointes des PDF en Java avec Aspose.PDF. Guide
 Apprenez à récupérer des pièces jointes PDF en Java avec Aspose.PDF. Guide étape par étape avec exemples de code pour gérer les pièces jointes de documents PDF.
 ### [Lister toutes les pièces jointes dans les documents PDF](./list-all-attachments-pdf-documents/)
 Découvrez comment répertorier les pièces jointes d'un PDF avec Aspose.PDF pour Java. Guide étape par étape pour extraire facilement les pièces jointes d'un PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

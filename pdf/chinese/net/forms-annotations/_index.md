@@ -5,20 +5,12 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET 的 PDF 表单和注释教程
 
 通过我们面向 .NET 开发人员的全面 Aspose.PDF 表单和注释教程，掌握 PDF 的交互功能。这些实用指南将向您展示如何创建和填充 PDF 表单、实现 AcroForms 和 XFA 功能，以及添加和管理注释、评论和标记元素。每个教程都提供了详细的 C# 代码示例，用于创建支持用户输入、协作和动态内容呈现的交互式 PDF 文档。
 
 ## 可用教程
 
-
-{{< tutorial-card link="./exclude-annotations/" title="使用 Aspose.Pdf for .NET 的并排 PDF 比较（排除批注）" imgSrc="./exclude-annotations/images/thumb.png" >}}
 ### [使用 Aspose.Pdf for .NET 向 PDF 添加表单字段：综合指南](./add-pdf-form-fields-aspose-pdf-dotnet/)
 了解如何使用 Aspose.PDF for .NET 向 PDF 添加文本、复选框、组合框、列表框和多行字段。本指南涵盖设置、代码示例和集成技巧。
 
@@ -36,7 +28,6 @@ Aspose.PDF Net 代码教程
 
 ### [使用 Aspose.PDF for .NET 将文本字段添加到 PDF 表单：综合指南](./add-textfields-pdf-aspose-dotnet-guide/)
 了解如何使用 Aspose.PDF for .NET 动态地将文本字段添加到现有 PDF 表单，轻松、精确地增强文档管理。
-
 
 ### [使用 Aspose.PDF for .NET 自动填充 XML 数据](./import-xml-data-pdf-forms-aspose-pdf-net/)
 了解如何使用 Aspose.PDF 和 XML 数据自动填充 PDF 表单。遵循本指南，获取高效实施、性能技巧和实际应用。
@@ -233,7 +224,6 @@ Aspose.PDF Net 代码教程
 ### [使用 Aspose.PDF for .NET 掌握 PDF 字段操作：开发人员综合指南](./aspose-pdf-net-mastering-field-manipulation-guide/)
 学习如何使用 Aspose.PDF for .NET 自动读取、添加、修改和删除 PDF 中的字段。非常适合希望简化文档工作流程的开发人员。
 
-
 ### [使用 Aspose.PDF 掌握 .NET 中阿拉伯语文本的 PDF 表单操作](./aspose-pdf-net-arabic-text-manipulation/)
 了解如何使用 Aspose.PDF for .NET 高效加载和修改包含阿拉伯语文本的 PDF 表单。轻松简化您的多语言文档处理。
 
@@ -276,7 +266,6 @@ Aspose.PDF Net 代码教程
 ### [使用 Aspose.PDF for .NET 更新 PDF 注释：综合指南](./update-pdf-annotations-aspose-pdf-dotnet/)
 学习如何使用 Aspose.PDF for .NET 以编程方式更新 PDF 注释。本指南涵盖设置、实现和性能技巧。
 
-
 ## 其他资源
 
 - [Aspose.PDF 用于网络文档](https://docs.aspose.com/pdf/net/)
@@ -284,11 +273,3 @@ Aspose.PDF Net 代码教程
 - [下载 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

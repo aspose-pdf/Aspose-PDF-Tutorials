@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar archivo adjunto a PDFA
 
 ## Introducción
@@ -131,11 +125,3 @@ Puede comprobar la conformidad de un PDF con los estándares PDF/A mediante dive
 
 ### ¿Es posible eliminar un archivo adjunto de un documento PDF?  
 Sí, puedes eliminar un archivo adjunto de un documento PDF usando Aspose.PDF accediendo al `EmbeddedFiles` Recopilación y eliminación de los datos específicos `FileSpecification`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

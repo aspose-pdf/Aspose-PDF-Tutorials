@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man ställer in ett utgångsdatum på PDF-filer med Aspose.PDF för .NET (C# handledning)
 
 ## Introduktion
@@ -196,12 +189,3 @@ Redo att testa det? Börja implementera lösningen idag!
 - **Supportforum:** [Aspose PDF-supportforum](https://forum.aspose.com/c/pdf/10)
 
 Vi hoppas att den här handledningen har varit till hjälp. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

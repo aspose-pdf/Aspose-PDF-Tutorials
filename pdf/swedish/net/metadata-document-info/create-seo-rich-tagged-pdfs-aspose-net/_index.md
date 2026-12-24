@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa SEO-optimerade taggade PDF-filer med Aspose.PDF för .NET: En omfattande guide
 
 Att skapa tillgängliga och välstrukturerade dokument är avgörande i dagens digitala landskap, särskilt när man hanterar PDF-filer. Den här omfattande guiden guidar dig genom processen att skapa taggade PDF-filer med Aspose.PDF för .NET, med fokus på tillgänglighet för att förbättra ditt dokuments SEO-potential och användbarhet över olika plattformar.
@@ -199,11 +192,3 @@ Redo att prova det? Använd det du har lärt dig och se hur det förbättrar din
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Med dessa resurser kan du fördjupa din förståelse och ytterligare förbättra dina färdigheter i att skapa tillgängliga PDF-dokument med Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

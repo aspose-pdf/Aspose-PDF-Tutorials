@@ -38,10 +38,6 @@ title: Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg�
 url: /sv/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide
 
 Om du behöver **lägga till anpassad ExtGState PDF** för att kontrollera opacitet och blandningslägen, visar den här handledningen exakt hur. Du får se ett komplett, körbart exempel som demonstrerar **hur man sätter transparens i PDF** med Aspose.PDF för .NET.
@@ -294,8 +290,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Hur man lägger till en sidstämpel i PDF‑filer med Aspose.PDF för Java (2023‑guide)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [Hur man lägger till en textstämpel i PDF med Aspose.PDF för Java: En omfattande guide](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

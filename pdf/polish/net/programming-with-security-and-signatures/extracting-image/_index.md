@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrakcja obrazu
 
 ## Wstęp
@@ -142,11 +136,3 @@ Wyodrębnione obrazy można zapisać w różnych formatach, w tym JPEG, PNG, BMP
 
 ### Gdzie mogę znaleźć więcej materiałów na temat Aspose.PDF?  
 Możesz sprawdzić [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) aby uzyskać więcej materiałów i przykładów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ url: /fr/java/conversion-export/capture-font-substitution-warnings-pdf-html-conv
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion PDF en HTML : capturer les avertissements de substitution de police avec Aspose.PDF pour Java
 
 ## Introduction
@@ -230,11 +226,3 @@ R : Le surcoût de journalisation des substitutions est minime, généralement
 - [Conversion PDF en HTML avec substitution de police utilisant Aspose.PDF pour Java](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
 - [pdf en html java – Convertir PDF en HTML avec ressources intégrées utilisant Aspose.PDF pour Java](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 - [Convertir PDF en HTML multipage avec Aspose.PDF pour Java : guide complet](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: PDF हस्ताक्षर निष्कर्षण ट्यू�
 url: /hi/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf हस्ताक्षर निष्कर्षण ट्यूटोरियल – Aspose.PDF के साथ PDF हस्ताक्षर सूचीबद्ध करें
 
 क्या आपको कभी **pdf signature extraction tutorial** की जरूरत पड़ी है क्योंकि किसी क्लाइंट ने आपको एक साइन किया हुआ कॉन्ट्रैक्ट भेजा और आप यह नहीं जान पाए कि कौन‑से फ़ील्ड उपयोग किए गए थे? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में डेवलपर्स का पहला सवाल होता है, “फ़ाइल को खोले बिना PDF हस्ताक्षर कैसे सूचीबद्ध करूँ और उन्हें वेरिफ़ाई करूँ?”
@@ -223,8 +219,3 @@ class Program
 बिना झिझक प्रयोग करें—यदि आप वेब सर्विस बना रहे हैं तो कंसोल आउटपुट को JSON पेलोड में बदलें, या कोड को Azure Function में इंटीग्रेट करके ऑन‑डिमांड प्रोसेसिंग करें। संभावनाएँ PDF स्पेसिफिकेशन जितनी ही खुली हैं।
 
 डिजिटल हस्ताक्षर, PDF मैनिपुलेशन, या Aspose की अन्य सुविधाओं के बारे में और सवाल हैं? नीचे कमेंट करें या हमारे अगले ट्यूटोरियल **.NET में PDF हस्ताक्षर वैलिडेशन** को देखें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

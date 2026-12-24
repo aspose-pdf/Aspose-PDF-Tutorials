@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XForm op pagina tekenen
 
 ## Invoering
@@ -199,11 +193,3 @@ Hoewel Aspose.PDF een gratis proefperiode biedt, is voor voortgezet gebruik na d
 
 ### Waar kan ik meer gedetailleerde documentatie vinden?
 De volledige Aspose.PDF-documentatie vindt u hier [hier](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

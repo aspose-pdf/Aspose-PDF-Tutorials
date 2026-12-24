@@ -5,20 +5,12 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET 的 PDF 表格和清單教學
 
 了解如何使用我們的 Aspose.PDF .NET 表格和清單教學來建立結構良好的 PDF 文件。這些詳細的指南示範如何建立和格式化表格、實現清單和項目符號內容、提取表格資料以及以程式設計方式管理表格樣式。每個教學課程都包含可用的 C# 程式碼範例，展示如何建立具有一致格式和結構化內容的專業 PDF 文檔，以增強資料的可讀性和呈現效果。
 
 ## 可用教程
 
-
-{{< tutorial-card link="./style-table-cells/" title="使用 Aspose.Pdf for .NET 自訂 PDF 中表格儲存格的背景、邊框與內距" imgSrc="./style-table-cells/images/thumb.png" >}}
 ### [使用 Aspose.PDF .NET 將 HTML 有序清單新增至 PDF](./add-html-ordered-list-pdf-aspose-net/)
 Aspose.PDF Net 程式碼教學
 
@@ -98,11 +90,3 @@ Aspose.PDF Net 程式碼教學
 - [下載 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,11 +67,6 @@ url: /ko/java/conversion-export/convert-postscript-to-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PostScript를 PDF로 변환하기 - Aspose.PDF for Java
 
 ## 소개
@@ -243,17 +238,8 @@ A: .ps 소스와 PDF 대상 디렉터리에 대해 Java 프로세스가 읽기/�
 **Tested With:** Aspose.PDF for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.PDF Java를 사용한 PDF 변환 및 내보내기 튜토리얼](/pdf/java/conversion-export/)
 - [Aspose.PDF Java를 위한 PDF 성능 최적화 튜토리얼](/pdf/java/performance-optimization/)
 - [Aspose.PDF for Java를 사용하여 PCL을 PDF로 변환하는 방법 - 단계별 가이드](/pdf/java/conversion-export/convert-pcl-to-pdf-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

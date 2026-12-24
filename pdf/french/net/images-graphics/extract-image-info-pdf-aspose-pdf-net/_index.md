@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment extraire des informations d'image à partir de fichiers PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -163,13 +156,3 @@ Si une image n'est pas nommée, elle ne sera pas incluse dans `doc.Pages[1].Reso
 
 ## Ressources
 - **Documentation**: Des guides complets et des références API sont disponibles à l'adresse [Documentation Aspose.PDF pour .NET](https://docs.aspose.com/pdf/net/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のテキストにツールヒントを追加する
 
 ## 導入
@@ -185,11 +179,3 @@ Aspose.PDF for .NET は、開発者が .NET アプリケーションで PDF ド�
 
 ### Aspose.PDF に関する詳細なドキュメントはどこで入手できますか?
 ドキュメントをご覧ください [ここ](https://reference.aspose.com/pdf/net/) より詳しいガイダンスについては、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

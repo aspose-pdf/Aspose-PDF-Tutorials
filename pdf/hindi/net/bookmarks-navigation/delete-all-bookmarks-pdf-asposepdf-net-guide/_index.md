@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF से सभी बुकमार्क्स को कुशलतापूर्वक हटाना
 
 ## परिचय
@@ -144,12 +137,3 @@ pdfDocument.Save(outputDir + "/DeleteAllBookmarks_out.pdf");
 - **सहयता मंच:** [Aspose PDF समुदाय समर्थन](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF में महारत हासिल करने और अपने दस्तावेज़ प्रबंधन प्रक्रियाओं को आज ही सुव्यवस्थित करने की अपनी यात्रा शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gaya Baris Tabel dalam PDF menggunakan Java
-
 
 ## Pengantar Aspose.PDF untuk Java
 
@@ -134,11 +127,3 @@ Meskipun Aspose.PDF untuk Java menawarkan opsi penyesuaian yang luas untuk baris
 ### Di mana saya dapat menemukan lebih banyak sumber daya untuk Aspose.PDF untuk Java?
 
 Untuk dokumentasi lengkap dan sumber daya tambahan, kunjungi [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

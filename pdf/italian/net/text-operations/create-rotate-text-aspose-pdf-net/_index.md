@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creare e ruotare il testo nei PDF utilizzando Aspose.PDF .NET: una guida completa per gli sviluppatori
 
 ## Introduzione
@@ -221,11 +214,3 @@ In questo tutorial, hai imparato a creare e manipolare il testo nei PDF utilizza
 - **Documentazione**: Esplora la documentazione API completa su [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/).
 - **Scaricamento**: Ottieni l'ultima versione della libreria da [Download di Aspose](https://downloads.aspose.com/pdf/net).
 - **Forum di supporto**: Partecipa alle discussioni e fai domande su [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

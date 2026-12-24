@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد الحقل المطلوب في نموذج PDF
 
 ## مقدمة
@@ -111,11 +105,3 @@ foreach (Field field in pdf.Form.Fields)
 
 ### هل يمكنني تحديد ما إذا كان الحقل مطلوبًا دون تحميل ملف PDF بالكامل؟
 لا، يجب عليك تحميل ملف PDF في الذاكرة للوصول إلى حقوله وتحليلها باستخدام Aspose.PDF لـ .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

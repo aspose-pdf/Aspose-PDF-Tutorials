@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 向字段添加工具提示
 
 ## 介绍
@@ -119,11 +113,3 @@ Console.WriteLine("\nTooltip added successfully.\nFile saved at " + dataDir);
 
 ### 添加工具提示会增加 PDF 文件的大小吗？  
 添加工具提示对文件大小的影响很小，因此您不会注意到任何明显的差异。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

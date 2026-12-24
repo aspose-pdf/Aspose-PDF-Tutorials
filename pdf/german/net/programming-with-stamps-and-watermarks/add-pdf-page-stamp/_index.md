@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Seitenstempel in PDF-Datei hinzufügen
 
 ## Einführung
@@ -158,11 +152,3 @@ Ja, Sie können beliebig viele `PdfPageStamp` Objekte nach Bedarf und wenden Sie
 
 ### Wo finde ich weitere Beispiele oder Dokumentation?  
 Sie können sich die [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/) für weitere Details und Beispiele.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

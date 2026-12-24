@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách sửa đổi dấu trang PDF bằng Aspose.PDF cho .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -188,11 +181,3 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy triển khai các giải ph�
 - **Diễn đàn hỗ trợ:** [Tham gia cộng đồng](https://forum.aspose.com/c/pdf/10)
 
 Với những công cụ và kiến thức này, bạn sẽ được trang bị đầy đủ để quản lý tệp PDF hiệu quả hơn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 다중 열 PDF 만들기
 
 ## 소개
@@ -186,11 +180,3 @@ Console.WriteLine("\nMulti-column PDF file created successfully.\nFile saved at 
 
 ### 동일한 열 레이아웃으로 페이지를 더 추가하려면 어떻게 해야 하나요?
 추가 페이지를 사용하여 추가할 수 있습니다. `doc.Pages.Add()` 그리고 각 페이지에 열과 내용을 추가하는 과정을 반복합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

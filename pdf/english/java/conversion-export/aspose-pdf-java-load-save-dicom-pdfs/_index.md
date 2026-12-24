@@ -55,10 +55,6 @@ schemas:
     answer: Java 8 or higher.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert DICOM to PDF Using Aspose.PDF Java: A Complete Tutorial
 
 ## Introduction
@@ -260,11 +256,3 @@ To keep the conversion fast and memory‑efficient:
 - [Create Professional PDFs Using Aspose.PDF for Java: A Complete Guide](/pdf/java/document-creation/create-professional-pdfs-aspose-pdf-java/)
 - [Convert PDF to JPEG in Java Using Aspose.PDF: A Complete Guide](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-guide/)
 - [Aspose.PDF Java: Add Image Stamp to PDF – Guide for Document Manipulation](/pdf/java/document-manipulation/aspose-pdf-java-add-image-stamp-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

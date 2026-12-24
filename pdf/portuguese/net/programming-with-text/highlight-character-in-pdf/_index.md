@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Destacar caractere em arquivo PDF
 
 ## Introdução
@@ -167,11 +161,3 @@ Sim, uma licença válida é necessária para uso comercial, mas você pode adqu
 
 ### Onde posso encontrar mais documentação?
 Você pode consultar o [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/) para obter informações mais detalhadas sobre implementação e recursos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

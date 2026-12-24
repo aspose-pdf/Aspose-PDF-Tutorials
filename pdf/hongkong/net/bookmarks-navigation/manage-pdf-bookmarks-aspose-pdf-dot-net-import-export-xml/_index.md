@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 掌握 PDF 書籤管理：匯入和匯出 XML 書籤
 
 在數位文件管理領域，有效地組織和存取內容是提高生產力的關鍵。無論您是自動化系統的開發人員還是需要快速存取文件各個部分的專業人士，管理 PDF 文件中的書籤都可以顯著提高效率。本綜合指南將引導您使用 Aspose.PDF for .NET 匯入和匯出書籤，實現使用 XML 的無縫書籤管理。
@@ -183,11 +176,3 @@ bookmarkEditor.ExportBookmarksToXML(xmlOutputPath);
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 有了本指南，您現在就可以像專業人士一樣處理 PDF 書籤。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

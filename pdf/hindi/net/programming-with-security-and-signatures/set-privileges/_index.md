@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में विशेषाधिकार सेट करें
 
 ## परिचय
@@ -137,11 +131,3 @@ Aspose.PDF विभिन्न एल्गोरिदम का समर्
 
 ### क्या Aspose.PDF का कोई परीक्षण संस्करण उपलब्ध है?  
 हां, आप यहां से निःशुल्क परीक्षण संस्करण प्राप्त कर सकते हैं। [Aspose PDF निःशुल्क परीक्षण](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

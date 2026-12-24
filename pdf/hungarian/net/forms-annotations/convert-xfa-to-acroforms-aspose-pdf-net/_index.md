@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XFA űrlapok konvertálása AcroForms formátumra Aspose.PDF for .NET használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -158,12 +151,3 @@ V: Látogassa meg a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf
 - **Támogatás:** [Aspose Közösségi Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el a PDF-manipuláció mesteri útját az Aspose.PDF for .NET segítségével, és alakítsa át az űrlapkonverziók kezelését a projektjeiben!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

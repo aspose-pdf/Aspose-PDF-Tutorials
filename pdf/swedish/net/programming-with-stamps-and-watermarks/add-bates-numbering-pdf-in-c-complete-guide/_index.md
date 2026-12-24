@@ -25,10 +25,6 @@ title: Lägg till Bates‑nummerering i PDF med C# – Komplett guide
 url: /sv/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till Bates-numrering PDF – Fullständig genomgång
 
 Har du någonsin behövt **add bates numbering pdf** till ett massivt juridiskt paket men varit osäker på var du ska börja? Att lägga till Bates-nummer är en rutinmässig, men förvånansvärt knepig, del av dokument‑granskningsarbetsflöden. De goda nyheterna? Med Aspose.Pdf för .NET kan du automatisera hela processen med några få rader.
@@ -253,8 +249,3 @@ Nästa steg kan vara att utforska:
 - Integrera denna logik i ett ASP.NET Core‑API så att din webbtjänst kan märka PDF‑er på begäran.
 
 Prova det, justera prefixet, lek med teckensnitt, och låt automatiseringen ta bort det tunga arbetet i ditt dokument‑granskningsflöde. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

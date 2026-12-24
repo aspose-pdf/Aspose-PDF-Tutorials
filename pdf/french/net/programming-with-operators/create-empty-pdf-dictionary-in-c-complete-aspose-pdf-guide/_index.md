@@ -37,10 +37,6 @@ title: Créer un dictionnaire PDF vide en C# – Guide complet d'Aspose.Pdf
 url: /fr/net/programming-with-operators/create-empty-pdf-dictionary-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un dictionnaire PDF vide en C# – Guide complet Aspose.Pdf
 
 Vous êtes-vous déjà demandé comment **créer des entrées de dictionnaire PDF vides** lorsqu’on ajuste l’état graphique d’un PDF ? Vous n’êtes pas seul — de nombreux développeurs rencontrent ce problème en essayant de modifier l’opacité ou les modes de fusion de façon programmatique. Dans ce tutoriel, nous allons parcourir une solution concrète avec Aspose.Pdf pour C#, en montrant exactement comment injecter un nouvel état graphique dans le dictionnaire *ExtGState* d’un PDF existant.
@@ -255,8 +251,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

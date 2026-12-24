@@ -43,10 +43,6 @@ title: Bild in PDF mit Aspose.PDF zuschneiden – Vollständige Anleitung
 url: /de/net/programming-with-images/crop-image-in-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild im PDF zuschneiden mit Aspose.PDF – Komplettanleitung
 
 Ever wondered how to **crop image in PDF** without pulling out a graphics editor? You're not the only one. In many reports, invoices, or e‑books you need just a slice of a picture—maybe the logo corner or a chart fragment—and you want it straight inside the PDF.  
@@ -257,8 +253,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man die Bildgröße in einem PDF mit Aspose.PDF für .NET festlegt](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
 - [Wie man einen Bildstempel zu einem PDF mit Aspose.PDF für .NET hinzufügt&#58; Ein umfassender Leitfaden](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Wie man Bildinformationen aus PDFs mit Aspose.PDF für .NET extrahiert](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,11 +51,6 @@ url: /ar/java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة إشارات PDF في Java باستخدام Aspose.PDF
 
 إضافة إشارات PDF برمجياً تتيح لك تحويل مستند ثابت إلى مورد تفاعلي وسهل التنقل. في هذا الدليل ستتعلم **كيفية إضافة إشارات PDF** باستخدام Aspose.PDF for Java، إنشاء جدول محتويات (TOC)، تعديل تفضيلات المشاهد، وحفظ الملف المحدث — كل ذلك دون تحرير يدوي أو أدوات طرف ثالث.
@@ -181,12 +176,3 @@ Aspose.PDF for Java هي مكتبة مُدارة بالكامل تتيح لك إ
 - [How to Update PDF Bookmarks Using Aspose.PDF for Java API: A Step‑By‑Step Guide](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Create a Table of Contents (TOC) in PDFs Using Aspose.PDF for Java: A Developer's Guide](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Retrieve PDF Bookmarks Java with Aspose.PDF – Full Guide](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्क्रिप्ट सेट करें
 
 ## परिचय
@@ -147,11 +141,3 @@ Aspose.PDF एक लाइब्रेरी है जिसे .NET अनु
 
 ### क्या बिना खरीदे Aspose.PDF का परीक्षण करने का कोई तरीका है?  
 हाँ! Aspose एक प्रदान करता है [मुफ्त परीक्षण](https://releases.aspose.com/) खरीदारी करने से पहले लाइब्रेरी की विशेषताओं का परीक्षण करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Daftar HTML Berurut ke PDF dengan Aspose.PDF untuk Java
 ## Perkenalan
 Membuat dokumen PDF yang dinamis dan menarik secara visual sangat penting dalam lanskap digital saat ini. Tutorial ini akan memandu Anda melalui proses penambahan daftar HTML yang diurutkan ke dokumen PDF baru menggunakan Aspose.PDF untuk Java, yang akan menyempurnakan alur kerja dokumentasi Anda.
@@ -111,11 +106,3 @@ Cobalah menerapkan solusi ini di proyek Anda berikutnya! Jelajahi berbagai forma
 - **Pembelian**: [Beli Lisensi Aspose](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Coba Aspose Gratis](https://releases.aspose.com/pdf/java/)
 - **Lisensi Sementara**: [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

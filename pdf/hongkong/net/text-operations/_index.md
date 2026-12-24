@@ -5,12 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET PDF 文字操作教學課程
 
 我們的文字操作教學提供了使用 .NET 操作 PDF 文件中的文字內容的詳細指導。請按照這些實用指南，了解如何新增、格式化、取代和提取文字、使用不同的字體和文字樣式、實現文字搜尋功能以及建立富含文字的 PDF 文件。這些教學包含常見文字操作的完整 C# 程式碼範例，可協助您建立能夠精確控制 PDF 檔案中文字內容的應用程式。
@@ -171,7 +165,6 @@ Aspose.PDF Net 程式碼教學
 
 ### [使用 Aspose.PDF AI 摘要 PDF：完整指南](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 
-
 ## 其他資源
 
 - [Aspose.PDF 用於網頁文檔](https://docs.aspose.com/pdf/net/)
@@ -179,11 +172,3 @@ Aspose.PDF Net 程式碼教學
 - [下載 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

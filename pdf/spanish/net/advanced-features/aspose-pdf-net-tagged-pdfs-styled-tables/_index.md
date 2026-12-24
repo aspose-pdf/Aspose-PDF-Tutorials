@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la creación de PDF accesibles con Aspose.PDF .NET: Creación de PDF etiquetados con tablas con estilos
 
 ## Introducción
@@ -156,11 +149,3 @@ Ya domina la creación de documentos PDF accesibles y etiquetados con Aspose.PDF
 
 ## Recomendaciones de palabras clave:
 ["PDF con etiquetas accesibles", "Aspose.PDF .NET", "Tablas con estilos en PDF", "Compatibilidad con PDF/UA", "Creación de PDF estructurados"]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

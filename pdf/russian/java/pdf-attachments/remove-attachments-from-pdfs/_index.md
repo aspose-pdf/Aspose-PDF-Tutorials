@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить вложения из PDF-файлов
-
 
 ## Введение в удаление вложений из PDF-файлов
 
@@ -94,11 +87,3 @@ Aspose.PDF для Java — это коммерческая библиотека,
 ### Как мне получить дополнительную помощь по Aspose.PDF для Java?
 
 Вы можете посетить документацию Aspose.PDF для Java по адресу [здесь](https://reference.aspose.com/pdf/java/) для получения подробной информации и примеров.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET による PDF 抽出の習得
 
 ## 導入
@@ -238,11 +231,3 @@ Aspose.PDF for .NETを使用してPDFからテキストと画像を抽出する�
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET を使用して PDF を効率的に処理し、データ処理機能を次のレベルに引き上げましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

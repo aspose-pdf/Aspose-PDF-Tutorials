@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un signet enfant dans un fichier PDF
 
 ## Introduction
@@ -158,12 +152,3 @@ Vous pouvez trouver une documentation complète sur Aspose.PDF pour .NET [ici](h
 
 ### Que faire si je rencontre des problèmes ?
 Si vous rencontrez des problèmes, vous pouvez demander de l'aide sur le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

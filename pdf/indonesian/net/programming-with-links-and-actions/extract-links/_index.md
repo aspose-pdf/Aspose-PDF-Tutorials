@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Tautan Dalam File PDF
 
 ## Perkenalan
@@ -151,11 +145,3 @@ Anda bisa mendapatkan dukungan komunitas melalui mereka [forum dukungan](https:/
 
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose.PDF?
 Jika Anda memerlukan lisensi sementara, Anda dapat memintanya melalui ini [link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

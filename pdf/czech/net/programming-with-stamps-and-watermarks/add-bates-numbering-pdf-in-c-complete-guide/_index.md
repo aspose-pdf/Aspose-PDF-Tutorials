@@ -24,10 +24,6 @@ title: Přidání Batesova číslování do PDF v C# – kompletní průvodce
 url: /cs/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání Batesova číslování PDF – Kompletní průvodce
 
 Už jste někdy potřebovali **přidat bates numbering pdf** do obrovské právní složky, ale nevedeli jste, kde začít? Přidání Batesových čísel je rutinní, ale překvapivě zdlouhavá část pracovních postupů při revizi dokumentů. Dobrá zpráva? S Aspose.Pdf pro .NET můžete celý proces automatizovat během několika řádků kódu.
@@ -252,8 +248,3 @@ Dále můžete zkusit:
 - Integraci této logiky do ASP.NET Core API, aby váš webový servis mohl PDF označovat na vyžádání.
 
 Vyzkoušejte to, upravte prefix, pohrávejte si s fonty a nechte automatizaci odlehčit vaši revizní pipeline. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

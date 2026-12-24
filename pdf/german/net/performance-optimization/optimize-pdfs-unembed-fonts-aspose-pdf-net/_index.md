@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So entfernen Sie Schriftarten aus PDFs mit Aspose.PDF für .NET
 
 ## Einführung
@@ -172,12 +165,3 @@ Absolut! Aspose.PDF lässt sich nahtlos in verschiedene .NET-Umgebungen und Fram
 - **Unterstützung**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit diesem Tutorial können Sie Ihre PDF-Dateien mit Aspose.PDF für .NET effektiv optimieren. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

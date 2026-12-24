@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här lägger du till ett textboxfält med Aspose.PDF för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -168,12 +161,3 @@ Redo att testa det? Fördjupa dig i Aspose.PDF-dokumentationen för avancerade f
 - **Gratis provperiod och tillfällig licens:** Börja med gratis provperioder eller begär en tillfällig licens via [Aspose Gratis Provperiod](https://releases.aspose.com/pdf/net/)
 
 Börja bemästra PDF-manipulation med Aspose.PDF för .NET idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

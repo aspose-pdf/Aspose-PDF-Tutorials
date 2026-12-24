@@ -33,10 +33,6 @@ title: Hogyan adjon hozzá téglalapot a PDF-hez C#-ban az Aspose.Pdf segítség
 url: /hu/net/images-graphics/how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá téglalapot PDF-hez C#-ban az Aspose.Pdf segítségével
 
 Ha **téglalapot szeretne hozzáadni egy PDF-hez** egy C# alkalmazásban, ez az útmutató pontos lépéseket mutat. Betölti a PDF-dokumentumot, eléri az első oldalt, létrehozza a téglalap alakzatot, majd visszaírja a változtatásokat a lemezre. A megoldás az Aspose.Pdf .NET 2024‑R2-vel működik, és nem igényel külső eszközöket.
@@ -211,9 +207,3 @@ Most már tudja, hogyan **adjunk hozzá téglalapot PDF-hez** C#-ban a dokumentu
 ## Mit érdemes még megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

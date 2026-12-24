@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как объединить потоки PDF с помощью Aspose.PDF для .NET: полное руководство
 
 ## Введение
@@ -157,12 +150,3 @@ A5: Изучите обширную библиотеку Aspose, которая 
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы теперь должны иметь надежное решение для объединения PDF-файлов с использованием потоков с `Aspose.PDF for .NET`. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

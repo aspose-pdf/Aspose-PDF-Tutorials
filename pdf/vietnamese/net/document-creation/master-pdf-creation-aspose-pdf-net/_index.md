@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc tạo và chỉnh sửa PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -223,11 +216,3 @@ Aspose.PDF cho .NET cung cấp vô số khả năng cho nhiều ngành công ngh
 1. **Báo cáo tài chính**: Tạo báo cáo tài chính chi tiết bằng cách sử dụng các bảng lồng nhau và các cột lặp lại trong tệp PDF.
 2. **Tạo hóa đơn tự động**: Tạo hóa đơn phức tạp với các mục nhập dữ liệu động và bố cục bảng.
 3. **Tạo báo cáo động**: Thiết kế và tạo các báo cáo tùy chỉnh yêu cầu nội dung được quản lý theo chương trình trong các tài liệu PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

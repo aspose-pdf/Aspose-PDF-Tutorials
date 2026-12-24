@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Enkripsi File PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap tentang Keamanan dan Izin
 
 ## Perkenalan
@@ -185,11 +178,3 @@ Siap untuk melangkah ke tahap berikutnya? Cobalah menerapkan fitur-fitur ini dal
 - **Mendukung**: Bergabunglah dalam diskusi di [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan ini, Anda akan siap mengamankan berkas PDF Anda menggunakan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

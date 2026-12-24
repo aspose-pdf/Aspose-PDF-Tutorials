@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 PDF 檔案中的文字片段旋轉文字
 
 ## 介紹
@@ -175,11 +169,3 @@ pdfDocument.Save(dataDir + "TextFragmentTests_Rotated1_out.pdf");
 
 ### 新增文字片段後我可以修改它們嗎？
 是的，一旦新增了文字片段，您仍然可以更新其屬性或將其從頁面中刪除。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

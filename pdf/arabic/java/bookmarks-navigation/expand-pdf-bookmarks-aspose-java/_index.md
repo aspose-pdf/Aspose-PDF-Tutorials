@@ -45,11 +45,6 @@ url: /ar/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية توسيع العلامات المرجعية في PDF باستخدام Aspose.PDF للـ Java
 
 إذا فتحت ملف PDF ضخم واضطررت إلى النقر عبر لوحة المخطط يدويًا، فأنت تعرف مدى الإحباط الذي قد يسببه ذلك. في هذا **Aspose PDF Java tutorial** سنظهر لك **كيفية توسيع العلامات المرجعية** تلقائيًا بحيث يرى القراء جدول المحتويات الكامل في اللحظة التي يفتح فيها الملف. ستتعلم كيفية تحميل PDF، ضبط وضع صفحة العارض، توسيع كل مدخل في المخطط، وحفظ النتيجة — كل ذلك ببضع أسطر من كود Java فقط.
@@ -199,11 +194,3 @@ A5: بالتأكيد. احصل على ترخيص من [Aspose Purchase page](htt
 - [How to Create PDF Bookmarks and Manage Navigation Using Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [How to Update PDF Bookmarks Using Aspose.PDF for Java: A Step-by-Step Guide](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Retrieve PDF Bookmarks Java with Aspose.PDF – Full Guide](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -57,11 +57,6 @@ url: /th/java/attachments-embedded-files/extract-embedded-files-pdf-aspose-java-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสกัดไฟล์ที่ฝังอยู่ใน PDF ด้วย Aspose.PDF สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## บทนำ
@@ -193,8 +188,6 @@ A: กรองอ็อบเจ็กต์ `FileSpecification` ตามป�
 **ทดสอบด้วย:** Aspose.PDF for Java 25.3  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String fileName = fileSpecification.getName();
 String description = fileSpecification.getDescription();
@@ -206,10 +199,3 @@ String mimeType = fileSpecification.getMIMEType();
 - [วิธีสร้างไฟล์แนบที่ฝังใน PDF ด้วย Aspose.PDF for Java - คู่มือสำหรับนักพัฒนา](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [วิธีสกัดไฟล์ที่ฝังอยู่จาก PDF Portfolio ด้วย Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [เชี่ยวชาญ Aspose.PDF Java: การเข้าถึงและจัดการไฟล์ที่ฝังอยู่ใน PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить ссылку назначения в PDF-файле
 
 ## Введение
@@ -134,11 +128,3 @@ Aspose.PDF предлагает бесплатную пробную версию
 
 ### Как получить поддержку по Aspose.PDF?
 Вы можете получить доступ к [форум поддержки](https://forum.aspose.com/c/pdf/10) для помощи и запросов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

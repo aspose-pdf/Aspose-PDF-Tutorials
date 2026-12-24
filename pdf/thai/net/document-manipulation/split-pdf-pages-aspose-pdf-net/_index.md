@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแยกหน้า PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -195,11 +188,3 @@ A5: แม้ว่าจะทรงประสิทธิภาพ แต่
 - **ฟอรั่มการสนับสนุน:** [รองรับ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ตอนนี้คุณได้รับความรู้และเครื่องมือต่างๆ แล้ว ทำไมไม่ลองนำโซลูชันนี้ไปใช้ในโครงการของคุณล่ะ สำรวจข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.PDF สำหรับ .NET เพื่อปลดล็อกศักยภาพทั้งหมดของมัน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

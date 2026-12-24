@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Unlock and Decrypt PDF Files with Aspose.PDF for .NET
 
 ## Introduction
@@ -151,7 +144,6 @@ Ready to unlock the full potential of your PDF management? Implement this soluti
 4. **How do I handle errors during decryption?**
    - Ensure your passwords are correct and check for file integrity issues.
 
-
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)
 - [Download Aspose.PDF](https://releases.aspose.com/pdf/net/)
@@ -159,11 +151,3 @@ Ready to unlock the full potential of your PDF management? Implement this soluti
 - [Free Trial Version](https://releases.aspose.com/pdf/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

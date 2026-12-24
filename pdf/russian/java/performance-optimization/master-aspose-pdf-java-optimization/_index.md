@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Быстрая оптимизация PDF-файлов с помощью Aspose.PDF для Java: подробное руководство
 
 ## Введение
@@ -151,11 +146,3 @@ pdfDocument.save(outputDir + "/Optimized_output.pdf");
 - **Лицензия на покупку:** Для получения полной информации посетите [страница покупки](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временная лицензия:** Попробуйте Aspose.PDF бесплатно или запросите временную лицензию на сайте [здесь](https://releases.aspose.com/pdf/java/) и [здесь](https://purchase.aspose.com/temporary-license/), соответственно.
 - **Поддерживать:** Взаимодействуйте с сообществом на [Форум Aspose](https://forum.aspose.com/c/pdf/10) для любых вопросов или помощи.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

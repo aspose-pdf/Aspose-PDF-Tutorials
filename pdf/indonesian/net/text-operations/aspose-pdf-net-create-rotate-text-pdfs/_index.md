@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kuasai Manipulasi Teks PDF dengan Aspose.PDF untuk .NET: Putar dan Kustomisasi Teks dalam PDF
 
 ## Perkenalan
@@ -201,12 +194,3 @@ A: Periksa kembali `Position` koordinat dan memastikannya berada dalam batas hal
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF untuk .NET](https://www.aspose.com/docs/display/pdfnet/Home)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

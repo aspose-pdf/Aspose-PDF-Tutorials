@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi PDF sang HTML trong .NET mà không cần lưu hình ảnh bằng Aspose.PDF
 
 ## Giới thiệu
@@ -159,11 +152,3 @@ A: Có, nó được thiết kế cho các ứng dụng cấp doanh nghiệp, đ
 - **Dùng thử miễn phí**: Bắt đầu bằng một thử nghiệm tại [phát hành.aspose.com/pdf/net/](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: Yêu cầu cấp giấy phép tạm thời tại [mua.aspose.com/giấy-phép-tạm-thời/](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**:Tham gia cộng đồng và đặt câu hỏi tại [diễn đàn.aspose.com/c/pdf/10](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

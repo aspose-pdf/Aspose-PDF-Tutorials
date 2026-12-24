@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Dynamic XFA sang Acro Form
 
 ## Giới thiệu
@@ -115,11 +109,3 @@ Bạn có thể tìm thấy tài liệu toàn diện [đây](https://reference.a
 
 ### Tôi phải làm sao nếu gặp vấn đề?
 Bạn có thể tìm kiếm sự hỗ trợ từ cộng đồng Aspose [đây](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

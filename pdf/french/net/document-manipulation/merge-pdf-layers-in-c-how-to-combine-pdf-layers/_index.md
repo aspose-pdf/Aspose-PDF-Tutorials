@@ -45,10 +45,6 @@ title: Fusionner les calques PDF en C# – Comment combiner les calques PDF
 url: /fr/net/document-manipulation/merge-pdf-layers-in-c-how-to-combine-pdf-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fusionner les calques PDF en C# – Comment combiner les calques PDF
 
 Vous avez déjà eu besoin de **fusionner des calques pdf** mais vous ne saviez pas par où commencer ? Vous n'êtes pas le seul — de nombreux développeurs rencontrent ce problème lorsqu'ils essaient de nettoyer un PDF multi‑calques pour l'impression ou l'archivage. Bonne nouvelle ? En quelques lignes de C# et Aspose.PDF, vous pouvez fusionner les calques en un nouveau calque combiné en quelques secondes, et même **accéder à la première page pdf** pour vérifier le résultat.
@@ -215,8 +211,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Merge PDFs in .NET Using Aspose.PDF: A Comprehensive Guide](/pdf/english/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/)
 - [How to Merge Multiple PDFs Efficiently Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/append-multiple-pdfs-aspose-pdf-dotnet/)
 - [How to Merge PDF Files Using Aspose.PDF for .NET: Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

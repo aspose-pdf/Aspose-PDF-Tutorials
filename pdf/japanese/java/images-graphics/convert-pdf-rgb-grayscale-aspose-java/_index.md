@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用して PDF RGB をグレースケールに変換する: ステップバイステップガイド
 
 ## 導入
@@ -154,11 +149,3 @@ Aspose.PDF に関連する詳細情報とツールについては、以下を参
 - **サポート**： [Aspose フォーラム](https://forum.aspose.com/c/pdf/10)
 
 このガイドに従うことで、Aspose.PDF for Java を使用して PDF を RGB からグレースケールへ効率的に変換できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET でファイル圧縮を無効にする方法: ステップバイステップガイド
 
 ## 導入
@@ -183,11 +176,3 @@ Aspose.PDF はパフォーマンスが最適化されていますが、非常に
 - **無料トライアル**： [Aspose PDF 無料トライアル](https://releases.aspose.com/pdf/net/)
 - **一時ライセンス申請**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose PDF サポートコミュニティ](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用して PDF にテキスト スタンプを追加する方法
 
 ## 導入
@@ -182,11 +177,3 @@ Aspose.PDF の機能をさらに詳しく知るには、次のリンクにアク
 - **ダウンロード：** [Aspose.PDF for Java を入手](https://releases.aspose.com/pdf/java/)
 - **購入：** [ライセンスを購入する](https://purchase.aspose.com/buy)
 - **無料トライアル:** [無料トライアルから始める](https://releases.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

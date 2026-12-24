@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment sélectionner un bouton radio dans un PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -133,11 +126,3 @@ A5 : Bien qu’il n’existe pas de limite stricte, les performances peuvent di
 - **Essai gratuit**: Testez avec l'essai gratuit disponible [ici](https://releases.aspose.com/pdf/net/).
 - **Licence temporaire**:Demande à des fins de développement à [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/).
 - **Forum d'assistance**:Rejoignez les discussions ou demandez de l'aide dans le [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

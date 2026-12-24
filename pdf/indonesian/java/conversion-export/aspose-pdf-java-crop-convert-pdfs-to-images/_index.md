@@ -52,11 +52,6 @@ url: /id/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengonversi Halaman PDF ke Gambar dan Memotong dengan Aspose.PDF Java
 
 Jika Anda perlu **mengonversi halaman PDF ke gambar** sambil memotong area tertentu, Anda berada di tempat yang tepat. Panduan ini akan memandu Anda melalui pemotongan persegi panjang dari halaman PDF dan kemudian merender area tersebut sebagai gambar BMP resolusi tinggi menggunakan Aspose.PDF untuk Java. Pada akhir panduan, Anda akan memiliki potongan kode yang dapat digunakan kembali dan cocok untuk pipeline pemrosesan dokumen apa pun.
@@ -226,17 +221,8 @@ Dengan mengikuti panduan ini, Anda kini memiliki dasar yang kuat untuk konversi 
 **Diuji Dengan:** Aspose.PDF for Java 25.3  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Ekstrak Gambar Halaman PDF ke BMP dengan Aspose.PDF untuk Java](/pdf/java/conversion-export/convert-pdf-pages-to-bmp-aspose-java/)
 - [Konversi PDF ke HTML di Java dengan Gambar PNG Tersemat menggunakan Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [Konversi PDF ke PNG Menggunakan Aspose.PDF untuk Java – Panduan Komprehensif](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Gambar dari PDF di C# menggunakan Aspose.PDF
  
 Mengekstrak gambar dari dokumen PDF merupakan persyaratan umum untuk banyak aplikasi, baik untuk pengarsipan, pemrosesan, atau berbagi. Dengan [Aspose.PDF untuk .NET](https://docs.aspose.com/pdf/net/), Anda dapat dengan mudah mengekstrak gambar dari PDF dan menyimpannya dalam berbagai format seperti JPEG. Tutorial ini menyediakan panduan langkah demi langkah yang sederhana untuk mengekstrak gambar dari PDF menggunakan C#. Anda akan mempelajari cara membuka PDF, mengambil gambar, menyimpannya, dan memperbarui dokumen PDF asli. Ikuti contoh kode untuk mengintegrasikan fungsionalitas ini dengan lancar ke dalam aplikasi .NET Anda.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/images/extract-image/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi:  
 
 Untuk menggunakan Aspose.PDF untuk .NET di proyek C# Anda, ikuti langkah-langkah berikut:  
@@ -46,11 +35,3 @@ Untuk menggunakan Aspose.PDF untuk .NET di proyek C# Anda, ikuti langkah-langkah
 
 ## Untuk referensi API terperinci
 [Dokumentasi API Aspose.PDF untuk .NET](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

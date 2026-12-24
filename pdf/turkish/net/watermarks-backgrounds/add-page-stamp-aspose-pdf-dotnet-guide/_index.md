@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'lere Sayfa Damgaları Nasıl Eklenir: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -153,11 +146,3 @@ Bu kılavuzda, .NET için Aspose.PDF kullanarak sayfa damgalarının nasıl ekle
 - **Ücretsiz Deneme**: Deney yapmaya başlayın [Aspose Ücretsiz Denemeler](https://releases.aspose.com/pdf/net/) 
 
 Bu kılavuzun sayfa damgalamanızı uygulamalarınıza sorunsuz bir şekilde entegre etmenize yardımcı olmasını umuyoruz. Eğer faydalı bulduysanız, faydalanabilecek başkalarıyla paylaşmayı düşünün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

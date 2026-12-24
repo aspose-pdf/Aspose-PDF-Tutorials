@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة كائن سطري إلى ملف PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 غالبًا ما يتطلب إنشاء مستندات PDF جذابة بصريًا إضافة عناصر رسومية كالخطوط والأشكال. سيساعدك هذا الدليل التفصيلي على إنشاء وإضافة عناصر خطية إلى ملفات PDF باستخدام Aspose.PDF لـ .NET، مما يتيح لك تحسين مستنداتك برسومات مخصصة بكفاءة.
 
@@ -143,11 +136,3 @@ doc.Save(outputDir + dataDir);
 - **نسخة تجريبية مجانية**: https://releases.aspose.com/pdf/net/
 - **رخصة مؤقتة**: https://purchase.aspose.com/temporary-license/
 - **يدعم**: https://forum.aspose.com/c/pdf/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

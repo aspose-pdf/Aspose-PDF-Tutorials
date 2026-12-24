@@ -6,12 +6,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงเอกสาร
 
 ในบทช่วยสอนการแปลงเอกสาร Aspose.PDF สำหรับ .NET คุณจะได้เรียนรู้วิธีการแปลงเอกสารประเภทต่างๆ เช่น Word, Excel, HTML, รูปภาพ ฯลฯ เป็นไฟล์ PDF คุณจะได้เรียนรู้วิธีการแปลงเอกสารที่มีอยู่โดยใช้ตัวเลือกการแปลงขั้นสูง เช่น เค้าโครง แบบอักษร รูปภาพ ตาราง และอื่นๆ บทช่วยสอนจะแนะนำคุณเกี่ยวกับการแปลงเอกสาร PDF เป็นรูปแบบอื่นๆ เช่น Word, Excel, HTML, รูปภาพ ฯลฯ 
@@ -82,10 +76,3 @@
 - [แปลง docx เป็น pdf ใน C# – คู่มือขั้นตอนเต็ม](./convert-docx-to-pdf-in-c-complete-step-by-step-guide/) | เรียนรู้วิธีแปลงไฟล์ DOCX เป็น PDF ด้วย C# โดยใช้ Aspose.PDF สำหรับ .NET ในคู่มือขั้นตอนเต็มที่เข้าใจง่าย  
 - [วิธีตั้งค่า ICC ในการแปลง PDF ด้วย Aspose – คู่มือครบถ้วน](./how-to-set-icc-in-aspose-pdf-conversion-complete-guide/) | เรียนรู้วิธีตั้งค่า ICC ในการแปลง PDF ด้วย Aspose.PDF สำหรับ .NET อย่างละเอียดในคู่มือขั้นตอนเต็ม  
 - [การแปลง PDF ด้วย Aspose ใน C# – คู่มือทีละขั้นตอน](./aspose-pdf-conversion-in-c-step-by-step-guide/) | เรียนรู้วิธีแปลงไฟล์ PDF ด้วย Aspose PDF ใน C# ผ่านขั้นตอนละเอียดและตัวอย่างโค้ด  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

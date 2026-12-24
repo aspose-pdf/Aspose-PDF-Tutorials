@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Print Specific Pages from a PDF Using Aspose.PDF for .NET in C#
 
 ## Introduction
@@ -184,12 +177,3 @@ Explore other features of Aspose.PDF, such as editing or merging documents, to f
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Explore these resources to deepen your understanding and enhance your PDF printing capabilities with Aspose.PDF for .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

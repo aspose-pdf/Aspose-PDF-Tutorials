@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavit obrázek jako pozadí stránky v souboru PDF
 
 ## Zavedení
@@ -126,11 +120,3 @@ Pokud již pozadí nechcete, jednoduše odeberte BackgroundArtifact z kolekce ar
 
 ### Mohu přidat text nebo jiný obsah na pozadí?
 Ano, obrázek na pozadí zůstává vzadu, což vám umožňuje přidávat přes něj text, tabulky nebo jiné prvky, stejně jako vrstvy ve Photoshopu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

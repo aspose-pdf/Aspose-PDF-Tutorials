@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον χειρισμό μεταδεδομένων XMP με το Aspose.PDF για .NET: Ο πλήρης οδηγός σας
 
 ## Εισαγωγή
@@ -178,12 +171,3 @@ xmpMetaData.Close();
 - **Υποστήριξη**: Πρόσβαση σε υποστήριξη και φόρουμ κοινότητας στη διεύθυνση [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε πλέον εξοπλισμένοι για να διαχειρίζεστε αποτελεσματικά τα μεταδεδομένα XMP σε αρχεία PDF χρησιμοποιώντας το Aspose.PDF για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

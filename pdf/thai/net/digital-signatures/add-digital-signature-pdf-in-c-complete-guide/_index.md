@@ -22,10 +22,6 @@ title: เพิ่มลายเซ็นดิจิทัลใน PDF ด�
 url: /th/net/digital-signatures/add-digital-signature-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มลายเซ็นดิจิทัล PDF ใน C# – คู่มือเต็ม
 
 เคยต้องการ **add digital signature PDF** ในโครงการ .NET แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว – นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อลองเซ็น PDF ด้วยใบรับรองครั้งแรก ข่าวดีคือ? มันค่อนข้างตรงไปตรงมาถ้าคุณมีส่วนประกอบที่ถูกต้อง และคุณจะสามารถ **sign PDF with certificate** ได้ด้วยเพียงไม่กี่บรรทัดของโค้ด
@@ -202,8 +198,3 @@ Aspose.PDF สตรีมเอกสาร ทำให้การใช้�
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองเซ็น PDF ผ่านเว็บ API เพื่อให้ผู้ใช้อัปโหลดเอกสารและรับสำเนาที่เซ็นทันที หรือสำรวจบริการ timestamping เพื่อฝังแหล่งเวลาที่เชื่อถือได้ลงในลายเซ็นของคุณ ทั้งสองหัวข้อขยายแนวคิดของ **sign PDF with certificate** และ **create PKCS7 detached signature** ที่อธิบายไว้ที่นี่
 
 มีคำถามหรือเจออุปสรรค? ทิ้งคอมเมนต์ไว้ได้เลย, ขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till formulärfält i PDF-dokument med Java
-
 
 ## Introduktion
 
@@ -217,11 +210,3 @@ För att extrahera data som skickas via ett PDF-formulär måste du hantera form
 ### Kan jag dynamiskt generera PDF-formulär baserat på användarinmatning?
 
 Ja, du kan dynamiskt generera PDF-formulär baserat på användarinmatning med Aspose.PDF för Java. Beroende på användarinmatning eller applikationslogik kan du skapa PDF-dokument med olika formulärfält och layouter. Denna flexibilitet gör det möjligt att generera anpassade formulär som är skräddarsydda för specifika användarbehov eller scenarier.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

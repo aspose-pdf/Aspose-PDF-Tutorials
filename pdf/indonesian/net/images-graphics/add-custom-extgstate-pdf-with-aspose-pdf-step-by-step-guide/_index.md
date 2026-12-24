@@ -39,10 +39,6 @@ title: Menambahkan ExtGState Kustom pada PDF dengan Aspose.PDF – panduan langk
 url: /id/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan ExtGState PDF khusus dengan Aspose.PDF – panduan langkah demi langkah
 
 Jika Anda perlu **menambahkan ExtGState PDF khusus** untuk mengontrol opasitas dan mode perpaduan, tutorial ini menunjukkan secara tepat caranya. Anda akan melihat contoh lengkap yang dapat dijalankan yang mendemonstrasikan **cara mengatur transparansi PDF** menggunakan Aspose.PDF untuk .NET.
@@ -293,8 +289,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [How to Add a Page Stamp to PDFs Using Aspose.PDF for Java (2023 Guide)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [How to Add a Text Stamp to PDF Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

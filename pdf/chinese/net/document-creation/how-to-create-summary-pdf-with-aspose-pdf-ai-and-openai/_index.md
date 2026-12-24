@@ -34,10 +34,6 @@ title: 如何使用 Aspose.Pdf.AI 和 OpenAI 创建摘要 PDF
 url: /zh/net/document-creation/how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Pdf.AI 和 OpenAI 创建 PDF 摘要
 
 如果您需要 **自动创建 PDF 摘要** 文件，Aspose.Pdf.AI 可以让这一步变得简单。本教程将手把手教您设置 OpenAI API 密钥、配置摘要功能，并在 C# 中生成 PDF 摘要。完成后，您将了解 **如何对 PDF 文档进行摘要**、**如何创建摘要文件**，以及 **如何安全地设置 OpenAI API 密钥**。
@@ -248,16 +244,9 @@ class Program
 
 **预期输出**
 
-
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在已有技术的基础上进一步掌握 API 功能并探索替代实现方案。
 
 - [如何创建 OpenAI 客户端并在 C# 中生成 PDF 摘要](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [使用 Aspose.Pdf.AI API 在 C# 中生成摘要 PDF – 步骤指南](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come tagliare gli spazi vuoti dai PDF usando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -197,11 +190,3 @@ R: Aspose offre una versione di prova che include tutte le funzionalità con alc
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Prova a implementare la soluzione oggi stesso e scopri l'elaborazione PDF semplificata con Aspose.PDF per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

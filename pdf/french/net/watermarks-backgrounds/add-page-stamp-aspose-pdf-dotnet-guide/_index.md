@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des tampons de page dans les fichiers PDF avec Aspose.PDF pour .NET : guide complet
 
 ## Introduction
@@ -153,11 +146,3 @@ Dans ce guide, nous avons découvert comment ajouter des tampons de page avec As
 - **Essai gratuit**: Commencez à expérimenter avec [Essais gratuits d'Aspose](https://releases.aspose.com/pdf/net/) 
 
 Nous espérons que ce guide vous aidera à intégrer facilement l'horodatage à vos applications. Si vous l'avez trouvé utile, n'hésitez pas à le partager avec d'autres personnes susceptibles d'en bénéficier !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

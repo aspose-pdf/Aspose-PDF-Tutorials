@@ -48,10 +48,6 @@ title: Cara membuat kamus PDF kosong dan mengedit sumber daya PDF dengan Aspose.
 url: /id/net/programming-with-document/how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat kamus PDF kosong dan mengedit sumber daya PDF dengan Aspose.PDF di C#
 
 Jika Anda perlu **membuat kamus PDF kosong** dan kemudian **mengedit sumber daya PDF** dalam aplikasi C#, panduan ini menunjukkan langkah‑langkah tepatnya. Anda akan melihat contoh lengkap yang dapat dijalankan yang menambahkan keadaan grafis khusus ke halaman pertama dari PDF yang ada.
@@ -272,16 +268,9 @@ Anda kini mengetahui cara **membuat kamus PDF kosong** dan **mengedit sumber day
 
 *Siap menjelajah lebih jauh? Coba tambahkan **ExtGState** khusus ke aliran konten, atau manipulasi kamus **Font** untuk menyematkan font baru. Kedua langkah tersebut mengikuti pola yang sama: membuat kamus kosong dan mengedit sumber daya PDF.*
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut membahas topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Buat keadaan grafis khusus dalam PDF menggunakan Aspose.Pdf](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [Cara membuat keadaan grafis kosong dalam PDF dengan C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

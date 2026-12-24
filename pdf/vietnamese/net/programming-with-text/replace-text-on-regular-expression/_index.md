@@ -7,12 +7,6 @@
 "weight": 360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay thế văn bản trên biểu thức chính quy trong tệp PDF
 
 ## Giới thiệu
@@ -147,11 +141,3 @@ Bạn có thể sửa đổi biểu thức chính quy để không phân biệt 
 
 ### Tôi có thể thay thế hình ảnh trong tệp PDF không?
 Có, Aspose.PDF cho .NET cũng hỗ trợ thay thế và chỉnh sửa hình ảnh trong tài liệu PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

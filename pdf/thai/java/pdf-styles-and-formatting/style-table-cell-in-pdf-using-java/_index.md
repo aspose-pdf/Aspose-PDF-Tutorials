@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สไตล์เซลล์ตารางใน PDF โดยใช้ Java
-
 
 ## การแนะนำ
 
@@ -106,11 +99,3 @@ pdfDocument.save("StyledTable.pdf");
 ### ฉันสามารถหาบทช่วยสอนและทรัพยากร Aspose.PDF สำหรับ Java เพิ่มเติมได้ที่ไหน
 
 สำหรับบทช่วยสอนและเอกสารประกอบที่ครอบคลุม โปรดไปที่เอกสาร Aspose.PDF สำหรับ Java ได้ที่ [ที่นี่](https://reference-aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 390
 url: /net/programming-with-text/rotate-text-using-text-fragment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotate Text Using Text Fragment In PDF File
 
 ## Introduction
@@ -175,11 +169,3 @@ No, you can add as many text fragments as needed. Just ensure that they are posi
 
 ### Can I modify text fragments after appending them?
 Yes, once a text fragment is added, you can still update its properties or remove it from the page.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

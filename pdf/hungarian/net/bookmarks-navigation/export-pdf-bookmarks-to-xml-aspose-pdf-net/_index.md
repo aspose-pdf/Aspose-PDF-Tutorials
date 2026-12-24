@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF könyvjelzők exportálása XML-be az Aspose.PDF .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -175,11 +168,3 @@ következő lépések közé tartozik az Aspose.PDF-ben elérhető különböző
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével most már képes leszel PDF könyvjelzőket XML-be exportálni az Aspose.PDF for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

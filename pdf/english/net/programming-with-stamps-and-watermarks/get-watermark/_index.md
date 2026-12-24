@@ -7,12 +7,6 @@ weight: 100
 url: /net/programming-with-stamps-and-watermarks/get-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Watermark From PDF File
 
 ## Introduction
@@ -121,11 +115,3 @@ Absolutely! The loop iterates through all artifacts on the page, so if there are
 
 ### Is Aspose.PDF compatible with .NET Core?
 Yes, Aspose.PDF is compatible with both .NET Framework and .NET Core, making it versatile for various project types.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

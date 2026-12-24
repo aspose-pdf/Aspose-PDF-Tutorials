@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Stil Metin Yapısı
 
 ## giriiş
@@ -151,11 +145,3 @@ Kesinlikle! Kütüphane, metin stilini belirlemek için sezgisel yöntemler suna
 
 ### Geçici lisans var mı?
 Evet, geçici lisans talebinde bulunabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

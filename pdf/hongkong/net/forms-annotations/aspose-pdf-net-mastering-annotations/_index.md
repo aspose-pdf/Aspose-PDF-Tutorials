@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 掌握 PDF 註解操作
 
 ## 介紹
@@ -213,12 +206,3 @@ namespace PDFAnnotationPropertiesExample {
 若要進一步了解 Aspose.PDF 的功能，請參閱官方 [Aspose.PDF文檔](https://docs。aspose.com/pdf/net/).
 
 **關鍵字：** 使用 Aspose.PDF .NET 掌握 PDF 註釋，操作 PDF 註釋，在 .NET 中載入並存取 PDF
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

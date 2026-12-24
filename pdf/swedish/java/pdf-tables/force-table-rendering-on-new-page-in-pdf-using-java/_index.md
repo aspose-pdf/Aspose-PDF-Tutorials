@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tvinga fram tabellrendering på ny sida i PDF med Java
-
 
 ## Introduktion till att tvinga fram tabellrendering på ny sida i PDF med Java
 
@@ -132,11 +125,3 @@ Ja, Aspose.PDF för Java är lämplig för storskalig PDF-generering och erbjude
 ### Kan jag tvinga fram sidbrytningar vid specifika punkter i PDF-dokumentet?
 
 Ja, du kan tvinga fram sidbrytningar vid specifika punkter i PDF-dokumentet genom att manipulera `IsInNewPage` egendom som visas i den här artikeln.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

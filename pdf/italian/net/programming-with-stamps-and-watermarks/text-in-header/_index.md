@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Testo nell'intestazione del file PDF
 
 ## Introduzione
@@ -150,11 +144,3 @@ Sì! Puoi usare il `ImageStamp` classe in modo simile per posizionare le immagin
 
 ### Dove posso trovare altri esempi e tutorial?
 IL [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/) contiene numerosi esempi e tutorial per aiutarti ad approfondire!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

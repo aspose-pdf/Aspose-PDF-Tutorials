@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar idioma y título
 
 ## Introducción
@@ -164,7 +158,6 @@ document.Save(dataDir + "SetupLanguageAndTitle.pdf");
 
 Crear PDF etiquetados con Aspose.PDF para .NET no se trata solo de programar; se trata de hacer que tus documentos sean accesibles y fáciles de usar para todos los lectores. Has aprendido a configurar títulos, idiomas e incluso a añadir varios párrafos multilingües a tu PDF. Con estas habilidades, estás en el camino correcto para producir contenido digital inclusivo. 
 
-
 ## Preguntas frecuentes
 
 ### ¿Qué es un PDF etiquetado?
@@ -181,11 +174,3 @@ Aunque puedes probarlo gratis, se requiere una licencia para su uso en producci�
 
 ### ¿Dónde puedo encontrar más información sobre Aspose.PDF?
 Puede encontrar documentación completa y soporte para Aspose.PDF [aquí](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

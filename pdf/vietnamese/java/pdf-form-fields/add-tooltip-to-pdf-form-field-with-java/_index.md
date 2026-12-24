@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Tooltip vào Trường biểu mẫu PDF bằng Java
-
 
 ## Giới thiệu về Thêm Tooltip vào Trường Biểu mẫu PDF bằng Java
 
@@ -101,11 +94,3 @@ Chú giải công cụ là tính năng PDF tiêu chuẩn và được hỗ trợ
 ### Tôi có thể thêm chú giải công cụ vào các thành phần không phải biểu mẫu trong PDF không?
 
 Không, chú giải công cụ thường được liên kết với các trường biểu mẫu trong tài liệu PDF. Nếu bạn cần thêm chú giải công cụ vào các thành phần không phải biểu mẫu, bạn có thể cần khám phá các kỹ thuật chỉnh sửa PDF khác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

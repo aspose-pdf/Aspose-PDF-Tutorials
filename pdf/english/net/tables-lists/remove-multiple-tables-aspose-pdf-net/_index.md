@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiently Remove Multiple Tables from PDFs Using Aspose.PDF for .NET
 
 ## Introduction
@@ -168,7 +161,6 @@ Ready to take the next step? Explore other features of Aspose.PDF, such as addin
 3. **What should I do if my PDF files are too large?**
    - Consider optimizing your workflow by processing smaller sections of the document at a time to conserve resources.
 
-
 5. **Where can I find more advanced examples?**
    - Explore [Aspose's Documentation](https://reference.aspose.com/pdf/net/) for detailed guides and code samples.
 
@@ -179,11 +171,3 @@ Ready to take the next step? Explore other features of Aspose.PDF, such as addin
 - **Free Trial**: Start with the free trial available at [Aspose Releases](https://releases.aspose.com/pdf/net/).
 - **Temporary License**: Obtain it from [Aspose's Temporary License Page](https://purchase.aspose.com/temporary-license/).
 - **Support**: Join discussions or seek help on the [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Komplexní průvodce: Převod PDF do HTML pomocí Aspose.PDF .NET s vlastními strategiemi
 
 ## Zavedení
@@ -229,11 +222,3 @@ Jste připraveni jít dál? Zkuste implementovat toto řešení ve svých projek
    - Tipy pro řešení problémů naleznete v dokumentaci Aspose.PDF a podporu naleznete na komunitních fórech.
 5. **Existuje způsob, jak si před uložením převedeného HTML zobrazit jeho náhled?**
    - I když přímý náhled není k dispozici, můžete si uložit průběžné výsledky a zobrazit je ve webovém prohlížeči pro ověření.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

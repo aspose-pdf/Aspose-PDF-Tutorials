@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar tabla de contenidos a un archivo PDF
 
 ## Introducción
@@ -161,11 +155,3 @@ Sí, puedes usar hipervínculos para vincular entradas de TOC a archivos PDF o U
 
 ### ¿Aspose.PDF admite tablas de contenidos de varios niveles?  
 Sí, Aspose.PDF admite tablas de contenidos de varios niveles para documentos complejos con subsecciones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

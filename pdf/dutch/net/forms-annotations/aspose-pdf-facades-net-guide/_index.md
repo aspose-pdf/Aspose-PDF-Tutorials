@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verbeter PDF-velden met Aspose.PDF Facades in .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -202,11 +195,3 @@ Aspose biedt een [ondersteuningsforum](https://forum.aspose.com/c/pdf/10) waar u
 - **Licentie kopen:** Koop een licentie voor volledige toegang tot de functies [hier](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** Begin met een gratis proefperiode om de mogelijkheden te testen [hier](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie:** Verkrijg een uitgebreide proeflicentie [hier](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

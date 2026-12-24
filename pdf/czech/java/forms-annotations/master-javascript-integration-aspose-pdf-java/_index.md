@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí integrace JavaScriptu v PDF pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -174,11 +169,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/afterPrintingAndSaving.pdf");
 
 ## Závěr
 tomto tutoriálu jste se naučili, jak implementovat dynamické funkce do dokumentů PDF pomocí Aspose.PDF pro Javu. Od přidání akcí JavaScriptu na různých úrovních dokumentu až po vylepšení polí formuláře pomocí formátování a ověřování – tyto funkce mohou výrazně zlepšit interaktivitu a funkčnost vašich PDF. Chcete-li dále prozkoumat potenciál Aspose.PDF, zvažte experimentování s dalšími funkcemi, jako jsou digitální podpisy nebo šifrování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

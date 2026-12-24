@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convert PDF to PPTX with Aspose.PDF for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -196,11 +189,3 @@ Ready to try it out? Dive into the [Aspose.PDF documentation](https://reference.
 - **Purchase and Licensing**: Visit [Aspose Purchase Page](https://purchase.aspose.com/buy)
 - **Free Trial**: Try Aspose.PDF features with a free trial available at [Downloads Page](https://releases.aspose.com/pdf/net/)
 - **Temporary License**: Request a temporary license for full feature access from [Temporary License Page](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,11 +55,6 @@ url: /ja/java/bookmarks-navigation/edit-pdf-bookmarks-viewer-settings-aspose-pdf
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java のシングルページビュー PDF – レイアウト変更とブックマーク編集
 
 ## はじめに
@@ -250,10 +245,3 @@ A: 構造変更後に現在のページインデックスを使用して宛先�
 - [Aspose.PDF for Java を使用した PDF ビューア設定の変更方法：包括的ガイド](/pdf/java/printing-rendering/modify-pdf-viewer-preferences-aspose-pdf-java/)
 - [Aspose.PDF for Java を使用した PDF ブックマークの作成とナビゲーション管理方法](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Aspose.PDF Java 用 PDF ブックマークとナビゲーションのチュートリアル](/pdf/java/bookmarks-navigation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

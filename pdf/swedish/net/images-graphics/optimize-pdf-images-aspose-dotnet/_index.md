@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man optimerar PDF-bilder med Aspose.PDF för .NET
 
 ## Introduktion
@@ -186,11 +179,3 @@ Använd tidsmätningstekniker som visas i den här handledningen för att bedöm
 - **Gratis provperiod**: [Aspose PDF Gratis provperiod](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**: [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

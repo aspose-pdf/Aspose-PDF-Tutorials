@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF हेरफेर में महारत हासिल करें
 
 ## परिचय
@@ -183,12 +176,3 @@ ADO.NET या Entity Framework के माध्यम से डेटा �
 - **मुफ्त परीक्षण**: [निःशुल्क शुरू करें](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस**: [यहां आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

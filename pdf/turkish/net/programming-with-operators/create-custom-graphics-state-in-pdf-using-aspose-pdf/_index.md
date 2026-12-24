@@ -35,10 +35,6 @@ title: Aspose.Pdf ile PDF'de özel grafik durumu oluşturma
 url: /tr/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf kullanarak PDF'te özel grafik durumu oluşturma
 
 Bir PDF'te **custom graphics state** oluşturmanız gerekiyorsa, bu kılavuz Aspose.Pdf for .NET ile bunu tam olarak nasıl yapacağınızı gösterir. Eğitim sonunda **PDF kaynaklarını düzenleyebilecek**, yeni bir graphics‑state sözlüğü enjekte edebilecek ve C# projenizden çıkmadan **add transparency PDF** içeriği ekleyebileceksiniz.
@@ -197,16 +193,9 @@ Son olarak, değişiklikleri diske geri yazın. Orijinal dosyanın üzerine yaza
 
 ## Tam çalışan örnek
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [How to Create Custom Tables in PDFs Using Aspose.PDF .NET](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Create Custom Pdf Stamps Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

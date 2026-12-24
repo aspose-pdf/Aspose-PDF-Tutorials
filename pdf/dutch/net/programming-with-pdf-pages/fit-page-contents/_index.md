@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina-inhoud in PDF-bestand aanpassen
 
 ## Invoering
@@ -135,11 +129,3 @@ U kunt onder andere PDF-documenten maken, bewerken, converteren en beveiligen.
 
 ### Hoe vraag ik ondersteuning aan voor Aspose.PDF?
 U kunt toegang krijgen tot het ondersteuningsforum [hier](https://forum.aspose.com/c/pdf/10) voor hulp bij eventuele vragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

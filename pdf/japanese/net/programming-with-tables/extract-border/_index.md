@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルの境界線を抽出
 
 ## 導入
@@ -42,7 +36,6 @@ using Aspose.Pdf.Annotations;
 ```
 
 基本を説明したので、ステップバイステップのガイドに進み、コードの各部分を分解して詳細を説明します。
-
 
 ## ステップ1: PDFドキュメントの読み込み
 
@@ -77,7 +70,6 @@ System.Drawing.Color strokeColor = System.Drawing.Color.FromArgb(0, 0, 0);
 - マトリックスはグラフィックスがどのように変換されるかを定義します。PDF と .NET は座標系が異なるため、反転マトリックスが必要になります。
 
 ## ステップ3: PDFコンテンツの処理
-
 
 PDF ファイルは一連の描画コマンドであり、境界情報を識別して抽出するにはこれらの各コマンドを処理する必要があります。
 
@@ -172,11 +164,3 @@ PDFに目に見える境界線が含まれていない場合、グラフィッ�
 
 ### 出力を PNG 以外の形式で保存できますか?  
 はい、変更するだけです `ImageFormat.Png` サポートされている別の形式（例： `ImageFormat。Jpeg`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověření a ověření PDF
-
 
 oblasti PDF dokumentů je zajištění jejich platnosti a integrity prvořadé. Série tutoriálů, které nabízíme o validaci a verifikaci PDF pomocí Aspose.PDF pro Javu, vám poskytne odborné znalosti pro ověření pravosti PDF souborů, detekci změn a zajištění souladu s oborovými standardy. Tyto tutoriály jsou určeny pro vývojáře, odborníky na zajištění kvality a kohokoli, kdo se zajímá o spolehlivost svých PDF dokumentů.
 
@@ -33,11 +26,3 @@ Závěrečná část našich tutoriálů se zabývá integritou a dodržováním
 ## Návody na validaci a ověřování PDF
 ### [Ověření PDF v Javě](./validate-pdf-in-java/)
 Naučte se, jak ověřovat PDF dokumenty v Javě pomocí Aspose.PDF a zajistit tak integritu a shodu vašich PDF souborů s předpisy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

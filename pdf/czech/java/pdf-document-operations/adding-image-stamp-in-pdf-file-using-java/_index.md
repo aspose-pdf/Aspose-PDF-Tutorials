@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání obrazového razítka do PDF souboru pomocí Javy
-
 
 ## Úvod do přidávání obrazového razítka do PDF souboru pomocí Javy
 
@@ -97,11 +90,3 @@ Aspose.PDF pro Javu podporuje různé obrazové formáty, jako jsou PNG, JPEG, G
 ### Kde najdu další příklady a dokumentaci k Aspose.PDF pro Javu?
 
 Komplexní dokumentaci a příklady naleznete na webových stránkách Aspose.PDF pro Javu na adrese [zde](https://reference.aspose.com/pdf/java/.)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

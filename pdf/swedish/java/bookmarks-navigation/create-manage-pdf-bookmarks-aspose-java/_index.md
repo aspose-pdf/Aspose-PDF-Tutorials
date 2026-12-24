@@ -55,11 +55,6 @@ url: /sv/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa PDF-bokmärken Java – Navigering med Aspose.PDF
 
 ## Introduktion
@@ -237,11 +232,3 @@ A5: Optimera din miljö genom att använda streaming‑I/O, bearbeta filer i min
 - [Hur man uppdaterar PDF‑bokmärken med Aspose.PDF för Java: En steg‑för‑steg‑guide](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Hämta PDF‑bokmärken Java med Aspose.PDF – Fullständig guide](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Skapa en innehållsförteckning (TOC) i PDF‑filer med Aspose.PDF för Java: En utvecklarguide](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

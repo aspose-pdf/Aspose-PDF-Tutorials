@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zakázat kompresi souborů v souboru PDF
 
 ## Zavedení
@@ -130,11 +124,3 @@ Komplexní dokumentaci naleznete na [Webové stránky Aspose](https://reference.
 
 ### Jak získám podporu pro Aspose.PDF?
 Podporu můžete získat návštěvou [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So verketten und fügen Sie leere Seiten in PDFs mit .NET und Aspose.PDF ein
 
 ## Einführung
@@ -177,11 +170,3 @@ Wir empfehlen Ihnen, diese Lösung in Ihren Projekten zu implementieren und zu s
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Dieses Tutorial vermittelt Ihnen das Wissen, wie Sie PDF-Verkettung und Leerseiteneinfügung mit Aspose.PDF für .NET effizient implementieren. Entdecken Sie weitere Funktionen, passen Sie Ihre Workflows an und verbessern Sie Ihre Dokumentenverarbeitung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

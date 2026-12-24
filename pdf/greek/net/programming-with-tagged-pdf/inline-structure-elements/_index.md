@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στοιχεία ενσωματωμένης δομής
 
 ## Εισαγωγή
@@ -187,11 +181,3 @@ document.Save(dataDir + "InlineStructureElements.pdf");
 
 ### Πώς μπορώ να αγοράσω το Aspose.PDF για άδεια χρήσης .NET;
 Μπορείτε να αγοράσετε μια άδεια χρήσης απευθείας από το [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

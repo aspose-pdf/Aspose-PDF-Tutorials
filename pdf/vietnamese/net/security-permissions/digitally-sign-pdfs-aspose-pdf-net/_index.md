@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách ký số PDF có dấu thời gian bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -169,11 +162,3 @@ Các vấn đề thường gặp bao gồm đường dẫn tệp PFX hoặc mậ
 - **Dùng thử miễn phí**: [Dùng thử miễn phí Aspose](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

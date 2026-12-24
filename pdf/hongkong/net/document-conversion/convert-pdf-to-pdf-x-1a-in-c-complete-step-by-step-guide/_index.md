@@ -46,10 +46,6 @@ title: 在 C# 中將 PDF 轉換為 PDF/X‑1A – 完整逐步指南
 url: /zh-hant/net/document-conversion/convert-pdf-to-pdf-x-1a-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 PDF 轉換為 PDF/X‑1A – 完整逐步指南
 
 是否曾經需要**將 PDF 轉換為 PDF/X‑1A**，卻不確定哪個 API 呼叫能完成繁重的工作？你並不孤單。在許多印前工作流程中，PDF/X‑1A 標準是不可妥協的需求，從普通 PDF 轉換過去往往像大海撈針——尤其是當你仍在摸索如何**在 C# 中載入 PDF 文件**時。
@@ -274,8 +270,3 @@ PDF/X‑1A 禁止使用透明度。`ConvertErrorAction.Delete` 旗標會自動�
 - [How to Convert PDF Page Size to A4 Using Aspose.PDF .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 - [How to Convert PDF to XPS Using Aspose.PDF for .NET&#58; A Developer's Guide](/pdf/english/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
 - [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step-by-Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

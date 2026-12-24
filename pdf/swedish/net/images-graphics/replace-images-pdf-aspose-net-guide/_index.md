@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här ersätter du bilder i en PDF med Aspose.PDF .NET: En utvecklarguide
 
 ## Introduktion
@@ -145,11 +138,3 @@ Redo att ta det till nästa nivå? Försök att implementera dessa tekniker i di
 - **Gratis provperiod:** [Börja här](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens:** [Hämta här](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Ställ frågor](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

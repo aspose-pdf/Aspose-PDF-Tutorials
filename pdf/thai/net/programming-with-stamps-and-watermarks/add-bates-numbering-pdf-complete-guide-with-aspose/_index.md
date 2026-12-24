@@ -52,10 +52,6 @@ title: เพิ่มหมายเลขบาเทสใน PDF – คู�
 url: /th/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่ม Bates Numbering PDF – คู่มือการเขียนโปรแกรมเต็มรูปแบบ
 
 เคยต้องการ **add bates numbering pdf** แต่ไม่แน่ใจว่าจะเริ่มจากตรงไหนหรือไม่? หากคุณเคยสงสัย *how to add bates* ในเอกสารทางกฎหมาย คุณมาถูกที่แล้ว ในบทแนะนำนี้เราจะพาคุณผ่านตัวอย่างแบบทำมือแบบครบวงจรที่ไม่เพียงเพิ่มหมายเลข Bates แต่ยังแสดงวิธี **add page numbers pdf**, **add sequential numbers pdf**, และแม้กระทั่งให้ตัวอย่าง **bates number pdf example** ที่พร้อมรัน
@@ -242,8 +238,3 @@ bates.Separator = "-";
 - [วิธีเพิ่มและปรับแต่งหมายเลขหน้าใน PDF ด้วย Aspose.PDF สำหรับ .NET | คู่มือการจัดการเอกสาร](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [วิธีเพิ่มตราหมายเลขหน้าใน PDF ด้วย Aspose.PDF สำหรับ .NET | ลายน้ำและพื้นหลัง](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: เพิ่มหมายเลขหน้าใน PDF ด้วย FloatingBox](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carimbos de número de página em arquivo PDF
 
 ## Introdução
@@ -162,11 +156,3 @@ O código do guia calcula automaticamente o número total de páginas, facilitan
 
 ### Posso usar o Aspose.PDF em outras linguagens de programação?  
 Embora este guia se concentre no .NET, o Aspose tem bibliotecas para Java, Python e muito mais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

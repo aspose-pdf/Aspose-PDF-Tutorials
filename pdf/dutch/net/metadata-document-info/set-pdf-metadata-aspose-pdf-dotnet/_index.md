@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-documentmetagegevens instellen met Aspose.PDF voor .NET: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -148,12 +141,3 @@ U hebt geleerd hoe u PDF-documentinformatie kunt instellen met Aspose.PDF voor .
 - **Ondersteuningsforum**: [Stel vragen](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, bent u goed voorbereid om PDF-metadatabeheer te implementeren in uw .NET-applicaties met behulp van Aspose.PDF. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

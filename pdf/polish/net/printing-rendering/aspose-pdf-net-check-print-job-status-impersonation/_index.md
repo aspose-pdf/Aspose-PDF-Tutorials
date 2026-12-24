@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.PDF .NET: Sprawdź status zadania drukowania i użyj personifikacji w celu bezpiecznego drukowania
 
 dzisiejszym szybko zmieniającym się cyfrowym środowisku firmy często stają przed wyzwaniami w zarządzaniu zadaniami drukowania programowo w aplikacjach korporacyjnych. Ten kompleksowy przewodnik pokazuje, jak wykorzystać Aspose.PDF .NET do sprawdzania statusu zadania drukowania i wykonywania drukowania w różnych kontekstach użytkownika za pomocą personifikacji. Te funkcje są niezbędne dla zwiększonego bezpieczeństwa i elastyczności.
@@ -178,12 +171,3 @@ Możesz wykonać jeszcze więcej kroków, poznając dodatkowe funkcje biblioteki
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Przeglądaj te zasoby, aby głębiej zanurzyć się w możliwościach Aspose.PDF i ulepszyć swoje przepływy pracy przetwarzania dokumentów. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

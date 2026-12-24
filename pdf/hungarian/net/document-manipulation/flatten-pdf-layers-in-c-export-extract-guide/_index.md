@@ -53,10 +53,6 @@ title: PDF rétegek laposítása C#-ban – Exportálás és kinyerés útmutat�
 url: /hu/net/document-manipulation/flatten-pdf-layers-in-c-export-extract-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF rétegek laposítása C#‑ban – Exportálási és Kinyerési útmutató
 
 Valaha szükséged volt **PDF rétegek laposítására**, de nem tudtad, hol kezdjed? Nem vagy egyedül. Akár egy több rétegű tervezőfájlt tisztítasz meg, akár archiválásra készítesz egy PDF‑et, a **rétegek laposításának** megtanulása rengeteg fejfájást takarít meg később.
@@ -246,8 +242,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Rétegek hozzáadása PDF fájlhoz](/pdf/english/net/programming-with-document/addlayers/)
 - [Színes vonal rétegek hozzáadása PDF‑ekhez az Aspose.PDF for .NET használatával: Átfogó útmutató](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
 - [PDF rétegek létrehozása Aspose.PDF for Java‑val – Lépésről‑lépésre útmutató](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

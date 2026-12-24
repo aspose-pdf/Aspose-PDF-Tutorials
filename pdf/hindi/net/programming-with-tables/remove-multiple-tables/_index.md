@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ में एकाधिक तालिकाएँ हटाएँ
 
 ## परिचय
@@ -136,11 +130,3 @@ pdfDocument.Save(dataDir + "Table2_out.pdf");
 
 ### मैं .NET के लिए Aspose.PDF कैसे स्थापित करूं?
 आप Visual Studio में NuGet के माध्यम से Aspose.PDF स्थापित कर सकते हैं या इसे से डाउनलोड कर सकते हैं [Aspose रिलीज़ पेज](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

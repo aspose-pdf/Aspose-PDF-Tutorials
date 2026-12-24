@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การพิมพ์ PDF ของ .NET ด้วย Aspose.PDF: การตั้งค่าเครื่องพิมพ์เริ่มต้นและกำหนดเอง
 
 ## การแนะนำ
@@ -191,12 +184,3 @@ if (printDialog.ShowDialog() == DialogResult.OK)
 - **สนับสนุน**- [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/pdf/10)
 
 ด้วยการใช้คุณสมบัติอันทรงพลังของ Aspose.PDF คุณสามารถปรับปรุงแอปพลิเคชัน .NET ของคุณด้วยความสามารถในการพิมพ์ PDF ที่มีประสิทธิภาพซึ่งเหมาะกับความต้องการของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

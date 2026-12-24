@@ -7,12 +7,6 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyhledat a získat text vše
 
 ## Zavedení
@@ -145,11 +139,3 @@ Aspose.PDF nepodporuje OCR. Pro naskenované PDF soubory byste k rozpoznání te
 
 ### Jak mám zpracovat šifrované PDF soubory?  
 Pokud je váš PDF soubor chráněn heslem, můžete jej odemknout pomocí Aspose.PDF zadáním hesla při načítání dokumentu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

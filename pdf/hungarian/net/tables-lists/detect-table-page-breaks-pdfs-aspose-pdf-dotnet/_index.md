@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan észlelhetők a táblázatos oldaltörések PDF-ekben az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -228,11 +221,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan észlelheted a táblázatos oldalt�
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Ha felvértezed magad ezekkel a készségekkel, készen állsz az összetett PDF-generálási feladatok elvégzésére az Aspose.PDF for .NET használatával. Élvezd a zökkenőmentes és professzionális dokumentumok készítését!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

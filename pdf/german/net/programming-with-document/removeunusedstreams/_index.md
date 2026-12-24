@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entfernen Sie nicht verwendete Streams in der PDF-Datei
 
 ## Einführung
@@ -27,7 +21,6 @@ Bevor wir uns in die Schritt-für-Schritt-Anleitung vertiefen, gehen wir die wes
 2. .NET Framework: Stellen Sie sicher, dass Sie das .NET Framework installiert haben. Aspose.PDF für .NET funktioniert nahtlos mit verschiedenen .NET-Versionen.
 3. Grundlegende Kenntnisse in C#: Sie sollten über grundlegende Kenntnisse in C# und objektorientierter Programmierung verfügen, um den Codeausschnitten und Erklärungen folgen zu können.
 4. Temporäre Lizenz (Optional): Für erweiterte Funktionalitäten ohne Einschränkungen können Sie eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/).
-
 
 ## Pakete importieren
 
@@ -116,11 +109,3 @@ Aspose.PDF für .NET bietet eine kostenlose Testversion mit eingeschränkter Fun
 
 ### Wie bekomme ich eine vorläufige Lizenz?
 Fordern Sie ganz einfach eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) zum Testen der vollständigen Funktionen von Aspose.PDF für .NET vor dem Kauf.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

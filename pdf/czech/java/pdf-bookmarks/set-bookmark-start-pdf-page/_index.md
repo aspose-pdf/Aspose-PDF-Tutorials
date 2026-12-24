@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavit záložku na začátek stránky PDF
-
 
 ## Úvod k nastavení záložky na začátek stránky PDF
 
@@ -106,11 +99,3 @@ Aspose.PDF pro Javu je kompatibilní s Javou 1.6 nebo vyšší. Ujistěte se, ž
 ### Kde najdu další tutoriály k souboru Aspose.PDF pro Javu?
 
 Další tutoriály a dokumentaci k souboru Aspose.PDF pro Javu naleznete na webových stránkách Aspose. Kromě toho si můžete prohlédnout dokumentaci k souboru Aspose.PDF, kde se podrobněji dozvíte o jeho možnostech a použití.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

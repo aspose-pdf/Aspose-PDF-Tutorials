@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çocuk Öğelerine Erişim
 
 ## giriiş
@@ -178,11 +172,3 @@ Evet, Aspose.PDF .NET Core'un yanı sıra .NET Framework'ün diğer sürümlerin
 
 ### Aspose.PDF hakkında daha fazla dokümanı nerede bulabilirim?
 Ek belgeleri şu adreste bulabilirsiniz: [Aspose Belgeleme Sayfası](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

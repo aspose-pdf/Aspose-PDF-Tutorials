@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding taggen in bestaande PDF
 
 ## Invoering
@@ -165,11 +159,3 @@ Ja, met Aspose.PDF kunt u tabellen, spans en andere gestructureerde elementen in
 
 ### Waar kan ik Aspose.PDF voor .NET downloaden?
 U kunt de nieuwste versie van Aspose.PDF voor .NET downloaden [hier](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

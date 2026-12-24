@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar taggade PDF-dokument med Aspose.PDF för .NET
 
 ## Introduktion
@@ -175,12 +168,3 @@ Redo att implementera dessa tekniker? Börja experimentera med dina projekt idag
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden kommer du att vara väl rustad för att skapa tillgängliga och strukturerade PDF-filer med Aspose.PDF för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

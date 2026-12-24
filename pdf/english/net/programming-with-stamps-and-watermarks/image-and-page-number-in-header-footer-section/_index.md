@@ -7,12 +7,6 @@ weight: 110
 url: /net/programming-with-stamps-and-watermarks/image-and-page-number-in-header-footer-section/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Image and Page Number in Header Footer Section
 
 ## Introduction
@@ -165,11 +159,3 @@ Yes, you can easily customize the footer text and format as per your needs.
 
 ### Is technical support available?
 Yes, Aspose provides dedicated support through their forum. You can reach out for help [here](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

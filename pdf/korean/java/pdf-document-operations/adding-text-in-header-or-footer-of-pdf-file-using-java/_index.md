@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF 파일의 머리글이나 바닥글에 텍스트 추가
-
 
 ## Java를 사용하여 PDF 파일의 머리글 또는 바닥글에 텍스트를 추가하는 방법 소개
 
@@ -94,11 +87,3 @@ pdfDocument.save("output.pdf");
 ### Java용 Aspose.PDF에 대한 자세한 정보와 예제는 어디에서 찾을 수 있나요?
 
 Java 설명서에 대한 Aspose.PDF를 다음에서 탐색할 수 있습니다. [여기](https://reference.aspose.com/pdf/java/) 자세한 정보와 코드 샘플을 보려면 클릭하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

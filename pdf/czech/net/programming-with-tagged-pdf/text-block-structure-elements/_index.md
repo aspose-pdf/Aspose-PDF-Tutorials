@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prvky struktury textového bloku
 
 ## Zavedení
@@ -162,11 +156,3 @@ Můžete si to vyzkoušet zdarma pomocí [dočasná licence](https://purchase.as
 
 ### Jak mohu dále zlepšit přístupnost mého PDF souboru?
 Přístupnost můžete vylepšit přidáním podrobnějšího označování, alternativního textu pro obrázky a použitím prvků sémantické struktury, které poskytnou bohatší zážitek z asistenčních technologií.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come incorporare e sottoinsiemi di font nei PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -178,12 +171,3 @@ Seguendo questa guida, hai imparato a gestire efficacemente i font nei tuoi PDF 
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Pronti a trasformare le vostre competenze di gestione dei PDF? Iniziate a implementare queste tecniche oggi stesso!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nahradit text regulárním výrazem v souboru PDF
 
 ## Zavedení
@@ -147,11 +141,3 @@ Regulární výraz můžete upravit tak, aby nerozlišoval velká a malá písme
 
 ### Mohu nahradit obrázky v souboru PDF?
 Ano, Aspose.PDF pro .NET také podporuje nahrazování a manipulaci s obrázky v dokumentech PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

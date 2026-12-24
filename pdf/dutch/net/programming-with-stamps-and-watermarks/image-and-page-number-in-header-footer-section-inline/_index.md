@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding en paginanummer in koptekst-voettekstsectie inline
 
 ## Invoering
@@ -166,11 +160,3 @@ Ja, u kunt de `TextState` object om het lettertype, de grootte en de stijl van d
 
 ### Heb ik een licentie nodig om Aspose.PDF voor .NET te gebruiken?
 Ja, Aspose.PDF vereist een licentie voor productiegebruik, maar u kunt beginnen met een [gratis proefperiode hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

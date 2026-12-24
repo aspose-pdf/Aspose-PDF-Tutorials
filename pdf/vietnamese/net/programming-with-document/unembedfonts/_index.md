@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bỏ nhúng phông chữ và tối ưu hóa tệp PDF
 
 ## Giới thiệu
@@ -136,11 +130,3 @@ Bạn có thể bỏ nhúng phông chữ, nén hình ảnh, loại bỏ các đ�
 
 ### Tôi có thể mua Aspose.PDF cho .NET ở đâu?
 Bạn có thể mua giấy phép từ [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

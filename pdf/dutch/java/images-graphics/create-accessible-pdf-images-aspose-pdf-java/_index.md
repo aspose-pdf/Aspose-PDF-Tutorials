@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak toegankelijke PDF's met afbeeldingen met Aspose.PDF voor Java
 
 **Een complete gids voor het maken van getagde PDF's met toegankelijkheidsfuncties**
@@ -122,11 +117,3 @@ Ontdek meer functies van Aspose.PDF door in hun [uitgebreide documentatie](https
 - [Aspose Community Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, bent u goed op weg om toegankelijke en professionele PDF-documenten te maken met Aspose.PDF voor Java. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

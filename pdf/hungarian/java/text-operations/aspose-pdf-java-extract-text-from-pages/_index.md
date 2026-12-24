@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet szöveget kinyerni egyes PDF oldalakból az Aspose.PDF Java használatával
 
 ## Bevezetés
@@ -175,11 +170,3 @@ A készségeid további fejlesztéséhez:
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose PDF-et ingyen](https://releases.aspose.com/pdf/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Közösségi Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มองค์ประกอบโครงสร้างลงในองค์ประกอบ
 
 ## การแนะนำ
@@ -199,11 +193,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ช
 
 ### ฉันจะซื้อใบอนุญาตสำหรับ Aspose.PDF ได้อย่างไร
 คุณสามารถซื้อใบอนุญาตโดยตรงจากเว็บไซต์ Aspose [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

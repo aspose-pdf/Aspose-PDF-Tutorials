@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ορίσετε ημερομηνία λήξης σε PDF χρησιμοποιώντας το Aspose.PDF για .NET (Εκπαιδευτικό βίντεο C#)
 
 ## Εισαγωγή
@@ -196,12 +189,3 @@ Console.WriteLine(\nPDF expiry date setup successfully.\nFile saved at " + dataD
 - **Φόρουμ υποστήριξης:** [Φόρουμ υποστήριξης PDF του Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ελπίζουμε ότι αυτό το σεμινάριο ήταν χρήσιμο. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

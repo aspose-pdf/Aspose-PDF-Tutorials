@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen und konfigurieren Sie Polylinienanmerkungen in PDFs mit Aspose.PDF .NET
 
 Das programmgesteuerte Erstellen und Konfigurieren von Polylinienanmerkungen kann die Funktionalität von PDF-Dokumenten erheblich verbessern. Dieses Tutorial führt Sie durch die Verwendung von Aspose.PDF für .NET, einer leistungsstarken Bibliothek, die Entwicklern die nahtlose Bearbeitung von PDF-Dateien ermöglicht.
@@ -172,12 +165,3 @@ A5: Aspose.PDF unterstützt verschiedene Integrationen, darunter Cloud-Dienste u
 - **Unterstützung:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit Aspose.PDF für .NET können Sie Ihre Dokumentverarbeitung optimieren und dynamischere, informativere PDFs erstellen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelle im PDF-Dokument ersetzen
 
 ## Einführung
@@ -164,11 +158,3 @@ Sie können Unterstützung über das Aspose-Forum erhalten [Hier](https://forum.
 
 ### Wie erhalte ich eine vorläufige Lizenz?  
 Sie können eine temporäre Lizenz anfordern, um das Produkt vor dem Kauf zu testen [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

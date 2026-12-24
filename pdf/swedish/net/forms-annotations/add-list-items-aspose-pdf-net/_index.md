@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lägg till listobjekt i PDF-formulär med Aspose.PDF .NET: En komplett guide
 ## Introduktion
 I den digitala tidsåldern är det viktigt att förbättra PDF-formulär genom att lägga till dynamiska listalternativ för att automatisera dokumentarbetsflöden, uppdatera enkätformulär eller öka interaktiviteten. Den här guiden lär dig hur du lägger till listobjekt i ett befintligt PDF-formulär med Aspose.PDF för .NET.
@@ -138,11 +131,3 @@ Redo att testa det? Implementera dessa lösningar i ditt nästa projekt och se h
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 Utforska dessa resurser för att fördjupa din förståelse och utöka dina möjligheter med Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

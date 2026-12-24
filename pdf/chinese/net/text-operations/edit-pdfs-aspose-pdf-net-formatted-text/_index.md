@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 编辑 PDF：轻松添加格式化文本
 
 ## 介绍
@@ -179,11 +172,3 @@ A5：是的，它支持使用.NET Core 及更高版本进行跨平台开发。
 - **支持论坛**： [Aspose 社区支持](https://forum.aspose.com/c/pdf/10)
 
 拥抱 Aspose.PDF for .NET 的强大功能并改变您在项目中处理 PDF 的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

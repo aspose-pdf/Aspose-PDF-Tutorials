@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Tooltip ke Bidang
 
 ## Perkenalan
@@ -119,11 +113,3 @@ Tidak, setiap kolom formulir hanya dapat memiliki satu tooltip. Jika Anda perlu 
 
 ### Apakah menambahkan tooltip akan meningkatkan ukuran berkas PDF?  
 Penambahan tooltip memiliki dampak minimal pada ukuran file, jadi Anda tidak akan melihat perbedaan signifikan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

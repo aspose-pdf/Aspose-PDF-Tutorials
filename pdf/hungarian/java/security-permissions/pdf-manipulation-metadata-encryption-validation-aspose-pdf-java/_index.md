@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-manipuláció mesterfokon: Metaadatok kinyerése és titkosítás érvényesítése Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -185,11 +180,3 @@ Most már elsajátítottad a metaadatok kinyerését és a titkosítás validál
 - **Ingyenes próbaverzió:** Próbálja ki a funkciókat egy ingyenes próbaverzióval, amely elérhető a következő címen: [Ingyenes próbaverziók oldala](https://releases.aspose.com/pdf/java/)
 
 Érezd magad képessé arra, hogy felfedezd és megvalósítsd ezeket a megoldásokat a projektjeidben. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF添付ファイル
-
 
 PDF添付ファイルは、PDFドキュメントのコンテンツとインタラクティブ性を向上させるための貴重な機能です。Aspose.PDF for Javaを活用したチュートリアルシリーズでは、PDF添付ファイルを簡単に管理する方法を解説します。PDFにファイル、画像、その他のデータを追加したい場合でも、既存のドキュメントから添付ファイルを抽出したい場合でも、これらのチュートリアルを活用すれば、効率的に作業を行うスキルを身につけることができます。
 
@@ -35,11 +28,3 @@ Aspose.PDFを使ってJavaでPDFから添付ファイルを削除する方法を
 Aspose.PDF を使用して Java で PDF 添付ファイルを取得する方法を学びます。PDF ドキュメントの添付ファイルを管理するためのコード例を交えたステップバイステップのガイドです。
 ### [PDF文書内のすべての添付ファイルを一覧表示する](./list-all-attachments-pdf-documents/)
 Aspose.PDF for Java を使用して PDF の添付ファイルを一覧表示する方法を学びます。PDF 添付ファイルを簡単に抽出するためのステップバイステップガイド。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

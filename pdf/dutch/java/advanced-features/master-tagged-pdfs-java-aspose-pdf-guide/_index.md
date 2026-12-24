@@ -77,10 +77,6 @@ url: /nl/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een toegankelijke PDF in Java met Aspose.PDF tagging‑handleiding
 
 ## Inleiding
@@ -306,10 +302,3 @@ Je hebt nu een volledige, stapsgewijze routekaart voor **create accessible pdf j
 - [Maak en beheer getagde PDF's met Aspose.PDF voor Java: Verbeter de toegankelijkheid in je documenten](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Maak toegankelijke PDF's met afbeeldingen met Aspose.PDF voor Java: Een volledige gids voor getagde PDF‑creatie](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Maak toegankelijke getagde tabellen in PDF's met Aspose.PDF voor Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

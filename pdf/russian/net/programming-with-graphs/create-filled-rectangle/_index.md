@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать заполненный прямоугольник
 
 ## Введение
@@ -179,11 +173,3 @@ Aspose.PDF для .NET — это библиотека, которая позв�
 
 ### Какие типы фигур можно создавать с помощью Aspose.PDF?
 С помощью библиотеки Aspose.PDF можно создавать различные фигуры, включая прямоугольники, круги, линии и многое другое.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Przewodnik usuwania hiperłączy z plików PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -202,11 +195,3 @@ A5: Przed zapisaniem sprawdź dokładnie, czy adnotacje są prawidłowo zidentyf
 - **Bezpłatna wersja próbna:** [Rozpocznij](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasowo](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Zadaj pytania](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

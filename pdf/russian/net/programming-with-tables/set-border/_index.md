@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить границу в PDF для таблицы
 
 ## Введение
@@ -184,11 +178,3 @@ doc.Save(dataDir);
 
 ### Есть ли способ применить стили к ячейкам таблицы?  
 Конечно! Вы можете задать различные свойства, такие как цвет фона, стиль текста и выравнивание на `Cell` объект.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

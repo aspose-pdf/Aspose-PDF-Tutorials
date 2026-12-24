@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Számozási stílus alkalmazása PDF címsorában Java használatával
-
 
 ## Bevezetés az Aspose.PDF Java-hoz
 
@@ -123,11 +116,3 @@ Igen, az Aspose.PDF for Java lehetővé teszi számozott címsorokkal ellátott 
 ### Hol találok további példákat és dokumentációt az Aspose.PDF for Java-hoz?
 
 Az Aspose.PDF for Java fájl átfogó dokumentációját, kódpéldáit és API-referenciáját a dokumentációs weboldalon találja a következő címen: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

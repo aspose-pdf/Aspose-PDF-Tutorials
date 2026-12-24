@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء ختم نصي محاذي للمركز في ملفات PDF باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -189,11 +184,3 @@ pdfDocument.save(outputDir + "/TextStamp_output.pdf");
 - نسخة تجريبية مجانية: [جرب Aspose PDF لـ Java](https://releases.aspose.com/pdf/java/)
 - رخصة مؤقتة: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - يدعم: [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

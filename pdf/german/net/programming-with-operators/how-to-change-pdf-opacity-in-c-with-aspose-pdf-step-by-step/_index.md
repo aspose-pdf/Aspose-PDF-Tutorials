@@ -66,10 +66,6 @@ title: Wie man die PDF‑Opazität in C# mit Aspose.Pdf ändert – Schritt‑f�
 url: /de/net/programming-with-operators/how-to-change-pdf-opacity-in-c-with-aspose-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die PDF‑Deckkraft in C# mit Aspose.Pdf ändert – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **die PDF-Deckkraft** für bestimmte Elemente ändern müssen, zeigt dieses Tutorial eine vollständige, ausführbare Lösung. Sie sehen, wie man das ExtGState‑Verzeichnis bearbeitet, sowohl Strich‑ als auch Füll‑Deckkraft einstellt und einen Mischmodus wählt – alles mit ein paar klaren Zeilen C#‑Code.
@@ -247,8 +243,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [PDF‑Deckkraft ändern mit Aspose.PDF – Komplett‑C#‑Leitfaden](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [Wie man PDF‑Transparenz in C# mit Aspose.Pdf ändert](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

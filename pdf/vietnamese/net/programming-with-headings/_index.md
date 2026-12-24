@@ -6,12 +6,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lập trình với Tiêu đề
 
 Hướng dẫn Aspose.PDF cho .NET hướng dẫn bạn từng bước để thành thạo lập trình với tiêu đề trong tài liệu PDF của bạn. Tìm hiểu cách thêm, định dạng và thao tác tiêu đề để cải thiện cấu trúc tệp PDF của bạn.
@@ -20,16 +14,6 @@ Khám phá các tính năng của Aspose.PDF cho .NET với các hướng dẫn 
 
 ## Hướng dẫn
 
-{{< tutorial-card link="./add-heading/" title="Thêm Heading, Language và Title vào PDF bằng Aspose.PDF for .NET" imgSrc="./add-heading/images/thumb.png" >}}
-
 | Tiêu đề | Mô tả |
 | --- | --- | 
 | [Áp dụng Kiểu Số Trong Tệp PDF](./apply-number-style/) | Tìm hiểu cách áp dụng các kiểu số khác nhau (số La Mã, chữ cái) cho tiêu đề trong PDF bằng Aspose.PDF cho .NET với hướng dẫn từng bước này. |   
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

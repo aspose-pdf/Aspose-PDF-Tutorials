@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.PDF .NET: Überprüfen Sie den Status des Druckauftrags und verwenden Sie Identitätswechsel für sicheres Drucken
 
 In der heutigen schnelllebigen digitalen Welt stehen Unternehmen oft vor der Herausforderung, Druckaufträge programmgesteuert in Unternehmensanwendungen zu verwalten. Diese umfassende Anleitung zeigt, wie Sie Aspose.PDF .NET nutzen, um den Status eines Druckauftrags zu überprüfen und den Druckvorgang mithilfe von Identitätswechsel in verschiedenen Benutzerkontexten auszuführen. Diese Funktionen sind unerlässlich für mehr Sicherheit und Flexibilität.
@@ -178,12 +171,3 @@ Gehen Sie noch einen Schritt weiter, indem Sie zusätzliche Funktionen der Aspos
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Entdecken Sie diese Ressourcen, um tiefer in die Funktionen von Aspose.PDF einzutauchen und Ihre Dokumentenverarbeitungs-Workflows zu verbessern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

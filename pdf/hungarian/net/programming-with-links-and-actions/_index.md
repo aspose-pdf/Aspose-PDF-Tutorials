@@ -6,12 +6,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programozás linkekkel és műveletekkel
 
 Az Aspose.PDF for .NET fájl „Programozás linkekkel és műveletekkel” című oktatóanyag oldala értékes forrást kínál a fejlesztőknek, akik szeretnék elsajátítani a linkek és műveletek létrehozását és kezelését PDF dokumentumokban. Ezek a részletes oktatóanyagok kódpéldákat és lépésről lépésre szóló magyarázatokat tartalmaznak, amelyek segítenek hiperhivatkozások, űrlapműveletek és egyebek hozzáadásában PDF dokumentumaihoz. Akár kezdő, akár tapasztalt felhasználó, ezek az oktatóanyagok végigvezetik Önt az Aspose.PDF for .NET link- és műveletfunkcióinak hatékony használatán, lehetővé téve interaktív és dinamikus PDF dokumentumok létrehozását.
@@ -30,11 +24,3 @@ Az Aspose.PDF for .NET fájl „Programozás linkekkel és műveletekkel” cím
 | [Oldal megadása megtekintéskor](./specify-page-when-viewing/) | Ismerje meg, hogyan adhat meg egy megtekintendő oldalt PDF-ben az Aspose.PDF for .NET használatával. Ezzel az egyszerű útmutatóval javíthatja a felhasználói navigációt. |  
 | [PDF fájlban található linkek frissítése](./update-links/) Ismerje meg, hogyan frissítheti a hivatkozás szövegének színét egy PDF fájlban az Aspose.PDF for .NET használatával. Ez a lépésről lépésre szóló útmutató könnyen követhető példákkal mutatja be a részleteket. |  
 | [Hivatkozás szövegszínének frissítése PDF fájlban](./update-link-text-color/) | Könnyedén frissítheti PDF-fájljaiban található hivatkozásokat az Aspose.PDF for .NET segítségével ezzel az átfogó, lépésről lépésre szóló útmutatóval. Egyszerűsítse a PDF-szerkesztést. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

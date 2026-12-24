@@ -38,10 +38,6 @@ url: /zh-hant/java/advanced-features/aspose-pdf-java-tagged-pdfs-creation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose PDF Maven 為 PDF 加上標籤（使用 Aspose.PDF for Java）
 
 ## 介紹
@@ -183,10 +179,3 @@ A: 請參閱官方 Aspose.PDF for Java 文件的 “Tagged PDF” 章節，了�
 - [使用 Aspose.PDF for Java 建立與管理標記 PDF：提升文件可存取性](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 以影像建立可存取 PDF：標記 PDF 完整指南](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 在 PDF 中建立可存取的標記表格](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

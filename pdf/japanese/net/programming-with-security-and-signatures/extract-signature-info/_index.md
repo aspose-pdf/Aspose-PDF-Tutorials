@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 署名情報の抽出
 
 ## 導入
@@ -148,11 +142,3 @@ Aspose.PDF for .NET を使って PDF ドキュメントからデジタル署名�
 
 ### 抽出した証明書の詳細を表示するにはどうすればいいですか?
 証明書が `.cer` ファイルは、任意の証明書ビューアを使用して開くことも、システム証明書ストアにインポートしてさらに検査することもできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

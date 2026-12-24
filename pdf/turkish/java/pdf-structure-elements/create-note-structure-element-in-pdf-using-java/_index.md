@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'de Not Yapısı Elemanı Oluşturma
-
 
 ## Java kullanarak PDF'de Not Yapısı Elemanı Oluşturmaya Giriş
 
@@ -111,11 +104,3 @@ Notu oluştururken koordinatlarını ve boyutlarını belirleyebilir, böylece s
 ### Notlara dosya ekleyebilir miyim?
 
 Evet, notlara dosya ekleyebilir, ek kaynaklar veya referanslar sağlayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

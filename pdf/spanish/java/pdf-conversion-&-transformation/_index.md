@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversión y transformación de PDF
-
 
 ## Introducción a Aspose.PDF para Java
 
@@ -75,11 +68,3 @@ Aprenda a mejorar la interactividad de PDF con JavaScript usando Aspose.PDF para
 Aprenda a añadir capas a un archivo PDF usando Java con Aspose.PDF para Java. Esta guía paso a paso incluye el código fuente y explica cómo manipular archivos PDF fácilmente.
 ### [Agregar tabla de contenido a un PDF existente en Java](./add-table-of-contents-to-existing-pdf-in-java/)
 Aprenda a añadir una tabla de contenido a un PDF en Java con Aspose.PDF para Java. Mejore la navegación en el documento con esta guía paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -17,10 +17,6 @@ title: 在 C# 中检查 PDF 签名 – 如何读取已签名的 PDF 文件
 url: /zh/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中检查 PDF 签名 – 如何读取已签名的 PDF 文件
 
 有没有想过如何 **检查 PDF 签名** 而不抓狂？你并不是唯一的。许多开发者在需要验证 PDF 是否包含数字签名以及这些签名的名称时会卡住。好消息是，只需几行 C# 代码和 **Aspose.Pdf** 库，你就可以 **读取已签名的 PDF** 文档，轻而易举。
@@ -219,8 +215,3 @@ bool isValid = signature.Validate();
 随意实验——比如添加日志，或将逻辑封装到可复用的服务类中。可能性与您将要处理的 PDF 一样广阔。
 
 如果有疑问、遇到卡点，或想分享你对这段代码的扩展，欢迎在下方留言。祝编码愉快，享受对 PDF 中签名一目了然的安心感！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

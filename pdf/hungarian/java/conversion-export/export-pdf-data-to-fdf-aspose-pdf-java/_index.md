@@ -76,11 +76,6 @@ url: /hu/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF űrlapadatok exportálása FDF-be az Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -241,12 +236,3 @@ V: Igen – az Aspose.PDF rögzíti a bejelölt és a nem bejelölt állapotokat
 - [PDF űrlapmezők módosítása Java-ban az Aspose.PDF‑vel: Átfogó útmutató](/pdf/java/forms-annotations/aspose-pdf-java-modify-form-fields/)
 - [Hogyan állítsunk be egyedi betűtípusokat PDF űrlapmezőkben az Aspose.PDF for Java használatával](/pdf/java/forms-annotations/aspose-pdf-java-custom-font-pdf-forms/)
 - [Aspose PDF Java oktatóanyag: Beágyazott fájlok elérése és kezelése PDF-ekben](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

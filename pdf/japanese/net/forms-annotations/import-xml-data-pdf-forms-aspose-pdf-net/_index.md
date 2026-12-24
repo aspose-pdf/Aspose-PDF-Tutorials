@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して XML データによる PDF フォームの入力を自動化する
 
 ## 導入
@@ -159,11 +152,3 @@ XML データを PDF フォームにインポートすることが非常に役�
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET を使えば、PDF フォームへの XML データのインポートを簡単に実装でき、生産性を大幅に向上させることができます。ぜひ今すぐお試しください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

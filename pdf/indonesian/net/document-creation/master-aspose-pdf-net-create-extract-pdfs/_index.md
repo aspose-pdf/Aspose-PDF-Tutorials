@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.PDF untuk .NET: Membuat dan Mengekstrak Dokumen PDF
 
 ## Perkenalan
@@ -172,11 +165,3 @@ Siap untuk mulai menerapkan fitur-fitur hebat ini? Terjunlah dan ubah cara Anda 
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Terjunlah ke dunia manipulasi PDF dengan Aspose.PDF untuk .NET dan tingkatkan kemampuan penanganan dokumen Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

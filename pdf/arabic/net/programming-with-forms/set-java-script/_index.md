@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين جافا سكريبت
 
 ## مقدمة
@@ -147,11 +141,3 @@ Aspose.PDF هي مكتبة مصممة لإنشاء ملفات PDF وتحريره
 
 ### هل هناك طريقة لاختبار Aspose.PDF دون شراء؟  
 نعم! يوفر Aspose [نسخة تجريبية مجانية](https://releases.aspose.com/) لاختبار ميزات المكتبة قبل الالتزام بالشراء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

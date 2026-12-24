@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Niestandardowe tabulatory w pliku PDF
 
 ## Wstęp
@@ -169,11 +163,3 @@ Nie, możesz dodać tyle tabulatorów, ile potrzebujesz, zależnie od wymagań p
 
 ### Czy mogę dostosować położenie tabulatorów?  
 Tak, możesz określić dokładną pozycję pikseli dla każdego tabulatora, aby dopasować ją do swojego układu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

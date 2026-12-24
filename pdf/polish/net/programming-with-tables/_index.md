@@ -6,12 +6,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programowanie z tabelami
 
 Samouczki Programming with Tables przeprowadzą Cię przez podstawowe koncepcje i techniki pracy z tabelami w Aspose.PDF. Te samouczki pomogą Ci zrozumieć, jak tworzyć i dostosowywać tabele, dodawać komórki, ustawiać style i formatować dane. Nauczysz się również, jak scalać i dzielić komórki, dodawać nagłówki kolumn i wierszy oraz stosować obliczenia do danych tabeli. Przejrzyste przykłady kodu i wyjaśnienia krok po kroku pomogą Ci szybko opanować manipulację tabelami w Aspose.PDF dla .NET.
@@ -42,11 +36,3 @@ Niezależnie od tego, czy jesteś początkującym, czy doświadczonym programist
 | [Zaokrąglony stół narożny w dokumencie PDF](./rounded-corner-table/) | Dowiedz się, jak utworzyć pięknie zaokrąglony stół w dokumentach PDF za pomocą Aspose.PDF dla platformy .NET, korzystając z tego przewodnika krok po kroku. |  
 | [Ustaw obramowanie w pliku PDF na tabelę](./set-border/) | Dowiedz się, jak ustawić obramowania w tabeli PDF za pomocą Aspose.PDF dla .NET dzięki naszemu przewodnikowi krok po kroku. Łatwo ulepsz wygląd swojego dokumentu. |  
 | [Wyrównanie tekstu dla zawartości wiersza tabeli](./text-alignment-for-table-row-content/) Dowiedz się, jak wyrównać tekst w wierszach tabeli za pomocą Aspose.PDF dla .NET. Przewodnik krok po kroku z przykładami kodu do tworzenia profesjonalnych dokumentów PDF. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

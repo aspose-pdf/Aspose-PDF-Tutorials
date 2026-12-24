@@ -87,23 +87,11 @@ og_description: Lépésről lépésre útmutató az oldalméretek igazításáho
 og_image_alt: Útmutató, amely bemutatja, hogyan szinkronizálja az oldalméreteket és hasonlítsa össze a két PDF-et az Aspose.PDF for .NET használatával
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-ek összehasonlítása különböző oldalméretekkel az Aspose.PDF for .NET használatával
 Ebben a bemutatóban megtanulja, hogyan lehet összehasonlítani két PDF-dokumentumot, amelyeknek az oldalméretei nem egyeznek. Először szinkronizáljuk az első oldalak méretét, majd beállítunk egy GraphicalPdfComparer-t a változások észleléséhez, végül egy olyan PDF-et generálunk, amely vizuálisan kiemeli a különbségeket. Ez a megközelítés lehetővé teszi, hogy pontosan felismerje a tartalmi eltéréseket még akkor is, ha a forrásfájlok mérete nem egységes.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -141,12 +129,3 @@ A: A `PageInfo` másolása átviszi a MediaBox‑ot, a CropBox‑ot és a forgat
 
 **Q: Növelhetem a detektálási pontosságot az alapértelmezett 200 dpi felbontáson felül?**  
 A: Igen, beállíthat magasabb `Resolution`-t (például `new Resolution(300)`) a `GraphicalPdfComparer`-nél; ez finomabb pixel‑összehasonlítást eredményez, de lassabb feldolgozást és nagyobb memóriahasználatot von maga után.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

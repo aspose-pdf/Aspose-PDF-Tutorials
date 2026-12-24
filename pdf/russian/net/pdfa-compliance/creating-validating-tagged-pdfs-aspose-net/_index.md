@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание и проверка тегированных PDF-файлов на доступность с помощью Aspose.PDF для .NET
 
 Создание доступных PDF-документов необходимо для совместимости с программой чтения с экрана, отвечающей стандартам доступности, таким как PDF/UA. Это руководство поможет вам использовать Aspose.PDF для .NET для создания помеченных PDF-файлов и проверки их соответствия, что повышает доступность документов.
@@ -180,11 +173,3 @@ Ensuring tagged PDFs comply with PDF/UA standards is vital for accessibility.
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Используйте доступные PDF-файлы и сделайте свой контент универсально понятным с помощью Aspose.PDF для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

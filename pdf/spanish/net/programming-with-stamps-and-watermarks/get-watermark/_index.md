@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener marca de agua de archivo PDF
 
 ## Introducción
@@ -121,11 +115,3 @@ Sí, puedes usar Aspose.PDF no solo para leer, sino también para eliminar marca
 
 ### ¿Es Aspose.PDF compatible con .NET Core?
 Sí, Aspose.PDF es compatible con .NET Framework y .NET Core, lo que lo hace versátil para varios tipos de proyectos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

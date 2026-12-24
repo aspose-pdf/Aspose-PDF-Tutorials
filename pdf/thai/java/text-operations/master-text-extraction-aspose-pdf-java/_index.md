@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การแยกข้อความใน PDF โดยใช้ Aspose.PDF Java
 
 ในยุคดิจิทัลทุกวันนี้ การจัดการไฟล์ PDF อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับทั้งธุรกิจและบุคคล ไม่ว่าคุณจะเป็นนักพัฒนาที่ต้องการทำให้การประมวลผลเอกสารเป็นแบบอัตโนมัติหรือต้องการดึงข้อมูลเฉพาะจาก PDF การใช้เครื่องมือที่เหมาะสมจะสร้างความแตกต่างได้อย่างมาก บทช่วยสอนนี้มุ่งเน้นไปที่การใช้ Aspose.PDF สำหรับ Java เพื่อค้นหาและดึงข้อความจากเอกสาร PDF ซึ่งเป็นงานที่จำเป็นในเวิร์กโฟลว์จำนวนมาก
@@ -145,11 +140,3 @@ A: ทั้งสองโปรแกรมให้สิทธิ์เข�
 - **เอกสารประกอบ:** สำรวจคู่มือที่ครอบคลุมได้ที่ [เอกสารประกอบ Aspose](https://reference-aspose.com/pdf/java/).
 - **ดาวน์โหลด:** เริ่มต้นใช้งาน Aspose.PDF จาก [ที่นี่](https://releases-aspose.com/pdf/java/).
 - **ซื้อ:** พิจารณาซื้อใบอนุญาตสำหรับการเข้าถึงแบบไม่หยุดชะงักที่ [การซื้อ Aspose](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

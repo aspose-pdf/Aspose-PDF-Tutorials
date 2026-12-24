@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengotomatiskan Pengisian Formulir PDF dengan Data XML Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -159,11 +152,3 @@ Siap untuk menyempurnakan aplikasi Anda? Terapkan solusi ini dan lihat perbedaan
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Menerapkan impor data XML ke dalam formulir PDF dengan Aspose.PDF untuk .NET mudah dan dapat meningkatkan produktivitas secara signifikan. Mulailah bereksperimen hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Iterera samling C# – En enkel guide för att loopa över objekt
 url: /sv/net/programming-with-operators/iterate-collection-c-simple-guide-to-loop-over-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterera samling C# – Hur man loopar över objekt med ett foreach‑loopexempel
 
 Har du någonsin behövt **iterera samling C#** men varit osäker på vilket konstruktion som ger den renaste koden? Du är inte ensam. I många projekt slutar vi med att skriva omständliga `for`‑loopar bara för att skriva ut några strängar—det slösar både tid och läsbarhet. Den goda nyheten? En enda `foreach`‑loop kan plocka ut varje namn från ett objekt och **visa stränglista** på några sekunder.
@@ -220,8 +216,3 @@ Härnäst kan du utforska:
 - Använda `IAsyncEnumerable<T>` för asynkrona strömmar
 
 Prova dessa, så ser du hur mångsidig `foreach`‑konstruktionen verkligen är. Har du frågor om kantfall eller prestanda? Lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

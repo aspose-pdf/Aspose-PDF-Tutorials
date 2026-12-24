@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как копировать текстовые поля PDF с помощью Aspose.PDF для .NET: пошаговое руководство
 
 ## Введение
@@ -167,11 +160,3 @@ using (var formEditor = new FormEditor())
 - **Бесплатная пробная версия**: Проверьте возможности Aspose.PDF с помощью бесплатной пробной версии на [Бесплатная пробная версия Aspose](https://releases.aspose.com/pdf/net/).
 - **Временная лицензия**: Подайте заявку на временную лицензию, чтобы изучить все возможности.
 - **Поддерживать**: Присоединяйтесь к обсуждению [Форум Aspose](https://forum.aspose.com/c/pdf/10) за помощь и советы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

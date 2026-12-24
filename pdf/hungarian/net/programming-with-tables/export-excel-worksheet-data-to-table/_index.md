@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkalap adatainak exportálása táblázatba
 
 ## Bevezetés
@@ -201,11 +195,3 @@ Igen, az Aspose.Cells úgy lett kialakítva, hogy hatékonyan kezelje a nagymér
 
 ### Hogyan adhatok hozzá több oldalt a PDF-hez?
 Használhatod `pdfDocument.Pages.Add()` annyi oldal hozzáadásához, amennyire szüksége van.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

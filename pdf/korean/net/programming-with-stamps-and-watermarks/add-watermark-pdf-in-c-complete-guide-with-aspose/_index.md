@@ -21,10 +21,6 @@ title: C#에서 PDF에 워터마크 추가 – Aspose와 함께하는 완전 가
 url: /ko/net/programming-with-stamps-and-watermarks/add-watermark-pdf-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF에 워터마크 추가 – Aspose 완전 가이드
 
 보고서, 계약서, 청구서 등에 **워터마크 PDF**를 추가해야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트에서 PDF가 생성된 직후에 이 요구사항이 나타나며, C#에서 가장 빠르게 이를 구현하는 방법은 Aspose.Pdf의 `TextStamp`를 사용하는 것입니다.  
@@ -274,8 +270,3 @@ Document pdfDocument = new Document(sourcePath, loadOptions);
 다음 과제로는 **add text stamp pdf**를 동적으로 생성되는 청구서에 적용하거나, **load pdf document c#**를 활용해 여러 PDF를 병합한 뒤 스탬프를 넣어보세요. 가능성은 무궁무진하며, 여기서 다룬 기본기를 바탕으로 .NET에서 PDF와 관련된 어떤 작업도 자신 있게 수행할 수 있을 것입니다.
 
 질문이 있거나 더 효율적인 방법을 발견했다면 아래 댓글에 남겨 주세요 – 개발자 여러분이 만든 멋진 팁을 언제나 환영합니다. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

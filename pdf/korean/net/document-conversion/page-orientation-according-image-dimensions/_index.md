@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 크기에 따른 페이지 방향
 
 ## 소개
@@ -149,11 +143,3 @@ Visual Studio의 NuGet 패키지 관리자를 통해 Aspose.PDF를 설치하거�
 
 ### Aspose를 사용하여 어떤 유형의 파일을 PDF로 변환할 수 있나요?
 Aspose.PDF는 이미지, Word 문서, Excel 스프레드시트 등 다양한 파일 형식을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi Teks PDF di Java dengan Aspose.PDF
 
 ## Perkenalan
@@ -199,11 +194,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memanipulasi teks PDF 
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah menerapkan teknik manipulasi teks PDF yang hebat ini hari ini dan sederhanakan alur kerja pemrosesan dokumen Anda dengan Aspose.PDF untuk Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: สร้างภาพ PDF ด้วย Aspose.Pdf – คู่มื�
 url: /th/net/document-conversion/create-pdf-image-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพ PDF – บทเรียน C# ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **create PDF image** จากไฟล์ JPEG ทำได้อย่างไรโดยไม่ต้องบีบหัว? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้างเครื่องมือรายงานหรือแค่ต้องการวิธีเร็ว ๆ เพื่อฝังรูปภาพลงใน PDF กระบวนการก็อาจจะง่ายดายกว่าที่คิด—เมื่อคุณรู้ขั้นตอนที่ถูกต้อง ในคู่มือนี้เราจะพูดถึง **add blank page pdf**, แสดงการ **jpg to pdf conversion** อย่างชัดเจน, สอนวิธี **crop jpg pdf**, และสรุปด้วยขั้นตอน **save pdf file** ที่เชื่อถือได้
@@ -209,8 +205,3 @@ Happy coding, and may your PDFs always look sharp!
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [How to Add an Image Header to PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

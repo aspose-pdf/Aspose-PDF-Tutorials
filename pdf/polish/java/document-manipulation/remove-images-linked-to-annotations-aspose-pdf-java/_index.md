@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak usunąć obrazy połączone z adnotacjami w plikach PDF za pomocą Aspose.PDF dla Java
 
 ## Wstęp
@@ -183,11 +178,3 @@ Aby kontynuować eksplorację możliwości Aspose.PDF, rozważ zagłębienie si�
 - [Dokumentacja](https://reference.aspose.com/pdf/java/)
 - [Pobierz bibliotekę](https://releases.aspose.com/pdf/java/)
 - [Kup licencję](https://www.aspose.com/purchase-pdf.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

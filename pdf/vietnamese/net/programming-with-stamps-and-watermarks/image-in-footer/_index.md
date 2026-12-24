@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hình ảnh ở chân trang
 
 ## Giới thiệu
@@ -140,11 +134,3 @@ Bạn có thể tìm kiếm sự giúp đỡ trên [Diễn đàn hỗ trợ Aspo
 
 ### Tôi có thể tự động hóa quy trình này cho nhiều tệp PDF không?
 Có! Bạn có thể lặp qua nhiều tệp và áp dụng cùng một quy trình cho từng tệp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: วิธีตรวจสอบลายเซ็นใน PDF ด้�
 url: /th/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจสอบลายเซ็นใน PDF ด้วย C# – คู่มือ Aspose ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีตรวจสอบลายเซ็น** ใน PDF โดยไม่ต้องบิดหัวของคุณไหม? คุณไม่ได้เป็นคนเดียวที่มีความรู้สึกเช่นนี้. นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องทำ **pdf signature verification** เพื่อการปฏิบัติตามหรือการตรวจสอบ, และวิธีการ “แค่เชื่อไลบรารี” ปกติก็อาจทำให้เกิดปัญหาได้.  
@@ -191,8 +187,3 @@ using (var pdfDocument = new Document(pdfPath))
 **สรุปสั้น ๆ**, ตอนนี้คุณรู้วิธี **how to verify signature** ใน PDF ด้วย C# และ Aspose, วิธีตรวจจับลายเซ็นที่ถูกทำลาย, และวิธีจัดการเมื่อการตรวจสอบล้มเหลว. วิธีนี้แข็งแรง, รองรับหลายลายเซ็น, และสามารถรวมเข้ากับไพป์ไลน์การประมวลผลเอกสารขนาดใหญ่ได้.
 
 มีสถานการณ์ที่ต้องการปรับเปลี่ยน? บางทีคุณอาจต้องการเซ็น PDF แทนการตรวจสอบ, หรือกำลังจัดการกับ PDF ที่เข้ารหัส. แสดงความคิดเห็น, เราจะสำรวจแนวทางเหล่านั้นด้วยกัน. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

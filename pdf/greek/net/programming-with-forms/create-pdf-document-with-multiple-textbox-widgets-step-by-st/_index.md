@@ -24,11 +24,6 @@ title: Δημιουργία εγγράφου PDF με πολλαπλά widgets T
 url: /el/net/programming-with-forms/create-pdf-document-with-multiple-textbox-widgets-step-by-st/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου PDF με πολλαπλά Widgets TextBox – Πλήρης Εκπαίδευση
 
 Έχετε ποτέ χρειαστεί να **create pdf document** που περιέχει μια φόρμα με περισσότερα από ένα widget TextBox; Δεν είστε μόνοι—οι προγραμματιστές συχνά ρωτούν, *«πώς να προσθέσω πεδία pdf textbox που εμφανίζονται σε δύο θέσεις;»* Τα καλά νέα είναι ότι το Aspose.Pdf το κάνει παιχνιδάκι. Σε αυτόν τον οδηγό θα περάσουμε από τη δημιουργία ενός PDF, την προσθήκη μιας κενής σελίδας pdf, τη δημιουργία ενός πεδίου φόρμας, και τελικά θα δείξουμε **how to add textbox pdf** widgets προγραμματιστικά.
@@ -210,8 +205,3 @@ namespace AsposePdfMultiWidget
 ---
 
 *Καλή προγραμματιστική! Αν αντιμετωπίσετε προβλήματα, αφήστε ένα σχόλιο παρακάτω ή εξερευνήστε την τεκμηρίωση του Aspose.Pdf για πιο βαθιές πληροφορίες. Θυμηθείτε, ο καλύτερος τρόπος να κυριαρχήσετε στη δημιουργία PDF είναι η πειραματική δοκιμή—έτσι, τροποποιήστε τις συντεταγμένες, προσθέστε περισσότερα widgets, και δείτε τη φόρμα σας να ζωντανεύει.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

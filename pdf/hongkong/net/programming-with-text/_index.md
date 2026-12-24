@@ -6,12 +6,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用文字進行程式設計
 
 Aspose.PDF 的 .NET「使用文字程式設計」教學課程提供了處理 PDF 文件中的文字的全面說明。您將學習如何新增文字、使用字體和樣式格式化文字、編輯現有內容以及提取文字資訊。教程還涵蓋管理對齊、文字表和關鍵字研究等高級主題。這些循序漸進的資源將幫助您掌握使用 Aspose.PDF for .NET 處理文本的各個方面。
@@ -79,11 +73,3 @@ Aspose.PDF 的 .NET「使用文字程式設計」教學課程提供了處理 PDF
 | [如何在 C# 中建立 OpenAI 客戶端並產生 PDF 摘要](./how-to-create-openai-client-and-generate-pdf-summary-in-c/) |了解如何使用 C# 建立 OpenAI 客戶端並生成 PDF 摘要的步驟。 |
 | [如何在 C# 中建立 OpenAI 客戶端並使用 AI 摘要 PDF](./how-to-create-openai-client-and-summarize-pdf-with-ai/) |了解如何使用 Aspose.PDF for .NET 結合 OpenAI 建立客戶端並自動生成 PDF 摘要。 |  
 | [使用 OpenAI 客戶端並產生 PDF 摘要](./how-to-create-openai-client-and-generate-pdf-summary-in-c/) |了解如何使用 C# 建立 OpenAI 客戶端並生成 PDF 摘要的步驟。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.PDF Java để tùy chỉnh trình xem PDF nâng cao
 ## Giới thiệu
 Trong bối cảnh kỹ thuật số ngày nay, việc quản lý hiệu quả các bài thuyết trình tài liệu là điều vô cùng quan trọng đối với cả doanh nghiệp và cá nhân. Cho dù bạn đang chuẩn bị bài thuyết trình hay chia sẻ tài liệu trực tuyến, việc đảm bảo các tệp PDF của bạn hấp dẫn về mặt hình ảnh và thân thiện với người dùng có thể tạo nên sự khác biệt. Hướng dẫn này sẽ đi sâu vào cách bạn có thể khai thác sức mạnh của Aspose.PDF Java để tùy chỉnh cài đặt trình xem PDF của mình một cách dễ dàng. Từ việc căn giữa các cửa sổ tài liệu trên màn hình đến thiết lập hướng dẫn đọc, hướng dẫn này sẽ trang bị cho bạn các kỹ năng thực tế để cải thiện các tệp PDF của mình.
@@ -224,11 +219,3 @@ Aspose.PDF Java cung cấp nhiều tính năng tùy chỉnh có thể áp dụng
 3. **Tài liệu thương mại điện tử**Hiển thị tiêu đề tài liệu trên thanh tiêu đề để dễ nhận dạng hơn.
 
 Bằng cách làm theo hướng dẫn này, bạn có thể tận dụng Aspose.PDF Java để tạo trải nghiệm xem PDF phù hợp với nhu cầu cụ thể của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

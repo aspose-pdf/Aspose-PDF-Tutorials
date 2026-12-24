@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Excel 工作表資料匯出到表格
 
 ## 介紹
@@ -201,11 +195,3 @@ pdfDocument.Save(dataDir + "Exceldata_toPdf_table.pdf");
 
 ### 如何為 PDF 新增更多頁面？
 您可以使用 `pdfDocument.Pages.Add()` 新增所需數量的頁面。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

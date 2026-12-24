@@ -21,10 +21,6 @@ title: 在 C# 中驗證 PDF 簽名 – 完整指南
 url: /zh-hant/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中驗證 PDF 簽名 – 完整指南
 
 是否曾需要**驗證 PDF 簽名**卻不知從何開始？你並不孤單。在許多企業應用程式中，我們必須證明 PDF 真正來自可信來源，而最簡單的方法就是從 C# 呼叫憑證機構（CA）。
@@ -252,8 +248,3 @@ class Program
 歡迎自行實驗——將佔位的 CA URL 換成實際端點，嘗試含多重簽名的 PDF，或將此邏輯結合至即時驗證上傳檔案的 Web API。無限可能，而你現在擁有堅實且可引用的基礎可供構建。
 
 祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文档中添加重复列
 
 ## 介绍
@@ -185,11 +179,3 @@ Aspose.PDF for .NET 是一个强大的库，允许开发人员以编程方式创
 
 ### 我可以进一步自定义表格布局吗？
 当然！Aspose.PDF 提供了丰富的自定义表格样式功能，包括边框、填充、对齐等等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

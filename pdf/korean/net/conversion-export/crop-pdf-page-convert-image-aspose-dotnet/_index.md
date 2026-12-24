@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 페이지를 잘라 이미지로 변환
 
 ## 소개
@@ -175,11 +168,3 @@ Aspose.PDF for .NET을 사용하여 PDF 페이지의 특정 영역을 잘라내�
 - **지원 포럼:** [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 따르면 Aspose.PDF를 효과적으로 활용하여 문서 처리 작업을 개선할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

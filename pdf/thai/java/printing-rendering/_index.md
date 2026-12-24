@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการพิมพ์และการเรนเดอร์ PDF สำหรับ Aspose.PDF Java
 
 เรียนรู้การสร้างเอกสาร PDF ที่พร้อมพิมพ์และนำความสามารถในการเรนเดอร์ไปใช้ด้วยบทช่วยสอน Aspose.PDF สำหรับนักพัฒนา Java คำแนะนำที่ครอบคลุมเหล่านี้จะสาธิตวิธีการควบคุมพารามิเตอร์การพิมพ์ การเรนเดอร์หน้า PDF เป็นรูปแบบต่างๆ การนำคุณลักษณะการแบ่งหน้าและเค้าโครงไปใช้ และสร้างเอกสารที่ปรับให้เหมาะกับการพิมพ์ด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Java ที่ใช้งานได้จริงสำหรับสถานการณ์การพิมพ์ทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่มีความสามารถในการแสดงผลระดับมืออาชีพสำหรับการแจกจ่ายเอกสารทั้งแบบดิจิทัลและแบบกายภาพ
@@ -35,11 +30,3 @@
 - [ดาวน์โหลด Aspose.PDF สำหรับ Java](https://releases.aspose.com/pdf/java/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

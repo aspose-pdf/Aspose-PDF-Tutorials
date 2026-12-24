@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání obsahu do existujícího PDF v Javě
-
 
 ## Zavedení
 tomto podrobném návodu se naučíme, jak přidat obsah do existujícího PDF souboru v Javě pomocí knihovny Aspose.PDF pro Javu. Obsah je užitečná funkce v dokumentech PDF, která čtenářům umožňuje rychlou navigaci v dokumentu.
@@ -106,11 +99,3 @@ Ano, zkušební verzi souboru Aspose.PDF pro Javu si můžete stáhnout z [Aspos
 Komplexní návody a dokumentaci k souboru Aspose.PDF pro Javu naleznete na webových stránkách na adrese [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
 
 tomto článku jsme prozkoumali, jak přidat obsah do existujícího PDF dokumentu pomocí knihovny Aspose.PDF pro Javu. Tato funkce může výrazně zlepšit použitelnost vašich PDF dokumentů a umožnit čtenářům snadnou navigaci do konkrétních sekcí nebo kapitol. Dále jsme se zabývali tím, jak přizpůsobit vzhled obsahu a generovat čísla stránek. Aspose.PDF pro Javu nabízí širokou škálu možností manipulace s PDF, což z něj činí výkonný nástroj pro práci s PDF v aplikacích Java. Pokud potřebujete další pomoc nebo chcete prozkoumat další funkce Aspose.PDF pro Javu, nezapomeňte si prohlédnout jejich dokumentaci a návody.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

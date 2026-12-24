@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text mithilfe von Anmerkungen durchstreichen
-
 
 ## Einführung in das Durchstreichen von Text mithilfe von Anmerkungen
 
@@ -103,11 +96,3 @@ Ja, Aspose.PDF für Java unterstützt verschiedene Arten von Anmerkungen, darunt
 ### Wo finde ich weitere Ressourcen und Dokumentation für Aspose.PDF für Java?
 
 Umfassende Dokumentation und weitere Ressourcen finden Sie auf der Dokumentationsseite Aspose.PDF für Java: [Hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

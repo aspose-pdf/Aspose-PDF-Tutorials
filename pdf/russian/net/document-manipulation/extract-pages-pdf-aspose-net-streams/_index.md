@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как извлечь страницы из PDF-файла с помощью потоков в .NET с помощью Aspose.PDF
 
 ## Введение
@@ -157,12 +150,3 @@ pdfEditor.Extract(inputStream, pagesToExtract, outputStream);
 - **Форум поддержки**: [Поддержка Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Надеемся, этот урок оказался для вас полезным. Если у вас есть вопросы или вам нужна дополнительная помощь, не стесняйтесь обращаться на форум поддержки. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

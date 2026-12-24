@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie getaggte PDF-Dokumente mit Aspose.PDF für .NET
 
 ## Einführung
@@ -175,12 +168,3 @@ Bereit, diese Techniken umzusetzen? Beginnen Sie noch heute mit dem Experimentie
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um mit Aspose.PDF für .NET barrierefreie und strukturierte PDFs zu erstellen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

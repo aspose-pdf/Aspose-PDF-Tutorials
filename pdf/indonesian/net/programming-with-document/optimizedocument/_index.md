@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimalkan Dokumen PDF
 
 ## Perkenalan
@@ -117,11 +111,3 @@ Anda dapat membandingkan ukuran berkas sebelum dan sesudah pengoptimalan. Selain
 
 ### Bisakah saya mengembalikan pengoptimalan?
 Tidak, setelah PDF dioptimalkan dan disimpan, perubahannya bersifat permanen. Anda harus selalu menyimpan cadangan file asli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

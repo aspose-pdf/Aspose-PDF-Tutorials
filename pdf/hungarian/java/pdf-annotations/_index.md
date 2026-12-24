@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF jegyzetek
-
 
 PDF-jegyzetek életre keltik a statikus dokumentumokat, dinamikussá és interaktívvá téve azokat. Átfogó oktatóanyag-sorozatunkban, amelyet az Aspose.PDF for Java támogat, felfedezheted a PDF-fájlokhoz fűzött megjegyzések művészetét. Akár kulcsfontosságú pontok kiemeléséről, megjegyzések hozzáadásáról vagy multimédiás elemek beágyazásáról van szó, ezek az oktatóanyagok felvértezik azzal a készséggel, hogy gazdagított PDF-eken keresztül vond be a közönségedet.
 
@@ -41,11 +34,3 @@ Ismerje meg, hogyan kinyerhet adott megjegyzéseket PDF-ekből az Aspose.PDF for
 Fedezze fel a PDF-ekben található bizalmas tartalmak szerkesztésének erejét az Aspose.PDF for Java segítségével.
 ### [Szöveg áthúzása jegyzetekkel](./strike-through-text-using-annotations/)
 Tanulja meg, hogyan adhat áthúzott szöveges megjegyzéseket PDF dokumentumokhoz az Aspose.PDF for Java használatával. Kövesse lépésről lépésre szóló útmutatónkat a precíz dokumentumkezeléshez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

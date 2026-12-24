@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận chú thích cụ thể trong tệp PDF
 
 ## Giới thiệu
@@ -126,11 +120,3 @@ Việc thêm chú thích cũng rất đơn giản với Aspose.PDF. Bạn có th
 
 ### Tôi có thể chỉnh sửa thuộc tính của chú thích sau khi lấy nó không?  
 Chắc chắn rồi! Khi bạn đã có chú thích, bạn có thể sửa đổi các thuộc tính của nó như `Title`, `Subject`, Và `Contents` trước khi lưu lại tài liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

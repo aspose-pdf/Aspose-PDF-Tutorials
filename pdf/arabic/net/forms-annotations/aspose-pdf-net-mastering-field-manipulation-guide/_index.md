@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع حقول PDF باستخدام Aspose.PDF لـ .NET: دليل شامل للمطورين
 
 ## مقدمة
@@ -170,11 +163,3 @@ pdfForm.Save("YOUR_OUTPUT_DIRECTORY/output_without_fields.pdf");
 - [نسخة تجريبية مجانية](https://releases.aspose.com/pdf/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

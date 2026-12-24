@@ -86,23 +86,11 @@ og_description: Panduan langkah‑demi‑langkah untuk menyelaraskan ukuran hala
 og_image_alt: Panduan yang menunjukkan cara menyinkronkan ukuran halaman dan membandingkan dua PDF dengan Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bandingkan PDF dengan Ukuran Halaman Berbeda Menggunakan Aspose.PDF
 Pada tutorial ini Anda akan belajar cara membandingkan dua dokumen PDF yang memiliki dimensi halaman tidak cocok. Kami pertama‑tama akan menyelaraskan ukuran halaman pertama, kemudian menyiapkan GraphicalPdfComparer untuk mendeteksi perubahan, dan akhirnya menghasilkan PDF yang secara visual menyoroti perbedaan. Pendekatan ini memungkinkan Anda menemukan variasi konten dengan akurat bahkan ketika file sumber tidak berukuran seragam.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -140,12 +128,3 @@ A: Menyalin `PageInfo` memindahkan MediaBox, CropBox, dan rotasi, sehingga halam
 
 **Q: Apakah saya dapat meningkatkan akurasi deteksi di atas resolusi default 200 dpi?**  
 A: Ya, Anda dapat mengatur `Resolution` yang lebih tinggi (mis., `new Resolution(300)`) pada `GraphicalPdfComparer`; ini menghasilkan perbandingan piksel yang lebih halus dengan biaya pemrosesan yang lebih lambat dan penggunaan memori yang lebih besar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

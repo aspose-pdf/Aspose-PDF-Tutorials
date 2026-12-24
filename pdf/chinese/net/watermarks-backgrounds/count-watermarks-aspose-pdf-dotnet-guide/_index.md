@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 统计 PDF 中的水印：分步指南
 
 ## 介绍
@@ -178,12 +171,3 @@ A5：访问 [Aspose 文档](https://reference.aspose.com/pdf/net/) 以获取详�
 - **支持论坛：** https://forum.aspose.com/c/pdf/10
 
 立即在您的项目中实施此解决方案，并以前所未有的方式简化您的文档管理流程！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

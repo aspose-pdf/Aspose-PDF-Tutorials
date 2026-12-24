@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie wielojęzycznych oznaczonych plików PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -212,11 +205,3 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności, zapoznaj się z innymi fun
 - **Forum wsparcia**: [Wsparcie społeczności Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Zacznij wdrażać te funkcje już dziś, aby usprawnić obieg dokumentów dzięki Aspose.PDF dla platformy .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

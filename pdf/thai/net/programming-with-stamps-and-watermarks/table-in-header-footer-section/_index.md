@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตารางในส่วนหัวส่วนท้าย
 
 ## การแนะนำ
@@ -257,11 +251,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีอันท
 
 ### ฉันสามารถสร้างตารางในส่วนอื่น ๆ ของ PDF ได้หรือไม่
 แน่นอน! คุณสามารถสร้างตารางในส่วนท้ายและส่วนเนื้อหาได้เช่นกัน เพียงทำตามขั้นตอนที่คล้ายกัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

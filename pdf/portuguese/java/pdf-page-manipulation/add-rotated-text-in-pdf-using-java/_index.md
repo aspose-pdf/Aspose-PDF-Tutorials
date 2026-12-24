@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar texto girado em PDF usando Java
-
 
 ## Introdução
 
@@ -122,11 +115,3 @@ Melhore seus documentos PDF incorporando texto girado com facilidade, graças ao
 
 ### 5. Existem outras bibliotecas para trabalhar com PDFs em Java?
    Sim, várias bibliotecas, como iText e PDFBox, estão disponíveis para manipulação de PDF em Java. Cada biblioteca possui recursos e funcionalidades exclusivos, então escolha a que melhor se adapta às necessidades do seu projeto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

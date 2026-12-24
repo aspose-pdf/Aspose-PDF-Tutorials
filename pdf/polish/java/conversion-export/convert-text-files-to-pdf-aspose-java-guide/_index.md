@@ -72,11 +72,6 @@ url: /pl/java/conversion-export/convert-text-files-to-pdf-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwertowanie plików tekstowych do PDF przy użyciu Aspose.PDF w Javie: Kompletny przewodnik
 
 ## Wprowadzenie
@@ -273,12 +268,3 @@ Zapoznaj się z tymi linkami, aby pogłębić wiedzę i odkryć zaawansowane fun
 - [Jak przekonwertować PCL do PDF przy użyciu Aspose.PDF dla Javy – Przewodnik krok po kroku](/pdf/java/conversion-export/convert-pcl-to-pdf-aspose-java/)
 - [Dodaj tekst do PDF przy użyciu Aspose.PDF dla Javy&#58; Przewodnik krok po kroku](/pdf/java/text-operations/add-text-aspose-pdf-java/)
 - [Implementacja licencjonowania metrowego w Aspose.PDF dla Javy&#58; Przewodnik krok po kroku](/pdf/java/getting-started/implement-metered-license-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

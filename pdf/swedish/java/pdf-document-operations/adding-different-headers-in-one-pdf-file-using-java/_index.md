@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till olika rubriker i en PDF-fil med Java
-
 
 ## Introduktion till att lägga till olika rubriker i en PDF-fil med Java
 
@@ -118,11 +111,3 @@ Ja, Aspose.PDF för Java kräver en giltig licens för att användas i en produk
 ### Var kan jag hitta fler exempel och dokumentation för Aspose.PDF för Java?
 
 Du kan utforska den omfattande dokumentationen och exemplen på [Aspose.PDF för Java API-referenser](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

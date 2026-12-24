@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ครอบตัดหน้า PDF และแปลงเป็นรูปภาพด้วย Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -175,11 +168,3 @@ ms.Close();
 - **ฟอรั่มการสนับสนุน:** [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/pdf/10)
 
 หากทำตามคู่มือนี้ คุณจะสามารถใช้ Aspose.PDF ได้อย่างมีประสิทธิภาพเพื่อเพิ่มประสิทธิภาพงานประมวลผลเอกสารของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

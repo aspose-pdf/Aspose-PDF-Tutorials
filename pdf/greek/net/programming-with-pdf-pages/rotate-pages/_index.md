@@ -68,23 +68,11 @@ og_description: Μάθετε πώς να αναποδογυρίσετε όλες
 og_image_alt: Οδηγός που δείχνει πώς να περιστρέψετε κάθε σελίδα ενός PDF κατά 180 μοίρες χρησιμοποιώντας το Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περιστροφή κάθε σελίδας PDF κατά 180° χρησιμοποιώντας το Aspose.Pdf
 Αυτό το σεμινάριο δείχνει πώς να περιστρέψετε κάθε σελίδα ενός υπάρχοντος εγγράφου PDF κατά 180 μοίρες με την κλάση Aspose.Pdf Document. Εφαρμόζοντας μια πλήρη περιστροφή σελίδας, μπορείτε γρήγορα να διορθώσετε σάρωση ανάποδα ή να επαναπροσανατολίσετε έγγραφα χωρίς να τα δημιουργήσετε ξανά. Το παράδειγμα είναι γραμμένο σε C# και λειτουργεί στην πλατφόρμα .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -122,12 +110,3 @@ A: Η συλλογή `Pages` του Aspose.Pdf είναι 1‑βάση, αλλά
 
 **Q: Θα αντικατασταθεί το αρχικό PDF αν χρησιμοποιήσω το ίδιο όνομα αρχείου για το `destinationFile`;**  
 A: Η κλήση `pdfDoc.Save(destinationFile)` θα αντικαταστήσει οποιοδήποτε υπάρχον αρχείο με αυτό το όνομα, οπότε χρησιμοποιήστε διαφορετικό όνομα αρχείου ή δημιουργήστε αντίγραφο ασφαλείας του αρχικού αν χρειάζεται να το διατηρήσετε.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

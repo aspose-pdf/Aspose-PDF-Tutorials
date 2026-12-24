@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hình ảnh PDF
-
 
 Trong thế giới tài liệu PDF, hình ảnh thường là một phần không thể thiếu để truyền tải thông tin hiệu quả. Trong loạt bài hướng dẫn của chúng tôi, chúng tôi sẽ tiết lộ nghệ thuật chỉnh sửa hình ảnh PDF bằng Aspose.PDF cho Java. Cho dù bạn là nhà phát triển muốn nâng cao kỹ năng xử lý hình ảnh hay chỉ muốn tạo PDF hấp dẫn về mặt hình ảnh, các bài hướng dẫn này sẽ là hướng dẫn giúp bạn thành thạo nghệ thuật làm việc với hình ảnh trong PDF dựa trên Java.
 
@@ -47,11 +40,3 @@ Tìm hiểu cách trích xuất thuộc tính hình ảnh từ PDF trong Java b�
 Tìm hiểu cách trích xuất hình ảnh từ tệp PDF bằng Java với Aspose.PDF cho Java. Hướng dẫn từng bước với mã nguồn. Mở khóa trích xuất hình ảnh PDF ngay.
 ### [Lấy tên hình ảnh nhúng trong tệp PDF bằng Java](./get-name-of-images-embedded-in-pdf-file-using-java/)
 Tìm hiểu cách trích xuất tên hình ảnh nhúng từ tệp PDF bằng Java và Aspose.PDF cho Java. Hướng dẫn từng bước với mã nguồn để trích xuất dữ liệu PDF hiệu quả
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cómo redactar PDF en C# con Aspose PDF – Guía completa
 url: /es/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo redactar PDF en C# con Aspose PDF – Guía completa
 
 ¿Alguna vez te has preguntado **cómo redactar PDF** sin despeinarte? Tal vez te hayan entregado un contrato que oculta un logotipo confidencial, o un informe que aún muestra una imagen de marcador de posición que necesitas eliminar. En esos momentos querrás una forma confiable y programática de eliminar ese contenido, sin necesidad de trucos manuales de Acrobat.  
@@ -227,8 +223,3 @@ Si estás listo para llevarlo más allá, considera explorar:
 - **Incorporar una marca de agua** después de la redacción para señalar “sanitizado”.
 
 Pruébalo, ajusta la lógica del nombre de la imagen para tus propios archivos,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

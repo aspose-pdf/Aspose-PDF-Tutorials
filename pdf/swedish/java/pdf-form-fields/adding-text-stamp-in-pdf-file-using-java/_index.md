@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till textstämpel i PDF-fil med Java
-
 
 ## Introduktion till att lägga till textstämpel i PDF-fil med Java
 
@@ -125,11 +118,3 @@ textStamp.setRotation(45);
 ### Var kan jag hitta mer dokumentation och exempel för Aspose.PDF för Java?
 
 Du hittar omfattande dokumentation och exempel för Aspose.PDF för Java på dokumentationswebbplatsen: [Aspose.PDF för Java-dokumentation](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

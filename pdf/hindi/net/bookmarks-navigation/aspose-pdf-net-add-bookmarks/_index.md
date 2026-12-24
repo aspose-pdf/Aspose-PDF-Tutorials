@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET के साथ PDF में बुकमार्क बनाएं और प्रबंधित करें
 
 ## परिचय
@@ -187,11 +180,3 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY\\AddBookmark_out.pdf");
 - **सहायता**: [सामुदायिक मंच](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड का पालन करके, आपने .NET के लिए Aspose.PDF का उपयोग करके अपने PDF दस्तावेज़ों को बुकमार्क के साथ बेहतर बनाने का एक शक्तिशाली तरीका अनलॉक कर लिया है। आगे की खोज करें और आवश्यकतानुसार अधिक सुविधाएँ एकीकृत करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

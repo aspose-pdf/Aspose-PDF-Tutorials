@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض سطر التعليق التوضيحي lnk
 
 ## مقدمة
@@ -156,11 +150,3 @@ Console.WriteLine("\nInk annotation line width setup successfully.\nFile saved a
 
 ### كيف يمكنني إزالة تعليق الحبر من ملف PDF؟  
 يمكنك إزالة التعليق التوضيحي باستخدام `doc.Pages[1].Annotations.Delete(a1)` الطريقة، حيث `a1` هو كائن التعليق التوضيحي الخاص بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

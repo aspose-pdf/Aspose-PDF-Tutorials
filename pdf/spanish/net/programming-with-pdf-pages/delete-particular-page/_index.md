@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar una página específica en un archivo PDF
 
 ## Introducción
@@ -60,7 +54,6 @@ continuación, abriremos el archivo PDF para manipularlo. ¡Aquí es donde surge
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 Estamos usando el `Document` Clase de Aspose.PDF para abrir el archivo PDF. Asegúrate de reemplazar `"DeleteParticularPage.pdf"` Con el nombre de tu archivo PDF. Este código lee el PDF y lo prepara para su edición.
 
 ## Paso 3: Eliminar una página en particular
@@ -71,7 +64,6 @@ Ahora, llega la parte que tanto esperabas: ¡eliminar la página! Especificarás
 // Eliminar una página en particular
 pdfDocument.Pages.Delete(2);
 ```
-
 
 En esta línea, la `Delete` El método se llama en el `Pages` colección de la `pdfDocument`Estamos eliminando la segunda página pasando `2` Como argumento. Puedes cambiarlo al número de página que prefieras. ¡Y así, la página desaparece!
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 Aquí, guardamos el PDF modificado con un nuevo nombre: `"DeleteParticularPage_out.pdf"`De esta forma, no sobrescribirás el PDF original. Por supuesto, puedes elegir un nombre o una ruta diferente si lo deseas.
 
 ## Paso 5: Confirmar el éxito
@@ -95,7 +86,6 @@ Por último, añadiremos un pequeño mensaje para informarnos de que todo funcio
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 Esta línea imprime un mensaje de confirmación en la consola. Indica que la página se eliminó correctamente y proporciona la ubicación del archivo PDF guardado. ¡Es un pequeño reconocimiento!
 
@@ -121,11 +111,3 @@ Puede utilizar una prueba gratuita o solicitar una [licencia temporal](https://p
 
 ### ¿Puedo restaurar una página eliminada?
 Una vez eliminada una página y guardado el archivo, no se puede restaurar. Asegúrese de tener una copia de seguridad del documento original si es necesario.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

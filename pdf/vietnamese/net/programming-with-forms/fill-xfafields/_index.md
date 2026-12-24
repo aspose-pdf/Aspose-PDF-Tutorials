@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điền XFAFields
 
 ## Giới thiệu
@@ -131,11 +125,3 @@ Bạn có thể dễ dàng lặp qua nhiều tệp PDF trong mã của mình và
 
 ### Tôi có thể tùy chỉnh giá trị trường một cách linh hoạt không?
 Có, bạn có thể thiết lập giá trị trường theo chương trình dựa trên thông tin đầu vào của người dùng, bản ghi cơ sở dữ liệu hoặc các nguồn động khác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечь весь текст в файл PDF
 
 ## Введение
@@ -147,11 +141,3 @@ Aspose.PDF фокусируется на извлечении текста. Ес
 
 ### В каких форматах можно сохранить извлеченный текст?
 Вы можете сохранить текст в различных форматах, таких как `.txt`, `.docx`или даже напрямую в базу данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

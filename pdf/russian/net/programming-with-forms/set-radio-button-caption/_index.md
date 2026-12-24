@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить заголовок радиокнопки
 
 ## Введение
@@ -156,11 +150,3 @@ Aspose.PDF поддерживает различные версии .NET. Убе
 
 ### Могу ли я аналогичным образом манипулировать другими полями формы?
 Да, аналогичные методы можно применять к другим типам полей форм в документах PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

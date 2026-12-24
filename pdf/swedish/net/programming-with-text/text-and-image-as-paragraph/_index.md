@@ -7,12 +7,6 @@
 "weight": 530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text och bild som stycke i PDF-fil
 
 ## Introduktion
@@ -172,11 +166,3 @@ Ja, Aspose.PDF låter dig lägga till hyperlänkar i textfragment. Kontrollera [
 
 ### Kan jag anpassa textens teckensnitt och stil?  
 Absolut! Du kan enkelt anpassa teckensnitt, färger och andra stilegenskaper för textfragmenten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

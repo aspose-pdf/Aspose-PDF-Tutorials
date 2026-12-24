@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين إمكانية الوصول إلى ملفات PDF باستخدام Aspose.PDF .NET
 
 في العالم الرقمي، يُعد إنشاء مستندات سهلة الوصول أمرًا بالغ الأهمية. سواء كنت تعمل على تقارير رسمية أو مواد تعليمية، فإن ضمان إمكانية الوصول إلى ملفات PDF قد يكون معقدًا دون أدوات مناسبة. يشرح هذا الدليل كيفية استخدام Aspose.PDF .NET لوضع علامات على مستندات PDF بفعالية لتسهيل الوصول إليها. باتباع هذه الخطوات، ستتعلم كيفية تحديد عناوين المستندات ولغاتها، وإنشاء هياكل منطقية، والمزيد.
@@ -177,11 +170,3 @@ document.Save(outputDirectory + "CustomTag.pdf");
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 من خلال دمج هذه التقنيات في سير عملك، فإنك تضمن أن ملفات PDF الخاصة بك لا تتوافق مع معايير إمكانية الوصول فحسب، بل وتوفر أيضًا تجربة مستخدم أفضل للجميع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

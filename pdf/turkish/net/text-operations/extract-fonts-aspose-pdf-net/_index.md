@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF'lerden Yazı Tiplerini Çıkarın
 
 PDF belgelerinden fontları çıkarmak, belge tutarlılığını analiz etmek, dijital koruma için dosyaları hazırlamak veya belgelerinizdeki tipografiyi keşfetmek gibi görevler için çok önemlidir. Bu kapsamlı kılavuz, PDF'lerden tüm fontları verimli bir şekilde çıkarmak için Aspose.PDF for .NET'i kullanma konusunda size yol gösterecektir.
@@ -147,11 +140,3 @@ Aspose.PDF for .NET kullanarak PDF'lerden font çıkarmak, çeşitli belge yöne
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu eğitim, Aspose.PDF for .NET kullanarak PDF'lerden yazı tiplerini çıkarmaya yönelik kapsamlı bir kılavuz sunarak, bu işlevselliğin projelerinize sorunsuz bir şekilde entegre edilmesini sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

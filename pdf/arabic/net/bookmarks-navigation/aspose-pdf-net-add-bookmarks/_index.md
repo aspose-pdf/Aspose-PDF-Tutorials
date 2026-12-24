@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء وإدارة الإشارات المرجعية في ملفات PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -187,11 +180,3 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY\\AddBookmark_out.pdf");
 - **يدعم**: [منتدى المجتمع](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، ستكتشف طريقة فعّالة لتحسين مستندات PDF الخاصة بك باستخدام الإشارات المرجعية باستخدام Aspose.PDF لـ .NET. استكشف المزيد وأضف ميزات إضافية حسب الحاجة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sajátítsd el a PDF-ek kombinálásának művészetét az Aspose.PDF for .NET segítségével
 
 ## Bevezetés
@@ -175,12 +168,3 @@ Készen áll a kipróbálásra? Merüljön el forrásainkban, és kezdje el megv
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Reméljük, hogy ez az oktatóanyag segít elsajátítani a PDF-ek kombinálásának művészetét az Aspose.PDF for .NET segítségével. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

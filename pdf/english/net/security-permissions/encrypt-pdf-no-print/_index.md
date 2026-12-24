@@ -71,23 +71,11 @@ og_description: Secure your PDF with AES‑256 encryption and make sure it can�
 og_image_alt: Screenshot showing Aspose.PDF for .NET code that encrypts a PDF and disables printing.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Encrypt PDF with No‑Print Permission Using Aspose.PDF
 This tutorial shows how to open an existing PDF with Aspose.PDF for .NET, apply AES‑256 encryption while granting no permissions—effectively disabling printing—save the secured document, and confirm the protection by opening it with the viewer password. Follow the step‑by‑step code to ensure your PDF cannot be printed after encryption.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-no-print" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -128,12 +116,3 @@ A: Open the protected file with the viewer password (`new Document(securedFile, 
 
 **Q: What error is thrown if `original.pdf` does not exist, and how should I handle it?**  
 A: The code checks `File.Exists(sourceFile)` and writes an error to `Console.Error` before returning, preventing a `FileNotFoundException` from being thrown by the `Document` constructor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

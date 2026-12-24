@@ -41,10 +41,6 @@ title: Aspose.PDF를 사용한 PDF 이미지 자르기 – 완전 가이드
 url: /ko/net/programming-with-images/crop-image-in-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF를 사용한 PDF 이미지 자르기 – 완전 가이드
 
 그래픽 편집기를 꺼내지 않고 **PDF에서 이미지 자르기**가 가능한 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 보고서, 청구서, 전자책 등에서 사진의 일부분—예를 들어 로고 코너나 차트 조각—만 필요하고, 이를 바로 PDF 안에 삽입하고 싶을 때가 있습니다.  
@@ -255,8 +251,3 @@ namespace CropImageInPdfDemo
 - [How to Set Image Size in a PDF Using Aspose.PDF for .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [How to Extract Image Information from PDFs Using Aspose.PDF for .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

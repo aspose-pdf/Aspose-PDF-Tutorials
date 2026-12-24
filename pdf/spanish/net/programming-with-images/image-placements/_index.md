@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubicación de imágenes
 
 ## Introducción
@@ -128,11 +122,3 @@ Sí, puedes, pero necesitarás desbloquear el PDF usando las credenciales apropi
 
 ### ¿Aspose.PDF para .NET funciona en todos los marcos .NET?  
 Sí, es compatible con .NET Framework, .NET Core y .NET 5 y superiores.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

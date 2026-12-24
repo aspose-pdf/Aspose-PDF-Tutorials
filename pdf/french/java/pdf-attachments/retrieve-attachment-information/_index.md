@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Récupérer les informations des pièces jointes
-
 
 ## Introduction
 
@@ -89,11 +82,3 @@ Aspose.PDF pour Java prend en charge un large éventail de formats de pièces jo
 ### Comment puis-je ajouter de nouvelles pièces jointes à un PDF ?
 
 Vous pouvez ajouter des pièces jointes à un document PDF à l'aide de l' `AttachmentCollection.add()` méthode. Fournissez simplement le nom, la description et le contenu de la pièce jointe, et elle sera ajoutée au document.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

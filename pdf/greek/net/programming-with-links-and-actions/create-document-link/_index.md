@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία συνδέσμου εγγράφου
 
 ## Εισαγωγή
@@ -160,11 +154,3 @@ Console.WriteLine("\nDocument link created successfully.\nFile saved at " + data
 
 ### Πώς μπορώ να αποκτήσω προσωρινή άδεια οδήγησης;
 Μπορείτε να αποκτήσετε προσωρινή άδεια μέσω του [σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

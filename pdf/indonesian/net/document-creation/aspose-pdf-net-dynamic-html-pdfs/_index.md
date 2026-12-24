@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Buat PDF Dinamis dengan Mudah Menggunakan Aspose.PDF .NET: Menambahkan Konten HTML
 
 Di era digital saat ini, membuat dokumen PDF yang dinamis dan menarik secara visual sangat penting bagi bisnis yang ingin melibatkan audiens mereka secara efektif. Baik Anda membuat laporan, faktur, atau materi pemasaran, menggabungkan konten HTML yang kaya ke dalam PDF Anda dapat meningkatkan pengalaman pengguna secara signifikan. Tutorial ini akan memandu Anda menggunakan Aspose.PDF .NET untuk menambahkan fragmen HTML ke dokumen PDF Anda dengan mudah, meningkatkan fungsionalitas dan estetika.
@@ -181,11 +174,3 @@ Jelajahi lebih jauh dengan mengintegrasikan teknik-teknik ini ke dalam proyek ya
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Sekarang setelah Anda memiliki alat dan pengetahuan, mengapa tidak mulai bereksperimen dengan Aspose.PDF untuk .NET hari ini?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

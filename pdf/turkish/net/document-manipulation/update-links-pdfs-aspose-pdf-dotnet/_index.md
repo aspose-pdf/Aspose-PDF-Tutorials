@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF Dosyalarındaki Bağlantılar Nasıl Güncellenir
 
 ## giriiş
@@ -135,12 +128,3 @@ Daha fazla araştırma için, Aspose.PDF tarafından sunulan diğer özellikleri
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu eğitimin, Aspose.PDF for .NET kullanarak PDF belgelerinizdeki bağlantıları verimli bir şekilde yönetmenizi ve güncellemenizi sağlayacağını umuyoruz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

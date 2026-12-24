@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके टेक्स्टबॉक्स फ़ील्ड कैसे जोड़ें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -168,12 +161,3 @@ Console.WriteLine("\nTextbox field added successfully.\nFile saved at " + dataDi
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस:** निःशुल्क परीक्षण के साथ आरंभ करें या अस्थायी लाइसेंस का अनुरोध करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/pdf/net/)
 
 आज ही .NET के लिए Aspose.PDF के साथ PDF हेरफेर में महारत हासिल करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

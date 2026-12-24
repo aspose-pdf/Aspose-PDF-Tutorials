@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में लाइन ऑब्जेक्ट जोड़ें
 
 ## परिचय
@@ -174,11 +168,3 @@ Console.WriteLine("\nLine object added successfully to pdf.\nFile saved at " + d
 
 ### यदि मुझे कोई समस्या आए तो मुझे क्या करना चाहिए?
 यदि आपको कोई समस्या आती है, तो आप Aspose सहायता फ़ोरम से सहायता ले सकते हैं [यहाँ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

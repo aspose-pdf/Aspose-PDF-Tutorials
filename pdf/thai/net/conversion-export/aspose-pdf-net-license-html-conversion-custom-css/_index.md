@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.PDF .NET: การแปลง PDF เป็น HTML ด้วย CSS ที่กำหนดเอง
 
 ## การแนะนำ
@@ -209,11 +202,3 @@ class PrefixToImportDirectivesHelper {
 - **ซื้อ**- [ซื้อ Aspose.PDF](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [เริ่มทดลองใช้งานฟรี](https://downloads.aspose.com/Pdf)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

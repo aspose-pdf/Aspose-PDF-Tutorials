@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF में बुकमार्क कैसे हटाएँ: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -188,11 +181,3 @@ Aspose.PDF के साथ काम करते समय प्रदर्�
 - **सहायता:** [Aspose PDF समुदाय मंच](https://forum.aspose.com/c/pdf/10)
 
 इस व्यापक गाइड के साथ, आप .NET के लिए Aspose.PDF का उपयोग करके अपने PDF दस्तावेज़ों में बुकमार्क को प्रभावी ढंग से प्रबंधित करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

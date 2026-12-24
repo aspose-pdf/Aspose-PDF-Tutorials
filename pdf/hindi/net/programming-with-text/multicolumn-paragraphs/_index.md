@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में बहुस्तंभ पैराग्राफ
 
 ## परिचय
@@ -174,11 +168,3 @@ Aspose.PDF एक शक्तिशाली लाइब्रेरी है
 
 ### क्या Aspose के लिए कोई परीक्षण संस्करण उपलब्ध है?  
 हां, आप निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

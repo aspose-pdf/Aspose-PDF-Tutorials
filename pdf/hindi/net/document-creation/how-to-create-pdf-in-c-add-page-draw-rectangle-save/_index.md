@@ -22,19 +22,6 @@ title: C# में PDF कैसे बनाएं – पेज जोड़�
 url: /hi/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/
 ---
 
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF कैसे बनाएं – Complete Programming walkthrough
 
 क्या आपने कभी सोचा है कि **how to create PDF** फ़ाइलें सीधे अपने C# कोड से बिना बाहरी टूल्स के उपयोग किए कैसे बनाएं? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे इनवॉइस, रिपोर्ट, या साधारण प्रमाणपत्र—आपको तुरंत एक PDF बनाना होगा, एक नया पेज जोड़ना होगा, आकृतियां बनानी होंगी, और अंत में **save PDF to file** करना होगा।  
@@ -251,8 +238,3 @@ namespace PdfDemo
 इसे आज़माएँ, rectangle के डाइमेंशन बदलें, कुछ टेक्स्ट डालें, और देखें आपका PDF कैसे जीवंत हो जाता है। अगर कोई अजीब व्यवहार मिले, तो Aspose फ़ोरम और डॉक्यूमेंटेशन आपके अच्छे साथी हैं, लेकिन अधिकांश रोज़मर्रा के परिदृश्य यहाँ दिखाए गए पैटर्न से ही हल हो जाते हैं।
 
 कोडिंग का आनंद लें, और आपके PDFs हमेशा वैसा ही रेंडर हों जैसा आपने कल्पना की थी!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

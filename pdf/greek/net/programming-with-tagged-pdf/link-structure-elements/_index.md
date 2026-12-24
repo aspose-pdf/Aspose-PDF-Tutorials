@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στοιχεία Δομής Συνδέσμων
 
 ## Εισαγωγή
@@ -208,11 +202,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ### Είναι δυνατή η δημιουργία εσωτερικών συνδέσμων εγγράφων;  
 Απολύτως! Μπορείτε να δημιουργήσετε συνδέσμους προς συγκεκριμένες ενότητες μέσα στο ίδιο έγγραφο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

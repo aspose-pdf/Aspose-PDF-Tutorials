@@ -6,12 +6,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programování s odkazy a akcemi
 
 Výuková stránka „Programování s odkazy a akcemi“ na Aspose.PDF pro .NET nabízí cenný zdroj pro vývojáře, kteří chtějí zvládnout vytváření a správu odkazů a akcí v dokumentech PDF. Tyto podrobné výukové programy poskytují příklady kódu a podrobná vysvětlení, která vám pomohou přidávat hypertextové odkazy, akce formulářů a další prvky do vašich dokumentů PDF. Ať už jste začátečník nebo zkušený uživatel, tyto výukové programy vás provedou efektivním používáním funkcí odkazů a akcí v Aspose.PDF pro .NET, což vám umožní vytvářet interaktivní a dynamické dokumenty PDF.
@@ -30,11 +24,3 @@ Výuková stránka „Programování s odkazy a akcemi“ na Aspose.PDF pro .NET
 | [Při prohlížení uveďte stránku](./specify-page-when-viewing/) | Naučte se, jak pomocí Aspose.PDF pro .NET určit stránku, kterou chcete v PDF zobrazit. Vylepšete navigaci uživatelů pomocí tohoto jednoduchého průvodce. |  
 | [Aktualizovat odkazy v souboru PDF](./update-links/) Naučte se, jak aktualizovat barvu textu odkazu v souboru PDF pomocí Aspose.PDF pro .NET. Tento podrobný návod vás provede všemi detaily pomocí snadno srozumitelných příkladů. |  
 | [Aktualizovat barvu textu odkazu v souboru PDF](./update-link-text-color/) | Snadno aktualizujte odkazy ve svých PDF souborech pomocí Aspose.PDF pro .NET s tímto komplexním podrobným návodem. Zjednodušte si úpravy PDF. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

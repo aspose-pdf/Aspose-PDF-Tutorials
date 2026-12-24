@@ -51,10 +51,6 @@ title: Thêm Số Bates vào PDF – Hướng Dẫn Toàn Diện với Aspose
 url: /vi/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Số Bates vào PDF – Hướng Dẫn Lập Trình Đầy Đủ
 
 Bạn đã bao giờ cần **add bates numbering pdf** nhưng không biết bắt đầu từ đâu? Nếu bạn từng tự hỏi *cách thêm bates* vào tài liệu pháp lý, bạn đang ở đúng chỗ. Trong hướng dẫn này, chúng tôi sẽ thực hiện một ví dụ thực tế, từ đầu đến cuối, không chỉ thêm số Bates mà còn cho bạn biết cách **add page numbers pdf**, **add sequential numbers pdf**, và thậm chí cung cấp một **bates number pdf example** đã sẵn sàng chạy.
@@ -241,8 +237,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật �
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [How to Add Page Number Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: Add Page Numbers to PDFs Using FloatingBox](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

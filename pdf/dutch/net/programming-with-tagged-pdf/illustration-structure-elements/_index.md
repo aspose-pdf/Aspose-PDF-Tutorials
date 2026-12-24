@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Illustratie Structuurelementen
 
 ## Invoering
@@ -141,11 +135,3 @@ Ja, Aspose.PDF is een betaalde bibliotheek, maar je kunt een [tijdelijke licenti
 
 ### Is het mogelijk om het figuurelement aan te passen nadat de PDF is aangemaakt?
 Nadat u het PDF-bestand hebt opgeslagen, kunt u het niet meer rechtstreeks wijzigen. U kunt het document echter wel opnieuw openen, wijzigingen aanbrengen en het opnieuw opslaan met Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

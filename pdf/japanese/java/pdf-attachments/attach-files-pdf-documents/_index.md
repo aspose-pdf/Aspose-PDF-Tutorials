@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF文書にファイルを添付する
-
 
 ## Aspose.PDF for Java の紹介
 
@@ -102,11 +95,3 @@ PDFに添付できるファイルのサイズは、PDFビューアの機能や�
 ### Aspose.PDF for Java に関するその他のリソースやドキュメントはどこで入手できますか?
 
 Aspose.PDF for Javaの包括的なドキュメントと追加リソースは以下から参照できます。 [ここ](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

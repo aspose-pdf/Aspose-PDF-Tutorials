@@ -69,11 +69,6 @@ url: /cs/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mistrovství převodu PDF do HTML s náhradou fontů pomocí Aspose.PDF pro Java
 
 ## Úvod
@@ -251,11 +246,3 @@ pdf.save(outputDir, options);
 - [PDF do HTML převod: Zachycení varování o náhradě fontů pomocí Aspose.PDF pro Java](/pdf/java/conversion-export/capture-font-substitution-warnings-pdf-html-conversion-asposepdf-java/)
 - [Jak převést PDF do HTML v Javě pomocí Aspose.PDF: Vyloučení specifických fontů](/pdf/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose-pdf/)
 - [pdf to html java – Převod PDF do HTML s vloženými zdroji pomocí Aspose.PDF pro Java](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

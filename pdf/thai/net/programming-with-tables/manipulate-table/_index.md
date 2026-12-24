@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการตารางในไฟล์ PDF
 
 ## การแนะนำ
@@ -150,11 +144,3 @@ Aspose.PDF ไม่ฟรี แต่คุณสามารถลองใ�
 
 ### ฉันจะติดตั้ง Aspose.PDF สำหรับ .NET ได้อย่างไร?  
 คุณสามารถติดตั้ง Aspose.PDF ได้อย่างง่ายดายผ่านตัวจัดการแพ็กเกจ NuGet ใน Visual Studio หรือดาวน์โหลดจาก [หน้าดาวน์โหลด PDF ของ Aspose](https://releases-aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

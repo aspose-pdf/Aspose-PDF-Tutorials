@@ -6,17 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF का उपयोग करके PDF से टेक्स्ट निकालें जावा: एक डेवलपर की व्यापक मार्गदर्शिका
 
 ## परिचय
 
 क्या आप पीडीएफ फाइलों से टेक्स्ट को मैन्युअली निकालने से थक गए हैं? इस प्रक्रिया को स्वचालित करने से समय की बचत हो सकती है और त्रुटियां कम हो सकती हैं, खासकर बड़े दस्तावेजों के साथ। **जावा के लिए Aspose.PDF**, आप आसानी से विशिष्ट पृष्ठों या संपूर्ण दस्तावेज़ से सुव्यवस्थित तरीके से पाठ निकाल सकते हैं।
-
 
 इस ट्यूटोरियल में, हम यह पता लगाएंगे कि PDF फ़ाइलों से टेक्स्ट को कुशलतापूर्वक निकालने के लिए Java के लिए Aspose.PDF का उपयोग कैसे करें। इस गाइड के अंत तक, आप जानेंगे:
 - Java के लिए Aspose.PDF के साथ अपना वातावरण कैसे सेट करें।
@@ -200,11 +194,3 @@ text_stream.close();
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/pdf/java/)
 
 Aspose.PDF for Java के साथ अपने PDF मैनिपुलेशन कौशल को विकसित करने के लिए इन संसाधनों का और अधिक अन्वेषण करने के लिए स्वतंत्र महसूस करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

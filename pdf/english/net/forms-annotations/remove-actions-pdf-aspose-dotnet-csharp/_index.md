@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Remove Actions from PDFs Using Aspose.PDF for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -183,11 +176,3 @@ In this tutorial, we explored how to effectively remove document open actions fr
 - **Free Trial**: Start testing functionalities with a free trial available [here](https://releases.aspose.com/pdf/net/).
 - **Temporary License**: For full access without limitations, apply for a temporary license [here](https://purchase.aspose.com/temporary-license/).
 - **Support**: If you need assistance, visit the [Aspose Support Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

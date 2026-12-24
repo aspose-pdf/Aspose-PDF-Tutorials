@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere un timbro di testo a un PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -208,11 +201,3 @@ Per ulteriori approfondimenti e assistenza:
 - **Forum di supporto**: [Forum della comunità PDF di Aspose](https://forum.aspose.com/c/pdf/10)
 
 Padroneggiando queste tecniche, potrai migliorare i tuoi flussi di lavoro documentali e produrre PDF con correzione professionale, personalizzati in base alle tue esigenze specifiche. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

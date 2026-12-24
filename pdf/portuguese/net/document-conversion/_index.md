@@ -6,12 +6,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversão de documentos
 
 Nos tutoriais de conversão de documentos Aspose.PDF para .NET, você aprenderá a converter diferentes tipos de documentos, como Word, Excel, HTML, imagens, etc., em arquivos PDF. Você aprenderá a converter um documento existente usando opções avançadas de conversão, como layout, fontes, imagens, tabelas e muito mais. Os tutoriais também orientarão você na conversão de documentos PDF para outros formatos, como Word, Excel, HTML, imagens, etc. 
@@ -73,9 +67,6 @@ Você aprenderá a especificar configurações de conversão, extrair texto e im
 | [Converter PDF para PDF/X-4 com Aspose.PDF – Guia Completo em C#](./convert-pdf-to-pdf-x-4-with-aspose-pdf-complete-c-guide/) | Aprenda a converter PDFs para o padrão PDF/X‑4 usando Aspose.PDF para .NET em C# com este guia completo passo a passo. |
 | [Converter PDF para PDF/X‑1A em C# – Guia Completo Passo a Passo](./convert-pdf-to-pdf-x-1a-in-c-complete-step-by-step-guide/) | Aprenda a converter PDFs para o padrão PDF/X‑1A usando Aspose.PDF para .NET em C# com este guia passo a passo completo. |
 
-
-
-
 | [Adicionar perfil ICC e converter PDF para PDF/X‑4 – Guia C#](./add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/) | Aprenda a adicionar um perfil ICC e converter PDF para PDF/X‑4 usando Aspose.PDF para .NET em C# com este guia passo a passo. |  
 | [Como salvar PDF com Aspose – Guia completo de conversão em C#](./how-to-save-pdf-with-aspose-complete-c-conversion-guide/) | Aprenda a salvar PDFs usando Aspose.PDF para .NET com este guia passo a passo completo em C#. |  
 | [Adicionar numeração Bates ao DOCX e converter para PDF – Guia completo em C#](./add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/) | Aprenda a adicionar numeração Bates a arquivos DOCX e convertê-los para PDF usando Aspose.PDF para .NET com este guia passo a passo. |
@@ -85,11 +76,3 @@ Você aprenderá a especificar configurações de conversão, extrair texto e im
 | [Conversão de PDF Aspose em C# – Guia passo a passo](./aspose-pdf-conversion-in-c-step-by-step-guide/) | Aprenda a converter PDFs usando Aspose.PDF para .NET em C# com este guia passo a passo detalhado. |  
 | [Como usar Aspose para converter PDF em PDF/X‑1A com ICC](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | Aprenda a converter PDFs para PDF/X‑1A usando perfil ICC com Aspose.PDF para .NET. |
 | [Converter PDF para 2.0 – Guia completo ASP.NET com registro de erros](./convert-pdf-to-2-0-full-asp-net-guide-with-error-logging/) | Aprenda a converter PDFs para a versão 2.0 usando Aspose.PDF para .NET, com guia completo em ASP.NET e registro de erros. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

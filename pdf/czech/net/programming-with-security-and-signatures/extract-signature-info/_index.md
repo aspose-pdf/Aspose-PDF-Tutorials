@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat informace o podpisu
 
 ## Zavedení
@@ -148,11 +142,3 @@ Ano, Aspose.PDF umožňuje přístup a manipulaci s různými typy polí formul�
 
 ### Jak si mohu zobrazit podrobnosti extrahovaného certifikátu?
 Jakmile je certifikát uložen jako `.cer` soubor, můžete jej otevřít pomocí libovolného prohlížeče certifikátů nebo jej importovat do systémového úložiště certifikátů pro další kontrolu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

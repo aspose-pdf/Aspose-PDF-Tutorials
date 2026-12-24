@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου από σχολιασμό σφραγίδας σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στην εξαγωγή κειμένου από σχολιασμό σφραγίδας σε PDF χρησιμοποιώντας Java
 
@@ -115,11 +108,3 @@ for (StampAnnotation stampAnnotation : pdfDocument.getPages().get_Item(1).getAnn
 ### Πώς μπορώ να έχω πρόσβαση σε πρόσθετους πόρους και τεκμηρίωση για το Aspose.PDF για Java;
 
 Για ολοκληρωμένη τεκμηρίωση και πρόσθετους πόρους, επισκεφθείτε το Aspose.PDF για την τεκμηρίωση Java στη διεύθυνση [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

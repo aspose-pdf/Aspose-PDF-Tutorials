@@ -53,10 +53,6 @@ title: Wie man Bates‑Nummerierungsoptionen in C# einstellt – vollständige A
 url: /de/net/programming-with-stamps-and-watermarks/how-to-set-bates-numbering-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Bates‑Nummerierungsoptionen in C# festlegt – vollständige Anleitung
 
 Wenn Sie **wie man Bates‑Nummerierungsoptionen festlegt** in C# benötigen, führt Sie diese Anleitung Schritt für Schritt durch. Sie lernen, wie Sie die Startnummer festlegen, ein Präfix hinzufügen und die Nummerierung beim Konvertieren eines Word‑Dokuments in PDF mit der GroupDocs API anwenden.
@@ -240,17 +236,10 @@ Ab hier können Sie verwandte Themen wie **C# PDF‑Generierung**, **Document‑
 
 Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Add Bates Numbering PDF in C# – Complete Guide](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [How to Add a Text Stamp Footer in PDFs Using Aspose.PDF for .NET&#58; A Step‑By‑Step Guide](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

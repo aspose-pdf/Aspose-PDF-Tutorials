@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تكوين المستندات وعرض الجداول باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -225,11 +218,3 @@ doc.Save(outputFilePath);
    - إنه متوافق مع .NET Framework 2.0 والإصدارات الأحدث، بالإضافة إلى مشاريع .NET Core و.NET Standard.
 5. **ما هي بعض حالات الاستخدام الشائعة لـ Aspose.PDF في بيئات المؤسسات؟**
    - أتمتة إنشاء المستندات، ودمج معالجة PDF في تطبيقات الأعمال، وتعزيز قدرات إعداد التقارير.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

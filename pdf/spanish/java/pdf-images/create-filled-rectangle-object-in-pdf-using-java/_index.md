@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un objeto de rectángulo relleno en PDF usando Java
-
 
 ## Introducción a la creación de un objeto de rectángulo relleno en PDF con Java
 
@@ -113,11 +106,3 @@ Aspose.PDF para Java es una biblioteca comercial, por lo que podría necesitar u
 ### ¿Dónde puedo encontrar más ejemplos utilizando Aspose.PDF para Java?
 
 Puede encontrar más ejemplos y documentación detallada sobre cómo usar Aspose.PDF para Java en el sitio web de Aspose en [aquí](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

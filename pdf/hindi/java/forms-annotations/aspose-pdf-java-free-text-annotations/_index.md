@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF का उपयोग करके PDF में निःशुल्क टेक्स्ट एनोटेशन कैसे जोड़ें
 
 ## परिचय
@@ -202,11 +197,3 @@ class SavePDF {
 
 **प्रश्न 4**मैं बड़ी पीडीएफ फाइलों को कुशलतापूर्वक कैसे संभालूं?
 **ए4**दस्तावेजों को टुकड़ों में संसाधित करके और संसाधनों को तुरंत जारी करके मेमोरी उपयोग को अनुकूलित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

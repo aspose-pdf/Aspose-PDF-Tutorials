@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till bildstämpel i PDF-fil
 
 ## Introduktion
@@ -141,11 +135,3 @@ Du kan ställa in `Rotate` egendomen tillhörande `ImageStamp` objektet för att
 
 ### Var kan jag hitta mer dokumentation om Aspose.PDF?  
 Du kan utforska den fullständiga API-referensen och dokumentationen [här](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

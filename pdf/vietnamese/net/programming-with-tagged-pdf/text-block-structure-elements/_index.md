@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Các thành phần cấu trúc khối văn bản
 
 ## Giới thiệu
@@ -162,11 +156,3 @@ Bạn có thể dùng thử miễn phí bằng cách sử dụng [giấy phép t
 
 ### Làm thế nào để cải thiện khả năng truy cập vào tệp PDF của tôi hơn nữa?
 Bạn có thể tăng cường khả năng truy cập bằng cách thêm thẻ chi tiết hơn, văn bản thay thế cho hình ảnh và sử dụng các thành phần cấu trúc ngữ nghĩa để mang lại trải nghiệm phong phú hơn cho các công nghệ hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

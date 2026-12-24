@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí manipulace s PDF v .NET: Kombinování PDF stránek s MakeNUp pomocí Aspose.PDF
 
 ## Zavedení
@@ -186,12 +179,3 @@ Jste připraveni to vyzkoušet? Začněte stažením bezplatné zkušební verze
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Začněte tyto techniky implementovat ještě dnes a posuňte své dovednosti v manipulaci s PDF na další úroveň s Aspose.PDF pro .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

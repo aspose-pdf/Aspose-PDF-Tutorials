@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Interactive PDFs with Screen Annotations in .NET Using Aspose.PDF
 ## Introduction
 Transform your static PDF documents into dynamic experiences by embedding multimedia content like videos or audio through screen annotations. This comprehensive tutorial will guide you on how to implement screen annotations in .NET using the powerful Aspose.PDF library.
@@ -148,11 +141,3 @@ Ensure the file paths are correct and accessible. Performance may vary based on 
 - [Free Trial](https://releases.aspose.com/pdf/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

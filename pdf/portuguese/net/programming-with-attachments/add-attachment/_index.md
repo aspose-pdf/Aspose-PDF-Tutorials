@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar anexo em arquivo PDF
 
 ## Introdução
@@ -127,11 +121,3 @@ Você pode encontrar documentação completa sobre o [Site Aspose](https://refer
 
 ### Como obtenho suporte para o Aspose.PDF?
 Você pode obter suporte visitando o [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Segnalibri PDF
-
 
 Nell'ambito della manipolazione di documenti PDF, i segnalibri sono una funzionalità preziosa per migliorare la navigazione e l'esperienza utente. Con Aspose.PDF per Java, i nostri tutorial ti guideranno attraverso l'arte di creare segnalibri PDF interattivi che rendano i tuoi documenti non solo informativi, ma anche altamente accessibili. In questi tutorial, acquisirai esperienza pratica nella creazione di segnalibri, nella definizione della loro gerarchia e nel collegamento a contenuti specifici all'interno dei tuoi PDF.
 
@@ -40,11 +33,3 @@ Scopri come visualizzare i segnalibri espansi nei PDF utilizzando Aspose.PDF per
 Scopri come recuperare in modo efficiente i segnalibri PDF utilizzando Aspose.PDF per Java in questa guida completa.
 ### [Aggiorna i segnalibri nei PDF](./update-bookmarks-pdfs/)
 Scopri come aggiornare i segnalibri PDF in modo efficiente utilizzando Aspose.PDF per Java. La nostra guida passo passo semplifica il processo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

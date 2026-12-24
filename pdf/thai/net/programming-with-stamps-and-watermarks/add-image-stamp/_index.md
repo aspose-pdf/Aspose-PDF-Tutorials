@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มตราประทับภาพลงในไฟล์ PDF
 
 ## การแนะนำ
@@ -141,11 +135,3 @@ Aspose.PDF รองรับรูปแบบภาพต่างๆ รว�
 
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.PDF ได้จากที่ใด  
 คุณสามารถสำรวจข้อมูลอ้างอิงและเอกสารประกอบ API ฉบับสมบูรณ์ได้ [ที่นี่](https://reference-aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

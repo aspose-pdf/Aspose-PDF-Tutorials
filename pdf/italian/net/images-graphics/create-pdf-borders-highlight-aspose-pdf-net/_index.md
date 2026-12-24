@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crea documenti PDF visivamente accattivanti con evidenziazioni dei bordi utilizzando Aspose.PDF .NET
 ## Introduzione
 Nel mondo digitale odierno, creare documenti strutturati e visivamente accattivanti è essenziale per una comunicazione efficace. Che si tratti di report, fatture o presentazioni, assicurarsi che i contenuti si distinguano è fondamentale. Con la libreria Aspose.PDF .NET, è possibile estrarre senza problemi paragrafi dai PDF ed evidenziarli con bordi personalizzati, rendendo i documenti più accattivanti e professionali. Questo tutorial vi guiderà nell'implementazione di questa funzionalità in C#.
@@ -153,11 +146,3 @@ A5: Assolutamente sì. Puoi esportare il PDF modificato o integrarlo in applicaz
 - Disegna i bordi attorno al testo
 - Personalizza l'aspetto del PDF
 - Manipolazione efficiente dei PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

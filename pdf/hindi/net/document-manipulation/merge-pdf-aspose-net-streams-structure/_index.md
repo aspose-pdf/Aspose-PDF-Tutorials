@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों को कैसे मर्ज करें: स्ट्रीम संयोजन और तार्किक संरचना संरक्षण
 
 ## परिचय
@@ -190,11 +183,3 @@ Aspose.PDF के साथ काम करते समय प्रदर्�
 
 3. **यदि संयोजन के दौरान मुझे कोई त्रुटि आती है तो मुझे क्या करना चाहिए?**
    - सुनिश्चित करें कि आपकी इनपुट फ़ाइलें दूषित नहीं हैं और सभी फ़ाइल पथ सही ढंग से निर्दिष्ट हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

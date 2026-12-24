@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκρυψη περιγράμματος κελιού σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στην Απόκρυψη Περιθωρίου Εκτεταμένων Κελιών σε PDF χρησιμοποιώντας Java
 
@@ -118,11 +111,3 @@ pdfDocument.save("output.pdf");
 ### Μπορώ να αποκρύψω επιλεκτικά τα περιγράμματα για συγκεκριμένα κελιά;
 
 Σίγουρα! Μπορείτε να εφαρμόσετε τη λογική απόκρυψης περιγραμμάτων επιλεκτικά με βάση τη δομή και το σχεδιασμό του πίνακα σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

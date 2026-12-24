@@ -6,12 +6,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programování s tabulkami
 
 Výukové programy Programování s tabulkami vás provedou základními koncepty a technikami pro práci s tabulkami v Aspose.PDF. Tyto výukové programy vám pomohou pochopit, jak vytvářet a upravovat tabulky, přidávat buňky, nastavovat styly a formátovat data. Naučíte se také, jak slučovat a rozdělovat buňky, přidávat záhlaví sloupců a řádků a aplikovat výpočty na data tabulky. Jasné příklady kódu a podrobná vysvětlení vám pomohou rychle zvládnout manipulaci s tabulkami v Aspose.PDF pro .NET.
@@ -42,11 +36,3 @@ Ať už jste začátečník nebo zkušený vývojář, tutoriály Programování
 | [Stůl se zaoblenými rohy v dokumentu PDF](./rounded-corner-table/) | Naučte se, jak vytvořit krásný zaoblený rohový stůl ve vašich PDF dokumentech pomocí Aspose.PDF pro .NET s tímto podrobným návodem. |  
 | [Nastavit ohraničení v PDF k tabulce](./set-border/) | Naučte se, jak nastavit ohraničení v tabulce PDF pomocí Aspose.PDF pro .NET s naším podrobným návodem. Snadno vylepšete vzhled svého dokumentu. |  
 | [Zarovnání textu pro obsah řádků tabulky](./text-alignment-for-table-row-content/) Naučte se, jak zarovnat text v řádcích tabulky pomocí Aspose.PDF pro .NET. Podrobný návod s příklady kódu pro vytváření profesionálních PDF dokumentů. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

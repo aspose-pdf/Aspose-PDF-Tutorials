@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить разрывы страниц в PDF-документы с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -200,12 +193,3 @@ fileEditor.AddPageBreak(src, dest, new PdfFileEditor.PageBreak[] {
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 С этим всеобъемлющим руководством вы готовы улучшить свои возможности обработки PDF с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

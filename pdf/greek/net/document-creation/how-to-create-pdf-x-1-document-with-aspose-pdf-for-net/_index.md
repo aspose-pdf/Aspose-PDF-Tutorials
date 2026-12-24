@@ -50,10 +50,6 @@ title: Πώς να δημιουργήσετε έγγραφο PDF/X‑1 με το
 url: /el/net/document-creation/how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε έγγραφο PDF/X‑1 με το Aspose.PDF για .NET
 
 Αν χρειάζεστε να **δημιουργήσετε έγγραφο PDF/X‑1** προγραμματιστικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Ακολουθώντας τα παρακάτω βήματα θα μπορείτε να **μετατρέψετε PDF σε PDF/X‑1** ελέγχοντας το προφίλ ICC, όλα με λίγες γραμμές κώδικα C#.
@@ -201,8 +197,3 @@ foreach (string file in Directory.GetFiles(dataDir, "*.pdf"))
 - [Πώς να Μετατρέψετε PDFs σε PDF/X-4 Χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα-Βήμα](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [Πώς να Μετατρέψετε PDF σε XML Χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα-Βήμα](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [Πώς να Μετατρέψετε Σελίδες PDF σε Εικόνες Χρησιμοποιώντας το Aspose.PDF για .NET (Οδηγός Βήμα-Βήμα)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

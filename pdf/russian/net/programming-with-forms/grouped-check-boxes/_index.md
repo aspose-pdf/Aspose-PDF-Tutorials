@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сгруппированные флажки в документе PDF
 
 ## Введение
@@ -166,11 +160,3 @@ Console.WriteLine("Grouped checkboxes added successfully. File saved at " + data
 
 ### Можно ли использовать изображения в качестве переключателей?
 Да, Aspose.PDF позволяет использовать пользовательские изображения в качестве переключателей, установив `Appearance` свойство каждого параметра переключателя.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So hängen Sie PDFs mit Aspose.PDF in .NET an
 
 ## Einführung
@@ -158,11 +151,3 @@ Suchen Sie in den Details der Fehlermeldung nach Hinweisen auf den Fehler. Häuf
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser umfassenden Anleitung verfügen Sie nun über das nötige Wissen und die Fähigkeiten, um PDF-Dateien mit Aspose.PDF für .NET effektiv anzuhängen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

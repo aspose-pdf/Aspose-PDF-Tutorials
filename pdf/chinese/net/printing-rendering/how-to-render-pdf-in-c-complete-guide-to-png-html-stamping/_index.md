@@ -20,10 +20,6 @@ title: 如何在 C# 中渲染 PDF – PNG、HTML 与水印完整指南
 url: /zh/net/printing-rendering/how-to-render-pdf-in-c-complete-guide-to-png-html-stamping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中渲染 PDF – 完整指南：PNG、HTML 与水印
 
 是否曾想过 **如何在 .NET 应用程序中渲染 PDF** 而不丢失任何字形？也许你尝试过快速的 `PdfRenderer` 却看到字符缺失，或者你需要一张清晰的 PNG 作为缩略图，但输出却显得锯齿状。我的经验表明，渲染选项与字体处理的正确组合决定了预览是崩溃还是像素完美的图像。
@@ -267,8 +263,3 @@ A: 会略有增加，因为 Aspose 需要扫描每个字体流。但对于复杂
 A: 完全可以。只需遍历 `sourcePdf.Pages` 并调用 `pngDevice.Process(page, $"page{page.Number}.png")`。若分别打开文档，请记得释放每个 `Document`。
 
 **Q: 如果
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

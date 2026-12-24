@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός ιδιότητας επεξήγησης σε αρχείο PDF
 
 ## Εισαγωγή
@@ -160,11 +154,3 @@ doc.Save(dataDir + "SetCalloutProperty.pdf");
 ### Περιορίζεται το περιεχόμενο εμπλουτισμένου κειμένου σε HTML;
 
 Ο `RichText` Η ιδιότητα υποστηρίζει ένα υποσύνολο HTML, επιτρέποντάς σας να συμπεριλάβετε στυλιζαρισμένο κείμενο και βασική μορφοποίηση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

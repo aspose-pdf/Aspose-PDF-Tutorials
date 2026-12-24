@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มคำอธิบายเครื่องมือลงในข้อความในไฟล์ PDF
 
 ## การแนะนำ
@@ -185,11 +179,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ช
 
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.PDF ได้จากที่ใด
 คุณสามารถตรวจสอบเอกสารได้ [ที่นี่](https://reference.aspose.com/pdf/net/) เพื่อรับคำแนะนำที่เจาะลึกยิ่งขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

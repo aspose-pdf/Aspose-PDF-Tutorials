@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή τμημάτων κειμένου από PDF χρησιμοποιώντας το Aspose.PDF για Java: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -201,11 +196,3 @@ for (TextFragment textFragment : (Iterable<TextFragment>) textFragmentCollection
 
 5. **Πώς μπορώ να βελτιώσω την απόδοση της εφαρμογής επεξεργασίας PDF που χρησιμοποιώ;**  
    Βελτιστοποιήστε τη χρήση μνήμης, επεξεργαστείτε σε παρτίδες και λάβετε υπόψη τις ασύγχρονες λειτουργίες, εάν είναι εφικτό.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Styra Z-ordningen för rektanglar i PDF med Java
-
 
 ## Introduktion
 
@@ -111,11 +104,3 @@ Ja, Aspose.PDF för Java är mångsidigt och kan användas för både grundlägg
 ### Var kan jag hitta fler exempel och dokumentation för Aspose.PDF för Java?
 
 Du kan utforska detaljerad dokumentation och fler kodexempel på [Aspose.PDF för Java-dokumentation](https://reference.aspose.com/pdf/java/) sida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

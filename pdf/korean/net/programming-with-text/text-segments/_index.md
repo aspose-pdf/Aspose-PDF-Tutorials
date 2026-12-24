@@ -7,12 +7,6 @@
 "weight": 540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 텍스트 세그먼트
 
 ## 소개
@@ -147,11 +141,3 @@ Aspose 지원 커뮤니티에 문의할 수 있습니다. [여기](https://forum
 
 ### Aspose.PDF 라이선스를 어떻게 구매하나요?
 라이센스를 구매할 수 있습니다 [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

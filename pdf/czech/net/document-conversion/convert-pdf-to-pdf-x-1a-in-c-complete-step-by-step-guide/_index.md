@@ -46,10 +46,6 @@ title: Převod PDF na PDF/X‑1A v C# – Kompletní průvodce krok za krokem
 url: /cs/net/document-conversion/convert-pdf-to-pdf-x-1a-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod PDF na PDF/X‑1A v C# – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **převést PDF na PDF/X‑1A**, ale nebyli jste si jisti, která volání API udělá těžkou práci? Nejste v tom sami. V mnoha tiskových pracovních postupech je standard PDF/X‑1A nevyjednatelným požadavkem a přejít z obyčejného PDF může připadat jako hledání jehly v kupce sena—obzvláště pokud stále zjišťujete, jak **načíst PDF dokument v C#**.
@@ -282,8 +278,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést velikost stránky PDF na A4 pomocí Aspose.PDF .NET | Průvodce manipulací s dokumenty](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 - [Jak převést PDF na XPS pomocí Aspose.PDF pro .NET: Průvodce pro vývojáře](/pdf/english/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
 - [Jak převést stránky PDF na obrázky pomocí Aspose.PDF pro .NET (průvodce krok za krokem)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

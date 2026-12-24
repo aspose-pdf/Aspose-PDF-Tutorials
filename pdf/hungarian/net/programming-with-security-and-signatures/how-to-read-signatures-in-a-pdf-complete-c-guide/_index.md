@@ -25,10 +25,6 @@ title: Hogyan olvassuk el a PDF aláírásait – Teljes C# útmutató
 url: /hu/net/programming-with-security-and-signatures/how-to-read-signatures-in-a-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk ki az aláírásokat egy PDF‑ben – Teljes C# útmutató
 
 Valaha is szükséged volt **aláírások** beolvasására egy PDF‑fájlból, de nem tudtad, hol kezdj? Nem vagy egyedül – a fejlesztők gyakran elakadnak, amikor digitális aláírási információkat próbálnak kinyerni validálás vagy audit céljából. A jó hír, hogy néhány C# sorral lekérdezheted a aláírt dokumentumban beágyazott összes aláírás nevét, és pontosan láthatod, hogyan működik valós időben.
@@ -231,8 +227,3 @@ A: Nem. Más lehetőségek közé tartozik az iText 7, a PDFSharp és a Syncfu
 Készen állsz a következő lépésre? Próbáld meg kinyerni a tényleges tanúsítvány bájtjait, beágyazni az aláíró nevét egy UI‑ba, vagy a validálási eredményt egy automatizált munkafolyamatba továbbítani. Ugyanaz a minta skálázható – csak cseréld le a konzol kimenetet arra a célra, amire az alkalmazásodnak szüksége van.
 
 Boldog kódolást, és legyenek a PDF‑jeid mindig biztonságosan aláírva!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

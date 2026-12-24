@@ -48,10 +48,6 @@ title: How to create PDF/X‑1 document with Aspose.PDF for .NET
 url: /net/document-creation/how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create PDF/X‑1 document with Aspose.PDF for .NET
 
 If you need to **create PDF/X‑1 document** programmatically, this guide shows you exactly how to do it. By following the steps below you’ll be able to **convert PDF to PDF/X‑1** while controlling the ICC profile, all with just a few lines of C# code.
@@ -65,7 +61,6 @@ You’ll also learn why each step matters, how to handle common pitfalls, and wh
 - Build conversion options that embed the profile as an OutputIntent.
 - Convert the source PDF to a **PDF/X‑1** document.
 - Save the result to disk.
-
 
 ## Step 1: Load the source PDF document
 
@@ -87,7 +82,6 @@ using (var doc = new Aspose.Pdf.Document(dataDir + "input.pdf"))
     // Step 2: Create conversion options for PDF/X‑1
     var conversionOptions = new Aspose.Pdf.PdfFormatConversionOptions(Aspose.Pdf.PdfFormat.PDF_X_1A);
 ```
-
 
 ## Step 3: Attach the external ICC profile (FOGRA39)
 
@@ -112,7 +106,6 @@ An `OutputIntent` wraps the ICC profile and makes it part of the PDF’s metadat
     };
     conversionOptions.OutputIntent = outputIntent;
 ```
-
 
 ## Step 5: Convert the document to PDF/X‑1 format
 
@@ -193,17 +186,10 @@ You now know how to **create PDF/X‑1 document** programmatically with Aspose.P
 
 Happy coding, and enjoy the confidence that your PDFs now meet the strict PDF/X‑1 standard!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert PDFs to PDF/X-4 Using Aspose.PDF for .NET&#58; Step-by-Step Guide](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [How to Convert PDF to XML Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step-by-Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

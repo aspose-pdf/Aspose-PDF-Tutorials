@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عناصر البنية المضمنة
 
 ## مقدمة
@@ -187,11 +181,3 @@ document.Save(dataDir + "InlineStructureElements.pdf");
 
 ### كيف يمكنني شراء ترخيص Aspose.PDF لـ .NET؟
 يمكنك شراء الترخيص مباشرة من [صفحة الشراء](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

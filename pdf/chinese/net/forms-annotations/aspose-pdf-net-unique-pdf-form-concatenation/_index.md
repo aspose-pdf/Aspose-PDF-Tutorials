@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 将 PDF 表单与唯一字段 ID 连接起来
 
 ## 介绍
@@ -170,11 +163,3 @@ Install-Package Aspose.PDF
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 利用 Aspose.PDF for .NET，您可以简化 PDF 表单管理流程，并确保跨应用程序的数据准确性。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

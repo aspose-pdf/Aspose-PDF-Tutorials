@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Jumlah Halaman Dalam File PDF
 
 ## Perkenalan
@@ -119,11 +113,3 @@ Ya, Aspose.PDF menawarkan beberapa teknik pengoptimalan seperti mengompresi gamb
 
 ### Apakah saya memerlukan lisensi untuk menggunakan Aspose.PDF untuk .NET?  
 Anda dapat mencobanya dengan [uji coba gratis](https://releases.aspose.com/), tetapi untuk fungsionalitas penuh, Anda memerlukan lisensi. Anda juga bisa mendapatkan [lisensi sementara](https://purchase.aspose.com/temporary-license/) untuk tujuan evaluasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

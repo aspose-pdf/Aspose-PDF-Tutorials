@@ -38,10 +38,6 @@ title: Δημιουργία Κενού Λεξικού PDF σε C# – Πλήρη
 url: /el/net/programming-with-operators/create-empty-pdf-dictionary-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Κενής Λεξικού PDF σε C# – Πλήρης Οδηγός Aspose.Pdf
 
 Έχετε αναρωτηθεί ποτέ πώς να **create empty PDF dictionary** καταχωρήσεις όταν τροποποιείτε την κατάσταση γραφικών ενός PDF; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα προσπαθώντας να ρυθμίσουν την αδιαφάνεια ή τις λειτουργίες ανάμειξης προγραμματιστικά. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα μια συγκεκριμένη λύση χρησιμοποιώντας το Aspose.Pdf για C#, δείχνοντας ακριβώς πώς να ενσωματώσετε μια νέα κατάσταση γραφικών στο λεξικό *ExtGState* ενός υπάρχοντος PDF.
@@ -256,8 +252,3 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
 
 - [Πώς να Δημιουργήσετε Διακεκομμένες Γραμμές σε PDFs Χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Δημιουργία & Γέμισμα Ορθογωνίων σε PDFs Χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

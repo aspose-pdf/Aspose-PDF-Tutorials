@@ -49,10 +49,6 @@ title: Převod docx na HTML v C# – Kompletní programovací průvodce
 url: /cs/net/conversion-export/convert-docx-to-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert docx to html in C# – Kompletní programovací průvodce
 
 Už jste se někdy zamysleli, jak **convert docx to html** bez toho, že byste si trhali vlasy? Nejste v tom sami. Ať už vytváříte funkci webového náhledu, migrujete starý obsah, nebo jen potřebujete rychlý způsob, jak zobrazit Word dokumenty v prohlížeči, převod souborů DOCX na HTML je běžná překážka.
@@ -241,8 +237,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML na PDF v C# pomocí Aspose.PDF: Kompletní průvodce](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
 - [Převod PDF na HTML pomocí Aspose.PDF pro .NET: Průvodce výstupem streamu](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
 - [Převod PDF na HTML v .NET s vlastními cestami k obrázkům pomocí Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

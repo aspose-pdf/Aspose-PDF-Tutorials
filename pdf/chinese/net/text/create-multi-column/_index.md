@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF for .NET 创建多列 PDF  
 
 Aspose.Pdf for .NET 是一个功能强大的库，用于以编程方式创建、编辑和操作 PDF 文档。在本教程中，我们将演示如何使用 Aspose.Pdf for .NET 创建多列 PDF 文档。我们将介绍如何设置边距、使用 HTML 添加格式化文本、绘制水平线以及将内容组织成多列。本示例可确保您的内容结构专业，非常适合用于杂志、文章或报告。  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/create-multi-column" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 安装说明  
 
@@ -49,11 +37,3 @@ using Aspose.Pdf.Text;
 ## 详细文档 
 [Aspose.PDF for .NET 文档](https://docs.aspose.com/pdf/net/)  
 [API 参考](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

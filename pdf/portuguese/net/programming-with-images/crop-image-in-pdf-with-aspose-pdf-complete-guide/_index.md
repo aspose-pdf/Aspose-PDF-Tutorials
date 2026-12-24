@@ -41,10 +41,6 @@ title: Cortar Imagem em PDF com Aspose.PDF – Guia Completo
 url: /pt/net/programming-with-images/crop-image-in-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recortar Imagem em PDF com Aspose.PDF – Guia Completo
 
 Já se perguntou como **recortar imagem em PDF** sem precisar abrir um editor gráfico? Você não está sozinho. Em muitos relatórios, faturas ou e‑books você precisa apenas de um pedaço de uma imagem — talvez o canto do logotipo ou um fragmento de gráfico — e quer isso direto no PDF.  
@@ -255,8 +251,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Set Image Size in a PDF Using Aspose.PDF for .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [How to Extract Image Information from PDFs Using Aspose.PDF for .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

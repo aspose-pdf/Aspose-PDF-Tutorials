@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adicionar carimbos de imagem a PDFs usando Aspose.PDF para .NET: um guia passo a passo
 
 ## Introdução
@@ -145,11 +138,3 @@ R: Sim, ajuste o `Rotation` propriedade do `Stamp` objeto em qualquer ângulo de
 - **Teste gratuito:** [Experimente o Aspose gratuitamente](https://releases.aspose.com/pdf/net/)
 - **Licença temporária:** [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

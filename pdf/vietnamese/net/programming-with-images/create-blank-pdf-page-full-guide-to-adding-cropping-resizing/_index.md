@@ -24,10 +24,6 @@ title: Tạo Trang PDF Trống – Hướng Dẫn Toàn Diện về Thêm, Cắt
 url: /vi/net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Trang PDF Trống – Hướng Dẫn Toàn Diện C#
 
 Bạn đã bao giờ cần **tạo trang PDF trống** và sau đó chèn một hình ảnh lên đó, nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế—như hoá đơn, danh mục sản phẩm, hoặc trình tạo báo cáo nhanh—bạn sẽ cần một canvas PDF mới, thả một hình ảnh vào, có thể cắt nó, và cuối cùng điều chỉnh kích thước.  
@@ -262,8 +258,3 @@ Tiếp theo, bạn có thể khám phá việc thêm chú thích văn bản, t�
 Có ý tưởng nào bạn muốn thử không? Hãy để lại bình luận, và chúng ta sẽ tiếp tục thảo luận. Chúc lập trình vui vẻ!  
 
 ![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komprese Flate Decode
 
 ## Zavedení
@@ -116,11 +110,3 @@ Ano, pro komerční použití si můžete zakoupit licenci. [zde](https://purcha
 
 ### S jakými typy dokumentů mohu v Aspose pracovat?  
 Aspose.PDF dokáže zpracovat různé typy PDF dokumentů, včetně textu, obrázků a složitějších rozvržení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

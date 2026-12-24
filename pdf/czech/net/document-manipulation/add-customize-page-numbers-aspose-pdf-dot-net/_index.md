@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat a upravit čísla stránek v PDF dokumentech pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -194,11 +187,3 @@ Jste připraveni začít? Implementujte toto řešení ještě dnes!
 - **Podpora:** [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Začleněním těchto technik do vašeho pracovního postupu si můžete zajistit, že vaše PDF dokumenty budou profesionální a snadno se v nich bude orientovat. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

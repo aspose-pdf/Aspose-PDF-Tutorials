@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET के साथ लाइन एनोटेशन में महारत हासिल करना: एक व्यापक C# गाइड
 
 C# का उपयोग करके PDF से लाइन एनोटेशन गुणों को निकालने और प्रबंधित करने में संघर्ष कर रहे हैं? .NET के लिए Aspose.PDF की शक्ति का लाभ उठाने पर इस व्यापक गाइड में गोता लगाएँ। यह ट्यूटोरियल आपको लाइन एनोटेशन को कुशलतापूर्वक पढ़ने, उनके गुणों जैसे कि स्केल अनुपात, यूनिट लेबल, रूपांतरण कारक और अंश विभाजक का उपयोग करने के बारे में बताएगा। अपने परिवेश को सेट अप करने, सुविधाओं को लागू करने, व्यावहारिक अनुप्रयोगों का पता लगाने और प्रदर्शन को अनुकूलित करने का तरीका जानें।
@@ -160,11 +153,3 @@ Aspose.PDF दस्तावेज़ रूपांतरण, संपाद
 - **मुफ्त परीक्षण**: [निःशुल्क परीक्षण के साथ शुरुआत करें](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम में शामिल हों](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

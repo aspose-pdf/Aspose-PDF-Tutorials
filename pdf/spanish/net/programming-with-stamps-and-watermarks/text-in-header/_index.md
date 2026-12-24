@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texto en el encabezado del archivo PDF
 
 ## Introducción
@@ -150,11 +144,3 @@ Puede orientar páginas específicas mediante el uso de condiciones en su bucle 
 
 ### ¿Dónde puedo encontrar más ejemplos y tutoriales?
 El [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/) ¡Tiene muchos ejemplos y tutoriales para ayudarte a profundizar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lập trình với Forms
 
 Hướng dẫn "Lập trình với Biểu mẫu" của Aspose.PDF cho .NET là nguồn tài nguyên thiết yếu cho các nhà phát triển muốn tạo và thao tác các biểu mẫu PDF tương tác. Các hướng dẫn này cung cấp phần giới thiệu chi tiết về chức năng tạo, chỉnh sửa và điền biểu mẫu PDF bằng thư viện Aspose.PDF cho .NET. Bạn sẽ học cách tạo trường biểu mẫu, thêm nút, thực hiện xác thực và tính toán, và trích xuất dữ liệu từ các biểu mẫu đã hoàn thành. Với các hướng dẫn này, bạn sẽ có thể phát triển các ứng dụng mạnh mẽ để thao tác các biểu mẫu PDF trong dự án .NET của mình.
@@ -55,10 +49,3 @@ Các hướng dẫn này cũng cung cấp các ví dụ mã chi tiết, giải t
 | [Nhập FDF vào PDF bằng C# – Hướng dẫn chi tiết từng bước](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) | Tìm hiểu cách nhập tệp FDF vào tài liệu PDF bằng C# sử dụng Aspose.PDF cho .NET trong hướng dẫn chi tiết từng bước. |  
 | [Cách tạo PDF với Aspose – Thêm trường vào bộ sưu tập](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Tìm hiểu cách tạo tệp PDF và thêm trường vào bộ sưu tập bằng Aspose.PDF cho .NET trong hướng dẫn chi tiết này. |  
 | [Tạo tài liệu PDF với nhiều widget Hộp văn bản – Hướng dẫn từng bước](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | Tìm hiểu cách tạo tài liệu PDF có nhiều hộp văn bản bằng Aspose.PDF cho .NET trong hướng dẫn chi tiết này. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Hogyan szerkesszünk címkézett PDF-et az Aspose.Pdf segítségével –
 url: /hu/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szerkesszünk címkézett PDF-et az Aspose.Pdf‑vel – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan szerkesszünk címkézett PDF** fájlokat anélkül, hogy megsértenénk a struktúrát? Lehet, hogy egy rejtett megjegyzést szeretnél beilleszteni, módosítani a hozzáférhetőségi címkéket, vagy egyszerűen csak egy szövegrészt áthelyezni a megfelelőség érdekében. Bármi is legyen az ok, jó helyen jársz. Ebben a bemutatóban egy gyakorlati példán keresztül mutatjuk be az **Aspose.Pdf** használatát, bemutatva a *címkézett PDF szerkesztés* alapjait, miközben a dokumentum logikai folyamatát érintetlenül hagyjuk.
@@ -212,17 +208,10 @@ Nyugodtan módosítsd a téglalap koordinátáit, cseréld le a rejtett szövege
 
 Boldog kódolást, és legyenek a PDF‑eid mindig gyönyörűek és hozzáférhetők!
 
-
 ## Mit tanulj meg legközelebb?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Hogyan hozzunk létre címkézett PDF‑eket képekkel .NET‑ben az Aspose.PDF használatával](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
 - [Hogyan hozzunk létre címkézett PDF‑eket az Aspose.PDF for .NET‑tel: Haladó útmutató](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [Hogyan hozzunk létre címkézett PDF‑eket az Aspose.PDF for .NET‑tel: Hozzáférhetőség fokozása](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

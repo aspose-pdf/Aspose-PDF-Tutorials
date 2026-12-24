@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So ändern Sie PDF-Passwörter mit Aspose.PDF für .NET: Eine umfassende Anleitung
 
 ## Einführung
@@ -187,11 +180,3 @@ Wir empfehlen Ihnen, diese Lösungen in Ihren Projekten zu implementieren. Weite
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit diesem umfassenden Leitfaden sind Sie nun in der Lage, PDF-Passwortänderungen mit Aspose.PDF für .NET durchzuführen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

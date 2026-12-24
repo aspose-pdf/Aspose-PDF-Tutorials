@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dividi e crea file PDF utilizzando Aspose.PDF .NET
 
 ## Introduzione
@@ -213,12 +206,3 @@ In questa guida, hai imparato come sfruttare Aspose.PDF per .NET per suddividere
 
 ## Risorse
 - **Documentazione:** [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

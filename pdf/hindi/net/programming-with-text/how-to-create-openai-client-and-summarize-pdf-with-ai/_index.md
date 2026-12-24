@@ -35,10 +35,6 @@ title: OpenAI क्लाइंट कैसे बनाएं और AI क�
 url: /hi/net/programming-with-text/how-to-create-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OpenAI क्लाइंट कैसे बनाएं और AI के साथ PDF का सारांश बनाएं
 
 यदि आपको .NET प्रोजेक्ट में **OpenAI क्लाइंट बनाना** है, तो यह गाइड आपको ठीक-ठीक बताता है कि इसे कैसे करें और फिर क्लाइंट का उपयोग करके **AI के साथ PDF का सारांश बनाएं**। आप एक संक्षिप्त सारांश दस्तावेज़ और एक प्लेन‑टेक्स्ट संस्करण प्राप्त करेंगे जिसे आप कहीं भी एम्बेड कर सकते हैं।
@@ -235,8 +231,3 @@ catch (Exception ex)
 
 - [C# में Aspose.Pdf.AI के साथ OpenAI API क्लाइंट को इनिशियलाइज़ करने और AI के साथ PDF का सारांश बनाने का तरीका](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [C# में Aspose.Pdf.AI के साथ PDF को सारांश में बदलने का तरीका](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

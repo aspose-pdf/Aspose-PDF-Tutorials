@@ -35,10 +35,6 @@ title: 'पैराग्राफ PDF बनाएं Aspose: ग्राफ�
 url: /hi/net/document-creation/create-paragraph-pdf-aspose-add-graphics-and-insert-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पैराग्राफ PDF aspose बनाएं: ग्राफिक्स जोड़ें और पेज डालें
 
 यदि आपको मौजूदा PDFs के साथ काम करते समय **create paragraph PDF aspose** करने की आवश्यकता है, तो यह गाइड आपको ठीक-ठीक दिखाएगा। आप देखेंगे कि ग्राफिक्स pdf कैसे जोड़ें, pdf पेज में पैराग्राफ कैसे जोड़ें, और कुछ ही C# लाइनों में विशिष्ट pdf पेज तक कैसे पहुंचें।
@@ -178,8 +174,3 @@ Aspose में पेजेज़ शून्य‑आधारित हो�
 - [Aspose.PDF के साथ PDF दस्तावेज़ बनाएं – पेज जोड़ें, शैप जोड़ें और सेव करें](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [C# में PDF कैसे बनाएं – पेज जोड़ें, आयत बनाएं और सेव करें](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [Aspose.PDF for .NET का उपयोग करके PDF के अंत में खाली पेज कैसे जोड़ें | चरण-दर-चरण गाइड](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

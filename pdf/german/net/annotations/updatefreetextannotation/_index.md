@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Freitext-PDF-Anmerkungen aktualisieren
 
 ## Einführung
@@ -123,11 +117,3 @@ Sie können Aspose.PDF kaufen, indem Sie die [Kaufseite](https://purchase.aspose
 
 ### Was soll ich tun, wenn ich auf Probleme stoße?
 Wenn Sie auf Probleme stoßen, können Sie im Aspose-Supportforum Hilfe suchen. [Hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

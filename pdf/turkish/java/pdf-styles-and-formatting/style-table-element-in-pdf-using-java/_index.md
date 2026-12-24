@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'de Stil Tablosu Elemanı
-
 
 ## giriiş
 
@@ -147,11 +140,3 @@ Evet, Aspose.PDF for Java, Eclipse, IntelliJ IDEA ve NetBeans dahil olmak üzere
 ### Java için Aspose.PDF hakkında daha fazla dokümanı nerede bulabilirim?
 
 Java için Aspose.PDF'e ilişkin ayrıntılı belgeleri ve API referanslarını şu adreste bulabilirsiniz: [Java Belgeleri için Aspose.PDF](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi trang PDF thành hình ảnh bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -192,11 +185,3 @@ Bây giờ bạn đã biết cách chuyển đổi các trang PDF thành hình �
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để tích hợp chuyển đổi PDF sang hình ảnh vào ứng dụng của mình bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

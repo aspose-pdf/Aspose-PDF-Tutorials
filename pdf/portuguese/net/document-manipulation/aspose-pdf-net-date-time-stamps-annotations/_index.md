@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adicionar carimbos de data e hora a PDFs usando Aspose.PDF para .NET
 
 ## Introdução
@@ -182,11 +175,3 @@ Para desempenho ideal ao usar o Aspose.PDF para .NET:
 A integração do Aspose.PDF para .NET permite adicionar recursos de carimbo de data e anotação a documentos PDF, aprimorando a funcionalidade. Essas ferramentas melhoram a integridade dos dados e agilizam o gerenciamento de documentos.
 
 Experimente diferentes configurações e explore recursos adicionais fornecidos pelo Aspose.PDF para atender às suas necessidades específicas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como excluir páginas de um PDF usando Aspose.PDF .NET: um guia completo
 
 ## Introdução
@@ -145,11 +138,3 @@ Pronto para dar o próximo passo? Mergulhe mais fundo explorando nosso [Document
 - **Teste grátis**: Comece com uma versão de teste para fins de teste [este link](https://releases.aspose.com/pdf/net/)
 - **Licença Temporária**: Solicite acesso estendido sem custo [aqui](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: Junte-se à discussão em nosso [Fórum Aspose](https://forum.aspose.com/c/pdf/10) para obter ajuda e compartilhar conhecimento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

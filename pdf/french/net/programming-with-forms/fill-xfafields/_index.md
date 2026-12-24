@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplir les champs XFAFields
 
 ## Introduction
@@ -131,11 +125,3 @@ Vous pouvez facilement parcourir plusieurs PDF dans votre code et appliquer la m
 
 ### Puis-je personnaliser les valeurs des champs de manière dynamique ?
 Oui, vous pouvez définir des valeurs de champ par programmation en fonction des entrées utilisateur, des enregistrements de base de données ou d'autres sources dynamiques.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

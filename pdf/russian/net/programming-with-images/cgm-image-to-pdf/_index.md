@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изображение CGM в PDF
 
 ## Введение
@@ -134,11 +128,3 @@ Aspose.PDF для .NET — это мощная библиотека, котор�
 
 ### Существует ли пробная версия Aspose.PDF?  
 Да, вы можете использовать бесплатную пробную версию, чтобы протестировать все функции Aspose.PDF для .NET. Загрузить ее [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cómo reparar archivos PDF – Guía paso a paso usando Aspose.Pdf
 url: /es/net/programming-with-document/how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo reparar archivos PDF – Tutorial completo de Aspose.Pdf
 
 Reparar archivos pdf que se niegan a abrir es un dolor de cabeza común para muchos desarrolladores. Si alguna vez intentaste abrir un documento y solo viste una advertencia de “el archivo está corrupto”, conoces la frustración. En este tutorial recorreremos una forma práctica y directa de arreglar archivos PDF rotos usando la biblioteca **Aspose.Pdf**, y también abordaremos la conversión de PDF corruptos a un formato utilizable.
@@ -220,8 +216,3 @@ Ejecuta el programa, abre `repaired.pdf` y deberías ver un documento perfectame
 Hemos cubierto **how to repair pdf** files con Aspose.Pdf, desde la instalación del paquete hasta el procesamiento por lotes de docenas de documentos. Al invocar `document.Repair()` puedes **fix broken pdf**, **convert corrupted pdf** a una versión utilizable, e incluso sentar las bases para transformaciones adicionales como **aspose pdf repair** a Word o imágenes.
 
 Toma este conocimiento, experimenta con lotes más grandes e integra la rutina en tu canal de procesamiento de documentos existente. A continuación podrías explorar **repair corrupted pdf** para imágenes escaneadas, o combinar esto con OCR para extraer texto buscable. ¡Las posibilidades son infinitas, feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

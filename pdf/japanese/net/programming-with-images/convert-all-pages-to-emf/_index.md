@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # すべてのページをEMFに変換する
 
 ## 導入
@@ -158,11 +152,3 @@ EMF (拡張メタファイル) は、品質を損なうことなく拡大縮小�
 
 ### パスワードで保護された PDF を EMF に変換できますか?
 はい、ただし、ドキュメントを読み込むときに、まずパスワードを入力して PDF のロックを解除する必要があります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

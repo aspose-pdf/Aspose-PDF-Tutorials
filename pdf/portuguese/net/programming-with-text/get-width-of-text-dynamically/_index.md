@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenha a largura do texto dinamicamente
 
 ## Introdução
@@ -135,11 +129,3 @@ Com certeza! Você pode experimentar o Aspose.PDF gratuitamente seguindo este tu
 
 ### Onde posso buscar ajuda sobre o Aspose.PDF?
 Você pode obter suporte e ajuda do [Fórum de suporte Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

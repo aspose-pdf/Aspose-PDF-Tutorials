@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Specifieke annotaties uit een PDF verwijderen met Aspose.PDF voor .NET
 
 ## Invoering
@@ -149,11 +142,3 @@ Klaar om er dieper in te duiken? Implementeer deze technieken vandaag nog in uw 
 - **Aankoop**: Koop een licentie bij [Aspose Aankooppagina](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie**: Probeer Aspose.PDF uit met proefversies of vraag tijdelijke licenties aan.
 - **Steun**: Word lid van de community en krijg hulp bij het [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

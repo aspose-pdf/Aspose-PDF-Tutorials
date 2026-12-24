@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een vervaldatum instellen voor PDF's met Aspose.PDF voor .NET (C#-zelfstudie)
 
 ## Invoering
@@ -196,12 +189,3 @@ Klaar om het uit te proberen? Begin vandaag nog met de implementatie van deze op
 - **Ondersteuningsforum:** [Aspose PDF-ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 We hopen dat deze tutorial nuttig is geweest. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

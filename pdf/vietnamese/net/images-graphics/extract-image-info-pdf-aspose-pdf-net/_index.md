@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách trích xuất thông tin hình ảnh từ PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -163,13 +156,3 @@ Nếu một hình ảnh không có tên, nó sẽ không được đưa vào `do
 
 ## Tài nguyên
 - **Tài liệu**: Hướng dẫn toàn diện và tài liệu tham khảo API có thể được tìm thấy tại [Aspose.PDF cho Tài liệu .NET](https://docs.aspose.com/pdf/net/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

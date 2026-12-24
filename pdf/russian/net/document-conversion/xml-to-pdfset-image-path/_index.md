@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML в PDFУстановить путь к изображению
 
 ## Введение
@@ -140,11 +134,3 @@ Aspose.PDF для .NET — платный продукт, но вы можете
 
 ### Могу ли я использовать Aspose.PDF с другими языками программирования?
 Aspose.PDF доступен для нескольких платформ, включая Java, но версия .NET специально разработана для C# и VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahieren spezifischer Anmerkungen aus PDFs
-
 
 ## Einführung
 
@@ -120,11 +113,3 @@ Ja, Aspose.PDF für Java ist für die effiziente Verarbeitung kleiner und große
 ### Kann ich das Ausgabeformat beim Extrahieren von Anmerkungen anpassen?
 
 Ja, Sie können das Ausgabeformat beim Extrahieren von Anmerkungen an Ihre Anforderungen anpassen. Aspose.PDF für Java bietet Flexibilität bei der Verarbeitung und Formatierung extrahierter Anmerkungsdaten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

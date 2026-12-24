@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Criando um PDF Hello World com Aspose.PDF para .NET: um guia de início rápido
 
 ## Introdução
@@ -188,11 +181,3 @@ Parabéns! Você acabou de criar seu primeiro documento PDF com o texto "Olá, M
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
 
 Ao seguir este guia, você deu um passo significativo rumo ao domínio da manipulação de PDF em aplicativos .NET com o Aspose.PDF. Continue experimentando e explorando para liberar todo o potencial dos seus projetos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

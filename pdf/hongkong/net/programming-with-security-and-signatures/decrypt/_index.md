@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 解密PDF文件
 
 ## 介紹
@@ -140,11 +134,3 @@ Aspose.PDF 不是免費的，但你可以試試使用 [免費試用](https://rel
 
 ### 如果我需要幫助，我可以在哪裡獲得幫助？
 您可以訪問 [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10) 尋求幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

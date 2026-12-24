@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh số trang khi thêm mục lục
 
 ## Giới thiệu
@@ -144,11 +138,3 @@ Có, bạn có thể yêu cầu cấp giấy phép tạm thời cho Aspose.PDF [
 
 ### Tôi có thể mua Aspose.PDF cho .NET ở đâu?
 Bạn có thể mua Aspose.PDF cho .NET [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

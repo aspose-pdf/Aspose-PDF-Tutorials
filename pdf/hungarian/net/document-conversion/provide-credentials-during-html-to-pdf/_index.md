@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hitelesítő adatok megadása HTML PDF-be konvertálása során
 
 ## Bevezetés
@@ -143,11 +137,3 @@ Az Aspose.PDF segítségével számos dokumentumot hozhat létre, beleértve a j
 
 ### Hol találok támogatást az Aspose.PDF-hez?
 Támogatást találhatsz és kérdéseket tehetsz fel a következő címen: [Aspose támogatói fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Metode MakeNUp Aspose.PDF .NET untuk Tata Letak PDF yang Efisien
 
 ## Perkenalan
@@ -151,11 +144,3 @@ Manfaatkan pengetahuan ini dan mulailah mengubah alur kerja PDF Anda hari ini!
 - **Pembelian:** Dapatkan lisensi untuk akses fitur lengkap di [Situs pembelian Aspose](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis:** Mulailah dengan uji coba gratis untuk mengevaluasi fitur dengan mengunjungi [halaman unduhan](https://releases.aspose.com/pdf/net/).
 - **Lisensi Sementara:** Dapatkan lisensi sementara melalui ini [link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

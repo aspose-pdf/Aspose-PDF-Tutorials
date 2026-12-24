@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren Sie dynamische XFA-Formulare in Standard-AcroForm im PDF-Format
-
 
 ## Einführung in die Konvertierung dynamischer XFA-Formulare in Standard-AcroForms im PDF-Format
 
@@ -94,11 +87,3 @@ Absolut! Mit Aspose.PDF für Java können Sie mehrere XFA-Formulare in einem ein
 ### Wo kann ich Aspose.PDF für Java herunterladen?
 
 Sie können die Aspose.PDF für Java-Bibliothek herunterladen von [dieser Link](https://releases.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Hogyan távolítsuk el a PDF beágyazott betűtípusait – Lépésről l
 url: /hu/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan távolítsuk el a beágyazott betűtípusokat PDF – Teljes C# útmutató
 
 Gondolkodtál már azon, hogy **hogyan távolítsuk el a beágyazott betűtípusokat PDF** fájlokból, amelyek folyamatosan növelik a méretüket? Nem vagy egyedül. Sok projektben—gondoljunk automatizált jelentésgenerátorokra vagy kötegelt feldolgozási csővezetékekre—ezek a rejtett betűtípus‑folyamok megabájtokat adhatnak hozzá ok nélkül. A jó hír? Néhány C# és Aspose.Pdf sorral tisztán eltávolíthatod ezeket a betűtípusokat, és az eredmény egy karcsúbb, hordozhatóbb dokumentum lesz.
@@ -232,8 +228,3 @@ Van másik felhasználási eset? Lehet, hogy bizonyos betűtípusokat meg kell t
 - [Betűtípusok beágyazásának megszüntetése PDF‑ekben az Aspose.PDF for .NET&#58; Fájlméret csökkentése és teljesítmény javítása](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [Hogyan ágyazzunk be és készítsünk alhalmazt (subset) a betűtípusokból PDF‑ekben az Aspose.PDF for .NET – Átfogó útmutató](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [Hogyan távolítsuk el az összes mellékletet egy PDF‑ből az Aspose.PDF .NET&#58; Átfogó útmutató](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

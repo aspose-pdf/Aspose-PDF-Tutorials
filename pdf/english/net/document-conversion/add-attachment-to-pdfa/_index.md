@@ -7,12 +7,6 @@ weight: 10
 url: /net/document-conversion/add-attachment-to-pdfa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Attachment to PDFA
 
 ## Introduction
@@ -131,11 +125,3 @@ You can check a PDF’s compliance with PDF/A standards using various PDF tools,
 
 ### Is it possible to remove an attachment from a PDF document?  
 Yes, you can remove an attachment from a PDF document using Aspose.PDF by accessing the `EmbeddedFiles` collection and removing the specific `FileSpecification`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

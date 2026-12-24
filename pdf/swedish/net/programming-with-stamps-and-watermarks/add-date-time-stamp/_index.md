@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till datum- och tidsstämpel i PDF-fil
 
 ## Introduktion
@@ -192,11 +186,3 @@ Du kan använda vilken C# IDE eller textredigerare som helst, men för att köra
 
 ### Var kan jag hitta fler exempel på hur man använder Aspose.PDF?
 Du kan utforska fler exempel och handledningar i [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

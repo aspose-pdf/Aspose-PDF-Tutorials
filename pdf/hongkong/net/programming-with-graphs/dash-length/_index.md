@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 劃線長度
 
 ## 介紹
@@ -150,11 +144,3 @@ Console.WriteLine("\nLength dashed successfully in black and white.\nFile saved 
 
 ### 我可以在哪裡購買 Aspose.PDF for .NET 的授權？
 您可以購買許可證 [這裡](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

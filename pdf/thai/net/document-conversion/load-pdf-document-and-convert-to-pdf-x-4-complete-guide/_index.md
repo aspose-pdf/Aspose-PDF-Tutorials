@@ -58,10 +58,6 @@ title: โหลดเอกสาร PDF และแปลงเป็น PDF/
 url: /th/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดเอกสาร PDF และแปลงเป็น PDF/X‑4 – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **load PDF document** ในแอป .NET และไม่แน่ใจว่าจะทำให้เป็นไปตามมาตรฐาน PDF/X‑4 อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อพยายามทำให้ตรงกับมาตรฐานการพิมพ์ ในบทแนะนำนี้เราจะอธิบายอย่างละเอียดว่า **how to convert pdfx4** พร้อมแสดงโค้ดเพื่อ **save converted pdf** ในขั้นตอนสุดท้าย.  
@@ -221,8 +217,3 @@ Conversion complete! File saved to YOUR_DIRECTORY\converted-pdfx4.pdf
 
 - [วิธีแปลง PDF เป็น PDF/X-4 ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนโดยละเอียด](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [วิธีแปลงหน้าของ PDF เป็นภาพด้วย Aspose.PDF for .NET (คู่มือขั้นตอนโดยละเอียด)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verwijder efficiënt meerdere tabellen uit PDF's met Aspose.PDF voor .NET
 
 ## Invoering
@@ -177,11 +170,3 @@ Klaar voor de volgende stap? Ontdek andere functies van Aspose.PDF, zoals het to
 - **Gratis proefperiode**: Begin met de gratis proefperiode die beschikbaar is op [Aspose-releases](https://releases.aspose.com/pdf/net/).
 - **Tijdelijke licentie**:Verkrijg het van [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Neem deel aan discussies of zoek hulp op de [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

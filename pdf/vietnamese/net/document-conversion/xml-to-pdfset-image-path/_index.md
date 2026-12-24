@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML To PDFĐặt Đường dẫn hình ảnh
 
 ## Giới thiệu
@@ -140,11 +134,3 @@ Bên cạnh PDF, Aspose.PDF còn có thể chuyển đổi XML sang các định
 
 ### Tôi có thể sử dụng Aspose.PDF với các ngôn ngữ lập trình khác không?
 Aspose.PDF có sẵn cho nhiều nền tảng, bao gồm Java, nhưng phiên bản .NET được thiết kế riêng cho C# và VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

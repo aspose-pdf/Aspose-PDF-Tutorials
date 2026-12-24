@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildinformationen in der PDF-Datei
 
 ## Einführung
@@ -150,7 +144,6 @@ Hier prüfen wir, ob der Operator für die Darstellung eines Bildes zuständig i
 
 Herzlichen Glückwunsch! Sie haben gerade ein funktionierendes Beispiel für die Extraktion von Bildinformationen aus einer PDF-Datei mit Aspose.PDF für .NET erstellt. Diese Funktion ist äußerst nützlich für Entwickler, die PDF-Dokumente für verschiedene Anwendungen analysieren oder bearbeiten müssen, z. B. für Berichte, Datenextraktion oder sogar benutzerdefinierte PDF-Viewer. 
 
-
 ## Häufig gestellte Fragen
 
 ### Was ist die Aspose.PDF-Bibliothek?
@@ -167,11 +160,3 @@ Ja, Sie können Aspose-Produkte kommerziell nutzen. Informationen zur Lizenzieru
 
 ### Wie erhalte ich Support für Aspose?
 Sie können auf das Support-Forum zugreifen [Hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So konvertieren Sie PDF in TIFF mit Aspose.PDF für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -181,12 +174,3 @@ A5: Absolut! Aspose.PDF kann in ASP.NET-Anwendungen verwendet werden, um Endbenu
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Dieser Leitfaden vermittelt Ihnen das Wissen, wie Sie PDF-Dateien mit Aspose.PDF für .NET nahtlos in TIFF-Bilder konvertieren und so Ihre Dokumentverarbeitungsfunktionen verbessern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

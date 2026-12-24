@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat a zarovnat textová razítka v PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -189,11 +182,3 @@ Zpracovávejte soubory postupně a využívejte `using` příkazy pro automatick
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 S touto příručkou jste dobře vybaveni k tomu, abyste mohli začít přidávat a zarovnávat textová razítka do svých PDF dokumentů pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

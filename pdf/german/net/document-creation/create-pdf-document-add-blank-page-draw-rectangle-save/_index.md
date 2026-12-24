@@ -25,10 +25,6 @@ title: PDF-Dokument erstellen – Leere Seite hinzufügen, Rechteck zeichnen & s
 url: /de/net/document-creation/create-pdf-document-add-blank-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Dokument erstellen – Leere Seite hinzufügen, Rechteck zeichnen & speichern
 
 Haben Sie schon einmal **ein PDF-Dokument** in C# erstellen müssen und wussten nicht, wo Sie anfangen sollten? Sie sind nicht allein – viele Entwickler stoßen beim ersten Automatisieren der Berichtserstellung auf dieselbe Hürde. Die gute Nachricht: Mit Aspose.PDF können Sie ein PDF erzeugen, eine leere Seite hinzufügen, eine Rechteck‑PDF‑Form zeichnen und schließlich die PDF‑Datei in nur wenigen Zeilen speichern.
@@ -207,8 +203,3 @@ Wir haben Ihnen gezeigt, wie Sie **ein PDF‑Dokument erstellen**, **eine leere 
 Ab hier können Sie Text, Bilder oder sogar Tabellen zur gleichen Seite hinzufügen – jedes folgt dem gleichen Muster „erstellen → hinzufügen → prüfen → zeichnen → speichern“. Experimentieren Sie mit anderen Farben, Linienstärken oder Seitenorientierungen, um das PDF zu Ihrem eigenen zu machen.
 
 Falls Sie auf Probleme stoßen, prüfen Sie, ob das Aspose.PDF‑NuGet‑Paket zu Ihrem Ziel‑Framework passt, und stellen Sie sicher, dass der Ausgabepfad existiert, bevor Sie `Save` aufrufen. Viel Spaß beim PDF‑Erstellen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

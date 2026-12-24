@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.PDF .NET: Kontrola stavu tiskové úlohy a použití zosobnění pro zabezpečený tisk
 
 dnešním rychle se měnícím digitálním prostředí se firmy často potýkají s problémy při programovém řízení tiskových úloh v rámci podnikových aplikací. Tato komplexní příručka ukazuje, jak využít Aspose.PDF .NET ke kontrole stavu tiskové úlohy a spuštění tisku v různých uživatelských kontextech pomocí zosobnění. Tyto funkce jsou nezbytné pro zvýšení zabezpečení a flexibility.
@@ -178,12 +171,3 @@ Pokračujte v těchto krocích prozkoumáním dalších funkcí v knihovně Aspo
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Prozkoumejte tyto zdroje, abyste se hlouběji ponořili do možností Aspose.PDF a vylepšili své pracovní postupy pro zpracování dokumentů. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

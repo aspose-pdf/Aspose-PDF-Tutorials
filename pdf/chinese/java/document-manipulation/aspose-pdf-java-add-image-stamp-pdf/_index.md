@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 PDF 操作：使用 Aspose.PDF Java 添加图像印章
 
 ## 介绍
@@ -195,11 +190,3 @@ pdfDocument.save(outputDir + "/PageNumberStamp_output.pdf");
 - [免费试用和临时许可证](https://releases.aspose.com/pdf/java/)
 
 探索这些资源，加深您的理解，并充分发挥 Aspose.PDF 的潜力。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

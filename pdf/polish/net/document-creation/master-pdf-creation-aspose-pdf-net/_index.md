@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanuj tworzenie i manipulowanie plikami PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -223,11 +216,3 @@ Aspose.PDF dla platformy .NET oferuje niezliczone możliwości w różnych bran�
 1. **Sprawozdawczość finansowa**:Generuj szczegółowe raporty finansowe przy użyciu zagnieżdżonych tabel i powtarzających się kolumn w plikach PDF.
 2. **Automatyczne generowanie faktur**:Twórz złożone faktury z dynamicznymi wpisami danych i układami tabel.
 3. **Dynamiczne tworzenie raportów**:Projektuj i generuj niestandardowe raporty, które wymagają programowo zarządzanej treści w dokumentach PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

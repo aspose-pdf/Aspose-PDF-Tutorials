@@ -6,12 +6,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फॉर्म के साथ प्रोग्रामिंग
 
 .NET के लिए Aspose.PDF "प्रोग्रामिंग विद फॉर्म्स" ट्यूटोरियल उन डेवलपर्स के लिए आवश्यक संसाधन हैं जो इंटरैक्टिव PDF फॉर्म बनाना और उसमें हेरफेर करना चाहते हैं। ये ट्यूटोरियल .NET के लिए Aspose.PDF लाइब्रेरी का उपयोग करके PDF फॉर्म बनाने, संपादित करने और भरने की कार्यक्षमता का विस्तृत परिचय प्रदान करते हैं। आप सीखेंगे कि फॉर्म फ़ील्ड कैसे बनाएँ, बटन कैसे जोड़ें, सत्यापन और गणनाएँ कैसे करें और भरे हुए फॉर्म से डेटा कैसे निकालें। इन ट्यूटोरियल के साथ, आप अपने .NET प्रोजेक्ट में PDF फॉर्म में हेरफेर करने के लिए शक्तिशाली एप्लिकेशन विकसित करने में सक्षम होंगे।
@@ -55,22 +49,6 @@
 | [C# के साथ Aspose.Pdf में मल्टी पेज फॉर्म बनाएं – चरण-दर-चरण गाइड](./create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/) | इस ट्यूटोरियल में .NET के लिए Aspose.PDF का उपयोग करके कई पृष्ठों वाला PDF फॉर्म बनाने की प्रक्रिया सीखें। |
 | [C# के साथ PDF में FDF आयात – पूर्ण चरण-दर-चरण गाइड](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) | इस गाइड में .NET के लिए Aspose.PDF का उपयोग करके C# में FDF फ़ाइल को PDF में आयात करने की पूरी प्रक्रिया सीखें। |  
 
-
-
-
 | [Aspose के साथ PDF बनाना – संग्रह में फ़ील्ड जोड़ें](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Aspose का उपयोग करके PDF में फ़ील्ड को संग्रह में जोड़ने की चरण-दर-चरण प्रक्रिया सीखें। |  
 
-
-
-
-
-
-
 | [एकाधिक टेक्स्टबॉक्स विजेट्स के साथ PDF दस्तावेज़ बनाएं – चरण‑दर‑चरण गाइड](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | इस चरण‑दर‑चरण ट्यूटोरियल में .NET के लिए Aspose.PDF का उपयोग करके कई टेक्स्टबॉक्स विजेट्स वाले PDF दस्तावेज़ बनाने का तरीका सीखें। |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

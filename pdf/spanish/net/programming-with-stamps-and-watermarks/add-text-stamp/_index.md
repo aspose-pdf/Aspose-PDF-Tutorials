@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar sello de texto en archivo PDF
 
 ## Introducción
@@ -165,11 +159,3 @@ Puede solicitar una licencia temporal visitando el [enlace de compra](https://pu
 
 ### ¿Dónde puedo encontrar soporte para Aspose.PDF?
 El soporte para Aspose.PDF está disponible en su [foro de soporte](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

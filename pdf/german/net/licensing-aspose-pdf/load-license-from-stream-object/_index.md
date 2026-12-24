@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lizenz aus Stream-Objekt laden
 
 ## Einführung
@@ -128,11 +122,3 @@ Eine gültige Lizenz ist normalerweise versionsunabhängig, es ist jedoch immer 
 
 ### Wie kann ich überprüfen, ob die Lizenz erfolgreich angewendet wurde?  
 Sie können in der Regel feststellen, ob die Lizenz erfolgreich angewendet wurde, indem Sie auf das Fehlen von Wasserzeichen in Ihren Ausgabedokumenten achten. Darüber hinaus ist die `SetLicense` Die Methode löst bei Erfolg keine Ausnahme aus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

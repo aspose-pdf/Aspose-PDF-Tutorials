@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 옵션이 있는 라디오 버튼
 
 ## 소개
@@ -208,11 +202,3 @@ Aspose.PDF for .NET을 사용하여 라디오 버튼과 같은 인터랙티브 �
 
 ### Aspose.PDF에 대한 지원은 어디에서 받을 수 있나요?
 지원을 받으려면 다음을 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10) 전문가와 지역 사회 구성원의 도움을 받으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

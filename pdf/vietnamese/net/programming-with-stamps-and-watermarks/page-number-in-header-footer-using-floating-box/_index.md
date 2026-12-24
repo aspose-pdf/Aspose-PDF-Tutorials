@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Số trang trong Header Footer sử dụng hộp nổi
 
 ## Giới thiệu
@@ -153,11 +147,3 @@ Bạn có thể lặp qua tất cả các trang trong tài liệu của mình v�
 
 ### Tôi phải làm sao nếu cần hỗ trợ thêm các tính năng khác?  
 Đối với bất kỳ câu hỏi hoặc hỗ trợ bổ sung nào, bạn có thể truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

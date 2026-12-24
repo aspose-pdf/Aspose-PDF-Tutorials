@@ -6,12 +6,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 보안 및 서명을 사용한 프로그래밍
 
 보안 및 서명을 활용한 프로그래밍 튜토리얼은 PDF 문서의 보안 및 서명 기능을 안내합니다. PDF 파일을 비밀번호로 보호하고, 디지털 서명을 추가하고, 서명된 문서의 무결성을 확인하는 방법을 배우게 됩니다.
@@ -19,8 +13,6 @@
 이 튜토리얼은 PDF 파일의 기밀성과 신뢰성을 보장하는 방법과 기술을 자세히 설명합니다. 디지털 인증서 관리, 보안 권한 추가, 보안 정책 적용 방법 등을 배우게 됩니다. 이 튜토리얼을 통해 PDF 문서를 안정적이고 전문적으로 보호할 수 있습니다.
 
 ## 튜토리얼
-
-{{< tutorial-card link="./encrypt-pdf/" title="Aspose.PDF for .NET을 사용하여 사용자 및 소유자 비밀번호로 PDF 암호화" imgSrc="./encrypt-pdf/images/thumb.png" >}}
 
 | 제목 | 설명 |
 | --- | --- | 
@@ -82,9 +74,3 @@
 | [PDF 검증 방법 – 디지털 서명을 위한 완전 C# 가이드](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) | Aspose.PDF for .NET을 활용해 PDF 서명을 검증하는 완전한 C# 가이드를 제공합니다. |
 | [Aspose를 사용하여 PDF 서명 검증하기 – C# 튜토리얼](./how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/) | Aspose.PDF for .NET을 사용해 PDF 서명의 유효성을 확인하고 검증하는 방법을 단계별로 안내합니다. |
 | [C#에서 PDF 서명 검증 – 완전 Aspose.Pdf 가이드](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) | Aspose.PDF for .NET을 사용하여 C#에서 PDF 서명을 완전하게 검증하는 방법을 단계별로 안내합니다. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

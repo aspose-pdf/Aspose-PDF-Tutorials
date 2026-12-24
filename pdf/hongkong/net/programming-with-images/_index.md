@@ -6,14 +6,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用影像進行編程
-
 
 Aspose.PDF for .NET 的「使用影像編程」教學課程將引導您完成操作和管理 PDF 文件中的影像的步驟。了解如何插入、擷取、調整大小和編輯影像以建立視覺豐富的 PDF 文件。這些逐步的教學提供了清晰的程式碼範例和深入的解釋，以幫助您掌握 Aspose.PDF for .NET 的圖像相關功能。透過這些實用教學提升您的 PDF 程式設計技能，並使用有吸引力且資訊豐富的圖像豐富您的文件。
 
@@ -51,11 +44,3 @@ Aspose.PDF for .NET 的「使用影像編程」教學課程將引導您完成操
 | [將影像儲存在 XImage 集合中](./store-image-in-ximage-collection/) |透過本完整的逐步指南了解如何使用 Aspose.PDF for .NET 將影像儲存在 XImage 集合中。 |  
 | [建立空白 PDF 頁面 – 完整指南：新增、裁剪與調整影像大小](./create-blank-pdf-page-full-guide-to-adding-cropping-resizing/) |了解如何使用 Aspose.PDF for .NET 建立空白 PDF 頁面，並在其上新增、裁剪及調整影像大小的完整步驟。 |  
 | [在 PDF 中裁剪圖像 – Aspose.PDF 完整指南](./crop-image-in-pdf-with-aspose-pdf-complete-guide/) |了解如何使用 Aspose.PDF for .NET 在 PDF 文件中裁剪圖像，提供完整步驟與範例程式碼，助您精確控制圖像顯示。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

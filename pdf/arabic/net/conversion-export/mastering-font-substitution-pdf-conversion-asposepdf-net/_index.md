@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان استبدال الخطوط وتحويل ملفات PDF باستخدام Aspose.PDF .NET لتحقيق التوافق وتناسق العلامة التجارية
 
 ## مقدمة
@@ -199,11 +192,3 @@ pdfDocument.Save(outputFile);
 - **نسخة تجريبية مجانية**: [نسخة تجريبية مجانية من Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

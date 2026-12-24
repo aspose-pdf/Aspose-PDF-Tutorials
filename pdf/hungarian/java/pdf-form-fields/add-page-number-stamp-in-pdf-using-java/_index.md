@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalszámbélyegző hozzáadása PDF-hez Java használatával
-
 
 ## Bevezetés az oldalszámbélyegző hozzáadásába PDF-ben Java használatával
 
@@ -111,11 +104,3 @@ Igen, az Aspose.PDF for Java lehetővé teszi az oldalszámozó pecsét szélesk
 ### Kompatibilis az Aspose.PDF for Java a különböző PDF verziókkal?
 
 Természetesen! Az Aspose.PDF for Java számos PDF-verziót támogat, így a PDF-verziótól függetlenül számos dokumentummal kompatibilis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

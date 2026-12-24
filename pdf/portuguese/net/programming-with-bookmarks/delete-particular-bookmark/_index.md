@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excluir marcador específico em arquivo PDF
 
 ## Introdução
@@ -115,11 +109,3 @@ Você pode iterar através do `Outlines` coleção para encontrar o título do m
 
 ### Onde posso obter suporte para o Aspose.PDF?
 Você pode obter suporte visitando o [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

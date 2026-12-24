@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Стиль ячейки таблицы
 
 ## Введение
@@ -190,11 +184,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ### Как загрузить Aspose.PDF для .NET?  
 Вы можете скачать его с сайта [страница релизов](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

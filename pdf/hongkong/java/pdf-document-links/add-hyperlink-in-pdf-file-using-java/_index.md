@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 文件中添加超鏈接
-
 
 ## 使用 Java 在 PDF 檔案中新增超連結的簡介
 
@@ -107,11 +100,3 @@ Aspose.PDF for Java 提供免費試用版和付費版，並附帶附加功能和
 ### 如何自訂 PDF 中超連結的外觀？
 
 您可以設定超連結的各種屬性，例如顏色、邊框樣式和突出顯示，以自訂其外觀。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

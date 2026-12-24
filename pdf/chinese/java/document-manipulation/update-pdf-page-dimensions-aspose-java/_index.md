@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 更新 PDF 页面尺寸
 
 ## 介绍
@@ -180,11 +175,3 @@ public class Main {
 - **支持论坛：** [Aspose PDF 论坛](https://forum.aspose.com/c/pdf/10)
 
 本指南为在 Java 中使用 Aspose.PDF 提供了全面的基础知识。如需进一步探索，请查阅相关资源并扩展您的能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

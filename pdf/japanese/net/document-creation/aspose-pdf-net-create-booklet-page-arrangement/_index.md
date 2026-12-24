@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # タイトル: Aspose.PDF .NET を使用して PDF ブックレットを作成する方法: ページ配置の習得
 
 ## 導入
@@ -185,11 +178,3 @@ Aspose.PDF の機能をさらに詳しく調べるには、より高度な機能
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 コーディングを楽しんでください。このガイドが PDF ブックレットの作成プロセスの効率化に役立つことを願っています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

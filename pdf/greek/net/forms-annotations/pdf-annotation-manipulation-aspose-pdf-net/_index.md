@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αποτελεσματική διαχείριση σχολίων PDF σε .NET με τη βιβλιοθήκη Aspose.PDF
 
 ## Εισαγωγή
@@ -194,12 +187,3 @@ ditor.Save(dataDir + "PdfAnnotationEditorFeatures_out.pdf");
 - [Λήψη Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - [Αγοράστε μια άδεια χρήσης](https://purchase.aspose.com/buy)
 - [Δωρεάν Δοκιμαστική Λήψη](https://releases.aspose.com/pdf/net/downloads) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C# में PDF हस्ताक्षर कैसे सत्या
 url: /hi/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF सिग्नेचर कैसे वेरिफाई करें – पूर्ण गाइड
 
 क्या आपने कभी **PDF सिग्नेचर को कैसे वेरिफाई करें** इस बारे में सोचा है बिना सिरदर्द के? आप अकेले नहीं हैं। कई नियामक उद्योगों में साइन किया हुआ PDF ही अंतिम शब्द होता है, इसलिए यह पुष्टि करना कि सिग्नेचर अभी भी भरोसेमंद है, सिर्फ एक अच्छा‑से‑होना नहीं—बल्कि अनिवार्य है।  
@@ -243,8 +239,3 @@ dotnet run
 बिना झिझक प्रयोग करें, लॉगिंग जोड़ें, या कंसोल आउटपुट के चारों ओर UI बनाएं। बुनियादी बातें अब आपके टूलबॉक्स में हैं, और संभावनाएँ असीमित हैं।
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

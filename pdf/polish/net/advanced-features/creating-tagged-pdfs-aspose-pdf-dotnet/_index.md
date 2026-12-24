@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć oznaczone dokumenty PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -175,12 +168,3 @@ Gotowy na wdrożenie tych technik? Zacznij eksperymentować ze swoimi projektami
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony do tworzenia dostępnych i ustrukturyzowanych plików PDF przy użyciu Aspose.PDF dla .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

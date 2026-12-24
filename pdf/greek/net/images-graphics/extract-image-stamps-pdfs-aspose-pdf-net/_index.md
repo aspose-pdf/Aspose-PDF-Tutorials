@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εκμάθηση: Εξαγωγή σφραγίδων εικόνας από PDF χρησιμοποιώντας το Aspose.PDF .NET
 
 ## Εισαγωγή
@@ -180,11 +173,3 @@ image.Save(dataDir + "image_out.jpg");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Κατακτώντας αυτές τις τεχνικές, μπορείτε να βελτιώσετε τις δυνατότητες επεξεργασίας PDF και να βελτιστοποιήσετε τις ροές εργασίας εγγράφων χρησιμοποιώντας το Aspose.PDF για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

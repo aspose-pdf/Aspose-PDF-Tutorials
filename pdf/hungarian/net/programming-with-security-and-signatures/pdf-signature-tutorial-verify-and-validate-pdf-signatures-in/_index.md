@@ -23,10 +23,6 @@ title: PDF aláírás oktató – PDF aláírások ellenőrzése és érvényes�
 url: /hu/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf signature tutorial – PDF aláírások ellenőrzése és érvényesítése C#‑ban
 
 Gondolkodtál már azon, hogyan **ellenőrizheted az aláírás érvényességét** egy ügyféltől kapott PDF‑en? Talán már bámultál egy aláírt dokumentumra, és azt kérdezted: „Ez valóban a megfelelő hatóság által van aláírva?” Ez gyakori problémát jelent, különösen, ha automatizálni kell a megfelelőségi ellenőrzéseket. Ebben a **pdf signature tutorial**‑ban egy **digital signature example**‑t mutatunk be, amely pontosan megmutatja, hogyan **verify pdf signature**‑t és **validate pdf signature**‑t hajtsunk végre egy Certificate Authority (CA) szerver ellen – találgatás nélkül.
@@ -245,8 +241,3 @@ Most már szilárd alapod van a **verify pdf signature** és **validate pdf sign
 Nyugodtan kísérletezz – cseréld ki a CA URL‑t, próbálj ki különböző aláírásneveket, vagy akár saját PDF‑eket is aláírj, hogy lásd a teljes ciklust működés közben. Ha elakadnál, a kódban lévő megjegyzések a megfelelő irányba mutatnak, és a közösség mindig csak egy keresésre van.
 
 Happy coding, and may all your PDFs stay tamper‑proof!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

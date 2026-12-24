@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PDF sang hình ảnh SVG
-
 
 ## Giới thiệu về Chuyển đổi PDF sang Hình ảnh SVG bằng Aspose.PDF cho Java
 
@@ -129,11 +122,3 @@ Bạn có thể tùy chỉnh đầu ra SVG bằng cách cấu hình `SvgSaveOpti
 ### Aspose.PDF cho Java có phù hợp để xử lý PDF hàng loạt không?
 
 Có, Aspose.PDF for Java rất phù hợp cho các tác vụ xử lý PDF hàng loạt, giúp xử lý hiệu quả nhiều tài liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

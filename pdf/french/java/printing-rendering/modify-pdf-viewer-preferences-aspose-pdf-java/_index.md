@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment modifier les préférences de la visionneuse PDF avec Aspose.PDF pour Java : guide complet
 
 ## Introduction
@@ -176,11 +171,3 @@ Dans ce guide, nous avons expliqué comment modifier les préférences de la vis
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 En suivant ce guide, vous serez prêt à modifier les préférences de votre visionneuse PDF avec Aspose.PDF pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

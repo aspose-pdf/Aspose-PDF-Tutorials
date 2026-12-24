@@ -41,10 +41,6 @@ title: Impor FDF ke PDF dengan C# – Panduan Lengkap Langkah demi Langkah
 url: /id/net/programming-with-forms/import-fdf-into-pdf-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impor FDF ke PDF dengan C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya-tanya bagaimana cara **import FDF into PDF** tanpa harus membuka Acrobat secara manual? Anda tidak sendirian. Dalam banyak alur kerja perusahaan Anda menerima file FDF yang berisi nilai‑nilai yang dimasukkan pengguna, dan Anda perlu menaruh nilai‑nilai tersebut langsung ke dalam formulir PDF yang dapat diisi. Kabar baiknya? Dengan beberapa baris C# dan perpustakaan Aspose.PDF untuk .NET Anda dapat mengotomatiskan seluruh proses—tanpa GUI.
@@ -206,17 +202,10 @@ Selamat coding! 🚀
 
 ![Diagram showing the import fdf into pdf workflow: PDF template → FDF data → Aspose.PDF library → Filled PDF output](alt="import fdf into pdf workflow diagram")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang erat dengan teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Cara Mengimpor Data XFDF ke PDF Menggunakan Aspose.PDF .NET: Panduan Komprehensif](/pdf/english/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
 - [Cara Mengimpor Data Form PDF Menggunakan C# dan Aspose.PDF untuk .NET: Panduan Lengkap](/pdf/english/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
 - [Ekspor Data PDF ke FDF Menggunakan Aspose.PDF untuk Java: Panduan Komprehensif](/pdf/english/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Δημιουργία PDF περίληψης με Aspose.Pdf.AI – βήμ
 url: /el/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF περίληψης με Aspose.Pdf.AI – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε να **δημιουργήσετε PDF περίληψης** από ένα υπάρχον έγγραφο, το Aspose.Pdf.AI το καθιστά απλό. Αυτό το tutorial σας δείχνει πώς να **συνοψίσετε PDF με AI**, να ανακτήσετε την περίληψη σε απλό κείμενο και να αποθηκεύσετε το αποτέλεσμα ως νέο αρχείο PDF.
@@ -273,8 +269,3 @@ Summary PDF saved to YOUR_DIRECTORY/Summary_out.pdf
 
 - [Πώς να δημιουργήσετε πελάτη OpenAI και να δημιουργήσετε PDF περίληψη σε C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Πώς να μετατρέψετε PDF σε περίληψη με Aspose.Pdf.AI σε C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

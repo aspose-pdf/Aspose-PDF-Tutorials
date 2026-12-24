@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Title: How to Create a PDF Booklet Using Aspose.PDF .NET: Mastering Page Arrangement
 
 ## Introduction
@@ -192,11 +185,3 @@ To further explore the capabilities of Aspose.PDF, consider diving into more adv
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Happy coding, and we hope this guide helps you streamline your PDF booklet creation process!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

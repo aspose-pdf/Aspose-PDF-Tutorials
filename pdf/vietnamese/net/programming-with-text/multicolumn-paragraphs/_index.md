@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đoạn văn nhiều cột trong tệp PDF
 
 ## Giới thiệu
@@ -174,11 +168,3 @@ Bạn có thể tìm thấy tài liệu [đây](https://reference.aspose.com/pdf
 
 ### Có phiên bản dùng thử của Aspose không?  
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

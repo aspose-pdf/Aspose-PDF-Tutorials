@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstvak
 
 ## Invoering
@@ -178,11 +172,3 @@ kunt tekstvakken, selectievakjes, keuzerondjes, vervolgkeuzemenu's en meer toevo
 
 ### Hoe kan ik een tijdelijke licentie voor Aspose.PDF verkrijgen?
 U kunt een tijdelijke vergunning aanvragen bij [deze link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

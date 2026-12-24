@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Όνομα προσαρμοσμένης ετικέτας για PDF χρησιμοποιώντας Java
-
 
 Σε αυτόν τον αναλυτικό οδηγό, θα σας καθοδηγήσουμε στη διαδικασία ορισμού προσαρμοσμένων ονομάτων ετικετών για έγγραφα PDF χρησιμοποιώντας Java με το Aspose.PDF για Java. Τα προσαρμοσμένα ονόματα ετικετών συμβάλλουν στη βελτίωση της προσβασιμότητας των εγγράφων PDF σας, καθιστώντας τα πιο φιλικά προς το χρήστη για άτομα με αναπηρίες.
 
@@ -111,11 +104,3 @@ pdfDocument.save("CustomTagNames.pdf");
 
 ### 5. Υπάρχουν βέλτιστες πρακτικές για την επιλογή προσαρμοσμένων ονομάτων ετικετών;
 Επιλέξτε ονόματα ετικετών που περιγράφουν με ακρίβεια το περιεχόμενο και ακολουθήστε τις οδηγίες προσβασιμότητας για συνέπεια και σαφήνεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

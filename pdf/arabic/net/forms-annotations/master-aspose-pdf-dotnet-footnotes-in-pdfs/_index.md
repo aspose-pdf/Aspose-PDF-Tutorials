@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان استخدام Aspose.PDF .NET لإضافة الحواشي السفلية وتخصيصها في ملفات PDF
 
 غالبًا ما يتطلب إنشاء مستندات PDF ديناميكية وغنية بالمعلومات سياقًا أو مراجع إضافية توفرها الحواشي السفلية. سواءً كان ذلك بالإشارة إلى المصادر أو تقديم الشروحات أو إضافة بيانات إضافية، فإن الحواشي السفلية عناصر أساسية للتوثيق المفصل. سيرشدك هذا البرنامج التعليمي خلال عملية استخدام **Aspose.PDF لـ .NET** لإضافة الحواشي السفلية وتخصيصها في ملفات PDF الخاصة بك بسهولة.
@@ -232,11 +225,3 @@ public void CreateEndNotes()
 ### موارد إضافية
 - [توثيق Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [منتدى مجتمع Aspose](https://forum.aspose.com/c/pdf/9) للدعم والمناقشات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

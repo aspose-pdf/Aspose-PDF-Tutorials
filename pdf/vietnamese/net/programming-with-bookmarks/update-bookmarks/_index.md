@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cập nhật dấu trang trong tệp PDF
 
 ## Giới thiệu
@@ -127,11 +121,3 @@ Chắc chắn rồi! Bạn có thể sửa đổi các thuộc tính khác như 
 
 ### Tôi có cần giấy phép để sử dụng Aspose.PDF cho .NET không?  
 Vâng, bạn sẽ cần giấy phép để sử dụng sản xuất. Tuy nhiên, bạn có thể nhận được [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) cho mục đích phát triển hoặc sử dụng [dùng thử miễn phí](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

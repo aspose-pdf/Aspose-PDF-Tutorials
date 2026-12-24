@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF मेटाडेटा प्रबंधित करें: एक व्यापक डेवलपर गाइड
 
 ## परिचय
@@ -170,11 +163,3 @@ Console.WriteLine("File information setup successfully.\nFile saved at " + outpu
 - **सहायता**: समुदाय समर्थन तक पहुंचें [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10).
 
 .NET के लिए Aspose.PDF में निपुणता प्राप्त करने के लिए अगला कदम उठाएं और आज ही अपनी दस्तावेज़ प्रबंधन क्षमताओं को बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

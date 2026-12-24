@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Karakter kiemelése a PDF fájlban
 
 ## Bevezetés
@@ -167,11 +161,3 @@ Igen, érvényes engedély szükséges a kereskedelmi célú felhasználáshoz, 
 
 ### Hol találok további dokumentációt?
 Hivatkozhat a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) részletesebb információkért a megvalósításról és a funkciókról.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

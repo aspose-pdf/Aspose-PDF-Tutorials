@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة JavaScript باستخدام DOM في PDF
-
 
 ## مقدمة
 
@@ -126,11 +119,3 @@ pdfDocument.getJavaScript().add(calculateTotalScript);
 ### أين يمكنني العثور على أمثلة JavaScript أكثر تقدمًا لملفات PDF؟
 
 يمكنك استكشاف ملف Aspose.PDF الخاص بوثائق Java للحصول على أمثلة متقدمة وحالات استخدام متعلقة بـ JavaScript في ملفات PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

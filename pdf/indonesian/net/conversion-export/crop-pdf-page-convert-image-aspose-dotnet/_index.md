@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Memotong Halaman PDF dan Mengonversinya ke Gambar dengan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -175,11 +168,3 @@ Untuk eksplorasi dan dukungan lebih lanjut:
 - **Forum Dukungan:** [Forum Komunitas Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan ini, Anda dapat memanfaatkan Aspose.PDF secara efektif untuk meningkatkan tugas pemrosesan dokumen Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

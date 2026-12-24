@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come cercare ed estrarre testo utilizzando espressioni regolari con Aspose.PDF per Java
 
 ## Introduzione
@@ -174,11 +169,3 @@ Sebbene Aspose.PDF sia potente, alcuni layout complessi o font non standard potr
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Prova subito Aspose.PDF per Java e semplifica le tue attività di elaborazione PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

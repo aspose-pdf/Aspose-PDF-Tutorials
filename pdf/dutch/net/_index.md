@@ -5,82 +5,22 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF voor .NET Visuele Tutorials
 Aspose.PDF voor .NET Visual Tutorials bieden uitgebreide, stapsgewijze handleidingen om ontwikkelaars te helpen PDF-verwerking onder de knie te krijgen met C#. Of u nu PDF's moet maken, bewerken, converteren of manipuleren, deze tutorials bieden duidelijke uitleg en praktische codevoorbeelden. Met een focus op praktijkscenario's maken ze complexe PDF-taken eenvoudig en efficiënt.  
 
 Elke tutorial behandelt essentiële aspecten van het werken met PDF's in .NET, waaronder tekst- en afbeeldingsverwerking, het invullen van formulieren, annotaties, beveiliging en digitale handtekeningen. Of u nu een beginner of een ervaren ontwikkelaar bent, deze handleidingen zullen uw vaardigheden verbeteren en uw PDF-ontwikkelingsworkflow stroomlijnen.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Grafieken maken in PDF met Aspose.PDF voor .NET](./graphs/)
 Leer hoe u grafieken in PDF kunt maken en aanpassen met Aspose.PDF voor .NET. Voeg moeiteloos lijn-, staaf- en cirkeldiagrammen toe met C#-codevoorbeelden.
 
-{{< tutorial-card link="./graphs/add-drawing/" title="Maak een PDF met transparante grafieken met Aspose.PDF" imgSrc="./graphs/add-drawing/images/thumb.png" >}}
-
-{{< tutorial-card link="./graphs/control-rectangle-z-order/" title="PDF's maken en aanpassen met rechthoeken in .NET" imgSrc="./graphs/control-rectangle-z-order/images/thumb.png" >}}
-
-{{< tutorial-card link="./graphs/create-rectangle-with-alpha-color/" title="Maak een PDF met rechthoeken en alfa-kleuren in Aspose.PDF" imgSrc="./graphs/create-rectangle-with-alpha-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./graphs/drawing-line/" title="Diagonale lijnen tekenen in PDF met Aspose.PDF voor .NET" imgSrc="./graphs/drawing-line/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Genereer afbeeldingen uit PDF met Aspose.PDF voor .NET](./images/)
 Leer hoe u afbeeldingen uit PDF-bestanden kunt genereren met Aspose.PDF voor .NET. Converteer PDF-pagina's moeiteloos naar JPEG, PNG of BMP in C#, met hoge kwaliteit.
 
-{{< tutorial-card link="./images/extract-image/" title="Afbeeldingen uit PDF extraheren in C# met Aspose.PDF" imgSrc="./images/extract-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./images/resize-image/" title="Optimaliseer PDF-afbeeldingen met Aspose.PDF voor .NET" imgSrc="./images/resize-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./images/set-image-size/" title="Een PDF met afbeeldingen maken en wijzigen met Aspose.PDF" imgSrc="./images/set-image-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./images/shrink-image/" title="Optimaliseer PDF door afbeeldingen te comprimeren in Aspose.PDF" imgSrc="./images/shrink-image/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Uitgebreide tabeltutorials in Aspose.PDF voor .NET](./tables/)
 Leer hoe u tabellen in PDF-documenten kunt maken, opmaken en bewerken met Aspose.PDF voor .NET met stapsgewijze zelfstudies en codevoorbeelden.
 
-{{< tutorial-card link="./tables/add-table/" title="Een tabel toevoegen aan een bestaande PDF met Aspose.PDF voor .NET" imgSrc="./tables/add-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/insert-page-break/" title="Maak een PDF met tabellen en paginering met Aspose.PDF" imgSrc="./tables/insert-page-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/render-table/" title="Maak een PDF met tabellen met Aspose.PDF voor .NET" imgSrc="./tables/render-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/set-border/" title="Maak een PDF met een tabel met dubbele rand met Aspose.PDF" imgSrc="./tables/set-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/text-alignment-for-table-row-content/" title="Maak een PDF met tekstuitlijning voor tabelrijinhoud" imgSrc="./tables/text-alignment-for-table-row-content/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Uitgebreide tutorials Tekstverwerking in Aspose.PDF voor .NET](./text/)
 Leer hoe u tabellen in PDF-documenten kunt maken, opmaken en bewerken met Aspose.PDF voor .NET met stapsgewijze zelfstudies en codevoorbeelden.
-
-{{< tutorial-card link="./text/add-text/" title="Tekst toevoegen aan PDF-documenten met Aspose.PDF" imgSrc="./text/add-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/add-text-border/" title="Gestileerde tekst met randen maken in PDF-documenten met Aspose.PDF" imgSrc="./text/add-text-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/add-transparent-text/" title="Transparante teksteffecten in PDF maken met Aspose.PDF" imgSrc="./text/add-transparent-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/add-underline-text/" title="Onderstreepte tekst toevoegen aan een PDF met Aspose.PDF" imgSrc="./text/add-underline-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/create-multi-column/" title="Maak een PDF met meerdere kolommen met Aspose.PDF voor .NET" imgSrc="./text/create-multi-column/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/multicolumn-paragraphs/" title="Alinea's met meerdere kolommen in PDF met Aspose.PDF" imgSrc="./text/multicolumn-paragraphs/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Zelfstudies
 | Titel | Beschrijving |
@@ -103,11 +43,3 @@ Leer hoe u tabellen in PDF-documenten kunt maken, opmaken en bewerken met Aspose
 | [Programmeren met stempels en watermerken](./programming-with-stamps-and-watermarks/) De tutorials "Programmeren met stempels en watermerken" van Aspose.PDF voor .NET leren u hoe u beveiligings- en personalisatie-elementen aan uw PDF-documenten kunt toevoegen. |
 | [Programmeren met getagde PDF](./programming-with-tagged-pdf/) | Bekijk Aspose.PDF voor de .NET-zelfstudies "Programmeren met getagde PDF" om het manipuleren en genereren van getagde PDF's onder de knie te krijgen. |
 | [Programmeren met tekst](./programming-with-text/) | Bekijk Aspose.PDF voor de .NET-zelfstudies "Programmeren met tekst", die u door geavanceerde tekstmanipulatie in uw PDF-documenten loodsen. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst pole formuláře v pořadí tabulace
 
 ## Zavedení
@@ -148,11 +142,3 @@ Pokud pořadí tabulace explicitně nenastavíte, pole budou dodržovat výchoz�
 
 ### Je možné programově přidat nová pole formuláře?  
 Ano, Aspose.PDF umožňuje programově vytvářet a přidávat nová pole formuláře.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

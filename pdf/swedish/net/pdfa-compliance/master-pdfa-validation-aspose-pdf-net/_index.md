@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Behärska PDF/A-validering med Aspose.PDF för .NET i C#
 
 ## Introduktion
@@ -165,11 +158,3 @@ För ytterligare utforskning av Aspose.PDFs funktioner:
 - **Gratis provperiod:** [Prova Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens:** [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose PDF-stöd](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

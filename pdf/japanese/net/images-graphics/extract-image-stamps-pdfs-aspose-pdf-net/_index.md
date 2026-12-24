@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # チュートリアル: Aspose.PDF .NET を使用して PDF から画像スタンプを抽出する
 
 ## 導入
@@ -180,11 +173,3 @@ Aspose.PDF の機能をさらに詳しく調べるには、豊富なドキュメ
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 これらのテクニックを習得することで、Aspose.PDF for .NET を使用した PDF 処理機能を強化し、ドキュメントワークフローを効率化できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

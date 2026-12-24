@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер манипуляций с PDF-файлами: извлечение метаданных и проверка шифрования с помощью Aspose.PDF для Java
 
 ## Введение
@@ -185,11 +180,3 @@ if (isEncrypted) {
 - **Бесплатная пробная версия:** Попробуйте функции с бесплатной пробной версией, доступной на [Страница бесплатных пробных версий](https://releases.aspose.com/pdf/java/)
 
 Почувствуйте себя уполномоченным исследовать и внедрять эти решения в свои проекты. Счастливого кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

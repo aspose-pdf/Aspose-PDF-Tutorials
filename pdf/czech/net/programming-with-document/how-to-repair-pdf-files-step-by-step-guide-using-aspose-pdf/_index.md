@@ -22,10 +22,6 @@ title: Jak opravit PDF soubory – krok‑za‑krokem průvodce s Aspose.Pdf
 url: /cs/net/programming-with-document/how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak opravit PDF soubory – kompletní tutoriál Aspose.Pdf
 
 Jak opravit PDF soubory, které se odmítají otevřít, je častá bolest hlavy pro mnoho vývojářů. Pokud jste někdy zkusili otevřít dokument a zobrazilo se varování „soubor je poškozen“, znáte frustraci. V tomto tutoriálu projdeme praktickým, bez zbytečných okolků způsobem, jak opravit poškozené PDF soubory pomocí knihovny **Aspose.Pdf**, a také se podíváme na převod poškozeného PDF do použitelného formátu.
@@ -222,8 +218,3 @@ Probrali jsme **how to repair pdf** soubory s Aspose.Pdf, od instalace balíčku
 Využijte tyto znalosti, experimentujte s většími dávkami a integrujte rutinu do existující pipeline zpracování dokumentů. Dalším krokem může být **repair corrupted pdf** pro naskenované obrázky nebo kombinace s OCR pro extrakci prohledávatelného textu. Možnosti jsou neomezené – šťastné kódování!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

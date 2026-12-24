@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF 掌握 .NET 中的 PDF 文字擷取
 
 **釋放 Aspose.PDF for .NET 的強大功能：有效率地從 PDF 文件中提取和搜尋文本**
@@ -163,12 +156,3 @@ foreach (TextFragment textFragment in textFragmentCollection)
 - **免費試用**： [Aspose 免費試用](https://releases.aspose.com/pdf/net/)
 - **臨時執照**： [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

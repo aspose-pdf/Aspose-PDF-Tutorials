@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear un PDF multicapa con Aspose.PDF para .NET
 
 ## Introducción
@@ -170,11 +163,3 @@ estas alturas, deberías poder crear fácilmente archivos PDF multicapa con Aspo
 - **Prueba gratuita**:Pruebe las funciones con una versión de prueba en [Prueba gratuita de Aspose](https://releases.aspose.com/pdf/net/)
 - **Licencia temporal**: Obtenga una licencia temporal de [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**:Visite el [Foro de Aspose](https://forum.aspose.com/c/pdf/10) para obtener ayuda
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

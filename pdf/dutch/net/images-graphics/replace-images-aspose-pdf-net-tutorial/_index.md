@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een afbeelding in een PDF-document vervangen met Aspose.PDF voor .NET: een complete handleiding
 
 ## Invoering
@@ -148,12 +141,3 @@ A5: Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden of indexwaa
 - **Steun**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Met deze handleiding bent u nu in staat om als een professional afbeeldingen in PDF's te vervangen. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

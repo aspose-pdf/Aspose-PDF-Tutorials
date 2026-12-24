@@ -7,12 +7,6 @@
 "weight": 430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поиск и получение текстовой страницы в файле PDF
 
 ## Введение
@@ -141,11 +135,3 @@ Aspose.PDF — это коммерческий продукт, но вы мож�
 
 ### Что делать, если мне понадобится дополнительная помощь или поддержка?  
 Вы всегда можете получить помощь от [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

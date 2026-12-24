@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление текстового штампа в PDF-файл с помощью Java
-
 
 ## Введение в добавление текстового штампа в PDF-файл с использованием Java
 
@@ -125,11 +118,3 @@ textStamp.setRotation(45);
 ### Где я могу найти дополнительную документацию и примеры для Aspose.PDF для Java?
 
 Подробную документацию и примеры для Aspose.PDF для Java можно найти на веб-сайте документации: [Документация Aspose.PDF для Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

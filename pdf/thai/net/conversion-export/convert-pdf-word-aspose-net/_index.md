@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลง PDF เป็น Word โดยใช้ Aspose.PDF .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -188,12 +181,3 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/ConvertToDOCX_out.docx", saveOptions);
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/pdf/net/)
 
 เริ่มต้นการเดินทางของคุณในการจัดการ PDF ด้วยความมั่นใจโดยใช้ประโยชน์จากฟีเจอร์อันทรงพลังของ Aspose.PDF สำหรับ .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

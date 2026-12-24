@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riempi il testo del tratto nel file PDF
 
 ## Introduzione
@@ -198,11 +192,3 @@ Puoi accedere alla documentazione completa [Qui](https://reference.aspose.com/pd
 
 ### C'è supporto disponibile se riscontro dei problemi?
 Assolutamente! Puoi ottenere supporto sul forum di Aspose. [Qui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

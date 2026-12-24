@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF 이미지의 DPI 또는 PPI 설정
-
 
 ## Java를 사용하여 PDF 이미지의 DPI 또는 PPI 설정 소개
 
@@ -91,11 +84,3 @@ Java용 Aspose.PDF는 다음과 같은 방법을 제공합니다. `setImageResol
 ### PDF 이미지에 권장되는 DPI/PPI 값은 무엇입니까?
 
 권장 DPI/PPI 값은 PDF의 용도에 따라 달라집니다. 웹 표시에는 72 DPI면 충분한 경우가 많습니다. 고품질 인쇄에는 300 DPI 이상을 권장합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

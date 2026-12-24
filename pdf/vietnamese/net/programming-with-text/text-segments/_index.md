@@ -7,12 +7,6 @@
 "weight": 540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Các đoạn văn bản trong tệp PDF
 
 ## Giới thiệu
@@ -147,11 +141,3 @@ Bạn có thể liên hệ với cộng đồng hỗ trợ Aspose [đây](https:
 
 ### Làm thế nào để mua giấy phép cho Aspose.PDF?
 Bạn có thể mua giấy phép [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

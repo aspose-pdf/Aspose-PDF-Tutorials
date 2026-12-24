@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF jegyzet hozzáadása
 
 ## Bevezetés
@@ -134,11 +128,3 @@ Igen, a megjegyzések eltávolíthatók a következő használatával: `Annotati
 
 ### Szükségem van licencre az Aspose.PDF for .NET használatához?
 Igen, az összes funkció feloldásához és a korlátozások elkerüléséhez szüksége lesz egy [engedély](https://purchase.aspose.com/buy). Kaphatsz egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) értékeléshez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

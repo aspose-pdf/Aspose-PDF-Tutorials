@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg hozzáadása PDF fájl fejlécéhez vagy láblécéhez Java használatával
-
 
 ## Bevezetés a szöveg PDF-fájl fejlécébe vagy láblécébe való beszúrásába Java használatával
 
@@ -94,11 +87,3 @@ Abszolút! Az Aspose.PDF for Java lehetővé teszi dinamikus tartalom, például
 ### Hol találok további információkat és példákat az Aspose.PDF for Java-hoz?
 
 Az Aspose.PDF Java dokumentációját itt tekintheti meg: [itt](https://reference.aspose.com/pdf/java/) részletes információkért és kódmintákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoạt động của tài liệu PDF
-
 
 Trong lĩnh vực hoạt động tài liệu PDF, Aspose.PDF for Java là đồng minh mạnh mẽ cho các nhà phát triển. Trong loạt bài hướng dẫn này, chúng ta sẽ bắt đầu hành trình khám phá toàn bộ tiềm năng của Aspose.PDF, trang bị cho bạn các kỹ năng để thao tác, tạo và cải thiện tài liệu PDF một cách dễ dàng. Cho dù bạn là một nhà phát triển dày dạn kinh nghiệm hay chỉ mới bắt đầu, các hướng dẫn này sẽ giúp bạn thực hiện hiệu quả nhiều hoạt động PDF bằng Java.
 
@@ -43,11 +36,3 @@ Tìm hiểu cách thêm tem hình ảnh vào tệp PDF bằng Java với hướn
 Tìm hiểu cách thêm tem trang PDF trong Java bằng Aspose.PDF. Hướng dẫn từng bước này sẽ chỉ cho bạn cách tùy chỉnh tem cho tài liệu PDF của bạn một cách dễ dàng.
 ### [Thêm văn bản vào Header hoặc Footer của tệp PDF bằng Java](./adding-text-in-header-or-footer-of-pdf-file-using-java/)
 Tìm hiểu cách cải thiện tài liệu PDF bằng cách thêm văn bản vào tiêu đề hoặc chân trang bằng Java. Khám phá hướng dẫn từng bước với Aspose.PDF cho Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

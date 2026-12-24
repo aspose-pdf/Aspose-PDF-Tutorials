@@ -23,10 +23,6 @@ title: 여러 텍스트박스 위젯을 사용한 PDF 문서 만들기 – 단�
 url: /ko/net/programming-with-forms/create-pdf-document-with-multiple-textbox-widgets-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 여러 텍스트박스 위젯이 있는 PDF 문서 만들기 – 전체 튜토리얼
 
 여러 개의 텍스트박스 위젯이 포함된 양식을 **create pdf document** 해야 할 때가 있나요? 당신만 그런 것이 아닙니다—개발자들은 종종 *“두 곳에 나타나는 textbox pdf 필드를 어떻게 추가하나요?”* 라고 묻습니다. 좋은 소식은 Aspose.Pdf가 이를 아주 쉽게 만들어 준다는 것입니다. 이 가이드에서는 PDF를 만들고, 빈 페이지 pdf를 추가하고, 양식 필드를 구축한 다음, 프로그래밍 방식으로 **how to add textbox pdf** 위젯을 보여드리겠습니다.
@@ -208,8 +204,3 @@ namespace AsposePdfMultiWidget
 ---
 
 *코딩을 즐기세요! 문제가 발생하면 아래에 댓글을 남기거나 Aspose.Pdf 문서를 살펴보세요. PDF 생성 마스터의 최선 방법은 직접 실험하는 것이니 좌표를 조정하고, 위젯을 더 추가해 보며 양식이 살아나는 모습을 확인해 보세요.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

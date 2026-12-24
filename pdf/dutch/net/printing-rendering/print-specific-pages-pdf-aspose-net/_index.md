@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Specifieke pagina's uit een PDF afdrukken met Aspose.PDF voor .NET in C#
 
 ## Invoering
@@ -179,12 +172,3 @@ Ontdek andere functies van Aspose.PDF, zoals het bewerken of samenvoegen van doc
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Ontdek deze bronnen om uw begrip te verdiepen en uw PDF-afdrukmogelijkheden te verbeteren met Aspose.PDF voor .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

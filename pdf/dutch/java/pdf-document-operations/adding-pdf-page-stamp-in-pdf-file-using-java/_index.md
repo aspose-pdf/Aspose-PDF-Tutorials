@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-paginastempel toevoegen aan het PDF-bestand met behulp van Java
-
 
 ## Inleiding tot het toevoegen van een PDF-paginastempel aan een PDF-bestand met behulp van Java
 
@@ -128,11 +121,3 @@ Aspose.PDF voor Java is een commerciële bibliotheek, maar u kunt deze uitprober
 ### Waar kan ik meer documentatie en voorbeelden vinden?
 
 Uitgebreide documentatie en voorbeelden vindt u op de Aspose.PDF voor Java-documentatiepagina: [hier](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

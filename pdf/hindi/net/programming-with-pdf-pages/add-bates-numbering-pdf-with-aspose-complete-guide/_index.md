@@ -24,10 +24,6 @@ title: Aspose के साथ PDF में बेट्स नंबरिं�
 url: /hi/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose के साथ बेट्स नंबरिंग PDF जोड़ें – पूर्ण गाइड
 
 क्या आपको कभी **add bates numbering pdf** फ़ाइलें जोड़नी पड़ी हैं लेकिन शुरुआत कहाँ से करें, यह नहीं पता था? आप अकेले नहीं हैं—कानूनी टीमें, ऑडिटर, और बड़े दस्तावेज़ बंडल संभालने वाले सभी को यह समस्या अक्सर आती है। अच्छी खबर? Aspose.Pdf for .NET के साथ आप इसे कुछ ही लाइनों में कर सकते हैं, और आप सीखेंगे कि कैसे **add new page pdf** ऑब्जेक्ट जोड़ें, **apply bates number** लगाएँ, और बाद में **update bates numbering** करें।
@@ -213,8 +209,3 @@ class Program
 - यदि आपको आर्काइवेबल दस्तावेज़ चाहिए तो Aspose की PDF/A कंप्लायंस फीचर एक्सप्लोर करें।
 
 इसे आज़माएँ, अलाइनमेंट को ट्यून करें, विभिन्न स्टैम्प टेक्स्ट के साथ प्रयोग करें, और लाइब्रेरी को भारी काम करने दें। अगर कोई समस्या आए, तो Aspose कम्युनिटी फोरम पर पूछें—हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

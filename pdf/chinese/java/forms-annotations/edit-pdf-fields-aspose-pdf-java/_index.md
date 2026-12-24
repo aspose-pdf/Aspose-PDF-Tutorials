@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 编辑 PDF 字段：分步指南
 
 ## 介绍
@@ -153,11 +148,3 @@ List pdfFields = pdfDocument.getForm().getFields(); // 获取所有字段
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 有了这些知识和提供的资源，您就可以在 Java 应用程序中处理 PDF 操作任务！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

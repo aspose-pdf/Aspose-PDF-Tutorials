@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizovat barvu textu odkazu v souboru PDF
 
 ## Zavedení
@@ -139,11 +133,3 @@ Ano, kromě barvy můžete upravovat různé vlastnosti, jako je velikost písma
 
 ### Jak mohu vrátit změny zpět, pokud se něco pokazí?  
 Vždy je dobrým zvykem uložit upravený dokument jako nový soubor a ponechat originál beze změny. Takto se v případě potřeby můžete vždy vrátit k originálu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

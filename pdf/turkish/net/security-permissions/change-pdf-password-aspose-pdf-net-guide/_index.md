@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF Parolaları Nasıl Değiştirilir: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -187,11 +180,3 @@ Bu çözümleri projelerinizde uygulamaya çalışmanızı öneririz. Daha fazla
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kapsamlı kılavuzla artık Aspose.PDF for .NET kullanarak PDF şifre değişikliklerini yapabilecek donanıma sahipsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

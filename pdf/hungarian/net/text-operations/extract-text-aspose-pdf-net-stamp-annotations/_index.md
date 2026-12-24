@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szöveg kinyerése bélyegzőjegyzetekből az Aspose.PDF .NET használatával: Átfogó útmutató C# fejlesztőknek
 
 ## Bevezetés
@@ -153,11 +146,3 @@ Fedezze fel az Aspose.PDF további funkcióit, például a vízjelezést vagy az
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET でタグ付き PDF ドキュメントを作成する方法
 
 ## 導入
@@ -175,12 +168,3 @@ StructureElement rootElement = taggedContent.RootElement;
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 このガイドに従うことで、Aspose.PDF for .NET を使用して、アクセスしやすく構造化された PDF を作成できるようになります。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

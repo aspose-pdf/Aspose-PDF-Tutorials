@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Incorporamento di font Type 1 nei PDF tramite Aspose.PDF .NET
 
 ## Introduzione
@@ -175,12 +168,3 @@ Pronti a portare le vostre competenze di elaborazione PDF a un livello superiore
 - **Supporto**: [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10)
 
 Intraprendi oggi stesso il tuo viaggio per padroneggiare Aspose.PDF per .NET e prendi il pieno controllo delle tue esigenze di elaborazione dei documenti!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

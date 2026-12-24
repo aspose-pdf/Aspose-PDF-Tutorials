@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF を使用した Java での PDF 画像処理の習得
 
 ## 導入
@@ -190,11 +185,3 @@ Aspose.PDF Javaを使用して、PDFの読み込み、ページ間の反復処�
 - **無料トライアル**https://releases.aspose.com/pdf/java/
 - **一時ライセンス**https://purchase.aspose.com/temporary-license/
 - **サポートフォーラム**https://forum.aspose.com/c/pdf/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

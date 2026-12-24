@@ -6,12 +6,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البرمجة باستخدام الأمان والتوقيعات
 
 يشرح لك هذا البرنامج التعليمي "البرمجة باستخدام الأمان والتوقيعات" ميزات الأمان والتوقيعات لمستندات PDF. ستتعلم كيفية حماية ملفات PDF بكلمات مرور، وإضافة توقيعات رقمية، والتحقق من سلامة المستندات الموقعة.
@@ -19,8 +13,6 @@
 يقدم لك هذا البرنامج التعليمي نظرة عامة مفصلة على أساليب وتقنيات ضمان سرية ملفات PDF ومصداقيتها. ستتعلم كيفية إدارة الشهادات الرقمية، وإضافة أذونات الأمان، وتطبيق سياسات الأمان، والمزيد. باستخدام هذه الدروس، ستتمكن من تأمين مستندات PDF الخاصة بك بشكل موثوق واحترافي.
 
 ## دروس تعليمية
-
-{{< tutorial-card link="./encrypt-pdf/" title="تشفير PDF باستخدام كلمات مرور المستخدم والمالك باستخدام Aspose.PDF for .NET" imgSrc="./encrypt-pdf/images/thumb.png" >}}
 
 | العنوان | الوصف |
 | --- | --- | 
@@ -81,9 +73,3 @@
 | [تحقق من توقيع PDF باستخدام Aspose.Pdf – دليل خطوة بخطوة](./verify-pdf-signature-with-aspose-pdf-step-by-step-guide/) | تعلم كيفية التحقق من صحة توقيع ملفات PDF باستخدام Aspose.PDF لـ .NET خطوة بخطوة. |  
 | [كيفية التحقق من ملف PDF – دليل C# كامل للتوقيعات الرقمية](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) | تعلم خطوة بخطوة كيفية التحقق من صحة توقيع ملفات PDF باستخدام Aspose.PDF لـ .NET ولغة C#. |
 | [التحقق من توقيع PDF في C# – دليل كامل Aspose.Pdf](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) | دليل شامل خطوة بخطوة للتحقق من توقيع PDF باستخدام Aspose.Pdf في C#. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

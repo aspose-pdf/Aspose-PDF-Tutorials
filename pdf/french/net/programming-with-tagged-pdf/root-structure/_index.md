@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Structure racinaire
 
 ## Introduction
@@ -165,11 +159,3 @@ Créer un PDF balisé avec Aspose.PDF pour .NET n'est pas aussi complexe qu'il n
 
 5. Aspose.PDF est-il compatible avec toutes les versions de .NET ?  
    Oui, Aspose.PDF pour .NET est compatible avec .NET Core et .NET Framework.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

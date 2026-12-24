@@ -23,11 +23,6 @@ title: วิธีซ่อมแซม PDF ด้วย C# – แก้ไฟ
 url: /th/net/document-manipulation/how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีซ่อม PDF ใน C# – แก้ไฟล์ PDF ที่เสียหายอย่างรวดเร็ว
 
 เคยสงสัยไหมว่า **how to repair PDF** ไฟล์ที่เปิดไม่ได้? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้—PDF ที่เสียหายปรากฏบ่อยกว่าที่คิด โดยเฉพาะเมื่อไฟล์ถูกส่งผ่านเครือข่ายหรือแก้ไขด้วยเครื่องมือต่าง ๆ ข่าวดีคือ? ด้วยไม่กี่บรรทัดของโค้ด C# คุณสามารถ **fix corrupted PDF** เอกสารได้โดยไม่ต้องออกจาก IDE ของคุณ.
@@ -205,8 +200,3 @@ A: มีรุ่นทดลองที่ทำงานเต็มรู�
 เราได้ครอบคลุม **how to repair pdf** ใน C# ตั้งแต่ขั้นตอน *load pdf c#* จนถึงการมีเอกสารที่สะอาดและสามารถดูได้. ด้วยการใช้เมธอด `Repair()` ของ Aspose.Pdf คุณสามารถ **fix corrupted pdf**, คืนจำนวนหน้า, และแม้กระทั่งเตรียมการสำหรับการทำ **convert corrupted pdf** อย่างเชื่อถือได้. ตัวอย่างเต็มที่ให้ไว้ข้างต้นพร้อมนำไปใช้ในโปรเจกต์ .NET ใดก็ได้, และเคล็ดลับเกี่ยวกับรหัสผ่าน, ไฟล์ขนาดใหญ่, และกลยุทธ์สำรองทำให้โซลูชันนี้แข็งแรงสำหรับสถานการณ์จริง.
 
 พร้อมสำหรับความท้าทายต่อไป? ลองดึงข้อความจาก PDF ที่ซ่อมแล้ว, หรือทำกระบวนการแบบแบตช์ที่สแกนโฟลเดอร์และซ่อมทุก
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเขียนโปรแกรมด้วยเอกสาร
 
 ทรัพยากรนี้ประกอบด้วยบทช่วยสอนเกี่ยวกับการเขียนโปรแกรมด้วยคุณลักษณะเอกสารของไลบรารี Aspose.PDF สำหรับ .NET ซึ่งเป็นคู่มือโดยละเอียดที่อธิบายวิธีการสร้างและจัดการเอกสาร PDF ด้วยโปรแกรมโดยใช้ไลบรารี Aspose.PDF สำหรับ .NET บทช่วยสอนครอบคลุมหัวข้อต่างๆ มากมาย เช่น การเพิ่มข้อความ รูปภาพ ตาราง และกราฟลงในเอกสาร PDF การทำงานกับบุ๊กมาร์ก ลิงก์ และคำอธิบายประกอบ การเพิ่มลายเซ็นดิจิทัลและความปลอดภัยลงในเอกสาร และการปรับขนาดและคุณภาพของเอกสาร PDF ให้เหมาะสม บทช่วยสอนเป็นทรัพยากรอันล้ำค่าสำหรับนักพัฒนาที่ต้องการทำงานกับเอกสาร PDF ด้วยโปรแกรมโดยใช้ไลบรารี Aspose.PDF สำหรับ .NET
@@ -63,11 +57,3 @@
 - [เปิดไฟล์ PDF ด้วย C# – วิธีซ่อมแซม PDF ที่เสียหายในไม่กี่นาที](./open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/) | เรียนรู้วิธีเปิดไฟล์ PDF ด้วย C# และซ่อมแซมไฟล์ PDF ที่เสียหายในไม่กี่นาทีด้วย Aspose.PDF สำหรับ .NET  
 - [วิธีอ่านไฟล์ Word และดึงหน้าที่ต้องการจาก Word – คู่มือ C#](./how-to-read-word-document-and-extract-specific-page-from-wor/) | เรียนรู้วิธีอ่านไฟล์ Word และดึงหน้าที่ต้องการโดยใช้ Aspose.Words สำหรับ .NET ด้วย C# อย่างละเอียด
 - [วิธีสร้างพจนานุกรม PDF ว่างและแก้ไขทรัพยากร PDF ด้วย Aspose.PDF ใน C#](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) | เรียนรู้วิธีสร้างพจนานุกรม PDF ว่างและแก้ไขทรัพยากร PDF ด้วย Aspose.PDF สำหรับ .NET ใน C#
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

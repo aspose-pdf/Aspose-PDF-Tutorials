@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Delete PDF Pages Using Aspose.PDF and C# Streams: A Complete Guide
 Mastering Aspose.PDF for .NET allows you to efficiently manage and manipulate PDF files. This guide will show you how to delete specific pages using streams in C#. Whether you're looking to reduce file sizes or streamline documents, this tutorial has got you covered.
 
@@ -161,11 +154,3 @@ To continue exploring Aspose.PDF features or seek further assistance:
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Embark on your PDF manipulation journey with confidence, utilizing the robust features of Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

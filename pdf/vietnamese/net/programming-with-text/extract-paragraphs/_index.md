@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất đoạn văn trong tệp PDF
 
 ## Giới thiệu
@@ -149,11 +143,3 @@ Bạn có thể tìm kiếm sự trợ giúp trên Diễn đàn hỗ trợ Aspos
 
 ### Có bản dùng thử miễn phí Aspose.PDF không?
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí từ trang web Aspose [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Metin Bölümleri
 
 ## giriiş
@@ -147,11 +141,3 @@ Aspose destek topluluğuna ulaşabilirsiniz [Burada](https://forum.aspose.com/c/
 
 ### Aspose.PDF için lisans nasıl satın alabilirim?
 Lisans satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

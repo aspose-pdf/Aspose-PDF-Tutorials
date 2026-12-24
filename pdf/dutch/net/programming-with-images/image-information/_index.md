@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingsinformatie in PDF-bestand
 
 ## Invoering
@@ -150,7 +144,6 @@ Hier controleren we of de operator verantwoordelijk is voor het tekenen van een 
 
 Gefeliciteerd! Je hebt zojuist een werkend voorbeeld gemaakt van hoe je afbeeldingsinformatie uit een PDF-bestand kunt extraheren met Aspose.PDF voor .NET. Deze mogelijkheid kan enorm nuttig zijn voor ontwikkelaars die PDF-documenten moeten analyseren of bewerken voor diverse toepassingen, zoals rapportage, gegevensextractie of zelfs aangepaste PDF-viewers. 
 
-
 ## Veelgestelde vragen
 
 ### Wat is de Aspose.PDF-bibliotheek?
@@ -167,11 +160,3 @@ Ja, u kunt Aspose-producten commercieel gebruiken. Voor licenties kunt u terecht
 
 ### Hoe krijg ik ondersteuning voor Aspose?
 U kunt toegang krijgen tot het ondersteuningsforum [hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

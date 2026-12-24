@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取 PDF 文件中的缩放系数
 
 ## 介绍
@@ -119,11 +113,3 @@ else
 
 ### 我可以在 Web 应用程序中使用 Aspose.PDF 吗？
 当然！Aspose.PDF 既可用于桌面应用程序，也可用于 Web 应用程序，能够满足各种开发需求。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

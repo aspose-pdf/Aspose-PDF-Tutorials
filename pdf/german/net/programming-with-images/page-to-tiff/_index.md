@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Seite in TIFF
 
 ## Einführung
@@ -142,11 +136,3 @@ Ja, durch Anpassen des Seitenbereichs und der TIFF-Einstellungen können Sie aus
 
 ### Wie kann ich bei der Konvertierung leere Seiten überspringen?
 Legen Sie die `SkipBlankPages` Eigentum in der `TiffSettings` Zu `true` um leere Seiten automatisch wegzulassen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,23 +60,11 @@ og_description: İki PDF arasındaki değişiklikleri hızlı bir sayfa sayfa di
 og_image_alt: Aspose.Pdf for .NET kullanarak PDF sayfalarını yan yana karşılaştırmayı ve bir diff raporu üretmeyi gösteren rehber
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET ile PDF Sayfalarını Sayfa Sayfa Karşılaştırın
 Bu öğreticide, Aspose.Pdf'in TextPdfComparer'ını kullanarak iki PDF belgesinin sayfa sayfa karşılaştırmasını nasıl yapacağınızı gösterir. Her sayfadaki farklılıkları nasıl tespit edeceğinizi ve bu değişiklikleri vurgulayan bir diff‑rapor PDF'si nasıl oluşturacağınızı öğreneceksiniz. Örnek, kaynak PDF'lerin yüklenmesi, karşılaştırmanın çalıştırılması ve oluşan raporun kaydedilmesi adımlarını anlatır.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdf-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -114,12 +102,3 @@ A: Örnek, dosya varlığını geçerli çalışma dizinine göre kontrol eder; 
 
 **Q: Bu kodla şifre korumalı PDF'leri karşılaştırabilir miyim?**  
 A: Evet, ancak karşılaştırıcıyı çağırmadan önce her Document'i şifreyi içeren bir LoadOptions nesnesiyle (ör. `new Document(path, new LoadOptions { Password = \"pwd\" })`) yüklemeniz gerekir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

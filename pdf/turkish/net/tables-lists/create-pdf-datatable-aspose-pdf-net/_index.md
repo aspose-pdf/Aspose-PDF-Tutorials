@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak DataTable'dan Tablo İçeren Bir PDF Belgesi Nasıl Oluşturulur
 
 ## giriiş
@@ -193,12 +186,3 @@ Artık Aspose.PDF for .NET'in gücünü kullanarak DataTable'lardan dinamik PDF'
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)
 - [Aspose.PDF'yi indirin](https://products.aspose.com/pdf/net)
 - [Aspose.PDF için NuGet Paketi](https://www.nuget.org/packages/Aspose.Pdf/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

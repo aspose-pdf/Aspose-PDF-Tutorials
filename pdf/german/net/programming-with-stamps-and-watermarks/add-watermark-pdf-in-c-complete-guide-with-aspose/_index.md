@@ -23,10 +23,6 @@ title: PDF-Wasserzeichen in C# hinzufügen – Vollständige Anleitung mit Aspos
 url: /de/net/programming-with-stamps-and-watermarks/add-watermark-pdf-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wasserzeichen zu PDF in C# hinzufügen – Vollständige Anleitung mit Aspose
 
 Haben Sie jemals **Wasserzeichen zu PDF hinzufügen** zu einem Bericht, Vertrag oder einer Rechnung hinzufügen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. In vielen Projekten taucht die Anforderung direkt nach der PDF-Erstellung auf, und der schnellste Weg, dies in C# zu erledigen, ist mit Aspose.Pdf’s `TextStamp`.
@@ -260,8 +256,3 @@ Wir haben Ihnen gezeigt, wie Sie **Wasserzeichen zu PDF hinzufügen** mit C# und
 Bereit für die nächste Herausforderung? Kombinieren Sie diese Technik mit **add text stamp pdf** bei dynamisch erzeugten Rechnungen oder erkunden Sie **load pdf document c#**, um mehrere PDFs vor dem Stempeln zusammenzuführen. Die Möglichkeiten sind endlos, und mit den hier behandelten Grundlagen fühlen Sie sich sicher, jede PDF‑bezogene Aufgabe in .NET zu meistern.
 
 Haben Sie Fragen oder einen cleveren Shortcut entdeckt? Hinterlassen Sie unten einen Kommentar – ich freue mich, zu sehen, wie Entwickler diese Snippets weiterentwickeln. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

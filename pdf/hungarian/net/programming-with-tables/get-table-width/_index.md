@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat szélességének lekérése PDF fájlban
 
 ## Bevezetés
@@ -140,11 +134,3 @@ Licenc vásárlása a következőn keresztül lehetséges: [vásárlási oldal](
 
 ### Milyen rendszerkövetelmények vonatkoznak az Aspose.PDF fájlra?  
 Szükséged van egy .NET-kompatibilis fejlesztői környezetre. A konkrét követelményeket a következő helyen találod: [Aspose dokumentációs oldal](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

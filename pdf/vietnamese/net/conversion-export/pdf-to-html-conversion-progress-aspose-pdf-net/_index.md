@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn toàn diện: Chuyển đổi PDF sang HTML với Cập nhật tiến độ theo thời gian thực bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -197,11 +190,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu thử nghiệm với Aspose.PDF cho .NET và mở khóa những khả năng mới cho tài liệu PDF của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

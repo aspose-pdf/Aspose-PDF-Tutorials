@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create Auto-Fitting PDF Tables with Aspose.PDF for .NET
 
 ## Introduction
@@ -194,11 +187,3 @@ You've now mastered how to create a PDF document with an auto-fitted table using
 - **Download Library**: [NuGet Releases](https://releases.aspose.com/pdf/net/)
 - **Purchase License**: [Aspose Purchase Page](https://purchase.aspose.com/buy)
 - **Free Trial and Licensing**: [Temporary License Application](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

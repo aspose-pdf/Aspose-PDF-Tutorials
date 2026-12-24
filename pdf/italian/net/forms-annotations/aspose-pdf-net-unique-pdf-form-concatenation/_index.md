@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come concatenare moduli PDF con ID campo univoci utilizzando Aspose.PDF .NET
 
 ## Introduzione
@@ -170,11 +163,3 @@ Come passo successivo, esplora le funzionalità più avanzate di Aspose.PDF per 
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Sfruttando Aspose.PDF per .NET, puoi semplificare i processi di gestione dei moduli PDF e garantire l'accuratezza dei dati in tutte le applicazioni. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال الصورة في ملف PDF
 
 ## مقدمة
@@ -146,11 +140,3 @@ Console.WriteLine("\nImage replaced successfully.\nFile saved at " + dataDir);
 
 ### هل يمكنني استخدام Aspose.PDF مع لغات أخرى؟
 يعد Aspose.PDF مخصصًا في المقام الأول لـ .NET، ولكن هناك إصدارات متاحة للغات برمجة أخرى أيضًا، مثل Java أو Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

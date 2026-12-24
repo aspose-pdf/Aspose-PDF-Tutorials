@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET で多言語タグ付き PDF を作成する: 総合ガイド
 
 ## 導入
@@ -212,11 +205,3 @@ Aspose.PDF for .NET で多言語タグ付き PDF を作成すると、ドキュ�
 - **サポートフォーラム**： [Aspose PDF コミュニティ サポート](https://forum.aspose.com/c/pdf/10)
 
 今すぐこれらの機能を実装して、Aspose.PDF for .NET を使用したドキュメント ワークフローを強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

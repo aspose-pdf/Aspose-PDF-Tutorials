@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer des lignes pointillées dans un PDF avec Aspose.PDF pour .NET : guide étape par étape
 
 ## Introduction
@@ -170,11 +163,3 @@ Dans ce tutoriel, vous avez appris à créer des lignes pointillées dans vos PD
 - **Forum d'assistance :** [Prise en charge d'Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 N'hésitez pas à explorer ces ressources pour obtenir des informations plus détaillées et bénéficier d'un accompagnement pour continuer à utiliser Aspose.PDF pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

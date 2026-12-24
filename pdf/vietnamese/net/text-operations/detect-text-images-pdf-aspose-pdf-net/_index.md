@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách phát hiện văn bản và hình ảnh trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -183,11 +176,3 @@ Aspose.PDF hỗ trợ chuyển đổi sang nhiều định dạng khác nhau nh�
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử 30 ngày tại [Dùng thử miễn phí Aspose](https://releases.aspose.com/pdf/net/).
 - **Giấy phép tạm thời**: Nộp đơn xin giấy phép tạm thời để kéo dài thời gian thử nghiệm.
 - **Ủng hộ**:Tham gia cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được trợ giúp và thảo luận.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

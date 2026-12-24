@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استبدال الصور في ملف PDF باستخدام Aspose.PDF .NET: دليل المطور
 
 ## مقدمة
@@ -145,11 +138,3 @@ using (FileStream stream = new FileStream(replacementImagePath, FileMode.Open))
 - **نسخة تجريبية مجانية:** [ابدأ هنا](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة:** [احصل عليه هنا](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [اطرح الأسئلة](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

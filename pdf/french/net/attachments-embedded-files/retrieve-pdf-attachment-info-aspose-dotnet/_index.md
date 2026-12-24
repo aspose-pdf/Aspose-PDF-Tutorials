@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment récupérer les informations des pièces jointes PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -161,11 +154,3 @@ Essayez d’implémenter la solution dans votre prochain projet pour voir de pre
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 Grâce à ce guide, vous êtes désormais équipé pour gérer efficacement les pièces jointes PDF avec Aspose.PDF pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

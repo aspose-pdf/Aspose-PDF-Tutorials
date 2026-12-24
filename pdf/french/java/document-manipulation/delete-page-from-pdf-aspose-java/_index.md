@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Supprimer une page d'un PDF à l'aide d'Aspose.PDF pour Java
 
 ## Introduction
@@ -148,11 +143,3 @@ Explorez des fonctionnalités supplémentaires telles que la fusion, le fraction
 - **Licence temporaire**: [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 
 Plongez plus profondément dans la manipulation PDF avec Aspose.PDF et améliorez vos applications dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie Lesezeichenseiten in einer PDF-Datei mit Aspose.PDF für .NET
 
 ## Einführung
@@ -160,11 +153,3 @@ Zu den nächsten Schritten könnte die Erkundung zusätzlicher PDF-Bearbeitungsf
 - **Kostenlose Testversion**: [Kostenlose Testversion starten](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz**: [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

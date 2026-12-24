@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir nome da fonte padrão
 
 ## Introdução
@@ -141,11 +135,3 @@ Sim, resoluções mais altas resultarão em arquivos de imagem maiores e podem a
 
 ### Posso renderizar o PDF para outros formatos de imagem além de PNG?
 Sim, o Aspose.PDF suporta renderização em vários formatos de imagem, como JPEG, BMP e TIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

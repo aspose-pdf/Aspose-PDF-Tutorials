@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Văn bản trong tiêu đề của tệp PDF
 
 ## Giới thiệu
@@ -150,11 +144,3 @@ Bạn có thể nhắm mục tiêu vào các trang cụ thể bằng cách sử 
 
 ### Tôi có thể tìm thêm ví dụ và hướng dẫn ở đâu?
 Các [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) có rất nhiều ví dụ và hướng dẫn để giúp bạn tìm hiểu sâu hơn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET の PDF 添付ファイルと埋め込みファイルのチュートリアル
 
 .NET開発者向けの詳細なAspose.PDFチュートリアルで、PDF添付機能をマスターしましょう。これらのステップバイステップガイドでは、添付ファイルの追加、抽出、管理、フォントや画像などのリソースの埋め込み、リンクされたコンテンツの操作、プログラムによる複合ドキュメントの作成方法などを解説します。各チュートリアルでは、様々なソースからの埋め込みコンテンツを含むリッチPDFドキュメントの実装方法を示す実用的なC#コード例が提供され、補足資料やリソースを追加することでドキュメントを充実させることができます。
@@ -57,11 +51,3 @@ Aspose.PDF for .NET を使って、PDF に埋め込まれたファイル情報�
 - [Aspose.PDF for Net をダウンロード](https://releases.aspose.com/pdf/net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

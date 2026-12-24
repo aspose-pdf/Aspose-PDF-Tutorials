@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anotace PDF
-
 
 Anotace PDF vdechují život statickým dokumentům a činí je dynamickými a interaktivními. V naší komplexní sérii tutoriálů, které jsou založeny na platformě Aspose.PDF pro Javu, odhalíte umění přidávání anotací do souborů PDF. Ať už jde o zvýraznění klíčových bodů, přidávání komentářů nebo vkládání multimediálních prvků, tyto tutoriály vás vybaví dovednostmi, jak zaujmout své publikum prostřednictvím obohacených PDF.
 
@@ -41,11 +34,3 @@ Naučte se, jak extrahovat specifické anotace z PDF souborů pomocí Aspose.PDF
 Objevte sílu redigování citlivého obsahu v PDF souborech s Aspose.PDF pro Javu.
 ### [Přeškrtnutí textu pomocí anotací](./strike-through-text-using-annotations/)
 Naučte se, jak přidat přeškrtnuté textové poznámky do dokumentů PDF pomocí Aspose.PDF pro Javu. Postupujte podle našeho podrobného návodu pro přesnou manipulaci s dokumenty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

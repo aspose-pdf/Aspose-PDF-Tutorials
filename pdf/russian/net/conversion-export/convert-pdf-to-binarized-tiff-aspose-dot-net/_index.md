@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как преобразовать PDF в двоичный TIFF с помощью Aspose.PDF .NET
 
 ## Введение
@@ -206,12 +199,3 @@ using (FileStream inStream = new FileStream(outputImageFile, FileMode.Open))
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Попробуйте внедрить это решение в свои проекты, чтобы оптимизировать обработку и анализ документов. Если у вас возникнут какие-либо проблемы, смело обращайтесь на форумы поддержки Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

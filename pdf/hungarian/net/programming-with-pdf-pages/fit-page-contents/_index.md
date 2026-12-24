@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldaltartalom illesztése PDF fájlba
 
 ## Bevezetés
@@ -135,11 +129,3 @@ PDF dokumentumokat hozhat létre, szerkeszthet, konvertálhat és védhet, szám
 
 ### Hogyan kérhetek támogatást az Aspose.PDF fájlhoz?
 Hozzáférhetsz a támogatási fórumhoz [itt](https://forum.aspose.com/c/pdf/10) segítségért bármilyen kérdés esetén.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

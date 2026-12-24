@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用して PDF でアクセス可能なタグ付きテーブルを作成する
 
 アクセシビリティの高いドキュメントを作成することは、能力に関わらず、すべてのユーザーがコンテンツを効果的に利用できるようにするために不可欠です。このチュートリアルでは、強力なAspose.PDF for Javaライブラリを使用して、タグ付きPDF内で表を作成および設定する方法を説明します。これらの手順に従うことで、Aspose.PDFの強力な機能を活用しながら、ドキュメントのアクセシビリティを向上させる方法を習得できます。
@@ -233,11 +228,3 @@ document.save("AccessibleTaggedTable.pdf");
 ## 結論
 
 このチュートリアルでは、Aspose.PDF for Java を使用して PDF にアクセシブルなタグ付き表を作成する方法を学習しました。このプロセスは、ドキュメントのユーザビリティを向上させるだけでなく、アクセシビリティ標準への準拠も確保します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

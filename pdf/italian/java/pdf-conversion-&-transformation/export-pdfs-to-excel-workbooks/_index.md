@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esportare PDF in cartelle di lavoro Excel
-
 
 ## Esportare PDF in cartelle di lavoro Excel utilizzando Aspose.PDF per Java
 
@@ -113,11 +106,3 @@ Aspose.PDF per Java gestisce principalmente i file PDF, ma offre anche la possib
 ### Dove posso trovare ulteriore documentazione e risorse?
 
 È possibile trovare documentazione completa e risorse aggiuntive per Aspose.PDF per Java sul loro sito Web all'indirizzo [Qui](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

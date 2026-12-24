@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie verschachtelte Lesezeichen mit Aspose.PDF für .NET: Eine umfassende Anleitung
 
 ## Einführung
@@ -196,11 +189,3 @@ Um die Möglichkeiten von Aspose.PDF weiter zu erkunden, sollten Sie in deren [D
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Bei weiteren Fragen oder für Hilfe wenden Sie sich gerne an das Support-Forum. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

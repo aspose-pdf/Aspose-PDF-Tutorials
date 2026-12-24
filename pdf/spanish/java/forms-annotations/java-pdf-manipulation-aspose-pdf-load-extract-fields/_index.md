@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipulación de PDF en Java: Cargar y extraer campos con Aspose.PDF para Java
 ## Introducción
 Gestione fácilmente documentos PDF en sus aplicaciones Java extrayendo datos específicos, automatizando el procesamiento de formularios o accediendo al contenido de forma estructurada. Esta guía le mostrará cómo aprovechar al máximo el potencial de Aspose.PDF para Java, simplificando estas tareas.
@@ -131,11 +126,3 @@ Para mejorar aún más sus habilidades, explore las funcionalidades adicionales 
 - [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 Al aprovechar Aspose.PDF, puede optimizar significativamente las tareas de manipulación de PDF en sus aplicaciones Java. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

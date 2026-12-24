@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าข้อมูลเมตาของ PDF โดยใช้ Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -156,11 +151,3 @@ license.setLicense("path/to/your/license.lic");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางสู่การจัดการ PDF ที่มีประสิทธิภาพด้วย Aspose.PDF สำหรับ Java วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

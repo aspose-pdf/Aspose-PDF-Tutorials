@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj obraz do pliku PDF
 
 ## Wstęp
@@ -181,11 +175,3 @@ Tak, możesz dynamicznie ładować i wstawiać obrazy, podając ścieżkę do pl
 
 ### Czy Aspose.PDF pozwala na dodawanie obrazów hurtowo do wielu stron?  
 Tak, możesz przeglądać strony dokumentu i dodawać obrazy do wielu stron, stosując to samo podejście.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

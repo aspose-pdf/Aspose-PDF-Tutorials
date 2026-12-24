@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF İşlemede Ustalaşın: Java için Aspose.PDF'yi Kullanarak Meta Verileri Çıkarın ve Şifrelemeyi Doğrulayın
 
 ## giriiş
@@ -185,11 +180,3 @@ Artık Aspose.PDF for Java kullanarak meta verileri çıkarma ve şifrelemeyi do
 - **Ücretsiz Deneme:** Ücretsiz deneme sürümüyle özellikleri deneyin [Ücretsiz Deneme Sayfası](https://releases.aspose.com/pdf/java/)
 
 Bu çözümleri projelerinizde keşfetme ve uygulama konusunda kendinizi yetkilendirilmiş hissedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

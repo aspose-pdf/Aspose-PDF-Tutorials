@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ पृष्ठों से एनोटेशन हटाएं
-
 
 ## Java के लिए Aspose.PDF का परिचय
 
@@ -36,7 +29,6 @@ Document pdfDocument = new Document("example.pdf");
 ```
 
 प्रतिस्थापित करें `"example.pdf"` अपनी पीडीएफ फाइल का पथ लिखें।
-
 
 ## एनोटेशन की पहचान करना और उन तक पहुंचना
 
@@ -95,11 +87,3 @@ pdfDocument.save("modified.pdf");
 ### मैं Java के लिए Aspose.PDF के अधिक उदाहरण और दस्तावेज़ कहां पा सकता हूं?
 
 आप Aspose.PDF for Java प्रलेखन पृष्ठ पर विस्तृत प्रलेखन और उदाहरण देख सकते हैं: [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

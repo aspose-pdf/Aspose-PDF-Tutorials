@@ -78,23 +78,11 @@ og_description: قم بتنسيق خلايا الجدول في ملف PDF بسر
 og_image_alt: دليل يوضح كيفية تنسيق لون الخلفية، الحد، والمسافة الداخلية لخلايا الجدول في ملف PDF باستخدام Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص خلفية خلايا الجدول والحدود والمسافة الداخلية في ملفات PDF باستخدام Aspose.Pdf
 في هذا البرنامج التعليمي ستتعرف على كيفية إنشاء مستند PDF، وإضافة جدول من عمودين، والتحكم بدقة في مظهر كل خلية. من خلال ضبط ألوان الخلفية، وتحديد الحدود، وتعديل المسافة الداخلية يمكنك إبراز بيانات الجدول وجعلها تبدو مصقولة. يستخدم المثال فئتي Aspose.Pdf Document و Table لتوضيح كل خيار تنسيق.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -132,12 +120,3 @@ A: نعم، أنشئ `BorderInfo` مع `BorderSide` محدد (مثال: `new Bor
 
 **Q: كيف أضيف صفًا ثالثًا إلى الجدول بعد الشيفرة المعروضة؟**  
 A: أنشئ كائن `Row` جديد باستخدام `Row newRow = dataTable.Rows.Add();` ثم أضف خلايا إلى `newRow.Cells` كما في الصفوف السابقة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta tabellbredd i PDF-fil
 
 ## Introduktion
@@ -140,11 +134,3 @@ Du kan köpa en licens via [köpsida](https://purchase.aspose.com/buy).
 
 ### Vilka är systemkraven för Aspose.PDF?  
 Du behöver en .NET-kompatibel utvecklingsmiljö. Specifika krav finns på [Aspose-dokumentationssida](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF fájlok konvertálása PDF/A formátumra Aspose.PDF for Java használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -165,11 +160,3 @@ A: Használja a `FileSpecification` osztály fájlok, például XML-ek csatolás
 - **Letöltés**: A legújabb könyvtárverzió elérése innen: [Aspose kiadások](https://releases.aspose.com/pdf/java/).
 - **Vásárlás**Szerezd meg a jogosítványodat [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**: Kezdj el kísérletezni egy ingyenes próbaverzióval.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

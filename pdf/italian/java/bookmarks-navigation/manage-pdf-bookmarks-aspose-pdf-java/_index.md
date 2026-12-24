@@ -65,11 +65,6 @@ url: /it/java/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea un indice PDF e gestisci i segnalibri con Aspose.PDF per Java
 
 ## Introduzione
@@ -278,12 +273,3 @@ Sentiti libero di [provare a implementare questa soluzione](https://releases.asp
 - [Tutorial sui segnalibri PDF e navigazione per Aspose.PDF Java](/pdf/java/bookmarks-navigation/)
 - [Tutorial Aspose PDF Java: Come controllare le azioni di apertura PDF – Guida avanzata](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Crea PDF interattivo - Aggiungi collegamenti JavaScript usando Aspose.PDF per Java](/pdf/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

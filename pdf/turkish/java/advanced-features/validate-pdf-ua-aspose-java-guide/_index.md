@@ -71,12 +71,6 @@ url: /tr/java/advanced-features/validate-pdf-ua-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose PDF Java Lisansı ile PDF Doğrulama – Adım Adım Kılavuz
 
 ## Giriş
@@ -232,17 +226,8 @@ Bugün Aspose.PDF for Java'ı kullanarak PDF erişilebilirliği yolculuğunuza b
 **Test Edilen:** Aspose.PDF for Java 25.3  
 **Yazar:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.PDF for Java ile Erişilebilir Etiketli PDF'ler Oluşturma: Adım Adım Kılavuz](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [Aspose.PDF for Java Kullanarak PDF'yi XML'e Dışa Aktarma: Tam Kılavuz](/pdf/java/conversion-export/export-pdf-xml-aspose-pdf-java-guide/)
 - [Aspose.PDF for Java ile PDF'leri XML'e Dönüştürme: Adım Adım Kılavuz](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

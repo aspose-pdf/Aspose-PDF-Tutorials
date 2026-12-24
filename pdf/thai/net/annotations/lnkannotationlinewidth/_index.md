@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ความกว้างของเส้นคำอธิบาย lnk
 
 ## การแนะนำ
@@ -156,11 +150,3 @@ Console.WriteLine("\nInk annotation line width setup successfully.\nFile saved a
 
 ### ฉันจะลบคำอธิบายหมึกออกจาก PDF ได้อย่างไร  
 คุณสามารถลบคำอธิบายประกอบได้โดยใช้ `doc.Pages[1].Annotations.Delete(a1)` วิธีการที่ `a1` เป็นวัตถุคำอธิบายประกอบของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

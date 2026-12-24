@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός ορίου πεδίου
 
 ## Εισαγωγή
@@ -132,11 +126,3 @@ Console.WriteLine("\nField added successfully with limit.\nFile saved at " + dat
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.PDF;
 Μπορείτε να λάβετε υποστήριξη επισκεπτόμενοι την [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

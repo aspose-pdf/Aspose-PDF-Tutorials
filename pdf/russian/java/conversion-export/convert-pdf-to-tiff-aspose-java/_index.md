@@ -14,11 +14,6 @@ url: /ru/java/conversion-export/convert-pdf-to-tiff-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Экспорт PDF в TIFF на Java
 
 ## Введение
@@ -185,11 +180,3 @@ A: Уменьшите DPI, переключитесь на более агрес
 **Последнее обновление:** 2026-04-21  
 **Тестировано с:** Aspose.PDF 25.3 for Java  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

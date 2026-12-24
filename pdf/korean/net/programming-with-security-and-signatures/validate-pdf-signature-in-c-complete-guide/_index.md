@@ -23,10 +23,6 @@ title: C#에서 PDF 서명 검증 – 완전 가이드
 url: /ko/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 서명 검증하기 – 완전 가이드
 
 PDF 서명을 **검증**해야 하는데 어디서 시작해야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다. 많은 기업 애플리케이션에서 PDF가 신뢰할 수 있는 출처에서 온 것임을 증명해야 하는데, 가장 간단한 방법은 C#에서 인증 기관(CA)에 호출하는 것입니다.  
@@ -254,8 +250,3 @@ class Program
 플레이스홀더 CA URL을 실제 엔드포인트로 교체하고, 다중 서명이 포함된 PDF를 시험해 보세요. 웹 API와 결합해 업로드 파일을 실시간 검증하는 등 다양한 활용이 가능합니다. 이제 탄탄하고 인용 가능한 기반이 마련됐으니, 자유롭게 실험해 보세요.
 
 행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

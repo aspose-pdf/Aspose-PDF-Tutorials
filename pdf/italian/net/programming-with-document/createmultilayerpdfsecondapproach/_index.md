@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare un file PDF multistrato secondo approccio
 
 ## Introduzione
@@ -153,11 +147,3 @@ Sì, puoi modificare l'opacità regolando il `Alpha` componente del `Color` ogge
 
 ### Come posso spostare gli elementi in posizioni diverse nel PDF?  
 Puoi regolare il `Left` E `Top` proprietà del `FloatingBox` per riposizionare qualsiasi elemento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

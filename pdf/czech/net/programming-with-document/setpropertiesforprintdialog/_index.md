@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení vlastností pro dialogové okno Tisk
 
 ## Zavedení
@@ -128,11 +122,3 @@ Oboustranný tisk označuje tisk na obě strany papíru, což může ušetřit p
 
 ### Kde najdu podporu pro Aspose.PDF?
 Podporu můžete získat prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

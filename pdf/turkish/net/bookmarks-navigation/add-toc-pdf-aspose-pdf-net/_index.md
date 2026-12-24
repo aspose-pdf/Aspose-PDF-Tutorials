@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF Manipülasyonunda Ustalaşma: Aspose.PDF .NET Kullanarak İçindekiler Tablosu Nasıl Eklenir
 
 ## giriiş
@@ -169,12 +162,3 @@ Denemeye hazır mısınız? Daha fazla bilgi için aşağıdaki kaynaklara gidin
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu çözümleri bugün uygulamaya başlayın ve belge yönetiminizi bir üst seviyeye taşıyın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

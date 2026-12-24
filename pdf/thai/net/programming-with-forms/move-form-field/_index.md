@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ย้ายช่องฟอร์ม
 
 ## การแนะนำ
@@ -122,11 +116,3 @@ Console.WriteLine("\nForm field moved successfully to a new location.\nFile save
 
 ### ฉันสามารถย้ายฟิลด์ฟอร์มหลายรายการพร้อมกันได้ไหม
 ใช่ โดยการเข้าถึงช่องฟอร์มแต่ละช่องและแก้ไข `Rect` คุณสมบัตินี้คุณสามารถย้ายหลายฟิลด์พร้อมกันได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

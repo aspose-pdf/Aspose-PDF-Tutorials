@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tanda Tangan Dengan Kartu Pintar Menggunakan Tanda Tangan File PDF
 
 ## Perkenalan
@@ -174,11 +168,3 @@ Anda dapat memperoleh sertifikat digital dari otoritas sertifikat (CA) tepercaya
 
 ### Apakah ada versi uji coba Aspose.PDF yang tersedia?
 Ya, Anda dapat mengunduh versi uji coba gratis dari [Situs web Aspose](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

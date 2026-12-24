@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение интеграции изображений в PDF-файлы: пошаговое руководство с использованием Aspose.PDF для Java
 
 ## Введение
@@ -212,11 +207,3 @@ page.getResources().getImages().add(originalImage);
 
 4. **Как обрабатывать исключения при работе с Aspose.PDF?**
    - Используйте блоки try-catch для управления исключениями IOException или другими исключениями, которые могут возникнуть во время файловых операций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

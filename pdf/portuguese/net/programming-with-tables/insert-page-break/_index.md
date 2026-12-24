@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir quebra de página em arquivo PDF
 
 ## Introdução
@@ -160,11 +154,3 @@ Com certeza! Você pode inserir quebras de página adicionando novas páginas di
 
 ### É possível gerenciar layouts de PDF dinamicamente?  
 Sim, o Aspose.PDF fornece várias ferramentas para gerenciar dinamicamente o layout, incluindo o tratamento de quebras de página, margens e muito mais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

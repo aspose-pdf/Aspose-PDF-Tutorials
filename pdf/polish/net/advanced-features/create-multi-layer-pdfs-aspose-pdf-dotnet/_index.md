@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak utworzyć wielowarstwowy plik PDF przy użyciu Aspose.PDF dla platformy .NET
 
 ## Wstęp
@@ -170,11 +163,3 @@ Gotowy na głębsze nurkowanie? Zacznij eksperymentować już dziś!
 - **Bezpłatna wersja próbna**:Wypróbuj funkcje w wersji próbnej [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję od [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**:Odwiedź [Forum Aspose](https://forum.aspose.com/c/pdf/10) po pomoc
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

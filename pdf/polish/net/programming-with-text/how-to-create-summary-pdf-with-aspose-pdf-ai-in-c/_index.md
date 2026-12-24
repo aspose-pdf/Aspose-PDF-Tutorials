@@ -59,10 +59,6 @@ title: Jak utworzyć podsumowanie PDF przy użyciu Aspose.Pdf.AI w C#
 url: /pl/net/programming-with-text/how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć podsumowanie PDF przy użyciu Aspose.Pdf.AI w C#
 
 Jeśli potrzebujesz **tworzyć podsumowanie PDF** automatycznie, ten samouczek pokaże Ci dokładnie, jak to zrobić. Korzystając z Aspose.Pdf.AI możesz **streszczać PDF** dokumenty, pobierać podsumowania w formie zwykłego tekstu i generować nowy PDF, który zawiera tylko najważniejsze informacje.
@@ -282,8 +278,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Jak tworzyć oznaczone PDF‑y przy użyciu Aspose.PDF dla .NET: zaawansowany przewodnik](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [Jak tworzyć portfolio PDF przy użyciu Aspose.PDF dla .NET: kompleksowy przewodnik](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

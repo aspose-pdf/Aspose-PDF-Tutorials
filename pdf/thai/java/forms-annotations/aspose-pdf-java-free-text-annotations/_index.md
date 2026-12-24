@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มคำอธิบายข้อความฟรีลงใน PDF โดยใช้ Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -202,11 +197,3 @@ class SavePDF {
 
 **ไตรมาสที่ 4**ฉันจะจัดการไฟล์ PDF ขนาดใหญ่ได้อย่างมีประสิทธิภาพได้อย่างไร
 **เอ 4**:เพิ่มประสิทธิภาพการใช้หน่วยความจำด้วยการประมวลผลเอกสารเป็นกลุ่มและปล่อยทรัพยากรอย่างทันท่วงที
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

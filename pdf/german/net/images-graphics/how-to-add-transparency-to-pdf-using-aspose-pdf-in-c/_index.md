@@ -35,10 +35,6 @@ title: Wie man Transparenz zu PDF mit Aspose.PDF in C# hinzufügt
 url: /de/net/images-graphics/how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Transparenz zu PDF mit Aspose.PDF in C# hinzufügt
 
 Wenn Sie **Transparenz zu PDF**-Dateien programmgesteuert hinzufügen müssen, zeigt Ihnen dieser Leitfaden eine klare, durchgängige Lösung mit Aspose.PDF für .NET. Sie lernen, wie Sie **PDF‑Ressourcen bearbeiten**, einen benutzerdefinierten Grafikzustand erstellen und **modifiziertes PDF** ausgeben, ohne Ihr C#‑Projekt zu verlassen.
@@ -192,8 +188,6 @@ Schließlich schreiben Sie das geänderte Dokument in eine neue Datei. Die `Save
 
 ## Vollständiges, ausführbares Beispiel
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -201,8 +195,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Transparenz zu PDF mit Aspose.PDF hinzufügen – Vollständiger C#‑Leitfaden](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [Wie man Seitenstempel in PDFs mit Aspose.PDF für .NET hinzufügt: Vollständiger Leitfaden](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Wie man Bilder zu PDFs mit Aspose.PDF für .NET hinzufügt: Vollständiger Leitfaden](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 이미지 주위에 텍스트 배치
 
 ## 소개
@@ -193,11 +187,3 @@ HTML 태그를 사용할 수 있습니다. `HtmlFragment` 굵게, 기울임체 �
 
 ### 텍스트에 링크를 추가할 수 있나요?
 물론입니다! 다음을 사용하여 HTML 형식의 텍스트에 하이퍼링크를 삽입할 수 있습니다. `<a>` 꼬리표.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -147,13 +147,6 @@ url: /id/java/advanced-features/java-pdf-tagging-aspose-pdf-enhancement/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # Menerapkan Penandaan PDF Java dengan Aspose.PDF: meningkatkan aksesibilitas
 
 ## Pendahuluan
@@ -367,10 +360,3 @@ Dengan mengikuti panduan ini, Anda kini tahu **cara menandai PDF dalam Java** da
 - [Buat dan Kelola PDF Ber‑Tag Menggunakan Aspose.PDF untuk Java: Tingkatkan Aksesibilitas dalam Dokumen Anda](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Buat PDF Aksesibel dengan Konten Ber‑Tag di Java Menggunakan Aspose.PDF](/pdf/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspose-pdf/)
 - [Cara memeriksa aksesibilitas PDF dengan Aspose.PDF Java untuk kepatuhan PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

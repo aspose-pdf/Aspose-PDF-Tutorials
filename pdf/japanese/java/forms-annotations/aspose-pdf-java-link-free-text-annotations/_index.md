@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用して PDF にリンクとフリーテキスト注釈を追加する方法
 
 ## 導入
@@ -200,11 +195,3 @@ Aspose.PDF を使用する場合は、最適なパフォーマンスを得るた
 ## リソース
 - **ドキュメント:** [Aspose.PDF for Java リファレンス](https://reference.aspose.com/pdf/java/)
 - **ダウンロード：** [最新リリース](https://releases.aspose.com/PDF/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

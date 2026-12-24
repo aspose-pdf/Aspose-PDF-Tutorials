@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF dokumentum digitális aláírása az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -188,11 +181,3 @@ Készen állsz arra, hogy PDF-kezelési képességeidet a következő szintre em
    - Igen, több PDF-fájlon keresztül is végigmehet, az aláírási folyamatot iteratívan, kötegelt feldolgozási technikákkal alkalmazva.
 3. **Hogyan kezelhetem a különböző típusú hozzáférési engedélyeket az aláírás-ellenőrzés során?**
    - Használat `DocMDPAccessPermissions` különböző jogosultsági szintek megadására és ellenőrzésére az aláírt dokumentumok ellenőrzésekor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

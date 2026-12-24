@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa tệp đính kèm khỏi PDF
-
 
 ## Giới thiệu về Xóa tệp đính kèm khỏi PDF
 
@@ -94,11 +87,3 @@ Có, Aspose.PDF hỗ trợ nhiều ngôn ngữ lập trình, khiến nó trở n
 ### Tôi có thể nhận thêm trợ giúp về Aspose.PDF cho Java bằng cách nào?
 
 Bạn có thể truy cập tài liệu Aspose.PDF cho Java tại [đây](https://reference.aspose.com/pdf/java/) để biết thông tin chi tiết và ví dụ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

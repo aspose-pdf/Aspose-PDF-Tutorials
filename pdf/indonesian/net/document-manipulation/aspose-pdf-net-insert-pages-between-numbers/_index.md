@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Memasukkan Halaman ke dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap untuk Manipulasi Dokumen yang Sempurna
 
 ## Perkenalan
@@ -161,12 +154,3 @@ Langkah selanjutnya termasuk menjelajahi fitur-fitur tambahan yang disediakan ol
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Mulailah menerapkan fitur manipulasi PDF yang hebat ini hari ini dan bawa manajemen dokumen Anda ke tingkat berikutnya!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

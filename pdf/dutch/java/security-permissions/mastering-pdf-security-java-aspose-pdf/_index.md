@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-beveiliging in Java onder de knie krijgen: documentrechten manipuleren met Aspose.PDF
 
 ## Invoering
@@ -213,11 +208,3 @@ Probeer documentprivileges te implementeren in uw volgende project met Aspose.PD
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Deze uitgebreide gids geeft je de kennis om PDF-documenten te beheren en te beveiligen met Aspose.PDF voor Java. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

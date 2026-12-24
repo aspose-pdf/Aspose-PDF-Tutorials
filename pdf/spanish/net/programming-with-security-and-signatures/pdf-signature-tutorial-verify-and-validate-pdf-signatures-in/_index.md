@@ -23,10 +23,6 @@ title: Tutorial de firma PDF – Verificar y validar firmas PDF en C#
 url: /es/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial de firma PDF – Verificar y validar firmas PDF en C#
 
 ¿Alguna vez te has preguntado cómo **comprobar la validez de una firma** de un PDF que recibiste de un cliente? Tal vez hayas mirado un documento firmado y pensado: “¿Está realmente firmado por la autoridad correcta?” Ese es un punto de dolor común, sobre todo cuando necesitas automatizar verificaciones de cumplimiento. En este **tutorial de firma PDF** recorreremos un **ejemplo de firma digital** que muestra exactamente cómo **verificar la firma PDF** y **validar la firma PDF** contra un servidor de Autoridad de Certificación (CA), sin conjeturas.
@@ -246,8 +242,3 @@ Ahora tienes una base sólida para **verificar la firma PDF** y **validar la fir
 Siéntete libre de experimentar: cambia la URL de la CA, prueba diferentes nombres de firma o incluso firma tus propios PDFs para ver todo el ciclo en acción. Si encuentras algún obstáculo, los comentarios en el código deberían orientarte, y la comunidad siempre está a una búsqueda de distancia.
 
 ¡Feliz codificación, y que todos tus PDFs permanezcan a prueba de manipulaciones!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

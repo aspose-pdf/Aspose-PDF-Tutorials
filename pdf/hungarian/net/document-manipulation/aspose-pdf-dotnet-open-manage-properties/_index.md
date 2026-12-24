@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-kezelés elsajátítása: Dokumentumtulajdonságok megnyitása és kezelése az Aspose.PDF for .NET segítségével
 
 ## Bevezetés
@@ -166,11 +159,3 @@ További kutatás céljából érdemes lehet ezeket a funkciókat más rendszere
 - **Ingyenes próbaverzió**Próbáld ki az Aspose.PDF-et egy [ingyenes próba](https://releases.aspose.com/pdf/net/).
 - **Ideiglenes engedély**: Ideiglenes engedélyt kérek a következőtől: [Aspose ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Csatlakozz a közösséghez és kérj segítséget az [Aspose Fórumon]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wyodrębnianie obrazów ze strumieni PDF przy użyciu Aspose.PDF dla .NET
 
 ## Wstęp
@@ -180,11 +173,3 @@ O: Tak, możesz manipulować obrazami za pomocą bibliotek .NET, takich jak Syst
 - **Forum wsparcia:** [Wsparcie Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Możesz swobodnie przeglądać te zasoby, aby uzyskać bardziej szczegółowe informacje i pomoc. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Veritabanıyla Entegre Et
 
 ## giriiş
@@ -164,7 +158,6 @@ Sürecimizi tamamlarken, her şeyin yolunda gittiğini bildiren bir onay mesajı
 Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDir);
 ```
 
-
 ## Çözüm
 
 Ve işte oldu! Aspose.PDF for .NET kullanarak bir veritabanından gelen verileri sorunsuz bir şekilde bir PDF dosyasına nasıl entegre edeceğinizi öğrendiniz. Bu adımları izleyerek, yalnızca işlevsel değil aynı zamanda görsel olarak da çekici olan dinamik belgeler oluşturabilirsiniz. Bu nedenle, bir dahaki sefere yapılandırılmış veri gerektiren raporlar veya herhangi bir belge oluşturmanız gerektiğinde, bu öğreticiyi hatırlayın.
@@ -185,11 +178,3 @@ Geçici lisans, yazılımı tüm özellikleri açık bir şekilde sınırlı bir
 
 ### PDF'deki veri formatı özelleştirilebilir mi?
 Evet! Aspose.PDF, hücre biçimlendirmesi, yazı tipleri, renkler ve daha fazlası dahil olmak üzere tablolar için çeşitli özelleştirme seçenekleri sunar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

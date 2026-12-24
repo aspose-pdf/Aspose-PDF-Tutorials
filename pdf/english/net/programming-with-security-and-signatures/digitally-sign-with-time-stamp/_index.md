@@ -7,12 +7,6 @@ weight: 50
 url: /net/programming-with-security-and-signatures/digitally-sign-with-time-stamp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitally Sign With Time Stamp In PDF File
 
 ## Introduction
@@ -149,11 +143,3 @@ You’ll receive an exception if the password is wrong, so make sure it’s ente
 
 ### Can I make the signature invisible?  
 Yes, you can pass `false` to the `Sign` method's visibility parameter to make the signature invisible.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

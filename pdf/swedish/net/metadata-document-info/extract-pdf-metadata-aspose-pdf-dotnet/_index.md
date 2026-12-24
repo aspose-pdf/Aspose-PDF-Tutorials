@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar PDF-metadata med Aspose.PDF för .NET
 
 ## Introduktion
@@ -155,12 +148,3 @@ Redo att omsätta denna kunskap i praktiken? Försök att implementera dessa tek
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Med dessa resurser är du väl rustad för att bemästra PDF-manipulation med Aspose.PDF för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Archivos adjuntos en PDF
-
 
 Los archivos adjuntos en PDF son una función valiosa para mejorar el contenido y la interactividad de sus documentos PDF. En nuestra serie de tutoriales, desarrollados con Aspose.PDF para Java, le guiaremos a través del proceso de gestión de archivos adjuntos en PDF con facilidad. Ya sea que desee agregar archivos, imágenes u otros datos a sus PDF o extraer archivos adjuntos de documentos existentes, estos tutoriales le proporcionarán las habilidades necesarias para hacerlo eficientemente.
 
@@ -35,11 +28,3 @@ Aprende a eliminar archivos adjuntos de PDF en Java con Aspose.PDF. Guía paso a
 Aprenda a recuperar archivos adjuntos PDF en Java con Aspose.PDF. Guía paso a paso con ejemplos de código para gestionar archivos adjuntos en PDF.
 ### [Listar todos los archivos adjuntos en documentos PDF](./list-all-attachments-pdf-documents/)
 Descubre cómo listar archivos adjuntos en PDF con Aspose.PDF para Java. Guía paso a paso para extraer archivos adjuntos en PDF fácilmente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

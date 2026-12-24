@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeichen in PDF-Datei hervorheben
 
 ## Einführung
@@ -167,11 +161,3 @@ Ja, für die kommerzielle Nutzung ist eine gültige Lizenz erforderlich. Sie kö
 
 ### Wo finde ich weitere Dokumentation?
 Weitere Informationen finden Sie im [Aspose.PDF-Dokumentation](https://reference.aspose.com/pdf/net/) für detailliertere Informationen zur Implementierung und zu den Funktionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

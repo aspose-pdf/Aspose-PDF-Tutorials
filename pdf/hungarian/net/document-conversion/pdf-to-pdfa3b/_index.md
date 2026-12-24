@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-ből PDFA3b-be
 
 ## Bevezetés
@@ -116,11 +110,3 @@ A dokumentáció elérhető a következő címen: [Aspose.PDF dokumentáció](ht
 
 ### Hogyan kaphatok támogatást az Aspose.PDF-hez?
 Ha bármilyen problémába ütközik, vagy kérdése van, a közösségi támogatás a következő címen érhető el: [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

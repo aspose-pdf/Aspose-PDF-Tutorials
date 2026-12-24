@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar hiperlinks em PDFs usando Aspose.PDF para .NET: um guia completo
 
 ## Introdução
@@ -179,11 +172,3 @@ R: Embora seja poderoso, esteja ciente dos custos de licenciamento para aplicati
 - **Fórum de Suporte**: [Suporte para Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Explore estes recursos para aprofundar seu conhecimento e aproveitar todo o potencial do Aspose.PDF para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-ből EPUB-ba
 
 ## Bevezetés
@@ -119,11 +113,3 @@ Az Aspose támogatási fórumán hibaelhárítási tippeket és gyakori problém
 
 ### Használhatom az Aspose.PDF-et más formátumokhoz is.
 Természetesen! Az Aspose.PDF számos formátumot támogat, beleértve a DOCX-et, a HTML-t és egyebeket. A részletekért tekintse meg a dokumentációt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

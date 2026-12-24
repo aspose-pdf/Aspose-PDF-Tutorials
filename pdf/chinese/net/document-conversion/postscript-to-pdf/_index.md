@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Postscript 转 PDF
 
 ## 介绍
@@ -124,11 +118,3 @@ Aspose.PDF for .NET 是一个库，允许开发人员在 .NET 应用程序中创
 
 ### 有临时执照吗？
 是的，您可以申请 Aspose.PDF 的临时许可证。 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

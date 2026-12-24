@@ -38,10 +38,6 @@ title: Dodaj własny ExtGState PDF przy użyciu Aspose.PDF – przewodnik krok p
 url: /pl/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj niestandardowy ExtGState PDF przy użyciu Aspose.PDF – przewodnik krok po kroku
 
 Jeśli potrzebujesz **dodać niestandardowy ExtGState PDF**, aby kontrolować krycie i tryby mieszania, ten poradnik pokaże Ci dokładnie, jak to zrobić. Zobaczysz kompletny, działający przykład, który demonstruje **jak ustawić przezroczystość PDF** przy użyciu Aspose.PDF dla .NET.
@@ -292,8 +288,3 @@ Poniższe poradniki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Jak dodać znak wodny strony do PDF przy użyciu Aspose.PDF dla Java (poradnik 2023)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [Jak dodać znak wodny tekstowy do PDF przy użyciu Aspose.PDF dla Java: Kompletny przewodnik](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

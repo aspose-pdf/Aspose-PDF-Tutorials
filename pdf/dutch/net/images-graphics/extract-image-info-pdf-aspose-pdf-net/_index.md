@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u afbeeldingsinformatie uit PDF's kunt extraheren met Aspose.PDF voor .NET
 
 ## Invoering
@@ -163,13 +156,3 @@ Als een afbeelding geen naam heeft, wordt deze niet opgenomen in `doc.Pages[1].R
 
 ## Bronnen
 - **Documentatie**: Uitgebreide handleidingen en API-referenties vindt u op [Aspose.PDF voor .NET-documentatie](https://docs.aspose.com/pdf/net/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

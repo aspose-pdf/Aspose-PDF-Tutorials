@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Łatwe tworzenie dynamicznych plików PDF przy użyciu Aspose.PDF .NET: Dodawanie zawartości HTML
 
 dzisiejszej erze cyfrowej generowanie dynamicznych i wizualnie atrakcyjnych dokumentów PDF jest niezbędne dla firm, które chcą skutecznie angażować swoich odbiorców. Niezależnie od tego, czy tworzysz raporty, faktury czy materiały marketingowe, włączenie bogatej zawartości HTML do plików PDF może znacznie podnieść komfort użytkowania. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.PDF .NET, aby bezproblemowo dodawać fragmenty HTML do dokumentów PDF, zwiększając zarówno funkcjonalność, jak i estetykę.
@@ -181,11 +174,3 @@ Eksploruj dalej, integrując te techniki w większe projekty lub eksperymentują
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 
 Teraz, gdy dysponujesz już odpowiednimi narzędziami i wiedzą, dlaczego nie zacząć już dziś eksperymentować z Aspose.PDF dla platformy .NET?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

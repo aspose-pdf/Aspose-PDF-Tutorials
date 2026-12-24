@@ -25,10 +25,6 @@ title: PDF imza çıkarma öğreticisi – C#'ta PDF İmzalarını Listeleme
 url: /tr/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf imza çıkarma öğreticisi – Aspose.PDF ile PDF İmzalarını Listeleme
 
 Hiç **pdf signature extraction tutorial**'a ihtiyaç duydunuz mu, çünkü bir müşteri size imzalı bir sözleşme gönderdi ve hangi alanların kullanıldığından emin değildiniz? Yalnız değilsiniz. Birçok projede geliştiricilerin ilk sorduğu şey, “PDF imzalarını nasıl listeleyebilir ve dosyayı açmadan doğrulayabilirim?”  
@@ -222,8 +218,3 @@ Artık imzaları sıralayabildiğinize göre, her bir imzanın bütünlüğünü
 Deney yapmaktan çekinmeyin—konsol çıktısını bir JSON yüküne dönüştürerek bir web servisi oluşturabilir, ya da kodu bir Azure Function içine entegre edip isteğe bağlı işleme alabilirsiniz. Olanaklar, PDF spesifikasyonu kadar açıktır.
 
 Dijital imzalar, PDF manipülasyonu veya Aspose'un diğer özellikleri hakkında daha fazla sorunuz mu var? Aşağıya yorum bırakın ya da bir sonraki **.NET'te PDF imzalarını doğrulama** öğreticimize göz atın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

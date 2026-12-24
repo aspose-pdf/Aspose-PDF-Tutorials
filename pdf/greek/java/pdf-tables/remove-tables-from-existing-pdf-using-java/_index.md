@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση πινάκων από υπάρχον PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή
 
@@ -97,11 +90,3 @@ pdfDocument.save("path/to/modified/document.pdf");
 ### Πού μπορώ να έχω πρόσβαση σε περισσότερους πόρους και τεκμηρίωση για το Aspose.PDF για Java;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και πόρους για το Aspose.PDF για Java στη διεύθυνση [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

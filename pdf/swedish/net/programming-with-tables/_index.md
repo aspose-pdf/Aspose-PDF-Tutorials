@@ -6,12 +6,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmering med tabeller
 
 Handledningar i programmering med tabeller guidar dig genom de viktigaste koncepten och teknikerna för att arbeta med tabeller i Aspose.PDF. Dessa handledningar hjälper dig att förstå hur du skapar och anpassar tabeller, lägger till celler, anger stilar och formaterar data. Du lär dig också hur du sammanfogar och delar celler, lägger till kolumn- och radrubriker och tillämpar beräkningar på tabelldata. Tydliga kodexempel och steg-för-steg-förklaringar hjälper dig att snabbt bemästra tabellmanipulation i Aspose.PDF för .NET.
@@ -42,11 +36,3 @@ Oavsett om du är nybörjare eller en erfaren utvecklare, kommer handledningarna
 | [Runt hörnbord i PDF-dokument](./rounded-corner-table/) | Lär dig hur du skapar en vacker tabell med rundade hörn i dina PDF-dokument med Aspose.PDF för .NET med den här steg-för-steg-guiden. |  
 | [Ange kantlinje i PDF till tabell](./set-border/) | Lär dig hur du ställer in kantlinjer i en PDF-tabell med Aspose.PDF för .NET med vår steg-för-steg-guide. Förbättra enkelt ditt dokuments utseende. |  
 | [Textjustering för tabellradinnehåll](./text-alignment-for-table-row-content/) Lär dig hur du justerar text i tabellrader med Aspose.PDF för .NET. Steg-för-steg-guide med kodexempel för att skapa professionella PDF-dokument. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 通过 JavaScript 增强 PDF 表单
 ## 介绍
 您是否希望通过输入验证或自定义格式等功能为 PDF 表单添加交互性？许多开发人员在 PDF 表单字段中实现动态行为时遇到挑战。本指南将帮助您使用强大的 Aspose.PDF for .NET 库在 PDF 表单字段上设置 JavaScript 操作，从而使您的文档更具交互性且用户友好。
@@ -153,11 +146,3 @@ PDF 表单字段上的 JavaScript 操作有许多实际应用：
 - **免费试用**： [Aspose.PDF 免费试用](https://releases.aspose.com/pdf/net/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛支持](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

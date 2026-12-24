@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 사용자 정의 글꼴을 포함하는 방법
 
 ## 소개
@@ -173,11 +166,3 @@ doc.Save(dataDir);
 - **지원 포럼:** [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 오늘부터 PDF에 글꼴을 내장하여 문서의 표현을 제어해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

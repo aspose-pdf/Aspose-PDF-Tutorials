@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защищено паролем?
 
 ## Введение
@@ -124,11 +118,3 @@ Aspose.PDF для .NET — это библиотека, которая позв�
 
 ### Что делать, если мне нужна временная лицензия?
 Aspose предлагает временную лицензию, которую вы можете запросить [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # タブオーダーでフォームフィールドを取得する
 
 ## 導入
@@ -148,11 +142,3 @@ foreach (Field field in doc1.Form)
 
 ### プログラムで新しいフォーム フィールドを追加することは可能ですか?  
 はい、Aspose.PDF を使用すると、プログラムで新しいフォーム フィールドを作成および追加できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

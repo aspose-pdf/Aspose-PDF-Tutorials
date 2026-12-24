@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF 在 Java 中管理 PDF 元資料：綜合指南
 
 **介紹**
@@ -200,11 +195,3 @@ pdfDocument.save(outputDir + "/Updated_Information.pdf");
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 立即踏上掌握 Java 中 PDF 元資料管理的旅程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

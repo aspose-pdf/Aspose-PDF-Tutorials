@@ -23,10 +23,6 @@ title: Crea PDF taggato in C# – Guida passo passo
 url: /it/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF con Tag in C# – Guida Passo‑Passo
 
 Se hai bisogno di **creare PDF con tag** rapidamente, questa guida ti mostra esattamente come fare. Hai difficoltà ad aggiungere un paragrafo a un PDF mantenendo il documento accessibile? Ti guideremo attraverso ogni riga di codice, spiegheremo perché ogni elemento è importante e concluderemo con un esempio pronto all'uso che potrai inserire nel tuo progetto.
@@ -241,8 +237,3 @@ Ora sai come **create tagged PDF** usando Aspose.Pdf per .NET, come **add paragr
 Pronto per il passo successivo? Prova a combinare questo approccio con tabelle, immagini o tag di intestazione personalizzati per creare un report completamente strutturato. Oppure esplora il *PdfConverter* di Aspose per trasformare automaticamente PDF esistenti in versioni taggate.
 
 Buona programmazione, e che i tuoi PDF siano sia belli **che** accessibili!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

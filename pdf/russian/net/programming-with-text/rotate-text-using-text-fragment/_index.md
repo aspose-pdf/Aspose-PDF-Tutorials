@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поворот текста с использованием фрагмента текста в файле PDF
 
 ## Введение
@@ -175,11 +169,3 @@ pdfDocument.Save(dataDir + "TextFragmentTests_Rotated1_out.pdf");
 
 ### Можно ли изменять фрагменты текста после их добавления?
 Да, после добавления текстового фрагмента вы все равно можете обновить его свойства или удалить его со страницы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

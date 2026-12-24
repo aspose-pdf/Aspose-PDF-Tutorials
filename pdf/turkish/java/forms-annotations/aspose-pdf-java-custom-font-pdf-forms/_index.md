@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF Kullanarak PDF Form Alanlarında Özel Yazı Tipleri Nasıl Ayarlanır
 
 ## giriiş
@@ -163,11 +158,3 @@ Daha ileri gitmeye hazır mısınız? Aşağıdaki kaynaklara göz atın veya to
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzla, PDF'lerinizi özel yazı tipleriyle özelleştirmek ve uygulamalarınızdaki kullanıcı deneyimini geliştirmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

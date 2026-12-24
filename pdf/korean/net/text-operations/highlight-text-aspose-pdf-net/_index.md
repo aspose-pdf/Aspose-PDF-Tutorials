@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF에서 텍스트를 강조 표시하는 방법
 
 ## 소개
@@ -162,11 +155,3 @@ A: 정규 표현식을 조정하거나 좌표를 사후 처리하여 중복을 �
 - **무료 체험**: [무료 체험판을 시작하세요](https://releases.aspose.com/pdf/net/)
 - **임시 면허**: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 커뮤니티 지원](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

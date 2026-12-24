@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Załączniki PDF
-
 
 Załączniki PDF są cenną funkcją do ulepszania zawartości i interaktywności dokumentów PDF. W naszej serii samouczków, obsługiwanych przez Aspose.PDF for Java, przeprowadzimy Cię przez proces łatwego zarządzania załącznikami PDF. Niezależnie od tego, czy chcesz dodawać pliki, obrazy lub inne dane do plików PDF, czy też wyodrębniać załączniki z istniejących dokumentów, te samouczki wyposażą Cię w umiejętności, aby robić to wydajnie.
 
@@ -35,11 +28,3 @@ Dowiedz się, jak usuwać załączniki z plików PDF w Javie za pomocą Aspose.P
 Dowiedz się, jak pobierać załączniki PDF w Javie za pomocą Aspose.PDF. Przewodnik krok po kroku z przykładami kodu do zarządzania załącznikami dokumentów PDF.
 ### [Wyświetl wszystkie załączniki w dokumentach PDF](./list-all-attachments-pdf-documents/)
 Dowiedz się, jak wyświetlać załączniki w plikach PDF za pomocą Aspose.PDF dla Java. Przewodnik krok po kroku, jak łatwo wyodrębnić załączniki PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

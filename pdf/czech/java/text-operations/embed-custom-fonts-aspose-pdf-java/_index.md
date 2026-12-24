@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vkládání vlastních písem do PDF pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -162,11 +157,3 @@ Chcete-li pokračovat v prozkoumávání možností Aspose.PDF, zvažte ponořen
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/pdf/java/)
 
 Pro další pomoc se připojte ke komunitě na [Fórum Aspose](https://forum.aspose.com/c/pdf/10)Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

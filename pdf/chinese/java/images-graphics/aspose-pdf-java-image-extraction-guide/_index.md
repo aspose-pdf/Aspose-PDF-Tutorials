@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF Java 掌握 PDF 图像提取
 
 ## 介绍
@@ -159,11 +154,3 @@ output.close();
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 按照本指南操作，您现在可以自信地使用 Aspose.PDF for Java 处理 PDF 图像提取任务了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

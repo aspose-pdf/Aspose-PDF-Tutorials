@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # คู่มือฉบับสมบูรณ์: แปลง PDF เป็น HTML โดยใช้ Aspose.PDF .NET พร้อมกลยุทธ์ที่กำหนดเอง
 
 ## การแนะนำ
@@ -229,11 +222,3 @@ private static string CustomSaveOfFontsAndImages(SaveOptions.ResourceSavingInfo 
    - ตรวจสอบเอกสาร Aspose.PDF เพื่อดูเคล็ดลับในการแก้ไขปัญหา และฟอรัมชุมชนเพื่อขอรับการสนับสนุน
 5. **มีวิธีดูตัวอย่าง HTML ที่แปลงแล้วก่อนบันทึกหรือไม่**
    - ในขณะที่ไม่สามารถดูตัวอย่างโดยตรงได้ คุณสามารถบันทึกผลลัพธ์ระหว่างกาลและดูในเว็บเบราว์เซอร์เพื่อการตรวจสอบได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

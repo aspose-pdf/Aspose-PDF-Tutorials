@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasına Metin Kenarlığı Ekle
 
 ## giriiş
@@ -161,11 +155,3 @@ Kesinlikle! Ziyaret ederek destek alabilirsiniz. [Aspose destek forumu](https://
 
 ### Geçici lisansa ihtiyacım olursa ne olur?
 Aspose bir sağlar [geçici lisans](https://purchase.aspose.com/temporary-license/) Kütüphaneyi sınırlı bir süre için değerlendirmesi gereken geliştiriciler için bir seçenek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHT 轉 PDF
 
 ## 介紹
@@ -114,11 +108,3 @@ Aspose.PDF 提供免費試用，但要獲得完整功能，您需要購買許可
 
 ### 我可以將 Aspose.PDF 用於其他文件格式嗎？
 絕對地！ Aspose.PDF 支援各種格式，包括 HTML、DOCX 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

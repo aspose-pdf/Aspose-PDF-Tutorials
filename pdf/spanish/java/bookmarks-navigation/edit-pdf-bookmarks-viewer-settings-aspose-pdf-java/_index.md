@@ -56,11 +56,6 @@ url: /es/java/bookmarks-navigation/edit-pdf-bookmarks-viewer-settings-aspose-pdf
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vista de página única PDF en Java – Cambiar diseño y editar marcadores
 
 ## Introducción
@@ -251,10 +246,3 @@ R: Recalcula los destinos usando los índices de página actuales después de cu
 - [Cómo cambiar las preferencias del visor PDF usando Aspose.PDF para Java: Guía completa](/pdf/java/printing-rendering/modify-pdf-viewer-preferences-aspose-pdf-java/)
 - [Cómo crear marcadores PDF y gestionar la navegación usando Aspose.PDF para Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Tutoriales de marcadores PDF y navegación para Aspose.PDF Java](/pdf/java/bookmarks-navigation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

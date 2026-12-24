@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF का उपयोग करके जावा में PDF हेरफेर में महारत हासिल करना
 
 ## परिचय
@@ -180,11 +175,3 @@ document.save(outputDir + "/output.pdf");
 - [निःशुल्क परीक्षण पहुँच](https://releases.aspose.com/pdf/java/)
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [समर्थन और सामुदायिक मंच](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

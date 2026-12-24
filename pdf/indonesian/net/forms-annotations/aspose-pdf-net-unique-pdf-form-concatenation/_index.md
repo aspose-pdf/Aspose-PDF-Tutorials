@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menggabungkan Formulir PDF dengan ID Bidang Unik Menggunakan Aspose.PDF .NET
 
 ## Perkenalan
@@ -170,11 +163,3 @@ Sebagai langkah berikutnya, jelajahi fitur-fitur Aspose.PDF for .NET yang lebih 
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Dengan memanfaatkan Aspose.PDF untuk .NET, Anda dapat menyederhanakan proses pengelolaan formulir PDF dan memastikan keakuratan data di seluruh aplikasi. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

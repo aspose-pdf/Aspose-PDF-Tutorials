@@ -50,10 +50,6 @@ title: Προσθήκη αρίθμησης Bates σε PDF με το Aspose – �
 url: /el/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη αρίθμησης Bates σε PDF με Aspose – οδηγός βήμα‑βήμα
 
 Η προσθήκη αρίθμησης Bates σε PDF με Aspose.Pdf είναι απλή μόλις κατανοήσετε τα βασικά βήματα. Εάν χρειάζεστε επίσης να προσθέσετε κενή σελίδα PDF ή να δημιουργήσετε PDF προγραμματιστικά, αυτός ο οδηγός καλύπτει όλα όσα χρειάζεστε.
@@ -267,8 +263,3 @@ Document pdfDocument = new Document("input.pdf");
 - [Πώς να Προσθέσετε και να Προσαρμόσετε Αριθμούς Σελίδων σε PDF χρησιμοποιώντας το Aspose.PDF για .NET | Οδηγός Διαχείρισης Εγγράφων](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Πώς να Προσθέσετε μια Κενή Σελίδα στο Τέλος ενός PDF χρησιμοποιώντας το Aspose.PDF για .NET | Οδηγός Βήμα‑Βήμα](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Δημιουργία Εγγράφου PDF με Aspose.PDF – Προσθήκη Σελίδας, Σχήματος & Αποθήκευση](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Tujuan Hyperlink Dalam File PDF
 
 ## Perkenalan
@@ -161,11 +155,3 @@ Keterampilan pemrograman dasar dalam C# atau bahasa .NET lainnya akan membantu A
 
 ### Di mana saya dapat menemukan dukungan dan dokumentasi tambahan?
 Anda dapat menelusuri [dokumentasi](https://reference.aspose.com/pdf/net/) atau [forum dukungan](https://forum.aspose.com/c/pdf/10) untuk bantuan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

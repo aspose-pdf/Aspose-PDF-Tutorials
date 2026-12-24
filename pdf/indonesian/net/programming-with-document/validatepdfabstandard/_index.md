@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validasi PDF AB Standar
 
 ## Perkenalan
@@ -20,7 +14,6 @@
 Dalam dunia digital yang serba cepat saat ini, standar kepatuhan PDF berperan penting dalam memastikan keawetan, aksesibilitas, dan keandalan dokumen digital. Jika Anda sering menggunakan PDF, Anda mungkin pernah menemukan standar PDF/A, yang dirancang untuk mengarsipkan dokumen elektronik dengan cara yang menjaga konten dan tampilannya untuk jangka panjang. Namun, bagaimana Anda memvalidasi apakah PDF memenuhi standar ini?
 
 Dengan menggunakan Aspose.PDF untuk .NET, memvalidasi PDF untuk kepatuhan PDF/A lebih mudah dari yang Anda kira. Mari kita bahas cara memvalidasi PDF terhadap standar PDF/A hanya dalam beberapa baris kode. 
-
 
 ## Prasyarat
 
@@ -106,11 +99,3 @@ Ya, Anda memerlukan lisensi untuk membuka potensi penuh Aspose.PDF. Anda bisa me
 
 ### Bagaimana jika PDF saya tidak lolos validasi PDF/A?
 Jika PDF Anda gagal divalidasi, berkas hasil XML akan memberikan rincian tentang masalah tertentu. Anda kemudian dapat memodifikasi dokumen tersebut dengan menggunakan fitur penyuntingan Aspose.PDF yang canggih.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

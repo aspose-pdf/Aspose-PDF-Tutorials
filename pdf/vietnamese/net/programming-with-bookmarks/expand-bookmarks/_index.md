@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở rộng dấu trang trong tệp PDF
 
 ## Giới thiệu
@@ -131,11 +125,3 @@ Chắc chắn rồi! Bạn có thể nhận được sự hỗ trợ từ cộng
 
 ### Làm thế nào để mua giấy phép cho Aspose.PDF?
 Bạn có thể mua giấy phép cho Aspose.PDF [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

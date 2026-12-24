@@ -24,10 +24,6 @@ title: 'Tutorial Tanda Tangan PDF: Verifikasi Tanda Tangan Digital PDF dalam C#'
 url: /id/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-a-pdf-s-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial tanda tangan pdf – Verifikasi Tanda Tangan Digital PDF di C#
 
 Pernah membutuhkan **tutorial tanda tangan pdf** karena tidak yakin apakah PDF yang ditandatangani masih dapat dipercaya? Anda tidak sendirian. Dalam banyak proyek dengan kepatuhan ketat, kami harus **memeriksa status tanda tangan pdf** sebelum dokumen diteruskan ke tahap berikutnya.  
@@ -248,8 +244,3 @@ Kami baru saja menelusuri **tutorial tanda tangan pdf** yang ringkas, menunjukka
 Silakan modifikasi contoh – misalnya beralih ke `ValidationMode.Integrity` untuk pemeriksaan yang lebih ringan, atau mengintegrasikan kode ke endpoint ASP.NET yang memvalidasi unggahan secara real‑time. Konsep inti tetap sama, dan Anda kini memiliki fondasi kuat untuk tantangan **memvalidasi tanda tangan digital pdf** apa pun yang Anda hadapi.
 
 Punya pertanyaan atau menemukan PDF yang sulit? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

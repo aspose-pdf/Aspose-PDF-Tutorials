@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sprawdź poprawność pliku PDF
 
 ## Wstęp
@@ -142,11 +136,3 @@ Przejrzyj plik dziennika wyjściowego (`ua-20.xml`) w przypadku konkretnych prob
 
 ### Czy mogę otrzymać wersję próbną Aspose.PDF?  
 Tak! Możesz pobrać bezpłatną wersję próbną z [Strona wydań Aspose](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

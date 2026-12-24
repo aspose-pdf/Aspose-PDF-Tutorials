@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment mettre à jour les annotations des liens PDF avec Aspose.PDF pour .NET : guide étape par étape
 
 ## Introduction
@@ -156,12 +149,3 @@ R : Les problèmes courants incluent une indexation incorrecte des pages/annota
 - **Forum d'assistance**: [Poser des questions](https://forum.aspose.com/c/pdf/10)
 
 En suivant ce guide complet, vous serez bien équipé pour gérer les annotations de liens dans les PDF avec Aspose.PDF pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

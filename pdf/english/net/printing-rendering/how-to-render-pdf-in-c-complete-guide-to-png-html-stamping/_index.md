@@ -22,10 +22,6 @@ title: How to Render PDF in C# – Complete Guide to PNG, HTML & Stamping
 url: /net/printing-rendering/how-to-render-pdf-in-c-complete-guide-to-png-html-stamping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Render PDF in C# – Complete Guide to PNG, HTML & Stamping
 
 Ever wondered **how to render PDF** in a .NET application without losing a single glyph? Maybe you tried a quick `PdfRenderer` only to see missing characters, or you need a crisp PNG for a thumbnail but the output looks jagged. In my experience, the right combination of rendering options and font handling makes the difference between a broken preview and a pixel‑perfect image.  
@@ -176,7 +172,6 @@ using (var pdfForHtml = new Document("YOUR_DIRECTORY/sample.pdf"))
 
 #### Tips for a clean HTML export
 
-
 ---
 
 ## ## Full Working Example – All Three Scenarios in One Project
@@ -270,8 +265,3 @@ A: Use `RasterImagesSavingMode` to choose how raster images are saved (e.g., emb
 
 **Q: Is it possible to embed fonts in the HTML output?**  
 A: Yes. Set `FontSavingMode` on `HtmlSaveOptions` (e.g., `HtmlSaveOptions.FontSavingModes.AlwaysSaveAsWOFF`) to embed fonts as web‑friendly formats.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

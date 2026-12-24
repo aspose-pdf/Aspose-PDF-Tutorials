@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中使用时间戳进行数字签名
 
 ## 介绍
@@ -149,11 +143,3 @@ signature.Save(dataDir + "DigitallySignWithTimeStamp_out.pdf");
 
 ### 我可以让签名不可见吗？  
 是的，您可以通过 `false` 到 `Sign` 方法的可见性参数使签名不可见。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้การนับหน้าในไฟล์ PDF โดยใช้ FloatingBox กับ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -173,12 +166,3 @@ document.Save(outputPath);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 บทช่วยสอนนี้ช่วยให้คุณมีความรู้ในการปรับปรุงเอกสาร PDF ของคุณโดยใช้ฟีเจอร์อันทรงพลังของ Aspose.PDF ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

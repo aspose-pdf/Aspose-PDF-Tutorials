@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε ένα φυλλάδιο PDF χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -174,12 +167,3 @@ pdfEditor.MakeBooklet(
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Τώρα, προχωρήστε και εφαρμόστε αυτές τις τεχνικές στα έργα .NET σας. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

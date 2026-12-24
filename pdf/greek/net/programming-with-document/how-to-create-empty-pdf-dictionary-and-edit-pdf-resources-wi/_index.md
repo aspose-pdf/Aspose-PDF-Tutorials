@@ -50,10 +50,6 @@ title: Πώς να δημιουργήσετε κενό λεξικό PDF και �
 url: /el/net/programming-with-document/how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε κενό λεξικό PDF και να επεξεργαστείτε πόρους PDF με το Aspose.PDF σε C#
 
 Εάν χρειάζεται να **δημιουργήσετε κενό λεξικό PDF** και στη συνέχεια **επεξεργαστείτε πόρους PDF** σε μια εφαρμογή C#, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που προσθέτει μια προσαρμοσμένη κατάσταση γραφικών στην πρώτη σελίδα ενός υπάρχοντος PDF.
@@ -280,8 +276,3 @@ PDF updated successfully.
 
 - [Create custom graphics state in PDF using Aspose.Pdf](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [How to create empty graphics state in a PDF with C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

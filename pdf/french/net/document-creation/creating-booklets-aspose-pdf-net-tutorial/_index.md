@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer des brochures professionnelles avec Aspose.PDF pour .NET : guide étape par étape
 
 ## Introduction
@@ -170,11 +163,3 @@ Dans ce tutoriel, vous avez appris à transformer des fichiers PDF en brochures 
 - [Essai gratuit](https://releases.aspose.com/pdf/net/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

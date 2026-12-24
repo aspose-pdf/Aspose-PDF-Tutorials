@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entfernen Sie Tabellen aus vorhandenen PDFs mit Java
-
 
 ## Einführung
 
@@ -97,11 +90,3 @@ Ja, Aspose.PDF für Java ist für die Verarbeitung von PDF-Dokumenten unterschie
 ### Wo kann ich auf weitere Ressourcen und Dokumentation für Aspose.PDF für Java zugreifen?
 
 Umfassende Dokumentation und Ressourcen zu Aspose.PDF für Java finden Sie unter [Hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bepaal het juiste wachtwoord in een PDF-bestand
 
 ## Invoering
@@ -145,11 +139,3 @@ Het ontgrendelen van een PDF is alleen legaal als u toegang hebt tot de inhoud. 
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.PDF?
 Voor vragen en ondersteuning kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

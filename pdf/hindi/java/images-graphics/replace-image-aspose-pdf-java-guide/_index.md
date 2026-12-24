@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.PDF का उपयोग करके PDF में छवि कैसे बदलें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -160,11 +155,3 @@ pdfContentEditor.save(outputDir + "/Output.pdf");
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड का पालन करके, आप PDF में छवि प्रतिस्थापन को सहजता से संभालने के लिए तैयार हो जाएँगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

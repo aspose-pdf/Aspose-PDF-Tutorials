@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recupera i segnalibri dai documenti PDF
-
 
 ## Introduzione
 
@@ -121,11 +114,3 @@ Sì, Aspose.PDF per Java potrebbe richiedere una licenza valida per determinati 
 ### Dove posso trovare ulteriore documentazione e supporto?
 
 Puoi trovare documentazione completa e supporto per Aspose.PDF per Java su [Qui](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

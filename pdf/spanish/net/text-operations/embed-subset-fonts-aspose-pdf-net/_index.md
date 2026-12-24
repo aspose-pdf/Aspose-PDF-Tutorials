@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo incrustar y crear subconjuntos de fuentes en archivos PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -178,12 +171,3 @@ Siguiendo esta guía, ha aprendido a administrar eficazmente las fuentes en sus 
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
 
 ¿Listo para transformar tus habilidades de gestión de PDF? ¡Empieza a implementar estas técnicas hoy mismo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

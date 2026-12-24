@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET で Aspose.PDF を使用して PDF ページを回転する: 開発者ガイド
 
 ## 導入
@@ -215,11 +208,3 @@ Aspose.PDF は機能が制限された試用版を提供しています。フル
 - [無料試用版](https://releases.aspose.com/pdf/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [クラウドAPIドキュメント](https://products.aspose.cloud/pdf/family/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # برنامج تعليمي: استخراج طوابع الصور من ملفات PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -180,11 +173,3 @@ image.Save(dataDir + "image_out.jpg");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 بإتقان هذه التقنيات، يمكنك تحسين قدراتك على معالجة ملفات PDF وتبسيط سير عمل المستندات باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

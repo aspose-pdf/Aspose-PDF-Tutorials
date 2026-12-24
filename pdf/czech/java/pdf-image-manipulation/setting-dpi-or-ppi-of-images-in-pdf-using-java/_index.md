@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení DPI nebo PPI obrázků v PDF pomocí Javy
-
 
 ## Úvod do nastavení DPI nebo PPI obrázků v PDF pomocí Javy
 
@@ -91,11 +84,3 @@ Jistě! V našem průvodci jsme uvedli příklady kódu v Javě, které demonstr
 ### Jaké jsou doporučené hodnoty DPI/PPI pro obrázky ve formátu PDF?
 
 Doporučené hodnoty DPI/PPI závisí na zamýšleném použití PDF. Pro webové zobrazení často postačuje 72 DPI. Pro vysoce kvalitní tisk se doporučuje 300 DPI nebo vyšší.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

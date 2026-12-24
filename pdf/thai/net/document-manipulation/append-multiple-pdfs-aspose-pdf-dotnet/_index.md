@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการรวมไฟล์ PDF หลายไฟล์อย่างมีประสิทธิภาพโดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -172,11 +165,3 @@ pdfEditor.Append(dataDir + "/input3.pdf", sourceFiles, 1, 1, outputPath);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมรับมือกับความท้าทายในการรวม PDF โดยใช้ Aspose.PDF สำหรับ .NET ได้อย่างดีเยี่ยม เขียนโค้ดอย่างมีความสุข!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

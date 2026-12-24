@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz metadane XMP
 
 ## Wstęp
@@ -155,11 +149,3 @@ Można pobierać zarówno standardowe, jak i niestandardowe właściwości metad
 
 ### Czy mogę użyć Aspose.PDF dla .NET do obsługi wyodrębniania metadanych z plików PDF w partiach?
 Tak, Aspose.PDF dla platformy .NET obsługuje przetwarzanie wsadowe, co umożliwia obsługę wielu plików PDF w pętli i wyodrębnianie metadanych z każdego pliku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licencování Aspose.PDF pro .NET
 
 Výukové programy „Licencování Aspose.PDF pro .NET“ podrobně vysvětlují, jak spravovat licenci pro používání Aspose.PDF pro .NET. Tyto výukové programy vás provedou různými metodami nahrávání a používání licence, včetně použití externího licenčního souboru nebo vloženého licenčního řetězce. Dozvíte se také, jak kontrolovat stav licence a spravovat licenční výjimky. Tyto zdroje vám pomohou pochopit základní aspekty správy licence Aspose.PDF pro .NET ve vašich projektech.
@@ -24,11 +18,3 @@ Výukové programy „Licencování Aspose.PDF pro .NET“ podrobně vysvětluj�
 | [Načíst licenci z objektu Stream](./load-license-from-stream-object/) | Naučte se, jak načíst licenci z objektu stream v Aspose.PDF pro .NET s tímto komplexním návodem krok za krokem. |  
 | [Zabezpečená licence v souboru PDF](./secure-license/) | Naučte se, jak si pomocí tohoto podrobného návodu zabezpečit licenci Aspose.PDF v souboru PDF. Získejte přístup k pokročilým funkcím a bez námahy zajistěte shodu s předpisy. |  
 | [Nastavení licence pomocí vloženého zdroje](./set-license-using-embedded-resource/) | Odemkněte sílu Aspose.PDF pro .NET s tímto komplexním průvodcem. Naučte se nastavovat licence, manipulovat s PDF a další. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

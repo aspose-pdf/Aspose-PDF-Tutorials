@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 建立 PDF 組合方塊欄位：全面的開發人員指南
 
 ## 介紹
@@ -167,11 +160,3 @@ doc.Save(dataDir);
 - **免費試用**：從免費試用開始測試 Aspose.PDF 的功能
 - **臨時執照**：獲得不受限制的擴充存取權限
 - **支援**：在社區論壇中獲取幫助並討論問題
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

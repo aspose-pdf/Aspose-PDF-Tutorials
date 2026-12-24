@@ -23,10 +23,6 @@ title: Tạo tài liệu PDF với nhiều widget TextBox – Hướng dẫn t�
 url: /vi/net/programming-with-forms/create-pdf-document-with-multiple-textbox-widgets-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài liệu PDF với Nhiều Widget Hộp Văn Bản – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **create pdf document** chứa một biểu mẫu với hơn một widget hộp văn bản chưa? Bạn không phải là người duy nhất—các nhà phát triển thường hỏi, *“làm sao tôi thêm các trường pdf textbox xuất hiện ở hai vị trí?”* Tin tốt là Aspose.Pdf làm cho việc này trở nên cực kỳ dễ dàng. Trong hướng dẫn này, chúng ta sẽ đi qua các bước tạo PDF, thêm một trang trống pdf, xây dựng một trường biểu mẫu, và cuối cùng cho thấy **how to add textbox pdf** widget một cách lập trình.
@@ -208,8 +204,3 @@ Mỗi mục trên đều dựa trên nền tảng chúng ta đã đề cập, v�
 ---
 
 *Chúc bạn lập trình vui vẻ! Nếu gặp khó khăn, hãy để lại bình luận bên dưới hoặc khám phá tài liệu Aspose.Pdf để tìm hiểu sâu hơn. Hãy nhớ, cách tốt nhất để thành thạo việc tạo PDF là thực hành—vì vậy hãy điều chỉnh tọa độ, thêm nhiều widget, và xem biểu mẫu của bạn sống động lên.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

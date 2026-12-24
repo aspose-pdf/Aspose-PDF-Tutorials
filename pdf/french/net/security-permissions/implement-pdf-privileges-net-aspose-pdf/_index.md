@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter les privilèges PDF dans .NET avec Aspose.PDF pour une sécurité renforcée
 
 ## Introduction
@@ -174,11 +167,3 @@ N'hésitez pas à explorer d'autres fonctionnalités offertes par Aspose.PDF dan
 - **Essai gratuit**: Commencez par un essai gratuit sur [Page de sortie d'Aspose](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**: Demande via le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: Rejoignez les discussions ou posez des questions à [Forums Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

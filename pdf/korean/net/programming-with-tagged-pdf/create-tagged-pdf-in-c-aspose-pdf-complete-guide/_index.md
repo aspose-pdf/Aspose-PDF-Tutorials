@@ -22,10 +22,6 @@ title: C#에서 태그된 PDF 만들기 – Aspose PDF 완전 가이드
 url: /ko/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 태그가 있는 PDF 만들기 – Aspose PDF 완전 가이드
 
 태그가 있는 PDF 파일을 **create tagged PDF** 해야 할 필요를 느낀 적이 있지만 어디서 시작해야 할지 몰랐나요? 많은 규정 시나리오—예를 들어 PDF/UA 또는 Section 508—에서는 화면 판독기가 콘텐츠를 탐색할 수 있도록 **how to tag PDF** 해야 합니다.  
@@ -182,8 +178,3 @@ Document
 다음 단계는? span을 `/P` (단락) 태그로 교체해 보거나, 다국어 텍스트를 실험하거나, 태그 계층 구조를 고려한 목차를 생성해 보세요. **create tagged pdf** API를 많이 활용할수록 문서 접근성이 높아집니다—추가 비용 없이 몇 줄의 코드만 추가하면 됩니다.
 
 코딩을 즐기세요, 문제가 생기면 언제든 댓글을 남겨 주세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajout d'un tampon de texte dans un fichier PDF à l'aide de Java
-
 
 ## Introduction à l'ajout d'un tampon de texte dans un fichier PDF à l'aide de Java
 
@@ -125,11 +118,3 @@ textStamp.setRotation(45);
 ### Où puis-je trouver plus de documentation et d'exemples pour Aspose.PDF pour Java ?
 
 Vous pouvez trouver une documentation complète et des exemples pour Aspose.PDF pour Java sur le site Web de documentation : [Documentation Aspose.PDF pour Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

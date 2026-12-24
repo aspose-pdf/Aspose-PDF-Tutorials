@@ -23,10 +23,6 @@ title: วิธีดึงลายเซ็นจากไฟล์ PDF ด�
 url: /th/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงลายเซ็นจาก PDF ด้วย C# – บทเรียนเต็ม
 
 เคยสงสัย **วิธีดึงลายเซ็น** จาก PDF โดยไม่ต้องบีบหัวของคุณไหม? คุณไม่ได้เป็นคนเดียวที่เป็นเช่นนั้น นักพัฒนาจำนวนมากต้องตรวจสอบสัญญาที่ลงนาม, ยืนยันความถูกต้อง, หรือเพียงแค่รายการผู้ลงนามในรายงาน ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# และไลบรารี Aspose.PDF คุณสามารถอ่านลายเซ็น PDF, โหลดเอกสาร PDF แบบ C#, และดึงลายเซ็นดิจิทัลทุกอันที่ฝังอยู่ในไฟล์ได้.
@@ -249,8 +245,3 @@ No digital signatures were detected in this PDF.
 ขอให้เขียนโค้ดอย่างสนุกสนาน, และขอให้ PDF ของคุณเสมอมีการลงนามอย่างถูกต้อง! 
 
 ![วิธีดึงลายเซ็นจาก PDF ด้วย C#](/images/how-to-extract-signatures-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man konverterar PDF till XML med Aspose.PDF för .NET
 
 ## Introduktion
@@ -156,11 +149,3 @@ Att konvertera PDF-filer till XML med Aspose.PDF för .NET är ett kraftfullt s�
 - [Gratis provperiod](https://releases.aspose.com/pdf/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

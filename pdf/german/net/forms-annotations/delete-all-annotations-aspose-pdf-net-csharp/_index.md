@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So löschen Sie alle PDF-Anmerkungen mit Aspose.PDF für .NET in C#
 
 ## Einführung
@@ -187,11 +180,3 @@ Wir empfehlen Ihnen, diese Lösungen zu implementieren und die weiteren Funktion
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Wenn Sie dieser Anleitung folgen, können Sie Ihre PDF-Anmerkungsprozesse mit Aspose.PDF für .NET effizient verwalten und optimieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

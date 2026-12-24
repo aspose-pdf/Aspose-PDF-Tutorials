@@ -56,23 +56,11 @@ og_description: 執行跳過所有註解標記的並排 PDF 差異比較。
 og_image_alt: 說明使用 Aspose.Pdf for .NET 進行排除註解區域的並排 PDF 比較的指南。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Pdf for .NET 進行排除註解的並排 PDF 比較
 本教學說明如何使用 Aspose.Pdf for .NET 比較兩個 PDF 檔案，同時忽略所有註解內容。它會從每個文件擷取所有註解的邊界框，將這些區域傳入 SideBySideComparisonOptions，然後執行並排比較。最終產生的差異 PDF 僅標示非註解的變更。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/forms-annotations/exclude-annotations" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -113,12 +101,3 @@ A: 可以，將 `compareOpts.ExcludeTables = true;` 設為 true——此旗標�
 
 **Q: 如果註解的 `Rect` 屬性為 null，程式碼會拋出例外嗎？**  
 A: 程式碼在加入清單前會檢查 `if (a != null && a.Rect != null)`，因此會直接跳過 null 矩形，不會拋出例外。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

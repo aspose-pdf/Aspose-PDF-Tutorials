@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการตรวจจับการแบ่งหน้าตารางใน PDF โดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -228,11 +221,3 @@ if ((PageHeight - TotalObjectsHeight) <= 10)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 เมื่อคุณฝึกฝนทักษะเหล่านี้แล้ว คุณก็พร้อมที่จะรับมือกับงานสร้าง PDF ที่ซับซ้อนโดยใช้ Aspose.PDF สำหรับ .NET แล้ว เพลิดเพลินไปกับการสร้างเอกสารที่ราบรื่นและเป็นมืออาชีพ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

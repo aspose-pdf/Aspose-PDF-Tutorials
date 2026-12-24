@@ -22,10 +22,6 @@ title: تحقق من توقيع PDF في C# – دليل كامل للتحقق �
 url: /ar/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من توقيع PDF في C# – دليل كامل للتحقق من صحة التوقيع الرقمي للـ PDF
 
 هل تحتاج إلى **التحقق من توقيع PDF** في تطبيق .NET الخاص بك؟ يضمن التحقق من توقيع PDF أن المستند لم يتم العبث به وأن هوية المُوقّع لا تزال موثوقة. سواءً كنت تبني سير عمل للموافقة على الفواتير أو بوابة للوثائق القانونية، فستحتاج إلى **التحقق من التوقيع الرقمي للـ PDF** قبل أن يصل إلى المستخدم النهائي.  
@@ -205,8 +201,3 @@ for (int i = 1; i <= totalSignatures; i++)
 بعد ذلك، فكر في دمج هذه المنطق في Web API حتى يتمكن الواجهة الأمامية من عرض حالة التحقق في الوقت الفعلي، أو استكشف فحوصات إبطال الشهادات لإضافة طبقة أمان إضافية. نفس النمط يعمل لمعالجة دفعات—فقط كرّر عبر مجلد PDFs وسجّل كل نتيجة.
 
 هل لديك أسئلة حول التعامل مع سلاسل الشهادات أو توقيع PDFs برمجيًا؟ اترك تعليقًا أو اطلع على دليلنا المتعلق بـ **كيفية التحقق من توقيع PDF في خدمة ويب**. برمجة سعيدة، واحرص على أمان ملفات PDF الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

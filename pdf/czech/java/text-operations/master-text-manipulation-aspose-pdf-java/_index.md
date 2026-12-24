@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s textem v PDF s Aspose.PDF pro Javu
 
 ## Zavedení
@@ -194,11 +189,3 @@ Další kroky? Zkuste tyto techniky aplikovat na své projekty nebo prozkoumejte
 - [Bezplatná zkušební verze](https://releases.aspose.com/pdf/java/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

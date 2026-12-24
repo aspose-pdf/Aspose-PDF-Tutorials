@@ -7,12 +7,6 @@ weight: 330
 url: /net/programming-with-document/setxmpmetadata/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set XMPMetadata In PDF File
 
 ## Introduction
@@ -109,7 +103,6 @@ This line will print a message in the console letting you know that the metadata
 
 And there you have it! In just a few simple steps, we’ve learned how to set XMP metadata in a PDF file using Aspose.PDF for .NET. It’s a great way to add extra information to your PDF files, whether it’s the creation date, a custom property, or any other metadata that’s important to your document.
 
-
 ## FAQ's
 
 ### What is XMP metadata in a PDF file?  
@@ -126,11 +119,3 @@ If the file path is incorrect, the program will throw an error, stating that the
 
 ### Can I modify the metadata of an encrypted PDF?  
 If the PDF is encrypted, you’ll need to decrypt it first before modifying the metadata.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

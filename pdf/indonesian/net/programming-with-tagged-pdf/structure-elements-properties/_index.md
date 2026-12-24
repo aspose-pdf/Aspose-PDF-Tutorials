@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Properti Elemen Struktur Dalam File PDF
 
 ## Perkenalan
@@ -172,11 +166,3 @@ Ya! Anda dapat mengajukan pertanyaan Anda di [Forum dukungan Aspose](https://for
 
 ### Bagaimana saya dapat mempelajari lebih lanjut tentang bekerja dengan Aspose.PDF?
 Lihat di sini [dokumentasi](https://reference.aspose.com/pdf/net/) untuk panduan mendalam dan fitur tambahan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

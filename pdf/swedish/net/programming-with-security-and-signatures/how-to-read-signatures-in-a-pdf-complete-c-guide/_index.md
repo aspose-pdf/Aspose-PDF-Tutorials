@@ -24,10 +24,6 @@ title: Hur man läser signaturer i en PDF – Komplett C#-guide
 url: /sv/net/programming-with-security-and-signatures/how-to-read-signatures-in-a-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man läser signaturer i en PDF – Komplett C#-guide
 
 Har du någonsin behövt **läsa signaturer** från en PDF‑fil men var osäker på var du ska börja? Du är inte ensam—utvecklare stöter ofta på problem när de försöker hämta digital signaturinformation för validering eller revisionsändamål. Den goda nyheten är att med några rader C# kan du hämta varje signaturnamn som är inbäddat i ett signerat dokument, och du kommer att se exakt hur det fungerar i realtid.
@@ -230,8 +226,3 @@ Vi har gått igenom **hur man läser signaturer** från en PDF med C#. Genom att
 Redo för nästa steg? Prova att extrahera de faktiska certifikat‑bytena, bädda in signatörens namn i ett UI, eller skicka valideringsresultatet till ett automatiserat arbetsflöde. Mönstret skalar—byt bara ut konsolutskriften mot den destination din applikation behöver.
 
 Lycka till med kodandet, och må dina PDF‑er alltid förbli säkert signerade!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 變更 PDF 簽章語言
 
 ## 介紹
@@ -186,11 +179,3 @@ A5：Aspose.PDF 支援一系列 .NET 版本。查看 [Aspose 的文檔](https://
 - **文件**： [官方文檔](https://reference.aspose.com/pdf/net/)
 - **下載**： [最新發布](https://releases.aspose.com/pdf/net/)
 - **購買**： [購買許可證](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elementi della struttura del blocco di testo
 
 ## Introduzione
@@ -162,11 +156,3 @@ Puoi provarlo gratuitamente utilizzando un [licenza temporanea](https://purchase
 
 ### Come posso migliorare ulteriormente l'accessibilità del mio PDF?
 È possibile migliorare l'accessibilità aggiungendo tag più dettagliati, testo alternativo per le immagini e utilizzando elementi di struttura semantica per offrire un'esperienza più completa per le tecnologie assistive.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

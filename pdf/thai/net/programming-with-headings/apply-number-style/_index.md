@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # นำรูปแบบตัวเลขมาใช้ในไฟล์ PDF
 
 ## การแนะนำ
@@ -177,11 +171,3 @@ Console.WriteLine("\nNumber style applied successfully in headings.\nFile saved 
 
 ### ฉันจะได้รับใบอนุญาตชั่วคราวสำหรับ Aspose.PDF ได้อย่างไร  
 คุณสามารถขอใบอนุญาตชั่วคราวได้จาก [ที่นี่](https://purchase.aspose.com/temporary-license/) เพื่อทดสอบ Aspose.PDF โดยไม่มีข้อจำกัด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

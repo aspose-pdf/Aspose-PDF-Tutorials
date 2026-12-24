@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nummerierungsstil in der PDF-Überschrift mit Java anwenden
-
 
 ## Einführung in Aspose.PDF für Java
 
@@ -123,11 +116,3 @@ Ja, Aspose.PDF für Java bietet die Möglichkeit, PDF-Dokumente mit nummerierten
 ### Wo finde ich weitere Beispiele und Dokumentation für Aspose.PDF für Java?
 
 Eine umfassende Dokumentation, Codebeispiele und eine API-Referenz für Aspose.PDF für Java finden Sie auf der Dokumentationswebsite unter [Hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

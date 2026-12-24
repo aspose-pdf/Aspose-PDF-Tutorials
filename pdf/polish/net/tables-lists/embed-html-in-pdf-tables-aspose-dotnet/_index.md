@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Osadzanie kodu HTML w tabelach PDF przy użyciu Aspose.PDF dla .NET: kompletny przewodnik
 
 ## Wstęp
@@ -210,12 +203,3 @@ W celu dalszych poszukiwań i uzyskania wsparcia:
 - **Bezpłatna wersja próbna:** [Rozpocznij z bezpłatną wersją próbną](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Zadaj pytanie i uzyskaj pomoc](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

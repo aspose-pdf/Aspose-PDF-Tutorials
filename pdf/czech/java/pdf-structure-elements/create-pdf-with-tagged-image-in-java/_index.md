@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte PDF s označeným obrázkem v Javě
-
 
 ## Úvod do vytváření PDF s tagovanými obrázky v Javě pomocí Aspose.PDF pro Javu
 
@@ -103,11 +96,3 @@ Ano, existuje několik dalších knihoven pro práci s PDF soubory v Javě, nap�
 ### Kde najdu další dokumentaci k Aspose.PDF pro Javu?
 
 Komplexní dokumentaci k souboru Aspose.PDF pro Javu naleznete na [Webové stránky s dokumentací Aspose](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

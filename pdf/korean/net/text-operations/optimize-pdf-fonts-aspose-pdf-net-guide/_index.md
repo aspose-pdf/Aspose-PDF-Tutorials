@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 종합 튜토리얼: Aspose.PDF .NET을 사용한 PDF 글꼴 최적화
 ## 소개
 PDF 파일 크기를 줄이고 효율성을 높이려면 글꼴 관리가 필수적입니다. 이 가이드에서는 Aspose.PDF .NET을 사용하여 불필요한 글꼴을 제거하고 Arial Bold와 같은 전문적인 글꼴로 대체하는 방법을 중점적으로 설명합니다.
@@ -139,11 +132,3 @@ doc.Save(outputDir);
 - [무료 체험](https://releases.aspose.com/pdf/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

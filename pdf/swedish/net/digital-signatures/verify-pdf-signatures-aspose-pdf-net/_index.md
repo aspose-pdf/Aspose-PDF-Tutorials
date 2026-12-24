@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man verifierar PDF-signaturer med Aspose.PDF för .NET: En utvecklarguide
 
 ## Introduktion
@@ -138,11 +131,3 @@ Nu när du har kunskap om verifiering av PDF-signaturer kan du prova att impleme
 - **Gratis provperiod:** [Starta din gratis provperiod](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens:** [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forum för PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

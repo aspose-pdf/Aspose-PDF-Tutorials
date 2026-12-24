@@ -73,10 +73,6 @@ title: Добавьте прозрачность в PDF с помощью Aspose
 url: /ru/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление прозрачности в PDF с помощью Aspose.PDF – Полное руководство на C#
 
 Задумывались ли вы когда‑нибудь, как **добавить прозрачность в PDF** файлы без тяжёлого графического редактора? Вы не одиноки. Многие разработчики нуждаются в быстрой правке PDF‑файлов — например, водяных знаков, наложения графики или лёгкой затенённости — и самый простой путь — редактировать базовые ресурсы PDF напрямую.
@@ -259,8 +255,3 @@ using (var pdfDocument = new Document(inputPath))
 - [Как добавить текстовый штамп в PDF с помощью Aspose.PDF .NET&#58; Полное руководство](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Как добавить штампы страниц в PDF с помощью Aspose.PDF for .NET&#58; Полное руководство](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Как добавить объект линии в PDF с помощью Aspose.PDF for .NET&#58; Пошаговое руководство](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

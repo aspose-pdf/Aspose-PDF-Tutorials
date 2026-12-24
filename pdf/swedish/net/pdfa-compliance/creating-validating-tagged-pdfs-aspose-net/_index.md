@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa och validera taggade PDF-filer för tillgänglighet med Aspose.PDF för .NET
 
 Att skapa tillgängliga PDF-dokument är avgörande för kompatibilitet med skärmläsare och för att uppfylla tillgänglighetsstandarder som PDF/UA. Den här guiden hjälper dig att använda Aspose.PDF för .NET för att skapa taggade PDF-filer och validera deras efterlevnad, vilket förbättrar dokumenttillgängligheten.
@@ -180,11 +173,3 @@ Utforska avancerade funktioner i Aspose.PDF eller integrera dessa funktioner i s
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Omfamna tillgängliga PDF-filer och gör ditt innehåll universellt förståeligt med Aspose.PDF för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

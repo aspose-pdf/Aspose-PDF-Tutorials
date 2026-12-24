@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить весь текст в PDF-файле
 
 ## Введение
@@ -148,11 +142,3 @@ Aspose.PDF в первую очередь предназначен для .NET, 
 
 ### Где я могу купить Aspose.PDF?
 Вы можете купить это [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

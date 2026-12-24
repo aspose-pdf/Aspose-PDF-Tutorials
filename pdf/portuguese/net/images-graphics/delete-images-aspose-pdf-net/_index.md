@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como excluir imagens de arquivos PDF com Aspose.PDF para .NET
 
 ## Introdução
@@ -163,12 +156,3 @@ Os próximos passos incluem explorar recursos mais avançados de edição de doc
 - **Fórum de suporte:** [Suporte para Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Com este guia completo, você estará bem equipado para gerenciar imagens em PDFs usando o Aspose.PDF para .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

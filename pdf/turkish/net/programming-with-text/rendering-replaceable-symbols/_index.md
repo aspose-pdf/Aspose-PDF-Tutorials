@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Değiştirilebilir Sembollerin Oluşturulması
 
 ## giriiş
@@ -185,11 +179,3 @@ Aspose.PDF öncelikli olarak C#, VB.NET ve ASP.NET gibi .NET dillerini destekler
 
 ### Aspose.PDF hakkında daha fazla dokümanı nerede bulabilirim?
 Ayrıntılı belgeleri şu adreste bulabilirsiniz: [Aspose web sitesi](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

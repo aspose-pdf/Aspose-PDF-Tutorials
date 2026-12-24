@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất văn bản từ một vùng cụ thể của PDF bằng Aspose.PDF cho Java
 
 Trong thời đại kỹ thuật số ngày nay, việc trích xuất hiệu quả thông tin cụ thể từ các tài liệu là rất quan trọng đối với nhiều quy trình kinh doanh và tác vụ tự động hóa. Một thách thức chung mà các nhà phát triển phải đối mặt là trích xuất chính xác văn bản từ các vùng được chỉ định trong tài liệu PDF bằng Java. Hướng dẫn toàn diện này sẽ giúp bạn triển khai chức năng này với Aspose.PDF for Java—một thư viện mạnh mẽ được thiết kế để xử lý các hoạt động PDF phức tạp một cách liền mạch.
@@ -161,11 +156,3 @@ Bạn đã sẵn sàng áp dụng những gì đã học chưa? Hãy thử áp d
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách tích hợp Aspose.PDF for Java vào các ứng dụng của bạn, bạn có thể mở khóa các khả năng mạnh mẽ để hợp lý hóa các tác vụ xử lý tài liệu. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

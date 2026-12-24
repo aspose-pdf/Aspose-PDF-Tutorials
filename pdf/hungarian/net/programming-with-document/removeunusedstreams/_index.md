@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nem használt adatfolyamok eltávolítása a PDF fájlból
 
 ## Bevezetés
@@ -27,7 +21,6 @@ Mielőtt belemerülnénk a lépésről lépésre szóló útmutatóba, nézzük 
 2. .NET keretrendszer: Győződjön meg róla, hogy telepítve van a .NET keretrendszer. Az Aspose.PDF for .NET zökkenőmentesen működik a .NET különböző verzióival.
 3. C# alapismeretek: A kódrészletek és magyarázatok követéséhez rendelkezned kell a C# és az objektumorientált programozás alapjaival.
 4. Ideiglenes licenc (opcionális): Korlátozások nélküli, haladó funkciókért kérhet [ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
-
 
 ## Csomagok importálása
 
@@ -116,11 +109,3 @@ Az Aspose.PDF for .NET ingyenes próbaverziót kínál korlátozott funkcionalit
 
 ### Hogyan szerezhetek ideiglenes jogosítványt?
 Könnyen kérhetsz egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) az Aspose.PDF for .NET teljes funkcionalitásának tesztelésére a vásárlás előtt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

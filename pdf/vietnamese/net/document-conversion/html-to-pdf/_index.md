@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML sang PDF
 
 ## Giới thiệu
@@ -127,11 +121,3 @@ Bạn có thể nhận được hỗ trợ bằng cách truy cập [Diễn đàn
 
 ### Tôi có thể mua Aspose.PDF ở đâu?
 Bạn có thể mua giấy phép cho Aspose.PDF [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

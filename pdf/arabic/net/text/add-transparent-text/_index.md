@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء تأثيرات نصية شفافة في PDF باستخدام Aspose.PDF لـ .NET
 
 حسّن مستندات PDF الخاصة بك بنصوص وأشكال شفافة باستخدام Aspose.PDF لـ .NET. تتيح لك هذه المكتبة القوية إنشاء مستندات جذابة بصريًا من خلال تطبيق تأثيرات الشفافية على كل من النصوص والعناصر الرسومية، وهي مثالية للعلامات المائية والتراكبات وتصميمات المستندات الإبداعية.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/add-transparent-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## تعليمات التثبيت
 
@@ -50,11 +38,3 @@
 - [توثيق Aspose.PDF لـ .NET](https://docs.aspose.com/pdf/net/)
 - [مرجع Aspose.PDF لـ API .NET](https://reference.aspose.com/pdf/net/)
 - [تنزيل أحدث إصدار](https://releases.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

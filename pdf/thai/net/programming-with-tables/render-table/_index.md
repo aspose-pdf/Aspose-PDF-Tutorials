@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรนเดอร์ตารางในเอกสาร PDF
 
 ## การแนะนำ
@@ -181,11 +175,3 @@ Aspose.PDF นำเสนอเวอร์ชันทดลองใช้ง
 
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับคุณลักษณะของ Aspose.PDF ได้จากที่ใด  
 คุณสามารถสำรวจเอกสารประกอบที่ครอบคลุมที่มีอยู่ [ที่นี่](https://reference-aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

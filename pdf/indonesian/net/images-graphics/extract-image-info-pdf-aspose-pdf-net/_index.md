@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekstrak Informasi Gambar dari PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -163,13 +156,3 @@ Jika gambar tidak diberi nama, gambar tersebut tidak akan disertakan dalam `doc.
 
 ## Sumber daya
 - **Dokumentasi**:Panduan lengkap dan referensi API dapat ditemukan di [Dokumentasi Aspose.PDF untuk .NET](https://docs.aspose.com/pdf/net/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

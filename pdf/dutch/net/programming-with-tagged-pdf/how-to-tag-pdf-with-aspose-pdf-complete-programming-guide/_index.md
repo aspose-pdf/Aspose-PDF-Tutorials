@@ -60,10 +60,6 @@ title: Hoe PDF taggen met Aspose.Pdf – Complete programmeergids
 url: /nl/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF taggen met Aspose.Pdf – Complete Programmeergids
 
 Heb je je ooit afgevraagd **hoe je PDF kunt taggen** zodat schermlezers het kunnen lezen als een native document? Je bent niet de enige. Toegankelijkheid is niet langer een nice‑to‑have; het is een must‑have voor moderne apps, en de snelste manier om daar te komen is om **tags toe te voegen aan PDF** via code. In deze tutorial lopen we stap voor stap door hoe je **toegankelijke PDF**‑bestanden genereert en **toegankelijke PDF**‑output opslaat met de krachtige Aspose.Pdf‑bibliotheek voor .NET.
@@ -263,17 +259,10 @@ Al deze onderwerpen bouwen voort op de basis die we hebben behandeld, en ze vall
 
 Heb je een eigen twist geprobeerd? Deel het in de reacties, of stel je vragen. Veel plezier met taggen!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Tag PDF with Aspose.PDF for Java - Accessible PDFs](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
 - [How to Tag PDF in Java using Aspose.PDF: A Complete Guide for Accessibility and Structuring](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
 - [How to Create Accessible PDFs with Images Using Aspose.PDF for Java](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

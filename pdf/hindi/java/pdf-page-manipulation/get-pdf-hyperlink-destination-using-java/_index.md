@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ हाइपरलिंक गंतव्य प्राप्त करें
-
 
 ## परिचय
 
@@ -93,11 +86,3 @@ Java के लिए Aspose.PDF आपको PDF दस्तावेज़ �
 ### मैं Java के लिए Aspose.PDF पर अधिक दस्तावेज़ कहां पा सकता हूं?
 
 आप Java के लिए Aspose.PDF का विस्तृत दस्तावेज़ीकरण यहां पा सकते हैं [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

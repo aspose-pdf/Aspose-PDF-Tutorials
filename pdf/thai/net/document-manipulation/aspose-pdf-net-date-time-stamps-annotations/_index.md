@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มวันที่และเวลาลงใน PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -182,11 +175,3 @@ document.Save(outputDir);
 การรวม Aspose.PDF สำหรับ .NET ช่วยให้คุณสามารถเพิ่มคุณลักษณะการประทับวันที่และคำอธิบายประกอบลงในเอกสาร PDF ซึ่งช่วยเพิ่มการใช้งาน เครื่องมือเหล่านี้ช่วยปรับปรุงความสมบูรณ์ของข้อมูลและปรับปรุงการจัดการเอกสารให้มีประสิทธิภาพมากขึ้น
 
 ทดลองใช้การกำหนดค่าที่แตกต่างกันและสำรวจคุณลักษณะเพิ่มเติมที่ Aspose.PDF จัดทำขึ้นเพื่อตอบสนองความต้องการเฉพาะของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

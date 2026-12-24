@@ -77,10 +77,6 @@ url: /hi/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.PDF टैगिंग गाइड का उपयोग करके सुलभ PDF कैसे बनाएं
 
 ## परिचय
@@ -306,10 +302,3 @@ A: आप `document.getTaggedContent().getRootElement()` के साथ सं
 - [Aspose.PDF for Java का उपयोग करके टैग्ड PDFs बनाएं और प्रबंधित करें: अपने दस्तावेज़ों में एक्सेसिबिलिटी बढ़ाएँ](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Aspose.PDF for Java के साथ इमेज़ वाले सुलभ PDFs बनाएं: टैग्ड PDF निर्माण की पूरी गाइड](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Aspose.PDF for Java का उपयोग करके PDFs में सुलभ टैग्ड टेबल बनाएं](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

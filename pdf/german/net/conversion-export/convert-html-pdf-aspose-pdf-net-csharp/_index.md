@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie HTML in PDF in C# mit Aspose.PDF: Eine vollständige Anleitung
 ## Einführung
 Willkommen! Möchten Sie Webinhalte mit C# nahtlos in professionelle PDF-Dokumente konvertieren? Dann sind Sie hier richtig. Dieses Tutorial führt Sie durch HTTP-Anfragen mit Anmeldeinformationen, die Konvertierung von HTML in PDF und die Nutzung der leistungsstarken Aspose.PDF .NET-Bibliothek. Egal, ob Sie als Entwickler die Berichterstellung automatisieren oder Webdaten in Ihre Anwendungen integrieren möchten – dieser Leitfaden ist genau das Richtige für Sie.
@@ -158,11 +151,3 @@ Herzlichen Glückwunsch! Sie beherrschen nun die Erstellung authentifizierter HT
    - Passen Sie Stile, Schriftarten, Layouts usw. mithilfe der umfangreichen API von Aspose.PDF an.
 5. **Kann ich diese Methode mit anderen Programmiersprachen verwenden?**
    - Ja, Aspose.PDF ist für Java, C++ und weitere Plattformen verfügbar. Die Konzepte sind plattformübergreifend ähnlich.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmeren met beveiliging en handtekeningen
 
 De tutorial 'Programmeren met beveiliging en handtekeningen' leidt u door de beveiligings- en handtekeningenfuncties voor PDF-documenten. U leert hoe u uw PDF-bestanden met wachtwoorden kunt beveiligen, digitale handtekeningen kunt toevoegen en de integriteit van ondertekende documenten kunt verifiëren.
@@ -19,8 +13,6 @@ De tutorial 'Programmeren met beveiliging en handtekeningen' leidt u door de bev
 De tutorial geeft u een gedetailleerd overzicht van methoden en technieken om de vertrouwelijkheid en authenticiteit van uw PDF-bestanden te waarborgen. U leert hoe u digitale certificaten beheert, beveiligingsmachtigingen toevoegt, beveiligingsbeleid toepast en meer. Met behulp van deze tutorials kunt u uw PDF-documenten betrouwbaar en professioneel beveiligen.
 
 ## Zelfstudies
-
-{{< tutorial-card link="./encrypt-pdf/" title="PDF versleutelen met gebruikers‑ en eigenaar‑wachtwoorden met Aspose.PDF for .NET" imgSrc="./encrypt-pdf/images/thumb.png" >}}
 
 | Titel | Beschrijving |
 | --- | --- | 
@@ -57,10 +49,3 @@ De tutorial geeft u een gedetailleerd overzicht van methoden en technieken om de
 | [PDF-handtekeningen ophalen in C# – Complete programmeerguid
 
 | [PDF-handtekening valideren in C# – Complete Aspose.Pdf-gids](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) | Leer hoe u PDF-handtekeningen valideert met Aspose.PDF voor .NET in C# via een stapsgewijze gids. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

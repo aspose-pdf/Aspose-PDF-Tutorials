@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κρυπτογράφηση εγγράφου PDF χρησιμοποιώντας κρυπτογράφηση AES-256 με Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -33,7 +28,6 @@
 
 - **Aspose.PDF για Java**Χρησιμοποιήστε την έκδοση 25.3 ή νεότερη.
   
-
 ### Απαιτήσεις Ρύθμισης Περιβάλλοντος
 
 - Εγκαταστήστε το Java Development Kit (JDK) στο σύστημά σας
@@ -100,11 +94,3 @@ import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルにテキストの境界線を追加する
 
 ## 導入
@@ -161,11 +155,3 @@ Aspose.PDF for .NETは、以下のサイトから直接購入できます。 [�
 
 ### 一時ライセンスが必要な場合はどうすればいいですか?
 Asposeは [一時ライセンス](https://purchase.aspose.com/temporary-license/) 限られた期間にライブラリを評価する必要がある開発者向けのオプション。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

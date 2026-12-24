@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengambil Jumlah Halaman PDF Menggunakan Aspose.PDF Java: Panduan Lengkap Langkah demi Langkah
 
 ## Perkenalan
@@ -157,11 +152,3 @@ Dalam panduan ini, Anda telah mempelajari cara mengambil jumlah halaman dari dok
 - **Mendukung:** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Terjunlah ke dunia pemrosesan PDF dengan Aspose.PDF untuk Java dan ubah cara Anda menangani tugas terkait dokumen dalam proyek Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

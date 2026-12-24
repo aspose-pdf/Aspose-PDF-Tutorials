@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेक्स्ट डिवाइस का उपयोग करके टेक्स्ट निकालें
 
 ## परिचय
@@ -149,11 +143,3 @@ Aspose.PDF दो मोड प्रदान करता है: रॉ औ�
 
 ### क्या Aspose.PDF for .NET .NET कोर के साथ संगत है?
 हां, .NET के लिए Aspose.PDF .NET कोर और .NET फ्रेमवर्क के साथ पूरी तरह से संगत है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

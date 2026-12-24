@@ -66,11 +66,6 @@ url: /hi/java/attachments-embedded-files/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java के साथ PDF एम्बेडेड फ़ाइलें निकालने का तरीका
 
 इस व्यापक ट्यूटोरियल में आप **PDF निकालने का तरीका** सीखेंगे जो PDF दस्तावेज़ के भीतर एम्बेडेड फ़ाइलों को Aspose.PDF for Java का उपयोग करके निकालता है। चाहे आपको अतिरिक्त रिपोर्ट, कस्टम फ़ॉन्ट या कोई अन्य संसाधन निकालना हो, हम प्रत्येक चरण को स्पष्ट, संवादात्मक व्याख्याओं के साथ दिखाएंगे ताकि आप निष्कर्षण को स्वचालित कर सकें, नई फ़ाइलें एम्बेड कर सकें, और PDF अटैचमेंट्स को java‑स्टाइल में जोड़ सकें।
@@ -171,12 +166,3 @@ PDF पोर्टफ़ोलियो कई PDF और अन्य फ़�
 - [Aspose.PDF for Java के साथ PDF एम्बेडेड अटैचमेंट बनाना - एक डेवलपर गाइड](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Aspose PDF Java ट्यूटोरियल: PDFs में एम्बेडेड फ़ाइलों तक पहुंच और प्रबंधन](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [Aspose.PDF Java के साथ PDF पोर्टफ़ोलियो से एम्बेडेड फ़ाइलें निकालें](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

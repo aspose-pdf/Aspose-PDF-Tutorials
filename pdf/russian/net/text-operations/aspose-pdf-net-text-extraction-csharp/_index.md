@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Извлечение текста из PDF-файлов с помощью Aspose.PDF для .NET: подробное руководство по C#
 
 ## Введение
@@ -185,11 +178,3 @@ Console.WriteLine("\nText extracted successfully using text device from page of 
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 С этим руководством вы теперь готовы реализовать и оптимизировать извлечение текста из PDF-файлов с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

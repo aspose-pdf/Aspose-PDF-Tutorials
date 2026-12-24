@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.PDF .NET: Μετατροπή PDF σε HTML με προσαρμοσμένο CSS
 
 ## Εισαγωγή
@@ -209,11 +202,3 @@ class PrefixToImportDirectivesHelper {
 - **Αγορά**: [Αγοράστε το Aspose.PDF](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Έναρξη δωρεάν δοκιμής](https://downloads.aspose.com/Pdf)
 - **Προσωρινή Άδεια**: [Λήψη Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

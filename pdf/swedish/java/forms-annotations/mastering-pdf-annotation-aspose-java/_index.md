@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra PDF-annoteringshantering med Aspose.PDF Java: En omfattande guide
 
 ## Introduktion
@@ -181,11 +176,3 @@ Vid det här laget bör du ha en gedigen förståelse för hur man öppnar och l
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din resa mot att bemästra PDF-hantering med Aspose.PDF i Java och frigör den fulla potentialen hos dina dokumenthanteringslösningar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

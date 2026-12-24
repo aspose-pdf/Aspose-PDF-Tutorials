@@ -36,10 +36,6 @@ title: Создание пустого словаря PDF в C# – Полно�
 url: /ru/net/programming-with-operators/create-empty-pdf-dictionary-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание пустого PDF‑словаря в C# – Полное руководство по Aspose.Pdf
 
 Когда‑то задавались вопросом, как **создать пустой PDF‑словарь** при настройке графического состояния PDF? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, пытаясь программно изменить непрозрачность или режимы наложения. В этом руководстве мы пройдем конкретное решение с использованием Aspose.Pdf для C#, показывая, как внедрить новое графическое состояние в словарь *ExtGState* существующего PDF.
@@ -254,8 +250,3 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
 
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

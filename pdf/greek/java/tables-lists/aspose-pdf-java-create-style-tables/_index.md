@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία και διαμόρφωση πινάκων σε έγγραφο PDF χρησιμοποιώντας το Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -212,11 +207,3 @@ A: Ενώ το Aspose.PDF χρησιμοποιείται για τον χειρ�
 
 **Ε5: Πώς μπορώ να χειριστώ μεγάλα σύνολα δεδομένων κατά τη δημιουργία πινάκων σε PDF με το Aspose.PDF για Java;**
 Α: Βελτιστοποιήστε την απόδοση σελιδοποιώντας τα δεδομένα, εάν είναι απαραίτητο, και αξιοποιώντας αποτελεσματικές τεχνικές διαχείρισης μνήμης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

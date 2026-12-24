@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Signera med smartkort med PDF-filsignatur
 
 ## Introduktion
@@ -174,11 +168,3 @@ Du kan hämta ett digitalt certifikat från en betrodd certifikatutfärdare (CA)
 
 ### Finns det en testversion av Aspose.PDF tillgänglig?
 Ja, du kan ladda ner en gratis testversion från [Aspose webbplats](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

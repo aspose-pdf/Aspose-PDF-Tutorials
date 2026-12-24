@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF naar EPUB converteren met Aspose.PDF voor .NET: Handleiding voor ontwikkelaars
 
 ## Invoering
@@ -151,11 +144,3 @@ Klaar om het uit te proberen? Implementeer de oplossing vandaag nog!
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Veel plezier met converteren! Heb je nog vragen? Bekijk dan gerust de bronnen en neem deel aan de discussies in de community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

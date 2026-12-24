@@ -35,10 +35,6 @@ title: Cách chuyển đổi PDF thành tóm tắt bằng Aspose.Pdf.AI trong C#
 url: /vi/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển PDF thành tóm tắt bằng Aspose.Pdf.AI trong C#
 
 Nếu bạn cần **chuyển PDF thành tóm tắt** nhanh chóng, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, có thể chạy được. Bạn sẽ thấy cách **tóm tắt tài liệu PDF lớn**, **lưu tóm tắt dưới dạng PDF**, và **tạo summary copilot** bằng cách sử dụng Aspose.Pdf.AI SDK cho .NET.
@@ -195,8 +191,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách chuyển đổi tệp MHT sang PDF bằng Aspose.PDF cho .NET - Hướng dẫn từng bước](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
 - [Cách chuyển đổi tệp CGM sang PDF bằng Aspose.PDF cho .NET](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
 - [Cách chuyển đổi tệp CGM sang PDF bằng Aspose.PDF cho .NET: Hướng dẫn dành cho nhà phát triển](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

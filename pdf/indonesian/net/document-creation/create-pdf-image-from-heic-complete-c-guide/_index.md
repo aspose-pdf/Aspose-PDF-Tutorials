@@ -50,10 +50,6 @@ title: Buat Gambar PDF dari HEIC – Panduan Lengkap C#
 url: /id/net/document-creation/create-pdf-image-from-heic-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Gambar PDF dari HEIC – Panduan Lengkap C#
 
 Pernah bertanya-tanya bagaimana cara **create PDF image** dari file HEIC tanpa membuat rambut Anda rontok? Anda tidak sendirian. Dalam banyak aplikasi mobile‑first kamera menghasilkan HEIC, namun sistem lama masih membutuhkan PDF klasik. Tutorial ini menunjukkan secara tepat cara **convert HEIC to PDF**, menambahkan gambar ke halaman PDF baru, dan akhirnya **generate PDF from image** dengan Aspose.Pdf.
@@ -283,8 +279,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Add an Image Header to PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Add Image Stamp to PDF Footer Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

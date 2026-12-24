@@ -72,23 +72,11 @@ og_description: Védje PDF‑jét AES‑256 titkosítással, és biztosítsa, ho
 og_image_alt: Képernyőkép, amely az Aspose.PDF for .NET kódot mutatja, amely PDF-et titkosít és letiltja a nyomtatást.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF titkosítása nyomtatás tiltásával az Aspose.PDF for .NET használatával
 Ez a bemutató azt mutatja be, hogyan nyithat meg egy meglévő PDF-et az Aspose.PDF for .NET segítségével, alkalmazhat AES‑256 titkosítást úgy, hogy egyetlen engedélyt sem ad meg – ezzel hatékonyan letiltva a nyomtatást –, mentheti a védett dokumentumot, és megerősítheti a védelmet a megjelenítő jelszóval történő megnyitással. Kövesse a lépésről‑lépésre kódot, hogy biztosan ne lehessen nyomtatni a PDF-et a titkosítás után.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-no-print" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -129,12 +117,3 @@ A: Nyissa meg a védett fájlt a megjelenítő jelszóval (`new Document(secured
 
 **Q: Milyen hiba keletkezik, ha az `original.pdf` nem létezik, és hogyan kell kezelni?**  
 A: A kód ellenőrzi a `File.Exists(sourceFile)` értéket, és a visszatérés előtt hibát ír a `Console.Error`‑ba, ezáltal megakadályozza, hogy a `Document` konstruktor `FileNotFoundException`‑t dobjon.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

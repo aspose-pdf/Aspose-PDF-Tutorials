@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar e configurar anotações de polilinha em PDFs usando Aspose.PDF .NET
 
 Criar e configurar programaticamente anotações de polilinhas pode aprimorar significativamente a funcionalidade de documentos PDF. Este tutorial guiará você pelo uso do Aspose.PDF para .NET, uma biblioteca poderosa que permite aos desenvolvedores manipular arquivos PDF sem problemas.
@@ -172,12 +165,3 @@ A5: O Aspose.PDF oferece suporte a diversas integrações, incluindo serviços e
 - **Apoiar:** [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Ao utilizar o Aspose.PDF para .NET, você pode otimizar suas tarefas de processamento de documentos e criar PDFs mais dinâmicos e informativos. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

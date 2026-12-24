@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF文件中的多列段落
 
 ## 介绍
@@ -174,11 +168,3 @@ Aspose.PDF 是一个功能强大的库，允许开发人员在 .NET 应用程序
 
 ### Aspose 有试用版吗？  
 是的，您可以下载免费试用版 [这里](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

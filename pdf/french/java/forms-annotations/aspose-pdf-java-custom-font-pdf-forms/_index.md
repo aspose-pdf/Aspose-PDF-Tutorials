@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir des polices personnalisées dans les champs de formulaire PDF avec Aspose.PDF pour Java
 
 ## Introduction
@@ -163,11 +158,3 @@ Prêt à aller plus loin ? Explorez les ressources ci-dessous ou rejoignez nos 
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 Grâce à ce guide, vous serez parfaitement équipé pour personnaliser vos PDF avec des polices personnalisées et améliorer l'expérience utilisateur dans vos applications. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

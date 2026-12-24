@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เชี่ยวชาญการจัดการ PDF ด้วย Aspose.PDF .NET: คำแนะนำการโหลด ค้นหา และใส่คำอธิบายประกอบ
 ## การแนะนำ
 คุณกำลังประสบปัญหาในการจัดการ PDF อย่างมีประสิทธิภาพใช่หรือไม่ ไม่ว่าคุณจะต้องโหลดไฟล์ ค้นหาข้อความเฉพาะ หรือใช้คำอธิบายประกอบ เช่น การขีดฆ่า Aspose.PDF สำหรับ .NET ก็มีโซลูชันอันทรงพลังให้ใช้งาน คู่มือนี้ครอบคลุมฟังก์ชันที่จำเป็นสามประการ ได้แก่ การโหลดเอกสาร PDF การค้นหาข้อความภายในเอกสาร และการใช้คำอธิบายประกอบการขีดฆ่า ความสามารถเหล่านี้ทำให้สามารถประมวลผลเอกสารได้อย่างมีประสิทธิภาพ
@@ -160,11 +153,3 @@ document.Save(outputDir);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 เริ่มใช้ประโยชน์จากศักยภาพทั้งหมดของ Aspose.PDF .NET ในแอพพลิเคชั่นของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη περιγράμματος κειμένου σε αρχείο PDF
 
 ## Εισαγωγή
@@ -161,11 +155,3 @@ pdfDocument.Save(dataDir + "PDFWithTextBorder_out.pdf");
 
 ### Τι γίνεται αν χρειαστώ προσωρινή άδεια οδήγησης;
 Η Aspose παρέχει ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) επιλογή για προγραμματιστές που χρειάζεται να αξιολογήσουν τη βιβλιοθήκη για περιορισμένο χρονικό διάστημα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

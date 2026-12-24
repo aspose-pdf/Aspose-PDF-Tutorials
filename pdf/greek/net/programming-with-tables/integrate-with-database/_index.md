@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενσωμάτωση με βάση δεδομένων σε αρχείο PDF
 
 ## Εισαγωγή
@@ -164,7 +158,6 @@ doc.Save(dataDir);
 Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDir);
 ```
 
-
 ## Σύναψη
 
 Και να το! Μάθατε πώς να ενσωματώνετε δεδομένα από μια βάση δεδομένων απρόσκοπτα σε ένα αρχείο PDF χρησιμοποιώντας το Aspose.PDF για .NET. Ακολουθώντας αυτά τα βήματα, μπορείτε να δημιουργήσετε δυναμικά έγγραφα που δεν είναι μόνο λειτουργικά αλλά και οπτικά ελκυστικά. Έτσι, την επόμενη φορά που θα χρειαστεί να δημιουργήσετε αναφορές ή οποιοδήποτε έγγραφο που απαιτεί δομημένα δεδομένα, θυμηθείτε αυτό το σεμινάριο.
@@ -185,11 +178,3 @@ Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDi
 
 ### Είναι η μορφή δεδομένων προσαρμόσιμη στο PDF;
 Ναι! Το Aspose.PDF παρέχει διάφορες επιλογές προσαρμογής για πίνακες, όπως μορφοποίηση κελιών, γραμματοσειρές, χρώματα και άλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,13 +22,6 @@ title: Aspose를 사용하여 PDF에서 서명 검증하는 방법 – C# 튜토
 url: /ko/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용한 PDF 서명 검증 방법 – C# 튜토리얼
 
 방금 받은 PDF 안에 **서명을 검증하는 방법**이 궁금하셨나요? 파일에 서명이 있다고 표시되지만, 실제로 서명이 변조되지 않았는지 확인하고 싶을 때가 있습니다. 이 가이드에서는 **PDF 디지털 서명** 상태를 **검증하고**, **PDF 서명을 검증**하며, Aspose.PDF를 사용한 **PDF 서명 C#** 코드 검증 방법까지 전체 실행 가능한 예제를 단계별로 살펴보겠습니다.
@@ -236,8 +229,3 @@ dotnet run
 
 - **직접 PDF에 서명하기** – “Aspose를 사용해 PDF에 디지털 서명 추가” 튜토리얼을 참고하세요.  
 - **다른 라이브러리로 PDF 디지털 서명 확인** – 예를 들어,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

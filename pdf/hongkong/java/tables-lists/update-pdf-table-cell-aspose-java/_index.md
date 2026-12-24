@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 更新 PDF 中的表格儲存格
 
 ## 介紹
@@ -172,11 +167,3 @@ A5：Aspose.PDF 提供強大的功能、易用性和出色的文檔，使其成�
 - **免費試用**： [開始](https://releases.aspose.com/pdf/java/)
 - **臨時執照**： [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支援**： [社群論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drehen Sie Text mithilfe eines Textfragments in einer PDF-Datei
 
 ## Einführung
@@ -175,11 +169,3 @@ Nein, Sie können beliebig viele Textfragmente hinzufügen. Achten Sie lediglich
 
 ### Kann ich Textfragmente nach dem Anhängen ändern?
 Ja, nachdem ein Textfragment hinzugefügt wurde, können Sie seine Eigenschaften weiterhin aktualisieren oder es von der Seite entfernen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

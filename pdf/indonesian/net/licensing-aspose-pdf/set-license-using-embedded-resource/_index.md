@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tetapkan Lisensi Menggunakan Sumber Daya Tertanam
 
 ## Perkenalan
@@ -112,11 +106,3 @@ Dokumentasinya dapat ditemukan [Di Sini](https://reference.aspose.com/pdf/net/).
 
 ### Apa yang harus saya lakukan jika saya menemui masalah?
 Jika Anda menghadapi masalah, Anda dapat mencari bantuan di [Forum dukungan Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

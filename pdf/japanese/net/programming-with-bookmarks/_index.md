@@ -6,12 +6,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ブックマークを使ったプログラミング
 
 Aspose.PDF for .NET のブックマークプログラミングチュートリアルでは、PDF ドキュメント内のブックマークの操作と管理の手順を詳しく説明します。ブックマークの作成、編集、削除方法を学ぶことで、PDF ファイル内のナビゲーションと整理が容易になります。
@@ -32,11 +26,3 @@ Aspose.PDF for .NET のブックマークプログラミングチュートリア
 | [PDFファイルの拡大を継承](./inherit-zoom/) Aspose.PDF for .NET を使用して PDF ファイルのズームを継承する方法をステップバイステップで解説します。PDF の表示エクスペリエンスを向上させましょう。 |  
 | [PDFファイル内のブックマークを更新する](./update-bookmarks/) このガイドでは、Aspose.PDF for .NET を使用してPDFファイル内のブックマークを更新する方法を学びます。PDFのブックマークを効果的に変更したい開発者に最適です。 |  
 | [PDFファイル内の子ブックマークを更新する](./update-child-bookmarks/) Aspose.PDF for .NET を使用して PDF ファイル内の子ブックマークを更新する方法をステップバイステップで解説します。PDF ナビゲーションを強化しましょう。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

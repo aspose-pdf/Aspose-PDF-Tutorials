@@ -42,10 +42,6 @@ title: Przycinanie obrazu w PDF za pomocą Aspose.PDF – Kompletny przewodnik
 url: /pl/net/programming-with-images/crop-image-in-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przycinanie obrazu w PDF przy użyciu Aspose.PDF – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **przyciąć obraz w PDF** bez uruchamiania edytora graficznego? Nie jesteś jedyny. W wielu raportach, fakturach czy e‑bookach potrzebujesz tylko fragmentu obrazu — może rogu logo lub fragmentu wykresu — i chcesz go umieścić bezpośrednio w PDF.  
@@ -256,8 +252,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [How to Set Image Size in a PDF Using Aspose.PDF for .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [How to Extract Image Information from PDFs Using Aspose.PDF for .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

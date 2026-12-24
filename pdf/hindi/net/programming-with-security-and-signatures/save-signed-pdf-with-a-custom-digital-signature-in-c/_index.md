@@ -32,10 +32,6 @@ title: C# में कस्टम डिजिटल हस्ताक्ष�
 url: /hi/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कस्टम डिजिटल सिग्नेचर के साथ साइन किया गया PDF सहेजें
 
 यदि आपको प्रोग्रामेटिकली **save signed PDF** फ़ाइलें सहेजनी हैं, तो यह गाइड आपको एक पूर्ण समाधान दिखाता है। आप सीखेंगे कि Aspose.PDF का उपयोग करके डिजिटल सिग्नेचर PDF कैसे जोड़ें, अपनी निजी‑की लॉजिक को इन्जेक्ट करें, और अंतिम दस्तावेज़ को डिस्क पर लिखें।
@@ -207,8 +203,3 @@ class Program
 - [C# का उपयोग करके PDF में सिग्नेचर कैसे सत्यापित करें – पूर्ण Aspose गाइड](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
 - [Aspose.PDF .NET का उपयोग करके PDF सिग्नेचर जानकारी कैसे निकालें: चरण‑दर‑चरण गाइड](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [C# में डिजिटल सिग्नेचर PDF को वैध करें – पूर्ण Aspose-Pdf गाइड](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Salva ogni livello PDF con Aspose.Pdf – Guida passo passo
 url: /it/net/advanced-features/save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva ogni livello PDF – Tutorial completo C# 
 
 Ti è mai capitato di dover **save each PDF layer** da un documento multistrato ma non sapevi da dove cominciare? Non sei solo. Molti sviluppatori si trovano in difficoltà quando un PDF contiene livelli di progettazione (pensa a disegni CAD o planimetrie architettoniche) e hanno bisogno di esportare ciascuno come file separato. In questa guida ti mostreremo una soluzione pratica che ti permette di **save each PDF layer** con poche righe di codice C#, mostrando anche come **split PDF by layers** e rispondendo alla domanda comune **how to extract PDF layers**.
@@ -279,8 +275,3 @@ Comprendere **how to extract PDF layers** ti permette di costruire pipeline che 
 Abbiamo coperto tutto ciò di cui hai bisogno per **save each PDF layer** con Aspose.Pdf, dimostrato un modo pulito per **split PDF by layers**, e risposto alla frequente domanda **how to extract PDF layers** in un ambiente C# reale. Il campione di codice completo è pronto per il copia‑incolla, e le spiegazioni ti forniscono il “perché” dietro ogni riga—così potrai adattare la soluzione a documenti multi‑pagina, convenzioni di denominazione personalizzate, o anche integrarla in una pipeline più ampia di elaborazione documenti.
 
 Pronto per il passo successivo? Prova a combinare questa estrazione di livelli con le funzionalità di estrazione del testo di Aspose.Pdf per generare automaticamente report specifici per livello, o esplora l'API **Aspose.Pdf** per unire i PDF appena creati in un unico archivio. Le possibilità sono infinite, e ora tu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

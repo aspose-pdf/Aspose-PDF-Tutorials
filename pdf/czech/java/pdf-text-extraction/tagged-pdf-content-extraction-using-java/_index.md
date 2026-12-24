@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrakce obsahu PDF s tagy pomocí Javy
-
 
 Tagované PDF soubory jsou strukturovány tak, aby byly přístupné osobám s postižením a také usnadňovaly automatizovanou extrakci obsahu. V tomto podrobném návodu se podíváme na to, jak extrahovat obsah z tagovaných PDF souborů pomocí Javy a knihovny Aspose.PDF pro Javu. Pro srozumitelnost a přístupnost celého procesu uvedeme příklady zdrojového kódu.
 
@@ -93,7 +86,6 @@ Zkompilujte svůj projekt v Javě a spusťte ho. Extrahovaný tagovaný obsah z 
 
 Extrakce obsahu z tagovaných PDF souborů pomocí Javy a Aspose.PDF pro Javu je nezbytná pro různé aplikace, včetně dodržování předpisů pro přístupnost a analýzy dat. Dodržováním tohoto podrobného návodu a využitím poskytnutého zdrojového kódu můžete snadno začlenit extrakci obsahu tagovaných PDF do svých aplikací v Javě.
 
-
 ## Často kladené otázky
 
 ### Co je to tagovaný PDF?
@@ -110,11 +102,3 @@ Extrakce obsahu z tagovaných PDF souborů pomocí Javy a Aspose.PDF pro Javu je
 
 ### Kde najdu více informací o Aspose.PDF pro Javu?
    Viz dokumentace k API na adrese [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) pro podrobné informace a příklady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

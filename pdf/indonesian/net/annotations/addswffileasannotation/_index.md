@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan File Swf Sebagai Anotasi PDF
 
 ## Perkenalan
@@ -126,11 +120,3 @@ Ukuran file SWF dapat memengaruhi ukuran keseluruhan dokumen PDF, tetapi tidak a
 
 ### Bisakah saya menghapus atau mengganti anotasi SWF yang ada dalam PDF?
 Ya, Anda dapat menghapus atau mengganti anotasi dengan mengakses `Annotations` kumpulan halaman dan menggunakan metode yang tepat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

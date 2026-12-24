@@ -68,10 +68,6 @@ title: Hogyan lehet összefoglalni a PDF-et az Aspose.Pdf.AI segítségével –
 url: /hu/net/text-operations/how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan összefoglaljuk a PDF-et az Aspose.Pdf.AI‑val – teljes útmutató
 
 Ha **hogyan kell PDF-et összefoglalni** egy .NET alkalmazásban, ez a tutorial egy azonnal futtatható megoldást mutat be. Megmutatjuk, hogyan konvertálhat egy PDF-et összefoglalóvá, hogyan generálhat PDF összefoglaló fájlokat, és hogyan nyerhet ki összefoglalót a PDF-ből az Aspose.Pdf.AI és az OpenAI szolgáltatás segítségével.
@@ -272,8 +268,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan vonjunk ki PDF oldal tulajdonságokat az Aspose.PDF .NET használatával: Lépésről lépésre útmutató](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
 - [Hogyan vonjunk ki képeket PDF‑ekből az Aspose.PDF for .NET használatával: Lépésről lépésre útmutató](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
 - [Hogyan vonjunk ki hiperhivatkozásokat PDF‑ekből az Aspose.PDF for .NET használatával: Lépésről lépésre útmutató](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

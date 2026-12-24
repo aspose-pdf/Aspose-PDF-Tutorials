@@ -22,10 +22,6 @@ title: โหลดเอกสาร PDF ด้วย C# – คู่มือ
 url: /th/net/programming-with-security-and-signatures/load-pdf-document-c-complete-guide-to-reading-and-listing-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดเอกสาร PDF ด้วย C# – วิธีอ่านและแสดงรายการลายเซ็นดิจิทัลทั้งหมด
 
 เคยต้องการ **load PDF document C#** เพียงเพื่อดูว่าใครเป็นผู้ลงนามหรือไม่? บางทีคุณอาจกำลังตรวจสอบสัญญาหรือสร้างเวิร์กโฟลว์ที่บล็อกไฟล์ที่ไม่ได้ลงนาม ไม่ว่ากรณีใด จุดเจ็บปวดก็เหมือนกัน: คุณมี PDF, คุณต้องการ **read PDF signatures**, และคุณไม่อยากเขียนพาร์เซอร์ที่ทำแค่ครึ่งหนึ่ง
@@ -237,8 +233,3 @@ class Program
 ![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
 
 *ข้อความแทนภาพ: โหลด pdf document c# console output แสดงรายการชื่อลายเซ็น*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

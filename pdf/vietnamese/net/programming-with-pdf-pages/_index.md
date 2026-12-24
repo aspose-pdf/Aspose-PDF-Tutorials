@@ -6,12 +6,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lập trình với các trang PDF
 
 Tài liệu "Lập trình với PDF Pages" dành cho Aspose.PDF for .NET cung cấp hướng dẫn từng bước để giúp bạn thành thạo thao tác và quản lý các trang trong tệp PDF. Bạn sẽ học cách thêm, xóa, trích xuất và sắp xếp lại các trang, cũng như cách cấu hình các thuộc tính trang như kích thước, hướng và lề. Các hướng dẫn này sẽ hướng dẫn bạn thông qua các ví dụ thực tế và cung cấp cho bạn kiến thức để làm việc hiệu quả với các trang PDF trong các ứng dụng .NET của bạn.
@@ -19,20 +13,6 @@ Tài liệu "Lập trình với PDF Pages" dành cho Aspose.PDF for .NET cung c�
 Hướng dẫn bao gồm hướng dẫn từng bước, ví dụ mã chi tiết và giải thích rõ ràng để dễ hiểu. Cho dù bạn là người mới bắt đầu hay nhà phát triển có kinh nghiệm, các tài nguyên này sẽ giúp bạn nắm vững các tính năng thao tác trang PDF do Aspose.PDF cung cấp cho .NET, mở ra những khả năng mới cho các dự án phát triển ứng dụng của bạn.
 
 ## Hướng dẫn
-
-{{< tutorial-card link="./rotate-pdf-page/" title="Xoay một trang PDF duy nhất 180 độ với Aspose.PDF for .NET" imgSrc="./rotate-pdf-page/images/thumb.png" >}}
-
-{{< tutorial-card link="./split-pdf/" title="Tách PDF sau trang thứ mười bằng Aspose.Pdf for .NET" imgSrc="./split-pdf/images/thumb.png" >}}
-
-{{< tutorial-card link="./rotate-pages/" title="Xoay Mỗi Trang PDF 180° Bằng Aspose.Pdf cho .NET" imgSrc="./rotate-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-pages/" title="So sánh các trang PDF từng trang với Aspose.Pdf for .NET" imgSrc="./compare-pdf-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdfs/" title="So sánh PDF với kích thước trang khác nhau bằng Aspose.PDF for .NET" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-bates-numbering-pdf-with-aspose-step-by-step-guide/" title="Thêm đánh số Bates cho PDF bằng Aspose – hướng dẫn từng bước" >}}
-
-{{< tutorial-card link="./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/" title="Cách chỉnh sửa tài nguyên trang PDF bằng Aspose.PDF trong C#" imgSrc="./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/images/thumb.png" >}}
 
 | Tiêu đề | Mô tả |
 | --- | --- | 
@@ -61,10 +41,3 @@ Hướng dẫn bao gồm hướng dẫn từng bước, ví dụ mã chi tiết 
 | [Thêm đánh số Bates cho PDF bằng Aspose – hướng dẫn từng bước](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Hướng dẫn chi tiết cách thêm đánh số Bates vào tài liệu PDF bằng Aspose.PDF cho .NET. |  
 
 | [Thêm đánh số Bates vào PDF với Aspose – Hướng dẫn chi tiết](./add-bates-numbering-pdf-with-aspose-complete-guide/) | Hướng dẫn từng bước để thêm đánh số Bates vào tài liệu PDF bằng Aspose.PDF cho .NET, phù hợp cho các dự án quản lý tài liệu. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

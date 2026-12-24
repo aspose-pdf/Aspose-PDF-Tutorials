@@ -22,10 +22,6 @@ title: C#에서 PDF 문서 만들기 – 빈 페이지, 태그 및 스팬 추가
 url: /ko/net/document-creation/create-pdf-document-in-c-add-blank-page-tags-and-span/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 문서 만들기 – 빈 페이지 추가, 태그 및 Span
 
 PDF 문서를 **C#**에서 **생성**해야 하는데 어디서 시작해야 할지 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다—많은 개발자들이 처음으로 프로그래밍으로 PDF를 생성하려 할 때 같은 장벽에 부딪힙니다. 좋은 소식은 **Aspose.Pdf**를 사용하면 몇 줄의 코드만으로 PDF를 만들고, **빈 페이지를 추가**하고, 태그를 뿌리고, 심지어 **span** 요소를 만들어 세밀한 접근성을 구현할 수 있다는 것입니다.
@@ -206,8 +202,3 @@ namespace PdfDemo
 ---
 
 *코딩 즐겁게! 진행 중에 문제가 발생하면 아래 댓글로 알려 주세요. 도와드리겠습니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

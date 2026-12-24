@@ -24,10 +24,6 @@ title: PDF létrehozása Aspose-szal – Mező hozzáadása a gyűjteményhez
 url: /hu/net/programming-with-forms/how-to-create-pdf-with-aspose-add-field-to-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre PDF-et az Aspose-szal – Mező hozzáadása a gyűjteményhez
 
 Valaha is elgondolkodtál **hogyan hozzunk létre PDF** fájlokat programozottan, és szükséged van egy űrlapmezőre, amely több oldalon is megjelenik? Nem vagy egyedül. Sok üzleti alkalmazásban számlákat, szerződéseket vagy jelentéseket kell generálni, amelyek lehetővé teszik a felhasználó számára, hogy ugyanazt az információt több oldalon is kitöltse. A jó hír? Az Aspose.PDF ezt gyerekjátékká teszi.
@@ -230,8 +226,3 @@ Mindegyik a most tanult alapokra épül, szóval bátran kísérletezz. Minél t
 ## Záró gondolatok
 
 Most már van egy szilárd, vég‑től‑végig példád arra, **hogyan hozzunk létre PDF** fájlokat az Aspose‑szal, hogyan **adjunk mezőt a gyűjteményhez**, hogyan **adjunk widgetet**, és hogyan **mentsük el a PDF‑et**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

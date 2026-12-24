@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用してアクセス可能なタグ付き PDF を作成する: タイトル、代替テキスト、レイアウトを強化する
 
 ## 導入
@@ -202,11 +195,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY/TH_out_movedspan.pdf");
 - [ドキュメント](https://reference.aspose.com/pdf/net/)
 - [ダウンロード](https://releases.aspose.com/pdf/net/)
 - [ライセンスを購入](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

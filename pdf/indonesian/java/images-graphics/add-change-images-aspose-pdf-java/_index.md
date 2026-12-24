@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menambahkan dan Mengubah Gambar dalam PDF Menggunakan Aspose.PDF untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -176,11 +171,3 @@ Siap untuk melangkah ke tahap berikutnya? Terapkan solusi ini dalam proyek Anda 
 - [Akses Uji Coba Gratis](https://releases.aspose.com/pdf/java/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

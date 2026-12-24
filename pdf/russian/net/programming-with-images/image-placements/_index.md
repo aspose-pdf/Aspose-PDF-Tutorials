@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Размещение изображений
 
 ## Введение
@@ -128,11 +122,3 @@ Aspose.PDF поддерживает различные форматы, вклю�
 
 ### Работает ли Aspose.PDF для .NET на всех фреймворках .NET?  
 Да, он поддерживает .NET Framework, .NET Core и .NET 5 и выше.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

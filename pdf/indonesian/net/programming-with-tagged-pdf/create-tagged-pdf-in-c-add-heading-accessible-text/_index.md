@@ -24,10 +24,6 @@ title: Buat PDF Ber‑tag di C# – Tambahkan Judul & Teks Aksesibel
 url: /id/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessible-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Tagged PDF di C# – Tambahkan Heading & Teks Aksesibel
 
 Pernah perlu **membuat file PDF ber-tag** tetapi tidak yakin harus mulai dari mana? Pada tutorial ini kita akan membahas langkah‑langkah tepat untuk menambahkan heading ke PDF, mengatur teks aksesibel, dan bahkan menambahkan halaman baru ke PDF—semua menggunakan Aspose.Pdf untuk .NET.  
@@ -192,8 +188,3 @@ Semua ini dibangun di atas fondasi yang kini Anda miliki untuk **create tagged p
 ### TL;DR
 
 Anda kini tahu cara **create tagged pdf** menggunakan Aspose.Pdf, **add heading to pdf**, **set accessible text**, dan **add page to pdf** bila diperlukan. Contoh lengkap yang dapat dijalankan di atas siap disisipkan ke proyek .NET mana pun. Bereksperimenlah dengan level heading berbeda, font, dan tag tambahan—PDF aksesibel berikutnya hanya beberapa baris kode lagi. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

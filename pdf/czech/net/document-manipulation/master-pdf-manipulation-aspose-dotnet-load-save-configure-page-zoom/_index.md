@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Snadná manipulace s PDF: Průvodce Aspose.PDF .NET
 
 V digitálním věku je práce s PDF soubory nezbytná v různých odvětvích, od akademického publikování až po právní dokumentaci. S Aspose.PDF pro .NET můžete snadno načítat, ukládat a upravovat nastavení zobrazení vašich dokumentů. Tento tutoriál vás provede načítáním a ukládáním PDF souborů, extrakcí rozměrů stránek a konfigurací přiblížení stránky pomocí Aspose.PDF pro .NET.
@@ -163,12 +156,3 @@ Jste připraveni udělat další krok? Ponořte se hlouběji do rozsáhlé dokum
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu s Aspose.PDF pro .NET a transformujte způsob, jakým pracujete s PDF soubory ve svých aplikacích!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

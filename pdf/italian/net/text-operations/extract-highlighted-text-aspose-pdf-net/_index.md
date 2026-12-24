@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come estrarre il testo evidenziato dai PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -203,11 +196,3 @@ A: Utilizza NuGet per installare il pacchetto, quindi aggiungi le direttive usin
 - **Supporto**: [Forum della comunità Aspose](https://forum.aspose.com/c/pdf/10)
 
 Inizia a implementare queste funzionalità oggi stesso e sfrutta tutta la potenza della manipolazione PDF con Aspose.PDF per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

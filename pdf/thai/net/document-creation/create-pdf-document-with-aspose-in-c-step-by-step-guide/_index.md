@@ -20,10 +20,6 @@ title: สร้างเอกสาร PDF ด้วย Aspose ใน C# – �
 url: /th/net/document-creation/create-pdf-document-with-aspose-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร PDF ด้วย Aspose ใน C# – คู่มือแบบขั้นตอน
 
 เคยต้อง **สร้างเอกสาร PDF** อย่างรวดเร็วแต่ไม่รู้จะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องทำอัตโนมัติรายงาน ใบแจ้งหนี้ หรือใบรับรอง ข่าวดีคือด้วย Aspose.Pdf for .NET คุณสามารถสร้าง PDF, เพิ่มหน้าใน PDF, และแม้แต่วาดกราฟิกได้โดยไม่ต้องต่อสู้กับสตรีมระดับต่ำ
@@ -224,8 +220,3 @@ PDF saved to C:\Temp\ShapeCheck.pdf
 เราได้เดินผ่านตัวอย่างครบวงจรจากต้นจนจบที่แสดงวิธี **สร้างเอกสาร PDF** ด้วย Aspose.Pdf, **เพิ่มหน้าใน PDF**, และ **วิธีเพิ่มกราฟิก PDF** อย่างปลอดภัยและนำกลับมาใช้ใหม่ได้ โค้ดพร้อมรัน คำอธิบายครอบคลุมทั้ง “อะไร” และ “ทำไม” และคุณมีเทมเพลตที่แข็งแรงสำหรับใบแจ้งหนี้, ใบรับรอง หรือ PDF ใด ๆ ที่ต้องสร้างโดยโปรแกรม
 
 ลองใช้งาน ปรับสี เล่นกับขนาด แล้วคุณจะสร้าง PDF สวยงามโดยไม่ต้องลำบากเลย Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

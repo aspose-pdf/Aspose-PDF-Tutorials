@@ -24,10 +24,6 @@ title: Validasi Tanda Tangan PDF di C# – Panduan Lengkap
 url: /id/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validasi Tanda Tangan PDF di C# – Panduan Lengkap
 
 Pernah membutuhkan untuk **memvalidasi tanda tangan PDF** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Dalam banyak aplikasi perusahaan kami harus membuktikan bahwa sebuah PDF benar‑benar berasal dari sumber yang tepercaya, dan cara paling sederhana adalah memanggil Certificate Authority (CA) dari C#.  
@@ -255,8 +251,3 @@ Kami baru saja **memvalidasi tanda tangan PDF** di C# dari awal hingga akhir, me
 Silakan bereksperimen—ganti URL CA placeholder dengan endpoint nyata Anda, coba PDF dengan banyak tanda tangan, atau gabungkan logika ini dengan API web yang memvalidasi unggahan secara langsung. Langit adalah batasnya, dan kini Anda memiliki fondasi yang kuat dan layak disitasi untuk dibangun lebih lanjut.
 
 Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

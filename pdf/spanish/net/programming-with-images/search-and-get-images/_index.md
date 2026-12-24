@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buscar y obtener imágenes en archivos PDF
 
 ## Introducción
@@ -127,11 +121,3 @@ No existe un límite estricto; depende del archivo PDF en sí.
 
 ### ¿Puedo guardar las imágenes extraídas en el disco?  
 Sí, puedes guardar las imágenes en el disco usando el `XImage` objeto en su código.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

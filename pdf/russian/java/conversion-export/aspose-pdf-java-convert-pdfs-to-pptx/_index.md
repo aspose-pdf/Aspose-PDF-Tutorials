@@ -65,11 +65,6 @@ url: /ru/java/conversion-export/aspose-pdf-java-convert-pdfs-to-pptx/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертация Aspose PDF в PPTX с помощью Java – Полное руководство
 
 ## Введение
@@ -240,12 +235,3 @@ A: Yes, the library works on AWS Lambda, Azure Functions, and Google Cloud Run; 
 - [How to Convert PDFs to XML Using Aspose.PDF for Java: Step-by-Step Guide](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [How to Convert PDF to Excel Using Aspose.PDF for Java | Step‑By‑Step Guide](/pdf/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
 - [Convert PDF to JPEG in Java Using Aspose.PDF: A Complete Guide](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

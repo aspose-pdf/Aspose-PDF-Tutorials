@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # क्षैतिज और ऊर्ध्वाधर रेडियो बटन
 
 ## परिचय
@@ -141,11 +135,3 @@ Console.WriteLine("\nHorizontally and vertically laid out radio buttons successf
 
 ### मैं .NET के लिए Aspose.PDF कहां से खरीद सकता हूं?
 आप .NET के लिए Aspose.PDF यहाँ से खरीद सकते हैं। [खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

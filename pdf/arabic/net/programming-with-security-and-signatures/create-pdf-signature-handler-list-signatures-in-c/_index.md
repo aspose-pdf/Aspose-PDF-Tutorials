@@ -21,10 +21,6 @@ title: إنشاء معالج توقيع PDF – سرد التوقيعات في C
 url: /ar/net/programming-with-security-and-signatures/create-pdf-signature-handler-list-signatures-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء معالج توقيع PDF – سرد التوقيعات في C#
 
 هل احتجت يوماً إلى **إنشاء معالج توقيع PDF** لمستند موقّع لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من سير عمل المؤسسات—مثل موافقة الفواتير أو العقود القانونية—يعد استخراج كل توقيع رقمي من ملف PDF مطلبًا يوميًا. الخبر السار؟ باستخدام Aspose.Pdf يمكنك إنشاء معالج، تعداد أسماء جميع التوقيعات، وحتى التحقق من الموقّع، كل ذلك في بضع أسطر فقط.
@@ -219,8 +215,3 @@ class Program
 جرّب ذلك، وستحصل قريبًا على مجموعة أدوات توقيع PDF متكاملة بين يديك. هل لديك أسئلة أو صادفت حالة PDF غريبة؟ اترك تعليقًا أدناه—برمجة سعيدة!  
 
 ![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

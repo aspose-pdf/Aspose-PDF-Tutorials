@@ -7,12 +7,6 @@
 "weight": 460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cari Teks Dan Gambar Persegi Panjang
 
 ## Perkenalan
@@ -60,7 +54,6 @@ using Aspose.Pdf.Facades;
 ```
 
 Hal ini memudahkan untuk mengakses kelas dan metode dalam pustaka Aspose.PDF untuk tugas Anda.
-
 
 Sekarang setelah Anda menyiapkan semuanya, mari kita uraikan proses pencarian teks dalam PDF dan menggambar persegi panjang di sekitarnya menjadi beberapa langkah yang lebih mudah dikelola.
 
@@ -200,11 +193,3 @@ Anda dapat mengunjungi forum dukungan Aspose untuk mendapatkan bantuan terkait m
 
 ### Di mana saya mengunduh Aspose.PDF untuk .NET?
 Anda dapat mengunduh perpustakaan dari situs web Aspose, [Di Sini](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

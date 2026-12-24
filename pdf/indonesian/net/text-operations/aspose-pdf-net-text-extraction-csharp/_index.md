@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ekstrak Teks dari File PDF Menggunakan Aspose.PDF untuk .NET: Panduan C# yang Komprehensif
 
 ## Perkenalan
@@ -185,11 +178,3 @@ Dalam tutorial ini, kami menjajaki cara menggunakan Aspose.PDF untuk .NET guna m
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan panduan ini, Anda kini siap menerapkan dan mengoptimalkan ekstraksi teks dari PDF menggunakan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

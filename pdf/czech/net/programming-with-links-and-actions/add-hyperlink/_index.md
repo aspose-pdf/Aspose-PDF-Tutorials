@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat hypertextový odkaz do PDF souboru
 
 ## Zavedení
@@ -159,11 +153,3 @@ Dočasné povolení můžete získat na adrese [tento odkaz](https://purchase.as
 
 ### Kde najdu další tutoriály k Aspose.PDF?  
 Další návody najdete v [dokumentace](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

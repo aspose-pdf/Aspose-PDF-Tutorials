@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF űrlapok összefűzése egyedi mezőazonosítókkal az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -170,11 +163,3 @@ Következő lépésként fedezze fel az Aspose.PDF for .NET fejlettebb funkciói
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Az Aspose.PDF for .NET használatával egyszerűsítheti PDF űrlapkezelési folyamatait, és biztosíthatja az adatok pontosságát az alkalmazásokban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

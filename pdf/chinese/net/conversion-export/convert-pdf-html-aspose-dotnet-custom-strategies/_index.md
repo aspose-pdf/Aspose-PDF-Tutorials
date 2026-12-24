@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 综合指南：使用 Aspose.PDF .NET 结合自定义策略将 PDF 转换为 HTML
 
 ## 介绍
@@ -229,11 +222,3 @@ private static string CustomSaveOfFontsAndImages(SaveOptions.ResourceSavingInfo 
    - 查看 Aspose.PDF 文档以获取故障排除提示和社区论坛以获取支持。
 5. **有没有办法在保存转换后的 HTML 之前预览它？**
    - 虽然无法直接预览，但您可以保存中间结果并在 Web 浏览器中查看以进行验证。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

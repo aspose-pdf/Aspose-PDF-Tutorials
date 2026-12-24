@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criando PDFs com tags acessíveis em Java usando Aspose.PDF
 
 ## Introdução
@@ -188,11 +183,3 @@ Os próximos passos incluem experimentar recursos mais avançados do Aspose.PDF 
 ## Recursos
 - **Documentação**: Explore guias detalhados em [Documentação em PDF do Aspose](https://reference.aspose.com/pdf/java/)
 - **Download**: Acesse as últimas versões via [Lançamentos Aspose](https://releases.aspos)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

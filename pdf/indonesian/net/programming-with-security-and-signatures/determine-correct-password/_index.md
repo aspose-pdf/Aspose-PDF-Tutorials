@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan Kata Sandi yang Benar Dalam File PDF
 
 ## Perkenalan
@@ -145,11 +139,3 @@ Membuka kunci PDF hanya sah jika Anda memiliki hak untuk mengakses konten terseb
 
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.PDF?
 Untuk pertanyaan dan dukungan, Anda dapat mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

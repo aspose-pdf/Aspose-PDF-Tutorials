@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFに画像を追加する
-
 
 ## Javaを使用してPDFに画像を追加する方法の紹介
 
@@ -118,11 +111,3 @@ Aspose.PDF for Java は、PNG、JPEG、GIF、BMP など、幅広い画像形式�
 ### PDF ページ上の特定の場所に画像を追加できますか?
 
 はい、手順 4 に示すように、上余白と左余白を設定することで、PDF ページ内での画像の正確な位置を指定できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

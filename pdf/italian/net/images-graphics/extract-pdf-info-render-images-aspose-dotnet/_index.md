@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come estrarre le informazioni delle pagine PDF e renderizzare le immagini utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -243,12 +236,3 @@ R: Sì, è possibile specificare l'intervallo di pagine quando si carica il docu
 
 **D: Quali formati di immagine sono supportati da Aspose.PDF per .NET?**
 R: Sono supportati i formati più comuni come PNG, JPEG, BMP e TIFF. Consulta la documentazione ufficiale per un elenco completo.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

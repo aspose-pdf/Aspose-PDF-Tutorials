@@ -56,10 +56,6 @@ title: Como criar um PDF de resumo com Aspose.Pdf.AI em C#
 url: /pt/net/programming-with-text/how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar PDF resumido com Aspose.Pdf.AI em C#
 
 Se você precisa **criar PDFs resumidos** automaticamente, este tutorial mostra exatamente como. Usando Aspose.Pdf.AI você pode **resumir PDFs** documentos, recuperar resumos em texto simples e gerar um novo PDF que contém apenas as informações mais importantes.
@@ -279,8 +275,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 
 - [Como criar PDFs marcados com Aspose.PDF para .NET: Um Guia Avançado](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [Como criar um Portfólio PDF usando Aspose.PDF para .NET: Um Guia Abrangente](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

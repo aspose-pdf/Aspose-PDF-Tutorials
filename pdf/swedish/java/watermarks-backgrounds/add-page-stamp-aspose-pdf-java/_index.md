@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till en sidstämpel till PDF-filer med Aspose.PDF för Java
 
 ## Lägg enkelt till sidstämplar i dina PDF-dokument
@@ -177,11 +172,3 @@ För ytterligare läsning och verktyg, se:
 - Gratis provperiod: [Börja här](https://releases.aspose.com/pdf/java/)
 - Tillfällig licens: [Begär här](https://purchase.aspose.com/temporary-license/)
 - Supportforum: [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

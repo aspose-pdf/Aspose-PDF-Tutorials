@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลง XPS เป็น PDF โดยใช้ Aspose.PDF .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -144,12 +137,3 @@ document.Save(outputDir + "/XPSToPDF_out.pdf");
 - **ฟอรั่มสนับสนุน**- [รองรับ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.PDF วันนี้ และปรับปรุงกระบวนการแปลงเอกสารของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

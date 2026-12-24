@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort en viss sida i PDF-filen
 
 ## Introduktion
@@ -60,7 +54,6 @@ Nästa steg är att öppna PDF-filen så att vi kan manipulera den. Det är här
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 Vi använder `Document` klassen från Aspose.PDF för att öppna PDF-filen. Se till att ersätta `"DeleteParticularPage.pdf"` med namnet på din faktiska PDF-fil. Denna kod läser PDF-filen och förbereder den för redigering.
 
 ## Steg 3: Ta bort en viss sida
@@ -71,7 +64,6 @@ Nu, den del du har väntat på – att ta bort sidan! Du anger vilken sida som s
 // Ta bort en viss sida
 pdfDocument.Pages.Delete(2);
 ```
-
 
 I den här linjen, `Delete` metoden anropas på `Pages` samling av `pdfDocument`Vi tar bort den andra sidan genom att skicka `2` som argumentet. Du kan ändra detta till valfritt sidnummer. Och precis sådär, sidan är borta!
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 Här sparar vi den modifierade PDF-filen under ett nytt namn: `"DeleteParticularPage_out.pdf"`På så sätt skriver du inte över den ursprungliga PDF-filen. Du kan naturligtvis välja ett annat namn eller en annan sökväg om du vill.
 
 ## Steg 5: Bekräfta att det lyckades
@@ -95,7 +86,6 @@ Slutligen lägger vi till ett litet meddelande för att informera oss om att all
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 Den här raden skriver ut ett bekräftelsemeddelande till konsolen. Det talar om att sidan har raderats och anger platsen för den sparade PDF-filen. Se det som en liten klapp på axeln!
 
@@ -121,11 +111,3 @@ Du kan använda en gratis provperiod eller ansöka om en [tillfällig licens](ht
 
 ### Kan jag återställa en borttagen sida?
 När en sida har raderats och filen har sparats kan du inte återställa den. Se till att du har en säkerhetskopia av originaldokumentet om det behövs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML toevoegen met DOM en PDF Overwrite
 
 ## Invoering
@@ -157,11 +151,3 @@ Ja, Aspose heeft SDK's beschikbaar voor .NET, Java, C++ en meer!
 
 ### Waar kan ik ondersteuning vinden voor Aspose.PDF?
 U kunt het Aspose-ondersteuningsforum bezoeken [hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

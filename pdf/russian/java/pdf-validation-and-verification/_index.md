@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверка и верификация PDF-файлов
-
 
 В сфере PDF-документов обеспечение их валидности и целостности имеет первостепенное значение. Серия учебных пособий, которые мы предлагаем по проверке и верификации PDF с использованием Aspose.PDF для Java, снабдит вас опытом проверки подлинности PDF-файлов, обнаружения изменений и обеспечения соответствия отраслевым стандартам. Эти учебные пособия предназначены для разработчиков, специалистов по обеспечению качества и всех, кого волнует надежность их PDF-документов.
 
@@ -33,11 +26,3 @@
 ## Учебники по проверке и верификации PDF-файлов
 ### [Проверить PDF на Java](./validate-pdf-in-java/)
 Узнайте, как проверять PDF-документы на Java с помощью Aspose.PDF, гарантируя целостность и соответствие ваших PDF-файлов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

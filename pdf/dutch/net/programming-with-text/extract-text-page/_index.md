@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstpagina uit PDF-bestand extraheren
 
 ## Invoering
@@ -140,11 +134,3 @@ Absoluut! Je kunt hun functies uitproberen met een gratis proefperiode. [hier](h
 
 ### Waar kan ik technische ondersteuning vinden voor Aspose.PDF?
 U kunt hulp en ondersteuning zoeken [hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

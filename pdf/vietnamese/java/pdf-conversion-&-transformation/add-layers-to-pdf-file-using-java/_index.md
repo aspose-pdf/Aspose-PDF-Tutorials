@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm lớp vào tệp PDF bằng Java
 
 Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách thêm lớp vào tệp PDF bằng Java với thư viện Aspose.PDF cho Java. Các lớp, còn được gọi là nhóm nội dung tùy chọn (OCG), cho phép bạn sắp xếp nội dung trong tài liệu PDF và kiểm soát khả năng hiển thị của nó. Điều này có thể đặc biệt hữu ích khi bạn muốn tạo PDF tương tác hoặc cung cấp các chế độ xem khác nhau của cùng một tài liệu.
@@ -116,13 +110,4 @@ Bạn có thể áp dụng các thuộc tính khác nhau cho từng lớp bằng
 ### Tôi có thể tìm thêm tài liệu và ví dụ về Aspose.PDF cho Java ở đâu?
 Bạn có thể tìm thấy tài liệu toàn diện và ví dụ mã cho Aspose.PDF dành cho Java trên trang web Aspose: [Tài liệu Aspose.PDF cho Java](https://reference.aspose.com/pdf/java/).
 
-
 Trong hướng dẫn toàn diện này, chúng tôi đã trình bày quy trình thêm lớp vào tệp PDF bằng Java với Aspose.PDF cho Java. Bạn đã học cách thiết lập môi trường phát triển, tích hợp thư viện, tạo tài liệu PDF, thêm lớp, sắp xếp chúng và lưu PDF đã sửa đổi. Chúng tôi hy vọng hướng dẫn này cung cấp nhiều thông tin và hữu ích cho nhu cầu xử lý PDF của bạn. Nếu bạn có bất kỳ câu hỏi nào khác, vui lòng tham khảo Câu hỏi thường gặp hoặc truy cập tài liệu Aspose.PDF cho Java để biết thêm chi tiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

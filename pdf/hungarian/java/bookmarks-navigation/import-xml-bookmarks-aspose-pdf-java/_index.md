@@ -64,11 +64,6 @@ url: /hu/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adjunk hozzá könyvjelzőket PDF-ekhez az Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -247,17 +242,8 @@ A: Mentés után nyissa meg a PDF‑et bármely nézőben és ellenőrizze a kö
 **Tesztelve:** Aspose.PDF for Java v25.3  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan hozzunk létre PDF könyvjelzőket és kezeljük a navigációt az Aspose.PDF for Java használatával](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [PDF könyvjelzők exportálása XML‑be az Aspose.PDF for Java használatával: Átfogó útmutató](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [PDF tartalomjegyzék létrehozása Java‑ban – Aspose.PDF könyvjelzők és navigáció](/pdf/java/bookmarks-navigation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

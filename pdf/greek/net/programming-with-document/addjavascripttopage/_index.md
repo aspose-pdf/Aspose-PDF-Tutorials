@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Java Script σε αρχείο PDF
 
 ## Εισαγωγή
@@ -135,11 +129,3 @@ Console.WriteLine("\nJavaScript added successfully to the PDF.\nFile saved at " 
 
 ### Μπορώ να ενεργοποιήσω ενέργειες JavaScript με βάση την εισαγωγή δεδομένων από τον χρήστη στο PDF;
 Ναι, μπορείτε να συνδέσετε JavaScript με πεδία φόρμας για να ενεργοποιήσετε ενέργειες με βάση την εισαγωγή δεδομένων από τον χρήστη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

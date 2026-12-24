@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用して1つのPDFファイルに異なるヘッダーを追加する
-
 
 ## Javaを使用して1つのPDFファイルに異なるヘッダーを追加する方法の紹介
 
@@ -118,11 +111,3 @@ Aspose.PDF の豊富な機能セットを使用して、テキスト、画像、
 ### Aspose.PDF for Java のその他の例やドキュメントはどこで入手できますか?
 
 包括的なドキュメントと例については、以下を参照してください。 [Aspose.PDF for Java API リファレンス](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

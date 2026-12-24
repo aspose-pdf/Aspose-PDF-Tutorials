@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan vágjunk ki üres helyeket PDF-ekből az Aspose.PDF for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -197,11 +190,3 @@ A: Az Aspose egy próbaverziót kínál, amely az összes funkciót tartalmazza,
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Próbálja ki a megoldás bevezetését még ma, és tapasztalja meg a gördülékeny PDF-feldolgozást az Aspose.PDF for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

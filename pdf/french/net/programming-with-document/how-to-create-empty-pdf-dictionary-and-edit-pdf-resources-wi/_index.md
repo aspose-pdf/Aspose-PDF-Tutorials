@@ -51,10 +51,6 @@ title: Comment créer un dictionnaire PDF vide et modifier les ressources PDF av
 url: /fr/net/programming-with-document/how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un dictionnaire PDF vide et modifier les ressources PDF avec Aspose.PDF en C#
 
 Si vous devez **créer un dictionnaire PDF vide** puis **modifier les ressources PDF** dans une application C#, ce guide vous montre les étapes exactes. Vous verrez un exemple complet et exécutable qui ajoute un état graphique personnalisé à la première page d'un PDF existant.
@@ -279,8 +275,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 
 - [Créer un état graphique personnalisé dans un PDF avec Aspose.Pdf](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [Comment créer un état graphique vide dans un PDF avec C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

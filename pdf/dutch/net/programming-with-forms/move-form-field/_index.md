@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formulierveld verplaatsen
 
 ## Invoering
@@ -122,11 +116,3 @@ Ja, Aspose.PDF vereist een licentie voor productiegebruik, maar u kunt een [tijd
 
 ### Kan ik meerdere formuliervelden tegelijk verplaatsen?
 Ja, door toegang te krijgen tot elk formulierveld en de inhoud ervan te wijzigen `Rect` eigenschap kunt u meerdere velden tegelijk verplaatsen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

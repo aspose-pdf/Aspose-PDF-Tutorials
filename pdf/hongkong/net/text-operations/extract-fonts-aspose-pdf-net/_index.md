@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 從 PDF 中擷取字體
 
 從 PDF 文件中提取字體對於分析文件一致性、準備文件進行數位保存或探索文件中的排版等任務至關重要。本綜合指南將指導您使用 Aspose.PDF for .NET 有效地從 PDF 中提取所有字體。
@@ -147,11 +140,3 @@ foreach (Aspose.Pdf.Text.Font font in fonts)
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 本教學提供了使用 Aspose.PDF for .NET 從 PDF 中提取字體的全面指南，確保將此功能順利整合到您的專案中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Doppelte Streams verknüpfen
 
 ## Einführung
@@ -129,11 +123,3 @@ Duplikatströme sind identische Datenströme innerhalb einer PDF-Datei. Durch di
 
 ### Wo finde ich weitere Dokumentation?
 Eine umfassende Dokumentation finden Sie auf Aspose.PDF für .NET [Hier](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

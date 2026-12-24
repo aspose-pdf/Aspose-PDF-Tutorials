@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här förenklar du PDF-formulärfält med Aspose.PDF för .NET: En utvecklarguide
 
 ## Introduktion
@@ -172,11 +165,3 @@ A: Andra bibliotek finns, men Aspose.PDF erbjuder omfattande funktioner och robu
 - **Gratis provperiod:** [Starta gratis provperiod](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens:** [Skaffa tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose PDF-stöd](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

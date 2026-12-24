@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta collegamento di destinazione nel file PDF
 
 ## Introduzione
@@ -134,11 +128,3 @@ Puoi trovare una documentazione più ampia [Qui](https://reference.aspose.com/pd
 
 ### Come posso ottenere supporto per Aspose.PDF?
 Puoi accedere al [forum di supporto](https://forum.aspose.com/c/pdf/10) per assistenza e richieste di informazioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

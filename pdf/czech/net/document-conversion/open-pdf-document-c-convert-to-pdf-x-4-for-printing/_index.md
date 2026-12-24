@@ -22,10 +22,6 @@ title: Otevřít PDF dokument v C# – Převést na PDF/X‑4 pro tisk
 url: /cs/net/document-conversion/open-pdf-document-c-convert-to-pdf-x-4-for-printing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otevřít PDF dokument C# – Převést na PDF/X‑4 pro tisk
 
 Už jste někdy potřebovali **open PDF document C#** a pak ho poslat do tiskárny, aniž byste se museli starat o nesoulad barevných prostorů nebo chybějící fonty? Nejste v tom sami. V mnoha výrobních řetězcích je prvním krokem prosté načtení zdrojového PDF, ale skutečná magie nastává, když **convert PDF for printing** do tiskové podoby jako PDF/X‑4.  
@@ -182,8 +178,3 @@ Právě jsme předvedli stručný, připravený na produkci způsob, jak **open 
 Dále zkuste automatizovat převod v celém adresáři nebo experimentovat s dalšími variantami PDF/X. Dovednosti, které jste zde získali — **how to convert PDF to PDFX‑4** a proč je PDF/X‑4 důležitý — vám dobře poslouží, kdykoli budete potřebovat tiskové PDF v .NET.
 
 Šťastné programování a ať jsou vaše výtisky vždy dokonalé!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chiều dài dấu gạch ngang
 
 ## Giới thiệu
@@ -150,11 +144,3 @@ Bạn có thể truy cập hỗ trợ thông qua [Diễn đàn Aspose](https://f
 
 ### Tôi có thể mua giấy phép Aspose.PDF cho .NET ở đâu?
 Bạn có thể mua giấy phép [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

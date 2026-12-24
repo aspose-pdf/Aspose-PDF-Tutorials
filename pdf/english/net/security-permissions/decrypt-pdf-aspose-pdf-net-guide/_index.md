@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Decrypt PDFs Using Aspose.PDF for .NET: A Complete Guide
 
 ## Introduction
@@ -161,12 +154,3 @@ To further enhance your skills, consider exploring other features of Aspose.PDF 
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 We hope you found this tutorial helpful. If you have any questions or need further assistance, don't hesitate to reach out through the support forum! Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

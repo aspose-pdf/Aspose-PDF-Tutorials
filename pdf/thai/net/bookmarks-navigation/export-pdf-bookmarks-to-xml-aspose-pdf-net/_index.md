@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการส่งออกบุ๊กมาร์ก PDF ไปยัง XML โดยใช้ Aspose.PDF .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -175,11 +168,3 @@ bookmarkEditor.Save(dataDir + "ExportToXML_out.pdf");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถส่งออกบุ๊กมาร์ก PDF ไปยัง XML ได้อย่างมีประสิทธิภาพโดยใช้ Aspose.PDF สำหรับ .NET ได้แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

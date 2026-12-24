@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stiltabellenelement in PDF mit Java
-
 
 ## Einführung
 
@@ -147,11 +140,3 @@ Ja, Aspose.PDF für Java ist mit verschiedenen Java Integrated Development Envir
 ### Wo finde ich weitere Dokumentation zu Aspose.PDF für Java?
 
 Eine ausführliche Dokumentation und API-Referenzen zu Aspose.PDF für Java finden Sie unter [Aspose.PDF für Java-Dokumentation](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

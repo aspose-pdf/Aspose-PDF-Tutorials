@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание аннотаций строк с помощью Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -204,11 +197,3 @@ doc.Save(dataDir);
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому подробному руководству, вы будете хорошо подготовлены к реализации аннотаций строк с помощью Aspose.PDF для .NET в своих проектах.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

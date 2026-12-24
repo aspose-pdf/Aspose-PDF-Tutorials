@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rita XForm p책 sidan
 
 ## Introduktion
@@ -199,11 +193,3 @@ Ja! Du kan 채ven l채gga till text med hj채lp av textoperatorerna som tillhandah�
 
 ### Var kan jag hitta mer detaljerad dokumentation?
 Du hittar den fullst채ndiga Aspose.PDF-dokumentationen [h채r](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

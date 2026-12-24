@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إضافة طبقات خطوط ملونة إلى ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -197,11 +190,3 @@ doc.Save(dataDir);
 - "تحسين مستندات PDF"
 - "إضافة أسطر إلى ملف PDF"
 - "تقنيات تصور PDF"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργήστε πολύγλωσσα PDF με ετικέτες με το Aspose.PDF για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -212,11 +205,3 @@ document.Save(outputDirectory + "/MultilingualParagraphs.pdf");
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη κοινότητας Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε να εφαρμόζετε αυτές τις λειτουργίες σήμερα για να βελτιώσετε τις ροές εργασίας των εγγράφων σας με το Aspose.PDF για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

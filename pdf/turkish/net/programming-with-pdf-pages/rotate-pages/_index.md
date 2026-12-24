@@ -65,23 +65,11 @@ og_description: Sadece birkaç C# kod satırıyla bir PDF'nin tüm sayfalarını
 og_image_alt: Aspose.Pdf for .NET kullanarak bir PDF'nin her sayfasını 180 derece döndürmeyi gösteren kılavuz
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET ile Her PDF Sayfasını 180° Döndürün
 Bu öğretici, mevcut bir PDF belgesinin her sayfasını Aspose.Pdf Document sınıfı ile 180 derece döndürmeyi gösterir. Tam sayfa dönüşü uygulayarak ters taramaları hızlıca düzeltebilir veya belgeleri yeniden oluşturmak zorunda kalmadan yeniden yönlendirebilirsiniz. Örnek C# dilinde yazılmıştır ve .NET platformunda çalışır.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -119,12 +107,3 @@ A: Aspose.Pdf’in `Pages` koleksiyonu 1‑indeksli olsa da, `foreach` yineleyic
 
 **Q: `destinationFile` için aynı dosya adını kullanırsam orijinal PDF üzerine yazılır mı?**  
 A: `pdfDoc.Save(destinationFile)` çağrısı, aynı isimdeki mevcut dosyayı üzerine yazar; bu yüzden tutmanız gerekiyorsa farklı bir dosya adı kullanın veya orijinali yedekleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

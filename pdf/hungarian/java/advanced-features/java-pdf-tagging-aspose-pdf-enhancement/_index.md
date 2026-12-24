@@ -150,13 +150,6 @@ url: /hu/java/advanced-features/java-pdf-tagging-aspose-pdf-enhancement/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # Java PDF címkézés megvalósítása az Aspose.PDF segítségével: a hozzáférhetőség javítása
 
 ## Bevezetés
@@ -370,10 +363,3 @@ A jelen útmutató követésével most már tudja, **hogyan címkézze a PDF-et 
 - [Create and Manage Tagged PDFs Using Aspose.PDF for Java: Enhance Accessibility in Your Documents](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Create Accessible PDF with Tagged Content in Java Using Aspose.PDF](/pdf/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspose-pdf/)
 - [How to check PDF accessibility with Aspose.PDF Java for PDF/UA-1 compliance](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

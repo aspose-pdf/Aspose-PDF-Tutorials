@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat zaoblené rohy v tabulkách pomocí Aspose.PDF pro .NET: Komplexní průvodce pro vývojáře
 
 ## Zavedení
@@ -169,11 +162,3 @@ Chcete-li pokračovat v prozkoumávání toho, co Aspose.PDF nabízí, zvažte h
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Začněte implementovat tyto techniky pro vylepšení vašich pracovních postupů zpracování dokumentů s Aspose.PDF pro .NET ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

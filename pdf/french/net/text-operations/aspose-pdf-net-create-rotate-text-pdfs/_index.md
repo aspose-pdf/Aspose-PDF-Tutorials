@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtrisez la manipulation de texte PDF avec Aspose.PDF pour .NET : faites pivoter et personnalisez le texte dans les PDF
 
 ## Introduction
@@ -201,12 +194,3 @@ A : Vérifiez bien votre `Position` coordonnées et assurez-vous qu'elles se sit
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.PDF pour .NET](https://www.aspose.com/docs/display/pdfnet/Home)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

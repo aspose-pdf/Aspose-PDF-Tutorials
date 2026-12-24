@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Header Gambar ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah yang Komprehensif
 ## Perkenalan
 Pemberian merek dan pemformatan dokumen PDF bisa jadi sulit, terutama saat Anda perlu menambahkan tajuk gambar seperti logo perusahaan atau judul di setiap halaman. Panduan ini akan memandu Anda menggunakan Aspose.PDF untuk .NET guna menambahkan tajuk gambar ke PDF Anda secara efisien.
@@ -122,11 +115,3 @@ A5: Tersedia uji coba gratis. Pertimbangkan untuk membeli lisensi untuk pengguna
 - **Uji Coba Gratis:** [Coba Aspose.PDF Gratis](https://releases.aspose.com/pdf/net/)
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

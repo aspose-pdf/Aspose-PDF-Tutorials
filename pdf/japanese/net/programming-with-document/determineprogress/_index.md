@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルの進行状況を確認する
 
 ## 導入
@@ -109,7 +103,6 @@ Console.ReadLine();
 
 おめでとうございます！Aspose.PDF for .NET を使って PDF 変換の進行状況を確認する方法を学習しました。これらの簡単な手順に従うだけで、PDF 操作機能をアプリケーションに効果的に統合できます。このライブラリは、変換の進行状況を確認するだけでなく、幅広い機能を提供しているので、ぜひ豊富なドキュメントをご覧ください。 [ここ](https://reference。aspose.com/pdf/net/).
 
-
 ## よくある質問
 
 ### Aspose.PDF for .NET とは何ですか?  
@@ -126,11 +119,3 @@ Aspose.PDFはウェブサイトから直接購入できます。 [購入リン�
 
 ### Aspose.PDF の一時ライセンスを取得するにはどうすればよいですか?  
 評価用の一時ライセンスをリクエストするには、次のリンクにアクセスしてください。 [一時ライセンス](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

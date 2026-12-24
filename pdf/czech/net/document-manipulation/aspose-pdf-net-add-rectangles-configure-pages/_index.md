@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přidání obdélníků a konfigurace stránek pomocí Aspose.PDF .NET
 
 ## Zvládnutí manipulace s PDF: Podrobný průvodce
@@ -208,12 +201,3 @@ Jste připraveni ponořit se hlouběji? Implementujte tyto techniky ve svém dal
 - [Dokumentace Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF pro referenční příručku k .NET API](https://apireference.aspose.com/pdf/net) 
 - [Informace o licencování Aspose.PDF](https://purchase.aspose.com/buy-pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

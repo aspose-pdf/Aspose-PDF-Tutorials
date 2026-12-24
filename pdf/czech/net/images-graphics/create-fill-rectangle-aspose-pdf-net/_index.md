@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření a vyplňování obdélníků v PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -183,11 +176,3 @@ A5: Držte se standardních funkcí PDF a otestujte své dokumenty v různých p
 ## Zdroje
 - **Dokumentace:** [Dokumentace k Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)
 - **Stáhnout knihovnu:** [Vydává Aspose.PDF pro .NET](https://releases.aspose.com/pdf/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

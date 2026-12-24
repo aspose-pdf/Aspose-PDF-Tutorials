@@ -5,12 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn về PDF Portfolio và Package cho Aspose.PDF .NET
 
 Làm chủ việc tạo danh mục PDF với hướng dẫn chi tiết về Aspose.PDF dành cho các nhà phát triển .NET. Những hướng dẫn toàn diện này trình bày cách tạo danh mục PDF chứa nhiều tệp, tùy chỉnh bố cục và điều hướng danh mục, trích xuất và thao tác các tài liệu nhúng và triển khai các tính năng danh mục nâng cao theo chương trình. Mỗi hướng dẫn cung cấp các ví dụ mã C# đang hoạt động để xây dựng các gói tài liệu phức tạp kết hợp nhiều tệp thành một vùng chứa PDF có thể điều hướng, lý tưởng để phân phối các tài liệu liên quan dưới dạng một đơn vị gắn kết.
@@ -30,11 +24,3 @@ Tìm hiểu cách quản lý và tối ưu hóa danh mục PDF hiệu quả bằ
 - [Tải xuống Aspose.PDF cho Net](https://releases.aspose.com/pdf/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

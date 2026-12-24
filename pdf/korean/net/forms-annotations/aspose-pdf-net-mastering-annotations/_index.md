@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 활용한 PDF 주석 조작 마스터하기
 
 ## 소개
@@ -213,12 +206,3 @@ namespace PDFAnnotationPropertiesExample {
 Aspose.PDF 기능에 대한 자세한 내용은 공식을 참조하세요. [Aspose.PDF 문서](https://docs.aspose.com/pdf/net/).
 
 **키워드:** Aspose.PDF .NET을 사용하여 PDF 주석 마스터하기, PDF 주석 조작, .NET에서 PDF 로드 및 액세스
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

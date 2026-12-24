@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 中新增線條物件：逐步指南
 建立具有視覺吸引力的 PDF 文件通常需要添加線條或形狀等圖形元素。本逐步指南將協助您使用 Aspose.PDF for .NET 建立線條物件並將其新增至 PDF 檔案中，從而使您能夠使用自訂圖形有效地增強文件。
 
@@ -143,11 +136,3 @@ doc.Save(outputDir + dataDir);
 - **免費試用**：https://releases.aspose.com/pdf/net/
 - **臨時執照**：https://purchase.aspose.com/temporary-license/
 - **支援**：https://forum.aspose.com/c/pdf/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

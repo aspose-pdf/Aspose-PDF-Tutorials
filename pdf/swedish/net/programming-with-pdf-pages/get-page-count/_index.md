@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta sidantal i PDF-filen
 
 ## Introduktion
@@ -119,11 +113,3 @@ Ja, Aspose.PDF erbjuder flera optimeringstekniker som att komprimera bilder och 
 
 ### Behöver jag en licens för att använda Aspose.PDF för .NET?  
 Du kan prova det med en [gratis provperiod](https://releases.aspose.com/), men för full funktionalitet behöver du en licens. Du kan också skaffa en [tillfällig licens](https://purchase.aspose.com/temporary-license/) för utvärderingsändamål.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

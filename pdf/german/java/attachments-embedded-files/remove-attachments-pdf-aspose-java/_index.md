@@ -56,11 +56,6 @@ url: /de/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wie man PDF ohne Anhänge effizient speichert mit Aspose.PDF für Java
 
 ## Einführung
@@ -227,17 +222,8 @@ A: Stellen Sie Fragen oder Fehlermeldungen im [Aspose Support Forum](https://for
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Meistern Sie Aspose.PDF Java: Zugriff und Verwaltung eingebetteter Dateien in PDFs](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [Wie man eingebettete Dateien aus einem PDF‑Portfolio mit Aspose.PDF Java extrahiert](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [PDF‑Dateien schnell optimieren mit Aspose.PDF für Java: Ein umfassender Leitfaden](/pdf/java/performance-optimization/master-aspose-pdf-java-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir XPS a PDF con Aspose.PDF .NET: guía paso a paso
 
 ## Introducción
@@ -144,12 +137,3 @@ Ya aprendiste a convertir archivos XPS a PDF con Aspose.PDF para .NET. Esta pote
 - **Foro de soporte**: [Soporte para PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Embárquese hoy mismo en su viaje con Aspose.PDF y agilice sus procesos de conversión de documentos!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

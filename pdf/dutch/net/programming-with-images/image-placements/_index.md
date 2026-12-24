@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingsplaatsingen
 
 ## Invoering
@@ -128,11 +122,3 @@ Ja, dat kan, maar u moet de PDF wel ontgrendelen met de juiste inloggegevens voo
 
 ### Werkt Aspose.PDF voor .NET op alle .NET-frameworks?  
 Ja, het ondersteunt .NET Framework, .NET Core en .NET 5 en hoger.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 C# 中的 Aspose.PDF 提取 PDF 书签：分步指南
 
 ## 介绍
@@ -161,12 +154,3 @@ Aspose.PDF 通过 .NET Standard 和 Java 和 C++ 等各种其他语言支持多�
 - **免费试用**： [免费试用 Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

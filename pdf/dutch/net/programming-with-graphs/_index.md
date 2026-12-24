@@ -6,12 +6,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmeren met grafieken
 
 De tutorials over programmeren met grafieken begeleiden u door de verschillende stappen voor het maken en bewerken van afbeeldingen in uw PDF-bestanden. U leert hoe u lijnen, rechthoeken en aangepaste vormen tekent en hoe u kleuren en vulpatronen configureert. Daarnaast laten de tutorials u zien hoe u de Z-volgorde van objecten kunt bepalen, de lengte van streepjes kunt aanpassen en transparante kleuren kunt gebruiken. Met deze kennis kunt u visueel aantrekkelijke en interactieve presentaties maken in uw PDF-documenten met Aspose.PDF voor .NET.
@@ -29,11 +23,3 @@ Programmeertutorials met afbeeldingen van Aspose.PDF voor .NET zijn ontworpen vo
 | [Maak een rechthoek met alfa-kleur](./create-rectangle-with-alpha-color/) | Leer hoe u transparante rechthoeken in een PDF maakt met Aspose.PDF voor .NET met deze stapsgewijze tutorial. Verbeter uw PDF's moeiteloos met alfakleuren. |  
 | [Lengte streepje](./dash-length/) Leer hoe u streepjespatronen in PDF's kunt aanpassen met Aspose.PDF voor .NET met onze stapsgewijze handleiding. Perfect om uw documenten stijlvol te maken. |  
 | [Lijn tekenen](./drawing-line/) | Leer hoe u lijnen tekent in een PDF-document met Aspose.PDF voor .NET. Deze stapsgewijze handleiding behandelt het instellen van uw document, het toevoegen van lijnen en het opslaan van het bestand. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

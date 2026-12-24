@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie manipulacji adnotacjami PDF za pomocą Aspose.PDF .NET
 
 ## Wstęp
@@ -213,12 +206,3 @@ W tym przewodniku omówiliśmy, jak używać Aspose.PDF dla .NET do ładowania d
 Aby uzyskać więcej informacji na temat funkcji Aspose.PDF, zapoznaj się z oficjalną [Dokumentacja Aspose.PDF](https://docs.aspose.com/pdf/net/).
 
 **Słowa kluczowe:** Opanowanie adnotacji PDF za pomocą Aspose.PDF .NET, manipulowanie adnotacjami PDF, ładowanie i uzyskiwanie dostępu do plików PDF w .NET
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

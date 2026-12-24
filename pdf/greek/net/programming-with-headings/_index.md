@@ -6,12 +6,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προγραμματισμός με Επικεφαλίδες
 
 Τα εκπαιδευτικά σεμινάρια Aspose.PDF για .NET σας καθοδηγούν βήμα προς βήμα στην εξοικείωση με τον προγραμματισμό με επικεφαλίδες στα έγγραφα PDF σας. Μάθετε πώς να προσθέτετε, να διαμορφώνετε και να χειρίζεστε επικεφαλίδες για να βελτιώσετε τη δομή των αρχείων PDF σας.
@@ -20,16 +14,6 @@
 
 ## Εκπαιδευτικά σεμινάρια
 
-{{< tutorial-card link="./add-heading/" title="Προσθήκη Επικεφαλίδας, Γλώσσας και Τίτλου σε PDF χρησιμοποιώντας το Aspose.PDF for .NET" imgSrc="./add-heading/images/thumb.png" >}}
-
 | Τίτλος | Περιγραφή |
 | --- | --- | 
 | [Εφαρμογή στυλ αριθμού σε αρχείο PDF](./apply-number-style/) | Μάθετε πώς να εφαρμόζετε διαφορετικά στυλ αριθμών (λατινικούς αριθμούς, αλφαβητικούς) σε επικεφαλίδες σε ένα PDF χρησιμοποιώντας το Aspose.PDF για .NET με αυτόν τον οδηγό βήμα προς βήμα. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF'yi kullanarak PDF Tablolarında Çift Kenarlık Uygulama
 
 ## giriiş
@@ -167,11 +160,3 @@ PDF özelleştirme becerilerinizi bir üst seviyeye taşımaya hazır mısınız
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/pdf/net/)
 - [Geçici Lisans Edinimi](https://purchase.aspose.com/temporary-license/)
 - [Destek ve Topluluk Forumu](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

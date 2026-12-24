@@ -55,10 +55,6 @@ title: Hogyan használjuk az Aspose-t PDF PDF/X‑1A formátumba ICC-vel
 url: /hu/net/document-conversion/how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose-t PDF‑t PDF/X‑1A‑ra ICC‑vel
 
 Ha megbízható PDF‑konverzióra van szükséged **how to use Aspose**‑val, ez az útmutató pontosan megmutatja, hogyan konvertálj egy normál PDF‑et PDF/X‑1A fájlba, miközben **ICC profil megadásával**. A megközelítés a legújabb Aspose.Pdf for .NET‑tel működik, és csak néhány sor kódot igényel.
@@ -141,8 +137,6 @@ A `PdfSaveOptions.PdfX1A` azt mondja az Aspose‑nek, hogy PDF/X‑1A kompatibil
 
 A három lépés összevonásával egy önálló programot kapsz, amelyet beilleszthetsz a Visual Studio‑ba, Rider‑be vagy bármely .NET szerkesztőbe.
 
-
-
 ## Mit érdemes még megtanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -150,8 +144,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan állítsuk be az ICC-t az Aspose PDF konverzióban – Teljes útmutató](/pdf/english/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
 - [Hogyan konvertáljunk PDF‑ket PDF/A‑ra az Aspose.PDF for Java‑val : Lépésről‑lépésre útmutató](/pdf/english/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
 - [Hogyan kövessük a PDF konverzió előrehaladását az Aspose.PDF for .NET‑tel : Lépésről‑lépésre útmutató](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

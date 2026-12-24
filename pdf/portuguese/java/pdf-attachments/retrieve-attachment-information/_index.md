@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar informações de anexo
-
 
 ## Introdução
 
@@ -89,11 +82,3 @@ O Aspose.PDF para Java suporta uma ampla variedade de formatos de anexo, incluin
 ### Como posso adicionar novos anexos a um PDF?
 
 Você pode adicionar anexos a um documento PDF usando o `AttachmentCollection.add()` método. Basta fornecer o nome, a descrição e o conteúdo do anexo, e ele será adicionado ao documento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

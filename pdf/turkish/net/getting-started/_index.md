@@ -5,12 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET Geliştiricileri için Başlangıç Eğitimleri
 
 Yolculuğunuza, kurulum, lisans yapılandırması ve .NET'te ilk PDF belgelerinizi oluşturma konusunda size yol gösterecek bu temel Aspose.PDF eğitimleriyle başlayın. Başlangıç seviyesindekilere uygun kılavuzlarımız, geliştirme ortamınızı nasıl kuracağınızı, Aspose.PDF kitaplığını nasıl başlatacağınızı ve temel PDF işlemlerini nasıl gerçekleştireceğinizi gösterir. Temel konularda hızla ustalaşmak ve .NET uygulamalarınızda daha gelişmiş PDF düzenleme görevlerine hazırlanmak için bu eğitimleri izleyin.
@@ -46,11 +40,3 @@ PowerShell komutlarıyla NuGet paketlerini indirip projelerinize eklemenin adım
 - [Aspose.PDF'yi Net için indirin](https://releases.aspose.com/pdf/net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

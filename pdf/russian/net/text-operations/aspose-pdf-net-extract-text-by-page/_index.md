@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Извлечение текста с каждой страницы с помощью Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -171,11 +164,3 @@ while (pdfExtractor.HasNextPageText())
 - **Временная лицензия**: Получите больше времени на оценку через [Временные лицензии Aspose](https://purchase.aspose.com/temporary-license/)
 
 Воспользуйтесь возможностями Aspose.PDF для .NET в своем следующем проекте и откройте для себя эффективное извлечение текста из PDF-файлов уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz współczynnik powiększenia w pliku PDF
 
 ## Wstęp
@@ -119,11 +113,3 @@ Możesz uzyskać pomoc odwiedzając stronę [Forum wsparcia Aspose](https://foru
 
 ### Czy mogę używać Aspose.PDF w aplikacjach internetowych?
 Oczywiście! Aspose.PDF można używać zarówno w aplikacjach desktopowych, jak i internetowych, co czyni go wszechstronnym dla różnych potrzeb rozwojowych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

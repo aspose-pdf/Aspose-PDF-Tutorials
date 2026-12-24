@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijn over de pagina tekenen in PDF met Java
-
 
 ## Inleiding tot het tekenen van een lijn over de pagina in PDF met Java
 
@@ -137,11 +130,3 @@ Om tekst boven de lijn toe te voegen, kunt u de `TextFragment` les aangeboden do
 ### Waar kan ik meer voorbeelden en documentatie voor Aspose.PDF voor Java vinden?
 
 Uitgebreide documentatie en meer voorbeelden vindt u op de Aspose.PDF voor Java-documentatiepagina: [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

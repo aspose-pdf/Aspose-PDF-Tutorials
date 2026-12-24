@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seitenanzahl in PDF-Datei abrufen
 
 ## Einführung
@@ -119,11 +113,3 @@ Ja, Aspose.PDF bietet verschiedene Optimierungstechniken wie das Komprimieren vo
 
 ### Benötige ich eine Lizenz, um Aspose.PDF für .NET zu verwenden?  
 Probieren Sie es aus mit einem [kostenlose Testversion](https://releases.aspose.com/), aber für die volle Funktionalität benötigen Sie eine Lizenz. Sie können auch eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) zu Auswertungszwecken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

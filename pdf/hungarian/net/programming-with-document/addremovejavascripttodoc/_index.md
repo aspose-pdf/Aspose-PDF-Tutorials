@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javascript hozzáadása és eltávolítása PDF dokumentumból
 
 ## Bevezetés
@@ -148,11 +142,3 @@ Igen, betölthet egy meglévő PDF-et, hozzáférhet a JavaScriptjéhez, módos�
 
 ### A JavaScript eltávolítása befolyásolja a PDF többi tartalmát?
 Nem, a JavaScript eltávolítása csak a szkriptet érinti. A PDF tartalma változatlan marad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

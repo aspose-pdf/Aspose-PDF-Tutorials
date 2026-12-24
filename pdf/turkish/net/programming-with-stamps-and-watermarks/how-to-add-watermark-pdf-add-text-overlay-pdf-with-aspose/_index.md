@@ -43,10 +43,6 @@ title: PDF'e Filigran Ekleme – Aspose ile Metin Üst Katmanı Ekle
 url: /tr/net/programming-with-stamps-and-watermarks/how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'e Filigran Ekleme – Aspose ile Metin Kaplaması Ekleme
 
 PDF dosyalarına **filigran eklemenin** nasıl yapılacağını hiç merak ettiniz mi? Tek bir ağır editör aramak zorunda kalmadan? Tek başınıza değilsiniz. Birçok projede—otomatik rapor oluşturma ya da toplu fatura işleme gibi—ince bir filigran ya da özel bir metin kaplaması, profesyonel bir teslimat ile dağınık sayfa yığını arasındaki farkı yaratabilir.
@@ -284,8 +280,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ilgili ko
 - [Aspose.PDF for .NET ile PDF'lerde Metin Damgalarını Ekleme ve Hizalama | Filigranlar & Arka Planlar](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [Aspose.PDF for .NET ile PDF'lere Dönen Görsel Filigran Ekleme](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
 - [Aspose.PDF .NET ile PDF'e Metin Damgası Ekleme: Kapsamlı Rehber](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

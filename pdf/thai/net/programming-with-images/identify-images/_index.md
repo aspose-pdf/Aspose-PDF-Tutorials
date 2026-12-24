@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ระบุรูปภาพในไฟล์ PDF
 
 ## การแนะนำ
@@ -155,11 +149,3 @@ Console.WriteLine("Total RGB Images: " + rgd);
 
 ### ฉันสามารถใช้ Aspose.PDF เพื่อแยกรูปภาพและแปลงเป็นรูปแบบอื่นได้หรือไม่  
 ใช่ คุณสามารถแยกรูปภาพและบันทึกเป็นรูปแบบต่างๆ เช่น PNG, JPEG เป็นต้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

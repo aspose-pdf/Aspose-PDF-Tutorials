@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 转 XPS
 
 ## 介绍
@@ -114,11 +108,3 @@ Aspose.PDF 提供免费试用，但要获得完整功能，您需要购买许可
 
 ### 我可以获得 Aspose.PDF 的临时许可证吗？
 是的，您可以向 [临时执照页面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

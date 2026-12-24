@@ -19,10 +19,6 @@ title: Aspose.PdfでPDFの各レイヤーを保存する – ステップバイ�
 url: /ja/net/advanced-features/save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 各 PDF レイヤーを保存 – 完全 C# チュートリアル
 
 マルチレイヤーのドキュメントから **各 PDF レイヤーを保存** したいと思ったことはありませんか？でも、どこから始めればいいか分からない…という方は多いです。PDF に設計レイヤー（CAD 図面や建築プランなど）が含まれていると、開発者はそれぞれを別ファイルとしてエクスポートする必要があり、壁にぶつかりがちです。このガイドでは、数行の C# コードだけで **各 PDF レイヤーを保存** できる実用的な解決策を紹介し、さらに **split PDF by layers** の方法や、よくある質問 **how to extract PDF layers** への回答も示します。
@@ -277,8 +273,3 @@ namespace PdfLayerExtractor
 Aspose.Pdf を使って **各 PDF レイヤーを保存** する方法をすべて網羅し、**split PDF by layers** のクリーンな実装例と、実務で頻出する **how to extract PDF layers** への回答を示しました。完全なコードサンプルはそのままコピー＆ペースト可能で、各行の「なぜ」も解説したので、マルチページ文書やカスタム命名規則、あるいは大規模な文書処理パイプラインへの組み込みも容易です。
 
 次のステップに進みませんか？このレイヤー抽出を Aspose.Pdf のテキスト抽出機能と組み合わせて、レイヤー別レポートを自動生成したり、作成した PDF を再度マージして単一アーカイブにしたりしてみましょう。可能性は無限大です。さあ、始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

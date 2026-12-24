@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zachovat práva
 
 ## Zavedení
@@ -148,11 +142,3 @@ Další příklady a návody najdete v [dokumentace](https://reference.aspose.co
 
 ### Co mám dělat, když narazím na problémy?
 Pokud narazíte na nějaké problémy, zkontrolujte [fórum podpory](https://forum.aspose.com/c/pdf/10) o pomoc od komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

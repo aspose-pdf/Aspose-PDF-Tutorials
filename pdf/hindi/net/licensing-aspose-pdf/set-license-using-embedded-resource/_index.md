@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एम्बेडेड संसाधन का उपयोग करके लाइसेंस सेट करें
 
 ## परिचय
@@ -112,11 +106,3 @@ Console.WriteLine("License set successfully.");
 
 ### यदि मुझे कोई समस्या आए तो मुझे क्या करना चाहिए?
 यदि आपको कोई समस्या आती है, तो आप सहायता ले सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

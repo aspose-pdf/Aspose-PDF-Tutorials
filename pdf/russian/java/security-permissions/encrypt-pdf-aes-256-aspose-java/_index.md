@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Зашифруйте PDF-документ с помощью шифрования AES-256 с помощью Aspose.PDF для Java
 
 ## Введение
@@ -33,7 +28,6 @@
 
 - **Aspose.PDF для Java**: Используйте версию 25.3 или более позднюю.
   
-
 ### Требования к настройке среды
 
 - Установите Java Development Kit (JDK) на свою систему
@@ -100,11 +94,3 @@ import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So rufen Sie die PDF-Seitenanzahl mit Aspose.PDF Java ab: Eine umfassende Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -157,11 +152,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.PDF für Java Seitenza
 - **Unterstützung:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Tauchen Sie mit Aspose.PDF für Java in die Welt der PDF-Verarbeitung ein und verändern Sie die Art und Weise, wie Sie dokumentbezogene Aufgaben in Ihren Projekten erledigen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Add Watermark PDF in C# – Complete Guide with Aspose
 url: /net/programming-with-stamps-and-watermarks/add-watermark-pdf-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Watermark PDF in C# – Complete Guide with Aspose
 
 Ever needed to **add watermark PDF** to a report, contract, or invoice but weren’t sure where to start? You’re not alone. In many projects the requirement shows up right after a PDF is generated, and the fastest way to meet it in C# is with Aspose.Pdf’s `TextStamp`.  
@@ -292,8 +288,3 @@ We’ve just shown you how to **add watermark PDF** using C# and Aspose.Pdf, fro
 Ready for the next challenge? Try combining this technique with **add text stamp pdf** on dynamically generated invoices, or explore **load pdf document c#** to merge multiple PDFs before stamping. The possibilities are endless, and with the fundamentals covered here you’ll feel confident tackling any PDF‑related task in .NET.
 
 Got questions, or discovered a clever shortcut? Drop a comment below – I love hearing how developers push these snippets further. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

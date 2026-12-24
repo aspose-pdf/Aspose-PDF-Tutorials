@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルで画像の周囲にテキストを配置する
 
 ## 導入
@@ -193,11 +187,3 @@ HTMLタグを使用することができます `HtmlFragment` オブジェクト
 
 ### テキストにリンクを追加することは可能ですか?
 もちろんです！HTML形式のテキストにハイパーリンクを埋め込むには、 `<a>` タグ。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

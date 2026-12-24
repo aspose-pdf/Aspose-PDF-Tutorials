@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat průhledný text do PDF souboru
 
 ## Zavedení
@@ -163,11 +157,3 @@ Jednoduše upravte hodnoty RGB v `FromArgb` metoda pro nastavení libovolné bar
 
 ### Mohu přidat více průhledných textových fragmentů?  
 Rozhodně! Můžete vytvořit a přidat více `TextFragment` instance s různou úrovní průhlednosti a textovým obsahem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

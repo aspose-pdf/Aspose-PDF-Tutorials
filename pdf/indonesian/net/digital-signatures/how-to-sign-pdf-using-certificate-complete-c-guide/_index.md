@@ -41,10 +41,6 @@ title: Cara Menandatangani PDF Menggunakan Sertifikat – Panduan Lengkap C#
 url: /id/net/digital-signatures/how-to-sign-pdf-using-certificate-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menandatangani PDF Menggunakan Sertifikat – Panduan Lengkap C#
 
 Pernah bertanya‑tanya **bagaimana cara menandatangani pdf menggunakan sertifikat** tanpa berurusan dengan alat baris perintah yang rumit? Anda bukan satu‑satunya. Banyak pengembang perlu menyematkan tanda tangan digital yang dapat dipercaya ke dalam PDF—seperti kontrak, faktur, atau laporan kepatuhan—dan mereka menginginkan cara yang bersih dan terprogram untuk melakukannya.  
@@ -263,17 +259,10 @@ Punya pertanyaan atau skenario rumit? Tinggalkan komentar di bawah, dan selamat 
 
 ![how to sign pdf using certificate](/images/how-to-sign-pdf-using-certificate.png "how to sign pdf using certificate")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Digitally Sign PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
 - [How to Digitally Sign PDFs with Timestamps using Aspose.PDF .NET | Security & Permissions Guide](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
 - [Digitally Sign a PDF with Custom Appearance Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

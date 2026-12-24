@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cambiar la orientación de una página PDF con Aspose.PDF en .NET: una guía completa
 
 ## Introducción
@@ -156,11 +149,3 @@ Explore funcionalidades adicionales de Aspose.PDF, como fusionar, dividir o cifr
 - [Versión de prueba gratuita](https://releases.aspose.com/pdf/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

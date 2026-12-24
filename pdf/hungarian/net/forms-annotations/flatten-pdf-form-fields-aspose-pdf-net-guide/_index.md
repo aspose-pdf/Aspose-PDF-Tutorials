@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF űrlapmezők lapítása az Aspose.PDF for .NET használatával: Fejlesztői útmutató
 
 ## Bevezetés
@@ -152,11 +145,3 @@ Abszolút. Adatbázisokkal és vállalati alkalmazásokkal együtt is működhet
 - **Támogatás:** [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Tekintse meg ezeket az erőforrásokat az Aspose.PDF for .NET megértésének elmélyítéséhez és implementációjának fejlesztéséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

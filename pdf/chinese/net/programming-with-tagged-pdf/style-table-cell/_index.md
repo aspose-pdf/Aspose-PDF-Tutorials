@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 样式表单元格
 
 ## 介绍
@@ -190,11 +184,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ### 如何下载 Aspose.PDF for .NET？  
 您可以从 [发布页面](https://releases。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

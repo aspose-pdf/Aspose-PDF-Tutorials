@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanuj manipulację plikami PDF za pomocą Aspose.PDF .NET: przewodnik ładowania, wyszukiwania i adnotacji
 ## Wstęp
 Masz problemy z efektywnym zarządzaniem plikami PDF? Niezależnie od tego, czy musisz załadować pliki, wyszukać określony tekst, czy zastosować adnotacje, takie jak przekreślenia, Aspose.PDF dla .NET zapewnia potężne rozwiązania. Ten przewodnik obejmuje trzy podstawowe funkcjonalności: ładowanie dokumentu PDF, wyszukiwanie w nim tekstu i stosowanie przekreśleń. Te możliwości umożliwiają wydajne przetwarzanie dokumentów.
@@ -160,11 +153,3 @@ Opanowując funkcje ładowania, wyszukiwania i adnotacji Aspose.PDF .NET, możes
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Zacznij wykorzystywać pełen potencjał Aspose.PDF .NET w swoich aplikacjach już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

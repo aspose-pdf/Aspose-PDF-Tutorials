@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中添加子书签
 
 ## 介绍
@@ -158,12 +152,3 @@ Aspose.PDF 提供免费试用，但要获得完整功能，您需要购买许可
 
 ### 如果我遇到问题怎么办？
 如果您遇到任何问题，可以向 [Aspose 支持论坛](https://forum。aspose.com/c/pdf/10).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

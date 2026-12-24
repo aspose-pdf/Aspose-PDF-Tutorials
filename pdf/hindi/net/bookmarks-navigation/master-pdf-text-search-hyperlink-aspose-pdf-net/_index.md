@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF टेक्स्ट खोज और हाइपरलिंकिंग में महारत हासिल करें
 
 ## परिचय
@@ -180,11 +173,3 @@ editor.Close();
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 
 .NET के लिए Aspose.PDF के साथ इन शक्तिशाली सुविधाओं को लागू करके आज अपने पीडीएफ प्रबंधन यात्रा में अगला कदम उठाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

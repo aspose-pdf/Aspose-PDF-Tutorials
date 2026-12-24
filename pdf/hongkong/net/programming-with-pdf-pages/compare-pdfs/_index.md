@@ -57,23 +57,11 @@ og_description: 逐步指南：對齊頁面尺寸並突顯 PDF 之間的差異�
 og_image_alt: 指南說明如何使用 Aspose.PDF for .NET 同步頁面尺寸並比較兩個 PDF。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF for .NET 比較頁面尺寸不同的 PDF
 在本教學中，你將學習如何比較頁面尺寸不匹配的兩個 PDF 文件。我們會先同步首頁的尺寸，接著設定 GraphicalPdfComparer 以偵測變更，最後產生能以視覺方式突顯差異的 PDF。即使來源檔案尺寸不一致，此方法也能讓你精確找出內容差異。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -111,12 +99,3 @@ A: 複製 `PageInfo` 會傳遞 MediaBox、CropBox 與旋轉角度，讓頁面在
 
 **Q: 我可以將偵測精度提升至預設 200 dpi 解析度以上嗎？**  
 A: 可以，你可以在 `GraphicalPdfComparer` 上設定更高的 `Resolution`（例如 `new Resolution(300)`）；這會提供更細緻的像素比較，但會導致處理速度較慢且佔用更多記憶體。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

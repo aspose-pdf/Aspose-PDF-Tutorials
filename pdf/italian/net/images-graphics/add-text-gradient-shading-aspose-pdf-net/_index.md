@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aggiungere testo con sfumatura in Aspose.PDF per .NET: una guida passo passo
 
 ## Introduzione
@@ -156,11 +149,3 @@ A: Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10) per l
 - **Licenza temporanea**: Richiedi una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/)
 
 Intraprendi oggi stesso il tuo viaggio per padroneggiare la manipolazione dei PDF in .NET e scopri infinite possibilità con Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

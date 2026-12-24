@@ -69,23 +69,11 @@ og_description: Biztosítsa PDF-jét, ha néhány percen belül mindkét felhasz
 og_image_alt: Útmutató, amely bemutatja, hogyan titkosítsunk egy PDF-et felhasználói és tulajdonosi jelszavakkal az AES‑256 használatával az Aspose.PDF for .NET-ben
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF titkosítása felhasználói és tulajdonosi jelszavakkal az Aspose.PDF for .NET használatával
 Ez a bemutató végigvezet a meglévő PDF betöltésén az Aspose.PDF segítségével, a jogosultsági korlátozások alkalmazásán, és a dokumentum védelmén a felhasználói (kliens) és tulajdonosi (admin) jelszóval történő titkosítással az AES‑256 algoritmus használatával, mielőtt elmentené a védett fájlt.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-security-and-signatures/encrypt-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -123,12 +111,3 @@ A: A felhasználói jelszó (`clientPwd`) szükséges a PDF megnyitásához, és
 
 **Q: Mi történik, ha ugyanazt a karakterláncot állítom be mind a kliens, mind az admin jelszóként?**  
 A: A PDF továbbra is titkosítva lesz, de a felhasználói és tulajdonosi jogosultságok közötti különbség megszűnik; aki ismeri az egyetlen jelszót, teljes hozzáférést kap, így a jogosultságbeállítás lényegét veszíti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

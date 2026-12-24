@@ -33,10 +33,6 @@ title: C#で変更したPDFを保存し、ベーツ番号を追加する方法
 url: /ja/net/document-manipulation/how-to-save-modified-pdf-and-add-bates-numbering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で変更したPDFを保存し、ベーツ番号を追加する方法
 
 法的スタイルのベーツ番号を適用した後に **変更されたPDFを保存** する必要がある場合、解決策はここにあります。このチュートリアルでは、C#でPDFドキュメントを読み込み、ベーツ番号を追加し、カスタムシェイプを挿入し、最後に Aspose.PDF を使って **変更されたPDFを保存** する手順を解説します。ケースファイルの作成やドキュメントワークフローの自動化を行う場合でも、完全な実行可能サンプルが得られます。
@@ -244,8 +240,3 @@ namespace PdfProcessingDemo
 
 - [C#でAspose.PDFを使用してPDFにシェイプを追加する方法 – ステップバイステップガイド](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Aspose.PDFでPDFドキュメントを作成 – ページ、シェイプの追加と保存](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

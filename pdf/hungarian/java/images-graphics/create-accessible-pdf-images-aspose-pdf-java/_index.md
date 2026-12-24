@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Akadálymentes PDF-ek létrehozása képekkel az Aspose.PDF for Java használatával
 
 **Teljes körű útmutató a címkézett PDF-ek létrehozásához akadálymentesítési funkciókkal**
@@ -122,11 +117,3 @@ Fedezze fel az Aspose.PDF további funkcióit a részletes leírás segítségé
 - [Aspose Közösségi Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével jó úton haladsz afelé, hogy hozzáférhető és professzionális PDF dokumentumokat hozz létre az Aspose.PDF for Java segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

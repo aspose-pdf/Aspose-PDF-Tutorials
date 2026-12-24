@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將動態 XFA 表單轉換為 PDF 中的標準 AcroForm
-
 
 ## 將動態 XFA 表單轉換為 PDF 中的標準 AcroForm 的簡介
 
@@ -94,11 +87,3 @@ pdfDocument.save(dataDir + "output.pdf");
 ### 在哪裡可以下載 Java 的 Aspose.PDF？
 
 您可以從以下位置下載 Aspose.PDF for Java 程式庫 [此連結](https://releases。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

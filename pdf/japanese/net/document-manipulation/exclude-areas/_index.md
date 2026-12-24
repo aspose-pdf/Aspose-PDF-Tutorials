@@ -52,23 +52,11 @@ og_description: サイドバイサイドの PDF 比較で選択した領域を�
 og_image_alt: Aspose.Pdf for .NET を使用して除外された矩形領域を伴うサイドバイサイド PDF 比較を示すガイド
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET を使用して特定領域を無視しながら PDF を比較する
 このチュートリアルでは、Aspose.Pdf for .NET を使用して 2 つの PDF ドキュメントをサイドバイサイドで比較し、分析から指定された矩形領域を除外する方法を示します。各ファイルで除外領域を定義することで、生成された差分 PDF は重要な変更のみをハイライトし、関連する差異に集中しやすくなります。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/exclude-areas" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -109,12 +97,3 @@ A: Aspose.Pdf はページの外側に完全に位置する矩形を静かに無
 
 **Q: PDF のすべてのページで同じ領域を除外するにはどうすればよいですか？**  
 A: `ExcludeAreas` 配列はページ単位で適用されるため、`SideBySidePdfComparer.Compare` を呼び出す前に各ページのコレクションに同じ `Rectangle` を追加する必要があります（例: `pdf.Pages` をループして配列を割り当てる）。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

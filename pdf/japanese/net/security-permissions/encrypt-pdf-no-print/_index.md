@@ -49,23 +49,11 @@ og_description: AES‑256 暗号化で PDF を保護し、印刷できないよ�
 og_image_alt: Aspose.PDF for .NET のコードで PDF を暗号化し、印刷を無効にする様子を示したスクリーンショット。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET を使用した印刷不可権限での PDF 暗号化
 このチュートリアルでは、Aspose.PDF for .NET を使用して既存の PDF を開き、権限を付与しない AES‑256 暗号化（実質的に印刷を無効化）を適用し、保護されたドキュメントを保存し、ビューアパスワードで開いて保護を確認する方法を示します。暗号化後に PDF が印刷できないことを保証するためのステップバイステップコードに従ってください。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-no-print" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -106,12 +94,3 @@ A: 保護されたファイルをビューアパスワードで開き（`new Doc
 
 **Q: `original.pdf` が存在しない場合、どのようなエラーがスローされ、どのように対処すべきですか？**  
 A: コードは `File.Exists(sourceFile)` をチェックし、存在しなければ `Console.Error` にエラーを書き込んでからリターンするため、`Document` コンストラクタで `FileNotFoundException` がスローされるのを防ぎます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

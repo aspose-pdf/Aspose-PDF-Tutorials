@@ -25,10 +25,6 @@ title: Hoe een stempel aan een PDF toevoegen met Aspose.Pdf – Stapsgewijze han
 url: /nl/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een stempel aan een PDF toe te voegen met Aspose.Pdf – Stapsgewijze handleiding
 
 **Hoe een stempel** aan een PDF toe te voegen is een veelvoorkomende behoefte wanneer je een document wilt branden, certificeren of simpelweg annoteren. Heb je je ooit afgevraagd wat de makkelijkste manier is om een stempel‑PDF te plaatsen zonder te worstelen met low‑level graphics? In deze tutorial lopen we een complete, kant‑klaar werkende oplossing door die niet alleen **laat zien hoe je een stempel toevoegt**, maar ook uitlegt *waarom* elke regel belangrijk is.
@@ -213,8 +209,3 @@ Je weet nu **hoe je een stempel** aan een PDF kunt toevoegen met Aspose.Pdf, hoe
 Klaar voor de volgende stap? Probeer elke pagina in een lus te stempelen, experimenteer met verschillende lettertypen, of combineer afbeelding‑ en tekststempels om een professioneel uitziend zegel te maken. De mogelijkheden zijn eindeloos, en met Aspose.Pdf heb je een betrouwbaar motor onder de motorkap.
 
 Als je ergens tegenaan loopt, laat dan een reactie achter of raadpleeg de Aspose.Pdf‑documentatie voor diepere aanpassingsopties. Veel plezier met stempelen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

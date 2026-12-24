@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Von RGB in Graustufen konvertieren
 
 ## Einführung
@@ -127,11 +121,3 @@ Aspose.PDF für .NET erfordert eine Lizenz. Sie können eine [vorläufige Lizenz
 ### Welche Vorteile bietet die Konvertierung von PDFs in Graustufen?
 
 Durch die Konvertierung von PDFs in Graustufen wird der Tintenverbrauch beim Drucken reduziert, die Dateigröße verringert und ein professionelles, minimalistisches Erscheinungsbild erzeugt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

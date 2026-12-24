@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij obrazy z pliku PDF
 
 ## Wstęp
@@ -135,11 +129,3 @@ Tak, jeśli podasz prawidłowe hasło, Aspose.PDF dla .NET może otwierać zaszy
 
 ### Jak zainstalować Aspose.PDF dla platformy .NET?
 Można go pobrać ze strony [Aspose.PDF dla strony .NET](https://releases.aspose.com/pdf/net/) lub zainstaluj go za pomocą NuGet w programie Visual Studio.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

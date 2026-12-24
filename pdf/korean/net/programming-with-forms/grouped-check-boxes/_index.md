@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서의 그룹화된 확인란
 
 ## 소개
@@ -166,11 +160,3 @@ PDF 문서에 그룹화된 체크박스와 같은 인터랙티브 요소를 추�
 
 ### 이미지를 라디오 버튼으로 사용할 수 있나요?
 예, Aspose.PDF를 사용하면 사용자 정의 이미지를 라디오 버튼으로 사용할 수 있습니다. `Appearance` 각 라디오 버튼 옵션의 속성입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

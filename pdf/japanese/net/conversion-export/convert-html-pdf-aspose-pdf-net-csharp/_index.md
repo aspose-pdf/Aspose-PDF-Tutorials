@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF を使用して C# で HTML を PDF に変換する: 完全ガイド
 ## 導入
 ようこそ！C#を使ってWebコンテンツをプロフェッショナルなPDFドキュメントにシームレスに変換したいとお考えですか？まさにうってつけのチュートリアルです。このチュートリアルでは、認証情報を使ったHTTPリクエストの送信、HTMLからPDFへの変換、そして強力なAspose.PDF .NETライブラリを活用してこれを実現する方法を説明します。レポート生成の自動化やWebデータのアプリケーションへの統合を目指す開発者にとって、このガイドはまさにうってつけです。
@@ -158,11 +151,3 @@ doc.Save("YOUR_OUTPUT_DIRECTORY/ProvideCredentialsDuringHTMLToPDF_out.pdf");
    - スタイル、フォント、レイアウトなどを調整するための Aspose.PDF の広範な API を使用してカスタマイズします。
 5. **この方法は他のプログラミング言語でも使えますか？**
    - はい、Aspose.PDF は Java、C++ など、様々なプラットフォームで利用できます。プラットフォーム間の概念は同様です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Проверка подписи PDF в C# – полное руково
 url: /ru/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверка подписи PDF в C# – полное руководство Aspose.Pdf
 
 Если вам нужно **проверить подпись PDF** в приложении .NET, этот учебник покажет, как это сделать. Вы узнаете, как **проверить цифровую подпись PDF** с помощью Aspose.Pdf, выбрать правильный алгоритм хеширования и **проверить валидность подписи PDF** для одной или нескольких подписей.
@@ -253,14 +249,6 @@ class Program
 
 ---
 
-
 ## Что изучать дальше?
 
-
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

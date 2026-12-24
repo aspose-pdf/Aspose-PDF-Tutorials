@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření vícevrstvého PDF souboru – první přístup
 
 ## Zavedení
@@ -160,11 +154,3 @@ Můžete použít oblíbené obrazové formáty, jako jsou PNG, JPEG, BMP a GIF.
 
 ### Existuje způsob, jak si před uložením PDF zobrazit náhled?  
 Samotný soubor Aspose.PDF neposkytuje funkci náhledu, ale uložený soubor můžete otevřít v libovolném prohlížeči PDF a zkontrolovat výstup.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

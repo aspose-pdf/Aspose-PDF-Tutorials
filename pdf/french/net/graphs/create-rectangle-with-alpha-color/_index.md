@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF avec des rectangles et des couleurs alpha dans Aspose.PDF
 
 Aspose.PDF pour .NET est une bibliothèque puissante pour créer, manipuler et convertir des documents PDF en C#. Dans cet exemple, vous apprendrez à créer un fichier PDF et à dessiner des rectangles avec des couleurs alpha. Nous utilisons le `Aspose.Pdf.Drawing.Graph` Classe permettant d'ajouter des formes et d'appliquer des effets de transparence à l'aide des couleurs ARGB. Ce tutoriel propose un guide étape par étape avec des exemples de code, vous permettant ainsi de l'implémenter facilement dans vos applications .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/graphs/create-rectangle-with-alpha-color" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation  
 Pour utiliser Aspose.PDF pour .NET dans votre projet, suivez ces étapes :  
 
@@ -41,11 +30,3 @@ using Aspose.Pdf.Drawing;
 Pour une documentation détaillée, visitez :  
 [Documentation Aspose.PDF pour .NET](https://docs.aspose.com/pdf/net/)  
 [Référence de l'API Aspose.PDF pour .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lampirkan File ke Dokumen PDF
-
 
 ## Pengantar Aspose.PDF untuk Java
 
@@ -102,11 +95,3 @@ Ya, Aspose.PDF untuk Java kompatibel dengan berbagai versi Java. Pastikan untuk 
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dokumentasi untuk Aspose.PDF untuk Java?
 
 Anda dapat menemukan dokumentasi lengkap dan sumber daya tambahan untuk Aspose.PDF untuk Java di [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

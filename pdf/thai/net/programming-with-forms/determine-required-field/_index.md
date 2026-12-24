@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดฟิลด์ที่จำเป็นในแบบฟอร์ม PDF
 
 ## การแนะนำ
@@ -111,11 +105,3 @@ foreach (Field field in pdf.Form.Fields)
 
 ### ฉันสามารถพิจารณาได้ไหมว่าจำเป็นต้องมีฟิลด์ใดหรือไม่โดยไม่ต้องโหลด PDF ทั้งหมด
 ไม่ คุณต้องโหลด PDF ลงในหน่วยความจำเพื่อเข้าถึงและวิเคราะห์ฟิลด์โดยใช้ Aspose.PDF สำหรับ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة ملفات PDF متعددة باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -176,12 +169,3 @@ pdfEditor.Append(inputStream, portStreams, 1, 1, outputStream);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، ستكتسب المعرفة اللازمة لإضافة ملفات PDF بفعالية باستخدام Aspose.PDF في .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

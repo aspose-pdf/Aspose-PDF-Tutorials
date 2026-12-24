@@ -22,10 +22,6 @@ title: Vytvořte PDF dokument v C# – Kompletní průvodce generováním v pam�
 url: /cs/net/document-creation/create-pdf-document-in-c-full-guide-to-in-memory-generation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF dokumentu v C# – Kompletní průvodce generováním v paměti
 
 Už jste se někdy zamýšleli, jak **vytvořit pdf dokument** zcela v paměti, aniž byste se dotkli souborového systému? Nejste v tom sami — vývojáři, kteří budují webové služby, background workery nebo server‑less funkce, se na to neustále ptají. Dobrá zpráva je, že s Aspose.Pdf můžete vytvořit PDF, přidat prázdnou PDF stránku, upravit její slovník zdrojů a vše udržet v RAM, dokud se nerozhodnete, co s tím uděláte.
@@ -249,8 +245,3 @@ Dále můžete zkusit:
 Klidně experimentujte, rozbíjejte věci a pak je opravujte — to je nejrychlejší cesta, jak si osvojit manipulaci s PDF. Pokud narazíte na problém, dokumentace Aspose.Pdf je skvělým průvodcem, ale zde popsaný vzor by měl pokrýt 90 % běžných scénářů.
 
 Šťastné kódování a užívejte si svobodu **vytvářet pdf v paměti** bez jakéhokoli dotyku souborového systému!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

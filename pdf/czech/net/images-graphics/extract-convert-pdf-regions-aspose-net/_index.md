@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí manipulace s PDF: Extrakce a převod specifických oblastí stránek PDF do obrázků pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -204,11 +197,3 @@ Jste připraveni posunout své dovednosti v oblasti zpracování PDF na další 
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Využijte sílu Aspose.PDF .NET a zvyšte své schopnosti práce s PDF a zefektivnite své pracovní postupy zpracování dokumentů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

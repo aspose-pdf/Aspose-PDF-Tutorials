@@ -23,10 +23,6 @@ title: Criar documento PDF com Aspose.PDF – Guia completo em C#
 url: /pt/net/document-creation/create-pdf-document-with-aspose-pdf-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Documento PDF com Aspose.PDF – Guia Completo em C#
 
 Já precisou **criar documento pdf** do zero em um projeto .NET e se perguntou por onde começar? Você não está sozinho; muitos desenvolvedores encontram o mesmo obstáculo quando a primeira exigência diz “gerar um PDF preenchível com a mesma caixa de texto em três páginas.” A boa notícia? Com Aspose.PDF você pode gerar um PDF com aparência profissional em apenas algumas linhas.
@@ -228,8 +224,3 @@ Execute o programa, navegue até `C:\Temp\`, e abra o PDF gerado. Você verá as
 - **Colisões de Nomes de Campos:** Dois campos não podem compartilhar o mesmo nome totalmente qualificado. Se você receber um erro sobre nomes duplicados, verifique novamente a string que passa para `Form.Add`.
 - **Licença vs. Avaliação:** A versão de avaliação adiciona uma marca d'água em cada página. Implante uma licença válida para removê‑la em produção.
 - **Desempenho:** Adicionar centenas de páginas em um loop é aceitável, mas se você precisar gerar PDFs massivos (milhares de páginas), considere usar
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

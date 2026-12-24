@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Số Trang Trong Tệp PDF
 
 ## Giới thiệu
@@ -114,11 +108,3 @@ Aspose cung cấp một diễn đàn hỗ trợ toàn diện, nơi bạn có th�
 
 ### Tôi có thể xin cấp giấy phép tạm thời không?
 Chắc chắn rồi! Bạn có thể yêu cầu giấy phép tạm thời để dùng thử toàn bộ tính năng của Aspose.PDF bằng cách truy cập [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

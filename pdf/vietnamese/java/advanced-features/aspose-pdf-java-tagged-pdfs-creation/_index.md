@@ -39,10 +39,6 @@ url: /vi/java/advanced-features/aspose-pdf-java-tagged-pdfs-creation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng Aspose PDF Maven để gắn thẻ PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -184,10 +180,3 @@ A: Kiểm tra tài liệu chính thức của Aspose.PDF cho Java trong phần �
 - [Tạo và Quản lý PDF có thẻ bằng Aspose.PDF cho Java : Nâng cao khả năng truy cập trong tài liệu của bạn](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Tạo PDF có khả năng truy cập với hình ảnh bằng Aspose.PDF cho Java : Hướng dẫn toàn diện về tạo PDF có thẻ](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Tạo bảng có thẻ có khả năng truy cập trong PDF bằng Aspose.PDF cho Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

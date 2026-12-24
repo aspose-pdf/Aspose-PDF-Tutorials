@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aangepaste lettertypen in PDF's insluiten met Aspose.PDF voor Java
 
 ## Invoering
@@ -162,11 +157,3 @@ Wilt u de mogelijkheden van Aspose.PDF verder verkennen? Duik dan eens in andere
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/pdf/java/)
 
 Voor verdere hulp kunt u zich bij de community aansluiten op de [Aspose Forum](https://forum.aspose.com/c/pdf/10)Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

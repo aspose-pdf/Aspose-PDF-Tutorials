@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manipulasi PDF: Ekstrak dan Ubah Wilayah Halaman PDF Tertentu menjadi Gambar Menggunakan Aspose.PDF .NET
 
 ## Perkenalan
@@ -204,11 +197,3 @@ Siap untuk membawa keterampilan pemrosesan PDF Anda ke tingkat berikutnya? Pelaj
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Manfaatkan kekuatan Aspose.PDF .NET untuk meningkatkan kemampuan penanganan PDF dan menyederhanakan alur kerja pemrosesan dokumen Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till ett underordnat bokmärke i PDF-filer med Aspose.PDF för .NET
 
 ## Introduktion
@@ -153,11 +146,3 @@ Redo att förbättra dina PDF-filer? Försök att implementera dessa ändringar 
 - [Gratis provperiod](https://releases.aspose.com/pdf/net/)
 - [Information om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ta bort åtgärder från PDF-filer med Aspose.PDF för .NET: En omfattande guide
 
 ## Introduktion
@@ -178,11 +171,3 @@ I den här handledningen utforskade vi hur man effektivt tar bort dokumentöppni
 - **Gratis provperiod**Börja testa funktioner med en gratis provperiod tillgänglig [här](https://releases.aspose.com/pdf/net/).
 - **Tillfällig licens**För fullständig åtkomst utan begränsningar, ansök om en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Om du behöver hjälp, besök [Aspose Supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

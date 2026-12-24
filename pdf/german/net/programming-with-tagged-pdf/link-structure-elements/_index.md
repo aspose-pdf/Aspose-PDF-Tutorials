@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Linkstrukturelemente
 
 ## Einführung
@@ -208,11 +202,3 @@ Ja, Sie können mithilfe der Span-Elemente Textstile anwenden.
 
 ### Ist es möglich, interne Dokumentlinks zu erstellen?  
 Auf jeden Fall! Sie können auf bestimmte Abschnitte innerhalb desselben Dokuments verlinken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

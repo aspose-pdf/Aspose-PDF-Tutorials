@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wiederholende Spalte im PDF-Dokument hinzufügen
 
 ## Einführung
@@ -185,11 +179,3 @@ Ja, Aspose.PDF für .NET unterstützt das Hinzufügen verschiedener Inhaltstypen
 
 ### Kann ich das Tabellenlayout weiter anpassen?
 Absolut! Aspose.PDF bietet umfangreiche Funktionen zum Anpassen von Tabellenstilen, einschließlich Rahmen, Polsterung, Ausrichtung und mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

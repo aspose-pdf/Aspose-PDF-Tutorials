@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Al Penceresi
 
 # giriiş
 
 PDF'lerle mi çalışıyorsunuz ve açıldığında nasıl göründükleri üzerinde daha fazla kontrole mi ihtiyacınız var? İster menü çubuğunu gizlemek ister pencereyi ilk sayfaya uyacak şekilde yeniden boyutlandırmak olsun, Aspose.PDF for .NET, bir PDF'nin bir görüntüleyicide açıldığında nasıl davranacağını özelleştirmek için ihtiyacınız olan tüm araçları sunar. Bu eğitimde, Aspose.PDF for .NET'te belge penceresi ayarlarının nasıl alınacağını ve değiştirileceğini açıklayacağız.
-
 
 # Ön koşullar
 
@@ -184,11 +177,3 @@ Kesinlikle, kaydırma çubuklarını ayarlayarak gizleyebilirsiniz. `HideWindowU
 
 ### Belge penceresini açtığımda ortalayabilir miyim?
 Evet, bunu şu şekilde ayarlayarak kontrol edebilirsiniz: `CenterWindow` mülk.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

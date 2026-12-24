@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hinzufügen farbiger Linienebenen zu PDFs mit Aspose.PDF für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -197,11 +190,3 @@ Sie haben nun gelernt, wie Sie mit Aspose.PDF für .NET rote, grüne und blaue L
 - „PDF-Dokumente verbessern“
 - "Zeilen zu PDF hinzufügen"
 - „PDF-Visualisierungstechniken“
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seitenzahlstempel in PDF mit Java hinzufügen
-
 
 ## Einführung in das Hinzufügen eines Seitenzahlstempels in PDF mit Java
 
@@ -111,11 +104,3 @@ Ja, Aspose.PDF für Java ermöglicht eine umfassende Anpassung des Seitenzahlens
 ### Ist Aspose.PDF für Java mit verschiedenen PDF-Versionen kompatibel?
 
 Absolut! Aspose.PDF für Java unterstützt verschiedene PDF-Versionen und gewährleistet so die Kompatibilität mit einer Vielzahl von Dokumenten, unabhängig von ihrer PDF-Version.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

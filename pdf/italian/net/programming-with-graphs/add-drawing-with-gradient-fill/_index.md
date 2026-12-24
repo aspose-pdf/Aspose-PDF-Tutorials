@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi disegno con riempimento sfumato
 
 ## Introduzione
@@ -139,11 +133,3 @@ Puoi acquistare la libreria Aspose.PDF tramite il loro [link di acquisto](https:
 
 ### Cosa succede se ho bisogno di aiuto nell'uso di Aspose.PDF?
 Se riscontri problemi, puoi chiedere aiuto su [Forum di supporto di Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

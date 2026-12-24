@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe vervang je de eerste tekst in een PDF met Aspose.PDF voor .NET?
 
 ## Invoering
@@ -172,12 +165,3 @@ A: Controleer de zoekcriteria, zorg dat u de juiste versie van Aspose.PDF gebrui
 - **Ondersteuningsforum**: [Stel hier uw vragen](https://forum.aspose.com/c/pdf/10)
 
 Begin uw PDF-manipulatiereis met Aspose.PDF voor .NET en stroomlijn de documentverwerking in uw applicaties!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

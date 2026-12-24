@@ -24,10 +24,6 @@ title: Menambahkan nomor halaman PDF dengan C# – Panduan Lengkap Langkah demi 
 url: /id/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan nomor halaman pdf dengan C# – Tutorial Pemrograman Lengkap
 
 Pernah perlu **menambahkan nomor halaman pdf** tetapi tidak yakin harus mulai dari mana? Anda bukan satu-satunya—para pengembang terus menanyakan cara menempelkan nomor, footer, atau bahkan pengidentifikasi gaya Bates pada setiap halaman PDF.
@@ -220,8 +216,3 @@ Kami telah membahas semua yang Anda perlukan untuk **menambahkan nomor halaman p
 Selanjutnya, Anda mungkin ingin menjelajahi skenario lebih lanjut—seperti menarik teks footer dari data dasar, menerapkan font yang berbeda per bagian, atau menghasilkan indeks PDF secara terpisah yang mencantumkan semua nomor Bates. Semua ekstensi tersebut dibangun di atas ide inti yang telah kami tunjukkan, sehingga Anda berada pada posisi yang tepat untuk memperluas solusi seiring berkembangnya kebutuhan Anda.
 
 Saya, sesuaikan stylingnya, dan beri tahu kami di komentar bagaimana hasilnya. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

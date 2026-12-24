@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้าง PDF ที่มีแท็กโดยใช้ Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -194,12 +187,3 @@ document.Save(dataDir + "TaggedPdfExample.pdf");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 เริ่มสร้างเอกสาร PDF ที่มีโครงสร้างที่เข้าถึงได้ง่ายกว่าด้วย Aspose.PDF วันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

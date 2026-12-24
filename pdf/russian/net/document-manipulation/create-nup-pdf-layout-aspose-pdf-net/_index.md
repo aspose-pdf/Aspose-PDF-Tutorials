@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать макет PDF-файла из нескольких страниц с помощью Aspose.PDF .NET
 
 ## Введение
@@ -162,11 +155,3 @@ pdfEditor.MakeNUp(
 - **Поддерживать**: Получите помощь от сообщества на форуме Aspose [здесь](https://forum.aspose.com/c/pdf/10). 
 
 Начните реализовывать макеты PDF-файлов N-up уже сегодня и оптимизируйте процессы управления документами с помощью Aspose.PDF для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

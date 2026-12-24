@@ -50,10 +50,6 @@ title: Jak vytvořit klienta OpenAI a vygenerovat PDF souhrn v C#
 url: /cs/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit klienta OpenAI a vygenerovat souhrn PDF v C#
 
 Pokud potřebujete **vytvořit klienta OpenAI** v .NET aplikaci, tento tutoriál vám přesně ukáže, jak na to, a jak převést libovolné PDF na stručný, AI‑generovaný souhrn. Uvidíte, jak **převést PDF na souhrn**, získat text a **uložit souhrn** jako nový PDF soubor — vše pomocí Aspose.Pdf.AI.
@@ -262,8 +258,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Create PDF in C# – Add Page, Draw Rectangle & Save](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [Learn How to Generate PDF Documents with Aspose.PDF for .NET](/pdf/english/net/document-creation/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET – Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

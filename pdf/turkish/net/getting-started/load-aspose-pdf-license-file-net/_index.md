@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET'te Dosyadan Aspose.PDF Lisansını Yükleme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -154,11 +147,3 @@ Sonraki adımlar? Farklı yapılandırmaları deneyin ve bu özelliği projeleri
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuz, Aspose.PDF kullanarak .NET uygulamalarınızdaki lisansları etkili bir şekilde yönetmek için gereken bilgi ve becerileri size kazandırmayı amaçlamaktadır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

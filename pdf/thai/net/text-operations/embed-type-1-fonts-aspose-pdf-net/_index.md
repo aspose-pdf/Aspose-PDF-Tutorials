@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การฝังฟอนต์ Type 1 ใน PDF โดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -175,12 +168,3 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/EmbeddedFonts-updated_out.pdf");
 - **สนับสนุน**- [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางของคุณในการเชี่ยวชาญ Aspose.PDF สำหรับ .NET วันนี้และควบคุมความต้องการการประมวลผลเอกสารของคุณอย่างเต็มรูปแบบ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

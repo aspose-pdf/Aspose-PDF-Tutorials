@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie pieczątki graficznej do pliku PDF za pomocą Java
-
 
 ## Wprowadzenie do dodawania pieczątki graficznej do pliku PDF za pomocą języka Java
 
@@ -97,11 +90,3 @@ Aspose.PDF dla Java obsługuje różne formaty obrazów, takie jak PNG, JPEG, GI
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji dla Aspose.PDF dla Java?
 
 Pełną dokumentację i przykłady można znaleźć na stronie internetowej Aspose.PDF for Java pod adresem [Tutaj](https://reference.aspose.com/pdf/java/.)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: 使用 Aspose.Pdf 進行 PDF 敏感資訊遮蔽 – 完整逐步指南
 url: /zh-hant/net/security-permissions/how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Pdf 編輯 PDF – 完整步驟指南
 
 有沒有想過 **how to redact PDF** 檔案而不費吹灰之力？無論是從合約中刪除個人身份證號碼，或是在分享前抹除機密表格，移除 PDF 敏感資料是許多開發人員每日面對的現實。  
@@ -237,8 +233,3 @@ namespace PdfRedactionDemo
 - [如何使用 Aspose.PDF for .NET 移除 PDF 註解&#58; 完整指南](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
 - [如何使用 Aspose.PDF for Java 移除 PDF 特定中繼資料&#58; 完整指南](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
 - [如何使用 Aspose.PDF .NET 移除 PDF 所有附件&#58; 完整指南](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

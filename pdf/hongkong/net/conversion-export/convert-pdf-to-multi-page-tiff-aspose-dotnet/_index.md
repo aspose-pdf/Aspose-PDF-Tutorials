@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 將 PDF 轉換為多頁 TIFF
 
 ## 介紹
@@ -183,11 +176,3 @@ tiffDevice.Process(pdfDocument, outputDir + "/AllPagesToTIFF_out.tif");
 - **支援**： [Aspose PDF 論壇](https://forum.aspose.com/c/pdf/10)
 
 使用 Aspose.PDF for .NET 深入文件轉換的世界並改變您今天處理 PDF 的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

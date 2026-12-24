@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 PDF의 제품 및 빌드 정보 가져오기
-
 
 ## Java에서 PDF의 제품 및 빌드 정보를 가져오는 방법 소개
 
@@ -116,11 +109,3 @@ Aspose.PDF for Java는 강력한 라이브러리이지만 다른 소프트웨어
 ### Aspose.PDF for Java는 작은 PDF 파일과 큰 PDF 파일 모두에 적합합니까?
 
 네, Aspose.PDF for Java는 크고 작은 PDF 파일 모두에 적합합니다. 다양한 크기의 PDF 문서 작업을 위한 효율적인 방법을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

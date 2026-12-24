@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java के लिए PDF तालिकाएँ और सूचियाँ ट्यूटोरियल
 
 तालिकाओं और सूचियों के लिए हमारे Aspose.PDF जावा ट्यूटोरियल के साथ अच्छी तरह से संरचित पीडीएफ दस्तावेज़ बनाने का तरीका जानें। ये विस्तृत गाइड प्रदर्शित करते हैं कि तालिकाएँ कैसे बनाएँ और फ़ॉर्मेट करें, सूचियाँ और बुलेटेड सामग्री लागू करें, सारणीबद्ध डेटा निकालें और प्रोग्रामेटिक रूप से तालिका शैलियों का प्रबंधन करें। प्रत्येक ट्यूटोरियल में कार्यशील जावा कोड उदाहरण शामिल हैं जो दिखाते हैं कि डेटा पठनीयता और प्रस्तुति को बढ़ाने वाले सुसंगत फ़ॉर्मेटिंग और संरचित सामग्री के साथ पेशेवर पीडीएफ दस्तावेज़ कैसे बनाएँ।
@@ -53,11 +48,3 @@ Aspose.PDF Java का उपयोग करके PDF दस्तावेज
 - [Java के लिए Aspose.PDF डाउनलोड करें](https://releases.aspose.com/pdf/java/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

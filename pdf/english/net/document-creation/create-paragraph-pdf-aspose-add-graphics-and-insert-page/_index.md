@@ -33,10 +33,6 @@ title: 'Create paragraph PDF aspose: add graphics and insert page'
 url: /net/document-creation/create-paragraph-pdf-aspose-add-graphics-and-insert-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create paragraph PDF aspose: add graphics and insert page
 
 If you need to **create paragraph PDF aspose** while working with existing PDFs, this guide shows you exactly how. You’ll see how to add graphics pdf, add paragraph to pdf page, and access specific pdf page in just a few lines of C#.
@@ -97,7 +93,6 @@ Creating it gives you a flexible place to insert visual elements.
         // Create a new paragraph that will hold graphics
         var paragraph = new Paragraph();
 ```
-
 
 ## Insert paragraph PDF page – add the paragraph to the page
 
@@ -161,17 +156,10 @@ You now know how to **create paragraph PDF aspose**, how to **add graphics pdf**
 
 Feel free to experiment with different page indices, graphic shapes, and styling options. When you master these building blocks, you can automate invoice generation, report creation, or any custom PDF workflow with confidence.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Create PDF in C# – Add Page, Draw Rectangle & Save](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

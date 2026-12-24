@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में टेबल सेल को स्टाइल करें
-
 
 ## परिचय
 
@@ -106,11 +99,3 @@ pdfDocument.save("StyledTable.pdf");
 ### मैं जावा के लिए Aspose.PDF ट्यूटोरियल और संसाधन कहां पा सकता हूं?
 
 व्यापक ट्यूटोरियल और दस्तावेज़ीकरण के लिए, जावा दस्तावेज़ के लिए Aspose.PDF पर जाएँ [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

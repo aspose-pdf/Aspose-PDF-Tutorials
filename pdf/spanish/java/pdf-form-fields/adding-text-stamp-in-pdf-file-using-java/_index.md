@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo añadir un sello de texto a un archivo PDF con Java
-
 
 ## Introducción a la adición de un sello de texto en un archivo PDF con Java
 
@@ -125,11 +118,3 @@ textStamp.setRotation(45);
 ### ¿Dónde puedo encontrar más documentación y ejemplos de Aspose.PDF para Java?
 
 Puede encontrar documentación completa y ejemplos de Aspose.PDF para Java en el sitio web de documentación: [Documentación de Aspose.PDF para Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

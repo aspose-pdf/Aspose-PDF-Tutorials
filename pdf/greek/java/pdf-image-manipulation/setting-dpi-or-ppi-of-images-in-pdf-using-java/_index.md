@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση DPI ή PPI εικόνων σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στη ρύθμιση DPI ή PPI εικόνων σε PDF χρησιμοποιώντας Java
 
@@ -91,11 +84,3 @@ imagePlacement.setResolution(150); // DPI
 ### Ποιες είναι μερικές από τις συνιστώμενες τιμές DPI/PPI για εικόνες PDF;
 
 Οι συνιστώμενες τιμές DPI/PPI εξαρτώνται από την προβλεπόμενη χρήση του PDF. Για προβολή στο web, τα 72 DPI είναι συχνά επαρκή. Για εκτύπωση υψηλής ποιότητας, συνιστάται ανάλυση 300 DPI ή υψηλότερη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã hóa tệp PDF
 
 ## Giới thiệu
@@ -120,11 +114,3 @@ Trong khi mã hóa, bạn có thể chỉ định mức quyền cho phép hoặc
 
 ### Tôi có thể tìm thêm sự trợ giúp hoặc hỗ trợ ở đâu?
 Nếu có bất kỳ câu hỏi hoặc hỗ trợ nào, vui lòng truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

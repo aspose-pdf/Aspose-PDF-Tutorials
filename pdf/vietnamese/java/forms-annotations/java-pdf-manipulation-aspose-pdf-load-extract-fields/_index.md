@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thao tác PDF Java: Tải và trích xuất các trường bằng Aspose.PDF cho Java
 ## Giới thiệu
 Quản lý dễ dàng các tài liệu PDF trong các ứng dụng Java của bạn bằng cách trích xuất dữ liệu cụ thể, tự động xử lý biểu mẫu hoặc truy cập nội dung theo cách có cấu trúc. Hướng dẫn này sẽ chỉ cho bạn cách khai thác sức mạnh của Aspose.PDF cho Java, giúp các tác vụ này trở nên liền mạch.
@@ -131,11 +126,3 @@ Những trường hợp sử dụng này chứng minh tính linh hoạt của As
 - [Nộp đơn xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 Bằng cách tận dụng Aspose.PDF, bạn có thể đơn giản hóa đáng kể các tác vụ xử lý PDF trong ứng dụng Java của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controlar la calidad de la imagen al agregar un sello de imagen en un PDF usando Java
-
 
 ## Introducción al control de calidad de imagen al añadir un sello de imagen en un PDF con Java
 
@@ -102,11 +95,3 @@ Puede integrar este proceso de estampado de imágenes en su aplicación Java sig
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.PDF para Java?
 
 Puede consultar la documentación de Aspose.PDF para Java [aquí](https://reference.aspose.com/pdf/java/) para obtener información detallada sobre sus características y uso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

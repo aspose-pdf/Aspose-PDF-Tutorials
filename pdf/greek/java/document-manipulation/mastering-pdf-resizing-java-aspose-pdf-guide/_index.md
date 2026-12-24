@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αλλάξετε το μέγεθος περιεχομένου PDF σε Java χρησιμοποιώντας το Aspose.PDF: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -209,11 +204,3 @@ A5: Ελέγχετε τακτικά τα αποθετήρια Maven ή Gradle κ
 - **Αγορά:** [Αγοράστε προϊόντα Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή:** [Δοκιμάστε το Aspose PDF](https://releases.aspose.com/pdf/java/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

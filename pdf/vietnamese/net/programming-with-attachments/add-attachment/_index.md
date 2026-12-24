@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm tệp đính kèm vào tệp PDF
 
 ## Giới thiệu
@@ -127,11 +121,3 @@ Bạn có thể tìm thấy tài liệu toàn diện về [Trang web Aspose](htt
 
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.PDF?
 Bạn có thể nhận được hỗ trợ bằng cách truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

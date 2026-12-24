@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seitenzahl in Kopf- und Fußzeile mithilfe einer schwebenden Box
 
 ## Einführung
@@ -153,11 +147,3 @@ Sie können alle Seiten in Ihrem Dokument durchlaufen und die Floating Box auf j
 
 ### Was ist, wenn ich Unterstützung für zusätzliche Funktionen benötige?  
 Für weitere Fragen oder Unterstützung besuchen Sie bitte die [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

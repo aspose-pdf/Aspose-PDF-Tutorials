@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text mit Schattierungsfarben in PDF-Datei einfügen
 
 ## Einführung
@@ -124,7 +118,6 @@ Das geänderte PDF wird unter dem Namen gespeichert `"text_out.pdf"` in dem zuvo
 
 Und da haben Sie es! In nur wenigen Schritten haben Sie mit Aspose.PDF für .NET erfolgreich Text in einem PDF-Dokument schattiert. Diese Funktion hilft nicht nur, bestimmten Text hervorzuheben, sondern verleiht Ihren Dokumenten auch einen eleganten, professionellen Touch. Egal, ob Sie visuell ansprechende Berichte erstellen oder einfach nur bestimmte Teile Ihres Textes hervorheben möchten – diese Technik ist bahnbrechend.
 
-
 ## Häufig gestellte Fragen
 
 ### Kann ich mehreren Textfragmenten gleichzeitig eine Schattierung zuweisen?
@@ -141,11 +134,3 @@ Sie können Eigenschaften wie Schriftgröße, Stil und Gewicht über das TextSta
 
 ### Kann ich neu hinzugefügtem Text Schattierungen hinzufügen?
 Ja, Sie können einem PDF neuen Text hinzufügen und Schattierungen anwenden, indem Sie die gleiche Methode verwenden, die in diesem Handbuch beschrieben wird.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

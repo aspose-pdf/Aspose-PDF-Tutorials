@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 색상 선 레이어 추가: 포괄적인 가이드
 
 ## 소개
@@ -197,11 +190,3 @@ Aspose.PDF for .NET을 사용하여 PDF에 빨간색, 녹색, 파란색 선 레�
 - "PDF 문서 향상"
 - "PDF에 줄 추가"
 - "PDF 시각화 기술"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

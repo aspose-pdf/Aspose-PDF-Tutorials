@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimera PDF-formulärets tabordning med Aspose.PDF .NET
 
 ## Introduktion
@@ -196,11 +189,3 @@ Redo att ta dina PDF-hanteringsfärdigheter till nästa nivå? Testa att impleme
 
 4. **Är Aspose.PDF gratis att använda?**
    Även om en gratis testversion finns tillgänglig, kräver full funktionalitet att man köper en licens eller anskaffar en tillfällig licens från [Asposes webbplats](https://purchase.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

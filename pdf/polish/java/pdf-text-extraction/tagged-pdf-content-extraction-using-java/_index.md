@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrakcja zawartości PDF z tagami przy użyciu Java
-
 
 Oznaczone pliki PDF są ustrukturyzowane w sposób, który sprawia, że są dostępne dla osób niepełnosprawnych, a także pomaga w automatycznej ekstrakcji treści. W tym przewodniku krok po kroku zbadamy, jak wyodrębnić treść z oznaczonych plików PDF przy użyciu języka Java i biblioteki Aspose.PDF for Java. Podamy przykłady kodu źródłowego, aby uczynić ten proces przejrzystym i dostępnym.
 
@@ -93,7 +86,6 @@ Skompiluj swój projekt Java i uruchom go. Wyodrębniona oznaczona zawartość z
 
 Ekstrakcja zawartości z oznaczonych plików PDF przy użyciu Java i Aspose.PDF dla Java jest niezbędna dla różnych aplikacji, w tym zgodności z dostępnością i analizy danych. Postępując zgodnie z tym przewodnikiem krok po kroku i wykorzystując dostarczony kod źródłowy, możesz łatwo włączyć ekstrakcję zawartości oznaczonych plików PDF do swoich aplikacji Java.
 
-
 ## Często zadawane pytania
 
 ### Czym jest plik PDF z tagami?
@@ -110,11 +102,3 @@ Ekstrakcja zawartości z oznaczonych plików PDF przy użyciu Java i Aspose.PDF 
 
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.PDF dla Java?
    Zapoznaj się z dokumentacją API pod adresem [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) aby uzyskać szczegółowe informacje i przykłady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

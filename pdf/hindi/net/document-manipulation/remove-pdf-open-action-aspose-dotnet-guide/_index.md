@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF ओपन एक्शन को कैसे हटाएं: एक संपूर्ण गाइड
 
 ## परिचय
@@ -168,12 +161,3 @@ iTextSharp या PDFsharp पर विचार किया जा सकत�
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड का पालन करके, आप .NET के लिए Aspose.PDF का उपयोग करके अपनी विशिष्ट आवश्यकताओं को पूरा करने के लिए आत्मविश्वास से PDF में हेरफेर कर सकते हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 110
 url: /net/programming-with-document/determineprogress/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Determine Progress of PDF Conversion
 
 ## Introduction
@@ -107,7 +101,6 @@ Console.ReadLine();
 
 Congratulations! You’ve just learned how to determine the progress of a PDF conversion using Aspose.PDF for .NET. By following these simple steps, you can effectively integrate PDF manipulation features into your applications. Remember, this library offers a wide variety of capabilities beyond just conversion progress, so don’t hesitate to explore its extensive documentation [here](https://reference.aspose.com/pdf/net/).
 
-
 ## FAQ's
 
 ### What is Aspose.PDF for .NET?  
@@ -124,11 +117,3 @@ Absolutely! You can find community support at the Aspose forum [here](https://fo
 
 ### How do I obtain a temporary license for Aspose.PDF?  
 To request a temporary license for evaluation, you can follow this link: [Temporary License](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

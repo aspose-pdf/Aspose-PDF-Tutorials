@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo medir el ancho de una cadena en Aspose.PDF para .NET: Guía sobre el uso de fuentes y TextState
 
 ## Introducción
@@ -199,11 +192,3 @@ A5: Aspose.PDF es compatible con una amplia gama de versiones de .NET, incluyend
 - **Apoyo**: [Foro de PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Embárcate en tu viaje con Aspose.PDF para .NET hoy y revoluciona la forma en que manejas texto en archivos PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

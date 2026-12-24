@@ -21,10 +21,6 @@ title: 在 C# 中為 PDF 添加 Bates 編號 – 完整指南
 url: /zh-hant/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新增 Bates 編號 PDF – 完整教學
 
 有沒有曾經需要 **在大量法律文件集中加入 Bates 編號 PDF**，卻不知從何著手？加入 Bates 編號是文件審閱工作流程中常見卻相當繁瑣的一環。好消息是？使用 Aspose.Pdf for .NET，你只要幾行程式碼就能自動完成整個流程。
@@ -249,8 +245,3 @@ CASE-1015   (Page 16)
 - 將此邏輯整合至 ASP.NET Core API，讓你的 Web 服務能即時為 PDF 加標。
 
 試著跑跑看，調整前綴、變換字型，讓自動化幫你減輕文件審閱的繁重工作。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

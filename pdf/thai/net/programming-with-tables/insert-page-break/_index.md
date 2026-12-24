@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกตัวแบ่งหน้าในไฟล์ PDF
 
 ## การแนะนำ
@@ -160,11 +154,3 @@ Console.WriteLine("\nPage break inserted successfully.\nFile saved at " + dataDi
 
 ### เป็นไปได้หรือไม่ที่จะจัดการเค้าโครง PDF แบบไดนามิก?  
 ใช่ Aspose.PDF มีเครื่องมือต่างๆ มากมายสำหรับการจัดการเค้าโครงแบบไดนามิก รวมถึงการจัดการการแบ่งหน้า ระยะขอบ และอื่นๆ อีกมากมาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

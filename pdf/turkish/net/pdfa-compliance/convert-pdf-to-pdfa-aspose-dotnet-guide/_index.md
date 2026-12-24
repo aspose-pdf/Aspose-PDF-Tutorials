@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak PDF'yi PDF/A'ya Dönüştürme: Uyumluluk İçin Adım Adım Kılavuz
 
 ## giriiş
@@ -201,11 +194,3 @@ Denemeye hazır mısınız? Şuraya gidin: [Aspose Belgeleri](https://reference.
 
 **5. Farklı PDF/A standartlarının kullanımı hakkında daha fazla bilgiyi nerede bulabilirim?**
    - Ziyaret edin [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/) Çeşitli standartlara ilişkin kapsamlı kılavuzlar için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eszköztipp hozzáadása mezőhöz
 
 ## Bevezetés
@@ -119,11 +113,3 @@ Nem, minden űrlapmezőhöz csak egy elemleírás tartozhat. Ha további inform�
 
 ### Az eszköztippek hozzáadása növeli a PDF fájl méretét?  
 Az eszköztippek hozzáadása minimális hatással van a fájlméretre, így nem szabad jelentős különbséget észrevenni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

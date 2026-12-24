@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera kolumntext i PDF-fil
 
 ## Introduktion
@@ -139,11 +133,3 @@ Ja, men du behöver använda OCR-teknik (optisk teckenigenkänning). Aspose till
 
 ### Hur hanterar jag stora PDF-filer med tusentals sidor?  
 För stora PDF-filer, bearbeta dokumentet i bitar genom att extrahera text från några sidor åt gången för att undvika hög minnesanvändning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

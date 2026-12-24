@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa PDF-häften med Aspose.PDF för .NET: En omfattande handledning
 
 ## Introduktion
@@ -154,11 +147,3 @@ Den här handledningen utrustar dig med kunskaperna för att skapa och konfigure
 - **Tillfällig licens**: [Ansök om tillfällig licens](https://purchase.aspose.com/temporary-license/) 
 
 Med den här omfattande guiden är du redo att utnyttja kraften i Aspose.PDF för .NET i dina applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

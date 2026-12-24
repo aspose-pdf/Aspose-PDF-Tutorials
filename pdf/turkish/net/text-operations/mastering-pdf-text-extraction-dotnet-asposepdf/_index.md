@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF Kullanarak .NET'te PDF Metin Çıkarmada Ustalaşın
 
 **.NET için Aspose.PDF'nin Gücünü Açığa Çıkarın: PDF Belgelerinden Metinleri Verimli Şekilde Çıkarın ve Arayın**
@@ -163,12 +156,3 @@ C: Evet, kütüphanede metinle birlikte görselleri de çıkarma işlevi var.
 - **Ücretsiz Deneme**: [Aspose Ücretsiz Denemeler](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans**: [Geçici Lisans Başvurusu Yapın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

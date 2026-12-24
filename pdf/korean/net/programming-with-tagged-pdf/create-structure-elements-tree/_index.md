@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 구조 요소 트리 만들기
 
 ## 소개
@@ -208,11 +202,3 @@ Aspose.PDF for .NET을 사용하여 구조 요소 트리를 만드는 것은 건
 
 ### 임시면허를 신청하려면 어떻게 해야 하나요?
 임시면허를 신청할 수 있습니다 [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

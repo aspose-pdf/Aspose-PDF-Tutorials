@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή PDF σε βιβλία εργασίας Excel
-
 
 ## Εξαγωγή PDF σε βιβλία εργασίας Excel χρησιμοποιώντας το Aspose.PDF για Java
 
@@ -113,11 +106,3 @@ excelWorkbook.save("path/to/your/excel/workbook.xlsx");
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και πόρους;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και πρόσθετους πόρους για το Aspose.PDF για Java στον ιστότοπό τους στη διεύθυνση [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

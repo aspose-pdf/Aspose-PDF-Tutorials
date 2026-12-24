@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận Số Trang Trong Tệp PDF
 
 ## Giới thiệu
@@ -119,11 +113,3 @@ Có, Aspose.PDF cung cấp một số kỹ thuật tối ưu hóa như nén hìn
 
 ### Tôi có cần giấy phép để sử dụng Aspose.PDF cho .NET không?  
 Bạn có thể thử nó với một [dùng thử miễn phí](https://releases.aspose.com/), nhưng để có đầy đủ chức năng, bạn sẽ cần một giấy phép. Bạn cũng có thể nhận được một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) cho mục đích đánh giá.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενσωμάτωση γραμματοσειρών Standard Type 1 σε αρχείο PDF
 
 ## Εισαγωγή
@@ -133,11 +127,3 @@ pdfDocument.Save(dataDir + "EmbeddedFonts-updated_out.pdf");
 
 ###5. Πού μπορώ να βρω υποστήριξη σε περίπτωση που αντιμετωπίσω προβλήματα;
 Μπορείτε να βρείτε υποστήριξη για τα προϊόντα Aspose στη διεύθυνση [φόρουμ υποστήριξης](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

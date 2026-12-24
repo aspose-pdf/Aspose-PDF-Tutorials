@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Przytnij stronę PDF i przekonwertuj ją na obraz za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -175,11 +168,3 @@ W celu dalszych poszukiwań i uzyskania wsparcia:
 - **Forum wsparcia:** [Fora społeczności Aspose](https://forum.aspose.com/c/pdf/10)
 
 Stosując się do tego przewodnika, możesz efektywnie wykorzystać Aspose.PDF do usprawnienia zadań związanych z przetwarzaniem dokumentów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u alinea's uit een PDF extraheert met Aspose.PDF .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -173,11 +166,3 @@ A5: Het gegeven voorbeeld richt zich op tekst. Raadpleeg voor het extraheren van
 - **Documentatie**: [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)
 - **Download**: [Nieuwste releases](https://releases.aspose.com/pdf/net/)
 - **Aankoop**: [Koop een licentie](https://purchase.aspose.com/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

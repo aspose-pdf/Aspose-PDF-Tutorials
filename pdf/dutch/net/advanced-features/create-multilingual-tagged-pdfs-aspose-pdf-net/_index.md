@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maak meertalige getagde PDF's met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -212,11 +205,3 @@ Om uw vaardigheden verder te verbeteren, kunt u ook andere functies uitproberen,
 - **Ondersteuningsforum**: [Aspose PDF Community-ondersteuning](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met de implementatie van deze functies om uw documentworkflows te verbeteren met Aspose.PDF voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

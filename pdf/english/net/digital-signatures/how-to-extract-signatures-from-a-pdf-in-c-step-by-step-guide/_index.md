@@ -24,10 +24,6 @@ title: How to Extract Signatures from a PDF in C# – Step‑by‑Step Guide
 url: /net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Extract Signatures from a PDF in C# – Complete Tutorial
 
 Ever wondered **how to extract signatures** from a PDF without pulling your hair out? You're not the only one. Many developers need to audit signed contracts, verify authenticity, or simply list the signers in a report. The good news? With a few lines of C# and the Aspose.PDF library you can read PDF signatures, load PDF document C# style, and pull out every digital signature embedded in the file.
@@ -256,8 +252,3 @@ Feel free to experiment—swap the console output for a logger, push results int
 Happy coding, and may your PDFs always be properly signed! 
 
 ![how to extract signatures from a PDF using C#](/images/how-to-extract-signatures-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea elementi di struttura ad albero
 
 ## Introduzione
@@ -208,11 +202,3 @@ Per supporto, visita il [Forum di Aspose](https://forum.aspose.com/c/pdf/10) dov
 
 ### Come posso richiedere una licenza temporanea?
 Puoi richiedere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

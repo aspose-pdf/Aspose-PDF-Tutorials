@@ -23,10 +23,6 @@ title: Menambahkan Watermark PDF di C# – Panduan Lengkap dengan Aspose
 url: /id/net/programming-with-stamps-and-watermarks/add-watermark-pdf-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Watermark PDF di C# – Panduan Lengkap dengan Aspose
 
 Pernah perlu **menambahkan watermark PDF** ke laporan, kontrak, atau faktur tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Dalam banyak proyek, kebutuhan ini muncul tepat setelah PDF dihasilkan, dan cara tercepat untuk memenuhinya di C# adalah dengan `TextStamp` dari Aspose.Pdf.  
@@ -276,8 +272,3 @@ Kami baru saja menunjukkan cara **menambahkan watermark PDF** menggunakan C# dan
 Siap untuk tantangan berikutnya? Coba gabungkan teknik ini dengan **add text stamp pdf** pada faktur yang dihasilkan secara dinamis, atau jelajahi **load pdf document c#** untuk menggabungkan beberapa PDF sebelum men‑stamp. Kemungkinannya tak terbatas, dan dengan dasar yang telah dibahas di sini Anda akan merasa percaya diri menangani tugas PDF apa pun di .NET.
 
 Punya pertanyaan, atau menemukan jalan pintas yang cerdas? Tinggalkan komentar di bawah – saya senang mendengar bagaimana developer mengembangkan cuplikan ini lebih jauh. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

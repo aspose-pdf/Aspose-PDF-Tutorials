@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận hình mờ từ tệp PDF
 
 ## Giới thiệu
@@ -121,11 +115,3 @@ Chắc chắn rồi! Vòng lặp sẽ lặp lại tất cả các hiện vật t
 
 ### Aspose.PDF có tương thích với .NET Core không?
 Có, Aspose.PDF tương thích với cả .NET Framework và .NET Core, khiến nó trở nên linh hoạt cho nhiều loại dự án khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

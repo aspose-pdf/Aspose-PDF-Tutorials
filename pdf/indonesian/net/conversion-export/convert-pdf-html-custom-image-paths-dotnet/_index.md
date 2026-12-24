@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konversi PDF ke HTML dengan Jalur Gambar Kustom di .NET
 
 ## Ubah PDF Anda menjadi HTML Interaktif Menggunakan Aspose.PDF untuk .NET
@@ -184,11 +177,3 @@ Saat bekerja dengan Aspose.PDF:
 
 ## Kesimpulan
 Dalam tutorial ini, Anda telah mempelajari cara mengonversi PDF ke HTML dalam .NET menggunakan Aspose.PDF sambil menyesuaikan jalur gambar. Kemampuan ini meningkatkan integrasi konten PDF ke dalam aplikasi web dengan memastikan manajemen sumber daya dan kualitas presentasi yang efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

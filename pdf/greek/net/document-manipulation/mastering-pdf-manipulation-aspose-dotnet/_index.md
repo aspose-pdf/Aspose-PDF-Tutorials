@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξασκηθείτε στη διαχείριση PDF με το Aspose.PDF .NET: Εύκολη φόρτωση και τροποποίηση εγγράφων
 
 ## Εισαγωγή
@@ -169,11 +162,3 @@ doc.Save("YOUR_OUTPUT_DIRECTORY\goto2page_out.pdf");
 - [Δωρεάν δοκιμαστική πρόσβαση](https://releases.aspose.com/pdf/net/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में XFDF एनोटेशन कैसे आयात करें
 
 ## परिचय
@@ -178,11 +171,3 @@ XFDF से PDF में एनोटेशन आयात करने के
 - **मुफ्त परीक्षण**: यहां उपलब्ध निःशुल्क परीक्षण के साथ सुविधाओं का परीक्षण करें [पृष्ठ डाउनलोड करें](https://releases.aspose.com/pdf/net/).
 - **अस्थायी लाइसेंस**विस्तारित परीक्षण के लिए अस्थायी लाइसेंस प्राप्त करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**किसी भी प्रश्न या समस्या के लिए, यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

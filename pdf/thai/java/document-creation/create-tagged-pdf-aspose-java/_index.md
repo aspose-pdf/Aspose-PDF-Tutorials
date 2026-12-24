@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้าง PDF ที่มีแท็กที่สามารถเข้าถึงได้ใน Java โดยใช้ Aspose.PDF
 
 ## การแนะนำ
@@ -188,11 +183,3 @@ PDF ที่มีแท็กมีความจำเป็นสำหร�
 ## ทรัพยากร
 - **เอกสารประกอบ**:สำรวจคำแนะนำโดยละเอียดได้ที่ [เอกสาร PDF Aspose](https://reference.aspose.com/pdf/java/)
 - **ดาวน์โหลด**:เข้าถึงเวอร์ชั่นล่าสุดได้ผ่านทาง [การเปิดตัว Aspose](https://releases.aspos)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan lehet kinyerni bizonyos oldalakat egy PDF-ből az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -186,11 +179,3 @@ További információkért és támogatásért tekintse meg ezeket a forrásokat
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Reméljük, hasznosnak találtad ezt az útmutatót. Jó kódolást, és élvezd az Aspose.PDF for .NET hatékony funkcióinak felfedezését!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

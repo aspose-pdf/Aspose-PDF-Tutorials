@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Administrar marcadores PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -151,11 +144,3 @@ A estas alturas, debería sentirse cómodo implementando una función que lee y 
 - **Foro de soporte**: [Soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Siguiendo esta guía, podrá integrar eficazmente la gestión de marcadores PDF en sus aplicaciones .NET con Aspose.PDF. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

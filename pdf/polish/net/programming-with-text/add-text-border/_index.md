@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj obramowanie tekstu w pliku PDF
 
 ## Wstęp
@@ -161,11 +155,3 @@ Oczywiście! Możesz uzyskać wsparcie odwiedzając [Forum wsparcia Aspose](http
 
 ### co jeśli potrzebuję tymczasowej licencji?
 Aspose zapewnia [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) opcja dla deweloperów, którzy muszą przetestować bibliotekę przez ograniczony czas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

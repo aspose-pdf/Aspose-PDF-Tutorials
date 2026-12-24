@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszegély hozzáadása PDF fájlban
 
 ## Bevezetés
@@ -161,11 +155,3 @@ Természetesen! Támogatást kaphatsz, ha ellátogatsz a következő oldalra: [A
 
 ### Mi van, ha ideiglenes jogosítványra van szükségem?
 Az Aspose egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) lehetőség azoknak a fejlesztőknek, akiknek korlátozott ideig ki kell értékelniük a könyvtárat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

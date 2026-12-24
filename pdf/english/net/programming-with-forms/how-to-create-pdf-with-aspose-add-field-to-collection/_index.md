@@ -22,10 +22,6 @@ title: How to Create PDF with Aspose – Add Field to Collection
 url: /net/programming-with-forms/how-to-create-pdf-with-aspose-add-field-to-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create PDF with Aspose – Add Field to Collection
 
 Ever wondered **how to create PDF** files programmatically and need a form field that appears on multiple pages? You’re not the only one. In many line‑of‑business apps we have to generate invoices, contracts, or reports that let the user fill in the same information on several pages. The good news? Aspose.PDF makes it a piece of cake.
@@ -220,8 +216,3 @@ Each of these builds on the fundamentals we covered, so feel free to experiment.
 ## Final Thoughts
 
 You now have a solid, end‑to‑end example of **how to create PDF** files with Aspose, how to **add field to collection**, how to **add widget**, and how to **save PDF**. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

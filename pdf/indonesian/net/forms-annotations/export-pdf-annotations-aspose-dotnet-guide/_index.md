@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekspor Anotasi PDF Menggunakan Aspose.PDF untuk .NET: Panduan Pengembang
 
 ## Perkenalan
@@ -160,11 +153,3 @@ Periksa apakah jenis anotasi yang ditentukan ada dalam PDF Anda dan verifikasi b
 - [Versi Uji Coba Gratis](https://releases.aspose.com/pdf/net/)
 - [Aplikasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

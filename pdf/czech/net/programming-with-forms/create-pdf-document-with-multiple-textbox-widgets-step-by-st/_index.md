@@ -24,10 +24,6 @@ title: Vytvořte PDF dokument s více TextBox widgety – průvodce krok za krok
 url: /cs/net/programming-with-forms/create-pdf-document-with-multiple-textbox-widgets-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF dokumentu s více TextBox widgety – Kompletní tutoriál
 
 Už jste někdy potřebovali **create pdf document**, který obsahuje formulář s více než jedním textbox widgetem? Nejste sami—vývojáři se často ptají: *„jak přidat textbox pdf pole, která se zobrazí na dvou místech?“* Dobrou zprávou je, že Aspose.Pdf to dělá hračkou. V tomto průvodci vás provedeme vytvořením PDF, přidáním prázdné stránky pdf, vytvořením formulářového pole a nakonec ukážeme **how to add textbox pdf** widgety programově.
@@ -209,8 +205,3 @@ Každý z těchto kroků staví na stejné základně, kterou jsme probrali, tak
 ---
 
 *Šťastné kódování! Pokud narazíte na potíže, zanechte komentář níže nebo prozkoumejte dokumentaci Aspose.Pdf pro podrobnější informace. Pamatujte, že nejlepší způsob, jak ovládnout generování PDF, je experimentovat—takže upravujte souřadnice, přidávejte další widgety a sledujte, jak váš formulář ožívá.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

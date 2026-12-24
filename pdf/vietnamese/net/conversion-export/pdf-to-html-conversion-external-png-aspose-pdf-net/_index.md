@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi tài liệu PDF sang HTML bằng Aspose.PDF .NET: Lưu hình ảnh dưới dạng PNG bên ngoài
 
 ## Giới thiệu
@@ -170,12 +163,3 @@ Các bước tiếp theo bao gồm thử nghiệm các cấu hình khác nhau ho
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ có khả năng chuyển đổi PDF sang HTML có hình ảnh bên ngoài bằng Aspose.PDF cho .NET một cách hiệu quả. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XMP metaadatok beállítása PDF-ben az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -185,11 +178,3 @@ A: Fontolja meg aszinkron műveletek használatát, és gondoskodjon a megfelel�
 - **Támogatás**: [Aspose Közösségi Fórum](https://forum.aspose.com/c/pdf/10)
 
 A megadott lépések és tippek végrehajtásával hatékonyan kezelheti a PDF metaadatokat az Aspose.PDF for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

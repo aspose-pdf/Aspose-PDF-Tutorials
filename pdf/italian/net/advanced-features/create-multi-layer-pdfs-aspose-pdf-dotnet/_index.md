@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare un PDF multilivello utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -170,11 +163,3 @@ Pronti ad approfondire? Iniziate a sperimentare oggi stesso!
 - **Prova gratuita**: Prova le funzionalità con una prova a [Prova gratuita di Aspose](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea**: Ottieni una licenza temporanea da [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: Visita il [Forum Aspose](https://forum.aspose.com/c/pdf/10) per assistenza
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

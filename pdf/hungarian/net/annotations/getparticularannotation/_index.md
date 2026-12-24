@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF fájlban található különleges jegyzetek beszerzése
 
 ## Bevezetés
@@ -126,11 +120,3 @@ Az Aspose.PDF segítségével a jegyzetek hozzáadása is egyszerű. Használhat
 
 ### Szerkeszthetem egy annotáció tulajdonságait a lekérése után?  
 Természetesen! Miután elkészült a jegyzet, módosíthatja a tulajdonságait, például `Title`, `Subject`, és `Contents` mielőtt újra mentené a dokumentumot.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

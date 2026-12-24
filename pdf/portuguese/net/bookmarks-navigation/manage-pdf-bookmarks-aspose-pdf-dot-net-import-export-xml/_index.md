@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine o gerenciamento de favoritos em PDF com Aspose.PDF .NET: Importe e exporte favoritos em XML
 
 No mundo da gestão digital de documentos, organizar e acessar conteúdo com eficiência é fundamental para a produtividade. Seja você um desenvolvedor que automatiza sistemas ou um profissional que precisa de acesso rápido a seções de documentos, gerenciar marcadores em arquivos PDF pode aumentar significativamente a eficiência. Este guia completo orientará você na importação e exportação de marcadores usando o Aspose.PDF para .NET, permitindo o gerenciamento integrado de marcadores com XML.
@@ -183,11 +176,3 @@ Pronto para aprimorar seus documentos digitais? Experimente implementar essas so
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
 
 Com este guia, você agora está preparado para lidar com marcadores de PDF como um profissional. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

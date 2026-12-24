@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gạch ngang văn bản bằng cách sử dụng chú thích
-
 
 ## Giới thiệu về Gạch ngang Văn bản bằng cách sử dụng Chú thích
 
@@ -103,11 +96,3 @@ Có, Aspose.PDF for Java hỗ trợ nhiều loại chú thích khác nhau, bao g
 ### Tôi có thể tìm thêm tài nguyên và tài liệu về Aspose.PDF cho Java ở đâu?
 
 Để biết tài liệu đầy đủ và các tài nguyên khác, hãy truy cập trang tài liệu Aspose.PDF cho Java: [đây](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

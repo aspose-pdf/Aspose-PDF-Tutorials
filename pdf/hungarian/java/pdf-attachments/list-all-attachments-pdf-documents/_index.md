@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentumok összes mellékletének listázása
-
 
 ## Bevezetés a PDF dokumentumokban található összes melléklet listázásához
 
@@ -102,11 +95,3 @@ Az Aspose.PDF for Java különböző méretű PDF-eket képes kezelni, de a telj
 ### Hol találok további forrásokat és dokumentációt az Aspose.PDF for Java-hoz?
 
 Az Aspose.PDF for Java fájl átfogó dokumentációját és forrásait itt találja: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

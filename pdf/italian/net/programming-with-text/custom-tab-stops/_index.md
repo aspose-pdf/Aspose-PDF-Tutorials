@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabulazione personalizzata nel file PDF
 
 ## Introduzione
@@ -169,11 +163,3 @@ No, puoi aggiungere tutti i punti di tabulazione di cui hai bisogno per soddisfa
 
 ### Posso personalizzare la posizione delle tabulazioni?  
 Sì, puoi definire la posizione esatta in pixel di ogni tabulazione in base alle tue esigenze di layout.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

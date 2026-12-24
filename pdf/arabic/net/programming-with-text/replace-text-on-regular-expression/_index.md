@@ -7,12 +7,6 @@
 "weight": 360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال النص في التعبير العادي في ملف PDF
 
 ## مقدمة
@@ -147,11 +141,3 @@ Console.WriteLine("\nText replaced successfully based on a regular expression.\n
 
 ### هل يمكنني استبدال الصور في ملف PDF؟
 نعم، يدعم Aspose.PDF لـ .NET أيضًا استبدال الصور ومعالجتها داخل مستندات PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

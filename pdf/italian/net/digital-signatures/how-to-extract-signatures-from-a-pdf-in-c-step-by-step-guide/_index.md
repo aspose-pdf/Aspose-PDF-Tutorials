@@ -25,10 +25,6 @@ title: Come estrarre le firme da un PDF in C# – Guida passo passo
 url: /it/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come Estrarre le Firme da un PDF in C# – Tutorial Completo
 
 Ti sei mai chiesto **come estrarre le firme** da un PDF senza impazzire? Non sei l'unico. Molti sviluppatori devono verificare contratti firmati, controllare l'autenticità o semplicemente elencare i firmatari in un report. La buona notizia? Con poche righe di C# e la libreria Aspose.PDF puoi leggere le firme PDF, caricare il documento PDF in stile C# e recuperare ogni firma digitale incorporata nel file.
@@ -251,8 +247,3 @@ Sentiti libero di sperimentare—sostituisci l'output console con un logger, ins
 Buon coding, e che i tuoi PDF siano sempre correttamente firmati! 
 
 ![how to extract signatures from a PDF using C#](/images/how-to-extract-signatures-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

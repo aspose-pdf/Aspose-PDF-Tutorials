@@ -24,10 +24,6 @@ title: Hogyan olvassuk a PDF aláírásait C#‑ban – Lépésről lépésre ú
 url: /hu/net/digital-signatures/how-to-read-signatures-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk ki az aláírásokat PDF-ben C#‑vel – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan olvassuk ki az aláírásokat**, amelyek már be vannak ágyazva egy PDF‑fájlba? Lehet, hogy egy megfelelőségi irányítópultot építesz, vagy egyszerűen csak auditálni szeretnéd a aláírt szerződéseket, mielőtt azok az adatbázisodba kerülnének. A jó hír, hogy néhány C#‑sor és az Aspose.Pdf könyvtár segítségével közvetlenül kiolvashatod az aláírások nevét a fájlból – manuális ellenőrzés nélkül.
@@ -227,8 +223,3 @@ Signature1, Signature2, Signature3
 Készen állsz a következő lépésre? Próbáld meg kombinálni ezt az Aspose `DigitalSignatureUtil`‑jával, hogy kinyerd a aláíró tanúsítványokat, vagy add át az aláíráslistát egy megfelelőségi irányítópulthoz, amely jelzi a nem aláírt szerződéseket. A lehetőségek végtelenek – csak ne feledd, **PDF betöltése C#‑ben**, **PDF aláírások listázása** és **digitális aláírások PDF‑információinak lekérése** minden gyors audit esetén.
 
 Boldog kódolást, és legyenek a PDF‑jeid mindig biztonságosan aláírva!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

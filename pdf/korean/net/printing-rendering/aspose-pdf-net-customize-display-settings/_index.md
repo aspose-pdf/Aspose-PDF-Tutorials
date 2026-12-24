@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 표시 설정 사용자 지정: 포괄적인 가이드
 
 ## 소개
@@ -180,11 +173,3 @@ A: 네, 객체를 적절하게 처리하여 메모리 누수를 방지하려면 
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
 
 이러한 설정을 자유롭게 실험하고 PDF를 어떻게 향상시킬 수 있는지 살펴보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

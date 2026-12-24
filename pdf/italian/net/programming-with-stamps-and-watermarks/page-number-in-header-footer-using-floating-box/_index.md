@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Numero di pagina nell'intestazione e nel piè di pagina tramite casella mobile
 
 ## Introduzione
@@ -153,11 +147,3 @@ Puoi trovare una documentazione completa su [Sito di documentazione di Aspose.PD
 
 ### Cosa succede se ho bisogno di supporto per funzionalità aggiuntive?  
 Per qualsiasi ulteriore domanda o supporto, puoi visitare il [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

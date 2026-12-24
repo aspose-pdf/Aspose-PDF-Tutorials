@@ -59,10 +59,6 @@ title: كيفية وسم PDF باستخدام Aspose.Pdf – دليل برمجة
 url: /ar/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة وسوم إلى PDF باستخدام Aspose.Pdf – دليل برمجة كامل
 
 هل تساءلت يومًا **عن كيفية إضافة وسوم إلى PDF** بحيث يمكن لقارئات الشاشة قراءته كوثيقة أصلية؟ لست وحدك. الوصولية لم تعد مجرد ميزة إضافية؛ بل أصبحت ضرورة للتطبيقات الحديثة، وأسرع طريقة للوصول إلى ذلك هي **إضافة وسوم إلى PDF** برمجيًا. في هذا الدرس سنستعرض الخطوات الدقيقة **لإنشاء ملفات PDF قابلة للوصول** و**حفظ مخرجات PDF القابلة للوصول** باستخدام مكتبة Aspose.Pdf القوية لـ .NET.
@@ -269,8 +265,3 @@ for (int i = 1; i <= pdfDocument.Pages.Count; i++)
 - [How to Tag PDF with Aspose.PDF for Java - Accessible PDFs](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
 - [How to Tag PDF in Java using Aspose.PDF: A Complete Guide for Accessibility and Structuring](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
 - [How to Create Accessible PDFs with Images Using Aspose.PDF for Java](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

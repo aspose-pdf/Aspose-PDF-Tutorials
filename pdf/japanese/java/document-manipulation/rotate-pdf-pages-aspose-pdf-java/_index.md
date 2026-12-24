@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java で PDF ページを横向きに回転する: 総合ガイド
 
 ## 導入
@@ -158,11 +153,3 @@ A: はい、無料トライアルはご利用いただけますが、フルア�
 - **サポート**： [Aspose コミュニティフォーラム](https://forum.aspose.com/c/pdf/10)
 
 このガイドがAspose.PDF for Javaのご利用開始のお役に立てば幸いです。ご質問がございましたら、上記のサポートチャネルからお気軽にお問い合わせください。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

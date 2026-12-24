@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # องค์ประกอบตารางสไตล์ใน PDF โดยใช้ Java
-
 
 ## การแนะนำ
 
@@ -147,11 +140,3 @@ pdfDocument.save("styled_table_example.pdf");
 ### ฉันสามารถหาเอกสารเพิ่มเติมสำหรับ Aspose.PDF สำหรับ Java ได้ที่ไหน
 
 คุณสามารถค้นหาเอกสารรายละเอียดและเอกสารอ้างอิง API สำหรับ Aspose.PDF สำหรับ Java ได้ที่ [เอกสาร Aspose.PDF สำหรับ Java](https://reference-aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

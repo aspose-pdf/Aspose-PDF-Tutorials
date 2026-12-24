@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على عرض الجدول في ملف PDF
 
 ## مقدمة
@@ -140,11 +134,3 @@ Aspose.PDF for .NET هي مكتبة قوية مصممة لإنشاء ملفات 
 
 ### ما هي متطلبات النظام لـ Aspose.PDF؟  
 أنت بحاجة إلى بيئة تطوير متوافقة مع .NET. يمكنك الاطلاع على المتطلبات المحددة على [صفحة توثيق Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

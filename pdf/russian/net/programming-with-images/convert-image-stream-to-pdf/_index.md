@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать поток изображений в PDF-файл
 
 ## Введение
@@ -172,11 +166,3 @@ Aspose.PDF — платный продукт, но вы можете попро�
 
 ### Поддерживает ли Aspose.PDF защищенные паролем PDF-файлы?
 Да, Aspose.PDF позволяет создавать и обрабатывать PDF-файлы, защищенные паролем.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

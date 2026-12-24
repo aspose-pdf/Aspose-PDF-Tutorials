@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menata Tabel PDF Menggunakan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -188,11 +183,3 @@ Langkah selanjutnya dapat mencakup bereksperimen dengan elemen dokumen tambahan 
    - Pertimbangkan untuk mengoptimalkan struktur data Anda dan meminimalkan operasi dalam loop.
 3. **Apakah ada dukungan untuk PDF multibahasa?**
    - Ya, Aspose.PDF mendukung banyak bahasa; pastikan pengodean teks diatur dengan benar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

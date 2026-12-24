@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 縮小 PDF 文檔
 
 ## 介紹
@@ -29,7 +23,6 @@
 4. 範例 PDF：您還需要一個範例 PDF 檔案來使用。在本教程中，我們將使用「ShrinkDocument.pdf」。
 
 一旦掌握了這些，您就可以開始編碼了！
-
 
 ## 導入包
 
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 這 `"YOUR DOCUMENT DIRECTORY"` 只是一個佔位符。將其替換為儲存 PDF 文件的實際路徑。
 
 透過指定文件路徑，您可以確保程式知道在哪裡找到您想要縮小的文件。如果沒有這個，程式就不知道要優化哪個檔案。
-
 
 ## 第 2 步：開啟 PDF 文檔
 
@@ -124,11 +116,3 @@ pdfDocument.Save(dataDir);
 
 ### 如果此方法無法充分縮小 PDF 尺寸，還有其他方法嗎？
 是的，您可以透過壓縮影像、降低解析度或刪除不必要的元資料來進一步減少檔案大小。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

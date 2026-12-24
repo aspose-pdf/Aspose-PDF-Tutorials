@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extraer texto de PDF con Aspose.PDF para .NET
 
 En la era digital, extraer texto de documentos PDF es un requisito común en sectores como finanzas, publicaciones y servicios legales. Ya sea que trabaje con facturas, informes o manuscritos, este tutorial le guiará en el uso de Aspose.PDF para .NET para extraer texto eficientemente.
@@ -145,11 +138,3 @@ Para más información y herramientas:
 - **Prueba gratuita**: [Comience con pruebas gratuitas](https://releases.aspose.com/pdf/net/)
 - **Licencia temporal**: [Solicitar licencias temporales](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

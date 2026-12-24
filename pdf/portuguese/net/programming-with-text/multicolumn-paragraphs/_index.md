@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parágrafos com várias colunas em arquivo PDF
 
 ## Introdução
@@ -174,11 +168,3 @@ Você pode encontrar a documentação [aqui](https://reference.aspose.com/pdf/ne
 
 ### Existe uma versão de teste disponível para o Aspose?  
 Sim, você pode baixar uma versão de teste gratuita [aqui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

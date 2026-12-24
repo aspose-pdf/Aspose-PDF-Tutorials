@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มคำอธิบายข้อความลงในเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -175,11 +168,3 @@ A5: ใช่ Aspose.PDF เหมาะสำหรับทั้งโคร�
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อทดสอบคุณสมบัติต่างๆ ที่ [หน้าเผยแพร่](https://releases-aspose.com/pdf/net/).
 - **ใบอนุญาตชั่วคราว:** รับใบอนุญาตชั่วคราวเพื่อเข้าถึงคุณสมบัติเต็มรูปแบบบน [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน:** เข้าร่วมการสนทนาหรือถามคำถามใน [ฟอรั่ม Aspose](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

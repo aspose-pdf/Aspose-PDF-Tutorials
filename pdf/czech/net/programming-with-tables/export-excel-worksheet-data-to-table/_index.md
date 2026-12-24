@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export dat z excelovského listu do tabulky
 
 ## Zavedení
@@ -201,11 +195,3 @@ Ano, Aspose.Cells je navržen pro efektivní zpracování velkých souborů apli
 
 ### Jak mohu do PDF přidat další stránky?
 Můžete použít `pdfDocument.Pages.Add()` přidat tolik stránek, kolik potřebujete.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

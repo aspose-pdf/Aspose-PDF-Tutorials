@@ -23,10 +23,6 @@ title: 'C#''ta PDF''yi Optimize Etme: Boş Sayfa Ekle, HTML Dışa Aktar, İmzal
 url: /tr/net/performance-optimization/how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF Nasıl Optimize Edilir – Boş Sayfa Ekle, HTML'e Dönüştür, İmzala
 
 Hiç **PDF nasıl optimize edilir** sorusunu .NET projesinde kaliteyi kaybetmeden merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, büyük PDF'leri küçültmek, ekstra bir sayfa eklemek ya da üzerine dijital bir imza yerleştirmek zorunda kaldığında zorlanıyor—ve hâlâ tarayıcılara HTML versiyonunu sunabilmek istiyor.
@@ -202,8 +198,3 @@ class Program
         var signature = new PdfFileSignature(pdfDocument);
         var pkcs7 = new PKCS7Detached("YOUR_DIRECTORY/mycert.pfx", "pwd", DigestHashAlgorithm.Sha3_256
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

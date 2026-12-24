@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm đối tượng dòng vào PDF bằng Java
-
 
 ## Giới thiệu về Thêm Đối tượng Đường thẳng vào PDF bằng Java
 
@@ -128,11 +121,3 @@ Có, bạn có thể thêm các đường cong vào tài liệu PDF. Aspose.PDF 
 ### Tôi có thể tìm thêm thông tin về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu và ví dụ toàn diện về Aspose.PDF cho Java trên trang tài liệu [đây](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

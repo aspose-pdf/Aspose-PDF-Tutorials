@@ -26,17 +26,6 @@ title: 'Konfidentiellt vattenstämpel PDF med Aspose: Lägg till en textstämpel
 url: /sv/net/programming-with-stamps-and-watermarks/confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfidentiell vattenstämpel PDF – Hur man lägger till en textstämpel på den första sidan
 
 Har du någonsin behövt en **confidential watermark PDF** men varit osäker på hur du ska sätta en etikett på bara den första sidan? Du är inte ensam—många utvecklare kämpar med “Hur lägger jag till en konfidentiell etikett utan att förstöra layouten?”  
@@ -254,8 +243,3 @@ Du har nu ett robust, produktionsklart sätt att **add a confidential label** so
 * Integrera koden i ett ASP.NET Core‑API så att användare kan ladda upp PDF‑filer och få vattenstämplade versioner i realtid.
 
 Prova det, justera dimensionerna, och låt tekniken **add text stamp pdf** bli ett grundläggande verktyg i din dokument‑säkerhetsverktygslåda. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

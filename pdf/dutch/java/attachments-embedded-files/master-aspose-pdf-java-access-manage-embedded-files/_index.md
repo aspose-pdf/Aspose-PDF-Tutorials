@@ -71,11 +71,6 @@ url: /nl/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-em
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe bijlagen te extraheren met Aspose PDF voor Java
 
 ## Introductie
@@ -269,12 +264,3 @@ A: Bezoek het [ondersteuningsforum van Aspose](https://forum.aspose.com/c/pdf/10
 - [Hoe PDF‑ingebedde bijlagen maken met Aspose.PDF for Java - Een ontwikkelaarsgids](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Hoe PDF‑bijlagen efficiënt verwijderen met Aspose.PDF for Java](/pdf/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/)
 - [Ingebedde bestanden pdf extraheren uit een PDF‑portfolio met Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

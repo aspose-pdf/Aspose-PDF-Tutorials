@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa chú thích PDF bằng Aspose.PDF cho Java: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -130,11 +125,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách xóa
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Hãy thoải mái khám phá các tài nguyên này để học hỏi và hỗ trợ thêm. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Info Tanda Tangan
 
 ## Perkenalan
@@ -148,11 +142,3 @@ Ya, Aspose.PDF memungkinkan Anda mengakses dan memanipulasi berbagai jenis bidan
 
 ### Bagaimana saya dapat melihat rincian sertifikat yang diekstrak?
 Setelah sertifikat disimpan sebagai `.cer` file, Anda dapat membukanya menggunakan penampil sertifikat apa pun atau mengimpornya ke penyimpanan sertifikat sistem untuk pemeriksaan lebih lanjut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

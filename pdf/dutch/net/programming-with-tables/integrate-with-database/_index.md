@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Integreren met database in PDF-bestand
 
 ## Invoering
@@ -164,7 +158,6 @@ Ter afsluiting van ons proces is het altijd fijn om een bevestigingsbericht te k
 Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDir);
 ```
 
-
 ## Conclusie
 
 En voilà! Je hebt geleerd hoe je gegevens uit een database naadloos kunt integreren in een PDF-bestand met Aspose.PDF voor .NET. Door deze stappen te volgen, kun je dynamische documenten maken die niet alleen functioneel, maar ook visueel aantrekkelijk zijn. Dus de volgende keer dat je rapporten of een document moet genereren dat gestructureerde gegevens vereist, denk dan aan deze tutorial.
@@ -185,11 +178,3 @@ Met een tijdelijke licentie kunt u de software gedurende een beperkte tijd gebru
 
 ### Is het gegevensformaat in de PDF aanpasbaar?
 Jazeker! Aspose.PDF biedt diverse aanpassingsopties voor tabellen, waaronder celopmaak, lettertypen, kleuren en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

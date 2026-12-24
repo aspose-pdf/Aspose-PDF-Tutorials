@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء دليل غني بتحسين محركات البحث: إضافة قائمة مرتبة بتنسيق HTML إلى مستند PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -219,11 +212,3 @@ doc.Save(outFile);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، يمكنك إضافة قوائم HTML مرتبة إلى مستندات PDF الخاصة بك بثقة، واستكشاف الإمكانيات الهائلة لـ Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić informacje o dokumencie za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -192,11 +185,3 @@ A5: Wizyta [Oficjalna dokumentacja Aspose](https://reference.aspose.com/pdf/net/
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś dobrze wyposażony, aby wykorzystać Aspose.PDF dla .NET w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

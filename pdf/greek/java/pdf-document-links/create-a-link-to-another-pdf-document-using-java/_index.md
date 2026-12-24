@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε έναν σύνδεσμο προς ένα άλλο έγγραφο PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στη δημιουργία συνδέσμου προς άλλο έγγραφο PDF χρησιμοποιώντας Java
 
@@ -106,11 +99,3 @@ link.getBorder().setWidth(1);
 ### Μπορώ να προσαρμόσω περαιτέρω την εμφάνιση του συνδέσμου;
 
 Απολύτως! Το Aspose.PDF για Java παρέχει εκτεταμένες επιλογές για την προσαρμογή της εμφάνισης των συνδέσμων, συμπεριλαμβανομένου του χρώματος, του στυλ και άλλων. Ανατρέξτε στην τεκμηρίωση για προηγμένες τεχνικές προσαρμογής.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

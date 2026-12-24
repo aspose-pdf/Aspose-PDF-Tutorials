@@ -75,23 +75,11 @@ og_description: دليل خطوة بخطوة لمحاذاة أحجام الصف�
 og_image_alt: دليل يوضح كيفية مزامنة أحجام الصفحات ومقارنة ملفي PDF باستخدام Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قارن ملفات PDF ذات أحجام صفحات مختلفة باستخدام Aspose.PDF
 في هذا البرنامج التعليمي ستتعلم كيفية مقارنة مستندي PDF لهما أبعاد صفحات غير متطابقة. سنقوم أولاً بمزامنة حجم الصفحات الأولى، ثم إعداد GraphicalPdfComparer لاكتشاف التغييرات، وأخيرًا إنشاء ملف PDF يبرز الاختلافات بصريًا. يتيح لك هذا الأسلوب اكتشاف اختلافات المحتوى بدقة حتى عندما لا تكون الملفات المصدرية ذات حجم موحد.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -129,12 +117,3 @@ A: نسخ `PageInfo` ينقل MediaBox و CropBox والدوران، وبالت�
 
 **Q: هل يمكنني زيادة دقة الكشف إلى ما يتجاوز الدقة الافتراضية 200 dpi؟**  
 A: نعم، يمكنك تعيين `Resolution` أعلى (مثلاً `new Resolution(300)`) على `GraphicalPdfComparer`؛ هذا يوفر مقارنة بكسلات أدق لكن على حساب معالجة أبطأ واستهلاك أكبر للذاكرة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF에서 이미지를 추출하는 방법: 단계별 가이드
 
 ## 소개
@@ -180,11 +173,3 @@ A5: Aspose.PDF는 래스터 이미지에 중점을 두지만 문서 구조 및 �
 - **최신 버전 다운로드**: [PDF .NET용 Aspose 릴리스](https://releases.aspose.com/pdf/net/)
 - **라이센스 구매**: [Aspose 제품 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [Aspose.PDF 무료 체험판을 받아보세요](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε ένα πεδίο σύνθετου πλαισίου PDF χρησιμοποιώντας το Aspose.PDF για .NET: Ένας ολοκληρωμένος οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -167,11 +160,3 @@ doc.Save(dataDir);
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμαστική περίοδο για να δοκιμάσετε τις δυνατότητες του Aspose.PDF
 - **Προσωρινή Άδεια**Αποκτήστε εκτεταμένη πρόσβαση χωρίς περιορισμούς
 - **Υποστήριξη**: Λάβετε βοήθεια και συζητήστε προβλήματα στο φόρουμ της κοινότητας
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

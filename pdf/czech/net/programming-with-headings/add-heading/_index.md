@@ -69,23 +69,11 @@ og_description: Naučte se vytvořit PDF, nastavit jeho jazyk a název a poté p
 og_image_alt: Průvodce ukazující, jak přidat nadpis, nastavit jazyk a název v PDF pomocí Aspose.PDF pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání nadpisu, jazyka a názvu do PDF pomocí Aspose.PDF pro .NET
 Tento tutoriál vás provede vytvořením nového PDF dokumentu pomocí Aspose.PDF pro .NET, přiřazením výchozího jazyka a názvu dokumentu a vložením nadpisu úrovně 1. Ukážeme si, jak pracovat s třídami Document, ITaggedContent, StructureElement a HeaderElement k vytvoření řádně tagovaného PDF vhodného pro nástroje přístupnosti.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -126,12 +114,3 @@ A: `SetTitle` zapíše zadaný řetězec do pole metadata názvu dokumentu PDF, 
 
 **Q: Co se stane, pokud vynechám `rootElement.AppendChild(header)`?**  
 A: Prvek nadpisu nebude přidán do logického stromu struktury, takže se neobjeví ve výstupním PDF ani nebude rozpoznán jako nadpis pro nástroje přístupnosti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

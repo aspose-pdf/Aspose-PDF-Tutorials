@@ -21,10 +21,6 @@ title: 创建 PDF 文档 C# – 添加贝茨编号指南
 url: /zh/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 PDF 文档 C# – 添加 Bates 编号指南
 
 是否曾想过 **创建 PDF 文档 C#** 时让每页都带有唯一标识符？在需要跟踪法律文件、法院提交或任何必须通过编号检索的 PDF 批次时，这是一大痛点。好消息是？使用 Aspose.PDF，只需几行代码即可添加 Bates 编号——无需手动编辑。
@@ -204,8 +200,3 @@ var pdfDocument = new Document("protected.pdf", new LoadOptions { Password = "my
 以此为基础进行实验：为不同部门使用不同前缀、在多个文件之间链式编号，或在 Bates 编号旁嵌入二维码以提升可追溯性。一旦掌握核心工作流，想象力就是唯一的限制。
 
 如果本教程对你有帮助，请分享、留言，或浏览我们其他关于 C# PDF 操作的指南。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

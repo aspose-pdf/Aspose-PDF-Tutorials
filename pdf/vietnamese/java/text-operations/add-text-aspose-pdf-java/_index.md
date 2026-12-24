@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thêm văn bản vào PDF bằng Aspose.PDF cho Java: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -184,11 +179,3 @@ A: Có, hãy chỉ định số trang mong muốn khi gọi `addText`.
 - **Tải xuống:** [Bản phát hành PDF của Aspose](https://releases.aspose.com/pdf/java/)
 - **Mua:** [Mua giấy phép Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Dùng thử giấy phép miễn phí](https://www.aspose.com/purchase/free-trial.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

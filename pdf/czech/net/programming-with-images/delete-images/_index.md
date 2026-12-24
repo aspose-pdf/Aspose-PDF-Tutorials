@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smazat obrázky ze souboru PDF
 
 ## Zavedení
@@ -117,11 +111,3 @@ PDF si můžete vizuálně prohlédnout otevřením v prohlížeči PDF. Přípa
 
 ### Je možné vrátit zpět smazání obrázku?
 Ne, jakmile je obrázek smazán a PDF soubor je uložen, nelze akci vrátit zpět. Vždy se doporučuje ponechat si zálohu původního PDF souboru.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

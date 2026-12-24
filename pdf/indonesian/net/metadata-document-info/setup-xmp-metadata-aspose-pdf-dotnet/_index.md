@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyiapkan Metadata XMP dalam PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -185,11 +178,3 @@ A: Pertimbangkan untuk menggunakan operasi asinkron dan pastikan praktik manajem
 - **Mendukung**: [Forum Komunitas Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan menerapkan langkah-langkah dan kiat yang diberikan, Anda dapat mengelola metadata PDF secara efektif dengan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

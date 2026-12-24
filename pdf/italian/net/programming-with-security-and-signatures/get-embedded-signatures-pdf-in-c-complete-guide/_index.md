@@ -56,10 +56,6 @@ title: Ottieni PDF con firme incorporate in C# – Guida completa
 url: /it/net/programming-with-security-and-signatures/get-embedded-signatures-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni firme incorporate PDF in C# – Guida completa
 
 Ti sei mai chiesto come **ottenere firme incorporate PDF** senza scavare nella documentazione oscura? Non sei l'unico. Che tu stia costruendo un controllore di conformità o abbia semplicemente bisogno di verificare contratti firmati, estrarre quei campi firma nascosti è un problema comune.
@@ -318,8 +314,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Come verificare le firme PDF usando Aspose.PDF per .NET: Guida completa](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [Come rimuovere le firme digitali PDF usando Aspose.PDF .NET | Guida completa](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

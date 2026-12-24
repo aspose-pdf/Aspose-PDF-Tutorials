@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi PDF sang Excel nâng cao với Aspose.PDF .NET
 ## Giới thiệu
 Bạn có đang gặp khó khăn khi trích xuất dữ liệu thủ công từ PDF sang Excel không? Hướng dẫn này sẽ chỉ cho bạn cách hợp lý hóa quy trình này bằng Aspose.PDF cho .NET, chuyển đổi các tài liệu PDF phức tạp thành các tệp Excel có thể chỉnh sửa một cách dễ dàng. Bằng cách tận dụng các tính năng mạnh mẽ của Aspose.PDF, bạn có thể tiết kiệm thời gian và nâng cao năng suất trong các tác vụ quản lý dữ liệu của mình.
@@ -172,11 +165,3 @@ A5: Kiểm tra đường dẫn tệp, đảm bảo tất cả các quyền cần
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và nâng cao khả năng của bạn với Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

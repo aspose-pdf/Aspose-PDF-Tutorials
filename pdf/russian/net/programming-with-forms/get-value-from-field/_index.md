@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить значение из поля в документе PDF
 
 ## Введение
@@ -111,11 +105,3 @@ The `PartialName` свойство дает вам имя поля, в то вр
 
 ### Совместим ли Aspose.PDF с .NET Core?  
 Безусловно! Aspose.PDF для .NET полностью совместим как с .NET Framework, так и с .NET Core.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

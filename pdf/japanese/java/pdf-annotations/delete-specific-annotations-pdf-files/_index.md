@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の特定の注釈を削除する
-
 
 ## PDFファイル内の特定の注釈を削除する方法の紹介
 
@@ -97,11 +90,3 @@ Aspose.PDF for Java は他の Java ライブラリとシームレスに連携し
 ### Aspose.PDF for Java に関する詳細なドキュメントやリソースはどこで入手できますか?
 
 Aspose.PDF for Javaの包括的なドキュメントとリソースは以下からアクセスできます。 [ここ](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

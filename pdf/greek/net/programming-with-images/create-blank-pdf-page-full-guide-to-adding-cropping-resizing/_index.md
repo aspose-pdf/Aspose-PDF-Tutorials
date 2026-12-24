@@ -26,10 +26,6 @@ title: Δημιουργία Κενής Σελίδας PDF – Πλήρης Οδ�
 url: /el/net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Κενής Σελίδας PDF – Πλήρες Tutorial C#
 
 Έχετε ποτέ χρειαστεί να **create blank PDF page** και μετά να προσθέσετε μια εικόνα, αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε οι μόνοι. Σε πολλές πραγματικές εφαρμογές—π.χ. τιμολόγια, καταλόγους προϊόντων ή γρήγορους δημιουργούς αναφορών—θα χρειαστείτε έναν φρέσκο καμβά PDF, να τοποθετήσετε μια εικόνα, ίσως να την περικόψετε και, τέλος, να ρυθμίσετε το μέγεθός της.
@@ -264,8 +260,3 @@ class CreatePdfWithCroppedImage
 Έχετε κάποια ιδέα ή απορία; Αφήστε ένα σχόλιο και ας συνεχίσουμε τη συζήτηση. Καλή προγραμματιστική διασκέδαση!  
 
 ![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

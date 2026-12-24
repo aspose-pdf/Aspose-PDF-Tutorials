@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Optimasi Penempatan Gambar dengan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -185,12 +178,3 @@ Jelajahi lebih jauh dengan mengintegrasikan fungsi Aspose.PDF ke dalam proyek ya
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda untuk mengoptimalkan penempatan gambar dalam PDF dengan percaya diri menggunakan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

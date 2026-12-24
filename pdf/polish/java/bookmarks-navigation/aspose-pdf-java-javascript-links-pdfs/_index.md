@@ -57,11 +57,6 @@ url: /pl/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać interaktywne linki JavaScript w plikach PDF przy użyciu Aspose.PDF dla Javy
 
 ## Wprowadzenie
@@ -236,12 +231,3 @@ Gotowy, aby zrobić kolejny krok? Zintegruj te interaktywne PDF‑y z portalami 
 - [Master JavaScript Integration in PDFs with Aspose.PDF for Java: A Comprehensive Guide](/pdf/java/forms-annotations/master-javascript-integration-aspose-pdf-java/)
 - [Create Interactive PDF Forms with Aspose.PDF Java: A Comprehensive Guide](/pdf/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [How to Create PDF Bookmarks and Manage Navigation Using Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

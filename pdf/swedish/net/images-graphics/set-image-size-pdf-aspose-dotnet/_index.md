@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man ställer in bildstorlek i ett PDF-dokument med Aspose.PDF för .NET
 
 ## Introduktion
@@ -159,11 +152,3 @@ A: Ja, det kan fungera tillsammans med bibliotek som OpenXML eller iText för om
 - **Gratis provperiod**: [Testa Aspose.PDF gratis](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

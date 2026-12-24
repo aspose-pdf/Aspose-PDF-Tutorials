@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пользовательские позиции табуляции в PDF-файле
 
 ## Введение
@@ -169,11 +163,3 @@ Console.WriteLine("\nCustom tab stops setup successfully.\nFile saved at " + dat
 
 ### Могу ли я настроить положение позиций табуляции?  
 Да, вы можете определить точное положение в пикселях для каждой позиции табуляции в соответствии с вашим макетом.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

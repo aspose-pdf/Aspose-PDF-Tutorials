@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurieren Sie gebührenpflichtige Lizenzschlüssel in einer PDF-Datei
 
 ## Einführung
@@ -117,12 +111,3 @@ Wenn die gemessene Lizenz nicht richtig eingestellt ist, hat Ihre Anwendung mög
 
 ### Kann ich in Aspose.PDF zwischen verschiedenen Lizenztypen wechseln?  
 Ja, Aspose.PDF ermöglicht Ihnen den Wechsel zwischen verschiedenen Lizenztypen (z. B. regulär und gemessen), indem Sie die entsprechenden Lizenzschlüssel in Ihrer Anwendung konfigurieren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

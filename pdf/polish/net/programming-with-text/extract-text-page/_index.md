@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij stronę tekstową w pliku PDF
 
 ## Wstęp
@@ -140,11 +134,3 @@ Oczywiście! Możesz wypróbować ich funkcje dzięki bezpłatnej wersji próbne
 
 ### Gdzie mogę znaleźć pomoc techniczną dotyczącą Aspose.PDF?
 Możesz szukać pomocy i wsparcia [Tutaj](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

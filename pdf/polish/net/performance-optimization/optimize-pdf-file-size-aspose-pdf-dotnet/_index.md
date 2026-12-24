@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kompleksowy przewodnik: Optymalizacja rozmiaru pliku PDF przy użyciu Aspose.PDF .NET w celu szybszego udostępniania i wydajności przechowywania
 
 ## Wstęp
@@ -174,11 +167,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie optymalizować rozmi
 - **Bezpłatna wersja próbna**: [Rozpocznij korzystanie z bezpłatnej wersji próbnej Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách nối các tài liệu PDF với các trang trống bằng Aspose.PDF cho .NET
 
 Trong bối cảnh kỹ thuật số ngày nay, quản lý tài liệu PDF hiệu quả là điều cần thiết cho cả doanh nghiệp và cá nhân. Cho dù là hợp nhất báo cáo, kết hợp các bài thuyết trình hay chuẩn bị tệp để gửi, việc ghép nối các tệp PDF có thể hợp lý hóa đáng kể quy trình làm việc của bạn. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách sử dụng Aspose.PDF cho .NET để thêm các trang trống khi ghép nối các tài liệu PDF, đảm bảo định dạng nhất quán trên các tệp được kết hợp.
@@ -174,12 +167,3 @@ Việc ghép nối các tệp PDF với các trang trống bằng Aspose.PDF cho
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Với hướng dẫn này, bạn đã sẵn sàng bắt đầu sử dụng Aspose.PDF cho .NET trong các dự án của mình. Hãy thử triển khai các bước này ngay hôm nay và xem sự khác biệt trong cách bạn quản lý tài liệu PDF!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

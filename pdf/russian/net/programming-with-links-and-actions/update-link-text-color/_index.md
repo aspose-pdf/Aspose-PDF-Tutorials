@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновить цвет текста ссылки в PDF-файле
 
 ## Введение
@@ -139,11 +133,3 @@ Aspose.PDF предлагает как платные, так и бесплат�
 
 ### Как отменить изменения, если что-то пойдет не так?  
 Всегда полезно сохранять измененный документ как новый файл, оставляя оригинал неизменным. Таким образом, вы всегда сможете вернуться к оригиналу, если это необходимо.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

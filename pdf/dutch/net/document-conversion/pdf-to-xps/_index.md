@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF naar XPS
 
 ## Invoering
@@ -114,11 +108,3 @@ U kunt hulp zoeken bij de Aspose-community op hun [ondersteuningsforum](https://
 
 ### Kan ik een tijdelijke licentie voor Aspose.PDF krijgen?
 Ja, u kunt een tijdelijke vergunning voor evaluatiedoeleinden aanvragen bij de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

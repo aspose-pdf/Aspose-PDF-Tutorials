@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين خطوط مخصصة في حقول نموذج PDF باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -163,11 +158,3 @@ pdfDocument.save(outputDir);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 مع هذا الدليل، ستكون جاهزًا تمامًا لتخصيص ملفات PDF الخاصة بك بخطوط مخصصة وتحسين تجربة المستخدم في تطبيقاتك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

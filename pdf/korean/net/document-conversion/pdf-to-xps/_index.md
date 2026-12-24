@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에서 XPS로
 
 ## 소개
@@ -114,11 +108,3 @@ Aspose 커뮤니티에서 도움을 요청할 수 있습니다. [지원 포럼](
 
 ### Aspose.PDF에 대한 임시 라이선스를 받을 수 있나요?
 예, 평가 목적으로 임시 라이센스를 요청할 수 있습니다. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

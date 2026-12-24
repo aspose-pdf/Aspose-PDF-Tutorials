@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial: Extracting Image Stamps from PDFs Using Aspose.PDF .NET
 
 ## Introduction
@@ -187,11 +180,3 @@ To further explore Aspose.PDF’s capabilities, consider diving into its extensi
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 By mastering these techniques, you can enhance your PDF processing capabilities and streamline document workflows using Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

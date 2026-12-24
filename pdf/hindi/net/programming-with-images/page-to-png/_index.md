@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पेज को PNG में बदलें
 
 ## परिचय
@@ -143,11 +137,3 @@ imageStream.Close();
 
 ### मैं Aspose.PDF का उपयोग करते समय समस्याओं का निवारण कैसे करूँ?  
 सहायता के लिए, आप Aspose फ़ोरम पर जा सकते हैं [यहाँ](https://forum.aspose.com/c/pdf/10), जहां समुदाय के सदस्य और डेवलपर्स मुद्दों और समाधानों पर चर्चा करते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

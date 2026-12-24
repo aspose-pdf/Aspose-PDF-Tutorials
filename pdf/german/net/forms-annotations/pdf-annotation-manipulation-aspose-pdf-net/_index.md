@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effiziente PDF-Anmerkungsmanipulation in .NET mit der Aspose.PDF-Bibliothek
 
 ## Einführung
@@ -194,12 +187,3 @@ In diesem Tutorial haben wir die Bearbeitung von PDF-Anmerkungen mit Aspose.PDF 
 - [Laden Sie Aspose.PDF herunter](https://releases.aspose.com/pdf/net/)
 - [Erwerben Sie eine Lizenz](https://purchase.aspose.com/buy)
 - [Kostenloser Testdownload](https://releases.aspose.com/pdf/net/downloads) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

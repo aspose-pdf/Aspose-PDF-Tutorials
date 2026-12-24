@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 加密 PDF 檔案：安全性與權限綜合指南
 
 ## 介紹
@@ -185,11 +178,3 @@ class Program {
 - **支援**加入討論 [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
 
 遵循本指南，您可以使用 Aspose.PDF for .NET 保護您的 PDF 檔案。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

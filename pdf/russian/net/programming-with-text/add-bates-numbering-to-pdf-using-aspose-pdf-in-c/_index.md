@@ -34,10 +34,6 @@ title: Добавить нумерацию Бейтса в PDF с использ
 url: /ru/net/programming-with-text/add-bates-numbering-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление нумерации Бейтса в PDF с помощью Aspose.PDF на C#
 
 Если вам нужно **добавить нумерацию Бейтса** в PDF‑файл, это руководство покажет полностью готовое решение. Вы увидите, как **загрузить PDF‑документ**, настроить параметры нумерации Бейтса и записать пронумерованный файл обратно на диск — все с помощью Aspose.PDF for .NET.
@@ -208,16 +204,9 @@ static void ApplyBatesNumbering(string src, string dst, string prefix, int start
 
 Готовы автоматизировать рабочий процесс с юридическими документами? Добавьте код в конвейер сборки, запустите его для пакетов файлов и позвольте Aspose.PDF выполнить тяжёлую работу. Приятного кодинга!
 
-
 ## Что изучать дальше?
-
 
 В следующих руководствах рассматриваются тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Создать PDF‑документ C# – Добавить нумерацию Бейтса](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
 - [Добавить нумерацию Бейтса в PDF – Пошаговое руководство по нумерации страниц PDF](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

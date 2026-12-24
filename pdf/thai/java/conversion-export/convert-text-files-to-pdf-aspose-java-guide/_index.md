@@ -70,11 +70,6 @@ url: /th/java/conversion-export/convert-text-files-to-pdf-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลงไฟล์ข้อความเป็น PDF ด้วย Aspose.PDF ใน Java: คู่มือฉบับสมบูรณ์
 
 ## บทนำ
@@ -268,12 +263,3 @@ A: Aspose.PDF for Java รองรับ JDK 8 ถึง JDK 21 รวม�
 - [วิธีแปลง PCL เป็น PDF ด้วย Aspose.PDF for Java - คู่มือขั้นตอน](/pdf/java/conversion-export/convert-pcl-to-pdf-aspose-java/)
 - [เพิ่มข้อความลงใน PDF ด้วย Aspose.PDF for Java&#58; คู่มือขั้นตอน](/pdf/java/text-operations/add-text-aspose-pdf-java/)
 - [ดำเนินการใช้ลิขสิทธิ์แบบตามการใช้งานใน Aspose.PDF for Java&#58; คู่มือขั้นตอน](/pdf/java/getting-started/implement-metered-license-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

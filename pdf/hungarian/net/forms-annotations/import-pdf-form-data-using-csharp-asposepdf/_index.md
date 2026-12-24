@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF űrlapadatok importálása C# és Aspose.PDF használatával .NET-hez: Teljes útmutató
 
 ## Bevezetés
@@ -156,11 +149,3 @@ A lehetőségek további feltárásához érdemes lehet kísérletezni különb�
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Induljon el az utazásra az Aspose.PDF for .NET segítségével, és alakítsa át a PDF űrlapok kezelését alkalmazásaiban még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

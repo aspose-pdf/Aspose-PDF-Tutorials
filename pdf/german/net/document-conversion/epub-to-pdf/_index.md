@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB zu PDF
 
 ## Einführung
@@ -115,11 +109,3 @@ Sie können das Aspose-Supportforum besuchen [Hier](https://forum.aspose.com/c/p
 
 ### Wie erhalte ich eine vorläufige Lizenz?
 Sie können eine temporäre Lizenz anfordern [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

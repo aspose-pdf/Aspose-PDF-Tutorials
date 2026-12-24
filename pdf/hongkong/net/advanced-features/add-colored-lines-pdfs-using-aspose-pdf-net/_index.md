@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 為 PDF 新增彩色線條圖層：綜合指南
 
 ## 介紹
@@ -197,11 +190,3 @@ doc.Save(dataDir);
 - “增強 PDF 文件”
 - “為 PDF 添加線條”
 - 《PDF視覺化技術》
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

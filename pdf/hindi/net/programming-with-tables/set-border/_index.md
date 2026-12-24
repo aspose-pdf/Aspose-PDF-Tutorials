@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ में बॉर्डर को टेबल पर सेट करें
 
 ## परिचय
@@ -184,11 +178,3 @@ doc.Save(dataDir);
 
 ### क्या तालिका कक्षों पर शैलियाँ लागू करने का कोई तरीका है?  
 निश्चित रूप से! आप पृष्ठभूमि रंग, पाठ शैली और संरेखण जैसे विभिन्न गुण सेट कर सकते हैं `Cell` वस्तु।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

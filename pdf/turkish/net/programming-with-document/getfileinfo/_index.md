@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Dosya Bilgilerini Alın
 
 ## giriiş
@@ -120,11 +114,3 @@ Evet, ücretsiz deneme alabilirsiniz [Aspose web sitesi](https://releases.aspose
 
 ### Aspose.PDF için desteği nerede bulabilirim?
 Destek bulabilir ve soru sorabilirsiniz. [Aspose forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

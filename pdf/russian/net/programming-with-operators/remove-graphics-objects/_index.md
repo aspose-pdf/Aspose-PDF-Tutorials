@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить графические объекты в PDF-файле
 
 ## Введение
@@ -159,11 +153,3 @@ Aspose.PDF предлагает бесплатную пробную версию
 ### Как связаться со службой поддержки Aspose.PDF?
 
 Для технической поддержки посетите [Форум поддержки Aspose.PDF](https://forum.aspose.com/c/pdf/10) получить помощь от команды.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java 的 PDF 安全性和权限教程
 
 我们的安全和权限教程演示了如何使用 Aspose.PDF for Java 保护 PDF 文档。这些分步指南将教您如何设置密码保护、应用数字签名、配置文档权限、编辑敏感内容以及以编程方式控制 PDF 文件的访问权限。每个教程都包含常见安全场景的完整 Java 代码示例，帮助您构建能够维护文档机密性和完整性的应用程序。
@@ -44,11 +39,3 @@ Aspose.PDF Java 代码教程
 - [下载 Aspose.PDF for Java](https://releases.aspose.com/pdf/java/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

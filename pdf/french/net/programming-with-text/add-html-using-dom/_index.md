@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter du HTML à l'aide de DOM
 
 ## Introduction
@@ -145,11 +139,3 @@ Absolument ! Vous pouvez répéter le processus de création et d'ajout. `HtmlF
 
 ### Quels types de balises HTML sont pris en charge ?
 La plupart des balises HTML standard comme `<p>`, `<b>`, `<i>`, `<table>`, et d'autres sont pris en charge, ce qui le rend flexible pour différents types de contenu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

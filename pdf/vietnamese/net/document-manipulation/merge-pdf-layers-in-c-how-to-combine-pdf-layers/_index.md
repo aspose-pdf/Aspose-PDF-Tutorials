@@ -44,10 +44,6 @@ title: Hợp nhất các lớp PDF trong C# – Cách kết hợp các lớp PDF
 url: /vi/net/document-manipulation/merge-pdf-layers-in-c-how-to-combine-pdf-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết hợp các lớp PDF trong C# – Cách ghép các lớp PDF
 
 Bạn đã bao giờ cần **merge pdf layers** nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi muốn dọn dẹp một tệp PDF đa lớp để in hoặc lưu trữ. Tin tốt là gì? Chỉ với vài dòng C# và Aspose.PDF, bạn có thể merge các lớp thành một lớp mới trong vài giây, và thậm chí **access first pdf page** để kiểm chứng kết quả.
@@ -232,8 +228,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Merge PDFs in .NET Using Aspose.PDF: A Comprehensive Guide](/pdf/english/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/)
 - [How to Merge Multiple PDFs Efficiently Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/append-multiple-pdfs-aspose-pdf-dotnet/)
 - [How to Merge PDF Files Using Aspose.PDF for .NET: Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

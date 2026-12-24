@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java를 사용하여 PDF에 자유 텍스트 주석을 추가하는 방법
 
 ## 소개
@@ -202,11 +197,3 @@ class SavePDF {
 
 **4분기**: 대용량 PDF 파일을 효율적으로 처리하려면 어떻게 해야 하나요?
 **A4**: 문서를 청크로 처리하고 리소스를 신속하게 해제하여 메모리 사용을 최적화합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otočení textu pomocí odstavce v souboru PDF
 
 ## Zavedení
@@ -180,11 +174,3 @@ Rozhodně! Můžete se obrátit na [Podpora Aspose](https://forum.aspose.com/c/p
 
 ### Jak mohu získat dočasnou licenci pro Aspose.PDF?
 Dočasnou licenci si můžete zakoupit od [Webové stránky společnosti Aspose](https://purchase.aspose.com/temporary-license/) vyzkoušet si všechny funkce knihovny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

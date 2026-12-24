@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Signaturinformationen extrahieren
 
 ## Einführung
@@ -148,11 +142,3 @@ Ja, mit Aspose.PDF können Sie auf verschiedene Arten von Formularfeldern in ein
 
 ### Wie kann ich die Details des extrahierten Zertifikats anzeigen?
 Sobald das Zertifikat als `.cer` Datei können Sie sie mit einem beliebigen Zertifikatsanzeigeprogramm öffnen oder zur weiteren Überprüfung in einen Systemzertifikatsspeicher importieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

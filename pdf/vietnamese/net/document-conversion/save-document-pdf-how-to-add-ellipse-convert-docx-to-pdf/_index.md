@@ -22,10 +22,6 @@ title: Lưu tài liệu PDF – Cách thêm hình ellipse và chuyển DOCX sang
 url: /vi/net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tài liệu PDF – Cách thêm Ellipse và chuyển DOCX sang PDF
 
 Bạn đã bao giờ cần **save document pdf** sau khi chỉnh sửa một tệp Word, nhưng không chắc cách chèn một hình dạng vào PDF cuối cùng? Bạn không phải là người duy nhất. Trong nhiều dự án – hoá đơn, hợp đồng, hoặc mẫu thiết kế – bạn phải **convert docx to pdf** *và* vẽ một đồ họa trên tệp kết quả.  
@@ -195,8 +191,3 @@ Chúng ta bắt đầu với vấn đề: **save document pdf** sau khi thêm m�
 Bạn có thể tự do điều chỉnh tọa độ, thay thế ellipse bằng hình dạng khác, hoặc nối nhiều trang lại với nhau. Không giới hạn khi bạn kết hợp **convert docx to pdf** với việc vẽ bằng chương trình.
 
 Có câu hỏi? Để lại bình luận, hoặc xem tài liệu chính thức của thư viện để tùy chỉnh sâu hơn. Chúc lập trình vui vẻ, và tận hưởng các PDF mới được thiết kế!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

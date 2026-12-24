@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Komplexní průvodce dělením PDF v .NET pomocí Aspose.PDF
 
 digitálním věku je efektivní správa dokumentů klíčová jak pro firmy, tak pro jednotlivce. Ať už pracujete s rozsáhlými zprávami nebo segmentovanými daty, naučení se rozdělovat PDF soubory na menší části může výrazně zvýšit produktivitu. Tato příručka vás provede zpracováním souborových toků a rozdělením stránek v PDF pomocí Aspose.PDF .NET.
@@ -148,11 +141,3 @@ Jste připraveni posunout své dovednosti ve správě dokumentů na další úro
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu a staňte se expertem na manipulaci s PDF ještě dnes s Aspose.PDF pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

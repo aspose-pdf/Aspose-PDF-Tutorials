@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Chiều Rộng Của Văn Bản Một Cách Động
 
 ## Giới thiệu
@@ -135,11 +129,3 @@ Chắc chắn rồi! Bạn có thể dùng thử Aspose.PDF miễn phí bằng c
 
 ### Tôi có thể tìm kiếm trợ giúp về Aspose.PDF ở đâu?
 Bạn có thể nhận được sự hỗ trợ và giúp đỡ từ [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

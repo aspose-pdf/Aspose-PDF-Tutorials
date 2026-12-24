@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de marcas d'água e fundos em PDF para Aspose.PDF Java
 
 Domine a identidade visual e a proteção de documentos com nossos tutoriais de marcas d'água e fundos do Aspose.PDF para desenvolvedores Java. Estes guias práticos demonstram como adicionar marcas d'água de texto e imagem, implementar fundos personalizados, aplicar elementos de decoração de página e controlar a transparência e o posicionamento. Cada tutorial inclui exemplos práticos de código Java que mostram como aprimorar seus documentos PDF com marcas d'água e fundos de aparência profissional para indicar o status, a propriedade ou a confidencialidade do documento, mantendo a legibilidade.
@@ -29,11 +24,3 @@ Aprenda a adicionar carimbos de página aos seus documentos PDF facilmente usand
 - [Baixe Aspose.PDF para Java](https://releases.aspose.com/pdf/java/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

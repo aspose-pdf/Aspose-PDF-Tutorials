@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'ye Şeffaf Renkli Çizim Nasıl Eklenir
-
 
 ## giriiş
 
@@ -111,11 +104,3 @@ Kesinlikle! Aspose.PDF for Java API'sini kullanarak şeffaf renklerle daireler, 
 ### Java için Aspose.PDF hakkında daha fazla bilgi ve belgeyi nerede bulabilirim?
 
 Java belgeleri için Aspose.PDF'e şu adresten başvurabilirsiniz: [Burada](https://reference.aspose.com/pdf/java/) API'nin kullanımı hakkında kapsamlı bilgi, ayrıntılı kod örnekleri ve kılavuzlar için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

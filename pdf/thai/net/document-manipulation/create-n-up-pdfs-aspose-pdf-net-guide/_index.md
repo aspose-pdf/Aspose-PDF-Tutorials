@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้าง PDF แบบ N-Up โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -192,12 +185,3 @@ A5: ตรวจสอบให้แน่ใจว่าใบอนุญา�
 - **ฟอรั่มการสนับสนุน:** [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและขยายขีดความสามารถของคุณด้วย Aspose.PDF สำหรับ .NET สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

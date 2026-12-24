@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chia nhỏ và tạo tệp PDF bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -213,12 +206,3 @@ Trong hướng dẫn này, bạn đã học cách tận dụng Aspose.PDF cho .N
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

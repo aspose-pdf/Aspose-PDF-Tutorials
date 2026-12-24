@@ -22,10 +22,6 @@ title: C#로 베이츠 번호가 포함된 PDF 문서 만들기 – 전체 가�
 url: /ko/net/programming-with-stamps-and-watermarks/create-pdf-document-with-bates-numbering-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 베이츠 번호가 포함된 PDF 문서 만들기
 
 C#에서 **PDF 문서 만들기**가 필요했지만, 머리카락을 뽑을 정도로 베이츠 번호를 추가하는 방법을 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다—법률 사무소, 법원, 그리고 일부 기업 컴플라이언스 팀도 매일 이 문제에 직면합니다. 좋은 소식은? 몇 줄의 Aspose.Pdf 코드만으로 새 PDF를 생성하고, 빈 페이지를 추가한 뒤, 한 번에 베이츠 번호를 적절히 스탬프할 수 있다는 것입니다.
@@ -175,8 +171,3 @@ class Program
 - `pdfDocument.Encrypt(...)`를 이용한 보안(비밀번호 보호) 추가
 
 실험해 보고, 문제를 발견하면 댓글로 질문해 주세요. 즐거운 코딩 되시고, 여러분의 PDF가 언제나 정확히 스탬프되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

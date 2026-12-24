@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Samouczek: Wyodrębnianie znaczników obrazu z plików PDF za pomocą Aspose.PDF .NET
 
 ## Wstęp
@@ -180,11 +173,3 @@ Aby lepiej poznać możliwości programu Aspose.PDF, zapoznaj się z jego obszer
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Opanowując te techniki, możesz zwiększyć swoje możliwości przetwarzania PDF i usprawnić przepływy pracy dokumentów, korzystając z Aspose.PDF dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

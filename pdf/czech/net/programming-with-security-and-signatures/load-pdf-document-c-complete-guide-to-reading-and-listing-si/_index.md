@@ -24,10 +24,6 @@ title: Načtení PDF dokumentu v C# – Kompletní průvodce čtením a výpisem
 url: /cs/net/programming-with-security-and-signatures/load-pdf-document-c-complete-guide-to-reading-and-listing-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení PDF dokumentu C# – Jak číst a vypsat všechny digitální podpisy
 
 Už jste někdy potřebovali **load PDF document C#** jen proto, abyste zjistili, kdo jej podepsal? Možná auditujete smlouvy nebo vytváříte workflow, které blokuje nepodepsané soubory. Ať už je to jakkoli, problém je stejný: máte PDF, chcete **read PDF signatures**, a nechcete psát polovičně hotový parser.
@@ -255,8 +251,3 @@ Vyzkoušejte ho, upravte formát výstupu nebo zapojte kód do většího pipeli
 ![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
 
 *Alt text obrázku: load pdf document c# console output zobrazující seznam názvů podpisů*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

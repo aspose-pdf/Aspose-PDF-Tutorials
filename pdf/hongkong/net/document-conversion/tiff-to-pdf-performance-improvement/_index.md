@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF 轉 PDF 效能改進
 
 ## 介紹
@@ -205,11 +199,3 @@ Aspose.PDF 可以處理多頁 TIFF 影像。 TIFF 的每一頁都會作為單獨
 
 ### 是否可以在生成的 PDF 中添加浮水印？  
 是的，Aspose.PDF 允許您在 PDF 中新增浮水印。將所有影像新增至文件後即可完成此操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

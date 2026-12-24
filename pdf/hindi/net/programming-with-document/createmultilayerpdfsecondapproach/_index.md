@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मल्टीलेयर पीडीएफ फाइल बनाएं दूसरा तरीका
 
 ## परिचय
@@ -153,11 +147,3 @@ Aspose.PDF विभिन्न छवि प्रारूपों का �
 
 ### मैं पीडीएफ में तत्वों को विभिन्न स्थानों पर कैसे ले जा सकता हूँ?  
 आप समायोजित कर सकते हैं `Left` और `Top` के गुण `FloatingBox` किसी भी तत्व को पुनः स्थापित करने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

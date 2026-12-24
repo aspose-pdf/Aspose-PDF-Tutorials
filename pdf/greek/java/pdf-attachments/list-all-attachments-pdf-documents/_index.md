@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λίστα όλων των συνημμένων σε έγγραφα PDF
-
 
 ## Εισαγωγή στη λίστα όλων των συνημμένων σε έγγραφα PDF
 
@@ -102,11 +95,3 @@ pdfDocument.close();
 ### Πού μπορώ να βρω περισσότερους πόρους και τεκμηρίωση για το Aspose.PDF για Java;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και πόρους για το Aspose.PDF για Java στη διεύθυνση [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

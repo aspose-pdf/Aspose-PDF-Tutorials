@@ -6,12 +6,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用圖形進行編程
 
 使用圖形進行程式設計的教學將引導您完成在 PDF 檔案中建立和操作圖形的不同步驟。您將學習如何繪製線條、矩形、自訂形狀，以及如何配置顏色和填滿圖案。此外，教學課程還將向您展示如何控制物件的 Z 順序、自訂虛線的長度以及使用透明顏色。有了這些知識，您將能夠使用 Aspose.PDF for .NET 在 PDF 文件中建立具有視覺吸引力和互動的簡報。
@@ -29,11 +23,3 @@ Aspose.PDF for .NET 的圖形程式設計教學適合各個層級的開發人員
 | [建立具有 Alpha 顏色的矩形](./create-rectangle-with-alpha-color/) |透過本逐步教學了解如何使用 Aspose.PDF for .NET 在 PDF 中建立透明矩形。輕鬆使用 alpha 顏色增強您的 PDF。 |  
 | [劃線長度](./dash-length/) |透過我們的逐步指南了解如何使用 Aspose.PDF for .NET 自訂 PDF 中的線虛線圖案。非常適合為您的文件添加樣式。 |  
 | [繪製線](./drawing-line/) |了解如何使用 Aspose.PDF for .NET 在 PDF 文件中繪製線條。本逐步指南涵蓋設定文件、新增線條和儲存文件。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

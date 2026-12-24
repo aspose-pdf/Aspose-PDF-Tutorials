@@ -22,10 +22,6 @@ title: Buka Dokumen PDF C# – Konversi ke PDF/X‑4 untuk Pencetakan
 url: /id/net/document-conversion/open-pdf-document-c-convert-to-pdf-x-4-for-printing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buka Dokumen PDF C# – Konversi ke PDF/X‑4 untuk Pencetakan
 
 Pernahkah Anda perlu **open PDF document C#** dan kemudian mengirimkannya ke percetakan tanpa khawatir tentang ketidakcocokan ruang warna atau font yang hilang? Anda bukan satu-satunya. Dalam banyak alur produksi langkah pertama hanyalah memuat PDF sumber, tetapi keajaiban sebenarnya terjadi ketika Anda **convert PDF for printing** ke format siap cetak seperti PDF/X‑4.  
@@ -182,8 +178,3 @@ Kami baru saja mendemonstrasikan cara singkat dan siap produksi untuk **open PDF
 Selanjutnya, coba otomatisasi konversi seluruh folder atau bereksperimen dengan varian PDF/X lainnya. Keterampilan yang Anda peroleh di sini—**how to convert PDF to PDFX‑4** dan mengapa PDF/X‑4 penting—akan sangat berguna kapan pun Anda membutuhkan PDF siap cetak di .NET.
 
 Selamat coding, dan semoga cetakan Anda selalu sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

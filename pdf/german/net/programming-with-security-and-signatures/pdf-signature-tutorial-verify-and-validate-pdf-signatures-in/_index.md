@@ -24,10 +24,6 @@ title: PDF‑Signatur‑Tutorial – PDF‑Signaturen in C# überprüfen und val
 url: /de/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf signature tutorial – PDF‑Signaturen in C# prüfen und validieren
 
 Haben Sie sich schon einmal gefragt, wie Sie die **Gültigkeit einer Signatur** eines PDFs überprüfen können, das Sie von einem Kunden erhalten haben? Vielleicht haben Sie ein unterschriebenes Dokument angesehen und sich gedacht: „Ist das wirklich von der richtigen Autorität unterschrieben?“ Das ist ein häufiges Problem, besonders wenn Sie Compliance‑Prüfungen automatisieren müssen. In diesem **pdf signature tutorial** gehen wir Schritt für Schritt durch ein **digital signature example**, das Ihnen exakt zeigt, wie Sie **verify pdf signature** und **validate pdf signature** gegen einen Certificate Authority (CA)‑Server prüfen – ganz ohne Rätselraten.
@@ -247,8 +243,3 @@ Sie verfügen nun über eine solide Basis, um **verify pdf signature** und **val
 Experimentieren Sie gern – tauschen Sie die CA‑URL aus, probieren Sie verschiedene Signatur‑Namen oder signieren Sie eigene PDFs, um den gesamten Zyklus in Aktion zu sehen. Wenn Sie auf ein Problem stoßen, weisen die Kommentare im Code in die richtige Richtung, und die Community ist stets nur eine Suche entfernt.
 
 Viel Spaß beim Coden und mögen all Ihre PDFs manipulationssicher bleiben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

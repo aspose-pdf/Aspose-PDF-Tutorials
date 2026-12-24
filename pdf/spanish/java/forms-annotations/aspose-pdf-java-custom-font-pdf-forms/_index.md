@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar fuentes personalizadas en campos de formulario PDF con Aspose.PDF para Java
 
 ## Introducción
@@ -163,11 +158,3 @@ Siguiendo esta guía, ha aprendido a cargar y configurar una fuente personalizad
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Con esta guía, estarás bien equipado para personalizar tus PDF con fuentes personalizadas y mejorar la experiencia del usuario en tus aplicaciones. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

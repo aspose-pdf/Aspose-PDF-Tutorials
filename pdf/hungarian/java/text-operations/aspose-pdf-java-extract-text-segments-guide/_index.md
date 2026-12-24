@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szövegszegmensek kinyerése PDF-ekből az Aspose.PDF for Java használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -201,11 +196,3 @@ Próbáld meg megvalósítani ezt a megoldást az egyik projektedben! Ha kérdé
 
 5. **Hogyan javíthatom a PDF-feldolgozó alkalmazásom teljesítményét?**  
    Optimalizálja a memóriahasználatot, dolgozzon fel kötegekben, és ha alkalmazható, vegye figyelembe az aszinkron műveleteket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

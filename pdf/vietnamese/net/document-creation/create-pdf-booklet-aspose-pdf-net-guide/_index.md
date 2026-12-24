@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo một tập sách PDF với Aspose.PDF .NET bằng cách sử dụng Streams: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -170,11 +163,3 @@ Bạn đã sẵn sàng để bắt đầu tạo tập sách PDF của riêng mì
 - **Ủng hộ**: [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình làm chủ Aspose.PDF cho .NET và nâng cao giải pháp quản lý tài liệu của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

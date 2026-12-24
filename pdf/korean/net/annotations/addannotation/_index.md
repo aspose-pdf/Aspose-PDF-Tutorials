@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 주석 추가
 
 ## 소개
@@ -134,11 +128,3 @@ PDF에 주석을 추가하는 것은 강력한 기능일 뿐만 아니라, Aspos
 
 ### Aspose.PDF for .NET을 사용하려면 라이선스가 필요합니까?
 예, 모든 기능을 잠금 해제하고 제한을 피하려면 다음이 필요합니다. [특허](https://purchase.aspose.com/buy). 또한 다음을 얻을 수 있습니다. [임시 면허](https://purchase.aspose.com/temporary-license/) 평가를 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

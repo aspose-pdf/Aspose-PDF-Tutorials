@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách truy cập và sửa đổi thuộc tính PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -260,11 +255,3 @@ Việc hiểu và thao tác các thuộc tính PDF có thể vô cùng hữu íc
 Hướng dẫn này hướng dẫn bạn quy trình truy cập và sửa đổi các thuộc tính PDF bằng Aspose.PDF cho Java. Bằng cách tận dụng các khả năng này, bạn có thể nâng cao tương tác của ứng dụng với các tệp PDF, mang lại trải nghiệm phù hợp hơn cho người dùng.
 
 Để khám phá sâu hơn, hãy cân nhắc tìm hiểu tài liệu mở rộng của Aspose.PDF và khám phá các tính năng bổ sung có thể mang lại lợi ích cho dự án của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงภาพ CGM เป็น PDF
 
 ## การแนะนำ
@@ -134,11 +128,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีอันท
 
 ### มีเวอร์ชันทดลองใช้สำหรับ Aspose.PDF หรือไม่  
 ใช่ คุณสามารถใช้เวอร์ชันทดลองใช้งานฟรีเพื่อทดสอบฟีเจอร์ทั้งหมดของ Aspose.PDF สำหรับ .NET ดาวน์โหลดเลย [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

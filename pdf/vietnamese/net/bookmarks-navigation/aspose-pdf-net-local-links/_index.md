@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thêm liên kết cục bộ vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -185,12 +178,3 @@ Kiểm tra quyền đối với tệp, đảm bảo đường dẫn chính xác 
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và nâng cao kỹ năng của bạn với Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

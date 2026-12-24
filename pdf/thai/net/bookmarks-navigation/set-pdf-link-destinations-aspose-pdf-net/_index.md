@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีตั้งค่าปลายทางลิงก์ PDF ด้วย Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -179,11 +172,3 @@ doc.Save(outputPath);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและความสามารถของคุณด้วย Aspose.PDF สำหรับ .NET สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

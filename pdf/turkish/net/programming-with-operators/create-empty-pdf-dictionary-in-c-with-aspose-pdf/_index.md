@@ -45,10 +45,6 @@ title: Aspose.Pdf ile C#’ta boş PDF sözlüğü oluştur
 url: /tr/net/programming-with-operators/create-empty-pdf-dictionary-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş PDF sözlüğü oluşturma C# ile Aspose.Pdf
 
 PDF dosyalarıyla çalışırken **create empty PDF dictionary** nesneleri oluşturmanız gerekiyorsa, bu kılavuz C# ve Aspose.Pdf kütüphanesini kullanarak bunu tam olarak nasıl yapacağınızı gösterir. İster özel bir grafik durumu oluşturuyor olun, yeni bir kaynak ekliyor olun ya da daha sonra kullanmak üzere bir şablon hazırlıyor olun, aşağıdaki adımlar size eksiksiz, çalıştırılabilir bir çözüm sunar.
@@ -264,8 +260,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.PDF for .NET ile PDF'lerde Kesikli Çizgiler Oluşturma: Adım Adım Kılavuz](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Aspose.PDF .NET ile PDF'lerden Grafikleri Kaldırma: Tam Kılavuz](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [Aspose.PDF for .NET ile Çok Katmanlı PDF'ler Oluşturma: Kapsamlı Kılavuz](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

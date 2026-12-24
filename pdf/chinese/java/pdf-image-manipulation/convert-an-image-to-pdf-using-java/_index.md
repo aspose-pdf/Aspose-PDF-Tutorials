@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 将图像转换为 PDF
-
 
 ## 介绍
 
@@ -99,11 +92,3 @@ Aspose.PDF for Java 对可转换为 PDF 的图像大小没有严格限制。但�
 ### 我可以用密码保护生成的 PDF 文档吗？
 
 是的，您可以使用 Aspose.PDF for Java 为生成的 PDF 文档添加密码保护。请参阅该库的文档，了解如何为 PDF 文档添加安全功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

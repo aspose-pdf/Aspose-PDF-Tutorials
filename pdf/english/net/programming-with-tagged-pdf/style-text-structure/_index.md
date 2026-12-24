@@ -7,12 +7,6 @@ weight: 190
 url: /net/programming-with-tagged-pdf/style-text-structure/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Style Text Structure In PDF File
 
 ## Introduction
@@ -151,11 +145,3 @@ Absolutely! The library provides intuitive methods to style text, making it user
 
 ### Is there a temporary license available?
 Yes, you can request a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

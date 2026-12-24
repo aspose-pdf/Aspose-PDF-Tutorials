@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET で PDF フィールドに文字数制限を設定する
 
 ## 導入
@@ -192,11 +185,3 @@ A5: Aspose.PDF が提供する暗号化機能を使用して PDF を保護しま
 - **無料トライアル**： [無料トライアルから始める](https://releases.aspose.com/pdf/net/)
 - **一時ライセンス**： [リクエストはこちら](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [フォーラムに参加する](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

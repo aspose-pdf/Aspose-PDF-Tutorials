@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία φυλλαδίων PDF με το Aspose.PDF για .NET: Ένα ολοκληρωμένο σεμινάριο
 
 ## Εισαγωγή
@@ -154,11 +147,3 @@ public class Feature2_MakeBookletFromPDF
 - **Προσωρινή Άδεια**: [Αίτηση για Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/) 
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε έτοιμοι να αξιοποιήσετε τη δύναμη του Aspose.PDF για .NET στις εφαρμογές σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

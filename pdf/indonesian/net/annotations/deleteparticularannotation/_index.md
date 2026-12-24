@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Anotasi Tertentu Dalam File PDF
 
 ## Perkenalan
@@ -101,12 +95,3 @@ Anda dapat mengunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/pdf/10
 
 ### Bagaimana cara memperoleh lisensi sementara untuk Aspose.PDF?
 Anda dapat mengajukan permohonan lisensi sementara melalui [Halaman pembelian Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

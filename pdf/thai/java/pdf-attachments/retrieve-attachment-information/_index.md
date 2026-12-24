@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อมูลสิ่งที่แนบมา
-
 
 ## การแนะนำ
 
@@ -89,11 +82,3 @@ Aspose.PDF สำหรับ Java รองรับรูปแบบไฟล
 ### ฉันจะเพิ่มไฟล์แนบใหม่ลงใน PDF ได้อย่างไร?
 
 คุณสามารถเพิ่มสิ่งที่แนบมากับเอกสาร PDF ได้โดยใช้ `AttachmentCollection.add()` วิธีการ เพียงระบุชื่อไฟล์แนบ คำอธิบาย และเนื้อหา จากนั้นระบบจะเพิ่มไฟล์แนบลงในเอกสาร
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

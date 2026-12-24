@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.PDF를 사용하여 XFA 양식을 AcroForms로 변환: 완전한 가이드
 
 ## 소개
@@ -158,12 +151,3 @@ A: 방문하세요 [Aspose.PDF 문서](https://reference.aspose.com/pdf/net/) �
 - **지원하다:** [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET을 사용하여 PDF 조작을 완벽하게 익히는 여정을 시작하고 프로젝트에서 양식 변환을 처리하는 방식을 혁신해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

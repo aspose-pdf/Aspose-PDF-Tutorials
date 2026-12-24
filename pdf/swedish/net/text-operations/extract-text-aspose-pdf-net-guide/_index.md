@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahera text från PDF-filer med Aspose.PDF för .NET: En komplett guide
 
 ## Introduktion
@@ -187,11 +180,3 @@ A5: Aspose.PDF stöder Unicode och kan extrahera text från dokument med olika s
 - **Stöd**Kontakta samhället för att få hjälp via [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
 
 Vi hoppas att den här guiden ger dig möjlighet att effektivt hantera PDF-textutvinning i dina .NET-projekt med Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

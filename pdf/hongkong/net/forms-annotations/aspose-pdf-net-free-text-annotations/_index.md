@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 掌握 PDF 註解：為文件新增自由文本
 
 ## 介紹
@@ -184,11 +177,3 @@ public static void AddFreeTextAnnotation()
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 透過遵循本指南，您可以使用 Aspose.PDF for .NET 透過自由文字註解增強 PDF 文件。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

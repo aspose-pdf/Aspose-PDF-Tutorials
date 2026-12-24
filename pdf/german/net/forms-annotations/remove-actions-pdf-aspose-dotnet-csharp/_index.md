@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Entfernen von Aktionen aus PDFs mit Aspose.PDF für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -178,11 +171,3 @@ In diesem Tutorial haben wir untersucht, wie Sie mit Aspose.PDF für .NET in C# 
 - **Kostenlose Testversion**Beginnen Sie mit dem Testen der Funktionen mit einer kostenlosen Testversion [Hier](https://releases.aspose.com/pdf/net/).
 - **Temporäre Lizenz**: Für vollen Zugriff ohne Einschränkungen beantragen Sie eine temporäre Lizenz [Hier](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Wenn Sie Hilfe benötigen, besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

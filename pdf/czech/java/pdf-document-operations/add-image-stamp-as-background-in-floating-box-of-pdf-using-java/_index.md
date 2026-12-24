@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání obrazového razítka jako pozadí v plovoucím poli PDF pomocí Javy
-
 
 ## Úvod do obrazových razítek
 
@@ -114,11 +107,3 @@ Jistě! Vedle obrazových razítek můžete přidat i textová razítka, abyste 
 ### Kde najdu další příklady a dokumentaci k Aspose.PDF pro Javu?
 
 Komplexní dokumentaci a příklady naleznete na stránce s dokumentací k souboru Aspose.PDF pro Javu: [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

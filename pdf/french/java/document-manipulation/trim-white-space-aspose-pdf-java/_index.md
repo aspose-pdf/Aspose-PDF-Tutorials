@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Supprimez les espaces vides autour des pages PDF avec Aspose.PDF pour Java
 ## Introduction
 Un excès d'espace blanc dans les documents PDF peut entraîner une utilisation inefficace de l'espace, en particulier lors de leur impression ou de leur affichage numérique. **Aspose.PDF pour Java**, vous pouvez facilement couper ces marges inutiles pour améliorer le professionnalisme et la compacité de vos documents.
@@ -114,11 +109,3 @@ La suppression des espaces blancs autour des pages des documents PDF à l'aide d
 - **Essai gratuit**: Commencez par un essai gratuit pour explorer les fonctionnalités de [Essais gratuits d'Aspose](https://releases.aspose.com/pdf/java/)
 - **Licence temporaire**:Demander un permis temporaire via [Licences temporaires Aspose](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: Obtenez de l'aide de la communauté Aspose sur leur [Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डॉट नेट रेगेक्स के साथ टेक्स्ट खोजें
 
 ## परिचय
@@ -160,11 +154,3 @@ Aspose.PDF एक .NET लाइब्रेरी है जो डेवलप
 
 ### क्या Aspose.PDF के लिए कोई परीक्षण संस्करण उपलब्ध है?
 हां, आप यहां से निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [Aspose रिलीज़ पृष्ठ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

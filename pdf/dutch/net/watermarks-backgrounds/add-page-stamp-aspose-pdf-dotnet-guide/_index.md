@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Paginastempels toevoegen aan PDF's met Aspose.PDF voor .NET: een complete handleiding
 
 ## Invoering
@@ -153,11 +146,3 @@ In deze handleiding hebben we besproken hoe u paginastempels kunt toevoegen met 
 - **Gratis proefperiode**: Begin met experimenteren met [Aspose gratis proefversies](https://releases.aspose.com/pdf/net/) 
 
 We hopen dat deze handleiding je helpt om paginastempelen naadloos in je applicaties te integreren. Als je het nuttig vond, deel het dan met anderen die er baat bij kunnen hebben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

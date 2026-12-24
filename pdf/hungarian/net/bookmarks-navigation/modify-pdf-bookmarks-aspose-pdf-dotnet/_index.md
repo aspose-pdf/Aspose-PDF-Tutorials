@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF könyvjelzők módosítása az Aspose.PDF for .NET használatával: Fejlesztői útmutató
 
 ## Bevezetés
@@ -188,11 +181,3 @@ Készen állsz a következő lépésre? Alkalmazd ezeket a megoldásokat a proje
 - **Támogatási fórum:** [Csatlakozz a közösséghez](https://forum.aspose.com/c/pdf/10)
 
 Ezekkel az eszközökkel és tudással minden készen állsz arra, hogy hatékonyabban kezeld a PDF-fájljaidat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

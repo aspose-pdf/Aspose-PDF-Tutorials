@@ -24,10 +24,6 @@ title: Geoptimaliseerde PDF opslaan in C# – Grootte verkleinen & pagina's opsc
 url: /nl/net/performance-optimization/save-optimized-pdf-in-c-reduce-size-clean-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opslaan geoptimaliseerde PDF – Complete C# Tutorial
 
 Heb je je ooit afgevraagd hoe je **save optimized PDF** kunt opslaan zonder uren te besteden aan het aanpassen van instellingen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer een gegenereerde PDF uitgroeit tot meerdere megabytes, of wanneer achtergebleven resources het bestand opgeblazen maken. Het goede nieuws? Met een handvol regels kun je een PDF-pagina opschonen, het bestand verkleinen, en eindigen met een slank, productie‑klaar document.
@@ -208,8 +204,3 @@ Door deze stappen te volgen zul je consequent **optimize PDF size**, **reduce PD
 **Volgende stappen** die je kunt verkennen omvatten batch‑verwerking van volledige mappen, het integreren van de optimizer in een ASP.NET API, of experimenteren met wachtwoordbeveiliging na compressie. Elk van die onderwerpen breidt de besproken concepten natuurlijk uit—voel je vrij om te experimenteren en je bevindingen te delen.
 
 Heb je vragen of een lastige PDF die weigert te krimpen? Laat een reactie achter hieronder, en laten we samen problemen oplossen. Veel plezier met coderen, en geniet van die slankere PDF's!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

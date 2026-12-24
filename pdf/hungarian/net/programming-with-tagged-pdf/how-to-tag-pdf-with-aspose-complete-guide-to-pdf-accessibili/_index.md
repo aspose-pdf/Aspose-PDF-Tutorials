@@ -26,10 +26,6 @@ title: Hogyan címkézzük a PDF-et az Aspose segítségével – Teljes útmuta
 url: /hu/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan címkézzük a PDF-et az Aspose-szal – Teljes útmutató a PDF hozzáférhetőségi címkékhez
 
 Valaha is elgondolkodtál azon, **hogyan címkézzük a PDF-et**, hogy a képernyőolvasók könyvként olvashassák? Nem vagy egyedül – sok fejlesztő akad el, amikor PDF-eket kell hozzáférhetővé tenni, de nem tudja, mely API hívások hoznak létre ténylegesen a logikai struktúrát. Ebben az útmutatóban egy gyakorlati, vég‑től‑végig példán keresztül mutatjuk be, hogyan címkézzük a PDF-fájlokat az Aspose-szal, hogyan állítsuk be az elemek sorrendjét, és hogyan adjunk hozzá egy címsor PDF elemet. A végére egy teljesen címkézett dokumentumot kapsz, amely készen áll a megfelelőségi ellenőrzésekre.
@@ -224,8 +220,3 @@ Van még kérdésed? Nyugodtan hagyj megjegyzést, vagy nézd meg az Aspose hiva
 ![hogyan címkézzük a pdf példája](/images/how-to-tag-pdf.png "Képernyőkép, amely egy címkézett PDF vázlatot mutat – hogyan címkézzük a pdf-et")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF का उपयोग करके PDF विशेषाधिकार कैसे सेट करें जावा: दस्तावेज़ प्रबंधन के लिए एक सुरक्षित गाइड
 
 ## परिचय
@@ -152,11 +147,3 @@ Aspose.PDF का उपयोग करते समय प्रदर्श�
 - **मुफ्त परीक्षण:** [जावा के लिए Aspose PDF आज़माएँ](https://releases.aspose.com/pdf/java/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [Aspose समर्थन समुदाय](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

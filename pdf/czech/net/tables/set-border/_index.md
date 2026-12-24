@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte PDF s dvojitě ohraničenou tabulkou pomocí Aspose.PDF
 
 Tento příklad ukazuje, jak vytvořit dokument PDF pomocí Aspose.PDF pro .NET s tabulkou s dvojitým ohraničením na horní a dolní straně buněk. Postupujte podle podrobných pokynů a tuto funkci bezproblémově implementujte do svých aplikací.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/set-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Pokyny k instalaci
 Chcete-li začít s Aspose.PDF pro .NET, postupujte podle těchto pokynů k instalaci:
@@ -46,11 +34,3 @@ Chcete-li začít s Aspose.PDF pro .NET, postupujte podle těchto pokynů k inst
 ## Pro více informací:  
 [Dokumentace k souboru Aspose.PDF pro .NET](https://docs.aspose.com/pdf/net/)  
 [Aspose.PDF pro referenční příručku k .NET API](https://reference.aspose.com/pdf/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

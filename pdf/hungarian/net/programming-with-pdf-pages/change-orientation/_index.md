@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Orientációváltás
 
 ## Bevezetés
@@ -143,11 +137,3 @@ Igen, elkezdheted egy [ingyenes próba](https://releases.aspose.com/) vagy kérj
 
 ### Visszavonhatom a módosításokat a mentés után?  
 A dokumentum mentése után a módosítások véglegesek. Ügyeljen arra, hogy az eredeti fájl másolatán dolgozzon, vagy biztonsági másolatot készítsen róla.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

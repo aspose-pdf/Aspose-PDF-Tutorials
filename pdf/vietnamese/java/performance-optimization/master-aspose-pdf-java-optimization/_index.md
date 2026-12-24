@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tối ưu hóa tệp PDF nhanh chóng với Aspose.PDF cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -151,11 +146,3 @@ Ghé thăm [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/pdf/1
 - **Mua giấy phép:** Để biết đầy đủ các tính năng, hãy truy cập [trang mua hàng](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí & Giấy phép tạm thời:** Hãy dùng thử Aspose.PDF miễn phí hoặc yêu cầu giấy phép tạm thời tại [đây](https://releases.aspose.com/pdf/java/) Và [đây](https://purchase.aspose.com/temporary-license/), tương ứng.
 - **Ủng hộ:** Tham gia với cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được giải đáp thắc mắc hoặc hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -80,10 +80,6 @@ title: Οδηγός επικάλυψης εικόνας σε PDF – προσθ�
 url: /el/net/images-graphics/image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκπαίδευση overlay εικόνας PDF – προσθήκη μάσκας & ενεργοποίηση αυτόματης επιλογής δίσκου
 
 Έχετε αναρωτηθεί ποτέ πώς να δημιουργήσετε ένα **image overlay pdf** χωρίς να ξοδεύετε ώρες παίζοντας με ρεύματα PDF χαμηλού επιπέδου; Δεν είστε ο μόνος. Είτε προετοιμάζετε αρχεία έτοιμα για εκτύπωση για εμπορική εκδοτική, είτε χρειάζεται απλώς να κρύψετε ένα υδατογράφημα πίσω από ένα λογότυπο, ένας καθαρός τρόπος να τοποθετήσετε μια εικόνα πάνω σε άλλη είναι απαραίτητη δεξιότητα.  
@@ -280,8 +276,3 @@ class Program
 - [Πώς να Προσθέσετε Σφραγίδα Εικόνας σε PDF Χρησιμοποιώντας Aspose.PDF για .NET: Ένας Πλήρης Οδηγός](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Πώς να Προσθέσετε Κεφαλίδα Εικόνας σε PDFs Χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [Πώς να Προσθέσετε Υποσέλιδα Εικόνας σε PDFs Χρησιμοποιώντας Aspose.PDF .NET σε C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

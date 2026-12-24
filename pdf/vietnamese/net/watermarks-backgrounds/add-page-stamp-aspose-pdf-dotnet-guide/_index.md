@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm dấu trang vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -153,11 +146,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thêm tem trang b�
 - **Dùng thử miễn phí**: Bắt đầu thử nghiệm với [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/pdf/net/) 
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn tích hợp việc đóng dấu trang vào ứng dụng của mình một cách liền mạch. Nếu bạn thấy hữu ích, hãy cân nhắc chia sẻ với những người khác có thể hưởng lợi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

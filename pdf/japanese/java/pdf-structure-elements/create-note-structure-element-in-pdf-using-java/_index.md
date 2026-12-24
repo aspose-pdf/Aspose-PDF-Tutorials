@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFにノート構造要素を作成する
-
 
 ## Javaを使用してPDFにノート構造要素を作成する方法の紹介
 
@@ -111,11 +104,3 @@ Aspose.PDF for Javaは無料トライアル付きの商用ライブラリです�
 ### メモにファイルを添付できますか?
 
 はい、メモにファイルを添付して、追加のリソースや参照を提供することができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

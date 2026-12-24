@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके कैसे जांचें कि कोई PDF पासवर्ड से सुरक्षित है या नहीं
 
 ## परिचय
@@ -169,11 +162,3 @@ Aspose.PDF की क्षमताओं को और अधिक जान�
 - **मुफ्त परीक्षण**: अपना परीक्षण यहां से शुरू करें [Aspose निःशुल्क डाउनलोड](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस**: इसके लिए आवेदन करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: समुदाय चर्चा में शामिल हों [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

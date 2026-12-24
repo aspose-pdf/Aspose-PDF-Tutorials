@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szerkezeti elemfa létrehozása PDF-ben Java használatával
 
 Ebben az oktatóanyagban végigvezetünk egy struktúraelem-fa létrehozásának folyamatán egy PDF dokumentumban az Aspose.PDF for Java használatával. A struktúraelem-fák elengedhetetlenek ahhoz, hogy a PDF dokumentumok akadálymentesek és jól strukturáltak legyenek, különösen a képernyőolvasókra támaszkodó látássérült felhasználók számára. Lépésről lépésre útmutatást és Java forráskódot biztosítunk ehhez.
@@ -105,11 +99,3 @@ Igen, az Aspose.PDF for Java olyan funkciókat kínál, amelyekkel programozotta
 ### Melyek a legjobb gyakorlatok az akadálymentes PDF dokumentumok létrehozására?
 
 Néhány ajánlott gyakorlat közé tartozik az alternatív szöveg hozzáadása a képekhez, a megfelelő címsorszerkezet használata, leíró hivatkozások biztosítása és a tartalom logikus olvasási sorrendjének biztosítása.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

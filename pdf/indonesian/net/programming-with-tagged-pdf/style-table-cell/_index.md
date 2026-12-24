@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gaya Tabel Sel
 
 ## Perkenalan
@@ -190,11 +184,3 @@ Tentu saja! Anda dapat menentukan font yang berbeda menggunakan `TextState` obje
 
 ### Bagaimana cara mengunduh Aspose.PDF untuk .NET?  
 Anda dapat mengunduhnya dari [halaman rilis](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

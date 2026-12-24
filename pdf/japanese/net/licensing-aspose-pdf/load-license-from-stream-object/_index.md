@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ストリームオブジェクトからライセンスを読み込む
 
 ## 導入
@@ -128,11 +122,3 @@ Console.WriteLine("License set successfully.");
 
 ### ライセンスが正常に適用されたかどうかを確認するにはどうすればよいですか?  
 通常、ライセンスが正常に適用されたかどうかは、出力文書に透かしがないかどうかで判断できます。さらに、 `SetLicense` メソッドは成功した場合、例外をスローしません。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

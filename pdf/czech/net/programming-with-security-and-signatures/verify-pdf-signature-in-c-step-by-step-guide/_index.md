@@ -22,10 +22,6 @@ title: Ověření PDF podpisu v C# – Průvodce krok za krokem
 url: /cs/net/programming-with-security-and-signatures/verify-pdf-signature-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověření PDF podpisu v C# – Kompletní programovací tutoriál
 
 Už jste někdy potřebovali **ověřit PDF podpis v C#**, ale nebyli jste si jisti, kde začít? Nejste v tom sami — většina vývojářů narazí na stejnou překážku, když poprvé zkouší *jak ověřit podpis* v PDF souboru. Dobrou zprávou je, že s několika řádky kódu Aspose.Pdf můžete validovat digitální podpis, vypsat všechna podepsaná pole a rozhodnout, zda je dokument důvěryhodný.
@@ -239,8 +235,3 @@ Nyní máte kompletní, připravené řešení pro **verify PDF signature** v C#
 Dále můžete prozkoumat **validate digital signature** podrobněji tím, že budete extrahovat údaje o podepisujícím, kontrolovat časová razítka nebo integrovat s PKI službou. Pokud vás zajímá **load PDF C#** pro jiné úkoly — např. extrakci textu nebo sloučení dokumentů — podívejte se na naše další tutoriály k Aspose.Pdf.
 
 Šťastné programování a ať jsou všechny vaše PDF důvěryhodné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mellékletek eltávolítása PDF-ekből
-
 
 ## Bevezetés a PDF-ekből származó mellékletek eltávolításához
 
@@ -94,11 +87,3 @@ Igen, az Aspose.PDF több programozási nyelven is elérhető, így sokoldalúan
 ### Hogyan kaphatok további segítséget az Aspose.PDF for Java-hoz?
 
 A Java dokumentációhoz látogassa meg az Aspose.PDF fájlt a következő címen: [itt](https://reference.aspose.com/pdf/java/) részletes információkért és példákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

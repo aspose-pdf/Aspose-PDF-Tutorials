@@ -64,11 +64,6 @@ url: /zh-hant/java/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 建立 PDF 大綱與管理書籤
 
 ## 簡介
@@ -275,12 +270,3 @@ A: 將 `document.save(...)` 包在 `try‑catch` 區塊，捕捉 `IOException` �
 - [PDF 書籤與導覽教學（適用於 Aspose.PDF Java）](/pdf/java/bookmarks-navigation/)
 - [Aspose PDF Java 教學：如何控制 PDF 開啟動作 – 進階指南](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [建立互動式 PDF - 使用 Aspose.PDF for Java 添加 JavaScript 連結](/pdf/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

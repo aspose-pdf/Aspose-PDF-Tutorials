@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tối ưu hóa kích thước tệp trong tệp PDF
 
 ## Giới thiệu
@@ -137,11 +131,3 @@ Bạn có thể truy cập tài liệu [đây](https://reference.aspose.com/pdf/
 
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.PDF?
 Nếu bạn cần trợ giúp, bạn có thể truy cập diễn đàn hỗ trợ Aspose [đây](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

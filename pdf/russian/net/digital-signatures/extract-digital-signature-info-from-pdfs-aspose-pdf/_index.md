@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как извлечь информацию о цифровой подписи из PDF-файлов с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -238,11 +231,3 @@ The `ExtractCertificate` Метод извлекает сертификат, с�
 - [Форум поддержки сообщества](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы теперь готовы уверенно извлекать и проверять цифровые подписи в документах PDF с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

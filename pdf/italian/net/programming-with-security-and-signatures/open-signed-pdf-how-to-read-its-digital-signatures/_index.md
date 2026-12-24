@@ -23,10 +23,6 @@ title: Apri PDF firmato – Come leggere le sue firme digitali
 url: /it/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apri PDF firmato – Guida completa per la lettura delle firme digitali
 
 Mai avuto bisogno di **open signed PDF** file e ti sei chiesto se una firma è effettivamente presente? Non sei l'unico. In molti flussi di lavoro aziendali—pensa a contratti, fatture o report di conformità—sapere *se* un PDF contiene una firma digitale è importante quanto i dati al suo interno. Fortunatamente, con poche righe di C# e la libreria Aspose.Pdf puoi **check PDF for signatures**, **read PDF signatures**, e persino **get PDF signatures** senza uscire dal tuo codice.
@@ -210,8 +206,3 @@ Ora puoi incorporare questa logica in qualsiasi backend C#—sia che si tratti d
 Sentiti libero di sperimentare, adattare il codice al tuo flusso di lavoro e condividere eventuali difficoltà incontrate. Buon coding, e che i tuoi PDF rimangano sempre firmati in modo sicuro!  
 
 ![esempio di PDF firmato aperto](open-signed-pdf.png "PDF firmato aperto")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

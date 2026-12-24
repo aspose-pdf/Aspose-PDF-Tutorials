@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Bookmark Dalam File PDF
 
 ## Perkenalan
@@ -140,11 +134,3 @@ Anda dapat menemukan dokumentasi lengkap di Aspose.PDF untuk .NET [Di Sini](http
 
 ### Bagaimana cara mendapatkan dukungan untuk Aspose.PDF?
 Untuk dukungan, Anda dapat mengunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

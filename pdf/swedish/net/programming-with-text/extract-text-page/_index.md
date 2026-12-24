@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera textsida i PDF-fil
 
 ## Introduktion
@@ -140,11 +134,3 @@ Absolut! Du kan prova deras funktioner med en gratis provperiod tillgänglig [h�
 
 ### Var kan jag hitta teknisk support för Aspose.PDF?
 Du kan söka hjälp och stöd [här](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie dostępnych tabel w oznaczonych plikach PDF za pomocą Aspose.PDF dla platformy .NET
 
 **Wstęp**
@@ -223,12 +216,3 @@ Teraz wiesz, jak tworzyć tabele ze stylami w oznaczonych plikach PDF przy użyc
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://docs.aspose.com/pdf/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

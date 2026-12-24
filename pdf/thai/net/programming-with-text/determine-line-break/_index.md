@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดการแบ่งบรรทัดในไฟล์ PDF
 
 ## การแนะนำ
@@ -108,11 +102,3 @@ Aspose.PDF เป็นไลบรารีอันทรงพลังสำ
 
 ### ฉันสามารถทดลองใช้ Aspose.PDF ก่อนซื้อได้หรือไม่?
 แน่นอน! คุณสามารถร้องขอได้ [ทดลองใช้งานฟรี](https://releases.aspose.com/) เพื่อทดสอบคุณสมบัติของห้องสมุด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

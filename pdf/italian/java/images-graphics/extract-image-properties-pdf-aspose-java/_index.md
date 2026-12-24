@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre le proprietà delle immagini dai PDF utilizzando Aspose.PDF per Java: una guida completa
 
 ## Introduzione
@@ -166,11 +161,3 @@ Hai imparato a configurare il tuo ambiente con Aspose.PDF per Java ed estrarre l
 - [Prova gratuita](https://releases.aspose.com/pdf/java/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

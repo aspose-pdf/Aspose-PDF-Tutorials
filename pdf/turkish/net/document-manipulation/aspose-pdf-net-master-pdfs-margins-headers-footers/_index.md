@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET: PDF Kenar Boşluklarını Ayarlayın ve Başlıkları/Altbilgileri Özelleştirin
 
 ## giriiş
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### Çözüm
 Bu kılavuz, .NET için Aspose.PDF kullanarak sayfa kenar boşluklarını ayarlama, üstbilgiler/altbilgiler ekleme ve PDF'lerde tabloları özelleştirme konularını ayrıntılı olarak açıklamaktadır. Bu adımları izleyerek belge düzenlerini iyileştirebilir ve PDF içeriğinizin sunumunu iyileştirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

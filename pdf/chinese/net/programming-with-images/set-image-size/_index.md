@@ -7,18 +7,11 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置 PDF 文件中的图像大小
 
 ## 介绍
 
 处理 PDF 是许多应用程序的常见需求，而操作 PDF 文件中元素的能力至关重要。无论您是构建报告生成器还是向 PDF 添加动态内容，控制文档中图像的大小都至关重要。在本教程中，我们将引导您使用 Aspose.PDF for .NET 设置 PDF 文件中的图像大小。这个强大的库提供了对 PDF 内容的全面控制，我们将逐步讲解，向您展示它是多么简单易用。最终，您将能够自信地调整图像大小，并了解此功能如何增强您的 PDF 工作流程。
-
 
 ## 先决条件
 
@@ -166,11 +159,3 @@ Aspose.PDF 主要使用点，但您可以将其他单位（如英寸或毫米）
 
 ### 如何将图像定位到页面上的特定位置？  
 您可以设置 `Image.LowerLeftX` 和 `Image.LowerLeftY` 属性来在页面上定位图像。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

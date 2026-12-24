@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFファイルに埋め込まれた画像の名前を取得する
 
 ## 導入
@@ -106,11 +100,3 @@ Aspose.PDF for Java の使用に関して問題が発生した場合や質問が
 ### Aspose.PDF for Java は無料で使用できますか?
 
 Aspose.PDF for Javaは、無料トライアルが利用可能な商用ライブラリです。トライアル期間中に機能をお試しいただき、継続してご利用いただくにはライセンスのご購入をご検討ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

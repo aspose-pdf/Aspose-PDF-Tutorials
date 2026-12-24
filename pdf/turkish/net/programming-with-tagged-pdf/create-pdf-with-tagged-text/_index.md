@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Etiketli Metinle PDF Oluştur
 
 ## giriiş
@@ -181,11 +175,3 @@ Evet, Aspose.PDF .NET Framework, .NET Core ve daha fazlası dahil olmak üzere �
 
 ### Aspose.PDF için desteği nerede bulabilirim?  
 Ziyaret edebilirsiniz [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10) Herhangi bir sorunuz veya karşılaştığınız sorun için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

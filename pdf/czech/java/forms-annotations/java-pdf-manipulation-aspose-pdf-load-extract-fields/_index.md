@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipulace s PDF v Javě: Načtení a extrakce polí pomocí Aspose.PDF pro Javu
 ## Zavedení
 Snadno spravujte PDF dokumenty ve svých Java aplikacích extrakcí specifických dat, automatizací zpracování formulářů nebo strukturovaným přístupem k obsahu. Tato příručka vám ukáže, jak využít sílu Aspose.PDF pro Javu a tyto úkoly zvládnout bez problémů.
@@ -131,11 +126,3 @@ Chcete-li si dále vylepšit své dovednosti, prozkoumejte další funkce, kter�
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 Využitím Aspose.PDF můžete výrazně zefektivnit úlohy manipulace s PDF ve vašich Java aplikacích. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

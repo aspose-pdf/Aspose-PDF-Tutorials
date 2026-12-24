@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中設定到期日期
 
 ## 介紹
@@ -142,11 +136,3 @@ Aspose.PDF for .NET 是一個強大的程式庫，可讓開發人員在 .NET 應
 
 ### 我可以取得 Aspose.PDF 的臨時授權嗎？
 是的，您可以申請臨時駕照 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

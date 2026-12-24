@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 掌握 PDF 中的字体替换：综合指南
 
 ## 介绍
@@ -163,12 +156,3 @@ namespace AsposePdfExamples
 - **支持论坛：** [Aspose PDF 支持](https://forum.aspose.com/c/pdf/10)
 
 按照本指南操作，您将能够使用 Aspose.PDF 在 .NET 应用程序中处理字体替换。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

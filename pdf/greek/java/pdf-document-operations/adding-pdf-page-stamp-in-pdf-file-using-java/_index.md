@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σφραγίδας σελίδας PDF στο αρχείο PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στην προσθήκη σφραγίδας σελίδας PDF στο αρχείο PDF χρησιμοποιώντας Java
 
@@ -128,11 +121,3 @@ pdfDocument.save("output.pdf");
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και παραδείγματα;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και παραδείγματα στη σελίδα τεκμηρίωσης Aspose.PDF για Java: [εδώ](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

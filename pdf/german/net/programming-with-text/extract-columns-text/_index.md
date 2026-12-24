@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spaltentext in PDF-Datei extrahieren
 
 ## Einführung
@@ -139,11 +133,3 @@ Ja, aber Sie benötigen OCR-Technologie (Optical Character Recognition). Aspose 
 
 ### Wie gehe ich mit großen PDF-Dateien mit Tausenden von Seiten um?  
 Verarbeiten Sie große PDF-Dokumente in Abschnitten, indem Sie den Text jeweils von einigen Seiten extrahieren, um einen hohen Speicherverbrauch zu vermeiden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

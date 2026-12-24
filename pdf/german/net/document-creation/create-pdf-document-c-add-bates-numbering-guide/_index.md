@@ -24,10 +24,6 @@ title: PDF-Dokument in C# erstellen – Leitfaden zum Hinzufügen von Bates‑Nu
 url: /de/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Dokument in C# erstellen – Leitfaden für Bates‑Nummerierung
 
 Haben Sie sich schon einmal gefragt, wie man **PDF-Dokument in C# erstellt**, das bereits auf jeder Seite einen eindeutigen Identifikator trägt? Das ist ein häufiges Problem, wenn Sie juristische Akten, Gerichtsunterlagen oder beliebige PDF‑Stapel nach einer Nummer durchsuchen müssen. Die gute Nachricht: Mit Aspose.PDF können Sie Bates‑Nummern in nur wenigen Code‑Zeilen hinzufügen – ohne manuelle Nachbearbeitung.
@@ -207,8 +203,3 @@ Wir haben gezeigt, wie man **PDF-Dokument in C# erstellt** und sofort **add bate
 Nutzen Sie diese Grundlage und experimentieren Sie: verschiedene Präfixe für unterschiedliche Abteilungen, Nummerierung über mehrere Dateien hinweg verketten oder QR‑Codes neben den Bates‑Nummern einbetten für zusätzliche Rückverfolgbarkeit. Sobald Sie den Kern‑Workflow beherrschen, sind Ihrer Kreativität keine Grenzen gesetzt.
 
 Wenn Ihnen dieses Tutorial gefallen hat, teilen Sie es, hinterlassen Sie einen Kommentar oder entdecken Sie unsere anderen Anleitungen zur PDF‑Manipulation mit C#. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

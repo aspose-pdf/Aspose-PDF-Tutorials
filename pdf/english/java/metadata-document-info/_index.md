@@ -5,11 +5,6 @@ weight: 12
 url: "/java/metadata-document-info/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF Metadata and Document Information Tutorials for Aspose.PDF Java
 
 Our metadata and document information tutorials show you how to manage PDF document properties using Aspose.PDF in Java. These practical guides walk through accessing and modifying standard document metadata, creating custom metadata fields, implementing XMP metadata, and working with document information dictionaries. Each tutorial includes detailed Java code examples for manipulating metadata in compliance with PDF standards, helping you build applications that maintain proper document attribution and classification.
@@ -53,11 +48,3 @@ Learn how to manage PDF metadata with ease using Aspose.PDF for Java. This guide
 - [Download Aspose.PDF for Java](https://releases.aspose.com/pdf/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

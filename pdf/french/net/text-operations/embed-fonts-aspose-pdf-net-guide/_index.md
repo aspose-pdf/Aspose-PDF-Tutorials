@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment intégrer des polices dans des fichiers PDF avec Aspose.PDF pour .NET : un tutoriel complet
 
 ## Introduction
@@ -177,11 +170,3 @@ Prêt à l'essayer ? Mettez en œuvre ces étapes dans vos projets dès aujourd
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 L'intégration des polices dans vos PDF avec Aspose.PDF pour .NET peut améliorer considérablement la fiabilité de vos documents et la qualité de vos présentations. Explorez les ressources ci-dessus pour en savoir plus sur cette puissante bibliothèque !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

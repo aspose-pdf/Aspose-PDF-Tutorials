@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des signets dans les documents PDF
-
 
 ## Introduction
 
@@ -107,11 +100,3 @@ Oui, vous pouvez créer des signets qui renvoient vers des sections spécifiques
 ### Où puis-je trouver plus de documentation et d'exemples ?
 
 Vous pouvez accéder à une documentation complète et à un large éventail d'exemples sur le site de documentation Aspose [ici](https://reference.aspose.com/pdf/java/)C'est une ressource précieuse pour maîtriser Aspose.PDF pour Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

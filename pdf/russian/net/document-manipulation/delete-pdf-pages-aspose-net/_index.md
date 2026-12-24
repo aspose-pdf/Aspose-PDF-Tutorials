@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как удалить страницы из PDF-файла с помощью Aspose.PDF .NET: подробное руководство
 
 ## Введение
@@ -145,11 +138,3 @@ using Aspose.Pdf;
 - **Бесплатная пробная версия**: Начните с пробной версии для целей тестирования. [эта ссылка](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия**: Подайте заявку на бесплатный расширенный доступ [здесь](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: Присоединяйтесь к обсуждению на нашем [Форум Aspose](https://forum.aspose.com/c/pdf/10) чтобы получить помощь и поделиться знаниями.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

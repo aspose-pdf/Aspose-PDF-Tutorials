@@ -36,10 +36,6 @@ title: Come convertire PDF in riepilogo con Aspose.Pdf.AI in C#
 url: /it/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come convertire PDF in riepilogo con Aspose.Pdf.AI in C#
 
 Se hai bisogno di **convertire PDF in riepilogo** rapidamente, questa guida ti mostra una soluzione completa e eseguibile. Vedrai come **riassumere PDF di grandi dimensioni**, **salvare il riepilogo come PDF** e **creare un summary copilot** usando l'SDK Aspose.Pdf.AI per .NET.
@@ -196,8 +192,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come convertire file MHT in PDF usando Aspose.PDF per .NET - Guida passo passo](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
 - [Come convertire file CGM in PDF usando Aspose.PDF per .NET](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
 - [Come convertire file CGM in PDF usando Aspose.PDF per .NET: Guida per sviluppatori](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

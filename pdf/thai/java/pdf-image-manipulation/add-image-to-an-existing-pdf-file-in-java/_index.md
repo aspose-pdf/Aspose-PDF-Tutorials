@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มรูปภาพลงในไฟล์ PDF ที่มีอยู่ใน Java
-
 
 ## บทนำสู่การเพิ่มรูปภาพลงในไฟล์ PDF ที่มีอยู่แล้วใน Java
 
@@ -130,11 +123,3 @@ pdfDocument.save("output.pdf");
 ### ฉันสามารถหมุนภาพที่เพิ่มเข้ามาได้ไหม?
 
 ใช่คุณสามารถใช้ `setRotate` วิธีการหมุนภาพตามที่ต้องการ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

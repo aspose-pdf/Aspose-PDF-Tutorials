@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективная конкатенация PDF-файлов с использованием Aspose.PDF Java: подробное руководство
 
 ## Введение
@@ -157,11 +152,3 @@ pdfDocument1.save(outputDir + "/Concatenate_output.pdf");
 - [Бесплатная пробная версия](https://releases.aspose.com/pdf/java/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форумы поддержки](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

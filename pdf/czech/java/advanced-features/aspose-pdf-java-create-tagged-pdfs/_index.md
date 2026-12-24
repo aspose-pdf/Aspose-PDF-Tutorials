@@ -70,10 +70,6 @@ url: /cs/java/advanced-features/aspose-pdf-java-create-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak označit PDF pomocí dočasné licence Aspose.PDF v Javě
 
 ## Úvod
@@ -294,10 +290,3 @@ Integrace Aspose.PDF zjednodušuje správu dokumentů v těchto případech pou�
 - [Vytvoření a správa označených PDF pomocí Aspose.PDF pro Java: zlepšení přístupnosti ve vašich dokumentech](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Vytvoření přístupných PDF s obrázky pomocí Aspose.PDF pro Java: kompletní průvodce tvorbou označených PDF](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Vytvoření přístupných označených tabulek v PDF pomocí Aspose.PDF pro Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

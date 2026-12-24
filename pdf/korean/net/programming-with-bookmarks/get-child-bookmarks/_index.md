@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일로 자식 북마크 가져오기
 
 ## 소개
@@ -132,11 +126,3 @@ Aspose.PDF에 대한 라이센스를 구매할 수 있습니다. [여기](https:
 
 ### 지원이 필요하면 어떻게 해야 하나요?
 질문이 있거나 도움이 필요하면 Aspose 지원 포럼을 방문하세요. [여기](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

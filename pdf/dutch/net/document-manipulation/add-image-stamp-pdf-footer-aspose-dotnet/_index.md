@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een afbeeldingstempel toevoegen aan de voettekst van een PDF met Aspose.PDF .NET
 
 ## Invoering
@@ -170,12 +163,3 @@ Wij moedigen u aan om deze oplossing in uw projecten te implementeren en te ontd
 - **Ondersteuningsforum:** [Aspose PDF Community-ondersteuning](https://forum.aspose.com/c/pdf/10)
 
 Begin uw reis om uw PDF-documenten te verbeteren met Aspose.PDF voor .NET en profiteer vandaag nog van de krachtige functies!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

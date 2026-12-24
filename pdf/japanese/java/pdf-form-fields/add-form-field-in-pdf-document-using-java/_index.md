@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFドキュメントにフォームフィールドを追加する
-
 
 ## 導入
 
@@ -217,11 +210,3 @@ PDFフォームから送信されたデータを抽出するには、サーバ�
 ### ユーザー入力に基づいて PDF フォームを動的に生成できますか?
 
 はい、Aspose.PDF for Java を使えば、ユーザー入力に基づいて動的に PDF フォームを生成できます。ユーザー入力やアプリケーションロジックに応じて、フォームフィールドやレイアウトが変化する PDF ドキュメントを作成できます。この柔軟性により、特定のユーザーニーズやシナリオに合わせてカスタマイズされたフォームを生成することができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

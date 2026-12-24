@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер управления закладками PDF с помощью Aspose.PDF .NET: импорт и экспорт закладок XML
 
 В мире управления цифровыми документами эффективная организация и доступ к контенту являются ключом к производительности. Независимо от того, являетесь ли вы разработчиком, автоматизирующим системы, или профессионалом, которому нужен быстрый доступ к разделам документов, управление закладками в файлах PDF может значительно повысить эффективность. Это всеобъемлющее руководство проведет вас через импорт и экспорт закладок с помощью Aspose.PDF для .NET, что обеспечивает бесперебойное управление закладками с помощью XML.
@@ -183,11 +176,3 @@ bookmarkEditor.ExportBookmarksToXML(xmlOutputPath);
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 С этим руководством вы теперь будете готовы работать с закладками PDF как профессионал. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

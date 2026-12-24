@@ -23,11 +23,6 @@ title: 'Tutorial de numeración Bates: Añadir números Bates a PDFs con C#'
 url: /es/net/programming-with-stamps-and-watermarks/bates-numbering-tutorial-add-bates-numbers-to-pdfs-with-c/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial de numeración Bates – Añadiendo Números Bates a PDFs en C#
 
 ¿Alguna vez te has preguntado cómo añadir números de página pdf mientras también incrustas un número Bates de estilo legal? No estás solo. En este **bates numbering tutorial** repasaremos todo lo que necesitas saber para estampar cada página de un PDF con un prefijo personalizado, ceros a la izquierda y una posición precisa—usando Aspose.Pdf para .NET.
@@ -201,8 +196,3 @@ Todos estos temas se basan en los mismos conceptos que acabas de aprender, por l
 ---
 
 *¡Feliz codificación! Si encuentras algún problema o tienes ideas para personalizaciones adicionales, no dudes en dejar un comentario abajo. El mundo de la manipulación de PDFs es amplio, pero con un sólido **bates numbering tutorial** bajo el brazo, ya estás un paso adelante.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

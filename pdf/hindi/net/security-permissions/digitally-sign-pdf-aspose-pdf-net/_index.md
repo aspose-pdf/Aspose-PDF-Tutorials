@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF दस्तावेज़ पर डिजिटल हस्ताक्षर कैसे करें
 
 ## परिचय
@@ -188,11 +181,3 @@ using (PdfFileSignature signature = new PdfFileSignature(document))
    - हां, आप बैच प्रोसेसिंग तकनीकों का उपयोग करके हस्ताक्षर प्रक्रिया को पुनरावृत्त रूप से लागू करते हुए, एकाधिक पीडीएफ फाइलों के माध्यम से लूप कर सकते हैं।
 3. **हस्ताक्षर सत्यापन के दौरान मैं विभिन्न प्रकार की पहुँच अनुमतियों को कैसे संभालूँ?**
    - उपयोग `DocMDPAccessPermissions` हस्ताक्षरित दस्तावेजों का सत्यापन करते समय विभिन्न अनुमति स्तरों को निर्दिष्ट करने और जांचने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # MHT fájlok PDF-be konvertálása az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -204,11 +197,3 @@ Készen állsz kipróbálni? Merülj el a kódban, és kezdd el konvertálni MHT
 - **Licenc vásárlása:** Tudjon meg többet a licencelési lehetőségekről itt: [Aspose vásárlás](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc:** Próbálja ki a funkciókat korlátozások nélkül a következő weboldalon: [Aspose letöltések](https://releases.aspose.com/pdf/net/) és [Ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** Csatlakozzon a beszélgetésekhez, vagy tegyen fel kérdéseket a [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

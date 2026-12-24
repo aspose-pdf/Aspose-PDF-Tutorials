@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как объединить PDF-файлы с помощью Aspose.PDF для .NET: конкатенация потоков и сохранение логической структуры
 
 ## Введение
@@ -190,11 +183,3 @@ fileInputStream2.Close();
 
 3. **Что делать, если во время конкатенации возникли ошибки?**
    - Убедитесь, что входные файлы не повреждены и что все пути к файлам указаны правильно.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

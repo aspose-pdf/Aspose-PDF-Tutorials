@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البرمجة باستخدام ملفات PDF المُعلَّمة
-
 
 دروس "البرمجة باستخدام ملفات PDF المُعلَّمة" من Aspose.PDF لـ .NET تُرشدك إلى كيفية استخدام هذه المكتبة لمعالجة ملفات PDF المُعلَّمة وإنشائها. تعلّم كيفية إنشاء هياكل المحتوى، وإدارة العناصر المُعلَّمة، والتحقق من توافق PDF/UA، وتحسين إمكانية الوصول إلى مستندات PDF. تُتيح لك هذه الدروس فهمًا مُعمَّقًا للبرمجة باستخدام ملفات PDF المُعلَّمة، وتُساعدك على تحقيق أقصى استفادة من إمكانيات Aspose.PDF لـ .NET.
 
@@ -52,12 +45,5 @@
 | [إنشاء عنصر Span في PDF باستخدام Aspose – تحميل PDF وتوسيم المحتوى](./create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/) | تعلم كيفية إنشاء عنصر Span في مستند PDF وتحميل ملف PDF وتوسيم محتواه باستخدام Aspose.PDF لـ .NET خطوة بخطوة. |
 | [كيفية إضافة وسوم إمكانية الوصول إلى PDF باستخدام Aspose.PDF](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) |تعلم كيفية إضافة وسوم الوصول إلى ملفات PDF باستخدام Aspose.PDF خطوة بخطوة. |  
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 | [كيفية وضع علامة على ملف PDF باستخدام Aspose – دليل كامل لعلامات إمكانية الوصول إلى PDF](./how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/) | دليل شامل حول وضع علامات إمكانية الوصول على ملفات PDF باستخدام Aspose. |
 | [إنشاء ملف PDF مُعلَّم في C# – إضافة عنوان ونص قابل للوصول](./create-tagged-pdf-in-c-add-heading-accessible-text/) | تعلم كيفية إنشاء ملف PDF مُعلَّم وإضافة عنوان ونص يمكن الوصول إليه باستخدام Aspose.PDF لـ .NET في C#. |  

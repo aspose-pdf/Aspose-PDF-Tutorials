@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 多層PDFファイルを作成する2番目のアプローチ
 
 ## 導入
@@ -153,11 +147,3 @@ Aspose.PDF は、PNG、JPEG、GIF、BMP など、さまざまな画像形式を�
 
 ### PDF 内の要素を別の位置に移動するにはどうすればよいですか?  
 調整できます `Left` そして `Top` の特性 `FloatingBox` 任意の要素の位置を変更します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

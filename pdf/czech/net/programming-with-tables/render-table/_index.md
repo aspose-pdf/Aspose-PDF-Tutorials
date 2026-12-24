@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslení tabulky v dokumentu PDF
 
 ## Zavedení
@@ -181,11 +175,3 @@ Ano, zkušební verze může mít určitá omezení, například vodoznaky na ge
 
 ### Kde najdu více informací o funkcích Aspose.PDF?  
 Můžete si prohlédnout dostupnou komplexní dokumentaci [zde](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

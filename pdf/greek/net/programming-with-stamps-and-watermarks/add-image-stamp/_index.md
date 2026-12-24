@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σφραγίδας εικόνας σε αρχείο PDF
 
 ## Εισαγωγή
@@ -141,11 +135,3 @@ Console.WriteLine("\nImage stamp added successfully.\nFile saved at " + dataDir)
 
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση στο Aspose.PDF;  
 Μπορείτε να εξερευνήσετε την πλήρη αναφορά και την τεκμηρίωση του API [εδώ](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

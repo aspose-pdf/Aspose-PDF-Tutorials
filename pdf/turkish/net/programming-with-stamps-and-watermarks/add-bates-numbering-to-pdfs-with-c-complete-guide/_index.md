@@ -24,10 +24,6 @@ title: C# ile PDF'lere Bates Numaralandırması Ekle – Tam Rehber
 url: /tr/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdfs-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile PDF'lere Bates Numaralandırması Ekle – Tam Kılavuz
 
 Hiç **bates numaralandırması eklemek** istediğiniz bir PDF'ye nereden başlayacağınızı bilemediniz mi? Tek değilsiniz—hukuk ekipleri, denetçiler ve büyük belge setleriyle çalışan herkes bu engelle sık sık karşılaşıyor. İyi haber? Birkaç satır C# kodu ile her sayfayı özel bir tanımlayıcıyla otomatik olarak damgalayabilirsiniz ve bu süreçte **özel sayfa numaraları eklemeyi** de öğreneceksiniz.
@@ -217,8 +213,3 @@ C# kullanarak bir PDF'ye **bates numaralandırması eklemeyi** yeni öğrendik. 
 Sıradaki adım? Bu kodu bir klasördeki PDF'ler üzerinde toplu işleyiciyle birleştirin ya da her dava tipi için farklı önekler deneyin. Numaralandırdıktan sonra birden çok PDF'yi birleştirerek kapsamlı dava paketleri oluşturabilirsiniz.
 
 Kenar durumlarıyla ilgili sorularınız mı var, yoksa sayıları başlık yerine alt bilgiye yerleştirmeyi mi merak ediyorsunuz? Yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

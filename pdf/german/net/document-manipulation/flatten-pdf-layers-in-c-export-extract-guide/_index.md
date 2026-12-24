@@ -53,10 +53,6 @@ title: PDF-Ebenen in C# flachlegen – Export‑ und Extraktionsanleitung
 url: /de/net/document-manipulation/flatten-pdf-layers-in-c-export-extract-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF‑Ebenen in C# flachlegen – Export‑ & Extraktions‑Leitfaden
 
 Haben Sie jemals **PDF‑Ebenen flachlegen** müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. Egal, ob Sie eine mehrschichtige Design‑Datei bereinigen oder ein PDF für die Archivierung vorbereiten, das Erlernen **wie man Ebenen flachlegt** erspart Ihnen später viele Kopfschmerzen.
@@ -248,8 +244,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Ebenen zu PDF‑Datei hinzufügen](/pdf/english/net/programming-with-document/addlayers/)
 - [Farbige Linien‑Ebenen zu PDFs mit Aspose.PDF für .NET hinzufügen: Ein umfassender Leitfaden](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
 - [Wie man PDF‑Ebenen mit Aspose.PDF für Java erstellt – Schritt‑für‑Schritt‑Anleitung](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

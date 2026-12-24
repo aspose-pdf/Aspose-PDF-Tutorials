@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل TeX إلى PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -170,12 +163,3 @@ namespace TeXConversionExample
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك لتحويل المستندات باستخدام Aspose.PDF لـ .NET وعزز جودة وكفاءة مشاريعك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

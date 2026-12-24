@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat různé záhlaví do PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -168,12 +161,3 @@ Nyní jste se naučili, jak přidávat různé záhlaví do PDF souborů pomocí
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu byste měli být dobře vybaveni k přidávání různých záhlaví do vašich PDF dokumentů pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การสร้าง PDF ที่ติดแท็กที่เข้าถึงได้ด้วย Aspose.PDF สำหรับ .NET: การเรียนรู้เกี่ยวกับส่วนหัวและบล็อกข้อความ
 ## การแนะนำ
 การสร้างเอกสารที่สามารถเข้าถึงได้นั้นมีความสำคัญในโลกดิจิทัลในปัจจุบัน ไม่ว่าคุณจะกำลังพัฒนาเอกสารทางการศึกษา รายงานทางการ หรือเอกสารใดๆ ที่ต้องสามารถเข้าถึงได้ทั่วโลก PDF ที่มีแท็กก็มีบทบาทสำคัญ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.PDF สำหรับ .NET เพื่อสร้างเอกสาร PDF ที่สามารถเข้าถึงได้เหล่านี้ได้อย่างง่ายดาย โดยเน้นที่การกำหนดชื่อและภาษา การเพิ่มส่วนหัวในระดับต่างๆ และการสร้างองค์ประกอบของย่อหน้า
@@ -182,11 +175,3 @@ document.Save(outputPath);
 - [เข้าถึงการทดลองใช้ฟรี](https://releases.aspose.com/pdf/net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

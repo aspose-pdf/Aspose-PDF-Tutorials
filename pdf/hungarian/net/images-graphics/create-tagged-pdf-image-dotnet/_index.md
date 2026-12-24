@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan készítsünk címkézett PDF-eket képekkel .NET-ben az Aspose.PDF használatával
 
 ## Bevezetés
@@ -154,12 +147,3 @@ Fedezze fel az Aspose.PDF további funkcióit, például a meglévő dokumentumo
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével magabiztosan hozhat létre akadálymentes PDF dokumentumokat, amelyek minden felhasználó számára megfelelőek, ezáltal biztosítva az inkluzivitást és az akadálymentesítési szabványoknak való megfelelést. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

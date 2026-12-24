@@ -65,11 +65,6 @@ url: /es/java/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crear esquema PDF y administrar marcadores con Aspose.PDF para Java
 
 ## Introducción
@@ -275,12 +270,3 @@ R: Envuelve `document.save(...)` en un bloque try‑catch para `IOException` y `
 - [Tutoriales de marcadores PDF y navegación para Aspose.PDF Java](/pdf/java/bookmarks-navigation/)
 - [Tutorial Aspose PDF Java: Cómo controlar acciones de apertura de PDF – Guía avanzada](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Crear PDF interactivo - Añadir enlaces JavaScript usando Aspose.PDF para Java](/pdf/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

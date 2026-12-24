@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PDF के साथ PDF में रेखांकित पाठ जोड़ना
 
 .NET के लिए Aspose.PDF एक शक्तिशाली PDF प्रोसेसिंग लाइब्रेरी है जो डेवलपर्स को Adobe Acrobat की आवश्यकता के बिना PDF दस्तावेज़ बनाने, संशोधित करने और हेरफेर करने की अनुमति देती है। यह उदाहरण दर्शाता है कि TextBuilder और TextFragment क्लास का उपयोग करके एक नया PDF दस्तावेज़ कैसे बनाया जाए और अंडरलाइन फ़ॉर्मेटिंग के साथ टेक्स्ट कैसे जोड़ा जाए। कोड एक सरल PDF बनाता है जिसमें एक परीक्षण संदेश होता है जिसे Arial फ़ॉन्ट में अंडरलाइन स्टाइलिंग के साथ फ़ॉर्मेट किया जाता है, इसे पृष्ठ के भीतर विशिष्ट निर्देशांक पर स्थित किया जाता है।
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/text/add-underline-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश
 
 1: .NET के लिए Aspose.PDF स्थापित करें
@@ -57,11 +46,3 @@ using Aspose.Pdf.Text;
 
 - [.NET दस्तावेज़ीकरण के लिए Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [.NET API संदर्भ के लिए Aspose.PDF](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

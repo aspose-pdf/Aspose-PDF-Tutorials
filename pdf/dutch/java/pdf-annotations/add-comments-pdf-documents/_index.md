@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opmerkingen toevoegen aan PDF-documenten
-
 
 ## Inleiding tot het toevoegen van opmerkingen aan PDF-documenten
 
@@ -91,11 +84,3 @@ Het aantal opmerkingen dat u aan een PDF-document kunt toevoegen, hangt af van v
 ### Hoe kan ik programmatisch opmerkingen uit een PDF halen?
 
 Met Aspose.PDF voor Java kunt u opmerkingen uit een PDF-document halen door door de annotaties van het document te bladeren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

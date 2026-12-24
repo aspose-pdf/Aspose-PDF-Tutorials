@@ -24,10 +24,6 @@ title: Как нарисовать прямоугольник в PDF с помо
 url: /ru/net/images-graphics/how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как нарисовать прямоугольник в PDF с помощью C# – пошаговое руководство
 
 Когда‑нибудь задавались вопросом **how to draw rectangle** в PDF без борьбы с низкоуровневым синтаксисом PDF? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда им нужно визуализировать ограничивающий блок, выделенную область или простой декоративный элемент внутри сгенерированного документа. Хорошая новость? С Aspose.Pdf for .NET процесс прост как раз.
@@ -224,8 +220,3 @@ float y = (float)(150 * mmToPt);
 Далее вы можете изучить **draw shape on pdf** помимо прямоугольников — подумайте о кругах, полилиниях или даже пользовательских SVG‑путях. Или погрузиться в рендеринг текста, вставку изображений и работу с формами PDF, чтобы создавать полнофункциональные отчёты. Библиотека Aspose.Pdf предоставляет богатый API, и с учётом изложенных здесь основ вы готовы к экспериментам.
 
 Счастливого кодинга, и пусть ваши PDF всегда выглядят точно так, как вы себе представляете!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

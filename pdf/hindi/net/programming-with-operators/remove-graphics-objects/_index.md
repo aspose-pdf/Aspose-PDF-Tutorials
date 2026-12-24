@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में ग्राफिक ऑब्जेक्ट्स हटाएँ
 
 ## परिचय
@@ -159,11 +153,3 @@ Aspose.PDF एक निःशुल्क परीक्षण प्रदा
 ### मैं Aspose.PDF के लिए समर्थन से कैसे संपर्क करूं?
 
 तकनीकी सहायता के लिए, यहां जाएं [Aspose.PDF समर्थन फ़ोरम](https://forum.aspose.com/c/pdf/10) टीम से सहायता प्राप्त करने के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

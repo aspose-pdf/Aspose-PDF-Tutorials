@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.PDF .NET: Thiết lập URL nút gửi PDF trong C#
 
 ## Giới thiệu
@@ -172,11 +165,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách thiết lậ
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy tận dụng sức mạnh của Aspose.PDF dành cho .NET để hợp lý hóa quy trình làm việc với tài liệu của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

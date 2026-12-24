@@ -23,10 +23,6 @@ title: Cómo leer firmas en PDF con C# – Guía paso a paso
 url: /es/net/digital-signatures/how-to-read-signatures-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo leer firmas en PDF con C# – Guía completa
 
 ¿Alguna vez te has preguntado **cómo leer firmas** que ya están incrustadas en un archivo PDF? Tal vez estés construyendo un panel de cumplimiento, o simplemente necesites auditar contratos firmados antes de que lleguen a tu base de datos. La buena noticia es que con unas pocas líneas de C# y la biblioteca Aspose.Pdf puedes extraer los nombres de las firmas directamente del archivo—sin necesidad de inspección manual.
@@ -226,8 +222,3 @@ Hemos cubierto **cómo leer firmas** de un PDF usando C#. Al cargar el documento
 ¿Listo para el siguiente paso? Prueba combinar esto con `DigitalSignatureUtil` de Aspose para extraer los certificados de los firmantes, o alimenta la lista de firmas a un panel de cumplimiento que marque los contratos no firmados. Las posibilidades son infinitas—solo recuerda **cargar documento PDF C#**, **enumerar firmas PDF** y **obtener firmas digitales PDF** siempre que necesites una auditoría rápida.
 
 ¡Feliz codificación, y que tus PDFs siempre permanezcan firmados de forma segura!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

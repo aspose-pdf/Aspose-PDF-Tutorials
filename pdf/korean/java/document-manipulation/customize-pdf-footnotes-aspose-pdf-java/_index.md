@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java를 사용하여 Java에서 PDF 각주 및 미주 사용자 지정
 
 ## 소개
@@ -184,11 +179,3 @@ A5: 네, 항상 처리 후 문서를 닫고 각 페이지에서 복잡한 작업
 - **무료 체험**: [Aspose PDF 무료 체험](https://releases.aspose.com/pdf/java/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

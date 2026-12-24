@@ -56,11 +56,6 @@ url: /ja/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDFにタグ付けする方法: Aspose.PDF for JavaでアクセシブルなPDFを作成する
 
 アクセシブルな **PDF** ドキュメントを作成することは、支援技術に依存するユーザーを含むすべてのユーザーがコンテンツを読み取り、操作できるようにするために不可欠です。このチュートリアルでは、**PDFにタグ付け**する方法として、論理構造の付与、スタイル付きテーブルの生成、文書言語の設定、代替テキストの追加を学び、スクリーンリーダーが PDF を正しく解釈できるようにします。
@@ -287,17 +282,8 @@ A: タグ、言語、代替テキストが正しく設定されていれば、PD
 **テスト対象:** Aspose.PDF for Java 25.3  
 **作者:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.PDF for Java を使用した画像付きアクセシブル PDF の作成: タグ付き PDF 作成の完全ガイド](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Aspose.PDF for Java を使用した PDF のアクセシブルなタグ付きテーブルの作成](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [Aspose.PDF for Java を使用したタグ付き PDF の作成と管理: ドキュメントのアクセシビリティを向上させる](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

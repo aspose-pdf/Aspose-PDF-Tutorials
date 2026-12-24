@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment supprimer des annotations spécifiques dans un PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -149,11 +142,3 @@ Prêt à approfondir vos connaissances ? Mettez en œuvre ces techniques dès a
 - **Achat**: Achetez une licence chez [Page d'achat d'Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit et licence temporaire**: Essayez Aspose.PDF avec des versions d'essai ou demandez des licences temporaires.
 - **Soutien**:Rejoignez la communauté et obtenez de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

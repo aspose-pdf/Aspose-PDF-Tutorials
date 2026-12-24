@@ -47,10 +47,6 @@ title: Přidání prázdné stránky do PDF pomocí Aspose.PDF – Kompletní pr
 url: /cs/net/programming-with-pdf-pages/add-blank-page-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání prázdné stránky PDF pomocí Aspose.PDF – Kompletní průvodce
 
 Už jste někdy potřebovali **add blank page PDF** soubory za běhu, ale nebyli jste si jisti, který API‑volání to provede? Nejste v tom sami — vývojáři neustále manipulují s vkládáním stránek, kopírováním sekcí a přeskupováním obsahu při automatizaci zpráv nebo faktur. Dobrá zpráva? S Aspose.PDF pro .NET můžete zvládnout vše během několika řádků.
@@ -183,8 +179,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak přidat prázdnou stránku na konec PDF pomocí Aspose.PDF pro .NET | Průvodce krok za krokem](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Přidání zalomení stránky v PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
 - [Jak přidat a přizpůsobit číslování stránek v PDF pomocí Aspose.PDF pro .NET | Průvodce manipulací s dokumenty](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

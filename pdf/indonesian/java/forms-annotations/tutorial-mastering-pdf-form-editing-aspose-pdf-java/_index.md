@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Pengeditan Formulir PDF dengan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -171,11 +166,3 @@ Anda kini telah menguasai cara memuat, memodifikasi, dan menyimpan formulir PDF 
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Mulailah meningkatkan aplikasi Java Anda dengan Aspose.PDF hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

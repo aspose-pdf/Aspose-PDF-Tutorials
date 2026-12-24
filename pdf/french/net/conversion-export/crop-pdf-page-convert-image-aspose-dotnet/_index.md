@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Recadrer une page PDF et la convertir en image avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -175,11 +168,3 @@ Pour une exploration et un soutien plus approfondis :
 - **Forum d'assistance :** [Forums communautaires Aspose](https://forum.aspose.com/c/pdf/10)
 
 En suivant ce guide, vous pouvez exploiter efficacement Aspose.PDF pour améliorer vos tâches de traitement de documents.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء ملفات PDF مع أزرار الراديو في .NET باستخدام Aspose.PDF
 
 ## مقدمة
@@ -227,11 +220,3 @@ Console.WriteLine("\nNew doc with 3 items radio button created successfully.\nFi
 - **يدعم**: [منتدى Aspose للدعم](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، ستكون جاهزًا لبدء دمج أزرار الراديو التفاعلية في ملفات PDF باستخدام Aspose.PDF في .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

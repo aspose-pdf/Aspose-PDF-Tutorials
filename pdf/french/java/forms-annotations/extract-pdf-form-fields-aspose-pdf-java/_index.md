@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment extraire des champs de formulaire PDF avec Aspose.PDF pour Java
 
 ## Introduction
@@ -147,11 +142,3 @@ Prêt à relever de nouveaux défis avec Aspose.PDF ? N'hésitez plus et testez
 - [Version d'essai gratuite](https://releases.aspose.com/pdf/java/)
 - [Informations sur les licences temporaires](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

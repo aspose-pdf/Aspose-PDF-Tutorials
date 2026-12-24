@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestemmingslink instellen in PDF-bestand
 
 ## Invoering
@@ -134,11 +128,3 @@ Uitgebreidere documentatie vindt u hier [hier](https://reference.aspose.com/pdf/
 
 ### Hoe krijg ik ondersteuning voor Aspose.PDF?
 U kunt toegang krijgen tot de [ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor hulp en vragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

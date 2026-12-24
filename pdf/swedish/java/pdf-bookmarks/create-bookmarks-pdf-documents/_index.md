@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa bokmärken i PDF-dokument
-
 
 ## Introduktion
 
@@ -107,11 +100,3 @@ Ja, du kan skapa bokmärken som länkar till specifika avsnitt på en sida. Dett
 ### Var kan jag hitta mer dokumentation och exempel?
 
 Du kan få tillgång till omfattande dokumentation och ett brett utbud av exempel på Asposes dokumentationswebbplats [här](https://reference.aspose.com/pdf/java/)Det är en värdefull resurs för att bemästra Aspose.PDF för Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

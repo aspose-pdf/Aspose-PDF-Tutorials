@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 中添加文本标记页脚：分步指南
 
 ## 介绍
@@ -179,11 +172,3 @@ license.SetLicense("Path to License");
 - [购买许可证](https://purchase.aspose.com/buy)
 - [免费试用和临时许可证](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

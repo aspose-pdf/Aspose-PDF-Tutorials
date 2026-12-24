@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 中的正規表示式搜尋和提取文本
 
 ## 介紹
@@ -174,11 +169,3 @@ Aspose.PDF 支援透過在文件初始化期間提供正確的密碼來開啟加
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
 
 立即嘗試使用 Aspose.PDF for Java 並簡化您的 PDF 處理任務！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

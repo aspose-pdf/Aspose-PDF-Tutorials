@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργήστε και διαχειριστείτε σελιδοδείκτες σε PDF με το Aspose.PDF .NET
 
 ## Εισαγωγή
@@ -187,11 +180,3 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY\\AddBookmark_out.pdf");
 - **Υποστήριξη**: [Φόρουμ Κοινότητας](https://forum.aspose.com/c/pdf/10)
 
 Ακολουθώντας αυτόν τον οδηγό, έχετε ξεκλειδώσει έναν ισχυρό τρόπο για να βελτιώσετε τα έγγραφά σας PDF με σελιδοδείκτες χρησιμοποιώντας το Aspose.PDF για .NET. Εξερευνήστε περαιτέρω και ενσωματώστε περισσότερες λειτουργίες όπως απαιτείται!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

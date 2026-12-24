@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar PDF
 
 ## Invoering
@@ -127,11 +121,3 @@ U kunt ondersteuning krijgen door de [Aspose-forum](https://forum.aspose.com/c/p
 
 ### Waar kan ik Aspose.PDF kopen?
 U kunt een licentie voor Aspose.PDF aanschaffen [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

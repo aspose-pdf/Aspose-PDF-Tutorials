@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szabad szöveges jegyzetformázás beállítása
 
 ## Bevezetés
@@ -155,11 +149,3 @@ Természetesen! A betűtípust, a méretet, a színt és az annotációk egyéb 
 
 ### Hol tudom megvásárolni az Aspose.PDF .NET-hez készült fájlt?
 Az Aspose.PDF licencét megvásárolhatja. [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

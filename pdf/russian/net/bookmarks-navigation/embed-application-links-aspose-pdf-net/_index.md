@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как встроить ссылки приложений в PDF-файлы с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -157,11 +150,3 @@ contentEditor.Save(dataDir + "/CreateApplicationLink_out.pdf");
 - **Документация**: Изучите руководства и справочники API на сайте [Документация Aspose.PDF](https://reference.aspose.com/pdf/net/).
 - **Скачать**: Получить Aspose.PDF от [Релизы Aspose](https://releases.aspose.com/pdf/net/).
 - **Покупка и бесплатная пробная версия**: Получите доступ ко всем функциям через бесплатную пробную версию или приобретите ее на сайте [Покупка Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

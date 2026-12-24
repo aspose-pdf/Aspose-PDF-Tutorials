@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.PDF .NET 在 PDF 中添加和自定义脚注
 
 创建动态且信息丰富的 PDF 文档通常需要脚注提供的额外背景信息或参考资料。无论是引用来源、提供解释还是添加补充数据，脚注都是详细文档的必备元素。本教程将指导您如何使用 **Aspose.PDF for .NET** 轻松在 PDF 中添加和自定义脚注。
@@ -232,11 +225,3 @@ public void CreateEndNotes()
 ### 其他资源
 - [Aspose.PDF文档](https://docs.aspose.com/pdf/net/)
 - [Aspose 社区论坛](https://forum.aspose.com/c/pdf/9) 寻求支持和讨论。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

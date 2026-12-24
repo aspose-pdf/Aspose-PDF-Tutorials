@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kitöltött téglalap objektum létrehozása PDF-ben Java használatával
-
 
 ## Bevezetés a kitöltött téglalap objektumok PDF-ben történő létrehozásába Java használatával
 
@@ -113,11 +106,3 @@ Az Aspose.PDF for Java egy kereskedelmi forgalomban kapható könyvtár, ezért 
 ### Hol találok további példákat az Aspose.PDF for Java használatára?
 
 További példákat és részletes dokumentációt az Aspose.PDF Java-alapú használatáról az Aspose weboldalán talál a következő címen: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

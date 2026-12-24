@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の複数列の段落
 
 ## 導入
@@ -174,11 +168,3 @@ Aspose Web サイトからダウンロードするか、Visual Studio の NuGet 
 
 ### Aspose の試用版はありますか?  
 はい、無料試用版をダウンロードできます [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

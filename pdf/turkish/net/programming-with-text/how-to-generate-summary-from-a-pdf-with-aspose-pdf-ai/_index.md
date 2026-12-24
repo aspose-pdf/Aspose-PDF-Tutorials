@@ -50,10 +50,6 @@ title: Aspose.Pdf.AI ile bir PDF'den özet nasıl oluşturulur
 url: /tr/net/programming-with-text/how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'den özet oluşturma Aspose.Pdf.AI ile nasıl yapılır
 
 PDF'den özet oluşturmak, uzun raporların, sözleşmelerin veya araştırma makalelerinin özünü çıkarmanız gerektiğinde yaygın bir ihtiyaçtır. Bu kılavuz, Aspose.Pdf.AI’nın summary copilotunu kullanarak **özet oluşturma** nasıl yapılır gösterir ve herhangi bir PDF'yi özlü bir düz metin ya da PDF belgesine dönüştürür. Ayrıca **pdf'yi özetleme**, **pdf'yi özetine dönüştür** ve **summary copilot oluşturma** nesnelerini nasıl kullanacağınızı öğreneceksiniz.
@@ -241,8 +237,3 @@ Sıcaklık, parça boyutu veya çıktı formatını kendi kullanım senaryonuza 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

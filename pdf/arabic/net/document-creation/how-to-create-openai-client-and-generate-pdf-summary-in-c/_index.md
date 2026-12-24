@@ -36,10 +36,6 @@ title: كيفية إنشاء عميل OpenAI وتوليد ملخص PDF في C#
 url: /ar/net/document-creation/how-to-create-openai-client-and-generate-pdf-summary-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء عميل OpenAI وتوليد ملخص PDF في C#
 
 إذا كنت بحاجة إلى **إنشاء عميل OpenAI** لمهام معالجة المستندات، يوضح لك هذا الدليل حلاً كاملاً من البداية إلى النهاية. سترى كيف تحوّل ملف PDF إلى ملخص مختصر، وتسترجع الملخص كنص عادي وكملف PDF جديد، وأخيرًا تحفظ ملخص PDF على القرص.
@@ -200,8 +196,3 @@ class Program
 
 - [How to initialize OpenAI API client in C# with Aspose.Pdf.AI and summarize PDF with AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

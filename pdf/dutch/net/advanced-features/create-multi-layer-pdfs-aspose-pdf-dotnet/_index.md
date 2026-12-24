@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een PDF met meerdere lagen maken met Aspose.PDF voor .NET
 
 ## Invoering
@@ -170,11 +163,3 @@ Klaar om dieper te duiken? Begin vandaag nog met experimenteren!
 - **Gratis proefperiode**: Test functies met een proefperiode op [Aspose gratis proefperiode](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan bij [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/)
 - **Steun**: Bezoek de [Aspose Forum](https://forum.aspose.com/c/pdf/10) voor hulp
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

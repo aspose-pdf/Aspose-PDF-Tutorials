@@ -70,23 +70,11 @@ og_description: Zabezpečte své PDF šifrováním AES‑256 a ujistěte se, že
 og_image_alt: Snímek obrazovky ukazující kód Aspose.PDF pro .NET, který šifruje PDF a zakazuje tisk.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zašifrujte PDF bez oprávnění k tisku pomocí Aspose.PDF pro .NET
 Tento tutoriál ukazuje, jak otevřít existující PDF pomocí Aspose.PDF pro .NET, použít šifrování AES‑256 a nepřidělit žádná oprávnění – čímž se prakticky zakáže tisk – uložit zabezpečený dokument a potvrdit ochranu jeho otevřením pomocí hesla pro prohlížeč. Postupujte podle krok‑za‑krokem kódu, aby vaše PDF po šifrování nebylo možné vytisknout.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-no-print" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -127,12 +115,3 @@ A: Otevřete chráněný soubor pomocí hesla pro prohlížeč (`new Document(se
 
 **Q: Jaká chyba se vyhodí, pokud `original.pdf` neexistuje, a jak by se měla ošetřit?**  
 A: Kód kontroluje `File.Exists(sourceFile)` a před návratem zapíše chybu do `Console.Error`, čímž zabraňuje vyhození `FileNotFoundException` konstruktoru `Document`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

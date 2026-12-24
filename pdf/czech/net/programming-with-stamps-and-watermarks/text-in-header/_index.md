@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text v záhlaví PDF souboru
 
 ## Zavedení
@@ -150,11 +144,3 @@ Na konkrétní stránky se můžete zaměřit pomocí podmínek ve smyčce proch
 
 ### Kde najdu další příklady a návody?
 Ten/Ta/To [Dokumentace Aspose.PDF](https://reference.aspose.com/pdf/net/) má spoustu příkladů a návodů, které vám pomohou ponořit se hlouběji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekstrak Teks dari Wilayah Tertentu dalam PDF Menggunakan Aspose.PDF untuk .NET
 
 Mengekstrak teks dari area tertentu dalam file PDF bisa jadi rumit, tetapi sangat penting untuk tugas seperti ekstraksi data dan analisis konten. Tutorial ini akan memandu Anda menggunakan Aspose.PDF for .NET untuk mengekstrak teks dari area tertentu pada halaman.
@@ -149,12 +142,3 @@ Untuk bacaan dan sumber daya lebih lanjut, rujuk ke:
 - [Uji Coba Gratis](https://releases.aspose.com/pdf/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

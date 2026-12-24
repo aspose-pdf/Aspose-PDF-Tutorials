@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Halaman Tertentu
 
 ## Perkenalan
@@ -142,11 +136,3 @@ Ya, Anda bisa. Aspose.PDF memungkinkan Anda mengonversi halaman PDF ke berbagai 
 
 ### Apakah ada batasan jumlah halaman yang dapat saya ekstrak?  
 Tidak, tidak ada batasan jumlah halaman yang dapat Anda ekstrak atau gunakan, selama lisensi Anda mendukungnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une colonne répétitive dans un document PDF
 
 ## Introduction
@@ -185,11 +179,3 @@ Oui, Aspose.PDF pour .NET prend en charge l’ajout de différents types de cont
 
 ### Puis-je personnaliser davantage la disposition du tableau ?
 Absolument ! Aspose.PDF offre de nombreuses fonctionnalités pour personnaliser les styles de tableau, notamment les bordures, le remplissage, l'alignement, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

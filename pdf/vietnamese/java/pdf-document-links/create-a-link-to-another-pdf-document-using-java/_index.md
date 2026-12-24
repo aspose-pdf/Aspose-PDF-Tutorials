@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo liên kết đến tài liệu PDF khác bằng Java
-
 
 ## Giới thiệu về Tạo liên kết đến tài liệu PDF khác bằng Java
 
@@ -106,11 +99,3 @@ Bạn có thể sử dụng `GoToAction` lớp trong Aspose.PDF cho Java để t
 ### Tôi có thể tùy chỉnh thêm giao diện của liên kết không?
 
 Chắc chắn rồi! Aspose.PDF cho Java cung cấp nhiều tùy chọn để tùy chỉnh giao diện liên kết, bao gồm màu sắc, kiểu dáng và nhiều hơn nữa. Tham khảo tài liệu để biết các kỹ thuật tùy chỉnh nâng cao.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

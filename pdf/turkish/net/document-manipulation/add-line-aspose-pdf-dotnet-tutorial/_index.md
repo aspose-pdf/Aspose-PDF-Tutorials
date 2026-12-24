@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'ye Satır Nesnesi Nasıl Eklenir: Adım Adım Kılavuz
 Görsel olarak çekici PDF belgeleri oluşturmak genellikle çizgiler veya şekiller gibi grafiksel öğeler eklemeyi içerir. Bu adım adım kılavuz, .NET için Aspose.PDF kullanarak PDF dosyalarınıza çizgi nesneleri oluşturmanıza ve eklemenize yardımcı olacak ve belgelerinizi özel grafiklerle etkili bir şekilde geliştirmenize olanak tanıyacaktır.
 
@@ -143,11 +136,3 @@ A: Ziyaret edin [resmi belgeler](https://reference.aspose.com/pdf/net/) kapsaml�
 - **Ücretsiz Deneme**: https://releases.aspose.com/pdf/net/
 - **Geçici Lisans**: https://purchase.aspose.com/geçici-lisans/
 - **Destek**: https://forum.aspose.com/c/pdf/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

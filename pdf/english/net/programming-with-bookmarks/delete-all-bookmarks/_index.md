@@ -7,12 +7,6 @@ weight: 30
 url: /net/programming-with-bookmarks/delete-all-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete All Bookmarks In PDF File
 
 ## Introduction
@@ -114,11 +108,3 @@ Absolutely! You can add new bookmarks using the `Outlines` property after deleti
 
 ### Where can I find more documentation on Aspose.PDF?
 You can find comprehensive documentation on the [Aspose website](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

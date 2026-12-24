@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strukturelementbaum erstellen
 
 ## Einführung
@@ -208,11 +202,3 @@ Für Unterstützung besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/p
 
 ### Wie kann ich eine vorläufige Lizenz beantragen?
 Sie können eine vorläufige Lizenz beantragen [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

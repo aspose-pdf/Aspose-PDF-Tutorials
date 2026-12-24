@@ -22,10 +22,6 @@ title: كيفية التحقق من تثبيت حزمة NuGet باستخدام P
 url: /ar/net/getting-started/how-to-verify-installation-of-a-nuget-package-with-powershel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التحقق من تثبيت حزمة NuGet باستخدام PowerShell
 
 التحقق من تثبيت حزمة NuGet في PowerShell هو مهمة شائعة لمسؤولي Windows. إذا تساءلت يومًا ما إذا كانت الحزمة قد تم تثبيتها فعليًا على نظامك، فإن هذا الدليل يوضح لك بالضبط كيفية التحقق من التثبيت—بدون أي تخمين.  
@@ -183,8 +179,3 @@ catch {
 ما التالي؟ جرّب استبدال `Aspose.PDF` بمكتبة أخرى، جرب `-Scope CurrentUser`، أو اكتب سكريبت لتثبيت مجموعة من الحزم دفعة واحدة لجهاز عمل جديد. وإذا واجهت أي شذوذ، تذكر نصائح استكشاف الأخطاء أعلاه—خصوصًا فحوصات الموفر وExecution‑Policy.  
 
 سcripting سعيد، ولتكن تثبيتاتك دائمًا قابلة للتحقق!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

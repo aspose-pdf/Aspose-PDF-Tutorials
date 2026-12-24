@@ -6,14 +6,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programowanie z operatorami
-
 
 Samouczki „Programowanie z operatorami” Aspose.PDF for .NET przeprowadzą Cię przez podstawowe koncepcje i techniki pracy z operatorami w programowaniu PDF. Nauczysz się, jak manipulować zawartością, układem i właściwościami dokumentów PDF za pomocą operatorów. Te samouczki pomogą Ci opanować typowe operacje i tworzyć niestandardowe dokumenty PDF za pomocą Aspose.PDF for .NET. Skorzystaj z tych samouczków, aby wzbogacić swoje umiejętności programowania PDF i tworzyć profesjonalnie wyglądające dokumenty.
 
@@ -32,11 +25,3 @@ Samouczki „Programowanie z operatorami” Aspose.PDF for .NET przeprowadzą Ci
 | [Utwórz pusty słownik PDF w C# przy użyciu Aspose.Pdf](./create-empty-pdf-dictionary-in-c-with-aspose-pdf/) | Dowiedz się, jak utworzyć pusty słownik PDF w C# przy użyciu Aspose.Pdf w kilku prostych krokach. |
 | [Jak utworzyć pusty stan graficzny w PDF przy użyciu C#](./how-to-create-empty-graphics-state-in-a-pdf-with-c/) | Krok po kroku pokażemy, jak stworzyć pusty stan graficzny w pliku PDF przy użyciu Aspose.PDF dla .NET i języka C#. |  
 | [Jak dodać stan graficzny PDF przy użyciu Aspose.PDF w C#](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | Dowiedz się, jak używać stanu graficznego w PDF przy pomocy Aspose.PDF w C# w praktycznym przewodniku. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

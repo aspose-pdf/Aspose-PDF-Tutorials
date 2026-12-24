@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u getagde PDF's maakt met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -194,12 +187,3 @@ Klaar om toegankelijkere PDF's te maken? Implementeer de oplossing vandaag nog!
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met het maken van toegankelijkere, gestructureerde PDF-documenten met Aspose.PDF!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

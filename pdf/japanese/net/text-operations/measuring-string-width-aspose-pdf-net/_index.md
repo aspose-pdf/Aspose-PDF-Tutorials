@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET で文字列の幅を測定する方法: フォントと TextState の使用ガイド
 
 ## 導入
@@ -199,11 +192,3 @@ A5: Aspose.PDF は、古いバージョンから新しいバージョンまで�
 - **サポート**： [Aspose PDF フォーラム](https://forum.aspose.com/c/pdf/10)
 
 今すぐ Aspose.PDF for .NET を使い始め、PDF 内のテキストの処理方法に革命を起こしましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

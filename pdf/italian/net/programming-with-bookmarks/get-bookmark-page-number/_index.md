@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni il numero di pagina del segnalibro nel file PDF
 
 ## Introduzione
@@ -121,11 +115,3 @@ Puoi acquistare una licenza da [pagina di acquisto](https://purchase.aspose.com/
 
 ### Cosa devo fare se riscontro dei problemi?
 Se riscontri problemi, puoi chiedere aiuto su [Forum di supporto di Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

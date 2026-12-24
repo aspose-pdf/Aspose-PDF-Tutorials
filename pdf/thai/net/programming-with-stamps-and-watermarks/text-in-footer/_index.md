@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ข้อความในส่วนท้ายของไฟล์ PDF
 
 ## การแนะนำ
 
 คุณกำลังมองหาวิธีเพิ่มข้อความแบบกำหนดเองในส่วนท้ายของไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET อยู่ใช่หรือไม่ คุณมาถูกที่แล้ว! ไม่ว่าคุณต้องการใส่หมายเลขหน้า วันที่ หรือข้อความแบบกำหนดเองอื่นๆ บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการทั้งหมด ด้วย Aspose.PDF ซึ่งเป็นไลบรารีการจัดการ PDF ที่มีประสิทธิภาพ การเพิ่มส่วนท้ายจึงเป็นเรื่องง่ายอย่างเหลือเชื่อ ในบทความนี้ เราจะมาสำรวจกระบวนการทีละขั้นตอนในการเพิ่มข้อความในส่วนท้ายของทุกหน้าในไฟล์ PDF ของคุณ ซึ่งรวดเร็ว ง่ายดาย และสมบูรณ์แบบสำหรับผู้ที่ต้องการทำให้การปรับแต่ง PDF ในแอปพลิเคชัน .NET เป็นแบบอัตโนมัติ
-
 
 ## ข้อกำหนดเบื้องต้น
 
@@ -143,11 +136,3 @@ Console.WriteLine("\nText in footer added successfully.\nFile saved at " + dataD
 
 ### ฉันจะลบส่วนท้ายที่มีอยู่ออกจาก PDF ได้อย่างไร  
 คุณสามารถล้างแสตมป์ที่มีอยู่ได้โดยใช้ `Page.DeleteStampById` วิธีการหรือโดยการใช้ `RemoveStamp` เพื่อลบแสตมป์ทั้งหมด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε προσβάσιμα PDF με εικόνες χρησιμοποιώντας το Aspose.PDF για Java
 
 **Ένας πλήρης οδηγός για τη δημιουργία PDF με ετικέτες και δυνατότητες προσβασιμότητας**
@@ -122,11 +117,3 @@ implementation 'com.aspose:aspose-pdf:25.3'
 - [Φόρουμ Υποστήριξης Κοινότητας Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε σε καλό δρόμο για να δημιουργήσετε προσβάσιμα και επαγγελματικά έγγραφα PDF με το Aspose.PDF για Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

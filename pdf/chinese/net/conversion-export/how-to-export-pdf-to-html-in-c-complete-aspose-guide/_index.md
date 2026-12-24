@@ -41,10 +41,6 @@ title: 如何在 C# 中将 PDF 导出为 HTML – 完整的 Aspose 指南
 url: /zh/net/conversion-export/how-to-export-pdf-to-html-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中将 PDF 导出为 HTML – 完整 Aspose 指南
 
 是否曾经想过 **如何导出 PDF** 文件为网页友好的格式而不丢失布局？你并不孤单。在许多项目中——比如自动化报告或文档预览门户——**如何导出 PDF** 往往成为瓶颈。
@@ -290,8 +286,3 @@ class PdfToHtmlExporter
 - [使用 Aspose.PDF for .NET 将 PDF 转换为 HTML：流输出指南](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
 - [使用 Aspose.PDF for .NET 将 PDF 转换为 HTML：在 TTF 与 WOFF 格式中保留字体](/pdf/english/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
 - [使用 Aspose.PDF 将 HTML 转换为 PDF（C# 完整指南）](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

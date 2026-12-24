@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استخدام Aspose.PDF Java لتحسين تخصيصات عارض PDF
 ## مقدمة
 في ظلّ العالم الرقميّ الحالي، تُعدّ إدارة عروض المستندات بكفاءة أمرًا بالغ الأهمية للشركات والأفراد على حدّ سواء. سواء كنت تُحضّر عرضًا تقديميًا أو تُشارك مستنداتك عبر الإنترنت، فإنّ ضمان أن تكون ملفات PDF جذابة بصريًا وسهلة الاستخدام يُحدث فرقًا كبيرًا. يشرح هذا الدليل بالتفصيل كيفية تسخير قوة Aspose.PDF Java لتخصيص إعدادات مُشاهد PDF بسهولة. من توسيط نوافذ المستندات على الشاشة إلى ضبط اتجاهات القراءة، سيُزوّدك هذا البرنامج التعليمي بمهارات عملية لتحسين ملفات PDF الخاصة بك.
@@ -224,11 +219,3 @@ document.save(outputDir + "/UpdatedFile_PageMode_output.pdf");
 3. **مستندات التجارة الإلكترونية**:عرض عناوين المستندات على شريط العنوان للتعرف عليها بشكل أفضل.
 
 من خلال اتباع هذا الدليل، يمكنك الاستفادة من Aspose.PDF Java لإنشاء تجربة عرض PDF مخصصة تلبي احتياجاتك المحددة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java के लिए PDF फॉर्म और एनोटेशन ट्यूटोरियल
 
 जावा डेवलपर्स के लिए हमारे व्यापक Aspose.PDF फ़ॉर्म और एनोटेशन ट्यूटोरियल के साथ PDF इंटरैक्टिव सुविधाओं में महारत हासिल करें। ये व्यावहारिक गाइड आपको दिखाते हैं कि PDF फ़ॉर्म कैसे बनाएँ और भरें, AcroForms और XFA कार्यक्षमता को कैसे लागू करें, एनोटेशन, टिप्पणियाँ और मार्कअप तत्व कैसे जोड़ें और प्रबंधित करें। प्रत्येक ट्यूटोरियल उपयोगकर्ता इनपुट, सहयोग और गतिशील सामग्री प्रस्तुति का समर्थन करने वाले इंटरैक्टिव PDF दस्तावेज़ बनाने के लिए विस्तृत Java कोड उदाहरण प्रदान करता है।
@@ -83,11 +78,3 @@ Aspose.PDF for Java का उपयोग करके PDF एनोटेश�
 - [Java के लिए Aspose.PDF डाउनलोड करें](https://releases.aspose.com/pdf/java/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

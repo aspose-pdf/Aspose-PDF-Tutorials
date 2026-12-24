@@ -21,11 +21,6 @@ title: เปลี่ยนความทึบของ PDF ด้วย Aspo
 url: /th/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนความทึบของ PDF – การสอน C# เชิงปฏิบัติ
 
 เคยต้องการ **เปลี่ยนความทึบของ PDF** แต่ไม่แน่ใจว่าจะใช้ API call ใด? คุณไม่ได้เป็นคนเดียว; สเปค PDF ซ่อนการปรับ graphic‑state ไว้หลังชุดของ dictionary ที่นักพัฒนาส่วนใหญ่ไม่เคยสัมผัส  
@@ -195,8 +190,3 @@ extGStateDict.Add(uniqueKey, customGraphicsState);
 ต่อไป, คุณอาจต้องการสำรวจการปรับ graphic‑state ขั้นสูงเช่น **ตั้งค่าความทึบของเส้น**, **ปรับความกว้างของเส้น**, หรือแม้กระทั่ง **ใช้ภาพ soft‑mask**. ทั้งหมดนี้อยู่แค่ไม่กี่รายการใน dictionary, ขอบคุณความยืดหยุ่นของสเปค PDF และ Aspose’s .NET API
 
 มีกรณีการใช้งานอื่น—อาจต้องการ **แก้ไขทรัพยากร PDF** สำหรับลายน้ำหรือการเปลี่ยนสี? รูปแบบยังคงเหมือนเดิม: ค้นหา หรือสร้าง dictionary ที่เกี่ยวข้อง, เพิ่มคู่คีย์/ค่า, แล้วบันทึก. ขอให้เขียนโค้ดอย่างสนุกสนาน, และเพลิดเพลินกับการควบคุมลักษณะของ PDF ที่เพิ่มขึ้น!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

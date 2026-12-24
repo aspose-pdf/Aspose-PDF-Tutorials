@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG konvertálása PDF formátumba
-
 
 ## Bevezetés
 
@@ -125,11 +118,3 @@ Igen, testreszabhatja a konvertált PDF megjelenését az oldalméret, a margók
 ### Hol találok további dokumentációt és példákat?
 
 Az Aspose.PDF for Java fájl átfogó dokumentációját és példáit az Aspose weboldalán találja a következő címen: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

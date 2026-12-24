@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como selecionar um botão de opção em PDF usando Aspose.PDF .NET
 
 ## Introdução
@@ -133,11 +126,3 @@ R5: Embora não exista um limite estrito, o desempenho pode diminuir com documen
 - **Teste grátis**: Teste com o teste gratuito disponível [aqui](https://releases.aspose.com/pdf/net/).
 - **Licença Temporária**: Solicitação para fins de desenvolvimento em [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/).
 - **Fórum de Suporte**: Participe de discussões ou procure ajuda no [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Vytvoření PDF dokumentu v C# – krok za krokem průvodce přidáním p
 url: /cs/net/document-creation/create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF dokumentu C# – Kompletní průvodce
 
 Už jste někdy potřebovali **create PDF document C#** pro funkci reportování, ale nebyli jste si jisti, kde začít? Nejste v tom sami. V mnoha projektech je první překážkou získat čistý PDF s prázdnou stránkou a poté nakreslit jednoduchou grafiku, jako je obdélník.  
@@ -174,8 +170,3 @@ Všechny tyto témata přirozeně navazují na základ **add rectangle to pdf**,
 ---
 
 *Šťastné programování!* Pokud narazíte na nějaké problémy, neváhejte zanechat komentář níže. A pamatujte — jakmile ovládnete základy, generování složitých PDF se stane hračkou.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

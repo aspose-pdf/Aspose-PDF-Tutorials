@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 文件中的自定义制表位
 
 ## 介绍
@@ -169,11 +163,3 @@ Console.WriteLine("\nCustom tab stops setup successfully.\nFile saved at " + dat
 
 ### 我可以自定义制表位的位置吗？  
 是的，您可以定义每个制表位的精确像素位置以适合您的布局。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Afbeeldingen verwijderen die gekoppeld zijn aan annotaties in PDF's met Aspose.PDF voor Java
 
 ## Invoering
@@ -183,11 +178,3 @@ Om de mogelijkheden van Aspose.PDF verder te verkennen, kunt u zich verdiepen in
 - [Documentatie](https://reference.aspose.com/pdf/java/)
 - [Download Bibliotheek](https://releases.aspose.com/pdf/java/)
 - [Licentie kopen](https://www.aspose.com/purchase-pdf.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masquer les numéros de page dans la table des matières
 
 ## Introduction
@@ -43,7 +37,6 @@ Maintenant que votre environnement est prêt et que les packages sont importés,
 ## Étape 1 : Initialisez votre document PDF
 
 La première chose que nous devons faire est de créer un nouveau document PDF et d’ajouter une page pour la table des matières (TOC).
-
 
 ```csharp
 // Le chemin vers le répertoire des documents.
@@ -157,11 +150,3 @@ Oui, vous pouvez lier chaque entrée de la table des matières à une section sp
 
 ### Ai-je besoin d'une licence pour Aspose.PDF ?
 Oui, une licence valide est requise pour une utilisation en production. Vous pouvez obtenir une licence temporaire. [ici](https://purchase.aspose.com/temporary-license/) pour tester les fonctionnalités.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

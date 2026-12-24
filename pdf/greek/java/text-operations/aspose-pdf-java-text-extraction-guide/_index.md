@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή κύριου κειμένου από PDF χρησιμοποιώντας το Aspose.PDF Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -218,11 +213,3 @@ MemoryCleaner.clear();
 - **Φόρουμ Υποστήριξης**: [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Ελπίζουμε ότι αυτό το σεμινάριο σας έχει εξοπλίσει με τα εργαλεία και τις γνώσεις για να ξεκινήσετε να αξιοποιείτε το Aspose.PDF για Java στα έργα σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

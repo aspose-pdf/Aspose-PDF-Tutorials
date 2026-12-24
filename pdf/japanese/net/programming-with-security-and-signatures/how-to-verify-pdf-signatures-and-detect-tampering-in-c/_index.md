@@ -32,10 +32,6 @@ title: C#でPDF署名を検証し、改ざんを検出する方法
 url: /ja/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-and-detect-tampering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF 署名を検証し改ざんを検出する方法
 
 プログラムで **how to verify pdf** ファイルを検証する必要がある場合、このガイドでは Aspose.Pdf ライブラリを使用して PDF 署名を検証し、PDF の変更をチェックする信頼できる方法を示します。チュートリアルの最後までに、署名後にドキュメントが改ざんされたかどうかを検出できるようになります。
@@ -219,8 +215,3 @@ Signature 0 compromised: False
 
 - [Aspose.PDF .NET を使用した PDF 署名情報の抽出方法：ステップバイステップガイド](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [PDF の署名をチェック – Aspose.PDF を使用した C# での署名一覧取得方法](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

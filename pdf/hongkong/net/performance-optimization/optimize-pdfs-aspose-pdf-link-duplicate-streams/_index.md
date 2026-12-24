@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 連結重複流來最佳化 PDF 文檔
 
 ## 介紹
@@ -138,11 +131,3 @@ Console.WriteLine("\nLinked duplicate streams successfully.\nFile saved at " + d
 - [免費試用](https://releases.aspose.com/pdf/net/)
 - [臨時許可證資訊](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändern Sie den Farbraum eines PDF-Dokuments mit Java
-
 
 ## Einführung in das Ändern des Farbraums eines PDF-Dokuments mit Java
 
@@ -122,11 +115,3 @@ Um Aspose.PDF für Java effektiv nutzen zu können, sind grundlegende Java-Progr
 ### Kann ich mehrere PDF-Dokumente im Stapel konvertieren?
 
 Ja, Sie können die Stapelverarbeitung mehrerer PDF-Dokumente mit Aspose.PDF für Java automatisieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

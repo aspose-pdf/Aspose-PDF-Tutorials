@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất toàn bộ văn bản trong tệp PDF
 
 ## Giới thiệu
@@ -147,11 +141,3 @@ Bạn có thể tìm thấy sự hỗ trợ và thảo luận của cộng đồ
 
 ### Tôi có thể lưu văn bản đã trích xuất ở định dạng nào?
 Bạn có thể lưu văn bản ở nhiều định dạng khác nhau như `.txt`, `.docx`hoặc thậm chí trực tiếp vào cơ sở dữ liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

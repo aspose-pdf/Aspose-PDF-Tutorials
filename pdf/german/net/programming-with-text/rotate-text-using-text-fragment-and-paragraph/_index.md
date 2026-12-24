@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drehen Sie Text mithilfe von Textfragmenten und Absätzen
 
 ## Einführung
@@ -191,11 +185,3 @@ Sie können Text drehen, indem Sie die `Rotation` Eigentum eines `TextFragment` 
 ### Wo finde ich Unterstützung für Aspose.PDF?
 
 Für Support oder Fragen besuchen Sie bitte die [Aspose Support Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

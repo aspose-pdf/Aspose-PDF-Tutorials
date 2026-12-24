@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中嵌入字体
 
 ## 介绍
@@ -154,11 +148,3 @@ Aspose.PDF for .NET 是一个功能强大的库，可简化 PDF 操作，包括�
 
 ### 在哪里可以找到对 Aspose.PDF 的支持？
 您可以在 [Aspose 论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

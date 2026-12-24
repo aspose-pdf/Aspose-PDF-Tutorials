@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra radanteckningar med Aspose.PDF .NET: En omfattande C#-guide
 
 Har du svårt att extrahera och hantera radanteckningsegenskaper från PDF-filer med C#? Fördjupa dig i den här omfattande guiden om hur du utnyttjar kraften i Aspose.PDF för .NET. Den här handledningen guidar dig genom hur du effektivt läser radanteckningar och utnyttjar deras egenskaper som skalförhållande, enhetsetikett, konverteringsfaktor och bråkseparator. Utforska hur du konfigurerar din miljö, implementerar funktioner, utforskar praktiska tillämpningar och optimerar prestanda.
@@ -160,11 +153,3 @@ Aspose.PDF stöder ett brett utbud av funktioner, inklusive dokumentkonvertering
 - **Gratis provperiod**: [Börja med en gratis provperiod](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Gå med i Aspose-forumet](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

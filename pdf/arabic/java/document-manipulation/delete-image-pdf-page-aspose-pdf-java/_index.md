@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إزالة صورة معينة من صفحة PDF باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -169,11 +164,3 @@ A4: على الرغم من وجود مكتبات مفتوحة المصدر مث�
 - **يدعم**: [منتدى مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
 
 الآن بعد أن أصبحت لديك هذه المعرفة، اذهب وحاول تنفيذها في مشاريعك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

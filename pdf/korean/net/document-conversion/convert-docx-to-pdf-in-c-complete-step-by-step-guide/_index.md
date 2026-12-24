@@ -22,10 +22,6 @@ title: C#에서 docx를 pdf로 변환하기 – 완전한 단계별 가이드
 url: /ko/net/document-conversion/convert-docx-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert docx to pdf in C# – Complete Step‑by‑Step Guide
 
 보고서나 청구서를 자동화하려고 할 때 **convert docx to pdf**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 많은 개발자들이 이 문제에 부딪히곤 합니다. 좋은 소식은 몇 줄의 코드만으로 Word 문서를 로드하고, PDF/X‑4 출력 옵션을 설정한 뒤, **save document as pdf**를 손쉽게 수행할 수 있다는 점입니다.
@@ -220,8 +216,3 @@ class PdfConverter
 다음 단계는? 보관용 PDF가 필요하다면 `PdfFormat.PDF_X_4` 대신 `PdfFormat.PDF_A_2b`를 사용해 보세요. 워터마크, 비밀번호 보호, 사용자 정의 메타데이터 추가 등도 동일한 패턴을 기반으로 확장할 수 있습니다.
 
 궁금한 점이 있으면 댓글로 알려주시고, 자유롭게 실험해 보세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

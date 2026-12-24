@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να συγχωνεύσετε αρχεία PDF χρησιμοποιώντας το Aspose.PDF για .NET: Συνένωση ροής και διατήρηση λογικής δομής
 
 ## Εισαγωγή
@@ -190,11 +183,3 @@ fileInputStream2.Close();
 
 3. **Τι πρέπει να κάνω εάν αντιμετωπίσω σφάλματα κατά τη συνένωση;**
    - Βεβαιωθείτε ότι τα αρχεία εισόδου σας δεν είναι κατεστραμμένα και ότι όλες οι διαδρομές αρχείων έχουν καθοριστεί σωστά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

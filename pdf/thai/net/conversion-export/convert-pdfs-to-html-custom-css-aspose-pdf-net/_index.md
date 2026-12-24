@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลงไฟล์ PDF เป็น HTML แบบโต้ตอบด้วย CSS แบบกำหนดเองโดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -207,11 +200,3 @@ private static string Strategy_5_CSS_MAKING_CUSTOM_URL_FOR_MULTIPAGING(HtmlSaveO
 บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับขั้นตอนต่างๆ ในการแปลง PDF เป็น HTML แบบโต้ตอบโดยใช้ Aspose.PDF .NET คุณจะได้เรียนรู้วิธีการล้างไดเร็กทอรีเป้าหมาย เริ่มต้นและกำหนดค่าการตั้งค่าการแปลงเอกสาร และใช้กลยุทธ์ CSS ที่กำหนดเองเพื่อการนำเสนอบนเว็บที่สวยงาม
 
 พร้อมที่จะก้าวไปอีกขั้นหรือยัง สำรวจฟีเจอร์เพิ่มเติมของ Aspose.PDF และพิจารณาผสานรวมโซลูชันเหล่านี้เข้ากับระบบที่กว้างขึ้น เช่น แพลตฟอร์ม CMS หรือไซต์อีคอมเมิร์ซ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

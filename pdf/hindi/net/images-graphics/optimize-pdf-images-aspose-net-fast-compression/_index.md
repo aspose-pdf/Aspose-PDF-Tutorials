@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET के साथ PDF में तेजी से छवि छोटा करना: एक व्यापक गाइड
 ## परिचय
 क्या आप फूली हुई PDF फ़ाइलों से जूझ रहे हैं जो लोड होने में हमेशा के लिए समय लेती हैं या बहुत ज़्यादा स्टोरेज स्पेस लेती हैं? यह गाइड .NET के लिए Aspose.PDF की शक्ति का परिचय देता है, एक लाइब्रेरी जो छवि आकारों को कुशलतापूर्वक छोटा करके आपके PDF प्रबंधन को सुव्यवस्थित करने के लिए डिज़ाइन की गई है। तेज़ संपीड़न तकनीकों के साथ, आप उच्च-गुणवत्ता वाली छवियों को बनाए रखते हुए फ़ाइल आकार को काफी कम कर देंगे।
@@ -120,11 +113,3 @@ pdfDocument.Save(outputPath);
 - **खरीदना**: पूर्ण पहुँच के लिए लाइसेंस खरीदें [यहाँ](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण**: अस्थायी लाइसेंस से शुरुआत करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: चर्चा में शामिल हों और सहायता प्राप्त करें [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

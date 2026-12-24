@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # व्यापक गाइड: कस्टम रणनीतियों के साथ Aspose.PDF .NET का उपयोग करके PDF को HTML में बदलें
 
 ## परिचय
@@ -229,11 +222,3 @@ private static string CustomSaveOfFontsAndImages(SaveOptions.ResourceSavingInfo 
    - समस्या निवारण युक्तियों के लिए Aspose.PDF दस्तावेज़ देखें और समर्थन के लिए सामुदायिक फ़ोरम देखें।
 5. **क्या परिवर्तित HTML को सहेजने से पहले उसका पूर्वावलोकन करने का कोई तरीका है?**
    - यद्यपि प्रत्यक्ष पूर्वावलोकन उपलब्ध नहीं है, आप अंतरिम परिणामों को सहेज सकते हैं और सत्यापन के लिए उन्हें वेब ब्राउज़र में देख सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

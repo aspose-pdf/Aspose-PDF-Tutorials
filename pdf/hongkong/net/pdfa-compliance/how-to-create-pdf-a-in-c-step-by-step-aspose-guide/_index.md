@@ -23,11 +23,6 @@ title: 如何在 C# 中建立 PDF/A – Aspose 一步一步指南
 url: /zh-hant/net/pdfa-compliance/how-to-create-pdf-a-in-c-step-by-step-aspose-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立 PDF/A – 完整 Aspose 教程
 
 有沒有想過 **如何建立 PDF/A** 而不至於抓狂？你並非唯一有此困擾的人。許多開發人員在需要符合存檔標準的 PDF/A‑4 檔案時，卻只有普通的 PDF 可用，結果卡住了。好消息是？使用 Aspose.Pdf，你只需幾行程式碼就能將普通 PDF 轉換為符合標準的 PDF/A。
@@ -257,8 +252,3 @@ using (var outputStream = new System.IO.MemoryStream())
 ### 祝開發順利！
 
 現在你已擁有一套穩定、可投入生產環境的 **how to create pdf/a** 文件產生方式，使用 Aspose.Pdf。隨意調整路徑、切換轉換器版本，或將其整合至更大的文件產生流程中。若有任何問題或遇到奇怪的例外情況，歡迎在下方留言——讓我們持續交流。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

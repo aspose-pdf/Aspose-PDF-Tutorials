@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zmniejszyć rozmiar pliku PDF za pomocą Aspose.PDF dla .NET: przewodnik krok po kroku
 
 **Bezproblemowa optymalizacja plików PDF dzięki Aspose.PDF dla .NET**
@@ -130,11 +123,3 @@ Poznaj więcej funkcji Aspose.PDF, zagłębiając się w jego obszerną dokument
 - [Bezpłatna wersja próbna](https://releases.aspose.com/pdf/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

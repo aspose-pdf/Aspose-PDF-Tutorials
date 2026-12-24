@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create & Validate Tagged PDFs for Accessibility with Aspose.PDF for .NET
 
 Creating accessible PDF documents is essential for screen reader compatibility, meeting accessibility standards like PDF/UA. This guide will help you use Aspose.PDF for .NET to create tagged PDFs and validate their compliance, enhancing document accessibility.
@@ -185,11 +178,3 @@ Explore advanced features of Aspose.PDF or integrate these functionalities withi
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Embrace accessible PDFs and make your content universally understandable with Aspose.PDF for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

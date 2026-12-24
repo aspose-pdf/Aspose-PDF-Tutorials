@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Création et style de tableaux dans un document PDF à l'aide d'Aspose.PDF pour Java
 
 ## Introduction
@@ -212,11 +207,3 @@ R : Vous pouvez personnaliser les bordures, le remplissage des cellules, l’ali
 
 **Q5 : Comment gérer de grands ensembles de données lors de la création de tableaux dans des fichiers PDF avec Aspose.PDF pour Java ?**
 A : Optimisez les performances en paginant les données si nécessaire et en exploitant des techniques efficaces de gestion de la mémoire.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,11 +73,6 @@ url: /es/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-em
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo extraer archivos adjuntos con Aspose PDF para Java
 
 ## Introducción
@@ -269,12 +264,3 @@ R: Visita el [foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10) o co
 - [Cómo crear archivos adjuntos PDF incrustados con Aspose.PDF para Java - Guía del desarrollador](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Cómo eliminar archivos adjuntos PDF de forma eficiente usando Aspose.PDF para Java](/pdf/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/)
 - [Extraer archivos incrustados de un PDF Portfolio con Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

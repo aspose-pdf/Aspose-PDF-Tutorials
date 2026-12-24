@@ -5,12 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speciális PDF funkciók – oktatóanyagok az Aspose.PDF .NET-hez
 
 Fedezze fel a PDF-készítés fejlett képességeit átfogó Aspose.PDF oktatóanyagainkkal .NET fejlesztőknek. Ezek a részletes útmutatók a PDF-rétegek és opcionális tartalomcsoportok megvalósítását, a PDF-portfóliók és -csomagok létrehozását, az akadálymentesítés címkék és struktúra segítségével történő javítását, valamint a speciális PDF-funkciók kihasználását tárgyalják. Minden oktatóanyag működő C# kódpéldákat tartalmaz a kifinomult PDF-funkciókhoz, segítve a PDF-specifikáció fejlett képességeit teljes mértékben kihasználó dokumentummegoldások létrehozását.
@@ -88,11 +82,3 @@ Ismerje meg, hogyan hozhat létre összefoglaló PDF-et az Aspose.Pdf.AI segíts
 - [Aspose.PDF letöltése netre](https://releases.aspose.com/pdf/net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

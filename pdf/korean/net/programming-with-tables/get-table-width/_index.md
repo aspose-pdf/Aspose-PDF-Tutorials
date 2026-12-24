@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 표 너비 가져오기
 
 ## 소개
@@ -140,11 +134,3 @@ System.Console.WriteLine("Extracted table width successfully!");
 
 ### Aspose.PDF의 시스템 요구 사항은 무엇입니까?  
 .NET 호환 개발 환경이 필요합니다. 구체적인 요구 사항은 다음에서 확인할 수 있습니다. [Aspose 문서 페이지](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

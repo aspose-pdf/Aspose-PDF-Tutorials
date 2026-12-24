@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναζήτηση και λήψη εικόνων σε αρχείο PDF
 
 ## Εισαγωγή
@@ -127,11 +121,3 @@ Console.Out.WriteLine("image vertical resolution:" + imagePlacement.Resolution.Y
 
 ### Μπορώ να αποθηκεύσω τις εξαγόμενες εικόνες στον δίσκο;  
 Ναι, μπορείτε να αποθηκεύσετε τις εικόνες στον δίσκο χρησιμοποιώντας το `XImage` αντικείμενο στον κώδικά σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 창에 자동 맞춤
 
 ## 소개
@@ -166,11 +160,3 @@ doc.Save(dataDir);
 
 ### 이 표를 PDF 이외의 다른 형식으로 내보낼 수 있나요?  
 물론입니다! Aspose.PDF는 HTML, DOCX 등 다양한 형식으로 내보낼 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

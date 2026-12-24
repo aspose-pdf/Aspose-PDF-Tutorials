@@ -45,23 +45,11 @@ og_description: Quickly flip the third page of your PDF upside‑down with a few
 og_image_alt: Guide showing code that rotates the third page of a PDF 180 degrees using Aspose.PDF for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotate a Single PDF Page 180 Degrees with Aspose.PDF
 In this tutorial you’ll learn how to rotate the third page of a PDF document by 180 degrees using Aspose.PDF for .NET. The example walks through loading a PDF, selecting page 3, applying the rotation, and saving the updated file. This approach lets you flip a specific page without altering the orientation of the remaining pages.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pdf-page" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -99,12 +87,3 @@ A: The rotation is applied only to the in‑memory `PdfDocument`; you must call 
 
 **Q: What happens to annotations or form fields after the page is rotated?**  
 A: The SDK automatically recalculates the positions of annotations and form fields so they stay correctly aligned with the new orientation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

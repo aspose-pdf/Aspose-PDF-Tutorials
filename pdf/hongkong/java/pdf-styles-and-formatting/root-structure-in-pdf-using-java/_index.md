@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 實作 PDF 中的根結構
-
 
 ## 介紹
 
@@ -102,11 +95,3 @@ Aspose.PDF for Java 提供進階功能，例如新增超連結、書籤和浮水
 ### 我可以使用 Aspose.PDF for Java 將 PDF 文件轉換為 Word 或 Excel 等其他格式嗎？
 
 是的，Aspose.PDF for Java 支援將 PDF 文件轉換為各種格式，包括 Word 和 Excel。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

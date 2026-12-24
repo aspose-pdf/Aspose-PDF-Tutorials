@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar objeto de línea en un archivo PDF
 
 ## Introducción
@@ -174,11 +168,3 @@ Puedes comprar una licencia para Aspose.PDF [aquí](https://purchase.aspose.com/
 
 ### ¿Qué debo hacer si encuentro problemas?
 Si tiene algún problema, puede buscar ayuda en el foro de soporte de Aspose. [aquí](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

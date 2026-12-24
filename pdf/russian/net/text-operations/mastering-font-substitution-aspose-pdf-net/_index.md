@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер замены шрифтов в PDF-файлах с помощью Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -163,12 +156,3 @@ namespace AsposePdfExamples
 - **Форум поддержки:** [Поддержка Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы будете хорошо подготовлены к обработке подстановок шрифтов в ваших .NET-приложениях с использованием Aspose.PDF. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

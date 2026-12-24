@@ -53,10 +53,6 @@ title: كيفية فحص التوقيع الرقمي لملف PDF في C# – د
 url: /ar/net/programming-with-security-and-signatures/how-to-check-pdf-digital-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تتحقق من التوقيع الرقمي لملف PDF في C# – دليل كامل
 
 هل تساءلت يومًا **كيف تتحقق من توقيع PDF الرقمي** في مشروع .NET دون أن تفقد صبرك؟ لست وحدك—المطورون يحتاجون باستمرار إلى طريقة موثوقة للتحقق من صحة ملفات PDF الموقعة، خاصة عندما تكون الامتثال على المحك. في هذا الدرس سنستعرض طريقة مباشرة وجاهزة للإنتاج باستخدام Aspose.Pdf للغة C# تخبرك فورًا ما إذا كان التوقيع سليمًا أم مخترقًا.
@@ -260,7 +256,6 @@ Thumbprint: A1B2C3D4E5F60718293A...
 
 ما الخطوة التالية في مسار تعلمك؟ جرّب إضافة دعم لتعدد التوقيعات في نفس الملف، أو استكشف التحقق من الطوابع الزمنية للتحقق طويل الأمد. قد ترغب أيضًا في الاطلاع على
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -268,8 +263,3 @@ Thumbprint: A1B2C3D4E5F60718293A...
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [How to Extract Images from PDF Signature Fields using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

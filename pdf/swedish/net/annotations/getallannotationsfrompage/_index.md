@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta alla anteckningar från sidan
 
 ## Introduktion
@@ -98,11 +92,3 @@ Ja, du kan prova Aspose.PDF gratis genom att ladda ner en testversion från [hä
 
 ### Var kan jag hitta stöd för Aspose.PDF?
 Du kan hitta stöd och ställa frågor på [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

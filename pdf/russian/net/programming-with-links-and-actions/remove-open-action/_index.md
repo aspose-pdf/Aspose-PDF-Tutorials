@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить открытое действие
 
 ## Введение
@@ -132,11 +126,3 @@ Aspose предлагает бесплатную пробную версию. В
 
 ### Где я могу найти поддержку, если у меня возникнет проблема?
 Посетите форум Aspose для получения поддержки по вопросам, связанным с PDF. [здесь](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

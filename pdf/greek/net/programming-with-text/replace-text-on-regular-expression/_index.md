@@ -7,12 +7,6 @@
 "weight": 360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντικατάσταση κειμένου σε κανονική έκφραση σε αρχείο PDF
 
 ## Εισαγωγή
@@ -147,11 +141,3 @@ Console.WriteLine("\nText replaced successfully based on a regular expression.\n
 
 ### Μπορώ να αντικαταστήσω εικόνες σε ένα αρχείο PDF;
 Ναι, το Aspose.PDF για .NET υποστηρίζει επίσης την αντικατάσταση και τον χειρισμό εικόνων σε έγγραφα PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

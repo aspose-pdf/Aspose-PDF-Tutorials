@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment incorporer et sous-ensembleer des polices dans des fichiers PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -178,12 +171,3 @@ En suivant ce guide, vous avez appris à gérer efficacement les polices de vos 
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Prêt à améliorer vos compétences en gestion PDF ? Commencez à mettre en œuvre ces techniques dès aujourd'hui !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

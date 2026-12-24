@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 註釋
-
 
 PDF 註釋為靜態文件注入了活力，使其變得動態且具有互動性。在我們由 Aspose.PDF for Java 提供支援的綜合系列教學中，您將發現在 PDF 檔案中新增註解的藝術。無論是突出重點、添加評論還是嵌入多媒體元素，這些教程都將使您掌握透過豐富的 PDF 吸引受眾的技能。
 
@@ -41,11 +34,3 @@ PDF 註釋為靜態文件注入了活力，使其變得動態且具有互動性�
 探索使用 Aspose.PDF for Java 編輯 PDF 中敏感內容的強大功能。
 ### [使用註釋刪除文本](./strike-through-text-using-annotations/)
 了解如何使用 Aspose.PDF for Java 在 PDF 文件中新增刪除線文字註解。請按照我們的逐步指南進行精確的文件操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

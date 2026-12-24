@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resim Yerleşimleri
 
 ## giriiş
@@ -128,11 +122,3 @@ Evet yapabilirsiniz, ancak görüntüleri çıkarmadan önce uygun kimlik bilgil
 
 ### Aspose.PDF for .NET tüm .NET framework'lerinde çalışır mı?  
 Evet, .NET Framework, .NET Core ve .NET 5 ve üzeri sürümleri destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

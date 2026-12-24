@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة حقل النموذج في مستند PDF باستخدام Java
-
 
 ## مقدمة
 
@@ -217,11 +210,3 @@ outputStream.close();
 ### هل يمكنني إنشاء نماذج PDF بشكل ديناميكي استنادًا إلى إدخال المستخدم؟
 
 نعم، يمكنك إنشاء نماذج PDF ديناميكيًا بناءً على مدخلات المستخدم باستخدام Aspose.PDF لجافا. بناءً على مدخلات المستخدم أو منطق التطبيق، يمكنك إنشاء مستندات PDF بحقول وتخطيطات نماذج متنوعة. تتيح هذه المرونة إنشاء نماذج مخصصة مصممة خصيصًا لاحتياجات المستخدم أو سيناريوهاته.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

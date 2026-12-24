@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Lampiran dari PDF
-
 
 ## Pengantar untuk Menghapus Lampiran dari PDF
 
@@ -94,11 +87,3 @@ Ya, Aspose.PDF tersedia untuk berbagai bahasa pemrograman, membuatnya serbaguna 
 ### Bagaimana saya bisa mendapatkan bantuan lebih lanjut dengan Aspose.PDF untuk Java?
 
 Anda dapat mengunjungi dokumentasi Aspose.PDF untuk Java di [Di Sini](https://reference.aspose.com/pdf/java/) untuk informasi dan contoh terperinci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

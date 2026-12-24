@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET を使用して XFDF データを PDF にインポートする方法: 包括的なガイド
 
 ## 導入
@@ -225,12 +218,3 @@ A5: 公式ウェブサイトをご覧ください [Aspose.PDF .NET ドキュメ�
 - **Aspose.PDF をダウンロード**最新バージョンを入手する [Aspose PDF リリース](https://releases.aspose.com/pdf/net/)
 - **ライセンスを購入**購入手続きを完了してください [Aspose製品を購入する](https://purchase.aspose.com/buy)
 - **コミュニティフォーラム**ディスカッションに参加する [Aspose PDF フォーラム](https://forum.aspose.com/c/pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

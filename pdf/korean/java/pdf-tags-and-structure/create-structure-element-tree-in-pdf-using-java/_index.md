@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF에 구조 요소 트리 만들기
 
 이 튜토리얼에서는 Aspose.PDF for Java를 사용하여 PDF 문서에 구조 요소 트리를 생성하는 과정을 안내합니다. 구조 요소 트리는 PDF 문서, 특히 화면 판독기를 사용하는 시각 장애인을 위해 접근성과 구조가 잘 갖춰진 문서를 만드는 데 필수적입니다. 이를 위한 단계별 지침과 Java 소스 코드를 제공합니다.
@@ -105,11 +99,3 @@ pdfDocument.save("output.pdf");
 ### 접근 가능한 PDF 문서를 만드는 모범 사례는 무엇입니까?
 
 모범 사례로는 이미지에 대체 텍스트를 추가하고, 적절한 제목 구조를 사용하고, 설명적 링크를 제공하고, 콘텐츠에 대한 논리적인 읽기 순서를 보장하는 것이 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

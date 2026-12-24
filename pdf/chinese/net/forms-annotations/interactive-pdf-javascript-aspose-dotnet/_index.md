@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 增强PDF交互性：使用Aspose.PDF for .NET添加JavaScript链接
 
 ## 介绍
@@ -168,12 +161,3 @@ class PdfContentEditor contentEditor.Save("YOUR_OUTPUT_DIRECTORY\\CreateJSLink_o
 - [免费试用信息](https://releases.aspose.com/pdf/net/)
 - [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

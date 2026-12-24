@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la divisione delle pagine nei PDF con Aspose.PDF .NET
 
 ## Introduzione
@@ -184,11 +177,3 @@ A: Controlla i percorsi dei file, le autorizzazioni e assicurati che il PDF abbi
 - **Supporto**: Unisciti alla comunità e fai domande - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Sfruttando Aspose.PDF per .NET, avrai a disposizione un solido set di strumenti per gestire i PDF in modo efficace. Immergiti e inizia a trasformare i tuoi flussi di lavoro documentali oggi stesso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

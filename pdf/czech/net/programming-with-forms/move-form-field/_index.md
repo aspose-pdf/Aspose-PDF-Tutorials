@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přesunout pole formuláře
 
 ## Zavedení
@@ -122,11 +116,3 @@ Ano, Aspose.PDF vyžaduje licenci pro produkční použití, ale můžete si ji 
 
 ### Mohu přesunout více polí formuláře najednou?
 Ano, přístupem ke každému poli formuláře a jeho úpravou `Rect` vlastnost, můžete přesouvat více polí současně.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

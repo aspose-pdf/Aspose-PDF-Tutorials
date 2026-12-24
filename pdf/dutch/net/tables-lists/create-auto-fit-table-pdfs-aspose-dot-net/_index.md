@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisch passende PDF-tabellen maken met Aspose.PDF voor .NET
 
 ## Invoering
@@ -189,11 +182,3 @@ Je hebt nu onder de knie hoe je een PDF-document met een automatisch aangepaste 
 - **Download Bibliotheek**: [NuGet-releases](https://releases.aspose.com/pdf/net/)
 - **Licentie kopen**: [Aspose Aankooppagina](https://purchase.aspose.com/buy)
 - **Gratis proefperiode en licentie**: [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

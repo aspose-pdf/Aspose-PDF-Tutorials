@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF verzióinformációk lekérése és megjelenítése az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -163,12 +156,3 @@ Készen áll a következő lépésre? Próbálja ki ezt a megoldást a projektj�
 - [Támogatási és közösségi fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezzel az átfogó útmutatóval felkészülhetsz a .NET-alkalmazásaid verzióinformációinak kezelésére az Aspose.PDF segítségével. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

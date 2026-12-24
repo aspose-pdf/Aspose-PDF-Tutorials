@@ -21,10 +21,6 @@ title: 如何修复 PDF 文件 – 使用 Aspose.Pdf 的完整 C# 指南
 url: /zh/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何修复 PDF 文件 – 完整的 C# 指南（使用 Aspose.Pdf）
 
 是否曾经想过 **如何修复 pdf** 文件，它们拒绝打开或抛出注释错误？你并不是唯一遇到这种情况的人——开发者在自动化文档流水线时经常会碰到损坏的 PDF。在本教程中，我们将一步步演示一个实用的解决方案，它不仅可以修复 PDF，还能提取数字签名、将文档转换为 PDF/X‑4、列出所有签名，最后 **保存处理后的 pdf** 文件，直接用于生产环境。
@@ -241,8 +237,3 @@ Processed PDF saved to: YOUR_DIRECTORY/final_output.pdf
 对 PDF 操作、授权或边缘案例还有疑问？欢迎在下方留言，或在 Aspose 论坛新建议题。祝编码愉快，愿你的 PDF 永远健康！
 
 ![how to repair pdf example](/images/repair-pdf.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

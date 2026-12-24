@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formulierveld toevoegen aan PDF-document met behulp van Java
-
 
 ## Invoering
 
@@ -217,11 +210,3 @@ Om gegevens te extraheren die via een PDF-formulier zijn verzonden, moet u de fo
 ### Kan ik dynamisch PDF-formulieren genereren op basis van gebruikersinvoer?
 
 Ja, u kunt dynamisch PDF-formulieren genereren op basis van gebruikersinvoer met Aspose.PDF voor Java. Afhankelijk van de gebruikersinvoer of applicatielogica kunt u PDF-documenten maken met verschillende formuliervelden en lay-outs. Deze flexibiliteit maakt het mogelijk om aangepaste formulieren te genereren, afgestemd op specifieke gebruikersbehoeften of scenario's.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

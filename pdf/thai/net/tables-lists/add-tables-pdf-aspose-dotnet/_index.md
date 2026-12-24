@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มตารางใน PDF ของคุณโดยใช้ Aspose.PDF สำหรับ .NET
 ## การแนะนำ
 คุณกำลังประสบปัญหาในการแทรกตารางลงในเอกสาร PDF โดยใช้ .NET หรือไม่ คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับกระบวนการเพิ่มตารางลงในไฟล์ PDF ได้อย่างง่ายดายด้วย Aspose.PDF สำหรับ .NET ไม่ว่าคุณจะเป็นนักพัฒนาที่กำลังสร้างรายงานอัตโนมัติหรือต้องการปรับปรุงการนำเสนอเอกสาร บทช่วยสอนนี้จะมีเครื่องมือและข้อมูลเชิงลึกที่จำเป็นทั้งหมด
@@ -192,12 +185,3 @@ namespace AsposePdfFeatures
    - ใช่ คุณสามารถปรับเปลี่ยนรูปแบบขอบ ความกว้าง และสีได้โดยใช้ `BorderInfo` ชั้นเรียนสำหรับการปรับแต่งเพิ่มเติม
 3. **สามารถเพิ่มตารางลงในหลายหน้าได้หรือไม่?**
    - แน่นอน! คุณสามารถทำซ้ำในหลายๆ หน้าและเพิ่มตารางตามต้องการได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

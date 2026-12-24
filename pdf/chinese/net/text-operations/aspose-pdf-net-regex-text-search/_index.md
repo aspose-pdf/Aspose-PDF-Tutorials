@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 掌握使用正则表达式进行 PDF 文本搜索
 
 **介绍**
@@ -185,11 +178,3 @@ using Aspose.Pdf;
 - **支持：** [Aspose PDF 论坛](https://forum.aspose.com/c/pdf/10)
 
 本指南内容全面，将帮助您了解如何使用 Aspose.PDF for .NET 将基于正则表达式的文本搜索集成到您的 PDF 处理任务中。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

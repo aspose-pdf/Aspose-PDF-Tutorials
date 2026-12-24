@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak PDF Dosyalarını Bölme ve Oluşturma
 
 ## giriiş
@@ -213,12 +206,3 @@ Bu kılavuzda, çok sayfalı PDF'leri daha küçük dosyalara bölmek ve veri ak
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

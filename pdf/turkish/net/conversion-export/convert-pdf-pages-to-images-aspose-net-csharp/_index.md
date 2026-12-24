@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF Sayfalarını Görüntülere Nasıl Dönüştürebilirsiniz
 
 ## giriiş
@@ -192,11 +185,3 @@ Artık Aspose.PDF for .NET kullanarak PDF sayfalarını resimlere nasıl dönü�
 - **Destek Forumu**: [Aspose PDF Desteği](https://forum.aspose.com/c/pdf/10)
 
 Bu eğitimi takip ederek, Aspose.PDF for .NET kullanarak PDF'den görüntüye dönüştürmeyi uygulamalarınıza entegre etmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

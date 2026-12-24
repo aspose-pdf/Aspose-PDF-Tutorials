@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szerkezeti elem létrehozása PDF-ben Java használatával
 
 Ebben az oktatóanyagban azt vizsgáljuk meg, hogyan hozhatunk létre struktúraelemet egy PDF-ben Java használatával az Aspose.PDF könyvtár segítségével. A struktúraelemek elengedhetetlenek a PDF dokumentumok akadálymentesítéséhez és a tartalom logikus struktúrájának biztosításához.
@@ -93,11 +87,3 @@ CSS stílusok és attribútumok segítségével testreszabhatja a PDF dokumentum
 ### Kötelezőek-e a szerkezeti elemek minden PDF fájlhoz?
 
 Bár a szerkezeti elemek elengedhetetlenek az akadálymentesítéshez, használatuk a PDF-dokumentumok konkrét követelményeitől függ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

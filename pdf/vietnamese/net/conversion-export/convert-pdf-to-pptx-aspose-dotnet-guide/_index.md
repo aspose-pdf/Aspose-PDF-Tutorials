@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi PDF sang PPTX bằng Aspose.PDF cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -191,11 +184,3 @@ Sẵn sàng để thử nó? Hãy lặn vào [Tài liệu Aspose.PDF](https://re
 - **Mua và cấp phép**: Thăm nom [Trang mua hàng Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: Hãy thử các tính năng của Aspose.PDF với bản dùng thử miễn phí có sẵn tại [Trang tải xuống](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: Yêu cầu cấp giấy phép tạm thời để truy cập đầy đủ tính năng từ [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

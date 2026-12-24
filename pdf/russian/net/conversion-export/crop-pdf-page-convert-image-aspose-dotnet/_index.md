@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Обрежьте страницу PDF и преобразуйте ее в изображение с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -175,11 +168,3 @@ ms.Close();
 - **Форум поддержки:** [Форумы сообщества Aspose](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы сможете эффективно использовать Aspose.PDF для улучшения задач по обработке документов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

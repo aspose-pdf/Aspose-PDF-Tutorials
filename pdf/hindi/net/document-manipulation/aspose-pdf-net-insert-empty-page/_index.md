@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # पीडीएफ हेरफेर में महारत हासिल करना: Aspose.PDF .NET का उपयोग करके एक खाली पृष्ठ डालें
 
 ## परिचय
@@ -169,11 +162,3 @@ File saved at " + dataDir);
 - [निःशुल्क परीक्षण पहुँच](https://releases.aspose.com/pdf/net/)
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

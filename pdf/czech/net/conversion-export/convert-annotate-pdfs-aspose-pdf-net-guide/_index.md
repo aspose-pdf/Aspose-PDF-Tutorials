@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod a anotace PDF souborů pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 Efektivní správa digitálních dokumentů je dnes nezbytná pro firmy i jednotlivce. Převod PDF souborů do obrázků nebo zvýrazňování textu zlepšuje viditelnost a použitelnost dokumentů. Tato příručka ukazuje, jak je používat **Aspose.PDF pro .NET** pro tyto úkoly.
@@ -187,11 +180,3 @@ Další kroky by mohly zahrnovat prozkoumání dalších funkcí poskytovaných 
 ## Sekce Často kladených otázek
 1. **Mohu převést všechny stránky PDF souboru do obrázků?**
    Ano, projděte každou stránku a použijte proces převodu k extrahování obrázků z každé stránky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

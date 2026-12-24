@@ -50,10 +50,6 @@ title: Vytvořte PDF obrázek z HEIC – Kompletní průvodce C#
 url: /cs/net/document-creation/create-pdf-image-from-heic-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF obrázku z HEIC – Kompletní průvodce v C#
 
 Už jste se někdy zamysleli, jak **vytvořit PDF obrázek** z HEIC souboru, aniž byste si trhali vlasy? Nejste v tom sami. V mnoha mobilně‑první aplikacích fotoaparát vytváří HEIC, ale starší systémy stále potřebují dobrý starý PDF. Tento tutoriál vám přesně ukáže, jak **převést HEIC na PDF**, přidat obrázek na novou PDF stránku a nakonec **vygenerovat PDF z obrázku** pomocí Aspose.Pdf.
@@ -281,8 +277,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak přidat obrázkovou hlavičku do PDF pomocí Aspose.PDF pro .NET&#58; Průvodce krok za krokem](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [Jak přidat obrázkové razítko do PDF pomocí Aspose.PDF pro .NET&#58; Průvodce krok za krokem](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Přidat obrázkové razítko do paty PDF pomocí Aspose.PDF .NET&#58; Průvodce krok za krokem](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ XFA फॉर्म ऑटोमेशन में महारत हासिल करना: एक व्यापक गाइड
 
 ## परिचय
@@ -176,11 +169,3 @@ XFA फ़ील्ड को भरने के लिए Aspose.PDF का �
 - **सहायता:** दौरा करना [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10) सहायता के लिए.
 
 इस गाइड का पालन करके, आपके पास XFA फ़ील्ड को प्रभावी ढंग से भरने के लिए Aspose.PDF का उपयोग करने का एक ठोस आधार होगा। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

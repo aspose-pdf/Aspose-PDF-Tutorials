@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění nepoužívaných písem v souboru PDF
 
 ## Zavedení
@@ -151,11 +145,3 @@ Mohlo by to být v závislosti na tom, která písma jsou odstraněna a jak jsou
 
 ### Existuje alternativní metoda, jak odstranit nepoužívané fonty?
 Aspose.PDF pro .NET je pro tento účel vysoce efektivní, ačkoli jiné knihovny nebo nástroje mohou nabízet podobné funkce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

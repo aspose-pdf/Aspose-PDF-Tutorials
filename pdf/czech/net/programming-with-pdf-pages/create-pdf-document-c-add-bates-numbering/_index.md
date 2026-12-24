@@ -22,10 +22,6 @@ title: Vytvořit PDF dokument v C# – Přidat Batesovo číslování
 url: /cs/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF dokumentu C# – Přidání Bates číslování
 
 Už jste někdy potřebovali **create PDF document C#** a poté označit každou stránku jedinečným identifikátorem pro právní nebo archivní účely? Nejste v tom sami—právnické firmy, soudy i velké korporace se neustále ptají: „Jak mohu automaticky přidat Bates čísla do mých PDF?“ Dobrou zprávou je, že s několika řádky kódu můžete vygenerovat PDF, posypat Bates čísla na každou stránku a výsledek uložit, aniž byste kdykoli otevírali editor.
@@ -185,8 +181,3 @@ Jste připraveni na další krok? Zkuste kombinovat toto s funkcí **watermark**
 Šťastné programování a ať jsou vaše PDF vždy perfektně očíslované! 
 
 ![Snímek obrazovky PDF prohlížeče zobrazující create pdf document c# s aplikovanými Bates čísly](image-placeholder.png "create pdf document c# s Bates čísly")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

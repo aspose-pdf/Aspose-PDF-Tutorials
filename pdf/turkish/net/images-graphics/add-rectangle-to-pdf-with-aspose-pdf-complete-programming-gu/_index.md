@@ -61,10 +61,6 @@ title: Aspose.PDF ile PDF'e Dikdörtgen Ekle – Tam Programlama Rehberi
 url: /tr/net/images-graphics/add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'ye Dikdörtgen Ekle – Aspose.PDF ile Tam Programlama Rehberi
 
 Hiç **PDF'ye dikdörtgen eklemek** istediğinizde nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz—birçok geliştirici PDF kütüphaneleriyle ilk kez çalıştıklarında bu engelle karşılaşır. İyi haber şu ki Aspose.PDF bu süreci çok kolaylaştırıyor ve aynı zamanda **PDF imzasını doğrulama** işlemini ekstra araçlar kullanmadan yapabilirsiniz.
@@ -248,8 +244,3 @@ Bu fikirleri deneyin, dikdörtgen koordinatlarını ayarlayın ya da siyah kenar
 - [How to Add a Line Object in PDF Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
 - [How to Add Page Stamps in PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [How to Add a Text Stamp Footer in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

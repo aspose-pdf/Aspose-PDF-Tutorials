@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастерство работы с текстом PDF с помощью Aspose.PDF для .NET: поворот и настройка текста в PDF-файлах
 
 ## Введение
@@ -201,12 +194,3 @@ A: Еще раз проверьте `Position` координаты и убед�
 
 ## Ресурсы
 - **Документация**: [Документация Aspose.PDF для .NET](https://www.aspose.com/docs/display/pdfnet/Home)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การสร้างตารางที่สามารถเข้าถึงได้ใน PDF ที่มีแท็กด้วย Aspose.PDF สำหรับ .NET
 
 **การแนะนำ**
@@ -223,12 +216,3 @@ bool isPdfUaCompliance = document.Validate(
 
 ## ทรัพยากร
 - [เอกสาร Aspose.PDF](https://docs.aspose.com/pdf/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

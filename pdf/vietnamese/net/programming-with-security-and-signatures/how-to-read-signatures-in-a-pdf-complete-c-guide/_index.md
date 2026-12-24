@@ -23,10 +23,6 @@ title: Cách Đọc Chữ Ký trong PDF – Hướng Dẫn Toàn Diện C#
 url: /vi/net/programming-with-security-and-signatures/how-to-read-signatures-in-a-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đọc Chữ Ký trong PDF – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ cần **đọc chữ ký** từ một tệp PDF nhưng không chắc nên bắt đầu từ đâu? Bạn không phải là người duy nhất—các nhà phát triển thường gặp khó khăn khi cố gắng trích xuất thông tin chữ ký số để xác thực hoặc kiểm toán. Tin tốt là chỉ với vài dòng C# bạn có thể lấy mọi tên chữ ký được nhúng trong tài liệu đã ký, và bạn sẽ thấy chính xác cách nó hoạt động trong thời gian thực.
@@ -231,8 +227,3 @@ Chúng ta đã đề cập **cách đọc chữ ký** từ PDF bằng C#. Bằng
 Sẵn sàng cho bước tiếp theo? Hãy thử trích xuất byte chứng chỉ thực tế, nhúng tên người ký vào UI, hoặc đưa kết quả xác thực vào quy trình tự động. Mẫu mẫu này có thể mở rộng—chỉ cần thay thế đầu ra console bằng đích đến mà ứng dụng của bạn cần.
 
 Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn được ký bảo mật!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

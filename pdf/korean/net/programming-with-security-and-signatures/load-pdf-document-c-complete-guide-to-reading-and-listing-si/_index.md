@@ -22,10 +22,6 @@ title: PDF 문서 로드 C# – 서명 읽기 및 목록화 완전 가이드
 url: /ko/net/programming-with-security-and-signatures/load-pdf-document-c-complete-guide-to-reading-and-listing-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서 로드 C# – 디지털 서명을 읽고 모두 나열하기
 
 PDF 문서를 **로드하고 누가 서명했는지** 확인해야 했던 적이 있나요? 계약을 감사하거나 서명되지 않은 파일을 차단하는 워크플로를 구축할 때 필요할 수 있습니다. 상황이 어떻든 공통된 문제는 같습니다: PDF가 있고, **PDF 서명을 읽고** 싶지만 반쯤 만든 파서를 작성하고 싶지는 않습니다.
@@ -257,8 +253,3 @@ class Program
 ![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
 
 *Image alt text: load pdf document c# console output displaying list of signature names*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

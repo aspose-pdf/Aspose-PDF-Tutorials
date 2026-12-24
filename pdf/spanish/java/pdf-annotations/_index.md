@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anotaciones en PDF
-
 
 Las anotaciones en PDF revitalizan los documentos estáticos, haciéndolos dinámicos e interactivos. En nuestra completa serie de tutoriales, desarrollada con Aspose.PDF para Java, descubrirás el arte de añadir anotaciones a tus archivos PDF. Ya sea resaltando puntos clave, añadiendo comentarios o incrustando elementos multimedia, estos tutoriales te proporcionarán las habilidades necesarias para conectar con tu audiencia mediante PDF enriquecidos.
 
@@ -41,11 +34,3 @@ Aprenda a extraer anotaciones específicas de archivos PDF con Aspose.PDF para J
 Descubra el poder de redactar contenido confidencial en archivos PDF con Aspose.PDF para Java.
 ### [Tachar texto usando anotaciones](./strike-through-text-using-annotations/)
 Aprenda a añadir anotaciones de texto tachado a documentos PDF con Aspose.PDF para Java. Siga nuestra guía paso a paso para una manipulación precisa de documentos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

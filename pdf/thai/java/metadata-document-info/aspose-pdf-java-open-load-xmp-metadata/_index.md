@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอน Java ของ Aspose.PDF: เปิด โหลด PDF และเข้าถึงข้อมูลเมตา XMP อย่างมีประสิทธิภาพ
 ## การแนะนำ
 คุณกำลังประสบปัญหาในการจัดการไฟล์ PDF อย่างมีประสิทธิภาพหรือไม่ ไม่ว่าจะเป็นการแยกข้อมูลหรือแก้ไขข้อมูลเมตา การจัดการ PDF อาจเป็นงานที่ยุ่งยากหากไม่มีเครื่องมือที่เหมาะสม ลองใช้ Aspose.PDF สำหรับ Java ซึ่งเป็นไลบรารีที่มีประสิทธิภาพที่ช่วยลดความซับซ้อนของงานจัดการ PDF ด้วยฟีเจอร์อันทรงพลัง ในบทช่วยสอนนี้ เราจะมาสำรวจวิธีการเปิดและโหลดเอกสาร PDF และเข้าถึงข้อมูลเมตา XMP โดยใช้ Aspose.PDF ใน Java
@@ -136,11 +131,3 @@ String customProperty = pdfDocument.getMetadata().get_Item("xmp:CustomProperty")
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/pdf/java/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

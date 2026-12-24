@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF do SVG
 
 ## Wstęp
@@ -125,11 +119,3 @@ Możesz szukać pomocy u [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/
 
 ### Czy mogę używać Aspose.PDF w celach komercyjnych?
 Tak, możesz zakupić licencję do użytku komercyjnego na stronie [Strona zakupu Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

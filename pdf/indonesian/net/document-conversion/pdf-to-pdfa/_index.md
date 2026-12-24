@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF ke PDFA
 
 ## Perkenalan
@@ -117,7 +111,6 @@ Pesan ini hanya menunjukkan bahwa proses telah selesai dan Anda dapat menemukan 
 
 Nah, itu dia—panduan langkah demi langkah yang mudah dipahami untuk mengonversi PDF menjadi dokumen yang sesuai dengan PDF/A menggunakan Aspose.PDF untuk .NET. Hanya dengan beberapa baris kode, Anda dapat memastikan file Anda disimpan dalam format yang sesuai dan tahan lama.
 
-
 ## Pertanyaan yang Sering Diajukan
 
 ### Apa itu PDF/A?
@@ -134,11 +127,3 @@ Anda dapat memilih untuk mencatat kesalahan, melempar pengecualian, atau menghil
 
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.PDF?
 Untuk bantuan apa pun, jangan ragu untuk mengunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

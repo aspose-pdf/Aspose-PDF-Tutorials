@@ -25,10 +25,6 @@ title: Πώς να ορίσετε ICC στη μετατροπή PDF με το As
 url: /el/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε ICC στη μετατροπή Aspose PDF – Πλήρης Οδηγός
 
 Σας έχει αναρωτηθεί ποτέ **πώς να ορίσετε ICC** όταν μετατρέπετε PDF με το Aspose; Ίσως έχετε αντιμετωπίσει ένα εφιάλτη χρωματικής μετατόπισης μετά την εξαγωγή ενός φυλλαδίου, ή ένας πελάτης να απαιτεί συμμόρφωση PDF/X‑1a για εκτύπωση. Τα καλά νέα είναι ότι η λύση είναι αρκετά απλή μόλις γνωρίζετε τις σωστές επιλογές.
@@ -201,8 +197,3 @@ class Program
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αντικαταστήσετε το ICC προφίλ με κάποιο άλλο πρότυπο τύπου, ή πειραματιστείτε με το `PdfFormat.PDF_A_2U` για αρχειακά PDF. Το ίδιο μοτίβο ισχύει — απλώς προσαρμόστε το `PdfFormat` και παρέχετε το κατάλληλο προφίλ.
 
 Αν αντιμετωπίσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε την τεκμηρίωση του Aspose.PDF για πιο βαθιές πληροφορίες σχετικά με τη διαχείριση χρωμάτων. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer un tampon de texte centré dans les fichiers PDF à l'aide d'Aspose.PDF pour Java
 
 ## Introduction
@@ -189,11 +184,3 @@ Prêt à améliorer vos PDF ? Commencez à mettre en œuvre ces techniques dès
 - Essai gratuit : [Essayez Aspose PDF pour Java](https://releases.aspose.com/pdf/java/)
 - Licence temporaire : [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - Soutien: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

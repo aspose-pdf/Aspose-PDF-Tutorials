@@ -41,10 +41,6 @@ title: 使用 C# 在 Word 中创建 Span 元素 – 完整指南
 url: /zh/net/programming-with-text/create-span-element-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Word 中使用 C# 创建 Span 元素 – 完整指南
 
 是否曾需要在 Word 文档中 **创建 span 元素**，却不知从何入手？你并不孤单——许多开发者在首次尝试编程式 Word 操作时都会遇到这个难题。在本指南中，我们将逐步演示 **如何添加 span**、精确定位它，并为其附加自定义标签，全部使用简洁的 C# 代码。
@@ -209,8 +205,3 @@ class Program
 - [Add Structure Element into Element in PDF using Java](/pdf/english/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
 - [How to Add Text to PDFs Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/english/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
 - [How to Add Text Stamps to PDFs Using Aspose.PDF for Java](/pdf/english/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

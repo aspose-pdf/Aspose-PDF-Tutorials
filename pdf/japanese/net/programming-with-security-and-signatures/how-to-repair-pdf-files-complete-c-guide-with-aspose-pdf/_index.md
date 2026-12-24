@@ -21,10 +21,6 @@ title: PDFファイルの修復方法 – Aspose.Pdf を使用した完全な C#
 url: /ja/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF ファイルの修復方法 – Aspose.Pdf を使用した完全な C# ガイド
 
 開けない、またはアノテーションエラーを投げる **how to repair pdf** ファイルに疑問を持ったことはありませんか？ あなただけではありません—開発者はドキュメントパイプラインを自動化する際に常に壊れた PDF に直面しています。このチュートリアルでは、PDF を修復するだけでなく、デジタル署名を抽出し、ドキュメントを PDF/X‑4 に変換し、すべての署名を一覧表示し、最後に **save processed pdf** ファイルを本番環境向けに保存する実用的なソリューションを解説します。
@@ -239,8 +235,3 @@ A: ソースを `MemoryStream` に読み込み、すべての操作をそのス�
 PDF 操作、ライセンス、エッジケースの処理についてさらに質問がありますか？ 以下にコメントを残すか、Aspose フォーラムで新しい Issue を立ててください。コーディングを楽しんで、PDF が常に健全でありますように！
 
 ![how to repair pdf example](/images/repair-pdf.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

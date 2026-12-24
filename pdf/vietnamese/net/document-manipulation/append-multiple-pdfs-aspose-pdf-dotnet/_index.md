@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách ghép nhiều tệp PDF hiệu quả bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -172,11 +165,3 @@ Sẵn sàng kiểm soát các tác vụ hợp nhất PDF của bạn? Hãy thử
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Với những tài nguyên này, bạn sẽ được trang bị đầy đủ để giải quyết mọi thách thức khi ghép PDF bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sửa đổi các trường biểu mẫu PDF trong Java bằng Aspose.PDF: Hướng dẫn toàn diện
 ## Giới thiệu
 Bạn có muốn tự động sửa đổi các trường biểu mẫu PDF không? Với **Aspose.PDF cho Java**nhiệm vụ này trở nên dễ dàng, cho phép các nhà phát triển hợp lý hóa thao tác tài liệu. Hướng dẫn này sẽ hướng dẫn bạn cách sửa đổi các trường biểu mẫu PDF bằng Aspose.PDF trong Java, mang lại hiệu quả và độ chính xác.
@@ -125,11 +120,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tận dụng 
 - [Dùng thử miễn phí](https://releases.aspose.com/pdf/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

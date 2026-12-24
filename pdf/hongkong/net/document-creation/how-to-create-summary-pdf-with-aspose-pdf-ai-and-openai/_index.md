@@ -34,10 +34,6 @@ title: 如何使用 Aspose.Pdf.AI 與 OpenAI 建立摘要 PDF
 url: /zh-hant/net/document-creation/how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Pdf.AI 與 OpenAI 建立摘要 PDF
 
 如果您需要自動 **建立摘要 PDF** 檔案，Aspose.Pdf.AI 讓這個過程變得簡單。本教學將帶您設定 OpenAI API 金鑰、配置摘要功能，並在 C# 中產生 PDF 摘要。完成後，您將了解 **如何摘要 PDF** 文件、**如何建立摘要** 檔案，以及如何 **安全設定 OpenAI API 金鑰**。
@@ -256,16 +252,9 @@ Summary PDF saved to: C:\Path\To\Data\Summary_out.pdf
 Summary PDF with page numbers saved to: C:\Path\To\Data\
 ```
 
-
 ## 接下來該學什麼？
-
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸。每個資源都提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
 - [如何在 C# 中建立 OpenAI 客戶端並產生 PDF 摘要](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [在 C# 中使用 Aspose.Pdf.AI API 產生摘要 PDF – 步驟指南](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

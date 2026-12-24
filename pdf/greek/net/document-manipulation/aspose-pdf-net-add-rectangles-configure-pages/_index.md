@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Προσθήκη ορθογωνίων και διαμόρφωση σελίδων με το Aspose.PDF .NET
 
 ## Εξοικείωση με τον χειρισμό PDF: Ένας οδηγός βήμα προς βήμα
@@ -208,12 +201,3 @@ doc.Save(outputFilePath);
 - [Τεκμηρίωση Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF για αναφορά API .NET](https://apireference.aspose.com/pdf/net) 
 - [Πληροφορίες αδειοδότησης Aspose.PDF](https://purchase.aspose.com/buy-pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

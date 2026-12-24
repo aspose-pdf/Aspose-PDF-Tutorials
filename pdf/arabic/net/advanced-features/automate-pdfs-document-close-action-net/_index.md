@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة ملفات PDF في .NET عن طريق إضافة إجراء إغلاق المستند باستخدام Aspose.PDF
 
 ## مقدمة
@@ -138,11 +131,3 @@ contentEditor.Save(outputDir + "CreateDocAdditionalAction_out.pdf");
 - [الوصول إلى النسخة التجريبية المجانية](https://releases.aspose.com/pdf/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

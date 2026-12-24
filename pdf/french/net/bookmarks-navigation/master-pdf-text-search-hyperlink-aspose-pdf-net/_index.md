@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la recherche de texte et les hyperliens PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -180,11 +173,3 @@ Vous maîtrisez les bases de la recherche de texte et de l'ajout d'hyperliens da
 - **Licence temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 
 Passez à l’étape suivante de votre parcours de gestion PDF dès aujourd’hui en implémentant ces puissantes fonctionnalités avec Aspose.PDF pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

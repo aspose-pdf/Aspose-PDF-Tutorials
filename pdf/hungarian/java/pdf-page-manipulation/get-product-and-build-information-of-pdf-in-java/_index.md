@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF termékinformációinak beszerzése és fordítása Java nyelven
-
 
 ## Bevezetés a PDF termékinformációinak lekéréséhez és a buildinformációkhoz Java nyelven
 
@@ -116,11 +109,3 @@ Az Aspose.PDF for Java egy hatékony könyvtár, de mint minden szoftvernek, enn
 ### Az Aspose.PDF for Java alkalmas mind a kis, mind a nagy PDF fájlokhoz?
 
 Igen, az Aspose.PDF for Java alkalmas mind a kis, mind a nagy PDF-fájlok feldolgozására. Hatékony módszereket kínál különböző méretű PDF-dokumentumokkal való munkához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

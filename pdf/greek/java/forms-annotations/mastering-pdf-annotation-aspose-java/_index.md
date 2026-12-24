@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον χειρισμό σχολίων PDF με το Aspose.PDF Java: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -181,11 +176,3 @@ public class PDFHandler {
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε το ταξίδι σας προς την τελειοποίηση του χειρισμού PDF με το Aspose.PDF σε Java και ξεκλειδώστε όλες τις δυνατότητες των λύσεων διαχείρισης εγγράφων σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

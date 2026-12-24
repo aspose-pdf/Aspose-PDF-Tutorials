@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie niestandardowych właściwości w plikach PDF za pomocą Aspose.PDF dla platformy .NET
 
 ## Wstęp
@@ -158,12 +151,3 @@ Odkryj więcej, integrując te techniki z istniejącymi projektami lub eksperyme
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, powinieneś być teraz dobrze wyposażony, aby z łatwością zarządzać niestandardowymi właściwościami PDF przy użyciu Aspose.PDF dla .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

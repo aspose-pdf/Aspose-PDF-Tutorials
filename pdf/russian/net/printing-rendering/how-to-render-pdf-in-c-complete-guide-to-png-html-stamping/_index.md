@@ -23,10 +23,6 @@ title: Как рендерить PDF в C# – Полное руководст
 url: /ru/net/printing-rendering/how-to-render-pdf-in-c-complete-guide-to-png-html-stamping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как отрисовать PDF в C# – Полное руководство по PNG, HTML и штампам
 
 Когда‑нибудь задумывались **как отрисовать PDF** в приложении .NET без потери ни одного глифа? Возможно, вы пробовали быстрый `PdfRenderer` и увидели недостающие символы, или вам нужен чёткий PNG для миниатюры, но результат выглядит «зубчатым». По моему опыту правильное сочетание параметров рендеринга и обработки шрифтов делает разницу между сломанным превью и пиксельно‑идеальным изображением.  
@@ -270,8 +266,3 @@ A: Slightly, because Aspose scans each font stream. The trade‑off is usually w
 A: Absolutely. Just iterate over `sourcePdf.Pages` and call `pngDevice.Process(page, $"page{page.Number}.png")`. Remember to dispose of each `Document` if you open them separately.
 
 **Q: What if
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

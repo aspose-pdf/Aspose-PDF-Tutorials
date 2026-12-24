@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamisch de breedte van tekst verkrijgen
 
 ## Invoering
@@ -135,11 +129,3 @@ Absoluut! Je kunt Aspose.PDF gratis uitproberen door deze stappen te volgen: [li
 
 ### Waar kan ik hulp krijgen met betrekking tot Aspose.PDF?
 U kunt ondersteuning en hulp krijgen van de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

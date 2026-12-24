@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить закладки из PDF-файлов
-
 
 ## Введение в удаление закладок из PDF-файлов с помощью Aspose.PDF для Java
 
@@ -154,11 +147,3 @@ Aspose.PDF для Java — это коммерческая библиотека,
 ### Где я могу найти больше документации и ресурсов Aspose.PDF для Java?
 
 Подробную документацию и ресурсы по Aspose.PDF для Java можно найти по ссылке на документацию Aspose: [Документация Aspose.PDF для Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

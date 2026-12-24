@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-tags en structuur
 
 PDF-tags en -structuur spelen een cruciale rol bij het creëren van toegankelijke en overzichtelijke PDF-documenten. In deze reeks tutorials onderzoeken we hoe je de kracht van Aspose.PDF voor Java kunt benutten om efficiënt met PDF-tags en -structuurelementen te werken. Deze tutorials zijn speciaal ontwikkeld om zowel beginnende als ervaren ontwikkelaars te helpen het belang van PDF-toegankelijkheid te begrijpen en hoe ze dit naadloos kunnen realiseren met Java.
@@ -42,11 +36,3 @@ Ontdek hoe u tabellen in PDF-documenten kunt maken en aanpassen met Java en Aspo
 Leer hoe u aangepaste tagnamen voor PDF-documenten instelt met behulp van Java met Aspose.PDF voor Java.
 ### [Illustratiestructuurelementen in PDF met behulp van Java](./illustration-structure-elements-in-pdf-using-java/)
 Leer hoe u met behulp van Java en Aspose.PDF illustraties en structuurelementen in PDF-bestanden kunt maken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

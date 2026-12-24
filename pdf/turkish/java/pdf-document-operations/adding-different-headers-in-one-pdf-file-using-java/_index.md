@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Kullanarak Bir PDF Dosyasına Farklı Başlıklar Ekleme
-
 
 ## Java Kullanarak Bir PDF Dosyasına Farklı Başlıklar Eklemeye Giriş
 
@@ -118,11 +111,3 @@ Evet, Aspose.PDF for Java'nın üretim ortamında kullanılabilmesi için geçer
 ### Java için Aspose.PDF için daha fazla örnek ve dokümanı nerede bulabilirim?
 
 Kapsamlı dokümantasyonu ve örnekleri şu adreste inceleyebilirsiniz: [Java API Referansları için Aspose.PDF](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

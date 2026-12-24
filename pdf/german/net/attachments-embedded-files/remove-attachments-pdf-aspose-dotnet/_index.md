@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So entfernen Sie alle Anhänge aus einer PDF-Datei mit Aspose.PDF .NET
 
 ## Einführung
@@ -147,11 +140,3 @@ Versuchen Sie noch heute, diese Lösung zu implementieren und erleben Sie die Vo
 - **Kostenlose Testversion**: Testen Sie die Funktionen mit einer kostenlosen Testversion unter [Kostenlose Aspose-Testversion](https://releases.aspose.com/pdf/net/).
 - **Temporäre Lizenz**: Erhalten Sie vorübergehenden Zugriff über [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Suchen Sie Hilfe und geben Sie Feedback zum [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

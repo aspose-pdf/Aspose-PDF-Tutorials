@@ -23,10 +23,6 @@ title: PDF Belgesi Oluştur C# – Bates Numaralandırması Ekle
 url: /tr/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesi Oluştur C# – Bates Numaralandırma Ekle
 
 Ever needed to **create PDF document C#** and then tag each page with a unique identifier for legal or archival purposes? You're not the only one—law firms, courts, and even large corporations constantly ask, “How do I add Bates numbers to my PDFs automatically?” The good news is that with a few lines of code you can generate a PDF, sprinkle Bates numbers across every page, and save the result without ever opening an editor.
@@ -186,8 +182,3 @@ Bir sonraki adıma hazır mısınız? Bunu Aspose'un **watermark** özelliğiyle
 Kodlamaktan keyif alın, ve PDF'leriniz her zaman mükemmel şekilde numaralandırılmış olsun! 
 
 ![Bates numaraları uygulanmış bir PDF görüntüleyicisinin ekran görüntüsü](image-placeholder.png "Bates numaralarıyla PDF belgesi oluşturma C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

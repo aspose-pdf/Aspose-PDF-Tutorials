@@ -51,10 +51,6 @@ title: C#でPDFデジタル署名を確認する方法 – 完全ガイド
 url: /ja/net/programming-with-security-and-signatures/how-to-check-pdf-digital-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF デジタル署名をチェックする方法 – 完全ガイド
 
 .NET プロジェクトで **pdf デジタル署名のチェック方法** を悩まずに知りたくありませんか？ あなただけではありません—開発者は常に、特にコンプライアンスが関係する場合、署名済み PDF を信頼できる方法で検証する必要があります。このチュートリアルでは、Aspose.Pdf for C# を使用したシンプルで本番環境対応の手法を順を追って説明し、署名が正常か破損しているかを即座に判断できるようにします。
@@ -263,8 +259,3 @@ Thumbprint: A1B2C3D4E5F60718293A...
 - [Aspose.PDF .NET を使用した PDF 署名情報の抽出方法：ステップバイステップガイド](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Aspose.PDF for .NET を使用した PDF 署名フィールドから画像を抽出する方法：ステップバイステップガイド](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [Digital Signature Aspose Pdf Net チュートリアル](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

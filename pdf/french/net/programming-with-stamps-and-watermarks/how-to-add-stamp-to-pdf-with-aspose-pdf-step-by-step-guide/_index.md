@@ -25,10 +25,6 @@ title: Comment ajouter un tampon à un PDF avec Aspose.Pdf – Guide étape par 
 url: /fr/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter un tampon à un PDF avec Aspose.Pdf – Guide étape par étape
 
 **Comment ajouter un tampon** à un PDF est un besoin courant lorsque vous souhaitez marquer, certifier ou simplement annoter un document. Vous êtes‑vous déjà demandé la façon la plus simple de placer un tampon PDF sans vous battre avec des graphiques de bas niveau ? Dans ce tutoriel, nous parcourrons une solution complète, prête à l’emploi, qui non seulement montre **comment ajouter un tampon** mais explique également *pourquoi* chaque ligne est importante.
@@ -211,8 +207,3 @@ Vous savez maintenant **comment ajouter un tampon** à un PDF avec Aspose.Pdf, c
 Prêt pour l'étape suivante ? Essayez de tamponner chaque page dans une boucle, expérimentez avec différentes polices, ou combinez tampons image et texte pour créer un sceau à l'aspect professionnel. Le ciel est la limite, et avec Aspose.Pdf vous avez un moteur fiable sous le capot.
 
 Si vous rencontrez des problèmes, laissez un commentaire ou consultez la documentation Aspose.Pdf pour des options de personnalisation plus poussées. Bon tamponnage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

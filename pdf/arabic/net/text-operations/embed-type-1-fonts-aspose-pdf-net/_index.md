@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تضمين الخطوط من النوع 1 في ملفات PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -175,12 +168,3 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/EmbeddedFonts-updated_out.pdf");
 - **يدعم**: [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك لإتقان Aspose.PDF لـ .NET اليوم وتمتع بالتحكم الكامل في احتياجات معالجة المستندات الخاصة بك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

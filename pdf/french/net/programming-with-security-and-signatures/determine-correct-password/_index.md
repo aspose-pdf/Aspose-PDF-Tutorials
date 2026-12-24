@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Déterminer le mot de passe correct dans un fichier PDF
 
 ## Introduction
@@ -145,11 +139,3 @@ Déverrouiller un PDF n'est légal que si vous disposez des droits d'accès à s
 
 ### Où puis-je obtenir de l'aide pour Aspose.PDF ?
 Pour toute question ou assistance, vous pouvez visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: إنشاء مستند PDF – إضافة صفحة فارغة، رسم م�
 url: /ar/net/document-creation/create-pdf-document-add-blank-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF – إضافة صفحة فارغة، رسم مستطيل وحفظه
 
 هل احتجت يوماً إلى **إنشاء مستند PDF** بلغة C# ولم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون نفس الصعوبة عندما يحاولون أتمتة إنشاء التقارير للمرة الأولى. الخبر السار هو أنه باستخدام Aspose.PDF يمكنك إنشاء PDF، إضافة صفحة فارغة، رسم شكل مستطيل داخل PDF، وأخيرًا حفظ ملف PDF ببضع أسطر فقط.
@@ -205,8 +201,3 @@ byte[] pdfBytes = ms.ToArray(); // send this over HTTP
 من هنا يمكنك استكشاف إضافة نصوص، صور، أو حتى جداول إلى نفس الصفحة—كل ذلك يتبع نمط “إنشاء → إضافة → تحقق → رسم → حفظ”. جرّب ألوانًا مختلفة، سماكات خطوط، أو اتجاهات صفحات لتجعل الـ PDF خاصتك.
 
 إذا واجهت أي مشاكل، تأكد من أن حزمة Aspose.PDF NuGet تتطابق مع إطار العمل المستهدف، وتأكد من وجود مجلد الإخراج قبل استدعاء `Save`. بناء PDF سعيد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

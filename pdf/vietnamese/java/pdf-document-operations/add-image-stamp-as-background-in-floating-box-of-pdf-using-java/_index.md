@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hình ảnh đóng dấu làm nền trong hộp nổi của PDF bằng Java
-
 
 ## Giới thiệu về tem hình ảnh
 
@@ -114,11 +107,3 @@ Chắc chắn rồi! Bạn có thể thêm dấu văn bản bên cạnh dấu h�
 ### Tôi có thể tìm thêm ví dụ và tài liệu về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu và ví dụ toàn diện trên trang tài liệu Aspose.PDF cho Java: [đây](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: PDF में वॉटरमार्क कैसे जोड़ें
 url: /hi/net/programming-with-stamps-and-watermarks/how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF में वॉटरमार्क कैसे जोड़ें – Aspose के साथ टेक्स्ट ओवरले PDF जोड़ें
 
 क्या आपने कभी **PDF में वॉटरमार्क कैसे जोड़ें** के बारे में सोचा है बिना किसी भारी एडिटर की तलाश किए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे स्वचालित रिपोर्ट जेनरेशन या बैच‑प्रोसेसिंग इनवॉइस—एक सूक्ष्म वॉटरमार्क या कस्टम टेक्स्ट ओवरले पेशेवर डिलीवरी और पृष्ठों के गंदे ढेर के बीच अंतर बना सकता है।
@@ -284,8 +280,3 @@ var customStamp = new TextStamp("Confidential – For Internal Use Only")
 - [Aspose.PDF for .NET का उपयोग करके PDFs में टेक्स्ट स्टैम्प जोड़ना और संरेखित करना | वॉटरमार्क्स और बैकग्राउंड्स](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [Aspose.PDF for .NET का उपयोग करके PDFs में रोटेटिंग इमेज वॉटरमार्क जोड़ना](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
 - [Aspose.PDF .NET का उपयोग करके PDF में टेक्स्ट स्टैम्प जोड़ना: व्यापक गाइड](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

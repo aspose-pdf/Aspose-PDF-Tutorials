@@ -7,12 +7,6 @@
 "weight": 480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dot Net Regex ile Metin Arama
 
 ## giriiş
@@ -160,11 +154,3 @@ Desteğe şu adresten ulaşabilirsiniz: [Aspose PDF Forum](https://forum.aspose.
 
 ### Aspose.PDF için deneme sürümü mevcut mu?
 Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Aspose Sürümleri sayfası](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

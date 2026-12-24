@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cargar licencia desde archivo
 
 ## Introducción
@@ -111,11 +105,3 @@ Asegúrese de que la ruta del archivo de licencia sea correcta y de que su aplic
 
 ### ¿Es posible aplicar una licencia medida?  
 Sí, Aspose.PDF admite licencias de pago, lo que le permite pagar solo por los recursos que consume. Esto se puede configurar de forma similar inicializando el archivo. `Metered` Clase y configuración de las claves.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

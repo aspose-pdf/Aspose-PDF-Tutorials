@@ -64,10 +64,6 @@ title: Πώς να προσθέσετε ετικέτες προσβασιμότ�
 url: /el/net/programming-with-tagged-pdf/how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε ετικέτες προσβασιμότητας σε PDF χρησιμοποιώντας το Aspose.PDF
 
 Εάν χρειάζεται να **προσθέσετε ετικέτες προσβασιμότητας σε αρχεία PDF**, αυτός ο οδηγός σας παρουσιάζει μια πλήρη λύση με το Aspose.PDF για .NET. Είτε ετοιμάζετε νομικά έγγραφα, e‑books ή αναφορές που πρέπει να συμμορφώνονται με το PDF/UA, θα μάθετε πώς να δημιουργήσετε ένα PDF με ετικέτες που μπορούν να ερμηνεύσουν οι αναγνώστες οθόνης.
@@ -264,8 +260,3 @@ namespace PdfTagger
 - [Create Tagged PDFs with Aspose.PDF for .NET: A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Create and Manage Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility and SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: Enhancing PDF Accessibility through Tagging](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

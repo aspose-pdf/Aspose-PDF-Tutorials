@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET용 PDF 북마크 및 탐색 튜토리얼
 
 저희 북마크 및 탐색 튜토리얼은 .NET에서 Aspose.PDF를 사용하여 PDF 문서의 사용성을 향상시키는 방법을 보여줍니다. 이 단계별 가이드는 북마크 계층 구조 생성 및 관리, 내부 및 외부 하이퍼링크 구현, 목차 구조 구축, 그리고 프로그래밍 방식으로 문서 탐색 최적화 방법을 다룹니다. 각 튜토리얼에는 일반적인 탐색 시나리오에 대한 실용적인 C# 코드 예제가 포함되어 있어, 읽기 경험을 향상시키는 직관적인 탐색 시스템을 갖춘 사용자 친화적인 PDF 문서를 구축하는 데 도움이 됩니다.
@@ -141,11 +135,3 @@ Aspose.PDF for .NET을 사용하여 PDF 링크를 동적으로 업데이트하�
 - [Net용 Aspose.PDF 다운로드](https://releases.aspose.com/pdf/net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

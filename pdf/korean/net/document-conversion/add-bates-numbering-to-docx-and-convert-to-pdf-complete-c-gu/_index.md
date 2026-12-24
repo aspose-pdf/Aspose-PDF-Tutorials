@@ -22,10 +22,6 @@ title: DOCX에 베이츠 번호 추가 및 PDF로 변환 – 완전한 C# 가이
 url: /ko/net/document-conversion/add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX에 베이츠 번호를 추가하고 PDF로 변환하기 – 완전 C# 가이드
 
 법률 브리프에 **베이츠 번호를 추가**해야 하는데 자동화 방법을 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 로펌에서 각 페이지에 수동으로 스탬프를 찍는 작업은 시간 낭비이며, 번호를 놓치는 위험도 큽니다.  
@@ -227,8 +223,3 @@ namespace BatesNumberingDemo
 우리는 **베이츠 번호를 DOCX에 추가**, **docx를 pdf로 변환**, 그리고 **문서를 pdf로 저장**하는 완전한 엔드‑투‑엔드 솔루션을 단계별로 살펴보았습니다. 코드 양은 적고 의존성도 최소이며, 소규모 로펌 프로젝트부터 대규모 엔터프라이즈 파이프라인까지 유연하게 적용할 수 있습니다.
 
 한 번 실행해 보고, 접두사를 바꾸고, 번호 포맷을 실험해 보세요. 그러면 개발자 도구함에 강력한 도구가 추가됩니다. 사용 중에 문제나 추가 자동화 아이디어가 있으면 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

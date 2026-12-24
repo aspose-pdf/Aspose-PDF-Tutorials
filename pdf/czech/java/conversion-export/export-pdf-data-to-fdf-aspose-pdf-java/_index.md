@@ -75,11 +75,6 @@ url: /cs/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Export dat formuláře PDF do FDF pomocí Aspose.PDF pro Java
 
 ## Úvod
@@ -239,11 +234,3 @@ A: Ano – Aspose.PDF zaznamenává jak zaškrtnuté, tak nezaškrtnuté stavy, 
 - [Upravit pole PDF formuláře v Javě pomocí Aspose.PDF: Kompletní průvodce](/pdf/java/forms-annotations/aspose-pdf-java-modify-form-fields/)
 - [Jak nastavit vlastní fonty v polích PDF formuláře pomocí Aspose.PDF pro Java](/pdf/java/forms-annotations/aspose-pdf-java-custom-font-pdf-forms/)
 - [Tutoriál Aspose PDF Java: Přístup a správa vložených souborů v PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

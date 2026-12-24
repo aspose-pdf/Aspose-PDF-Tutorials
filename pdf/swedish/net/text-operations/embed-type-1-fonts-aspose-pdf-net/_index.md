@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bädda in typ 1-teckensnitt i PDF-filer med Aspose.PDF .NET
 
 ## Introduktion
@@ -175,12 +168,3 @@ Redo att ta dina PDF-bearbetningsfärdigheter till nästa nivå? Börja experime
 - **Stöd**: [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din resa mot att bemästra Aspose.PDF för .NET idag och ta full kontroll över dina dokumentbehandlingsbehov!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

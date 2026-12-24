@@ -62,10 +62,6 @@ title: Cách thêm thẻ khả năng truy cập vào PDF bằng Aspose.PDF
 url: /vi/net/programming-with-tagged-pdf/how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm thẻ truy cập (accessibility tags) vào PDF bằng Aspose.PDF
 
 Nếu bạn cần **thêm thẻ truy cập vào các tệp PDF**, hướng dẫn này sẽ cho bạn giải pháp hoàn chỉnh với Aspose.PDF cho .NET. Dù bạn đang chuẩn bị tài liệu pháp lý, sách điện tử hay báo cáo phải đáp ứng tiêu chuẩn PDF/UA, bạn sẽ học cách tạo một PDF có thẻ mà các trình đọc màn hình có thể hiểu.
@@ -260,8 +256,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create Tagged PDFs with Aspose.PDF for .NET: A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Create and Manage Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility and SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: Enhancing PDF Accessibility through Tagging](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

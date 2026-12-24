@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF に回転する画像の透かしを追加する方法
 
 ## 導入
@@ -175,12 +168,3 @@ Aspose.PDF の機能をさらに詳しく調べるには、テキストの透か
 - **サポート**： [Aspose コミュニティフォーラム](https://forum.aspose.com/c/pdf/10)
 
 このガイドを読めば、Aspose.PDF for .NET を使用して PDF に回転する画像の透かしを実装する準備が整います。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

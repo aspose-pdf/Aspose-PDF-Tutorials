@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF でドキュメントを閉じるアクションを追加して .NET で PDF を自動化する
 
 ## 導入
@@ -138,11 +131,3 @@ Aspose.PDF for .NET を使用してドキュメントを閉じるアクション
 - [無料トライアルアクセス](https://releases.aspose.com/pdf/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

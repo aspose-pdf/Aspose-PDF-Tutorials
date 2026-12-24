@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Átfogó útmutató XML PDF-be konvertálásához Aspose.PDF .NET használatával fejlesztőknek
 
 ## Bevezetés
@@ -151,11 +144,3 @@ Próbáljon ki különböző XML sémákat, és fedezze fel az Aspose.PDF továb
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el utazását még ma az Aspose.PDF for .NET segítségével, és alakítsa át az XML-ből PDF-be konvertálás kezelését!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

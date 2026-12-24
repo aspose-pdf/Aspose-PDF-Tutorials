@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat textové razítko do PDF pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -182,11 +177,3 @@ Chcete-li se blíže seznámit s možnostmi souboru Aspose.PDF, navštivte násl
 - **Stáhnout:** [Získejte Aspose.PDF pro Javu](https://releases.aspose.com/pdf/java/)
 - **Nákup:** [Koupit licenci](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze:** [Začněte s bezplatnou zkušební verzí](https://releases.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

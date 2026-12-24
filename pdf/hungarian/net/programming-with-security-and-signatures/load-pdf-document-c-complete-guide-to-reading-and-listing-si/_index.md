@@ -24,10 +24,6 @@ title: PDF dokumentum betöltése C# – Teljes útmutató az aláírások olvas
 url: /hu/net/programming-with-security-and-signatures/load-pdf-document-c-complete-guide-to-reading-and-listing-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum betöltése C# – Hogyan olvassuk és listázzuk az összes digitális aláírást
 
 Valaha is szükséged volt **load PDF document C#**-ra, csak hogy megtudd, ki írta alá? Lehet, hogy szerződéseket auditálsz, vagy egy olyan munkafolyamatot építesz, amely blokkolja az aláíratlan fájlokat. Bármelyik eset is legyen, a probléma ugyanaz: van egy PDF-ed, szeretnéd **read PDF signatures**, és nem akarsz félkész elemzőt írni.
@@ -236,8 +232,3 @@ Megmutattuk, hogyan lehet egy PDF-et **loaded pdf document c#**, és bemutattuk,
 ![Konzol kimenet képernyőképe, amely az aláírásneveket mutatja – load pdf document c# példa](image-placeholder.png "load pdf document c# konzol kimenet")
 
 *Kép alt szöveg: load pdf document c# konzol kimenet, amely a aláírásnevek listáját jeleníti meg*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

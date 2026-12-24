@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo extraer párrafos de un PDF con Aspose.PDF .NET: una guía completa
 
 ## Introducción
@@ -173,11 +166,3 @@ A5: El ejemplo proporcionado se centra en el texto. Para la extracción de imág
 - **Documentación**: [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **Descargar**: [Últimos lanzamientos](https://releases.aspose.com/pdf/net/)
 - **Compra**: [Comprar una licencia](https://purchase.aspose.com/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

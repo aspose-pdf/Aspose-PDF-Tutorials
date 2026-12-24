@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 썸네일 이미지 만들기
 
 ## 소개
@@ -153,11 +147,3 @@ Aspose.PDF는 상업용 제품이지만 무료 평가판을 다운로드할 수 
 
 ### 더 많은 리소스와 지원은 어디에서 찾을 수 있나요?  
 더 많은 리소스와 커뮤니티 지원은 다음에서 찾을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

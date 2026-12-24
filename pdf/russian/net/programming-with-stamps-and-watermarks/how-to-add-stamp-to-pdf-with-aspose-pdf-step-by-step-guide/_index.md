@@ -25,10 +25,6 @@ title: Как добавить штамп в PDF с помощью Aspose.Pdf �
 url: /ru/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить штамп в PDF с помощью Aspose.Pdf – пошаговое руководство
 
 **Как добавить штамп** в PDF — это распространённая потребность, когда нужно брендировать, заверить или просто прокомментировать документ. Задумывались ли вы, как проще всего разместить штамп в PDF, не возясь с низкоуровневой графикой? В этом руководстве мы пройдёмся по полностью готовому решению, которое не только показывает **как добавить штамп**, но и объясняет *почему* каждая строка кода важна.
@@ -213,8 +209,3 @@ pdfDocument.Pages[1].AddStamp(imageStamp);
 Готовы к следующему шагу? Попробуйте штамповать каждую страницу в цикле, поэкспериментируйте с разными шрифтами или комбинируйте изображение и текст, чтобы создать профессиональную печать. Возможности безграничны, а с Aspose.Pdf у вас под капотом надёжный движок.
 
 Если столкнулись с трудностями, оставьте комментарий или обратитесь к документации Aspose.Pdf для более глубокой кастомизации. Счастливого штампования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

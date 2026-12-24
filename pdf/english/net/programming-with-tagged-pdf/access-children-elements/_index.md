@@ -7,12 +7,6 @@ weight: 10
 url: /net/programming-with-tagged-pdf/access-children-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Access Children Elements
 
 ## Introduction
@@ -178,11 +172,3 @@ Yes, Aspose.PDF supports .NET Core along with other versions of the .NET Framewo
 
 ### Where can I find more documentation on Aspose.PDF?
 You can find additional documentation on the [Aspose Documentation Page](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

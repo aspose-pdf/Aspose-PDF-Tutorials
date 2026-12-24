@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة كائن SVG في ملف PDF
 
 ## مقدمة
@@ -198,11 +192,3 @@ doc.Save(dataDir);
 
 ### هل Aspose.PDF متوافق مع كافة إصدارات .NET؟
 يدعم Aspose.PDF العديد من أطر عمل .NET؛ تحقق من الوثائق للحصول على معلومات التوافق المحددة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

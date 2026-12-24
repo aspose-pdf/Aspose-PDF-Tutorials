@@ -21,10 +21,6 @@ title: Aspose PDF変換でICCを設定する方法 – 完全ガイド
 url: /ja/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose PDF変換でICCを設定する方法 – 完全ガイド
 
 AsposeでPDFを変換するときに **ICCの設定方法** を疑問に思ったことはありませんか？ ブロシュアをエクスポートした後に色ずれの悪夢に直面したり、クライアントが印刷用にPDF/X‑1a準拠を要求したりしたことがあるかもしれません。 正しいオプションを知っていれば、解決策はかなりシンプルです。
@@ -197,8 +193,3 @@ class Program
 次のステップに進みますか？ ICCプロファイルを別の印刷標準に置き換えてみたり、アーカイブ用PDFのために `PdfFormat.PDF_A_2U` を試したりしてください。同じパターンで、`PdfFormat` を調整し、適切なプロファイルを提供すれば完了です。
 
 問題が発生した場合は、以下にコメントを残すか、Aspose.PDF のドキュメントでカラー管理に関する詳細情報をご確認ください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

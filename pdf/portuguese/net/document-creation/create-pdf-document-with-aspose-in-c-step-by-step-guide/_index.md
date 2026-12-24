@@ -20,11 +20,6 @@ title: Criar documento PDF com Aspose em C# – Guia passo a passo
 url: /pt/net/document-creation/create-pdf-document-with-aspose-in-c-step-by-step-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Documento PDF com Aspose em C# – Guia Passo a Passo
 
 Já precisou **criar um documento PDF** dinamicamente e não sabia por onde começar? Você não está sozinho—muitos desenvolvedores encontram essa barreira ao automatizar relatórios, faturas ou certificados. A boa notícia é que, com Aspose.Pdf para .NET, você pode gerar um PDF, adicionar página ao PDF e até desenhar gráficos sem lidar com fluxos de baixo nível.
@@ -225,8 +220,3 @@ Cada um desses tópicos se baseia diretamente nos conceitos abordados aqui, ent�
 Percorremos um exemplo completo, de ponta a ponta, que demonstra como **criar documento PDF** com Aspose.Pdf, **adicionar página ao PDF** e **como adicionar gráficos PDF** de forma segura e reutilizável. O código está totalmente executável, as explicações cobrem tanto o “o quê” quanto o “por quê”, e agora você tem um modelo sólido que pode adaptar para faturas, certificados ou qualquer PDF customizado que precise gerar programaticamente.
 
 Teste, ajuste as cores, brinque com as dimensões, e em breve você estará gerando PDFs polidos sem esforço. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

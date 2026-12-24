@@ -7,12 +7,6 @@
 "weight": 460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metin Ara ve Dikdörtgen Çiz
 
 ## giriiş
@@ -60,7 +54,6 @@ using Aspose.Pdf.Facades;
 ```
 
 Bu, görevleriniz için Aspose.PDF kütüphanesindeki sınıflara ve yöntemlere erişimi kolaylaştırır.
-
 
 Artık her şeyi ayarladığınıza göre, PDF'te metin arama ve etrafına dikdörtgen çizme sürecini yönetilebilir adımlara bölelim.
 
@@ -200,11 +193,3 @@ Herhangi bir sorun veya sorunuzla ilgili yardım almak için Aspose destek forum
 
 ### Aspose.PDF for .NET'i nereden indirebilirim?
 Kütüphaneyi Aspose web sitesinden indirebilirsiniz. [Burada](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

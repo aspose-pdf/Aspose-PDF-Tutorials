@@ -5,12 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriels sur les métadonnées PDF et les informations sur les documents pour Aspose.PDF .NET
 
 Nos tutoriels sur les métadonnées et les informations documentaires vous expliquent comment gérer les propriétés des documents PDF avec Aspose.PDF dans .NET. Ces guides pratiques expliquent comment accéder aux métadonnées standard des documents et les modifier, créer des champs de métadonnées personnalisés, implémenter des métadonnées XMP et utiliser des dictionnaires d'informations documentaires. Chaque tutoriel inclut des exemples détaillés de code C# pour manipuler les métadonnées conformément aux normes PDF, vous aidant ainsi à créer des applications qui respectent l'attribution et la classification des documents.
@@ -66,11 +60,3 @@ Apprenez à définir efficacement des métadonnées comme l'auteur, le titre et 
 - [Télécharger Aspose.PDF pour Internet](https://releases.aspose.com/pdf/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java를 사용하여 PDF의 스탬프 주석에서 텍스트 추출
 
 ## 소개
@@ -169,11 +164,3 @@ doc.close(); // 처리 완료 후 리소스 해제
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 즐거운 코딩을 하고, Java용 Aspose.PDF로 PDF 조작의 세계를 탐험해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

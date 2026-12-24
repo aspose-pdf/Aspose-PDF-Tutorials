@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak Belirli PDF Sayfalarını Yazdırma: Adım Adım Kılavuz
 
 ## giriiş
@@ -190,12 +183,3 @@ A5: Ziyaret edin [Aspose forumları](https://forum.aspose.com/c/pdf/10) Topluluk
 - **Satın almak:** [Lisans satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** [Ücretsiz denemeyle başlayın](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans:** [Buradan talep edin](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

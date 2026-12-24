@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ुटर में छवि
 
 ## परिचय
@@ -140,11 +134,3 @@ Console.WriteLine("\nImage in footer added successfully.\nFile saved at " + data
 
 ### क्या मैं एकाधिक PDF के लिए इस प्रक्रिया को स्वचालित कर सकता हूँ?
 हाँ! आप एकाधिक फ़ाइलों में लूप कर सकते हैं और प्रत्येक पर समान प्रक्रिया लागू कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

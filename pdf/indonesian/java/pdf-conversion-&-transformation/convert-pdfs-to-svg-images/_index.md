@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi PDF ke Gambar SVG
-
 
 ## Pengantar Konversi PDF ke Gambar SVG menggunakan Aspose.PDF untuk Java
 
@@ -129,11 +122,3 @@ Anda dapat menyesuaikan keluaran SVG dengan mengonfigurasi `SvgSaveOptions`Lihat
 ### Apakah Aspose.PDF untuk Java cocok untuk pemrosesan PDF batch?
 
 Ya, Aspose.PDF untuk Java sangat cocok untuk tugas pemrosesan PDF batch, membuatnya efisien dalam menangani banyak dokumen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

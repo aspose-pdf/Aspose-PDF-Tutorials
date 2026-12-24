@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Eliminar acciones de archivos PDF con Aspose.PDF para .NET: una guía completa
 
 ## Introducción
@@ -178,11 +171,3 @@ En este tutorial, exploramos cómo eliminar eficazmente las acciones de apertura
 - **Prueba gratuita**:Empiece a probar funcionalidades con una prueba gratuita disponible [aquí](https://releases.aspose.com/pdf/net/).
 - **Licencia temporal**:Para tener acceso completo sin limitaciones, solicita una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Si necesita ayuda, visite el [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

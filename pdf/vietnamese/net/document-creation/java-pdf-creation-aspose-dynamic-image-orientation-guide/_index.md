@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo PDF Java bằng Aspose: Hướng dẫn định hướng hình ảnh động
 
 ## Giới thiệu
@@ -195,11 +188,3 @@ A: Chắc chắn rồi, hướng dẫn này đã hỗ trợ định hướng đ�
 - **Dùng thử miễn phí**: [Dùng thử miễn phí Aspose PDF](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

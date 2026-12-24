@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meja Sudut Bulat Dalam Dokumen PDF
 
 ## Perkenalan
@@ -172,11 +166,3 @@ Anda dapat membelinya langsung dari [Halaman pembelian Aspose](https://purchase.
 
 ### Bagaimana jika saya butuh dukungan?
 Untuk bantuan, Anda dapat mengunjungi forum dukungan Aspose di [Dukungan Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

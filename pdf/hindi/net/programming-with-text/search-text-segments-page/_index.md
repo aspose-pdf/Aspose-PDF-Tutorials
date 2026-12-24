@@ -7,12 +7,6 @@
 "weight": 470
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में टेक्स्ट सेगमेंट पेज खोजें
 
 ## परिचय
@@ -42,7 +36,6 @@ using System;
 ```
 
 आवश्यक बातें जान लेने के बाद, आइए सीधे चरण-दर-चरण मार्गदर्शिका पर चलते हैं।
-
 
 ## चरण 1: पीडीएफ दस्तावेज़ लोड करें
 
@@ -161,11 +154,3 @@ Foreground Color : System.Drawing.Color [Black]
 
 ### क्या यह विधि एन्क्रिप्टेड पीडीएफ पर लागू है?
 हां, बशर्ते आप सही पासवर्ड का उपयोग करके पीडीएफ को अनलॉक करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

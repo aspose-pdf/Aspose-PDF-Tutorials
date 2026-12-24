@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين الصورة كخلفية للصفحة في ملف PDF
 
 ## مقدمة
@@ -126,11 +120,3 @@ doc.Save(dataDir);
 
 ### هل يمكنني إضافة نص أو محتوى آخر فوق الخلفية؟
 نعم، تظل صورة الخلفية في الخلف، مما يسمح لك بإضافة نص أو جداول أو عناصر أخرى فوقها، تمامًا مثل الطبقات في Photoshop.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

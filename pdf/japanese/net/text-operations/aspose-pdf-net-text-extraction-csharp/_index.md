@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF ファイルからテキストを抽出する: 包括的な C# ガイド
 
 ## 導入
@@ -185,11 +178,3 @@ Aspose.PDF のテキスト抽出機能を使用できる実際のシナリオを
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 このガイドを読めば、Aspose.PDF for .NET を使って PDF からのテキスト抽出を実装し、最適化する準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

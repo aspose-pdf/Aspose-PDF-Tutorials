@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania metadanymi PDF za pomocą Aspose.PDF dla Java
 
 ## Wstęp
@@ -194,11 +189,3 @@ Gotowy, aby to wypróbować? Wdróż rozwiązanie w swoich projektach i zobacz, 
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij już dziś usprawnianie zarządzania dokumentami dzięki Aspose.PDF for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

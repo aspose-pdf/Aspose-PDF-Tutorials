@@ -24,10 +24,6 @@ title: C#'ta PDF Dijital İmzasını Doğrulama – Tam Aspose.PDF Rehberi
 url: /tr/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dijital İmzasını Doğrulama – Tam C# Kılavuzu
 
 Bir iş ortağından veya müşteriden gelen **PDF dijital imzasını nasıl doğrulayacağınızı** hiç merak ettiniz mi? Belki imzalı bir sözleşme aldınız ve imzanın değiştirilmediğinden emin olmanız gerekiyor. İyi haber şu ki, kriptografik kodu sıfırdan yazmanız gerekmiyor—Aspose.PDF işi çocuk oyuncağı haline getiriyor. Bu öğreticide, birkaç satır C# kullanarak **PDF imzasını nasıl doğrulayacağınızı** ve her adımın neden önemli olduğunu tam olarak göreceksiniz.
@@ -217,8 +213,3 @@ Aspose.PDF for .NET kullanarak **PDF dijital imzasını nasıl doğrulayacağın
 - Bu kontrolü OCR (Aspose.OCR) ile birleştirerek denetim izleri için imzalı metni çıkarmak.  
 
 Bir deneyin, yolu kendi imzalı PDF'lerinize göre ayarlayın ve kodun ağır işi halletmesine izin verin. Herhangi bir sorunla karşılaşırsanız, yorum bırakın—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

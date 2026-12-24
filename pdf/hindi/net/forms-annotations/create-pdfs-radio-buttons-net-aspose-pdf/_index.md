@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF का उपयोग करके .NET में रेडियो बटन के साथ PDF कैसे बनाएं
 
 ## परिचय
@@ -227,11 +220,3 @@ Aspose.PDF के साथ काम करते समय, इष्टतम
 - **सहायता**: [समर्थन के लिए Aspose फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड का पालन करके, आप .NET में Aspose.PDF का उपयोग करके अपने PDF में इंटरैक्टिव रेडियो बटन एकीकृत करने के लिए अच्छी तरह से सुसज्जित होंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

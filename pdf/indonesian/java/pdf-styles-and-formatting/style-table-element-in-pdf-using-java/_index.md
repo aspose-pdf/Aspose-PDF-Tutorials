@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elemen Tabel Gaya dalam PDF menggunakan Java
-
 
 ## Perkenalan
 
@@ -147,11 +140,3 @@ Ya, Aspose.PDF untuk Java kompatibel dengan berbagai Lingkungan Pengembangan Ter
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut untuk Aspose.PDF untuk Java?
 
 Anda dapat menemukan dokumentasi terperinci dan referensi API untuk Aspose.PDF untuk Java di [Dokumentasi Aspose.PDF untuk Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

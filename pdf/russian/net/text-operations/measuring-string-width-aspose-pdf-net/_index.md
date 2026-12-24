@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как измерить ширину строки в Aspose.PDF для .NET: руководство по использованию шрифтов и TextState
 
 ## Введение
@@ -199,11 +192,3 @@ A5: Aspose.PDF поддерживает широкий спектр версий
 - **Поддерживать**: [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Начните свое путешествие с Aspose.PDF для .NET уже сегодня и измените подход к обработке текста в PDF-файлах.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

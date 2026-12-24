@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تلميح الأدوات إلى حقل نموذج PDF باستخدام Java
-
 
 ## مقدمة لإضافة تلميح الأدوات إلى حقل نموذج PDF باستخدام Java
 
@@ -101,11 +94,3 @@ pdfDocument.save("sample.pdf");
 ### هل يمكنني إضافة تلميحات الأدوات إلى العناصر غير النموذجية في ملف PDF؟
 
 لا، عادةً ما ترتبط التلميحات بحقول النماذج في مستندات PDF. إذا كنت بحاجة إلى إضافة تلميحات إلى عناصر غير نموذجية، فقد تحتاج إلى استكشاف تقنيات تحرير PDF أخرى.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

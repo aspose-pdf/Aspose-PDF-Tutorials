@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java 的 PDF 打印和渲染教程
 
 通过我们面向 Java 开发人员的 Aspose.PDF 教程，学习如何创建可打印的 PDF 文档并实现渲染功能。这些全面的指南演示了如何控制打印参数、将 PDF 页面渲染为各种格式、实现分页和布局功能，以及如何以编程方式创建打印优化的文档。每个教程都包含适用于常见打印场景的 Java 代码示例，帮助您构建具有专业输出功能的应用程序，用于数字和实体文档的分发。
@@ -35,11 +30,3 @@
 - [下载 Aspose.PDF for Java](https://releases.aspose.com/pdf/java/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

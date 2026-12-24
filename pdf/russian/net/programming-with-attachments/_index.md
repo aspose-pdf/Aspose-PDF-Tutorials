@@ -6,12 +6,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программирование с вложениями
 
 Учебники Aspose.PDF для .NET по программированию с вложениями предоставляют пошаговые инструкции по работе с вложениями в документах PDF. Узнайте, как добавлять, извлекать и удалять вложения, а также управлять их свойствами.
@@ -27,11 +21,3 @@
 | [Получить все вложения в PDF-файле](./get-all-the-attachments/) | Узнайте, как извлечь все вложения из PDF-файла с помощью Aspose.PDF для .NET в этом пошаговом руководстве. |  
 | [Получить информацию о вложении](./get-attachment-info/) | Узнайте, как извлекать информацию о вложениях из PDF-файлов с помощью Aspose.PDF для .NET в этом подробном руководстве. |  
 | [Получить индивидуальное вложение в PDF-файле](./get-individual-attachment/) | Узнайте, как извлекать отдельные вложения из PDF-файлов с помощью Aspose.PDF для .NET в этом пошаговом руководстве. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

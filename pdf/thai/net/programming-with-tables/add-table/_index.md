@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มตารางในไฟล์ PDF
 
 ## การแนะนำ
@@ -144,11 +138,3 @@ doc.Save(dataDir);
 
 ### ฉันสามารถเพิ่มตารางลงในหน้าเฉพาะใน PDF ได้หรือไม่
 แน่นอน! แทน `Pages[1]`คุณสามารถระบุหมายเลขหน้าใด ๆ ที่คุณต้องการแทรกตารางได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

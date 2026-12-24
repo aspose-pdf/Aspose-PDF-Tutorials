@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort specifika anteckningar i PDF-filer
-
 
 ## Introduktion till att ta bort specifika anteckningar i PDF-filer
 
@@ -97,11 +90,3 @@ Ja, Aspose.PDF för Java kräver en giltig licens för kommersiellt bruk. Du kan
 ### Var kan jag hitta mer dokumentation och resurser för Aspose.PDF för Java?
 
 Du kan få tillgång till omfattande dokumentation och resurser för Aspose.PDF för Java på [här](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

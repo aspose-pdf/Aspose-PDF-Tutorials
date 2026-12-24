@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF画像
-
 
 PDFドキュメントの世界では、画像を効果的に伝える上で不可欠な要素として活用されることが多々あります。このチュートリアルシリーズでは、Aspose.PDF for Javaを用いたPDF画像操作のテクニックを解説します。画像処理スキルの向上を目指す開発者の方にも、視覚的に魅力的なPDFを作成したい方にも、これらのチュートリアルはJavaベースのPDFで画像を操作する技術を習得するためのガイドとなるでしょう。
 
@@ -47,11 +40,3 @@ Aspose.PDF for Javaを使って、JavaでPDFから画像プロパティを抽出
 Aspose.PDF for Javaを使って、JavaでPDFファイルから画像を抽出する方法を学びましょう。ソースコード付きのステップバイステップガイド。今すぐPDF画像抽出を体験しましょう。
 ### [Javaを使用してPDFファイルに埋め込まれた画像の名前を取得する](./get-name-of-images-embedded-in-pdf-file-using-java/)
 JavaとAspose.PDF for Javaを使用して、PDFファイルから埋め込まれた画像名を抽出する方法を学びましょう。効率的なPDFデータ抽出のためのソースコード付きのステップバイステップガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

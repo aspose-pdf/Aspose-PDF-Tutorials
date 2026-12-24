@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in språk och titel
 
 ## Introduktion
@@ -164,7 +158,6 @@ Och precis så är din skapelse färdigställd och undanlagd! Se detta som att f
 
 Att skapa taggade PDF-filer med Aspose.PDF för .NET handlar inte bara om kodning; det handlar om att göra dina dokument tillgängliga och användarvänliga för alla läsare. Du har lärt dig hur du ställer in titlar, språk och till och med lägger till flera flerspråkiga stycken i din PDF. Med dessa färdigheter är du på god väg att producera inkluderande digitalt innehåll. 
 
-
 ## Vanliga frågor
 
 ### Vad är en taggad PDF?
@@ -181,11 +174,3 @@ Ja! Aspose.PDF stöder flera språk, vilket gör att du kan lägga till innehål
 
 ### Var kan jag hitta mer information om Aspose.PDF?
 Du hittar omfattande dokumentation och support för Aspose.PDF [här](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

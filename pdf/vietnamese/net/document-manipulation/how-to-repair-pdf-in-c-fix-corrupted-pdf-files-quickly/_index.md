@@ -24,10 +24,6 @@ title: Cách sửa PDF trong C# – Sửa nhanh các tệp PDF bị hỏng
 url: /vi/net/document-manipulation/how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sửa PDF trong C# – Khắc phục nhanh các tệp PDF bị hỏng
 
 Bạn đã bao giờ tự hỏi **cách sửa PDF** mà không mở được chưa? Bạn không phải là người duy nhất gặp phải vấn đề này—các PDF bị hỏng xuất hiện thường xuyên hơn bạn nghĩ, đặc biệt khi tệp di chuyển qua mạng hoặc được chỉnh sửa bằng nhiều công cụ. Tin tốt là gì? Chỉ với vài dòng code C# bạn có thể **sửa các PDF bị hỏng** mà không rời khỏi IDE.
@@ -203,8 +199,3 @@ newDoc.Save("cleaned.pdf");
 Chúng ta đã bao quát **cách sửa pdf** trong C# từ lúc *load pdf c#* cho tới khi có một tài liệu sạch, có thể xem. Bằng cách tận dụng phương thức `Repair()` của Aspose.Pdf, bạn có thể **sửa pdf bị hỏng**, khôi phục số trang, và thậm chí chuẩn bị cho các thao tác **chuyển đổi pdf bị hỏng** đáng tin cậy. Ví dụ hoàn chỉnh ở trên đã sẵn sàng để chèn vào bất kỳ dự án .NET nào, và các mẹo về mật khẩu, tệp lớn, và chiến lược dự phòng giúp giải pháp mạnh mẽ cho các tình huống thực tế.
 
 Sẵn sàng cho thử thách tiếp theo? Hãy thử trích xuất văn bản từ PDF đã sửa, hoặc tự động hoá quy trình batch‑process quét một thư mục và sửa mọi
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

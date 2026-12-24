@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie znacznika tekstowego w pliku PDF za pomocą Java
-
 
 ## Wprowadzenie do dodawania stempla tekstowego w pliku PDF za pomocą Java
 
@@ -125,11 +118,3 @@ textStamp.setRotation(45);
 ### Gdzie mogę znaleźć więcej dokumentacji i przykładów dla Aspose.PDF dla Java?
 
 Pełną dokumentację i przykłady dla Aspose.PDF dla Java można znaleźć na stronie z dokumentacją: [Aspose.PDF dla dokumentacji Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

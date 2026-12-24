@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak načíst vlastnosti stránky PDF pomocí Aspose.PDF pro .NET (podrobný návod)
 
 ## Zavedení
@@ -207,12 +200,3 @@ Jste připraveni implementovat to, co jste se naučili? Ponořte se hlouběji pr
 - **Fórum podpory**: [Ptejte se na fóru](https://forum.aspose.com/c/pdf/10)
 
 S těmito nástroji a znalostmi jste dobře vybaveni k efektivní správě vlastností stránek PDF pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

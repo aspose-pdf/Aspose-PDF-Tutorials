@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan hozhatunk létre behúzott szöveggel rendelkező PDF fájlokat .NET-ben az Aspose.PDF használatával
 
 ## Bevezetés
@@ -179,11 +172,3 @@ Most már megtanultad, hogyan hozhatsz létre behúzott szövegsorokkal rendelke
 - **Támogatás:** [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Most már könnyedén létrehozhatsz behúzott szövegű PDF-eket. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

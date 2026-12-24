@@ -22,10 +22,6 @@ title: كيفية إنشاء PDF باستخدام Aspose – إضافة حقل �
 url: /ar/net/programming-with-forms/how-to-create-pdf-with-aspose-add-field-to-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء PDF باستخدام Aspose – إضافة حقل إلى المجموعة
 
 هل تساءلت يومًا **كيف تنشئ PDF** برمجيًا وتحتاج إلى حقل نموذج يظهر في عدة صفحات؟ لست وحدك. في العديد من تطبيقات الأعمال نحتاج إلى إنشاء فواتير أو عقود أو تقارير تسمح للمستخدم بملء نفس المعلومات في عدة صفحات. الخبر السار؟ Aspose.PDF يجعل الأمر سهلًا للغاية.
@@ -228,8 +224,3 @@ pdfDocument.Save("multiWidget.pdf");
 ## أفكار ختامية
 
 أصبح لديك الآن مثال شامل ومتكامل حول **كيفية إنشاء PDF** باستخدام Aspose، وكيفية **إضافة حقل إلى المجموعة**، وكيفية **إضافة عنصر مرئي**، وكيفية **حفظ PDF**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

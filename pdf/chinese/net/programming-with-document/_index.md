@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用文档进行编程
 
 该资源包含 Aspose.PDF for .NET 库的文档编程功能教程。它是一本详细的指南，讲解了如何使用 Aspose.PDF for .NET 库以编程方式创建和操作 PDF 文档。教程涵盖了广泛的主题，包括向 PDF 文档添加文本、图像、表格和图形，使用书签、链接和注释，为文档添加安全和数字签名，以及优化 PDF 文档的大小和质量。对于希望使用 Aspose.PDF for .NET 库以编程方式处理 PDF 文档的开发人员来说，这些教程是宝贵的资源。
@@ -63,11 +57,3 @@
 | [如何读取 Word 文档并提取特定页面 – C# 指南](./how-to-read-word-document-and-extract-specific-page-from-wor/) 学习使用 Aspose.Words for .NET 在 C# 中读取 Word 文档并提取指定页面的步骤指南。|  
 | [在 C# 中使用 Aspose.PDF 创建空 PDF 字典](./how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/) |  
 | [如何使用 Aspose.PDF 在 C# 中创建空 PDF 字典并编辑 PDF 资源](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) 学习如何使用 Aspose.PDF 在 C# 中创建空 PDF 字典并编辑 PDF 资源。|  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

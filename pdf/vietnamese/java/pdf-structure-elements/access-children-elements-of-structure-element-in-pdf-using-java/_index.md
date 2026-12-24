@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập các phần tử con của phần tử cấu trúc trong PDF bằng Java
-
 
 ## Giới thiệu về Access Children Elements of Structure Element trong PDF sử dụng Java
 
@@ -125,11 +118,3 @@ Bạn có thể tự động hóa quá trình xử lý tài liệu PDF trong Jav
 ### Tôi có thể tìm thêm ví dụ và tài nguyên để làm việc với Aspose.PDF cho Java ở đâu?
 
 Để biết thêm ví dụ, tài liệu và tài nguyên về cách sử dụng Aspose.PDF cho Java, hãy truy cập [Tài liệu Aspose.PDF cho Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

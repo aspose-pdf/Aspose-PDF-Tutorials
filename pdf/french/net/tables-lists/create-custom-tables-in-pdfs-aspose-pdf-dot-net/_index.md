@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer des tableaux personnalisés dans des fichiers PDF avec Aspose.PDF .NET
 ## Introduction
 Créer des documents PDF de qualité professionnelle par programmation est essentiel dans le monde numérique actuel. Qu'il s'agisse de générer des rapports, des factures ou tout autre document nécessitant une présentation structurée des données, disposer des bons outils fait toute la différence. **Aspose.PDF pour .NET** simplifie la création et la manipulation de PDF en toute simplicité.
@@ -136,11 +129,3 @@ Vérifiez Aspose [forum d'assistance](https://forum.aspose.com/c/pdf/10) pour tr
 - **Achat:** [Acheter Aspose.PDF](https://purchase.aspose.com/buy)
 - **Essai gratuit :** [Démarrer l'essai gratuit](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

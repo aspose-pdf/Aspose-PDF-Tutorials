@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Umfassendes Tutorial: Optimieren von PDF-Schriftarten mit Aspose.PDF .NET
 ## Einführung
 Die Verwaltung von Schriftarten in PDFs ist entscheidend, um die Dateigröße zu reduzieren und die Effizienz zu steigern. Diese Anleitung konzentriert sich auf die Verwendung von Aspose.PDF .NET, um unnötige Schriftarten zu entfernen und durch eine professionelle Schriftart wie Arial Bold zu ersetzen.
@@ -139,11 +132,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie PDFs mit Aspose.PDF für .NET opt
 - [Kostenlose Testversion](https://releases.aspose.com/pdf/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

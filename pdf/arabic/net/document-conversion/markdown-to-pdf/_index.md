@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل Markdown إلى PDF
 
 ## مقدمة
@@ -94,12 +88,3 @@ Aspose.PDF for .NET هي مكتبة تسمح للمطورين بإنشاء مس�
 
 ### كيف أحصل على ترخيص مؤقت لـ Aspose.PDF؟
 يمكنك طلب ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

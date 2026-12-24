@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgelerini Küçült
 
 ## giriiş
@@ -29,7 +23,6 @@ Ayrıntılara girmeden önce, Aspose.PDF for .NET kullanarak PDF belgelerini kü
 4. Örnek PDF: Çalışmak için bir örnek PDF dosyasına da ihtiyacınız olacak. Bu eğitimde "ShrinkDocument.pdf" kullanacağız.
 
 Tüm bunlara sahip olduğunuzda kodlamaya başlamaya hazırsınız!
-
 
 ## Paketleri İçe Aktar
 
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 The `"YOUR DOCUMENT DIRECTORY"` sadece bir yer tutucudur. Bunu PDF belgenizin saklandığı gerçek yolla değiştirin.
 
 Dosya yolunu belirterek, programın küçültmek istediğiniz belgeyi nerede bulacağını bilmesini sağlarsınız. Bu olmadan, program hangi dosyanın optimize edileceğini bilemez.
-
 
 ## Adım 2: PDF Belgesini açın
 
@@ -124,11 +116,3 @@ Kesinlikle! Bir PDF dizininde dolaşabilir ve her dosyaya optimizasyon yöntemin
 
 ### Bu yöntem PDF'lerin boyutunu yeterince küçültmezse, onları daha fazla küçültmenin bir yolu var mı?
 Evet, resimleri sıkıştırarak, çözünürlüğü düşürerek veya gereksiz meta verileri kaldırarak dosya boyutunu daha da azaltabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

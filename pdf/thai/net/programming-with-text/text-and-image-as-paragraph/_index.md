@@ -7,12 +7,6 @@
 "weight": 530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ข้อความและรูปภาพเป็นย่อหน้าในไฟล์ PDF
 
 ## การแนะนำ
@@ -172,11 +166,3 @@ Console.WriteLine("\nText and image added successfully as inline paragraphs.\nFi
 
 ### ฉันสามารถปรับแต่งแบบอักษรและรูปแบบของข้อความได้ไหม  
 แน่นอน! คุณสามารถปรับแต่งแบบอักษร สี และคุณสมบัติการจัดรูปแบบอื่นๆ ของส่วนข้อความได้อย่างง่ายดาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

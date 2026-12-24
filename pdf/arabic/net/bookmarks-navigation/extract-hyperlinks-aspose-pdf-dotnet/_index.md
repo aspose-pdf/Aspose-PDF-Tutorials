@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخراج الروابط التشعبية من ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -149,11 +142,3 @@ foreach (LinkAnnotation link in list)
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 نأمل أن يكون هذا البرنامج التعليمي مفيدًا. استمتع بالبرمجة، واكتشف المزيد مما يمكن لـ Aspose.PDF تقديمه لك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

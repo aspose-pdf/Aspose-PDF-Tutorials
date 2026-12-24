@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF にフォントを埋め込んだりサブセット化したりする方法
 
 ## 導入
@@ -178,12 +171,3 @@ Aspose.PDF を使用する際に最適なパフォーマンスを確保するに
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 PDF 管理スキルを変革する準備はできましたか? これらのテクニックを今すぐ実装しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

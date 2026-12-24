@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasına Metin Damgası Ekle
 
 ## giriiş
@@ -165,11 +159,3 @@ Geçici lisans başvurusunu şu adresten yapabilirsiniz: [satın alma bağlantı
 
 ### Aspose.PDF için desteği nerede bulabilirim?
 Aspose.PDF desteği şu adreste mevcuttur: [destek forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

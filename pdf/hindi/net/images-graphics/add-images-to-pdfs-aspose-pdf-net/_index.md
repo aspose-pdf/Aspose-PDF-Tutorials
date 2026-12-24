@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में छवियाँ कैसे जोड़ें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -225,13 +218,3 @@ Aspose.PDF JPEG, PNG, BMP, GIF, TIFF, आदि का समर्थन कर
 - **खरीद लाइसेंस**: [Aspose खरीद](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: [Aspose PDF निःशुल्क परीक्षण](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस**: [Aspose अस्थायी लाइसेंस खरीदें](https://purchase.aspose.com/temporary-license)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

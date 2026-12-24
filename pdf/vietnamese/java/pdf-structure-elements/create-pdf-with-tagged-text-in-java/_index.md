@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF với văn bản được gắn thẻ trong Java
-
 
 ## Giới thiệu về Tạo PDF với Văn bản được gắn thẻ trong Java
 
@@ -95,11 +88,3 @@ Aspose.PDF for Java là một thư viện thương mại, nhưng nó cung cấp 
 ### Tôi có thể tìm thêm tài nguyên và tài liệu về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu và tham khảo toàn diện về Aspose.PDF cho Java trên trang web Aspose [đây](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

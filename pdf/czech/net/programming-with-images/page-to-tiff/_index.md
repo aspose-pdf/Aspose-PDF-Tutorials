@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stránka PDF do formátu TIFF
 
 ## Zavedení
@@ -142,11 +136,3 @@ Ano, úpravou rozsahu stránek a nastavení TIFF můžete z celého PDF vygenero
 
 ### Jak mohu během převodu přeskočit prázdné stránky?
 Nastavte `SkipBlankPages` nemovitost v `TiffSettings` na `true` automaticky vynechat prázdné stránky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

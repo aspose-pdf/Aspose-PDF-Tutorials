@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Címkézett PDF-ek gyermekelemeinek elérése és módosítása az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -178,12 +171,3 @@ V: Igen, az Aspose fórumokon keresztül is igénybe veheti a támogatást, vagy
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével jó úton haladsz a címkézett PDF-ek hatékony kezeléséhez és fejlesztéséhez az Aspose.PDF for .NET segítségével. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить закладку в PDF-файл
 
 ## Введение
@@ -140,11 +134,3 @@ Aspose.PDF предлагает бесплатную пробную версию
 
 ### Как получить поддержку по Aspose.PDF?
 Для получения поддержки вы можете посетить [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

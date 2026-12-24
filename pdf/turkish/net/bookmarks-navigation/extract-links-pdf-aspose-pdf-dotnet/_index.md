@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF'den Köprüler Nasıl Çıkarılır
 
 ## giriiş
@@ -198,11 +191,3 @@ A5: Hiçbir doğal sınır yoktur. Ancak, son derece büyük belgelerle performa
 - **Destek Forumu**: [Aspose PDF Desteği](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET'te ustalaşma yolculuğunuza çıkın ve PDF'lerden içerik yönetme ve çıkarmadaki yeteneklerinden tam olarak yararlanın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

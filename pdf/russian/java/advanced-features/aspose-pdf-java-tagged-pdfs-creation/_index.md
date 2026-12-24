@@ -39,10 +39,6 @@ url: /ru/java/advanced-features/aspose-pdf-java-tagged-pdfs-creation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать Aspose PDF Maven для пометки PDF с помощью Aspose.PDF for Java
 
 ## Введение
@@ -184,10 +180,3 @@ A: См. официальную документацию Aspose.PDF for Java в 
 - [Создать и управлять помеченными PDF с помощью Aspose.PDF for Java : улучшить доступность в ваших документах](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Создать доступные PDF с изображениями с помощью Aspose.PDF for Java : Полное руководство по созданию помеченных PDF](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Создать доступные помеченные таблицы в PDF с помощью Aspose.PDF for Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

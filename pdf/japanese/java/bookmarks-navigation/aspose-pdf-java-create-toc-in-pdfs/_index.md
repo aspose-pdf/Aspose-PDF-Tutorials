@@ -51,11 +51,6 @@ url: /ja/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用した PDF への目次追加: 開発者ガイド
 
 ## はじめに
@@ -223,17 +218,8 @@ import com.aspose.pdf.Heading;
 import com.aspose.pdf.TextSegment;
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.PDF for Java を使用した PDF ブックマークの作成とナビゲーション管理](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Aspose.PDF for Java で PDF ブックマークを作成 - 開く・保存・ブックマーク追加](/pdf/java/bookmarks-navigation/master-aspose-pdf-java-open-save-bookmarks/)
 - [Aspose.PDF for Java を使用した PDF ブックマークの更新: ステップバイステップガイド](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -34,10 +34,6 @@ title: วิธีสร้างพจนานุกรม PDF ว่าง�
 url: /th/net/programming-with-document/how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างพจนานุกรม PDF ว่างด้วย Aspose.PDF ใน C#
 
 หากคุณต้องการ **สร้างพจนานุกรม PDF ว่าง** ระหว่างการประมวลผลไฟล์ PDF คำแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนที่ทำได้โดยใช้ Aspose.PDF for .NET ไม่ว่าคุณจะปรับความโปร่งใส, โหมดการผสมสี, หรือกราฟิกสเตตใด ๆ ขั้นตอนต่อไปนี้จะช่วยให้คุณแก้ไขพจนานุกรม `ExtGState` ได้อย่างปลอดภัยและมีประสิทธิภาพ
@@ -224,8 +220,3 @@ class Program
 - [สร้างและเติมสี่เหลี่ยมใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนโดยละเอียด](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
 - [วิธีสร้างเส้นประใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนโดยละเอียด](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [วิธีเพิ่มหน้าว่างที่ส่วนท้ายของ PDF ด้วย Aspose.PDF for .NET | คู่มือขั้นตอนโดยละเอียด](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

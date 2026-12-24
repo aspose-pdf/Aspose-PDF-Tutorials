@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Táblázatok eltávolítása PDF dokumentumból Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -163,11 +158,3 @@ Győződjön meg arról, hogy a kódja megfelelően kezeli a beágyazott strukt�
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió](https://releases.aspose.com/pdf/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose PDF-támogatás](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

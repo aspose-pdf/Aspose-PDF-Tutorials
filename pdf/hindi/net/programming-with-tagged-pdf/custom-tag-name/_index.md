@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम टैग नाम
 
 ## परिचय
@@ -223,11 +217,3 @@ document.Save(dataDir + "CustomTag.pdf");
 
 ### मैं विस्तृत Aspose.PDF दस्तावेज़ कहां पा सकता हूं?  
 संपूर्ण दस्तावेज यहां पाया जा सकता है [यहाँ](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

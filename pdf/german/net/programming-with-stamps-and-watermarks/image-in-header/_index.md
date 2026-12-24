@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild in der Kopfzeile
 
 ## Einführung
@@ -153,11 +147,3 @@ Absolut! Die `ImageStamp` Klasse unterstützt verschiedene Formate wie JPG, PNG 
 
 ### Wie füge ich Text zusammen mit dem Bild in die Kopfzeile ein?
 Sie können die `TextStamp` Klasse in Verbindung mit `ImageStamp` um sowohl Text als auch Bilder in die Kopfzeile einzufügen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

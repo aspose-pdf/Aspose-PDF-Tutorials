@@ -72,23 +72,11 @@ og_description: Zabezpiecz swój PDF szyfrowaniem AES‑256 i upewnij się, że 
 og_image_alt: Zrzut ekranu przedstawiający kod Aspose.PDF dla .NET, który szyfruje PDF i wyłącza drukowanie.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szyfruj PDF bez uprawnienia do drukowania przy użyciu Aspose.PDF dla .NET
 Ten tutorial pokazuje, jak otworzyć istniejący plik PDF przy użyciu Aspose.PDF dla .NET, zastosować szyfrowanie AES‑256 przy braku przyznanych uprawnień — co skutecznie wyłącza drukowanie — zapisać zabezpieczony dokument oraz potwierdzić ochronę, otwierając go przy użyciu hasła podglądu. Postępuj zgodnie z kodem krok po kroku, aby mieć pewność, że po szyfrowaniu PDF nie będzie można wydrukować.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-no-print" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -129,12 +117,3 @@ A: Otwórz chroniony plik przy użyciu hasła podglądu (`new Document(securedFi
 
 **Q: Jaki błąd zostanie zgłoszony, jeśli `original.pdf` nie istnieje, i jak należy go obsłużyć?**  
 A: Kod sprawdza `File.Exists(sourceFile)` i zapisuje błąd do `Console.Error` przed zakończeniem, zapobiegając wyrzuceniu `FileNotFoundException` przez konstruktor `Document`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

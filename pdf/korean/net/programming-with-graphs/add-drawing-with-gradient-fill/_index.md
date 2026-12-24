@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 그라데이션 채우기로 그림 추가
 
 ## 소개
@@ -139,11 +133,3 @@ Aspose.PDF 라이브러리는 다음을 통해 구매할 수 있습니다. [구�
 
 ### Aspose.PDF를 사용하는 데 도움이 필요하면 어떻게 해야 하나요?
 문제가 발생하면 다음에서 도움을 요청할 수 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

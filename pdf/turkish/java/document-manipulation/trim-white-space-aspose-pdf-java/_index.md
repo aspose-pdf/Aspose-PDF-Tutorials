@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF ile PDF Sayfalarının Etrafındaki Beyaz Boşlukları Kırpın
 ## giriiş
 PDF belgelerindeki aşırı beyaz alan, özellikle bunları dijital olarak yazdırırken veya görüntülerken alanın verimsiz kullanımına yol açabilir. **Java için Aspose.PDF**, belgelerinizin profesyonelliğini ve kompaktlığını artırmak için bu gereksiz kenar boşluklarını kolayca kesebilirsiniz.
@@ -114,11 +109,3 @@ Aspose.PDF for Java kullanarak PDF belgelerindeki sayfaların etrafındaki beyaz
 - **Ücretsiz Deneme**: Özellikleri keşfetmek için ücretsiz denemeye başlayın [Aspose Ücretsiz Denemeler](https://releases.aspose.com/pdf/java/)
 - **Geçici Lisans**: Geçici lisans için başvuruda bulunun [Aspose Geçici Lisanslar](https://purchase.aspose.com/temporary-license/)
 - **Destek**: Aspose topluluğundan yardım alın [Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

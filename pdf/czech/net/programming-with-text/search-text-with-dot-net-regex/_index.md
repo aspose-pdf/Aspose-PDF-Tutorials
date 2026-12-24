@@ -7,12 +7,6 @@
 "weight": 480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyhledávání textu pomocí regulárního výrazu Dot Net
 
 ## Zavedení
@@ -160,11 +154,3 @@ Podporu můžete získat na adrese [Fórum Aspose PDF](https://forum.aspose.com/
 
 ### Je k dispozici zkušební verze pro Aspose.PDF?
 Ano, můžete si stáhnout bezplatnou zkušební verzi z [Stránka s vydáními Aspose](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

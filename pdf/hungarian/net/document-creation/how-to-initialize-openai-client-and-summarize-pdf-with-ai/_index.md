@@ -34,10 +34,6 @@ title: Hogyan inicializáljuk az OpenAI klienst, és AI-val összefoglaljuk a PD
 url: /hu/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan inicializáljuk az OpenAI klienst és PDF-et összefoglalunk AI-val
 
 Ha **OpenAI klienst** kell **inicializálnod** egy .NET projektben és **PDF-et szeretnél AI-val összefoglalni**, ez az útmutató egy komplett, futtatható megoldást nyújt. Megtanulod, hogyan állítsd be a klienst, hozd létre a summary copilot‑ot, nyerj ki egy tömör összefoglalót egy PDF‑ből, és végül **az összefoglalót PDF‑be konvertáld** – mindezt világos kóddal és magyarázatokkal.
@@ -210,8 +206,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Extract & Convert PDF Regions to Images with Aspose.PDF](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

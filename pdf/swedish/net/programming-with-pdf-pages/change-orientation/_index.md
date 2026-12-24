@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra orientering
 
 ## Introduktion
@@ -143,11 +137,3 @@ Ja, du kan börja med en [gratis provperiod](https://releases.aspose.com/) eller
 
 ### Kan jag ångra ändringarna när de har sparats?  
 När du har sparat dokumentet är ändringarna permanenta. Se till att arbeta med en kopia eller spara en säkerhetskopia av originalfilen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

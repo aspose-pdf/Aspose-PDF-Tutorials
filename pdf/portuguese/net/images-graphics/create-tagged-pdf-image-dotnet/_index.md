@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar PDFs marcados com imagens no .NET usando Aspose.PDF
 
 ## Introdução
@@ -154,12 +147,3 @@ Explore recursos adicionais do Aspose.PDF, como manipular documentos existentes 
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este guia, você poderá criar com confiança documentos PDF acessíveis que atendam a todos os usuários, garantindo assim a inclusão e a conformidade com os padrões de acessibilidade. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

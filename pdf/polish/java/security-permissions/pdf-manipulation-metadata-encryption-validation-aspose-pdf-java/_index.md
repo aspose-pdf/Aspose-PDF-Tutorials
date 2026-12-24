@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mistrzowska manipulacja PDF: Wyodrębnij metadane i sprawdź poprawność szyfrowania za pomocą Aspose.PDF dla Java
 
 ## Wstęp
@@ -185,11 +180,3 @@ Opanowałeś już wyodrębnianie metadanych i walidację szyfrowania za pomocą 
 - **Bezpłatna wersja próbna:** Wypróbuj funkcje dzięki bezpłatnej wersji próbnej dostępnej na stronie [Strona bezpłatnych wersji próbnych](https://releases.aspose.com/pdf/java/)
 
 Poczuj się upoważniony do eksploracji i wdrażania tych rozwiązań w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

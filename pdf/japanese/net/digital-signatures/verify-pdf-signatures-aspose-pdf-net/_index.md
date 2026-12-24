@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF 署名を検証する方法: 開発者ガイド
 
 ## 導入
@@ -138,11 +131,3 @@ PDF署名の検証に関する知識が身についたので、次のプロジ�
 - **無料トライアル:** [無料トライアルを始める](https://releases.aspose.com/pdf/net/)
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [PDF 用 Aspose フォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie benutzerdefinierte Schriftarten in PDF-Formularfeldern mit Aspose.PDF für Java fest
 
 ## Einführung
@@ -163,11 +158,3 @@ Bereit für den nächsten Schritt? Entdecken Sie die unten stehenden Ressourcen 
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit diesem Leitfaden sind Sie bestens gerüstet, um Ihre PDFs mit benutzerdefinierten Schriftarten anzupassen und die Benutzerfreundlichkeit Ihrer Anwendungen zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

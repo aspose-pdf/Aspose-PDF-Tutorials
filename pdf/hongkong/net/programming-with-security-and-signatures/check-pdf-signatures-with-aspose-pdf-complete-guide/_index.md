@@ -26,10 +26,6 @@ title: 使用 Aspose.Pdf 檢查 PDF 簽名 – 完整指南
 url: /zh-hant/net/programming-with-security-and-signatures/check-pdf-signatures-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Pdf 檢查 PDF 簽章 – 完整指南
 
 曾經需要 **check PDF signatures** 卻不知從何開始嗎？你並不孤單——許多開發者在首次嘗試驗證數位簽章 PDF 檔案時都會卡關。好消息是？使用 Aspose.Pdf for .NET，你只需要幾行程式碼就能 **verify pdf signature** 的完整性。在本教學中，我們將示範一個完整、可執行的範例，不僅能 **check pdf signatures**，還會說明如何 **validate digital signature pdf** 文件以及處理受損情況。
@@ -247,8 +243,3 @@ if (info.Certificate != null)
 
 - [C# 中的 verify pdf signature – 完整驗證數位簽章 PDF 指南](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [精通 Aspose.PDF .NET：如何驗證 PDF 檔案中的數位簽章](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

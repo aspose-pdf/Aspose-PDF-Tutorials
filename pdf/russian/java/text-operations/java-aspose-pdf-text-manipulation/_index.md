@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение манипуляций с текстом PDF в Java с помощью Aspose.PDF
 
 ## Введение
@@ -199,11 +194,3 @@ implementation 'com.aspose:aspose-pdf:25.3'
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Начните внедрять эти мощные методы обработки текста в PDF-файлах уже сегодня и оптимизируйте рабочие процессы обработки документов с помощью Aspose.PDF для Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

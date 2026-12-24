@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo añadir sellos de página en archivos PDF con Aspose.PDF para .NET
 
 En el panorama digital actual, modificar documentos PDF mediante programación es esencial para empresas y desarrolladores. Añadir marcas de agua, logotipos o sellos garantiza la coherencia entre los documentos. Este tutorial le guía para añadir sellos de página con Aspose.PDF para .NET, una potente biblioteca para la manipulación de PDF.
@@ -154,11 +147,3 @@ Explora funciones adicionales de Aspose.PDF para .NET, como la fusión de archiv
 - **Prueba gratuita**: [Pruebas gratuitas de Aspose](https://releases.aspose.com/pdf/net/)
 - **Licencia temporal**: [Solicitar licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

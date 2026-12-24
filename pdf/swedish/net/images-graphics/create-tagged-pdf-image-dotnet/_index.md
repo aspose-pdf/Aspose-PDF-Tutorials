@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar taggade PDF-filer med bilder i .NET med hjälp av Aspose.PDF
 
 ## Introduktion
@@ -154,12 +147,3 @@ Utforska ytterligare funktioner i Aspose.PDF, som att manipulera befintliga doku
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden kan du tryggt skapa tillgängliga PDF-dokument som tillgodoser alla användare, och därigenom säkerställa inkludering och efterlevnad av tillgänglighetsstandarder. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

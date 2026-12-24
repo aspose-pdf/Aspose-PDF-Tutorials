@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convierta archivos PDF a HTML interactivo con CSS personalizado usando Aspose.PDF .NET
 
 ## Introducción
@@ -207,11 +200,3 @@ Al trabajar con archivos PDF grandes, tenga en cuenta lo siguiente:
 Este tutorial te guió por los pasos para convertir archivos PDF a HTML interactivo con Aspose.PDF .NET. Aprendiste a limpiar directorios de destino, inicializar y configurar la conversión de documentos, y aplicar estrategias CSS personalizadas para una presentación web impecable.
 
 ¿Listo para ir un paso más allá? Explora las funciones adicionales de Aspose.PDF y considera integrar estas soluciones en sistemas más amplios, como plataformas CMS o sitios de comercio electrónico.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

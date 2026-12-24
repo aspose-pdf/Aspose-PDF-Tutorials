@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trích xuất văn bản từ PDF bằng Aspose.PDF cho Java: Hướng dẫn dành cho nhà phát triển
 
 Trong thời đại kỹ thuật số ngày nay, trích xuất văn bản từ tài liệu PDF là một nhiệm vụ quan trọng đối với các nhà phát triển muốn tự động hóa quá trình xử lý dữ liệu hoặc phân tích nội dung. Hướng dẫn này sẽ hướng dẫn bạn cách thực hiện việc này bằng Aspose.PDF cho Java, cung cấp một giải pháp mạnh mẽ với ít rắc rối nhất.
@@ -158,11 +153,3 @@ A5. Có, các thư viện như Apache PDFBox và iText là những lựa chọn 
 - **Tải về**: [Bản phát hành Aspose.PDF](https://releases.aspose.com/pdf/)
 - **Giấy phép**: [Có được giấy phép](https://purchase.aspose.com/buy)
 - **Diễn đàn cộng đồng**: [Tham gia thảo luận](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

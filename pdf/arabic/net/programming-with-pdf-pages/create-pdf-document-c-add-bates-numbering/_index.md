@@ -22,10 +22,6 @@ title: إنشاء مستند PDF باستخدام C# – إضافة ترقيم �
 url: /ar/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF C# – إضافة ترقيم Bates
 
 هل احتجت يومًا إلى **create PDF document C#** ثم وضع علامة على كل صفحة بمعرف فريد لأغراض قانونية أو أرشيفية؟ لست وحدك—فالمكاتب القانونية والمحاكم وحتى الشركات الكبيرة تسأل باستمرار: “كيف يمكنني إضافة أرقام Bates إلى ملفات PDF تلقائيًا؟” الخبر السار هو أنه ببضع أسطر من الشيفرة يمكنك إنشاء PDF، وتوزيع أرقام Bates على كل صفحة، وحفظ النتيجة دون الحاجة لفتح أي محرر.
@@ -185,8 +181,3 @@ class Program
 برمجة سعيدة، ولتكن ملفات PDF دائمًا مرقّمة بدقة! 
 
 ![لقطة شاشة لعارض PDF يظهر إنشاء مستند pdf c# مع تطبيق أرقام Bates](image-placeholder.png "إنشاء مستند pdf c# مع أرقام Bates")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحديث عناوين وأنماط الإشارات المرجعية في ملفات PDF باستخدام Aspose.PDF لـ .NET
 ## مقدمة
 حسّن مظهر مستندات PDF الخاصة بك بتخصيص الإشارات المرجعية. مع Aspose.PDF لـ .NET، يمكنك تحديث عناوين الإشارات المرجعية وتطبيق أنماط مثل المائل والغامق بسلاسة. يرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.PDF لتحديث إشارات PDF المرجعية بكفاءة.
@@ -141,11 +134,3 @@ A5: قم بتنفيذ كتل try-catch حول منطق الحفظ الخاص ب�
 - **نسخة تجريبية مجانية:** [تجارب مجانية لـ Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة:** [التقدم بطلب للحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [انضم إلى منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

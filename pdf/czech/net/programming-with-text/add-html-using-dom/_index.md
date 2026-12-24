@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání HTML pomocí DOMu
 
 ## Zavedení
@@ -145,11 +139,3 @@ Rozhodně! Proces vytváření a přidávání můžete opakovat. `HtmlFragment`
 
 ### Jaké typy HTML tagů jsou podporovány?
 Většina standardních HTML tagů, jako například `<p>`, `<b>`, `<i>`, `<table>`a další jsou podporovány, takže je flexibilní pro různé typy obsahu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

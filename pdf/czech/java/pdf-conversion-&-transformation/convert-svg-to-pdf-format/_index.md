@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod SVG do formátu PDF
-
 
 ## Zavedení
 
@@ -125,11 +118,3 @@ Ano, vzhled převedeného PDF souboru si můžete přizpůsobit úpravou velikos
 ### Kde najdu další dokumentaci a příklady?
 
 Komplexní dokumentaci a příklady pro Aspose.PDF pro Javu naleznete na webových stránkách Aspose na adrese [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

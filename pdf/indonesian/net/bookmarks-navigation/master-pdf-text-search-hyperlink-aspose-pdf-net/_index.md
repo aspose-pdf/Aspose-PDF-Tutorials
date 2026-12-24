@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pencarian Teks PDF dan Hyperlinking dengan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -180,11 +173,3 @@ Anda telah menguasai dasar-dasar pencarian teks dan penambahan hyperlink dalam P
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Ambil langkah berikutnya dalam perjalanan pengelolaan PDF Anda hari ini dengan menerapkan fitur-fitur hebat ini dengan Aspose.PDF untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

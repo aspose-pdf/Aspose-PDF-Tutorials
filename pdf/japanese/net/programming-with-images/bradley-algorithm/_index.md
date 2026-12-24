@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ブラッドリーアルゴリズム
 
 ## 導入
@@ -161,11 +155,3 @@ System.Console.WriteLine("Conversion using Bradley algorithm performed successfu
 
 ### Bradley アルゴリズムは OCR に適していますか?
 はい、ブラッドリー アルゴリズムは、スキャンされたドキュメント内のテキストのコントラストを強調するため、OCR の前処理でよく使用されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

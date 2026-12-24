@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg een afbeeldingstempel toe als achtergrond in een zwevend kader van een PDF met behulp van Java
-
 
 ## Inleiding tot beeldstempels
 
@@ -114,11 +107,3 @@ Zeker! U kunt tekststempels naast afbeeldingen toevoegen om extra informatie of 
 ### Waar kan ik meer voorbeelden en documentatie voor Aspose.PDF voor Java vinden?
 
 Uitgebreide documentatie en voorbeelden vindt u op de Aspose.PDF voor Java-documentatiepagina: [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

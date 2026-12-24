@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar links e anotações de texto livre a um PDF usando Aspose.PDF para Java
 
 ## Introdução
@@ -200,11 +195,3 @@ Se você estiver pronto para tentar implementar essas soluções sozinho, confir
 ## Recursos
 - **Documentação:** [Aspose.PDF para referência Java](https://reference.aspose.com/pdf/java/)
 - **Download:** [Últimos lançamentos](https://releases.aspose.com/PDF/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

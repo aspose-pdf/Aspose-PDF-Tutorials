@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok beágyazása PDF fájlba részhalmaz-stratégiával
 
 ## Bevezetés
@@ -123,11 +117,3 @@ Az Aspose.PDF for .NET teljes dokumentációját itt találja: [itt](https://ref
 
 ### Mi van, ha problémákba ütközöm?
 Ha bármilyen problémába ütközik, segítséget kérhet az Aspose támogatási fórumán. [itt](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

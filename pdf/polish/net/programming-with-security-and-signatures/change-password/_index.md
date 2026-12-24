@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmień hasło w pliku PDF
 
 ## Wstęp
@@ -129,11 +123,3 @@ Za pomocą pętli można przetwarzać wiele plików PDF, jeśli znajdują się o
 
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.PDF?
 Aby uzyskać szczegółową dokumentację, przejdź do [Aspose.Odniesienie](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

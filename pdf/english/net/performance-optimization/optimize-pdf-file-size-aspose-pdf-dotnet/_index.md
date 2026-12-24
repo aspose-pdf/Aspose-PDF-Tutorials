@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comprehensive Guide: Optimize PDF File Size Using Aspose.PDF .NET for Faster Sharing and Storage Efficiency
 
 ## Introduction
@@ -179,11 +172,3 @@ By following this guide, you've learned how to effectively optimize PDF file siz
 - **Free Trial**: [Get Started with Aspose.PDF Free Trial](https://releases.aspose.com/pdf/net/)
 - **Temporary License**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

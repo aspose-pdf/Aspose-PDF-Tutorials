@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 建立 PDF 小冊子
 
 ## 介紹
@@ -152,12 +145,3 @@ pdfEditor.MakeBooklet(inputFilePath, outputFilePath, PageSize.A5);
 - **支援**：加入討論並獲得協助 [Aspose 論壇](https://forum。aspose.com/c/pdf/10). 
 
 我們希望本指南能夠幫助您使用 Aspose.PDF .NET 透過專業的小冊子格式增強您的 PDF 文件。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

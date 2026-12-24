@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer le style de numérotation dans l'en-tête d'un PDF à l'aide de Java
-
 
 ## Introduction à Aspose.PDF pour Java
 
@@ -123,11 +116,3 @@ Oui, Aspose.PDF pour Java permet d'exporter des documents PDF avec des titres nu
 ### Où puis-je trouver plus d'exemples et de documentation pour Aspose.PDF pour Java ?
 
 Vous pouvez trouver une documentation complète, des exemples de code et une référence API pour Aspose.PDF pour Java sur le site Web de documentation à l'adresse [ici](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

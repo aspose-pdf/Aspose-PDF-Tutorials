@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 掌握 PDF 文本操作：旋转和自定义 PDF 中的文本
 
 ## 介绍
@@ -201,12 +194,3 @@ pdfDocument.Save(outputPath);
 
 ## 资源
 - **文档**： [Aspose.PDF for .NET 文档](https://www.aspose.com/docs/display/pdfnet/Home)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

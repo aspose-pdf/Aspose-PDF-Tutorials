@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและกำหนดรูปแบบตาราง PDF โดยใช้ Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -188,11 +183,3 @@ document.save(outputDir + "/StyleTableElement.pdf");
    - พิจารณาเพิ่มประสิทธิภาพโครงสร้างข้อมูลของคุณและลดการดำเนินการภายในลูปให้เหลือน้อยที่สุด
 3. **มีการรองรับ PDF หลายภาษาหรือไม่**
    - ใช่ Aspose.PDF รองรับหลายภาษา ตรวจสอบให้แน่ใจว่าการเข้ารหัสข้อความได้รับการตั้งค่าอย่างถูกต้อง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

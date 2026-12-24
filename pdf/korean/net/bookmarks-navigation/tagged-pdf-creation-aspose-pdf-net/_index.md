@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF를 만드는 방법: 접근성 향상
 
 ## 소개
@@ -177,11 +170,3 @@ A5: 적절한 태그를 사용하고, 이미지에 대한 대체 텍스트를 �
 - **무료 체험**: [무료 체험판 시작하기](https://releases.aspose.com/pdf/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

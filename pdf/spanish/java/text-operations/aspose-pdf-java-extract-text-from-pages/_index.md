@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo extraer texto de páginas PDF individuales con Aspose.PDF Java
 
 ## Introducción
@@ -175,11 +170,3 @@ Para mejorar aún más sus habilidades:
 - **Prueba gratuita**: [Pruebe Aspose PDF gratis](https://releases.aspose.com/pdf/java/)
 - **Licencia temporal**: [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de la comunidad de Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

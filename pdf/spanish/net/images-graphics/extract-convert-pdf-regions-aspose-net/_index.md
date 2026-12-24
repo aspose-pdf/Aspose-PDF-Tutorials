@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la manipulación de PDF: Extraer y convertir regiones específicas de páginas PDF en imágenes usando Aspose.PDF .NET
 
 ## Introducción
@@ -204,11 +197,3 @@ Al seguir este tutorial, ha desbloqueado la capacidad de extraer y convertir reg
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
 
 ¡Adopte el poder de Aspose.PDF .NET para mejorar sus capacidades de manejo de PDF y optimizar sus flujos de trabajo de procesamiento de documentos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

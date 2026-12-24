@@ -22,10 +22,6 @@ title: C#에서 Aspose PDF 변환 – 단계별 가이드
 url: /ko/net/document-conversion/aspose-pdf-conversion-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose PDF 변환 in C# – 단계별 가이드
 
 PDF 파일을 **PDF/X‑4** 표준으로 변환하는 방법을 복잡한 저수준 API 없이도 궁금해 본 적 있나요? 저는 일상 업무에서 클라이언트의 인쇄 공급업체가 PDF/X‑4 준수를 요구할 때마다 이 상황을 수없이 마주했습니다. 좋은 소식은? **Aspose PDF 변환**을 사용하면 전체 과정이 식은 죽 먹기라는 겁니다.
@@ -176,8 +172,3 @@ class Program
 다음 단계가 준비되셨나요? `PdfFormat.PDF_X_4` 를 다른 ISO 표준으로 바꾸어 보거나, 업로드된 PDF를 받아서 PDF/X‑4 스트림을 반환하는 ASP.NET Core API에 이 코드를 통합해 보세요. 어느 쪽이든 이제 **how to convert pdf** 도전에 대비할 탄탄한 기반을 갖추셨습니다.
 
 행복한 코딩 되세요, 그리고 여러분의 PDF가 언제나 준수하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

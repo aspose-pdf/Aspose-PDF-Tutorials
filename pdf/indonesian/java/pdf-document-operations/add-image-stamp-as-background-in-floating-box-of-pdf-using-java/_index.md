@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Cap Gambar sebagai Latar Belakang di Kotak Mengambang PDF menggunakan Java
-
 
 ## Pengantar tentang Perangko Gambar
 
@@ -114,11 +107,3 @@ Tentu saja! Anda dapat menambahkan stempel teks di samping stempel gambar untuk 
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi untuk Aspose.PDF untuk Java?
 
 Anda dapat menemukan dokumentasi dan contoh lengkap di halaman dokumentasi Aspose.PDF untuk Java: [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

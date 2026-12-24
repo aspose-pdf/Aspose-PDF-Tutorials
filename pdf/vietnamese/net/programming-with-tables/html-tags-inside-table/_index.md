@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thẻ HTML bên trong bảng trong tệp PDF
 
 ## Giới thiệu
@@ -159,11 +153,3 @@ Nếu nội dung tràn ra ngoài ô, bảng sẽ tự động điều chỉnh, n
 
 ### Tôi có thể thêm nhiều bảng vào một tài liệu PDF không?  
 Có, bạn có thể thêm nhiều bảng vào tài liệu PDF chỉ bằng cách lặp lại các bước thêm bảng, mỗi bước trên một trang hoặc phần mới của PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

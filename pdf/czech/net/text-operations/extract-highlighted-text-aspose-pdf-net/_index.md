@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak extrahovat zvýrazněný text z PDF souborů pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -203,11 +196,3 @@ A: K instalaci balíčku použijte NuGet a poté do souborů kódu přidejte pot
 - **Podpora**: [Fórum komunity Aspose](https://forum.aspose.com/c/pdf/10)
 
 Začněte implementovat tyto funkce ještě dnes a využijte plný potenciál manipulace s PDF s Aspose.PDF pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

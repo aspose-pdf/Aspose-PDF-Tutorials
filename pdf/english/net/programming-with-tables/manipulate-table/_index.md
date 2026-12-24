@@ -7,12 +7,6 @@ weight: 130
 url: /net/programming-with-tables/manipulate-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulate Table In PDF File
 
 ## Introduction
@@ -150,11 +144,3 @@ Aspose.PDF is not free, but you can try it with a [temporary license](https://pu
 
 ### How do I install Aspose.PDF for .NET?  
 You can easily install Aspose.PDF via NuGet Package Manager in Visual Studio or download it from the [Aspose PDF download page](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

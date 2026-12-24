@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lege pagina invoegen in PDF-bestand
 
 ## Invoering
@@ -127,7 +121,6 @@ Zodra het script wordt uitgevoerd, ziet u dit bericht in de console.
 
 En dat is alles! U hebt met succes een lege pagina aan uw PDF-document toegevoegd met Aspose.PDF voor .NET. Of u nu documenten wilt automatiseren, scheidingstekens wilt toevoegen of PDF's direct wilt wijzigen, Aspose.PDF biedt een eenvoudige en efficiënte manier om dit te doen.
 
-
 ## Veelgestelde vragen
 
 ### Kan ik meerdere pagina's tegelijk invoegen?
@@ -144,11 +137,3 @@ Ja, Aspose.PDF ondersteunt zowel .NET Framework als .NET Core.
 
 ### Hoe test ik de code zonder beperkingen?
 kunt een verzoek indienen [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) voor een volledig functionele versie van Aspose.PDF voor testdoeleinden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

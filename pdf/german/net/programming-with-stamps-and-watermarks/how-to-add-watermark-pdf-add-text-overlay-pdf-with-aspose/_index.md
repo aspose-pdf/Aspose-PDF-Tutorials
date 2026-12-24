@@ -43,10 +43,6 @@ title: Wie man ein PDF‑Wasserzeichen hinzufügt – Text‑Overlay zu PDF mit 
 url: /de/net/programming-with-stamps-and-watermarks/how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Wasserzeichen zu PDF hinzufügt – Text‑Overlay‑PDF mit Aspose
 
 Haben Sie sich jemals gefragt, **wie man Wasserzeichen zu PDF**‑Dateien hinzufügt, ohne einen sperrigen Editor zu suchen? Sie sind nicht allein. In vielen Projekten – denken Sie an automatisierte Berichtserstellung oder die Stapelverarbeitung von Rechnungen – kann ein dezentes Wasserzeichen oder ein benutzerdefiniertes Text‑Overlay den Unterschied zwischen einer professionellen Lieferung und einem unordentlichen Seitenhaufen ausmachen.
@@ -279,14 +275,8 @@ Fügen Sie dann `customStamp` zu den gewünschten Seiten hinzu, genau wie zuvor.
 
 ## Was Sie als Nächstes lernen sollten
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [How to Add a Rotating Image Watermark to PDFs Using Aspose.PDF for .NET](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET: Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

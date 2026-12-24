@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить Удалить Javascript в PDF-документ
 
 ## Введение
@@ -148,11 +142,3 @@ Console.WriteLine("Javascript added/removed successfully.");
 
 ### Влияет ли удаление JavaScript на остальное содержимое PDF-файла?
 Нет, удаление JavaScript влияет только на скрипт. Содержимое PDF остается неизменным.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

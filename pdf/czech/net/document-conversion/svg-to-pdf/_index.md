@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG do PDF
 
 ## Zavedení
@@ -105,11 +99,3 @@ Aspose.PDF nabízí bezplatnou zkušební verzi, ale pro plné funkce si budete 
 
 ### Kde najdu podporu pro Aspose.PDF?
 Podporu od komunity Aspose můžete získat na jejich [fórum podpory](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

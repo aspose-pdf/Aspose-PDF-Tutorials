@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'den PDFA3b'ye
 
 ## giriiş
@@ -116,11 +110,3 @@ Belgeler şu adreste mevcuttur: [Aspose.PDF Belgeleri](https://reference.aspose.
 
 ### Aspose.PDF için destek nasıl alınır?
 Herhangi bir sorunla karşılaşırsanız veya sorularınız varsa, topluluk desteğine şu adresten ulaşabilirsiniz: [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

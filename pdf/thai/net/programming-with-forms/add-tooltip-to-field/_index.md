@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มคำอธิบายเครื่องมือลงในฟิลด์
 
 ## การแนะนำ
@@ -119,11 +113,3 @@ Console.WriteLine("\nTooltip added successfully.\nFile saved at " + dataDir);
 
 ### การเพิ่มคำอธิบายเครื่องมือจะเพิ่มขนาดไฟล์ PDF หรือไม่  
 การเพิ่มคำอธิบายเครื่องมือมีผลกระทบเพียงเล็กน้อยต่อขนาดไฟล์ ดังนั้นคุณจึงไม่ควรสังเกตเห็นความแตกต่างที่สำคัญใดๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

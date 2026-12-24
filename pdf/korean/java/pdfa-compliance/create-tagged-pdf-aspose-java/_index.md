@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 태그가 지정된 PDF 문서를 만드는 방법
 
 ## 소개
@@ -184,11 +179,3 @@ Aspose.PDF로 작업할 때:
 - **무료 체험**: [Aspose PDF를 사용해 보세요](https://releases.aspose.com/pdf/java/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 커뮤니티 지원](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

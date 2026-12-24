@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 DOM 添加 HTML
 
 ## 介绍
@@ -145,11 +139,3 @@ Console.WriteLine("\nHTML using DOM added successfully.\nFile saved at " + dataD
 
 ### 支持哪些类型的 HTML 标签？
 大多数标准 HTML 标签，例如 `<p>`， `<b>`， `<i>`， `<table>`等均受支持，使其能够灵活适用于各种内容类型。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

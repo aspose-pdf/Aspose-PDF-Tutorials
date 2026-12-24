@@ -7,14 +7,7 @@ weight: 10
 url: /java/pdf-annotations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Annotations
-
 
 PDF annotations breathe life into static documents, making them dynamic and interactive. In our comprehensive series of tutorials, powered by Aspose.PDF for Java, you'll uncover the art of adding annotations to your PDF files. Whether it's highlighting key points, adding comments, or embedding multimedia elements, these tutorials will equip you with the skills to engage your audience through enriched PDFs.
 
@@ -41,11 +34,3 @@ Learn how to extract specific annotations from PDFs using Aspose.PDF for Java. T
 Discover the power of redacting sensitive content in PDFs with Aspose.PDF for Java.
 ### [Strike Through Text using Annotations](./strike-through-text-using-annotations/)
 Learn how to add strike-through text annotations to PDF documents using Aspose.PDF for Java. Follow our step-by-step guide for precise document manipulation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

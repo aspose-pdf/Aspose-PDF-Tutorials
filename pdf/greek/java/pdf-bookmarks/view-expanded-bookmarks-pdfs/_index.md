@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προβολή αναπτυγμένων σελιδοδεικτών σε PDF
-
 
 ## Εισαγωγή
 
@@ -90,11 +83,3 @@ pdfDocument.save("output.pdf");
 ### Υπάρχει δοκιμαστική έκδοση του Aspose.PDF για Java;
 
 Ναι, μπορείτε να δοκιμάσετε μια δωρεάν έκδοση αξιολόγησης του Aspose.PDF για Java πριν πάρετε μια απόφαση αγοράς.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

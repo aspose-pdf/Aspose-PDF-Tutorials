@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Taal en titel instellen
 
 ## Invoering
@@ -164,7 +158,6 @@ En zo is je creatie klaar en opgeborgen! Zie dit als het dichtplakken van de env
 
 Het maken van getagde PDF's met Aspose.PDF voor .NET draait niet alleen om coderen; het gaat erom je documenten toegankelijk en gebruiksvriendelijk te maken voor alle lezers. Je hebt geleerd hoe je titels en talen instelt en zelfs meerdere meertalige alinea's aan je PDF toevoegt. Met deze vaardigheden ben je goed op weg om inclusieve digitale content te produceren. 
 
-
 ## Veelgestelde vragen
 
 ### Wat is een getagde PDF?
@@ -181,11 +174,3 @@ Hoewel je het gratis kunt uitproberen, is voor productiegebruik een licentie ver
 
 ### Waar kan ik meer informatie vinden over Aspose.PDF?
 U kunt uitgebreide documentatie en ondersteuning voor Aspose.PDF vinden [hier](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

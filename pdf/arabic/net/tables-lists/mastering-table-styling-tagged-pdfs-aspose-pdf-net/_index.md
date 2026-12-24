@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تنسيق الجداول في ملفات PDF المُعلَّمة باستخدام Aspose.PDF لـ .NET: دليل شامل
 ## مقدمة
 إنشاء مستندات PDF جذابة بصريًا وسهلة الوصول أمرٌ أساسي، خاصةً عند التعامل مع بيانات معقدة كالجداول. قد يكون إنشاء جداول مصممة بشكل جذاب ومتوافقة مع معايير إمكانية الوصول أمرًا صعبًا. يرشدك هذا البرنامج التعليمي إلى كيفية إنشاء خلايا جداول مصممة في ملفات PDF مُعلَّمة باستخدام Aspose.PDF لـ .NET، وهي أداة قوية مصممة لتسهيل هذه المهمة وفعاليتها.
@@ -189,11 +182,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ## خاتمة
 يقدم هذا الدليل نهجًا شاملاً لتصميم الجداول في ملفات PDF المُعلَّمة باستخدام Aspose.PDF لـ .NET. باتباع هذه الخطوات، يمكنك تحسين جماليات مستندات PDF وإمكانية الوصول إليها، مما يضمن التوافق مع معايير الصناعة مثل PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

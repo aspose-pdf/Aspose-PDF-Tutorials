@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pokročilý převod PDF do Excelu s Aspose.PDF .NET
 ## Zavedení
 Máte potíže s ručním extrahováním dat z PDF souborů do Excelu? Tato příručka vám ukáže, jak tento proces zefektivnit pomocí Aspose.PDF pro .NET a bez námahy transformovat složité PDF dokumenty do upravitelných souborů Excelu. Využitím výkonných funkcí Aspose.PDF můžete ušetřit čas a zvýšit produktivitu při správě dat.
@@ -172,11 +165,3 @@ A5: Zkontrolujte cesty k souborům, ujistěte se, že jsou nastavena všechna po
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Prozkoumejte tyto zdroje a prohloubete si znalosti a schopnosti s Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

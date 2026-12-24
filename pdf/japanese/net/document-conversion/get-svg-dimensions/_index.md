@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVGディメンションを取得
 
 ## 導入
@@ -121,11 +115,3 @@ Aspose.PDFはVisual StudioのNuGetパッケージマネージャーからイン�
 
 ### Aspose.PDF の一時ライセンスを取得するにはどうすればよいですか?
 リクエストできます [一時ライセンス](https://purchase.aspose.com/temporary-license/) Aspose Web サイトから。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

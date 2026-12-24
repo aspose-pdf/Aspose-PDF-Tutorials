@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Not Yapısı Elemanı Oluştur
 
 ## giriiş
@@ -162,11 +156,3 @@ PDF/UA uyumluluğu, PDF'lerin küresel standartlarla uyumlu olacak şekilde enge
 
 ### Aspose.PDF için desteği nereden alabilirim?
 Destek için şu adresi ziyaret edin: [Aspose forumu](https://forum.aspose.com/c/pdf/10) Sorularınızı sorabileceğiniz ve deneyimlerinizi paylaşabileceğiniz bir yer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

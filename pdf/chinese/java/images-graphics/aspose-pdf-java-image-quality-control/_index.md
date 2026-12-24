@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF Java 掌握 PDF 中的图像质量控制
 
 ## 介绍
@@ -174,11 +169,3 @@ classInstance.save(outputDir + "/34959-1.pdf");
 - **支持论坛**： [Aspose 社区支持](https://forum.aspose.com/c/pdf/10)
 
 立即进入 PDF 操作的世界并使用 Aspose.PDF 增强您的 Java 应用程序！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

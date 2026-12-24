@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルの検証
 
 ## 導入
@@ -142,11 +136,3 @@ PDF/UA は PDF Universal Accessibility の略で、障害のある人が PDF フ
 
 ### Aspose.PDF の試用版を入手できますか?  
 はい！無料体験版は以下からダウンロードできます。 [Aspose リリースページ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

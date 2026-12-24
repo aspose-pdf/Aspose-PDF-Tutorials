@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخراج بيانات XMP التعريفية من ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -159,11 +152,3 @@ A4: استخدم معالجة الاستثناءات في الكود الخاص 
 - **منتدى الدعم**: [دعم Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 نأمل أن يكون هذا البرنامج التعليمي مفيدًا في فهم كيفية التعامل مع بيانات تعريف XMP باستخدام Aspose.PDF. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

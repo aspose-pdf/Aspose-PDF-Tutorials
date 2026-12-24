@@ -22,10 +22,6 @@ title: Итерация коллекции C# – простой гид по п�
 url: /ru/net/programming-with-operators/iterate-collection-c-simple-guide-to-loop-over-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Перебор коллекции C# – Как пройтись по элементам с помощью цикла foreach
 
 Когда‑нибудь вам нужно было **перебрать коллекцию C#**, но вы не были уверены, какой конструктор даст самый чистый код? Вы не одиноки. Во многих проектах мы пишем громоздкие циклы `for` только для вывода нескольких строк — теряя время и читаемость. Хорошая новость? Один цикл `foreach` может извлечь каждое имя из объекта и **отобразить список строк** за секунды.
@@ -220,8 +216,3 @@ System.Threading.Tasks.Parallel.ForEach(signatureNames, name =>
 - Использование `IAsyncEnumerable<T>` для асинхронных потоков
 
 Попробуйте, и вы увидите, насколько универсальна конструкция `foreach`. Есть вопросы о краевых случаях или производительности? Оставляйте комментарий ниже, и happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

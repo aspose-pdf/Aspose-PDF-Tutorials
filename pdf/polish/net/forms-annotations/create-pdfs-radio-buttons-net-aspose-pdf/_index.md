@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć pliki PDF z przyciskami radiowymi w .NET przy użyciu Aspose.PDF
 
 ## Wstęp
@@ -227,11 +220,3 @@ Gotowy, aby wykorzystać tę wiedzę w praktyce? Spróbuj stworzyć własne inte
 - **Wsparcie**: [Forum Aspose dla wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony, aby rozpocząć integrację interaktywnych przycisków radiowych z plikami PDF za pomocą Aspose.PDF w .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

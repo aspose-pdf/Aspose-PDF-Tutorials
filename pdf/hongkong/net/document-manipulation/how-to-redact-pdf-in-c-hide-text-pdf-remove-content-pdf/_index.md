@@ -21,10 +21,6 @@ title: 如何在 C# 中對 PDF 進行遮蔽 – 隱藏文字 PDF 與移除內容
 url: /zh-hant/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中遮蔽 PDF – 隱藏文字 PDF 與移除內容 PDF
 
 有沒有想過 **how to redact pdf**，卻不想花上好幾個小時去玩第三方工具？你並不孤單。在許多合規性要求嚴格的專案中，你需要 **hide text pdf**、剔除機密資料，同時保持文件的其他部分完整。
@@ -218,8 +214,3 @@ class Program
 --- 
 
 ![如何遮蔽 PDF 示例](redaction-example.png){: .align-center alt="如何遮蔽 PDF 示例"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

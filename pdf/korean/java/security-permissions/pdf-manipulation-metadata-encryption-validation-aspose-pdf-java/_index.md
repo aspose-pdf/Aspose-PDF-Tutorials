@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF 조작의 달인: Java용 Aspose.PDF를 사용하여 메타데이터 추출 및 암호화 검증
 
 ## 소개
@@ -185,11 +180,3 @@ Aspose.PDF로 작업할 때 다음 팁을 고려하세요.
 - **무료 체험:** 무료 체험판을 통해 기능을 시험해보세요 [무료 체험 페이지](https://releases.aspose.com/pdf/java/)
 
 이러한 솔루션을 탐색하고 프로젝트에 구현할 수 있는 역량을 갖추세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till tabell i befintligt PDF-dokument med Java
-
 
 ## Introduktion till att lägga till tabell i befintligt PDF-dokument med Java
 
@@ -144,11 +137,3 @@ Du kan anpassa cellkanterna genom att justera `BorderInfo` egenskaper. Se Aspose
 ### Kan jag extrahera data från befintliga tabeller i ett PDF-dokument?
 
 Ja, du kan extrahera data från befintliga tabeller i ett PDF-dokument med Aspose.PDF för Java. Se dokumentationen för extraktionsmetoder och exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

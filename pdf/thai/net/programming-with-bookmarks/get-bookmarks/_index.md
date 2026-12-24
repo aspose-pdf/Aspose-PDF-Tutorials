@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับบุ๊กมาร์กในไฟล์ PDF
 
 ## การแนะนำ
@@ -114,11 +108,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีอันท
 
 ### สามารถซื้อ Aspose.PDF ได้หรือไม่?
 ใช่ คุณสามารถซื้อ Aspose.PDF ได้จากเว็บไซต์ของพวกเขา [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

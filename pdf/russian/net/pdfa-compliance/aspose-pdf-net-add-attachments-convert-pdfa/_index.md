@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как использовать Aspose.PDF .NET для добавления вложений и преобразования PDF-файлов в PDF/A
 
 ## Введение
@@ -182,11 +175,3 @@ doc.Save("YOUR_OUTPUT_DIRECTORY/ConvertedToPDF_A_out.pdf");
 - [Форумы поддержки](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы будете хорошо подготовлены к работе с вложениями PDF и конвертациями с использованием библиотеки Aspose.PDF для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

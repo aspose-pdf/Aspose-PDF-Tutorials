@@ -22,10 +22,6 @@ title: 빈 PDF 페이지 만들기 – 이미지 추가, 자르기 및 크기 �
 url: /ko/net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빈 PDF 페이지 만들기 – 완전 C# 튜토리얼
 
 빈 PDF 페이지를 만들고 그 위에 이미지를 삽입해야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 실제 애플리케이션—예: 인보이스, 제품 카탈로그, 빠른 보고서 생성기—에서는 새 PDF 캔버스가 필요하고, 이미지를 넣고, 필요하면 잘라내고, 마지막으로 크기를 조정하게 됩니다.  
@@ -260,8 +256,3 @@ class CreatePdfWithCroppedImage
 궁금한 변형이 있나요? 댓글을 남겨 주세요. 함께 이야기를 이어가요. Happy coding!  
 
 ![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

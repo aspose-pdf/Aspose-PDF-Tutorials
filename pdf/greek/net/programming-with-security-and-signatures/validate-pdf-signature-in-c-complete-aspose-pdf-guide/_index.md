@@ -54,10 +54,6 @@ title: Επικύρωση υπογραφής PDF σε C# – πλήρης οδη
 url: /el/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επικύρωση υπογραφής PDF σε C# – πλήρης οδηγός Aspose.Pdf
 
 Αν χρειάζεστε **επικύρωση υπογραφής PDF** σε μια εφαρμογή .NET, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε. Θα μάθετε να **επαληθεύετε ψηφιακή υπογραφή PDF** χρησιμοποιώντας το Aspose.Pdf, να επιλέγετε τον σωστό αλγόριθμο κατακερματισμού και να **ελέγχετε την εγκυρότητα της υπογραφής PDF** για μία ή πολλές υπογραφές.
@@ -255,9 +251,3 @@ class Program
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες λειτουργίες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

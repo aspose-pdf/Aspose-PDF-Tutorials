@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฝังแบบอักษรมาตรฐานประเภท 1 ลงในไฟล์ PDF
 
 ## การแนะนำ
@@ -133,11 +127,3 @@ pdfDocument.Save(dataDir + "EmbeddedFonts-updated_out.pdf");
 
 ###5. ฉันสามารถรับการสนับสนุนได้ที่ไหนหากพบปัญหา?
 คุณสามารถค้นหาการสนับสนุนสำหรับผลิตภัณฑ์ Aspose ได้ที่ [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

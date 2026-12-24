@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ختم الصورة كخلفية في المربع العائم لملف PDF باستخدام Java
-
 
 ## مقدمة عن طوابع الصور
 
@@ -114,11 +107,3 @@ pdfDocument.save("output.pdf");
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق الخاصة بـ Aspose.PDF لـ Java؟
 
 يمكنك العثور على وثائق وأمثلة شاملة على صفحة وثائق Aspose.PDF لـ Java: [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

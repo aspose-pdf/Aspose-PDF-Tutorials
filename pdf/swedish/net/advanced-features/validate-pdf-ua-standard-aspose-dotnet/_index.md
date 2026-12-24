@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man validerar PDF-filer mot PDF/UA-standarden med Aspose.PDF för .NET
 
 ## Introduktion
@@ -179,12 +172,3 @@ Absolut, biblioteket kan integreras sömlöst med .NET-applikationer och tjänst
 - **Tillfällig licens:** Ansök om tillfällig licens via [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Den här handledningen ger dig allt du behöver för att börja validera PDF-filer mot tillgänglighetsstandarder med Aspose.PDF i .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

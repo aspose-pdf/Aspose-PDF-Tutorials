@@ -23,10 +23,6 @@ title: Buat Dokumen PDF di C# – Tambahkan Halaman ke PDF & Gambar Persegi Panj
 url: /id/net/document-creation/create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen PDF di C# – Tambahkan Halaman ke PDF & Gambar Persegi Panjang
 
 Pernah perlu **create pdf document** di C# tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kebingungan saat pertama kali menangani pembuatan PDF secara programatik. Kabar baiknya, dengan Aspose.Pdf Anda dapat membuat PDF, menambahkan halaman ke pdf, menaruh sebuah persegi panjang di atasnya, dan kemudian menyimpan pdf ke file hanya dalam beberapa baris kode.
@@ -214,8 +210,3 @@ Jika Anda tertarik pada styling yang lebih maju—seperti gradien, rotasi, atau 
 Kami telah membahas semua yang Anda perlukan untuk **create pdf document** di C# menggunakan Aspose.Pdf: menginisialisasi dokumen, **add page to pdf**, menggambar persegi panjang dengan **how to add rectangle**, dan akhirnya **save pdf to file**. Contoh lengkap dapat dijalankan langsung, dan tips di atas seharusnya melindungi Anda dari masalah yang paling umum.
 
 Cobalah
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

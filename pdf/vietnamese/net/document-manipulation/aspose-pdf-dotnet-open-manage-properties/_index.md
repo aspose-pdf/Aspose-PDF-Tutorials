@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ quản lý PDF: Mở và quản lý thuộc tính tài liệu với Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -166,11 +159,3 @@ Làm chủ Aspose.PDF cho .NET để mở PDF và quản lý các thuộc tính 
 - **Dùng thử miễn phí**: Hãy thử Aspose.PDF với [dùng thử miễn phí](https://releases.aspose.com/pdf/net/).
 - **Giấy phép tạm thời**: Yêu cầu cấp giấy phép tạm thời từ [Trang giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Tham gia cộng đồng và tìm kiếm sự giúp đỡ tại [Diễn đàn Aspose]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

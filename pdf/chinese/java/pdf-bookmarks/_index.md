@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 书签
-
 
 在 PDF 文档操作领域，书签是增强导航和用户体验的宝贵功能。借助 Aspose.PDF for Java，我们的教程将指导您创建交互式 PDF 书签，让您的文档不仅信息丰富，而且易于访问。在这些教程中，您将获得创建书签、定义书签层次结构以及将其链接到 PDF 中特定内容的实践经验。
 
@@ -40,11 +33,3 @@
 在本综合指南中了解如何使用 Aspose.PDF for Java 有效地检索 PDF 书签。
 ### [更新 PDF 中的书签](./update-bookmarks-pdfs/)
 了解如何使用 Aspose.PDF for Java 高效更新 PDF 书签。我们的分步指南将简化您的流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

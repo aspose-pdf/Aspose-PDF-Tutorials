@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สไตล์แถวตาราง
 
 ## การแนะนำ
@@ -196,11 +190,3 @@ Console.WriteLine(String.Format("PDF/UA compliance: {0}", isPdfUaCompliance));
 
 ### Aspose.PDF สำหรับ .NET ใช้ได้ฟรีหรือไม่?  
 Aspose.PDF สำหรับ .NET เป็นผลิตภัณฑ์ที่ได้รับอนุญาต แต่คุณสามารถลองใช้ได้โดยใช้ [ทดลองใช้งานฟรี](https://releases.aspose.com/) หรือรับ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ title: Guardar PDF sin imágenes – Convertir PDF a HTML con Aspose
 url: /es/net/conversion-export/save-pdf-without-images-convert-pdf-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar PDF sin imágenes – Convertir PDF a HTML con Aspose
 
 ¿Alguna vez te has preguntado cómo **guardar PDF sin imágenes** cuando necesitas una versión HTML para una página web ligera? No eres el único. Muchos desarrolladores se topan con el problema cuando las imágenes incrustadas en un PDF inflan la salida, especialmente para sitios mobile‑first.  
@@ -245,8 +241,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Conversión de PDF a HTML usando Aspose.PDF .NET: Guardar imágenes como PNG externos](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
 - [Convertir PDF a HTML en .NET con rutas de imagen personalizadas usando Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
 - [Guía completa: Convertir PDF a HTML usando Aspose.PDF .NET con estrategias personalizadas](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

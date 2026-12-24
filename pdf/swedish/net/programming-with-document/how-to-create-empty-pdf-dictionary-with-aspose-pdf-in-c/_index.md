@@ -34,10 +34,6 @@ title: Hur man skapar en tom PDF‑ordbok med Aspose.PDF i C#
 url: /sv/net/programming-with-document/how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar en tom PDF‑ordbok med Aspose.PDF i C#
 
 Om du behöver **create empty PDF dictionary** medan du bearbetar en PDF‑fil, visar den här guiden exakt hur du gör det med Aspose.PDF för .NET. Oavsett om du justerar transparens, blandningslägen eller någon anpassad graphics‑state, låter stegen nedan dig redigera `ExtGState`‑ordboken på ett säkert och effektivt sätt.
@@ -224,8 +220,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

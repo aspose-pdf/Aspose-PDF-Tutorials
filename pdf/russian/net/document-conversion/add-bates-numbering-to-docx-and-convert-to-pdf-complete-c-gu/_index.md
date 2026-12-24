@@ -25,12 +25,6 @@ title: Добавьте нумерацию Бейтса в DOCX и конвер�
 url: /ru/net/document-conversion/add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление нумерации Бейтса к DOCX и конвертация в PDF – Полное руководство на C#
 
 Когда‑нибудь вам нужно было **add bates numbering** в юридический документ, но вы не знали, как автоматизировать процесс? Вы не одиноки. Во многих фирмах ручная процедура проставления штампа на каждой странице отнимает много времени, а риск пропустить номер может стоить дорого.  
@@ -232,8 +226,3 @@ namespace BatesNumberingDemo
 Мы прошли полный сквозной процесс **add bates numbering** для DOCX‑файла, **convert docx to pdf** и **save document as pdf** с пользовательской последовательной нумерацией страниц. Код короткий, зависимости минимальны, а подход достаточно гибок как для небольших проектов юридических фирм, так и для масштабных корпоративных конвейеров.
 
 Попробуйте, измените префикс, поэкспериментируйте с форматами номеров, и у вас будет надёжный инструмент в наборе разработчика. Если вы столкнётесь с нюансами или у вас есть идеи для дальнейшей автоматизации, оставьте комментарий ниже — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

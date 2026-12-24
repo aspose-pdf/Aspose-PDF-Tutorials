@@ -7,12 +7,6 @@ weight: 90
 url: /net/programming-with-links-and-actions/set-destination-link/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Destination Link In PDF File
 
 ## Introduction
@@ -134,11 +128,3 @@ You can find more extensive documentation [here](https://reference.aspose.com/pd
 
 ### How do I get support for Aspose.PDF?
 You can access the [support forum](https://forum.aspose.com/c/pdf/10) for help and inquiries.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

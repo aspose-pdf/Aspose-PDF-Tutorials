@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So kommentieren Sie PDFs in Java mit durchgestrichenen Anmerkungen mithilfe von Aspose.PDF
 
 Nutzen Sie das volle Potenzial der PDF-Bearbeitung mit Aspose.PDF für Java. Lernen Sie, wie Sie PDF-Dateien mit durchgestrichenen Anmerkungen versehen und speichern. Diese umfassende Anleitung führt Sie durch die Initialisierung eines Dokuments, die Suche nach Textfragmenten, das Erstellen von Anmerkungen und das Speichern Ihres kommentierten Dokuments.
@@ -193,11 +188,3 @@ Sie können es über Maven- oder Gradle-Abhängigkeiten hinzufügen, wie in dies
 
 **2. Kann ich PDFs mit Aspose.PDF für Java mit anderen Anmerkungen als Durchstreichungen versehen?**
 Ja, Sie können verschiedene Anmerkungen wie Hervorhebungen, Unterstreichungen und mehr erstellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

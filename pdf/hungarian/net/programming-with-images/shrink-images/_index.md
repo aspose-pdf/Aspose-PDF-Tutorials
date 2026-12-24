@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek összezsugorítása PDF fájlban
 
 ## Bevezetés
@@ -161,11 +155,3 @@ Az Aspose.PDF ingyenes próbaverziót kínál, de a folyamatos használathoz lic
 
 ### Hol találok további támogatást vagy dokumentációt?  
 Bőséges forrásokat találhatsz a következő oldalon: [Aspose PDF dokumentációs oldal](https://reference.aspose.com/pdf/net/) és tegyen fel kérdéseket a [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

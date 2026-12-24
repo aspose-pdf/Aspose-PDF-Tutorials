@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ตั้งค่าข้อมูลเมตาของเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -148,12 +141,3 @@ fileInfo.SaveNewInfo(outputDir + "/SetFileInfo_out.pdf");
 - **ฟอรั่มสนับสนุน**- [ถามคำถาม](https://forum.aspose.com/c/pdf/10)
 
 หากปฏิบัติตามคำแนะนำนี้ คุณก็พร้อมที่จะนำการจัดการเมตาดาต้า PDF ไปใช้กับแอปพลิเคชัน .NET โดยใช้ Aspose.PDF ได้อย่างครบถ้วน ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

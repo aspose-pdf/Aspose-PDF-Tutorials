@@ -7,15 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างองค์ประกอบตารางใน PDF โดยใช้ Java
-
-
 
 ตารางเป็นส่วนพื้นฐานของเอกสาร PDF ช่วยให้คุณนำเสนอข้อมูลในรูปแบบที่มีโครงสร้างและเป็นระเบียบ ในคู่มือฉบับสมบูรณ์นี้ เราจะแนะนำคุณเกี่ยวกับขั้นตอนการสร้างและปรับแต่งตารางในเอกสาร PDF โดยใช้ Java และไลบรารี Aspose.PDF สำหรับ Java อันทรงพลัง เมื่ออ่านบทช่วยสอนนี้จบ คุณจะเข้าใจอย่างลึกซึ้งถึงวิธีการสร้างตารางที่เหมาะกับความต้องการเฉพาะของคุณ
 
@@ -126,11 +118,3 @@ pdfDocument.save("customized_table.pdf");
 
 ### ฉันสามารถค้นหาตัวเลือกการปรับแต่งตารางขั้นสูงได้ที่ไหน
    สำรวจ [เอกสาร Aspose.PDF สำหรับ Java](https://reference.aspose.com/pdf/java/) สำหรับรายการคุณลักษณะและตัวเลือกการปรับแต่งที่ครอบคลุมสำหรับตาราง PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

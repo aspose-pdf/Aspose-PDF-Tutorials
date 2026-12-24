@@ -56,10 +56,6 @@ title: C#에서 Aspose.Pdf.AI를 사용하여 요약 PDF 만들기
 url: /ko/net/programming-with-text/how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.Pdf.AI를 사용해 요약 PDF 만들기
 
 자동으로 **요약 PDF** 파일을 만들고 싶다면, 이 튜토리얼이 정확히 어떻게 하는지 보여줍니다. Aspose.Pdf.AI를 사용하면 **PDF 요약**을 수행하고, 텍스트 요약을 가져오며, 가장 중요한 정보만 포함된 새 PDF를 생성할 수 있습니다.
@@ -273,16 +269,9 @@ class Program
 
 행복한 코딩 되세요, 그리고 방대한 PDF를 간결하고 공유하기 쉬운 요약본으로 변환하는 즐거움을 누리세요!
 
-
 ## 다음에 배울 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [How to Create a PDF Portfolio Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

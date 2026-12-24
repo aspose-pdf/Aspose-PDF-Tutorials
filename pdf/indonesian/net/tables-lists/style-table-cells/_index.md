@@ -85,23 +85,11 @@ og_description: Format sel tabel dalam PDF dengan cepat menggunakan warna, borde
 og_image_alt: Panduan yang menunjukkan cara menata warna latar belakang, border, dan padding sel tabel dalam PDF menggunakan Aspose.Pdf untuk .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Latar Belakang, Border, dan Padding Sel Tabel dalam PDF dengan Aspose.Pdf untuk .NET
 Pada tutorial ini Anda akan melihat cara menghasilkan dokumen PDF, menambahkan tabel dua kolom, dan mengontrol tampilan setiap sel secara tepat. Dengan mengatur warna latar belakang, mendefinisikan border, dan menyesuaikan padding, Anda dapat membuat data tabel menonjol dan tampak rapi. Contoh ini menggunakan kelas Aspose.Pdf Document dan Table untuk mendemonstrasikan setiap opsi penataan.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -139,12 +127,3 @@ A: Ya, buat `BorderInfo` dengan `BorderSide` tertentu (mis., `new BorderInfo(Bor
 
 **Q: Bagaimana cara menambahkan baris ketiga ke tabel setelah kode yang ditampilkan?**  
 A: Buat instance `Row` baru dengan `Row newRow = dataTable.Rows.Add();` lalu tambahkan sel ke `newRow.Cells` seperti pada baris sebelumnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF/UA 標準に準拠した PDF を検証する方法
 
 ## 導入
@@ -179,12 +172,3 @@ PDF/UA 標準は、特に障害のある人のために、PDF ドキュメント
 - **一時ライセンス:** 一時ライセンスの申請はこちら [Aspose 一時ライセンス](https://purchase.aspose.com/temporary-license/)
 
 このチュートリアルでは、.NET で Aspose.PDF を使用して PDF をアクセシビリティ標準に照らし合わせて検証するために必要なすべての情報を提供します。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

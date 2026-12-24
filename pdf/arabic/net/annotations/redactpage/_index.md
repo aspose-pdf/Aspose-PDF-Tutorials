@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # صفحة التحرير
 
 ## مقدمة
@@ -155,11 +149,3 @@ doc.Save(dataDir);
 
 ### أين يمكنني العثور على الدعم لمشاكل Aspose.PDF؟
 يمكنك العثور على الدعم وطرح الأسئلة في منتدى دعم Aspose على [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

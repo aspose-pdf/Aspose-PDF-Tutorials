@@ -59,11 +59,6 @@ url: /tr/java/bookmarks-navigation/extract-hyperlinks-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose PDF Java Öğreticisi – Sayfalardan PDF Bağlantılarını Çıkarma
 
 ## Giriş
@@ -234,12 +229,3 @@ C: Çıkarma işleminden sonra, her URL'yi pinglemek için `HttpURLConnection` v
 - [Aspose.PDF for Java ile PDF'ye Bağlantı Ekle – Hızlı Kılavuz](/pdf/java/bookmarks-navigation/link-pdfs-aspose-pdf-java/)
 - [Aspose.PDF for Java Kullanarak PDF Yer İmleri Oluşturma ve Navigasyonu Yönetme](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Aspose.PDF for Java ile PDF Dosyalarından Görüntü Çıkarma: Adım Adım Kılavuz](/pdf/java/images-graphics/extract-images-pdf-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

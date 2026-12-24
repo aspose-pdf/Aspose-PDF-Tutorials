@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF का उपयोग करके PDF से पृष्ठ हटाएं
 
 ## परिचय
@@ -148,11 +143,3 @@ pdfDocument1.save(outputDir + "/Updated_document.pdf");
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 
 Aspose.PDF के साथ पीडीएफ हेरफेर में गहराई से गोता लगाएँ और आज अपने अनुप्रयोगों को बढ़ाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

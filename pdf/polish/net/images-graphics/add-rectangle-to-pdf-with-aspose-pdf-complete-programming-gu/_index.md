@@ -61,10 +61,6 @@ title: Dodaj prostokąt do PDF za pomocą Aspose.PDF – Kompletny przewodnik pr
 url: /pl/net/images-graphics/add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj prostokąt do PDF przy użyciu Aspose.PDF – Kompletny przewodnik programistyczny
 
 Kiedykolwiek potrzebowałeś **add rectangle to PDF**, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam — wielu programistów napotyka ten problem, gdy po raz pierwszy pracuje z bibliotekami PDF. Dobrą wiadomością jest to, że Aspose.PDF upraszcza cały proces, a przy okazji możesz także **validate PDF signature** bez konieczności używania dodatkowych narzędzi.
@@ -248,8 +244,3 @@ Wypróbuj te pomysły, dostosuj współrzędne prostokąta lub zamień czarne ob
 - [Jak dodać obiekt linii w PDF przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
 - [Jak dodać pieczęcie stron w PDF przy użyciu Aspose.PDF dla .NET: kompletny przewodnik](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Jak dodać stopkę z tekstową pieczątką w PDF przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

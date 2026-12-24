@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立多層 PDF 檔案第二種方法
 
 ## 介紹
@@ -153,11 +147,3 @@ Aspose.PDF 支援各種影像格式，包括 PNG、JPEG、GIF 和 BMP。
 
 ### 如何將元素移到 PDF 中的不同位置？  
 您可以調整 `Left` 和 `Top` 的屬性 `FloatingBox` 重新定位任何元素。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

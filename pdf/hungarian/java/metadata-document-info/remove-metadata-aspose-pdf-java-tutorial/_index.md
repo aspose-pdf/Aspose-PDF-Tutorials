@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan távolítsunk el bizonyos metaadatokat PDF-ből az Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -132,11 +127,3 @@ Ebben az oktatóanyagban megtanultad, hogyan távolíthatsz el bizonyos metaadat
 - **Ingyenes próbaverzió:** Kezdje egy ingyenes próbaverzióval, amely elérhető a következő címen: [kiadási oldal](https://releases.aspose.com/pdf/java/).
 - **Ideiglenes engedély:** Kérjen egyet hosszabb tesztelésre a következő címen: [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatási fórum:** Bármilyen kérdés esetén látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

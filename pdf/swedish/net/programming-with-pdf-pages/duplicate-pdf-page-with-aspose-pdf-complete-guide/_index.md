@@ -46,10 +46,6 @@ title: Duplicera PDF-sida med Aspose.Pdf – Komplett guide
 url: /sv/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Duplicera PDF-sida med Aspose.Pdf – Komplett guide
 
 Har du någonsin behövt **duplicate pdf page** i ett dokument men varit osäker på vilken API‑anrop som skulle lösa det? Du är inte ensam—utvecklare frågar ständigt hur man kopierar, flyttar eller lägger till sidor utan att bryta befintlig paginering. I den här handledningen går vi igenom ett praktiskt exempel som visar hur du duplicerar en sida, sätter in en sida i pdf, lägger till en tom pdf‑sida, omordnar pdf‑sidor och slutligen **save modified pdf** tillbaka till disk.
@@ -231,8 +227,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Infoga en tom sida i PDF med Aspose.PDF .NET&#58; En omfattande guide](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
 - [Hur man lägger till en tom sida i slutet av en PDF med Aspose.PDF för .NET | Steg‑för‑steg‑guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Lägg till sidbrytningar i PDF med Aspose.PDF för .NET&#58; En komplett guide](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

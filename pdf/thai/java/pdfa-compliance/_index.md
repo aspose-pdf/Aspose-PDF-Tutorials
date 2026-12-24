@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการปฏิบัติตาม PDF/A สำหรับ Aspose.PDF Java
 
 เรียนรู้การสร้างเอกสาร PDF คุณภาพระดับเอกสารเก็บถาวรด้วยบทช่วยสอน Aspose.PDF ที่ครอบคลุมของเราเพื่อให้เป็นไปตามมาตรฐาน PDF/A ใน Java คำแนะนำโดยละเอียดเหล่านี้สาธิตวิธีการสร้างเอกสารที่เป็นไปตามมาตรฐาน PDF/A-1b, PDF/A-2b และ PDF/A-3b ตรวจสอบ PDF ที่มีอยู่แล้วตามมาตรฐานการปฏิบัติตาม แปลง PDF มาตรฐานเป็นรูปแบบเอกสารเก็บถาวร และแก้ไขปัญหาการปฏิบัติตามมาตรฐานทั่วไป บทช่วยสอนแต่ละบทมีตัวอย่างโค้ด Java ที่ใช้งานได้สำหรับสถานการณ์เอกสารเก็บถาวร ช่วยให้คุณสร้างแอปพลิเคชันที่สร้างเอกสารที่เก็บรักษาได้ในระยะยาวซึ่งเป็นไปตามมาตรฐานสากล
@@ -32,11 +27,3 @@
 - [ดาวน์โหลด Aspose.PDF สำหรับ Java](https://releases.aspose.com/pdf/java/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

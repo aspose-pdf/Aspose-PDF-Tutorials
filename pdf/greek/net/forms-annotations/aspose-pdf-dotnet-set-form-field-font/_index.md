@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.PDF .NET: Ορίστε εύκολα τη γραμματοσειρά για τα πεδία φόρμας PDF
 
 ## Εισαγωγή
@@ -145,11 +138,3 @@ A5: Ενώ το Aspose.PDF είναι αξιόπιστο, τα όρια επεξ
 - **Δωρεάν δοκιμή**Δοκιμάστε το Aspose.PDF με δωρεάν δοκιμαστική έκδοση από [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/pdf/net/)
 - **Προσωρινή Άδεια**: Ξεκινήστε με μια προσωρινή άδεια χρήσης στη διεύθυνση [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: Συμμετέχετε στις συζητήσεις της κοινότητας στο [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

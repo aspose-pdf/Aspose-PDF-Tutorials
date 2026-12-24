@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm chú thích văn bản vào tài liệu PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -175,11 +168,3 @@ A5: Có, Aspose.PDF phù hợp cho cả dự án cá nhân và thương mại. �
 - **Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí để kiểm tra các tính năng tại [Trang phát hành](https://releases.aspose.com/pdf/net/).
 - **Giấy phép tạm thời:** Nhận giấy phép tạm thời để truy cập đầy đủ tính năng trên [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ:** Tham gia thảo luận hoặc đặt câu hỏi trong [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

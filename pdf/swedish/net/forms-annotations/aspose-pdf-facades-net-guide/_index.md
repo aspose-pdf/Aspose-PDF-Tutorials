@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Förbättra PDF-fält med Aspose.PDF-fasader i .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -202,11 +195,3 @@ Aspose erbjuder en [supportforum](https://forum.aspose.com/c/pdf/10) där du kan
 - **Köplicens:** Köp en licens för åtkomst till alla funktioner [här](https://purchase.aspose.com/buy)
 - **Gratis provperiod:** Börja med en gratis provperiod för att testa funktionerna [här](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens:** Skaffa en förlängd provlicens [här](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

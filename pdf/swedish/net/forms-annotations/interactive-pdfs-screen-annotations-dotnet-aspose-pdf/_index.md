@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Interaktiva PDF-filer med skärmannoteringar i .NET med hjälp av Aspose.PDF
 ## Introduktion
 Förvandla dina statiska PDF-dokument till dynamiska upplevelser genom att bädda in multimediainnehåll som videor eller ljud via skärmanteckningar. Den här omfattande handledningen guidar dig om hur du implementerar skärmanteckningar i .NET med hjälp av det kraftfulla Aspose.PDF-biblioteket.
@@ -143,11 +136,3 @@ Se till att filsökvägarna är korrekta och tillgängliga. Prestandan kan varie
 - [Gratis provperiod](https://releases.aspose.com/pdf/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

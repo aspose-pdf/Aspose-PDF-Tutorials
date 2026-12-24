@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Firma con la smart card utilizzando la firma del file PDF
 
 ## Introduzione
@@ -174,11 +168,3 @@ Sì, puoi usare qualsiasi file PDF, ma assicurati che non sia protetto da passwo
 
 ### È disponibile una versione di prova di Aspose.PDF?
 Sì, puoi scaricare una versione di prova gratuita da [Sito web di Aspose](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

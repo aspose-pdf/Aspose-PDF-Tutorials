@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة أرقام الصفحات وتخصيصها في مستندات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -194,11 +187,3 @@ testDocument.Close();
 - **يدعم:** [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 بدمج هذه التقنيات في سير عملك، يمكنك ضمان أن تكون مستندات PDF الخاصة بك احترافية وسهلة الاستخدام. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

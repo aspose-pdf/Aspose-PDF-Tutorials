@@ -43,10 +43,6 @@ title: เปรียบเทียบเอกสาร PDF สองฉบ�
 url: /th/net/advanced-features/compare-two-pdf-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปรียบเทียบเอกสาร PDF สองไฟล์ – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **เปรียบเทียบเอกสาร PDF สองไฟล์** อย่างไรโดยไม่ต้องพลิกหน้าเอง? คุณไม่ได้เป็นคนเดียว ไม่ว่าจะเป็นการตรวจสอบสัญญา, ตรวจสอบการแก้ไขแบบออกแบบ, หรือแค่ต้องการให้แน่ใจว่ารายงานสองฉบับตรงกัน การเปรียบเทียบ PDF แบบเคียงข้างที่เชื่อถือได้สามารถประหยัดเวลาหลายชั่วโมงได้
@@ -252,7 +248,6 @@ class PdfDiffDemo
 
 - ผสานการสร้าง diff เข้าไปใน pipeline CI เพื่อให้ทุกการ build ตรวจสอบผลลัพธ์ PDF อัตโนมัติ
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้เกี่ยวข้องอย่างใกล้ชิดกับเทคนิคที่แสดงในคู่มือนี้ แต่ขยายไปยังฟีเจอร์ API เพิ่มเติมและแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -260,8 +255,3 @@ class PdfDiffDemo
 - [How to Create Multi-Layer PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
 - [How to Append Multiple PDF Files Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
 - [How to Change PDF Passwords Using Aspose.PDF for .NET&#58; Secure Your Documents Easily](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

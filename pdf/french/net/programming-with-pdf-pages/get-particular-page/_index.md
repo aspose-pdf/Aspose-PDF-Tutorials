@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir une page particulière
 
 ## Introduction
@@ -142,11 +136,3 @@ Oui, c'est possible. Aspose.PDF vous permet de convertir des pages PDF en diffé
 
 ### a-t-il une limite au nombre de pages que je peux extraire ?  
 Non, il n'y a pas de limite au nombre de pages que vous pouvez extraire ou avec lesquelles vous pouvez travailler, tant que votre licence le prend en charge.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

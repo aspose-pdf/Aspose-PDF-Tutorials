@@ -48,10 +48,6 @@ title: 如何在 C# 中使用憑證機構驗證 PDF 簽名
 url: /zh-hant/net/programming-with-security-and-signatures/how-to-validate-pdf-signatures-with-a-certificate-authority/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用憑證機構驗證 PDF 簽章
 
 如果您需要 **how to validate pdf** 包含數位簽章的檔案，本教學提供完整、可直接執行的解決方案。無論您是構建文件工作流程服務或合規檢查工具，您都將學會如何驗證 PDF 簽章、針對受信任的 CA 進行 PDF 簽章驗證，並在乾淨的 C# 程式中處理結果。
@@ -249,8 +245,3 @@ bool ValidateWithCache(Signature signature, string caUrl)
 以下教學涵蓋與本指南技術密切相關的主題，並以完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
 - [如何在 C# 中驗證 PDF 簽章 – 完整指南](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créez et gérez des signets dans les fichiers PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -187,11 +180,3 @@ Prêt à essayer d'ajouter des signets à vos PDF ? Lancez-vous et découvrez l
 - **Soutien**: [Forum communautaire](https://forum.aspose.com/c/pdf/10)
 
 En suivant ce guide, vous découvrirez une méthode puissante pour enrichir vos documents PDF avec des signets grâce à Aspose.PDF pour .NET. Explorez davantage et intégrez d'autres fonctionnalités selon vos besoins !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

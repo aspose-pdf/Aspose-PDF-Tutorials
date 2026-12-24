@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός πίνακα σε αρχείο PDF
 
 ## Εισαγωγή
@@ -150,11 +144,3 @@ catch (Exception ex)
 
 ### Πώς μπορώ να εγκαταστήσω το Aspose.PDF για .NET;  
 Μπορείτε εύκολα να εγκαταστήσετε το Aspose.PDF μέσω του NuGet Package Manager στο Visual Studio ή να το κατεβάσετε από το [Σελίδα λήψης PDF του Aspose](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

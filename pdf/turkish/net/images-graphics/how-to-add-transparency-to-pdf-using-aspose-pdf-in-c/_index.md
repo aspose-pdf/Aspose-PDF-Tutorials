@@ -34,10 +34,6 @@ title: C#'ta Aspose.PDF kullanarak PDF'ye şeffaflık ekleme
 url: /tr/net/images-graphics/how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.PDF kullanarak PDF'e şeffaflık ekleme
 
 PDF dosyalarına programlı olarak **şeffaflık eklemek** istiyorsanız, bu rehber Aspose.PDF for .NET ile net, uçtan uca bir çözüm sunar. **PDF kaynaklarını düzenleme**, özel bir grafik durumu oluşturma ve **değiştirilmiş PDF** çıktısını C# projenizden çıkmadan kaydetme konularını öğreneceksiniz.
@@ -191,8 +187,6 @@ Son olarak, değiştirilmiş belgeyi yeni bir dosyaya yazın. `Save` metodu, tü
 
 ## Tam, çalıştırılabilir örnek
 
-
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
@@ -200,8 +194,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Add transparency to PDF with Aspose.PDF – Complete C# Guide](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [How to Add Page Stamps in PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [How to Add Images to PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

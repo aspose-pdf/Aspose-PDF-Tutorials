@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ XMP मेटाडेटा हेरफेर में महारत हासिल करें: आपकी व्यापक मार्गदर्शिका
 
 ## परिचय
@@ -178,12 +171,3 @@ xmpMetaData.Close();
 - **सहायता**: सहायता और सामुदायिक मंचों तक पहुंचें [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
 
 इस व्यापक गाइड के साथ, अब आप .NET के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों में XMP मेटाडेटा को कुशलतापूर्वक प्रबंधित करने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Bookmark dari File PDF
-
 
 ## Pengantar untuk Menghapus Bookmark dari File PDF menggunakan Aspose.PDF untuk Java
 
@@ -154,11 +147,3 @@ Aspose.PDF untuk Java adalah pustaka komersial, dan mungkin memerlukan lisensi u
 ### Di mana saya dapat menemukan lebih banyak dokumentasi dan sumber daya Aspose.PDF untuk Java?
 
 Anda dapat menemukan dokumentasi dan sumber daya yang komprehensif untuk Aspose.PDF untuk Java di tautan dokumentasi Aspose: [Dokumentasi Aspose.PDF untuk Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

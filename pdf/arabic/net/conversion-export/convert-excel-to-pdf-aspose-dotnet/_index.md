@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل أوراق عمل Excel إلى جداول PDF باستخدام Aspose.PDF لـ .NET
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُعدّ تحويل جداول بيانات Excel إلى صيغة أسهل في الوصول إليها وقابلة للنقل مثل PDF أمرًا بالغ الأهمية لمشاركة المعلومات بسلاسة عبر المنصات والأجهزة. سيرشدك هذا الدليل الشامل إلى كيفية تصدير بيانات جداول بيانات Excel إلى جدول PDF باستخدام Aspose.PDF لـ .NET، وهي مكتبة فعّالة تُبسّط إنشاء المستندات ومعالجتها في بيئة .NET.
@@ -190,12 +183,3 @@ pdfDocument.Save("Exceldata_toPdf_table.pdf");
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 بالاستفادة من هذه الموارد والمعرفة المكتسبة من هذا البرنامج التعليمي، ستكون جاهزًا تمامًا لدمج تحويل Excel إلى PDF في تطبيقات .NET الخاصة بك. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

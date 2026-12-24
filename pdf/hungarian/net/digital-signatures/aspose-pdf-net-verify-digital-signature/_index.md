@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET elsajátítása: Digitális aláírások ellenőrzése PDF fájlokban
 
 mai digitális korban kulcsfontosságú a dokumentumok hitelességének és integritásának biztosítása. Akár biztonságos dokumentumkezelő rendszereken dolgozó fejlesztő, akár magánszemély, akinek megfelelőségi okokból kell ellenőriznie a digitális aláírásokat, a megfelelő eszközök birtoklása mindent eldönthet. Ez az oktatóanyag végigvezeti Önt az Aspose.PDF .NET használatán a PDF-fájlokban található digitális aláírások ellenőrzésére, biztosítva, hogy dokumentumai valódiak és hamisításmentesek legyenek.
@@ -152,12 +145,3 @@ Következő lépésként érdemes lehet megfontolni az Aspose.PDF további funkc
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 
 Ezekkel az anyagokkal felkészült leszel arra, hogy elkezdhesd ellenőrizni a digitális aláírásokat a PDF-dokumentumaidban az Aspose.PDF for .NET használatával. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer des signets dans des fichiers PDF avec Aspose.PDF pour .NET : guide étape par étape
 
 ## Introduction
@@ -180,11 +173,3 @@ Pour plus de lectures et de ressources :
 - **Options d'achat :** [Acheter la licence Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit et licence temporaire :** [Essayez Aspose PDF pour .NET](https://releases.aspose.com/pdf/net/), [Informations sur les licences temporaires](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Soutien communautaire Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,23 +72,11 @@ og_description: Научитесь создавать PDF, задавать ег
 og_image_alt: Руководство, показывающее, как добавить заголовок, установить язык и заголовок документа в PDF с использованием Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление заголовка, языка и названия в PDF с помощью Aspose.PDF
 В этом учебнике пошагово показано, как создать новый PDF‑документ с помощью Aspose.PDF for .NET, задать язык по умолчанию и заголовок документа, а также вставить заголовок уровня 1. Вы увидите, как работать с классами Document, ITaggedContent, StructureElement и HeaderElement для создания корректно тегированного PDF, пригодного для средств доступности.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -129,12 +117,3 @@ A: `SetTitle` записывает переданную строку в поле
 
 **Q: Что произойдёт, если опустить `rootElement.AppendChild(header)`?**  
 A: Элемент заголовка не будет добавлен в логическое дерево структуры, поэтому он не появится в выводе PDF и не будет распознан как заголовок средствами доступности.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

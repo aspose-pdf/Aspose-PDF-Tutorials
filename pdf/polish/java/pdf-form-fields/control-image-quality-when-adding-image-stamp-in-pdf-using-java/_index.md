@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontroluj jakość obrazu podczas dodawania pieczątki graficznej do pliku PDF za pomocą Java
-
 
 ## Wprowadzenie do kontroli jakości obrazu podczas dodawania stempla graficznego w pliku PDF za pomocą języka Java
 
@@ -102,11 +95,3 @@ Możesz zintegrować ten proces stemplowania obrazu ze swoją aplikacją Java, w
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.PDF dla Java?
 
 Dokumentację języka Java można znaleźć w pliku Aspose.PDF [Tutaj](https://reference.aspose.com/pdf/java/) Aby uzyskać szczegółowe informacje na temat jego funkcji i sposobu użytkowania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

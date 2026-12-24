@@ -25,10 +25,6 @@ title: Hogyan hasonlítsuk össze a PDF-eket az Aspose-szal – lépésről‑l�
 url: /hu/net/document-manipulation/how-to-compare-pdfs-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan hasonlítsuk össze a pdf-eket az Aspose-szal – Teljes C# útmutató
 
 Gondoltad már, **hogyan hasonlítsuk össze a pdf-eket** anélkül, hogy manuálisan lapoznál? Nem vagy egyedül. Sok projektben—jogi dokumentumok átnézése, QA tesztelés vagy szerződések verziókezelése—megbízható vizuális diff-re van szükség, amely még a legkisebb változást is észreveszi. A jó hír? Az Aspose.Pdf `GraphicalPdfComparer` elvégzi a nehéz munkát, és **pdf diff mentése** néhány sorral megoldható.
@@ -186,8 +182,3 @@ Ha olyan szélsőséges esetekkel találkozol—például beolvasott PDF-ek öss
 ---
 
 *Készen állsz a produkcióba lépni? Szerezd be a legújabb Aspose.Pdf NuGet csomagot, helyezd a kódot a projektedbe, és kezd el automatizálni a PDF összehasonlítást még ma.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

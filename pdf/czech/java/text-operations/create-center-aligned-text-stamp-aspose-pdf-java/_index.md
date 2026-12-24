@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvořte razítko s textem zarovnaným na střed v PDF pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -189,11 +184,3 @@ Jste připraveni vylepšit své PDF soubory? Začněte s implementací těchto t
 - Bezplatná zkušební verze: [Vyzkoušejte Aspose PDF pro Javu](https://releases.aspose.com/pdf/java/)
 - Dočasná licence: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - Podpora: [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

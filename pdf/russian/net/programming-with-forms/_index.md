@@ -6,12 +6,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программирование с использованием форм
 
 Учебники Aspose.PDF для .NET "Программирование с помощью форм" являются важными ресурсами для разработчиков, желающих создавать и управлять интерактивными формами PDF. Эти учебники предоставляют подробное введение в функциональность создания, редактирования и заполнения форм PDF с использованием библиотеки Aspose.PDF для .NET. Вы узнаете, как создавать поля форм, добавлять кнопки, выполнять проверки и вычисления, а также извлекать данные из заполненных форм. С помощью этих учебников вы сможете разрабатывать мощные приложения для управления формами PDF в вашем проекте .NET.
@@ -55,10 +49,3 @@
 | [Импорт FDF в PDF с C# – Полное пошаговое руководство](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) | Узнайте, как импортировать файлы FDF в PDF с помощью C# и Aspose.PDF для .NET в этом полном пошаговом руководстве. |
 | [Как создать PDF с Aspose – Добавить поле в коллекцию](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Узнайте, как добавить поле в коллекцию при создании PDF с помощью Aspose.PDF для .NET. |
 | [Создать PDF‑документ с несколькими виджетами TextBox – пошаговое руководство](./create-pdf-document-with-multiple-textbox-widgets-step-st/) | Узнайте, как создавать PDF‑документы с несколькими виджетами TextBox, используя Aspose.PDF для .NET в этом пошаговом руководстве. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

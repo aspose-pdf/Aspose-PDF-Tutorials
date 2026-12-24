@@ -6,12 +6,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrograman dengan Grafik
 
 Tutorial Pemrograman dengan Grafik akan memandu Anda melalui berbagai langkah untuk membuat dan memanipulasi grafik dalam berkas PDF Anda. Anda akan mempelajari cara menggambar garis, persegi panjang, bentuk khusus, serta cara mengonfigurasi warna dan mengisi pola. Selain itu, tutorial akan menunjukkan kepada Anda cara mengontrol urutan Z objek, menyesuaikan panjang garis putus-putus, dan menggunakan warna transparan. Dengan pengetahuan ini, Anda akan dapat membuat presentasi yang menarik secara visual dan interaktif dalam dokumen PDF Anda menggunakan Aspose.PDF for .NET.
@@ -29,11 +23,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Membuat Persegi Panjang Dengan Warna Alfa](./create-rectangle-with-alpha-color/) | Pelajari cara membuat persegi panjang transparan dalam PDF menggunakan Aspose.PDF for .NET dengan tutorial langkah demi langkah ini. Sempurnakan PDF Anda dengan warna alfa dengan mudah. Bahasa Indonesia:  
 | [Panjang Garis](./dash-length/) Pelajari cara menyesuaikan pola garis putus-putus dalam PDF menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah kami. Sempurna untuk menambahkan gaya ke dokumen Anda. Bahasa Indonesia:  
 | [Menggambar Garis](./drawing-line/) | Pelajari cara menggambar garis dalam dokumen PDF menggunakan Aspose.PDF untuk .NET. Panduan langkah demi langkah ini mencakup pengaturan dokumen, penambahan garis, dan penyimpanan file. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

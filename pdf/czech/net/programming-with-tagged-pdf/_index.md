@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programování s tagovaným PDF
-
 
 Výukové programy „Programování s tagovanými PDF“ v knihovně Aspose.PDF pro .NET vás provedou používáním této knihovny k manipulaci s tagovanými PDF a jejich generování. Naučte se, jak vytvářet struktury obsahu, spravovat tagované prvky, ověřovat shodu s PDF/UA a zlepšovat přístupnost PDF dokumentů. Tyto výukové programy vám poskytnou hluboké znalosti o programování s tagovanými PDF a pomohou vám co nejlépe využít potenciál knihovny Aspose.PDF pro .NET.
 
@@ -52,12 +45,5 @@ Výukové programy „Programování s tagovanými PDF“ v knihovně Aspose.PDF
 | [Vytvořit prvek Span v PDF s Aspose – Načíst PDF a označit obsah](./create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/) | Naučte se vytvořit prvek span v PDF, načíst existující dokument a přidat tagy pomocí Aspose.PDF pro .NET. |  
 | [Jak přidat značky přístupnosti do PDF pomocí Aspose.PDF](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) | Naučte se, jak pomocí Aspose.PDF přidat do PDF souborů značky přístupnosti pro lepší soulad s PDF/UA. |  
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 | [Jak označit PDF pomocí Aspose – Kompletní průvodce tagy přístupnosti PDF](./how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/) | Kompletní průvodce, jak pomocí Aspose.PDF pro .NET označit PDF soubory tagy pro zajištění přístupnosti. |  
 | [Vytvořit tagovaný PDF v C# – Přidat nadpis a přístupný text](./create-tagged-pdf-in-c-add-heading-accessible-text/) | Naučte se vytvořit tagovaný PDF v C# s nadpisem a přístupným textem pomocí Aspose.PDF pro .NET. |  

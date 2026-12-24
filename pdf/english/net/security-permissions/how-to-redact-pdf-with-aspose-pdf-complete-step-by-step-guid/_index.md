@@ -29,10 +29,6 @@ title: How to Redact PDF with Aspose.Pdf – Complete Step‑by‑Step Guide
 url: /net/security-permissions/how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Redact PDF with Aspose.Pdf – Complete Step‑by‑Step Guide
 
 Ever wondered **how to redact PDF** files without breaking a sweat? Whether you’re scrubbing personal IDs from a contract or wiping out confidential tables before sharing, the need to remove sensitive data PDF is a daily reality for many developers.  
@@ -218,17 +214,10 @@ You’ve just discovered **how to redact PDF** files using Aspose.Pdf, learned w
 
 Feel free to experiment, tweak the rectangle sizes, or combine this with Aspose.Pdf’s text extraction features for a fully automated privacy pipeline. Got questions or a tricky case? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Remove PDF Annotations Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
 - [How to Remove Specific Metadata from PDFs Using Aspose.PDF for Java&#58; A Comprehensive Guide](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
 - [How to Remove All Attachments from a PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

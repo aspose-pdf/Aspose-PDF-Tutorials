@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Callout-eigenschap instellen in PDF-bestand
 
 ## Invoering
@@ -160,11 +154,3 @@ Ja, Aspose.PDF ondersteunt verschillende soorten annotaties, waaronder markering
 ### Is de rich text-inhoud beperkt tot HTML?
 
 De `RichText` De eigenschap ondersteunt een subset van HTML, zodat u opgemaakte tekst en basisopmaak kunt opnemen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

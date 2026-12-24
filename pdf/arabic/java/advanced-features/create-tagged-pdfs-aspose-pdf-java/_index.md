@@ -57,10 +57,6 @@ url: /ar/java/advanced-features/create-tagged-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java pdf accessibility – إنشاء ملفات PDF ذات علامات مع Aspose.PDF for Java
 
 ## مقدمة
@@ -273,10 +269,3 @@ FormulaElement formulaElement = taggedContent.createFormulaElement();
 - [إنشاء وإدارة ملفات PDF ذات علامات باستخدام Aspose.PDF للغة Java: تحسين إمكانية الوصول في مستنداتك](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [إنشاء ملفات PDF قابلة للوصول مع الصور باستخدام Aspose.PDF للغة Java: دليل كامل لإنشاء PDF ذات علامات](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [إنشاء جداول ذات علامات قابلة للوصول في ملفات PDF باستخدام Aspose.PDF للغة Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

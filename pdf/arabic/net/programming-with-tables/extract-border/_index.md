@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج الحدود في ملف PDF
 
 ## مقدمة
@@ -42,7 +36,6 @@ using Aspose.Pdf.Annotations;
 ```
 
 الآن بعد أن قمنا بتغطية الأساسيات، دعنا ننتقل إلى الدليل خطوة بخطوة حيث سنقوم بتقسيم كل جزء من الكود لشرحه بالتفصيل.
-
 
 ## الخطوة 1: تحميل مستند PDF
 
@@ -77,7 +70,6 @@ System.Drawing.Color strokeColor = System.Drawing.Color.FromArgb(0, 0, 0);
 - تعرف المصفوفة كيفية تحويل الرسومات؛ نحن بحاجة إلى مصفوفة عكسية لأن PDF و.NET لديهما أنظمة إحداثيات مختلفة.
 
 ## الخطوة 3: معالجة محتويات PDF
-
 
 ملف PDF عبارة عن سلسلة من أوامر الرسم، ونحن بحاجة إلى معالجة كل من هذه الأوامر لتحديد معلومات الحدود واستخراجها.
 
@@ -172,11 +164,3 @@ bitmap.Save(dataDir, ImageFormat.Png);
 
 ### هل يمكنني حفظ الإخراج بتنسيقات أخرى غير PNG؟  
 نعم، قم بتغيير فقط `ImageFormat.Png` إلى تنسيق آخر مدعوم مثل `ImageFormat.Jpeg`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

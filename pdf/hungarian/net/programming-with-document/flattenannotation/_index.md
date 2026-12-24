@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF fájlban lévő jegyzetek lapítása
 
 ## Bevezetés
@@ -125,11 +119,3 @@ Ingyenes próbaverziót kérhet, ha ellátogat [itt](https://releases.aspose.com
 
 ### Visszaállíthatom az összelapított annotációkat interaktív állapotba?
 Nem, miután a megjegyzések összelapításra kerülnek, a statikus tartalom részévé válnak, és nem állíthatók vissza interaktív formájukba.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή σελίδων PDF σε εικόνα BMP χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στη μετατροπή σελίδων PDF σε εικόνα BMP χρησιμοποιώντας Java
 
@@ -110,11 +103,3 @@ imageDevice.save("path/to/save/image.bmp", ImageFormat.getBmp());
 ### Μπορώ να προσαρμόσω τις ρυθμίσεις μετατροπής εικόνας BMP;
 
 Ναι, μπορείτε να προσαρμόσετε διάφορες ρυθμίσεις, όπως την ανάλυση και την ποιότητα εικόνας, κατά τη μετατροπή σελίδων PDF σε εικόνες BMP χρησιμοποιώντας το Aspose.PDF για Java. Ανατρέξτε στην τεκμηρίωση για περισσότερες λεπτομέρειες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

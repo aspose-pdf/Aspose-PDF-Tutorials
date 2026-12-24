@@ -36,10 +36,6 @@ title: Wie man ein leeres PDF‑Wörterbuch mit Aspose.PDF in C# erstellt
 url: /de/net/programming-with-document/how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein leeres PDF-Wörterbuch mit Aspose.PDF in C# erstellt
 
 Wenn Sie ein **create empty PDF dictionary** beim Verarbeiten einer PDF-Datei benötigen, zeigt Ihnen dieser Leitfaden genau, wie Sie dies mit Aspose.PDF für .NET tun. Egal, ob Sie Transparenz, Mischmodi oder einen benutzerdefinierten Grafik‑Status anpassen, die nachstehenden Schritte ermöglichen Ihnen, das `ExtGState`‑Wörterbuch sicher und effizient zu bearbeiten.
@@ -226,8 +222,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

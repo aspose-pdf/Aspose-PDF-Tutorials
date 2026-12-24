@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sembunyikan Batas Sel yang Terbentang di PDF menggunakan Java
-
 
 ## Pengantar untuk Menyembunyikan Batas Sel yang Terentang dalam PDF menggunakan Java
 
@@ -118,11 +111,3 @@ Ya, ada pustaka lain seperti Apache PDFBox dan iText yang dapat Anda jelajahi un
 ### Bisakah saya menyembunyikan batas secara selektif untuk sel tertentu?
 
 Tentu saja! Anda dapat menerapkan logika penyembunyian batas secara selektif berdasarkan struktur dan desain tabel Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

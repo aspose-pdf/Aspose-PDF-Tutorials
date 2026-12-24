@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF's decoderen met Aspose.PDF voor .NET: een complete handleiding
 
 ## Invoering
@@ -156,12 +149,3 @@ Om uw vaardigheden verder te verbeteren, kunt u overwegen om andere functies van
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 We hopen dat je deze tutorial nuttig vond. Als je vragen hebt of verdere hulp nodig hebt, neem dan gerust contact met ons op via het supportforum! Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # روابط مستندات PDF
-
 
 في عالم مستندات PDF، تُعدّ الروابط أساسية للتنقل والتفاعل. مع Aspose.PDF لجافا، أصبح إتقان روابط مستندات PDF أسهل من أي وقت مضى. سترشدك دروسنا التعليمية خلال عملية إنشاء الروابط التشعبية والإشارات المرجعية والعناصر التفاعلية داخل ملفات PDF، كل ذلك باستخدام جافا. سواء كنت مطورًا محترفًا أو جديدًا، ستمكّنك هذه الدروس التعليمية من تحسين مستندات PDF الخاصة بك بروابط قابلة للنقر، وتوفير تجربة مستخدم تفاعلية.
 
@@ -37,11 +30,3 @@
 تعلّم كيفية إضافة روابط تشعبية إلى ملفات PDF باستخدام جافا، مع تعليمات خطوة بخطوة وشيفرة المصدر. حسّن مستندات PDF الخاصة بك بتفاعلية.
 ### [إنشاء رابط إلى مستند PDF آخر باستخدام Java](./create-a-link-to-another-pdf-document-using-java/)
 تعلّم كيفية إنشاء روابط مستندات PDF بلغة جافا بسهولة مع Aspose.PDF لجافا. دليل خطوة بخطوة لتفاعلية PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

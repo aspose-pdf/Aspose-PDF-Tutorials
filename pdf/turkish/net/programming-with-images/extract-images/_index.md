@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasından Görüntüleri Çıkar
 
 ## giriiş
@@ -135,11 +129,3 @@ Evet, doğru şifreyi sağladığınız sürece Aspose.PDF for .NET şifrelenmi�
 
 ### Aspose.PDF for .NET'i nasıl kurabilirim?
 Bunu şuradan indirebilirsiniz: [Aspose.PDF .NET sayfası için](https://releases.aspose.com/pdf/net/) veya Visual Studio'da NuGet kullanarak kurun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

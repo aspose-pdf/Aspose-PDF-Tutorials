@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين رابط الهدف في ملف PDF
 
 ## مقدمة
@@ -164,11 +158,3 @@ Aspose.PDF for .NET هي مكتبة تسمح للمطورين بمعالجة م�
 
 ### أين يمكنني العثور على المزيد من الأمثلة أو الدعم لـ Aspose.PDF؟
 يمكنك العثور على وثائق موسعة ودعم المجتمع على [صفحة توثيق Aspose PDF](https://reference.aspose.com/pdf/net/) و ال [منتدى الدعم](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

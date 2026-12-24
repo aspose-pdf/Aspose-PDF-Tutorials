@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντικατάσταση γραμματοσειρών σε αρχείο PDF
 
 ## Εισαγωγή
@@ -144,11 +138,3 @@ catch (Exception ex)
 
 ### Πώς μπορώ να λάβω βοήθεια αν αντιμετωπίσω προβλήματα;
 Μπορείτε να δείτε το [φόρουμ υποστήριξης](https://forum.aspose.com/c/pdf/10) για βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

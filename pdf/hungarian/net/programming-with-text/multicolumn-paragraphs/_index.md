@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Többhasábos bekezdések PDF fájlban
 
 ## Bevezetés
@@ -174,11 +168,3 @@ A dokumentációt megtalálod [itt](https://reference.aspose.com/pdf/net/).
 
 ### Van elérhető próbaverzió az Aspose-hoz?  
 Igen, letölthet egy ingyenes próbaverziót [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

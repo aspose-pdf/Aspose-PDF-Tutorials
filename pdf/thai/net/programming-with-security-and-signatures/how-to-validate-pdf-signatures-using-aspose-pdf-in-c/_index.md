@@ -57,10 +57,6 @@ title: วิธีตรวจสอบลายเซ็น PDF ด้วย A
 url: /th/net/programming-with-security-and-signatures/how-to-validate-pdf-signatures-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจสอบลายเซ็น PDF ด้วย Aspose.PDF ใน C#
 
 หากคุณต้องการ **how to validate pdf** ไฟล์ที่มีลายเซ็นดิจิทัล คู่มือนี้จะให้โซลูชันที่ครบถ้วนและพร้อมใช้งาน คุณจะได้เรียนรู้วิธี **verify pdf digital signature**, ดึงอ็อบเจกต์ลายเซ็นที่ต้องการ, และสกัดข้อมูลที่เป็นประโยชน์หลังการตรวจสอบ — ทั้งหมดนี้ด้วยไลบรารี Aspose.PDF for .NET
@@ -232,8 +228,3 @@ Hash algorithm used: Sha3_256
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ  
 
 - [วิธีสกัดข้อมูลลายเซ็น PDF ด้วย Aspose.PDF .NET: คู่มือขั้นตอนโดยขั้นตอน](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

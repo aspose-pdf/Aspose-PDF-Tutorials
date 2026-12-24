@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-mellékletek
-
 
 PDF-mellékletek értékes funkciók a PDF-dokumentumok tartalmának és interaktivitásának javításához. Az Aspose.PDF for Java által működtetett oktatóanyag-sorozatunkban végigvezetjük Önt a PDF-mellékletek egyszerű kezelésének folyamatán. Akár fájlokat, képeket vagy egyéb adatokat szeretne hozzáadni PDF-jeihez, akár mellékleteket szeretne kinyerni meglévő dokumentumokból, ezek az oktatóanyagok felvértezik Önt a hatékony munkavégzéshez szükséges készségekkel.
 
@@ -35,11 +28,3 @@ Tanuld meg, hogyan távolíthatsz el mellékleteket PDF-ekből Java nyelven az A
 Tanulja meg, hogyan kérhet le PDF-mellékleteket Java nyelven az Aspose.PDF segítségével. Lépésről lépésre útmutató kódpéldákkal PDF-dokumentummellékletek kezeléséhez.
 ### [PDF dokumentumok összes mellékletének listázása](./list-all-attachments-pdf-documents/)
 Fedezze fel, hogyan listázhatja a mellékleteket PDF-ekben az Aspose.PDF for Java használatával. Lépésről lépésre útmutató a PDF-mellékletek egyszerű kinyeréséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

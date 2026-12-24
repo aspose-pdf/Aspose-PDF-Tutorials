@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में टेक्स्ट बॉर्डर जोड़ें
 
 ## परिचय
@@ -161,11 +155,3 @@ pdfDocument.Save(dataDir + "PDFWithTextBorder_out.pdf");
 
 ### यदि मुझे अस्थायी लाइसेंस की आवश्यकता हो तो क्या होगा?
 Aspose एक प्रदान करता है [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) यह विकल्प उन डेवलपर्स के लिए है जिन्हें सीमित समय के लिए लाइब्रेरी का मूल्यांकन करना होता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

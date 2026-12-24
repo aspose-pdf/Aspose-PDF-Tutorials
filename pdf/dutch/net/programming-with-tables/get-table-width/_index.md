@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelbreedte in PDF-bestand ophalen
 
 ## Invoering
@@ -140,11 +134,3 @@ U kunt een licentie aanschaffen via de [aankooppagina](https://purchase.aspose.c
 
 ### Wat zijn de systeemvereisten voor Aspose.PDF?  
 U hebt een .NET-compatibele ontwikkelomgeving nodig. Specifieke vereisten vindt u op de [Aspose documentatiepagina](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Aspose.Pdf を使用して PDF でカスタム グラフィックス ス�
 url: /ja/net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFでAspose.Pdfを使用してカスタムグラフィックスステートを作成する方法
 
 PDFで**カスタムグラフィックスステート**を作成する必要がある場合、このチュートリアルではAspose.Pdf for .NETを使用した完全な手順を示します。ページのリソース辞書を編集し、透明度とブレンドモードのパラメータを定義し、更新されたファイルをディスクに書き込む方法がわかります。
@@ -204,8 +200,3 @@ PDFページは、フォント、画像、グラフィックスステートな�
 以下のチュートリアルは、本ガイドで示した手法に基づく関連トピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
 - [How to create empty graphics state in a PDF with C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

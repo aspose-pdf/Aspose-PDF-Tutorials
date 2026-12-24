@@ -22,10 +22,6 @@ title: 'Návod na Batesovo číslování: Přidejte Batesova čísla do PDF pomo
 url: /cs/net/programming-with-stamps-and-watermarks/bates-numbering-tutorial-add-bates-numbers-to-pdfs-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Návod na Bates číslování – Přidání Batesových čísel do PDF v C#
 
 Už jste se někdy zamýšleli, jak přidat čísla stránek do PDF a zároveň vložit právně stylizované Batesovo číslo? Nejste v tom sami. V tomto **bates numbering tutorial** projdeme vše, co potřebujete vědět, abyste každou stránku PDF označili vlastním prefixem, nulovým doplněním a přesným umístěním — pomocí Aspose.Pdf pro .NET.  
@@ -196,8 +192,3 @@ Nyní, když jste zvládli **bates numbering tutorial**, můžete chtít prozkou
 Všechny tyto témata staví na stejných konceptech, které jste se právě naučili, takže jste dobře připraveni rozšířit svůj nástroj pro automatizaci PDF.
 
 *Šťastné programování! Pokud narazíte na potíže nebo máte nápady na další úpravy, neváhejte zanechat komentář níže. Svět manipulace s PDF je rozsáhlý, ale s pevně zvládnutým **bates numbering tutorial** už jste o krok napřed.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

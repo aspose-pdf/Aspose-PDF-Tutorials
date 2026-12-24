@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie obrazu do istniejącego pliku PDF w Javie
-
 
 ## Wprowadzenie do dodawania obrazu do istniejącego pliku PDF w Javie
 
@@ -130,11 +123,3 @@ Możesz ustawić krycie obrazu za pomocą `setOpacity` metoda kontrolowania prze
 ### Czy mogę obrócić dodany obraz?
 
 Tak, możesz użyć `setRotate` metoda obracania obrazu w razie potrzeby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

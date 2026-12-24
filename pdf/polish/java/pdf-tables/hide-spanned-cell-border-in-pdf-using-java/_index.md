@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukryj rozciągniętą granicę komórki w pliku PDF za pomocą Java
-
 
 ## Wprowadzenie do ukrywania rozciągniętej granicy komórki w pliku PDF przy użyciu języka Java
 
@@ -118,11 +111,3 @@ Tak, istnieją inne biblioteki, takie jak Apache PDFBox i iText, które można w
 ### Czy mogę ukrywać obramowania tylko dla wybranych komórek?
 
 Oczywiście! Logikę ukrywania obramowania można stosować selektywnie w zależności od struktury i projektu tabeli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

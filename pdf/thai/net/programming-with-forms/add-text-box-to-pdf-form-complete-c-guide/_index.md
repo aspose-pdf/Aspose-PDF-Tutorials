@@ -62,10 +62,6 @@ title: เพิ่มกล่องข้อความในแบบฟอ�
 url: /th/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Text Box to PDF Form – Complete C# Guide
 
 เคยต้องการ **add text box to PDF form** แต่ไม่แน่ใจว่าจะใช้ API calls ไหน? คุณไม่ได้เป็นคนเดียว ไม่ว่าจะคุณกำลังสร้างตัวเก็บฟีดแบ็ก, พอร์ทัลเซ็นสัญญา, หรือฟิลด์คอมเมนต์ง่าย ๆ, กล่องข้อความที่กรอกได้เป็นวิธีที่ดีที่สุด ในคู่มือนี้เราจะพาคุณผ่านขั้นตอนที่แน่นอนเพื่อ **create fillable PDF textbox** และตอบคำถามที่พบบ่อย **how to add comment field PDF** ด้วย Aspose.PDF for .NET
@@ -265,8 +261,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Add TextBox Fields in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [How to Add Tooltips to PDF Text Using Aspose.PDF for .NET ( Forms & Annotations )](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

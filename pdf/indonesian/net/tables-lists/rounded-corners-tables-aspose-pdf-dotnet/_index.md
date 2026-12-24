@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Sudut Bulat pada Tabel Menggunakan Aspose.PDF untuk .NET: Panduan Pengembang yang Komprehensif
 
 ## Perkenalan
@@ -169,11 +162,3 @@ Untuk terus menjelajahi apa yang ditawarkan Aspose.PDF, pertimbangkan untuk memp
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah menerapkan teknik ini untuk meningkatkan alur kerja pemrosesan dokumen Anda dengan Aspose.PDF untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výukové programy pro PDF přílohy a vložené soubory v Aspose.PDF .NET
 
 Zvládněte funkcionalitu příloh PDF s našimi podrobnými tutoriály Aspose.PDF pro vývojáře .NET. Tyto podrobné návody ukazují, jak přidávat, extrahovat a spravovat přílohy souborů, vkládat zdroje, jako jsou písma a obrázky, pracovat s propojeným obsahem a programově vytvářet složené dokumenty. Každý tutoriál poskytuje praktické příklady kódu C#, které ukazují, jak implementovat bohaté PDF dokumenty obsahující vložený obsah z různých zdrojů a vylepšit tak vaše dokumenty o doplňkové materiály a zdroje.
@@ -57,11 +51,3 @@ Naučte se, jak snadno extrahovat a spravovat vložené informace o souborech v 
 - [Stáhnout Aspose.PDF pro Net](https://releases.aspose.com/pdf/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

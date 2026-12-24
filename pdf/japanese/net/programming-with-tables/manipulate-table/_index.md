@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の表を操作する
 
 ## 導入
@@ -150,11 +144,3 @@ Aspose.PDFは無料ではありませんが、 [一時ライセンス](https://p
 
 ### Aspose.PDF for .NET をインストールするにはどうすればよいですか?  
 Aspose.PDFはVisual StudioのNuGetパッケージマネージャーから簡単にインストールできます。また、 [Aspose PDF ダウンロードページ](https://releases。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

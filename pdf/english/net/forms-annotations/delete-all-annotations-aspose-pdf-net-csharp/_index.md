@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Delete All PDF Annotations Using Aspose.PDF for .NET in C#
 
 ## Introduction
@@ -192,11 +185,3 @@ We encourage you to try implementing these solutions and explore further capabil
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 By following this guide, you can efficiently manage and streamline your PDF annotation processes with Aspose.PDF for .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

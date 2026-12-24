@@ -43,10 +43,6 @@ title: دمج طبقات PDF في C# – كيفية دمج طبقات PDF
 url: /ar/net/document-manipulation/merge-pdf-layers-in-c-how-to-combine-pdf-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دمج طبقات PDF في C# – كيفية دمج طبقات PDF
 
 هل احتجت يوماً إلى **merge pdf layers** لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحاولون تنظيم PDF متعدد الطبقات للطباعة أو الأرشفة. الخبر السار؟ ببضع أسطر من C# و Aspose.PDF يمكنك دمج الطبقات في طبقة جديدة مجمعة خلال ثوانٍ، وحتى **access first pdf page** للتحقق من النتيجة.
@@ -229,8 +225,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Merge PDFs in .NET Using Aspose.PDF: A Comprehensive Guide](/pdf/english/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/)
 - [How to Merge Multiple PDFs Efficiently Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/append-multiple-pdfs-aspose-pdf-dotnet/)
 - [How to Merge PDF Files Using Aspose.PDF for .NET: Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

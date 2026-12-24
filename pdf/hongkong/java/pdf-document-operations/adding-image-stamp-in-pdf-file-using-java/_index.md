@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 檔案中新增圖像印章
-
 
 ## 使用 Java 在 PDF 檔案中新增圖像印章的簡介
 
@@ -97,11 +90,3 @@ Aspose.PDF for Java 支援各種影像格式，如 PNG、JPEG、GIF 和 BMP。�
 ### 在哪裡可以找到更多 Aspose.PDF for Java 的範例和文件？
 
 您可以在 Aspose.PDF for Java 網站上找到全面的文件和範例 [這裡](https://reference.aspose.com/pdf/java/.)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

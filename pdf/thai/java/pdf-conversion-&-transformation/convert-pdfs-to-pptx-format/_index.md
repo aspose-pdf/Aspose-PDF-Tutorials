@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงไฟล์ PDF เป็นรูปแบบ PPTX
-
 
 ## บทนำสู่การแปลงไฟล์ PDF เป็นรูปแบบ PPTX
 
@@ -107,11 +100,3 @@ Aspose.PDF สำหรับ Java รองรับ Java เวอร์ชั
 ### ฉันสามารถหาตัวอย่างและเอกสารเพิ่มเติมสำหรับ Aspose.PDF สำหรับ Java ได้ที่ไหน
 
 คุณสามารถค้นหาเอกสารประกอบและตัวอย่างโค้ดที่ครอบคลุมได้บนเว็บไซต์ Aspose ได้ที่ [ที่นี่](https://reference-aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Varsayılan Yazı Tipi Adını Ayarla
 
 ## giriiş
@@ -141,11 +135,3 @@ Evet, daha yüksek çözünürlükler daha büyük görüntü dosyalarıyla sonu
 
 ### PDF'i PNG'nin yanı sıra başka resim formatlarına da dönüştürebilir miyim?
 Evet, Aspose.PDF JPEG, BMP ve TIFF gibi çeşitli görüntü formatlarına dönüştürmeyi destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

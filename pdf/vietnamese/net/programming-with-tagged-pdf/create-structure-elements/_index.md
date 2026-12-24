@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo các thành phần cấu trúc
 
 ## Giới thiệu
@@ -202,11 +196,3 @@ Bạn có thể truy cập tài liệu chi tiết [đây](https://reference.aspo
 
 ### Có bản dùng thử miễn phí không?
 Chắc chắn rồi! Hãy xem thử bản dùng thử miễn phí [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

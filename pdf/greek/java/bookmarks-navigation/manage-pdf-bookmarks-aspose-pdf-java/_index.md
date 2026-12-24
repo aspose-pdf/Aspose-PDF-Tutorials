@@ -66,11 +66,6 @@ url: /el/java/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία Δομής PDF και Διαχείριση Σελιδοδεικτών με Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -277,12 +272,3 @@ document.save(outputDir + "/PDF_with_ChildBookmarks.pdf");
 - [Σεμινάρια Σελιδοδεικτών PDF και Πλοήγησης για Aspose.PDF Java](/pdf/java/bookmarks-navigation/)
 - [Aspose PDF Java Σεμινάριο: Πώς να Ελέγξετε τις Ενέργειες Άνοιγμα PDF – Προχωρημένος Οδηγός](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Δημιουργία Διαδραστικού PDF - Προσθήκη Συνδέσμων JavaScript Χρησιμοποιώντας Aspose.PDF for Java](/pdf/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

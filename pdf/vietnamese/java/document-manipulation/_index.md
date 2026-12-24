@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn xử lý tài liệu PDF cho Aspose.PDF Java
 
 Làm chủ thao tác tài liệu PDF với hướng dẫn Java Aspose.PDF chi tiết của chúng tôi. Các hướng dẫn từng bước này trình bày cách làm việc với cấu trúc tài liệu, sửa đổi PDF hiện có, tách và hợp nhất tài liệu, thêm và xóa trang và sắp xếp nội dung PDF của bạn theo chương trình. Mỗi hướng dẫn bao gồm các ví dụ mã Java đang hoạt động, ghi chú triển khai và các biện pháp thực hành tốt nhất để giúp bạn xây dựng các ứng dụng thao tác hiệu quả các tài liệu PDF với mã sạch, dễ bảo trì.
@@ -116,11 +111,3 @@ Tìm hiểu cách cắt khoảng trắng xung quanh các trang PDF của bạn b
 - [Tải xuống Aspose.PDF cho Java](https://releases.aspose.com/pdf/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

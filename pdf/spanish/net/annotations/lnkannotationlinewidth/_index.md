@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ancho de línea de anotación lnk
 
 ## Introducción
@@ -156,11 +150,3 @@ Sí, puedes modificar el `Opacity` propiedad de la `InkAnnotation` objeto para h
 
 ### ¿Cómo elimino una anotación de tinta de un PDF?  
 Puedes eliminar una anotación usando el `doc.Pages[1].Annotations.Delete(a1)` método, donde `a1` es su objeto de anotación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

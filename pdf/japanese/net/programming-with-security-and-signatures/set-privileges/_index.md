@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF ファイルに権限を設定する
 
 ## 導入
@@ -137,11 +131,3 @@ Aspose.PDF は、AES-128、AES-256、RC4 (40 ビットと 128 ビットの両方
 
 ### Aspose.PDF の試用版はありますか?  
 はい、無料試用版を入手できます。 [Aspose PDF 無料トライアル](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

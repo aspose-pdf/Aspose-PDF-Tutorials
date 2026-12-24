@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके इंटरैक्टिव PDF रेडियो बटन बनाएं
 ## फॉर्म और एनोटेशन
 ### .NET के लिए Aspose.PDF का उपयोग करके PDF में रेडियो बटन कैसे बनाएं और कॉन्फ़िगर करें
@@ -200,11 +193,3 @@ Aspose.PDF का उपयोग करते समय इष्टतम प�
    - हां, Aspose.PDF बॉर्डर, आकार और लेआउट के लिए विस्तृत अनुकूलन विकल्प की अनुमति देता है।
 4. **क्या रेडियो बटन फ़ील्ड की संख्या की कोई सीमा है जिसे मैं जोड़ सकता हूँ?**
    - यद्यपि दस्तावेज़ के आकार और जटिलता के आधार पर व्यावहारिक सीमाएं मौजूद हैं, Aspose.PDF व्यापक फ़ॉर्म कॉन्फ़िगरेशन का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

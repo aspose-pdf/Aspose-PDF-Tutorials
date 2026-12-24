@@ -74,10 +74,6 @@ url: /ja/java/conversion-export/capture-font-substitution-warnings-pdf-html-conv
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF to HTML 変換: Aspose.PDF for Java を使用したフォント置換警告の取得
 
 ## はじめに
@@ -226,11 +222,3 @@ A: 置換のログ記録によるオーバーヘッドは最小限で、通常�
 - [Aspose.PDF for Java を使用したフォント置換付き PDF から HTML への変換](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
 - [pdf to html java – Aspose.PDF for Java を使用した埋め込みリソース付き PDF から HTML への変換](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 - [Aspose.PDF for Java を使用した PDF からマルチページ HTML への変換: 完全ガイド](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF naar PNG-lettertypehints
 
 ## Invoering
@@ -134,11 +128,3 @@ Ja! Je kunt een gratis proefperiode krijgen [hier](https://releases.aspose.com/)
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.PDF?
 Je kunt ondersteuning en discussies in de community vinden [hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

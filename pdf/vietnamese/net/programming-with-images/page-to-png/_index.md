@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trang sang PNG
 
 ## Giới thiệu
@@ -143,11 +137,3 @@ Có! Bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspo
 
 ### Làm thế nào để khắc phục sự cố khi sử dụng Aspose.PDF?  
 Để được hỗ trợ, bạn có thể truy cập diễn đàn Aspose [đây](https://forum.aspose.com/c/pdf/10), nơi các thành viên cộng đồng và nhà phát triển thảo luận về các vấn đề và giải pháp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

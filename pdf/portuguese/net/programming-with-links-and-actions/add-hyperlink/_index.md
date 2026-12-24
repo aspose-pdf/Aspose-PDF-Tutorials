@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar hiperlink em arquivo PDF
 
 ## Introdução
@@ -159,11 +153,3 @@ Você pode obter uma licença temporária visitando [este link](https://purchase
 
 ### Onde posso encontrar mais tutoriais do Aspose.PDF?  
 Você pode encontrar mais tutoriais no [documentação](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

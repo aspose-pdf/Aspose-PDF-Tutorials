@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทนที่ข้อความทั้งหมดในไฟล์ PDF
 
 ## การแนะนำ
@@ -170,11 +164,3 @@ Aspose.PDF รองรับหลายเวอร์ชัน รวมถ�
 
 ### การใช้ Aspose.PDF หลังจากการทดลองใช้จะมีค่าใช้จ่ายหรือไม่
 ใช่ Aspose.PDF เป็นผลิตภัณฑ์ที่ต้องชำระเงิน คุณสามารถดูตัวเลือกการซื้อได้ [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

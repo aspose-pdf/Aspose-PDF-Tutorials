@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 제어 사각형 Z 순서
 
 ## 소개
@@ -147,11 +141,3 @@ Z-오더는 시각적 요소의 스택 순서를 나타냅니다. Z-오더가 �
 
 ### Aspose.PDF에 대한 임시 라이선스를 받을 수 있나요?
 물론입니다! 임시 면허를 신청할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

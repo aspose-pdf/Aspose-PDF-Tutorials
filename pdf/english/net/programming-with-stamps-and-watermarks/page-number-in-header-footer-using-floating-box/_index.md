@@ -7,12 +7,6 @@ weight: 150
 url: /net/programming-with-stamps-and-watermarks/page-number-in-header-footer-using-floating-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Page Number In Header Footer Using Floating Box
 
 ## Introduction
@@ -153,11 +147,3 @@ You can loop through all the pages in your document and apply the Floating Box t
 
 ### What if I need support for additional features?  
 For any additional questions or support, you can visit the [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

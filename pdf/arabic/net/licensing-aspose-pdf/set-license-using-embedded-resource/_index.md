@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين الترخيص باستخدام الموارد المضمنة
 
 ## مقدمة
@@ -112,11 +106,3 @@ Aspose.PDF for .NET هي مكتبة تسمح للمطورين بإنشاء مس�
 
 ### ماذا يجب أن أفعل إذا واجهت مشاكل؟
 إذا واجهت أي مشاكل، يمكنك طلب المساعدة على [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

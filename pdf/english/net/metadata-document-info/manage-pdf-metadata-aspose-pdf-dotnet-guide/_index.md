@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manage PDF Metadata with Aspose.PDF for .NET: A Comprehensive Developer's Guide
 
 ## Introduction
@@ -175,11 +168,3 @@ You've successfully learned how to manage PDF metadata using Aspose.PDF for .NET
 - **Support**: Access community support on the [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10).
 
 Take the next step in mastering Aspose.PDF for .NET and enhance your document management capabilities today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visa utökade bokmärken i PDF-filer
-
 
 ## Introduktion
 
@@ -90,11 +83,3 @@ Ja, Aspose.PDF för Java erbjuder alternativ för att anpassa utseendet och bete
 ### Finns det en testversion av Aspose.PDF för Java?
 
 Ja, du kan prova en gratis utvärderingsversion av Aspose.PDF för Java innan du fattar ett köpbeslut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

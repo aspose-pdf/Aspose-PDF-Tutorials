@@ -48,10 +48,6 @@ title: 从 HEIC 创建 PDF 图像 – 完整 C# 指南
 url: /zh/net/document-creation/create-pdf-image-from-heic-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 HEIC 创建 PDF 图像 – 完整 C# 指南
 
 Ever wondered how to **create PDF image** from a HEIC file without pulling your hair out? You're not the only one. In many mobile‑first apps the camera spits out HEIC, yet legacy systems still need a good old PDF. This tutorial shows you exactly how to **convert HEIC to PDF**, add the image to a new PDF page, and finally **generate PDF from image** with Aspose.Pdf.
@@ -283,8 +279,3 @@ namespace HeicToPdfDemo
 - [如何使用 Aspose.PDF for .NET 为 PDF 添加图像页眉&#58; 步骤指南](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [如何使用 Aspose.PDF for .NET 为 PDF 添加图像水印&#58; 步骤指南](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [使用 Aspose.PDF .NET 为 PDF 页脚添加图像水印&#58; 步骤指南](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

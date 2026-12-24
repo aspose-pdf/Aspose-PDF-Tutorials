@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание интерактивных радиокнопок PDF с помощью Aspose.PDF для .NET
 ## Формы и аннотации
 ### Как создавать и настраивать переключатели в PDF-файлах с помощью Aspose.PDF для .NET
@@ -200,11 +193,3 @@ public class FeatureSavePDFDocument
    - Да, Aspose.PDF позволяет детально настраивать параметры границ, размеров и макетов.
 4. **Есть ли ограничение на количество полей-переключателей, которые я могу добавить?**
    - Хотя существуют практические ограничения, связанные с размером и сложностью документа, Aspose.PDF поддерживает обширные конфигурации форм.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

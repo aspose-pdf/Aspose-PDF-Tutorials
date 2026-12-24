@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestion efficace des PDF dans .NET avec Aspose.PDF
 ## Optimisation des performances
 **URL SEO actuelle :** aspose-pdf-net-optimized-pdfs-insert-stream-pages
@@ -179,11 +172,3 @@ A5 : Utilisation `using` des déclarations visant à garantir que les flux sont 
 - **Essai gratuit :** [Essayez Aspose.PDF gratuitement](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire :** [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

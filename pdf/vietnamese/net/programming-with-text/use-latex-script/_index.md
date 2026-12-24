@@ -7,12 +7,6 @@
 "weight": 550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Latex Script trong tệp PDF
 
 ## Giới thiệu
@@ -175,11 +169,3 @@ Có, để sử dụng đầy đủ, bạn sẽ cần một giấy phép đang h
 
 ### Tôi có thể chỉnh sửa các tập lệnh LaTeX sau khi đã thêm chúng vào PDF không?
 Sau khi thêm và lưu tập lệnh LaTeX vào PDF, bạn sẽ cần phải sửa đổi mã nguồn và tạo lại tài liệu để thực hiện thay đổi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

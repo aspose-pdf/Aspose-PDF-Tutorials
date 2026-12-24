@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export PDF do sešitů aplikace Excel
-
 
 ## Export PDF do sešitů aplikace Excel pomocí Aspose.PDF pro Javu
 
@@ -113,11 +106,3 @@ Aspose.PDF pro Javu se primárně zabývá soubory PDF, ale také nabízí možn
 ### Kde najdu další dokumentaci a zdroje?
 
 Komplexní dokumentaci a další zdroje pro Aspose.PDF pro Javu naleznete na jejich webových stránkách na adrese [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

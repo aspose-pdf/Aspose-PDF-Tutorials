@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تقسيم الصفحات في ملفات PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -184,11 +177,3 @@ pdfEditor.SplitFromFirst(inputFile, 3, outputFile);
 - **يدعم**:انضم إلى المجتمع واطرح الأسئلة - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 باستخدام Aspose.PDF لـ .NET، ستحصل على مجموعة أدوات قوية للتعامل مع ملفات PDF بفعالية. ابدأ بتطوير سير عمل مستنداتك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

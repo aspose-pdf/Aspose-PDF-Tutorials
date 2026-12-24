@@ -51,10 +51,6 @@ title: C#에서 PDF 서명 가져오기 – 완전한 프로그래밍 가이드
 url: /ko/net/programming-with-security-and-signatures/retrieve-pdf-signatures-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 서명 가져오기 – 완전 프로그래밍 가이드
 
 서명된 문서에서 **PDF 서명 가져오기**를 고민해 본 적 있나요? 혼자만 그런 것이 아닙니다. 컴플라이언스 대시보드를 구축하든, PDF 배치를 감사하든, **pdf 디지털 서명 읽기**는 모든 .NET 개발자에게 유용한 기술입니다.
@@ -306,8 +302,3 @@ class Program
 - [C#에서 PDF 서명 확인 – 서명된 PDF 파일 읽는 방법](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Aspose.PDF .NET 마스터하기: PDF 파일에서 디지털 서명 검증하는 방법](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Aspose.PDF .NET을 사용해 PDF 디지털 서명 제거하기 | 완전 가이드](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

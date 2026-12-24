@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Styl struktury tekstu w PDF przy użyciu Java
-
 
 ## Wstęp
 
@@ -211,11 +204,3 @@ Możesz chronić swoje dokumenty PDF znakami wodnymi, dodając fragment tekstu z
 ### Gdzie mogę znaleźć więcej informacji i dokumentację dotyczącą Aspose.PDF dla Java?
 
 Pełną dokumentację Aspose.PDF dla języka Java można znaleźć pod adresem [Tutaj](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

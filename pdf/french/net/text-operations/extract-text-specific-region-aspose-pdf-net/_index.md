@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment extraire du texte d'une zone spécifique d'un fichier PDF avec Aspose.PDF pour .NET
 
 L'extraction de texte de zones spécifiques dans les fichiers PDF peut être complexe, mais elle est essentielle pour des tâches telles que l'extraction de données et l'analyse de contenu. Ce tutoriel vous guidera dans l'utilisation d'Aspose.PDF pour .NET afin d'extraire du texte de zones spécifiques d'une page.
@@ -149,12 +142,3 @@ Pour plus de lectures et de ressources, consultez :
 - [Essai gratuit](https://releases.aspose.com/pdf/net/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

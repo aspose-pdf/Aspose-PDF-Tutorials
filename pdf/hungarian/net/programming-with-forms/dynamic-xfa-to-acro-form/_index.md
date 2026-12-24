@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dinamikus XFA Acro űrlappá
 
 ## Bevezetés
@@ -115,11 +109,3 @@ Igen, az Aspose ingyenes próbaverziót kínál, amellyel a vásárlás előtt k
 
 ### Mi van, ha problémákba ütközöm?
 Kérhetsz támogatást az Aspose közösségtől [itt](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

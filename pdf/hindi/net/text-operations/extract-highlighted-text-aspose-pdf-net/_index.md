@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF से हाइलाइट किए गए टेक्स्ट को कैसे निकालें
 
 ## परिचय
@@ -203,11 +196,3 @@ doc.Save(outputDir + "/ModifiedSample.pdf");
 - **सहायता**: [Aspose सामुदायिक मंच](https://forum.aspose.com/c/pdf/10)
 
 आज ही इन सुविधाओं को लागू करना शुरू करें और .NET के लिए Aspose.PDF के साथ PDF हेरफेर की पूरी शक्ति का उपयोग करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

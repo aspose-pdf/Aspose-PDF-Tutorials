@@ -22,10 +22,6 @@ title: Tạo tài liệu PDF trong C# – Thêm trang vào PDF và vẽ hình ch
 url: /vi/net/document-creation/create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu PDF trong C# – Thêm trang vào PDF & Vẽ hình chữ nhật
 
 Bạn đã bao giờ cần **create pdf document** trong C# nhưng không chắc bắt đầu từ đâu? Bạn không đơn độc—hầu hết các nhà phát triển gặp khó khăn này khi lần đầu tiên xử lý việc tạo PDF bằng chương trình. Tin tốt là với Aspose.Pdf bạn có thể tạo một PDF, **add page to pdf**, vẽ một hình chữ nhật lên đó, và sau đó **save pdf to file** chỉ trong vài dòng mã.
@@ -213,8 +209,3 @@ Nếu bạn muốn khám phá các kiểu dáng nâng cao hơn—như gradient, 
 Chúng tôi đã bao phủ mọi thứ bạn cần để **create pdf document** trong C# bằng Aspose.Pdf: khởi tạo tài liệu, **add page to pdf**, vẽ một hình chữ nhật với **how to add rectangle**, và cuối cùng **save pdf to file**. Ví dụ đầy đủ chạy ngay mà không cần cấu hình, và các mẹo trên sẽ giúp bạn tránh những rắc rối phổ biến nhất.
 
 Give it
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

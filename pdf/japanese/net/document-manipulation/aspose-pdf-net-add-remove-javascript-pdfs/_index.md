@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET を使用して PDF に JavaScript 関数を追加および削除する方法
 
 ## 導入
@@ -188,12 +181,3 @@ A5: 主にインタラクティブ機能を目的としていますが、JavaScr
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/pdf/10)
 
 これらのリソースを活用して、Aspose.PDF for .NET の理解を深め、スキルを向上させましょう。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

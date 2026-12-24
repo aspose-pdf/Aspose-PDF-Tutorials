@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين حقول PDF باستخدام واجهات Aspose.PDF في .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -202,11 +195,3 @@ form.Save(YOUR_OUTPUT_DIRECTORY + "/DecorateFields_out.pdf");
 - **رخصة الشراء:** شراء ترخيص للوصول إلى الميزات الكاملة [هنا](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية:** ابدأ بفترة تجريبية مجانية لاختبار الإمكانيات [هنا](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة:** احصل على ترخيص تجريبي ممتد [هنا](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

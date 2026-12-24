@@ -24,10 +24,6 @@ title: Stempel toevoegen aan PDF – Watermerk op eerste pagina toepassen
 url: /nl/net/programming-with-stamps-and-watermarks/add-stamp-to-pdf-apply-watermark-pdf-on-first-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stempel toevoegen aan PDF – Watermerk PDF op eerste pagina toepassen
 
 Heb je ooit **een stempel aan PDF moeten toevoegen** maar wist je niet waar te beginnen? Misschien wil je ook **een watermerk PDF toepassen** op diezelfde pagina, of gewoon snel een **notitie aan PDF toevoegen** voor reviewers. In deze tutorial lopen we een volledig, kant‑klaar C#‑voorbeeld door dat precies dat doet, en leggen we de “waarom” achter elke regel uit zodat je het kunt aanpassen aan elke situatie.
@@ -230,8 +226,3 @@ Heb je een ander gebruiksgeval, zoals het stempelen van een vertrouwelijk label 
 Happy coding, en moge je PDF‑bestanden altijd precies zo gestempeld zijn als je nodig hebt! 
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

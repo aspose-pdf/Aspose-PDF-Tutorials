@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit pole ComboBox v PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce pro vývojáře
 
 ## Zavedení
@@ -167,11 +160,3 @@ Jste připraveni posunout své dovednosti na další úroveň? Ponořte se hloub
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí a otestujte si možnosti Aspose.PDF
 - **Dočasná licence**Získejte rozšířený přístup bez omezení
 - **Podpora**Získejte pomoc a diskutujte o problémech na komunitním fóru
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

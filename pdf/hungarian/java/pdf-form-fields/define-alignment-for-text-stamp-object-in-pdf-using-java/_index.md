@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegbélyegző objektum igazításának meghatározása PDF-ben Java használatával
-
 
 ## Bevezetés
 
@@ -117,11 +110,3 @@ A szövegbélyegző betűtípusát és színét a szövegállapot-tulajdonságok
 ### Vannak elérhető speciális igazítási lehetőségek?
 
 Igen, az Aspose.PDF for Java fejlett igazítási lehetőségeket kínál, beleértve a szövegbélyegzők középre igazítását vízszintesen és függőlegesen, adott szélekhez igazítást és egyebeket. Részletes példákért tekintse meg a dokumentációt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

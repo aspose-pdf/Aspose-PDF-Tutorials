@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에서 여러 표를 효율적으로 제거하기
 
 ## 소개
@@ -177,11 +170,3 @@ Aspose.PDF for .NET을 사용하여 PDF 문서에서 여러 표를 제거하는 
 - **무료 체험**: 무료 체험판을 시작하세요 [Aspose 릴리스](https://releases.aspose.com/pdf/net/).
 - **임시 면허**: 에서 얻으세요 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 토론에 참여하거나 도움을 요청하세요. [Aspose 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ラジオボタンのキャプションを設定する
 
 ## 導入
@@ -156,11 +150,3 @@ Aspose.PDF はさまざまなバージョンの .NET をサポートしていま
 
 ### 他のフォームフィールドも同様に操作できますか?
 はい、同様の手法を PDF ドキュメント内の他の種類のフォーム フィールドに適用できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

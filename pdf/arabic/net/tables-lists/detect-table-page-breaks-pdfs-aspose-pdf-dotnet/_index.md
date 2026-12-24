@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية اكتشاف فواصل صفحات الجدول في ملفات PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -228,11 +221,3 @@ if ((PageHeight - TotalObjectsHeight) <= 10)
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 بتزويدك بهذه المهارات، أنت الآن جاهزٌ لمعالجة مهام إنشاء ملفات PDF المعقدة باستخدام Aspose.PDF لـ .NET. استمتع بإنشاء مستندات سلسة واحترافية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

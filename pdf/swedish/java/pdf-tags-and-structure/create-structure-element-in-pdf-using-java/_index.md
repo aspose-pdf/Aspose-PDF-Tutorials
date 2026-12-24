@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa strukturelement i PDF med Java
 
 den här handledningen ska vi utforska hur man skapar ett strukturelement i en PDF med hjälp av Java och Aspose.PDF-biblioteket. Strukturelement är viktiga för att göra PDF-dokument tillgängliga och ge en logisk struktur för innehållet.
@@ -93,11 +87,3 @@ Du kan använda CSS-stilar och attribut för att anpassa utseendet på strukture
 ### Krävs strukturelement för alla PDF-filer?
 
 Även om strukturelement är viktiga för tillgänglighet, beror deras användning på de specifika kraven för dina PDF-dokument.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # RGB से ग्रेस्केल में कनवर्ट करें
 
 ## परिचय
@@ -127,11 +121,3 @@ document.Save(dataDir + "Test-gray_out.pdf");
 ### पीडीएफ को ग्रेस्केल में परिवर्तित करने के क्या लाभ हैं?
 
 पीडीएफ को ग्रेस्केल में परिवर्तित करने से मुद्रण में स्याही का उपयोग कम हो जाता है, फ़ाइल का आकार छोटा हो जाता है, और एक पेशेवर, न्यूनतम रूप तैयार होता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

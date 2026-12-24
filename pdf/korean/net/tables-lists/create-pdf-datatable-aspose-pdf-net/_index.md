@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 DataTable에서 테이블이 포함된 PDF 문서를 만드는 방법
 
 ## 소개
@@ -193,12 +186,3 @@ void CreatePdfWithTable(DataTable dataTable)
 - [Aspose.PDF 문서](https://reference.aspose.com/pdf/net/)
 - [Aspose.PDF 다운로드](https://products.aspose.com/pdf/net)
 - [Aspose.PDF용 NuGet 패키지](https://www.nuget.org/packages/Aspose.Pdf/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

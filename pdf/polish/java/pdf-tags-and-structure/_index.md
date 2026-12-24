@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tagi i struktura PDF
 
 Znaczniki i struktura PDF odgrywają kluczową rolę w tworzeniu dostępnych i dobrze zorganizowanych dokumentów PDF. W tej serii samouczków przyjrzymy się, jak wykorzystać moc Aspose.PDF dla Javy, aby wydajnie pracować z znacznikami i elementami struktury PDF. Te samouczki są dostosowane, aby pomóc zarówno początkującym, jak i doświadczonym programistom zrozumieć znaczenie dostępności PDF i jak osiągnąć ją bezproblemowo przy użyciu Javy.
@@ -42,11 +36,3 @@ Dowiedz się, jak tworzyć i dostosowywać tabele w dokumentach PDF za pomocą J
 Dowiedz się, jak ustawić niestandardowe nazwy tagów dla dokumentów PDF przy użyciu języka Java za pomocą Aspose.PDF dla języka Java.
 ### [Elementy struktury ilustracji w formacie PDF przy użyciu języka Java](./illustration-structure-elements-in-pdf-using-java/)
 Dowiedz się, jak tworzyć ilustracje i elementy struktury w plikach PDF za pomocą języka Java z programem Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

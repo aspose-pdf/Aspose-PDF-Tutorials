@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 檢查 PDF 是否受密碼保護
 
 ## 介紹
@@ -169,11 +162,3 @@ Console.WriteLine($"Is the PDF password protected? {encrypted}");
 - **免費試用**：開始試用 [Aspose 免費下載](https://releases.aspose.com/pdf/net/)
 - **臨時執照**透過申請 [臨時許可證頁面](https://purchase.aspose.com/temporary-license/)
 - **支援**：加入社群討論 [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

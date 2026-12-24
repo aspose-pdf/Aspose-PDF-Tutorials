@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να διαγράψετε αποτελεσματικά συγκεκριμένες σελίδες από ένα PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -170,12 +163,3 @@ class PdfPageDeleter {
 - **Φόρουμ Υποστήριξης**: [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Με αυτούς τους πόρους, είστε πλήρως εξοπλισμένοι για να ξεκινήσετε να χρησιμοποιείτε το Aspose.PDF για .NET στα έργα σας. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

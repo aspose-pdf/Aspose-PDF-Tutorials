@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение манипуляций с PDF-файлами: извлечение и преобразование определенных областей страниц PDF-файлов в изображения с помощью Aspose.PDF .NET
 
 ## Введение
@@ -204,11 +197,3 @@ ms.Close();
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Воспользуйтесь возможностями Aspose.PDF .NET, чтобы расширить возможности обработки PDF-файлов и оптимизировать рабочие процессы обработки документов!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

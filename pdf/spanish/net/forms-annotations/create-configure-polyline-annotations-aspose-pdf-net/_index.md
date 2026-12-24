@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear y configurar anotaciones de polilínea en archivos PDF con Aspose.PDF .NET
 
 La creación y configuración programática de anotaciones de polilínea puede mejorar significativamente la funcionalidad de los documentos PDF. Este tutorial le guiará en el uso de Aspose.PDF para .NET, una potente biblioteca que permite a los desarrolladores manipular archivos PDF sin problemas.
@@ -172,12 +165,3 @@ A5: Aspose.PDF admite diversas integraciones, incluyendo servicios en la nube y 
 - **Apoyo:** [Foro de PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Al aprovechar Aspose.PDF para .NET, puede optimizar el procesamiento de documentos y crear archivos PDF más dinámicos e informativos. ¡Que disfrute programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

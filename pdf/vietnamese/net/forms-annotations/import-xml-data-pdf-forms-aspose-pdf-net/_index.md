@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động điền biểu mẫu PDF bằng dữ liệu XML bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -159,11 +152,3 @@ Sẵn sàng nâng cao ứng dụng của bạn? Hãy triển khai giải pháp n
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Việc triển khai nhập dữ liệu XML vào biểu mẫu PDF bằng Aspose.PDF cho .NET rất đơn giản và có thể cải thiện đáng kể năng suất. Hãy bắt đầu thử nghiệm ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'estrazione di immagini da PDF con Aspose.PDF Java
 
 ## Introduzione
@@ -159,11 +154,3 @@ Pronti a provarlo? Implementate queste tecniche nel vostro prossimo progetto e v
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguendo questa guida, sarai ora in grado di gestire con sicurezza le attività di estrazione di immagini PDF utilizzando Aspose.PDF per Java. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

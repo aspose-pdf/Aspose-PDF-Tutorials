@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kořenová struktura
 
 ## Zavedení
@@ -165,11 +159,3 @@ Vytvoření tagovaného PDF pomocí Aspose.PDF pro .NET není tak složité, jak
 
 5. Je Aspose.PDF kompatibilní se všemi verzemi .NET?  
    Ano, Aspose.PDF pro .NET je kompatibilní s .NET Core a .NET Framework.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

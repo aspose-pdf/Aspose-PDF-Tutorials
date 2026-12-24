@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFファイルにレイヤーを追加する
 
 このステップバイステップガイドでは、JavaとAspose.PDF for Javaライブラリを使ってPDFファイルにレイヤーを追加する方法を説明します。レイヤーはオプションコンテンツグループ（OCG）とも呼ばれ、PDFドキュメント内のコンテンツを整理し、表示/非表示を制御できます。これは、インタラクティブなPDFを作成したり、同じドキュメントを複数のビューで表示したりする場合などに特に便利です。
@@ -116,13 +110,4 @@ Aspose.PDF for Javaでは、レイヤーの表示を制御するために、 `Vi
 ### Aspose.PDF for Java の詳細なドキュメントや例はどこで入手できますか?
 Aspose.PDF for Java の包括的なドキュメントとコード例は、Aspose の Web サイトで参照できます。 [Aspose.PDF for Java ドキュメント](https://reference。aspose.com/pdf/java/).
 
-
 この包括的なガイドでは、Aspose.PDF for Java を使って Java で PDF ファイルにレイヤーを追加する手順を解説しました。開発環境の設定、ライブラリの統合、PDF ドキュメントの作成、レイヤーの追加と整理、そして変更後の PDF の保存方法を学習しました。このチュートリアルが皆様の PDF 操作に役立つ情報になれば幸いです。ご不明な点がございましたら、FAQ をご覧いただくか、Aspose.PDF for Java のドキュメントをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

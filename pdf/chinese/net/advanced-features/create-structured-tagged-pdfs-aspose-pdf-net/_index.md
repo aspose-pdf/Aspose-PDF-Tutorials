@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 创建可访问的结构化标签 PDF
 
 在当今的数字时代，确保文档的可访问性至关重要。本教程将指导您使用 Aspose.PDF for .NET 创建结构化标签 PDF 文档，从而增强 PDF 的可访问性和可读性。
@@ -230,11 +223,3 @@ document.Save(Path.Combine(dataDir, "NestedDivisionsInArticles.pdf"));
 
 **问题3：我可以免费使用Aspose.PDF吗？**
 是的，您可以从临时许可证开始评估其功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

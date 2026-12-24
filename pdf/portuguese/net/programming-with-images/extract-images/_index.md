@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair imagens de arquivo PDF
 
 ## Introdução
@@ -135,11 +129,3 @@ Sim, desde que você forneça a senha correta, o Aspose.PDF para .NET pode abrir
 
 ### Como posso instalar o Aspose.PDF para .NET?
 Você pode baixá-lo do [Página Aspose.PDF para .NET](https://releases.aspose.com/pdf/net/) ou instalá-lo usando o NuGet no Visual Studio.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

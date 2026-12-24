@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo phần tử bảng
 
 ## Giới thiệu
@@ -192,11 +186,3 @@ Việc tuân thủ PDF/UA đảm bảo rằng tài liệu có thể được ng�
 
 ### Làm thế nào để kiểm tra tính tuân thủ PDF/UA trong Aspose.PDF?
 Bạn có thể sử dụng `Validate` phương pháp kiểm tra xem tài liệu có tuân thủ tiêu chuẩn PDF/UA hay không.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

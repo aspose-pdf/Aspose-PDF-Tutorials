@@ -45,10 +45,6 @@ title: Span elem létrehozása Wordben C#-val – Teljes útmutató
 url: /hu/net/programming-with-text/create-span-element-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre span elemet Word-ben C#‑vel – Teljes útmutató
 
 Valaha szüksége volt **span elem** létrehozására egy Word dokumentumban, de nem tudta, hol kezdje? Nem egyedül van – sok fejlesztő szembesül ezzel a problémával, amikor először programozott módon manipulálja a Word‑et. Ebben az útmutatóban végigvezetjük Önt **hogyan adjon hozzá span‑t**, hogyan helyezze el pontosan, és még egy egyedi címkét is csatolunk, mindezt tiszta C# kóddal.
@@ -213,8 +209,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Struktúraelem hozzáadása elemhez PDF-ben Java használatával](/pdf/english/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
 - [Hogyan adjunk szöveget PDF-ekhez Aspose.PDF for Java használatával: Átfogó útmutató](/pdf/english/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
 - [Hogyan adjunk szöveges pecséteket PDF-ekhez Aspose.PDF for Java használatával](/pdf/english/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

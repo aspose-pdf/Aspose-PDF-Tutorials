@@ -86,23 +86,11 @@ og_description: Formatieren Sie Tabellenzellen in einem PDF schnell mit benutzer
 og_image_alt: Leitfaden, der zeigt, wie man die Hintergrundfarbe, den Rand und das Padding von Tabellenzellen in einem PDF mit Aspose.Pdf für .NET gestaltet
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Passe den Hintergrund, die Ränder und das Padding von Tabellenzellen in PDFs mit Aspose.Pdf für .NET an
 In diesem Tutorial sehen Sie, wie man ein PDF‑Dokument erzeugt, eine zweispaltige Tabelle hinzufügt und das Aussehen jeder Zelle präzise steuert. Durch das Festlegen von Hintergrundfarben, das Definieren von Rändern und das Anpassen des Paddings können Tabellendaten hervorgehoben und professionell dargestellt werden. Das Beispiel verwendet die Aspose.Pdf Document‑ und Table‑Klassen, um jede Styling‑Option zu demonstrieren.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -140,12 +128,3 @@ A: Ja, erstellen Sie ein `BorderInfo` mit einer bestimmten `BorderSide` (z. B.
 
 **Q: Wie füge ich nach dem gezeigten Code eine dritte Zeile zur Tabelle hinzu?**  
 A: Instanziieren Sie ein neues `Row` mit `Row newRow = dataTable.Rows.Add();` und fügen Sie dann Zellen zu `newRow.Cells` hinzu, genau wie bei den vorherigen Zeilen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에서 특정 주석을 삭제하는 방법
 
 ## 소개
@@ -149,11 +142,3 @@ Aspose.PDF for .NET을 사용하여 PDF에서 특정 주석을 삭제하는 방�
 - **구입**: 라이센스를 구매하세요 [Aspose 구매 페이지](https://purchase.aspose.com/buy)
 - **무료 체험판 및 임시 라이센스**: Aspose.PDF의 평가판을 사용해 보거나 임시 라이선스를 요청하세요.
 - **지원하다**: 커뮤니티에 가입하여 도움을 받으세요. [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

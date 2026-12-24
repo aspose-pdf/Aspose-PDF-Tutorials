@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更新 PDF 文件中的链接文本颜色
 
 ## 介绍
@@ -139,11 +133,3 @@ Aspose.PDF 提供付费和免费试用版本。对于大型项目，建议使用
 
 ### 如果出现问题，我该如何恢复更改？  
 将修改后的文档保存为新文件并保持原始文件不变始终是一个好习惯。这样，您可以随时根据需要恢复到原始文件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

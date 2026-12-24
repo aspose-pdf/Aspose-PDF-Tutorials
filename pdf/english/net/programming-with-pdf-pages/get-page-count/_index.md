@@ -7,12 +7,6 @@ weight: 80
 url: /net/programming-with-pdf-pages/get-page-count/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Page Count In PDF File
 
 ## Introduction
@@ -119,11 +113,3 @@ Yes, Aspose.PDF offers several optimization techniques like compressing images a
 
 ### Do I need a license to use Aspose.PDF for .NET?  
 You can try it out with a [free trial](https://releases.aspose.com/), but for full functionality, you’ll need a license. You can also get a [temporary license](https://purchase.aspose.com/temporary-license/) for evaluation purposes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

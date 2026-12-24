@@ -48,10 +48,6 @@ title: 如何使用 Aspose.Pdf.AI 從 PDF 生成摘要
 url: /zh-hant/net/programming-with-text/how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Pdf.AI 從 PDF 產生摘要
 
 產生 PDF 摘要是當您需要從冗長的報告、合約或研究論文中提取要點時的常見需求。本指南將示範 **how to generate summary**，利用 Aspose.Pdf.AI 的 summary copilot，將任何 PDF 轉換為簡潔的純文字或 PDF 文件。您還會學會 **how to summarize pdf** 檔案、**convert pdf to summary**，以及 **create summary copilot** 物件，讓繁重的工作自動完成。
@@ -239,8 +235,3 @@ class Program
 以下教學涵蓋與本指南緊密相關的主題，幫助您進一步掌握 API 功能並探索其他實作方式：
 
 - [如何在 C# 中使用 Aspose.Pdf.AI 將 PDF 轉換為摘要](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

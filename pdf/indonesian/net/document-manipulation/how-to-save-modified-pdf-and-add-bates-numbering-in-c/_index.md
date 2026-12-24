@@ -37,10 +37,6 @@ title: Cara menyimpan PDF yang dimodifikasi dan menambahkan penomoran Bates di C
 url: /id/net/document-manipulation/how-to-save-modified-pdf-and-add-bates-numbering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan PDF yang dimodifikasi dan menambahkan penomoran Bates di C#
 
 Jika Anda perlu **menyimpan PDF yang dimodifikasi** setelah menerapkan penomoran Bates bergaya hukum, solusinya ada di sini. Tutorial ini memandu Anda melalui proses memuat dokumen PDF di C#, menambahkan nomor Bates, menyisipkan bentuk khusus, dan akhirnya **menyimpan PDF yang dimodifikasi** dengan Aspose.PDF. Baik Anda menyiapkan berkas kasus maupun mengotomatisasi alur kerja dokumen, Anda akan mendapatkan contoh lengkap yang dapat dijalankan.
@@ -248,8 +244,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Cara Menambahkan Bentuk ke PDF dengan Aspose.PDF di C# – Panduan Langkah demi Langkah](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Buat Dokumen PDF dengan Aspose.PDF – Tambahkan Halaman, Bentuk & Simpan](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

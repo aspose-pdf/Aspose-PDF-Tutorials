@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء رابط إلى مستند PDF آخر باستخدام Java
-
 
 ## مقدمة لإنشاء رابط إلى مستند PDF آخر باستخدام Java
 
@@ -106,11 +99,3 @@ link.getBorder().setWidth(1);
 ### هل يمكنني تخصيص مظهر الرابط بشكل أكبر؟
 
 بالتأكيد! يوفر Aspose.PDF لجافا خيارات شاملة لتخصيص مظهر الروابط، بما في ذلك اللون والنمط والمزيد. راجع الوثائق للاطلاع على تقنيات التخصيص المتقدمة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

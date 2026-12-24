@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تقليص حجم الصور بسرعة في ملفات PDF باستخدام Aspose.PDF .NET: دليل شامل
 ## مقدمة
 هل تعاني من ملفات PDF الممتلئة التي تستغرق وقتًا طويلاً للتحميل أو تستهلك مساحة تخزين كبيرة؟ يقدم هذا الدليل قوة Aspose.PDF لـ .NET، وهي مكتبة مصممة لتبسيط إدارة ملفات PDF من خلال تصغير أحجام الصور بكفاءة. باستخدام تقنيات الضغط السريعة، ستتمكن من تقليل أحجام الملفات بشكل ملحوظ مع الحفاظ على جودة الصور.
@@ -120,11 +113,3 @@ pdfDocument.Save(outputPath);
 - **شراء**:شراء ترخيص للوصول الكامل [هنا](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية**:ابدأ برخصة مؤقتة [هنا](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المناقشات واحصل على المساعدة في [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

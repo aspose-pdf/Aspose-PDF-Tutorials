@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Átfogó útmutató a PDF-ekből származó összes szöveg eltávolításához az Aspose.PDF for .NET segítségével
 
 ## Bevezetés
@@ -178,11 +171,3 @@ A5: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf
 - **Licenc vásárlása:** Biztosítsa be jogosítványát [itt](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licencek:** Elérhető itt: [Aspose ingyenes próbaverziók](https://releases.aspose.com/pdf/net/) és [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** Segítségre van szüksége? Lépjen kapcsolatba velünk a következő címen: [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

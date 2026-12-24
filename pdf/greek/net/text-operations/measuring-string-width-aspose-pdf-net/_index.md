@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να μετρήσετε το πλάτος συμβολοσειράς στο Aspose.PDF για .NET: Ένας οδηγός για τη χρήση γραμματοσειράς και κατάστασης κειμένου
 
 ## Εισαγωγή
@@ -199,11 +192,3 @@ A5: Το Aspose.PDF υποστηρίζει ένα ευρύ φάσμα εκδόσ
 - **Υποστήριξη**: [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.PDF για .NET σήμερα και φέρτε επανάσταση στον τρόπο που χειρίζεστε κείμενο σε PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

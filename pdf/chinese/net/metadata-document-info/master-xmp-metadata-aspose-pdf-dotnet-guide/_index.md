@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.PDF for .NET 进行 XMP 元数据操作：综合指南
 
 ## 介绍
@@ -178,12 +171,3 @@ xmpMetaData.Close();
 - **支持**：访问支持和社区论坛 [Aspose 论坛](https://forum.aspose.com/c/pdf/10)
 
 有了这份全面的指南，您现在就可以使用 Aspose.PDF for .NET 高效地管理 PDF 文件中的 XMP 元数据了。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire tout le texte d'un fichier PDF
 
 ## Introduction
@@ -147,11 +141,3 @@ Vous pouvez trouver du soutien et des discussions communautaires sur le [Forum A
 
 ### Dans quels formats puis-je enregistrer le texte extrait ?
 Vous pouvez enregistrer le texte dans différents formats tels que `.txt`, `.docx`, ou même directement dans une base de données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

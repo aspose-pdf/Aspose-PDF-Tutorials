@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odebrat vložené fonty z PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -172,12 +165,3 @@ Rozhodně! Aspose.PDF se bez problémů integruje s různými prostředími a fr
 - **Podpora**: [Fórum komunity Aspose](https://forum.aspose.com/c/pdf/10)
 
 Pomocí tohoto tutoriálu můžete efektivně optimalizovat své PDF soubory pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

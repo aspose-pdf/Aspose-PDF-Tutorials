@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Measure String Width in Aspose.PDF for .NET: A Guide on Font and TextState Usage
 
 ## Introduction
@@ -204,11 +197,3 @@ A5: Aspose.PDF supports a wide range of .NET versions, including both older and 
 - **Support**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey with Aspose.PDF for .NET today and revolutionize how you handle text in PDFs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

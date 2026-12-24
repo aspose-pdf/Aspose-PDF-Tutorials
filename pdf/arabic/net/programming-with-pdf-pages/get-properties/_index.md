@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على خصائص PDF
 
 ## مقدمة
@@ -149,11 +143,3 @@ System.Console.WriteLine("Rotate : {0}", pdfPage.Rotate);
 
 ### هل يوجد ترخيص مؤقت متاح؟  
 نعم يمكنك طلب ترخيص مؤقت للتقييم من خلال زيارة [هذا الرابط](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

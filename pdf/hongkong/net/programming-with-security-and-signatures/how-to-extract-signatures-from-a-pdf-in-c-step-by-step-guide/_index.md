@@ -32,10 +32,6 @@ title: 如何在 C# 中從 PDF 提取簽名 – 步驟指引
 url: /zh-hant/net/programming-with-security-and-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中從 PDF 提取簽名 – 步驟指南
 
 如果您需要 **how to extract signatures** 從 PDF 檔案中於 C# 提取簽名，本教學會示範您必須撰寫的完整程式碼。您將學會如何 **load pdf document c#**、取得每個數位簽名，並將 **print signature names** 輸出至主控台。
@@ -241,8 +237,3 @@ class Program
 - [如何在 .NET 使用 Aspose.PDF 實作數位簽章：完整指南](/pdf/english/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
 - [精通 Aspose.PDF .NET：如何驗證 PDF 檔案中的數位簽章](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [如何使用 Aspose.PDF .NET 移除 PDF 數位簽章｜完整指南](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bijschrift voor keuzerondje instellen
 
 ## Invoering
@@ -156,11 +150,3 @@ Aspose.PDF ondersteunt verschillende versies van .NET. Controleer de compatibili
 
 ### Kan ik andere formuliervelden op dezelfde manier bewerken?
 Ja, vergelijkbare technieken kunnen worden toegepast op andere typen formuliervelden in PDF-documenten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

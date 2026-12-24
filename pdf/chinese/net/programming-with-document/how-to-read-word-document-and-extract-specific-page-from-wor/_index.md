@@ -20,10 +20,6 @@ title: 如何读取 Word 文档并提取特定页面 – C# 指南
 url: /zh/net/programming-with-document/how-to-read-word-document-and-extract-specific-page-from-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何读取 Word 文档并提取特定页面 – 完整 C# 教程  
 
 是否曾想过 **如何以编程方式读取 Word 文档** 并只提取所需的部分？也许你正在构建一个案件管理系统，需要从法律简报的第 2 页获取 Bates 编号。在这种情况下，你需要 **提取特定页面**，而不是每次都将整个文件加载到内存中。  
@@ -206,8 +202,3 @@ namespace WordPageExtractor
 
 * **专业技巧：** 若批量处理大量文档，复用同一个 `Annotation` 许可证实例，以避免重复的许可证检查。  
 * **需留意：** 包含隐藏节（如脚注）的 Word 文件…
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

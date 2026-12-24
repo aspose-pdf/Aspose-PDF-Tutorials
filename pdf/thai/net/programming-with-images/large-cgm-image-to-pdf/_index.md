@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รูปภาพ CGM ขนาดใหญ่เป็น PDF
 
 ## การแนะนำ
@@ -122,11 +116,3 @@ CGM (Computer Graphics Metafile) เป็นรูปแบบไฟล์ส�
 
 ### มีใบอนุญาตชั่วคราวสำหรับ Aspose.PDF หรือไม่
 ใช่ คุณสามารถรับได้ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อประเมินชุดคุณสมบัติครบถ้วน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

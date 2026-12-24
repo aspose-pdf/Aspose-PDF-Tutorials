@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter de RGB para escala de cinza
 
 ## Introdução
@@ -127,11 +121,3 @@ Aspose.PDF para .NET requer uma licença. Você pode obter uma [licença tempor�
 ### Quais são as vantagens de converter PDFs para escala de cinza?
 
 A conversão de PDFs em escala de cinza reduz o uso de tinta na impressão, diminui o tamanho do arquivo e cria uma aparência profissional e minimalista.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

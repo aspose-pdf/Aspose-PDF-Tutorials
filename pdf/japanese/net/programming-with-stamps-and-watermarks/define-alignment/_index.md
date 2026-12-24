@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の配置を定義する
 
 ## 導入
@@ -183,11 +177,3 @@ Aspose.PDF for .NET は、開発者が C# プログラミング言語を使用�
 
 ### Aspose.PDF のサポートはどこで受けられますか?  
 ヘルプとサポートについては、 [Asposeフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

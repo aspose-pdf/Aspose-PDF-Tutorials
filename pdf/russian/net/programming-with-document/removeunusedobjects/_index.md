@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить неиспользуемые объекты в PDF-файле
 
 ## Введение
@@ -120,11 +114,3 @@ pdfDocument.Save(dataDir);
 
 ### Требуется ли лицензия для использования Aspose.PDF для .NET?
 Да, Aspose.PDF для .NET требует лицензию для разблокировки всех функций. Вы можете получить [временная лицензия](https://purchase.aspose.com/temporary-license/) или приобрести полную лицензию [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

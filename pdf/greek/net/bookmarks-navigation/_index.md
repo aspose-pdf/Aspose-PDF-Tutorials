@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σελιδοδείκτες PDF και εκπαιδευτικά βίντεο πλοήγησης για το Aspose.PDF .NET
 
 Τα σεμινάρια μας για τους σελιδοδείκτες και την πλοήγηση σάς δείχνουν πώς να βελτιώσετε την χρηστικότητα των εγγράφων PDF χρησιμοποιώντας το Aspose.PDF σε .NET. Αυτοί οι αναλυτικοί οδηγοί καλύπτουν τη δημιουργία και τη διαχείριση ιεραρχιών σελιδοδεικτών, την υλοποίηση εσωτερικών και εξωτερικών υπερσυνδέσμων, τη δημιουργία δομών πίνακα περιεχομένων και τη βελτιστοποίηση της πλοήγησης εγγράφων μέσω προγραμματισμού. Κάθε σεμινάριο περιλαμβάνει πρακτικά παραδείγματα κώδικα C# για συνηθισμένα σενάρια πλοήγησης, βοηθώντας σας να δημιουργήσετε φιλικά προς το χρήστη έγγραφα PDF με εύχρηστα συστήματα πλοήγησης που βελτιώνουν την εμπειρία ανάγνωσης.
@@ -141,11 +135,3 @@
 - [Λήψη Aspose.PDF για το Διαδίκτυο](https://releases.aspose.com/pdf/net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

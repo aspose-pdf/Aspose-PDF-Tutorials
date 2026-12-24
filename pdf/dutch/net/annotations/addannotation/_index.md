@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-annotatie toevoegen
 
 ## Invoering
@@ -134,11 +128,3 @@ Ja, aantekeningen kunnen worden verwijderd met behulp van de `Annotations.Delete
 
 ### Heb ik een licentie nodig om Aspose.PDF voor .NET te gebruiken?
 Ja, om alle functies te ontgrendelen en beperkingen te vermijden, hebt u een [licentie](https://purchase.aspose.com/buy). Je kunt ook een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) voor evaluatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

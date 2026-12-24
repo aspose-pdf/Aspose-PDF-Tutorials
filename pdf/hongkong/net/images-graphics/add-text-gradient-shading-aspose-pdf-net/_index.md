@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 在 Aspose.Pdf for .NET 中加入漸層色文字：逐步指南
 
 ## 介紹
@@ -156,11 +149,3 @@ pdfDocument.Save(dataDir + "text_out.pdf");
 - **臨時執照**申請臨時執照 [這裡](https://purchase.aspose.com/temporary-license/)
 
 立即踏上掌握 .NET 中 PDF 操作的旅程，並使用 Aspose.PDF 解鎖無限可能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

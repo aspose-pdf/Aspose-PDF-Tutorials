@@ -45,23 +45,11 @@ og_description: Dengan cepat balikkan halaman ketiga PDF Anda terbalik dengan be
 og_image_alt: Panduan yang menampilkan kode yang memutar halaman ketiga PDF 180 derajat menggunakan Aspose.PDF for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Putar Satu Halaman PDF 180 Derajat dengan Aspose.PDF
 Dalam tutorial ini Anda akan belajar cara memutar halaman ketiga dari dokumen PDF sebesar 180 derajat menggunakan Aspose.PDF for .NET. Contoh ini menjelaskan cara memuat PDF, memilih halaman 3, menerapkan rotasi, dan menyimpan file yang telah diperbarui. Pendekatan ini memungkinkan Anda membalik satu halaman tertentu tanpa mengubah orientasi halaman lainnya.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pdf-page" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -99,12 +87,3 @@ A: Rotasi hanya diterapkan pada `PdfDocument` dalam memori; Anda harus memanggil
 
 **Q: Apa yang terjadi pada anotasi atau bidang formulir setelah halaman diputar?**  
 A: SDK secara otomatis menghitung ulang posisi anotasi dan bidang formulir sehingga tetap teralign dengan benar pada orientasi baru.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

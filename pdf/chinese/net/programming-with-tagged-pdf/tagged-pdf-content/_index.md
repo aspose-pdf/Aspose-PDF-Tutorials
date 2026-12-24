@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 带标签的 PDF 内容
 
 ## 介绍
@@ -136,11 +130,3 @@ Aspose.PDF 提供了一组强大的功能，用于以编程方式创建、修改
 
 ### 我如何获得 Aspose.PDF 的支持？
 如有任何支持疑问或问题，请访问 [Aspose 支持论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

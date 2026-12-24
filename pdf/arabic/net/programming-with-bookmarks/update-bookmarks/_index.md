@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث الإشارات المرجعية في ملف PDF
 
 ## مقدمة
@@ -127,11 +121,3 @@ Console.WriteLine("\nBookmarks updated successfully.\nFile saved at " + dataDir)
 
 ### هل أحتاج إلى ترخيص لاستخدام Aspose.PDF لـ .NET؟  
 نعم، ستحتاج إلى ترخيص للاستخدام الإنتاجي. ومع ذلك، يمكنك الحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) لأغراض التطوير أو الاستخدام [نسخة تجريبية مجانية](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

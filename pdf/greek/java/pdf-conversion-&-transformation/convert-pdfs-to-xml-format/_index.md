@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή PDF σε μορφή XML
-
 
 ## Εισαγωγή στη μετατροπή PDF σε μορφή XML χρησιμοποιώντας το Aspose.PDF για Java
 
@@ -117,11 +110,3 @@ pdfDocument.save("output.xml", xmlOptions);
 ### Πού μπορώ να βρω περισσότερους πόρους για το Aspose.PDF για Java;
 
 Επισκεφθείτε το Aspose.PDF για την τεκμηρίωση Java [εδώ](https://reference.aspose.com/pdf/java/) για ολοκληρωμένους πόρους, εκπαιδευτικά βίντεο και αναφορές API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

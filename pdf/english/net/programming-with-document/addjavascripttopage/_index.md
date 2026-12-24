@@ -7,12 +7,6 @@ weight: 10
 url: /net/programming-with-document/addjavascripttopage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Java Script To PDF File
 
 ## Introduction
@@ -135,11 +129,3 @@ Most JavaScript actions will work in PDF viewers that support interactive PDFs, 
 
 ### Can I trigger JavaScript actions based on user input in the PDF?
 Yes, you can bind JavaScript to form fields to trigger actions based on user input.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

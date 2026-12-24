@@ -22,10 +22,6 @@ title: Tạo PDF có thẻ trong C# – Thêm tiêu đề và văn bản truy c�
 url: /vi/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessible-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Đánh Thẻ trong C# – Thêm Tiêu Đề & Văn Bản Truy Cập
 
 Bạn đã bao giờ cần **tạo file PDF đánh thẻ** nhưng không biết bắt đầu từ đâu? Trong hướng dẫn này, chúng ta sẽ đi qua các bước cụ thể để thêm tiêu đề vào PDF, đặt văn bản truy cập, và thậm chí thêm một trang mới vào PDF — tất cả đều sử dụng Aspose.Pdf cho .NET.  
@@ -190,8 +186,3 @@ Tất cả những điều này dựa trên nền tảng bạn đã có để **
 ### TL;DR
 
 Bạn đã biết cách **tạo pdf đánh thẻ** bằng Aspose.Pdf, **thêm tiêu đề vào pdf**, **đặt văn bản truy cập**, và **thêm trang vào pdf** khi cần. Ví dụ đầy đủ, có thể chạy ngay ở trên sẽ sẵn sàng đưa vào bất kỳ dự án .NET nào. Hãy thử nghiệm với các cấp tiêu đề khác nhau, phông chữ, và các thẻ bổ sung — PDF truy cập tiếp theo của bạn chỉ cách vài dòng mã. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

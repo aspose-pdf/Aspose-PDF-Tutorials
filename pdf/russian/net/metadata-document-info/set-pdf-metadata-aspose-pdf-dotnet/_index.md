@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Установка метаданных PDF-документа с помощью Aspose.PDF для .NET: руководство разработчика
 
 ## Введение
@@ -148,12 +141,3 @@ fileInfo.SaveNewInfo(outputDir + "/SetFileInfo_out.pdf");
 - **Форум поддержки**: [Задавайте вопросы](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы будете хорошо подготовлены к внедрению управления метаданными PDF в ваши приложения .NET с помощью Aspose.PDF. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

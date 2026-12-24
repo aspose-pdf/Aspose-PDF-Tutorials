@@ -7,12 +7,6 @@
 "weight": 530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst i obraz jako akapit w pliku PDF
 
 ## Wstęp
@@ -172,11 +166,3 @@ Tak, Aspose.PDF pozwala na dodawanie hiperłączy w obrębie fragmentów tekstu.
 
 ### Czy mogę dostosować czcionkę i styl tekstu?  
 Oczywiście! Możesz łatwo dostosować czcionki, kolory i inne właściwości stylistyczne fragmentów tekstu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

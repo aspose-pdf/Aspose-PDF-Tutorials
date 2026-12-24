@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF σε SVG
 
 ## Εισαγωγή
@@ -125,11 +119,3 @@ doc.Save(dataDir + "PDFToSVG_out.svg", saveOptions);
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.PDF για εμπορικούς σκοπούς;
 Ναι, μπορείτε να αγοράσετε μια άδεια χρήσης για εμπορική χρήση από το [Σελίδα αγοράς Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java 的 PDF 表單和註解教學
 
 透過我們為 Java 開發人員提供的全面的 Aspose.PDF 表單和註解教學掌握 PDF 互動功能。這些實用指南向您展示如何建立和填充 PDF 表單、實現 AcroForms 和 XFA 功能、新增和管理註釋、評論和標記元素。每個教學課程都提供了詳細的 Java 程式碼範例，用於建立支援使用者輸入、協作和動態內容呈現的互動式 PDF 文件。
@@ -83,11 +78,3 @@
 - [下載 Aspose.PDF for Java](https://releases.aspose.com/pdf/java/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

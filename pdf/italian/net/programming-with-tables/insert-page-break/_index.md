@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci interruzione di pagina nel file PDF
 
 ## Introduzione
@@ -160,11 +154,3 @@ Assolutamente! Puoi inserire interruzioni di pagina aggiungendo nuove pagine dir
 
 ### È possibile gestire dinamicamente i layout PDF?  
 Sì, Aspose.PDF fornisce vari strumenti per gestire dinamicamente il layout, tra cui la gestione delle interruzioni di pagina, dei margini e altro ancora.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

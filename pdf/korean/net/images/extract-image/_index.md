@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.PDF를 사용하여 PDF에서 이미지 추출
  
 PDF 문서에서 이미지를 추출하는 것은 보관, 처리 또는 공유 등 다양한 애플리케이션에서 공통적으로 요구되는 기능입니다. [.NET용 Aspose.PDF](https://docs.aspose.com/pdf/net/)PDF에서 이미지를 쉽게 추출하여 JPEG 등 다양한 형식으로 저장할 수 있습니다. 이 튜토리얼은 C#을 사용하여 PDF에서 이미지를 추출하는 간단한 단계별 가이드를 제공합니다. PDF를 열고, 이미지를 가져오고, 저장하고, 원본 PDF 문서를 업데이트하는 방법을 배우게 됩니다. 예제 코드를 따라 이 기능을 .NET 애플리케이션에 완벽하게 통합해 보세요.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/images/extract-image/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침:  
 
 C# 프로젝트에서 Aspose.PDF for .NET을 사용하려면 다음 단계를 따르세요.  
@@ -46,11 +35,3 @@ C# 프로젝트에서 Aspose.PDF for .NET을 사용하려면 다음 단계를 �
 
 ## 자세한 API 참조
 [.NET API 문서용 Aspose.PDF](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

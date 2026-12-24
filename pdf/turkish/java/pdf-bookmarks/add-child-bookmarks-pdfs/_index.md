@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'lere Çocuk Yer İşaretleri Ekle
-
 
 ## PDF'lere Çocuk Yer İşaretleri Eklemeye Giriş
 
@@ -199,11 +192,3 @@ Evet, metin stillerini, renkleri ve simgeleri belgenizin tasarımına uyacak şe
 ### Aspose.PDF for Java ticari projeler için uygun mudur?
 
 Evet, Aspose.PDF for Java hem kişisel hem de ticari projeler için uygundur ve PDF düzenleme ve oluşturma için geniş bir özellik yelpazesi sunar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

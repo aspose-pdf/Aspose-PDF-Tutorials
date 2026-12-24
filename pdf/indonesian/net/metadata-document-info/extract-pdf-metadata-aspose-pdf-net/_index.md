@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekstrak Informasi Dokumen menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -192,11 +185,3 @@ A5: Kunjungi [Dokumentasi resmi Aspose](https://reference.aspose.com/pdf/net/) d
 - **Mendukung:** [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan panduan lengkap ini, Anda akan siap memanfaatkan Aspose.PDF for .NET dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 권한 설정
 
 ## 소개
@@ -137,11 +131,3 @@ Aspose.PDF는 AES-128, AES-256, RC4(40비트와 128비트 모두)를 포함한 �
 
 ### Aspose.PDF의 평가판이 있나요?  
 네, 무료 체험판을 받으실 수 있습니다. [Aspose PDF 무료 체험판](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

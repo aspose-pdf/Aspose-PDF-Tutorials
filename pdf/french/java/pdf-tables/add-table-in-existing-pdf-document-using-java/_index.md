@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un tableau dans un document PDF existant à l'aide de Java
-
 
 ## Introduction à l'ajout d'un tableau dans un document PDF existant à l'aide de Java
 
@@ -144,11 +137,3 @@ Vous pouvez personnaliser les bordures des cellules en ajustant les `BorderInfo`
 ### Puis-je extraire des données de tableaux existants dans un document PDF ?
 
 Oui, vous pouvez extraire des données de tableaux existants dans un document PDF avec Aspose.PDF pour Java. Consultez la documentation pour connaître les méthodes d'extraction et des exemples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

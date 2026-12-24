@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में टेबल के अंदर HTML टैग
 
 ## परिचय
@@ -159,11 +153,3 @@ doc.Save(dataDir + "HTMLInsideTableCell_out.pdf");
 
 ### क्या मैं एक PDF दस्तावेज़ में एक से अधिक तालिकाएँ जोड़ सकता हूँ?  
 हां, आप पीडीएफ दस्तावेज़ में एकाधिक तालिकाएं जोड़ सकते हैं, बस तालिकाएं जोड़ने के चरणों को दोहराकर, पीडीएफ के प्रत्येक नए पृष्ठ या अनुभाग पर।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

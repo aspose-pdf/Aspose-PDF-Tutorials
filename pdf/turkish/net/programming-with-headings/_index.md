@@ -6,12 +6,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Başlıklarla Programlama
 
 Aspose.PDF for .NET eğitimleri, PDF belgelerinizdeki başlıklarla programlamada ustalaşmanız için sizi adım adım yönlendirir. PDF dosyalarınızın yapısını iyileştirmek için başlıkları nasıl ekleyeceğinizi, biçimlendireceğinizi ve düzenleyeceğinizi öğrenin.
@@ -20,16 +14,6 @@ Aspose.PDF for .NET eğitimleri, PDF belgelerinizdeki başlıklarla programlamad
 
 ## Eğitimler
 
-{{< tutorial-card link="./add-heading/" title="Aspose.PDF for .NET kullanarak bir PDF'ye Başlık, Dil ve Başlık ekleyin" imgSrc="./add-heading/images/thumb.png" >}}
-
 | Başlık | Açıklama |
 | --- | --- | 
 | [PDF Dosyasına Sayı Stili Uygula](./apply-number-style/) | Bu adım adım kılavuzla Aspose.PDF for .NET'i kullanarak bir PDF'deki başlıklara farklı sayı stilleri (Romen rakamları, alfabetik) uygulamayı öğrenin.   
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF 创建带双边框表格的 PDF
 
 本示例演示如何使用 Aspose.PDF for .NET 创建 PDF 文档，其中包含一个单元格顶部和底部带有双边框的表格。请按照分步说明，在您的应用程序中无缝实现此功能。
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/set-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 安装说明
 要开始使用 Aspose.PDF for .NET，请遵循以下安装说明：
@@ -46,11 +34,3 @@
 ## 更多详细信息：  
 [Aspose.PDF for .NET 文档](https://docs.aspose.com/pdf/net/)  
 [Aspose.PDF for .NET API参考](https://reference.aspose.com/pdf/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak osadzać czcionki w plikach PDF za pomocą Aspose.PDF dla .NET: kompleksowy samouczek
 
 ## Wstęp
@@ -177,11 +170,3 @@ Gotowy, aby to wypróbować? Wdróż te kroki w swoich projektach już dziś!
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Implementacja osadzania czcionek w plikach PDF za pomocą Aspose.PDF dla .NET może znacznie zwiększyć niezawodność dokumentu i jakość prezentacji. Zanurz się w powyższych zasobach, aby dowiedzieć się więcej o tej potężnej bibliotece!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

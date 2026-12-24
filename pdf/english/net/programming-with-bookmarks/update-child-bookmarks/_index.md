@@ -7,12 +7,6 @@ weight: 110
 url: /net/programming-with-bookmarks/update-child-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Update Child Bookmarks In PDF File
 
 ## Introduction
@@ -132,11 +126,3 @@ Yes, Aspose provides a temporary license that you can obtain [here](https://purc
 
 ### Where can I buy Aspose.PDF for .NET?
 You can purchase Aspose.PDF for .NET from their website [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

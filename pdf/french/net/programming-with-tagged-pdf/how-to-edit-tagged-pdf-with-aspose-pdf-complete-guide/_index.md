@@ -30,10 +30,6 @@ title: Comment modifier un PDF balisé avec Aspose.Pdf – Guide complet
 url: /fr/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment modifier un PDF balisé avec Aspose.Pdf – Guide complet
 
 Vous êtes-vous déjà demandé **comment modifier un PDF balisé** sans rompre sa structure ? Peut‑être devez‑vous insérer une note cachée, ajuster les balises d’accessibilité, ou simplement repositionner un morceau de texte pour être conforme. Quoi qu’il en soit, vous êtes au bon endroit. Dans ce tutoriel, nous parcourrons un exemple pratique avec **Aspose.Pdf**, en vous montrant l’essentiel de *l’édition de PDF balisés* tout en conservant le flux logique du document.
@@ -217,8 +213,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer des PDF balisés avec des images en .NET en utilisant Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
 - [Comment créer des PDF balisés avec Aspose.PDF pour .NET : Guide avancé](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [Comment créer des PDF balisés avec Aspose.PDF pour .NET : Améliorer l’accessibilité](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

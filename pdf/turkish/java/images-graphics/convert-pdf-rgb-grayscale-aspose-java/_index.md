@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java Kullanarak PDF RGB'yi Gri Tonlamaya Dönüştürme: Adım Adım Kılavuz
 
 ## giriiş
@@ -154,11 +149,3 @@ Aspose.PDF ile ilgili daha fazla bilgi ve araç için:
 - **Destek**: [Aspose Forumları](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu takip ederek, Aspose.PDF for Java kullanarak PDF'lerinizi RGB'den gri tonlamaya etkili bir şekilde dönüştürebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

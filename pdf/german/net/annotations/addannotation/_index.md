@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Anmerkungen hinzufügen
 
 ## Einführung
@@ -134,11 +128,3 @@ Ja, Anmerkungen können entfernt werden mit dem `Annotations.Delete` Methode ber
 
 ### Benötige ich eine Lizenz, um Aspose.PDF für .NET zu verwenden?
 Ja, um alle Funktionen freizuschalten und Einschränkungen zu vermeiden, benötigen Sie ein [Lizenz](https://purchase.aspose.com/buy)Sie können auch eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) zur Auswertung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

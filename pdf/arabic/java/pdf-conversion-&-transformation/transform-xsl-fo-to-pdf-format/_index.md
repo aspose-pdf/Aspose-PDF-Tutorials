@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل XSL-FO إلى تنسيق PDF
-
 
 في عصرنا الرقمي، يُعدّ تحويل البيانات بكفاءة أمرًا بالغ الأهمية للشركات والمؤسسات. ومن المتطلبات الشائعة تحويل مستندات XSL-FO (كائنات تنسيق لغة أوراق الأنماط القابلة للتوسيع) إلى PDF (تنسيق المستندات المحمولة). سيوضح لك هذا الدليل التفصيلي كيفية تحقيق ذلك باستخدام واجهة برمجة تطبيقات Aspose.PDF لجافا. 
 
@@ -85,11 +78,3 @@ Aspose.PDF لجافا هي مكتبة تجارية متوفرة بنسخة تج�
 ## خاتمة
 
 يُعد تحويل مستندات XSL-FO إلى صيغة PDF بسهولة أمرًا بالغ الأهمية للشركات التي تتعامل مع عرض البيانات وإنشاء التقارير. مع Aspose.PDF لجافا، تُصبح هذه المهمة سهلة. باتباع هذا الدليل واستخدام الكود المُرفق، يمكنك دمج هذه الوظيفة بسلاسة في تطبيقات جافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Töröljön egy adott oldalt a PDF fájlból
 
 ## Bevezetés
@@ -60,7 +54,6 @@ Ezután megnyitjuk a PDF fájlt, hogy módosíthassuk. Itt történik a varázsl
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 Mi használjuk a `Document` osztály az Aspose.PDF-ből a PDF fájl megnyitásához. Ügyeljen arra, hogy kicserélje `"DeleteParticularPage.pdf"` a tényleges PDF-fájl nevével. Ez a kód beolvassa a PDF-et, és előkészíti a szerkesztésre.
 
 ## 3. lépés: Egy adott oldal törlése
@@ -71,7 +64,6 @@ Most pedig itt a várt rész – az oldal törlése! Megadhatod, hogy melyik old
 // Egy adott oldal törlése
 pdfDocument.Pages.Delete(2);
 ```
-
 
 Ebben a sorban a `Delete` metódust hívjuk meg a `Pages` a gyűjtemény `pdfDocument`A második oldalt úgy töröljük, hogy átadjuk `2` argumentumként. Ezt megváltoztathatod egy tetszőleges oldalszámra. És ezzel az oldal eltűnik!
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 Itt új néven mentjük el a módosított PDF-et: `"DeleteParticularPage_out.pdf"`Így nem fogod felülírni az eredeti PDF-et. Természetesen nyugodtan választhatsz másik nevet vagy elérési utat, ha szeretnéd.
 
 ## 5. lépés: A siker megerősítése
@@ -95,7 +86,6 @@ Végül egy kis üzenettel tudatjuk, hogy minden a várt módon működött. Ez 
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 Ez a sor egy megerősítő üzenetet ír ki a konzolra. Közli, hogy az oldalt sikeresen törölték, és megadja a mentett PDF fájl helyét. Tekintsd ezt egy kedves kis megveregetésnek a hátamon!
 
@@ -121,11 +111,3 @@ Használhatsz egy ingyenes próbaverziót, vagy jelentkezhetsz egyre [ideiglenes
 
 ### Vissza lehet állítani egy törölt oldalt?
 Miután egy oldalt törölt és a fájlt mentette, azt nem lehet visszaállítani. Győződjön meg róla, hogy rendelkezik biztonsági másolattal az eredeti dokumentumról, ha szükséges.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod PDF RGB do stupňů šedi pomocí Aspose.PDF pro Javu: Podrobný návod
 
 ## Zavedení
@@ -154,11 +149,3 @@ Další informace a nástroje související s Aspose.PDF:
 - **Podpora**: [Fóra Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu můžete efektivně převést PDF soubory z RGB do stupňů šedi pomocí Aspose.PDF pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasikan Kunci Lisensi Terukur dalam File PDF
 
 ## Perkenalan
@@ -117,12 +111,3 @@ Jika lisensi terukur tidak ditetapkan dengan benar, aplikasi Anda mungkin tidak 
 
 ### Dapatkah saya beralih di antara jenis lisensi yang berbeda di Aspose.PDF?  
 Ya, Aspose.PDF memungkinkan Anda beralih di antara berbagai jenis lisensi (seperti reguler dan terukur) dengan mengonfigurasi kunci lisensi yang sesuai di aplikasi Anda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

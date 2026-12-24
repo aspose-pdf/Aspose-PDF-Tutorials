@@ -24,10 +24,6 @@ title: Hogyan cenzúrázzunk PDF-et C#-ban az Aspose PDF segítségével – Tel
 url: /hu/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan redigáljunk PDF-et C#-ban az Aspose PDF használatával – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan redigáljunk PDF** fájlokat anélkül, hogy izzadnál? Lehet, hogy egy szerződést kaptál, amely egy bizalmas logót rejt, vagy egy jelentést, amely még mindig egy helyőrző képet mutat, amit törölni kell. Ilyenkor egy megbízható, programozott módra van szükséged, hogy eltávolítsd azt a tartalmat – manuális Acrobat varázslat nélkül.  
@@ -229,8 +225,3 @@ Ha készen állsz a továbblépésre, fontold meg a következők felfedezését:
 - **Vízjel beágyazása** a redigálás után, hogy jelezze a „tisztított” állapotot.
 
 Próbáld ki, finomítsd a képnevek logikáját a saját fájljaidhoz,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

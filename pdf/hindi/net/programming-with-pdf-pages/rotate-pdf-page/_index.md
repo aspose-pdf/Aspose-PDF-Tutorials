@@ -45,23 +45,11 @@ og_description: Aspose.PDF for .NET कोड की कुछ लाइनो�
 og_image_alt: Aspose.PDF for .NET का उपयोग करके PDF के तीसरे पृष्ठ को 180 डिग्री घुमाने वाला कोड दिखाने वाला गाइड।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET के साथ एकल PDF पृष्ठ को 180 डिग्री घुमाएँ
 इस ट्यूटोरियल में आप सीखेंगे कि Aspose.PDF for .NET का उपयोग करके PDF दस्तावेज़ के तीसरे पृष्ठ को 180 डिग्री कैसे घुमाया जाए। उदाहरण में PDF लोड करना, पृष्ठ 3 चुनना, रोटेशन लागू करना और अपडेटेड फ़ाइल को सहेजना दिखाया गया है। यह विधि आपको विशिष्ट पृष्ठ को उलटने की अनुमति देती है जबकि बाकी पृष्ठों की अभिविन्यास अपरिवर्तित रहती है।
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pdf-page" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -99,12 +87,3 @@ A: रोटेशन केवल इन‑मेमोरी `PdfDocument` प
 
 **Q: पृष्ठ को घुमाने के बाद एनोटेशन या फ़ॉर्म फ़ील्ड्स के साथ क्या होता है?**  
 A: SDK स्वचालित रूप से एनोटेशन और फ़ॉर्म फ़ील्ड्स की स्थितियों की पुनर्गणना करता है ताकि वे नई अभिविन्यास के साथ सही ढंग से संरेखित रहें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में टेक्स्ट की पहली उपस्थिति को कैसे बदलें
 
 ## परिचय
@@ -172,12 +165,3 @@ Aspose.PDF की पाठ प्रतिस्थापन सुविधा
 - **सहयता मंच**: [यहां प्रश्न पूछें](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF के साथ अपनी पीडीएफ हेरफेर यात्रा शुरू करें और अपने अनुप्रयोगों में दस्तावेज़ प्रसंस्करण को सुव्यवस्थित करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

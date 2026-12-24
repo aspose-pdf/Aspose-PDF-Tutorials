@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekst uit stempelannotaties in PDF's extraheren met Aspose.PDF Java
 
 ## Invoering
@@ -169,11 +164,3 @@ Klaar om te beginnen? Duik in de [Aspose.PDF-documentatie](https://reference.asp
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Veel plezier met coderen en ontdek de wereld van PDF-manipulatie met Aspose.PDF voor Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

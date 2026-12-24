@@ -57,11 +57,6 @@ url: /ko/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF에 태그 지정하는 방법: Aspose.PDF를 사용한 Java에서 접근성 PDF 만들기
 
 접근성 PDF 문서를 만드는 것은 보조 기술에 의존하는 사용자를 포함한 모든 사용자가 콘텐츠를 읽고 상호 작용할 수 있도록 보장하는 데 필수적입니다. 이 튜토리얼에서는 논리적 구조로 PDF 파일에 태그를 지정하고, 스타일이 적용된 표를 생성하고, 문서 언어를 설정하며, 화면 판독기가 PDF를 올바르게 해석하도록 대체 텍스트를 추가하는 방법을 배웁니다.
@@ -283,17 +278,8 @@ A: 태그, 언어 및 대체 텍스트가 올바르게 설정되면 PDF는 PDF/U
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [이미지를 사용한 접근성 PDF 만들기 (Aspose.PDF for Java): 태그가 지정된 PDF 생성 완전 가이드](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Aspose.PDF for Java를 사용한 PDF에서 접근성 태그가 지정된 표 만들기](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [Aspose.PDF for Java를 사용한 태그가 지정된 PDF 만들기 및 관리: 문서 접근성 향상](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahera filer från PDF-portfölj med Aspose.PDF för .NET
 ## Introduktion
 Har du svårt att extrahera filer inbäddade i PDF-portföljer? Oavsett om det är fakturor, bilder eller dokument som är gömda i dina PDF-filer kan det vara besvärligt att hantera dessa utan rätt verktyg. Den här omfattande guiden guidar dig genom hur du effektivt extraherar dessa filer med Aspose.PDF för .NET, ett kraftfullt bibliotek som förenklar arbetet med PDF-filer i C#. Genom att utnyttja funktionerna i Aspose.PDF effektiviserar du ditt arbetsflöde och sparar värdefull tid.
@@ -149,12 +142,3 @@ A: Kontrollera din miljökonfiguration, se till att alla beroenden är korrekt i
 - **Supportforum:** [Aspose PDF-stöd](https://forum.aspose.com/c/pdf/10)
 
 Med den här guiden är du väl rustad för att utnyttja Aspose.PDF för .NET och effektivisera dina dokumenthanteringsuppgifter. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

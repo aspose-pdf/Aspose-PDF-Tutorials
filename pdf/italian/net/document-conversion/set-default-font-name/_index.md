@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta il nome del font predefinito
 
 ## Introduzione
@@ -141,11 +135,3 @@ Sì, risoluzioni più elevate produrranno file immagine più grandi e potrebbero
 
 ### Posso convertire il PDF in altri formati immagine oltre a PNG?
 Sì, Aspose.PDF supporta il rendering in vari formati immagine, quali JPEG, BMP e TIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-pagina's roteren en afmetingen ophalen met Aspose.PDF voor .NET
 
 ### Invoering
@@ -159,12 +152,3 @@ In deze tutorial heb je geleerd hoe je Aspose.PDF voor .NET kunt gebruiken om PD
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 U kunt deze bronnen bekijken voor meer gedetailleerde informatie en ondersteuning wanneer u met Aspose.PDF in uw projecten werkt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

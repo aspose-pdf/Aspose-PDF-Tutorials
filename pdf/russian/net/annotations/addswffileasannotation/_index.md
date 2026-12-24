@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить SWF-файл как аннотацию PDF
 
 ## Введение
@@ -126,11 +120,3 @@ doc.Save(dataDir);
 
 ### Можно ли удалить или заменить существующую аннотацию SWF в PDF?
 Да, вы можете удалить или заменить аннотации, перейдя по ссылке `Annotations` сбор страницы и использование соответствующих методов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

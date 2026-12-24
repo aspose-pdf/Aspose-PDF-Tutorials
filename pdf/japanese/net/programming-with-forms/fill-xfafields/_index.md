@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XFAフィールドを入力する
 
 ## 導入
@@ -131,11 +125,3 @@ XFA (XML フォーム アーキテクチャ) フィールドを使用すると�
 
 ### フィールド値を動的にカスタマイズできますか?
 はい、ユーザー入力、データベース レコード、またはその他の動的ソースに基づいて、フィールド値をプログラムで設定できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

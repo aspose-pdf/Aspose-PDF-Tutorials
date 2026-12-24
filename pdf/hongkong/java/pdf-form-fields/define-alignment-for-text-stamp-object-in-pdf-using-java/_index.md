@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 定義 PDF 中文字標記物件的對齊方式
-
 
 ## 介紹
 
@@ -117,11 +110,3 @@ textStamp.setHorizontalAlignment(HorizontalAlignment.Center);
 ### 是否有可用的進階對齊選項？
 
 是的，Aspose.PDF for Java 提供了進階對齊選項，包括水平和垂直居中文字標記、對齊特定邊緣等等。探索文件以取得詳細範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

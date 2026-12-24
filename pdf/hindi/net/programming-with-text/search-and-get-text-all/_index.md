@@ -7,12 +7,6 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सभी टेक्स्ट खोजें और प्राप्त करें
 
 ## परिचय
@@ -145,11 +139,3 @@ Aspose.PDF OCR का समर्थन नहीं करता है। स
 
 ### मैं एन्क्रिप्टेड पीडीएफ को कैसे संभालूँ?  
 यदि आपका पीडीएफ पासवर्ड से सुरक्षित है, तो आप दस्तावेज़ लोड करते समय पासवर्ड डालकर Aspose.PDF का उपयोग करके इसे अनलॉक कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

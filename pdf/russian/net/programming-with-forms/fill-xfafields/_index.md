@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заполнить поля XFA
 
 ## Введение
@@ -131,11 +125,3 @@ Console.WriteLine("\nXFA fields filled successfully.\nFile saved at " + dataDir)
 
 ### Могу ли я динамически настраивать значения полей?
 Да, вы можете задавать значения полей программно на основе данных, введенных пользователем, записей базы данных или других динамических источников.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

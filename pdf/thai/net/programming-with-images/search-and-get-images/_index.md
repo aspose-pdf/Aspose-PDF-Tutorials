@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ค้นหาและรับรูปภาพในไฟล์ PDF
 
 ## การแนะนำ
@@ -127,11 +121,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ต
 
 ### ฉันสามารถบันทึกภาพที่แยกออกมาลงในดิสก์ได้หรือไม่  
 ใช่ คุณสามารถบันทึกภาพลงในดิสก์โดยใช้ `XImage` วัตถุในโค้ดของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

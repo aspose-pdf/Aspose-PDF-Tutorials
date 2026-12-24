@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Gambar ke PDF menggunakan Java
-
 
 ## Pengantar Menambahkan Gambar ke PDF menggunakan Java
 
@@ -118,11 +111,3 @@ Aspose.PDF untuk Java mendukung berbagai format gambar, termasuk PNG, JPEG, GIF,
 ### Bisakah saya menambahkan gambar ke lokasi tertentu pada halaman PDF?
 
 Ya, Anda dapat menentukan posisi gambar yang tepat dalam halaman PDF dengan mengatur margin atas dan kiri, seperti yang ditunjukkan pada Langkah 4.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

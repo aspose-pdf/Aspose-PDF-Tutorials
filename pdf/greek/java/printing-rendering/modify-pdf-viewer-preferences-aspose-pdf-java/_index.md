@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αλλάξετε τις προτιμήσεις του προγράμματος προβολής PDF χρησιμοποιώντας το Aspose.PDF για Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -176,11 +171,3 @@ contentEditor.save(outputDir + "/ChangePreference_output.pdf");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλήρως εξοπλισμένοι για να τροποποιήσετε τις προτιμήσεις του προγράμματος προβολής PDF χρησιμοποιώντας το Aspose.PDF για Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

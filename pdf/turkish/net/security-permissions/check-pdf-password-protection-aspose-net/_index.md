@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanılarak Bir PDF'nin Parola Korumalı Olup Olmadığı Nasıl Kontrol Edilir
 
 ## giriiş
@@ -169,11 +162,3 @@ Burada tartışılan çözümü uygulamaya çalışmanızı ve projelerinize nas
 - **Ücretsiz Deneme**: Denemenizi şu adresten başlatın: [Aspose Ücretsiz İndirmeler](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans**: Başvurunuzu şu şekilde yapın: [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/)
 - **Destek**: Topluluk tartışmalarına katılın [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη σελιδοδεικτών σε αρχείο PDF
 
 ## Εισαγωγή
@@ -114,11 +108,3 @@ foreach (OutlineItemCollection outlineItem in pdfDocument.Outlines)
 
 ### Είναι δυνατόν να αγοράσω το Aspose.PDF;
 Ναι, μπορείτε να αγοράσετε το Aspose.PDF από τον ιστότοπό τους [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Конвертируйте PDF-файлы в интерактивный HTML с пользовательским CSS с помощью Aspose.PDF .NET
 
 ## Введение
@@ -207,11 +200,3 @@ private static string Strategy_5_CSS_MAKING_CUSTOM_URL_FOR_MULTIPAGING(HtmlSaveO
 В этом руководстве вы прошли по шагам преобразования PDF-файлов в интерактивный HTML с помощью Aspose.PDF .NET. Вы узнали, как очистить целевые каталоги, инициализировать и настроить параметры преобразования документов, а также применять пользовательские стратегии CSS для создания безупречной веб-презентации.
 
 Готовы пойти дальше? Изучите дополнительные возможности Aspose.PDF и рассмотрите возможность интеграции этих решений в более широкие системы, такие как платформы CMS или сайты электронной коммерции.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

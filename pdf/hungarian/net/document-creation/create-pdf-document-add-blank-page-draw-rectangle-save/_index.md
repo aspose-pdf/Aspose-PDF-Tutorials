@@ -26,10 +26,6 @@ title: PDF-dokumentum létrehozása – Üres oldal hozzáadása, téglalap rajz
 url: /hu/net/document-creation/create-pdf-document-add-blank-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum létrehozása – Üres oldal hozzáadása, téglalap rajzolása és mentése
 
 Valaha is szükséged volt **PDF dokumentum létrehozása** C#‑ban, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő ütközik ebbe a falba, amikor először automatizálja a jelentéskészítést. A jó hír, hogy az Aspose.PDF‑vel néhány sor kóddal fel tudsz hozni egy PDF‑et, hozzáadhatsz egy üres oldalt, rajzolhatsz egy téglalap PDF alakzatot, és végül elmentheted a PDF‑fájlt.
@@ -208,8 +204,3 @@ Most megmutattuk, hogyan **hozz létre PDF dokumentumot**, **adj hozzá üres ol
 Innen tovább felfedezheted a szöveg, képek vagy akár táblázatok hozzáadását ugyanarra az oldalra – mindegyik a „létrehozás → hozzáadás → ellenőrzés → rajzolás → mentés” mintát követi. Kísérletezz különböző színekkel, vonalvastagságokkal vagy oldalorientációkkal, hogy a PDF valóban a tiéd legyen.
 
 Ha bármilyen akadályba ütközöl, ellenőrizd, hogy az Aspose.PDF NuGet csomag megfelel-e a célkeretrendszerednek, és hogy a kimeneti mappa létezik‑e a `Save` hívás előtt. Boldog PDF‑építést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

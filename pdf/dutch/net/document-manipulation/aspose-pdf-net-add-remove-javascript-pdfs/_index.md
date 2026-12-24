@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # JavaScript-functies toevoegen en verwijderen in PDF's met Aspose.PDF .NET
 
 ## Invoering
@@ -188,12 +181,3 @@ A5: Hoewel JavaScript primair bedoeld is voor interactie, kunt u het ook gebruik
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Ontdek deze bronnen om je begrip te verdiepen en je vaardigheden met Aspose.PDF voor .NET te verbeteren. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Đối Tượng Đồ Họa Trong Tệp PDF
 
 ## Giới thiệu
@@ -159,11 +153,3 @@ Có, Aspose.PDF hỗ trợ nhiều tính năng chỉnh sửa hình ảnh, bao g�
 ### Làm thế nào để liên hệ với bộ phận hỗ trợ của Aspose.PDF?
 
 Để được hỗ trợ kỹ thuật, hãy truy cập [Diễn đàn hỗ trợ Aspose.PDF](https://forum.aspose.com/c/pdf/10) để nhận được sự giúp đỡ từ nhóm.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

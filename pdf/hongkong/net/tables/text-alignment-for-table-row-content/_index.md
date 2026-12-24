@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立帶有表格行內容文字對齊的 PDF
 
 Aspose.PDF for .NET 提供了強大的 API，以程式設計方式建立、編輯和操作 PDF 文件。本範例示範如何產生包含 10 行 3 列的結構化表格的 PDF 檔案。每行都動態填滿內容，且表格採用淺灰色邊框格式。逐步指南將引導您完成初始化文件、定義表格、設定屬性以及最終儲存輸出 PDF。 Aspose.PDF for .NET 簡化了 C# 應用程式中的 PDF 生成，使其成為自動報告生成、發票創建和結構化資料呈現的理想選擇。  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/text-alignment-for-table-row-content" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明：  
 若要在您的專案中使用 Aspose.PDF for .NET，請依照下列步驟操作：  
 
@@ -45,11 +34,3 @@ Aspose.PDF for .NET 提供了強大的 API，以程式設計方式建立、編�
 ## 更多詳細信息
 - 文件: [Aspose.PDF for .NET 文檔](https://docs.aspose.com/pdf/net/)  
 - API 參考： [Aspose.PDF for .NET API參考](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에서 하이퍼링크를 제거하는 방법
 
 ## 소개
@@ -202,11 +195,3 @@ A5: 저장하기 전에 주석이 올바르게 식별되고 삭제되었는지 �
 - **무료 체험:** [시작하기](https://releases.aspose.com/pdf/net/)
 - **임시 면허:** [일시적으로 획득](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [질문하기](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

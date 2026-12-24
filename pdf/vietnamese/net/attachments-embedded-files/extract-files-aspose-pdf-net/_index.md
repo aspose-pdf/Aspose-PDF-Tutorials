@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Trích xuất các tập tin từ PDF Portfolio bằng Aspose.PDF cho .NET
 ## Giới thiệu
 Bạn có đang gặp khó khăn khi trích xuất các tệp được nhúng trong danh mục PDF không? Cho dù đó là hóa đơn, hình ảnh hay tài liệu được giấu bên trong PDF của bạn, việc quản lý chúng có thể trở nên cồng kềnh nếu không có đúng công cụ. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách trích xuất các tệp đó một cách hiệu quả bằng Aspose.PDF cho .NET, một thư viện mạnh mẽ giúp đơn giản hóa việc làm việc với PDF trong C#. Bằng cách khai thác các khả năng của Aspose.PDF, bạn sẽ hợp lý hóa quy trình làm việc của mình và tiết kiệm thời gian quý báu.
@@ -149,12 +142,3 @@ A: Kiểm tra thiết lập môi trường của bạn, đảm bảo mọi phầ
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Với hướng dẫn này, bạn sẽ được trang bị đầy đủ để khai thác Aspose.PDF cho .NET và hợp lý hóa các tác vụ xử lý tài liệu của mình. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

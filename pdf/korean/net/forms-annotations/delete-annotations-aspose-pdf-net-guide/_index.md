@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 주석을 제거하는 방법: 완전한 가이드
 
 ## 소개
@@ -153,12 +146,3 @@ A5: 이 기능에는 직접 미리 보기가 포함되어 있지 않지만, 주�
 - **지원 포럼**: [질문하기](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 따라 하면 문서 관리 프로세스를 개선하고 Aspose.PDF for .NET의 기능을 최대한 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

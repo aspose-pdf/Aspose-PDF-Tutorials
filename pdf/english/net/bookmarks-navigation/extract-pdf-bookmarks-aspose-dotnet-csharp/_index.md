@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extracting PDF Bookmarks with Aspose.PDF for .NET
 
 Welcome to a comprehensive guide on extracting bookmarks from PDF documents using the Aspose.PDF library in C#. This tutorial is perfect for developers looking to enhance their application's document handling capabilities or anyone interested in efficient document management.
@@ -166,12 +159,3 @@ Explore other features of Aspose.PDF like editing or adding bookmarks and consid
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Explore these resources to deepen your understanding and enhance your implementation of Aspose.PDF for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

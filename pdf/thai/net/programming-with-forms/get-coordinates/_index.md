@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับพิกัดฟิลด์ฟอร์ม PDF
 
 ## การแนะนำ
@@ -153,11 +147,3 @@ Aspose.PDF เข้ากันได้กับแอปพลิเคชั
 
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.PDF ได้จากที่ไหน
 คุณสามารถค้นหาการสนับสนุนและถามคำถามได้ใน Aspose [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: PDF oldal számozás C#‑al – Teljes lépésről‑lépésre útmutat�
 url: /hu/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalszámok hozzáadása pdf-hez C#-val – Teljes programozási oktatóanyag
 
 Szüksége volt már **oldalszámok hozzáadására pdf** fájlokhoz, de nem tudta, hol kezdje? Nem Ön az egyetlen – a fejlesztők folyamatosan azt kérdezik, hogyan lehet számokat, lábléceket vagy akár Bates-stílusú azonosítót elhelyezni egy PDF minden oldalán.
@@ -221,8 +217,3 @@ Mindent lefedtünk, amire szükséged van az **oldalszámozáshoz pdf** fájlokb
 Ezután érdemes lehet bonyolultabb forgatókönyveket is felfedezni – például a lábléc szövegének adatbázisból való lekérését, különböző betűtípusok alkalmazását szakaszonként, vagy egy különálló index PDF létrehozását, amely felsorolja az összes Bates-számot. Mindezek a bővítmények ugyanazokra az alapvető ötletekre épülnek, amelyeket itt bemutattunk, így jó helyzetben leszel ahhoz, hogy a megoldást az igényeid növekedésével bővítsd.
 
 Próbáld ki, finomhangold a stílust, és írd meg a hozzászólásokban, hogy neked hogyan vált be. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

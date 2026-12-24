@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok beágyazásának eltávolítása és PDF fájlok optimalizálása
 
 ## Bevezetés
@@ -136,11 +130,3 @@ A PDF-fájlok optimalizálása érdekében eltávolíthatja a betűtípusok beá
 
 ### Hol tudom megvásárolni az Aspose.PDF .NET-hez készült fájlt?
 Licenc vásárlása a következő címen lehetséges: [Aspose vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

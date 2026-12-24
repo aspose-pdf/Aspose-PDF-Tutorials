@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zastąpić obraz w pliku PDF za pomocą Aspose.PDF dla Java: przewodnik krok po kroku
 
 ## Wstęp
@@ -160,11 +155,3 @@ Nauczyłeś się, jak skutecznie zastępować obraz w pliku PDF za pomocą Aspos
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dzięki temu przewodnikowi będziesz w stanie bezproblemowo obsługiwać zamiany obrazów w plikach PDF. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

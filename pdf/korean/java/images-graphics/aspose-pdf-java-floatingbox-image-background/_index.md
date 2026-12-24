@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java를 사용하여 PDF 플로팅 상자에 이미지 배경을 추가하는 방법
 
 ## 소개
@@ -154,11 +149,3 @@ Aspose.PDF for Java를 사용하여 PDF FloatingBox에 이미지를 배경으로
 - **무료 체험**: [Aspose.PDF를 무료로 사용해 보세요](https://releases.aspose.com/pdf/java/)
 - **임시 면허**: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Зачеркивание текста с помощью аннотаций
-
 
 ## Введение в зачеркивание текста с помощью аннотаций
 
@@ -103,11 +96,3 @@ Aspose.PDF для Java совместим с различными версиям
 ### Где я могу найти дополнительные ресурсы и документацию по Aspose.PDF для Java?
 
 Для получения полной документации и дополнительных ресурсов посетите страницу документации Aspose.PDF для Java: [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

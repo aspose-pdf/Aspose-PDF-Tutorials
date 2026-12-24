@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser l'extraction de texte à partir de fichiers PDF avec Aspose.PDF Java : un guide complet
 
 ## Introduction
@@ -218,11 +213,3 @@ Pour améliorer davantage vos compétences, explorez les fonctionnalités suppl�
 - **Forum d'assistance**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Nous espérons que ce tutoriel vous aura fourni les outils et les connaissances nécessaires pour exploiter pleinement Aspose.PDF pour Java dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

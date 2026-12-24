@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere un timbro immagine a un documento PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -177,11 +170,3 @@ Seguendo questa guida, hai imparato come sfruttare Aspose.PDF per .NET per aggiu
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Utilizzando queste risorse, puoi migliorare ulteriormente la tua comprensione e le tue capacità con Aspose.PDF per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

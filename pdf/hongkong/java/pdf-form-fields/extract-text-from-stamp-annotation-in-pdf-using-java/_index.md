@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 從 PDF 中的印章註釋中提取文本
-
 
 ## 使用 Java 從 PDF 中的印章註釋中提取文本的簡介
 
@@ -115,11 +108,3 @@ Aspose.PDF for Java 旨在處理各種大小的 PDF 文件。但是，效能可�
 ### 如何存取 Aspose.PDF for Java 的附加資源和文件？
 
 欲取得全面的文件和其他資源，請造訪 Aspose.PDF for Java 文檔 [這裡](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

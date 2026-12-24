@@ -32,10 +32,6 @@ title: วิธีดึงลายเซ็นจากเอกสาร Wor
 url: /th/net/digital-signatures/how-to-get-signatures-from-a-word-document-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงลายเซ็นจากไฟล์ Word ใน C#
 
 หากคุณต้องการ **how to get signatures** จากไฟล์ Microsoft Word, บทแนะนำนี้จะแสดงโค้ดที่แม่นยำและอธิบายว่าทำไมแต่ละขั้นตอนจึงสำคัญ คุณยังจะได้เรียนรู้วิธี **read digital signatures** ที่ถูกใส่ด้วย Microsoft Office หรือเครื่องมือเซ็นต์ของบุคคลที่สาม
@@ -240,8 +236,3 @@ class SignatureReader
 
 - [เปิดไฟล์ PDF ที่ลงลายเซ็นแล้ว – วิธีอ่านลายเซ็นดิจิทัล](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 - [วิธีดึงลายเซ็นจาก PDF ใน C# – คู่มือขั้นตอนโดยละเอียด](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

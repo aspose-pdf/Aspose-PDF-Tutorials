@@ -39,12 +39,6 @@ url: /vi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Java – Thêm chú thích với Aspose.PDF
 
 Nếu bạn đang muốn **thêm chú thích vào tệp PDF** một cách lập trình, bạn đã đến đúng nơi. Trong hướng dẫn này, chúng tôi sẽ giải thích vì sao Aspose.PDF cho Java là lựa chọn hàng đầu cho việc xử lý PDF, chỉ cho bạn cách bắt đầu nhanh chóng, và dẫn bạn tới các bài hướng dẫn chi tiết bao gồm mọi thứ từ tạo PDF đến áp dụng chữ ký số.
@@ -221,17 +215,8 @@ Học cách triển khai lớp, danh mục, tính năng truy cập và các ch�
 ### [Tối ưu hiệu năng](./performance-optimization/)
 Các hướng dẫn từng bước về tối ưu sử dụng bộ nhớ, cải thiện tốc độ xử lý và xử lý các tệp PDF lớn với Aspose.PDF cho Java.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Cách thêm chú thích văn bản tự do vào PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện](/pdf/java/forms-annotations/aspose-pdf-java-free-text-annotations/)
 - [Cách thêm chú thích liên kết và văn bản tự do trong PDF bằng Aspose.PDF cho Java](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
 - [Các hướng dẫn thao tác tài liệu PDF cho Aspose.PDF Java](/pdf/java/document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

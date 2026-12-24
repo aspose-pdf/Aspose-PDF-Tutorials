@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دليل إزالة الارتباطات التشعبية من ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -202,11 +195,3 @@ A3: تم تحسين Aspose.PDF لتحسين الأداء ولكن يجب الا�
 - **نسخة تجريبية مجانية:** [البدء](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة:** [الحصول عليها مؤقتًا](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [اطرح الأسئلة](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

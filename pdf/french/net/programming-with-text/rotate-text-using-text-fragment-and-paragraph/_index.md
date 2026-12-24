@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Faire pivoter le texte à l'aide d'un fragment de texte et d'un paragraphe
 
 ## Introduction
@@ -191,11 +185,3 @@ Vous pouvez faire pivoter le texte en définissant le `Rotation` propriété d'u
 ### Où puis-je trouver de l'aide pour Aspose.PDF ?
 
 Pour toute assistance ou question, vous pouvez visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

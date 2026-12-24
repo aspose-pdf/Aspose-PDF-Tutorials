@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบไฮเปอร์ลิงก์หลังจากการแปลงจาก HTML
 
 ## การแนะนำ
@@ -171,11 +165,3 @@ Aspose.PDF เสนอให้ทดลองใช้งานฟรี แ�
 
 ### ฉันสามารถดาวน์โหลด Aspose.PDF สำหรับ .NET ได้ที่ไหน
 คุณสามารถดาวน์โหลดได้จาก [ลิงค์ดาวน์โหลด](https://releases-aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 文件中的安全许可证
 
 ## 介绍
@@ -68,7 +62,6 @@ using (Stream zip = new SecureLicense().GetType().Assembly.GetManifestResourceSt
 }
 ```
 
-
 - Stream zip：此行初始化一个流来读取程序集中嵌入的许可证文件。
 - ZipFile zf：在这里，我们创建一个新的实例 `ZipFile` 读取 zip 文件的内容。
 - MemoryStream ms：此内存流将保存提取的许可证文件。
@@ -121,11 +114,3 @@ Aspose 提供免费试用版，您可以在购买许可证之前使用它来评�
 
 ### 如果我的许可证出现问题，我该怎么办？
 如果您遇到任何问题，可以向 [Aspose 支持论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

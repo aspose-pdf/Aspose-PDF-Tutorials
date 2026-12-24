@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة تلميحات الأدوات إلى نص PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -186,11 +179,3 @@ document.Save(outputFile);
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 ابدأ بدمج هذه الميزات في تطبيقات PDF لديك وعزز تجربة المستخدم مع Aspose.PDF لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

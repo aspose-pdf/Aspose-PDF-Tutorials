@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasına Yer İşareti Ekle
 
 ## giriiş
@@ -140,11 +134,3 @@ Aspose.PDF ücretsiz deneme sunuyor, ancak tam işlevsellik için bir lisans sat
 
 ### Aspose.PDF için nasıl destek alabilirim?
 Destek için şu adresi ziyaret edebilirsiniz: [Aspose destek forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

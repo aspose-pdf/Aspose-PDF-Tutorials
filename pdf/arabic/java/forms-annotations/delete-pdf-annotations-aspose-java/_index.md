@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية حذف تعليقات PDF باستخدام Aspose.PDF لـ Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -130,11 +125,3 @@ document.save(outputDir);
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 لا تتردد في استكشاف هذه الموارد لمزيد من التعلم والمساعدة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

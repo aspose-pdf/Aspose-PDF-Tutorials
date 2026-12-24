@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มรูปสี่เหลี่ยมผืนผ้าและกำหนดค่าหน้าด้วย Aspose.PDF .NET
 
 ## การเรียนรู้การจัดการ PDF อย่างเชี่ยวชาญ: คำแนะนำทีละขั้นตอน
@@ -208,12 +201,3 @@ doc.Save(outputFilePath);
 - [เอกสาร Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [เอกสารอ้างอิง Aspose.PDF สำหรับ API ของ .NET](https://apireference.aspose.com/pdf/net) 
 - [ข้อมูลการอนุญาตสิทธิ์ Aspose.PDF](https://purchase.aspose.com/buy-pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

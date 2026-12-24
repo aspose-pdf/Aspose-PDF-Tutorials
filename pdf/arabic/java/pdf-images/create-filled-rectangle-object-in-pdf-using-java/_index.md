@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء كائن مستطيل مملوء في PDF باستخدام Java
-
 
 ## مقدمة لإنشاء كائن مستطيل مملوء في PDF باستخدام Java
 
@@ -113,11 +106,3 @@ Aspose.PDF لجافا هي مكتبة تجارية، وقد تحتاج إلى ش
 ### أين يمكنني العثور على المزيد من الأمثلة باستخدام Aspose.PDF لـJava؟
 
 يمكنك العثور على المزيد من الأمثلة والوثائق التفصيلية حول كيفية استخدام Aspose.PDF لـ Java على موقع Aspose على الويب [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

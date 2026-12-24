@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Orientamento della pagina in base alle dimensioni dell'immagine
 
 ## Introduzione
@@ -149,11 +143,3 @@ Puoi trovare supporto su [Forum di Aspose](https://forum.aspose.com/c/pdf/10).
 
 ### Quali tipi di file posso convertire in PDF utilizzando Aspose?
 Aspose.PDF supporta un'ampia gamma di formati di file, tra cui immagini, documenti Word, fogli di calcolo Excel e altro ancora.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

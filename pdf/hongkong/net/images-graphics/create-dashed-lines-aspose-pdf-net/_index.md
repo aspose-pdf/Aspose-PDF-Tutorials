@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 中建立虛線：逐步指南
 
 ## 介紹
@@ -170,11 +163,3 @@ doc.Save(dataDir + "DashLength_out.pdf");
 - **支援論壇：** [Aspose PDF 支持](https://forum.aspose.com/c/pdf/10)
 
 當您繼續使用 Aspose.PDF for .NET 時，請隨意探索這些資源以獲取更詳細的資訊和支援。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

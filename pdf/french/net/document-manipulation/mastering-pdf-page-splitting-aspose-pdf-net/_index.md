@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment diviser des pages PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -166,12 +159,3 @@ Recherchez des termes tels que « Fractionnement de pages Aspose.PDF .NET » o
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 Nous espérons que ce guide vous a été utile et instructif. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

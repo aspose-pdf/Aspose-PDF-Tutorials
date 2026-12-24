@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συρρίκνωση εικόνων σε αρχείο PDF
 
 ## Εισαγωγή
@@ -161,11 +155,3 @@ Console.WriteLine("\nImage shrinked successfully.\nFile saved at " + dataDir);
 
 ### Πού μπορώ να βρω περαιτέρω υποστήριξη ή τεκμηρίωση;  
 Μπορείτε να βρείτε εκτενείς πόρους στο [Σελίδα τεκμηρίωσης PDF του Aspose](https://reference.aspose.com/pdf/net/) και να κάνετε ερωτήσεις σχετικά με [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

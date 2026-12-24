@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF ファイルを結合する方法: ストリームの連結と論理構造の保持
 
 ## 導入
@@ -190,11 +183,3 @@ Aspose.PDF を使用する際のパフォーマンスの最適化は、特にリ
 
 3. **連結中にエラーが発生した場合はどうすればよいですか?**
    - 入力ファイルが破損していないこと、およびすべてのファイル パスが正しく指定されていることを確認してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

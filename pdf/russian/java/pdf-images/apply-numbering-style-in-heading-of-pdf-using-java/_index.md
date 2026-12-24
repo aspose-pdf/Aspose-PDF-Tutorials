@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение стиля нумерации в заголовке PDF-файла с помощью Java
-
 
 ## Введение в Aspose.PDF для Java
 
@@ -123,11 +116,3 @@ Aspose.PDF для Java предлагает бесплатную пробную 
 ### Где я могу найти больше примеров и документации по Aspose.PDF для Java?
 
 Подробную документацию, примеры кода и справочник по API для Aspose.PDF для Java можно найти на веб-сайте документации по адресу [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

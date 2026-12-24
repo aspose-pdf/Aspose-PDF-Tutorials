@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahera text från stämpelanteckningar i PDF-filer med Aspose.PDF Java
 
 ## Introduktion
@@ -169,11 +164,3 @@ Redo att komma igång? Dyk ner i [Aspose.PDF-dokumentation](https://reference.as
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Lycka till med kodningen och utforska PDF-manipulationens värld med Aspose.PDF för Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

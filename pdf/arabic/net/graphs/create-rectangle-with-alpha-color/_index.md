@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF باستخدام المستطيلات وألوان ألفا في Aspose.PDF
 
 Aspose.PDF for .NET هي مكتبة فعّالة لإنشاء مستندات PDF ومعالجتها وتحويلها باستخدام لغة C#. في هذا المثال، ستتعلم كيفية إنشاء ملف PDF ورسم مستطيلات بألوان ألفا. نستخدم `Aspose.Pdf.Drawing.Graph` فئة لإضافة الأشكال وتطبيق تأثيرات الشفافية باستخدام ألوان ARGB. يوفر هذا البرنامج التعليمي دليلاً خطوة بخطوة مع نموذج من التعليمات البرمجية، مما يضمن سهولة تطبيقه في تطبيقات .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/graphs/create-rectangle-with-alpha-color" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 لاستخدام Aspose.PDF لـ .NET في مشروعك، اتبع الخطوات التالية:  
 
@@ -41,11 +30,3 @@ using Aspose.Pdf.Drawing;
 للحصول على توثيق مفصل، قم بزيارة:  
 [توثيق Aspose.PDF لـ .NET](https://docs.aspose.com/pdf/net/)  
 [مرجع Aspose.PDF لـ API .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

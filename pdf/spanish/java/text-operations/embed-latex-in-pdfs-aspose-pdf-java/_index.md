@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo integrar LaTeX en archivos PDF con Aspose.PDF para Java: una guía completa para desarrolladores
 
 ## Introducción
@@ -196,11 +191,3 @@ doc.save("output/Script_out.pdf");
 - **Prueba gratuita:** Comience con una prueba gratuita en [Pruebas gratuitas de Aspose](https://releases.aspose.com/pdf/java/)
 - **Licencia temporal:** Solicitar una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** Obtenga ayuda de la comunidad en el [Foros de Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Salva PDF ottimizzato in C# – Riduci dimensione e pulisci le pagine
 url: /it/net/performance-optimization/save-optimized-pdf-in-c-reduce-size-clean-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva PDF Ottimizzato – Tutorial Completo in C#
 
 Ti sei mai chiesto come **salvare PDF ottimizzato** senza passare ore a regolare le impostazioni? Non sei il solo. Molti sviluppatori si trovano di fronte a un PDF generato che gonfia a diversi megabyte, o a risorse residue che appesantiscono il file. La buona notizia? Con poche righe di codice puoi pulire una pagina PDF, ridurre il file e ottenere un documento snello, pronto per la produzione.
@@ -214,8 +210,3 @@ Seguendo questi passaggi otterrai costantemente **ottimizzare le dimensioni del 
 **Passi successivi** da esplorare includono il batch‑processing di intere cartelle, l'integrazione dell'ottimizzatore in un'API ASP.NET, o sperimentare con la protezione con password dopo la compressione. Ognuno di questi argomenti estende naturalmente i concetti discussi—quindi sentiti libero di sperimentare e condividere i tuoi risultati.
 
 Hai domande o un PDF ostinato che non vuole ridursi? Lascia un commento qui sotto e risolviamo insieme. Buon coding e goditi quei PDF più leggeri!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

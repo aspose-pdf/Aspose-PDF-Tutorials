@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลงแบบฟอร์ม XFA เป็น AcroForms โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -158,12 +151,3 @@ document.Save(outputPath);
 - **สนับสนุน:** [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญการจัดการ PDF ด้วย Aspose.PDF สำหรับ .NET และเปลี่ยนแปลงวิธีการจัดการการแปลงแบบฟอร์มในโครงการของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

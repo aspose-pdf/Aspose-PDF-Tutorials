@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल के पादलेख में पाठ
 
 ## परिचय
 
 क्या आप .NET के लिए Aspose.PDF का उपयोग करके PDF फ़ाइल के फ़ुटर में कस्टम टेक्स्ट जोड़ना चाहते हैं? आप सही जगह पर हैं! चाहे आप पेज नंबर, तिथियाँ या कोई अन्य कस्टम टेक्स्ट शामिल करना चाहते हों, यह ट्यूटोरियल आपको पूरी प्रक्रिया से परिचित कराएगा। Aspose.PDF, एक मज़बूत PDF मैनिपुलेशन लाइब्रेरी के साथ, फ़ुटर जोड़ना अविश्वसनीय रूप से आसान है। इस लेख में, हम आपकी PDF फ़ाइल में प्रत्येक पृष्ठ के फ़ुटर में टेक्स्ट जोड़ने की चरण-दर-चरण प्रक्रिया का पता लगाएँगे। यह त्वरित, सरल और उन लोगों के लिए एकदम सही है जो अपने .NET अनुप्रयोगों में PDF अनुकूलन को स्वचालित करना चाहते हैं।
-
 
 ## आवश्यक शर्तें
 
@@ -143,11 +136,3 @@ Console.WriteLine("\nText in footer added successfully.\nFile saved at " + dataD
 
 ### मैं किसी पीडीएफ से मौजूदा फ़ुटर को कैसे हटा सकता हूँ?  
 आप मौजूदा टिकटों को साफ़ कर सकते हैं `Page.DeleteStampById` विधि या उपयोग करके `RemoveStamp` सभी टिकटों को हटाने के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

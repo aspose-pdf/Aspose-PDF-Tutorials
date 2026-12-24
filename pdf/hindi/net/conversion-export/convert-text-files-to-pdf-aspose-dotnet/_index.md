@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके टेक्स्ट फ़ाइलों को PDF में बदलें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -182,11 +175,3 @@ doc.Save(outputDir + "/TexttoPDF_out.pdf");
 - **मुफ्त परीक्षण**: यहां निःशुल्क परीक्षण के साथ शुरुआत करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/pdf/net/).
 - **अस्थायी लाइसेंस**: पूर्ण-सुविधा मूल्यांकन के लिए अस्थायी लाइसेंस प्राप्त करें [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/).
 - **सहायता**सहायता के लिए, देखें [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML-ből PDF-be
 
 ## Bevezetés
@@ -141,11 +135,3 @@ Igen, az Aspose.PDF támogatja a különféle formátumok, például HTML, képe
 
 ### Hogyan kezeljem a nagy XML fájlokat?
 Nagy XML fájlok esetén az Aspose.PDF hatékony memóriakezelési funkcióit használhatja, és szegmensekben dolgozhatja fel az XML-t a teljesítményproblémák elkerülése érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على وجهات الارتباط التشعبي في ملف PDF
 
 ## مقدمة
@@ -161,11 +155,3 @@ Aspose.PDF for .NET هي مكتبة قوية توفر أساليب للتعام�
 
 ### أين يمكنني العثور على الدعم والوثائق الإضافية؟
 يمكنك تصفح [التوثيق](https://reference.aspose.com/pdf/net/) أو ال [منتدى الدعم](https://forum.aspose.com/c/pdf/10) للحصول على المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ustawić właściwości drukowania dwustronnego w plikach PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -174,11 +167,3 @@ Aby zapoznać się ze szczegółowymi przykładami i zaawansowanymi funkcjami, o
 - **Wsparcie:** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę ze sztuką manipulowania plikami PDF dzięki Aspose.PDF dla platformy .NET i już dziś zwiększ swoje możliwości w zakresie obsługi dokumentów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

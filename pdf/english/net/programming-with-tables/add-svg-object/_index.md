@@ -7,12 +7,6 @@ weight: 30
 url: /net/programming-with-tables/add-svg-object/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add SVG Object In PDF File
 
 ## Introduction
@@ -198,11 +192,3 @@ Ensure your SVG file is properly formatted; checking the Aspose documentation ca
 
 ### Is Aspose.PDF compatible with all versions of .NET?
 Aspose.PDF supports various .NET frameworks; check the documentation for specific compatibility info.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

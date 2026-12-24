@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में DOM का उपयोग करके HTML स्ट्रिंग जोड़ें
-
 
 # परिचय
 इस ट्यूटोरियल में, हम जावा लाइब्रेरी के लिए Aspose.PDF का उपयोग करके PDF दस्तावेज़ों में HTML स्ट्रिंग जोड़ने का तरीका जानेंगे। Aspose.PDF जावा अनुप्रयोगों में PDF फ़ाइलों के साथ काम करने के लिए एक शक्तिशाली उपकरण है। PDF में HTML सामग्री जोड़ना उन परिदृश्यों में उपयोगी हो सकता है जहाँ आप अपने PDF दस्तावेज़ में गतिशील या स्वरूपित पाठ शामिल करना चाहते हैं। हम आपको कोड उदाहरणों के साथ प्रक्रिया के माध्यम से चलेंगे, तो चलिए शुरू करते हैं।
@@ -89,11 +82,3 @@ pdfDocument.save("output.pdf");
 
 ### क्या मैं पीडीएफ में HTML सामग्री के साथ चित्र भी जोड़ सकता हूँ?
    हां, आप HTML सामग्री में छवियां शामिल कर सकते हैं, और Aspose.PDF उन्हें PDF दस्तावेज़ में प्रस्तुत करेगा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

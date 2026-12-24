@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riscar palavras
 
 ## Introdução
@@ -178,11 +172,3 @@ Você pode ajustar a espessura da linha de tachado modificando a `Border` propri
 ### Existe uma maneira de desfazer o tachado depois de salvar o documento?
 
 Depois que o documento for salvo, o tachado será permanente. Se precisar manter o texto original sem o tachado, considere fazer um backup do documento original antes de aplicar qualquer modificação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

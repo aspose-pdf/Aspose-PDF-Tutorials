@@ -36,10 +36,6 @@ title: Criar documento PDF em C# com Aspose.Pdf
 url: /pt/net/document-creation/create-pdf-document-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar documento PDF em C# com Aspose.Pdf
 
 Se você precisa **criar documento pdf** programaticamente, este guia mostra exatamente como fazer. Usando Aspose.Pdf para .NET você pode adicionar uma página pdf em branco, inserir um parágrafo no pdf e posicionar texto no pdf com precisão de pixel — tudo em poucas linhas de código C#.
@@ -228,8 +224,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET&#58; Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

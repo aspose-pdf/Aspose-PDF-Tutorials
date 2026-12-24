@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod z RGB do stupňů šedi
 
 ## Zavedení
@@ -127,11 +121,3 @@ Aspose.PDF pro .NET vyžaduje licenci. Můžete získat [dočasná licence](http
 ### Jaké jsou výhody převodu PDF do stupňů šedi?
 
 Převod PDF do stupňů šedi snižuje spotřebu inkoustu při tisku, zmenšuje velikost souboru a vytváří profesionální, minimalistický vzhled.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

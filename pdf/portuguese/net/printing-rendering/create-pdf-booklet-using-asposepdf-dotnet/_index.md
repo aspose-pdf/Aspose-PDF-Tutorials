@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar um livreto em PDF usando Aspose.PDF .NET
 
 ## Introdução
@@ -152,12 +145,3 @@ Sinta-se à vontade para tentar implementar o que aprendeu em um projeto ou comp
 - **Apoiar**: Participe de discussões e obtenha ajuda em [Fórum Aspose](https://forum.aspose.com/c/pdf/10). 
 
 Esperamos que este guia ajude você a aprimorar seus documentos PDF com formatação profissional de livretos usando o Aspose.PDF .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

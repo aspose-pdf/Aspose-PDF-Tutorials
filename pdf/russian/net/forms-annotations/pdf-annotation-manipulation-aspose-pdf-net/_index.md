@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективная обработка аннотаций PDF в .NET с помощью библиотеки Aspose.PDF
 
 ## Введение
@@ -194,12 +187,3 @@ ditor.Save(dataDir + "PdfAnnotationEditorFeatures_out.pdf");
 - [Загрузить Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - [Купить лицензию](https://purchase.aspose.com/buy)
 - [Бесплатная пробная загрузка](https://releases.aspose.com/pdf/net/downloads) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

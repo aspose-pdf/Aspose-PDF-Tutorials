@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกไฟล์ PDF เป็นสเปรดชีต XLSX
-
 
 Aspose.PDF สำหรับ Java เป็น API ที่มีประสิทธิภาพที่ช่วยให้นักพัฒนาสามารถทำงานกับเอกสาร PDF ในแอปพลิเคชัน Java ได้ ในคู่มือทีละขั้นตอนนี้ เราจะมาสำรวจวิธีใช้ Aspose.PDF สำหรับ Java เพื่อแปลง PDF เป็นสเปรดชีต XLSX การแปลงนี้สามารถเป็นประโยชน์อย่างยิ่งเมื่อคุณต้องการแยกข้อมูลแบบตารางจากไฟล์ PDF เพื่อวิเคราะห์หรือจัดการเพิ่มเติมใน Excel เราจะแนะนำขั้นตอนทั้งหมดตั้งแต่การตั้งค่าสภาพแวดล้อม Java ไปจนถึงการเขียนโค้ดและบันทึกข้อมูล PDF ลงในไฟล์ XLSX
 
@@ -91,11 +84,3 @@ Aspose.PDF สำหรับ Java เป็นไลบรารีเชิง
 ### มีข้อจำกัดใด ๆ ในการแปลง PDF เป็น XLSX หรือไม่
 
 ความแม่นยำในการแปลงอาจแตกต่างกันไป ขึ้นอยู่กับความซับซ้อนและโครงสร้างของเอกสาร PDF สิ่งสำคัญคือต้องตรวจสอบไฟล์ที่แปลงแล้วและทำการปรับเปลี่ยนตามความจำเป็น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

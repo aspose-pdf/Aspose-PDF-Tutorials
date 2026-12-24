@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Настройка параметров отображения PDF-файлов с помощью Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -180,11 +173,3 @@ A: Да, всегда тщательно управляйте ресурсами
 - **Поддерживать**: [Форумы Aspose](https://forum.aspose.com/c/pdf/10)
 
 Не стесняйтесь экспериментировать с этими настройками и изучать, как они могут улучшить ваши PDF-файлы!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

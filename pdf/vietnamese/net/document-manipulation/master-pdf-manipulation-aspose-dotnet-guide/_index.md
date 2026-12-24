@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác PDF với Aspose.PDF .NET: Hướng dẫn toàn diện về tự động hóa tài liệu
 
 ## Giới thiệu
@@ -213,11 +206,3 @@ Các bước tiếp theo bao gồm khám phá các chức năng nâng cao hơn d
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Hãy thoải mái khám phá những tài nguyên này và khai thác toàn bộ tiềm năng của Aspose.PDF cho .NET trong các dự án của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

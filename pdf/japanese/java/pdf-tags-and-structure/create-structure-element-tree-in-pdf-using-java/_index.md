@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFに構造要素ツリーを作成する
 
 このチュートリアルでは、Aspose.PDF for Java を使用して PDF ドキュメントに構造要素ツリーを作成する手順を詳しく説明します。構造要素ツリーは、特にスクリーンリーダーを使用する視覚障害のあるユーザーにとって、PDF ドキュメントをアクセシブルで適切に構造化するために不可欠です。このチュートリアルでは、これを実現するための手順と Java ソースコードを提供します。
@@ -105,11 +99,3 @@ pdfDocument.save("output.pdf");
 ### アクセシブルな PDF ドキュメントを作成するためのベストプラクティスは何ですか?
 
 ベスト プラクティスとしては、画像に代替テキストを追加すること、適切な見出し構造を使用すること、説明的なリンクを提供すること、コンテンツの論理的な読み取り順序を確保することなどが挙げられます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

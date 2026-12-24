@@ -24,10 +24,6 @@ title: Hoe PDF te redigeren in C# met Aspose PDF – Complete gids
 url: /nl/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF te redigeren in C# met Aspose PDF – Complete gids
 
 Heb je je ooit afgevraagd **hoe je PDF**‑bestanden kunt redigeren zonder al te veel moeite? Misschien heb je een contract gekregen waarin een vertrouwelijk logo verborgen is, of een rapport dat nog een tijdelijke afbeelding toont die je moet verwijderen. In die momenten wil je een betrouwbare, programmeerbare manier om die inhoud te verwijderen—zonder handmatige Acrobat‑trucs.
@@ -229,8 +225,3 @@ Als je klaar bent om verder te gaan, overweeg dan:
 - **Een watermerk toevoegen** na redactie om “gesanitiseerd” aan te geven.
 
 Probeer het, pas de logica voor afbeeldingsnamen aan voor je eigen bestanden,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

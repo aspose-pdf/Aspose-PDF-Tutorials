@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Impostare gli sfondi delle immagini nei PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -177,11 +170,3 @@ Esplora altre funzionalità di Aspose.PDF, come la manipolazione del testo o l'a
 - [Versione di prova gratuita](https://releases.aspose.com/pdf/net/)
 - [Domanda di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

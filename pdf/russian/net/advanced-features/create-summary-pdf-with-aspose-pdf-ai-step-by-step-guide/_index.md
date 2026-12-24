@@ -47,10 +47,6 @@ title: Создание PDF‑резюме с Aspose.Pdf.AI – пошагово
 url: /ru/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF‑резюме с Aspose.Pdf.AI – пошаговое руководство
 
 Если вам нужно **создать PDF‑резюме** из существующего документа, Aspose.Pdf.AI делает это простым. В этом руководстве показано, как **суммировать PDF с помощью ИИ**, получить текстовое резюме и сохранить результат в виде нового PDF‑файла.
@@ -267,16 +263,9 @@ Summary PDF saved to YOUR_DIRECTORY/Summary_out.pdf
 
 *Вы узнали, как **создать PDF‑резюме** с помощью Aspose.Pdf.AI, как **суммировать PDF с ИИ**, и как **программно генерировать PDF‑резюме**. Экспериментируйте с настройками temperature, пользовательскими макетами и пакетной обработкой, чтобы адаптировать решение под свои задачи.*
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [How to create OpenAI client and generate a PDF summary in C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

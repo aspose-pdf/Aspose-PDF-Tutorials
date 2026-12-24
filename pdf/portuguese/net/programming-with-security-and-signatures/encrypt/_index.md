@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criptografar arquivo PDF
 
 ## Introdução
@@ -120,11 +114,3 @@ Ao criptografar, você pode especificar níveis de permissão permitindo ou rest
 
 ### Onde posso encontrar mais ajuda ou suporte?
 Para qualquer dúvida ou suporte, sinta-se à vontade para visitar o [Fórum de suporte Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

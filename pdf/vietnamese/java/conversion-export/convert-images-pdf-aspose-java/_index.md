@@ -76,11 +76,6 @@ url: /vi/java/conversion-export/convert-images-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Tạo PDF từ Hình Ảnh Sử Dụng Aspose.PDF cho Java
 
 Việc chuyển đổi hình ảnh thành tài liệu PDF là một yêu cầu phổ biến cho nhiều ứng dụng Java. Trong hướng dẫn này, bạn sẽ **tạo PDF từ hình ảnh** một cách nhanh chóng và đáng tin cậy với Aspose.PDF cho Java. Cho dù bạn cần lưu trữ ảnh gia đình, tạo báo cáo với các ảnh chụp màn hình nhúng, hoặc số hoá biên lai, các bước dưới đây sẽ cung cấp cho bạn một giải pháp sẵn sàng cho môi trường sản xuất.
@@ -277,20 +272,11 @@ Sẵn sàng thử ngay? Áp dụng giải pháp này vào dự án của bạn n
 **Được kiểm tra với:** Aspose.PDF cho Java 25.3  
 **Tác giả:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Thêm và Thay đổi Hình ảnh trong PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện](/pdf/java/images-graphics/add-change-images-aspose-pdf-java/)
 - [Chuyển PDF sang PNG bằng Aspose.PDF cho Java – Hướng dẫn toàn diện](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
 - [Chuyển PDF sang TIFF trong Java: Hướng dẫn toàn diện sử dụng Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-tiff-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 page.getPageInfo().getMargin().setBottom(0);

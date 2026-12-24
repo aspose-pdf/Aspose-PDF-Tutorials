@@ -7,12 +7,6 @@ weight: 90
 url: /net/annotations/getresourceofannotation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Resource Of Annotation
 
 ## Introduction
@@ -195,11 +189,3 @@ For support, visit the Aspose forum dedicated to PDF [here](https://forum.aspose
 
 ### Can I purchase Aspose.PDF directly?
 Absolutely! You can buy the product through the [purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

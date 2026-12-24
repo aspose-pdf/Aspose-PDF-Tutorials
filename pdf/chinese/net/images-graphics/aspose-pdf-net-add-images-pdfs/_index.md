@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 将图像添加到 PDF：综合指南
 
 ## 介绍
@@ -179,12 +172,3 @@ A5：确保文件路径正确、图片格式支持，并检查执行过程中是
 - **文档**： [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)
 - **下载**： [Aspose.PDF 发布](https://releases.aspose.com/pdf/net/)
 - **论坛**：加入 Aspose 社区论坛以获得支持和讨论。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

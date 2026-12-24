@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOM का उपयोग करके HTML जोड़ें और जावा में सामग्री को अधिलेखित करें
-
 
 ## परिचय
 
@@ -105,12 +98,3 @@ pdfDocument.save("output.pdf");
 
 ### 5. क्या पीडीएफ के साथ काम करने के लिए कोई अन्य जावा लाइब्रेरी हैं?
    जबकि जावा के लिए Aspose.PDF एक मजबूत विकल्प है, आप जावा में पीडीएफ के साथ काम करने के लिए iText और PDFBox जैसी वैकल्पिक लाइब्रेरीज़ का पता लगा सकते हैं। प्रत्येक लाइब्रेरी की अपनी अनूठी विशेषताएँ और क्षमताएँ होती हैं, इसलिए वह चुनें जो आपकी परियोजना की ज़रूरतों के हिसाब से सबसे उपयुक्त हो।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

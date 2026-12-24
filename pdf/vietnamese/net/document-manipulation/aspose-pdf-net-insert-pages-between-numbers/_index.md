@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chèn trang vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện về thao tác tài liệu liền mạch
 
 ## Giới thiệu
@@ -161,12 +154,3 @@ Các bước tiếp theo bao gồm khám phá các tính năng bổ sung do Aspo
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu triển khai tính năng chỉnh sửa PDF mạnh mẽ này ngay hôm nay và đưa việc quản lý tài liệu của bạn lên một tầm cao mới!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

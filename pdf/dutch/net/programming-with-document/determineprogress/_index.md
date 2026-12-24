@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bepaal de voortgang naar het PDF-bestand
 
 ## Invoering
@@ -109,7 +103,6 @@ Console.ReadLine();
 
 Gefeliciteerd! U hebt zojuist geleerd hoe u de voortgang van een PDF-conversie kunt bepalen met Aspose.PDF voor .NET. Door deze eenvoudige stappen te volgen, kunt u PDF-manipulatiefuncties effectief integreren in uw applicaties. Vergeet niet dat deze bibliotheek een breed scala aan mogelijkheden biedt die verder gaan dan alleen de voortgang van de conversie, dus aarzel niet om de uitgebreide documentatie te bekijken. [hier](https://reference.aspose.com/pdf/net/).
 
-
 ## Veelgestelde vragen
 
 ### Wat is Aspose.PDF voor .NET?  
@@ -126,11 +119,3 @@ Absoluut! Je kunt community-ondersteuning vinden op het Aspose-forum. [hier](htt
 
 ### Hoe verkrijg ik een tijdelijke licentie voor Aspose.PDF?  
 Om een tijdelijke vergunning ter evaluatie aan te vragen, kunt u deze link volgen: [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

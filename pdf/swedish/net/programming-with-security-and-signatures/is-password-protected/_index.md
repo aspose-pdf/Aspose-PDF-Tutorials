@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Är lösenordsskyddad
 
 ## Introduktion
@@ -124,11 +118,3 @@ Du kan köpa en licens för Aspose.PDF för .NET från [här](https://purchase.a
 
 ### Vad händer om jag behöver ett tillfälligt körkort?
 Aspose erbjuder en tillfällig licens som du kan begära [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

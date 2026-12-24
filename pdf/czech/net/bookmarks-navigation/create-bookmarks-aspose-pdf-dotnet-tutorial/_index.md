@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit záložky v PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -180,11 +173,3 @@ Pro další čtení a zdroje:
 - **Možnosti nákupu:** [Koupit licenci Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence:** [Vyzkoušejte Aspose PDF pro .NET](https://releases.aspose.com/pdf/net/), [Informace o dočasné licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Podpora komunity Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

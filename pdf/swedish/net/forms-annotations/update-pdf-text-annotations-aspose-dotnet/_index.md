@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man uppdaterar fritextanteckningar i PDF-filer med Aspose.PDF för .NET
 
 ## Introduktion
@@ -179,12 +172,3 @@ Redo att omsätta denna kunskap i praktiken? Försök att implementera dessa lö
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/pdf/net/)
 
 För ytterligare hjälp, gå med i [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

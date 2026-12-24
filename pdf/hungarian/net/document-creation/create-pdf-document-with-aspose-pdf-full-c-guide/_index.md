@@ -25,10 +25,6 @@ title: PDF-dokumentum létrehozása az Aspose.PDF segítségével – Teljes C# 
 url: /hu/net/document-creation/create-pdf-document-with-aspose-pdf-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum létrehozása Aspose.PDF‑vel – Teljes C# útmutató
 
 Valaha szükséged volt már **pdf dokumentum** létrehozására a semmiből egy .NET projektben, és azon tűnődtél, hol kezdj? Nem vagy egyedül; sok fejlesztő ütközik ugyanabba a falba, amikor az első követelmény azt mondja, hogy „hozzon létre kitölthető PDF‑et ugyanazzal a szövegmezővel három oldalon”. A jó hír? Az Aspose.PDF‑vel csak néhány sorral készíthetsz professzionális kinézetű PDF‑et.
@@ -230,8 +226,3 @@ Futtasd a programot, navigálj a `C:\Temp\` könyvtárba, és nyisd meg a gener�
 - **Mezőnév-ütközések:** Két mező nem oszthatja meg ugyanazt a teljesen kvalifikált nevet. Ha duplikált névre vonatkozó hibát kapsz, ellenőrizd újra a `Form.Add`‑nek átadott karakterláncot.
 - **Licenc vs. értékelő:** Az értékelő verzió minden oldalra vízjelet helyez. Éles környezetben egy érvényes licenc telepítésével távolítható el.
 - **Teljesítmény:** Több száz oldal hozzáadása egy ciklusban rendben van, de ha hatalmas PDF‑eket (ezrek oldalakat) kell generálnod, fontold meg a használatát
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

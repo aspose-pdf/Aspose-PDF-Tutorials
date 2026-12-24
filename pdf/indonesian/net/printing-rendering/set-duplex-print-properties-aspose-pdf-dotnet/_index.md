@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengatur Properti Cetak Dupleks dalam PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -174,11 +167,3 @@ Untuk contoh yang lebih rinci dan fungsi lanjutan, kunjungi [Dokumentasi Aspose.
 - **Mendukung:** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda untuk menguasai manipulasi PDF dengan Aspose.PDF untuk .NET dan tingkatkan kemampuan penanganan dokumen Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

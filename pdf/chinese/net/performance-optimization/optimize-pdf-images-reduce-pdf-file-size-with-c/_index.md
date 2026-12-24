@@ -21,19 +21,6 @@ title: 优化 PDF 图像 – 使用 C# 减小 PDF 文件大小
 url: /zh/net/performance-optimization/optimize-pdf-images-reduce-pdf-file-size-with-c/
 ---
 
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 优化 PDF 图像 – 使用 C# 减小 PDF 文件大小  
 
 是否曾经需要**优化 PDF 图像**，但文档仍然非常庞大？对 PDF 图像进行优化可以在保持视觉质量的前提下，削减数兆字节。本文教程将为你展示一种简洁的方法，**减小 PDF 文件大小**、**保存优化后的 PDF**，并解答许多开发者常问的“**如何压缩 PDF 图像**”问题。
@@ -217,8 +204,3 @@ class OptimizePdfImagesDemo
 动手试一试，调节选项，观察你的 PDF 在不牺牲质量的前提下变得更小。祝编码愉快！  
 
 ![Screenshot showing before‑and‑after file sizes when optimize pdf images](/images/optimize-pdf-images-example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

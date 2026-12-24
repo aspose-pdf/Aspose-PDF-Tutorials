@@ -29,10 +29,6 @@ title: Aspose.Pdf를 사용한 PDF 가리기 방법 – 완전 단계별 가이�
 url: /ko/net/security-permissions/how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf를 사용한 PDF 가리기 – 완전 단계별 가이드
 
 PDF 파일을 **어떻게 가릴지** 고민해 본 적 있나요? 계약서에서 개인 식별 정보를 지우거나, 공유 전 기밀 테이블을 삭제해야 할 때, 민감한 데이터를 PDF에서 제거하는 일은 많은 개발자에게 일상적인 과제입니다.  
@@ -239,8 +235,3 @@ namespace PdfRedactionDemo
 - [Aspose.PDF for .NET을 사용해 PDF 주석 제거하기: 완전 가이드](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
 - [Aspose.PDF for Java를 사용해 PDF 메타데이터 특정 항목 제거하기: 종합 가이드](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
 - [Aspose.PDF .NET을 사용해 PDF에서 모든 첨부 파일 제거하기: 종합 가이드](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

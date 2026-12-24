@@ -35,10 +35,6 @@ title: 'Δημιουργία παραγράφου PDF Aspose: προσθήκη �
 url: /el/net/document-creation/create-paragraph-pdf-aspose-add-graphics-and-insert-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία παραγράφου PDF aspose: προσθήκη γραφικών και εισαγωγή σελίδας
 
 Αν χρειάζεστε **create paragraph PDF aspose** ενώ εργάζεστε με υπάρχοντα PDF, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα δείτε πώς να προσθέσετε graphics pdf, να προσθέσετε παράγραφο σε σελίδα pdf και να αποκτήσετε πρόσβαση σε συγκεκριμένη σελίδα pdf με λίγες μόνο γραμμές κώδικα C#.
@@ -178,8 +174,3 @@ class Program
 - [Δημιουργία εγγράφου PDF με Aspose.PDF – Προσθήκη Σελίδας, Σχήματος & Αποθήκευση](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Πώς να δημιουργήσετε PDF σε C# – Προσθήκη Σελίδας, Σχεδίαση Ορθογωνίου & Αποθήκευση](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [Πώς να προσθέσετε μια κενή σελίδα στο τέλος ενός PDF χρησιμοποιώντας Aspose.PDF for .NET | Οδηγός βήμα‑βήμα](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

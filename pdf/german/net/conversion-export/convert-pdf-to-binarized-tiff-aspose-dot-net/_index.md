@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So konvertieren Sie PDF mit Aspose.PDF .NET in binäres TIFF
 
 ## Einführung
@@ -206,12 +199,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.PDF für .NET ein PDF i
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Implementieren Sie diese Lösung in Ihren Projekten, um die Dokumentenverarbeitung und -analyse zu optimieren. Bei Problemen wenden Sie sich gerne an die Aspose-Supportforen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

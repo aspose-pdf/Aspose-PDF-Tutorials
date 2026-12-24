@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके किसी विशिष्ट क्षेत्र से PDF फ़ॉर्म फ़ील्ड कैसे निकालें
 
 ## परिचय
@@ -166,12 +159,3 @@ A5: विकल्पों में iTextSharp और Pdfium शामिल 
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF के साथ अपनी यात्रा शुरू करें और आज ही अपने PDF प्रसंस्करण कार्यों को सुव्यवस्थित करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

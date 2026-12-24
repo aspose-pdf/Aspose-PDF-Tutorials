@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB-ból PDF-be
 
 ## Bevezetés
@@ -115,11 +109,3 @@ Látogass el az Aspose támogatási fórumára [itt](https://forum.aspose.com/c/
 
 ### Hogyan szerezhetek ideiglenes jogosítványt?
 Ideiglenes jogosítványt kérhetsz [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

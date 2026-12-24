@@ -24,10 +24,6 @@ title: إضافة أرقام الصفحات إلى PDF باستخدام C# – �
 url: /ar/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة أرقام الصفحات إلى PDF باستخدام C# – دليل برمجة كامل
 
 هل احتجت يوماً إلى **add page numbers pdf** لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—المطورون يسألون باستمرار كيف يمكنهم وضع أرقام، تذييلات، أو حتى معرف بنمط Bates على كل صفحة من ملف PDF.  
@@ -220,8 +216,3 @@ using (var pdfDocument = new Document(sourcePdfPath))
 بعد ذلك، قد ترغب في استكشاف سيناريوهات أكثر تقدمًا—مثل سحب نص التذييل من قاعدة بيانات، تطبيق خطوط مختلفة لكل قسم، أو إنشاء ملف PDF فهرس منفصل يسرد جميع أرقام Bates. كل هذه الإضافات تبنى على الأفكار الأساسية التي عرضناها هنا، لذا أنت في موقع ممتاز لتوسيع الحل مع نمو متطلباتك.  
 
 جرّبه، عدّل التنسيق، وأخبرنا في التعليقات كيف كانت تجربتك. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

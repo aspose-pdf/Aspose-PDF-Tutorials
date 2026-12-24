@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels de manipulation de texte PDF pour Aspose.PDF Java
 
 Nos tutoriels sur les opérations textuelles fournissent des instructions détaillées pour manipuler le contenu textuel des documents PDF avec Java. Suivez ces guides pratiques pour apprendre à ajouter, formater, remplacer et extraire du texte, à utiliser différentes polices et styles de texte, à implémenter la recherche textuelle et à créer des documents PDF riches en texte. Ces tutoriels incluent des exemples de code Java complets pour les opérations textuelles courantes, vous aidant à créer des applications capables de contrôler précisément le contenu textuel des fichiers PDF.
@@ -107,11 +102,3 @@ Découvrez comment définir une police par défaut et extraire des métadonnées
 - [Télécharger Aspose.PDF pour Java](https://releases.aspose.com/pdf/java/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi & Chuyển đổi PDF
-
 
 ## Giới thiệu về Aspose.PDF cho Java
 
@@ -75,11 +68,3 @@ Tìm hiểu cách tăng cường khả năng tương tác của PDF bằng JavaS
 Tìm hiểu cách thêm lớp vào tệp PDF bằng Java với Aspose.PDF cho Java. Hướng dẫn từng bước này bao gồm mã nguồn và hướng dẫn thao tác PDF dễ dàng.
 ### [Thêm Mục lục vào PDF hiện có trong Java](./add-table-of-contents-to-existing-pdf-in-java/)
 Tìm hiểu cách thêm mục lục vào PDF trong Java bằng Aspose.PDF cho Java. Cải thiện khả năng điều hướng tài liệu với hướng dẫn từng bước này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

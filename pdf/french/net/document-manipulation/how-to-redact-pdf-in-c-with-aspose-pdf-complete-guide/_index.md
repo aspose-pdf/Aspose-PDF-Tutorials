@@ -24,10 +24,6 @@ title: Comment caviarder un PDF en C# avec Aspose PDF – Guide complet
 url: /fr/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment caviarder un PDF en C# avec Aspose PDF – Guide complet
 
 Vous vous êtes déjà demandé **comment caviarder un PDF** sans effort ? Peut‑être avez‑vous reçu un contrat qui masque un logo confidentiel, ou un rapport qui affiche encore une image de remplacement que vous devez effacer. Dans ces cas‑là, vous voudrez une méthode fiable et programmatique pour supprimer ce contenu—sans aucune manipulation manuelle d’Acrobat.
@@ -243,8 +239,3 @@ Si vous êtes prêt à aller plus loin, envisagez d’explorer :
 - **Intégrer un filigrane** après le caviardage pour indiquer « sanitized ».
 
 Essayez‑le, ajustez la logique du nom d’image pour vos propres fichiers,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

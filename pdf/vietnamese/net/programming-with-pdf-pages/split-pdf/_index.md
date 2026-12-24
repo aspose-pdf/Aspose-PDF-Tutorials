@@ -55,23 +55,11 @@ og_description: Hướng dẫn nhanh để tách PDF tại trang 10 bằng Aspos
 og_image_alt: Hướng dẫn cách tách PDF sau trang thứ mười bằng Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tách PDF sau trang thứ mười bằng Aspose.Pdf
 Việc tách một PDF thành các tài liệu riêng biệt có thể đơn giản hoá việc phân phối và xử lý. Hướng dẫn này sẽ chỉ cho bạn cách sử dụng Aspose.Pdf for .NET để tách một PDF ngay sau trang thứ mười, tạo ra hai tệp riêng biệt. Hãy làm theo mã từng bước để trích xuất mười trang đầu và các trang còn lại chỉ với vài dòng C#.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/split-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -109,12 +97,3 @@ A: Có, Aspose.Pdf giữ nguyên tất cả các đối tượng ở mức trang
 
 **Q: Tôi nên đặt tên cho các tệp đầu ra của hai phần được tạo ra bởi quá trình tách như thế nào?**  
 A: Sau khi gọi `Split`, bạn nhận được hai đối tượng `PdfDocument`; bạn phải gọi `Save("FirstPart.pdf")` trên đối tượng đầu tiên và `Save("SecondPart.pdf")` trên đối tượng thứ hai, tự mình cung cấp các tên tệp riêng biệt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

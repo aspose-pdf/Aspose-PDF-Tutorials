@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как удалить аннотации PDF с помощью Aspose.PDF для Java: пошаговое руководство
 
 ## Введение
@@ -130,11 +125,3 @@ document.save(outputDir);
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Не стесняйтесь изучать эти ресурсы для дальнейшего обучения и помощи. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

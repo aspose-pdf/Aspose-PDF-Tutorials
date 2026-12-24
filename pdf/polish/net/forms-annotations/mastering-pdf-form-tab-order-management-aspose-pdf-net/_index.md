@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optymalizacja kolejności kart w formularzach PDF za pomocą Aspose.PDF .NET
 
 ## Wstęp
@@ -196,11 +189,3 @@ Gotowy, aby przenieść swoje umiejętności zarządzania PDF na wyższy poziom?
 
 4. **Czy korzystanie z Aspose.PDF jest bezpłatne?**
    Choć dostępna jest bezpłatna wersja próbna, pełna funkcjonalność wymaga zakupu licencji lub uzyskania licencji tymczasowej od [Strona Aspose'a](https://purchase.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

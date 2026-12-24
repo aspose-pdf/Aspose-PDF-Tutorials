@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة ارتباطات تشعبية إلى ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -179,11 +172,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY\\AddHyperlink_out.pdf");
 - **منتدى الدعم**: [دعم Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 استكشف هذه الموارد لتعميق فهمك والاستفادة القصوى من إمكانات Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

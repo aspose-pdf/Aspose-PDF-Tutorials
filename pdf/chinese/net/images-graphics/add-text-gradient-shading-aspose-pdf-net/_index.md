@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 在 Aspose.Pdf for .NET 中添加渐变色文本：分步指南
 
 ## 介绍
@@ -156,11 +149,3 @@ pdfDocument.Save(dataDir + "text_out.pdf");
 - **临时执照**申请临时执照 [这里](https://purchase.aspose.com/temporary-license/)
 
 立即踏上掌握 .NET 中 PDF 操作的旅程，并使用 Aspose.PDF 解锁无限可能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

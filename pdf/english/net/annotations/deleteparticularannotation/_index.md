@@ -7,12 +7,6 @@ weight: 50
 url: /net/annotations/deleteparticularannotation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete Particular Annotation In PDF File
 
 ## Introduction
@@ -101,12 +95,3 @@ You can visit the [Aspose support forum](https://forum.aspose.com/c/pdf/10) for 
 
 ### How can I obtain a temporary license for Aspose.PDF?
 You can apply for a temporary license through the [Aspose purchase page](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

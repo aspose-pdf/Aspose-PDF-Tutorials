@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε αλλαγές σελίδας σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -200,12 +193,3 @@ fileEditor.AddPageBreak(src, dest, new PdfFileEditor.PageBreak[] {
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε έτοιμοι να βελτιώσετε τις δυνατότητες χειρισμού PDF χρησιμοποιώντας το Aspose.PDF για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

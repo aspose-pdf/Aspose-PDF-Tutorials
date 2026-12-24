@@ -7,12 +7,6 @@
 "weight": 520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarovnání textu pro obsah plovoucího pole v souboru PDF
 
 ## Zavedení
@@ -140,11 +134,3 @@ Rozhodně! Do plovoucích políček můžete přidávat různé typy obsahu, vč
 
 ### Kde najdu více informací o souboru Aspose.PDF?  
 Podrobnou dokumentaci naleznete [zde](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

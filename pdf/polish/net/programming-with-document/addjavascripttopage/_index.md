@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj skrypt Java do pliku PDF
 
 ## Wstęp
@@ -135,11 +129,3 @@ Większość akcji JavaScript będzie działać w przeglądarkach PDF obsługuj�
 
 ### Czy mogę uruchamiać akcje JavaScript na podstawie danych wprowadzonych przez użytkownika w pliku PDF?
 Tak, możesz powiązać JavaScript z polami formularza, aby uruchamiać akcje na podstawie danych wprowadzonych przez użytkownika.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

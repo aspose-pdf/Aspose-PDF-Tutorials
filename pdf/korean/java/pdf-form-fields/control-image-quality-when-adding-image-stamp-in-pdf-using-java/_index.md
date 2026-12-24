@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF에 이미지 스탬프를 추가할 때 이미지 품질 제어
-
 
 ## Java를 사용하여 PDF에 이미지 스탬프 추가 시 이미지 품질 제어 소개
 
@@ -102,11 +95,3 @@ Aspose.PDF for Java는 강력한 라이브러리이지만, PDF 조작을 위한 
 ### Java용 Aspose.PDF에 대한 추가 문서는 어디에서 찾을 수 있나요?
 
 Java 설명서는 Aspose.PDF를 참조하세요. [여기](https://reference.aspose.com/pdf/java/) 자세한 기능 및 사용법을 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

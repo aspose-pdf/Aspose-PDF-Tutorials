@@ -68,10 +68,6 @@ title: Wie man ICC in Aspose PDF einstellt – vollständiger C#‑Leitfaden
 url: /de/net/pdfa-compliance/how-to-set-icc-in-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ICC in Aspose PDF setzt – Vollständige C#‑Anleitung
 
 Haben Sie sich jemals gefragt, **wie man ICC** beim Konvertieren von PDFs mit Aspose PDF setzt? Sie sind nicht der Einzige. Viele Entwickler stoßen auf ein Problem, wenn sie eine PDF/X‑1A‑Datei benötigen, die den druckfertigen Farbstandards entspricht, und das fehlende ICC‑Profil ist meist die Ursache.  
@@ -254,8 +250,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man die Aspose.PDF‑Lizenz über eingebettete Ressource in .NET einrichtet](/pdf/english/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
 - [Wie man den PDF‑Konvertierungsfortschritt mit Aspose.PDF für .NET verfolgt: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
 - [Wie man XMP‑Metadaten in einem PDF mit Aspose.PDF einrichtet](/pdf/english/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

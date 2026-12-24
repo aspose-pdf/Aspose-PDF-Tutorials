@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除 PDF 檔案中的特定書籤
 
 ## 介紹
@@ -115,11 +109,3 @@ Aspose.PDF for .NET 是一個強大的程式庫，可讓開發人員以程式設
 
 ### 我可以在哪裡獲得 Aspose.PDF 的支援？
 您可以透過訪問 [Aspose 論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

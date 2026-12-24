@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-bladwijzers verwijderen met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -187,12 +180,3 @@ Klaar om deze kennis in de praktijk te brengen? Probeer het vandaag nog in een p
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Begin uw PDF-beheerreis met Aspose.PDF voor .NET en stroomlijn uw documentworkflows zoals nooit tevoren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

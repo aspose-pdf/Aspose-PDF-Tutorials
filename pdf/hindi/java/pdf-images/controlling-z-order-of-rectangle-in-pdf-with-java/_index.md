@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ पीडीएफ में आयत के Z-ऑर्डर को नियंत्रित करना
-
 
 ## परिचय
 
@@ -111,11 +104,3 @@ Java के लिए Aspose.PDF स्थापित करने के ल�
 ### मैं Java के लिए Aspose.PDF के अधिक उदाहरण और दस्तावेज़ कहां पा सकता हूं?
 
 आप विस्तृत दस्तावेज़ और अधिक कोड उदाहरण देख सकते हैं [जावा के लिए Aspose.PDF दस्तावेज़](https://reference.aspose.com/pdf/java/) पृष्ठ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Bildbearbeitung
-
 
 Bilder spielen bei der Bearbeitung von PDF-Dokumenten eine entscheidende Rolle. Mit Aspose.PDF für Java eröffnen Sie sich eine Welt voller Möglichkeiten zur PDF-Bildbearbeitung. In unserer Tutorial-Reihe führen wir Sie durch die Feinheiten der Bildbearbeitung in PDF-Dateien mit Java. Ob Sie Bilder extrahieren, bearbeiten, ersetzen oder optimieren möchten – diese Tutorials vermitteln Ihnen das Wissen und die praktische Erfahrung, um Ihre Ziele effizient zu erreichen.
 
@@ -49,11 +42,3 @@ Erfahren Sie, wie Sie mit Aspose.PDF für Java farbige oder schwarzweiße Bilder
 Erfahren Sie, wie Sie mit Aspose.PDF für Java Bilder in PDF-Dateien ersetzen. Schritt-für-Schritt-Anleitung mit Codebeispielen für den nahtlosen Bildersatz.
 ### [Festlegen von DPI oder PPI von Bildern in PDF mit Java](./setting-dpi-or-ppi-of-images-in-pdf-using-java/)
 Optimieren Sie die PDF-Bildqualität mit unserer Schritt-für-Schritt-Anleitung zum Einstellen von DPI/PPI in PDF mit Java. Erfahren Sie, wie Sie Ihre Dokumente für Druck und digitale Anzeige optimieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-bladwijzers extraheren met Aspose.PDF in C#: een stapsgewijze handleiding
 
 ## Invoering
@@ -161,12 +154,3 @@ Aspose.PDF ondersteunt meerdere platformen via .NET Standard en diverse andere t
 - **Gratis proefperiode**: [Probeer Aspose.PDF gratis](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

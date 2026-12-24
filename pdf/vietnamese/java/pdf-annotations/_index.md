@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chú thích PDF
-
 
 Chú thích PDF thổi hồn vào các tài liệu tĩnh, khiến chúng trở nên năng động và tương tác. Trong loạt hướng dẫn toàn diện của chúng tôi, được hỗ trợ bởi Aspose.PDF cho Java, bạn sẽ khám phá nghệ thuật thêm chú thích vào tệp PDF của mình. Cho dù đó là làm nổi bật các điểm chính, thêm bình luận hay nhúng các thành phần đa phương tiện, các hướng dẫn này sẽ trang bị cho bạn các kỹ năng để thu hút khán giả của mình thông qua các tệp PDF được làm giàu.
 
@@ -41,11 +34,3 @@ Tìm hiểu cách trích xuất chú thích cụ thể từ PDF bằng Aspose.PD
 Khám phá sức mạnh của việc biên tập nội dung nhạy cảm trong tệp PDF bằng Aspose.PDF cho Java.
 ### [Gạch ngang văn bản bằng cách sử dụng chú thích](./strike-through-text-using-annotations/)
 Tìm hiểu cách thêm chú thích văn bản gạch ngang vào tài liệu PDF bằng Aspose.PDF cho Java. Làm theo hướng dẫn từng bước của chúng tôi để thao tác tài liệu chính xác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

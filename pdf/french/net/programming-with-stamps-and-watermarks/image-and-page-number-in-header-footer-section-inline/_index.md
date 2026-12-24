@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Image et numéro de page dans la section en-tête et pied de page en ligne
 
 ## Introduction
@@ -166,11 +160,3 @@ Oui, vous pouvez utiliser le `TextState` objet permettant de modifier la police,
 
 ### Ai-je besoin d’une licence pour utiliser Aspose.PDF pour .NET ?
 Oui, Aspose.PDF nécessite une licence pour une utilisation en production, mais vous pouvez commencer avec une [essai gratuit ici](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc đếm số trang PDF với Aspose.PDF cho .NET
 
 Trong bối cảnh kỹ thuật số ngày nay, việc quản lý tài liệu hiệu quả là điều cần thiết. Nếu bạn đang làm việc với PDF—cho dù là tự động hóa quy trình đếm hay sửa đổi trang—bạn sẽ tìm thấy một giải pháp mạnh mẽ trong Aspose.PDF for .NET. Hướng dẫn này sẽ giúp bạn dễ dàng truy xuất và chuẩn bị để sửa đổi số trang trong tài liệu PDF.
@@ -153,11 +146,3 @@ Khám phá các tính năng bổ sung của Aspose.PDF bằng cách tìm hiểu 
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

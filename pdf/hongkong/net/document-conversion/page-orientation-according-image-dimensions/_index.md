@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 根據影像尺寸調整頁面方向
 
 ## 介紹
@@ -149,11 +143,3 @@ Aspose.PDF for .NET 是一個函式庫，可讓開發人員以程式設計方式
 
 ### 我可以使用 Aspose 將哪些類型的檔案轉換為 PDF？
 Aspose.PDF 支援多種文件格式，包括影像、Word 文件、Excel 試算表等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

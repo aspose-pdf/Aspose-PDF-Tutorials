@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизация PDF-форм с помощью Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -157,12 +150,3 @@ using Aspose.Pdf.Forms;
 - **Поддерживать:** [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Мы надеемся, что это руководство дало вам полное представление об использовании Aspose.PDF для .NET для улучшения ваших возможностей обработки PDF. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

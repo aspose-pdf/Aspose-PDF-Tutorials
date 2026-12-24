@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 添加 lnk 注释
 
 ## 介绍
@@ -160,11 +154,3 @@ Aspose.PDF 是一个用于在 .NET 应用程序中创建、操作和转换 PDF �
 
 ### 如果我需要支持该怎么办？
 如果您遇到任何问题，可以向 [支持论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

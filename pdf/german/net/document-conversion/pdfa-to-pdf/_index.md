@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFA zu PDF
 
 ## Einführung
@@ -106,11 +100,3 @@ Sie können Unterstützung von der Aspose-Community suchen [Hier](https://forum.
 
 ### Wie erhalte ich eine vorläufige Lizenz?
 Sie können eine vorläufige Lizenz beantragen [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

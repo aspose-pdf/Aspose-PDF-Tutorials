@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg elforgatása szövegrészlet használatával PDF fájlban
 
 ## Bevezetés
@@ -175,11 +169,3 @@ Nem, annyi szövegrészletet adhatsz hozzá, amennyire szükséged van. Csak gy�
 
 ### Módosíthatom a szövegrészeket a hozzáfűzésük után?
 Igen, miután hozzáadott egy szövegrészletet, továbbra is frissítheti annak tulajdonságait, vagy eltávolíthatja azt az oldalról.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

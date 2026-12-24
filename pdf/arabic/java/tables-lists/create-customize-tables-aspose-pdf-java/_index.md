@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء جداول PDF وتخصيصها باستخدام Aspose.PDF لـ Java
 
 في البيئة الرقمية الحالية، يُعدّ هيكلة المستندات بفعالية أمرًا بالغ الأهمية للشركات والمطورين. سواء كنت تُنشئ تقارير أو تُؤتمت إنشاء المستندات، يُمكن للجداول أن تُحسّن بشكل كبير من سهولة قراءة ملفات PDF واحترافيتها. سيُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.PDF لجافا لإنشاء وتخصيص الجداول في مستندات PDF بسهولة.
@@ -206,11 +201,3 @@ row2.getCells().add("item3");
 - [التوثيق](https://reference.aspose.com/pdf/java/)
 - [مستودع Aspose PDF لـ Java على GitHub](https://github.com/aspose-pdf/Aspose.Pdf-for-Java)
 - [مستودع Maven المركزي - Aspose.PDF لـ Java](https://search.maven.org/artifact/com.aspose/aspose-pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

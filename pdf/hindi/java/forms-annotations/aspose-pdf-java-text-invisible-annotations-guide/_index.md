@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF का उपयोग करके PDF में टेक्स्ट और अदृश्य एनोटेशन जोड़ें
 
 ## परिचय
@@ -170,11 +165,3 @@ Aspose.PDF के साथ काम करते समय, निम्न �
 - **सहयता मंच:** [Aspose PDF सहायता फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड के साथ, अब आप Aspose.PDF का उपयोग करके उन्नत PDF एनोटेशन क्षमताओं के साथ अपने जावा अनुप्रयोगों को बढ़ाने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

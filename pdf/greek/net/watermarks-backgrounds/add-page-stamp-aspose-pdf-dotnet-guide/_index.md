@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε σφραγίδες σελίδας σε PDF χρησιμοποιώντας το Aspose.PDF για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -153,11 +146,3 @@ license.SetLicense("path_to_your_license_file.lic");
 - **Δωρεάν δοκιμή**: Ξεκινήστε να πειραματίζεστε με [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/pdf/net/) 
 
 Ελπίζουμε ότι αυτός ο οδηγός θα σας βοηθήσει να ενσωματώσετε απρόσκοπτα τη σφράγιση σελίδων στις εφαρμογές σας. Αν τον βρήκατε χρήσιμο, σκεφτείτε να τον μοιραστείτε με άλλους που μπορεί να ωφεληθούν!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

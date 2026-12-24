@@ -48,10 +48,6 @@ title: Jak dodać pieczęć PDF – Kompletny przewodnik z automatycznym dopasow
 url: /pl/net/programming-with-stamps-and-watermarks/how-to-add-stamp-pdf-complete-guide-with-auto-fit-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać pieczęć PDF – Kompletny przewodnik z automatycznym dopasowaniem tekstu
 
 Jak dodać pieczęć PDF to częste pytanie, gdy trzeba oznaczyć dokument bez otwierania edytora graficznego. Czy zdarzyło Ci się umieścić długą etykietę na stronie PDF i zobaczyć, jak wystaje poza krawędzie? W tym tutorialu rozwiążemy ten problem, używając **Aspose.PDF for .NET** i pokażemy, jak **automatycznie dopasować rozmiar czcionki**.
@@ -201,8 +197,3 @@ Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają t
 - [How to Add a Text Stamp to PDFs Using Aspose.PDF for .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
 - [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C# ile PDF'ye Sayfa Numaraları Ekle – Tam Adım Adım Kılavuz
 url: /tr/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile PDF sayfa numarası ekleme – Tam Programlama Öğreticisi
 
 Hiç **add page numbers pdf** dosyalarına sayfa numarası eklemeniz gerektiğinde nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak bir PDF’in her sayfasına numara, alt bilgi ya da bir Bates‑stili tanımlayıcı eklemenin nasıl yapılacağını soruyor.  
@@ -220,8 +216,3 @@ Aspose.Pdf kullanarak C# ile **add page numbers pdf** dosyaları eklemek için i
 Sonraki adımda, alt bilgi metnini bir veritabanından çekmek, bölüm‑bazlı farklı fontlar uygulamak ya da tüm Bates numaralarını listeleyen ayrı bir indeks PDF’i oluşturmak gibi daha ileri senaryoları keşfedebilirsiniz. Bu uzantıların tümü, burada gösterdiğimiz temel fikirler üzerine inşa edildiği için, gereksinimleriniz büyüdükçe çözümü rahatlıkla genişletebilirsiniz.  
 
 Deneyin, stil ayarlarını değiştirin ve yorumlarda nasıl çalıştığını bize bildirin. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

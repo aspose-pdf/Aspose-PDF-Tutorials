@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man använder Aspose.PDF .NET för att lägga till bilagor och konvertera PDF-filer till PDF/A
 
 ## Introduktion
@@ -182,11 +175,3 @@ För mer information, se dessa resurser:
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden bör du vara väl rustad för att hantera PDF-bilagor och konverteringar med hjälp av Aspose.PDF för .NET-biblioteket. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

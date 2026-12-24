@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دليل شامل: تحويل PDF إلى TIFF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -171,12 +164,3 @@ pdfConverter.Close();
 - **يدعم**: [منتديات أسبوزي](https://forum.aspose.com/c/pdf/10)
 
 لا تترددوا في التواصل معنا عبر المنتديات لأي استفسار أو مشاركة تجاربكم في تطبيق هذا الحل. نتمنى لكم برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

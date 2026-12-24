@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter un pied de page de texte dans un fichier PDF avec Aspose.PDF pour .NET : guide étape par étape
 
 ## Introduction
@@ -179,11 +172,3 @@ Les prochaines étapes incluent l'exploration de fonctionnalités plus avancées
 - [Licence d'achat](https://purchase.aspose.com/buy)
 - [Essai gratuit et licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

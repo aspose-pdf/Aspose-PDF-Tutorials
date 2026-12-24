@@ -7,12 +7,6 @@ weight: 210
 url: /net/programming-with-text/extract-text-using-text-device/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text Using Text Device
 
 ## Introduction
@@ -149,11 +143,3 @@ Aspose.PDF provides two modes: Raw and Pure. Raw mode tries to retain the origin
 
 ### Is Aspose.PDF for .NET compatible with .NET Core?
 Yes, Aspose.PDF for .NET is fully compatible with .NET Core and .NET Framework.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,11 +44,6 @@ url: /th/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีขยายบุ๊กมาร์กใน PDF ด้วย Aspose.PDF สำหรับ Java
 
 หากคุณเคยเปิด PDF ขนาดใหญ่และต้องคลิกผ่านแผงโครงร่างด้วยตนเอง คุณคงรู้ว่ามันน่าหงุดหงิดแค่ไหน ใน **Aspose PDF Java tutorial** นี้ เราจะแสดงให้คุณเห็น **วิธีขยายบุ๊กมาร์ก** โดยอัตโนมัติ เพื่อให้ผู้อ่านเห็นสารบัญเต็มรูปแบบทันทีที่ไฟล์เปิด คุณจะได้เรียนรู้การโหลด PDF, กำหนดค่าโหมดหน้าของผู้ชม, ขยายรายการโครงร่างทั้งหมด, และบันทึกผลลัพธ์ — ทั้งหมดด้วยเพียงไม่กี่บรรทัดของโค้ด Java
@@ -195,12 +190,3 @@ A5: แน่นอน. รับไลเซนส์จาก [Aspose Purchase
 - [วิธีสร้างบุ๊กมาร์ก PDF และจัดการการนำทางด้วย Aspose.PDF สำหรับ Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [วิธีอัปเดตบุ๊กมาร์ก PDF ด้วย Aspose.PDF สำหรับ Java: คู่มือขั้นตอนต่อขั้นตอน](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [ดึงข้อมูลบุ๊กมาร์ก PDF ด้วย Java และ Aspose.PDF – คู่มือเต็ม](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

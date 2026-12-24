@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çocuk Yer İşaretlerini PDF Dosyasında Alın
 
 ## giriiş
@@ -132,11 +126,3 @@ Aspose.PDF için bir lisans satın alabilirsiniz [Burada](https://purchase.aspos
 
 ### Desteğe ihtiyacım olursa ne olur?
 Herhangi bir sorunuz varsa veya yardıma ihtiyacınız varsa Aspose destek forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

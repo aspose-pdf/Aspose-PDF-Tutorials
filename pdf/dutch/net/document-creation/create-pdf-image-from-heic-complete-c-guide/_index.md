@@ -52,10 +52,6 @@ title: PDF-afbeelding maken van HEIC – Complete C#-gids
 url: /nl/net/document-creation/create-pdf-image-from-heic-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF‑afbeelding maken van HEIC – Complete C#‑gids
 
 Heb je je ooit afgevraagd hoe je **een PDF‑afbeelding** uit een HEIC‑bestand kunt maken zonder je haar uit te trekken? Je bent niet de enige. In veel mobile‑first apps levert de camera HEIC, terwijl legacy‑systemen nog steeds een goede oude PDF nodig hebben. Deze tutorial laat je precies zien hoe je **HEIC naar PDF converteert**, de afbeelding toevoegt aan een nieuwe PDF‑pagina, en uiteindelijk **PDF genereert vanuit afbeelding** met Aspose.Pdf.
@@ -283,8 +279,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Add an Image Header to PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Add Image Stamp to PDF Footer Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

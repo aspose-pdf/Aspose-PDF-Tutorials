@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกส่วนข้อความ PDF ด้วย Aspose.PDF สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -219,11 +214,3 @@ public class AsposePdfSetup {
    - มีรุ่นทดลองใช้งานฟรี แต่หากต้องการฟังก์ชันครบถ้วน ควรพิจารณาซื้อใบอนุญาตหรือรับใบอนุญาตชั่วคราว
 5. **ฉันสามารถค้นหาทรัพยากรเพิ่มเติมและการสนับสนุนสำหรับ Aspose.PDF ได้จากที่ใด**
    - เยี่ยมชมอย่างเป็นทางการ [เอกสารประกอบ Aspose](https://docs.aspose.com/pdf/java/) และฟอรัมชุมชนเพื่อข้อมูลและความช่วยเหลือเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

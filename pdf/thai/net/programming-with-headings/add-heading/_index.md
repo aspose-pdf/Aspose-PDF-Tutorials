@@ -62,23 +62,11 @@ og_description: เรียนรู้การสร้าง PDF ตั้�
 og_image_alt: คู่มือแสดงวิธีเพิ่มหัวเรื่อง ตั้งค่าภาษา และชื่อเรื่องใน PDF ด้วย Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มหัวเรื่อง, ภาษา, และชื่อเรื่องลงใน PDF ด้วย Aspose.PDF
 บทแนะนำนี้จะพาคุณผ่านขั้นตอนการสร้างเอกสาร PDF ใหม่ด้วย Aspose.PDF for .NET การกำหนดภาษาเริ่มต้นและชื่อเรื่องของเอกสาร และการแทรกหัวข้อระดับ‑1 คุณจะได้เห็นวิธีใช้คลาส Document, ITaggedContent, StructureElement, และ HeaderElement เพื่อสร้าง PDF ที่แท็กอย่างถูกต้องและเหมาะสำหรับเครื่องมือการเข้าถึง
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -119,12 +107,3 @@ A: `SetTitle` เขียนสตริงที่ระบุลงในฟ
 
 **Q: จะเกิดอะไรขึ้นหากฉันละเว้น `rootElement.AppendChild(header)`?**  
 A: อีลีเมนต์หัวเรื่องจะไม่ถูกเพิ่มเข้าไปในต้นไม้โครงสร้างเชิงตรรกะ ดังนั้นมันจะไม่ปรากฏในผลลัพธ์ PDF หรือถูกจดจำเป็นหัวเรื่องสำหรับเครื่องมือการเข้าถึง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

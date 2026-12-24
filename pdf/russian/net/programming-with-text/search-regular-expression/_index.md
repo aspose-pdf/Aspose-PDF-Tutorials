@@ -7,12 +7,6 @@
 "weight": 440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поиск регулярного выражения в файле PDF
 
 ## Введение
@@ -154,11 +148,3 @@ foreach (TextFragment textFragment in textFragmentCollection)
 
 ### Как обрабатывать ошибки, если шаблон не найден?
 Если совпадений не найдено, `TextFragmentCollection` будет пустым. Вы можете справиться с этим сценарием с помощью простой проверки перед циклическим просмотром результатов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

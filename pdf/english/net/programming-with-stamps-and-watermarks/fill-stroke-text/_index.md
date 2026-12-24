@@ -7,12 +7,6 @@ weight: 90
 url: /net/programming-with-stamps-and-watermarks/fill-stroke-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fill Stroke Text In PDF File
 
 ## Introduction
@@ -198,11 +192,3 @@ You can access the complete documentation [here](https://reference.aspose.com/pd
 
 ### Is there support available if I run into issues?
 Absolutely! You can get support on the Aspose forum [here](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 이미지 및 페이지 번호 추가: 완전 가이드
 
 오늘날의 디지털 세상에서는 보고서, 뉴스레터 또는 기타 비즈니스 문서 작성 시 전문적인 PDF 문서를 만드는 것이 필수적입니다. 이미지나 페이지 번호와 같은 개인화된 기능을 추가하면 문서의 표현 방식을 크게 개선할 수 있습니다. 이 가이드에서는 Aspose.PDF for .NET을 사용하여 이러한 기능을 PDF에 원활하게 통합하는 방법을 안내합니다.
@@ -174,11 +167,3 @@ PDF에 머리글과 바닥글을 추가하는 것은 단순히 미적인 측면�
 - [무료 체험](https://releases.aspose.com/pdf/net/)
 - [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

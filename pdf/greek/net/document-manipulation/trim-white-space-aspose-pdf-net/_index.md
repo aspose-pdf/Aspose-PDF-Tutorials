@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να περικόψετε τον κενό χώρο από PDF χρησιμοποιώντας το Aspose.PDF για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -197,11 +190,3 @@ Console.WriteLine("White-space trimmed successfully around a page.\nFile saved a
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Δοκιμάστε να εφαρμόσετε τη λύση σήμερα και ζήστε μια βελτιστοποιημένη επεξεργασία PDF με το Aspose.PDF για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF'lerdeki Serbest Metin Açıklamaları Nasıl Güncellenir
 
 ## giriiş
@@ -179,12 +172,3 @@ Bu bilgiyi uygulamaya koymaya hazır mısınız? Bu çözümleri bugün projeler
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/pdf/net/)
 
 Daha fazla yardım için katılın [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10). Keyifli kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

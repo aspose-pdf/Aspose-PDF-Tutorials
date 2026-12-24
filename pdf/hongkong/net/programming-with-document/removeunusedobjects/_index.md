@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除 PDF 檔案中未使用的對象
 
 ## 介紹
@@ -120,11 +114,3 @@ pdfDocument.Save(dataDir);
 
 ### 使用 Aspose.PDF for .NET 是否需要許可證？
 是的，Aspose.PDF for .NET 需要許可證才能解鎖所有功能。您可以獲得 [臨時執照](https://purchase.aspose.com/temporary-license/) 或購買完整許可證 [這裡](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: OpenAIクライアントの作成方法とAIでPDFを要約する方法
 url: /ja/net/programming-with-text/how-to-create-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OpenAI クライアントの作成と AI による PDF の要約方法
 
 .NET プロジェクトで **OpenAI クライアントを作成** する必要がある場合、このガイドではその手順を詳しく示し、クライアントを使用して **AI で PDF を要約** する方法を説明します。結果として、簡潔な要約ドキュメントと、任意の場所に埋め込めるプレーンテキスト版が得られます。
@@ -234,8 +230,3 @@ Happy coding!
 
 - [How to initialize OpenAI API client in C# with Aspose.Pdf.AI and summarize PDF with AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

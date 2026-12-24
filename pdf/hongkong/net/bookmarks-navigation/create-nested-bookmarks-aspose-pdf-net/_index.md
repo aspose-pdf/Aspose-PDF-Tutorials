@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 建立巢狀書籤：綜合指南
 
 ## 介紹
@@ -196,11 +189,3 @@ using (PdfContentEditor editor = new PdfContentEditor())
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 如有更多問題或需要協助，請隨時透過支援論壇與我們聯繫。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

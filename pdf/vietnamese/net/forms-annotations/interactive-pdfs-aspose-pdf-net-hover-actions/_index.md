@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo PDF tương tác với Aspose.PDF .NET: Triển khai hành động di chuột để tăng cường sự tương tác
 
 ## Giới thiệu
@@ -199,11 +192,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy triển khai những ý tưởng n
 
 3. **Một số vấn đề thường gặp khi thêm tính tương tác vào PDF là gì?**
    - Các vấn đề thường gặp bao gồm định vị không đúng các thành phần hoặc hành động không kích hoạt do thuộc tính được cấu hình sai. Đảm bảo tất cả tọa độ và cài đặt được xác minh theo bố cục tài liệu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

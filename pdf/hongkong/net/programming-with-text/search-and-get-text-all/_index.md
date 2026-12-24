@@ -7,12 +7,6 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 搜尋並獲取全部文本
 
 ## 介紹
@@ -145,11 +139,3 @@ Aspose.PDF 不支援 OCR。對於掃描的 PDF，您需要一個 OCR 工具來�
 
 ### 如何處理加密的 PDF？  
 如果您的 PDF 受密碼保護，您可以在載入文件時提供密碼，使用 Aspose.PDF 將其解鎖。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

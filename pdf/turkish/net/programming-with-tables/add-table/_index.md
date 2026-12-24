@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasına Tablo Ekle
 
 ## giriiş
@@ -144,11 +138,3 @@ Evet, Aspose.PDF, hücreleri yatay veya dikey olarak birleştirmeye izin verir. 
 
 ### PDF'deki belirli bir sayfaya tablo ekleyebilir miyim?
 Kesinlikle! Bunun yerine `Pages[1]`, tablonun eklenmesini istediğiniz herhangi bir sayfa numarasını belirtebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

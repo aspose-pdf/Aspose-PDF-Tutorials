@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 檔案中加入帶有底紋顏色的文本
 
 ## 介紹
@@ -124,7 +118,6 @@ pdfDocument.Save(dataDir + "text_out.pdf");
 
 就是這樣！只需幾個簡單的步驟，您就可以使用 Aspose.PDF for .NET 成功將陰影套用到 PDF 中的文字。此功能不僅有助於突出顯示特定文本，還可以為您的文件增添精緻、專業的質感。無論您是要創建視覺上引人注目的報告，還是僅僅需要讓文字的某些部分脫穎而出，這種技術都可以改變遊戲規則。
 
-
 ## 常見問題解答
 
 ### 我可以一次對多個文字片段套用陰影嗎？
@@ -141,11 +134,3 @@ pdfDocument.Save(dataDir + "text_out.pdf");
 
 ### 我可以為新添加的文字添加陰影嗎？
 是的，您可以為 PDF 新增文字並使用本指南中介紹的相同方法應用底紋。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

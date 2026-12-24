@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak Erişilebilir Etiketli PDF'ler Oluşturun: Başlıkları, Alternatif Metni ve Düzeni Geliştirin
 
 ## giriiş
@@ -202,11 +195,3 @@ Bu geliştirmeleri çeşitli belge türlerinde uygulamayı deneyin ve Aspose.PDF
 - [Belgeleme](https://reference.aspose.com/pdf/net/)
 - [İndirmek](https://releases.aspose.com/pdf/net/)
 - [Lisans Satın Al](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

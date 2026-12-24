@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 첫 번째 발생 바꾸기
 
 ## 소개
@@ -154,11 +148,3 @@ Console.WriteLine("\nText replaced successfully.\nFile saved at " + dataDir);
 
 ### Aspose.PDF를 사용한 더 많은 예는 어디에서 볼 수 있나요?
 확인하세요 [Aspose 튜토리얼 페이지](https://releases.aspose.com/pdf/net/) 광범위한 예제와 코드 조각을 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

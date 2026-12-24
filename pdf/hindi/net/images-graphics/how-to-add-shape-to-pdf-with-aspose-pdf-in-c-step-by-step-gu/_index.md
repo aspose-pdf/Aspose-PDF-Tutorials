@@ -44,10 +44,6 @@ title: Aspose.PDF के साथ C# में PDF में आकार क�
 url: /hi/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF के साथ C# में PDF में Shape कैसे जोड़ें – पूर्ण ट्यूटोरियल
 
 क्या आपने कभी सोचा है **PDF में shape कैसे जोड़ें** बिना लो‑लेवल बाइट स्ट्रीम्स से जूझे? कई वास्तविक‑दुनिया के ऐप्स में आपको किसी क्षेत्र को हाइलाइट करना, किसी क्लॉज़ को अंडरलाइन करना, या सिर्फ सिग्नेचर फ़ील्ड के लिए एक बाउंडिंग बॉक्स ड्रॉ करना पड़ता है। अच्छी खबर यह है कि Aspose.PDF इसे बहुत आसान बनाता है। इस गाइड में हम C# में एक PDF दस्तावेज़ लोड करेंगे, एक आयत (rectangle) बनाएँगे, और परिणाम को सेव करेंगे—और कुछ नहीं।
@@ -262,8 +258,3 @@ Happy coding, and may your PDFs always look exactly how you intend!
 - [Aspose.PDF के साथ PDF दस्तावेज़ बनाएं – पेज, Shape जोड़ें और सहेजें](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Aspose.PDF for .NET का उपयोग करके PDFs में पेज नंबर कैसे जोड़ें और कस्टमाइज़ करें | डॉक्यूमेंट मैनीपुलेशन गाइड](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Aspose.PDF for .NET का उपयोग करके PDFs में हाइपरलिंक्स कैसे जोड़ें: एक व्यापक गाइड](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

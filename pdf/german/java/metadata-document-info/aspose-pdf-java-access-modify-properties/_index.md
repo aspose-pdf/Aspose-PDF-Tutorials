@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So greifen Sie mit Aspose.PDF für Java auf PDF-Eigenschaften zu und ändern diese
 
 ## Einführung
@@ -260,11 +255,3 @@ Das Verstehen und Bearbeiten von PDF-Eigenschaften kann in verschiedenen Szenari
 Diese Anleitung führt Sie durch den Zugriff auf und die Änderung von PDF-Eigenschaften mit Aspose.PDF für Java. Durch die Nutzung dieser Funktionen können Sie die Interaktion Ihrer Anwendungen mit PDF-Dateien verbessern und Ihren Benutzern ein individuelleres Erlebnis bieten.
 
 Um weitere Informationen zu erhalten, können Sie in die umfangreiche Dokumentation von Aspose.PDF eintauchen und zusätzliche Funktionen erkunden, die Ihren Projekten zugute kommen könnten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

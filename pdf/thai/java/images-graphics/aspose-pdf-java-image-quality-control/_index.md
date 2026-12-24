@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การควบคุมคุณภาพรูปภาพใน PDF ด้วย Aspose.PDF Java
 
 ## การแนะนำ
@@ -174,11 +169,3 @@ classInstance.save(outputDir + "/34959-1.pdf");
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/pdf/10)
 
 ก้าวสู่โลกแห่งการจัดการ PDF และปรับปรุงแอปพลิเคชัน Java ของคุณด้วย Aspose.PDF วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

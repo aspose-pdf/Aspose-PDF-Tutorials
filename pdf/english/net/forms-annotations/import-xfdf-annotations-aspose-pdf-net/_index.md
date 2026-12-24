@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Import XFDF Annotations into PDFs Using Aspose.PDF for .NET
 
 ## Introduction
@@ -183,11 +176,3 @@ Ready to put your new skills into action? Try implementing the solution and expl
 - **Free Trial**: Test out features with a free trial available at [Download Page](https://releases.aspose.com/pdf/net/).
 - **Temporary License**: Obtain a temporary license for extended testing at [Temporary License Page](https://purchase.aspose.com/temporary-license/).
 - **Support**: For any questions or issues, visit the [Aspose Support Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

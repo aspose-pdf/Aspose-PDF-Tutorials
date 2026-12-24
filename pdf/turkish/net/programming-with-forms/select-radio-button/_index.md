@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesinde Radyo Düğmesini Seç
 
 ## giriiş
@@ -117,11 +111,3 @@ Evet, hangi radyo düğmesinin seçili olduğunu okuyarak kontrol edebilirsiniz.
 
 ### Aspose.PDF for .NET'i kullanmak için lisansa ihtiyacım var mı?  
 Evet, Aspose.PDF'in tam işlevselliği için bir lisansa ihtiyacı vardır. Bir lisans edinebilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) veya birini kullanın [ücretsiz deneme](https://releases.aspose.com/) Başlamak için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

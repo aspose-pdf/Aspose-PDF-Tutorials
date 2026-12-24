@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So fügen Sie mithilfe von Java Zeichnungen mit transparenter Farbe in PDF ein
-
 
 ## Einführung
 
@@ -111,11 +104,3 @@ Den gewünschten Dateipfad und -namen können Sie beim Aufruf der `save` Methode
 ### Wo finde ich weitere Informationen und Dokumentation zu Aspose.PDF für Java?
 
 Sie können die Java-Dokumentation unter Aspose.PDF einsehen. [Hier](https://reference.aspose.com/pdf/java/) für umfassende Informationen zur Verwendung der API, einschließlich detaillierter Codebeispiele und Anleitungen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

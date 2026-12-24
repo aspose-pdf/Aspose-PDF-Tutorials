@@ -44,11 +44,6 @@ url: /ko/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java를 사용하여 PDF 북마크 확장하는 방법
 
 대용량 PDF를 열고 아웃라인 창을 수동으로 클릭해야 했다면 그 불편함을 잘 아실 겁니다. 이 **Aspose PDF Java tutorial**에서는 **북마크를 자동으로 확장**하는 방법을 보여드려 파일이 열리는 순간 독자들이 전체 목차를 바로 볼 수 있도록 합니다. PDF를 로드하고, 뷰어의 페이지 모드를 설정하고, 모든 아웃라인 항목을 확장한 뒤 결과를 저장하는 과정을 몇 줄의 Java 코드만으로 배울 수 있습니다.
@@ -195,12 +190,3 @@ When handling large PDFs with thousands of outlines:
 - [Aspose.PDF for Java를 사용하여 PDF 북마크 생성 및 탐색 관리 방법](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Aspose.PDF for Java를 사용하여 PDF 북마크 업데이트하기: 단계별 가이드](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Aspose.PDF와 함께 Java에서 PDF 북마크 검색 – 전체 가이드](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

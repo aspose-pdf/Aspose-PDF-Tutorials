@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie Dokumentlink-Anmerkungen in PDFs mit Aspose.PDF für .NET: Eine vollständige Anleitung
 
 ## Einführung
@@ -213,12 +206,3 @@ In diesem Tutorial haben wir das Erstellen und Konfigurieren von Dokumentlink-An
 - **Kostenlose Testversion**: [Beginnen Sie mit der kostenlosen Testversion von Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz**: [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose Support-Community](https://forum.aspose.com/c/pdf/10) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

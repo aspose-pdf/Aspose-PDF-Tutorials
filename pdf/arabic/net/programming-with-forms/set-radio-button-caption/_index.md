@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين تسمية توضيحية لأزرار الراديو
 
 ## مقدمة
@@ -156,11 +150,3 @@ PDF_Template_PDF_HTML.Save(dataDir + "RadioButtonField_out.pdf");
 
 ### هل يمكنني التعامل مع حقول النماذج الأخرى بنفس الطريقة؟
 نعم، يمكن تطبيق تقنيات مماثلة على أنواع أخرى من حقول النماذج في مستندات PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

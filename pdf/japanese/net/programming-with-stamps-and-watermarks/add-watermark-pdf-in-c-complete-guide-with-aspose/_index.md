@@ -19,10 +19,6 @@ title: C#でPDFに透かしを追加する – Asposeを使用した完全ガイ
 url: /ja/net/programming-with-stamps-and-watermarks/add-watermark-pdf-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF に透かしを追加 – Aspose 完全ガイド
 
 レポート、契約書、請求書に **add watermark PDF** を追加したいが、どこから始めればよいか分からないことはありませんか？ あなたは一人ではありません。多くのプロジェクトでは、PDF が生成された直後にこの要件が出てきますが、C# で最も手早く実現できるのは Aspose.Pdf の `TextStamp` です。  
@@ -272,8 +268,3 @@ Document pdfDocument = new Document(sourcePath, loadOptions);
 次のチャレンジに挑みませんか？ 動的に生成した請求書に **add text stamp pdf** を組み合わせたり、**load pdf document c#** を活用して複数の PDF を結合してからスタンプを付けるなど、可能性は無限です。ここで学んだ基礎があれば、.NET での PDF 関連タスクを自信を持ってこなせるはずです。
 
 質問や便利なショートカットを見つけたら、ぜひコメントで教えてください – 開発者がこれらのスニペットをさらに活用する姿を見るのが好きです。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ पेजों को बीएमपी छवि में परिवर्तित करें
-
 
 ## जावा का उपयोग करके पीडीएफ पेजों को बीएमपी छवि में परिवर्तित करने का परिचय
 
@@ -110,11 +103,3 @@ Java के लिए Aspose.PDF एक शक्तिशाली लाइब
 ### क्या मैं BMP छवि रूपांतरण सेटिंग्स को अनुकूलित कर सकता हूँ?
 
 हां, आप Aspose.PDF for Java का उपयोग करके PDF पृष्ठों को BMP छवियों में परिवर्तित करते समय, छवि रिज़ॉल्यूशन और गुणवत्ता जैसी विभिन्न सेटिंग्स को अनुकूलित कर सकते हैं। अधिक जानकारी के लिए दस्तावेज़ देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraindo texto de anotações de carimbo em PDFs usando Aspose.PDF Java
 
 ## Introdução
@@ -169,11 +164,3 @@ Pronto para começar? Mergulhe no [Documentação Aspose.PDF](https://reference.
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Boa codificação e explore o mundo da manipulação de PDF com Aspose.PDF para Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

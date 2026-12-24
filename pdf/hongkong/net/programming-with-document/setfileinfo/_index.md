@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中設定文件訊息
 
 ## 介紹
@@ -135,11 +129,3 @@ Aspose.PDF 的完整文件可以在這裡找到 [這裡](https://reference。asp
 
 ### 如果我需要支援怎麼辦？
 如果您有任何疑問或需要協助，您可以訪問 [Aspose 支援論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

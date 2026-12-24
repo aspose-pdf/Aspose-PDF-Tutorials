@@ -88,10 +88,6 @@ url: /vi/java/document-creation/aspose-pdf-java-create-manage-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ việc tạo và gắn thẻ PDF với Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -307,11 +303,3 @@ A: Sử dụng `document.compress()` hoặc `document.optimizeResources()` để
 - [Tạo và Quản lý PDF có gắn thẻ bằng Aspose.PDF cho Java: Nâng cao khả năng truy cập trong tài liệu](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Tạo PDF có khả năng truy cập với hình ảnh bằng Aspose.PDF cho Java: Hướng dẫn toàn diện về tạo PDF có gắn thẻ](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Tạo mục lục (TOC) trong PDF bằng Aspose.PDF cho Java: Hướng dẫn cho nhà phát triển](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

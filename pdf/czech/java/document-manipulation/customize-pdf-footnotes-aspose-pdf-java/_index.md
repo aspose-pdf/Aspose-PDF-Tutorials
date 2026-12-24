@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přizpůsobení poznámek pod čarou a koncových poznámek v PDF v Javě pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -184,11 +179,3 @@ A5: Ano, vždy efektivně spravujte zdroje uzavíráním dokumentů po zpracová
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose PDF zdarma](https://releases.aspose.com/pdf/java/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum komunity Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

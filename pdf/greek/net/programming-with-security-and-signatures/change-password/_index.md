@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή κωδικού πρόσβασης σε αρχείο PDF
 
 ## Εισαγωγή
@@ -129,11 +123,3 @@ Console.WriteLine("\nPDF file password changed successfully.\nFile saved at " + 
 
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.PDF;
 Για λεπτομερή τεκμηρίωση, επισκεφθείτε τη διεύθυνση [Aspose.Reference](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

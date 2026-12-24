@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文档中渲染表格
 
 ## 介绍
@@ -181,11 +175,3 @@ Aspose.PDF 提供免费试用版，但商业用途则需要购买。您可以查
 
 ### 在哪里可以找到有关 Aspose.PDF 功能的更多信息？  
 您可以探索可用的综合文档 [这里](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

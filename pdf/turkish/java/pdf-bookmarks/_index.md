@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Yer İşaretleri
-
 
 PDF belge düzenleme alanında, yer imleri gezinme ve kullanıcı deneyimini geliştirmek için paha biçilmez bir özelliktir. Java için Aspose.PDF ile eğitimlerimiz, belgelerinizi yalnızca bilgilendirici değil aynı zamanda oldukça erişilebilir hale getiren etkileşimli PDF yer imleri oluşturma sanatında size rehberlik edecektir. Bu eğitimlerde, yer imleri oluşturma, hiyerarşilerini tanımlama ve bunları PDF'lerinizdeki belirli içeriklere bağlama konusunda uygulamalı deneyim kazanacaksınız.
 
@@ -40,11 +33,3 @@ Java için Aspose.PDF'yi kullanarak PDF'lerde genişletilmiş yer imlerini nası
 Bu kapsamlı kılavuzda Aspose.PDF for Java'yı kullanarak PDF yer imlerini etkili bir şekilde nasıl alacağınızı öğrenin.
 ### [PDF'lerdeki Yer İşaretlerini Güncelle](./update-bookmarks-pdfs/)
 Java için Aspose.PDF'yi kullanarak PDF yer imlerini nasıl etkili bir şekilde güncelleyeceğinizi öğrenin. Adım adım kılavuzumuz süreci basitleştirir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

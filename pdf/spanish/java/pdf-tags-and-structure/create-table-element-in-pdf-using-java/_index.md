@@ -7,15 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un elemento de tabla en un PDF usando Java
-
-
 
 Las tablas son una parte fundamental de los documentos PDF, ya que permiten presentar datos de forma estructurada y organizada. En esta guía completa, le guiaremos a través del proceso de creación y personalización de tablas en documentos PDF con Java y la potente biblioteca Aspose.PDF para Java. Al finalizar este tutorial, comprenderá a fondo cómo crear tablas que se adapten a sus necesidades específicas.
 
@@ -126,11 +118,3 @@ Siguiendo estos pasos, podrá crear tablas que se adapten a sus necesidades y pr
 
 ### ¿Dónde puedo encontrar opciones avanzadas de personalización de tablas?
    Explora el [Documentación de Aspose.PDF para Java](https://reference.aspose.com/pdf/java/) para obtener una lista completa de características y opciones de personalización para tablas PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#'ta Etiketli PDF Oluşturma – Aspose PDF Tam Kılavuzu
 url: /tr/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Etiketli PDF Oluştur – Aspose PDF Tam Kılavuzu
 
 Hiç **create tagged PDF** dosyaları oluşturmanız gerekti ama nereden başlayacağınızı bilemediniz mi? Birçok uyumluluk senaryosunda—PDF/UA veya Section 508 gibi—ekran okuyucularının içeriği gezinebilmesi için **how to tag PDF** yapmanız gerekir.  
@@ -197,8 +193,3 @@ Artık Aspose.PDF ile **create tagged PDF** dosyalarını nasıl oluşturacağı
 Sonraki adımlar? Span'i bir `/P` (paragraf) etiketiyle değiştirin, çok dilli metinlerle deney yapın veya etiket hiyerarşisini de göz önünde bulunduran bir içerik tablosu oluşturun. **create tagged pdf** API'siyle ne kadar çok oynarsanız, belgeleriniz o kadar erişilebilir olur—ekstra maliyet yok, sadece birkaç satır daha kod.
 
 Kodlamaktan keyif alın ve herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

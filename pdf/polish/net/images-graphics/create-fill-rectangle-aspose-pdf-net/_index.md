@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie i wypełnianie prostokątów w plikach PDF za pomocą Aspose.PDF dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -183,11 +176,3 @@ A5: Trzymaj się standardowych funkcji PDF i testuj swoje dokumenty w różnych 
 ## Zasoby
 - **Dokumentacja:** [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)
 - **Pobierz bibliotekę:** [Wydanie Aspose.PDF dla .NET](https://releases.aspose.com/pdf/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

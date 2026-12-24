@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 中設定表格元素的樣式
-
 
 ## 介紹
 
@@ -147,11 +140,3 @@ pdfDocument.save("styled_table_example.pdf");
 ### 在哪裡可以找到更多有關 Aspose.PDF for Java 的文件？
 
 您可以在以下位置找到 Aspose.PDF for Java 的詳細文件和 API 參考 [Aspose.PDF for Java 文檔](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

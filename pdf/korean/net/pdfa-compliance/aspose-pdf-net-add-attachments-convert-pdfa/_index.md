@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 첨부 파일을 추가하고 PDF를 PDF/A로 변환하는 방법
 
 ## 소개
@@ -182,11 +175,3 @@ Aspose.PDF를 사용하는 동안 성능을 최적화하려면:
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 따라 하면 Aspose.PDF for .NET 라이브러리를 사용하여 PDF 첨부 및 변환 작업을 원활하게 처리할 수 있을 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

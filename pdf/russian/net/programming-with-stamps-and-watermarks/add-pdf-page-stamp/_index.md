@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить штамп страницы PDF в файл PDF
 
 ## Введение
@@ -158,11 +152,3 @@ Console.WriteLine("\nPdf page stamp added successfully.\nFile saved at " + dataD
 
 ### Где я могу найти больше образцов или документации?  
 Вы можете проверить [Документация Aspose.PDF](https://reference.aspose.com/pdf/net/) для получения более подробной информации и примеров.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesine Tekrarlayan Sütun Ekle
 
 ## giriiş
@@ -185,11 +179,3 @@ Evet, Aspose.PDF for .NET, tablo hücrelerine resim dahil olmak üzere çeşitli
 
 ### Tablo düzenini daha fazla özelleştirebilir miyim?
 Kesinlikle! Aspose.PDF, kenarlıklar, dolgu, hizalama ve daha fazlası dahil olmak üzere tablo stillerini özelleştirmek için kapsamlı özellikler sunar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

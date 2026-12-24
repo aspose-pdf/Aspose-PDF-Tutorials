@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τραπέζι με στρογγυλεμένες γωνίες σε έγγραφο PDF
 
 ## Εισαγωγή
@@ -172,11 +166,3 @@ pdfDocument.Save(dataDir + "RoundedCornerTable.pdf");
 
 ### Τι γίνεται αν χρειαστώ υποστήριξη;
 Για βοήθεια, μπορείτε να επισκεφθείτε τα φόρουμ υποστήριξης της Aspose στη διεύθυνση [Υποστήριξη Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

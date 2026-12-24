@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية دمج ملفات PDF متعددة بكفاءة باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -172,11 +165,3 @@ pdfEditor.Append(dataDir + "/input3.pdf", sourceFiles, 1, 1, outputPath);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 بفضل هذه الموارد، ستكون جاهزًا تمامًا لمواجهة أي تحديات في دمج ملفات PDF باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

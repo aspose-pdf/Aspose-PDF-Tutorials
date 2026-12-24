@@ -59,10 +59,6 @@ title: PDF-dokumentum betöltése és konvertálása PDF/X‑4-re – Teljes út
 url: /hu/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-dokumentum betöltése és konvertálása PDF/X‑4‑re – Teljes útmutató
 
 Valaha is szükséged volt **PDF-dokumentum betöltésére** egy .NET alkalmazásban, és nem tudtad, hogyan hozd PDF/X‑4 kompatibilitásba? Nem vagy egyedül — sok fejlesztő ütközik ebbe a problémába, amikor nyomtatási szabványoknak kell megfelelni. Ebben a tutorialban lépésről lépésre bemutatjuk, **hogyan konvertáljuk pdfx4‑re**, és megmutatjuk a kódot, amellyel **elmentheted a konvertált pdf‑t** a folyamat végén.
@@ -221,8 +217,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [How to Convert PDFs to PDF/X-4 Using Aspose.PDF for .NET: Step-by-Step Guide](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step‑By‑Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

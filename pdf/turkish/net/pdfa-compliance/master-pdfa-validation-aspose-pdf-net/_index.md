@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# ile .NET için Aspose.PDF kullanarak PDF/A Doğrulamada Ustalaşın
 
 ## giriiş
@@ -165,11 +158,3 @@ Aspose.PDF'in yeteneklerini daha ayrıntılı keşfetmek için:
 - **Ücretsiz Deneme:** [Aspose.PDF'i deneyin](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans:** [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose PDF Desteği](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

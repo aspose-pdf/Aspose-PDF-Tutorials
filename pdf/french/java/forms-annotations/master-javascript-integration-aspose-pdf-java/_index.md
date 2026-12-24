@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser l'intégration JavaScript dans les fichiers PDF avec Aspose.PDF pour Java
 
 ## Introduction
@@ -174,11 +169,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/afterPrintingAndSaving.pdf");
 
 ## Conclusion
 Dans ce tutoriel, vous avez appris à implémenter des fonctionnalités dynamiques dans vos documents PDF avec Aspose.PDF pour Java. De l'ajout d'actions JavaScript à différents niveaux du document à l'amélioration des champs de formulaire avec le formatage et la validation, ces fonctionnalités peuvent considérablement améliorer l'interactivité et la fonctionnalité de vos PDF. Pour explorer davantage le potentiel d'Aspose.PDF, pensez à expérimenter des fonctionnalités supplémentaires telles que les signatures numériques ou le chiffrement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

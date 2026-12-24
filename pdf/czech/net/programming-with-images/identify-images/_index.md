@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifikace obrázků v souboru PDF
 
 ## Zavedení
@@ -155,11 +149,3 @@ Ano, Aspose.PDF podporuje i jiné barevné prostory, například CMYK.
 
 ### Mohu použít Aspose.PDF k extrakci obrázků a jejich převodu do jiného formátu?  
 Ano, můžete extrahovat obrázky a ukládat je v různých formátech, jako je PNG, JPEG atd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

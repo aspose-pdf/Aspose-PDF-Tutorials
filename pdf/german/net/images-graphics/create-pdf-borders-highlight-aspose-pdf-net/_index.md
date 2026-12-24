@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie optisch ansprechende PDF-Dokumente mit Randhervorhebungen mit Aspose.PDF .NET
 ## Einführung
 In der heutigen digitalen Welt ist die Erstellung strukturierter und optisch ansprechender Dokumente für eine effektive Kommunikation unerlässlich. Ob Berichte, Rechnungen oder Präsentationen – Ihre Inhalte müssen hervorstechen. Mit der Aspose.PDF .NET-Bibliothek können Sie Absätze nahtlos aus PDFs extrahieren und mit individuellen Rahmen hervorheben. So gestalten Sie Ihre Dokumente ansprechender und professioneller. Dieses Tutorial führt Sie durch die Implementierung dieser Funktion mit C#.
@@ -153,11 +146,3 @@ A5: Absolut. Sie können das bearbeitete PDF exportieren oder in Webanwendungen,
 - Rahmen um Text zeichnen
 - PDF-Darstellung anpassen
 - Effiziente PDF-Bearbeitung
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

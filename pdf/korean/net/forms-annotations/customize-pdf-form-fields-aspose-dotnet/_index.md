@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 양식 필드를 사용자 지정하는 방법: 단계별 가이드
 
 ## 소개
@@ -168,11 +161,3 @@ Aspose.PDF for .NET은 다양한 시나리오에서 사용될 수 있습니다.
 - **임시 면허**: [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 
 Aspose.PDF for .NET에 대한 이해를 높이고 역량을 확장할 수 있는 다음 리소스를 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

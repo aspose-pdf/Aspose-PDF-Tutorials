@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف صورة من موارد PDF باستخدام Java
-
 
 في هذا الدليل التفصيلي، سنشرح لك عملية حذف الصور من مستند PDF باستخدام مكتبة Aspose.PDF لجافا. Aspose.PDF هي واجهة برمجة تطبيقات Java فعّالة تتيح لك التعامل مع ملفات PDF برمجيًا. سواءً كنت ترغب في إضافة محتوى إلى ملف PDF أو تعديله أو إزالته، توفر لك Aspose.PDF الأدوات اللازمة.
 
@@ -128,11 +121,3 @@ public class DeleteImagesFromPDF {
 ### هل برنامج Aspose.PDF لـJava مناسب لمهام معالجة PDF الأخرى؟
 
 نعم، Aspose.PDF لجافا مكتبة متعددة الاستخدامات تُمكّنك من التعامل مع مختلف مهام معالجة ملفات PDF، بما في ذلك إضافة النصوص والصور والتعليقات التوضيحية وغيرها. إنها حل شامل للعمل مع ملفات PDF في تطبيقات جافا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

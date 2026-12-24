@@ -22,10 +22,6 @@ title: 'การแปลง PDF ด้วย Aspose ใน C#: โหลด, �
 url: /th/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลง Aspose PDF ใน C#: โหลด, แปลงเป็น PDF/X-4, บันทึก
 
 เคยสงสัยไหมว่า **aspose pdf conversion** ทำงานอย่างไรเมื่อคุณต้องการแปลง PDF ธรรมดาเป็นไฟล์ PDF/X‑4 จาก C#? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคในการหาลำดับการเรียกที่ถูกต้อง โดยเฉพาะเมื่อการจัดการข้อผิดพลาดเป็นสิ่งจำเป็น  
@@ -204,8 +200,3 @@ class Program
 ---
 
 *เขียนโค้ดให้สนุก! หากเจออุปสรรคใด ๆ คอมเมนต์ด้านล่าง — มาช่วยกันแก้ปัญหา*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

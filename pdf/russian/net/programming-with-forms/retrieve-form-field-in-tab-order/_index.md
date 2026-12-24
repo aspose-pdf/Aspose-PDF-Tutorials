@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечь поле формы в порядке вкладок
 
 ## Введение
@@ -148,11 +142,3 @@ foreach (Field field in doc1.Form)
 
 ### Можно ли программно добавлять новые поля формы?  
 Да, Aspose.PDF позволяет создавать и добавлять новые поля формы программным способом.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

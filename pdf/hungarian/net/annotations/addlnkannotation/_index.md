@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lnk megjegyzés hozzáadása
 
 ## Bevezetés
@@ -160,11 +154,3 @@ Megnézheted a [dokumentáció](https://reference.aspose.com/pdf/net/) részlete
 
 ### Mit tegyek, ha támogatásra van szükségem?
 Ha bármilyen problémába ütközik, segítséget kérhet a [támogatási fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のブックマークを取得
 
 ## 導入
@@ -114,11 +108,3 @@ Asposeフォーラムでサポートを見つけたり質問したりできま�
 
 ### Aspose.PDFを購入することは可能ですか?
 はい、Aspose.PDFはウェブサイトから購入できます。 [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFドキュメントの最適化
 
 ## 導入
@@ -117,11 +111,3 @@ PDF を最適化すると、画像の圧縮、フォントの簡素化、冗長�
 
 ### 最適化を元に戻すことはできますか?
 いいえ、PDFを最適化して保存すると、変更は永続的に保存されます。必ず元のファイルのバックアップを保存してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

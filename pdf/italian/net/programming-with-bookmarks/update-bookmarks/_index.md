@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiorna i segnalibri nel file PDF
 
 ## Introduzione
@@ -127,11 +121,3 @@ Per aggiungere nuovi segnalibri, puoi creare una nuova istanza di `OutlineItemCo
 
 ### Ho bisogno di una licenza per utilizzare Aspose.PDF per .NET?  
 Sì, avrai bisogno di una licenza per l'uso in produzione. Tuttavia, puoi ottenere una [licenza temporanea](https://purchase.aspose.com/temporary-license/) per scopi di sviluppo o utilizzare il [prova gratuita](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

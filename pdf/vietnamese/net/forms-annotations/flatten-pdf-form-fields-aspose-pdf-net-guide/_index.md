@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách làm phẳng các trường biểu mẫu PDF bằng Aspose.PDF cho .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -152,11 +145,3 @@ Hoàn toàn có thể. Nó có thể hoạt động cùng với cơ sở dữ li
 - **Ủng hộ:** [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và nâng cao khả năng triển khai Aspose.PDF cho .NET của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

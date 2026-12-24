@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 PDF 转换为 XPS 格式
-
 
 ## 将 PDF 转换为 XPS 格式的简介
 
@@ -112,11 +105,3 @@ pdfDocument.save("customized-output.xps", saveOptions);
 ### PDF 到 XPS 的转换有什么限制吗？
 
 这些限制可能因您的许可证和 PDF 文档的复杂程度而异。请查看文档和许可详情，了解具体的限制信息。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

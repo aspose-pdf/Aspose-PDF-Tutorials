@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare la licenza Aspose.PDF utilizzando un flusso in Java
 
 ## Introduzione
@@ -185,11 +180,3 @@ In questo tutorial, hai imparato come impostare una licenza Aspose.PDF utilizzan
 - **Forum di supporto:** [Supporto alla comunità Aspose](https://forum.aspose.com/c/pdf/10)
 
 Questo tutorial mira a fornirti una solida base per lavorare con Aspose.PDF per Java, garantendo che i tuoi progetti siano efficienti e gestibili. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

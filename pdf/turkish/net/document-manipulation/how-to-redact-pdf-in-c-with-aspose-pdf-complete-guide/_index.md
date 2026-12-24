@@ -23,10 +23,6 @@ title: How to Redact PDF in C# with Aspose PDF – Complete Guide
 url: /tr/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose PDF Kullanarak PDF Kırpma – Tam Kılavuz
 
 Hiç **PDF'i nasıl kırpılır** dosyalarını zahmetsizce yapabileceğinizi merak ettiniz mi? Belki gizli bir logoyu gizleyen bir sözleşme aldınız ya da silmeniz gereken bir yer tutucu görseli hâlâ gösteren bir raporla karşılaştınız. Bu anlarda, içeriği programatik olarak kaldıracak güvenilir bir yönteme ihtiyacınız olacak—manuel Acrobat sihirbazlığına gerek kalmadan.  
@@ -234,8 +230,3 @@ Daha ileri gitmeye hazırsanız, şunları keşfetmeyi düşünün:
 - Kırpmadan sonra “temizlenmiş” mesajı vermek için **filigran ekleme**.
 
 Deneyin, kendi dosyalarınız için görsel adı mantığını ayarlayın,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

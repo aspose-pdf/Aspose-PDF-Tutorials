@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML을 PDF 문서로 내보내기
-
 
 ## Java용 Aspose.PDF를 사용하여 XML을 PDF 문서로 내보내기
 
@@ -87,11 +80,3 @@ Java용 Aspose.PDF를 설치하려면 웹사이트를 방문하세요. [여기](
 ### 복잡한 구조의 XML 파일을 PDF로 변환할 수 있나요?
 
 물론입니다! Aspose.PDF for Java는 복잡한 구조의 XML 파일을 처리할 수 있습니다. XML 요소를 PDF 요소에 매핑하고 고도로 맞춤화된 PDF 레이아웃을 만들 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

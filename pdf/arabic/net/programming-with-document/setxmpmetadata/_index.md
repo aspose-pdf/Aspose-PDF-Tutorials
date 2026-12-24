@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين XMPMetadata في ملف PDF
 
 ## مقدمة
@@ -109,7 +103,6 @@ Console.WriteLine("\nXMP metadata in a pdf file setup successfully.\nFile saved 
 
 وهذا كل ما في الأمر! في بضع خطوات بسيطة، تعلمنا كيفية ضبط بيانات تعريف XMP في ملف PDF باستخدام Aspose.PDF لـ .NET. إنها طريقة رائعة لإضافة معلومات إضافية إلى ملفات PDF، سواءً تاريخ الإنشاء، أو خاصية مخصصة، أو أي بيانات تعريفية أخرى مهمة لمستندك.
 
-
 ## الأسئلة الشائعة
 
 ### ما هي بيانات XMP الوصفية في ملف PDF؟  
@@ -126,11 +119,3 @@ Console.WriteLine("\nXMP metadata in a pdf file setup successfully.\nFile saved 
 
 ### هل يمكنني تعديل البيانات الوصفية لملف PDF المشفر؟  
 إذا تم تشفير ملف PDF، فسوف تحتاج إلى فك تشفيره أولاً قبل تعديل البيانات الوصفية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

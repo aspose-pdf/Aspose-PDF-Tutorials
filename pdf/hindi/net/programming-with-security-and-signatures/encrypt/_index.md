@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल एन्क्रिप्ट करें
 
 ## परिचय
@@ -120,11 +114,3 @@ Aspose.PDF RC4, AES आदि सहित विभिन्न एल्गो
 
 ### मुझे आगे की सहायता या समर्थन कहां मिल सकता है?
 किसी भी प्रश्न या सहायता के लिए, कृपया यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

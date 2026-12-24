@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में पृष्ठ सम्मिलित करें: एक संपूर्ण मार्गदर्शिका
 
 ## परिचय
@@ -157,11 +150,3 @@ pdfEditor.Insert(inputStream, 1, portStream, 1, 4, outputStream);
 - [निःशुल्क परीक्षण लाइसेंस](https://releases.aspose.com/pdf/net/)
 - [अस्थायी लाइसेंस अधिग्रहण](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มเนื้อหา HTML ลงใน PDF โดยใช้ Aspose.PDF .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -205,11 +198,3 @@ doc.Save(dataDir);
 - **สนับสนุน**:มีส่วนร่วมกับชุมชนบน [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางสู่การสร้าง PDF แบบไดนามิกและปลดล็อกความเป็นไปได้ใหม่ๆ ในการจัดการเอกสารและการนำเสนอ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

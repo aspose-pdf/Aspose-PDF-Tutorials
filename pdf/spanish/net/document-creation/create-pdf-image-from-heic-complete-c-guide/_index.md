@@ -50,10 +50,6 @@ title: Crear imagen PDF a partir de HEIC – Guía completa de C#
 url: /es/net/document-creation/create-pdf-image-from-heic-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear imagen PDF a partir de HEIC – Guía completa en C#
 
 ¿Alguna vez te has preguntado cómo **crear una imagen PDF** a partir de un archivo HEIC sin volverte loco? No eres el único. En muchas aplicaciones mobile‑first la cámara genera HEIC, pero los sistemas heredados aún necesitan un buen PDF tradicional. Este tutorial te muestra exactamente cómo **convertir HEIC a PDF**, añadir la imagen a una nueva página PDF y, finalmente, **generar PDF a partir de una imagen** con Aspose.Pdf.
@@ -281,8 +277,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo añadir un encabezado de imagen a PDFs usando Aspose.PDF para .NET&#58; Guía paso a paso](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [Cómo añadir un sello de imagen a un PDF usando Aspose.PDF para .NET&#58; Guía paso a paso](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Añadir sello de imagen al pie de página PDF usando Aspose.PDF .NET&#58; Guía paso a paso](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -40,11 +40,6 @@ url: /nl/java/bookmarks-navigation/master-aspose-pdf-java-open-save-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF Java openen en bladwijzers maken met Aspose.PDF voor Java
 
 In deze tutorial ontdek je hoe je **PDF Java**-bestanden **opent**, **PDF Java**-documenten **opslaat**, en **PDF met bladwijzers genereert** met Aspose.PDF voor Java. Of je nu een content‑managementsysteem, een e‑bookgenerator of een juridisch‑documentportaal bouwt, deze stappen geven je volledige controle over PDF-navigatie en output.
@@ -235,17 +230,8 @@ A: Bezoek de [Aspose Documentation](https://reference.aspose.com/pdf/java/) of h
 **Getest met:** Aspose.PDF 25.3 for Java  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe PDF‑bladwijzers maken en navigatie beheren met Aspose.PDF voor Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Hoe bladwijzers verwijderen in PDF met Aspose.PDF voor Java](/pdf/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/)
 - [Aspose PDF Java tutorial: Hoe PDF‑openacties te controleren – Geavanceerde gids](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

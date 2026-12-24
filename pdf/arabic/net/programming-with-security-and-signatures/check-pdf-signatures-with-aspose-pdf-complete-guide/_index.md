@@ -28,10 +28,6 @@ title: تحقق من توقيعات PDF باستخدام Aspose.Pdf – دليل
 url: /ar/net/programming-with-security-and-signatures/check-pdf-signatures-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحقق من توقيعات PDF باستخدام Aspose.Pdf – دليل شامل
 
 هل احتجت يومًا إلى **التحقق من توقيعات PDF** لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون صعوبة عندما يحاولون أول مرة التحقق من صحة ملف PDF موقّع رقمياً. الخبر السار؟ مع Aspose.Pdf لـ .NET يمكنك **التحقق من سلامة توقيع PDF** ببضع أسطر فقط. في هذا الدرس سنستعرض مثالًا كاملاً قابلاً للتنفيذ لا يقتصر فقط على **التحقق من توقيعات PDF** بل يوضح أيضًا كيفية **التحقق من صحة التوقيع الرقمي PDF** ومعالجة الحالات المخترقة.
@@ -247,8 +243,3 @@ if (info.Certificate != null)
 
 - [التحقق من توقيع PDF في C# – دليل كامل للتحقق من التوقيع الرقمي PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [إتقان Aspose.PDF .NET: كيفية التحقق من التوقيعات الرقمية في ملفات PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

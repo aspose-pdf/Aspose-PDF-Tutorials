@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 檔案中填入描邊文本
 
 ## 介紹
@@ -198,11 +192,3 @@ Aspose.PDF for .NET 是一個函式庫，可讓開發人員以程式設計方式
 
 ### 如果我遇到問題，可以獲得支援嗎？
 絕對地！您可以在 Aspose 論壇上獲得支持 [這裡](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

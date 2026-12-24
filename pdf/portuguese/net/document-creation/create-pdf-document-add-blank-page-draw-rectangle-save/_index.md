@@ -24,10 +24,6 @@ title: Criar documento PDF – Adicionar página em branco, desenhar retângulo 
 url: /pt/net/document-creation/create-pdf-document-add-blank-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Documento PDF – Adicionar Página em Branco, Desenhar Retângulo e Salvar
 
 Já precisou **criar documento PDF** em C# e não sabia por onde começar? Você não está sozinho — muitos desenvolvedores encontram o mesmo obstáculo quando automatizam a geração de relatórios pela primeira vez. A boa notícia é que, com Aspose.PDF, você pode criar um PDF, adicionar uma página em branco, desenhar um retângulo PDF e, finalmente, salvar o arquivo PDF em apenas algumas linhas.
@@ -210,8 +206,3 @@ Acabamos de mostrar como **criar documento PDF**, **adicionar página em branco*
 A partir daqui, você pode explorar a adição de texto, imagens ou até tabelas na mesma página — cada uma segue o mesmo padrão de “criar → adicionar → verificar → desenhar → salvar”. Experimente diferentes cores, larguras de linha ou orientações de página para tornar o PDF realmente seu.
 
 Se encontrar algum problema, verifique novamente se o pacote NuGet Aspose.PDF corresponde ao seu framework de destino e assegure que a pasta de saída exista antes de chamar `Save`. Feliz criação de PDFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

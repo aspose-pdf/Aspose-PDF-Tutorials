@@ -52,11 +52,6 @@ url: /pl/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodaj spis treści do PDF przy użyciu Aspose.PDF dla Javy: Przewodnik dla programisty
 
 ## Wprowadzenie
@@ -224,17 +219,8 @@ import com.aspose.pdf.Heading;
 import com.aspose.pdf.TextSegment;
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak tworzyć zakładki PDF i zarządzać nawigacją przy użyciu Aspose.PDF dla Javy](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Tworzenie zakładek PDF przy użyciu Aspose.PDF dla Javy – otwieranie, zapisywanie i dodawanie zakładek](/pdf/java/bookmarks-navigation/master-aspose-pdf-java-open-save-bookmarks/)
 - [Jak zaktualizować zakładki PDF przy użyciu Aspose.PDF dla Javy: przewodnik krok po kroku](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

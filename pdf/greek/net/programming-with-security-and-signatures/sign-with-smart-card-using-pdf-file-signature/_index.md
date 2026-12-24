@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υπογραφή με έξυπνη κάρτα χρησιμοποιώντας υπογραφή αρχείου PDF
 
 ## Εισαγωγή
@@ -174,11 +168,3 @@ for (int index = 0; index <= sigNames.Count - 1; index++)
 
 ### Υπάρχει διαθέσιμη δοκιμαστική έκδοση του Aspose.PDF;
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από το [Ιστότοπος Aspose](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

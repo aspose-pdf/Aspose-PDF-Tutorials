@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF से छवि जानकारी कैसे निकालें
 
 ## परिचय
@@ -163,13 +156,3 @@ Aspose.PDF एम्बेडेड छवि प्रारूप (JPEG, PNG, 
 
 ## संसाधन
 - **प्रलेखन**: व्यापक गाइड और एपीआई संदर्भ यहां पाए जा सकते हैं [.NET दस्तावेज़ीकरण के लिए Aspose.PDF](https://docs.aspose.com/pdf/net/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

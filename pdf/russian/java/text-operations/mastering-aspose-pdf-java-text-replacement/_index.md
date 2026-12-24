@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение замены текста в PDF с помощью Aspose.PDF для Java
 
 ## Введение
@@ -228,11 +223,3 @@ pdfDocument.save(dataDir + "/testHeading_out.pdf");
 ## Заключение
 
 Освоение замены текста с помощью Aspose.PDF для Java позволяет автоматизировать обновления документов, обеспечивая точность и экономя время. Независимо от того, работаете ли вы со счетами, отчетами или многоязычным контентом, это руководство предоставляет инструменты, необходимые для улучшения рабочего процесса управления PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

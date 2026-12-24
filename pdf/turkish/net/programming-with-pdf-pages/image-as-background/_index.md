@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Resmi Sayfa Arka Planı Olarak Ayarla
 
 ## giriiş
@@ -126,11 +120,3 @@ Artık bir arka plan istemiyorsanız, sayfanın Artifacts koleksiyonundan Backgr
 
 ### Arka plana metin veya başka içerik ekleyebilir miyim?
 Evet, arka plan görüntüsü arkada kalır ve tıpkı Photoshop'taki katmanlar gibi üzerine metin, tablo veya diğer öğeler eklemenize olanak tanır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

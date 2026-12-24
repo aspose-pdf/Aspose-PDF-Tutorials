@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Подсчет артефактов в PDF-файле
 
 ## Введение
@@ -122,11 +116,3 @@ Aspose.PDF — коммерческий продукт, но вы можете �
 
 ### Как приобрести лицензию на Aspose.PDF?  
 Вы можете приобрести лицензию на Aspose.PDF у них [страница покупки](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

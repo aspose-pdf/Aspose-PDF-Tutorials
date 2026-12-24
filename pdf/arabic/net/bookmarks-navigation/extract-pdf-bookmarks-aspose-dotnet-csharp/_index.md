@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # استخراج إشارات مرجعية من ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 أهلاً بكم في دليل شامل لاستخراج الإشارات المرجعية من مستندات PDF باستخدام مكتبة Aspose.PDF بلغة C#. هذا البرنامج التعليمي مثالي للمطورين الذين يتطلعون إلى تحسين قدرات تطبيقاتهم في التعامل مع المستندات، أو لأي شخص مهتم بإدارة مستندات فعّالة.
@@ -161,12 +154,3 @@ namespace Aspose.Pdf.Examples.CSharp.AsposePDFFacades.Bookmarks
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 استكشف هذه الموارد لتعميق فهمك وتحسين تطبيقك لـ Aspose.PDF لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

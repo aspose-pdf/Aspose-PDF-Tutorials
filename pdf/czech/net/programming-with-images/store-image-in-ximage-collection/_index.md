@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení obrázku do kolekce XImage
 
 ## Zavedení
@@ -169,11 +163,3 @@ Můžete požádat o pomoc komunitu Aspose [zde](https://forum.aspose.com/c/pdf/
 
 ### Existuje způsob, jak aplikovat kompresi na obrázky přidané do PDF?
 Ano, při přidávání obrázků do PDF můžete určit typ obrazového filtru pro použití kompresních metod, jako je Flate.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

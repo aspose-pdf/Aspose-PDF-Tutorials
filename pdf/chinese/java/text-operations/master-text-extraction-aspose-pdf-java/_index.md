@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF Java 掌握 PDF 中的文本提取
 
 在当今的数字时代，高效处理 PDF 文件对企业和个人都至关重要。无论您是希望自动化文档处理的开发人员，还是需要从 PDF 中提取特定信息，使用合适的工具都能带来显著的效果。本教程重点介绍如何利用 Aspose.PDF for Java 搜索和提取 PDF 文档中的文本——这项任务在许多工作流程中都至关重要。
@@ -145,11 +140,3 @@ for (TextFragment textFragment : (Iterable<TextFragment>) textFragmentCollection
 - **文档：** 探索综合指南 [Aspose 文档](https://reference。aspose.com/pdf/java/).
 - **下载：** 从以下位置开始使用 Aspose.PDF [这里](https://releases。aspose.com/pdf/java/).
 - **购买：** 考虑购买不间断访问许可证 [Aspose 购买](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,11 +52,6 @@ url: /hu/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF oldal képpé konvertálása és vágása az Aspose.PDF Java-val
 
 Ha **PDF oldalt képpé konvertálni** miközben egy adott területet vágja le, jó helyen jár. Ez az útmutató végigvezet a PDF oldalból egy téglalap vágásán, majd ennek a területnek a magas felbontású BMP képpé renderelésén az Aspose.PDF for Java használatával. A végére egy újrahasználható kódrészletet kap, amely bármely dokumentumfeldolgozó csővezetékbe illeszkedik.
@@ -226,17 +221,8 @@ A guide követésével most már szilárd alapja van a **pdf page to image** kon
 **Tesztelve ezzel:** Aspose.PDF for Java 25.3  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [PDF oldal képének kinyerése BMP-be az Aspose.PDF for Java-val](/pdf/java/conversion-export/convert-pdf-pages-to-bmp-aspose-java/)
 - [PDF konvertálása HTML-re Java-ban beágyazott PNG képekkel az Aspose.PDF használatával](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [PDF konvertálása PNG-re az Aspose.PDF for Java használatával – Átfogó útmutató](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

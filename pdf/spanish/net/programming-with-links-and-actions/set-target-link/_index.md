@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer enlace de destino en archivo PDF
 
 ## Introducción
@@ -164,11 +158,3 @@ Puede crear, editar y manipular documentos PDF, incluso agregar imágenes, anota
 
 ### ¿Dónde puedo encontrar más ejemplos o soporte para Aspose.PDF?
 Puede encontrar amplia documentación y soporte de la comunidad en [Página de documentación en PDF de Aspose](https://reference.aspose.com/pdf/net/) y el [Foro de soporte](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

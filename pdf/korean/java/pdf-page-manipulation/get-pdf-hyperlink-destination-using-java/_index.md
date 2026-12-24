@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF 하이퍼링크 대상 가져오기
-
 
 ## 소개
 
@@ -93,11 +86,3 @@ PDF 문서에서 링크 주석과 관련 작업에 액세스하여 하이퍼링�
 ### Java용 Aspose.PDF에 대한 추가 문서는 어디에서 찾을 수 있나요?
 
 Java용 Aspose.PDF에 대한 자세한 설명서는 다음에서 찾을 수 있습니다. [여기](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

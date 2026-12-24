@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otočení stránek PDF na šířku pomocí Aspose.PDF pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -158,11 +153,3 @@ A: Ano, ačkoli je k dispozici bezplatná zkušební verze, plný přístup vyž
 - **Podpora**: [Fórum komunity Aspose](https://forum.aspose.com/c/pdf/10)
 
 Doufáme, že vám tento průvodce pomohl s začátkem práce s Aspose.PDF pro Javu. Máte-li jakékoli dotazy, neváhejte se na nás obrátit prostřednictvím výše uvedených kanálů podpory. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

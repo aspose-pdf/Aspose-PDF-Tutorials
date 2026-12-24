@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавляйте дочерние закладки в PDF-файлы
-
 
 ## Введение в добавление дочерних закладок в PDF-файлы
 
@@ -199,11 +192,3 @@ pdfDocument.save("output.pdf");
 ### Подходит ли Aspose.PDF для Java для коммерческих проектов?
 
 Да, Aspose.PDF для Java подходит как для личных, так и для коммерческих проектов и предлагает широкий спектр функций для обработки и создания PDF-файлов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

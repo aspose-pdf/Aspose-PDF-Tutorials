@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy thông tin đính kèm
-
 
 ## Giới thiệu
 
@@ -89,11 +82,3 @@ Aspose.PDF for Java hỗ trợ nhiều định dạng tệp đính kèm, bao g�
 ### Làm thế nào để thêm tệp đính kèm mới vào PDF?
 
 Bạn có thể thêm tệp đính kèm vào tài liệu PDF bằng cách sử dụng `AttachmentCollection.add()` phương pháp. Chỉ cần cung cấp tên, mô tả và nội dung của tệp đính kèm và nó sẽ được thêm vào tài liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

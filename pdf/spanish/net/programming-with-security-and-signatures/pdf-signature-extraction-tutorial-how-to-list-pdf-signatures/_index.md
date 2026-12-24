@@ -25,10 +25,6 @@ title: Tutorial de extracción de firmas PDF – Cómo enumerar firmas PDF en C#
 url: /es/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial de extracción de firmas PDF – Listar firmas PDF con Aspose.PDF
 
 ¿Alguna vez necesitaste un **tutorial de extracción de firmas PDF** porque un cliente te envió un contrato firmado y no estabas seguro de qué campos se usaron? No estás solo. En muchos proyectos lo primero que los desarrolladores preguntan es: “¿Cómo puedo listar firmas PDF y verificarlas sin abrir el archivo?”  
@@ -222,8 +218,3 @@ Ahora que puedes enumerar firmas, quizás quieras pasar a verificar la integrida
 Siéntete libre de experimentar—cambia la salida de consola por una carga JSON si estás construyendo un servicio web, o integra el código en una Azure Function para procesamiento bajo demanda. Las posibilidades son tan abiertas como la propia especificación PDF.
 
 ¿Tienes más preguntas sobre firmas digitales, manipulación de PDFs o otras funciones de Aspose? Deja un comentario abajo o revisa nuestro próximo tutorial sobre **validar firmas PDF en .NET**. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

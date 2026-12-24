@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till transparent text i PDF-fil
 
 ## Introduktion
@@ -163,11 +157,3 @@ Du kan lägga till olika former, som cirklar, ellipser och linjer, för att ytte
 
 ### Kan jag lägga till flera transparenta textfragment?  
 Absolut! Du kan skapa och lägga till flera `TextFragment` instanser med olika transparensnivåer och textinnehåll.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

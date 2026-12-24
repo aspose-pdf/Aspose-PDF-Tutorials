@@ -24,10 +24,6 @@ title: PDF mentése PNG‑ként és konvertálása PDF/X‑1a formátumba az Asp
 url: /hu/net/conversion-export/save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF mentése PNG-ként és konvertálása PDF/X‑1a formátumba az Aspose PDF segítségével
 
 Gondolkodtál már azon, hogyan **save PDF as PNG** anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül – a fejlesztők folyamatosan keresik a gyors módját egy oldal raszterizálásának, miközben az eredeti PDF érintetlen marad. Ebben az útmutatóban pontosan ezt mutatjuk be, valamint megmutatjuk, hogyan **export PDF to HTML**, hogyan helyezünk el egy **watermark stamp PDF**, és még **convert PDFX‑1a**-t is egy robusztus **ASP.NET PDF conversion** csővezetékhez.
@@ -242,8 +238,3 @@ Amikor ezt a kódot egy ASP.NET Core vezérlőbe integrálod, ne feledd, hogy:
 
 1. **Stream the result** a lemezre írás helyett – használj `MemoryStream`-et és térj vissza `FileResult`-tel.
 2. **Dispose** `Document` és az eszközobjektumok `using
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplacer une image dans un fichier PDF existant à l'aide de Java
-
 
 ## Introduction au remplacement d'image dans un fichier PDF existant à l'aide de Java
 
@@ -114,11 +107,3 @@ Aspose.PDF pour Java prend en charge un large éventail de formats d'image, nota
 ### Comment puis-je obtenir de l’aide ou une assistance supplémentaire ?
 
 Pour obtenir de l'aide et des ressources supplémentaires, vous pouvez consulter la documentation d'Aspose.PDF pour Java à l'adresse [ici](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

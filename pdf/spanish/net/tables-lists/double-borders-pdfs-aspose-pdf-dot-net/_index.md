@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementar bordes dobles en tablas PDF usando Aspose.PDF para .NET
 
 ## Introducción
@@ -167,11 +160,3 @@ Siguiendo esta guía, aprendió a implementar bordes dobles en tablas usando **A
 - [Descarga de prueba gratuita](https://releases.aspose.com/pdf/net/)
 - [Adquisición de Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte y comunidad](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

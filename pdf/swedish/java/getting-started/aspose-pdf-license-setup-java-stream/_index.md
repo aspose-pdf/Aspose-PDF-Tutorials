@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här konfigurerar du Aspose.PDF-licensen med hjälp av en ström i Java
 
 ## Introduktion
@@ -185,11 +180,3 @@ den här handledningen har du lärt dig hur du ställer in en Aspose.PDF-licens 
 - **Supportforum:** [Aspose Community Support](https://forum.aspose.com/c/pdf/10)
 
 Den här handledningen syftar till att ge dig en solid grund för att arbeta med Aspose.PDF för Java, vilket säkerställer att dina projekt är effektiva och lätta att underhålla. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

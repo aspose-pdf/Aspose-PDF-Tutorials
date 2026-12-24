@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Efficiently Delete Specific Pages from a PDF Using Aspose.PDF for .NET
 
 ## Introduction
@@ -175,12 +168,3 @@ Feel free to try implementing this solution in your next .NET application!
 - **Support Forum**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 With these resources, you're well-equipped to start using Aspose.PDF for .NET in your projects. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

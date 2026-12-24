@@ -7,12 +7,6 @@ weight: 530
 url: /net/programming-with-text/text-and-image-as-paragraph/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text And Image As Paragraph In PDF File
 
 ## Introduction
@@ -172,11 +166,3 @@ Yes, Aspose.PDF allows you to add hyperlinks within text fragments. Check the [d
 
 ### Can I customize the font and style of the text?  
 Absolutely! You can easily customize fonts, colors, and other styling properties of the text fragments.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

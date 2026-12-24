@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Tooltip ke Bidang Formulir PDF dengan Java
-
 
 ## Pengantar Menambahkan Tooltip ke Bidang Formulir PDF dengan Java
 
@@ -101,11 +94,3 @@ Tooltip adalah fitur PDF standar dan didukung oleh sebagian besar penampil PDF m
 ### Bisakah saya menambahkan tooltip ke elemen nonformulir dalam PDF?
 
 Tidak, tooltip biasanya dikaitkan dengan kolom formulir dalam dokumen PDF. Jika Anda perlu menambahkan tooltip ke elemen nonformulir, Anda mungkin perlu mempelajari teknik penyuntingan PDF lainnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

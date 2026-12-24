@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF Multi-Kolom Menggunakan Aspose.PDF untuk .NET  
 
 Aspose.PDF untuk .NET adalah pustaka yang hebat untuk membuat, mengedit, dan memanipulasi dokumen PDF secara terprogram. Dalam tutorial ini, kami akan menunjukkan cara membuat dokumen PDF multi-kolom menggunakan Aspose.PDF untuk .NET. Kami akan membahas pengaturan margin, menambahkan teks berformat dengan HTML, menggambar garis horizontal, dan mengatur konten ke dalam beberapa kolom. Contoh ini memastikan bahwa konten Anda terstruktur secara profesional, sehingga ideal untuk majalah, artikel, atau laporan.  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/create-multi-column" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Petunjuk Instalasi  
 
@@ -49,11 +37,3 @@ using Aspose.Pdf.Text;
 ## Untuk dokumentasi terperinci 
 [Dokumentasi Aspose.PDF untuk .NET](https://docs.aspose.com/pdf/net/)  
 [Referensi API](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

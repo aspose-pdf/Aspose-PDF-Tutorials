@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Concatenación eficiente de PDF con Aspose.PDF Java: una guía completa
 
 ## Introducción
@@ -157,11 +152,3 @@ Seguir estas prácticas recomendadas le ayudará a mantener un rendimiento fluid
 - [Prueba gratuita](https://releases.aspose.com/pdf/java/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foros de soporte](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

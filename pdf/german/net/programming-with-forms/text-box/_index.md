@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textfeld
 
 ## Einführung
@@ -178,11 +172,3 @@ Sie können Textfelder, Kontrollkästchen, Optionsfelder, Dropdowns und mehr hin
 
 ### Wie kann ich eine temporäre Lizenz für Aspose.PDF erhalten?
 Sie können eine temporäre Lizenz anfordern bei [dieser Link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

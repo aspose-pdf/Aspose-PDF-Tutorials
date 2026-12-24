@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αλλαγή μεγέθους σελίδων PDF χρησιμοποιώντας το Aspose.PDF Java: Ένας οδηγός προγραμματιστή για αυτοματοποιημένη διαχείριση διάταξης
 
 ## Εισαγωγή
@@ -196,11 +191,3 @@ A2: Μπορείτε να επιλέξετε να αλλάξετε το μέγε
 
 **Ε3: Πώς μπορώ να χειριστώ τις εξαιρέσεις κατά την επεξεργασία PDF;**
 A3: Χρησιμοποιήστε μπλοκ try-catch γύρω από τον κώδικά σας για να χειρίζεστε με ομαλό τρόπο τυχόν πιθανά σφάλματα και να παρέχετε ενημερωτικά μηνύματα για την αντιμετώπιση προβλημάτων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

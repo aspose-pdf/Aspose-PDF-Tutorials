@@ -48,10 +48,6 @@ title: Aspose로 PDF에 베이츠 번호 매기기 – 단계별 가이드
 url: /ko/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용한 베이츠 번호 매기기 PDF 추가 – 단계별 가이드
 
 Aspose.Pdf를 사용한 베이츠 번호 매기기 PDF 추가는 핵심 단계를 이해하면 간단합니다. 빈 페이지 PDF를 추가하거나 프로그래밍 방식으로 PDF를 생성해야 하는 경우에도 이 가이드가 필요한 모든 내용을 다룹니다.
@@ -265,8 +261,3 @@ Document pdfDocument = new Document("input.pdf");
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

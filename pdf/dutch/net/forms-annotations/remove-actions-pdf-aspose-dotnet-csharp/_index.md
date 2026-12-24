@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Acties uit PDF's verwijderen met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -178,11 +171,3 @@ In deze tutorial hebben we onderzocht hoe je effectief document-openacties uit P
 - **Gratis proefperiode**Begin met het testen van functionaliteiten met een gratis proefversie die beschikbaar is [hier](https://releases.aspose.com/pdf/net/).
 - **Tijdelijke licentie**: Voor volledige toegang zonder beperkingen, kunt u een tijdelijke licentie aanvragen [hier](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Als u hulp nodig heeft, bezoek dan de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So extrahieren Sie Bilder aus PDFs mit Aspose.PDF für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -170,12 +163,3 @@ Wir empfehlen Ihnen, diese Lösungen zu implementieren und das volle Potenzial v
 - [Aspose.PDF kaufen](https://purchase.aspose.com/buy)
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/pdf/net/)
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

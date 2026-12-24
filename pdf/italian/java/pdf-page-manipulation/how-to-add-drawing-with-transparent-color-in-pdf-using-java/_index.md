@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere un disegno con colore trasparente in un PDF utilizzando Java
-
 
 ## Introduzione
 
@@ -111,11 +104,3 @@ Assolutamente! Puoi aggiungere diverse forme come cerchi, ellissi e poligoni con
 ### Dove posso trovare maggiori informazioni e documentazione su Aspose.PDF per Java?
 
 È possibile fare riferimento alla documentazione Aspose.PDF per Java all'indirizzo [Qui](https://reference.aspose.com/pdf/java/) per informazioni complete sull'utilizzo dell'API, inclusi esempi di codice dettagliati e guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

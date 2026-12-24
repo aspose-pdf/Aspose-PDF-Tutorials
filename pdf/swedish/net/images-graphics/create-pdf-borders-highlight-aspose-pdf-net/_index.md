@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa visuellt tilltalande PDF-dokument med kantmarkeringar med Aspose.PDF .NET
 ## Introduktion
 I dagens digitala värld är det viktigt att skapa strukturerade och visuellt tilltalande dokument för effektiv kommunikation. Oavsett om du förbereder rapporter, fakturor eller presentationer är det viktigt att se till att ditt innehåll sticker ut. Med Aspose.PDF .NET-biblioteket kan du sömlöst extrahera stycken från PDF-filer och markera dem med anpassade ramar, vilket gör dina dokument mer engagerande och professionella. Den här handledningen guidar dig genom implementeringen av den här funktionen med hjälp av C#.
@@ -153,11 +146,3 @@ A5: Absolut. Du kan exportera den modifierade PDF-filen eller integrera den i we
 - Rita ramar runt texten
 - Anpassa PDF-utseendet
 - Effektiv PDF-hantering
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

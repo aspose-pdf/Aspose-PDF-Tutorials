@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách mở và trích xuất các tệp nhúng từ PDF bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -182,12 +175,3 @@ A5: Có, nó tương thích rộng rãi, nhưng hãy luôn kiểm tra khả năn
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình với Aspose.PDF cho .NET ngay hôm nay và hợp lý hóa quy trình quản lý tài liệu của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gerenciar marcadores de PDF com Aspose.PDF para .NET
 
 ## Introdução
@@ -151,11 +144,3 @@ Pronto para se aprofundar no gerenciamento de PDF? Experimente implementar essas
 - **Fórum de Suporte**: [Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este guia, você poderá integrar com eficiência o gerenciamento de favoritos em PDF aos seus aplicativos .NET usando o Aspose.PDF. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

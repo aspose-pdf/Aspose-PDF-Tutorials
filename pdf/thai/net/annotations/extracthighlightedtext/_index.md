@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกข้อความที่เน้นในไฟล์ PDF
 
 ## การแนะนำ
@@ -120,11 +114,3 @@ foreach (TextFragment tf in collection)
 
 ### Aspose.PDF รองรับแพลตฟอร์มอื่นนอกเหนือจาก .NET หรือไม่  
 ใช่ Aspose.PDF รองรับ Java และแพลตฟอร์มอื่นๆ ด้วย โดยมีฟังก์ชันการทำงานที่คล้ายคลึงกันในสภาพแวดล้อมที่แตกต่างกัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,11 +75,6 @@ url: /th/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีลบบุ๊กมาร์กใน PDF ด้วย Aspose.PDF for Java
 
 ## บทนำ
@@ -252,17 +247,8 @@ A: เยี่ยมชม [เอกสาร Aspose](https://reference.aspose
 **ทดสอบด้วย:** Aspose.PDF for Java 25.3  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [ดึงข้อมูลบุ๊กมาร์ก PDF ด้วย Java และ Aspose.PDF – คู่มือเต็ม](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [วิธีสร้างบุ๊กมาร์ก PDF และจัดการการนำทางด้วย Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [วิธีอัปเดตบุ๊กมาร์ก PDF ด้วย Aspose.PDF for Java API: คู่มือขั้นตอนโดยละเอียด](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

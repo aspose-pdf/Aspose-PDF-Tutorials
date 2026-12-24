@@ -71,10 +71,6 @@ url: /es/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer la página de marcador PDF usando Aspose.PDF para Java: guía paso a paso
 
 ## Introducción
@@ -279,11 +275,3 @@ Ahora sabes cómo **establecer la página de marcador PDF** usando Aspose.PDF pa
 - [Cómo crear marcadores PDF y gestionar la navegación usando Aspose.PDF para Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Recuperar marcadores PDF en Java con Aspose.PDF – Guía completa](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Exportar marcadores PDF a XML usando Aspose.PDF para Java: Guía completa](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

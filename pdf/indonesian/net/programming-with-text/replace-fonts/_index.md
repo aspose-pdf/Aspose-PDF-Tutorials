@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ganti Font Dalam File PDF
 
 ## Perkenalan
@@ -144,11 +138,3 @@ Ya, tetapi Anda harus mendekripsi PDF terlebih dahulu menggunakan `Document.Decr
 
 ### Bagaimana saya bisa mendapatkan bantuan jika saya mengalami masalah?
 Anda dapat memeriksa [forum dukungan](https://forum.aspose.com/c/pdf/10) untuk bantuan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

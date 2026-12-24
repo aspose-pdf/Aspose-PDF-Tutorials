@@ -7,12 +7,6 @@ weight: 50
 url: /net/licensing-aspose-pdf/set-license-using-embedded-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set License Using Embedded Resource
 
 ## Introduction
@@ -112,11 +106,3 @@ The documentation can be found [here](https://reference.aspose.com/pdf/net/).
 
 ### What should I do if I encounter issues?
 If you face any issues, you can seek help on the [Aspose support forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

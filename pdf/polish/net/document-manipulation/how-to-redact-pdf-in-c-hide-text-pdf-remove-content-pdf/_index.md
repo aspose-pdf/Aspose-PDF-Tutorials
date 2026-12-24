@@ -24,10 +24,6 @@ title: Jak redagować PDF w C# – ukryj tekst PDF i usuń zawartość PDF
 url: /pl/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak redagować PDF w C# – Ukrywanie tekstu PDF i usuwanie zawartości PDF
 
 Zastanawiałeś się kiedyś **jak redagować pdf** bez spędzania godzin na kombinowanie z narzędziami firm trzecich? Nie jesteś sam. W wielu projektach o wysokich wymaganiach zgodności musisz ukrywać tekst pdf, usuwać poufne dane i jednocześnie zachować resztę dokumentu nienaruszoną.  
@@ -209,8 +205,3 @@ Masz teraz solidną, gotową do produkcji odpowiedź na pytanie **jak redagować
 Wypróbuj to na własnych plikach, eksperymentuj z wieloma prostokątami i może nawet zautomatyzuj proces dla wsadowych potoków redakcji. Jeśli napotkasz problemy, zostaw komentarz poniżej – miłego kodowania!
 
 ![przykład redagowania pdf](redaction-example.png){: .align-center alt="przykład redagowania pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

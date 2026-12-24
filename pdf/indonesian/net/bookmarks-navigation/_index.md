@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penanda PDF dan Tutorial Navigasi untuk Aspose.PDF .NET
 
 Tutorial bookmark dan navigasi kami menunjukkan kepada Anda cara meningkatkan kegunaan dokumen PDF menggunakan Aspose.PDF di .NET. Panduan langkah demi langkah ini mencakup pembuatan dan pengelolaan hierarki bookmark, penerapan hyperlink internal dan eksternal, pembuatan struktur daftar isi, dan pengoptimalan navigasi dokumen secara terprogram. Setiap tutorial mencakup contoh kode C# praktis untuk skenario navigasi umum, membantu Anda membuat dokumen PDF yang mudah digunakan dengan sistem navigasi intuitif yang meningkatkan pengalaman membaca.
@@ -141,11 +135,3 @@ Pelajari cara memperbarui tautan PDF secara dinamis menggunakan Aspose.PDF untuk
 - [Unduh Aspose.PDF untuk Net](https://releases.aspose.com/pdf/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

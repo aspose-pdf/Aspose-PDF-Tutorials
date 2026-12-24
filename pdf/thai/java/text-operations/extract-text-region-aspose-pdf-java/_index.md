@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกข้อความจากพื้นที่เฉพาะของ PDF โดยใช้ Aspose.PDF สำหรับ Java
 
 ในยุคดิจิทัลทุกวันนี้ การดึงข้อมูลเฉพาะจากเอกสารอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับกระบวนการทางธุรกิจและงานอัตโนมัติต่างๆ ความท้าทายทั่วไปที่นักพัฒนามักเผชิญคือการดึงข้อความจากพื้นที่ที่กำหนดภายในเอกสาร PDF โดยใช้ Java คู่มือที่ครอบคลุมนี้จะช่วยให้คุณนำฟังก์ชันนี้ไปใช้กับ Aspose.PDF สำหรับ Java ซึ่งเป็นไลบรารีที่มีประสิทธิภาพซึ่งออกแบบมาเพื่อจัดการกับการดำเนินการ PDF ที่ซับซ้อนได้อย่างราบรื่น
@@ -161,11 +156,3 @@ System.out.println(extractedText);
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
 
 ด้วยการรวม Aspose.PDF สำหรับ Java เข้ากับแอปพลิเคชันของคุณ คุณสามารถปลดล็อกความสามารถอันทรงพลังเพื่อปรับปรุงงานประมวลผลเอกสาร สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

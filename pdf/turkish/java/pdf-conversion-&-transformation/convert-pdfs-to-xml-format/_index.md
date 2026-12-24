@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'leri XML Formatına Dönüştür
-
 
 ## Java için Aspose.PDF kullanarak PDF'leri XML Formatına Dönüştürmeye Giriş
 
@@ -117,11 +110,3 @@ PDF'leri XML'e dönüştürmek, yapılandırılmış veri çıkarma, kolay içer
 ### Java için Aspose.PDF hakkında daha fazla kaynağı nerede bulabilirim?
 
 Java belgeleri için Aspose.PDF'yi ziyaret edin [Burada](https://reference.aspose.com/pdf/java/) Kapsamlı kaynaklar, eğitimler ve API referansları için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

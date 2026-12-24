@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatunk hozzá forgó kép vízjelet PDF-ekhez az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -175,12 +168,3 @@ A megértés elmélyítéséhez tekintse meg ezeket a forrásokat:
 - **Támogatás**: [Aspose Közösségi Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezzel az útmutatóval felkészülhetsz arra, hogy forgó kép vízjeleket valósíts meg PDF-fájljaidban az Aspose.PDF for .NET használatával. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

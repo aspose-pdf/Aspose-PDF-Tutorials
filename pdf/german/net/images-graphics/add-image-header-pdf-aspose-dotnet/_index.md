@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.PDF für .NET einen Bildkopf zu PDFs hinzu: Eine umfassende Schritt-für-Schritt-Anleitung
 ## Einführung
 Das Branding und Formatieren von PDF-Dokumenten kann eine Herausforderung sein, insbesondere wenn Sie auf jeder Seite Bildüberschriften wie Firmenlogos oder Titel hinzufügen müssen. Diese Anleitung führt Sie durch die Verwendung von Aspose.PDF für .NET, um Ihren PDFs effizient eine Bildüberschrift hinzuzufügen.
@@ -122,11 +115,3 @@ A5: Eine kostenlose Testversion ist verfügbar. Für die kommerzielle Nutzung k�
 - **Kostenlose Testversion:** [Testen Sie Aspose.PDF kostenlos](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz:** [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose-Foren](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

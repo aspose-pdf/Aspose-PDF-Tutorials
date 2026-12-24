@@ -59,11 +59,6 @@ url: /es/java/conversion-export/convert-xslfo-to-pdf-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo convertir XSL-FO a PDF usando Aspose.PDF para Java: Guía paso a paso
 
 ## Introducción
@@ -263,11 +258,3 @@ doc.save(outputDir + "/XSL_FO.pdf");
 - [Implementar licencia medida en Aspose.PDF para Java: Guía paso a paso](/pdf/java/getting-started/implement-metered-license-aspose-pdf-java/)
 - [Cómo convertir PDF a Excel usando Aspose.PDF para Java | Guía paso a paso](/pdf/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
 - [Convertir PDF a JPEG usando Aspose.PDF para Java: Guía paso a paso](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

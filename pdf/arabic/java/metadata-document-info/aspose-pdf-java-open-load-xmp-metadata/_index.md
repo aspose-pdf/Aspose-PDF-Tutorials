@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # برنامج تعليمي لـ Aspose.PDF باستخدام Java: فتح ملفات PDF وتحميلها والوصول إلى بيانات XMP الوصفية بفعالية
 ## مقدمة
 هل تواجه صعوبة في إدارة ملفات PDF بكفاءة؟ سواءً كان الأمر يتعلق باستخراج المعلومات أو تعديل البيانات الوصفية، قد يكون التعامل مع ملفات PDF مهمة شاقة دون الأدوات المناسبة. استخدم Aspose.PDF لجافا، وهي مكتبة قوية تُبسط مهام معالجة ملفات PDF بميزاتها الفعّالة. في هذا البرنامج التعليمي، سنستكشف كيفية فتح مستندات PDF وتحميلها، والوصول إلى بيانات XMP الوصفية باستخدام Aspose.PDF في جافا.
@@ -136,11 +131,3 @@ String customProperty = pdfDocument.getMetadata().get_Item("xmp:CustomProperty")
 - [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/pdf/java/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

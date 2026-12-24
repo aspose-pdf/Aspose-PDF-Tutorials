@@ -6,12 +6,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmation avec du texte
 
 Les tutoriels « Programmation avec du texte » d'Aspose.PDF pour .NET offrent un ensemble complet d'instructions pour manipuler du texte dans vos documents PDF. Vous apprendrez à ajouter du texte, à le mettre en forme avec des polices et des styles, à modifier du contenu existant et à extraire des informations textuelles. Ces tutoriels abordent également des sujets avancés tels que la gestion des alignements, les tableaux de texte et la recherche de mots-clés. Ces ressources étape par étape vous aideront à maîtriser toutes les facettes de la manipulation de texte avec Aspose.PDF pour .NET.
@@ -78,11 +72,3 @@ Les tutoriels « Programmation avec du texte » d'Aspose.PDF pour .NET offrent
 | [Créer un élément Span dans Word avec C# – Guide complet](./create-span-element-in-word-with-c-complete-guide/) | Apprenez à créer un élément Span dans Word avec C# grâce à ce guide complet étape par étape. |  
 | [Ajouter une numérotation Bates à un PDF avec Aspose.PDF en C#](./add-bates-numbering-to-pdf-using-aspose-pdf-in-c/) | Apprenez à ajouter une numérotation Bates à vos fichiers PDF avec Aspose.PDF en C#. Guide étape par étape. |
 | [Comment ajouter du texte PDF avec Aspose.PDF en C#](./how-to-add-text-pdf-with-aspose-pdf-in-c/) | Apprenez à ajouter du texte à un PDF avec Aspose.PDF en C#. Guide étape par étape. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

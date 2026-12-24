@@ -65,10 +65,6 @@ title: Aspose.Pdf.AI를 사용하여 PDF 요약하기 – 완전 가이드
 url: /ko/net/text-operations/how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf.AI를 사용한 PDF 요약 방법 – 완전 가이드
 
 .NET 애플리케이션에서 **PDF 요약 방법**이 필요하다면, 이 튜토리얼은 바로 실행할 수 있는 솔루션을 보여줍니다. PDF를 요약으로 변환하고, PDF 요약 파일을 생성하며, Aspose.Pdf.AI와 OpenAI 서비스를 사용해 PDF에서 요약을 추출하는 방법을 확인할 수 있습니다.
@@ -269,8 +265,3 @@ var options = OpenAISummaryCopilotOptions.Create()
 - [How to Extract PDF Page Properties Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
 - [How to Extract Images from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
 - [How to Extract Hyperlinks from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

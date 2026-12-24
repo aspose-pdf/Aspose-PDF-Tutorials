@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření přístupných tabulek v tagovaných PDF souborech pomocí Aspose.PDF pro .NET
 
 **Zavedení**
@@ -223,12 +216,3 @@ Nyní jste se naučili, jak vytvářet stylizované tabulky v tagovaných PDF so
 
 ## Zdroje
 - [Dokumentace Aspose.PDF](https://docs.aspose.com/pdf/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

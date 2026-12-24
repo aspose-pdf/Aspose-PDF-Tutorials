@@ -7,12 +7,6 @@
 "weight": 410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obróć tekst za pomocą akapitu tekstowego i konstruktora w pliku PDF
 
 ## Wstęp
@@ -161,11 +155,3 @@ Tak, możesz znaleźć wsparcie i zamieścić swoje pytania na [Forum Aspose](ht
 
 ### Jak uzyskać tymczasową licencję na Aspose.PDF?
 Tymczasową licencję do celów testowych można uzyskać od [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

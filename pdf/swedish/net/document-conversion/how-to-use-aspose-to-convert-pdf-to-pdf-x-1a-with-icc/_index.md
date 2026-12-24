@@ -55,10 +55,6 @@ title: Hur man använder Aspose för att konvertera PDF till PDF/X‑1A med ICC
 url: /sv/net/document-conversion/how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här använder du Aspose för att konvertera PDF till PDF/X‑1A med ICC
 
 Om du behöver **how to use Aspose** för pålitlig PDF‑konvertering, visar den här guiden exakt hur du konverterar en vanlig PDF till en PDF/X‑1A‑fil samtidigt som du **anger en ICC‑profil**. Metoden fungerar med den senaste Aspose.Pdf för .NET och kräver bara några få rader kod.
@@ -141,8 +137,6 @@ Objektet **pdf conversion options** är där du talar om för Aspose vilket fär
 
 Genom att kombinera de tre stegen får du ett fristående program som du kan kopiera och klistra in i Visual Studio, Rider eller någon .NET‑redigerare.
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
@@ -150,8 +144,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man ställer in ICC i Aspose PDF‑konvertering – Komplett guide](/pdf/english/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
 - [Hur man konverterar PDF‑filer till PDF/A med Aspose.PDF för Java : En steg‑för‑steg‑guide](/pdf/english/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
 - [Hur man spårar PDF‑konverteringsförlopp med Aspose.PDF för .NET : En steg‑för‑steg‑guide](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CGM-afbeelding naar PDF
 
 ## Invoering
@@ -134,11 +128,3 @@ U kunt de volledige documentatie bekijken [hier](https://reference.aspose.com/pd
 
 ### Is er een proefversie beschikbaar voor Aspose.PDF?  
 Ja, u kunt de gratis proefversie gebruiken om alle functies van Aspose.PDF voor .NET uit te proberen. Download het [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

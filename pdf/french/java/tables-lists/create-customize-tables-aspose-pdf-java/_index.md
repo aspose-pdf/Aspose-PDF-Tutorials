@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créez et personnalisez des tableaux PDF avec Aspose.PDF pour Java
 
 Dans l'environnement numérique actuel, structurer efficacement les documents est crucial pour les entreprises et les développeurs. Que vous génériez des rapports ou automatisiez la création de documents, les tableaux peuvent améliorer considérablement la lisibilité et le professionnalisme de vos PDF. Ce tutoriel vous guidera dans l'utilisation d'Aspose.PDF pour Java pour créer et personnaliser facilement des tableaux dans vos documents PDF.
@@ -206,11 +201,3 @@ Pourquoi ne pas essayer ? Améliorez vos PDF dès aujourd'hui avec des tableaux
 - [Documentation](https://reference.aspose.com/pdf/java/)
 - [Dépôt GitHub Aspose PDF pour Java](https://github.com/aspose-pdf/Aspose.Pdf-for-Java)
 - [Dépôt central Maven – Aspose.PDF pour Java](https://search.maven.org/artifact/com.aspose/aspose-pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

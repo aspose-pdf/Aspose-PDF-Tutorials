@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงคำอธิบายประกอบเฉพาะจาก PDF
-
 
 ## การแนะนำ
 
@@ -120,11 +113,3 @@ Aspose.PDF สำหรับ Java รองรับประเภทคำอ
 ### ฉันสามารถปรับแต่งรูปแบบเอาต์พุตเมื่อแยกคำอธิบายประกอบได้หรือไม่
 
 ใช่ คุณสามารถปรับแต่งรูปแบบเอาต์พุตเมื่อแยกคำอธิบายประกอบตามความต้องการของคุณได้ Aspose.PDF สำหรับ Java มอบความยืดหยุ่นในการประมวลผลและจัดรูปแบบข้อมูลคำอธิบายประกอบที่แยกออกมา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

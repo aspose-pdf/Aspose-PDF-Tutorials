@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment intégrer une image dans une cellule de tableau avec Aspose.PDF pour .NET : guide pratique
 
 ## Introduction
@@ -199,11 +192,3 @@ A5 : Absolument ! Personnalisez les styles et l’épaisseur des bordures à l
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Lancez-vous dans votre voyage pour maîtriser la manipulation PDF avec Aspose.PDF et faites passer vos applications au niveau supérieur !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

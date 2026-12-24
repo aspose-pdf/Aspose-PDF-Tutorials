@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создавать тегированные PDF-файлы с помощью Aspose.PDF для .NET: пошаговое руководство
 
 ## Введение
@@ -177,11 +170,3 @@ document.Save(dataDir + "IllustrationStructureElements.pdf");
 - **Покупка**: Купить лицензию для полного доступа можно на [Сайт покупки Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии на [эта ссылка](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия**: Получите временную лицензию от [здесь](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

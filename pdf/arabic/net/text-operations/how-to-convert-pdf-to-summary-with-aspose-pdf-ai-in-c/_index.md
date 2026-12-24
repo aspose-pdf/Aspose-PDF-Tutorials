@@ -34,10 +34,6 @@ title: كيفية تحويل PDF إلى ملخص باستخدام Aspose.Pdf.AI 
 url: /ar/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل PDF إلى ملخص باستخدام Aspose.Pdf.AI في C#
 
 إذا كنت بحاجة إلى **تحويل PDF إلى ملخص** بسرعة، فإن هذا الدليل يوضح لك حلاً كاملاً وقابلاً للتنفيذ. ستتعرف على كيفية **تلخيص ملفات PDF الكبيرة**، **حفظ الملخص كملف PDF**، و**إنشاء ملخص مساعد** باستخدام Aspose.Pdf.AI SDK لـ .NET.
@@ -194,8 +190,3 @@ Summary PDF saved to: C:\Path\To\PdfSummaryDemo\summary_out.pdf
 - [How to Convert MHT Files to PDF Using Aspose.PDF for .NET - A Step-by-Step Guide](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
 - [How to Convert CGM Files to PDF Using Aspose.PDF for .NET](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
 - [How to Convert CGM Files to PDF Using Aspose.PDF for .NET: A Developer's Guide](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

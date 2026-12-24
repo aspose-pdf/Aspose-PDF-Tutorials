@@ -23,10 +23,6 @@ title: إضافة ترقيم بيتس إلى ملف PDF باستخدام C# – 
 url: /ar/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ترقيم بايتس إلى PDF – دليل شامل
 
 هل احتجت يوماً إلى **add bates numbering pdf** في مجموعة قانونية ضخمة لكنك لم تكن متأكدًا من أين تبدأ؟ إضافة أرقام بايتس هي عملية روتينية، لكنها مفاجئًا معقدة، ضمن سير عمل مراجعة المستندات. الخبر السار؟ باستخدام Aspose.Pdf for .NET يمكنك أتمتة كل ذلك ببضع أسطر.
@@ -251,8 +247,3 @@ CASE-1015   (Page 16)
 - دمج هذه المنطق في API ASP.NET Core حتى يتمكن خدمتك الويب من وضع العلامات على ملفات PDF عند الطلب.
 
 جرّبه، عدّل البادئة، العب بالخطوط، ودع الأتمتة تتولى الأعمال الشاقة في خط أنابيب مراجعة المستندات. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Teks dari Halaman PDF Individual Menggunakan Aspose.PDF Java
 
 ## Perkenalan
@@ -175,11 +170,3 @@ Untuk lebih meningkatkan keterampilan Anda:
 - **Uji Coba Gratis**: [Coba Aspose PDF Gratis](https://releases.aspose.com/pdf/java/)
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Komunitas Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen barrierefreier Tabellen in getaggten PDFs mit Aspose.PDF für .NET
 
 **Einführung**
@@ -223,12 +216,3 @@ Sie haben nun gelernt, wie Sie mit Aspose.PDF für .NET formatierte Tabellen in 
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://docs.aspose.com/pdf/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

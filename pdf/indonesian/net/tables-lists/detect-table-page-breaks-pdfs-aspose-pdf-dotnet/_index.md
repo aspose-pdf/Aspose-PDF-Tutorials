@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mendeteksi Hentian Halaman Tabel dalam PDF Menggunakan Aspose.PDF .NET
 
 ## Perkenalan
@@ -228,11 +221,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara mendeteksi pemisah ha
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Dengan membekali diri dengan keterampilan ini, Anda kini siap untuk menangani tugas pembuatan PDF yang rumit menggunakan Aspose.PDF untuk .NET. Nikmati pembuatan dokumen yang lancar dan profesional!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

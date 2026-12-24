@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa hình ảnh khỏi PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -191,11 +184,3 @@ A5: Tham gia [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để đư
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí để đánh giá các tính năng tại [Dùng thử miễn phí Aspose](https://releases.aspose.com/pdf/net/) 
 
 Tận dụng sức mạnh của Aspose.PDF cho .NET và nâng cao khả năng xử lý tài liệu của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer título del botón de opción
 
 ## Introducción
@@ -156,11 +150,3 @@ Aspose.PDF es compatible con varias versiones de .NET. Asegúrese de comprobar l
 
 ### ¿Puedo manipular otros campos de formulario de manera similar?
 Sí, se pueden aplicar técnicas similares a otros tipos de campos de formulario en documentos PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 设置 PDF 链接目标
 
 ## 介绍
@@ -179,11 +172,3 @@ doc.Save(outputPath);
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 探索这些资源，进一步加深您对 Aspose.PDF for .NET 的理解和掌握。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

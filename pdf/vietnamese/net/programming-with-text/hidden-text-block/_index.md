@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khối văn bản ẩn trong tệp PDF
 
 ## Giới thiệu
@@ -197,11 +191,3 @@ Chắc chắn rồi! Bạn có thể nhận được bản dùng thử miễn ph
 
 ### Tôi phải làm sao nếu cần trợ giúp về Aspose.PDF?  
 Hãy thoải mái tìm kiếm sự hỗ trợ trên [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để giải đáp mọi thắc mắc hoặc vấn đề bạn có thể gặp phải.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

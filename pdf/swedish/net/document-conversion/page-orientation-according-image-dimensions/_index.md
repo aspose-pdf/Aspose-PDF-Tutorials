@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sidorientering enligt bildens dimensioner
 
 ## Introduktion
@@ -149,11 +143,3 @@ Du kan hitta stöd på [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
 
 ### Vilka typer av filer kan jag konvertera till PDF med Aspose?
 Aspose.PDF stöder ett brett utbud av filformat, inklusive bilder, Word-dokument, Excel-kalkylblad och mer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

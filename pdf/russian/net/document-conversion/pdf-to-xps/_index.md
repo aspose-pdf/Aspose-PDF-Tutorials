@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF в XPS
 
 ## Введение
@@ -114,11 +108,3 @@ Aspose.PDF предлагает бесплатную пробную версию
 
 ### Могу ли я получить временную лицензию на Aspose.PDF?
 Да, вы можете запросить временную лицензию для целей оценки у [временная страница лицензии](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

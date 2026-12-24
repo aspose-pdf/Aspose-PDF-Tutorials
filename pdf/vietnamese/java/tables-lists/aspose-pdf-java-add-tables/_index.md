@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.PDF Java: Thêm và điều chỉnh bảng trong tài liệu PDF
 
 ## Giới thiệu
@@ -195,11 +190,3 @@ A: Sử dụng API để xuất dữ liệu trực tiếp sang PDF từ cơ sở
 
 **H: Có cách nào để tự động tạo bảng trong các quy trình hàng loạt không?**
 A: Có, bạn có thể viết kịch bản và tự động hóa các tác vụ này bằng thư viện Java Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

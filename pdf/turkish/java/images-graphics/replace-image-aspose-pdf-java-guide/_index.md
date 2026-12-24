@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF Kullanarak PDF'deki Bir Görüntüyü Nasıl Değiştirirsiniz: Adım Adım Kılavuz
 
 ## giriiş
@@ -160,11 +155,3 @@ Java için Aspose.PDF kullanarak bir PDF içindeki bir görüntüyü etkili bir 
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu takip ederek PDF'lerdeki resim değiştirme işlemlerini sorunsuz bir şekilde halledebileceksiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

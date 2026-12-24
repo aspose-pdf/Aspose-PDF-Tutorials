@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Перемещение полей формы PDF в .NET с помощью Aspose.PDF: пошаговое руководство
 
 ## Введение
@@ -189,12 +182,3 @@ formEditor.Save(outputDir + "/MoveFormField_out.pdf");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Освоив эти навыки, вы будете хорошо подготовлены к выполнению задач по обработке PDF-файлов с легкостью. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

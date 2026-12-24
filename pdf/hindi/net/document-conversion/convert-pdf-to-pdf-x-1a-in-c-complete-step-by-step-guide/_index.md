@@ -48,10 +48,6 @@ title: C# में PDF को PDF/X‑1A में बदलें – पू�
 url: /hi/net/document-conversion/convert-pdf-to-pdf-x-1a-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF को PDF/X‑1A में C# के साथ बदलें – पूर्ण चरण-दर-चरण गाइड
 
 क्या आपको कभी **PDF को PDF/X‑1A में बदलने** की जरूरत पड़ी है लेकिन यह नहीं पता था कि कौन सा API कॉल यह काम करेगा? आप अकेले नहीं हैं। कई प्रिंट‑रेडी वर्कफ़्लोज़ में PDF/X‑1A मानक एक अनिवार्य आवश्यकता है, और साधारण PDF से इसे प्राप्त करना सूई ढूँढ़ने जैसा लग सकता है—विशेषकर जब आप अभी भी **C# में PDF दस्तावेज़ लोड करना** समझ रहे हों।
@@ -288,8 +284,3 @@ PDF/X‑1A ट्रांसपैरेंसी को प्रतिबं�
 - [PDF पेज आकार को A4 में बदलने का तरीका Aspose.PDF .NET का उपयोग करके | डॉक्यूमेंट मैनीपुलेशन गाइड](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 - [Aspose.PDF for .NET का उपयोग करके PDF को XPS में बदलना&#58; डेवलपर गाइड](/pdf/english/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
 - [Aspose.PDF for .NET का उपयोग करके PDF पेजेज़ को इमेजेज़ में बदलना (स्टेप‑बाय‑स्टेप गाइड)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

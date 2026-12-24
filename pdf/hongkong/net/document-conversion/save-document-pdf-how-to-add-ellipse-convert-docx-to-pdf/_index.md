@@ -20,10 +20,6 @@ title: 儲存文件 PDF – 如何加入橢圓形並將 DOCX 轉換為 PDF
 url: /zh-hant/net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 儲存文件 PDF – 如何新增橢圓並將 DOCX 轉換為 PDF
 
 是否曾在調整完 Word 檔後需要 **save document pdf**，卻不確定要如何在最終的 PDF 上放置圖形？你並不孤單。在許多專案——發票、合約或設計模型——都必須 **convert docx to pdf** *and* 在產生的檔案上繪製圖形。
@@ -193,8 +189,3 @@ Console.WriteLine("DOCX successfully exported to PDF.");
 隨意調整座標、將橢圓換成其他形狀，或在多頁之間串接。只要結合 **convert docx to pdf** 與程式化繪圖，創意無限。
 
 有任何問題嗎？歡迎留言，或參考函式庫官方文件以進一步客製化。祝開發順利，享受全新風格的 PDF 吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

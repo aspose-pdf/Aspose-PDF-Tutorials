@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-headeraanpassing onder de knie krijgen met Aspose.PDF voor Java
 
 ## Invoering
@@ -191,11 +186,3 @@ Je beheerst nu de kunst van het toevoegen van kopteksten aan je PDF-documenten m
 - **Gratis proefperiode**Probeer Aspose.PDF eens uit met een gratis proefversie die beschikbaar is op hun website.
 - **Tijdelijke licentie**:Verkrijg een tijdelijke licentie om alle functies te ontgrendelen tijdens de ontwikkeling.
 - **Steun**: Voor vragen kunt u terecht op de [Aspose PDF Forum](https://forum.aspose.com/c/pdf/) voor steun en hulp van de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

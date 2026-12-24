@@ -46,10 +46,6 @@ url: /pt/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar PDF marcado com Aspose.PDF para Java
 
 Neste tutorial você aprenderá **como criar arquivos PDF marcados** usando Aspose.PDF para Java. A marcação adiciona uma estrutura lógica que os leitores de tela podem interpretar, permitindo que você atenda à conformidade PDF/UA, defina o idioma do PDF e incorpore cabeçalhos e parágrafos para um documento totalmente acessível. Vamos percorrer o processo passo a passo.
@@ -215,10 +211,3 @@ Visite [Documentação oficial da Aspose](https://reference.aspose.com/pdf/java/
 - [Criar e Gerenciar PDFs Marcados Usando Aspose.PDF para Java: Melhorar a Acessibilidade em Seus Documentos](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Criar PDFs Acessíveis com Imagens Usando Aspose.PDF para Java: Um Guia Completo para Criação de PDF Marcado](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Criar Tabelas Marcadas Acessíveis em PDFs Usando Aspose.PDF para Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

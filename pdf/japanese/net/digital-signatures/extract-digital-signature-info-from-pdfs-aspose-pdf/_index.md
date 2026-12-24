@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF からデジタル署名情報を抽出する方法
 
 ## 導入
@@ -238,11 +231,3 @@ Aspose.PDF for .NET を使用してPDFからデジタル署名情報を抽出す
 - [コミュニティサポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 このガイドに従うことで、Aspose.PDF for .NET を使用して PDF ドキュメント内のデジタル署名を確実に抽出および検証できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

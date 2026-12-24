@@ -44,10 +44,6 @@ title: إنشاء نموذج متعدد الصفحات في C# باستخدام 
 url: /ar/net/programming-with-forms/create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء نموذج متعدد الصفحات في C# باستخدام Aspose.Pdf – دليل كامل
 
 هل تساءلت يومًا كيف **إنشاء نموذج متعدد الصفحات** في C# دون الخوض في مواصفات PDF منخفضة المستوى؟ لست وحدك. سواء كنت تبني بوابة طلب وظيفة أو معالج إقرار ضريبي، يمكن لنموذج PDF متعدد الصفحات أن يجعل جمع البيانات يبدو سلسًا واحترافيًا.
@@ -225,8 +221,3 @@ class Program
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة للكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [كيفية إضافة واستخراج حقول نموذج PDF باستخدام Aspose.PDF لـ .NET: دليل شامل](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

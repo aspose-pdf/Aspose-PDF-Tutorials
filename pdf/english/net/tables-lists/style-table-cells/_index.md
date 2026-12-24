@@ -80,23 +80,11 @@ og_description: Quickly format table cells in a PDF with custom colors, borders,
 og_image_alt: Guide showing how to style background color, border, and padding of table cells in a PDF using Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Customize Table Cell Background, Borders, and Padding in PDFs with Aspose.Pdf
 In this tutorial you’ll see how to generate a PDF document, add a two‑column table, and precisely control each cell’s appearance. By setting background colors, defining borders, and adjusting padding you can make table data stand out and look polished. The example uses the Aspose.Pdf Document and Table classes to demonstrate each styling option.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -134,12 +122,3 @@ A: Yes, create a `BorderInfo` with a specific `BorderSide` (e.g., `new BorderInf
 
 **Q: How do I add a third row to the table after the code shown?**  
 A: Instantiate a new `Row` with `Row newRow = dataTable.Rows.Add();` and then add cells to `newRow.Cells` just like the earlier rows.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ में चाइल्ड बुकमार्क जोड़ें
-
 
 ## पीडीएफ में चाइल्ड बुकमार्क जोड़ने का परिचय
 
@@ -199,11 +192,3 @@ Aspose.PDF for Java का उपयोग करके PDF में चाइ�
 ### क्या Aspose.PDF for Java व्यावसायिक परियोजनाओं के लिए उपयुक्त है?
 
 हां, Java के लिए Aspose.PDF व्यक्तिगत और व्यावसायिक दोनों परियोजनाओं के लिए उपयुक्त है, और यह PDF हेरफेर और निर्माण के लिए सुविधाओं की एक विस्तृत श्रृंखला प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

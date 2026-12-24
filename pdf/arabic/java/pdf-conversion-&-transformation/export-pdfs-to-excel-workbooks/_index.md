@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير ملفات PDF إلى مصنفات Excel
-
 
 ## تصدير ملفات PDF إلى مصنفات Excel باستخدام Aspose.PDF لـ Java
 
@@ -113,11 +106,3 @@ Aspose.PDF لجافا هي مكتبة تجارية، ولكنها تُقدم ن�
 ### أين يمكنني العثور على مزيد من الوثائق والموارد؟
 
 يمكنك العثور على وثائق شاملة وموارد إضافية لـ Aspose.PDF لـ Java على موقع الويب الخاص بهم على [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

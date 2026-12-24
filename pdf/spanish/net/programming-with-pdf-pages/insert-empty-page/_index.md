@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar página vacía en un archivo PDF
 
 ## Introducción
@@ -127,7 +121,6 @@ Una vez que se ejecute el script, debería ver este mensaje en la consola.
 
 ¡Listo! Has añadido correctamente una página vacía a tu documento PDF con Aspose.PDF para .NET. Ya sea que estés automatizando documentos, añadiendo separadores o simplemente modificando archivos PDF sobre la marcha, Aspose.PDF te ofrece una forma sencilla y eficiente de hacerlo.
 
-
 ## Preguntas frecuentes
 
 ### ¿Puedo insertar varias páginas a la vez?
@@ -144,11 +137,3 @@ Sí, Aspose.PDF es compatible con .NET Framework y .NET Core.
 
 ### ¿Cómo puedo probar el código sin limitaciones?
 Puedes solicitar una [licencia temporal](https://purchase.aspose.com/temporary-license/) para una versión completamente funcional de Aspose.PDF para fines de prueba.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

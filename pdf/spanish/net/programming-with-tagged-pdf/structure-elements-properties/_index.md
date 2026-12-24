@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Propiedades de los elementos de estructura en un archivo PDF
 
 ## Introducción
@@ -172,11 +166,3 @@ Si bien es posible con otras bibliotecas y técnicas, Aspose.PDF simplifica sign
 
 ### ¿Cómo puedo obtener más información sobre cómo trabajar con Aspose.PDF?
 Echa un vistazo a la [documentación](https://reference.aspose.com/pdf/net/) para obtener orientación detallada y funciones adicionales.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

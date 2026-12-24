@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Buat Tautan Berwarna dalam PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -180,11 +173,3 @@ Jelajahi lebih banyak fitur Aspose.PDF atau bereksperimen dengan konfigurasi yan
 - **Forum Dukungan:** [Dukungan Komunitas Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan ini, Anda dapat menyempurnakan PDF Anda dengan tautan yang interaktif dan menarik secara visual. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

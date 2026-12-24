@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere pulsanti di scelta ai PDF utilizzando Aspose.PDF per .NET (Guida C#)
 
 ## Introduzione
@@ -187,11 +180,3 @@ Pronti a fare il passo successivo? Provate a implementarlo in un progetto reale 
 - **Supporto**: [Forum Aspose - Sezione PDF](https://forum.aspose.com/c/pdf/10)
 
 Seguendo questa guida, sarai sulla buona strada per padroneggiare l'implementazione dei pulsanti di opzione nei PDF con Aspose.PDF per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

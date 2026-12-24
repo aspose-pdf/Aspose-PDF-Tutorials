@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στυλ Πίνακα Κελί
 
 ## Εισαγωγή
@@ -190,11 +184,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ### Πώς μπορώ να κατεβάσω το Aspose.PDF για .NET;  
 Μπορείτε να το κατεβάσετε από το [σελίδα κυκλοφοριών](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

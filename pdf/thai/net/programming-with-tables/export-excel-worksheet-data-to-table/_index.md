@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การส่งออกข้อมูลเวิร์กชีต Excel ไปยังตาราง
 
 ## การแนะนำ
@@ -201,11 +195,3 @@ pdfDocument.Save(dataDir + "Exceldata_toPdf_table.pdf");
 
 ### ฉันจะเพิ่มหน้าเพิ่มเติมใน PDF ได้อย่างไร?
 คุณสามารถใช้ `pdfDocument.Pages.Add()` เพื่อเพิ่มหน้าได้มากเท่าที่คุณต้องการ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

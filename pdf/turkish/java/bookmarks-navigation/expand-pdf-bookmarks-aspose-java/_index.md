@@ -45,11 +45,6 @@ url: /tr/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java kullanarak PDF'de Yer İşaretlerini Genişletme
 
 Eğer büyük bir PDF açıp taslak bölmesini elle tıklamak zorunda kaldıysanız, bunun ne kadar sinir bozucu olabileceğini biliyorsunuzdur. Bu **Aspose PDF Java tutorial**'da **yer işaretlerini otomatik olarak nasıl genişleteceğinizi** göstereceğiz, böylece okuyucular dosya açılır açılmaz tam içindekiler tablosunu görür. Bir PDF'yi nasıl yükleyeceğinizi, görüntüleyicinin sayfa modunu nasıl yapılandıracağınızı, her taslak girişini nasıl genişleteceğinizi ve sonucu nasıl kaydedeceğinizi öğreneceksiniz—tüm bunlar sadece birkaç satır Java kodu ile.
@@ -197,12 +192,3 @@ A5: Kesinlikle. Üretim kullanımı için [Aspose Purchase page](https://purchas
 - [Aspose.PDF for Java Kullanarak PDF Yer İşaretleri Oluşturma ve Navigasyonu Yönetme](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Aspose.PDF for Java Kullanarak PDF Yer İşaretlerini Güncelleme: Adım Adım Kılavuz](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Aspose.PDF ile Java'da PDF Yer İşaretlerini Almak – Tam Kılavuz](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

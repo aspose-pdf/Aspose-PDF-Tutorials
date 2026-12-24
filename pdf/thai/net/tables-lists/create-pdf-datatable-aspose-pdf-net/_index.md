@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างเอกสาร PDF ที่มีตารางจาก DataTable โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -193,12 +186,3 @@ void CreatePdfWithTable(DataTable dataTable)
 - [เอกสาร Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [ดาวน์โหลด Aspose.PDF](https://products.aspose.com/pdf/net)
 - [แพ็กเกจ NuGet สำหรับ Aspose.PDF](https://www.nuget.org/packages/Aspose.Pdf/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

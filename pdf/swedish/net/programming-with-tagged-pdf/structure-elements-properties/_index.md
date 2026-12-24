@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egenskaper för strukturelement i PDF-fil
 
 ## Introduktion
@@ -172,11 +166,3 @@ Ja! Du kan ställa dina frågor på [Aspose supportforum](https://forum.aspose.c
 
 ### Hur kan jag lära mig mer om att arbeta med Aspose.PDF?
 Kolla in [dokumentation](https://reference.aspose.com/pdf/net/) för djupgående vägledning och ytterligare funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

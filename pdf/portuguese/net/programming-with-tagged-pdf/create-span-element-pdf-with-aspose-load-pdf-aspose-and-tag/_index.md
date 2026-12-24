@@ -51,10 +51,6 @@ title: Criar Elemento Span PDF com Aspose – Carregar PDF Aspose e Marcar Conte
 url: /pt/net/programming-with-tagged-pdf/create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Elemento Span em PDF com Aspose – Carregar PDF aspose e Marcar Conteúdo
 
 Já se perguntou como **criar span element pdf** programaticamente ao trabalhar com Aspose.Pdf? Você não está sozinho. Muitos desenvolvedores se deparam com dificuldades quando precisam marcar partes de um documento existente para acessibilidade ou processamento personalizado, e o habitual “cavar na documentação” pode ser um caminho cansativo.
@@ -237,17 +233,10 @@ Tem alguma variação que está tentando? Compartilhe nos comentários e feliz c
 
 ![Diagrama ilustrando o fluxo de create span element pdf, mostrando load pdf aspose, definir limites do retângulo e anexar à árvore de conteúdo marcado](image-placeholder.png "
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
 - [Como Criar PDFs Marcados com Aspose.PDF para .NET&#58; Aprimore a Acessibilidade](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
 - [Criar e Gerenciar PDFs Marcados com Aspose.PDF para .NET&#58; Aprimore a Acessibilidade e SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Criar & Validar PDFs Marcados para Acessibilidade com Aspose.PDF para .NET](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

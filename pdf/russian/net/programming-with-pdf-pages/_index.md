@@ -6,12 +6,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программирование с использованием страниц PDF
 
 Документация "Программирование с использованием страниц PDF" для Aspose.PDF для .NET содержит пошаговые руководства, которые помогут вам освоить манипуляцию и управление страницами в файле PDF. Вы узнаете, как добавлять, удалять, извлекать и переупорядочивать страницы, а также как настраивать такие свойства страниц, как размер, ориентация и поля. Эти руководства проведут вас через практические примеры и предоставят вам знания для эффективной работы со страницами PDF в ваших приложениях .NET.
@@ -19,16 +13,6 @@
 Учебники включают пошаговые инструкции, подробные примеры кода и понятные объяснения, чтобы сделать их простыми для понимания. Независимо от того, являетесь ли вы новичком или опытным разработчиком, эти ресурсы помогут вам освоить функции обработки страниц PDF, предлагаемые Aspose.PDF для .NET, открывая новые возможности для ваших проектов по разработке приложений.
 
 ## Учебники
-
-{{< tutorial-card link="./rotate-pdf-page/" title="Повернуть одну страницу PDF на 180 градусов с помощью Aspose.PDF for .NET" imgSrc="./rotate-pdf-page/images/thumb.png" >}}
-
-{{< tutorial-card link="./split-pdf/" title="Разделить PDF после десятой страницы с помощью Aspose.Pdf for .NET" imgSrc="./split-pdf/images/thumb.png" >}}
-
-{{< tutorial-card link="./rotate-pages/" title="Повернуть каждую страницу PDF на 180° с помощью Aspose.Pdf для .NET" imgSrc="./rotate-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-pages/" title="Сравнение страниц PDF постранично с помощью Aspose.Pdf for .NET" imgSrc="./compare-pdf-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdfs/" title="Сравнение PDF с разными размерами страниц с использованием Aspose.PDF for .NET" imgSrc="./compare-pdfs/images/thumb.png" >}}
 
 | Название | Описание |
 | --- | --- | 
@@ -57,11 +41,3 @@
 | [Дублирование страницы PDF с Aspose.Pdf – Полное руководство](./duplicate-pdf-page-with-aspose-pdf-complete-guide/) | Пошаговое руководство по дублированию страницы PDF с помощью Aspose.Pdf для .NET. Простая реализация для всех уровней. |
 | [Добавить пустую страницу PDF с Aspose.PDF – Полное руководство](./add-blank-page-pdf-with-aspose-pdf-complete-guide/) | Пошаговое руководство по добавлению пустой страницы в PDF с помощью Aspose.PDF для .NET. |  
 | [Добавить нумерацию Бейтса в PDF с Aspose – пошаговое руководство](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Пошаговое руководство по добавлению нумерации Бейтса в PDF-файлы с помощью Aspose.PDF для .NET. |  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

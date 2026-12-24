@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ फाइल से दस्तावेज़ खोलने की क्रिया को हटाएँ
-
 
 ## जावा का उपयोग करके पीडीएफ फाइल से डॉक्यूमेंट ओपन एक्शन हटाने का परिचय
 
@@ -115,11 +108,3 @@ pdfDocument.save("output.pdf");
 ### मैं Java के लिए Aspose.PDF के बारे में अधिक जानकारी कहां पा सकता हूं?
 
 आप Java के लिए Aspose.PDF के लिए व्यापक दस्तावेज़ और उदाहरण यहां पा सकते हैं [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

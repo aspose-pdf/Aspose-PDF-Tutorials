@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cree un PDF con gráficos transparentes usando Aspose.PDF  
 
 Aspose.PDF para .NET facilita la generación y manipulación de documentos PDF mediante programación. En este ejemplo, mostramos cómo crear un documento PDF y añadir un gráfico que contiene un rectángulo con un color de relleno transparente. Aprenderá a configurar colores, añadir páginas y dibujar formas con un control preciso de la transparencia. Este tutorial ofrece una guía paso a paso, con fragmentos de código y explicaciones para ayudarle a integrar Aspose.PDF en sus aplicaciones .NET.    
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/graphs/add-drawing" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación:  
 
 Para utilizar Aspose.PDF para .NET, siga estos pasos:  
@@ -48,11 +37,3 @@ using Aspose.Pdf.Drawing;
 ## Enlaces útiles 
 Documentación: [Documentación de Aspose.PDF para .NET](https://docs.aspose.com/pdf/net/)  
 Referencia API: [Referencia de la API de Aspose.PDF para .NET](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

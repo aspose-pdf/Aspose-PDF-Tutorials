@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zřetězení PDF souborů
 
 ## Zavedení
@@ -117,7 +111,6 @@ V každé aplikaci je zpětná vazba důležitá. Tato zpráva potvrzuje, že pr
 
 Gratulujeme! Právě jste se naučili, jak spojovat PDF soubory pomocí Aspose.PDF pro .NET! Tato výkonná knihovna usnadňuje a zefektivňuje úkoly, jako je slučování dokumentů. Ať už zefektivňujete svůj pracovní postup nebo připravujete dokumenty ke sdílení, znalost programově manipulace s PDF soubory se vám nepochybně bude hodit.
 
-
 ## Často kladené otázky
 
 ### Co je Aspose.PDF pro .NET?  
@@ -134,11 +127,3 @@ Rozhodně! Podporu můžete získat od [Fórum Aspose](https://forum.aspose.com/
 
 ### Mohu získat dočasnou licenci pro Aspose.PDF?  
 Ano, Aspose nabízí dočasnou licenci, o kterou si můžete požádat. [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

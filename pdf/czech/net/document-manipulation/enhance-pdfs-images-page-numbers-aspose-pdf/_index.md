@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přidání obrázků a čísel stránek do PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce
 
 V dnešním digitálním světě je vytváření profesionálně vypadajících dokumentů PDF nezbytné, ať už vytváříte zprávy, newslettery nebo jakýkoli obchodní dokument. Přidání personalizovaných prvků, jako jsou obrázky a čísla stránek, může výrazně vylepšit prezentaci vašich dokumentů. Tato příručka vás provede bezproblémovou integrací těchto funkcí do vašich PDF souborů pomocí Aspose.PDF pro .NET.
@@ -174,11 +167,3 @@ Pro podrobnější informace a další funkce:
 - [Bezplatná zkušební verze](https://releases.aspose.com/pdf/net/)
 - [Získání dočasné licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

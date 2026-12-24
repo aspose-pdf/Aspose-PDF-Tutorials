@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF para PPT
 
 ## Introdução
@@ -115,11 +109,3 @@ Sim, você pode personalizar o `PptxSaveOptions` para ajustar várias configura�
 
 ### Onde posso encontrar mais documentação?
 Você pode encontrar documentação abrangente em Aspose.PDF para .NET [aqui](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Размещение текста вокруг изображения в PDF-файле
 
 ## Введение
@@ -193,11 +187,3 @@ doc.Save(dataDir + "PlacingTextAroundImage_out.pdf");
 
 ### Можно ли добавлять ссылки в текст?
 Определенно! Вы можете вставлять гиперссылки в текст в формате HTML с помощью `<a>` ярлык.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

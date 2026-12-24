@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatunk hozzá szövegbélyegzőt PDF-hez az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -208,11 +201,3 @@ További információkért és segítségért:
 - **Támogatási fórum**: [Aspose PDF közösségi fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezen technikák elsajátításával javíthatod a dokumentumkezelési munkafolyamataidat, és professzionálisan jelölt, testreszabott PDF-eket hozhatsz létre. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

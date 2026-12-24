@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طاولة ذات زاوية مستديرة في وثيقة PDF
 
 ## مقدمة
@@ -172,11 +166,3 @@ Aspose.PDF for .NET هي مكتبة تسمح لتطبيقات .NET بإنشاء 
 
 ### ماذا لو كنت بحاجة إلى الدعم؟
 للحصول على المساعدة، يمكنك زيارة منتديات دعم Aspose على [دعم Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

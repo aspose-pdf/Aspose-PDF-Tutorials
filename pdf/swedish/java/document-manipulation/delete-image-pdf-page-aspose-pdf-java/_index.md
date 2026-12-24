@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här tar du bort en specifik bild från en PDF-sida med Aspose.PDF för Java
 
 ## Introduktion
@@ -169,11 +164,3 @@ A5: Använd `decrypt` metod med ditt lösenord innan du utför några ändringar
 - **Stöd**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Nu när du är utrustad med den här kunskapen, fortsätt och försök att implementera den i dina projekt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

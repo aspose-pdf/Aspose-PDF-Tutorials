@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PDF 檔案中刪除書籤
-
 
 ## 使用 Aspose.PDF for Java 從 PDF 檔案中刪除書籤的簡介
 
@@ -154,11 +147,3 @@ Aspose.PDF for Java 是一個商業庫，某些用途可能需要許可證。請
 ### 在哪裡可以找到更多 Aspose.PDF for Java 文件和資源？
 
 您可以在 Aspose 文件連結中找到 Aspose.PDF for Java 的綜合文件和資源： [Aspose.PDF for Java 文檔](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

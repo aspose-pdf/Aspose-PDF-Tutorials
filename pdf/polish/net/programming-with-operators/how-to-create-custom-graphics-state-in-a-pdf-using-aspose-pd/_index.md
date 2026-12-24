@@ -38,10 +38,6 @@ title: Jak utworzyć niestandardowy stan graficzny w PDF przy użyciu Aspose.Pdf
 url: /pl/net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć niestandardowy stan graficzny w PDF przy użyciu Aspose.Pdf
 
 Jeśli potrzebujesz **utworzyć niestandardowy stan graficzny** w PDF, ten samouczek pokazuje kompletny proces z Aspose.Pdf dla .NET. Zobaczysz, jak edytować słownik zasobów strony, zdefiniować parametry przezroczystości i trybu mieszania oraz zapisać zaktualizowany plik na dysku.
@@ -207,8 +203,3 @@ Wiesz już, jak **utworzyć niestandardowy stan graficzny** w PDF przy użyciu A
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [How to create empty graphics state in a PDF with C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

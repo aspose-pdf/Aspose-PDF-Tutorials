@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här identifierar du PDF-sidfärger med Aspose.PDF för .NET: En omfattande guide
 
 ## Introduktion
@@ -175,11 +168,3 @@ I den här handledningen har du lärt dig hur du bestämmer sidfärgen på PDF-f
 - **Gratis provperiod**: [Aspose PDF Gratis provperiod](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**: [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

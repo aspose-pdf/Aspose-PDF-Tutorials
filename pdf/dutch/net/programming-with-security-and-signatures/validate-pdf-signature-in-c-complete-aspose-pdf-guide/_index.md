@@ -54,10 +54,6 @@ title: PDF-handtekening valideren in C# – volledige Aspose.Pdf-gids
 url: /nl/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-handtekening valideren in C# – volledige Aspose.Pdf-gids
 
 Als je **PDF-handtekening moet valideren** in een .NET‑applicatie, laat deze tutorial je precies zien hoe je dat doet. Je leert **PDF‑digitale handtekening verifiëren** met Aspose.Pdf, het juiste hash‑algoritme kiezen en **PDF‑handtekening geldigheid controleren** voor één‑ of meerdere handtekeningen.
@@ -254,14 +250,6 @@ Door deze uitbreidingen onder de knie te krijgen, transformeer je een simpel val
 
 ---
 
-
 ## Wat moet je hierna leren?
 
-
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies te beheersen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

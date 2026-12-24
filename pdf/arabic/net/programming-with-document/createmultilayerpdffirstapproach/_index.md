@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF متعدد الطبقات - النهج الأول
 
 ## مقدمة
@@ -160,11 +154,3 @@ pdf.Save(dataDir + "CreateMultiLayerPdf_out.pdf");
 
 ### هل هناك طريقة لمعاينة ملف PDF قبل الحفظ؟  
 لا يوفر Aspose.PDF في حد ذاته ميزة المعاينة، ولكن يمكنك فتح الملف المحفوظ في أي عارض PDF للتحقق من الناتج.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

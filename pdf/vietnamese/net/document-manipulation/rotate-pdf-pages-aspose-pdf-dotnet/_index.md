@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xoay trang PDF bằng Aspose.PDF trong .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -215,11 +208,3 @@ Có, Aspose cung cấp Cloud API có thể tích hợp vào các ứng dụng đ
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Tài liệu API đám mây](https://products.aspose.cloud/pdf/family/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

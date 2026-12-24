@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 隱藏 PDF 中的跨單元格邊框
-
 
 ## 使用 Java 隱藏 PDF 中跨單元格邊框的簡介
 
@@ -118,11 +111,3 @@ Aspose.PDF for Java 是一個商業庫，但它提供了免費試用版以供評
 ### 我可以選擇性地隱藏特定單元格的邊框嗎？
 
 當然！您可以根據表格結構和設計選擇性地套用邊框隱藏邏輯。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как удалить графические объекты из PDF-файлов с помощью Aspose.PDF .NET
 
 ## Введение
@@ -154,11 +147,3 @@ doc.Save(dataDir + "No_Graphics_out.pdf");
 - **Бесплатная пробная версия:** [Начните бесплатную пробную версию](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия:** [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Присоединяйтесь к сообществу Поддержка](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

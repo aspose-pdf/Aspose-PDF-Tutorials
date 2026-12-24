@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.PDF Java: Προσθήκη και Προσαρμογή Πινάκων σε Έγγραφα PDF
 
 ## Εισαγωγή
@@ -195,11 +190,3 @@ doc.save(dataDir + "/ResultantFile.pdf");
 
 **Ε: Υπάρχει τρόπος αυτοματοποίησης της δημιουργίας πινάκων σε διαδικασίες παρτίδας;**
 Α: Ναι, μπορείτε να δημιουργήσετε σενάρια και να αυτοματοποιήσετε αυτές τις εργασίες χρησιμοποιώντας τις βιβλιοθήκες Java του Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

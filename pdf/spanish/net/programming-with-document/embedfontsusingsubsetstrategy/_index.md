@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incrustar fuentes en un archivo PDF con estrategia de subconjuntos
 
 ## Introducción
@@ -123,11 +117,3 @@ Puede acceder a la documentación completa de Aspose.PDF para .NET [aquí](https
 
 ### ¿Qué pasa si encuentro problemas?
 Si tiene algún problema, puede buscar ayuda en el foro de soporte de Aspose. [aquí](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

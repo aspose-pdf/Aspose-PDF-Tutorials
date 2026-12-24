@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить окно документа
 
 # Введение
 
 Вы работаете с PDF-файлами и хотите больше контроля над тем, как они выглядят при открытии? Будь то скрытие строки меню или изменение размера окна для соответствия первой странице, Aspose.PDF для .NET предоставляет вам все необходимые инструменты для настройки поведения PDF-файла при открытии в средстве просмотра. В этом руководстве мы разберем, как извлекать и изменять настройки окна документа в Aspose.PDF для .NET.
-
 
 # Предпосылки
 
@@ -184,11 +177,3 @@ Console.WriteLine("PageMode : {0}", pdfDocument.PageMode);
 
 ### Можно ли расположить окно документа по центру при его открытии?
 Да, вы можете контролировать это, установив `CenterWindow` свойство.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のアーティファクトのカウント
 
 ## 導入
@@ -122,11 +116,3 @@ Asposeの [ドキュメント](https://reference.aspose.com/pdf/net/) さらに�
 
 ### Aspose.PDF のライセンスを購入するにはどうすればよいですか?  
 Aspose.PDFのライセンスは以下から購入できます。 [購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

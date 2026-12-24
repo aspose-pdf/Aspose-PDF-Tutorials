@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να διαγράψετε έναν σελιδοδείκτη σε PDF χρησιμοποιώντας το Aspose.PDF .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -188,11 +181,3 @@ bookmarkEditor.Save(dataDir + "DeleteABookmark_out.pdf");
 - **Υποστήριξη:** [Φόρουμ Κοινότητας Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε πλήρως εξοπλισμένοι για να διαχειρίζεστε αποτελεσματικά τους σελιδοδείκτες στα έγγραφα PDF σας χρησιμοποιώντας το Aspose.PDF για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

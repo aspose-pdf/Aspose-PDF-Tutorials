@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como verificar e gerenciar senhas de PDF usando Aspose.PDF para Java
 
 Você lida com documentos PDF seguros em seus processos de negócios ou precisa automatizar verificações de acesso? Este guia completo mostrará como usar o Aspose.PDF para Java para determinar se um PDF é protegido por senha, recuperar detalhes de segurança e identificar a senha correta em uma matriz.
@@ -174,11 +169,3 @@ Como próximos passos, considere integrar esses recursos em sistemas maiores ou 
 - [Teste grátis](https://releases.aspose.com/pdf/java/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

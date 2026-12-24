@@ -75,11 +75,6 @@ url: /cs/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit záložky v PDF pomocí Aspose.PDF pro Java
 
 ## Úvod
@@ -261,17 +256,8 @@ A: Navštivte oficiální [dokumentaci Aspose](https://reference.aspose.com/pdf/
 **Testováno s:** Aspose.PDF for Java 25.3  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Načíst PDF záložky v Javě pomocí Aspose.PDF – Kompletní průvodce](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Jak vytvořit PDF záložky a spravovat navigaci pomocí Aspose.PDF pro Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Jak aktualizovat PDF záložky pomocí Aspose.PDF pro Java API: Průvodce krok za krokem](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

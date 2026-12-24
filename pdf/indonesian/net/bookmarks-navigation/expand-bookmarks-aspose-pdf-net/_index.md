@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memperluas Semua Bookmark dalam PDF Menggunakan Aspose.PDF untuk .NET
 
 Mengelola dokumen secara efektif sangat penting dalam lanskap digital saat ini, terutama saat menangani file PDF yang berisi banyak bookmark. Tutorial ini akan memandu Anda menggunakan Aspose.PDF for .NET untuk memperluas semua bookmark dengan mudah, menghemat waktu, dan menyederhanakan alur kerja Anda.
@@ -150,11 +143,3 @@ Dengan mengikuti panduan ini, Anda dapat menggunakan Aspose.PDF for .NET secara 
 - [Versi Uji Coba Gratis](https://releases.aspose.com/pdf/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

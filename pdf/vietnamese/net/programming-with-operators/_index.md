@@ -6,14 +6,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lập trình với các toán tử
-
 
 Hướng dẫn "Lập trình với Toán tử" của Aspose.PDF cho .NET hướng dẫn bạn các khái niệm và kỹ thuật thiết yếu để làm việc với toán tử trong lập trình PDF. Bạn sẽ học cách thao tác nội dung, bố cục và thuộc tính của tài liệu PDF bằng toán tử. Các hướng dẫn này sẽ giúp bạn nắm vững các thao tác phổ biến và tạo tài liệu PDF tùy chỉnh bằng Aspose.PDF cho .NET. Thực hiện theo các hướng dẫn này để nâng cao kỹ năng lập trình PDF của bạn và tạo tài liệu trông chuyên nghiệp.
 
@@ -32,11 +25,3 @@ Hướng dẫn "Lập trình với Toán tử" của Aspose.PDF cho .NET hướn
 | [Tạo từ điển PDF trống trong C# với Aspose.Pdf](./create-empty-pdf-dictionary-in-c-with-aspose-pdf/) | Hướng dẫn tạo một từ điển PDF rỗng trong C# bằng Aspose.Pdf cho .NET. |  
 | [Cách tạo trạng thái đồ họa trống trong PDF bằng C#](./how-to-create-empty-graphics-state-in-a-pdf-with-c/) | Hướng dẫn tạo một trạng thái đồ họa trống trong PDF bằng C# sử dụng Aspose.PDF cho .NET. |
 | [Cách thêm trạng thái đồ họa pdf bằng Aspose.PDF trong C#](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | Hướng dẫn từng bước cách thêm trạng thái đồ họa vào tệp PDF bằng Aspose.PDF cho .NET trong C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

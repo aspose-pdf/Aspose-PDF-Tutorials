@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera markerad text i PDF-fil
 
 ## Introduktion
@@ -120,11 +114,3 @@ Ja, du kan enkelt ändra koden för att spara den extraherade texten till en tex
 
 ### Stöder Aspose.PDF andra plattformar förutom .NET?  
 Ja, Aspose.PDF stöder även Java och andra plattformar, och erbjuder liknande funktioner i olika miljöer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

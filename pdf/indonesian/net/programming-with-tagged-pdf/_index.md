@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrograman dengan PDF yang Ditandai
-
 
 Tutorial "Pemrograman dengan PDF yang Ditandai" dari Aspose.PDF untuk .NET memandu Anda menggunakan pustaka ini untuk memanipulasi dan membuat PDF yang diberi tag. Pelajari cara membuat struktur konten, mengelola elemen yang diberi tag, memvalidasi kepatuhan PDF/UA, dan meningkatkan aksesibilitas dokumen PDF. Tutorial ini memberi Anda pemahaman mendalam tentang pemrograman dengan PDF yang diberi tag dan membantu Anda memanfaatkan sepenuhnya kekuatan Aspose.PDF untuk .NET.
 
@@ -53,11 +46,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Cara Menandai PDF dengan Aspose.Pdf – Panduan Pemrograman Lengkap](./how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/) | Pelajari cara menandai PDF menggunakan Aspose.Pdf dengan panduan pemrograman lengkap langkah demi langkah. |  
 | [Buat Elemen Span PDF dengan Aspose – Muat PDF dan Tandai Konten](./create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/) | Pelajari cara membuat elemen span dalam PDF, memuat PDF dengan Aspose, dan menandai kontennya dalam tutorial langkah demi langkah. |  
 | [Cara menambahkan tag aksesibilitas ke PDF menggunakan Aspose.PDF](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) | Pelajari cara menambahkan tag aksesibilitas ke PDF dengan Aspose.PDF untuk .NET dalam panduan langkah demi langkah. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vkládání písem typu 1 do PDF pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -175,12 +168,3 @@ Jste připraveni posunout své dovednosti v oblasti zpracování PDF na další 
 - **Podpora**: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu k zvládnutí Aspose.PDF pro .NET ještě dnes a převezměte plnou kontrolu nad svými potřebami při zpracování dokumentů!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

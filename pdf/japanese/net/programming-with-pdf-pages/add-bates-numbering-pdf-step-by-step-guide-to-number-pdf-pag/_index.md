@@ -21,10 +21,6 @@ title: PDFにベーツ番号を付ける – PDFページに番号を付与す�
 url: /ja/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates番号付PDFの追加 – 完全C#チュートリアル
 
 PDFファイルに **add bates numbering pdf** を付けたいけど、どこから始めればいいかわからないことはありませんか？ 法務チーム、監査人、アーカイブ担当者も同じ課題に直面しています。 良いニュースは、数行のC#コードと Aspose.Pdf ライブラリさえあれば、 **number pdf pages** を自動で行えるだけでなく、カスタムのプレフィックス、サフィックス、配置を指定して **add sequential pdf numbers** も柔軟に付与できるようになります。
@@ -233,8 +229,3 @@ A: もちろんです。 同じコードは .NET Core、.NET 5+、および 
 ぜひ実験し、結果や質問をコメントで共有してください。 コーディングを楽しみながら、PDFが常に完璧にインデックス付けされることを願っています！
 
 ![Screenshot of a PDF page with Bates numbers in the bottom‑right corner](https://example.com/images/bates-numbered.png "add bates numbering pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

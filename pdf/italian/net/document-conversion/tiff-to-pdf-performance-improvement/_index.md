@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Miglioramento delle prestazioni da TIFF a PDF
 
 ## Introduzione
@@ -205,11 +199,3 @@ Assolutamente sì! Aspose.PDF supporta vari formati immagine e puoi aggiungerli 
 
 ### È possibile aggiungere filigrane al PDF generato?  
 Sì, Aspose.PDF consente di aggiungere filigrane al PDF. Questo può essere fatto dopo aver aggiunto tutte le immagini al documento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

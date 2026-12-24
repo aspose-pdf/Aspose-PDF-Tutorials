@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna PDF souborů do formátu DOC nebo DOCX
-
 
 ## 1. Úvod
 
@@ -87,11 +80,3 @@ Ano, Aspose.PDF pro Javu podporuje různé výstupní formáty, včetně DOCX, H
 ### Kde najdu dokumentaci k souboru Aspose.PDF pro Javu?
 
 Dokumentaci k souboru Aspose.PDF pro Javu naleznete na adrese [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

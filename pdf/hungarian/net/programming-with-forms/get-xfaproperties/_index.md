@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XFAProperties lekérése
 
 ## Bevezetés
@@ -133,12 +127,3 @@ Segítséget kaphatsz az Aspose fórumon [itt](https://forum.aspose.com/c/pdf/10
 
 ### Van ideiglenes jogosítvány?
 Igen, kérhet ideiglenes licencet az Aspose.PDF fájlhoz. [itt](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

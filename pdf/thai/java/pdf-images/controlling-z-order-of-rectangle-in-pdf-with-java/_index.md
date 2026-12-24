@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การควบคุมลำดับ Z ของสี่เหลี่ยมผืนผ้าใน PDF ด้วย Java
-
 
 ## การแนะนำ
 
@@ -111,11 +104,3 @@ pdfDocument.save("output.pdf");
 ### ฉันสามารถหาตัวอย่างและเอกสารเพิ่มเติมสำหรับ Aspose.PDF สำหรับ Java ได้ที่ไหน
 
 คุณสามารถสำรวจเอกสารรายละเอียดและตัวอย่างโค้ดเพิ่มเติมได้ที่ [เอกสาร Aspose.PDF สำหรับ Java](https://reference.aspose.com/pdf/java/) หน้าหนังสือ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF/A megfelelőségi oktatóanyagok Aspose.PDF Java-hoz
 
 Tanuljon meg archiválási minőségű PDF dokumentumokat készíteni átfogó Aspose.PDF oktatóanyagaink segítségével a PDF/A megfelelőség érdekében Java nyelven. Ezek a részletes útmutatók bemutatják, hogyan hozhat létre PDF/A-1b, PDF/A-2b és PDF/A-3b szabványnak megfelelő dokumentumokat, hogyan ellenőrizheti a meglévő PDF-eket a megfelelőségi szabványok alapján, hogyan konvertálhatja a szabványos PDF-eket archiválási formátumba, és hogyan háríthatja el a gyakori megfelelőségi problémákat. Minden oktatóanyag működő Java kódpéldákat tartalmaz archiválási dokumentumokkal kapcsolatos forgatókönyvekhez, segítve olyan alkalmazások létrehozásában, amelyek a nemzetközi szabványoknak megfelelő hosszú távú megőrzésű dokumentumokat hoznak létre.
@@ -32,11 +27,3 @@ Ismerje meg, hogyan validálhatja a PDF dokumentumokat a PDF/A-1b szabványnak m
 - [Aspose.PDF letöltése Java-hoz](https://releases.aspose.com/pdf/java/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

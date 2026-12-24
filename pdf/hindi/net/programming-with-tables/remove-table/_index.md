@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ में तालिका हटाएँ
 
 ## परिचय
@@ -140,11 +134,3 @@ pdfDocument.Save(dataDir + "Table_out.pdf");
 
 ### क्या मुझे .NET के लिए Aspose.PDF का उपयोग करने के लिए सशुल्क लाइसेंस की आवश्यकता है?  
 Aspose.PDF एक निःशुल्क परीक्षण प्रदान करता है, लेकिन पूर्ण कार्यक्षमता के लिए, आपको एक खरीदना होगा [लाइसेंस](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

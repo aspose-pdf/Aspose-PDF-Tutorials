@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Téglalapok hozzáadása és oldalak konfigurálása az Aspose.PDF .NET segítségével
 
 ## PDF-manipuláció elsajátítása: lépésről lépésre útmutató
@@ -208,12 +201,3 @@ Készen állsz a mélyebb elmélyülésre? Alkalmazd ezeket a technikákat a kö
 - [Aspose.PDF dokumentáció](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF .NET API referenciafájlhoz](https://apireference.aspose.com/pdf/net) 
 - [Aspose.PDF licencelési információk](https://purchase.aspose.com/buy-pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

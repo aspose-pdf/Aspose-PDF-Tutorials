@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zřetězit PDF formuláře s jedinečnými ID polí pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -170,11 +163,3 @@ Jako další krok prozkoumejte pokročilejší funkce Aspose.PDF pro .NET a zva�
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Využitím Aspose.PDF pro .NET můžete zefektivnit procesy správy PDF formulářů a zajistit přesnost dat napříč aplikacemi. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

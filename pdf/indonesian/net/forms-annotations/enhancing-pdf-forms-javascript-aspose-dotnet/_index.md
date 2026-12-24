@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meningkatkan Formulir PDF dengan JavaScript Menggunakan Aspose.PDF untuk .NET
 ## Perkenalan
 Apakah Anda ingin menambahkan interaktivitas ke formulir PDF Anda dengan fitur seperti validasi input atau pemformatan khusus? Banyak pengembang menghadapi tantangan dalam menerapkan perilaku dinamis di kolom formulir PDF. Panduan ini akan membantu Anda mengatur tindakan JavaScript pada kolom formulir PDF menggunakan pustaka Aspose.PDF for .NET yang canggih, sehingga dokumen Anda lebih interaktif dan mudah digunakan.
@@ -153,11 +146,3 @@ Cobalah menerapkan teknik ini dalam proyek Anda untuk melihat bagaimana teknik i
 - **Uji Coba Gratis**: [Uji Coba Gratis Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Dukungan Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

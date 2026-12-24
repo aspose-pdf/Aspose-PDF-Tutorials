@@ -24,10 +24,6 @@ title: Tworzenie pełnostronicowego ogłoszenia PDF – szybki przewodnik C#
 url: /pl/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz pełnostronicowe powiadomienie PDF – Szybki przewodnik C#
 
 Potrzebujesz szybko **utworzyć pełnostronicowe powiadomienie PDF**? W tym samouczku przeprowadzimy Cię przez dodawanie dużej nakładki tekstowej do dowolnej strony PDF przy użyciu C#.  
@@ -192,8 +188,3 @@ Teraz wiesz, **jak utworzyć pełnostronicowe powiadomienie PDF** przy użyciu C
 Gotowy na kolejne wyzwanie? Spróbuj połączyć tę technikę z danymi dynamicznymi — pobierz tekst powiadomienia z bazy danych, zastosuj różne kolory dla poszczególnych działów lub wygeneruj partię oznakowanych PDF‑ów równolegle. Możliwości są nieograniczone, a poznany wzorzec będzie Ci służył.
 
 Jeśli uznałeś ten przewodnik za przydatny, daj mu 👍, podziel się nim z zespołem lub zostaw komentarz ze swoimi wariacjami. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

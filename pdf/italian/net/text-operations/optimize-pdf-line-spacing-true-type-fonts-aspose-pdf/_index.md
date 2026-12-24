@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggia la spaziatura delle linee PDF con i font TrueType utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -169,12 +162,3 @@ Ottimizza gestendo le risorse in modo efficiente, memorizzando nella cache i fon
 - **Prova gratuita:** [Scarica qui](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea:** [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Supporto alla comunità Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

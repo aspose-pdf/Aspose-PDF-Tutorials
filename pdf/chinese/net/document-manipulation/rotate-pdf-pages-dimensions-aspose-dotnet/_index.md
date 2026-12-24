@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 旋转 PDF 页面并检索尺寸
 
 ### 介绍
@@ -159,12 +152,3 @@ var doc = new Document();
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 当您在项目中使用 Aspose.PDF 时，请随意探索这些资源以获取更详细的信息和支持。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

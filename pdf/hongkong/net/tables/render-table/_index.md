@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF 建立帶有表格的 PDF
 
 Aspose.PDF for .NET 允許開發人員以程式設計方式產生 PDF 文檔，並具有表格建立、頁面格式化等豐富功能。在本教程中，您將學習如何建立帶有表格的 PDF、設定邊距以及在不同頁面上插入多個表格。無論您需要結構化報告、發票或資料表，本指南都將幫助您有效率地開始。  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/render-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明：  
 若要使用 Aspose.PDF for .NET，請依照下列步驟操作：  
 
@@ -41,11 +30,3 @@ Aspose.PDF for .NET 允許開發人員以程式設計方式產生 PDF 文檔，�
 ## 更多詳細資訊：  
 [Aspose.PDF for .NET 文檔](https://docs.aspose.com/pdf/net/)  
 [Aspose.PDF for .NET API參考](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

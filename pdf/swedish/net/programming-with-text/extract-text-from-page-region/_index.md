@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från sidregion i PDF-fil
 
 ## Introduktion
@@ -131,11 +125,3 @@ Ja, du kan använda `TextFragmentAbsorber` för nyckelordsbaserad textutvinning.
 
 ### Hur extraherar jag text från en krypterad PDF?
 Du måste först dekryptera PDF-filen genom att ange rätt lösenord och sedan fortsätta med textutvinningen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

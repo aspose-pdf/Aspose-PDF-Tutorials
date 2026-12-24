@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lägga till och ändra bilder i PDF-filer med Aspose.PDF för Java: En omfattande guide
 
 ## Introduktion
@@ -176,11 +171,3 @@ Redo att ta nästa steg? Implementera dessa lösningar i dina projekt idag och s
 - [Gratis provperiod](https://releases.aspose.com/pdf/java/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

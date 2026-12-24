@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare opuscoli PDF con Aspose.PDF .NET in C#: guida passo passo
 
 ## Introduzione
@@ -182,11 +175,3 @@ Per ulteriori letture e risorse:
 - **Forum di supporto**: [Comunità PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguendo questo tutorial, sarai ora in grado di creare opuscoli PDF professionali utilizzando Aspose.PDF per .NET nei tuoi progetti C#. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

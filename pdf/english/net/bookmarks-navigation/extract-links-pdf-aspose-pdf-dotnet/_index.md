@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Extract Hyperlinks from a PDF Using Aspose.PDF for .NET
 
 ## Introduction
@@ -203,11 +196,3 @@ A5: No inherent limit exists. However, consider performance impacts with extreme
 - **Support Forum**: [Aspose PDF Support](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey to mastering Aspose.PDF for .NET and take full advantage of its capabilities in managing and extracting content from PDFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

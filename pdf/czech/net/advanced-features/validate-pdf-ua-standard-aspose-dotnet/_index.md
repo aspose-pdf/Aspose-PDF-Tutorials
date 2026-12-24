@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ověřit PDF soubory podle standardu PDF/UA pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -179,12 +172,3 @@ Knihovnu lze bez problémů integrovat s aplikacemi a službami .NET.
 - **Dočasná licence:** Požádejte o dočasnou licenci prostřednictvím [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/)
 
 Tento tutoriál obsahuje vše, co potřebujete k ověřování PDF souborů podle standardů přístupnosti pomocí Aspose.PDF v .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

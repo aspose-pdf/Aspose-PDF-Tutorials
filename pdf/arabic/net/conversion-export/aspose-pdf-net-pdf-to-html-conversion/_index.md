@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل PDF إلى HTML باستخدام Aspose.PDF .NET
 
 **دليل شامل لإتقان إمكانية الوصول إلى المستندات والمشاركة من خلال التحويل**
@@ -250,12 +243,3 @@ Document pdfDocument = new Document(dataDir + "/PDFToHTML.pdf");
 
 ## خاتمة
 باتباع هذا الدليل، يمكنك تحويل مستندات PDF إلى HTML بفعالية باستخدام Aspose.PDF لـ .NET. بفضل خيارات التخصيص، يمكنك تخصيص عملية التحويل لتلبية متطلبات محددة، مما يُحسّن إمكانية الوصول إلى المستندات وتفاعل المستخدمين معها.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

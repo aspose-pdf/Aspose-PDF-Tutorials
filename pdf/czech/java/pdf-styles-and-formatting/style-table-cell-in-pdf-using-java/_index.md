@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stylizace buněk tabulky v PDF pomocí Javy
-
 
 ## Zavedení
 
@@ -106,11 +99,3 @@ Ano, Aspose.PDF pro Javu je komerční produkt. V závislosti na vašem použit�
 ### Kde najdu další tutoriály a zdroje k souboru Aspose.PDF pro Javu?
 
 Komplexní návody a dokumentaci naleznete v souboru Aspose.PDF pro dokumentaci k Javě na adrese [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo extraer marcadores de un PDF con Aspose.PDF .NET: Guía para desarrolladores
 
 ## Introducción
@@ -174,11 +167,3 @@ Ya aprendió a extraer marcadores de archivos PDF con Aspose.PDF para .NET. Esta
 - **Foro de soporte**: [Haga preguntas o informe problemas](https://forum.aspose.com/c/pdf/10)
 
 ¡Embárcate hoy mismo en tu viaje para dominar la extracción de marcadores PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

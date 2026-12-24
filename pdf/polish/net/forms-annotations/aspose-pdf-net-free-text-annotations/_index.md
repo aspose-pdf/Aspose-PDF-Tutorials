@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie adnotacji PDF za pomocą Aspose.PDF .NET: Dodawanie dowolnego tekstu do dokumentów
 
 ## Wstęp
@@ -184,11 +177,3 @@ Poznaj inne funkcje oferowane przez Aspose.PDF, takie jak dodawanie różnych ty
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, jesteś na dobrej drodze do wzbogacenia dokumentów PDF o adnotacje tekstu swobodnego przy użyciu Aspose.PDF dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

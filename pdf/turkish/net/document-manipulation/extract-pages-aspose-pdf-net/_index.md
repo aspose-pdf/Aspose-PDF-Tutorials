@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET'te Aspose.PDF ile Sayfaları Çıkarma
 
 ## giriiş
@@ -154,12 +147,3 @@ Daha fazla araştırma ve destek için:
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET ile belge iş akışlarınızı kolaylaştırma yolculuğunuza bugün başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

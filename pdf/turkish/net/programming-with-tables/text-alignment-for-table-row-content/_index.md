@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tablo Satır İçeriği İçin Metin Hizalaması
 
 ## giriiş
@@ -144,11 +138,3 @@ Evet, Aspose.PDF .NET framework'lerinde çalışan web uygulamalarına sorunsuz 
 
 ### Aspose.PDF için desteği nereden alabilirim?
 Herhangi bir sorunuz veya sorununuz varsa Aspose topluluk desteğine ulaşabilirsiniz [Burada](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

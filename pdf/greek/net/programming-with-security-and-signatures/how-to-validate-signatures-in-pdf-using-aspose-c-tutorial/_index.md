@@ -24,10 +24,6 @@ title: Πώς να Επικυρώσετε Υπογραφές σε PDF με το 
 url: /el/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Επικυρώσετε Υπογραφές σε PDF χρησιμοποιώντας το Aspose – C# Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να επικυρώσετε υπογραφές** μέσα σε ένα PDF που μόλις λάβατε; Ίσως το αρχείο ισχυρίζεται ότι είναι υπογεγραμμένο, αλλά πρέπει να βεβαιωθείτε ότι η υπογραφή δεν έχει παραποιηθεί. Σε αυτόν τον οδηγό θα περάσουμε από ένα πλήρες, έτοιμο‑για‑εκτέλεση παράδειγμα που **ελέγχει την κατάσταση της ψηφιακής υπογραφής PDF**, **επικυρώνει υπογραφές PDF**, και ακόμη σας δείχνει πώς να **επαληθεύσετε κώδικα C# για υπογραφή PDF** με το Aspose.PDF.
@@ -235,8 +231,3 @@ dotnet run
 
 - **Signing PDFs yourself** – δείτε τον οδηγό “Add a Digital Signature to PDF using Aspose”.  
 - **Checking PDF digital signature** with other libraries (e.g.,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bijlage-info ophalen
 
 ## Invoering
@@ -127,11 +121,3 @@ U kunt ondersteuning krijgen via het Aspose-communityforum [hier](https://forum.
 
 ### Welke bestandstypen kan ik in een PDF insluiten?
 U kunt verschillende bestandstypen insluiten, waaronder afbeeldingen, documenten en spreadsheets, zolang ze maar door het PDF-formaat worden ondersteund.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

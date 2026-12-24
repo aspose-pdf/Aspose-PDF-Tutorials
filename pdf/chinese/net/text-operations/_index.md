@@ -5,12 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET PDF 文本操作教程
 
 我们的文本操作教程提供了使用 .NET 操作 PDF 文档中文本内容的详细指南。遵循这些实用指南，学习如何添加、格式化、替换和提取文本，使用不同的字体和文本样式，实现文本搜索功能，以及创建富文本 PDF 文档。这些教程包含常见文本操作的完整 C# 代码示例，可帮助您构建能够精确控制 PDF 文件中文本内容的应用程序。
@@ -180,11 +174,3 @@ Aspose.PDF Net 代码教程
 - [下载 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

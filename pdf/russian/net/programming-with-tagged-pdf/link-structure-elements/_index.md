@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Элементы структуры ссылок
 
 ## Введение
@@ -208,11 +202,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ### Можно ли создавать внутренние ссылки на документы?  
 Конечно! Вы можете ссылаться на определенные разделы в одном документе.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET ile PDF Sayfa İçerikleri Nasıl Yeniden Boyutlandırılır
 
 Aspose.PDF for .NET kullanarak bir PDF sayfasının içeriklerini yeniden boyutlandırmaya ilişkin bu kapsamlı kılavuza hoş geldiniz. İster belge iş akışlarınızı kolaylaştırmak, ister PDF'lerinizi daha profesyonel göstermek isteyin, içerik kenar boşluklarının nasıl ayarlanacağını anlamak önemlidir. Bu eğitimde, bu değişiklikleri uygularken hem netlik hem de güven kazanmanızı sağlayarak süreci adım adım ele alacağız.
@@ -182,11 +175,3 @@ Sonraki adımlar arasında Aspose.PDF'nin diğer özelliklerini keşfetmek veya 
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 .NET için Aspose.PDF ile PDF içeriklerini yeniden boyutlandırmaya ilişkin bu kılavuzu takip ettiğiniz için teşekkür ederiz. Herhangi bir sorunuz varsa veya daha fazla yardıma ihtiyacınız varsa, destek forumu aracılığıyla bize ulaşmaktan çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uitgebreide bladwijzers in pdf's bekijken
-
 
 ## Invoering
 
@@ -90,11 +83,3 @@ Ja, Aspose.PDF voor Java biedt opties om het uiterlijk en gedrag van bladwijzers
 ### Bestaat er een proefversie van Aspose.PDF voor Java?
 
 Ja, u kunt een gratis evaluatieversie van Aspose.PDF voor Java uitproberen voordat u een aankoopbeslissing neemt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

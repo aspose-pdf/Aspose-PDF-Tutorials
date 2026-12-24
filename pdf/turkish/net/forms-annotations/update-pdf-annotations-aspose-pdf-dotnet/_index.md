@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF ile PDF Açıklamalarını Güncelleyin: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -187,11 +180,3 @@ Artık PDF açıklamalarını etkili bir şekilde güncellemek için Aspose.PDF 
 - **Ücretsiz Deneme**: [Aspose.PDF Ücretsiz Deneme](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans**: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

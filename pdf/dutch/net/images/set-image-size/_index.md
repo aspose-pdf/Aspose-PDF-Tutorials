@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een PDF met afbeeldingen maken en wijzigen met Aspose.PDF
 
 Aspose.PDF voor .NET is een krachtige bibliotheek waarmee ontwikkelaars programmatisch PDF-documenten kunnen maken, bewerken en manipuleren. In dit voorbeeld leert u hoe u een PDF-document genereert, een afbeelding toevoegt, de grootte aanpast en pagina-eigenschappen wijzigt met behulp van C#. De code demonstreert het initialiseren van een PDF-document, het invoegen van een afbeelding, het instellen van pagina-afmetingen en het opslaan van het uiteindelijke bestand. Of u nu werkt met rapporten, facturen of dynamische content, deze tutorial biedt een eenvoudige maar effectieve manier om afbeeldingen in PDF's te beheren met Aspose.PDF voor .NET.  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/images/set-image-size" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Installatie-instructies:  
 
@@ -41,11 +29,3 @@ using Aspose.Pdf;
 ## Voor meer informatie, bezoek:  
 [Aspose.PDF voor .NET-documentatie](https://docs.aspose.com/pdf/net/)  
 [Aspose.PDF API-referentie](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

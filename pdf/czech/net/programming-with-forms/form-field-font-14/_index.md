@@ -7,18 +7,11 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Písmo formulářového pole 14
 
 ## Zavedení
 
 Při práci s dokumenty PDF je běžné pracovat s poli formuláře, jako jsou textová pole, rozbalovací nabídky nebo zaškrtávací políčka. Co se ale stane, když potřebujete změnit vzhled těchto polí formuláře? Co když například chcete aktualizovat písmo textového pole ve formuláři PDF, abyste zlepšili čitelnost nebo mu dodali profesionální vzhled? Aspose.PDF pro .NET tento úkol usnadňuje. 
-
 
 ## Předpoklady
 
@@ -124,11 +117,3 @@ Ano, můžete použít styly písma, jako je tučné nebo kurzíva, úpravou vla
 
 ### Jak zkontroluji aktuální písmo pole formuláře před provedením změn?
 Aktuální nastavení písma můžete načíst přístupem k `DefaultAppearance` vlastnost pole formuláře.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

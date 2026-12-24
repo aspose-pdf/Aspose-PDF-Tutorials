@@ -43,10 +43,6 @@ title: C#에서 PDF 레이어 병합 – PDF 레이어를 결합하는 방법
 url: /ko/net/document-manipulation/merge-pdf-layers-in-c-how-to-combine-pdf-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 레이어 병합 – PDF 레이어 결합 방법
 
 PDF 레이어를 **병합**해야 하는데 어디서 시작해야 할지 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다. 여러 개발자가 인쇄나 보관을 위해 다중 레이어 PDF를 정리하려다 이 문제에 부딪히곤 합니다. 좋은 소식은? C#과 Aspose.PDF 몇 줄만으로 레이어를 새로운 결합 레이어로 몇 초 안에 병합할 수 있으며, **첫 번째 PDF 페이지에 접근**하여 결과를 확인할 수도 있습니다.
@@ -231,8 +227,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Merge PDFs in .NET Using Aspose.PDF: A Comprehensive Guide](/pdf/english/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/)
 - [How to Merge Multiple PDFs Efficiently Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/append-multiple-pdfs-aspose-pdf-dotnet/)
 - [How to Merge PDF Files Using Aspose.PDF for .NET: Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

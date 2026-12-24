@@ -21,10 +21,6 @@ title: C#で署名付きPDFを作成する – ステップバイステップガ
 url: /ja/net/programming-with-security-and-signatures/create-signed-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で署名付き PDF を作成 – ステップバイステップガイド
 
 .NET アプリケーションから **署名付き PDF** ファイルを作成したことがありますか？ あなただけではありません—企業は契約書、請求書、規制レポートなどの改ざん防止 PDF を常に求めています。嬉しいことに、Aspose.Pdf を使えば数行のコードで実現でき、どの PDF ビューアでも検証可能な法的に有効な署名を付与できます。
@@ -223,8 +219,3 @@ Aspose.Pdf を使って C# で **署名付き PDF** を作成する方法、PDF 
 ぜひ試してみてください—テスト用契約書に署名し、Adobe Acrobat で検証した後、コードを自分のワークフローに組み込みましょう。問題があればコメントを残すか、Aspose の公式ドキュメントで追加サンプルを確認してください。
 
 Happy coding, and may your PDFs stay tamper‑proof!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

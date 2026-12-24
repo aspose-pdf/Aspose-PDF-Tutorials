@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo và chỉnh sửa PDF bằng hình ảnh bằng Aspose.PDF
 
 Aspose.PDF for .NET là một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các tài liệu PDF theo chương trình. Trong ví dụ này, bạn sẽ học cách tạo tài liệu PDF, thêm hình ảnh, điều chỉnh kích thước và sửa đổi các thuộc tính trang bằng C#. Mã này minh họa cách khởi tạo tài liệu PDF, chèn hình ảnh, thiết lập kích thước trang và lưu tệp cuối cùng. Cho dù bạn đang làm việc với báo cáo, hóa đơn hay nội dung động, hướng dẫn này cung cấp một cách đơn giản nhưng hiệu quả để quản lý hình ảnh trong PDF bằng Aspose.PDF for .NET.  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/images/set-image-size" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Hướng dẫn cài đặt:  
 
@@ -41,11 +29,3 @@ using Aspose.Pdf;
 ## Để biết thêm chi tiết, hãy truy cập:  
 [Aspose.PDF cho Tài liệu .NET](https://docs.aspose.com/pdf/net/)  
 [Tài liệu tham khảo API Aspose.PDF](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

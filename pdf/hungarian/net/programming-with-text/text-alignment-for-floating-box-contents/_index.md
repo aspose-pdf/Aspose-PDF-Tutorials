@@ -7,12 +7,6 @@
 "weight": 520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg igazítása lebegő doboz tartalmához PDF fájlban
 
 ## Bevezetés
@@ -140,11 +134,3 @@ Természetesen! Különféle tartalmakat, beleértve a képeket is, hozzáadhats
 
 ### Hol találok további információt az Aspose.PDF-ről?  
 Részletes dokumentáció található [itt](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

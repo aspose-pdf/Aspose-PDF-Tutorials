@@ -24,10 +24,6 @@ title: Přidání Batesova číslování PDF pomocí Aspose – kompletní prův
 url: /cs/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání Bates číslování PDF pomocí Aspose – Kompletní průvodce
 
 Už jste někdy potřebovali **add bates numbering pdf** soubory, ale nebyli jste si jisti, kde začít? Nejste v tom sami — právní týmy, auditoři a všichni, kdo pracují s velkými svazky dokumentů, tuto překážku potkávají pravidelně. Dobrá zpráva? S Aspose.Pdf pro .NET to můžete udělat během několika řádků a dokonce se naučíte, jak **add new page pdf** objekty, **apply bates number** a **update bates numbering** později.
@@ -213,8 +209,3 @@ Nyní máte jasný, kompletní návod, jak **add bates numbering pdf** pomocí A
 - Prozkoumejte funkce souladu s PDF/A od Aspose, pokud potřebujete archivovatelné dokumenty.
 
 Vyzkoušejte to, upravte zarovnání, experimentujte s různými texty razítka a nechte knihovnu udělat těžkou práci. Pokud narazíte na potíže, fóra komunity Aspose jsou skvělým místem, kde se zeptat — šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập định dạng chú thích văn bản miễn phí
 
 ## Giới thiệu
@@ -155,11 +149,3 @@ Chắc chắn rồi! Bạn có thể tùy chỉnh phông chữ, kích thước, 
 
 ### Tôi có thể mua Aspose.PDF cho .NET ở đâu?
 Bạn có thể mua giấy phép cho Aspose.PDF [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как заменить изображения в PDF-файле с помощью Aspose.PDF .NET: Руководство разработчика
 
 ## Введение
@@ -145,11 +138,3 @@ using (FileStream stream = new FileStream(replacementImagePath, FileMode.Open))
 - **Бесплатная пробная версия:** [Начните здесь](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия:** [Получить здесь](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Задавайте вопросы](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

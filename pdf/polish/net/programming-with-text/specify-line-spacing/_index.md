@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określ odstęp między wierszami w pliku PDF
 
 ## Wstęp
@@ -154,11 +148,3 @@ Tak, aby korzystać z pełnej funkcjonalności, potrzebna jest licencja, którą
 
 ### Jak ustawić odstępy między wierszami dla wielu akapitów?  
 Możesz złożyć wniosek `TextFormattingOptions` do każdego `TextFragment` Lub `TextParagraph` aby kontrolować odstępy między wierszami lub akapitami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

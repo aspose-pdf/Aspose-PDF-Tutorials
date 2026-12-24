@@ -80,11 +80,6 @@ url: /vi/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xuất Dấu Trang PDF sang XML với Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -264,17 +259,8 @@ A: API chỉ xuất ra XML; tuy nhiên, bạn có thể chuyển đổi XML đã
 **Kiểm thử với:** Aspose.PDF 24.11 for Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Hướng dẫn Aspose PDF Java - Mở rộng Dấu trang PDF bằng Aspose.PDF](/pdf/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/)
 - [Lấy Dấu trang PDF Java với Aspose.PDF – Hướng dẫn đầy đủ](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Cách Cập nhật Dấu trang PDF bằng Aspose.PDF cho Java: Hướng dẫn từng bước](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

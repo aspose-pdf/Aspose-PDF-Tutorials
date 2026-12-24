@@ -25,10 +25,6 @@ title: Как извлечь подписи из PDF в C# – пошагов�
 url: /ru/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь подписи из PDF в C# – Полный учебник
 
 Когда‑то задавались вопросом **как извлечь подписи** из PDF, не теряя волосы? Вы не одиноки. Многие разработчики должны проверять подписанные контракты, подтверждать их подлинность или просто перечислять подписантов в отчёте. Хорошая новость? С помощью нескольких строк C# и библиотеки Aspose.PDF вы можете читать подписи PDF, загружать PDF‑документ в стиле C# и извлекать каждую цифровую подпись, встроенную в файл.
@@ -251,8 +247,3 @@ No digital signatures were detected in this PDF.
 Счастливого кодинга, и пусть ваши PDF всегда будут правильно подписаны! 
 
 ![как извлечь подписи из PDF с помощью C#](/images/how-to-extract-signatures-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

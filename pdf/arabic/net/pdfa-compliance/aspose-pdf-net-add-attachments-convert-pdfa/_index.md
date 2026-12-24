@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخدام Aspose.PDF .NET لإضافة المرفقات وتحويل ملفات PDF إلى PDF/A
 
 ## مقدمة
@@ -182,11 +175,3 @@ doc.Save("YOUR_OUTPUT_DIRECTORY/ConvertedToPDF_A_out.pdf");
 - [منتديات الدعم](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا للتعامل مع مرفقات PDF وتحويلاتها باستخدام مكتبة Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

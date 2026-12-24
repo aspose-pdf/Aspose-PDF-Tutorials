@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มวัตถุเส้นลงใน PDF โดยใช้ Java
-
 
 ## การแนะนำการเพิ่มวัตถุบรรทัดลงใน PDF โดยใช้ Java
 
@@ -128,11 +121,3 @@ line.setDashArray(new float[] { 3, 2 }); // สร้างเส้นประ
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.PDF สำหรับ Java ได้ที่ไหน
 
 คุณสามารถค้นหาเอกสารประกอบและตัวอย่างที่ครอบคลุมสำหรับ Aspose.PDF สำหรับ Java ได้ที่หน้าเอกสารประกอบ [ที่นี่](https://reference-aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

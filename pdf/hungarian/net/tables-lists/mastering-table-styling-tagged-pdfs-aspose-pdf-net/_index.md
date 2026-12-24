@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Táblázatstílusok elsajátítása címkézett PDF-ekben az Aspose.PDF for .NET segítségével: Átfogó útmutató
 ## Bevezetés
 vizuálisan vonzó és akadálymentes PDF-dokumentumok létrehozása elengedhetetlen, különösen összetett adatok, például táblázatok kezelésekor. Az esztétikus és az akadálymentesítési szabványoknak megfelelő formázott táblázatok létrehozása kihívást jelenthet. Ez az oktatóanyag végigvezeti Önt formázott táblázatcellák létrehozásán címkézett PDF-ekben az Aspose.PDF for .NET használatával – ez egy hatékony eszköz, amelyet arra terveztek, hogy ezt a feladatot egyszerűvé és hatékonnyá tegye.
@@ -189,11 +182,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ## Következtetés
 Ez az útmutató átfogó megközelítést kínál a címkézett PDF-ekben található táblázatok formázásához az Aspose.PDF for .NET használatával. A következő lépéseket követve javíthatja PDF-dokumentumai esztétikáját és akadálymentességét, biztosítva az olyan iparági szabványoknak való megfelelést, mint a PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

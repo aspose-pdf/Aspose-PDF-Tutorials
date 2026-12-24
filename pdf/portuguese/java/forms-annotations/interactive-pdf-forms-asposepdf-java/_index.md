@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie formulários PDF interativos com facilidade usando Aspose.PDF Java
 
 ## Introdução
@@ -267,11 +262,3 @@ doc.save(outputDir + "/RadioButtonTableSample.pdf");
 - Verifique novamente as coordenadas da tabela e da célula se as opções não estiverem sendo exibidas corretamente.
 
 Este guia fornece as ferramentas necessárias para criar formulários PDF interativos usando o Aspose.PDF para Java. Experimente diferentes tipos de campos e configurações para adaptar seus documentos a requisitos específicos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

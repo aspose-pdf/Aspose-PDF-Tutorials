@@ -18,10 +18,6 @@ title: 使用 Aspose 在 C# 中建立 PDF 文件 – 步驟指南
 url: /zh-hant/net/document-creation/create-pdf-document-with-aspose-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 在 C# 中建立 PDF 文件 – 步驟指南
 
 是否曾經需要即時 **create PDF document**，卻不知從何開始？你並不孤單——許多開發者在自動化報表、發票或證書時都會碰到這個問題。好消息是，使用 Aspose.Pdf for .NET，你可以快速產生 PDF、add page to PDF，甚至在不與低階串流糾纏的情況下繪製圖形。
@@ -206,8 +202,3 @@ PDF saved to C:\Temp\ShapeCheck.pdf
 我們已完整示範一個端對端的範例，說明如何使用 Aspose.Pdf **create PDF document**、**add page to PDF**，以及 **how to add graphics PDF**，以安全且可重複使用的方式。程式碼可直接執行，說明同時涵蓋「什麼」與「為什麼」，現在你擁有一個堅實的範本，可套用於發票、證書或任何需要程式產生的自訂 PDF。
 
 試著執行看看，調整顏色、變更尺寸，很快你就能輕鬆產出精緻的 PDF。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

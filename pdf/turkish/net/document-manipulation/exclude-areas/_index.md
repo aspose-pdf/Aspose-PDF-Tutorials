@@ -68,23 +68,11 @@ og_description: Yan yana PDF karşılaştırmasında seçilen alanları nasıl a
 og_image_alt: Aspose.Pdf for .NET kullanarak dışarıda bırakılan dikdörtgen bölgelerle yan yana PDF karşılaştırmasını gösteren rehber
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET kullanarak belirli alanları yok sayarak PDF'leri karşılaştırın
 Bu öğreticide, Aspose.Pdf for .NET ile iki PDF belgesini yan yana karşılaştırırken belirli dikdörtgen bölgeleri analizden hariç tutmayı gösterir. Her dosyada dışlama alanları tanımlanarak oluşturulan diff PDF, yalnızca önemli değişiklikleri vurgular ve ilgili farklara odaklanmayı kolaylaştırır.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/exclude-areas" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -125,12 +113,3 @@ A: Aspose.Pdf, tamamen sayfa dışına düşen dikdörtgenleri sessizce yok saya
 
 **Q: Bir PDF'nin her sayfasında aynı bölgeyi nasıl dışarıda bırakabilirim?**  
 A: `ExcludeAreas` dizileri sayfa başına uygulanır, bu yüzden `SideBySidePdfComparer.Compare` metodunu çağırmadan önce aynı `Rectangle` nesnesini her sayfanın koleksiyonuna eklemeniz gerekir (ör. `pdf.Pages` üzerinden döngü kurup diziyi atayın).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

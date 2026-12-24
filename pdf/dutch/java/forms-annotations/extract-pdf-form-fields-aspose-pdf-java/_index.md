@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe PDF-formuliervelden extraheren met Aspose.PDF voor Java
 
 ## Invoering
@@ -147,11 +142,3 @@ Klaar om meer uitdagingen aan te gaan met Aspose.PDF? Ga je gang en experimentee
 - [Gratis proefversie](https://releases.aspose.com/pdf/java/)
 - [Informatie over tijdelijke licenties](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

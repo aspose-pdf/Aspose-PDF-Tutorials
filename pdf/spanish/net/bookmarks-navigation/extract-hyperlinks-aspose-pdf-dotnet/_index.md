@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo extraer hipervínculos de archivos PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -149,11 +142,3 @@ A: Verifique que su documento esté cargado correctamente y verifique la validez
 - **Apoyo:** [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Esperamos que este tutorial te haya sido útil. ¡Que disfrutes programando y explora más de lo que Aspose.PDF puede hacer por ti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

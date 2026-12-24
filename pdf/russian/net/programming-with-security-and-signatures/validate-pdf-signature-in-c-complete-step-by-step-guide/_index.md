@@ -30,10 +30,6 @@ title: Проверка подписи PDF в C# – Полное пошаг
 url: /ru/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверка подписи PDF в C# – Полное пошаговое руководство
 
 Когда‑то вам нужно было **проверить подпись PDF** в приложении .NET, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, создавая документооборот, требующий доверия. Хорошая новость: с помощью нескольких строк кода вы можете **проверить цифровую подпись PDF**, убедиться в её целостности и даже получить данные отзыва с OCSP‑сервера.
@@ -229,8 +225,3 @@ Sig1: Valid ✅
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

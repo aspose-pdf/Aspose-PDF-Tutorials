@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come caricare e scorrere un documento PDF ed estrarre i collegamenti utilizzando Aspose.PDF per .NET
 
 Nell'era digitale odierna, gestire ed estrarre informazioni dai file PDF in modo efficiente è essenziale sia per le aziende che per gli sviluppatori. Questo tutorial completo vi guiderà passo dopo passo su come caricare un documento PDF, scorrere le sue pagine ed estrarre annotazioni di collegamenti ipertestuali utilizzando Aspose.PDF per .NET.
@@ -170,12 +163,3 @@ R: Utilizza blocchi try-catch nel tuo codice e registra i dettagli degli errori 
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguendo questa guida, avrai acquisito le competenze necessarie per gestire efficacemente i documenti PDF utilizzando Aspose.PDF per .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

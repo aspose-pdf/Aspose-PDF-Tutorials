@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ों में सभी अनुलग्नकों की सूची बनाएं
-
 
 ## पीडीएफ दस्तावेजों में सभी अनुलग्नकों की सूची का परिचय
 
@@ -102,11 +95,3 @@ Aspose.PDF for Java विभिन्न आकारों की PDF को �
 ### मैं Java के लिए Aspose.PDF के लिए अधिक संसाधन और दस्तावेज़ कहां पा सकता हूं?
 
 आप Java के लिए Aspose.PDF के लिए व्यापक दस्तावेज़ और संसाधन यहां पा सकते हैं [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como redimensionar conteúdo PDF em Java usando Aspose.PDF: um guia passo a passo
 
 ## Introdução
@@ -209,11 +204,3 @@ R5: Verifique regularmente os repositórios Maven ou Gradle e atualize suas conf
 - **Comprar:** [Compre produtos Aspose](https://purchase.aspose.com/buy)
 - **Teste gratuito:** [Experimente o Aspose PDF](https://releases.aspose.com/pdf/java/)
 - **Licença temporária:** [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

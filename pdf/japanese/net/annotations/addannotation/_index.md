@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF注釈を追加する
 
 ## 導入
@@ -134,11 +128,3 @@ PDFに注釈を追加する機能は、強力な機能であるだけでなく�
 
 ### Aspose.PDF for .NET を使用するにはライセンスが必要ですか?
 はい、すべての機能のロックを解除し、制限を回避するには、 [ライセンス](https://purchase.aspose.com/buy)また、 [一時ライセンス](https://purchase.aspose.com/temporary-license/) 評価のため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

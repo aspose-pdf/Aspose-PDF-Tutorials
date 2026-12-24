@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertera PDF till PNG-bilder med Aspose.PDF .NET med förbättrad typsnittstips
 
 ## Introduktion
@@ -157,11 +150,3 @@ A5: Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) för om
 - **Gratis provperiod**Testa funktioner med en testversion som laddas ner från [Aspose PDF Gratis provperiod](https://releases.aspose.com/pdf/net/).
 - **Tillfällig licens**Erhåll en tillfällig licens via [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Sök hjälp i [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

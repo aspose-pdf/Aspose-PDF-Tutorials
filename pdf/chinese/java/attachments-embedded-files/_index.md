@@ -64,11 +64,6 @@ url: /zh/java/attachments-embedded-files/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 提取 PDF 嵌入文件
 
 在本综合教程中，您将学习 **如何提取 pdf** 嵌入在 PDF 文档中的文件，使用 Aspose.PDF for Java。无论您需要提取补充报告、自定义字体或其他任何资源，我们都会通过清晰、对话式的解释逐步演示，以便您能够自动化提取、嵌入新文件，并以 java‑style 添加 PDF 附件。
@@ -169,12 +164,3 @@ PDF 组合文档是可以容纳多个 PDF 和其他文件类型的容器。使�
 - [使用 Aspose.PDF for Java 创建 PDF 嵌入附件 - 开发者指南](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Aspose PDF Java 教程：访问和管理 PDF 中的嵌入文件](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [使用 Aspose.PDF Java 从 PDF 组合文档中提取嵌入文件](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

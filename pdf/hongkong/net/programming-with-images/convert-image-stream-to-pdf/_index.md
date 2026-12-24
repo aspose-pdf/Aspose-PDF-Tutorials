@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將圖像流轉換為 PDF 文件
 
 ## 介紹
@@ -172,11 +166,3 @@ Aspose.PDF 是一款付費產品，但您可以透過下載 [試用版](https://
 
 ### Aspose.PDF 是否支援受密碼保護的 PDF？
 是的，Aspose.PDF 允許您建立和操作受密碼保護的 PDF 檔案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

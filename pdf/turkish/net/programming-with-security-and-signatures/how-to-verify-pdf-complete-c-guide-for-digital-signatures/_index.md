@@ -24,10 +24,6 @@ title: PDF'yi Nasıl Doğrularsınız – Dijital İmzalar İçin Tam C# Rehberi
 url: /tr/net/programming-with-security-and-signatures/how-to-verify-pdf-complete-c-guide-for-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Doğrulama – Dijital İmzalar için Tam C# Rehberi
 
 Hiç bir iş ortağından veya müşteriden gelen **PDF dosyalarını nasıl doğrularsınız** diye merak ettiniz mi? Belki bir sözleşme size verildi ve gömülü dijital imzanın hâlâ güvenilir olduğundan emin olmanız gerekiyor. **Bu, imzalı PDF'lerle otomatik bir iş akışında çalışan herkes için yaygın bir sorun**.
@@ -255,8 +251,3 @@ C# kullanarak **PDF nasıl doğrulanır** imzalarını uçtan uca ele aldık. Re
 Bu rehberi faydalı bulduysanız, GitHub'da yıldız verin, ekip arkadaşlarınızla paylaşın veya aşağıya kendi ipuçlarınızı yorum olarak bırakın. Kodlamanın tadını çıkarın ve PDF'lerinizin güvenilir kalmasını dileriz!  
 
 ![how to verify pdf example](/images/verify-pdf.png "how to verify pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

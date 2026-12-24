@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 파일 압축 비활성화
 
 ## 소개
@@ -130,11 +124,3 @@ Console.WriteLine("\nFile compression disabled successfully.\nFile saved at " + 
 
 ### Aspose.PDF에 대한 지원은 어떻게 받을 수 있나요?
 방문하시면 지원을 받으실 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

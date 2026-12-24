@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 북마크 추출
 
 C#에서 Aspose.PDF 라이브러리를 사용하여 PDF 문서에서 북마크를 추출하는 방법에 대한 포괄적인 가이드에 오신 것을 환영합니다. 이 튜토리얼은 애플리케이션의 문서 처리 기능을 향상시키고자 하는 개발자나 효율적인 문서 관리에 관심 있는 모든 사람에게 적합합니다.
@@ -161,12 +154,3 @@ Aspose.PDF의 다른 기능(예: 북마크 편집, 추가)을 살펴보고, 워�
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 다음 리소스를 탐색하여 Aspose.PDF for .NET에 대한 이해를 높이고 구현 능력을 향상시키세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

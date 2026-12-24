@@ -57,11 +57,6 @@ url: /sv/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man taggar PDF: Skapa tillgängliga PDF-filer i Java med Aspose.PDF
 
 Att skapa **tillgängliga PDF**-dokument är avgörande för att säkerställa att alla användare, inklusive de som förlitar sig på hjälpmedelsteknik, kan läsa och interagera med ditt innehåll. I den här handledningen lär du dig **hur man taggar PDF**-filer med logisk struktur, genererar formaterade tabeller, ställer in dokumentets språk och lägger till alternativ text så att skärmläsare tolkar PDF-filen korrekt.
@@ -288,17 +283,8 @@ Du har nu en komplett, steg‑för‑steg‑guide för **hur man taggar PDF**‑
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Skapa tillgängliga PDF‑filer med bilder med Aspose.PDF för Java: En komplett guide till taggad PDF‑skapande](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Skapa tillgängliga taggade tabeller i PDF‑filer med Aspose.PDF för Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [Skapa och hantera taggade PDF‑filer med Aspose.PDF för Java: Förbättra tillgängligheten i dina dokument](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

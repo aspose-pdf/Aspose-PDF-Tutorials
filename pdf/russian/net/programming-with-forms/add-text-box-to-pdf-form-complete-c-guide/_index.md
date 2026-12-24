@@ -64,10 +64,6 @@ title: Добавить текстовое поле в PDF‑форму — По
 url: /ru/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление текстового поля в PDF‑форму – Полное руководство на C#
 
 Когда‑то вам нужно **добавить текстовое поле в PDF‑форму**, но вы не знали, какие вызовы API использовать? Вы не одиноки. Будь то сборщик отзывов, портал для подписания контрактов или простое поле комментария — заполняемое текстовое поле является универсальным решением. В этом руководстве мы пройдём точные шаги по **созданию заполняемого PDF‑текстового поля** и ответим на часто задаваемый вопрос **как добавить поле комментария PDF** с помощью Aspose.PDF for .NET.
@@ -267,8 +263,3 @@ Document doc = new Document(inputPath, new LoadOptions { Password = "secret" });
 - [Как добавить поля TextBox в PDF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [Как добавить и извлечь поля формы PDF с помощью Aspose.PDF for .NET: комплексное руководство](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [Как добавить всплывающие подсказки к тексту PDF с помощью Aspose.PDF for .NET (Forms & Annotations)](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

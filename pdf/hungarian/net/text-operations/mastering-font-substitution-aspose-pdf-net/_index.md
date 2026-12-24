@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Fő betűtípus-helyettesítés PDF-ekben az Aspose.PDF for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -163,12 +156,3 @@ Kísérletezzen az Aspose.PDF által kínált további funkciókkal, hogy javít
 - **Támogatási fórum:** [Aspose PDF-támogatás](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével felkészült leszel a betűtípus-helyettesítések kezelésére .NET alkalmazásaidban az Aspose.PDF használatával. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

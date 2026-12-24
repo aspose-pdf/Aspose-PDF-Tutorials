@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일 암호화
 
 ## 소개
@@ -120,11 +114,3 @@ Aspose.PDF는 RC4, AES 등 다양한 알고리즘을 지원합니다. 귀하의 
 
 ### 추가 도움이나 지원은 어디에서 받을 수 있나요?
 질문이나 지원이 필요하시면 언제든지 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

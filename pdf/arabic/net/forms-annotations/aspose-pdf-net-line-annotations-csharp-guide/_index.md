@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان شرح الأسطر باستخدام Aspose.PDF .NET: دليل شامل بلغة C#
 
 هل تواجه صعوبة في استخراج وإدارة خصائص التعليقات التوضيحية للأسطر من ملفات PDF باستخدام C#؟ تعمق في هذا الدليل الشامل للاستفادة من قوة Aspose.PDF لـ .NET. سيرشدك هذا البرنامج التعليمي خلال قراءة التعليقات التوضيحية للأسطر بكفاءة، والاستفادة من خصائصها مثل نسبة المقياس، وتسمية الوحدة، ومعامل التحويل، وفاصل الكسور. استكشف كيفية إعداد بيئتك، وتطبيق الميزات، واستكشاف التطبيقات العملية، وتحسين الأداء.
@@ -160,11 +153,3 @@ Aspose.PDF for .NET هي مكتبة مصممة لإنشاء ملفات PDF وم�
 - **نسخة تجريبية مجانية**: [ابدأ بفترة تجريبية مجانية](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**: [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [انضم إلى منتدى Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

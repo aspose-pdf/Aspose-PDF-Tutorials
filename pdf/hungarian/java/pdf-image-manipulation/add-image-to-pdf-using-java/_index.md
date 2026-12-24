@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép hozzáadása PDF-hez Java használatával
-
 
 ## Bevezetés a képek PDF-hez való hozzáadásába Java használatával
 
@@ -118,11 +111,3 @@ Az Aspose.PDF for Java számos képformátumot támogat, beleértve a PNG, JPEG,
 ### Hozzáadhatok képeket a PDF-oldal meghatározott helyeire?
 
 Igen, a kép pontos pozícióját a PDF oldalon belül a felső és a bal margó beállításával adhatja meg, ahogy a 4. lépésben látható.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

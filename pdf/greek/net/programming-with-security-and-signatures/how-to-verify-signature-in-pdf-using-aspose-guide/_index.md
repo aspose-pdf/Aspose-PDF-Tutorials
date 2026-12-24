@@ -25,10 +25,6 @@ title: Πώς να επαληθεύσετε την υπογραφή σε PDF χ�
 url: /el/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Επαληθεύσετε την Υπογραφή σε PDF χρησιμοποιώντας το Aspose – Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να επαληθεύσετε την υπογραφή** σε ένα PDF χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να *ελέγξουν την εγκυρότητα της υπογραφής pdf* σε μια εφαρμογή .NET, ειδικά όταν η υπογραφή εξαρτάται από μια Αρχή Πιστοποίησης (CA) και απαντήσεις OCSP.
@@ -235,8 +231,3 @@ namespace PdfSignatureDemo
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αντικαταστήσετε το OCSP URL με το δικό σας CA, πειραματιστείτε με πολλαπλές υπογραφές ή ενσωματώστε τη λογική επαλήθευσης σε ένα ASP.NET API που ελέγχει PDF που ανεβάζουν οι χρήστες σε πραγματικό χρόνο. Οι έννοιες που μάθατε εδώ—*digital signature verification pdf*, *check pdf signature validity* και *how to validate signature*—είναι φορητές σε πολλά .NET projects, οπότε θα τις ξαναχρησιμοποιείτε ξανά και ξανά.
 
 Έχετε περισσότερες ερωτήσεις; Αφήστε ένα σχόλιο, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 将表格添加到 PDF
 ## 介绍
 您是否在使用 .NET 将表格插入 PDF 文档时遇到困难？本指南将指导您使用 Aspose.PDF for .NET 轻松将表格添加到 PDF 文件。无论您是自动化报告生成的开发人员，还是需要增强文档演示效果的开发人员，本教程都能提供所需的所有工具和见解。
@@ -192,12 +185,3 @@ namespace AsposePdfFeatures
    - 是的，您可以使用 `BorderInfo` 类以进行更多定制。
 3. **是否可以将表格添加到多个页面？**
    - 当然！您可以遍历多个页面并根据需要添加表格。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como concatenar e inserir páginas em branco em PDFs usando .NET e Aspose.PDF
 
 ## Introdução
@@ -177,11 +170,3 @@ Incentivamos você a implementar esta solução em seus projetos e ver como ela 
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Este tutorial deve equipar você com o conhecimento necessário para implementar com eficiência a concatenação de PDF e a inserção de páginas em branco usando o Aspose.PDF para .NET. Explore mais recursos, personalize seus fluxos de trabalho e aprimore suas capacidades de processamento de documentos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

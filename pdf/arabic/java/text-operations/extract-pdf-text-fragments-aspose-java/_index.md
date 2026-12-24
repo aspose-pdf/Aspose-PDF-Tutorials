@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج أجزاء نصية من ملف PDF باستخدام Aspose.PDF لـ Java: دليل شامل
 
 ## مقدمة
@@ -219,11 +214,3 @@ public class AsposePdfSetup {
    - تتوفر نسخة تجريبية مجانية، ولكن للحصول على الوظائف الكاملة، فكر في شراء ترخيص أو الحصول على ترخيص مؤقت.
 5. **أين يمكنني العثور على موارد ودعم إضافي لـ Aspose.PDF؟**
    - قم بزيارة الموقع الرسمي [وثائق Aspose](https://docs.aspose.com/pdf/java/) ومنتديات المجتمع للحصول على المزيد من المعلومات والمساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

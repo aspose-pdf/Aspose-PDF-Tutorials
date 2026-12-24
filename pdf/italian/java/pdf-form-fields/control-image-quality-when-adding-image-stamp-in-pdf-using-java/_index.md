@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controllo della qualità dell'immagine quando si aggiunge un timbro immagine in un PDF utilizzando Java
-
 
 ## Introduzione al controllo della qualità dell'immagine durante l'aggiunta di un timbro immagine in un PDF tramite Java
 
@@ -102,11 +95,3 @@ Puoi integrare questo processo di stampaggio delle immagini nella tua applicazio
 ### Dove posso trovare ulteriore documentazione su Aspose.PDF per Java?
 
 È possibile fare riferimento alla documentazione Aspose.PDF per Java [Qui](https://reference.aspose.com/pdf/java/) per informazioni dettagliate sulle sue caratteristiche e sul suo utilizzo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

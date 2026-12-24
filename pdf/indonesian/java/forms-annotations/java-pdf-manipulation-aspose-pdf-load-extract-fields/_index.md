@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipulasi PDF Java: Memuat & Mengekstrak Kolom Menggunakan Aspose.PDF untuk Java
 ## Perkenalan
 Kelola dokumen PDF dengan mudah dalam aplikasi Java Anda dengan mengekstrak data tertentu, mengotomatiskan pemrosesan formulir, atau mengakses konten secara terstruktur. Panduan ini akan menunjukkan kepada Anda cara memanfaatkan kekuatan Aspose.PDF untuk Java, sehingga tugas-tugas ini menjadi mudah.
@@ -131,11 +126,3 @@ Untuk lebih meningkatkan keterampilan Anda, jelajahi fungsionalitas tambahan yan
 - [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 Dengan memanfaatkan Aspose.PDF, Anda dapat menyederhanakan tugas manipulasi PDF dalam aplikasi Java Anda secara signifikan. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vẽ đường thẳng ngang trang trong PDF bằng Java
-
 
 ## Giới thiệu về Vẽ Đường Thẳng Trên Trang trong PDF bằng Java
 
@@ -137,11 +130,3 @@ Có, Aspose.PDF for Java tương thích với Java 8 và các phiên bản mới
 ### Tôi có thể tìm thêm ví dụ và tài liệu về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu toàn diện và nhiều ví dụ hơn trên trang tài liệu Aspose.PDF cho Java: [đây](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

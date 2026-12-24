@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحسين مستندات PDF للويب باستخدام Aspose.PDF .NET: برنامج تعليمي شامل
 
 ## مقدمة
@@ -125,12 +118,3 @@ pdfDocument.Save(outputPath);
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 استكشف هذه الموارد لتعميق فهمك وتحسين مهاراتك في تحسين ملفات PDF باستخدام Aspose.PDF لـ .NET. نتمنى لك تجربة تحسين ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

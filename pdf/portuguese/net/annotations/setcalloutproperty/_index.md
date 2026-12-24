@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir propriedade de chamada em arquivo PDF
 
 ## Introdução
@@ -160,11 +154,3 @@ Sim, o Aspose.PDF suporta vários tipos de anotações, incluindo destaques, car
 ### O conteúdo de rich text é limitado a HTML?
 
 O `RichText` A propriedade suporta um subconjunto de HTML, permitindo que você inclua texto estilizado e formatação básica.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

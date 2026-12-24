@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF ke SVG
 
 ## Perkenalan
@@ -125,11 +119,3 @@ Anda dapat mencari bantuan dari [Forum dukungan Aspose](https://forum.aspose.com
 
 ### Dapatkah saya menggunakan Aspose.PDF untuk tujuan komersial?
 Ya, Anda dapat membeli lisensi untuk penggunaan komersial dari [Halaman pembelian Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

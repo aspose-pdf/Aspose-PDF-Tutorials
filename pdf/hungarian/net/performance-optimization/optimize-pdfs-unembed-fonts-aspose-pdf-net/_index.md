@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Betűtípusok beágyazásának eltávolítása PDF-ekből az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -172,12 +165,3 @@ Abszolút! Az Aspose.PDF zökkenőmentesen integrálható különféle .NET kör
 - **Támogatás**: [Aspose Közösségi Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ennek az oktatóanyagnak a követésével hatékonyan optimalizálhatod PDF-fájljaidat az Aspose.PDF for .NET használatával. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

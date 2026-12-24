@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 不足しているフォントを置き換える
 
 ## 導入
@@ -117,11 +111,3 @@ Aspose.PDF のフォント置換機能を使用して、不足しているフォ
 
 ### Aspose.PDF のサポートはどこで受けられますか?
 Asposeフォーラムでサポートを見つけたり質問したりできます [ここ](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

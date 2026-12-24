@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Changer le mot de passe dans un fichier PDF
 
 ## Introduction
@@ -129,11 +123,3 @@ Vous pouvez utiliser une boucle pour traiter plusieurs fichiers PDF s'ils se tro
 
 ### Où puis-je trouver plus d'informations sur Aspose.PDF ?
 Pour une documentation détaillée, rendez-vous sur [Aspose.Référence](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

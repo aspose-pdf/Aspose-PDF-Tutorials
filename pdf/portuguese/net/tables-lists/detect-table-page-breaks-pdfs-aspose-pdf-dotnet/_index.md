@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como detectar quebras de página de tabela em PDFs usando Aspose.PDF .NET
 
 ## Introdução
@@ -228,11 +221,3 @@ Seguindo este tutorial, você aprendeu a detectar quebras de página em tabelas 
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
 
 Ao se equipar com essas habilidades, você estará pronto para lidar com tarefas complexas de geração de PDF usando o Aspose.PDF para .NET. Divirta-se criando documentos profissionais e perfeitos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

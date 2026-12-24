@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dinamikus PDF fejlécek elsajátítása táblázatokkal és képekkel az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -160,11 +153,3 @@ További kutatás céljából érdemes lehet különböző fejlécelemekkel kís
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 
 Lépjen be még ma az Aspose.PDF for .NET segítségével dinamikus és vizuálisan vonzó PDF-ek létrehozásának útjára!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

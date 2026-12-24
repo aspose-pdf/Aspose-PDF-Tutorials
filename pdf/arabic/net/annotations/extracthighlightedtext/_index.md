@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص المميز في ملف PDF
 
 ## مقدمة
@@ -120,11 +114,3 @@ foreach (TextFragment tf in collection)
 
 ### هل يدعم Aspose.PDF منصات أخرى إلى جانب .NET؟  
 نعم، يدعم Aspose.PDF أيضًا Java ومنصات أخرى، مما يوفر وظائف مماثلة عبر بيئات مختلفة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

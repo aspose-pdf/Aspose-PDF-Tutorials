@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ซ่อนเส้นขอบเซลล์แบบขยายใน PDF โดยใช้ Java
-
 
 ## บทนำการซ่อนเส้นขอบเซลล์แบบขยายใน PDF โดยใช้ Java
 
@@ -118,11 +111,3 @@ Aspose.PDF สำหรับ Java เป็นไลบรารีเชิง
 ### ฉันสามารถซ่อนเส้นขอบเฉพาะสำหรับเซลล์เฉพาะได้หรือไม่
 
 แน่นอน! คุณสามารถใช้ตรรกะการซ่อนขอบได้ตามโครงสร้างและการออกแบบตารางของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 보기 시 페이지 지정
 
 ## 소개
@@ -174,11 +168,3 @@ doc.Save(dataDir + "goto2page_out.pdf");
 
 ### Aspose.PDF for .NET에 대한 무료 평가판이 있나요?
 네! Aspose.PDF 무료 체험판을 다운로드하실 수 있습니다. [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

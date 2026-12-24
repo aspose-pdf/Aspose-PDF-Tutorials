@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la gestione dei PDF: aprire e gestire le proprietà dei documenti con Aspose.PDF per .NET
 
 ## Introduzione
@@ -166,11 +159,3 @@ Per ulteriori approfondimenti, si consiglia di integrare queste funzionalità co
 - **Prova gratuita**: Prova Aspose.PDF con un [prova gratuita](https://releases.aspose.com/pdf/net/).
 - **Licenza temporanea**: Richiedi una licenza temporanea da [Pagina della licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Unisciti alla community e chiedi aiuto su [Aspose Forum]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

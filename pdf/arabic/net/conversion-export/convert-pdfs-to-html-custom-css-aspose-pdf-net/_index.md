@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل ملفات PDF إلى HTML تفاعلي باستخدام CSS مخصص باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -207,11 +200,3 @@ private static string Strategy_5_CSS_MAKING_CUSTOM_URL_FOR_MULTIPAGING(HtmlSaveO
 شرح لك هذا البرنامج التعليمي خطوات تحويل ملفات PDF إلى HTML تفاعلية باستخدام Aspose.PDF .NET. تعلمت كيفية تنظيف المجلدات المستهدفة، وتهيئة إعدادات تحويل المستندات وتكوينها، وتطبيق استراتيجيات CSS مخصصة لعرض تقديمي ويب أنيق.
 
 هل أنت مستعد للمضي قدمًا؟ استكشف الميزات الإضافية لـ Aspose.PDF وفكّر في دمج هذه الحلول ضمن أنظمة أوسع، مثل منصات إدارة المحتوى (CMS) أو مواقع التجارة الإلكترونية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

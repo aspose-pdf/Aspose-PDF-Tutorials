@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دليل شامل لتحويل HTML إلى PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -193,11 +186,3 @@ A2: قم بتنفيذ كتل try-catch حول كود التحويل الخاص �
 - **تحميل:** احصل على أحدث إصدار من [إصدارات Aspose](https://releases.aspose.com/pdf/net/)
 - **شراء:** لمزيد من المعلومات، قم بزيارة [صفحة شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية:** جرب Aspose.PDF مع نسخة تجريبية مجانية على [صفحة منتج Aspose](https://products.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

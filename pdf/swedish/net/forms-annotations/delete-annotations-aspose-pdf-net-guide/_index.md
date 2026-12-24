@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här tar du bort PDF-anteckningar med Aspose.PDF för .NET: En komplett guide
 
 ## Introduktion
@@ -153,12 +146,3 @@ A5: Även om direkt förhandsgranskning inte ingår i den här funktionen kan du
 - **Supportforum**: [Ställ frågor](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden kan du förbättra din dokumenthanteringsprocess och utnyttja kraften i Aspose.PDF för .NET till dess fulla potential. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

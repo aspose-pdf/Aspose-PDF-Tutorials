@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تضمين الخطوط في ملفات PDF باستخدام Aspose.PDF لـ Java: دليل شامل
 
 ## مقدمة
@@ -178,11 +173,3 @@ doc.save(outputDir + "/FormFontEmbedded_output.pdf");
 - **يدعم**: [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 بفضل هذه الموارد، ستكون جاهزًا لمواجهة أي تحديات واستكشاف الإمكانات الهائلة لـ Aspose.PDF لـ Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

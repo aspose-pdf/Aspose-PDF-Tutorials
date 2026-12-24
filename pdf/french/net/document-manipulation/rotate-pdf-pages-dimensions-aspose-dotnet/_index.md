@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Faire pivoter des pages PDF et récupérer des dimensions avec Aspose.PDF pour .NET
 
 ### Introduction
@@ -159,12 +152,3 @@ Dans ce tutoriel, vous avez appris à exploiter Aspose.PDF pour .NET pour faire 
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 N'hésitez pas à explorer ces ressources pour obtenir des informations plus détaillées et une assistance lorsque vous travaillez avec Aspose.PDF dans vos projets.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

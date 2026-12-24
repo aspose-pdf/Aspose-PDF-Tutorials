@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwertuj XFA do AcroForms w Java za pomocą Aspose.PDF
 ## Wstęp
 Masz problemy z formularzami PDF wykorzystującymi XML Forms Architecture (XFA), które nie spełniają Twoich potrzeb? Konwersja ich do bardziej uniwersalnych, kompatybilnych formularzy AcroForms może usprawnić Twoje przepływy pracy. Ten kompleksowy przewodnik pokaże Ci, jak przekonwertować formularz XFA na standardowy formularz AcroForm w Javie przy użyciu Aspose.PDF.
@@ -111,11 +106,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak konwertować formularze XFA na 
 - **Zakup**: [Kup licencję Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna i licencja tymczasowa**: [Rozpocznij pracę z Aspose](https://releases.aspose.com/pdf/java/), [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

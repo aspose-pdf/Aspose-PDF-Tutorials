@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة الخطوط غير المستخدمة في ملف PDF
 
 ## مقدمة
@@ -151,11 +145,3 @@ catch (Exception ex)
 
 ### هل هناك طريقة بديلة لإزالة الخطوط غير المستخدمة؟
 يعد برنامج Aspose.PDF لـ .NET فعالاً للغاية لهذا الغرض، على الرغم من أن المكتبات أو الأدوات الأخرى قد تقدم وظائف مماثلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

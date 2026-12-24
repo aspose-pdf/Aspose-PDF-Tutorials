@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में टेक्स्ट ब्लॉक संरचना तत्व
-
 
 ## जावा का उपयोग करके पीडीएफ में टेक्स्ट ब्लॉक संरचना तत्वों का परिचय
 
@@ -94,11 +87,3 @@ for (com.aspose.pdf.Page page : pdfDocument.getPages()) {
 ### मैं Java के लिए Aspose.PDF के लिए अधिक संसाधन और दस्तावेज़ कहां पा सकता हूं?
 
 आप Java के लिए Aspose.PDF के लिए व्यापक दस्तावेज़ और संसाधनों तक पहुँच सकते हैं [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

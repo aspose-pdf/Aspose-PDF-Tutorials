@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der PDF-Anmerkungsbehandlung mit Aspose.PDF Java: Ein umfassender Leitfaden
 
 ## Einführung
@@ -181,11 +176,3 @@ Sie sollten nun ein solides Verständnis dafür haben, wie Sie PDF-Anmerkungen m
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Begeben Sie sich auf die Reise zur Beherrschung der PDF-Bearbeitung mit Aspose.PDF in Java und schöpfen Sie das volle Potenzial Ihrer Dokumentenverwaltungslösungen aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

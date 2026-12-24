@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء وتخصيص ملف PDF باستخدام المستطيلات
 
 يوضح هذا الدليل كيفية إنشاء مستند PDF باستخدام Aspose.PDF لـ .NET، مع دمج مستطيلات ملونة بمؤشرات Z مختلفة للتحكم في طبقاتها. اتبع التعليمات خطوة بخطوة لإضافة أشكال إلى ملف PDF وحفظه، مما يُحسّن إمكانيات إنشاء ملفات PDF في تطبيقك.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/graphs/control-rectangle-z-order" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## تعليمات التثبيت
 1. تأكد من إعداد بيئة تطوير .NET (مثل Visual Studio).
@@ -36,11 +24,3 @@
 ## للحصول على توثيق مفصل، قم بزيارة:  
 - [توثيق Aspose.PDF لـ .NET](https://docs.aspose.com/pdf/net/)  
 - [مرجع API لـ Aspose.PDF لـ .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

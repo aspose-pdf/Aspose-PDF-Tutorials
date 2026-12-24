@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verbessern von PDFs mit JavaScript unter Verwendung von Aspose.PDF .NET
 
 ## Einführung
@@ -172,11 +165,3 @@ Dieser Leitfaden führt Sie durch die leistungsstarken Funktionen von Aspose.PDF
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Begeben Sie sich noch heute auf Ihre PDF-Anpassungsreise mit Aspose.PDF für .NET und erschließen Sie sich neue Möglichkeiten im Dokumentenmanagement!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

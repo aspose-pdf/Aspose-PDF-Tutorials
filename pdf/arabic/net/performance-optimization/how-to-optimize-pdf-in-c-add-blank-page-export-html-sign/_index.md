@@ -22,10 +22,6 @@ title: كيفية تحسين PDF في C# إضافة صفحة فارغة، تصد
 url: /ar/net/performance-optimization/how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحسين PDF في C# – إضافة صفحة فارغة، تصدير HTML، توقيع
 
 هل تساءلت يومًا **كيف يمكن تحسين ملفات PDF** في مشروع .NET دون التضحية بالجودة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تقليل حجم ملفات PDF الضخمة، أو إضافة صفحة إضافية، أو وضع توقيع رقمي في الأعلى — مع القدرة على تقديم نسخة HTML للمتصفحات.
@@ -201,8 +197,3 @@ class Program
         var signature = new PdfFileSignature(pdfDocument);
         var pkcs7 = new PKCS7Detached("YOUR_DIRECTORY/mycert.pfx", "pwd", DigestHashAlgorithm.Sha3_256
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

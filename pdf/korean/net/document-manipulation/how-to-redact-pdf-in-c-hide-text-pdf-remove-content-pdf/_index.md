@@ -22,10 +22,6 @@ title: C#에서 PDF를 가리기(편집)하는 방법 – 텍스트 숨기기 PD
 url: /ko/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 가리기 – 텍스트 PDF 숨기기 및 콘텐츠 PDF 제거
 
 타사 도구를 가지고 시간을 들여서 **how to redact pdf** 하는 방법을 고민해 본 적 있나요? 당신만 그런 것이 아닙니다. 규정 준수가 중요한 많은 프로젝트에서 텍스트 PDF를 숨기고, 기밀 데이터를 제거하면서도 문서의 나머지 부분은 그대로 유지해야 합니다.  
@@ -217,8 +213,3 @@ class Program
 --- 
 
 ![PDF 가리기 예시](redaction-example.png){: .align-center alt="PDF 가리기 예시"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

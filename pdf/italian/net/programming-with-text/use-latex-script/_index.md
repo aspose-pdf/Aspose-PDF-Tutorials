@@ -7,12 +7,6 @@
 "weight": 550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzare lo script Latex nel file PDF
 
 ## Introduzione
@@ -175,11 +169,3 @@ Sì, per utilizzarlo al meglio, avrai bisogno di una licenza attiva. Tuttavia, p
 
 ### Posso modificare gli script LaTeX una volta aggiunti al PDF?
 Dopo aver aggiunto uno script LaTeX e averlo salvato nel PDF, sarà necessario modificare il codice sorgente e rigenerare il documento per apportare le modifiche.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

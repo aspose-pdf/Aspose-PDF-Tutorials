@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 이미지
-
 
 PDF 문서에서 이미지는 정보를 효과적으로 전달하는 데 필수적인 요소입니다. 저희 튜토리얼 시리즈에서는 Aspose.PDF for Java를 활용한 PDF 이미지 조작 기술을 소개합니다. 이미지 처리 능력을 향상시키고자 하는 개발자든, 시각적으로 매력적인 PDF를 만들고자 하는 개발자든, 이 튜토리얼은 Java 기반 PDF에서 이미지를 다루는 기술을 마스터하는 데 도움이 될 것입니다.
 
@@ -47,11 +40,3 @@ Aspose.PDF for Java를 사용하여 Java에서 PDF의 이미지 속성을 추출
 Aspose.PDF for Java를 사용하여 PDF 파일에서 이미지를 추출하는 방법을 알아보세요. 소스 코드가 포함된 단계별 가이드입니다. 지금 바로 PDF 이미지 추출 기능을 사용해 보세요.
 ### [Java를 사용하여 PDF 파일에 포함된 이미지 이름 가져오기](./get-name-of-images-embedded-in-pdf-file-using-java/)
 Java와 Aspose.PDF for Java를 사용하여 PDF 파일에서 내장 이미지 이름을 추출하는 방법을 알아보세요. 효율적인 PDF 데이터 추출을 위한 소스 코드와 단계별 가이드를 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

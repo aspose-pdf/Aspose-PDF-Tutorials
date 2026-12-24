@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF űrlapmezők kinyerése egy adott régióból az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -166,12 +159,3 @@ V5: Alternatívák lehetnek az iTextSharp és a Pdfium. Az Aspose.PDF azonban á
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
 
 Induljon el az Aspose.PDF segítségével, és egyszerűsítse PDF-feldolgozási feladatait még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

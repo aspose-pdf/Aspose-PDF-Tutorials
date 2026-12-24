@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าใบอนุญาตการใช้ทรัพยากรแบบฝังตัว
 
 ## การแนะนำ
@@ -112,11 +106,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ช
 
 ### ฉันควรทำอย่างไรหากพบปัญหา?
 หากคุณประสบปัญหาใดๆ คุณสามารถขอความช่วยเหลือได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

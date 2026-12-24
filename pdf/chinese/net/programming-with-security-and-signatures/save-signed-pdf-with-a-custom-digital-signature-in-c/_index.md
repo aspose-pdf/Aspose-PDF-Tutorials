@@ -30,10 +30,6 @@ title: 在 C# 中使用自定义数字签名保存已签名的 PDF
 url: /zh/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用自定义数字签名在 C# 中保存已签名的 PDF
 
 如果您需要以编程方式 **save signed PDF** 文件，本指南将为您提供完整的解决方案。您将学习如何使用 Aspose.PDF 添加数字签名 PDF，注入您自己的私钥逻辑，并将最终文档写入磁盘。
@@ -207,8 +203,3 @@ class Program
 - [如何使用 C# 验证 PDF 中的签名 – 完整 Aspose 指南](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
 - [如何使用 Aspose.PDF .NET 提取 PDF 签名信息：一步一步指南](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [在 C# 中验证数字签名 PDF – 完整 Aspose-Pdf 指南](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET ile PDF Yer İşaretlerini Yönetin
 
 ## giriiş
@@ -151,11 +144,3 @@ PDF yönetimine daha derinlemesine dalmaya hazır mısınız? Bu çözümleri ke
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu takip ederek, Aspose.PDF kullanarak PDF yer imi yönetimini .NET uygulamalarınıza etkili bir şekilde entegre edebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

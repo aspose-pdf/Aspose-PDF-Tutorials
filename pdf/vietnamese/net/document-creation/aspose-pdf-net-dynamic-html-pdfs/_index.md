@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo PDF động dễ dàng bằng Aspose.PDF .NET: Thêm nội dung HTML
 
 Trong thời đại kỹ thuật số ngày nay, việc tạo ra các tài liệu PDF năng động và hấp dẫn về mặt hình ảnh là điều cần thiết đối với các doanh nghiệp muốn thu hút đối tượng mục tiêu của mình một cách hiệu quả. Cho dù bạn đang tạo báo cáo, hóa đơn hay tài liệu tiếp thị, việc kết hợp nội dung HTML phong phú vào PDF của bạn có thể nâng cao đáng kể trải nghiệm của người dùng. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.PDF .NET để thêm các đoạn HTML vào tài liệu PDF của bạn một cách liền mạch, nâng cao cả chức năng và tính thẩm mỹ.
@@ -181,11 +174,3 @@ Khám phá thêm bằng cách tích hợp các kỹ thuật này vào các dự 
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Bây giờ bạn đã có đủ công cụ và kiến thức, tại sao không bắt đầu thử nghiệm Aspose.PDF cho .NET ngay hôm nay?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

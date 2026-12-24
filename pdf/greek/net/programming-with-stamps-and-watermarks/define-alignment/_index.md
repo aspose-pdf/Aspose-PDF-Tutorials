@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός ευθυγράμμισης σε αρχείο PDF
 
 ## Εισαγωγή
@@ -183,11 +177,3 @@ Console.WriteLine("\nAlignment defined successfully for text stamp.\nFile saved 
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.PDF;  
 Μπορείτε να βρείτε βοήθεια και υποστήριξη στο [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

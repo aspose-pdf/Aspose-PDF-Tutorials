@@ -7,12 +7,6 @@
 "weight": 480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поиск текста с помощью Dot Net Regex
 
 ## Введение
@@ -160,11 +154,3 @@ Aspose.PDF — это библиотека .NET, которая позволяе
 
 ### Существует ли пробная версия Aspose.PDF?
 Да, вы можете загрузить бесплатную пробную версию с сайта [Страница релизов Aspose](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

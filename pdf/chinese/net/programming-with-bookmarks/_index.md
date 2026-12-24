@@ -6,12 +6,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用书签进行编程
 
 Aspose.PDF for .NET 的书签编程教程将指导您操作和管理 PDF 文档中的书签。学习如何创建、编辑和删除书签，以便更轻松地浏览和组织 PDF 文件。
@@ -32,11 +26,3 @@ Aspose.PDF for .NET 的书签编程教程将指导您操作和管理 PDF 文档�
 | [继承 PDF 文件的缩放功能](./inherit-zoom/) 通过本分步指南学习如何使用 Aspose.PDF for .NET 继承 PDF 文件的缩放功能。提升您的 PDF 查看体验。|  
 | [更新 PDF 文件中的书签](./update-bookmarks/) 本指南将指导您如何使用 Aspose.PDF for .NET 更新 PDF 文件中的书签。非常适合希望高效修改 PDF 书签的开发人员。|  
 | [更新 PDF 文件中的子书签](./update-child-bookmarks/) 学习如何使用 Aspose.PDF for .NET 更新 PDF 文件中的子书签，并遵循本分步指南。增强您的 PDF 导航功能。|  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

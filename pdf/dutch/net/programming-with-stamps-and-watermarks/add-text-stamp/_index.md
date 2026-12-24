@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekststempel toevoegen in PDF-bestand
 
 ## Invoering
@@ -165,11 +159,3 @@ U kunt een tijdelijke vergunning aanvragen door naar de website te gaan [aankoop
 
 ### Waar kan ik ondersteuning vinden voor Aspose.PDF?
 Ondersteuning voor Aspose.PDF is beschikbaar op hun [ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

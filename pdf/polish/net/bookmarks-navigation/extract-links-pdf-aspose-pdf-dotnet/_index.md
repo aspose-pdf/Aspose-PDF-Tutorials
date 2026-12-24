@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić hiperłącza z pliku PDF za pomocą Aspose.PDF dla platformy .NET
 
 ## Wstęp
@@ -198,11 +191,3 @@ A5: Nie istnieje żaden wewnętrzny limit. Należy jednak wziąć pod uwagę wp�
 - **Forum wsparcia**: [Wsparcie Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę ze znajomością programu Aspose.PDF for .NET i wykorzystaj w pełni jego możliwości w zakresie zarządzania treścią plików PDF i wyodrębniania jej z nich!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

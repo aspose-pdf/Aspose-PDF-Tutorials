@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF निर्माण और हेरफेर में महारत हासिल करें: एक व्यापक गाइड
 
 ## परिचय
@@ -223,11 +216,3 @@ public class AddingHeaderAndDataRowToTable
 1. **वित्तीय रिपोर्टिंग**: नेस्टेड तालिकाओं और पीडीएफ में दोहराए जाने वाले कॉलम का उपयोग करके विस्तृत वित्तीय रिपोर्ट तैयार करें।
 2. **स्वचालित चालान निर्माण**गतिशील डेटा प्रविष्टियों और तालिका लेआउट के साथ जटिल चालान बनाएं।
 3. **गतिशील रिपोर्ट निर्माण**: कस्टम रिपोर्ट डिज़ाइन और जेनरेट करें जिनके लिए PDF दस्तावेज़ों के भीतर प्रोग्रामेटिक रूप से प्रबंधित सामग्री की आवश्यकता होती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

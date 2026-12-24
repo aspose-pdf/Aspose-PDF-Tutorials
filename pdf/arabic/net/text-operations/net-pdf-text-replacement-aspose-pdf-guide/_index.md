@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # استبدال نص PDF بكفاءة في .NET باستخدام Aspose.PDF
 ## مقدمة
 هل ترغب في تبسيط سير عمل مستنداتك بتحديث النص بكفاءة عبر ملفات PDF متعددة؟ مع تزايد الحاجة إلى الأتمتة في العمليات التجارية، يُمكن أن يُحدث استبدال النص في ملفات PDF دون فقدان التنسيق نقلة نوعية. يستفيد هذا البرنامج التعليمي من **Aspose.PDF لـ .NET** لتبسيط هذه المهمة، مما يجعلها مثالية للمطورين من المؤسسات والأفراد على حد سواء.
@@ -150,11 +143,3 @@ pdfContentEditor.Save(dataDir + "ReplaceText_out.pdf");
 ## موارد
 - **التوثيق:** استكشف المزيد من إمكانيات Aspose.PDF على [وثائق Aspose](https://reference.aspose.com/pdf/net/).
 - **تحميل:** الوصول إلى أحدث الإصدارات على [صفحة إصدارات Aspose PDF](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

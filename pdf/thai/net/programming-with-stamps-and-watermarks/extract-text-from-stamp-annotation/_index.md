@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากคำอธิบายแสตมป์
 
 ## การแนะนำ
@@ -128,11 +122,3 @@ Aspose.PDF สำหรับ .NET มีคุณสมบัติมากม
 
 ### Aspose.PDF สำหรับ .NET ฟรีหรือไม่?  
 Aspose.PDF สำหรับ .NET นำเสนอรุ่นทดลองใช้งานฟรี แต่หากต้องการเข้าถึงฟีเจอร์ชุดเต็ม คุณจะต้องซื้อใบอนุญาต นอกจากนี้ คุณยังสามารถสมัครใช้งาน [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

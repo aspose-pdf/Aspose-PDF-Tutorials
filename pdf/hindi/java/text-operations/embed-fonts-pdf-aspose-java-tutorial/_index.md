@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों में फ़ॉन्ट कैसे एम्बेड करें: एक व्यापक गाइड
 
 ## परिचय
@@ -178,11 +173,3 @@ Aspose.PDF को अन्य प्रणालियों जैसे द�
 - **सहायता**: [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 इन संसाधनों के साथ, आप किसी भी चुनौती से निपटने और Java के लिए Aspose.PDF की विशाल क्षमताओं का पता लगाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

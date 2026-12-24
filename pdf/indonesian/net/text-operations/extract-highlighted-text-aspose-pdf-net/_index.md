@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekstrak Teks yang Disorot dari PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -203,11 +196,3 @@ A: Gunakan NuGet untuk menginstal paket, lalu tambahkan direktif penggunaan yang
 - **Mendukung**: [Forum Komunitas Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah menerapkan fitur-fitur ini hari ini dan manfaatkan sepenuhnya kekuatan manipulasi PDF dengan Aspose.PDF untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

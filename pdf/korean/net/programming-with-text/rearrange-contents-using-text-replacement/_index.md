@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 텍스트 교체를 사용하여 콘텐츠 재정렬
 
 ## 소개
@@ -138,11 +132,3 @@ Aspose.PDF는 이미지를 조작하는 다양한 방법도 제공합니다.
 
 ### Aspose.PDF에 대한 지원은 어떻게 받을 수 있나요?
 당신은 그들의 도움을 찾을 수 있습니다 [지원 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

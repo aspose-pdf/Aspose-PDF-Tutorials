@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατακτήστε την Προσβάσιμη Δημιουργία PDF με το Aspose.PDF .NET: Δημιουργία PDF με ετικέτες και στυλιζαρισμένους πίνακες
 
 ## Εισαγωγή
@@ -156,11 +149,3 @@ for (int colIndex = 0; colIndex < 3; colIndex++) {
 
 ## Προτάσεις λέξεων-κλειδιών:
 ["Προσβάσιμο PDF με ετικέτες", "Aspose.PDF .NET", "Στυλιασμένοι πίνακες σε PDF", "Συμμόρφωση PDF/UA", "Δομημένη δημιουργία PDF"]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

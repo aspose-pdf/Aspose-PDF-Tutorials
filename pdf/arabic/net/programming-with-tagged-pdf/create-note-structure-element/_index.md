@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء عنصر هيكل الملاحظة
 
 ## مقدمة
@@ -162,11 +156,3 @@ Console.WriteLine(String.Format("PDF/UA compliance: {0}", isPdfUaCompliance));
 
 ### أين يمكنني الحصول على الدعم لـ Aspose.PDF؟
 للحصول على الدعم، قم بزيارة [منتدى Aspose](https://forum.aspose.com/c/pdf/10) حيث يمكنك طرح الأسئلة ومشاركة تجاربك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

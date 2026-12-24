@@ -61,10 +61,6 @@ title: Přidání obdélníku do PDF pomocí Aspose.PDF – Kompletní programov
 url: /cs/net/images-graphics/add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání obdélníku do PDF pomocí Aspose.PDF – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **přidat obdélník do PDF**, ale nevěděli, kde začít? Nejste v tom sami – mnoho vývojářů narazí na tuto překážku, když poprvé pracují s PDF knihovnami. Dobrou zprávou je, že Aspose.PDF celý proces zjednodušuje a navíc můžete **ověřit podpis PDF** bez nutnosti dalších nástrojů.
@@ -248,8 +244,3 @@ Vyzkoušejte tyto nápady, upravte souřadnice obdélníku nebo vyměňte čern�
 - [How to Add a Line Object in PDF Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
 - [How to Add Page Stamps in PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [How to Add a Text Stamp Footer in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中设置标注属性
 
 ## 介绍
@@ -160,11 +154,3 @@ doc.Save(dataDir + "SetCalloutProperty.pdf");
 ### 富文本内容是否仅限于 HTML？
 
 这 `RichText` 属性支持 HTML 子集，允许您包含样式文本和基本格式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # معالجة فعالة لتعليقات PDF في .NET باستخدام مكتبة Aspose.PDF
 
 ## مقدمة
@@ -194,12 +187,3 @@ ditor.Save(dataDir + "PdfAnnotationEditorFeatures_out.pdf");
 - [تنزيل Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/pdf/net/downloads) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

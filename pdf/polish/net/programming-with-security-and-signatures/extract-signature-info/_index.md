@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij informacje o podpisie
 
 ## Wstęp
@@ -148,11 +142,3 @@ Tak, Aspose.PDF umożliwia dostęp i modyfikowanie różnych typów pól formula
 
 ### Jak mogę wyświetlić szczegóły wyodrębnionego certyfikatu?
 Po zapisaniu certyfikatu jako `.cer` Plik można otworzyć za pomocą dowolnej przeglądarki certyfikatów lub zaimportować do systemowego magazynu certyfikatów w celu dalszej inspekcji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

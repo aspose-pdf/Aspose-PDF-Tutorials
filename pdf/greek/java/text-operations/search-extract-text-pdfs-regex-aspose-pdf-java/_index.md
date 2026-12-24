@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αναζητήσετε και να εξαγάγετε κείμενο χρησιμοποιώντας κανονικές εκφράσεις με το Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -174,11 +169,3 @@ for (com.aspose.pdf.TextFragment textFragment : textFragmentCollection) {
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Πειραματιστείτε με το Aspose.PDF για Java σήμερα και βελτιστοποιήστε τις εργασίες επεξεργασίας PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

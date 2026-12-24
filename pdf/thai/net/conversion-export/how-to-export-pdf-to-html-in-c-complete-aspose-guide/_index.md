@@ -41,10 +41,6 @@ title: วิธีแปลง PDF เป็น HTML ด้วย C# – คู
 url: /th/net/conversion-export/how-to-export-pdf-to-html-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการแปลง PDF เป็น HTML ใน C# – คู่มือ Aspose ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **how to export PDF** จะทำอย่างไรให้เป็นรูปแบบที่เหมาะกับเว็บโดยไม่เสียการจัดวาง? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่นการรายงานอัตโนมัติหรือพอร์ทัลดูตัวอย่างเอกสาร—**how to export PDF** มักกลายเป็นคอขวดอย่างรวดเร็ว.  
@@ -278,8 +274,3 @@ A: ได้—Aspose ยังมี `SvgSaveOptions`. กระบวนกา
 - [แปลง PDF เป็น HTML ด้วย Aspose.PDF สำหรับ .NET: คู่มือการส่งออกเป็นสตรีม](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
 - [แปลง PDF เป็น HTML ด้วย Aspose.PDF สำหรับ .NET: รักษาแบบอักษรในรูปแบบ TTF และ WOFF](/pdf/english/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
 - [แปลง HTML เป็น PDF ใน C# ด้วย Aspose.PDF: คู่มือฉบับสมบูรณ์](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

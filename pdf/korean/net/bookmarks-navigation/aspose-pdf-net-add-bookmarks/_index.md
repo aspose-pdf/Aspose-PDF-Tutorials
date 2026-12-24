@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF에서 북마크 만들기 및 관리
 
 ## 소개
@@ -187,11 +180,3 @@ PDF에 북마크를 추가해 볼 준비가 되셨나요? 지금 바로 시작�
 - **지원하다**: [커뮤니티 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 따라 하면 Aspose.PDF for .NET을 사용하여 PDF 문서에 북마크를 추가하는 강력한 방법을 알게 되실 겁니다. 더 자세히 살펴보고 필요에 따라 더 많은 기능을 통합해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخراج بيانات PDF الوصفية باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -155,12 +148,3 @@ namespace PdfInfoExtractor
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 بفضل هذه الموارد، ستكون جاهزًا لإتقان التعامل مع ملفات PDF باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

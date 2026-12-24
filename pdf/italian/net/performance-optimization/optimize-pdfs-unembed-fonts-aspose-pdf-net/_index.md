@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come estrarre i font dai PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -172,12 +165,3 @@ Assolutamente sì! Aspose.PDF si integra perfettamente con vari ambienti e frame
 - **Supporto**: [Forum della comunità Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguendo questo tutorial, puoi ottimizzare efficacemente i tuoi file PDF utilizzando Aspose.PDF per .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

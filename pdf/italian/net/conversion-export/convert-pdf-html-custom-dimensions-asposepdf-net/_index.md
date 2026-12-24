@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come impostare le dimensioni della pagina PDF e convertirla in HTML utilizzando Aspose.PDF .NET
 
 ## Introduzione
@@ -205,11 +198,3 @@ Come passo successivo, esplora le funzionalità aggiuntive offerte da Aspose.PDF
 - **Prova gratuita e licenza temporanea**: Prova le funzionalità con una prova gratuita o richiedi una licenza temporanea su [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Questo tutorial si propone di fornirti le conoscenze e gli strumenti necessari per sfruttare al meglio Aspose.PDF per .NET nei tuoi progetti. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

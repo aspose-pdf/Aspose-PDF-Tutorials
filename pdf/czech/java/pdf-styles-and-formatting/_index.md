@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Styly a formátování PDF
-
 
 Styly a formátování PDF jsou základními aspekty vytváření vizuálně přitažlivých a profesionálně vypadajících dokumentů PDF. V této sérii tutoriálů se do těchto témat hlouběji ponoříme a využijeme sílu Aspose.PDF pro Javu. Ať už jste vývojář, který si chce zlepšit své dovednosti v oblasti manipulace s PDF, nebo designér, který chce doladit estetiku dokumentů, tyto tutoriály jsou vaší branou k zvládnutí stylů a formátování PDF v Javě.
 
@@ -45,11 +38,3 @@ Naučte se stylizovat tabulky v PDF dokumentech pomocí Javy s Aspose.PDF. Vytv�
 Naučte se, jak upravovat styly řádků tabulek PDF v Javě pomocí Aspose.PDF pro Javu. V tomto komplexním průvodci si můžete přizpůsobit barvy, přidat ohraničení a další funkce.
 ### [Stylizace textové struktury v PDF pomocí Javy](./style-text-structure-in-pdf-using-java/)
 Naučte se, jak stylizovat textové struktury v PDF pomocí Javy s naším podrobným návodem. Přizpůsobte si písma, barvy, hypertextové odkazy a další prvky pro profesionálně vypadající dokumenty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

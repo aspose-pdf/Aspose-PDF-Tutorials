@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-закладки и руководства по навигации для Aspose.PDF .NET
 
 Наши руководства по закладкам и навигации покажут вам, как улучшить удобство использования PDF-документов с помощью Aspose.PDF в .NET. Эти пошаговые руководства охватывают создание и управление иерархиями закладок, реализацию внутренних и внешних гиперссылок, построение структур оглавления и программную оптимизацию навигации по документу. Каждое руководство включает практические примеры кода C# для распространенных сценариев навигации, помогая вам создавать удобные для пользователя PDF-документы с интуитивно понятными системами навигации, которые улучшают процесс чтения.
@@ -141,11 +135,3 @@
 - [Загрузить Aspose.PDF для Net](https://releases.aspose.com/pdf/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

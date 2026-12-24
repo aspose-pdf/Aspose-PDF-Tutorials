@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmeren met stempels en watermerken
-
 
 De tutorials "Programmeren met stempels en watermerken" van Aspose.PDF voor .NET begeleiden u door de stappen om stempels en watermerken aan uw PDF-documenten toe te voegen. U leert hoe u stempels kunt aanpassen, tekst- en grafische watermerken kunt toepassen en hun positie en weergave kunt beheren. Deze tutorials helpen u op een eenvoudige en effectieve manier een beveiligings- en identificatielaag aan uw PDF-bestanden toe te voegen.
 
@@ -48,11 +41,3 @@ De tutorials "Programmeren met stempels en watermerken" van Aspose.PDF voor .NET
 | [PDF-opaciteit wijzigen met Aspose.PDF – Complete C#-gids](./change-pdf-opacity-with-aspose-pdf-complete-c-guide/) | Leer hoe u de doorzichtigheid van PDF-pagina's aanpast met Aspose.PDF voor .NET in C# met deze stapsgewijze handleiding. |  
 | [Batesnummering toevoegen aan PDF met Aspose – Stapsgewijze handleiding](./how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/) | Leer hoe u Bates-nummering toevoegt aan PDF's met Aspose.PDF voor .NET via een duidelijke stap‑voor‑stap gids. |
 | [Hoe batesnummering opties instellen in C# – volledige gids](./how-to-set-bates-numbering-options-in-c-complete-guide/) |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

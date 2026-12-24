@@ -5,20 +5,12 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس تعليمية حول نماذج PDF والتعليقات التوضيحية لـ Aspose.PDF .NET
 
 أتقن ميزات PDF التفاعلية مع دروسنا الشاملة حول نماذج وتعليقات Aspose.PDF لمطوري .NET. توضح لك هذه الأدلة العملية كيفية إنشاء نماذج PDF وتعبئتها، وتطبيق وظائف AcroForms وXFA، وإضافة التعليقات التوضيحية وعناصر الترميز وإدارتها. يوفر كل درس أمثلة مفصلة على أكواد C# لإنشاء مستندات PDF تفاعلية تدعم إدخال المستخدم والتعاون وعرض المحتوى الديناميكي.
 
 ## البرامج التعليمية المتاحة
 
-
-{{< tutorial-card link="./exclude-annotations/" title="مقارنة PDF جنبًا إلى جنب مع استبعاد التعليقات التوضيحية باستخدام Aspose.Pdf for .NET" imgSrc="./exclude-annotations/images/thumb.png" >}}
 ### [إضافة حقول النماذج إلى ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل](./add-pdf-form-fields-aspose-pdf-dotnet/)
 تعرّف على كيفية إضافة نص، ومربع اختيار، ومربع تحرير وسرد، وحقول متعددة الأسطر إلى ملفات PDF باستخدام Aspose.PDF لـ .NET. يغطي هذا الدليل الإعداد، وأمثلة التعليمات البرمجية، ونصائح التكامل.
 
@@ -36,7 +28,6 @@
 
 ### [إضافة حقول نصية إلى نماذج PDF باستخدام Aspose.PDF لـ .NET: دليل شامل](./add-textfields-pdf-aspose-dotnet-guide/)
 تعرف على كيفية إضافة حقول نصية بشكل ديناميكي إلى نماذج PDF الموجودة باستخدام Aspose.PDF لـ .NET، مما يعزز إدارة المستندات لديك بسهولة ودقة.
-
 
 ### [أتمتة ملء نماذج PDF ببيانات XML باستخدام Aspose.PDF لـ .NET](./import-xml-data-pdf-forms-aspose-pdf-net/)
 تعرّف على كيفية أتمتة ملء نماذج PDF باستخدام بيانات Aspose.PDF وXML. اتبع هذا الدليل لتطبيق فعّال، ونصائح لتحسين الأداء، وتطبيقات عملية.
@@ -233,7 +224,6 @@
 ### [إتقان التعامل مع حقول PDF باستخدام Aspose.PDF .NET: دليل شامل للمطورين](./aspose-pdf-net-mastering-field-manipulation-guide/)
 تعلّم كيفية أتمتة قراءة وإضافة وتعديل وحذف الحقول في ملفات PDF باستخدام Aspose.PDF .NET. مثالي للمطورين الذين يسعون إلى تبسيط سير عمل المستندات.
 
-
 ### [إتقان التعامل مع نماذج PDF في .NET مع النص العربي باستخدام Aspose.PDF](./aspose-pdf-net-arabic-text-manipulation/)
 تعلّم كيفية تحميل وتعديل نماذج PDF التي تحتوي على نص عربي بكفاءة باستخدام Aspose.PDF .NET. سهّل التعامل مع مستنداتك متعددة اللغات.
 
@@ -276,7 +266,6 @@
 ### [تحديث تعليقات PDF باستخدام Aspose.PDF .NET: دليل شامل](./update-pdf-annotations-aspose-pdf-dotnet/)
 تعرّف على كيفية تحديث تعليقات PDF برمجيًا باستخدام Aspose.PDF .NET. يغطي هذا الدليل نصائح حول الإعداد والتنفيذ والأداء.
 
-
 ## موارد إضافية
 
 - [توثيق Aspose.PDF للشبكة](https://docs.aspose.com/pdf/net/)
@@ -284,11 +273,3 @@
 - [تنزيل Aspose.PDF للشبكة](https://releases.aspose.com/pdf/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

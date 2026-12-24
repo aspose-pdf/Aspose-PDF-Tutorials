@@ -28,10 +28,6 @@ title: C#로 PDF 문서 만들기 – 태그된 텍스트와 위치 지정이 �
 url: /ko/net/programming-with-tagged-pdf/create-pdf-document-c-full-guide-with-tagged-text-and-positi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서 만들기 C# – 태그 텍스트와 위치 지정이 포함된 전체 가이드
 
 멋진 모양뿐 아니라 접근성을 위한 올바른 구조를 가진 **PDF 문서 C#**를 만들고 싶으신가요? 혼자가 아닙니다. 많은 개발자들이 빈 페이지 PDF를 추가하고, 태그된 콘텐츠를 삽입하며, 텍스트를 정확히 배치해야 할 때 난관에 부딪힙니다.
@@ -182,8 +178,3 @@ span이 준비되면 태그된 콘텐츠 트리의 루트에 연결합니다. �
 
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Create Tagged PDFs with Aspose.PDF for .NET&#58; A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

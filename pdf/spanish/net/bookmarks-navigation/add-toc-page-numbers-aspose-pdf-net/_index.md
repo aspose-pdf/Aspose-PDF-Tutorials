@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar una tabla de contenido con números de página en archivos PDF usando Aspose.PDF .NET
 
 ## Introducción
@@ -167,12 +160,3 @@ Sí, Aspose.PDF para .NET funciona bien en entornos web como ASP.NET, lo que le 
 - **Foro de soporte**: [Únase a la comunidad Aspose](https://forum.aspose.com/c/pdf/10)
 
 Esperamos que esta guía te haya sido útil para mejorar tus capacidades de gestión de documentos PDF. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

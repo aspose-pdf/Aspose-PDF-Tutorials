@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reemplazar fuentes en un archivo PDF
 
 ## Introducción
@@ -144,11 +138,3 @@ Sí, pero primero deberás descifrar el PDF usando el `Document.Decrypt` método
 
 ### ¿Cómo puedo obtener ayuda si tengo problemas?
 Puedes consultar el [foro de soporte](https://forum.aspose.com/c/pdf/10) para obtener ayuda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

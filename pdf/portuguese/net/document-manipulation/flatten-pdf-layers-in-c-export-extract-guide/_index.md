@@ -51,10 +51,6 @@ title: Aplanar Camadas de PDF em C# – Guia de Exportação e Extração
 url: /pt/net/document-manipulation/flatten-pdf-layers-in-c-export-extract-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplanar Camadas de PDF em C# – Guia de Exportação e Extração
 
 Já precisou **flatten PDF layers** mas não sabia por onde começar? Você não está sozinho. Seja limpando um arquivo de design com múltiplas camadas ou preparando um PDF para arquivamento, aprender **how to flatten layers** economiza muitas dores de cabeça depois.
@@ -244,8 +240,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Adicionar Camadas a Arquivo PDF](/pdf/english/net/programming-with-document/addlayers/)
 - [Adicionar Camadas de Linhas Coloridas a PDFs Usando Aspose.PDF para .NET: Um Guia Abrangente](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
 - [Como criar camadas PDF com Aspose.PDF para Java – Guia Passo a Passo](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение управления шрифтами PDF с помощью Aspose.PDF .NET
 
 ## Введение
@@ -146,11 +139,3 @@ A4: Используйте универсально поддерживаемые
   - Покупка: [Купить сейчас](https://purchase.aspose.com/buy)
   - Временная лицензия: [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: Получите помощь от сообщества по адресу [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

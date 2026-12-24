@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riduci documenti PDF
 
 ## Introduzione
@@ -29,7 +23,6 @@ Prima di entrare nei dettagli, assicuriamoci di avere tutto il necessario per ri
 4. PDF di esempio: avrai anche bisogno di un file PDF di esempio con cui lavorare. In questo tutorial, useremo "ShrinkDocument.pdf".
 
 Una volta che hai tutto questo, sei pronto per iniziare a programmare!
-
 
 ## Importa pacchetti
 
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 IL `"YOUR DOCUMENT DIRECTORY"` è solo un segnaposto. Sostituiscilo con il percorso effettivo in cui è archiviato il tuo documento PDF.
 
 Specificando il percorso del file, ci si assicura che il programma sappia dove trovare il documento da ridurre. Senza questo, il programma non saprà quale file ottimizzare.
-
 
 ## Passaggio 2: aprire il documento PDF
 
@@ -124,11 +116,3 @@ Assolutamente! Puoi scorrere una directory di PDF e applicare il metodo di ottim
 
 ### Esiste un modo per ridurre ulteriormente i PDF se questo metodo non riduce sufficientemente le dimensioni?
 Sì, puoi ridurre ulteriormente le dimensioni del file comprimendo le immagini, riducendo la risoluzione o rimuovendo i metadati non necessari.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

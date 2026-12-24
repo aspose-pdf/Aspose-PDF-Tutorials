@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ्लोटिंग बॉक्स का उपयोग करके हेडर फ़ुटर में पृष्ठ संख्या
 
 ## परिचय
@@ -153,11 +147,3 @@ pdf.Save(dataDir + "PageNumberinHeaderFooterUsingFloatingBox_out.pdf");
 
 ### यदि मुझे अतिरिक्त सुविधाओं के लिए समर्थन की आवश्यकता हो तो क्या होगा?  
 किसी भी अतिरिक्त प्रश्न या सहायता के लिए, आप यहां जा सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

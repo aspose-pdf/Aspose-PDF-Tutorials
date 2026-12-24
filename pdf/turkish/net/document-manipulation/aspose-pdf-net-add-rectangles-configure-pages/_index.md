@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET ile Dikdörtgenler Ekleyin ve Sayfaları Yapılandırın
 
 ## PDF Manipülasyonunda Ustalaşma: Adım Adım Kılavuz
@@ -208,12 +201,3 @@ Daha derinlere dalmaya hazır mısınız? Bu teknikleri bir sonraki projenizde u
 - [Aspose.PDF Belgeleri](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF for .NET API Referansı](https://apireference.aspose.com/pdf/net) 
 - [Aspose.PDF Lisanslama Bilgileri](https://purchase.aspose.com/buy-pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

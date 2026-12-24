@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guide complet sur le fractionnement de PDF dans .NET avec Aspose.PDF
 
 À l'ère du numérique, gérer efficacement les documents est crucial pour les entreprises comme pour les particuliers. Qu'il s'agisse de rapports volumineux ou de données segmentées, apprendre à diviser des fichiers PDF en sections plus petites peut considérablement améliorer votre productivité. Ce guide vous explique comment gérer les flux de fichiers et diviser les pages d'un PDF avec Aspose.PDF .NET.
@@ -148,11 +141,3 @@ Prêt à améliorer vos compétences en gestion documentaire ? Adoptez cette so
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Lancez-vous dès aujourd'hui dans votre voyage pour devenir un expert en manipulation de PDF avec Aspose.PDF pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

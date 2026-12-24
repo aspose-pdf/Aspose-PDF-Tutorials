@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des info-bulles au texte d'un PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -186,11 +179,3 @@ Essayez d’implémenter ces techniques dans vos projets et voyez comment elles 
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Commencez à intégrer ces fonctionnalités dans vos applications PDF et améliorez l'expérience utilisateur avec Aspose.PDF pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểu và định dạng PDF
-
 
 Định dạng và Kiểu PDF là những khía cạnh thiết yếu để tạo ra các tài liệu PDF hấp dẫn về mặt thị giác và chuyên nghiệp. Trong loạt bài hướng dẫn này, chúng ta sẽ đi sâu vào các chủ đề này, tận dụng sức mạnh của Aspose.PDF cho Java. Cho dù bạn là một nhà phát triển muốn nâng cao kỹ năng xử lý PDF hay một nhà thiết kế muốn tinh chỉnh tính thẩm mỹ của tài liệu, thì các bài hướng dẫn này chính là cánh cổng giúp bạn thành thạo định dạng và kiểu PDF bằng Java.
 
@@ -45,11 +38,3 @@ Học cách định dạng bảng trong tài liệu PDF bằng Java với Aspose
 Tìm hiểu cách định dạng các hàng bảng PDF trong Java bằng Aspose.PDF cho Java. Tùy chỉnh màu sắc, thêm đường viền và nhiều hơn nữa trong hướng dẫn toàn diện này.
 ### [Cấu trúc văn bản theo phong cách trong PDF bằng Java](./style-text-structure-in-pdf-using-java/)
 Tìm hiểu cách định dạng cấu trúc văn bản trong PDF bằng Java với hướng dẫn từng bước của chúng tôi. Tùy chỉnh phông chữ, màu sắc, siêu liên kết và nhiều thứ khác để có tài liệu trông chuyên nghiệp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

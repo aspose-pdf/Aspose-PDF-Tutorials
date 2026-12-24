@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET elsajátítása: A LaTeX zökkenőmentes integrálása PDF táblázatokba és cellákba
 ## Bevezetés
 A professzionális és dinamikus PDF dokumentumok létrehozása elengedhetetlen, különösen akkor, ha összetett tartalmat, például matematikai kifejezéseket és tudományos képleteket tartalmaz. Ez az oktatóanyag bemutatja, hogyan integrálhatja zökkenőmentesen a LaTeX-et PDF-fájljaiba a hatékony Aspose.PDF for .NET könyvtár segítségével. Az útmutató követésével javíthatja PDF-dokumentumait a LaTeX szöveg táblázatokba és cellákba való beépítésével, így informatívabbá és vizuálisan vonzóbbá téve azokat.
@@ -148,11 +141,3 @@ Ez az oktatóanyag átfogó útmutatást nyújtott arról, hogyan használható 
    - Optimalizáld a tartalmat beágyazás előtt, és kezeld gondosan az erőforrásokat.
 4. **Milyen típusú LaTeX tartalmak integrálhatók?**
    - Bármilyen LaTeX formátumú szöveg, beleértve a matematikai kifejezéseket és a tudományos jelöléseket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

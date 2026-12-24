@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일로 된 보안 라이센스
 
 ## 소개
@@ -68,7 +62,6 @@ using (Stream zip = new SecureLicense().GetType().Assembly.GetManifestResourceSt
 }
 ```
 
-
 - 스트림 zip: 이 줄은 어셈블리에 내장된 라이선스 파일을 읽기 위한 스트림을 초기화합니다.
 - ZipFile zf: 여기서 우리는 새로운 인스턴스를 생성합니다. `ZipFile` zip 파일의 내용을 읽으려면.
 - MemoryStream ms: 이 메모리 스트림은 추출된 라이선스 파일을 보관합니다.
@@ -121,11 +114,3 @@ Aspose는 라이선스를 구매하기 전에 라이브러리를 평가해 볼 �
 
 ### 면허증에 문제가 생기면 어떻게 해야 하나요?
 문제가 발생하면 다음에서 도움을 요청할 수 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác định trường bắt buộc trong biểu mẫu PDF
 
 ## Giới thiệu
@@ -111,11 +105,3 @@ Mã này sẽ chạy mà không in ra bất cứ thứ gì vì không có trư�
 
 ### Tôi có thể xác định xem trường nào là bắt buộc mà không cần tải toàn bộ tệp PDF không?
 Không, bạn phải tải PDF vào bộ nhớ để truy cập và phân tích các trường của tệp PDF đó bằng Aspose.PDF cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

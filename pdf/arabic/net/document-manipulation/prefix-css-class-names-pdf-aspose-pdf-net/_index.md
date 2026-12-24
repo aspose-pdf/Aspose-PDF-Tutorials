@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة بادئة لأسماء فئات CSS في ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -173,11 +166,3 @@ namespace Aspose.Pdf.Examples.CSharp.AsposePDF.DocumentConversion.PDFToHTMLForma
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 استكشف هذه الموارد لتعميق فهمك وتوسيع قدرات Aspose.PDF لـ .NET في مشاريعك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

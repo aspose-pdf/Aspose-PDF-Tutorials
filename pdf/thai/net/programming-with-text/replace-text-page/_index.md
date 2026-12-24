@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทนที่หน้าข้อความในไฟล์ PDF
 
 ## การแนะนำ
@@ -145,11 +139,3 @@ pdfDocument.Save(dataDir + "ReplaceTextPage_out.pdf");
 
 ### ไลบรารี Aspose.PDF รองรับการแทนที่ข้อความใน PDF ที่มีการป้องกันด้วยรหัสผ่านหรือไม่
 ใช่ แต่คุณต้องปลดล็อค PDF โดยระบุรหัสผ่านก่อนดำเนินการแทนที่ข้อความ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

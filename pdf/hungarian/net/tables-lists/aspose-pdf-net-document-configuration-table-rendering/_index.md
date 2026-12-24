@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dokumentumkonfiguráció és táblamegjelenítés elsajátítása az Aspose.PDF for .NET segítségével
 
 ## Bevezetés
@@ -225,11 +218,3 @@ Fedezze fel az Aspose.PDF további fejlett funkcióit az átfogó áttekintésse
    - Kompatibilis a .NET Framework 2.0-s és újabb verzióival, valamint a .NET Core és .NET Standard projektekkel.
 5. **Milyen gyakori felhasználási esetei vannak az Aspose.PDF-nek vállalati környezetekben?**
    - Dokumentumgenerálás automatizálása, PDF-feldolgozás integrálása üzleti alkalmazásokba és jelentéskészítési képességek fejlesztése.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

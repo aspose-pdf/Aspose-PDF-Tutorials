@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF könyvjelzők és navigációs oktatóanyagok az Aspose.PDF .NET-hez
 
 Könyvjelzőkkel és navigációval kapcsolatos oktatóanyagaink bemutatják, hogyan javíthatja a PDF dokumentumok használhatóságát az Aspose.PDF segítségével .NET-ben. Ezek a lépésről lépésre szóló útmutatók a könyvjelzőhierarchiák létrehozását és kezelését, a belső és külső hiperhivatkozások megvalósítását, a tartalomjegyzék-struktúrák felépítését és a dokumentumnavigáció programozott optimalizálását tárgyalják. Minden oktatóanyag gyakorlati C# kódpéldákat tartalmaz a gyakori navigációs forgatókönyvekhez, segítve felhasználóbarát PDF dokumentumok létrehozását intuitív navigációs rendszerekkel, amelyek javítják az olvasási élményt.
@@ -141,11 +135,3 @@ Ismerje meg, hogyan frissítheti dinamikusan a PDF-hivatkozásokat az Aspose.PDF
 - [Aspose.PDF letöltése netre](https://releases.aspose.com/pdf/net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

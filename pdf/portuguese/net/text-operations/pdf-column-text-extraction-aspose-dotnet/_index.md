@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extraindo texto de colunas de PDF usando Aspose.PDF para .NET: um guia completo
 
 ## Introdução
@@ -204,12 +197,3 @@ O que vem a seguir? Explore mais recursos no [Documentação Aspose](https://ref
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Comece a aproveitar todo o potencial do Aspose.PDF para .NET hoje mesmo e transforme a maneira como você lida com dados PDF em seus aplicativos!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

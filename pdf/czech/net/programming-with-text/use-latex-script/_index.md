@@ -7,12 +7,6 @@
 "weight": 550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití Latexového skriptu v PDF souboru
 
 ## Zavedení
@@ -175,11 +169,3 @@ Ano, k plnému využití budete potřebovat aktivní licenci. Můžete si ji vš
 
 ### Mohu upravovat LaTeXové skripty po jejich přidání do PDF?
 Jakmile je LaTeXový skript přidán a uložen do PDF, budete muset upravit zdrojový kód a znovu vygenerovat dokument, abyste provedli změny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

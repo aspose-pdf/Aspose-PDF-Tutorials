@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取 PDF 文件中的单个附件
 
 ## 介绍
@@ -141,12 +135,3 @@ Aspose.PDF 提供免费试用，但要使用全部功能，您需要购买许可
 
 ### 如何获得 Aspose.PDF 的支持？
 您可以通过 Aspose 论坛获得支持 [这里](https://forum。aspose.com/c/pdf/10).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

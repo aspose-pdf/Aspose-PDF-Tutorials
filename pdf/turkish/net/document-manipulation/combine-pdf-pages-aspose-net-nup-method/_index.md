@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF Sayfalarını Verimli Şekilde Birleştirin: N-Up Yöntemi Kılavuzu
 
 ## giriiş
@@ -148,11 +141,3 @@ Bu kılavuzu takip ederek, Aspose.PDF for .NET kullanarak PDF sayfalarını nas�
 - **Satın almak**: Aspose ürünleri için lisansları şu şekilde edinin: [Satın Alma Sayfası](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme**: Aspose.PDF özelliklerini ücretsiz deneme sürümüyle deneyin [Bültenler Sayfası](https://releases.aspose.com/pdf/net/).
 - **Destek**: Yardım alın ve sorularınızı paylaşın [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: 使用 Aspose 为 PDF 添加贝茨编号 – 步骤指南
 url: /zh/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 为 PDF 添加 Bates 编号 – 步骤指南
 
 一旦了解核心步骤，使用 Aspose.Pdf 为 PDF 添加 Bates 编号就非常简单。如果你还需要添加空白页 PDF 或以编程方式生成 PDF，本指南将涵盖所有必要内容。
@@ -256,7 +252,6 @@ Document pdfDocument = new Document("input.pdf");
 
 * 使用 **create pdf as
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整的可运行代码示例和逐步解释。
@@ -264,8 +259,3 @@ Document pdfDocument = new Document("input.pdf");
 - [如何使用 Aspose.PDF for .NET 为 PDF 添加和自定义页码 | 文档操作指南](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [如何使用 Aspose.PDF for .NET 在 PDF 末尾添加空白页 | 步骤指南](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [使用 Aspose.PDF 创建 PDF 文档 – 添加页面、形状并保存](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

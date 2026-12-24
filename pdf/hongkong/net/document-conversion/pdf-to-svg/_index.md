@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 轉 SVG
 
 ## 介紹
@@ -125,11 +119,3 @@ Aspose.PDF for .NET 是一個函式庫，可讓開發人員在 .NET 應用程式
 
 ### 我可以將 Aspose.PDF 用於商業用途嗎？
 是的，您可以從 [Aspose購買頁面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

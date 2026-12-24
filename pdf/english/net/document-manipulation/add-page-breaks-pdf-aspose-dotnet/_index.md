@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Page Breaks to PDF Documents Using Aspose.PDF for .NET
 
 ## Introduction
@@ -205,12 +198,3 @@ For further exploration, consider diving deeper into the full range of features 
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 With this comprehensive guide, you're ready to enhance your PDF handling capabilities using Aspose.PDF for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

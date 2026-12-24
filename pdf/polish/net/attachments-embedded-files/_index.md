@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczki dotyczące załączników PDF i osadzonych plików dla Aspose.PDF .NET
 
 Opanuj funkcjonalność załączników PDF dzięki naszym szczegółowym samouczkom Aspose.PDF dla programistów .NET. Te przewodniki krok po kroku pokazują, jak dodawać, wyodrębniać i zarządzać załącznikami plików, osadzać zasoby, takie jak czcionki i obrazy, pracować z powiązaną zawartością i programowo tworzyć złożone dokumenty. Każdy samouczek zawiera praktyczne przykłady kodu C#, które pokazują, jak implementować bogate dokumenty PDF zawierające osadzoną zawartość z różnych źródeł, wzbogacając dokumenty o materiały i zasoby uzupełniające.
@@ -57,11 +51,3 @@ Dowiedz się, jak bez wysiłku wyodrębniać i zarządzać osadzonymi informacja
 - [Pobierz Aspose.PDF dla Net](https://releases.aspose.com/pdf/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

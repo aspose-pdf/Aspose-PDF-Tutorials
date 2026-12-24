@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 综合指南：使用 Aspose.PDF for .NET 将 PDF 转换为 HTML 并实时更新进度
 
 ## 介绍
@@ -197,11 +190,3 @@ class ProgressEventHandler
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 深入研究，开始尝试使用 Aspose.PDF for .NET，为您的 PDF 文档解锁新的可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

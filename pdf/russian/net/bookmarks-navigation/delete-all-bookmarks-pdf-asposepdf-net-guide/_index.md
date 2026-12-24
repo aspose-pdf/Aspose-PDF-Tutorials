@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективное удаление всех закладок из PDF-файлов с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -144,12 +137,3 @@ A: Проблемы могут возникнуть из-за неверных �
 - **Форум поддержки:** [Поддержка сообщества Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Начните свой путь к освоению Aspose.PDF для .NET и оптимизируйте процессы управления документами уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

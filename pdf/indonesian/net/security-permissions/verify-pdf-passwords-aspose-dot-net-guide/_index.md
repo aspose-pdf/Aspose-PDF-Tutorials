@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memverifikasi Kata Sandi PDF Menggunakan Aspose.PDF .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -164,11 +157,3 @@ Siap untuk menerapkannya? Cobalah terapkan solusinya dalam proyek Anda hari ini!
 - **Uji Coba Gratis**: [Uji Coba Gratis Aspose](https://releases.aspose.com/pdf/net/)
 - **Lisensi Sementara**: [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Forum Dukungan Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

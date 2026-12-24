@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeeldingen uit PDF-streams extraheren met Aspose.PDF voor .NET
 
 ## Invoering
@@ -180,11 +173,3 @@ A: Ja, u kunt afbeeldingen bewerken met behulp van .NET-bibliotheken zoals Syste
 - **Ondersteuningsforum:** [Aspose PDF-ondersteuning](https://forum.aspose.com/c/pdf/10)
 
 Bekijk deze bronnen gerust voor meer gedetailleerde informatie en hulp. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

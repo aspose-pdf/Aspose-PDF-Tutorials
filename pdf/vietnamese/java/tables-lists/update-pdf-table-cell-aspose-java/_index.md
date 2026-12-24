@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách cập nhật ô bảng trong PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ A5: Aspose.PDF cung cấp các tính năng mạnh mẽ, dễ sử dụng và tà
 - **Dùng thử miễn phí**: [Bắt đầu](https://releases.aspose.com/pdf/java/)
 - **Giấy phép tạm thời**: [Nộp đơn xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn cộng đồng](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

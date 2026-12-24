@@ -7,12 +7,6 @@
 "weight": 530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 문단으로 텍스트와 이미지 사용
 
 ## 소개
@@ -172,11 +166,3 @@ Aspose.PDF for .NET을 사용하여 텍스트와 이미지를 인라인 문단�
 
 ### 텍스트의 글꼴과 스타일을 사용자 지정할 수 있나요?  
 물론입니다! 텍스트 조각의 글꼴, 색상 및 기타 스타일 속성을 쉽게 사용자 지정할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

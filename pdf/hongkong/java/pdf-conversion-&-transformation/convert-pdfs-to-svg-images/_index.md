@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PDF 轉換為 SVG 影像
-
 
 ## 使用 Aspose.PDF for Java 將 PDF 轉換為 SVG 影像的簡介
 
@@ -129,11 +122,3 @@ Aspose.PDF for Java 是一個商業庫，有試用版可用。您可以探索其
 ### Aspose.PDF for Java 適合大量 PDF 處理嗎？
 
 是的，Aspose.PDF for Java 非常適合批次 PDF 處理任務，可以有效率地處理多個文件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

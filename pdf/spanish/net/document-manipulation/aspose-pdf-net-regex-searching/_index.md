@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la manipulación de PDF con Aspose.PDF .NET: Carga y búsqueda de expresiones regulares en sus documentos
 
 ## Introducción
@@ -169,11 +162,3 @@ Ya domina la carga y búsqueda de documentos PDF con Aspose.PDF para .NET. Al in
 - [Licencia de prueba gratuita](https://releases.aspose.com/pdf/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

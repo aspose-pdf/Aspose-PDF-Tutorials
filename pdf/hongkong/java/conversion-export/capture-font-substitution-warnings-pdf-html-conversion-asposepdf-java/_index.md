@@ -72,10 +72,6 @@ url: /zh-hant/java/conversion-export/capture-font-substitution-warnings-pdf-html
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 轉 HTML 轉換：使用 Aspose.PDF for Java 捕獲字體替換警告
 
 ## 介紹
@@ -224,11 +220,3 @@ A: 記錄替換的額外負擔極小，通常只會多幾毫秒。
 - [使用 Aspose.PDF for Java 進行字體替換的 PDF 轉 HTML 轉換](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
 - [pdf to html java – 使用 Aspose.PDF for Java 轉換 PDF 為含嵌入資源的 HTML](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 - [使用 Aspose.PDF for Java 將 PDF 轉換為多頁 HTML：完整指南](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

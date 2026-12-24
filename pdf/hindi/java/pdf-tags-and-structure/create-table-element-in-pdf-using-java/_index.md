@@ -7,15 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में टेबल तत्व बनाएं
-
-
 
 टेबल्स PDF दस्तावेज़ों का एक मूलभूत हिस्सा हैं, जो आपको डेटा को संरचित और संगठित तरीके से प्रस्तुत करने की अनुमति देते हैं। इस व्यापक गाइड में, हम आपको Java और शक्तिशाली Aspose.PDF for Java लाइब्रेरी का उपयोग करके PDF दस्तावेज़ों में टेबल बनाने और उन्हें अनुकूलित करने की प्रक्रिया से परिचित कराएँगे। इस ट्यूटोरियल के अंत तक, आपको अपनी विशिष्ट आवश्यकताओं के अनुरूप टेबल बनाने के तरीके की गहरी समझ हो जाएगी।
 
@@ -126,11 +118,3 @@ pdfDocument.save("customized_table.pdf");
 
 ### मैं उन्नत तालिका अनुकूलन विकल्प कहां पा सकता हूं?
    पता लगाएं [जावा के लिए Aspose.PDF दस्तावेज़](https://reference.aspose.com/pdf/java/) पीडीएफ तालिकाओं के लिए सुविधाओं और अनुकूलन विकल्पों की एक व्यापक सूची के लिए यहां क्लिक करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

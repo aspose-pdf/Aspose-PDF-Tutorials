@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận Tài nguyên của Chú thích
 
 ## Giới thiệu
@@ -195,11 +189,3 @@ Có, bạn có thể truy cập bản dùng thử miễn phí của Aspose.PDF t
 
 ### Tôi có thể mua Aspose.PDF trực tiếp không?
 Chắc chắn rồi! Bạn có thể mua sản phẩm thông qua [trang mua hàng](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

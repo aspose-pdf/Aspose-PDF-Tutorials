@@ -21,10 +21,6 @@ title: Ověření PDF podpisu pomocí Aspose.Pdf – krok za krokem
 url: /cs/net/programming-with-security-and-signatures/verify-pdf-signature-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověření podpisu PDF – Kompletní programovací tutoriál
 
 Už jste někdy potřebovali **ověřit podpis PDF**, ale nebyli jste si jisti, které volání API vám skutečně řekne, zda je podpis stále důvěryhodný? Nejste v tom sami. V mnoha podnikových pracovních postupech je podepsaný PDF posledním krokem a poškozený podpis může celý proces zastavit.  
@@ -256,8 +252,3 @@ Právě jsme **ověřili integritu podpisu PDF** pomocí Aspose.Pdf pro .NET, po
 S tímto vědomím můžete vložit ověřování podpisů do automatizovaných pracovních toků s dokumenty, compliance pipeline nebo jakékoli C# aplikace, která potřebuje důvěřovat PDF souborům. Dále můžete zkoumat **jak validovat časové razítko podpisu**, integrovat se s PKI službou nebo nahradit Aspose open‑source alternativou, pokud je licencování problémem.
 
 Máte otázky ohledně okrajových případů, nebo chcete vidět, jak **validovat digitální pdf podpis** ve webovém API? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

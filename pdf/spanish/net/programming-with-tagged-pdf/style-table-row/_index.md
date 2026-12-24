@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fila de tabla de estilos
 
 ## Introducción
@@ -196,11 +190,3 @@ Si no configura la altura de la fila, la tabla se ajustará automáticamente seg
 
 ### ¿Aspose.PDF para .NET es de uso gratuito?  
 Aspose.PDF para .NET es un producto con licencia, pero puedes probarlo con un [prueba gratuita](https://releases.aspose.com/) o conseguir uno [licencia temporal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

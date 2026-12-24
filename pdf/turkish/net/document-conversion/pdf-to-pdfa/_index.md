@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'den PDFA'ya
 
 ## giriiş
@@ -117,7 +111,6 @@ Bu mesaj yalnızca işlemin tamamlandığını ve yeni dosyanızı belirttiğini
 
 Ve işte karşınızda—Aspose.PDF for .NET kullanarak bir PDF'yi PDF/A uyumlu bir belgeye dönüştürmek için basit, adım adım bir kılavuz. Sadece birkaç satır kodla, dosyalarınızın zaman testine dayanacak uyumlu bir biçimde saklanmasını sağlayabilirsiniz.
 
-
 ## SSS
 
 ### PDF/A nedir?
@@ -134,11 +127,3 @@ Kesinlikle! Aspose.PDF'yi sınırlı bir süre için ücretsiz deneyebilirsiniz.
 
 ### Aspose.PDF için desteği nereden alabilirim?
 Herhangi bir yardıma ihtiyacınız varsa, lütfen şu adresi ziyaret edin: [Aspose destek forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

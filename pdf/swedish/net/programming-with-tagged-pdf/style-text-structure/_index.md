@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stilisera textstruktur i PDF-fil
 
 ## Introduktion
@@ -151,11 +145,3 @@ Absolut! Biblioteket erbjuder intuitiva metoder för att formatera text, vilket 
 
 ### Finns det en tillfällig licens tillgänglig?
 Ja, du kan ansöka om ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

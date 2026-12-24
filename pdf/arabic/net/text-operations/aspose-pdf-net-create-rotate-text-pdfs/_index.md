@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان معالجة نصوص PDF باستخدام Aspose.PDF لـ .NET: تدوير النص وتخصيصه في ملفات PDF
 
 ## مقدمة
@@ -201,12 +194,3 @@ pdfDocument.Save(outputPath);
 
 ## موارد
 - **التوثيق**: [توثيق Aspose.PDF لـ .NET](https://www.aspose.com/docs/display/pdfnet/Home)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

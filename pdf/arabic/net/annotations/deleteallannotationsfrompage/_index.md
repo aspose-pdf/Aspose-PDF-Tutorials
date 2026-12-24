@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف جميع التعليقات التوضيحية من الصفحة
 
 ## مقدمة
@@ -113,11 +107,3 @@ Aspose.PDF لـ .NET هي مكتبة متعددة الاستخدامات توف�
 
 ### هل يمكنني إزالة أنواع معينة من التعليقات التوضيحية بشكل انتقائي؟
 نعم، يسمح لك Aspose.PDF بتصفية وإزالة أنواع التعليقات التوضيحية المحددة إذا لزم الأمر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

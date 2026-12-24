@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jegyzetforrás beszerzése
 
 ## Bevezetés
@@ -195,11 +189,3 @@ Támogatásért látogassa meg az Aspose PDF-nek szentelt fórumát [itt](https:
 
 ### Megvásárolhatom közvetlenül az Aspose.PDF-et?
 Természetesen! A terméket a következő címen vásárolhatja meg: [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

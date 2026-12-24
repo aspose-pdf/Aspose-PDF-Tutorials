@@ -5,20 +5,12 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET के लिए पीडीएफ फॉर्म और एनोटेशन ट्यूटोरियल
 
 .NET डेवलपर्स के लिए हमारे व्यापक Aspose.PDF फ़ॉर्म और एनोटेशन ट्यूटोरियल के साथ PDF इंटरैक्टिव सुविधाओं में महारत हासिल करें। ये व्यावहारिक गाइड आपको दिखाते हैं कि PDF फ़ॉर्म कैसे बनाएँ और भरें, AcroForms और XFA कार्यक्षमता को कैसे लागू करें, एनोटेशन, टिप्पणियाँ और मार्कअप तत्व कैसे जोड़ें और प्रबंधित करें। प्रत्येक ट्यूटोरियल उपयोगकर्ता इनपुट, सहयोग और गतिशील सामग्री प्रस्तुति का समर्थन करने वाले इंटरैक्टिव PDF दस्तावेज़ बनाने के लिए विस्तृत C# कोड उदाहरण प्रदान करता है।
 
 ## उपलब्ध ट्यूटोरियल
 
-
-{{< tutorial-card link="./exclude-annotations/" title="Aspose.Pdf for .NET के साथ एनोटेशनों को बाहर रखते हुए साइड‑बाय‑साइड PDF तुलना" imgSrc="./exclude-annotations/images/thumb.png" >}}
 ### [.NET के लिए Aspose.PDF का उपयोग करके PDF में फ़ॉर्म फ़ील्ड जोड़ें: एक व्यापक गाइड](./add-pdf-form-fields-aspose-pdf-dotnet/)
 जानें कि .NET के लिए Aspose.PDF का उपयोग करके PDF में टेक्स्ट, चेकबॉक्स, कॉम्बो बॉक्स, लिस्ट बॉक्स और मल्टी-लाइन फ़ील्ड कैसे जोड़ें। यह गाइड सेटअप, कोड उदाहरण और एकीकरण युक्तियों को कवर करती है।
 
@@ -36,7 +28,6 @@ Aspose.PDF नेट के लिए एक कोड ट्यूटोरि�
 
 ### [.NET के लिए Aspose.PDF का उपयोग करके PDF फ़ॉर्म में टेक्स्ट फ़ील्ड जोड़ें: एक व्यापक गाइड](./add-textfields-pdf-aspose-dotnet-guide/)
 .NET के लिए Aspose.PDF का उपयोग करके मौजूदा PDF प्रपत्रों में गतिशील रूप से टेक्स्ट फ़ील्ड जोड़ने का तरीका जानें, जिससे आपके दस्तावेज़ प्रबंधन में आसानी और सटीकता के साथ वृद्धि होगी।
-
 
 ### [.NET के लिए Aspose.PDF का उपयोग करके XML डेटा के साथ PDF फ़ॉर्म भरना स्वचालित करें](./import-xml-data-pdf-forms-aspose-pdf-net/)
 जानें कि Aspose.PDF और XML डेटा का उपयोग करके PDF फ़ॉर्म को स्वचालित रूप से कैसे भरा जाए। कुशल कार्यान्वयन, प्रदर्शन संबंधी सुझाव और वास्तविक दुनिया के अनुप्रयोगों के लिए इस गाइड का पालन करें।
@@ -233,7 +224,6 @@ Aspose.PDF नेट के लिए एक कोड ट्यूटोरि�
 ### [.NET के लिए Aspose.PDF के साथ PDF फ़ील्ड मैनिपुलेशन में महारत हासिल करें: एक डेवलपर की व्यापक मार्गदर्शिका](./aspose-pdf-net-mastering-field-manipulation-guide/)
 .NET के लिए Aspose.PDF का उपयोग करके PDF में फ़ील्ड को पढ़ना, जोड़ना, संशोधित करना और हटाना स्वचालित करना सीखें। दस्तावेज़ वर्कफ़्लो को सुव्यवस्थित करने के इच्छुक डेवलपर्स के लिए बिल्कुल सही।
 
-
 ### [Aspose.PDF का उपयोग करके अरबी पाठ के साथ .NET में पीडीएफ फॉर्म हेरफेर में महारत हासिल करें](./aspose-pdf-net-arabic-text-manipulation/)
 .NET के लिए Aspose.PDF का उपयोग करके अरबी पाठ वाले PDF फ़ॉर्म को कुशलतापूर्वक लोड और संशोधित करना सीखें। अपने बहुभाषी दस्तावेज़ प्रबंधन को सरल बनाएँ।
 
@@ -276,7 +266,6 @@ Aspose.PDF .NET का उपयोग करके PDF फ़ॉर्म स�
 ### [.NET के लिए Aspose.PDF के साथ PDF एनोटेशन अपडेट करें: एक व्यापक गाइड](./update-pdf-annotations-aspose-pdf-dotnet/)
 .NET के लिए Aspose.PDF का उपयोग करके PDF एनोटेशन को प्रोग्रामेटिक रूप से अपडेट करना सीखें। यह गाइड सेटअप, कार्यान्वयन और प्रदर्शन युक्तियों को कवर करती है।
 
-
 ## अतिरिक्त संसाधन
 
 - [Aspose.PDF for Net दस्तावेज़ीकरण](https://docs.aspose.com/pdf/net/)
@@ -284,11 +273,3 @@ Aspose.PDF .NET का उपयोग करके PDF फ़ॉर्म स�
 - [नेट के लिए Aspose.PDF डाउनलोड करें](https://releases.aspose.com/pdf/net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

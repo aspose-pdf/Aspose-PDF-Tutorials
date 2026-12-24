@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF에서 단락을 추출하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -173,11 +166,3 @@ A5: 제공된 예제는 텍스트에 중점을 둡니다. 이미지 추출에 �
 - **선적 서류 비치**: [Aspose.PDF 문서](https://reference.aspose.com/pdf/net/)
 - **다운로드**: [최신 릴리스](https://releases.aspose.com/pdf/net/)
 - **구입**: [라이센스 구매](https://purchase.aspose.com/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

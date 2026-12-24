@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitální podpis s časovým razítkem v souboru PDF
 
 ## Zavedení
@@ -149,11 +143,3 @@ Pokud je heslo nesprávné, zobrazí se vám výjimka, proto se ujistěte, že j
 
 ### Můžu podpis zneviditelnit?  
 Ano, můžete projít `false` k `Sign` parametr viditelnosti metody, aby byl podpis neviditelný.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

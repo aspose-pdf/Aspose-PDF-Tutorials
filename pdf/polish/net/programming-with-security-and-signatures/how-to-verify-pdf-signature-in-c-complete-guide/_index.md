@@ -24,10 +24,6 @@ title: Jak zweryfikować podpis PDF w C# – Kompletny przewodnik
 url: /pl/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zweryfikować podpis PDF w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak zweryfikować podpis pdf** w projekcie .NET, nie tracąc włosów? Nie jesteś jedyny. W wielu regulowanych branżach podpisany PDF jest ostatecznym słowem, więc potwierdzenie, że podpis jest nadal godny zaufania, to nie tylko miły dodatek — to konieczność.  
@@ -243,8 +239,3 @@ Gotowy na kolejny krok? Spróbuj zintegrować to sprawdzenie w API ASP.NET Core,
 Śmiało eksperymentuj, dodawaj logowanie lub nawet twórz interfejs UI wokół wyjścia konsoli. Fundamenty są już w Twoim zestawie narzędzi, a niebo jest granicą.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

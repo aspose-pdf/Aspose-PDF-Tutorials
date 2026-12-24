@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF文件中的圖像訊息
 
 ## 介紹
@@ -150,7 +144,6 @@ else if (opDo != null)
 
 恭喜！您剛剛建立了一個工作範例，說明如何使用 Aspose.PDF for .NET 從 PDF 檔案中提取影像資訊。對於需要分析或操作 PDF 文件以用於各種應用程式（例如報告、資料提取甚至自訂 PDF 檢視器）的開發人員來說，此功能非常有用。 
 
-
 ## 常見問題解答
 
 ### 什麼是 Aspose.PDF 函式庫？
@@ -167,11 +160,3 @@ Aspose.PDF 庫是一個用於在 .NET 應用程式中建立、操作和轉換 PD
 
 ### 如何獲得 Aspose 支援？
 您可以造訪支援論壇 [這裡](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como excluir anotações em PDF usando Aspose.PDF para Java: um guia passo a passo
 
 ## Introdução
@@ -130,11 +125,3 @@ Seguindo este guia, você aprendeu a remover com eficiência todas as anotaçõe
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
 
 Sinta-se à vontade para explorar estes recursos para obter mais aprendizado e auxílio. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

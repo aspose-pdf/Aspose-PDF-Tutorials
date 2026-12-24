@@ -77,10 +77,6 @@ title: บทเรียนการซ้อนภาพ PDF – เพิ่�
 url: /th/net/images-graphics/image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำการวางภาพซ้อน PDF – เพิ่มมาสก์และเปิดใช้งานการเลือกถาดอัตโนมัติ
 
 เคยสงสัยไหมว่าจะสร้าง **image overlay pdf** อย่างไรโดยไม่ต้องเสียเวลาหลายชั่วโมงกับการจัดการสตรีม PDF ระดับต่ำ? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังเตรียมไฟล์พร้อมพิมพ์สำหรับโรงพิมพ์เชิงพาณิชย์หรือแค่ต้องการซ่อนลายน้ำไว้หลังโลโก้ การวางภาพซ้อนอย่างสะอาดเป็นทักษะที่ต้องมี  
@@ -275,8 +271,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [How to Add an Image Header to PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [How to Add Image Footers to PDFs Using Aspose.PDF .NET in C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

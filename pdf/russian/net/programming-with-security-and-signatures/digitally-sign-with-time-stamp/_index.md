@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Цифровая подпись с отметкой времени в PDF-файле
 
 ## Введение
@@ -149,11 +143,3 @@ signature.Save(dataDir + "DigitallySignWithTimeStamp_out.pdf");
 
 ### Можно ли сделать подпись невидимой?  
 Да, вы можете пройти `false` к `Sign` Параметр видимости метода, позволяющий сделать подпись невидимой.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

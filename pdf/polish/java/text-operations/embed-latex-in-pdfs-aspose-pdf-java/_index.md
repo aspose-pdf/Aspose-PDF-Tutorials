@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak osadzać LaTeX w plikach PDF za pomocą Aspose.PDF dla języka Java: kompleksowy przewodnik dla programistów
 
 ## Wstęp
@@ -196,11 +191,3 @@ Gotowy na kolejny krok? Spróbuj wdrożyć te techniki w projekcie w świecie rz
 - **Bezpłatna wersja próbna:** Zacznij od bezpłatnego okresu próbnego na [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/pdf/java/)
 - **Licencja tymczasowa:** Złóż wniosek o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** Uzyskaj pomoc od społeczności w [Fora Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

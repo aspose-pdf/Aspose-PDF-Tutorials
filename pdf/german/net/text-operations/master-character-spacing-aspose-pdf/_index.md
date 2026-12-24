@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen des Zeichenabstands in PDFs mit Aspose.PDF für .NET
 
 ## Einführung
@@ -221,11 +214,3 @@ Aspose.PDF bietet umfassende Funktionen und Benutzerfreundlichkeit und ist daher
 
 **4. Gibt es Leistungseinbußen bei der Verwendung von Aspose.PDF für große Dokumente?**
 Während Aspose.PDF auf Leistung optimiert ist, erfordert die Verarbeitung sehr großer Dokumente möglicherweise zusätzliche Überlegungen, beispielsweise zur Speicherverwaltung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

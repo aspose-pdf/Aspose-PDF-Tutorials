@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incorporare font personalizzati nei PDF utilizzando Aspose.PDF per Java
 
 ## Introduzione
@@ -162,11 +157,3 @@ Per continuare a esplorare le potenzialità di Aspose.PDF, valuta l'opportunità
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/pdf/java/)
 
 Per ulteriore assistenza, unisciti alla comunità su [Forum Aspose](https://forum.aspose.com/c/pdf/10)Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML เป็น PDF ตั้งค่าเส้นทางของรูปภาพ
 
 ## การแนะนำ
@@ -140,11 +134,3 @@ Aspose.PDF สำหรับ .NET เป็นผลิตภัณฑ์ที
 
 ### ฉันสามารถใช้ Aspose.PDF กับภาษาการเขียนโปรแกรมอื่นได้หรือไม่
 Aspose.PDF พร้อมใช้งานสำหรับหลายแพลตฟอร์ม รวมถึง Java แต่เวอร์ชัน .NET ได้รับการออกแบบมาโดยเฉพาะสำหรับ C# และ VB.NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

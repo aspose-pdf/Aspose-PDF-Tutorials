@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi và chú thích PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện
 
 Quản lý tài liệu kỹ thuật số hiệu quả là điều cần thiết đối với các doanh nghiệp và cá nhân ngày nay. Chuyển đổi tệp PDF thành hình ảnh hoặc làm nổi bật văn bản giúp tăng khả năng hiển thị và khả năng sử dụng tài liệu. Hướng dẫn này trình bày cách sử dụng **Aspose.PDF cho .NET** cho những nhiệm vụ này.
@@ -187,11 +180,3 @@ Các bước tiếp theo có thể bao gồm khám phá các chức năng bổ s
 ## Phần Câu hỏi thường gặp
 1. **Tôi có thể chuyển đổi tất cả các trang của tệp PDF thành hình ảnh không?**
    Có, lặp qua từng trang và áp dụng quy trình chuyển đổi để trích xuất hình ảnh từ mọi trang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

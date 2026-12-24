@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üstbilgi Altbilgide Yüzen Kutu Kullanarak Sayfa Numarası
 
 ## giriiş
@@ -153,11 +147,3 @@ Belgenizdeki tüm sayfalar arasında dolaşabilir ve her birine benzer şekilde 
 
 ### Ek özellikler için desteğe ihtiyacım olursa ne olur?  
 Herhangi bir ek soru veya destek için şu adresi ziyaret edebilirsiniz: [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

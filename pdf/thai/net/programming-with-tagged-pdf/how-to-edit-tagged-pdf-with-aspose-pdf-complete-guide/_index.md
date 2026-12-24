@@ -29,10 +29,6 @@ title: วิธีแก้ไข PDF ที่มีแท็กด้วย A
 url: /th/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไข PDF ที่มีแท็กด้วย Aspose.Pdf – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีแก้ไขไฟล์ PDF ที่มีแท็ก** โดยไม่ทำให้โครงสร้างเสียหายหรือไม่? บางครั้งคุณอาจต้องการแทรกโน้ตที่ซ่อนอยู่ ปรับแท็กเพื่อการเข้าถึงข้อมูล หรือเพียงแค่ย้ายตำแหน่งข้อความบางส่วนเพื่อให้เป็นไปตามมาตรฐาน ไม่ว่ากรณีใด คุณมาถูกที่แล้ว ในบทเรียนนี้เราจะเดินผ่านตัวอย่างเชิงปฏิบัติด้วย **Aspose.Pdf** แสดงให้คุณเห็นขั้นตอนสำคัญของ *การแก้ไข PDF ที่มีแท็ก* พร้อมคงความต่อเนื่องของโครงสร้างเชิงตรรกะของเอกสารไว้
@@ -216,8 +212,3 @@ class TaggedPdfEditor
 - [How to Create Tagged PDFs with Images in .NET Using Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET: An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

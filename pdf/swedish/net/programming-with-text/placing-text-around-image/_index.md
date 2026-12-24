@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Placera text runt bilden i PDF-filen
 
 ## Introduktion
@@ -193,11 +187,3 @@ Ja, med hjälp av `MarginInfo` objekt låter dig styra utfyllnad och marginaler 
 
 ### Är det möjligt att lägga till länkar i texten?
 Absolut! Du kan bädda in hyperlänkar i HTML-formaterad text med hjälp av `<a>` märka.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

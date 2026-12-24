@@ -7,18 +7,11 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carattere campo modulo 14
 
 ## Introduzione
 
 Quando si lavora con documenti PDF, è comune interagire con campi modulo come caselle di testo, menu a discesa o caselle di controllo. Ma cosa succede quando è necessario modificare l'aspetto di questi campi modulo? Ad esempio, cosa succede se si desidera aggiornare il font di una casella di testo in un modulo PDF per migliorarne la leggibilità o conferirgli un aspetto professionale? Aspose.PDF per .NET semplifica notevolmente questa operazione. 
-
 
 ## Prerequisiti
 
@@ -124,11 +117,3 @@ Sì, puoi applicare stili di carattere come grassetto o corsivo modificando di c
 
 ### Come posso verificare il font corrente di un campo modulo prima di apportare modifiche?
 È possibile recuperare le impostazioni correnti del font accedendo a `DefaultAppearance` proprietà del campo del modulo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

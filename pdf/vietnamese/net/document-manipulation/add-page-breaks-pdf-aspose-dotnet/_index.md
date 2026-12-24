@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm ngắt trang vào tài liệu PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -200,12 +193,3 @@ Bây giờ bạn đã biết cách thêm ngắt trang trong PDF bằng Aspose.PD
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Với hướng dẫn toàn diện này, bạn đã sẵn sàng nâng cao khả năng xử lý PDF của mình bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

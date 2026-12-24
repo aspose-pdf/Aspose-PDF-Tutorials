@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elforgatott szöveg hozzáadása PDF-hez Java használatával
-
 
 ## Bevezetés
 
@@ -122,11 +115,3 @@ Javítsa PDF dokumentumait az elforgatott szöveg egyszerű beépítésével az 
 
 ### 5. Vannak más könyvtárak is a PDF-ekkel való munkához Java-ban?
    Igen, számos könyvtár, például az iText és a PDFBox, elérhető PDF-szerkesztéshez Java-ban. Minden könyvtárnak egyedi funkciói és képességei vannak, ezért válassza azt, amelyik a legjobban megfelel a projekt igényeinek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

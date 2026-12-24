@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotera text med hjälp av stycke i PDF-fil
 
 ## Introduktion
@@ -180,11 +174,3 @@ Absolut! Du kan kontakta [Aspose-stöd](https://forum.aspose.com/c/pdf/10) för 
 
 ### Hur kan jag få en tillfällig licens för Aspose.PDF?
 Du kan köpa en tillfällig licens från [Asposes webbplats](https://purchase.aspose.com/temporary-license/) för att prova bibliotekets alla funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Création de documents PDF avec tableaux à l'aide d'Aspose.PDF pour Java
 
 Créer des documents PDF professionnels et bien structurés est crucial dans l'environnement numérique actuel, où la documentation et le partage d'informations sont essentiels. Avec Aspose.PDF pour Java, vous pouvez générer efficacement des PDF contenant des tableaux bien organisés. Ce guide complet vous guide dans la configuration de votre environnement et la création d'un document PDF avec Java.
@@ -193,11 +188,3 @@ Dans ce guide, nous avons exploré l'utilisation d'Aspose.PDF pour Java pour cr�
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Grâce à ces ressources et au guide ci-dessus, vous êtes prêt à créer des documents PDF dynamiques avec Aspose.PDF pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

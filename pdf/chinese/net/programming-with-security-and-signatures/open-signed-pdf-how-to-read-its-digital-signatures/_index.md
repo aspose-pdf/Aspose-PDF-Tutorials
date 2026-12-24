@@ -20,10 +20,6 @@ title: 打开已签名的 PDF – 如何读取其数字签名
 url: /zh/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 打开已签名的 PDF – 读取数字签名的完整指南
 
 是否曾需要 **open signed PDF** 文件并想知道是否真的存在签名？你并不是唯一的遇到这种情况的人。在许多企业工作流中——比如合同、发票或合规报告——了解 PDF 是否携带数字签名与其中的数据同样重要。幸运的是，只需几行 C# 代码和 Aspose.Pdf 库，你就可以 **check PDF for signatures**、**read PDF signatures**，甚至 **get PDF signatures**，而无需离开代码。
@@ -207,8 +203,3 @@ foreach (var name in signatureNames)
 随意尝试、将代码适配到自己的工作流，并分享你遇到的任何坑。祝编码愉快，愿你的 PDF 永远保持安全签名！  
 
 ![open signed pdf example](open-signed-pdf.png "open signed pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

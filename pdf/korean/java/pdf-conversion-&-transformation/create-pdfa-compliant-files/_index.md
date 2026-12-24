@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF/A 호환 파일 만들기
-
 
 ## 소개
 
@@ -163,11 +156,3 @@ pdfDocument.getPages().accept(textAbsorber);
 // 추출된 텍스트를 가져옵니다
 String extractedText = textAbsorber.getText();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

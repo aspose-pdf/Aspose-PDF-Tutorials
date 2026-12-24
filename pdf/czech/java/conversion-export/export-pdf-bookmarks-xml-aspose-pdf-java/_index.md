@@ -79,11 +79,6 @@ url: /cs/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exportovat záložky PDF do XML pomocí Aspose.PDF pro Java
 
 ## Úvod
@@ -267,17 +262,8 @@ A: API nativně exportuje do XML; nicméně můžete převést výsledné XML do
 **Testováno s:** Aspose.PDF 24.11 pro Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Aspose PDF Java tutoriál – Rozšířit záložky PDF pomocí Aspose.PDF](/pdf/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/)
 - [Získat PDF záložky v Java pomocí Aspose.PDF – Kompletní průvodce](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Jak aktualizovat PDF záložky pomocí Aspose.PDF pro Java: krok za krokem průvodce](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -52,11 +52,6 @@ url: /es/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Agregar TOC a PDF usando Aspose.PDF para Java: Guía para desarrolladores
 
 ## Introducción
@@ -224,17 +219,8 @@ import com.aspose.pdf.Heading;
 import com.aspose.pdf.TextSegment;
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Cómo crear marcadores PDF y gestionar la navegación usando Aspose.PDF para Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Crear marcadores PDF con Aspose.PDF para Java - Abrir, guardar y agregar marcadores](/pdf/java/bookmarks-navigation/master-aspose-pdf-java-open-save-bookmarks/)
 - [Cómo actualizar marcadores PDF usando Aspose.PDF para Java: Guía paso a paso](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

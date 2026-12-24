@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Képek törlése PDF-ből az Aspose.PDF .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -191,11 +184,3 @@ A5: Csatlakozz a [Aspose Fórum](https://forum.aspose.com/c/pdf/10) támogatás�
 - **Ingyenes próbaverzió**: Kezdje egy ingyenes próbaverzióval, hogy kiértékelhesse a funkciókat a következő címen: [Aspose ingyenes próbaverzió](https://releases.aspose.com/pdf/net/) 
 
 Használja ki az Aspose.PDF for .NET erejét, és fejlessze dokumentumfeldolgozási képességeit még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

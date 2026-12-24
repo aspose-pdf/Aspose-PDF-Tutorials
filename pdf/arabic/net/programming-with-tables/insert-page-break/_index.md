@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج فاصل الصفحة في ملف PDF
 
 ## مقدمة
@@ -160,11 +154,3 @@ Console.WriteLine("\nPage break inserted successfully.\nFile saved at " + dataDi
 
 ### هل من الممكن إدارة تخطيطات PDF بشكل ديناميكي؟  
 نعم، يوفر Aspose.PDF أدوات مختلفة لإدارة التخطيط بشكل ديناميكي، بما في ذلك التعامل مع فواصل الصفحات، والهوامش، والمزيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

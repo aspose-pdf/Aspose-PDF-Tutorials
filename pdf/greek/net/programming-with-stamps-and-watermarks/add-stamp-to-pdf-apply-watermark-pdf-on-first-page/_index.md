@@ -24,10 +24,6 @@ title: Προσθήκη Σφραγίδας σε PDF – Εφαρμογή Υδα�
 url: /el/net/programming-with-stamps-and-watermarks/add-stamp-to-pdf-apply-watermark-pdf-on-first-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Σφραγίδας σε PDF – Εφαρμογή Υδατογραφήματος PDF στην Πρώτη Σελίδα
 
 Έχετε χρειαστεί ποτέ να **προσθέσετε σφραγίδα σε PDF** αλλά δεν ήξερατε από πού να ξεκινήσετε; Ίσως θέλετε επίσης να **εφαρμόσετε υδατογράφημα PDF** στην ίδια σελίδα, ή απλώς να προσθέσετε μια γρήγορη **προσθήκη σημείωσης σε PDF** για τους ελεγκτές. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από ένα πλήρες, έτοιμο‑για‑εκτέλεση παράδειγμα C# που κάνει ακριβώς αυτό, και θα εξηγήσουμε το «γιατί» πίσω από κάθε γραμμή ώστε να το προσαρμόσετε σε οποιοδήποτε σενάριο.
@@ -230,8 +226,3 @@ class PdfStampDemo
 Καλή προγραμματιστική δουλειά, και εύχομαι τα PDF σας να είναι πάντα σφραγισμένα ακριβώς όπως θέλετε! 
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

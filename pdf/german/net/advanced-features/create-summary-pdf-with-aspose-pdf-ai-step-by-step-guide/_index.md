@@ -48,10 +48,6 @@ title: Erstellen Sie ein Zusammenfassungs‑PDF mit Aspose.Pdf.AI – Schritt‑
 url: /de/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zusammenfassungs‑PDF mit Aspose.Pdf.AI erstellen – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie eine **Zusammenfassungs‑PDF** aus einem bestehenden Dokument erstellen müssen, macht Aspose.Pdf.AI das ganz einfach. Dieses Tutorial zeigt Ihnen, wie Sie **PDF mit KI zusammenfassen**, die reine Text‑Zusammenfassung abrufen und das Ergebnis als neue PDF‑Datei speichern.
@@ -268,16 +264,9 @@ Diese Erweiterungen ermöglichen den Aufbau von End‑to‑End‑Document‑Inte
 
 *Sie haben gelernt, wie man **Zusammenfassungs‑PDF erstellt** mit Aspose.Pdf.AI, wie man **PDF mit KI zusammenfasst** und wie man **PDF‑Zusammenfassung** programmgesteuert **generiert**. Experimentieren Sie gern mit Temperature‑Einstellungen, benutzerdefinierten Layouts und Batch‑Verarbeitung, um Ihren konkreten Anwendungsfall zu erfüllen.*
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [How to create OpenAI client and generate a PDF summary in C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

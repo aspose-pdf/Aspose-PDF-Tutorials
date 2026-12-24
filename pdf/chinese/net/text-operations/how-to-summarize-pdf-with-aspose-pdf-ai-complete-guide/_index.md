@@ -64,10 +64,6 @@ title: 如何使用 Aspose.Pdf.AI 对 PDF 进行摘要 – 完整指南
 url: /zh/net/text-operations/how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Pdf.AI 对 PDF 进行摘要 – 完整指南
 
 如果您需要在 .NET 应用程序中 **如何对 PDF 进行摘要**，本教程为您展示一个可直接运行的解决方案。您将看到如何将 PDF 转换为摘要，生成 PDF 摘要文件，以及使用 Aspose.Pdf.AI 和 OpenAI 服务从 PDF 中提取摘要。
@@ -268,8 +264,3 @@ var options = OpenAISummaryCopilotOptions.Create()
 - [如何使用 Aspose.PDF .NET 提取 PDF 页面属性：分步指南](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
 - [如何使用 Aspose.PDF for .NET 提取 PDF 中的图像：分步指南](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
 - [如何使用 Aspose.PDF for .NET 提取 PDF 超链接：分步指南](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

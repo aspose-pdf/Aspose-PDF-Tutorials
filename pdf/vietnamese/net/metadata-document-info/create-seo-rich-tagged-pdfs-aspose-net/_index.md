@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo PDF được gắn thẻ được tối ưu hóa cho SEO với Aspose.PDF cho .NET: Hướng dẫn toàn diện
 
 Tạo các tài liệu có cấu trúc tốt và dễ truy cập là rất quan trọng trong bối cảnh kỹ thuật số ngày nay, đặc biệt là khi xử lý các tệp PDF. Hướng dẫn toàn diện này sẽ hướng dẫn bạn quy trình tạo tệp PDF được gắn thẻ bằng Aspose.PDF cho .NET, tập trung vào khả năng truy cập để nâng cao tiềm năng SEO và khả năng sử dụng của tài liệu trên nhiều nền tảng.
@@ -199,11 +192,3 @@ Bạn đã sẵn sàng thử chưa? Hãy áp dụng những gì bạn đã học
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Với các tài nguyên này, bạn có thể hiểu sâu hơn và nâng cao hơn nữa kỹ năng tạo tài liệu PDF có thể truy cập được bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

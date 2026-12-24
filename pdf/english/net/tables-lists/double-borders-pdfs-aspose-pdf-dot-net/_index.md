@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implement Double Borders in PDF Tables using Aspose.PDF for .NET
 
 ## Introduction
@@ -172,11 +165,3 @@ Ready to take your PDF customization skills to the next level? Implement these t
 - [Free Trial Download](https://releases.aspose.com/pdf/net/)
 - [Temporary License Acquisition](https://purchase.aspose.com/temporary-license/)
 - [Support and Community Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

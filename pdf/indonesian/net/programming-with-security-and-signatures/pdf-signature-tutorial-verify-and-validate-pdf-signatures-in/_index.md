@@ -24,10 +24,6 @@ title: Tutorial Tanda Tangan PDF – Verifikasi dan Validasi Tanda Tangan PDF di
 url: /id/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial tanda tangan pdf – Verifikasi dan Validasi Tanda Tangan PDF di C#
 
 Pernah bertanya-tanya bagaimana cara **memeriksa keabsahan tanda tangan** pada PDF yang Anda terima dari klien? Mungkin Anda pernah melihat dokumen yang ditandatangani dan berpikir, “Apakah ini benar‑benar ditandatangani oleh otoritas yang tepat?” Itu adalah masalah umum, terutama ketika Anda perlu mengotomatisasi pemeriksaan kepatuhan. Dalam **tutorial tanda tangan pdf** ini kami akan membahas **contoh tanda tangan digital** yang menunjukkan secara tepat cara **memverifikasi tanda tangan pdf** dan **memvalidasi tanda tangan pdf** terhadap server Otoritas Sertifikat (CA) — tanpa tebakan.
@@ -247,8 +243,3 @@ Anda kini memiliki fondasi yang kuat untuk **memverifikasi tanda tangan pdf** da
 Silakan bereksperimen—ganti URL CA, coba nama tanda tangan yang berbeda, atau bahkan tandatangani PDF Anda sendiri untuk melihat seluruh siklus beraksi. Jika Anda menemui kendala, komentar dalam kode akan mengarahkan Anda ke arah yang tepat, dan komunitas selalu siap membantu.
 
 Selamat coding, semoga semua PDF Anda tetap tahan terhadap manipulasi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

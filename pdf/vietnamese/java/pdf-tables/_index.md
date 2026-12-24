@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảng PDF
-
 
 Trong thế giới tài liệu PDF, bảng là thành phần thiết yếu để trình bày dữ liệu hiệu quả. Với Aspose.PDF for Java, việc thành thạo nghệ thuật làm việc với bảng PDF chưa bao giờ dễ dàng đến thế. Các hướng dẫn toàn diện của chúng tôi sẽ hướng dẫn bạn qua quy trình tạo, định dạng và cải thiện bảng trong tệp PDF của bạn, đồng thời khai thác sức mạnh của Java. Cho dù bạn là nhà phát triển muốn cải thiện kỹ năng tạo tài liệu hay chỉ muốn tạo bảng PDF có cấu trúc tốt, các hướng dẫn này sẽ trang bị cho bạn kiến thức và công cụ để đạt được mục tiêu của mình.
 
@@ -37,11 +30,3 @@ Tìm hiểu cách ẩn đường viền ô trải dài trong PDF bằng Java v�
 Tìm hiểu cách thao tác bảng PDF bằng Java với Aspose.PDF for Java. Hướng dẫn từng bước này bao gồm trích xuất bảng, sửa đổi và nhiều hơn nữa để xử lý PDF hiệu quả.
 ### [Xóa bảng khỏi PDF hiện có bằng Java](./remove-tables-from-existing-pdf-using-java/)
 Tìm hiểu cách dễ dàng xóa bảng khỏi tệp PDF bằng Java với Aspose.PDF cho Java. Hướng dẫn từng bước để xóa bảng hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

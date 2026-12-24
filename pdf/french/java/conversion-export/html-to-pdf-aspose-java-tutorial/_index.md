@@ -54,11 +54,6 @@ url: /fr/java/conversion-export/html-to-pdf-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir HTML en PDF avec Aspose.PDF pour Java – Guide
 
 ## Introduction
@@ -224,17 +219,8 @@ Avec ces outils et ces connaissances, vous êtes prêt à **convertir HTML en PD
 **Testé avec :** Aspose.PDF pour Java 24.11  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment convertir XSL‑FO en PDF avec Aspose.PDF pour Java : guide étape par étape](/pdf/java/conversion-export/convert-xslfo-to-pdf-aspose-java-guide/)
 - [Convertir PDF en HTML multipage avec Aspose.PDF pour Java : guide complet](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [Comment échapper les balises HTML et les caractères spéciaux avec Aspose.PDF pour Java | Tutoriel opérations texte](/pdf/java/text-operations/escape-html-tags-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

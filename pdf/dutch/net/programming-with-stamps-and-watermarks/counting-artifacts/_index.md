@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Artefacten tellen in PDF-bestand
 
 ## Invoering
@@ -122,11 +116,3 @@ Je kunt Aspose's bekijken [documentatie](https://reference.aspose.com/pdf/net/) 
 
 ### Hoe koop ik een licentie voor Aspose.PDF?  
 U kunt een licentie voor Aspose.PDF kopen bij hun [aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

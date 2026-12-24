@@ -34,10 +34,6 @@ title: Verifikasi tanda tangan PDF di C# dengan Aspose.PDF – panduan lengkap
 url: /id/net/programming-with-security-and-signatures/verify-pdf-signature-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verifikasi tanda tangan PDF di C# dengan Aspose.PDF – panduan lengkap
 
 Jika Anda perlu **verifikasi tanda tangan PDF** dalam aplikasi .NET, panduan ini menunjukkan cara singkat melakukannya dengan Aspose.PDF. Anda akan belajar cara **memvalidasi digital signature PDF**, **mendaftar tanda tangan PDF**, dan mendeteksi tanda tangan yang terkompromi hanya dengan beberapa baris kode.
@@ -261,8 +257,3 @@ Tutorial berikut mencakup topik terkait yang erat yang membangun teknik yang dit
 
 - [verifikasi tanda tangan pdf di C# – Panduan Lengkap untuk Memvalidasi Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verifikasi Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

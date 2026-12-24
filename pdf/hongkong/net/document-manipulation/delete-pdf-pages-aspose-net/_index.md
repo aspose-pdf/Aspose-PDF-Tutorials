@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 從 PDF 中刪除頁面：綜合指南
 
 ## 介紹
@@ -145,11 +138,3 @@ using Aspose.Pdf;
 - **免費試用**：從試用版開始進行測試 [此連結](https://releases.aspose.com/pdf/net/)
 - **臨時執照**：免費申請延長訪問權限 [這裡](https://purchase.aspose.com/temporary-license/)
 - **支援**：加入我們的討論 [Aspose 論壇](https://forum.aspose.com/c/pdf/10) 獲得協助並分享知識。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání textu se stínovacími barvami do souboru PDF
 
 ## Zavedení
@@ -124,7 +118,6 @@ Upravený PDF soubor bude uložen pod názvem `"text_out.pdf"` v adresáři, kte
 
 je to! V několika snadných krocích jste úspěšně aplikovali stínování na text v PDF pomocí Aspose.PDF pro .NET. Tato funkce nejen pomáhá zvýraznit konkrétní text, ale také dodává vašim dokumentům elegantní a profesionální vzhled. Ať už vytváříte vizuálně poutavé zprávy, nebo prostě potřebujete zvýraznit určité části textu, tato technika je převratná.
 
-
 ## Často kladené otázky
 
 ### Mohu použít stínování na více fragmentů textu najednou?
@@ -141,11 +134,3 @@ Vlastnosti, jako je velikost písma, styl a tloušťka, můžete upravit prostř
 
 ### Mohu přidat stínování k nově přidanému textu?
 Ano, do PDF můžete přidat nový text a použít stínování stejnou metodou, která je popsána v této příručce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

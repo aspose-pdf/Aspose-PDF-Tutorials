@@ -65,11 +65,6 @@ url: /th/java/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างโครงร่าง PDF และจัดการบุ๊กมาร์กด้วย Aspose.PDF สำหรับ Java
 
 ## บทนำ
@@ -272,12 +267,3 @@ A: ห่อ `document.save(...)` ด้วยบล็อก try‑catch สำ
 - [บทเรียนบุ๊กมาร์กและการนำทาง PDF สำหรับ Aspose.PDF Java](/pdf/java/bookmarks-navigation/)
 - [บทเรียน Aspose PDF Java: วิธีควบคุมการเปิด PDF – คู่มือขั้นสูง](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [สร้าง PDF แบบโต้ตอบ - เพิ่มลิงก์ JavaScript ด้วย Aspose.PDF สำหรับ Java](/pdf/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cases à cocher groupées dans un document PDF
 
 ## Introduction
@@ -166,11 +160,3 @@ Oui, vous pouvez modifier les propriétés telles que le style de bordure, la la
 
 ### Est-il possible d'utiliser des images comme boutons radio ?
 Oui, Aspose.PDF vous permet d'utiliser des images personnalisées comme boutons radio en définissant le `Appearance` propriété de chaque option de bouton radio.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

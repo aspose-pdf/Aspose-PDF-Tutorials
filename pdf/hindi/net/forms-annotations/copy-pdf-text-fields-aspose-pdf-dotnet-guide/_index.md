@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF टेक्स्ट फ़ील्ड की प्रतिलिपि कैसे बनाएँ: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -167,11 +160,3 @@ using (var formEditor = new FormEditor())
 - **मुफ्त परीक्षण**: निःशुल्क परीक्षण के साथ Aspose.PDF सुविधाओं का परीक्षण करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/pdf/net/).
 - **अस्थायी लाइसेंस**: पूर्ण क्षमताओं का पता लगाने के लिए अस्थायी लाइसेंस के लिए आवेदन करें।
 - **सहायता**: इस पर चर्चा में शामिल हों [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10) सहायता और सुझाव के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

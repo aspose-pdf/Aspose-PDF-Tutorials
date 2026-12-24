@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ด้วยตารางและการแบ่งหน้า
  
 Aspose.PDF สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้นักพัฒนาสามารถสร้าง จัดการ และแปลงเอกสาร PDF ได้ด้วยโปรแกรม ในตัวอย่างนี้ เราจะสาธิตวิธีการสร้างไฟล์ PDF เพิ่มตารางที่มีขอบสีแดง เพิ่มข้อมูล 200 แถว และแทรกตัวแบ่งหน้าอัตโนมัติทุกๆ 10 แถว วิธีนี้ช่วยให้การจัดรูปแบบเนื้อหามีโครงสร้างและการแบ่งหน้าสำหรับชุดข้อมูลขนาดใหญ่เป็นไปอย่างราบรื่น  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/insert-page-break/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## คำแนะนำในการติดตั้ง  
 หากต้องการเริ่มต้นใช้งาน Aspose.PDF สำหรับ .NET ให้ทำตามขั้นตอนเหล่านี้:  
@@ -52,11 +40,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ม
 ## สำหรับรายละเอียด
 เอกสารประกอบ เยี่ยมชม [Aspose.PDF สำหรับเอกสาร .NET](https://docs-aspose.com/pdf/net/).  
 ตรวจสอบข้อมูลอ้างอิง API ได้ที่ [เอกสารอ้างอิง Aspose.PDF สำหรับ API ของ .NET](https://reference-aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

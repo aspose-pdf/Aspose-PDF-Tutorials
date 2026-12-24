@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 验证和确认
-
 
 在 PDF 文档领域，确保其有效性和完整性至关重要。我们提供的一系列使用 Aspose.PDF for Java 进行 PDF 验证和确认的教程，将为您提供专业知识，帮助您验证 PDF 文件的真实性、检测篡改并确保其符合行业标准。这些教程面向开发人员、质量保证专业人员以及任何关注 PDF 文档可靠性的人士。
 
@@ -33,11 +26,3 @@
 ## PDF 验证和确认教程
 ### [使用 Java 验证 PDF](./validate-pdf-in-java/)
 了解如何使用 Aspose.PDF 在 Java 中验证 PDF 文档，确保 PDF 文件的完整性和合规性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

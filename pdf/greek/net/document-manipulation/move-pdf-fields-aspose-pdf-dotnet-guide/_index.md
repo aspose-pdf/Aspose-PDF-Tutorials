@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετακίνηση πεδίων φόρμας PDF σε .NET χρησιμοποιώντας το Aspose.PDF: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -189,12 +182,3 @@ formEditor.Save(outputDir + "/MoveFormField_out.pdf");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Κατακτώντας αυτές τις δεξιότητες, είστε άρτια εξοπλισμένοι για να χειρίζεστε εργασίες χειρισμού PDF με ευκολία. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

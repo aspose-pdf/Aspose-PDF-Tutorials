@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF Interaktif dengan Anotasi Layar di .NET Menggunakan Aspose.PDF
 ## Perkenalan
 Ubah dokumen PDF statis Anda menjadi pengalaman dinamis dengan menyematkan konten multimedia seperti video atau audio melalui anotasi layar. Tutorial komprehensif ini akan memandu Anda tentang cara menerapkan anotasi layar di .NET menggunakan pustaka Aspose.PDF yang canggih.
@@ -143,11 +136,3 @@ Pastikan jalur berkas sudah benar dan dapat diakses. Kinerja dapat bervariasi be
 - [Uji Coba Gratis](https://releases.aspose.com/pdf/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

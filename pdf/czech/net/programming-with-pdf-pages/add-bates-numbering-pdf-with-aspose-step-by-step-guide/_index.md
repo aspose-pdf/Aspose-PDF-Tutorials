@@ -49,10 +49,6 @@ title: Přidání Batesova číslování PDF pomocí Aspose – krok za krokem
 url: /cs/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání Batesova číslování PDF pomocí Aspose – krok za krokem
 
 Přidání Batesova číslování PDF pomocí Aspose.Pdf je jednoduché, jakmile pochopíte základní kroky. Pokud také potřebujete přidat prázdnou stránku PDF nebo generovat PDF programově, tento průvodce pokrývá vše, co potřebujete.
@@ -266,8 +262,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak přidat a přizpůsobit čísla stránek v PDF pomocí Aspose.PDF pro .NET \| Průvodce manipulací s dokumenty](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Jak přidat prázdnou stránku na konec PDF pomocí Aspose.PDF pro .NET \| Krok za krokem průvodce](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Vytvořit PDF dokument pomocí Aspose.PDF – Přidat stránku, tvar a uložit](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

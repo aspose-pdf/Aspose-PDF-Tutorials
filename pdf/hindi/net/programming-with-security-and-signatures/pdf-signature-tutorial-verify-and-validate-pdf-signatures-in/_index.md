@@ -24,10 +24,6 @@ title: पीडीएफ सिग्नेचर ट्यूटोरिय�
 url: /hi/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf signature tutorial – C# में PDF हस्ताक्षरों को सत्यापित और मान्य करें
 
 क्या आपने कभी सोचा है कि आप क्लाइंट से प्राप्त PDF की **check signature validity** कैसे जांच सकते हैं? शायद आप एक साइन किए गए दस्तावेज़ को देखकर सोचते हैं, “क्या यह वास्तव में सही प्राधिकरण द्वारा साइन किया गया है?” यह एक आम समस्या है, ख़ासकर जब आपको अनुपालन जांच को स्वचालित करना हो। इस **pdf signature tutorial** में हम एक **digital signature example** के माध्यम से दिखाएंगे कि **verify pdf signature** और **validate pdf signature** को Certificate Authority (CA) सर्वर के खिलाफ कैसे किया जाता है—बिना किसी अनुमान के।
@@ -246,8 +242,3 @@ validationContext.CrlFilePath = "path/to/crl.pem";
 बिना झिझक प्रयोग करें—CA URL बदलें, विभिन्न हस्ताक्षर नाम आज़माएँ, या अपने खुद के PDFs साइन करके पूरे चक्र को देखें। यदि आप कहीं अटकते हैं, तो कोड में टिप्पणियाँ आपको सही दिशा में ले जाएँगी, और समुदाय हमेशा एक खोज दूर है।
 
 Happy coding, and may all your PDFs stay tamper‑proof!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

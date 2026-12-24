@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแทนที่รูปภาพใน PDF โดยใช้ Aspose.PDF สำหรับ Java: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -160,11 +155,3 @@ pdfContentEditor.save(outputDir + "/Output.pdf");
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
 
 เมื่อปฏิบัติตามคู่มือนี้ คุณจะสามารถจัดการกับการแทนที่รูปภาพใน PDF ได้อย่างราบรื่น ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

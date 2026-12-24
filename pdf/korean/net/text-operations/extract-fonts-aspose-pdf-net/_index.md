@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에서 글꼴 추출
 
 PDF 문서에서 글꼴을 추출하는 것은 문서 일관성 분석, 디지털 보존을 위한 파일 준비, 문서의 타이포그래피 분석 등의 작업에 매우 중요합니다. 이 종합 가이드는 Aspose.PDF for .NET을 사용하여 PDF에서 모든 글꼴을 효율적으로 추출하는 방법을 안내합니다.
@@ -147,11 +140,3 @@ Aspose.PDF for .NET을 사용하여 PDF에서 글꼴을 추출하는 기능은 �
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 튜토리얼은 Aspose.PDF for .NET을 사용하여 PDF에서 글꼴을 추출하는 방법에 대한 포괄적인 가이드를 제공하며, 이 기능을 프로젝트에 원활하게 통합하는 방법을 설명합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

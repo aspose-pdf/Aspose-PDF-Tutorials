@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldal megadása megtekintéskor
 
 ## Bevezetés
@@ -174,11 +168,3 @@ Ellenőrizheti a [dokumentáció](https://reference.aspose.com/pdf/net/) tovább
 
 ### Van ingyenes próbaverzió az Aspose.PDF for .NET-hez?
 Igen! Letöltheted az Aspose.PDF ingyenes próbaverzióját [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

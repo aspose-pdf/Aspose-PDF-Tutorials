@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Teks Bergaya dengan Batas dalam Dokumen PDF
 
 Aspose.PDF untuk .NET adalah API pemrosesan PDF yang canggih yang memungkinkan pengembang untuk membuat, mengedit, memanipulasi, dan mengonversi dokumen PDF tanpa memerlukan Adobe Acrobat. Contoh ini menunjukkan cara membuat dokumen PDF dengan fragmen teks yang memiliki gaya dan batas tertentu, yang sangat berguna untuk menyorot konten penting dalam dokumen Anda.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/add-text-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Petunjuk Instalasi
 
@@ -43,11 +31,3 @@ Aspose.PDF untuk .NET adalah API pemrosesan PDF yang canggih yang memungkinkan p
 
 - [Dokumentasi Aspose.PDF untuk .NET](https://docs.aspose.com/pdf/net/)
 - [Referensi API Aspose.PDF untuk .NET](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

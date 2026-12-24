@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come convertire più immagini TIFF in un singolo PDF utilizzando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -164,11 +157,3 @@ A5: Controlla le dimensioni della pagina e assicurati che corrispondano alla ris
 - **Forum di supporto**: [Forum della comunità PDF di Aspose](https://forum.aspose.com/c/pdf/10)
 
 Buona programmazione e rendi più efficiente il tuo processo di gestione dei documenti con Aspose.PDF per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

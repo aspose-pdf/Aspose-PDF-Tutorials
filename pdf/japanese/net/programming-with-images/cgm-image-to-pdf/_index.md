@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CGM画像をPDFに変換
 
 ## 導入
@@ -134,11 +128,3 @@ Visual Studio の NuGet パッケージ マネージャーを介して Aspose.PD
 
 ### Aspose.PDF の試用版はありますか?  
 はい、無料トライアル版でAspose.PDF for .NETのすべての機能をお試しいただけます。ダウンロードしてご利用ください。 [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

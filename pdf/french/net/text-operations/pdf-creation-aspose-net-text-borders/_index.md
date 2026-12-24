@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer des PDF avec des bordures de texte à l'aide d'Aspose.PDF pour .NET : un guide complet
 
 Créer des documents PDF professionnels et personnalisés est essentiel au développement logiciel. Ce tutoriel vous guide dans la création d'un document PDF de A à Z grâce à **Aspose.PDF pour .NET**en se concentrant sur l'ajout de texte avec une bordure à vos pages PDF.
@@ -178,11 +171,3 @@ Prêt à approfondir vos connaissances ? Essayez de mettre en œuvre vos soluti
 - **Essai gratuit :** [Essayez Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire :** [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Communauté Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

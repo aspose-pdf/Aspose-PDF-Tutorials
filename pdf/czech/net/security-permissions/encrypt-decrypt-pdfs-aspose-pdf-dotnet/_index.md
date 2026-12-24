@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Šifrování a dešifrování PDF pomocí Aspose.PDF pro .NET: Zabezpečení dokumentů jednoduše
 
 ## Zavedení
@@ -169,11 +162,3 @@ Dodržováním tohoto návodu jste se naučili, jak bezpečně šifrovat a deši
 - [Bezplatná zkušební verze](https://releases.aspose.com/pdf/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,11 +67,6 @@ url: /tr/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF Açılma Davranışını Aspose PDF Java ile Kontrol Et – İleri Düzey Kılavuz
 
 Bir PDF'in açıldığında nasıl davrandığını kontrol etmek—**PDF açılma davranışı** olarak bilinir—kullanıcı deneyimini büyük ölçüde iyileştirebilir. Bu **aspose pdf java tutorial** içinde bir PDF'i nasıl yükleyeceğinizi, varsayılan açılma eylemini nasıl kaldıracağınızı ve sonucu **Aspose.PDF for Java** kullanarak nasıl kaydedeceğinizi öğreneceksiniz. İster özel bir görüntüleyici, ister otomatik raporlama hattı, ister e‑öğrenme platformu oluşturuyor olun, PDF açılma davranışını ustalıkla yönetmek belge sunumunuz üzerinde kesin kontrol sağlar.
@@ -231,17 +226,8 @@ C: Apache PDFBox ve iText açılma eylemlerini manipüle edebilir, ancak daha d�
 **Test Edilen Versiyon:** Aspose.PDF for Java 25.3  
 **Yazar:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.PDF Java Tutorial: Open, Load PDFs & Access XMP Metadata Effectively](/pdf/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/)
 - [Create a Table of Contents (TOC) in PDFs Using Aspose.PDF for Java: A Developer's Guide](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [How to Encrypt PDFs Using AES-256 with Aspose.PDF for Java: A Step-by-Step Guide](/pdf/java/security-permissions/encrypt-pdf-aes-256-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

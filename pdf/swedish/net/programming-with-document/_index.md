@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmering med dokument
 
 Resursen innehåller handledningar om Aspose.PDF för .NET-bibliotekets programmeringsfunktion med dokument. Det är en detaljerad guide som förklarar hur man programmatiskt skapar och manipulerar PDF-dokument med hjälp av Aspose.PDF för .NET-biblioteket. Handledningarna täcker ett brett spektrum av ämnen, inklusive att lägga till text, bilder, tabeller och grafer i PDF-dokument, arbeta med bokmärken, länkar och anteckningar, lägga till säkerhet och digitala signaturer i dokument samt optimera storleken och kvaliteten på PDF-dokument. Handledningarna är en ovärderlig resurs för utvecklare som vill arbeta med PDF-dokument programmatiskt med hjälp av Aspose.PDF för .NET-biblioteket.
@@ -63,11 +57,3 @@ Resursen innehåller handledningar om Aspose.PDF för .NET-bibliotekets programm
 | [Hur du läser Word-dokument och extraherar en specifik sida från Word – C#-guide](./how-to-read-word-document-and-extract-specific-page-from-wor/) | Lär dig hur du läser ett Word-dokument och extraherar en specifik sida med C# i Aspose.Words för .NET. |
 | [Skapa tom PDF-dictionary med Aspose.PDF i C#](./how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/) | Lär dig hur du skapar en tom PDF-dictionary med Aspose.PDF i C#. |  
 | [Hur du skapar en tom PDF-dictionary och redigerar PDF-resurser med Aspose.PDF i C#](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) | Lär dig hur du skapar en tom PDF-dictionary och redigerar PDF-resurser med Aspose.PDF i C# i en steg‑för‑steg‑guide. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

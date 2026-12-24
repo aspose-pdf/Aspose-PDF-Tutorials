@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF में छवियों को कैसे बदलें: एक डेवलपर गाइड
 
 ## परिचय
@@ -145,11 +138,3 @@ using (FileStream stream = new FileStream(replacementImagePath, FileMode.Open))
 - **मुफ्त परीक्षण:** [यहाँ से शुरू](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस:** [यहां प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [प्रश्न पूछें](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

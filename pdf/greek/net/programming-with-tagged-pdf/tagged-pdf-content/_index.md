@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περιεχόμενο PDF με ετικέτα
 
 ## Εισαγωγή
@@ -136,11 +130,3 @@ document.Save(dataDir + "TaggedPDFContent.pdf");
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.PDF;
 Για τυχόν ερωτήσεις ή προβλήματα υποστήριξης, επισκεφθείτε τη διεύθυνση [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

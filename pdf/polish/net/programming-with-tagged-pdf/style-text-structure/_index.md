@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Styl struktury tekstu w pliku PDF
 
 ## Wstęp
@@ -151,11 +145,3 @@ Oczywiście! Biblioteka zapewnia intuicyjne metody stylizowania tekstu, dzięki 
 
 ### Czy jest dostępna licencja tymczasowa?
 Tak, możesz poprosić o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

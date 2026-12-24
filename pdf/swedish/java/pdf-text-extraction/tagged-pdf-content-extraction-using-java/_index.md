@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraktion av taggad PDF-innehåll med Java
-
 
 Taggade PDF-filer är strukturerade på ett sätt som gör dem tillgängliga för personer med funktionsnedsättningar och även underlättar automatiserad innehållsutvinning. I den här steg-för-steg-guiden utforskar vi hur man extraherar innehåll från taggade PDF-filer med hjälp av Java och Aspose.PDF för Java-biblioteket. Vi kommer att tillhandahålla exempel på källkoder för att göra processen tydlig och lättillgänglig.
 
@@ -93,7 +86,6 @@ Kompilera ditt Java-projekt och kör det. Det extraherade taggade innehållet fr
 
 Att extrahera innehåll från taggade PDF-filer med Java och Aspose.PDF för Java är viktigt för olika applikationer, inklusive tillgänglighetsefterlevnad och dataanalys. Genom att följa den här steg-för-steg-guiden och använda den medföljande källkoden kan du enkelt integrera extraktion av taggat PDF-innehåll i dina Java-applikationer.
 
-
 ## Vanliga frågor
 
 ### Vad är en taggad PDF?
@@ -110,11 +102,3 @@ Att extrahera innehåll från taggade PDF-filer med Java och Aspose.PDF för Jav
 
 ### Var kan jag hitta mer information om Aspose.PDF för Java?
    Se API-dokumentationen på [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) för detaljerad information och exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

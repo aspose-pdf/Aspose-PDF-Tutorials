@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar imágenes a archivos PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -171,11 +164,3 @@ En este tutorial, aprendiste a agregar imágenes a archivos PDF con Aspose.PDF p
 - [Descarga de prueba gratuita](https://releases.aspose.com/pdf/net/)
 - [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - [Foros de soporte](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

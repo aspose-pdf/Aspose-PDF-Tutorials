@@ -25,10 +25,6 @@ title: Hogyan adjunk hozzá Bates‑kódot – Lépésről lépésre útmutató 
 url: /hu/net/programming-with-stamps-and-watermarks/how-to-add-bates-step-by-step-guide-for-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá Bates‑t – Teljes PDF útmutató
 
 Gondoltad már valaha, **hogyan adjunk hozzá bates‑t** egy jogi PDF‑hez anélkül, hogy megzavarná a kereshető szöveget? Nem vagy egyedül. Sok ügyvédi iroda és e‑discovery projekt esetén a Bates‑szám egy kötelező lábléc, ugyanakkor láthatatlannak kell lennie az OCR‑eszközök számára. Ez az útmutató megmutatja, **hogyan adjunk hozzá bates‑t** az Aspose.Pdf for .NET használatával, és közben bemutatjuk a **add bates number pdf**, **add custom stamp pdf**, **add invisible watermark pdf**, valamint a **add page footer pdf** egy rendezett megoldásban.
@@ -220,8 +216,3 @@ Megmutattuk, **hogyan adjunk hozzá bates‑t** egy PDF‑hez az elejétől a v�
 Következő lépések? Próbáld meg cserélni a szöveges pecsétet egy képes pecsétre, kísérletezz különböző artifact típusokkal, vagy integráld ezt a logikát egy kötegelt feldolgozó szolgáltatásba, amely automatikusan Bates‑számozza a mappában lévő minden dokumentumot. A lehetőségek végtelenek, és most már van egy szilárd alapod a további fejlesztéshez.
 
 Boldog kódolást, és legyenek a PDF‑jeid mindig tökéletesen számozottak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

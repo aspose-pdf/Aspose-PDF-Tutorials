@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa hành động mở PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -168,12 +161,3 @@ Bạn có thể cân nhắc iTextSharp hoặc PDFsharp, nhưng chúng có thể 
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể tự tin thao tác các tệp PDF để đáp ứng nhu cầu cụ thể của mình bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

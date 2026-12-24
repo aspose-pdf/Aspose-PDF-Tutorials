@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavit cílový odkaz v souboru PDF
 
 ## Zavedení
@@ -134,11 +128,3 @@ Rozsáhlejší dokumentaci naleznete [zde](https://reference.aspose.com/pdf/net/
 
 ### Jak získám podporu pro Aspose.PDF?
 Můžete přistupovat k [fórum podpory](https://forum.aspose.com/c/pdf/10) pro pomoc a dotazy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

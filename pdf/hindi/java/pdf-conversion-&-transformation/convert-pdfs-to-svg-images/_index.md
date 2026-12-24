@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF को SVG छवियों में बदलें
-
 
 ## Java के लिए Aspose.PDF का उपयोग करके PDF को SVG छवियों में परिवर्तित करने का परिचय
 
@@ -129,11 +122,3 @@ Aspose.PDF for Java एक व्यावसायिक लाइब्रे�
 ### क्या Aspose.PDF for Java बैच PDF प्रसंस्करण के लिए उपयुक्त है?
 
 हां, Java के लिए Aspose.PDF बैच PDF प्रसंस्करण कार्यों के लिए उपयुक्त है, जिससे यह एकाधिक दस्तावेज़ों को संभालने के लिए कुशल है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

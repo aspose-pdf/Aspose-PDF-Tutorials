@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-metagegevens instellen met Aspose.PDF voor Java
 
 ## Invoering
@@ -156,11 +151,3 @@ Overweeg vervolgens de geavanceerde functies van Aspose.PDF te verkennen of deze
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog aan uw reis naar efficiënt PDF-beheer met Aspose.PDF voor Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

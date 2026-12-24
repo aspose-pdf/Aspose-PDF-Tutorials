@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 将 HTML 格式化为 PDF：分步指南
 ## 介绍
 您是否正在使用 C# 将 HTML 文本转换为专业格式的 PDF 文档？许多开发人员在转换过程中面临着保持一致样式的挑战。本指南介绍了 Aspose.PDF for .NET 的强大功能，它简化了 PDF 中 HTML 内容的格式化。
@@ -121,11 +114,3 @@ document.Dispose();
 - **免费试用：** [开始](https://releases.aspose.com/pdf/net/)
 - **临时执照：** [在此请求](https://purchase.aspose.com/temporary-license/)
 - **支持：** 加入社区 [Aspose 论坛](https://forum.aspose.com/c/pdf/10) 如有疑问或问题。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

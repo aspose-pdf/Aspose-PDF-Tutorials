@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sayfa Rengini Belirle
 
 ## giriiş
@@ -132,11 +126,3 @@ Temel C# bilgisi ve .NET'e aşinalık yeterlidir. Kütüphane kullanıcı dostu 
 
 ### Sıkışırsam nereden yardım alabilirim?
 Aspose destek forumunu kullanabilirsiniz [Burada](https://forum.aspose.com/c/pdf/10) Karşılaşabileceğiniz herhangi bir zorlukta yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

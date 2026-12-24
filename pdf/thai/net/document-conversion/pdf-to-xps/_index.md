@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF เป็น XPS
 
 ## การแนะนำ
@@ -114,11 +108,3 @@ Aspose.PDF นำเสนอรุ่นทดลองใช้งานฟร
 
 ### ฉันสามารถรับใบอนุญาตชั่วคราวสำหรับ Aspose.PDF ได้หรือไม่?
 ใช่ คุณสามารถขอใบอนุญาตชั่วคราวเพื่อวัตถุประสงค์ในการประเมินผลได้จาก [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

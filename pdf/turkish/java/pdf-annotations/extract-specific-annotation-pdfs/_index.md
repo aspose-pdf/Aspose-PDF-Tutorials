@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'lerden Belirli Açıklamaları Çıkarın
-
 
 ## giriiş
 
@@ -120,11 +113,3 @@ Evet, Aspose.PDF for Java hem küçük hem de büyük PDF belgelerini verimli bi
 ### Açıklamaları çıkarırken çıktı formatını özelleştirebilir miyim?
 
 Evet, gereksinimlerinize göre açıklamaları çıkarırken çıktı formatını özelleştirebilirsiniz. Java için Aspose.PDF, çıkarılan açıklama verilerinin işlenmesinde ve biçimlendirilmesinde esneklik sunar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

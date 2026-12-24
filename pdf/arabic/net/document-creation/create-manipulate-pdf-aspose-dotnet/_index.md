@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء ملفات PDF ومعالجتها باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -189,11 +182,3 @@ page.Paragraphs.Add(text);
 ## موارد
 - [توثيق Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [تنزيل Aspose.PDF لـ .NET](https://www.nuget.org/packages/Aspose.Pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

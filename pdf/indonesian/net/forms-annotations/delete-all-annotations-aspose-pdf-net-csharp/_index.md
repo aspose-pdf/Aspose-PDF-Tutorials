@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menghapus Semua Anotasi PDF Menggunakan Aspose.PDF untuk .NET di C#
 
 ## Perkenalan
@@ -187,11 +180,3 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dan mengeksplorasi le
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan ini, Anda dapat mengelola dan menyederhanakan proses anotasi PDF secara efisien dengan Aspose.PDF untuk .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

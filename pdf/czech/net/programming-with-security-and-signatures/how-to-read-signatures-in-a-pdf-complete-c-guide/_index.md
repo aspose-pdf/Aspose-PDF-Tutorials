@@ -23,10 +23,6 @@ title: Jak číst podpisy v PDF – Kompletní průvodce C#
 url: /cs/net/programming-with-security-and-signatures/how-to-read-signatures-in-a-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst podpisy v PDF – Kompletní průvodce v C#  
 
 Už jste někdy potřebovali **číst podpisy** z PDF souboru, ale nebyli jste si jisti, kde začít? Nejste jediní — vývojáři často narazí na překážku, když se snaží získat informace o digitálním podpisu pro ověření nebo audit. Dobrou zprávou je, že s několika řádky C# můžete získat každý název podpisu vložený do podepsaného dokumentu a uvidíte přesně, jak to funguje v reálném čase.
@@ -231,8 +227,3 @@ Pokryli jsme **jak číst podpisy** z PDF pomocí C#. Instalací Aspose.PDF, ote
 Připraveni na další krok? Zkuste extrahovat skutečné bajty certifikátu, vložit jméno podepisujícího do UI nebo předat výsledek validace do automatizovaného workflow. Stejný vzor se škáluje — stačí nahradit výstup do konzole libovolným cílem, který vaše aplikace potřebuje.
 
 Šťastné programování a ať jsou vaše PDF vždy bezpečně podepsané!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

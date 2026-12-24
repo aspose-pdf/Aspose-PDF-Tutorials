@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So extrahieren Sie Lesezeichen aus einer PDF-Datei mit Aspose.PDF .NET: Ein Entwicklerhandbuch
 
 ## Einführung
@@ -174,11 +167,3 @@ Bereit, tiefer einzutauchen? Implementieren Sie diese Lösung noch heute in Ihre
 - **Support-Forum**: [Stellen Sie Fragen oder melden Sie Probleme](https://forum.aspose.com/c/pdf/10)
 
 Begeben Sie sich noch heute auf die Reise zur perfekten PDF-Lesezeichenextraktion!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

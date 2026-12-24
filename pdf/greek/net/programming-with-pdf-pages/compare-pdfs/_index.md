@@ -86,23 +86,11 @@ og_description: Οδηγός βήμα‑βήμα για την ευθυγράμ�
 og_image_alt: Οδηγός που δείχνει πώς να συγχρονίσετε τα μεγέθη σελίδας και να συγκρίνετε δύο PDF με το Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συγκρίνετε PDF με διαφορετικά μεγέθη σελίδας χρησιμοποιώντας το Aspose.PDF
 Σε αυτό το σεμινάριο θα μάθετε πώς να συγκρίνετε δύο έγγραφα PDF που έχουν ασυμφωνικές διαστάσεις σελίδας. Θα συγχρονίσουμε πρώτα το μέγεθος των πρώτων σελίδων, στη συνέχεια θα ρυθμίσουμε ένα GraphicalPdfComparer για να εντοπίζει αλλαγές, και τελικά θα δημιουργήσουμε ένα PDF που επισημαίνει οπτικά τις διαφορές. Αυτή η προσέγγιση σας επιτρέπει να εντοπίζετε με ακρίβεια τις μεταβολές του περιεχομένου ακόμη και όταν τα αρχεία προέλευσης δεν έχουν ομοιόμορφο μέγεθος.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -140,12 +128,3 @@ A: Η αντιγραφή του `PageInfo` μεταφέρει το MediaBox, Cro
 
 **Q: Μπορώ να αυξήσω την ακρίβεια ανίχνευσης πέρα από την προεπιλεγμένη ανάλυση 200 dpi;**  
 A: Ναι, μπορείτε να ορίσετε υψηλότερη `Resolution` (π.χ., `new Resolution(300)`) στο `GraphicalPdfComparer`; αυτό παρέχει πιο λεπτομερή σύγκριση εικονοστοιχείων με κόστος πιο αργής επεξεργασίας και μεγαλύτερης χρήσης μνήμης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

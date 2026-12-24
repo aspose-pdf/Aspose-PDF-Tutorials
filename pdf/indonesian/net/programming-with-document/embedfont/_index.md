@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sematkan Font Dalam File PDF
 
 ## Perkenalan
@@ -154,11 +148,3 @@ Ya, Anda dapat mengunduh uji coba gratis Aspose.PDF dari [situs web](https://rel
 
 ### Di mana saya dapat menemukan dukungan untuk Aspose.PDF?
 Anda dapat menemukan dukungan dan mengajukan pertanyaan di [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C# में PDF को रेंडर कैसे करें – PNG
 url: /hi/net/printing-rendering/how-to-render-pdf-in-c-complete-guide-to-png-html-stamping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Render PDF in C# – Complete Guide to PNG, HTML & Stamping
 
 क्या आपने कभी सोचा है **PDF को रेंडर करने** के बारे में .NET एप्लिकेशन में बिना किसी glyph को खोए? शायद आपने जल्दी से `PdfRenderer` आज़माया और गायब अक्षर देखे, या आपको थंबनेल के लिए एक साफ़ PNG चाहिए लेकिन आउटपुट जटिल दिख रहा है। मेरे अनुभव में, रेंडरिंग विकल्पों और फ़ॉन्ट हैंडलिंग का सही संयोजन टूटे हुए प्रीव्यू और पिक्सेल‑परफेक्ट इमेज के बीच अंतर बनाता है।  
@@ -271,8 +267,3 @@ namespace AsposePdfDemo
 **उत्तर:** बिल्कुल। बस `sourcePdf.Pages` पर इटररेट करें और `pngDevice.Process(page, $"page{page.Number}.png")` कॉल करें। यदि आप अलग‑अलग `Document` खोलते हैं तो प्रत्येक को डिस्पोज़ करना याद रखें।
 
 **प्रश्न: क्या होगा यदि
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

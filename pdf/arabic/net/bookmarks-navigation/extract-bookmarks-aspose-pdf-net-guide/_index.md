@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخراج الإشارات المرجعية من ملف PDF باستخدام Aspose.PDF .NET: دليل المطور
 
 ## مقدمة
@@ -174,11 +167,3 @@ namespace AsposePdfBookmarkExtractor
 - **منتدى الدعم**: [اطرح الأسئلة أو أبلغ عن المشكلات](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك لإتقان استخراج الإشارات المرجعية لملفات PDF اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

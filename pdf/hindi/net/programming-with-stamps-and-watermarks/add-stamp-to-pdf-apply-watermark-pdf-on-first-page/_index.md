@@ -24,10 +24,6 @@ title: PDF में स्टैम्प जोड़ें – पहले �
 url: /hi/net/programming-with-stamps-and-watermarks/add-stamp-to-pdf-apply-watermark-pdf-on-first-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF में स्टैम्प जोड़ें – पहले पृष्ठ पर वॉटरमार्क लागू करें
 
 क्या आपको कभी **PDF में स्टैम्प जोड़ने** की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? शायद आप उसी पृष्ठ पर **PDF में वॉटरमार्क लागू करना** चाहते हैं, या समीक्षकों के लिए जल्दी से **PDF में नोट जोड़ना** चाहते हैं। इस ट्यूटोरियल में हम एक पूर्ण, तैयार‑चलाने योग्य C# उदाहरण के माध्यम से आपको दिखाएंगे कि यह कैसे किया जाता है, और हम प्रत्येक लाइन के “क्यों” को समझाएंगे ताकि आप इसे किसी भी स्थिति में अनुकूलित कर सकें।
@@ -210,8 +206,3 @@ class PdfStampDemo
 यदि आपका कोई अलग उपयोग मामला है, जैसे बैच जॉब में दर्जनों PDFs पर गोपनीय लेबल स्टैम्प करना? ऊपर की लॉजिक को `foreach` में लपेटें जो फ़ाइलों के फ़ोल्डर पर इटररेट करता है। या, यदि आपको पृष्ठ सामग्री के आधार पर शर्तीय रूप से **PDF में नोट जोड़ना** है, तो स्टैम्प करने से पहले टेक्स्ट खोजने के लिए Aspose के `TextFragmentAbsorber` को देखें।
 
 कोडिंग का आनंद लें, और आपके PDFs हमेशा बिल्कुल उसी तरह स्टैम्प हों जैसा आपको चाहिए! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

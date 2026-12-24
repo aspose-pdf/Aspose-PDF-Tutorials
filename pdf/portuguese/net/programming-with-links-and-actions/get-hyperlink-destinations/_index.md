@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter destinos de hiperlink em arquivo PDF
 
 ## Introdução
@@ -161,11 +155,3 @@ Habilidades básicas de programação em C# ou outra linguagem .NET ajudarão vo
 
 ### Onde posso encontrar suporte e documentação adicionais?
 Você pode navegar no [documentação](https://reference.aspose.com/pdf/net/) ou o [fórum de suporte](https://forum.aspose.com/c/pdf/10) para ajuda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

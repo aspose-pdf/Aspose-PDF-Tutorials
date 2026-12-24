@@ -7,12 +7,6 @@ weight: 70
 url: /net/programming-with-pdf-pages/get-number-of-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Number of Pages In PDF File
 
 ## Introduction
@@ -114,11 +108,3 @@ Aspose provides a comprehensive support forum where you can ask questions and ge
 
 ### Can I apply for a temporary license?
 Absolutely! You can request a temporary license to try out the full features of Aspose.PDF by visiting the [temporary license page](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

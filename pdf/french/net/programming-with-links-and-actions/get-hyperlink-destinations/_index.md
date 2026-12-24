@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir les destinations des hyperliens dans un fichier PDF
 
 ## Introduction
@@ -161,11 +155,3 @@ Des compétences de programmation de base en C# ou dans un autre langage .NET vo
 
 ### Où puis-je trouver du support et de la documentation supplémentaires ?
 Vous pouvez parcourir le [documentation](https://reference.aspose.com/pdf/net/) ou le [forum d'assistance](https://forum.aspose.com/c/pdf/10) pour obtenir de l'aide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

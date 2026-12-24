@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立填滿矩形
 
 ## 介紹
@@ -179,11 +173,3 @@ Aspose.PDF for .NET 是一個函式庫，可讓開發人員以程式設計方式
 
 ### 我可以使用 Aspose.PDF 建立哪些類型的形狀？
 您可以使用 Aspose.PDF 庫建立各種形狀，包括矩形、圓形、線條等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

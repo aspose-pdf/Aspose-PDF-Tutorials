@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Quản lý PDF hiệu quả trong .NET bằng Aspose.PDF
 ## Tối ưu hóa hiệu suất
 **URL SEO hiện tại:** aspose-pdf-net-optimized-pdfs-insert-stream-pages
@@ -179,11 +172,3 @@ A5: Sử dụng `using` tuyên bố để đảm bảo các luồng được đ�
 - **Dùng thử miễn phí:** [Dùng thử Aspose.PDF miễn phí](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Dynamic PDF Headers with Tables and Images Using Aspose.PDF .NET
 
 ## Introduction
@@ -165,11 +158,3 @@ For further exploration, consider experimenting with different header elements o
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Embark on your journey to create dynamic, visually appealing PDFs today with Aspose.PDF for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

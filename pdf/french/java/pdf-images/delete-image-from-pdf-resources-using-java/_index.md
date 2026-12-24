@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer une image des ressources PDF à l'aide de Java
-
 
 Dans ce guide étape par étape, nous vous expliquerons comment supprimer des images d'un document PDF à l'aide de la bibliothèque Aspose.PDF pour Java. Aspose.PDF est une puissante API Java qui vous permet de manipuler des fichiers PDF par programmation. Que vous ayez besoin d'ajouter, de modifier ou de supprimer du contenu d'un PDF, Aspose.PDF vous offre les outils nécessaires.
 
@@ -128,11 +121,3 @@ Oui, vous pouvez supprimer des images spécifiques d'un PDF avec Aspose.PDF pour
 ### Aspose.PDF pour Java est-il adapté à d’autres tâches de manipulation PDF ?
 
 Oui, Aspose.PDF pour Java est une bibliothèque polyvalente capable de gérer diverses tâches de manipulation de PDF, notamment l'ajout de texte, d'images, d'annotations, etc. C'est une solution complète pour travailler avec des fichiers PDF dans des applications Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

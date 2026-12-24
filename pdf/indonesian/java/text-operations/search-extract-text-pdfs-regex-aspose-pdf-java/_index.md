@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mencari dan Mengekstrak Teks Menggunakan Ekspresi Reguler dengan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -174,11 +169,3 @@ Meskipun Aspose.PDF hebat, beberapa tata letak yang rumit atau font nonstandar d
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bereksperimenlah dengan Aspose.PDF untuk Java hari ini dan sederhanakan tugas pemrosesan PDF Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 设置 PDF 文档元数据：开发人员指南
 
 ## 介绍
@@ -148,12 +141,3 @@ fileInfo.SaveNewInfo(outputDir + "/SetFileInfo_out.pdf");
 - **支持论坛**： [提出问题](https://forum.aspose.com/c/pdf/10)
 
 按照本指南操作，您将能够使用 Aspose.PDF 在 .NET 应用程序中实现 PDF 元数据管理。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

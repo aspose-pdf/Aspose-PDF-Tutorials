@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Стиль строки таблицы в PDF с использованием Java
-
 
 ## Введение в Aspose.PDF для Java
 
@@ -134,11 +127,3 @@ Aspose.PDF для Java — это библиотека Java, которая по
 ### Где я могу найти дополнительные ресурсы по Aspose.PDF для Java?
 
 Для получения полной документации и дополнительных ресурсов посетите сайт [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

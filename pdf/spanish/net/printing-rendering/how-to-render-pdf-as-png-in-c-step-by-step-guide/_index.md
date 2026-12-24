@@ -24,10 +24,6 @@ title: Cómo renderizar PDF como PNG en C# – Guía paso a paso
 url: /es/net/printing-rendering/how-to-render-pdf-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo renderizar PDF como PNG en C# – Guía paso a paso
 
 ¿Alguna vez te has preguntado **cómo renderizar PDF** páginas en archivos PNG nítidos sin tener que manipular llamadas de bajo nivel a GDI+? No estás solo. En muchos proyectos—piensa en generadores de facturas, servicios de miniaturas o vistas previas de documentos automatizadas—necesitas convertir un PDF en una imagen que los navegadores y aplicaciones móviles puedan mostrar al instante.
@@ -223,8 +219,3 @@ Siéntete libre de experimentar—cambiar el DPI, añadir un bucle para todas la
 ¿Tienes preguntas o un PDF complicado que se niega a renderizar? Deja un comentario abajo, ¡y feliz codificación! 
 
 ![ejemplo de cómo renderizar pdf](image.png){alt="ejemplo de cómo renderizar pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

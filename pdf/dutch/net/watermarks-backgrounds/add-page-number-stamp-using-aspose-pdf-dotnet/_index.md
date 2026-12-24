@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Paginanummerstempels toevoegen aan PDF's met Aspose.PDF voor .NET
 
 In het huidige digitale tijdperk is effectief documentbeheer cruciaal voor bedrijven. Het toevoegen van paginanummers aan PDF's verbetert zowel de leesbaarheid als de organisatie. Deze handleiding laat zien hoe u naadloos een paginanummerstempel aan uw PDF-documenten kunt toevoegen met Aspose.PDF voor .NET.
@@ -161,11 +154,3 @@ Als u de mogelijkheden van Aspose.PDF verder wilt verkennen, bekijk dan de uitge
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, bent u goed voorbereid om paginanummerstempels in uw PDF-documenten te implementeren en aan te passen met Aspose.PDF voor .NET. Ontdek meer en ontdek de krachtigere functies voor documentverwerking met Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

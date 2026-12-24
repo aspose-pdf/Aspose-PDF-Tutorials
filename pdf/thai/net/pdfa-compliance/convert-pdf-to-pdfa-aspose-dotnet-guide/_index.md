@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลง PDF เป็น PDF/A โดยใช้ Aspose.PDF .NET: คู่มือทีละขั้นตอนสำหรับการปฏิบัติตามข้อกำหนด
 
 ## การแนะนำ
@@ -201,11 +194,3 @@ Console.WriteLine("Output Directory: "+ PathPlaceholders.OutputDirectory);
 
 **5. ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับการจัดการมาตรฐาน PDF/A ที่แตกต่างกันได้ที่ไหน**
    - เยี่ยมชม [เอกสาร Aspose.PDF](https://reference.aspose.com/pdf/net/) เพื่อเป็นแนวทางที่ครอบคลุมเกี่ยวกับมาตรฐานต่างๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

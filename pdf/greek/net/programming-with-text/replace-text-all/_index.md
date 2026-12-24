@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντικατάσταση κειμένου σε όλο το αρχείο PDF
 
 ## Εισαγωγή
@@ -170,11 +164,3 @@ Console.WriteLine("\nText replaced successfully.\nFile saved at " + dataDir);
 
 ### Υπάρχει κάποιο κόστος για τη χρήση του Aspose.PDF μετά τη δοκιμαστική περίοδο;
 Ναι, το Aspose.PDF είναι ένα προϊόν επί πληρωμή. Μπορείτε να δείτε τις επιλογές αγοράς. [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

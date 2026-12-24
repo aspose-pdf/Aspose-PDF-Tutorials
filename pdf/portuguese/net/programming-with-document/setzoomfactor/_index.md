@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir fator de zoom em arquivo PDF
 
 ## Introdução
@@ -135,11 +129,3 @@ Você pode encontrar documentação completa sobre o [Site Aspose](https://refer
 
 ### E se eu tiver problemas ao usar o Aspose.PDF?
 Se você tiver algum problema, pode procurar ajuda no [Fórum de suporte Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

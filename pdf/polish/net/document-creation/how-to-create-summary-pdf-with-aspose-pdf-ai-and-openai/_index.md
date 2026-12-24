@@ -35,10 +35,6 @@ title: Jak utworzyć PDF ze streszczeniem przy użyciu Aspose.Pdf.AI i OpenAI
 url: /pl/net/document-creation/how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć podsumowanie PDF przy użyciu Aspose.Pdf.AI i OpenAI
 
 Jeśli potrzebujesz **automatycznie tworzyć podsumowania PDF**, Aspose.Pdf.AI upraszcza to zadanie. Ten tutorial przeprowadzi Cię przez ustawienie klucza API OpenAI, konfigurację podsumowywania oraz generowanie podsumowania PDF w C#. Po zakończeniu będziesz wiedział **jak podsumować dokumenty PDF**, **jak tworzyć pliki podsumowujące** oraz **jak bezpiecznie ustawić klucz API OpenAI**.
@@ -249,16 +245,9 @@ class Program
 
 **Oczekiwany wynik**
 
-
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak utworzyć klienta OpenAI i wygenerować podsumowanie PDF w C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Tworzenie podsumowania PDF przy użyciu Aspose.Pdf.AI API w C# – przewodnik krok po kroku](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET: PDF 여백 설정 및 머리글/바닥글 사용자 정의
 
 ## 소개
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### 결론
 이 가이드에서는 Aspose.PDF for .NET을 사용하여 PDF의 페이지 여백 설정, 머리글/바닥글 추가, 표 사용자 지정 방법을 자세히 설명합니다. 다음 단계를 따라 문서 레이아웃을 개선하고 PDF 콘텐츠의 표현 방식을 개선할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

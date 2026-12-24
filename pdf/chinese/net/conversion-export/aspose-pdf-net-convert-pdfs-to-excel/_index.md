@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 进行高级 PDF 到 Excel 的转换
 ## 介绍
 您是否还在为手动将 PDF 中的数据提取到 Excel 而苦恼？本指南将向您展示如何使用 Aspose.PDF for .NET 简化此流程，轻松将复杂的 PDF 文档转换为可编辑的 Excel 文件。利用 Aspose.PDF 的强大功能，您可以节省时间并提高数据管理任务的效率。
@@ -172,11 +165,3 @@ A5：检查您的文件路径，确保设置了所有必要的权限，并查阅
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/pdf/10)
 
 探索这些资源，加深您对 Aspose.PDF for .NET 的理解和掌握。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

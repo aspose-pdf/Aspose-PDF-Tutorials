@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer des tampons PDF personnalisés avec Aspose.PDF dans .NET : Guide du développeur
 
 ## Introduction
@@ -225,11 +218,3 @@ Pour plus d'informations et d'assistance :
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/pdf/10)
 
 En suivant ce guide, vous serez prêt à utiliser Aspose.PDF pour .NET dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

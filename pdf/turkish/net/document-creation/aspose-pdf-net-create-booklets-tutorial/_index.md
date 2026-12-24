@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET ile PDF Kitapçıkları Oluşturma: Kapsamlı Bir Eğitim
 
 ## giriiş
@@ -154,11 +147,3 @@ Bu eğitim size Aspose.PDF for .NET kullanarak bir PdfFileEditor nesnesi oluştu
 - **Geçici Lisans**: [Geçici Lisans Başvurusu Yapın](https://purchase.aspose.com/temporary-license/) 
 
 Bu kapsamlı kılavuzla, uygulamalarınızda Aspose.PDF for .NET'in gücünden yararlanmaya hazırsınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

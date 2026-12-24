@@ -41,10 +41,6 @@ title: Как подписать PDF с помощью сертификата �
 url: /ru/net/digital-signatures/how-to-sign-pdf-using-certificate-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как подписать PDF с помощью сертификата – Полное руководство на C#
 
 Когда‑нибудь задавались вопросом **how to sign pdf using certificate** без борьбы с непонятными инструментами командной строки? Вы не одиноки. Многие разработчики нуждаются в том, чтобы внедрить надёжную цифровую подпись в PDF — подумайте о контрактах, счетах‑фактурах или отчётах о соответствии — и им нужен чистый программный способ сделать это.  
@@ -255,8 +251,3 @@ Console.WriteLine(isValid ? "Signature is valid." : "Signature failed validation
 - [Как цифрово подписать PDF с помощью Aspose.PDF для .NET: Полное руководство](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
 - [Как цифрово подписать PDF с отметками времени, используя Aspose.PDF .NET | Руководство по безопасности и разрешениям](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
 - [Цифровая подпись PDF с пользовательским внешним видом с помощью Aspose.PDF для .NET: Пошаговое руководство](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

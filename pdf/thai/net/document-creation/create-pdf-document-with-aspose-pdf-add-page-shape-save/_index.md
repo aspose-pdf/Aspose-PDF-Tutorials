@@ -22,10 +22,6 @@ title: สร้างเอกสาร PDF ด้วย Aspose.PDF – เพ�
 url: /th/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร PDF ด้วย Aspose.PDF – เพิ่มหน้า, รูปร่าง & บันทึก
 
 เคยต้อง **create pdf document** ใน C# แต่ไม่รู้จะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามบ่อยว่า *“จะเพิ่มหน้าใน pdf และวาดรูปทรงโดยไม่ทำให้ไฟล์ใหญ่เกินไปได้อย่างไร?”* ข่าวดีคือ Aspose.PDF ทำให้กระบวนการทั้งหมดรู้สึกเหมือนเดินเล่นในสวนสาธารณะ
@@ -207,8 +203,3 @@ Shape exceeds page boundaries – adjust before saving.
 พร้อมก้าวต่อไปหรือยัง? ลองเปลี่ยนสี่เหลี่ยมสีแดงเป็นโลโก้, ทดลองกับการวางแนวหน้าต่าง ๆ, หรือสร้างสารบัญอัตโนมัติ Aspose.PDF API มีความสามารถเพียงพอสำหรับใบแจ้งหนี้, รายงาน, และแบบฟอร์มโต้ตอบ—ดังนั้นไปสร้าง PDF ของคุณให้ทำงานตามที่ต้องการเลย
 
 หากเจอปัญหาใด ๆ ฝากคอมเมนต์ด้านล่างได้เลย ขอให้เขียนโค้ดสนุกและ PDF ของคุณอยู่ในขอบเขตเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

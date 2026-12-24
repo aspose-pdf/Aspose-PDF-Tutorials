@@ -24,10 +24,6 @@ title: Hoe PDF te maken met Aspose – Voeg een veld toe aan de collectie
 url: /nl/net/programming-with-forms/how-to-create-pdf-with-aspose-add-field-to-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF maken met Aspose – Veld toevoegen aan collectie
 
 Heb je je ooit afgevraagd **hoe je PDF**-bestanden programmatically kunt maken en een formulier‑veld nodig hebt dat op meerdere pagina's verschijnt? Je bent niet de enige. In veel line‑of‑business‑applicaties moeten we facturen, contracten of rapporten genereren waarbij de gebruiker dezelfde informatie op verschillende pagina's kan invullen. Het goede nieuws? Aspose.PDF maakt het een fluitje van een cent.
@@ -228,8 +224,3 @@ Alle bovenstaande stappen samen geven je een robuust patroon voor multi‑page f
 ## Slotgedachten
 
 Je hebt nu een solide, end‑to‑end‑voorbeeld van **hoe PDF te maken** bestanden met Aspose, hoe **veld toe te voegen aan collectie**, hoe **widget toe te voegen**, en hoe **PDF op te slaan**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

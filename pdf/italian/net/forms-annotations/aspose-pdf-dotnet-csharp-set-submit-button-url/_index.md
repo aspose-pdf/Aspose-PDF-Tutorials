@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.PDF .NET: Impostazione degli URL dei pulsanti di invio PDF in C#
 
 ## Introduzione
@@ -172,11 +165,3 @@ Per approfondire ulteriormente, ti consigliamo di approfondire altre funzionalit
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Sfrutta la potenza di Aspose.PDF per .NET per semplificare i flussi di lavoro dei tuoi documenti oggi stesso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: PDF 格式轉換教學 – 在 C# 中將 PDF 轉換為 PDF/X-4
 url: /zh-hant/net/document-conversion/pdf-format-conversion-tutorial-convert-pdf-to-pdf-x-4-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 格式轉換教學 – 在 C# 中將 PDF 轉換為 PDF/X-4
 
 有沒有想過要 **load PDF document C#** 的程式碼，然後把檔案轉成可列印的 PDF/X‑4？你並不是唯一有此疑問的人。在許多製作流程中，普通的 PDF 根本不夠用——像 PDF/X‑4 這類合規標準要求非常特定的結構。這篇 **pdf format conversion tutorial** 會一步步示範如何把一般 PDF 交給 Aspose.Pdf 處理，產出乾淨的 PDF/X‑4 檔案。
@@ -236,15 +232,9 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY\batch", "*.pdf"))
 
 祝開發順利，願你的 PDF 永遠印前合規！
 
-
 ## 接下來該學什麼？
 
 以下教學與本篇內容緊密相關，能幫助你進一步掌握 API 功能，或探索其他實作方式：
 
 - [How to Convert PDF to XML Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [How to Track PDF Conversion Progress with Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

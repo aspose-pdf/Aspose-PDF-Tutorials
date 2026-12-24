@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter valores de todos os campos em um documento PDF
 
 ## Introdução
@@ -108,11 +102,3 @@ Você pode comprar uma licença para Aspose.PDF visitando a página de compra [a
 
 ### E se eu precisar de suporte?
 Se você tiver alguma dúvida ou precisar de ajuda, visite o fórum de suporte do Aspose [aqui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

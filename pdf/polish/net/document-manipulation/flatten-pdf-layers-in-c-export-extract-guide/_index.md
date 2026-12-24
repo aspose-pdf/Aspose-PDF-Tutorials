@@ -51,10 +51,6 @@ title: Spłaszcz warstwy PDF w C# – Przewodnik eksportu i wyodrębniania
 url: /pl/net/document-manipulation/flatten-pdf-layers-in-c-export-extract-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spłaszczanie warstw PDF w C# – Przewodnik po Eksportowaniu i Ekstrahowaniu
 
 Kiedykolwiek potrzebowałeś **spłaszczyć warstwy PDF**, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam. Niezależnie od tego, czy porządkujesz wielowarstwowy plik projektowy, czy przygotowujesz PDF do archiwizacji, poznanie **sposobu spłaszczania warstw** zaoszczędzi Ci wiele problemów później.
@@ -239,17 +235,10 @@ Gotowy na kolejny wyzwanie? Spróbuj dodać znaki wodne do każdej wyeksportowan
 
 Jeśli napotkasz jakiekolwiek
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Add Layers To PDF File](/pdf/english/net/programming-with-document/addlayers/)
 - [Add Colored Line Layers to PDFs Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
 - [How to create pdf layers with Aspose.PDF for Java – Step-by-Step Guide](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

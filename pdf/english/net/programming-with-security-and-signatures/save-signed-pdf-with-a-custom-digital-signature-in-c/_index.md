@@ -32,10 +32,6 @@ title: Create and Sign PDF with a custom digital signature in C# using Aspose.PD
 url: /net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save signed PDF with a custom digital signature in C#
 
 If you need to **save signed PDF** files programmatically, this guide shows you a complete solution. You will learn how to add a digital signature PDF using Aspose.PDF, inject your own private‑key logic, and write the final document to disk.
@@ -130,7 +126,6 @@ static void ApplySignature(Document doc, Signature signature)
     SaveSignedPdf(doc);
 }
 ```
-
 
 ## Step 4: **Save signed PDF** – write the output file
 
@@ -230,10 +225,5 @@ Ready to secure your PDFs? Implement the code, replace the placeholder signing l
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Verify Signature in PDF using C# – Complete Aspose Guide]({{< relref "/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/" >}})
-- [Validate Digital Signature PDF in C# – Complete Aspose‑Pdf Guide]({{< relref "/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+- [How to Verify Signature in PDF using C# – Complete Aspose Guide](../how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
+- [Validate Digital Signature PDF in C# – Complete Aspose‑Pdf Guide](../validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)

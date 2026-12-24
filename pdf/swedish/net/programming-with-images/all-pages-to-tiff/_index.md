@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alla sidor till TIFF
 
 ## Introduktion
@@ -163,11 +157,3 @@ Ja, efter testversionen måste du köpa en licens för kommersiellt bruk. Kontro
 
 ### Var kan jag få support för Aspose.PDF?
 Du kan få support genom att besöka Aspose-forumet [här](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

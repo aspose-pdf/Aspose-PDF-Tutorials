@@ -64,11 +64,6 @@ url: /th/java/conversion-export/aspose-pdf-java-convert-pdfs-to-pptx/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การแปลง Aspose PDF เป็น PPTX ด้วย Java – คู่มือครบถ้วน
 
 ## บทนำ
@@ -235,12 +230,3 @@ A: ใช่, ไลบรารีทำงานบน AWS Lambda, Azure Funct
 - [วิธีแปลง PDF เป็น XML ด้วย Aspose.PDF for Java: คู่มือขั้นตอน](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [วิธีแปลง PDF เป็น Excel ด้วย Aspose.PDF for Java | คู่มือขั้นตอน](/pdf/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
 - [แปลง PDF เป็น JPEG ใน Java ด้วย Aspose.PDF: คู่มือครบถ้วน](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

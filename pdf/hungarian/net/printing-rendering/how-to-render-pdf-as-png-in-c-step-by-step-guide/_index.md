@@ -24,10 +24,6 @@ title: Hogyan renderelj PDF-et PNG-ként C#-ban – Lépésről lépésre útmut
 url: /hu/net/printing-rendering/how-to-render-pdf-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF PNG-ként való renderelése C#‑ban – Lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan renderelj PDF** oldalakat éles PNG fájlokká anélkül, hogy alacsony szintű GDI+ hívásokkal kellene bajlódni? Nem vagy egyedül. Sok projektben – gondoljunk csak számlagenerátorokra, bélyegkép‑szolgáltatásokra vagy automatizált dokumentum‑előnézetekre – szükség van arra, hogy egy PDF‑et képpé alakítsunk, amelyet a böngészők és mobilalkalmazások azonnal meg tudnak jeleníteni.
@@ -239,8 +235,3 @@ Nyugodtan kísérletezz – cseréld ki a DPI‑t, adj hozzá egy ciklust az ös
 Van kérdésed vagy egy nehéz PDF, amely nem renderel? Írj egy megjegyzést alább, és jó kódolást! 
 
 ![how to render pdf example](image.png){alt="pdf renderelés példája"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

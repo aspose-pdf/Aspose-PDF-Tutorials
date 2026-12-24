@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ट्यूटोरियल: C# .NET में Aspose.PDF के साथ PDF फ़ील्ड की प्रतिलिपि बनाना
 
 ## परिचय
@@ -118,11 +111,3 @@ formEditor.Save(dataDir + "CopyInnerField_out.pdf");
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/pdf/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak převést PDF do XPS pomocí Aspose.PDF pro .NET: Průvodce pro vývojáře
 
 ## Zavedení
@@ -143,11 +136,3 @@ A5: Navštivte [Referenční příručka k Aspose.PDF .NET](https://reference.as
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí od [Stránka s vydáním Aspose](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence**Žádost zde: [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/)
 - **Podpora**Zapojte se do diskusí a získejte pomoc s [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

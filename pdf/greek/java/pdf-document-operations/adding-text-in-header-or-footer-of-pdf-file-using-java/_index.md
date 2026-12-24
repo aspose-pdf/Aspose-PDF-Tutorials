@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη κειμένου στην κεφαλίδα ή το υποσέλιδο ενός αρχείου PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στην προσθήκη κειμένου σε κεφαλίδα ή υποσέλιδο αρχείου PDF χρησιμοποιώντας Java
 
@@ -94,11 +87,3 @@ pdfDocument.save("output.pdf");
 ### Πού μπορώ να βρω περισσότερες πληροφορίες και παραδείγματα για το Aspose.PDF για Java;
 
 Μπορείτε να εξερευνήσετε την τεκμηρίωση Aspose.PDF για Java στη διεύθυνση [εδώ](https://reference.aspose.com/pdf/java/) για αναλυτικές πληροφορίες και δείγματα κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

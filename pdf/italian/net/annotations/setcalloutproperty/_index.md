@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta la proprietà di didascalia nel file PDF
 
 ## Introduzione
@@ -160,11 +154,3 @@ Sì, Aspose.PDF supporta vari tipi di annotazione, tra cui evidenziazioni, timbr
 ### Il contenuto di testo avanzato è limitato all'HTML?
 
 IL `RichText` La proprietà supporta un sottoinsieme di HTML, consentendo di includere testo formattato e formattazione di base.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

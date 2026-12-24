@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Immagini di riduzione rapida
 
 ## Introduzione
@@ -188,11 +182,3 @@ Sì! Aggiungerlo tramite NuGet semplifica l'integrazione e la documentazione for
 
 ### Come posso ottenere supporto se riscontro dei problemi?
 Per qualsiasi domanda o problema, rivolgersi a [Forum di supporto per Aspose PDF](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác định màu trang
 
 ## Giới thiệu
@@ -132,11 +126,3 @@ Kiến thức cơ bản về C# và quen thuộc với .NET là đủ. Thư vi�
 
 ### Tôi có thể tìm sự trợ giúp ở đâu nếu gặp khó khăn?
 Bạn có thể sử dụng diễn đàn hỗ trợ Aspose [đây](https://forum.aspose.com/c/pdf/10) để được hỗ trợ giải quyết mọi thách thức bạn có thể gặp phải.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

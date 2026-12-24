@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Niestandardowa nazwa tagu dla pliku PDF przy użyciu języka Java
-
 
 W tym przewodniku krok po kroku przeprowadzimy Cię przez proces ustawiania niestandardowych nazw tagów dla dokumentów PDF przy użyciu Java z Aspose.PDF dla Java. Niestandardowe nazwy tagów pomagają poprawić dostępność dokumentów PDF, czyniąc je bardziej przyjaznymi dla użytkowników niepełnosprawnych.
 
@@ -111,11 +104,3 @@ Do oceny skuteczności niestandardowych nazw tagów możesz użyć narzędzi do 
 
 ### 5. Czy istnieją jakieś najlepsze praktyki dotyczące wyboru niestandardowych nazw tagów?
 Wybierz nazwy tagów, które dokładnie opisują zawartość, i przestrzegaj wytycznych dotyczących dostępności, aby zapewnić spójność i przejrzystość.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

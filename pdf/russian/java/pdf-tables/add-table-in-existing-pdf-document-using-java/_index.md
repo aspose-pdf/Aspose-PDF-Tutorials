@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить таблицу в существующий PDF-документ с помощью Java
-
 
 ## Введение в добавление таблицы в существующий PDF-документ с использованием Java
 
@@ -144,11 +137,3 @@ pdfDocument.save("modified-document.pdf");
 ### Можно ли извлечь данные из существующих таблиц в PDF-документе?
 
 Да, вы можете извлекать данные из существующих таблиц в документе PDF с помощью Aspose.PDF for Java. Обратитесь к документации за методами извлечения и примерами.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

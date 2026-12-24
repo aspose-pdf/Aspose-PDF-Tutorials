@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء ملفات PDF مُعلَّمة وسهلة الوصول باستخدام Aspose.PDF لـ Java: دليل خطوة بخطوة
 
 إنشاء مستندات PDF سهلة الوصول أمرٌ أساسي لضمان وصول الجميع، بمن فيهم ذوو الإعاقة، إلى محتواك بفعالية. سيرشدك هذا البرنامج التعليمي خلال عملية إنشاء مستند PDF مُعلَّم باستخدام Aspose.PDF لجافا. باتباع هذه الخطوات، ستتعلم كيفية تحسين إمكانية الوصول وتحسين بنية ملفات PDF.
@@ -179,11 +174,3 @@ document.save(outputDir + "AccessibleTaggedPDF.pdf");
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 ابدأ بإنشاء ملفات PDF يمكن الوصول إليها اليوم وعزز نطاق وصول مستنداتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

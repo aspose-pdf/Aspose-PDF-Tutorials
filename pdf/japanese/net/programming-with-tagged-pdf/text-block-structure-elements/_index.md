@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テキストブロック構造要素
 
 ## 導入
@@ -162,11 +156,3 @@ Aspose.PDF for .NET が提供するさまざまなメソッドを使用して、
 
 ### PDF のアクセシビリティをさらに向上させるにはどうすればよいですか?
 より詳細なタグ付け、画像の代替テキストの追加、セマンティック構造要素の使用により、アクセシビリティを強化して支援技術に充実したエクスペリエンスを提供できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

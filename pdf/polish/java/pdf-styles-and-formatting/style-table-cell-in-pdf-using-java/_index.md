@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Styl komórki tabeli w PDF przy użyciu Java
-
 
 ## Wstęp
 
@@ -106,11 +99,3 @@ Tak, Aspose.PDF for Java jest produktem komercyjnym. W zależności od sposobu u
 ### Gdzie mogę znaleźć więcej samouczków i zasobów dotyczących Aspose.PDF dla języka Java?
 
 Aby uzyskać szczegółowe instrukcje i dokumentację, odwiedź dokument Aspose.PDF dotyczący dokumentacji Java pod adresem [Tutaj](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

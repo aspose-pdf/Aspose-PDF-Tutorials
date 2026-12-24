@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar hiperlink em arquivo PDF usando Java
-
 
 ## Introdução à adição de hiperlink em arquivo PDF usando Java
 
@@ -107,11 +100,3 @@ Sim, existem outras bibliotecas como iText e PDFBox que também podem ser usadas
 ### Como posso personalizar a aparência de hiperlinks em um PDF?
 
 Você pode definir várias propriedades de hiperlinks, como cor, estilo de borda e destaque, para personalizar sua aparência.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

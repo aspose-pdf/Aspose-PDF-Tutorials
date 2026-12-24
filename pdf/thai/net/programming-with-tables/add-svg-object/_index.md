@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มวัตถุ SVG ในไฟล์ PDF
 
 ## การแนะนำ
@@ -198,11 +192,3 @@ SVG สามารถปรับขนาดได้โดยไม่สู�
 
 ### Aspose.PDF สามารถใช้งานร่วมกับ .NET ทุกเวอร์ชันได้หรือไม่
 Aspose.PDF รองรับกรอบงาน .NET ที่หลากหลาย ตรวจสอบเอกสารเพื่อดูข้อมูลความเข้ากันได้โดยเฉพาะ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

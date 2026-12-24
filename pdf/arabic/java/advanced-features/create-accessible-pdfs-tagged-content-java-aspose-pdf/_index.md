@@ -58,11 +58,6 @@ url: /ar/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية وضع علامات على PDF: إنشاء ملفات PDF قابلة للوصول في Java باستخدام Aspose.PDF
 
 إنشاء مستندات **PDF قابلة للوصول** أمر أساسي لضمان أن جميع المستخدمين، بما في ذلك الذين يعتمدون على تقنيات المساعدة، يمكنهم قراءة محتواك والتفاعل معه. في هذا الدرس ستتعلم **كيفية وضع علامات على ملفات PDF** بهيكل منطقي، وإنشاء جداول منسقة، وتعيين لغة المستند، وإضافة نص بديل حتى تفسّر قارئات الشاشة PDF بشكل صحيح.
@@ -289,17 +284,8 @@ System.out.println("Document saved successfully.");
 **تم الاختبار مع:** Aspose.PDF for Java 25.3  
 **المؤلف:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الدروس ذات الصلة
 
 - [إنشاء ملفات PDF قابلة للوصول مع الصور باستخدام Aspose.PDF for Java: دليل كامل لإنشاء PDF معلم](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [إنشاء جداول معلمة قابلة للوصول في PDFs باستخدام Aspose.PDF for Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [إنشاء وإدارة PDFs معلمة باستخدام Aspose.PDF for Java: تعزيز إمكانية الوصول في مستنداتك](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

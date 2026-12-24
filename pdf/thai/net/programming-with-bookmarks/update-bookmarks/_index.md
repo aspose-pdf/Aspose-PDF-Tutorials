@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัปเดตบุ๊กมาร์กในไฟล์ PDF
 
 ## การแนะนำ
@@ -127,11 +121,3 @@ Console.WriteLine("\nBookmarks updated successfully.\nFile saved at " + dataDir)
 
 ### ฉันต้องมีใบอนุญาตเพื่อใช้ Aspose.PDF สำหรับ .NET หรือไม่?  
 ใช่ คุณจะต้องมีใบอนุญาตสำหรับการใช้งานการผลิต อย่างไรก็ตาม คุณสามารถรับได้ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อวัตถุประสงค์ในการพัฒนาหรือใช้ [ทดลองใช้งานฟรี](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

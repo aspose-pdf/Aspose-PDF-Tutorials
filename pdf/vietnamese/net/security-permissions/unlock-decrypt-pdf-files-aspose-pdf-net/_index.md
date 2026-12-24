@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mở khóa và giải mã các tập tin PDF với Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -157,11 +150,3 @@ Sẵn sàng khai thác toàn bộ tiềm năng quản lý PDF của bạn? Tri�
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

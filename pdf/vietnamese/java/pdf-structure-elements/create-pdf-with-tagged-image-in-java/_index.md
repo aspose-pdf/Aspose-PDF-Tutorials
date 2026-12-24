@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF với hình ảnh được gắn thẻ trong Java
-
 
 ## Giới thiệu về Tạo PDF với Hình ảnh được gắn thẻ trong Java bằng Aspose.PDF cho Java
 
@@ -103,11 +96,3 @@ Có, có một số thư viện khác để làm việc với PDF trong Java, ch
 ### Tôi có thể tìm thêm tài liệu về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu toàn diện về Aspose.PDF cho Java trên [Trang web tài liệu Aspose](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

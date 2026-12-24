@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till bokmärke i början av PDF-sidan
-
 
 ## Introduktion till att sätta bokmärke i början av PDF-sidan
 
@@ -106,11 +99,3 @@ Aspose.PDF för Java är kompatibel med Java 1.6 eller senare. Se till att din J
 ### Var kan jag hitta fler Aspose.PDF-handledningar för Java?
 
 Du hittar fler handledningar och dokumentation om Aspose.PDF för Java på Asposes webbplats. Du kan också utforska Aspose.PDF-dokumentationen för att lära dig mer om dess funktioner och användningsområden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

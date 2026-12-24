@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得 PDF 表單欄位座標
 
 ## 介紹
@@ -153,11 +147,3 @@ Aspose.PDF 與 .NET Framework 和 .NET Core 應用程式相容。具體要求請
 
 ### 我可以在哪裡獲得 Aspose.PDF 的支援？
 您可以在 Aspose 中找到支援並提出問題 [支援論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

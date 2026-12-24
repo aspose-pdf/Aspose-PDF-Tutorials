@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bestandscompressie in PDF's uitschakelen met Aspose.PDF voor Java: een stapsgewijze handleiding
 
 ## Invoering
@@ -136,11 +131,3 @@ Ontdek meer functies van Aspose.PDF door te experimenteren met verschillende con
 - **Gratis proefperiode:** [Ontvang uw gratis proefperiode](https://releases.aspose.com/pdf/java/)
 - **Tijdelijke licentie:** [Solliciteer hier](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

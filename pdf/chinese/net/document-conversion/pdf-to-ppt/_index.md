@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF转PPT
 
 ## 介绍
@@ -115,11 +109,3 @@ Aspose.PDF 可以很好地处理图像，并且它们将包含在转换后的 PP
 
 ### 在哪里可以找到更多文档？
 您可以在 Aspose.PDF for .NET 上找到全面的文档 [这里](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

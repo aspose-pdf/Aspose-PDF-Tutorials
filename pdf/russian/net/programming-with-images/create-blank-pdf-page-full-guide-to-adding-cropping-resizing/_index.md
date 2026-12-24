@@ -25,10 +25,6 @@ title: Создание пустой страницы PDF – Полное ру
 url: /ru/net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание пустой страницы PDF – Полный учебник C#
 
 Когда‑нибудь вам нужно было **создать пустую страницу PDF** и затем добавить на неё изображение, но вы не знали, с чего начать? Вы не одиноки. Во многих реальных приложениях — подумайте о счетах‑фактурах, каталогах продукции или быстрых генераторах отчетов — вам понадобится чистый холст PDF, разместить на нём изображение, возможно обрезать его и, наконец, изменить его размер.  
@@ -263,8 +259,3 @@ class CreatePdfWithCroppedImage
 Есть идея, которую хотите реализовать? Оставьте комментарий, и давайте продолжим обсуждение. Счастливого кодинга!  
 
 ![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: How to create an Aspose.Pdf.AI OpenAI client and generate a PDF summary w
 url: /net/programming-with-text/how-to-create-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create OpenAI client and summarize PDF with AI
 
 If you need to **create OpenAI client** in a .NET project, this guide shows you exactly how to do it and then use the client to **summarize PDF with AI**. You’ll end up with a concise summary document and a plain‑text version that you can embed anywhere.
@@ -214,16 +210,9 @@ From here you can explore additional features such as custom prompts, multi‑do
 
 Happy coding!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to initialize OpenAI API client in C# with Aspose.Pdf.AI and summarize PDF with AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

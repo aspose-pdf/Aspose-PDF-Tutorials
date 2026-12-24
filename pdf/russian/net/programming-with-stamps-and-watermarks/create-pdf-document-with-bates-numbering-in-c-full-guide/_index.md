@@ -24,10 +24,6 @@ title: Создание PDF‑документа с нумерацией Бей�
 url: /ru/net/programming-with-stamps-and-watermarks/create-pdf-document-with-bates-numbering-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF‑документа с нумерацией Бейтса в C#
 
 Когда‑нибудь вам нужно было **создать PDF‑документ** на C# и вы задавались вопросом, как добавить нумерацию Бейтса, не теряя волосы? Вы не одиноки — юридические фирмы, суды и даже некоторые корпоративные команды по соблюдению норм сталкиваются с этой задачей каждый день. Хорошая новость? С несколькими строками кода Aspose.Pdf вы можете создать совершенно новый PDF, добавить пустую страницу и нанести правильный номер Бейтса в одном плавном процессе.
@@ -177,8 +173,3 @@ class Program
 - Добавить безопасность (защиту паролем) с помощью `pdfDocument.Encrypt(...)`.
 
 Не стесняйтесь экспериментировать, ломать вещи и задавать вопросы в комментариях. Приятного кодинга, и пусть ваши PDF‑файлы всегда будут идеально проставлены!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

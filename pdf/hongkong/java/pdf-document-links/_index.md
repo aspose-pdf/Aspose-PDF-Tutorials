@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 文件連結
-
 
 在 PDF 文件的世界中，連結對於導航和互動至關重要。透過 Aspose.PDF for Java，要掌握 PDF 文件連結從未如此簡單。我們的教學將指導您使用 Java 在 PDF 中建立超連結、書籤和互動元素的過程。無論您是經驗豐富的開發人員還是新手，這些教學都將幫助您透過可點擊的連結增強 PDF 文件並提供引人入勝的使用者體驗。
 
@@ -37,11 +30,3 @@ Aspose.PDF for Java 可讓您建立高度互動的 PDF 文件。在這些教程�
 透過逐步說明和原始程式碼了解如何使用 Java 為 PDF 檔案添加超連結。透過互動性增強您的 PDF 文件。
 ### [使用 Java 建立指向另一個 PDF 文件的鏈接](./create-a-link-to-another-pdf-document-using-java/)
 了解如何使用 Aspose.PDF for Java 輕鬆在 Java 中建立 PDF 文件連結。 PDF 互動的逐步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

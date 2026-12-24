@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF फ़ाइल में XMPMetadata सेट करें
 
 ## परिचय
@@ -109,7 +103,6 @@ Console.WriteLine("\nXMP metadata in a pdf file setup successfully.\nFile saved 
 
 और अब यह हो गया! बस कुछ सरल चरणों में, हमने सीखा है कि .NET के लिए Aspose.PDF का उपयोग करके PDF फ़ाइल में XMP मेटाडेटा कैसे सेट करें। यह आपकी PDF फ़ाइलों में अतिरिक्त जानकारी जोड़ने का एक शानदार तरीका है, चाहे वह निर्माण तिथि हो, कोई कस्टम प्रॉपर्टी हो या कोई अन्य मेटाडेटा जो आपके दस्तावेज़ के लिए महत्वपूर्ण हो।
 
-
 ## अक्सर पूछे जाने वाले प्रश्न
 
 ### पीडीएफ फाइल में XMP मेटाडेटा क्या है?  
@@ -126,11 +119,3 @@ XMP मेटाडेटा, PDF फ़ाइल में सन्निह�
 
 ### क्या मैं एन्क्रिप्टेड पीडीएफ के मेटाडेटा को संशोधित कर सकता हूं?  
 यदि पीडीएफ एन्क्रिप्टेड है, तो आपको मेटाडेटा को संशोधित करने से पहले इसे डिक्रिप्ट करना होगा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

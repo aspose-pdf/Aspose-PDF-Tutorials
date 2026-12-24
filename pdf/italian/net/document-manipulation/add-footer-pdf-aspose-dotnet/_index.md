@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere un piè di pagina a ogni pagina di un documento PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -187,11 +180,3 @@ R: Assolutamente sì. Aspose.PDF può essere integrato con diversi sistemi per m
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Esplora queste risorse per approfondire la tua conoscenza e migliorare l'utilizzo di Aspose.PDF per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

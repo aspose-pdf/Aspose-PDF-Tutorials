@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενημέρωση χρώματος κειμένου συνδέσμου σε αρχείο PDF
 
 ## Εισαγωγή
@@ -139,11 +133,3 @@ Console.WriteLine("\nLinkAnnotation text color updated successfully.\nFile saved
 
 ### Πώς μπορώ να επαναφέρω τις αλλαγές αν κάτι πάει στραβά;  
 Είναι πάντα καλή πρακτική να αποθηκεύετε το τροποποιημένο έγγραφο ως νέο αρχείο, αφήνοντας το αρχικό αμετάβλητο. Με αυτόν τον τρόπο, μπορείτε πάντα να επιστρέψετε στο αρχικό, εάν είναι απαραίτητο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

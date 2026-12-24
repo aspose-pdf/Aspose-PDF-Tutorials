@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvjelzők létrehozása PDF dokumentumokban
-
 
 ## Bevezetés
 
@@ -107,11 +100,3 @@ Igen, létrehozhatsz könyvjelzőket, amelyek egy oldal adott részeire mutatnak
 ### Hol találok további dokumentációt és példákat?
 
 Átfogó dokumentációt és számos példát találsz az Aspose dokumentációs oldalán. [itt](https://reference.aspose.com/pdf/java/)Értékes forrás az Aspose.PDF Java-ban való elsajátításához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

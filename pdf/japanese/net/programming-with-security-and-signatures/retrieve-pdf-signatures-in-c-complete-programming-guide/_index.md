@@ -50,10 +50,6 @@ title: C#でPDF署名を取得する – 完全プログラミングガイド
 url: /ja/net/programming-with-security-and-signatures/retrieve-pdf-signatures-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF 署名を取得 – 完全プログラミングガイド
 
 署名されたドキュメントから **PDF 署名を取得** する方法で、髪の毛を抜くほど悩んだことはありませんか？ あなただけではありません。コンプライアンス ダッシュボードを構築する場合でも、PDF のバッチを監査するだけの場合でも、**pdf デジタル署名を読み取る** 能力は .NET 開発者にとって便利なスキルです。
@@ -305,8 +301,3 @@ class Program
 - [C# で PDF 署名をチェック – 署名済み PDF ファイルの読み取り方法](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Aspose.PDF .NET のマスタリング：PDF ファイルのデジタル署名を検証する方法](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Aspose.PDF .NET を使用して PDF デジタル署名を削除する方法 | 完全ガイド](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

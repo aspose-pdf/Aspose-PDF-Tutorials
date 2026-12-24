@@ -81,23 +81,11 @@ og_description: Zabezpiecz swój PDF, aby użytkownicy mogli jedynie wypełniać
 og_image_alt: Zrzut ekranu przedstawiający kroki szyfrowania PDF i ograniczenia go do wypełniania formularzy przy użyciu Aspose.Pdf dla .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaszyfruj PDF wyłącznie do wypełniania formularzy przy użyciu AES‑256 z Aspose.Pdf dla .NET
 Ten samouczek pokazuje, jak zabezpieczyć istniejący plik PDF, aby użytkownicy mogli jedynie wypełniać jego formularze. Przeprowadza przez otwieranie dokumentu za pomocą Aspose.Pdf dla .NET, ograniczanie uprawnień do wypełniania formularzy, stosowanie szyfrowania AES‑256, ustawianie haseł podglądu i właściciela oraz ostateczne zapisanie zabezpieczonego pliku.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -135,12 +123,3 @@ A: Hasło podglądu (`readPass`) jest wymagane do otwarcia PDF i egzekwowania ok
 
 **Q: Jeśli pominę argument `permissionSet` lub przekażę `Permissions.None`, jakie uprawnienia będzie miał PDF po szyfrowaniu?**  
 A: Przekazanie `Permissions.None` (lub pominięcie argumentu) skutkuje PDF bez specjalnych ograniczeń, co oznacza, że hasło podglądu nadal chroni plik, ale użytkownicy mogą wykonywać wszystkie standardowe czynności, takie jak drukowanie i kopiowanie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

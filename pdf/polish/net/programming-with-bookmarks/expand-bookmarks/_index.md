@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozszerz zakładki w pliku PDF
 
 ## Wstęp
@@ -131,11 +125,3 @@ Oczywiście! Możesz uzyskać wsparcie od społeczności Aspose [Tutaj](https://
 
 ### Jak kupić licencję na Aspose.PDF?
 Możesz kupić licencję na Aspose.PDF [Tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

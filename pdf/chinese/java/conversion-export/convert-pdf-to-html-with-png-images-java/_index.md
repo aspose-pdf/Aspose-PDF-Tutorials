@@ -64,10 +64,6 @@ url: /zh/java/conversion-export/convert-pdf-to-html-with-png-images-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PDF Java 将 PDF 中的 PNG 图像嵌入 HTML
 
 ### 介绍
@@ -236,10 +232,3 @@ Aspose.PDF 采用流式处理 PDF 内容，并可选调用 `Document.optimizeRes
 - [使用 Aspose.PDF for Java 将 PDF 转换为 PNG – 综合指南](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 将 PDF 转换为多页 HTML – 完整指南](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [使用 Aspose.PDF for Java 提取并列出 PDF 中的图像 – 综合指南](/pdf/java/images-graphics/aspose-pdf-java-extract-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

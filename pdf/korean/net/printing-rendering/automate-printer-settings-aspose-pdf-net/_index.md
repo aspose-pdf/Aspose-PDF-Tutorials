@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 프린터 설정 자동화를 통해 PDF 인쇄 향상
 
 PDF를 인쇄할 때마다 프린터 설정을 수동으로 조정하는 데 지치셨나요? 이 종합 가이드에서는 강력한 Aspose.PDF for .NET 라이브러리를 사용하여 인쇄 프로세스를 자동화하는 방법을 보여줍니다. 자동 크기 조정, 페이지 자동 회전, 프린터 지정, 글꼴 렌더링 최적화를 간편하게 설정하는 방법을 알아보세요.
@@ -153,11 +146,3 @@ Aspose.PDF for .NET을 활용하면 프로그래밍 가능한 프린터 설정�
 - 무료 체험: [Aspose.PDF 시험](https://releases.aspose.com/pdf/net/)
 - 임시 면허: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - 지원하다: [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como definir níveis de zoom de marcadores em PDFs usando Aspose.PDF para .NET (guia C#)
 
 ## Introdução
@@ -147,11 +140,3 @@ Parabéns! Você agora domina a arte de definir níveis de zoom em favoritos usa
 - **Teste grátis**: [Experimente o Aspose gratuitamente](https://releases.aspose.com/pdf/net/)
 - **Licença Temporária**: [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

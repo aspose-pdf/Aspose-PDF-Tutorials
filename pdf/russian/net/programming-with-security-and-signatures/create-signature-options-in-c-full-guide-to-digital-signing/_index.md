@@ -49,10 +49,6 @@ title: Создание вариантов подписи в C# — полно�
 url: /ru/net/programming-with-security-and-signatures/create-signature-options-in-c-full-guide-to-digital-signing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание параметров подписи в C# – полное руководство по цифровой подписи
 
 Создайте параметры подписи в C# для настройки рабочего процесса цифровой подписи. В этом руководстве показано, как применить цифровую подпись, реализовать пользовательскую хеш‑функцию и подписать документ с помощью класса `SignatureOptions`. Если вам когда‑нибудь нужно было подписать PDF, XML или любой двоичный payload из .NET‑приложения, приведённые ниже шаги предоставят готовое решение.
@@ -305,8 +301,3 @@ Signature verified successfully.
 - [How to Change PDF Signature Language with Aspose.PDF for .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

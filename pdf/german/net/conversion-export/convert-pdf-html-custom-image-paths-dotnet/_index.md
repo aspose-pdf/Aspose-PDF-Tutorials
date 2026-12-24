@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie PDFs in HTML mit benutzerdefinierten Bildpfaden in .NET
 
 ## Wandeln Sie Ihre PDFs mit Aspose.PDF für .NET in interaktives HTML um
@@ -184,11 +177,3 @@ Beim Arbeiten mit Aspose.PDF:
 
 ## Abschluss
 In diesem Tutorial haben Sie gelernt, wie Sie PDFs in .NET mit Aspose.PDF in HTML konvertieren und dabei die Bildpfade anpassen. Diese Funktion verbessert die Integration von PDF-Inhalten in Webanwendungen, indem sie effizientes Ressourcenmanagement und Präsentationsqualität gewährleistet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

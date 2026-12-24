@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bladwijzers maken in PDF-documenten
-
 
 ## Invoering
 
@@ -107,11 +100,3 @@ Ja, je kunt bladwijzers aanmaken die linken naar specifieke secties binnen een p
 ### Waar kan ik meer documentatie en voorbeelden vinden?
 
 U kunt uitgebreide documentatie en een breed scala aan voorbeelden raadplegen op de Aspose-documentatiesite [hier](https://reference.aspose.com/pdf/java/)Het is een waardevolle bron voor het onder de knie krijgen van Aspose.PDF voor Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

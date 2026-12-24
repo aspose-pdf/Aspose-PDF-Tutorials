@@ -6,12 +6,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programação com Segurança e Assinaturas
 
 O tutorial Programação com Segurança e Assinaturas apresenta os recursos de segurança e assinaturas para documentos PDF. Você aprenderá a proteger seus arquivos PDF com senhas, adicionar assinaturas digitais e verificar a integridade de documentos assinados.
@@ -19,8 +13,6 @@ O tutorial Programação com Segurança e Assinaturas apresenta os recursos de s
 Este tutorial oferece uma visão geral detalhada de métodos e técnicas para garantir a confidencialidade e a autenticidade dos seus arquivos PDF. Você aprenderá a gerenciar certificados digitais, adicionar permissões de segurança, aplicar políticas de segurança e muito mais. Com estes tutoriais, você poderá proteger seus documentos PDF de forma confiável e profissional.
 
 ## Tutoriais
-
-{{< tutorial-card link="./encrypt-pdf/" title="Criptografar PDF com Senhas de Usuário e Proprietário Usando Aspose.PDF para .NET" imgSrc="./encrypt-pdf/images/thumb.png" >}}
 
 | Título | Descrição |
 | --- | --- | 
@@ -81,9 +73,3 @@ Este tutorial oferece uma visão geral detalhada de métodos e técnicas para ga
 | [Verificar assinatura de PDF com Aspose.Pdf – Guia passo a passo](./verify-pdf-signature-with-aspose-pdf-step-by-step-guide/) | Aprenda a validar assinaturas digitais em PDFs usando Aspose.PDF para .NET com instruções detalhadas passo a passo. |
 | [Como Verificar PDF – Guia Completo em C# para Assinaturas Digitais](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) | Aprenda a verificar PDFs e validar assinaturas digitais usando C# e Aspose.PDF para .NET, passo a passo. |
 | [Validar assinatura PDF em C# – Guia completo Aspose.Pdf](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) | Aprenda a validar assinaturas digitais de PDFs usando C# e Aspose.PDF com um guia passo a passo completo. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

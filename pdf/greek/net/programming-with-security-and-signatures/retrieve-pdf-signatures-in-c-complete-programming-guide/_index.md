@@ -53,10 +53,6 @@ title: Ανάκτηση Υπογραφών PDF σε C# – Πλήρης Οδηγ
 url: /el/net/programming-with-security-and-signatures/retrieve-pdf-signatures-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση Υπογραφών PDF σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ πώς να **ανακτήσετε υπογραφές PDF** από ένα υπογεγραμμένο έγγραφο χωρίς να τρελαίνεστε; Δεν είστε μόνοι. Είτε δημιουργείτε έναν πίνακα συμμόρφωσης είτε απλώς χρειάζεστε να ελέγξετε μια παρτίδα PDF, η δυνατότητα **ανάγνωσης ψηφιακών υπογραφών pdf** είναι μια χρήσιμη δεξιότητα για κάθε προγραμματιστή .NET.
@@ -308,8 +304,3 @@ class Program
 - [Έλεγχος Υπογραφών PDF σε C# – Πώς να Διαβάσετε Υπογεγραμμένα PDF Αρχεία](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Αριστοτεχνική Χρήση του Aspose.PDF .NET&#58; Πώς να Επαληθεύσετε Ψηφιακές Υπογραφές σε Αρχεία PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Πώς να Αφαιρέσετε Ψηφιακές Υπογραφές PDF Χρησιμοποιώντας το Aspose.PDF .NET | Πλήρης Οδηγός](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

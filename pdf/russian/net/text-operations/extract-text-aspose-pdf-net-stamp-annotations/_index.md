@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Извлечение текста из аннотаций штампов с помощью Aspose.PDF .NET: полное руководство для разработчиков C#
 
 ## Введение
@@ -153,11 +146,3 @@ public static string GetDataDir_AsposePdf_StampsWatermarks()
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

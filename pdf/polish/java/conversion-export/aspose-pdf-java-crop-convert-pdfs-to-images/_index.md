@@ -52,11 +52,6 @@ url: /pl/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwertuj stronę PDF na obraz i przytnij za pomocą Aspose.PDF Java
 
 Jeśli potrzebujesz **przekształcić stronę PDF na obraz** przy jednoczesnym przycinaniu określonego obszaru, jesteś we właściwym miejscu. Ten przewodnik krok po kroku pokaże, jak przyciąć prostokąt ze strony PDF, a następnie wyrenderować ten obszar jako obraz BMP o wysokiej rozdzielczości przy użyciu Aspose.PDF dla Javy. Po zakończeniu będziesz mieć wielokrotnego użytku fragment kodu, który pasuje do dowolnego potoku przetwarzania dokumentów.
@@ -226,17 +221,8 @@ Korzystając z tego przewodnika, masz teraz solidne podstawy do konwersji **pdf 
 **Testowano z:** Aspose.PDF for Java 25.3  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane tutoriale
 
 - [Wyodrębnij obraz strony PDF do BMP przy użyciu Aspose.PDF for Java](/pdf/java/conversion-export/convert-pdf-pages-to-bmp-aspose-java/)
 - [Konwertuj PDF na HTML w Javie z osadzonymi obrazami PNG przy użyciu Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [Konwertuj PDF na PNG przy użyciu Aspose.PDF for Java – Kompletny przewodnik](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

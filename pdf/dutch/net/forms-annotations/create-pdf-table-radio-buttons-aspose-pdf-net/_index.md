@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF's maken met tabellen en keuzerondjes met Aspose.PDF .NET
 ## Stapsgewijze handleiding
 ### Invoering
@@ -150,11 +143,3 @@ A: Zorg ervoor dat de bestandspaden correct zijn en controleer op machtigingspro
 - **Tijdelijke licentie**: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 Begin vandaag nog met het implementeren van deze functies in uw projecten en ontgrendel het volledige potentieel van PDF-manipulatie met Aspose.PDF voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

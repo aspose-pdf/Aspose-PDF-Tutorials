@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ขีดฆ่าคำ
 
 ## การแนะนำ
@@ -178,11 +172,3 @@ document.Save(dataDir);
 ### มีวิธียกเลิกการขีดฆ่าหลังจากบันทึกเอกสารหรือไม่
 
 เมื่อบันทึกเอกสารแล้ว การขีดฆ่าจะมีผลถาวร หากคุณต้องการเก็บข้อความต้นฉบับไว้โดยไม่ขีดฆ่า โปรดพิจารณาบันทึกสำเนาสำรองของเอกสารต้นฉบับก่อนทำการปรับเปลี่ยนใดๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

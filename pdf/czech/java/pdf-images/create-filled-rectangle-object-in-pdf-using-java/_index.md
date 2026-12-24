@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření vyplněného obdélníkového objektu v PDF pomocí Javy
-
 
 ## Úvod do vytváření vyplněného obdélníkového objektu v PDF pomocí Javy
 
@@ -113,11 +106,3 @@ Aspose.PDF pro Javu je komerční knihovna a pro její použití ve vašich proj
 ### Kde najdu další příklady použití Aspose.PDF pro Javu?
 
 Další příklady a podrobnou dokumentaci k používání souboru Aspose.PDF pro Javu naleznete na webových stránkách Aspose na adrese [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用簽名字段透過智慧卡簽名
 
 ## 介紹
@@ -197,11 +191,3 @@ Aspose.PDF 提供免費試用版，您可以下載 [這裡](https://releases。a
 
 ### 在哪裡可以找到有關 Aspose.PDF 的更多文件？
 您可以檢查 [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/) 了解更多詳細資訊和範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

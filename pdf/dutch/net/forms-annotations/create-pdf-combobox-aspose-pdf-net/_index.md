@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een PDF-comboboxveld maken met Aspose.PDF voor .NET: een uitgebreide handleiding voor ontwikkelaars
 
 ## Invoering
@@ -167,11 +160,3 @@ Klaar om je vaardigheden naar een hoger niveau te tillen? Duik dieper in de Aspo
 - **Gratis proefperiode**: Begin met een gratis proefperiode om de mogelijkheden van Aspose.PDF te testen
 - **Tijdelijke licentie**: Krijg uitgebreide toegang zonder beperkingen
 - **Steun**: Krijg hulp en bespreek problemen in het communityforum
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

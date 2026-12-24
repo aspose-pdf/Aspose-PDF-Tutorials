@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновить закладки в PDF-файлах
-
 
 ## Введение
 
@@ -116,11 +109,3 @@ pdfDocument.save("updated_example.pdf");
 ### Где я могу найти дополнительные ресурсы и документацию по Aspose.PDF для Java?
 
 Подробную документацию, учебные пособия и дополнительные ресурсы по Aspose.PDF для Java можно найти на веб-сайте Aspose: [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

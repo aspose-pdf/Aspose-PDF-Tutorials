@@ -47,10 +47,6 @@ title: Tạo Trình Ký PKCS7 Định Dạng Đính Kèm trong C# – Hướng D
 url: /vi/net/programming-with-security-and-signatures/create-pkcs7-detached-signer-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PKCS7 Detached Signer trong C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **tạo PKCS7 detached signer** trong C# nhưng không biết bắt đầu từ đâu chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng quy trình tài liệu an toàn hay cần một chữ ký số tuân thủ cho các PDF pháp lý, việc thành thạo PKCS7 detached signer là kỹ năng quan trọng đối với bất kỳ nhà phát triển .NET nào.
@@ -203,15 +199,8 @@ openssl pkcs7 -inform DER -in SignedDocument.p7s -print_certs -noout
 
 Dưới đây là chương trình hoàn chỉnh, sẵn sàng sao chép‑dán. Nó biên dịch với .NET 6+ và gói Aspose.Pdf for .NET mới nhất.
 
-
-
 ## Các Hướng Dẫn Liên Quan
 
 - [Tạo Form PDF Tương Tác với Aspose.PDF Java: Hướng Dẫn Toàn Diện](/pdf/english/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [Tạo Dấu Ấn PDF Tùy Chỉnh Aspose Pdf Net](/pdf/hindi/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
 - [Tạo Bảng Tùy Chỉnh Trong PDF Aspose Pdf Dot Net](/pdf/hindi/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

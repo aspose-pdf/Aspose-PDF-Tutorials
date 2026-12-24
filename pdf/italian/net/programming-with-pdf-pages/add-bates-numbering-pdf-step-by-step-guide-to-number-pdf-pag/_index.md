@@ -24,10 +24,6 @@ title: Aggiungi numerazione Bates al PDF – Guida passo passo per numerare le p
 url: /it/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere la numerazione Bates PDF – Tutorial completo in C#
 
 Hai mai dovuto **add bates numbering pdf** ma non sapevi da dove cominciare? Non sei l’unico: team legali, revisori e archivisti si trovano tutti di fronte allo stesso problema. La buona notizia? Con poche righe di C# e la libreria Aspose.Pdf puoi **number pdf pages** automaticamente, e avrai anche la flessibilità di **add sequential pdf numbers** con prefissi, suffissi e posizionamento personalizzati.
@@ -236,8 +232,3 @@ Pronto per il passo successivo? Prova a combinare questo approccio con:
 Sentiti libero di sperimentare, condividere i tuoi risultati o porre domande nei commenti. Buona programmazione, e che i tuoi PDF rimangano sempre perfettamente indicizzati! 
 
 ![Screenshot of a PDF page with Bates numbers in the bottom‑right corner](https://example.com/images/bates-numbered.png "add bates numbering pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

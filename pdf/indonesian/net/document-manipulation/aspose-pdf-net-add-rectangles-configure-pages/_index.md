@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tambahkan Persegi Panjang & Konfigurasikan Halaman dengan Aspose.PDF .NET
 
 ## Menguasai Manipulasi PDF: Panduan Langkah demi Langkah
@@ -208,12 +201,3 @@ Siap untuk menyelami lebih dalam? Terapkan teknik-teknik ini dalam proyek Anda b
 - [Dokumentasi Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [Referensi API Aspose.PDF untuk .NET](https://apireference.aspose.com/pdf/net) 
 - [Informasi Lisensi Aspose.PDF](https://purchase.aspose.com/buy-pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

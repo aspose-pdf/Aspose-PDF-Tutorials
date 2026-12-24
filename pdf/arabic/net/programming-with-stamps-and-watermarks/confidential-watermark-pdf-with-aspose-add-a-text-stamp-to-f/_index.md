@@ -23,10 +23,6 @@ title: 'علامة مائية سرية لملف PDF باستخدام Aspose: إ�
 url: /ar/net/programming-with-stamps-and-watermarks/confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # علامة مائية سرية PDF – كيفية إضافة ختم نصي على الصفحة الأولى
 
 هل احتجت يوماً إلى **confidential watermark PDF** لكن لم تكن متأكدًا من كيفية وضع علامة على الصفحة الأولى فقط؟ لست وحدك—العديد من المطورين يواجهون سؤال “كيف أضيف علامة سرية دون إفساد التخطيط؟”
@@ -244,8 +240,3 @@ class Program
 * دمج الكود في API ASP.NET Core بحيث يمكن للمستخدمين رفع ملفات PDF والحصول على نسخ مائية مباشرة.
 
 جرّبه، عدّل الأبعاد، ودع تقنية **add text stamp pdf** تصبح عنصرًا أساسيًا في صندوق أدوات أمان المستندات الخاص بك. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

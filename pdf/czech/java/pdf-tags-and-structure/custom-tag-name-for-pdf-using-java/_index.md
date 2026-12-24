@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastní název tagu pro PDF pomocí Javy
-
 
 V tomto podrobném návodu vás provedeme procesem nastavení vlastních názvů tagů pro PDF dokumenty pomocí Javy s Aspose.PDF pro Javu. Vlastní názvy tagů pomáhají zlepšit přístupnost vašich PDF dokumentů, čímž je činí uživatelsky přívětivějšími pro osoby s postižením.
 
@@ -111,11 +104,3 @@ K vyhodnocení efektivity vlastních názvů tagů můžete použít nástroje p
 
 ### 5. Existují nějaké osvědčené postupy pro výběr vlastních názvů tagů?
 Vyberte názvy tagů, které přesně popisují obsah, a dodržujte pokyny pro přístupnost, abyste zajistili konzistenci a srozumitelnost.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

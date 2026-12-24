@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ψηφιακή υπογραφή με χρονική σήμανση σε αρχείο PDF
 
 ## Εισαγωγή
@@ -149,11 +143,3 @@ signature.Save(dataDir + "DigitallySignWithTimeStamp_out.pdf");
 
 ### Μπορώ να κάνω την υπογραφή αόρατη;  
 Ναι, μπορείς να περάσεις `false` προς το `Sign` την παράμετρο ορατότητας της μεθόδου για να κάνει την υπογραφή αόρατη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

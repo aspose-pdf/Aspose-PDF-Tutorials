@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u verplichte PDF-velden controleert met Aspose.PDF voor .NET
 
 ## Invoering
@@ -157,11 +150,3 @@ Voor verdere verkenning kunt u ook dieper ingaan op andere functies van Aspose.P
 - **Gratis proefperiode**: https://releases.aspose.com/pdf/net/
 - **Tijdelijke licentie**: https://purchase.aspose.com/tijdelijke-licentie/
 - **Steun**: https://forum.aspose.com/c/pdf/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

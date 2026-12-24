@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # व्यापक गाइड: Java के लिए Aspose.PDF के साथ PDF बनाएं और स्टाइल करें
 
 ## परिचय
@@ -161,11 +156,3 @@ Aspose.PDF for Java के साथ PDF बनाना और स्टाइ�
 - [मुफ्त परीक्षण](https://releases.aspose.com/pdf/java/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

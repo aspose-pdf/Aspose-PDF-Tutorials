@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać stempel graficzny do dokumentu PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -177,11 +170,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak wykorzystać Asp
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Wykorzystując te zasoby, możesz jeszcze bardziej poszerzyć swoje zrozumienie i możliwości Aspose.PDF dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

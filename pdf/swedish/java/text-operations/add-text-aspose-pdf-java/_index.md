@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lägg till text till PDF med Aspose.PDF för Java: En steg-för-steg-guide
 
 ## Introduktion
@@ -184,11 +179,3 @@ A: Ja, ange önskat sidnummer när du ringer upp `addText`.
 - **Ladda ner:** [Aspose PDF-utgåvor](https://releases.aspose.com/pdf/java/)
 - **Köpa:** [Köp Aspose-licens](https://purchase.aspose.com/buy)
 - **Gratis provperiod:** [Testa gratislicensen](https://www.aspose.com/purchase/free-trial.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriel complet : Optimisation des polices PDF avec Aspose.PDF .NET
 ## Introduction
 La gestion des polices dans les PDF est essentielle pour réduire la taille des fichiers et améliorer l'efficacité. Ce guide se concentre sur l'utilisation d'Aspose.PDF .NET pour supprimer les polices inutiles et les remplacer par une police professionnelle comme Arial Bold.
@@ -139,11 +132,3 @@ En suivant ce guide, vous avez appris à optimiser vos PDF avec Aspose.PDF pour 
 - [Essai gratuit](https://releases.aspose.com/pdf/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

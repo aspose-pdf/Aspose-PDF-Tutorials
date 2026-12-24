@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFフォームフィールド
-
 
 PDFフォームは、データの収集と処理に不可欠なツールです。Aspose.PDF for Javaを使えば、PDFドキュメント内のフォームフィールドを簡単に作成、カスタマイズ、操作できます。このチュートリアルシリーズでは、Javaを使ったPDFフォームフィールド管理の複雑な仕組みを解説します。テキストボックスやボタンといった基本的なフォームフィールドから、デジタル署名といった高度な要素まで、あらゆる要素を網羅しています。
 
@@ -51,11 +44,3 @@ Java を使用して PDF に画像スタンプを追加するときに画像品�
 Aspose.PDF for Java を使って、PDF 内のテキストスタンプオブジェクトを Java で正確に配置する方法を学びます。ドキュメントの外観と読みやすさを向上させます。
 ### [Javaを使用してPDFのスタンプ注釈からテキストを抽出する](./extract-text-from-stamp-annotation-in-pdf-using-java/)
 この包括的なガイドでは、Javaを使用してPDFのスタンプ注釈からテキストを抽出する方法を学びます。Aspose.PDF for Javaを使用して、PDFドキュメントを効率的に処理しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

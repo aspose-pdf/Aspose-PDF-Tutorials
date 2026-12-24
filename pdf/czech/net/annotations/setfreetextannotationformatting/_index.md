@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení formátování volného textu anotací
 
 ## Zavedení
@@ -155,11 +149,3 @@ Rozhodně! Písmo, velikost, barvu a další vlastnosti anotací si můžete př
 
 ### Kde si mohu koupit Aspose.PDF pro .NET?
 Můžete si zakoupit licenci pro Aspose.PDF [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

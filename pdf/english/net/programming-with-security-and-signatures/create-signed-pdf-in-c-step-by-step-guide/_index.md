@@ -22,10 +22,6 @@ title: Create Signed PDF in C# – Step‑by‑Step Guide
 url: /net/programming-with-security-and-signatures/create-signed-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Signed PDF in C# – Step‑by‑Step Guide
 
 Ever needed to **create signed PDF** files from a .NET application? You’re not the only one—companies constantly ask for tamper‑proof PDFs for contracts, invoices, or regulatory reports. The good news is that with Aspose.Pdf you can do it in a handful of lines, and you’ll end up with a legally‑binding signature that can be verified in any PDF viewer.
@@ -224,8 +220,3 @@ Next, consider exploring **how to sign PDF with timestamp authorities** or **emb
 Give it a try—sign a test contract, verify it in Adobe Acrobat, and then integrate the code into your own workflow. If you run into any hiccups, drop a comment below or check Aspose’s official docs for additional examples.
 
 Happy coding, and may your PDFs stay tamper‑proof!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

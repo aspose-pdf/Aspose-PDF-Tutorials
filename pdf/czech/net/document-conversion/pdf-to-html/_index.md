@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF do HTML
 
 ## Zavedení
@@ -85,7 +79,6 @@ pdfDocument.Save(dataDir + "output_out.html", SaveFormat.Html);
 
 Zde, `"output_out.html"` je název HTML souboru, který bude vytvořen. Můžete jej libovolně změnit.
 
-
 ## Závěr
 
 tady to máte! Převod PDF do HTML pomocí Aspose.PDF pro .NET je hračka. S pouhými několika řádky kódu můžete transformovat své dokumenty do webově optimalizovaného formátu. To může být obzvláště užitečné pro webové vývojáře a správce obsahu, kteří potřebují zobrazovat obsah PDF na svých webových stránkách. Tak do toho a vyzkoušejte to!
@@ -106,11 +99,3 @@ Kromě HTML můžete pomocí Aspose.PDF převádět PDF do různých formátů, 
 
 ### Kde najdu podporu pro Aspose.PDF?
 Podporu a dotazy můžete najít na fóru Aspose. [zde](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

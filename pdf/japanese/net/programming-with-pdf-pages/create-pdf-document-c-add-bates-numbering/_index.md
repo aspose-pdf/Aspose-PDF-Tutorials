@@ -20,10 +20,6 @@ title: PDFドキュメント作成（C#） – ベーツ番号の追加
 url: /ja/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFドキュメント作成 C# – ベーツ番号の追加
 
 法的またはアーカイブ目的で、**PDFドキュメント作成 C#** を行い、各ページに一意の識別子を付ける必要があったことはありませんか？ あなただけではありません—法律事務所、裁判所、さらには大企業まで常に「PDFにベーツ番号を自動で付けるにはどうすればいいのか？」と尋ねています。嬉しいことに、数行のコードで PDF を生成し、すべてのページにベーツ番号を散りばめ、エディタを開くことなく結果を保存できます。
@@ -183,8 +179,3 @@ class Program
 Happy coding, and may your PDFs always be perfectly numbered! 
 
 ![PDFビューアでベーツ番号が適用された PDF ドキュメント作成 C# のスクリーンショット](image-placeholder.png "PDFビューアでベーツ番号が適用された PDF ドキュメント作成 C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

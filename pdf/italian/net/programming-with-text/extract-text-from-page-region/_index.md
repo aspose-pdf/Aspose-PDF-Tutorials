@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrarre il testo dall'area della pagina nel file PDF
 
 ## Introduzione
@@ -131,11 +125,3 @@ Sì, puoi usare `TextFragmentAbsorber` per l'estrazione di testo basata su parol
 
 ### Come faccio a estrarre il testo da un PDF crittografato?
 Per prima cosa dovrai decifrare il PDF inserendo la password corretta, per poi procedere con l'estrazione del testo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

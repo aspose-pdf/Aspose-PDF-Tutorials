@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar diferentes cabeçalhos em um arquivo PDF usando Java
-
 
 ## Introdução à adição de diferentes cabeçalhos em um arquivo PDF usando Java
 
@@ -118,11 +111,3 @@ Sim, o Aspose.PDF para Java requer uma licença válida para uso em ambiente de 
 ### Onde posso encontrar mais exemplos e documentação do Aspose.PDF para Java?
 
 Você pode explorar a documentação abrangente e os exemplos em [Aspose.PDF para referências de API Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

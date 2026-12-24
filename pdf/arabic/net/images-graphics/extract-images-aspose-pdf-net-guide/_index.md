@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخراج الصور من ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -170,12 +163,3 @@ foreach (ImagePlacement imagePlacement in abs.ImagePlacements)
 - [شراء Aspose.PDF](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/pdf/net/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

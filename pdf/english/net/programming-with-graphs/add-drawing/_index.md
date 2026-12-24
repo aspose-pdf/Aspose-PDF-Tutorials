@@ -7,12 +7,6 @@ weight: 10
 url: /net/programming-with-graphs/add-drawing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Drawing In PDF File
 
 ## Introduction
@@ -180,11 +174,3 @@ Documentation is available at the [Aspose documentation site](https://reference.
 ### How do I get support for Aspose.PDF for .NET?
 
 For support, you can visit the [Aspose forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

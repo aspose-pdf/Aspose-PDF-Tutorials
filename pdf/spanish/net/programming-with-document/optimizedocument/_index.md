@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimizar documento PDF
 
 ## Introducción
@@ -117,11 +111,3 @@ Puedes comparar el tamaño de los archivos antes y después de la optimización.
 
 ### ¿Puedo revertir la optimización?
 No, una vez optimizado y guardado un PDF, los cambios son permanentes. Siempre debe conservar una copia de seguridad del archivo original.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

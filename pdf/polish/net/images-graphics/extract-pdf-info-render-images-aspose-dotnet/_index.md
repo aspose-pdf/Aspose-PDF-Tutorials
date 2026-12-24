@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić informacje o stronie PDF i renderować obrazy za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -243,12 +236,3 @@ O: Tak, zakres stron można określić podczas ładowania dokumentu i przegląda
 
 **P: Jakie formaty obrazów są obsługiwane przez Aspose.PDF dla platformy .NET?**
 A: Obsługiwane są popularne formaty, takie jak PNG, JPEG, BMP i TIFF. Sprawdź oficjalną dokumentację, aby uzyskać pełną listę.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

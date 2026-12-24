@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में विशेष बुकमार्क हटाएं
 
 ## परिचय
@@ -115,11 +109,3 @@ Console.WriteLine("\nParticular bookmark deleted successfully.\nFile saved at " 
 
 ### मुझे Aspose.PDF के लिए समर्थन कहां मिल सकता है?
 आप यहां जाकर सहायता प्राप्त कर सकते हैं [Aspose फ़ोरम](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

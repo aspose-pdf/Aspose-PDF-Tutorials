@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-annotatieverwerking onder de knie krijgen met Aspose.PDF Java: een uitgebreide handleiding
 
 ## Invoering
@@ -181,11 +176,3 @@ U zou nu een goed begrip moeten hebben van hoe u PDF-annotaties kunt openen en d
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Ga aan de slag met het beheersen van PDF-manipulatie met Aspose.PDF in Java en ontgrendel het volledige potentieel van uw oplossingen voor documentbeheer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

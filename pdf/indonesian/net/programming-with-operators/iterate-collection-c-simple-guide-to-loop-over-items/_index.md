@@ -23,10 +23,6 @@ title: Iterasi Koleksi C# – Panduan Sederhana untuk Mengulang Item
 url: /id/net/programming-with-operators/iterate-collection-c-simple-guide-to-loop-over-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterate Collection C# – Cara Mengulang Item dengan Contoh Loop Foreach
 
 Pernah perlu **iterate collection C#** tetapi tidak yakin konstruk apa yang memberi kode paling bersih? Anda tidak sendirian. Dalam banyak proyek kami berakhir menulis loop `for` yang bertele‑tele hanya untuk mencetak beberapa string—membuang waktu dan mengurangi keterbacaan. Kabar baik? Satu loop `foreach` saja dapat mengambil setiap nama dari sebuah objek dan **display string list** dalam hitungan detik.
@@ -221,8 +217,3 @@ Dari sini Anda dapat mengeksplorasi:
 - Menggunakan `IAsyncEnumerable<T>` untuk aliran asynchronous
 
 Cobalah, dan Anda akan melihat betapa fleksibelnya konstruk `foreach`. Ada pertanyaan tentang kasus tepi atau kinerja? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

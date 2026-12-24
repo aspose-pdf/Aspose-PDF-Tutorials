@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahera bilder från PDF-signaturer med Aspose.PDF Java: En omfattande guide
 
 Att automatisera extraheringen av bilder från signaturfält i PDF-dokument med hjälp av Java kan avsevärt förbättra arbetsflödets effektivitet för hantering av kontrakt, juridiska dokument eller andra formulär som innehåller elektroniska signaturer. Den här omfattande guiden guidar dig genom hur du använder Aspose.PDF-biblioteket i Java för att effektivt extrahera dessa inbäddade bilder.
@@ -169,11 +164,3 @@ Nästa steg kan innefatta att integrera dessa funktioner i större system eller 
 - [Gratis provversion](https://releases.aspose.com/pdf/java/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

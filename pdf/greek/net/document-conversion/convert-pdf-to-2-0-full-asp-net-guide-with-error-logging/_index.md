@@ -56,10 +56,6 @@ title: Μετατροπή PDF σε 2.0 – Πλήρης Οδηγός ASP.NET μ�
 url: /el/net/document-conversion/convert-pdf-to-2-0-full-asp-net-guide-with-error-logging/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή PDF σε 2.0 – Πλήρης Εγχειρίδιο ASP.NET
 
 Έχετε αναρωτηθεί **πώς να μετατρέψετε αρχεία PDF** στο πιο πρόσφατο πρότυπο PDF 2.0 χωρίς να χάσετε την ποιότητα; Αν διαχειρίζεστε έγγραφα σε μια εφαρμογή ASP.NET, η απάντηση είναι εδώ. Σε αυτόν τον οδηγό θα περάσουμε από τη μετατροπή ενός PDF σε 2.0, θα το ανεβάσουμε σε συμμόρφωση PDF/A‑4, θα καταγράψουμε τυχόν σφάλματα μετατροπής σε αρχείο XML και, τέλος, **αποθήκευση εγγράφου PDF** στον δίσκο—όλα με το Aspose.Pdf.
@@ -258,8 +254,3 @@ Any conversion errors are logged in: YOUR_DIRECTORY\log.xml
 - [Πώς να Μετατρέψετε PDF σε XML Χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [Πώς να Μετατρέψετε Σελίδες PDF σε Εικόνες Χρησιμοποιώντας Aspose.PDF για .NET (Οδηγός Βήμα‑Βήμα)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
 - [Πώς να Μετατρέψετε PDF σε TIFF Χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

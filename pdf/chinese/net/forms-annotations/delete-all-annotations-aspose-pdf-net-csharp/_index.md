@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 C# 中使用 Aspose.PDF for .NET 删除所有 PDF 注释
 
 ## 介绍
@@ -187,11 +180,3 @@ license.SetLicense("path_to_your_license_file.lic");
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 通过遵循本指南，您可以使用 Aspose.PDF for .NET 有效地管理和简化您的 PDF 注释流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF Kullanarak PDF Yüzen Kutularına Resim Arka Planları Nasıl Eklenir
 
 ## giriiş
@@ -154,11 +149,3 @@ Bu becerileri uygulamaya hazır mısınız? Çözümü bir sonraki projenizde uy
 - **Ücretsiz Deneme**: [Aspose.PDF'yi Ücretsiz Deneyin](https://releases.aspose.com/pdf/java/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

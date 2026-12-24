@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cerca e ottieni immagini in file PDF
 
 ## Introduzione
@@ -127,11 +121,3 @@ Non esiste un limite massimo: dipende dal file PDF stesso.
 
 ### Posso salvare le immagini estratte su disco?  
 Sì, puoi salvare le immagini sul disco utilizzando `XImage` oggetto nel tuo codice.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

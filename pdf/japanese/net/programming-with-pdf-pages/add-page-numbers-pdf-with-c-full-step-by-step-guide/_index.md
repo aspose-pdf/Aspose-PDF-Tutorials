@@ -21,10 +21,6 @@ title: C#でPDFにページ番号を追加する – 完全ステップバイス
 url: /ja/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF にページ番号を追加する – 完全なプログラミングチュートリアル
 
 PDF ファイルに **ページ番号を追加** したいけど、どこから始めればいいか分からないことはありませんか？ あなたは一人ではありません。開発者は常に、PDF の各ページに番号、フッター、あるいはベーツ方式の識別子をスタンプする方法を尋ねています。
@@ -217,8 +213,3 @@ Aspose.Pdf と C# を使って **add page numbers pdf** ファイルを作成す
 次のステップとしては、フッターテキストをデータベースから取得したり、セクションごとにフォントを変えたり、ベーツ番号一覧の別 PDF を生成したりと、より高度なシナリオに挑戦してみてください。ここで示したコア概念を応用すれば、要件が拡大しても柔軟に対応できます。
 
 ぜひ試してみて、スタイリングを調整し、コメントで結果を教えてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

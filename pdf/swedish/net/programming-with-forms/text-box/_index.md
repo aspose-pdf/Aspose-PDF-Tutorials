@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textruta
 
 ## Introduktion
@@ -178,11 +172,3 @@ Du kan lägga till textrutor, kryssrutor, radioknappar, rullgardinsmenyer och me
 
 ### Hur kan jag få en tillfällig licens för Aspose.PDF?
 Du kan ansöka om en tillfällig licens från [den här länken](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

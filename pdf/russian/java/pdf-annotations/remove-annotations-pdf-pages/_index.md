@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить аннотации со страниц PDF
-
 
 ## Введение в Aspose.PDF для Java
 
@@ -36,7 +29,6 @@ Document pdfDocument = new Document("example.pdf");
 ```
 
 Заменять `"example.pdf"` с путем к вашему PDF-файлу.
-
 
 ## Идентификация и доступ к аннотациям
 
@@ -95,11 +87,3 @@ pdfDocument.save("modified.pdf");
 ### Где я могу найти больше примеров и документации по Aspose.PDF для Java?
 
 Подробную документацию и примеры можно изучить на странице документации Aspose.PDF для Java: [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

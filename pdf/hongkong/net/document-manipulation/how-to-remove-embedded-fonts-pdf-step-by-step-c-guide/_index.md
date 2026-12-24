@@ -44,10 +44,6 @@ title: 如何移除 PDF 中嵌入的字型 – C# 逐步指南
 url: /zh-hant/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何移除嵌入字型的 PDF – 完整 C# 教學
 
 有沒有想過 **how to remove embedded fonts PDF** 檔案會不斷膨脹？你並不是唯一有此困擾的人。在許多專案中——例如自動化報表產生器或批次處理管線——那些隱藏的字型串流會毫無理由地增加數 MB 的檔案大小。好消息是，只要幾行 C# 程式碼加上 Aspose.Pdf，就能乾淨利落地剝除這些字型，讓文件變得更輕盈、更易於攜帶。
@@ -231,8 +227,3 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.pdf"))
 - [Unembed Fonts in PDFs Using Aspose.PDF for .NET&#58; Reduce File Size and Improve Performance](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [How to Embed and Subset Fonts in PDFs Using Aspose.PDF for .NET - A Comprehensive Guide](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [How to Remove All Attachments from a PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

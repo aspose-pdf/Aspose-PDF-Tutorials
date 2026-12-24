@@ -7,12 +7,6 @@ weight: 80
 url: /net/programming-with-tables/extract-border/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Border In PDF File
 
 ## Introduction
@@ -42,7 +36,6 @@ using Aspose.Pdf.Annotations;
 ```
 
 Now that we’ve got the basics covered, let’s move to the step-by-step guide where we will break down each part of the code to explain it in detail.
-
 
 ## Step 1: Loading the PDF Document
 
@@ -77,7 +70,6 @@ Here’s a breakdown:
 - Matrix defines how graphics will be transformed; we need an inversion matrix because PDF and .NET have different coordinate systems.
 
 ## Step 3: Processing PDF Contents
-
 
 The PDF file is a series of drawing commands, and we need to process each of these commands to identify and extract the border information.
 
@@ -172,11 +164,3 @@ If your PDF contains no visible borders, the graphics extraction process may not
 
 ### Can I save the output in formats other than PNG?  
 Yes, simply change the `ImageFormat.Png` to another supported format such as `ImageFormat.Jpeg`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

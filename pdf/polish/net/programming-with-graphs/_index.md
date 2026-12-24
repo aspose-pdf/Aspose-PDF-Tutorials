@@ -6,12 +6,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programowanie za pomocą grafów
 
 Samouczki Programming with Graphs przeprowadzą Cię przez różne kroki tworzenia i manipulowania grafiką w plikach PDF. Nauczysz się rysować linie, prostokąty, kształty niestandardowe, a także konfigurować kolory i wzory wypełnień. Ponadto samouczki pokażą Ci, jak kontrolować kolejność obiektów w osi Z, dostosowywać długość kresek i używać przezroczystych kolorów. Dzięki tej wiedzy będziesz w stanie tworzyć atrakcyjne wizualnie i interaktywne prezentacje w dokumentach PDF przy użyciu Aspose.PDF dla .NET.
@@ -29,11 +23,3 @@ Samouczki programowania z grafiką od Aspose.PDF dla .NET są przeznaczone dla p
 | [Utwórz prostokąt z kolorem alfa](./create-rectangle-with-alpha-color/) | Dowiedz się, jak tworzyć przezroczyste prostokąty w pliku PDF za pomocą Aspose.PDF dla .NET dzięki temu samouczkowi krok po kroku. Ulepszaj pliki PDF za pomocą kolorów alfa bez wysiłku. |  
 | [Długość kreski](./dash-length/) Dowiedz się, jak dostosować wzory linii przerywanych w plikach PDF za pomocą Aspose.PDF dla .NET dzięki naszemu przewodnikowi krok po kroku. Idealne do dodawania stylu do dokumentów. |  
 | [Rysowanie linii](./drawing-line/) | Dowiedz się, jak rysować linie w dokumencie PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik krok po kroku obejmuje konfigurowanie dokumentu, dodawanie linii i zapisywanie pliku. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thiết lập siêu dữ liệu tài liệu PDF bằng Aspose.PDF cho .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -148,12 +141,3 @@ Bạn đã học cách thiết lập thông tin tài liệu PDF bằng Aspose.PD
 - **Diễn đàn hỗ trợ**: [Đặt câu hỏi](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để triển khai quản lý siêu dữ liệu PDF trong các ứng dụng .NET của mình bằng Aspose.PDF. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

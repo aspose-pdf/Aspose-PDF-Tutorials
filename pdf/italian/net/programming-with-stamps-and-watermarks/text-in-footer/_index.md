@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Testo nel piè di pagina del file PDF
 
 ## Introduzione
 
 Desideri aggiungere testo personalizzato al piè di pagina di un file PDF utilizzando Aspose.PDF per .NET? Sei nel posto giusto! Che tu voglia includere numeri di pagina, date o qualsiasi altro testo personalizzato, questo tutorial ti guiderà attraverso l'intero processo. Con Aspose.PDF, una solida libreria per la manipolazione di PDF, aggiungere un piè di pagina è incredibilmente facile. In questo articolo, esploreremo la procedura passo passo per aggiungere testo al piè di pagina di ogni pagina del tuo file PDF. È veloce, semplice e perfetto per chi desidera automatizzare le personalizzazioni PDF nelle proprie applicazioni .NET.
-
 
 ## Prerequisiti
 
@@ -143,11 +136,3 @@ Assolutamente! Puoi specificare i numeri di pagina in cui desideri il piè di pa
 
 ### Come posso rimuovere un piè di pagina esistente da un PDF?  
 È possibile cancellare i francobolli esistenti utilizzando `Page.DeleteStampById` metodo o utilizzando `RemoveStamp` per rimuovere tutti i francobolli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

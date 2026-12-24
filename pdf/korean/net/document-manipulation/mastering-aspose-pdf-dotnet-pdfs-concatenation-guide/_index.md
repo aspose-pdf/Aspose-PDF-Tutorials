@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF를 활용한 .NET PDF 연결 마스터하기: 종합 가이드
 
 ## 소개
@@ -164,11 +157,3 @@ Aspose.PDF for .NET을 사용하여 PDF 연결을 구현해 주셔서 감사합�
 - [무료 체험](https://releases.aspose.com/pdf/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

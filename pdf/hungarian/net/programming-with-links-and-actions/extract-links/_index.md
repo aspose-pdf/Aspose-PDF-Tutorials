@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Linkek kinyerése PDF fájlból
 
 ## Bevezetés
@@ -151,11 +145,3 @@ Közösségi támogatást kaphatsz rajtuk keresztül [támogatási fórum](https
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.PDF-hez?
 Ha ideiglenes jogosítványra van szüksége, itt igényelhet egyet [link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

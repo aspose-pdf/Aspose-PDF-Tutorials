@@ -5,20 +5,12 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handledningar för PDF-formulär och annoteringar för Aspose.PDF .NET
 
 Bemästra interaktiva PDF-funktioner med våra omfattande handledningar för Aspose.PDF-formulär och anteckningar för .NET-utvecklare. Dessa praktiska guider visar hur du skapar och fyller i PDF-formulär, implementerar AcroForms- och XFA-funktioner, lägger till och hanterar anteckningar, kommentarer och markup-element. Varje handledning ger detaljerade C#-kodexempel för att skapa interaktiva PDF-dokument som stöder användarinmatning, samarbete och dynamisk innehållspresentation.
 
 ## Tillgängliga handledningar
 
-
-{{< tutorial-card link="./exclude-annotations/" title="Sida‑vid‑sida PDF‑jämförelse utan annoteringar med Aspose.Pdf for .NET" imgSrc="./exclude-annotations/images/thumb.png" >}}
 ### [Lägg till formulärfält i PDF-filer med Aspose.PDF för .NET: En omfattande guide](./add-pdf-form-fields-aspose-pdf-dotnet/)
 Lär dig hur du lägger till text, kryssrutor, kombinationsrutor, listrutor och flerradiga fält i PDF-filer med Aspose.PDF för .NET. Den här guiden behandlar installation, kodexempel och integrationstips.
 
@@ -36,7 +28,6 @@ En kodhandledning för Aspose.PDF Net
 
 ### [Lägg till textfält i PDF-formulär med Aspose.PDF för .NET: En omfattande guide](./add-textfields-pdf-aspose-dotnet-guide/)
 Lär dig hur du dynamiskt lägger till textfält i befintliga PDF-formulär med Aspose.PDF för .NET, vilket förbättrar din dokumenthantering med enkelhet och precision.
-
 
 ### [Automatisera ifyllning av PDF-formulär med XML-data med Aspose.PDF för .NET](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Lär dig hur du automatiserar ifyllning av PDF-formulär med Aspose.PDF och XML-data. Följ den här guiden för effektiv implementering, prestandatips och verkliga tillämpningar.
@@ -233,7 +224,6 @@ Lär dig hur du effektivt laddar, öppnar och manipulerar PDF-anteckningar med A
 ### [Bemästra PDF-fältmanipulation med Aspose.PDF för .NET: En omfattande guide för utvecklare](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Lär dig automatisera läsning, tillägg, ändring och borttagning av fält i PDF-filer med Aspose.PDF för .NET. Perfekt för utvecklare som vill effektivisera dokumentarbetsflöden.
 
-
 ### [Bemästra PDF-formulärmanipulation i .NET med arabisk text med hjälp av Aspose.PDF](./aspose-pdf-net-arabic-text-manipulation/)
 Lär dig hur du effektivt laddar och modifierar PDF-formulär som innehåller arabisk text med Aspose.PDF för .NET. Effektivisera din flerspråkiga dokumenthantering utan ansträngning.
 
@@ -276,7 +266,6 @@ Lär dig hur du ställer in och hämtar teckengränser i PDF-fält med Aspose.PD
 ### [Uppdatera PDF-annoteringar med Aspose.PDF för .NET: En omfattande guide](./update-pdf-annotations-aspose-pdf-dotnet/)
 Lär dig hur du programmerar uppdaterar PDF-anteckningar med Aspose.PDF för .NET. Den här guiden behandlar tips om installation, implementering och prestanda.
 
-
 ## Ytterligare resurser
 
 - [Aspose.PDF för nätdokumentation](https://docs.aspose.com/pdf/net/)
@@ -284,11 +273,3 @@ Lär dig hur du programmerar uppdaterar PDF-anteckningar med Aspose.PDF för .NE
 - [Ladda ner Aspose.PDF för nätet](https://releases.aspose.com/pdf/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

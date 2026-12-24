@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elementos de estrutura de ilustração
 
 ## Introdução
@@ -141,11 +135,3 @@ Sim, Aspose.PDF é uma biblioteca paga, mas você pode obter uma [licença tempo
 
 ### É possível modificar o elemento da figura após criar o PDF?
 Depois que o PDF for salvo, você não poderá modificá-lo diretamente, mas poderá reabri-lo, fazer alterações e salvá-lo novamente usando o Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

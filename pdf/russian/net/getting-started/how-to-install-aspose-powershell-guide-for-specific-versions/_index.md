@@ -24,10 +24,6 @@ title: Как установить Aspose – руководство PowerShell 
 url: /ru/net/getting-started/how-to-install-aspose-powershell-guide-for-specific-versions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как установить aspose – пошаговое руководство PowerShell
 
 Задумывались когда‑нибудь **how to install aspose** на новой машине с Windows? Вы не одиноки. Во многих проектах .NET пакет Aspose.PDF NuGet является основной библиотекой для работы с PDF, однако шаг установки может казаться неясным — особенно когда нужен конкретный вариант или вы работаете на закрытом сервере.
@@ -208,8 +204,3 @@ if ($csproj) {
 Удачной разработки, и пусть ваши установки NuGet всегда проходят без ошибок!
 
 ![how to install aspose PowerShell screenshot](https://example.com/images/install-aspose-powershell.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

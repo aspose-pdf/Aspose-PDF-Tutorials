@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ιδιότητες Στοιχείων Δομής σε Αρχείο PDF
 
 ## Εισαγωγή
@@ -172,11 +166,3 @@ document.Save(dataDir + "StructureElementsProperties.pdf");
 
 ### Πώς μπορώ να μάθω περισσότερα για την εργασία με το Aspose.PDF;
 Δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/pdf/net/) για αναλυτική καθοδήγηση και πρόσθετες λειτουργίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatieren von Tabellenzellen in PDF mit Java
-
 
 ## Einführung
 
@@ -106,11 +99,3 @@ Ja, Aspose.PDF für Java ist ein kommerzielles Produkt. Je nach Nutzung benötig
 ### Wo finde ich weitere Tutorials und Ressourcen zu Aspose.PDF für Java?
 
 Umfassende Tutorials und Dokumentationen finden Sie in der Aspose.PDF-Dokumentation für Java unter [Hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

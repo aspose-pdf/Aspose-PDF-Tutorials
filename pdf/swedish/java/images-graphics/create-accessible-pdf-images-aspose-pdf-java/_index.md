@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa tillgängliga PDF-filer med bilder med Aspose.PDF för Java
 
 **En komplett guide till att skapa taggade PDF-filer med tillgänglighetsfunktioner**
@@ -122,11 +117,3 @@ Utforska fler funktioner i Aspose.PDF genom att dyka in i deras [omfattande doku
 - [Aspose Community Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden är du på god väg att skapa tillgängliga och professionella PDF-dokument med Aspose.PDF för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

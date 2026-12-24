@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ रूपांतरण और रूपांतरण
-
 
 ## Java के लिए Aspose.PDF का परिचय
 
@@ -75,11 +68,3 @@ Java के लिए Aspose.PDF के साथ XSL-FO को PDF में �
 जानें कि Aspose.PDF for Java के साथ Java का उपयोग करके PDF फ़ाइल में लेयर कैसे जोड़ें। इस चरण-दर-चरण मार्गदर्शिका में स्रोत कोड शामिल है और PDF में हेरफेर को आसानी से कवर किया गया है।
 ### [जावा में किसी मौजूदा पीडीएफ में विषय-सूची जोड़ें](./add-table-of-contents-to-existing-pdf-in-java/)
 जानें कि Java के लिए Aspose.PDF का उपयोग करके Java में PDF में सामग्री की तालिका कैसे जोड़ें। इस चरण-दर-चरण मार्गदर्शिका के साथ दस्तावेज़ नेविगेशन को बेहतर बनाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET: PDF-Ränder festlegen und Kopf-/Fußzeilen anpassen
 
 ## Einführung
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### Abschluss
 Diese Anleitung beschreibt detailliert das Festlegen von Seitenrändern, das Hinzufügen von Kopf- und Fußzeilen und das Anpassen von Tabellen in PDFs mit Aspose.PDF für .NET. Mit diesen Schritten können Sie Dokumentlayouts optimieren und die Präsentation Ihrer PDF-Inhalte verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

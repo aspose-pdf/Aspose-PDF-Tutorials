@@ -36,23 +36,11 @@ og_description: 只需幾行 Aspose.PDF for .NET 程式碼，即可快速將 PDF
 og_image_alt: 本指南展示使用 Aspose.PDF for .NET 將 PDF 第三頁旋轉 180 度的程式碼。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF for .NET 將單一 PDF 頁面旋轉 180 度。
 在本教學中，您將學習如何使用 Aspose.PDF for .NET 將 PDF 文件的第三頁旋轉 180 度。範例說明了載入 PDF、選取第 3 頁、套用旋轉以及儲存更新後檔案的步驟。此方法可讓您翻轉特定頁面，而不會改變其餘頁面的方向。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pdf-page" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -90,12 +78,3 @@ A: 旋轉僅套用於記憶體中的 `PdfDocument`；必須呼叫 `pdfDocument.S
 
 **Q: 頁面旋轉後，註解或表單欄位會發生什麼情況？**  
 A: SDK 會自動重新計算註解和表單欄位的位置，使其在新方向下保持正確對齊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

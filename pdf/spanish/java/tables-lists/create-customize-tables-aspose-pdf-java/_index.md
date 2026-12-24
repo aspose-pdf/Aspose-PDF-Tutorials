@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cree y personalice tablas PDF con Aspose.PDF para Java
 
 En el entorno digital actual, estructurar documentos eficazmente es crucial para empresas y desarrolladores. Ya sea que genere informes o automatice la creación de documentos, las tablas pueden mejorar significativamente la legibilidad y la profesionalidad de sus archivos PDF. Este tutorial le guiará en el uso de Aspose.PDF para Java para crear y personalizar tablas en documentos PDF sin esfuerzo.
@@ -206,11 +201,3 @@ En este tutorial, hemos explorado cómo crear y personalizar tablas en archivos 
 - [Documentación](https://reference.aspose.com/pdf/java/)
 - [Repositorio de GitHub de Aspose PDF para Java](https://github.com/aspose-pdf/Aspose.Pdf-for-Java)
 - [Repositorio central de Maven - Aspose.PDF para Java](https://search.maven.org/artifact/com.aspose/aspose-pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

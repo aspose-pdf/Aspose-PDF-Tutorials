@@ -71,10 +71,6 @@ url: /hu/java/conversion-export/convert-pdf-to-excel-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthet PDF-et XLSX formátumban Java-ban az Aspose.PDF használatával
 
 ## Bevezetés
@@ -267,11 +263,3 @@ A: Az `ExcelSaveOptions` olyan tulajdonságokat kínál, mint a `setColumnWidth(
 - [Hogyan konvertálhatók PDF‑ek XML‑re az Aspose.PDF for Java használatával: Lépés‑ről‑lépésre útmutató](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [PDF konvertálása PPTX‑re az Aspose.PDF for Java‑val – Teljes útmutató](/pdf/java/conversion-export/aspose-pdf-java-convert-pdfs-to-pptx/)
 - [PDF konvertálása JPEG‑re az Aspose.PDF for Java használatával: Lépés‑ről‑lépésre útmutató](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

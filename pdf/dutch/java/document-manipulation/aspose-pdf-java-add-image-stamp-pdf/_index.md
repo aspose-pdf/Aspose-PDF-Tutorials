@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-manipulatie onder de knie krijgen: een afbeeldingstempel toevoegen met Aspose.PDF Java
 
 ## Invoering
@@ -195,11 +190,3 @@ Klaar om het uit te proberen? Pas deze technieken toe op je projecten en verbete
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/pdf/java/)
 
 Verken deze bronnen om je begrip te verdiepen en het volledige potentieel van Aspose.PDF te benutten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

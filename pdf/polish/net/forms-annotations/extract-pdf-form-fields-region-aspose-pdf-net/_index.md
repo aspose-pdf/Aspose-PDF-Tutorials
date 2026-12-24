@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić pola formularza PDF z określonego regionu za pomocą Aspose.PDF .NET
 
 ## Wstęp
@@ -166,12 +159,3 @@ A5: Alternatywy obejmują iTextSharp i Pdfium. Jednak Aspose.PDF oferuje komplek
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij swoją przygodę z Aspose.PDF i usprawnij przetwarzanie plików PDF już dziś!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otáčení stránek PDF a načítání rozměrů pomocí Aspose.PDF pro .NET
 
 ### Zavedení
@@ -159,12 +152,3 @@ tomto tutoriálu jste se naučili, jak využít Aspose.PDF pro .NET k efektivní
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Neváhejte si prohlédnout tyto zdroje, kde najdete podrobnější informace a podporu při práci s Aspose.PDF ve vašich projektech.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

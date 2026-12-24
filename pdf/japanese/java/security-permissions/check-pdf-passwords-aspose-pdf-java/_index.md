@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用して PDF パスワードを確認および管理する方法
 
 ビジネスプロセスでセキュリティ保護された PDF ドキュメントを扱っていますか？あるいは、アクセスチェックを自動化する必要がありますか？この包括的なガイドでは、Aspose.PDF for Java を使用して PDF がパスワードで保護されているかどうかを判断し、セキュリティの詳細を取得し、配列から正しいパスワードを識別する方法を説明します。
@@ -174,11 +169,3 @@ Aspose.PDF for Java を使用する場合は、次のヒントを考慮してく
 - [無料トライアル](https://releases.aspose.com/pdf/java/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

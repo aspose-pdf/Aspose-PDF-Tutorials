@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit prázdnou stránku do PDF souboru
 
 ## Zavedení
@@ -127,7 +121,6 @@ Jakmile se skript spustí, měla by se v konzoli zobrazit tato zpráva.
 
 A to je vše! Úspěšně jste přidali prázdnou stránku do svého PDF dokumentu pomocí Aspose.PDF pro .NET. Ať už automatizujete dokumenty, přidáváte oddělovače nebo jednoduše upravujete PDF soubory za chodu, Aspose.PDF nabízí jednoduchý a efektivní způsob, jak toho dosáhnout.
 
-
 ## Často kladené otázky
 
 ### Mohu vložit více stránek najednou?
@@ -144,11 +137,3 @@ Ano, Aspose.PDF podporuje .NET Framework i .NET Core.
 
 ### Jak mohu otestovat kód bez omezení?
 Můžete požádat o [dočasná licence](https://purchase.aspose.com/temporary-license/) pro plně funkční verzi souboru Aspose.PDF pro testovací účely.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

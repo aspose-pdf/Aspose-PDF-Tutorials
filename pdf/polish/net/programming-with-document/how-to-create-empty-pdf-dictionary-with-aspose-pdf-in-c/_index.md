@@ -34,10 +34,6 @@ title: Jak utworzyć pusty słownik PDF przy użyciu Aspose.PDF w C#
 url: /pl/net/programming-with-document/how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć pusty słownik PDF przy użyciu Aspose.PDF w C#
 
 Jeśli potrzebujesz **create empty PDF dictionary** podczas przetwarzania pliku PDF, ten przewodnik pokaże Ci dokładnie, jak to zrobić przy użyciu Aspose.PDF dla .NET. Niezależnie od tego, czy dostosowujesz przezroczystość, tryby mieszania, czy jakikolwiek niestandardowy stan graficzny, poniższe kroki pozwolą Ci bezpiecznie i wydajnie edytować słownik `ExtGState`.
@@ -224,8 +220,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz i wypełnij prostokąty w PDF przy użyciu Aspose.PDF dla .NET: Przewodnik krok po kroku](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
 - [Jak utworzyć przerywane linie w PDF przy użyciu Aspose.PDF dla .NET: Przewodnik krok po kroku](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Jak dodać pustą stronę na końcu PDF przy użyciu Aspose.PDF dla .NET | Przewodnik krok po kroku](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

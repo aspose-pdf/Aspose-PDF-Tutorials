@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение пользовательских свойств в PDF-файлах с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -158,12 +151,3 @@ Console.WriteLine($"Retrieved Value: {value}"); // Выход: тестовое 
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы теперь должны быть хорошо подготовлены к управлению пользовательскими свойствами PDF с легкостью, используя Aspose.PDF для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

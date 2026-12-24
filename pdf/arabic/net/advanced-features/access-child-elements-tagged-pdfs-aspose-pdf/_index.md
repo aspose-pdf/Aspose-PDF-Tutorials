@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # الوصول إلى العناصر الفرعية وتعديلها في ملفات PDF المُعلَّمة باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -178,12 +171,3 @@ document.Save("ModifiedDocument.pdf");
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح لإدارة ملفات PDF المُعلَّمة وتحسينها بفعالية باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

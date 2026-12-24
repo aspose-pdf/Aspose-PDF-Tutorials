@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة HTML باستخدام DOM
 
 ## مقدمة
@@ -145,11 +139,3 @@ Console.WriteLine("\nHTML using DOM added successfully.\nFile saved at " + dataD
 
 ### ما هي أنواع علامات HTML المدعومة؟
 معظم علامات HTML القياسية مثل `<p>`، `<b>`، `<i>`، `<table>`ويتم دعمها وغيرها، مما يجعلها مرنة لأنواع مختلفة من المحتوى.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

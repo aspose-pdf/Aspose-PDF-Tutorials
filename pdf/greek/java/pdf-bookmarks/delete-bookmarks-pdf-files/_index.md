@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή σελιδοδεικτών από αρχεία PDF
-
 
 ## Εισαγωγή στη διαγραφή σελιδοδεικτών από αρχεία PDF χρησιμοποιώντας το Aspose.PDF για Java
 
@@ -154,11 +147,3 @@ public class DeleteBookmarks {
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και πόρους για το Aspose.PDF της Java;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και πόρους για το Aspose.PDF για Java στον σύνδεσμο τεκμηρίωσης Aspose: [Aspose.PDF για τεκμηρίωση Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

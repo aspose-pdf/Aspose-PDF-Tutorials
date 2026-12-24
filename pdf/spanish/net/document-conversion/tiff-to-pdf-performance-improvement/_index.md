@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mejora del rendimiento de TIFF a PDF
 
 ## Introducción
@@ -205,11 +199,3 @@ Además de la configuración `IsBlackWhite`, puede ajustar la resolución de la 
 
 ### ¿Es posible agregar marcas de agua al PDF generado?  
 Sí, Aspose.PDF te permite añadir marcas de agua a tu PDF. Puedes hacerlo después de añadir todas las imágenes al documento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

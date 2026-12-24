@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการฝังแบบอักษรที่กำหนดเองในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -173,11 +166,3 @@ doc.Save(dataDir);
 - **ฟอรั่มการสนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 เริ่มฝังแบบอักษรใน PDF ของคุณวันนี้และควบคุมการนำเสนอเอกสารของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

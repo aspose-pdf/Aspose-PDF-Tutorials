@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar PDF-sidegenskaper med Aspose.PDF .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -164,11 +157,3 @@ Redo att börja experimentera? Försök att implementera den här lösningen i d
 - [Gratis provperiod](https://releases.aspose.com/pdf/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

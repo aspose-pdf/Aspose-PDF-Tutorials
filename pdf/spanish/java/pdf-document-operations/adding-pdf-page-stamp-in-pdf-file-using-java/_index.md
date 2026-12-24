@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo añadir un sello de página PDF a un archivo PDF mediante Java
-
 
 ## Introducción a la adición de un sello de página PDF en un archivo PDF mediante Java
 
@@ -128,11 +121,3 @@ Aspose.PDF para Java es una biblioteca comercial, pero puedes evaluarla con una 
 ### ¿Dónde puedo encontrar más documentación y ejemplos?
 
 Puede encontrar documentación completa y ejemplos en la página de documentación de Aspose.PDF para Java: [aquí](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

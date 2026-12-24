@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF Kullanarak PDF Görüntüleyici Tercihleri Nasıl Değiştirilir: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -176,11 +171,3 @@ Bu kılavuzda, Java için Aspose.PDF kullanarak PDF görüntüleyici tercihlerin
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu takip ederek, Java için Aspose.PDF'yi kullanarak PDF görüntüleyici tercihlerini değiştirmek için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

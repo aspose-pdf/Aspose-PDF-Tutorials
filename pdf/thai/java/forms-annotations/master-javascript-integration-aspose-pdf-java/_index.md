@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การผสานรวม JavaScript ใน PDF โดยใช้ Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -174,11 +169,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/afterPrintingAndSaving.pdf");
 
 ## บทสรุป
 ในบทช่วยสอนนี้ คุณจะได้เรียนรู้วิธีนำคุณสมบัติแบบไดนามิกไปใช้ในเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ Java ตั้งแต่การเพิ่มการดำเนินการ JavaScript ในระดับเอกสารต่างๆ ไปจนถึงการปรับปรุงฟิลด์ฟอร์มด้วยการจัดรูปแบบและการตรวจสอบ ความสามารถเหล่านี้สามารถปรับปรุงการโต้ตอบและการทำงานของ PDF ของคุณได้อย่างมาก หากต้องการสำรวจศักยภาพของ Aspose.PDF เพิ่มเติม โปรดพิจารณาทดลองใช้ฟังก์ชันเพิ่มเติม เช่น ลายเซ็นดิจิทัลหรือการเข้ารหัส
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

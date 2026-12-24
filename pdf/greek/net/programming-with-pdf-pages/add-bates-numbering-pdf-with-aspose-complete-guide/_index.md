@@ -24,10 +24,6 @@ title: Προσθήκη αρίθμησης Bates σε PDF με το Aspose – �
 url: /el/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add bates numbering pdf με Aspose – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **add bates numbering pdf** αρχεία αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος—νομικές ομάδες, ελεγκτές και όποιος διαχειρίζεται μεγάλα πακέτα εγγράφων αντιμετωπίζουν αυτό το πρόβλημα τακτικά. Τα καλά νέα; Με το Aspose.Pdf για .NET μπορείς να το κάνεις με λίγες μόνο γραμμές κώδικα, και θα μάθεις επίσης πώς να **add new page pdf** αντικείμενα, **apply bates number**, και **update bates numbering** αργότερα.
@@ -213,8 +209,3 @@ class Program
 - Εξερευνήστε τις δυνατότητες συμμόρφωσης PDF/A του Aspose αν χρειάζεστε αρχειοθετήσιμα έγγραφα.
 
 Δοκιμάστε το, προσαρμόστε την ευθυγράμμιση, πειραματιστείτε με διαφορετικά κείμενα σφραγίδας, και αφήστε τη βιβλιοθήκη να κάνει το σκληρό έργο. Αν αντιμετωπίσετε προβλήματα, τα φόρουμ της κοινότητας Aspose είναι ένας εξαιρετικός τόπος για ερωτήσεις—καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

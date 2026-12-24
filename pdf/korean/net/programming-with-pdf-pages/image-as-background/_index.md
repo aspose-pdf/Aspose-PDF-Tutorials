@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 페이지 배경으로 이미지 설정
 
 ## 소개
@@ -126,11 +120,3 @@ Aspose.PDF에는 엄격한 제한이 없지만 최적의 성능과 출력 품질
 
 ### 배경 위에 텍스트나 다른 콘텐츠를 추가할 수 있나요?
 네, 배경 이미지는 뒤쪽에 유지되므로 Photoshop의 레이어처럼 텍스트, 표 또는 기타 요소를 추가할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

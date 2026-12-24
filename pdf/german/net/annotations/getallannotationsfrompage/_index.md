@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle Anmerkungen von der Seite abrufen
 
 ## Einführung
@@ -98,11 +92,3 @@ Ja, Sie können Aspose.PDF kostenlos testen, indem Sie eine Testversion von heru
 
 ### Wo finde ich Unterstützung für Aspose.PDF?
 Sie finden Unterstützung und können Fragen stellen auf der [Aspose-Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

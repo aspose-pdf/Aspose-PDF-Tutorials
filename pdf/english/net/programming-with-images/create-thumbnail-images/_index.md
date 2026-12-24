@@ -7,12 +7,6 @@ weight: 100
 url: /net/programming-with-images/create-thumbnail-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Thumbnail Images In PDF File
 
 ## Introduction
@@ -153,11 +147,3 @@ Yes, larger files can take longer to process depending on the resolution and the
 
 ### Where can I find more resources and support?  
 You can find more resources and community support on the [Aspose forums](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

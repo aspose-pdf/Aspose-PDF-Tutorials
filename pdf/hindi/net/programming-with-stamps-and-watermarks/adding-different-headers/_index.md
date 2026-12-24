@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में अलग-अलग हेडर जोड़ना
 
 ## परिचय
@@ -149,11 +143,3 @@ Console.WriteLine("\nDifferent headers added successfully.\nFile saved at " + da
 
 ### मैं Aspose.PDF पर अधिक जानकारी कहां पा सकता हूं?  
 आप इसकी जांच कर सकते हैं [प्रलेखन](https://reference.aspose.com/pdf/net/) विस्तृत मार्गदर्शन और उदाहरण के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

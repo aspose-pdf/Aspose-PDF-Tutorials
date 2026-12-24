@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصغير حجم الصور في ملف PDF
 
 ## مقدمة
@@ -161,11 +155,3 @@ Console.WriteLine("\nImage shrinked successfully.\nFile saved at " + dataDir);
 
 ### أين يمكنني العثور على مزيد من الدعم أو الوثائق؟  
 يمكنك العثور على موارد واسعة النطاق على [صفحة وثائق PDF لبرنامج Aspose](https://reference.aspose.com/pdf/net/) وطرح الأسئلة على [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

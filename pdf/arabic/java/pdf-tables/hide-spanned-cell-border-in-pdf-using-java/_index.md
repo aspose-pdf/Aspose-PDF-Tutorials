@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إخفاء حدود الخلايا الممتدة في PDF باستخدام Java
-
 
 ## مقدمة لإخفاء حدود الخلايا الممتدة في PDF باستخدام Java
 
@@ -118,11 +111,3 @@ Aspose.PDF for Java هي مكتبة تجارية، ولكنها تقدم نسخ�
 ### هل يمكنني إخفاء الحدود بشكل انتقائي لخلايا محددة؟
 
 بالتأكيد! يمكنك تطبيق منطق إخفاء الحدود بشكل انتقائي بناءً على بنية جدولك وتصميمه.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

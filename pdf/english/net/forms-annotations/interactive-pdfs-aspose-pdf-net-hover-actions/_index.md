@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creating Interactive PDFs with Aspose.PDF .NET: Implementing Hover Actions for Enhanced Engagement
 
 ## Introduction
@@ -204,11 +197,3 @@ Ready to dive deeper? Implement these ideas in your projects and see how they en
 
 3. **What are some common issues when adding interactivity to PDFs?**
    - Common issues include incorrect positioning of elements or actions not triggering due to misconfigured properties. Ensure all coordinates and settings are verified against your document layout.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

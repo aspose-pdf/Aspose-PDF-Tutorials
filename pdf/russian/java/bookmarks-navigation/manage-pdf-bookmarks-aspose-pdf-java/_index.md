@@ -65,11 +65,6 @@ url: /ru/java/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание оглавления PDF и управление закладками с Aspose.PDF для Java
 
 ## Введение
@@ -278,12 +273,3 @@ document.save(outputDir + "/PDF_with_ChildBookmarks.pdf");
 - [Руководства по закладкам и навигации PDF для Aspose.PDF Java](/pdf/java/bookmarks-navigation/)
 - [Aspose PDF Java Руководство: Как управлять действиями открытия PDF – Продвинутый гид](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Создать интерактивный PDF — добавить JavaScript ссылки с помощью Aspose.PDF для Java](/pdf/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

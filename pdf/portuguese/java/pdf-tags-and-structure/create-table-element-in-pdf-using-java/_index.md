@@ -7,15 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar elemento de tabela em PDF usando Java
-
-
 
 As tabelas são uma parte fundamental dos documentos PDF, permitindo apresentar dados de forma estruturada e organizada. Neste guia completo, mostraremos o processo de criação e personalização de tabelas em documentos PDF usando Java e a poderosa biblioteca Aspose.PDF para Java. Ao final deste tutorial, você terá um profundo conhecimento de como criar tabelas que atendam às suas necessidades específicas.
 
@@ -126,11 +118,3 @@ Seguindo estes passos, você pode criar tabelas que atendam às suas necessidade
 
 ### Onde posso encontrar opções avançadas de personalização de tabelas?
    Explorar o [Documentação do Aspose.PDF para Java](https://reference.aspose.com/pdf/java/) para uma lista abrangente de recursos e opções de personalização para tabelas em PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

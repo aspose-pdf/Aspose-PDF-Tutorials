@@ -7,12 +7,6 @@ weight: 230
 url: /net/programming-with-forms/radio-button-with-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Radio Button With Options
 
 ## Introduction
@@ -208,11 +202,3 @@ Yes, you can explore the functionalities of Aspose.PDF by downloading a [free tr
 
 ### Where can I get support for Aspose.PDF?
 For support, you can visit the [Aspose support forum](https://forum.aspose.com/c/pdf/10) for assistance from experts and community members.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

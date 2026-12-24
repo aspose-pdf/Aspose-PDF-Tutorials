@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trích xuất hình ảnh từ tệp PDF bằng Aspose.PDF cho Java: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -151,11 +146,3 @@ Chúng tôi khuyến khích bạn thử nghiệm mã và điều chỉnh theo nh
 - [Dùng thử miễn phí](https://releases.aspose.com/pdf/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

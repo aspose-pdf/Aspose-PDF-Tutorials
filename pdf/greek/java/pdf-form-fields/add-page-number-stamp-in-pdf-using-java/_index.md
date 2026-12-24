@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σφραγίδας αριθμού σελίδας σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στην προσθήκη σφραγίδας αριθμού σελίδας σε PDF χρησιμοποιώντας Java
 
@@ -111,11 +104,3 @@ public class AddPageNumberStamp {
 ### Είναι το Aspose.PDF για Java συμβατό με διαφορετικές εκδόσεις PDF;
 
 Απολύτως! Το Aspose.PDF για Java υποστηρίζει διάφορες εκδόσεις PDF, εξασφαλίζοντας συμβατότητα με ένα ευρύ φάσμα εγγράφων, ανεξάρτητα από την έκδοση PDF τους.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

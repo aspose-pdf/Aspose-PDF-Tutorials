@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestimmte Anmerkungen in einer PDF-Datei löschen
 
 ## Einführung
@@ -101,12 +95,3 @@ Besuchen Sie die [Aspose-Supportforum](https://forum.aspose.com/c/pdf/10) um Hil
 
 ### Wie kann ich eine temporäre Lizenz für Aspose.PDF erhalten?
 Sie können eine vorläufige Lizenz beantragen über die [Aspose-Kaufseite](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

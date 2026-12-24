@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Lapisan Ke File PDF
 
 ## Perkenalan
@@ -157,11 +151,3 @@ Ya, Anda dapat mengakses versi uji coba gratis [Di Sini](https://releases.aspose
 
 ### Di mana saya dapat menemukan dukungan untuk Aspose.PDF?
 Anda dapat meminta bantuan di forum dukungan Aspose [Di Sini](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

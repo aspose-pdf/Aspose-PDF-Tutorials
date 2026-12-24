@@ -47,10 +47,6 @@ title: สร้างตัวเลือกการลงลายเซ็�
 url: /th/net/programming-with-security-and-signatures/create-signature-options-in-c-full-guide-to-digital-signing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างตัวเลือกลายเซ็นใน C# – คู่มือเต็มสำหรับการลงลายเซ็นดิจิทัล
 
 สร้างตัวเลือกลายเซ็นใน C# เพื่อกำหนดค่ากระบวนการทำงานของลายเซ็นดิจิทัล. บทแนะนำนี้แสดงวิธีการใช้ลายเซ็นดิจิทัล, การทำงานของฟังก์ชันแฮชแบบกำหนดเอง, และการลงลายเซ็นเอกสารโดยใช้คลาส `SignatureOptions`. หากคุณเคยต้องการลงลายเซ็น PDF, XML หรือข้อมูลไบนารีใด ๆ จากแอปพลิเคชัน .NET, ขั้นตอนต่อไปนี้จะให้โซลูชันที่พร้อมใช้งาน.
@@ -303,8 +299,3 @@ Signature verified successfully.
 - [How to Change PDF Signature Language with Aspose.PDF for .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

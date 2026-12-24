@@ -45,10 +45,6 @@ title: Sao chép trang PDF bằng Aspose.Pdf – Hướng dẫn đầy đủ
 url: /vi/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép trang PDF với Aspose.Pdf – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **duplicate pdf page** trong một tài liệu nhưng không chắc API nào sẽ thực hiện được? Bạn không đơn độc—các nhà phát triển thường hỏi cách sao chép, di chuyển hoặc thêm trang mà không làm hỏng việc đánh số trang hiện có. Trong hướng dẫn này, chúng tôi sẽ trình bày một ví dụ thực tế cho bạn cách sao chép một trang, chèn trang vào pdf, thêm trang trắng pdf, sắp xếp lại các trang pdf, và cuối cùng **save modified pdf** trở lại đĩa.
@@ -228,8 +224,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chèn một trang trống vào PDF bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
 - [Cách thêm một trang trống vào cuối PDF bằng Aspose.PDF for .NET | Hướng dẫn từng bước](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Thêm ngắt trang trong PDF bằng Aspose.PDF for .NET&#58; Hướng dẫn đầy đủ](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

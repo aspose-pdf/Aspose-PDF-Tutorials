@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Текст в PDF
 
 ## Введение
@@ -140,11 +134,3 @@ Aspose.PDF для .NET — это библиотека, которая позв�
 
 ### Что делать, если у меня возникнут проблемы?
 Если у вас возникнут какие-либо проблемы, вы можете обратиться за поддержкой в сообщество Aspose. [здесь](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

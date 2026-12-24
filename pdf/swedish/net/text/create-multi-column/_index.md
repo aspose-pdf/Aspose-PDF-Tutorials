@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa en PDF med flera kolumner med Aspose.PDF för .NET  
 
 Aspose.PDF för .NET är ett kraftfullt bibliotek för att skapa, redigera och manipulera PDF-dokument programmatiskt. I den här handledningen visar vi hur man skapar ett PDF-dokument med flera kolumner med Aspose.PDF för .NET. Vi går igenom hur man ställer in marginaler, lägger till formaterad text med HTML, ritar horisontella linjer och organiserar innehåll i flera kolumner. Det här exemplet säkerställer att ditt innehåll är professionellt strukturerat, vilket gör det idealiskt för tidskrifter, artiklar eller rapporter.  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/create-multi-column" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Installationsanvisningar  
 
@@ -49,11 +37,3 @@ using Aspose.Pdf.Text;
 ## För detaljerad dokumentation 
 [Aspose.PDF för .NET-dokumentation](https://docs.aspose.com/pdf/net/)  
 [API-referens](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

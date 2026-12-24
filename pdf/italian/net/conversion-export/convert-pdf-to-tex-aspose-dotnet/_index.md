@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come convertire PDF in TeX utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -156,11 +149,3 @@ Pronti ad affrontare nuove sfide? Implementate questa soluzione e scoprite come 
 - **Acquista licenza**: [Acquista un abbonamento](https://purchase.aspose.com/buy)
 - **Prova gratuita**: [Prova Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea**: [Ottieni accesso temporaneo](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

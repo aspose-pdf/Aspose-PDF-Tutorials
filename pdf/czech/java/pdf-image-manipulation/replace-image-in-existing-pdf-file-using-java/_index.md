@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nahradit obrázek v existujícím souboru PDF pomocí Javy
-
 
 ## Úvod do nahrazení obrázku v existujícím PDF souboru pomocí Javy
 
@@ -114,11 +107,3 @@ Aspose.PDF pro Javu podporuje širokou škálu obrazových formátů, včetně J
 ### Jak mohu získat podporu nebo další pomoc?
 
 Další podporu a zdroje naleznete v dokumentaci k souboru Aspose.PDF pro Javu na adrese [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

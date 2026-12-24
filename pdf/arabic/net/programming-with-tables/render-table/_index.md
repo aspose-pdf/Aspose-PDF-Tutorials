@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض الجدول في مستند PDF
 
 ## مقدمة
@@ -181,11 +175,3 @@ Console.WriteLine("\nTable rendered successfully on a page.\nFile saved at " + d
 
 ### أين يمكنني العثور على مزيد من المعلومات حول ميزات Aspose.PDF؟  
 يمكنك استكشاف الوثائق الشاملة المتاحة [هنا](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

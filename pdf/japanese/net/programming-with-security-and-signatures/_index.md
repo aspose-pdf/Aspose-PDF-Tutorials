@@ -6,12 +6,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # セキュリティと署名を使ったプログラミング
 
 セキュリティと署名を使ったプログラミングチュートリアルでは、PDF文書のセキュリティと署名機能について解説します。PDFファイルをパスワードで保護する方法、デジタル署名を追加する方法、署名された文書の整合性を検証する方法を学びます。
@@ -20,8 +14,6 @@
 
 ## チュートリアル
 タイトル | 説明 |
-
-{{< tutorial-card link="./encrypt-pdf/" title="Aspose.PDF for .NET を使用したユーザーおよび所有者パスワードによる PDF 暗号化" imgSrc="./encrypt-pdf/images/thumb.png" >}}
 
 | --- | --- | 
 | [PDFファイル内のパスワードを変更する](./change-password/) Aspose.PDF for .NET を使って PDF のパスワードを簡単に変更する方法を学びましょう。ステップバイステップのガイドで、安全に手順をご案内します。 |  
@@ -79,10 +71,3 @@
 | [Aspose.PDF を使用した PDF 署名の検証 – ステップバイステップ ガイド](./verify-pdf-signature-with-aspose-pdf-step-by-step-guide/) Aspose.PDF for .NET を使用して PDF のデジタル署名を検証する方法を学びましょう。ステップバイステップのガイドです。 |  
 | [PDF の検証方法 – デジタル署名の完全 C# ガイド](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) Aspose.PDF for .NET を使用して、PDF のデジタル署名を検証する完全な C# ガイドです。ステップバイステップで解説します。 |  
 | [C# で PDF 署名を検証する – 完全 Aspose.Pdf ガイド](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

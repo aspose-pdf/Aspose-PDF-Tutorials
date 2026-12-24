@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Edit PDFs with Aspose.PDF for .NET: Adding Formatted Text Made Easy
 
 ## Introduction
@@ -184,11 +177,3 @@ A5: Yes, it supports cross-platform development with .NET Core and later version
 - **Support Forum**: [Aspose Community Support](https://forum.aspose.com/c/pdf/10)
 
 Embrace the power of Aspose.PDF for .NET and transform how you handle PDFs in your projects!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

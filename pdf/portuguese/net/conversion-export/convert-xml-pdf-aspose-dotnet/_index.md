@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converter XML em PDF com Aspose.PDF para .NET: um guia passo a passo
 
 ## Introdução
@@ -211,11 +204,3 @@ Habilite o registro em seu aplicativo ou use blocos try-catch em seu código par
 - **Comprar:** Visita [Página de compra da Aspose](https://purchase.aspose.com/buy) para maiores informações.
 - **Teste gratuito:** Comece com um teste gratuito em [Testes gratuitos do Aspose](https://downloads.aspose.com/pdf/net/).
 - **Licença temporária:** Solicitar uma licença temporária de [Licenças Temporárias Aspose](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

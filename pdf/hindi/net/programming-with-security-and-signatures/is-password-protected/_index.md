@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # क्या पासवर्ड सुरक्षित है?
 
 ## परिचय
@@ -124,11 +118,3 @@ Console.WriteLine(encrypted.ToString());
 
 ### यदि मुझे अस्थायी लाइसेंस की आवश्यकता हो तो क्या होगा?
 Aspose एक अस्थायी लाइसेंस प्रदान करता है जिसका आप अनुरोध कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo convertir PDF a TIFF binarizado con Aspose.PDF .NET
 
 ## Introducción
@@ -206,12 +199,3 @@ Siguiendo este tutorial, ha aprendido a convertir un PDF en una imagen TIFF bina
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
 
 Pruebe a implementar esta solución en sus proyectos para optimizar el procesamiento y análisis de documentos. Si tiene algún problema, no dude en contactarnos a través de los foros de soporte de Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

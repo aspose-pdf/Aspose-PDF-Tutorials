@@ -59,10 +59,6 @@ title: Hogyan validáljuk a PDF aláírásokat az Aspose.PDF segítségével C#�
 url: /hu/net/programming-with-security-and-signatures/how-to-validate-pdf-signatures-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ellenőrizhetők a PDF aláírások az Aspose.PDF segítségével C#-ban
 
 Ha **how to validate pdf** fájlokat kell ellenőrizni, amelyek digitális aláírásokat tartalmaznak, ez az útmutató egy teljes, azonnal futtatható megoldást nyújt. Megtanulod, hogyan **verify pdf digital signature**, hogyan **retrieve pdf signature** objektumot kapod meg, és hogyan nyerhetsz ki hasznos információkat az ellenőrzés után – mindezt az Aspose.PDF for .NET könyvtárral.
@@ -236,8 +232,3 @@ Most már tudod, **how to validate pdf** fájlokat az Aspose.PDF for .NET‑tel,
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is felfedezhess.
 
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step‑By‑Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding en paginanummer in koptekst-voettekstsectie
 
 ## Invoering
@@ -165,11 +159,3 @@ Ja, u kunt de voetteksttekst en de opmaak eenvoudig aanpassen aan uw wensen.
 
 ### Is er technische ondersteuning beschikbaar?
 Ja, Aspose biedt speciale ondersteuning via hun forum. Je kunt contact met ons opnemen voor hulp. [hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

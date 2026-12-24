@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มคำอธิบายประกอบไฟล์แนบใน PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -160,12 +153,3 @@ Replace "YOUR_OUTPUT_DIRECTORY\\PdfWith_Transparent_Annotation_out.pdf" with you
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 ร่วมออกเดินทางของคุณด้วย Aspose.PDF สำหรับ .NET และปลดล็อกศักยภาพในการจัดการ PDF แบบไดนามิก!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

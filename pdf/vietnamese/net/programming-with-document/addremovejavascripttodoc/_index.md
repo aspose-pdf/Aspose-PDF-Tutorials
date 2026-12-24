@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Xóa Javascript Vào Tài Liệu PDF
 
 ## Giới thiệu
@@ -148,11 +142,3 @@ Có, bạn có thể tải tệp PDF hiện có, truy cập JavaScript của t�
 
 ### Việc xóa JavaScript có ảnh hưởng đến phần còn lại của nội dung PDF không?
 Không, việc xóa JavaScript chỉ ảnh hưởng đến tập lệnh. Nội dung của PDF vẫn không thay đổi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

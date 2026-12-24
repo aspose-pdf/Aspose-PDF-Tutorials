@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF fájl titkosítása
 
 ## Bevezetés
@@ -120,11 +114,3 @@ Titkosítás közben megadhat jogosultsági szinteket, amelyek engedélyezik vag
 
 ### Hol találok további segítséget vagy támogatást?
 Bármilyen kérdés vagy támogatás esetén látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

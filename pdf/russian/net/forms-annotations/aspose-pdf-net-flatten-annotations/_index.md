@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Сглаживание аннотаций PDF с помощью Aspose.PDF для .NET: подробное руководство
 ## Введение
 Борьба с загроможденными PDF-файлами, заполненными аннотациями, является обычной проблемой для многих профессионалов. Это всеобъемлющее руководство покажет вам, как использовать Aspose.PDF для .NET, чтобы легко сгладить все аннотации в документе PDF, гарантируя, что ваши файлы будут чистыми, профессиональными и готовыми к окончательному распространению.
@@ -117,11 +110,3 @@ Next steps include experimenting with other features offered by Aspose.PDF, such
 - [Free Trial Download](https://releases.aspose.com/pdf/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

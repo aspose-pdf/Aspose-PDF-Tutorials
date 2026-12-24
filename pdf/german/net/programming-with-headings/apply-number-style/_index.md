@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zahlenstil in PDF-Datei anwenden
 
 ## Einführung
@@ -177,11 +171,3 @@ Absolut! Sie können Überschriftenstile anpassen, indem Sie Eigenschaften wie S
 
 ### Wie erhalte ich eine temporäre Lizenz für Aspose.PDF?  
 Eine vorläufige Lizenz erhalten Sie bei [Hier](https://purchase.aspose.com/temporary-license/) um Aspose.PDF ohne Einschränkungen zu testen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

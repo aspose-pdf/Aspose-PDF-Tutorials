@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET で PDF ページのコンテンツのサイズを変更する方法
 
 Aspose.PDF for .NET を使用してPDFページのコンテンツのサイズを変更する方法を解説する包括的なガイドへようこそ。ドキュメントワークフローを効率化したい場合でも、PDFをよりプロフェッショナルな見た目にしたい場合でも、コンテンツの余白を調整する方法を理解することは重要です。このチュートリアルでは、手順を一つずつ解説し、変更をわかりやすく、自信を持って実装できるようにします。
@@ -182,11 +175,3 @@ PDF コンテンツのサイズ変更は、次のようないくつかのシナ�
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET を使った PDF コンテンツのサイズ変更に関するガイドをご覧いただき、ありがとうございます。ご質問やご不明な点がございましたら、サポートフォーラムからお気軽にお問い合わせください。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

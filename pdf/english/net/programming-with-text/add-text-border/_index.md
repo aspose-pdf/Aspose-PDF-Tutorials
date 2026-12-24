@@ -7,12 +7,6 @@ weight: 70
 url: /net/programming-with-text/add-text-border/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Text Border In PDF File
 
 ## Introduction
@@ -161,11 +155,3 @@ Absolutely! You can get support by visiting the [Aspose support forum](https://f
 
 ### What if I need a temporary license?
 Aspose provides a [temporary license](https://purchase.aspose.com/temporary-license/) option for developers who need to evaluate the library for a limited time.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

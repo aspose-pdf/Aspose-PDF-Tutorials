@@ -7,14 +7,7 @@ weight: 12
 url: /java/pdf-attachments/retrieve-attachment-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Retrieve Attachment Information
-
 
 ## Introduction
 
@@ -89,11 +82,3 @@ Aspose.PDF for Java supports a wide range of attachment formats, including PDF, 
 ### How can I add new attachments to a PDF?
 
 You can add attachments to a PDF document using the `AttachmentCollection.add()` method. Simply provide the attachment's name, description, and content, and it will be added to the document.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

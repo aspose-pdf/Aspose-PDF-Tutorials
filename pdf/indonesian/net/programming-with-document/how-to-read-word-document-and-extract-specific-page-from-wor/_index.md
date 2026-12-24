@@ -25,10 +25,6 @@ title: Cara Membaca Dokumen Word dan Mengekstrak Halaman Tertentu dari Word – 
 url: /id/net/programming-with-document/how-to-read-word-document-and-extract-specific-page-from-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca Dokumen Word dan Mengekstrak Halaman Spesifik dari Word – Tutorial C# Lengkap  
 
 Pernah bertanya-tanya **bagaimana cara membaca dokumen word** secara programatis dan mengambil hanya bagian yang Anda butuhkan? Mungkin Anda sedang membangun sistem manajemen kasus yang harus mengambil nomor Bates dari halaman 2 sebuah brief hukum. Dalam skenario itu Anda perlu **mengekstrak halaman spesifik dari word** tanpa memuat seluruh file ke memori setiap kali.  
@@ -209,8 +205,3 @@ namespace WordPageExtractor
 
 * **Pro tip:** Jika Anda memproses banyak dokumen secara batch, gunakan kembali satu instance lisensi `Annotation` untuk menghindari pemeriksaan lisensi berulang.  
 * **Waspadai:** File Word yang berisi bagian tersembunyi (mis., catatan kaki
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

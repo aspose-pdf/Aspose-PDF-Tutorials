@@ -146,11 +146,6 @@ url: /pt/java/advanced-features/java-pdf-tagging-aspose-pdf-enhancement/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementando marcação de PDF em Java com Aspose.PDF: melhorar a acessibilidade
 
 ## Introdução
@@ -366,10 +361,3 @@ Seguindo este guia, você agora sabe **como marcar PDF em Java** e pode entregar
 - [Criar e Gerenciar PDFs Marcados Usando Aspose.PDF para Java: Melhorar a Acessibilidade em Seus Documentos](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Criar PDF Acessível com Conteúdo Marcado em Java Usando Aspose.PDF](/pdf/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspose-pdf/)
 - [Como verificar a acessibilidade de PDF com Aspose.PDF Java para conformidade PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

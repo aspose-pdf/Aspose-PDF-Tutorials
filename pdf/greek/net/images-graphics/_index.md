@@ -5,12 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εικόνες PDF και εκπαιδευτικά γραφικά με το Aspose.PDF για .NET
 
 Ανακαλύψτε πώς να βελτιώσετε έγγραφα PDF με οπτικά στοιχεία χρησιμοποιώντας τα ολοκληρωμένα εκπαιδευτικά μας βοηθήματα για το Aspose.PDF .NET. Αυτοί οι αναλυτικοί οδηγοί σάς διδάσκουν πώς να εισάγετε, να εξάγετε και να χειρίζεστε εικόνες, να δημιουργείτε και να τροποποιείτε διανυσματικά γραφικά, να εφαρμόζετε διαφάνεια και εφέ και να εργάζεστε με χρωματικούς χώρους. Κάθε εκπαιδευτικό βοήθημα παρέχει πρακτικά παραδείγματα κώδικα C# για συνήθεις λειτουργίες γραφικών, βοηθώντας σας να δημιουργήσετε οπτικά πλούσια έγγραφα PDF που συνδυάζουν αποτελεσματικά κείμενο και γραφικά στοιχεία.
@@ -53,15 +47,7 @@
 ### [Προσθήκη διαφάνειας σε PDF με Aspose PDF σε C# – Οδηγός βήμα προς βήμα](./add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 ### [Πώς να προσθέσετε διαφάνεια σε PDF χρησιμοποιώντας το Aspose.PDF σε C#](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 
-
 ### [Πώς να προσθέσετε σχήμα σε PDF με το Aspose.PDF σε C# – Οδηγός βήμα προς βήμα](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Μάθετε πώς να προσθέσετε σχήματα σε PDF χρησιμοποιώντας το Aspose.PDF για .NET με παραδείγματα C#.
 
-
 Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

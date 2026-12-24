@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Gambar dari Sumber Daya PDF menggunakan Java
-
 
 Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses menghapus gambar dari dokumen PDF menggunakan pustaka Aspose.PDF untuk Java. Aspose.PDF adalah API Java yang canggih yang memungkinkan Anda memanipulasi file PDF secara terprogram. Apakah Anda perlu menambahkan, mengubah, atau menghapus konten dari PDF, Aspose.PDF menyediakan alat yang Anda butuhkan.
 
@@ -128,11 +121,3 @@ Ya, Anda dapat menghapus gambar tertentu dari PDF menggunakan Aspose.PDF untuk J
 ### Apakah Aspose.PDF untuk Java cocok untuk tugas manipulasi PDF lainnya?
 
 Ya, Aspose.PDF untuk Java adalah pustaka serbaguna yang dapat menangani berbagai tugas manipulasi PDF, termasuk menambahkan teks, gambar, anotasi, dan banyak lagi. Ini adalah solusi komprehensif untuk bekerja dengan file PDF dalam aplikasi Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

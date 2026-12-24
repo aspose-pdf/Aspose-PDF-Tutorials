@@ -22,11 +22,6 @@ title: إنشاء مستند PDF في C# – إضافة صفحة فارغة، و
 url: /ar/net/document-creation/create-pdf-document-in-c-add-blank-page-tags-and-span/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF في C# – إضافة صفحة فارغة، وسوم، وعنصر Span
 
 هل احتجت يوماً إلى **إنشاء مستند pdf** في C# لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون نفس الصعوبة عندما يحاولون أول مرة توليد ملفات PDF برمجيًا. الخبر السار هو أنه باستخدام Aspose.Pdf يمكنك إنشاء PDF ببضع أسطر، **إضافة صفحة فارغة**، إضافة بعض الوسوم، وحتى **كيفية إنشاء عنصر span** للوصول الدقيق.
@@ -207,8 +202,3 @@ namespace PdfDemo
 ---
 
 *برمجة سعيدة! إذا واجهت أي صعوبات، اترك تعليقًا أدناه وسأساعدك في حل المشكلة.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

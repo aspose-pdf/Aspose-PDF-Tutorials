@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertera PDF-filer till interaktiv HTML med anpassad CSS med Aspose.PDF .NET
 
 ## Introduktion
@@ -207,11 +200,3 @@ När du arbetar med stora PDF-filer, tänk på följande:
 Den här handledningen vägledde dig genom stegen för att konvertera PDF-filer till interaktiv HTML med Aspose.PDF .NET. Du lärde dig hur du rensar målkataloger, initierar och konfigurerar dina dokumentkonverteringsinställningar och tillämpar anpassade CSS-strategier för en elegant webbpresentation.
 
 Redo att ta detta vidare? Utforska ytterligare funktioner i Aspose.PDF och överväg att integrera dessa lösningar i bredare system som CMS-plattformar eller e-handelswebbplatser.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

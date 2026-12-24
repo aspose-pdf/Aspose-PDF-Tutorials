@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisywanie plików PDF jako arkuszy kalkulacyjnych XLSX
-
 
 Aspose.PDF for Java to potężne API, które pozwala programistom pracować z dokumentami PDF w aplikacjach Java. W tym przewodniku krok po kroku pokażemy, jak używać Aspose.PDF for Java do konwersji plików PDF na arkusze kalkulacyjne XLSX. Ta konwersja może być niezwykle przydatna, gdy trzeba wyodrębnić dane tabelaryczne z plików PDF w celu dalszej analizy lub manipulacji w programie Excel. Przeprowadzimy Cię przez cały proces, od konfiguracji środowiska Java po napisanie kodu i zapisanie danych PDF w pliku XLSX.
 
@@ -91,11 +84,3 @@ Tak, możesz dostosować wygląd i formatowanie pliku XLSX, dostosowując opcje 
 ### Czy istnieją jakieś ograniczenia konwersji PDF do XLSX?
 
 Dokładność konwersji może się różnić w zależności od złożoności i struktury dokumentu PDF. Należy koniecznie przejrzeć przekonwertowany plik i dokonać wszelkich niezbędnych korekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

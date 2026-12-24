@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alinea's met meerdere kolommen in PDF met Aspose.PDF
 
 Aspose.PDF voor .NET biedt een krachtige API voor het werken met PDF-documenten, inclusief het extraheren en wijzigen van alinea's met meerdere kolommen. Dit voorbeeld laat zien hoe u een PDF laadt, alinea's extraheert en de opmaak van alinea's met meerdere kolommen inschakelt om de wijzigingen te observeren. Met Aspose.PDF kunt u alineastructuren in PDF-bestanden efficiënt bewerken, waardoor documentopmaak en inhoudsextractie naadloos verlopen.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/text/multicolumn-paragraphs" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies:  
 Volg deze stappen om Aspose.PDF voor .NET in uw project te gebruiken:  
 
@@ -30,7 +19,6 @@ Volg deze stappen om Aspose.PDF voor .NET in uw project te gebruiken:
    ```powershell
    Install-Package Aspose.PDF
    ```  
-
 
 2. Een licentie aanvragen (optioneel, maar aanbevolen):  
    - Koop een licentie van [Aspose Aankoop](https://purchase.aspose.com/buy) of krijg een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/).  
@@ -42,11 +30,3 @@ Volg deze stappen om Aspose.PDF voor .NET in uw project te gebruiken:
 ## Bronnen
 [Aspose.PDF-documentatie](https://docs.aspose.com/pdf/net/)  
 [Aspose.PDF voor .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

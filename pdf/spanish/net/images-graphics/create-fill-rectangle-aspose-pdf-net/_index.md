@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crear y rellenar rectángulos en archivos PDF con Aspose.PDF para .NET: guía paso a paso
 
 ## Introducción
@@ -183,11 +176,3 @@ A5: Utilice las funciones PDF estándar y pruebe sus documentos en distintos vis
 ## Recursos
 - **Documentación:** [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)
 - **Descargar biblioteca:** [Lanzamientos de Aspose.PDF para .NET](https://releases.aspose.com/pdf/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

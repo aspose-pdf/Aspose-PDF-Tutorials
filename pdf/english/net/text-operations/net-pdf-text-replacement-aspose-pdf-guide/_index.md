@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficient PDF Text Replacement in .NET Using Aspose.PDF
 ## Introduction
 Are you looking to streamline your document workflows by updating text across multiple PDF files efficiently? This tutorial leverages **Aspose.PDF for .NET** to simplify this task, making it ideal for both enterprise and individual developers.
@@ -150,11 +143,3 @@ Consult Aspose's [support forum](https://forum.aspose.com/c/pdf/10) for guidance
 ## Resources
 - **Documentation:** Explore further capabilities of Aspose.PDF at [Aspose Documentation](https://reference.aspose.com/pdf/net/).
 - **Download:** Access the latest releases on the [Aspose PDF Releases page](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

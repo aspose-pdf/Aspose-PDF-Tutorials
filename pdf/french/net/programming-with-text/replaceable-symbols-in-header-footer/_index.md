@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Symboles remplaçables dans l'en-tête et le pied de page
 
 ## Introduction
@@ -213,11 +207,3 @@ Oui, Aspose.PDF vous permet de spécifier des en-têtes et des pieds de page dif
 
 ### Comment ajuster les positions de l'en-tête et du pied de page ?  
 Vous pouvez ajuster les marges et les propriétés d’alignement pour contrôler la position de vos en-têtes et pieds de page.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo añadir un sello de imagen a un archivo PDF con Java
-
 
 ## Introducción a la adición de un sello de imagen en un archivo PDF mediante Java
 
@@ -97,11 +90,3 @@ Aspose.PDF para Java admite varios formatos de imagen, como PNG, JPEG, GIF y BMP
 ### ¿Dónde puedo encontrar más ejemplos y documentación de Aspose.PDF para Java?
 
 Puede encontrar documentación completa y ejemplos en el sitio web Aspose.PDF para Java en [aquí](https://reference.aspose.com/pdf/java/.)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

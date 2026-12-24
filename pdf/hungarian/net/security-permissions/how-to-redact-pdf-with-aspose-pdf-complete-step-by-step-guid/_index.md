@@ -33,10 +33,6 @@ title: Hogyan redigáljunk PDF-et az Aspose.Pdf segítségével – Teljes lép�
 url: /hu/net/security-permissions/how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan redigáljunk PDF-et az Aspose.Pdf‑vel – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan redigálj PDF** fájlokat anélkül, hogy izzadnál? Akár személyes azonosítókat törölsz egy szerződésből, akár bizalmas táblázatokat törölsz megosztás előtt, a PDF érzékeny adatok eltávolításának szükséglete mindennapi valóság sok fejlesztő számára.  
@@ -235,8 +231,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan távolítsuk el a PDF annotációkat az Aspose.PDF for .NET: Teljes útmutató](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
 - [Hogyan távolítsuk el a specifikus metaadatokat PDF‑ekből az Aspose.PDF for Java: Átfogó útmutató](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
 - [Hogyan távolítsuk el az összes mellékletet egy PDF‑ből az Aspose.PDF .NET‑tel: Átfogó útmutató](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

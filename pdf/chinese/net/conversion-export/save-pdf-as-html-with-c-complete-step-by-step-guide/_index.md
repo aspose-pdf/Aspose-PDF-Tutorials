@@ -23,10 +23,6 @@ title: 使用 C# 将 PDF 保存为 HTML – 完整的逐步指南
 url: /zh/net/conversion-export/save-pdf-as-html-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 将 PDF 保存为 HTML – 完整分步指南
 
 是否曾需要 **save PDF as HTML**，但不确定如何在保持布局完整的同时对源文档进行微调？你并非唯一面临此问题的开发者——在转换之前，大家经常要处理分页修正、空白页和数字签名等问题。在本教程中，我们将演示一个完整且统一的工作流，并顺带介绍如何 **insert page into PDF**、**add blank PDF page** 和 **create PKCS7 detached signature**。
@@ -249,8 +245,3 @@ namespace PdfToHtmlDemo
 ![显示 PDF 已加载、页面已插入、签名已应用，然后输出 HTML 的示意图](/images/save-pdf-as-html-workflow.png "保存 PDF 为 HTML 工作流")
 
 *图片替代文字:* **保存 PDF 为 HTML 工作流图示**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

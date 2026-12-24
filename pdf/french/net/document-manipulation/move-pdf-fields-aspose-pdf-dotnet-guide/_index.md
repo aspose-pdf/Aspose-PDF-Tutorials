@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Déplacer des champs de formulaire PDF dans .NET à l'aide d'Aspose.PDF : guide étape par étape
 
 ## Introduction
@@ -189,12 +182,3 @@ Pour plus d'informations et une assistance supplémentaire :
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 En maîtrisant ces compétences, vous serez parfaitement équipé pour manipuler facilement des PDF. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

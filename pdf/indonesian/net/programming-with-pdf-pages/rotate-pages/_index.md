@@ -64,23 +64,11 @@ og_description: Pelajari cara membalik semua halaman PDF terbalik hanya dengan b
 og_image_alt: Panduan yang menunjukkan cara memutar setiap halaman PDF sebesar 180 derajat menggunakan Aspose.Pdf untuk .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Putar Setiap Halaman PDF 180° Menggunakan Aspose.Pdf untuk .NET
 Tutorial ini menunjukkan cara memutar setiap halaman dokumen PDF yang ada sebesar 180 derajat dengan kelas Aspose.Pdf Document. Dengan menerapkan rotasi seluruh halaman, Anda dapat dengan cepat memperbaiki pemindaian terbalik atau mengubah orientasi dokumen tanpa harus membuat ulang. Contoh ini ditulis dalam C# dan berjalan di platform .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -118,12 +106,3 @@ A: Koleksi `Pages` milik Aspose.Pdf berbasis 1, tetapi iterator `foreach` menyem
 
 **Q: Apakah PDF asli akan ditimpa jika saya menggunakan nama file yang sama untuk `destinationFile`?**  
 A: Memanggil `pdfDoc.Save(destinationFile)` akan menimpa file yang ada dengan nama tersebut, jadi gunakan nama file yang berbeda atau cadangkan yang asli jika Anda perlu menyimpannya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

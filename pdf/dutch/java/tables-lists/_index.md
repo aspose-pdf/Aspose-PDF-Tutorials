@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-tabellen en -lijsten tutorials voor Aspose.PDF Java
 
 Leer hoe u goed gestructureerde PDF-documenten maakt met onze Aspose.PDF Java-tutorials voor tabellen en lijsten. Deze gedetailleerde handleidingen laten zien hoe u tabellen kunt maken en opmaken, lijsten en opsommingstekens kunt implementeren, tabelgegevens kunt extraheren en tabelstijlen programmatisch kunt beheren. Elke tutorial bevat werkende Java-codevoorbeelden die laten zien hoe u professionele PDF-documenten kunt maken met consistente opmaak en gestructureerde inhoud die de leesbaarheid en presentatie van gegevens verbetert.
@@ -53,11 +48,3 @@ Leer hoe u naadloos tabellen kunt toevoegen en aanpassen in PDF-documenten met A
 - [Download Aspose.PDF voor Java](https://releases.aspose.com/pdf/java/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

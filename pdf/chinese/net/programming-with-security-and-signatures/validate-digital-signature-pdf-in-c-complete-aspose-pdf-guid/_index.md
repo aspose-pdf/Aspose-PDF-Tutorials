@@ -21,10 +21,6 @@ title: 在 C# 中验证 PDF 数字签名 – 完整 Aspose.PDF 指南
 url: /zh/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 验证数字签名 PDF – 完整 C# 指南
 
 是否曾经想过 **如何验证数字签名 PDF** 文件，这些文件来自合作伙伴或客户？也许你收到了一份已签署的合同，需要确保签名没有被篡改。好消息是，你不必从头编写加密代码——Aspose.PDF 让这项工作轻而易举。在本教程中，你将看到如何使用几行 C# **验证 PDF 签名**，以及每一步的意义。
@@ -214,8 +210,3 @@ class Program
 - 将此检查与 OCR（Aspose.OCR）结合，提取已签署文本以用于审计追踪。  
 
 动手试一试，修改路径指向你自己的已签署 PDF，让代码完成繁重的工作。如果遇到任何问题，留下评论——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

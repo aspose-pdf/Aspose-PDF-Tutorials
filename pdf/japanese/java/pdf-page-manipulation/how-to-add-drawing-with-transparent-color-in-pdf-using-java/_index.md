@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFに透明色の描画を追加する方法
-
 
 ## 導入
 
@@ -111,11 +104,3 @@ public class AddDrawingToPDF {
 ### Aspose.PDF for Java の詳細情報やドキュメントはどこで入手できますか?
 
 Aspose.PDF for Javaのドキュメントは以下を参照できます。 [ここ](https://reference.aspose.com/pdf/java/) 詳細なコード例やガイドなど、API の使用に関する包括的な情報を参照してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

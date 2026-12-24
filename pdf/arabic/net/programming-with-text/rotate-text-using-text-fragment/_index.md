@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تدوير النص باستخدام جزء النص في ملف PDF
 
 ## مقدمة
@@ -175,11 +169,3 @@ pdfDocument.Save(dataDir + "TextFragmentTests_Rotated1_out.pdf");
 
 ### هل يمكنني تعديل أجزاء النص بعد إضافتها؟
 نعم، بمجرد إضافة جزء من النص، لا يزال بإمكانك تحديث خصائصه أو إزالته من الصفحة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET 및 Aspose.PDF를 사용하여 PDF에 빈 페이지를 연결하고 삽입하는 방법
 
 ## 소개
@@ -177,11 +170,3 @@ pdfEditor.Concatenate(inputFile1, inputFile2, blankPagePath, outputPath);
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 튜토리얼은 Aspose.PDF for .NET을 사용하여 PDF 연결 및 빈 페이지 삽입을 효율적으로 구현하는 방법을 알려드립니다. 더 많은 기능을 살펴보고, 워크플로를 맞춤 설정하고, 문서 처리 역량을 향상시켜 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

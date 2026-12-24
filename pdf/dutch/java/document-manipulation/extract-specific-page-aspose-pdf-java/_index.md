@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Specifieke pagina's uit PDF's extraheren met Aspose.PDF voor Java
 
 ## Invoering
@@ -173,11 +168,3 @@ Wij moedigen u aan om deze oplossingen in uw projecten te implementeren en het v
 - [Gratis proefversie](https://releases.aspose.com/pdf/java/)
 - [Tijdelijke licentieverwerving](https://purchase.aspose.com/temporary-license/)
 - [Aspose Community Support](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

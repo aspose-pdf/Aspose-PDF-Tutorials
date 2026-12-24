@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan készítsünk címkézett PDF dokumentumot az Aspose.PDF for Java segítségével?
 
 ## Bevezetés
@@ -184,11 +179,3 @@ Készen állsz mélyebbre merülni? Tekintsd meg az alábbi forrásainkat!
 - **Ingyenes próbaverzió**: [Próbáld ki az Aspose PDF-et](https://releases.aspose.com/pdf/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

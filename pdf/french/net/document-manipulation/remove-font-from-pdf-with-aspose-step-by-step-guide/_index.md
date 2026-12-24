@@ -24,10 +24,6 @@ title: Supprimer la police d’un PDF avec Aspose – Guide étape par étape
 url: /fr/net/document-manipulation/remove-font-from-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer la police d’un PDF – Tutoriel complet C#
 
 Vous avez déjà eu besoin de **supprimer la police d’un PDF** parce qu’elle alourdit la taille de votre document ou parce que vous ne disposez pas de la licence appropriée ? Vous n’êtes pas seul. Dans de nombreuses chaînes de production d’entreprise, le poids du PDF augmente inutilement lorsque les polices restent incorporées, et les retirer peut faire gagner plusieurs mégaoctets sur le fichier final.  
@@ -282,8 +278,3 @@ Tous ces points s’appuient sur l’idée centrale de **supprimer les polices i
 Nous venons de parcourir une méthode concise et prête pour la production afin de **supprimer la police d’un PDF** avec Aspose.Pdf pour .NET. En chargeant le document, en accédant aux ressources de la page, en utilisant un `DictionaryEditor`, puis en enregistrant le résultat, vous pouvez éliminer les données de police indésirables en quelques secondes. Le même schéma vous permet de **modifier les ressources PDF**, **supprimer les polices du PDF**, et même **supprimer les polices incorporées** sur l’ensemble d’une collection de documents.
 
 Essayez-le sur un fichier d’exemple, adaptez la boucle pour couvrir toutes les pages, et vous constaterez immédiatement une réduction de taille sans sacrifier la lisibilité du texte. Des questions sur des cas particuliers ou besoin d’aide pour la substitution de polices ? Laissez un commentaire ci‑dessous — bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

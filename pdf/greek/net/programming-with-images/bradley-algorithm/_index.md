@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλγόριθμος Μπράντλεϊ
 
 ## Εισαγωγή
@@ -161,11 +155,3 @@ System.Console.WriteLine("Conversion using Bradley algorithm performed successfu
 
 ### Είναι ο αλγόριθμος Bradley κατάλληλος για OCR;
 Ναι, ο αλγόριθμος Bradley χρησιμοποιείται συχνά στην προεπεξεργασία OCR επειδή βελτιώνει την αντίθεση του κειμένου σε σαρωμένα έγγραφα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

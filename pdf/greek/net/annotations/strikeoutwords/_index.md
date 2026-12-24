@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγράψτε λέξεις
 
 ## Εισαγωγή
@@ -178,11 +172,3 @@ document.Save(dataDir);
 ### Υπάρχει τρόπος να αναιρέσω τη διαγραφή μετά την αποθήκευση του εγγράφου;
 
 Μόλις αποθηκευτεί το έγγραφο, η διαγραφή είναι μόνιμη. Εάν χρειάζεται να διατηρήσετε το αρχικό κείμενο χωρίς τη διαγραφή, σκεφτείτε να αποθηκεύσετε ένα αντίγραφο ασφαλείας του αρχικού εγγράφου πριν εφαρμόσετε οποιεσδήποτε τροποποιήσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

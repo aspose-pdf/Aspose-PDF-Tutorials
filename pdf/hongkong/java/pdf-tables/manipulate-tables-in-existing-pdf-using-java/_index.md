@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 操作現有 PDF 中的表格
-
 
 ## 使用 Java 操作現有 PDF 中的表格的簡介
 
@@ -140,11 +133,3 @@ pdfDocument.save("modified_document.pdf");
 ### Aspose.PDF for Java 是否支援將 PDF 表格匯出為其他格式？
 
 是的，Aspose.PDF for Java 支援將 PDF 表格匯出為其他格式，例如 Excel 和 CSV。您可以將表格資料轉換為這些格式，以便進一步分析或處理。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

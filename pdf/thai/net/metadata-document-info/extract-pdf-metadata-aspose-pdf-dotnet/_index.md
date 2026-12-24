@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแยกข้อมูลเมตาของ PDF ด้วย Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -155,12 +148,3 @@ namespace PdfInfoExtractor
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมแล้วที่จะเชี่ยวชาญการจัดการ PDF โดยใช้ Aspose.PDF สำหรับ .NET สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء ملفات PDF مُعلَّمة باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -194,12 +187,3 @@ document.Save(dataDir + "TaggedPdfExample.pdf");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 ابدأ في إنشاء مستندات PDF أكثر سهولة في الوصول إليها وهيكلة باستخدام Aspose.PDF اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

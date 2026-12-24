@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF文件中的页码标记
 
 ## 介绍
@@ -162,11 +156,3 @@ Aspose.PDF 提供免费试用，但您需要许可证才能进行广泛使用。
 
 ### 我可以在其他编程语言中使用 Aspose.PDF 吗？  
 虽然本指南重点介绍 .NET，但 Aspose 也有 Java、Python 等库。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

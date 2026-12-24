@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον χειρισμό σχολίων PDF με το Aspose.PDF .NET
 
 ## Εισαγωγή
@@ -213,12 +206,3 @@ namespace PDFAnnotationPropertiesExample {
 Για περαιτέρω εξερεύνηση των λειτουργιών του Aspose.PDF, ανατρέξτε στην επίσημη [Τεκμηρίωση Aspose.PDF](https://docs.aspose.com/pdf/net/).
 
 **Λέξεις-κλειδιά:** Κατανόηση των σχολιασμών PDF με το Aspose.PDF .NET, χειρισμός σχολιασμών PDF, φόρτωση και πρόσβαση σε PDF σε .NET
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

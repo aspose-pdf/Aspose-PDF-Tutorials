@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ongebruikte lettertypen uit een PDF-bestand verwijderen
 
 ## Invoering
@@ -151,11 +145,3 @@ Dat zou kunnen, afhankelijk van welke lettertypen worden verwijderd en hoe tekst
 
 ### Bestaat er een alternatieve methode om ongebruikte lettertypen te verwijderen?
 Aspose.PDF voor .NET is hiervoor zeer efficiënt, hoewel andere bibliotheken of hulpmiddelen wellicht vergelijkbare functionaliteiten bieden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

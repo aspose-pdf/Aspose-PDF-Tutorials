@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reducir documentos PDF
 
 ## Introducción
@@ -29,7 +23,6 @@ Antes de entrar en detalles, asegurémonos de que tienes todo lo que necesitas p
 4. PDF de muestra: También necesitará un archivo PDF de muestra. En este tutorial, usaremos "ShrinkDocument.pdf".
 
 ¡Una vez que tengas todo esto, estarás listo para comenzar a codificar!
-
 
 ## Importar paquetes
 
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 El `"YOUR DOCUMENT DIRECTORY"` Es solo un marcador de posición. Reemplázalo con la ruta donde se almacena tu documento PDF.
 
 Al especificar la ruta del archivo, se asegura de que el programa sepa dónde encontrar el documento que desea reducir. Sin esto, el programa no sabrá qué archivo optimizar.
-
 
 ## Paso 2: Abra el documento PDF
 
@@ -124,11 +116,3 @@ Sí, necesita una licencia válida para desbloquear todas las funciones de Aspos
 
 ### ¿Hay alguna manera de reducir aún más los archivos PDF si este método no reduce el tamaño lo suficiente?
 Sí, puede reducir aún más el tamaño del archivo comprimiendo las imágenes, reduciendo la resolución o eliminando metadatos innecesarios.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

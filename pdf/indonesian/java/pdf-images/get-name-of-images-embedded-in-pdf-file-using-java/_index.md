@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Nama Gambar yang Tertanam dalam File PDF menggunakan Java
 
 ## Perkenalan
@@ -106,11 +100,3 @@ Jika Anda mengalami masalah atau memiliki pertanyaan tentang penggunaan Aspose.P
 ### Apakah Aspose.PDF untuk Java gratis untuk digunakan?
 
 Aspose.PDF untuk Java adalah pustaka komersial dengan uji coba gratis yang tersedia. Anda dapat menjelajahi fitur-fiturnya selama masa uji coba dan mempertimbangkan untuk membeli lisensi agar dapat terus digunakan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

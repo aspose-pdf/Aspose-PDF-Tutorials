@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में टेक्स्ट फ़्रैगमेंट का उपयोग करके टेक्स्ट घुमाएँ
 
 ## परिचय
@@ -175,11 +169,3 @@ PDF में टेक्स्ट को घुमाने से आपक�
 
 ### क्या मैं पाठ अंशों को जोड़ने के बाद उन्हें संशोधित कर सकता हूँ?
 हां, एक बार पाठ खंड जोड़ दिए जाने के बाद भी आप उसके गुणों को अपडेट कर सकते हैं या उसे पृष्ठ से हटा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

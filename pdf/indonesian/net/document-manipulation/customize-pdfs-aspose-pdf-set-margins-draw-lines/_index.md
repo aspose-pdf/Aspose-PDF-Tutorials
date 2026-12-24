@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyesuaikan PDF dengan Aspose.PDF untuk .NET: Mengatur Margin Halaman dan Menggambar Garis
 
 ## Perkenalan
@@ -175,11 +168,3 @@ Membuat PDF dengan margin halaman khusus dan menggambar garis merupakan fitur he
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda untuk menguasai pembuatan dan penyesuaian PDF dengan Aspose.PDF untuk .NET, dan manfaatkan fitur-fiturnya yang tangguh hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

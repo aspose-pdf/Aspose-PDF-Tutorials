@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bradley算法
 
 ## 介绍
@@ -161,11 +155,3 @@ Bradley 算法是一种二值化技术，它通过根据周围环境确定每个
 
 ### Bradley算法适合OCR吗？
 是的，Bradley 算法经常用于 OCR 预处理，因为它可以增强扫描文档中文本的对比度。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

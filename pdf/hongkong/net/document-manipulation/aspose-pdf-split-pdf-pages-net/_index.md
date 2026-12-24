@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 將 PDF 頁面分割為單獨的文件：綜合指南
 
 ## 介紹
@@ -144,11 +137,3 @@ foreach (Page pdfPage in pdfDocument.Pages)
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 有了這些資源，您就可以進一步探索並在專案中實作 Aspose.PDF 的強大功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

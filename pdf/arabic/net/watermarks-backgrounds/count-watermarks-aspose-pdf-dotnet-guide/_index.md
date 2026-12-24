@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # حساب العلامات المائية في ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -178,12 +171,3 @@ A2: يمكنك التنقل عبر كل صفحة من صفحات ملف PDF عن
 - **منتديات الدعم:** https://forum.aspose.com/c/pdf/10
 
 قم بتنفيذ هذا الحل في مشاريعك اليوم وقم بتبسيط عملية إدارة المستندات الخاصة بك كما لم يحدث من قبل!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить размеры SVG
 
 ## Введение
@@ -121,11 +115,3 @@ Aspose.PDF для .NET — это библиотека, которая позв�
 
 ### Как получить временную лицензию для Aspose.PDF?
 Вы можете запросить [временная лицензия](https://purchase.aspose.com/temporary-license/) с сайта Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@ weight: 14
 url: "/net/bookmarks-navigation/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Bookmarks and Navigation Tutorials for Aspose.PDF .NET
 
 Our bookmarks and navigation tutorials show you how to enhance PDF document usability using Aspose.PDF in .NET. These step-by-step guides cover creating and managing bookmark hierarchies, implementing internal and external hyperlinks, building table of contents structures, and optimizing document navigation programmatically. Each tutorial includes practical C# code examples for common navigation scenarios, helping you build user-friendly PDF documents with intuitive navigation systems that improve the reading experience.
@@ -141,11 +135,3 @@ Learn how to dynamically update PDF links using Aspose.PDF for .NET. This guide 
 - [Download Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

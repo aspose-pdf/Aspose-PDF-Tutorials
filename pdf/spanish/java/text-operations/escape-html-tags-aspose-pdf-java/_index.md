@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo escapar etiquetas HTML y caracteres especiales usando Aspose.PDF para Java
 
 ## Introducción
@@ -149,11 +144,3 @@ Para mejorar sus habilidades con Aspose.PDF para Java, explore funciones adicion
 - **Compra o prueba gratis**:Obtenga más información sobre cómo adquirir una licencia a través de [Compra de Aspose](https://purchase.aspose.com/buy) y empezar con un [Prueba gratuita](https://releases.aspose.com/pdf/java/).
 
 Si tiene alguna pregunta, comuníquese a través de [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

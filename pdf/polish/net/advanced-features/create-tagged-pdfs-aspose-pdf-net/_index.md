@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć oznaczone pliki PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -194,12 +187,3 @@ Gotowy, aby zacząć tworzyć bardziej dostępne pliki PDF? Wdróż rozwiązanie
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Zacznij już dziś tworzyć bardziej dostępne i ustrukturyzowane dokumenty PDF dzięki Aspose.PDF!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

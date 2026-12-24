@@ -65,11 +65,6 @@ url: /ko/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose PDF Java로 PDF 열기 동작 제어 – 고급 가이드
 
 PDF가 열릴 때 동작을 제어하는 **PDF 열기 동작**은 최종 사용자 경험을 크게 향상시킬 수 있습니다. 이 **aspose pdf java tutorial**에서는 PDF를 로드하고, 기본 열기 동작을 제거한 뒤 **Aspose.PDF for Java**를 사용해 결과를 저장하는 방법을 배웁니다. 맞춤 뷰어, 자동 보고 파이프라인, e‑learning 플랫폼을 구축하든, PDF 열기 동작을 마스터하면 문서 표시를 정확히 제어할 수 있습니다.
@@ -235,17 +230,8 @@ A: Apache PDFBox와 iText도 열기 동작을 조작할 수 있지만, 더 저�
 **테스트 환경:** Aspose.PDF for Java 25.3  
 **작성자:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.PDF Java 튜토리얼: PDF 열기, 로드 및 XMP 메타데이터 효과적으로 접근하기](/pdf/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/)
 - [Aspose.PDF for Java를 사용하여 PDF에 목차(TOC) 만들기: 개발자 가이드](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Aspose.PDF for Java로 AES-256을 사용해 PDF 암호화하는 방법: 단계별 가이드](/pdf/java/security-permissions/encrypt-pdf-aes-256-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

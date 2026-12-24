@@ -63,11 +63,6 @@ url: /pt/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como Adicionar Marcadores a PDFs Usando Aspose.PDF para Java
 
 ## Introdução
@@ -246,17 +241,8 @@ R: Após salvar, abra o PDF em qualquer visualizador e verifique o painel de mar
 **Testado com:** Aspose.PDF for Java v25.3  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Como Criar Marcadores PDF e Gerenciar Navegação Usando Aspose.PDF para Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Exportar Marcadores PDF para XML Usando Aspose.PDF para Java: Um Guia Abrangente](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [Criar TOC PDF Java – Marcadores & Navegação Aspose.PDF](/pdf/java/bookmarks-navigation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

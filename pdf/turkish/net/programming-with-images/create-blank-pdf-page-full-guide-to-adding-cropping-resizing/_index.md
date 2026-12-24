@@ -24,10 +24,6 @@ title: Boş PDF Sayfası Oluştur – Görüntü Ekleme, Kırpma ve Yeniden Boyu
 url: /tr/net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş PDF Sayfası Oluşturma – Tam C# Öğreticisi
 
 Hiç **boş PDF sayfası oluşturma** ihtiyacı duydunuz ve üzerine bir resim eklemek istediniz, ancak nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok uygulamada—faturalar, ürün katalogları veya hızlı rapor oluşturucular gibi—taze bir PDF tuvali, üzerine bir resim yerleştirme, belki kırpma ve sonunda boyutunu ayarlama ihtiyacı doğar.
@@ -262,8 +258,3 @@ Sonraki adımda metin açıklamaları eklemeyi, tablolar oluşturmayı veya bird
 Merak ettiğiniz bir farklılık mı var? Yorum bırakın, sohbeti sürdürelim. Kodlamanın tadını çıkarın!  
 
 ![Kırpılmış resimle boş PDF sayfası oluşturma C# kullanarak](https://example.com/placeholder-image.png "Kırpılmış resimle boş PDF sayfası oluşturma C# kullanarak")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

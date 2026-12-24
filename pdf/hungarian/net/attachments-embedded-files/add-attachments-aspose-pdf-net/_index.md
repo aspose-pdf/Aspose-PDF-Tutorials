@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatunk mellékleteket PDF-ekhez az Aspose.PDF .NET használatával: Teljes körű útmutató fejlesztőknek
 
 ## Bevezetés
@@ -160,12 +153,3 @@ A: Nagy fájlok kezelésekor adatfolyamként használja a teljes fájlok memóri
 - **Támogatási és közösségi fórum**: [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
 
 Reméljük, hogy ez az útmutató hasznos volt. Merüljön el az Aspose.PDF .NET világában, fejlessze PDF-kezelési képességeit, és egyszerűsítse dokumentum-munkafolyamatait még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

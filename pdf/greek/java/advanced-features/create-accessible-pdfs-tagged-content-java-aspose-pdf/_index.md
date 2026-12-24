@@ -57,11 +57,6 @@ url: /el/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να Ετικετοποιήσετε PDF: Δημιουργία Προσβάσιμων PDF σε Java Χρησιμοποιώντας το Aspose.PDF
 
 Η δημιουργία **προσβάσιμων PDF** εγγράφων είναι απαραίτητη για να διασφαλιστεί ότι όλοι οι χρήστες, συμπεριλαμβανομένων εκείνων που βασίζονται σε βοηθητικές τεχνολογίες, μπορούν να διαβάσουν και να αλληλεπιδράσουν με το περιεχόμενό σας. Σε αυτό το tutorial θα μάθετε **πώς να ετικετοποιήσετε PDF** αρχεία με λογική δομή, να δημιουργήσετε μορφοποιημένους πίνακες, να ορίσετε τη γλώσσα του εγγράφου και να προσθέσετε εναλλακτικό κείμενο ώστε οι αναγνώστες οθόνης να ερμηνεύουν σωστά το PDF.
@@ -288,17 +283,8 @@ System.out.println("Document saved successfully.");
 **Δοκιμή Με:** Aspose.PDF for Java 25.3  
 **Συγγραφέας:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Δημιουργία Προσβάσιμων PDF με Εικόνες Χρησιμοποιώντας το Aspose.PDF για Java: Πλήρης Οδηγός για Δημιουργία Ετικετοποιημένου PDF](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Δημιουργία Προσβάσιμων Ετικετοποιημένων Πινάκων σε PDF Χρησιμοποιώντας το Aspose.PDF για Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [Δημιουργία και Διαχείριση Ετικετοποιημένων PDF Χρησιμοποιώντας το Aspose.PDF για Java: Βελτιώστε την Προσβασιμότητα στα Έγγραφά σας](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

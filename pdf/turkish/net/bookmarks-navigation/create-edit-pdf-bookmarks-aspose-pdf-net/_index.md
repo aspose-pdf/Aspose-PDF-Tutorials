@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET ile PDF Yer İmleri Oluşturun ve Düzenleyin: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -184,11 +177,3 @@ A: Dosya yollarını optimize edin ve belleği verimli bir şekilde yönetin `us
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 
 Aspose.PDF for .NET ile PDF yer imi yönetiminde ustalaşma yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

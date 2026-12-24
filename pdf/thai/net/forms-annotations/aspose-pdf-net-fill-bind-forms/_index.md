@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้ Aspose.PDF สำหรับ .NET: วิธีการกรอกและผูกแบบฟอร์ม PDF อย่างมีประสิทธิภาพ
 
 ## การแนะนำ
@@ -190,11 +183,3 @@ pdfForm.Save(dataDir + "/BoundForm_out.pdf");
 - **ฟอรั่มสนับสนุน**- [รองรับ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.PDF สำหรับ .NET และเปลี่ยนแปลงวิธีการจัดการ PDF ในแอปพลิเคชันของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

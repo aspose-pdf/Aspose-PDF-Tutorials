@@ -44,10 +44,6 @@ title: So sánh Hai Tài liệu PDF – Hướng dẫn C# hoàn chỉnh
 url: /vi/net/advanced-features/compare-two-pdf-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So sánh Hai Tài liệu PDF – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **so sánh hai tài liệu PDF** mà không cần lật trang thủ công? Bạn không phải là người duy nhất. Cho dù bạn đang kiểm toán hợp đồng, kiểm tra các bản thiết kế sửa đổi, hay chỉ muốn chắc chắn hai báo cáo khớp nhau, một công cụ so sánh PDF bên cạnh nhau đáng tin cậy có thể tiết kiệm cho bạn hàng giờ.
@@ -258,8 +254,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tạo PDF đa lớp bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
 - [Cách nối nhiều tệp PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
 - [Cách thay đổi mật khẩu PDF bằng Aspose.PDF cho .NET: Bảo mật tài liệu của bạn một cách dễ dàng](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

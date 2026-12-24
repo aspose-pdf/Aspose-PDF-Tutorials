@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में टेबल पंक्ति को स्टाइल करें
-
 
 ## Java के लिए Aspose.PDF का परिचय
 
@@ -134,11 +127,3 @@ Java के लिए Aspose.PDF स्थापित करने के ल�
 ### मैं Java के लिए Aspose.PDF के लिए और अधिक संसाधन कहां पा सकता हूं?
 
 विस्तृत दस्तावेज़ीकरण और अतिरिक्त संसाधनों के लिए, यहां जाएं [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

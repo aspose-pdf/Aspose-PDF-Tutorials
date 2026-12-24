@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создавайте интерактивные PDF-формы с легкостью с помощью Aspose.PDF Java
 
 ## Введение
@@ -267,11 +262,3 @@ doc.save(outputDir + "/RadioButtonTableSample.pdf");
 - Дважды проверьте координаты таблицы и ячеек, если параметры отображаются неправильно.
 
 Это руководство предоставляет вам инструменты, необходимые для создания интерактивных форм PDF с помощью Aspose.PDF для Java. Экспериментируйте с различными типами полей и конфигурациями, чтобы адаптировать свои документы к конкретным требованиям.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Návod na extrakci podpisů PDF – Jak vypsat PDF podpisy v C#
 url: /cs/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Návod na extrakci PDF podpisů – Seznam PDF podpisů s Aspose.PDF
 
 Už jste někdy potřebovali **pdf signature extraction tutorial**, protože vám klient poslal podepsanou smlouvu a nebyli jste si jisti, která pole byla použita? Nejste v tom sami. V mnoha projektech je první otázkou vývojářů: „Jak mohu vypsat PDF podpisy a ověřit je, aniž bych otevřel soubor?“
@@ -222,8 +218,3 @@ Nyní, když umíte vyjmenovat podpisy, můžete přejít k ověřování integr
 Klidně experimentujte — nahraďte výstup do konzole JSON payloadem, pokud budujete webovou službu, nebo integrujte kód do Azure Function pro on‑demand zpracování. Možnosti jsou tak otevřené, jako samotná specifikace PDF.
 
 Máte další otázky ohledně digitálních podpisů, manipulace s PDF nebo dalších funkcí Aspose? Zanechte komentář níže nebo si prohlédněte náš další tutoriál o **validaci PDF podpisů v .NET**. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

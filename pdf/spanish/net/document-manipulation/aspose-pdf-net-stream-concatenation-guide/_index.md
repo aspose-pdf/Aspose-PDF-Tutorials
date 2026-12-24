@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo concatenar secuencias de PDF con Aspose.PDF para .NET: una guía completa
 
 ## Introducción
@@ -157,12 +150,3 @@ A5: Explore la completa biblioteca de Aspose, que admite varios formatos de docu
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Siguiendo esta guía, ahora debería tener una solución sólida para concatenar archivos PDF mediante secuencias con `Aspose.PDF for .NET`¡Feliz codificación!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

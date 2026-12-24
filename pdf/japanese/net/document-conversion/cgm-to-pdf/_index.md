@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CGMからPDFファイルへ
 
 ## 導入
@@ -109,11 +103,3 @@ CGM は Computer Graphics Metafile の略で、2D ベクター グラフィッ�
 
 ### Aspose.PDF のライセンスを購入するにはどうすればよいですか?
 ライセンスは以下から購入できます。 [Aspose 購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

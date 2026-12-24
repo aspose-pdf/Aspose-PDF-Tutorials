@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استخراج الصور من ملفات PDF باستخدام Aspose.PDF Java
 
 ## مقدمة
@@ -159,11 +154,3 @@ output.close();
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا للتعامل مع مهام استخراج صور PDF بثقة باستخدام Aspose.PDF لـ Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

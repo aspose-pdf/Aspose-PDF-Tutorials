@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengubah PDF RGB ke Skala Abu-abu Menggunakan Aspose.PDF untuk Java: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -154,11 +149,3 @@ Untuk informasi dan alat lebih lanjut terkait Aspose.PDF:
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan ini, Anda dapat mengonversi PDF Anda dari RGB ke skala abu-abu secara efektif menggunakan Aspose.PDF untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

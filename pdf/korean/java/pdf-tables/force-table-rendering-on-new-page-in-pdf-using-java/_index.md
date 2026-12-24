@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF의 새 페이지에 강제로 표 렌더링하기
-
 
 ## Java를 사용하여 PDF의 새 페이지에 강제 테이블 렌더링 소개
 
@@ -132,11 +125,3 @@ PDF 생성 중 오류가 발생하면 Java 코드에서 적절한 오류 처리�
 ### PDF 문서의 특정 지점에서 강제로 페이지를 나눌 수 있나요?
 
 예, PDF 문서의 특정 지점에서 페이지 나누기를 강제로 적용할 수 있습니다. `IsInNewPage` 이 기사에서 설명한 속성입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

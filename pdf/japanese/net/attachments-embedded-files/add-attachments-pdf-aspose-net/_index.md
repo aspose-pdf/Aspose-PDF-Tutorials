@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# で Aspose.PDF for .NET を使用して PDF ファイルに添付ファイルを追加する方法
 
 デジタルの世界では、個人でもビジネスでも、効率的なドキュメント管理が不可欠です。開発者は、Adobe Acrobatなどのサードパーティ製ソフトウェアを使わずにPDFファイルに添付ファイルを追加する際に、しばしば課題に直面します。このチュートリアルでは、C#でAspose.PDF for .NETライブラリを使用してプログラム的にPDFファイルに添付ファイルを追加し、ドキュメント管理プロセスを効率化する方法を説明します。
@@ -160,12 +153,3 @@ Aspose.PDF を使用して .NET で PDF 添付ファイルを操作する場合:
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 このガイドは、.NET で Aspose.PDF を使用して PDF 管理機能を強化したいと考えているすべての方にとって、包括的な出発点となるはずです。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

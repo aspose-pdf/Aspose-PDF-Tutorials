@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Steuern der Z-Reihenfolge von Rechtecken in PDF mit Java
-
 
 ## Einführung
 
@@ -111,11 +104,3 @@ Ja, Aspose.PDF für Java ist vielseitig und kann sowohl für grundlegende PDF-Au
 ### Wo finde ich weitere Beispiele und Dokumentation für Aspose.PDF für Java?
 
 Eine ausführliche Dokumentation und weitere Codebeispiele finden Sie auf der [Aspose.PDF für Java-Dokumentation](https://reference.aspose.com/pdf/java/) Seite.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

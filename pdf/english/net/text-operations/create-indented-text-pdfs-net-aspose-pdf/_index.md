@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create PDFs with Indented Text in .NET Using Aspose.PDF
 
 ## Introduction
@@ -186,11 +179,3 @@ You've now learned how to create PDFs with indented text lines using Aspose.PDF 
 - **Support:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Now you're equipped to create indented text PDFs with ease. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

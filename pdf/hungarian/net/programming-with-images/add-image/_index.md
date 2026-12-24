@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép hozzáadása PDF fájlhoz
 
 ## Bevezetés
@@ -181,11 +175,3 @@ Igen, dinamikusan betölthet és beszúrhat képeket a fájl elérési útjának
 
 ### Az Aspose.PDF lehetővé teszi a képek tömeges hozzáadását több oldalhoz?  
 Igen, ugyanazzal a megközelítéssel végiglépkedhetsz egy dokumentum oldalain, és több oldalra is hozzáadhatsz képeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

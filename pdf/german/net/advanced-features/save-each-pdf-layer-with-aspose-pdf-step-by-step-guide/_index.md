@@ -20,10 +20,6 @@ title: Jede PDF‑Ebene mit Aspose.Pdf speichern – Schritt‑für‑Schritt‑
 url: /de/net/advanced-features/save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speichern jeder PDF‑Ebene – Vollständiges C#‑Tutorial
 
 Haben Sie jemals **jede PDF‑Ebene** aus einem mehrschichtigen Dokument speichern müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn ein PDF Design‑Ebenen enthält (denken Sie an CAD‑Zeichnungen oder Architekturpläne) und sie jede Ebene als separate Datei exportieren müssen. In diesem Leitfaden führen wir Sie durch eine praktische Lösung, die es Ihnen ermöglicht, **jede PDF‑Ebene** mit nur wenigen Zeilen C#‑Code zu **speichern**, und zeigen Ihnen außerdem, wie Sie **PDF nach Ebenen aufteilen** und die häufig gestellte Frage **wie man PDF‑Ebenen extrahiert** beantworten.
@@ -278,8 +274,3 @@ Das Verständnis von **wie man PDF‑Ebenen extrahiert** ermöglicht es Ihnen, P
 Wir haben alles behandelt, was Sie benötigen, um **jede PDF‑Ebene** mit Aspose.Pdf zu **speichern**, eine saubere Methode gezeigt, **PDF nach Ebenen aufzuteilen**, und die häufige Frage **wie man PDF‑Ebenen extrahiert** in einer realen C#‑Umgebung beantwortet. Das vollständige Code‑Beispiel ist bereit zum Kopieren‑Einfügen, und die Erklärungen geben Ihnen das „Warum“ hinter jeder Zeile – sodass Sie die Lösung an mehrseitige Dokumente, benutzerdefinierte Namenskonventionen anpassen oder sogar in eine größere Dokument‑Verarbeitungspipeline integrieren können.
 
 Bereit für den nächsten Schritt? Versuchen Sie, diese Ebenen‑Extraktion mit den Text‑Extraktions‑Funktionen von Aspose.Pdf zu kombinieren, um automatisch lagen‑spezifische Berichte zu erstellen, oder erkunden Sie die **Aspose.Pdf**‑API, um die neu erstellten PDFs wieder zu einem einzigen Archiv zusammenzuführen. Die Möglichkeiten sind endlos, und jetzt Sie
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

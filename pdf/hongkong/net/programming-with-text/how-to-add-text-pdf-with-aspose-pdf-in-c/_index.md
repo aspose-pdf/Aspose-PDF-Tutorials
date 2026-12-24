@@ -55,10 +55,6 @@ title: 如何在 C# 中使用 Aspose.PDF 為 PDF 新增文字
 url: /zh-hant/net/programming-with-text/how-to-add-text-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.PDF 新增文字至 PDF
 
 如果你需要以程式化方式 **how to add text PDF**，本指南將向你展示如何使用 Aspose.PDF for .NET 完成此操作。你將學會在 PDF 中定位文字、在 PDF 頁面插入文字，以及在不離開 IDE 的情況下存取特定的 PDF 頁面。
@@ -198,7 +194,6 @@ namespace PdfTextAdder
 
 ![how to add text PDF example](image.png)
 
-
 ## 接下來該學什麼？
 
 以下教學與本篇內容緊密相關，能幫助你在實作上更進一步。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你熟悉其他 API 功能，並在專案中探索不同的實作方式。
@@ -206,8 +201,3 @@ namespace PdfTextAdder
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET: Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [How to Rotate Text in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
 - [Add, Edit, and Extract Text Using Aspose.PDF for .NET](/pdf/english/net/programming-with-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

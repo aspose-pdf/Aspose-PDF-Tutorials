@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz nazwy obrazów osadzonych w pliku PDF za pomocą Java
 
 ## Wstęp
@@ -106,11 +100,3 @@ Jeśli napotkasz jakiekolwiek problemy lub będziesz mieć pytania dotyczące ko
 ### Czy Aspose.PDF dla Java jest darmowy?
 
 Aspose.PDF for Java to komercyjna biblioteka z dostępną bezpłatną wersją próbną. Możesz zapoznać się z jej funkcjami w okresie próbnym i rozważyć zakup licencji w celu dalszego użytkowania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

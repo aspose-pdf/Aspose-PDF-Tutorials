@@ -49,10 +49,6 @@ title: Aspose.PDF ile C#'ta boş PDF sözlüğü oluşturma ve PDF kaynakların�
 url: /tr/net/programming-with-document/how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF ile C#’ta boş PDF sözlüğü oluşturma ve PDF kaynaklarını düzenleme
 
 Eğer bir **boş PDF sözlüğü oluşturmak** ve ardından **PDF kaynaklarını düzenlemek** istiyorsanız, bu kılavuz tam adımları gösterir. Mevcut bir PDF’in ilk sayfasına özel bir grafik durumu ekleyen tam, çalıştırılabilir bir örnek göreceksiniz.
@@ -273,16 +269,9 @@ Artık Aspose.PDF for C# kullanarak **boş PDF sözlüğü oluşturma** nesneler
 
 *Daha fazlasını keşfetmeye hazır mısınız? İçerik akışına özel bir **ExtGState** ekleyin ya da yeni fontları gömmek için **Font** sözlüğünü manipüle edin. İkisi de aynı boş sözlük oluşturma ve PDF kaynaklarını düzenleme desenini izler.*
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları denemeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Create custom graphics state in PDF using Aspose.Pdf](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [How to create empty graphics state in a PDF with C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

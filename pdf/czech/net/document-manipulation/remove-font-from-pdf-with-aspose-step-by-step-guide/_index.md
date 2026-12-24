@@ -22,10 +22,6 @@ title: Odstranění písma z PDF pomocí Aspose – krok za krokem
 url: /cs/net/document-manipulation/remove-font-from-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění fontu z PDF – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **odstranit font z PDF** souborů, protože zvětšují velikost vašeho dokumentu nebo prostě nemáte správnou licenci? Nejste v tom sami. V mnoha podnikovém pipelinech se PDF payload zbytečně zvětšuje, když jsou fonty vloženy, a jejich odstranění může ušetřit megabajty v konečném souboru.
@@ -250,8 +246,3 @@ V takových případech zvažte **kompresi** fontů místo jejich odstranění, 
 Právě jsme prošli stručným, připraveným pro produkci způsobem, jak **odstranit font z PDF** pomocí Aspose.Pdf pro .NET. Načtením dokumentu, přístupem k prostředkům stránky, použitím `DictionaryEditor` a nakonec uložením výsledku můžete během několika sekund smazat nežádoucí data fontů. Stejný vzor vám umožní **upravit PDF zdroje**, **smazat PDF fonty** a dokonce **odstranit vložené fonty** v celé kolekci dokumentů.
 
 Vyzkoušejte to na ukázkovém souboru, upravte smyčku tak, aby pokrývala všechny stránky, a uvidíte okamžité zmenšení velikosti bez ztráty čitelného textu. Máte otázky ohledně okrajových případů nebo potřebujete pomoc se substitucí fontů? Zanechte komentář níže – šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

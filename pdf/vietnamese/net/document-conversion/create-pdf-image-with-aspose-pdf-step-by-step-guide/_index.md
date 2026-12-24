@@ -30,10 +30,6 @@ title: Tạo hình ảnh PDF với Aspose.Pdf – Hướng dẫn từng bước
 url: /vi/net/document-conversion/create-pdf-image-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Hình Ảnh PDF – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi làm sao **tạo hình ảnh PDF** từ một tệp JPEG mà không phải đau đầu không? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một công cụ báo cáo hay chỉ cần một cách nhanh chóng để nhúng ảnh vào PDF, quy trình này có thể vô cùng đơn giản—một khi bạn biết các bước đúng. Trong hướng dẫn này, chúng ta cũng sẽ đề cập đến **thêm trang trống pdf**, thực hiện **chuyển đổi jpg sang pdf**, chỉ cho bạn cách **cắt jpg pdf**, và kết thúc bằng một quy trình **lưu file pdf** đáng tin cậy.
@@ -210,8 +206,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [How to Add an Image Header to PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

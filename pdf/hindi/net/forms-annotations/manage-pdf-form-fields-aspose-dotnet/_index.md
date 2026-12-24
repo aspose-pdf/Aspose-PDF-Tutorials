@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF फ़ॉर्म फ़ील्ड कैसे जोड़ें और निकालें: एक व्यापक गाइड
 
 ## परिचय
@@ -184,11 +177,3 @@ editor.Save(dataDir + "/AddedFields_out.pdf");
 - **सहायता:** [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF के साथ पीडीएफ हेरफेर में महारत हासिल करने के लिए अपनी यात्रा शुरू करें और स्वचालित दस्तावेज़ प्रसंस्करण की क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

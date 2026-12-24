@@ -80,23 +80,11 @@ og_description: Защитите ваш PDF, чтобы пользователи
 og_image_alt: Скриншот, показывающий шаги по шифрованию PDF и ограничению его только заполнением форм с использованием Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Зашифровать PDF только для заполнения форм с помощью AES‑256, используя Aspose.Pdf
 Этот учебник показывает, как защитить существующий PDF, чтобы пользователи могли только заполнять его формы. В нём пошагово описывается открытие документа с помощью Aspose.Pdf for .NET, ограничение разрешений до заполнения форм, применение шифрования AES‑256, установка паролей для просмотра и владельца и, наконец, сохранение защищённого файла.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -134,12 +122,3 @@ A: Пароль для просмотра (`readPass`) необходим для
 
 **Q: Если я опущу аргумент `permissionSet` или передам `Permissions.None`, какие разрешения будет иметь PDF после шифрования?**  
 A: Передача `Permissions.None` (или отсутствие аргумента) приводит к PDF без специальных ограничений: пароль для просмотра по‑прежнему защищает файл, но пользователи могут выполнять все стандартные действия, такие как печать и копирование.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

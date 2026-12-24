@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wypełnij pola XFAFields
 
 ## Wstęp
@@ -131,11 +125,3 @@ Możesz łatwo przeglądać w kodzie wiele plików PDF i stosować tę samą log
 
 ### Czy mogę dynamicznie dostosowywać wartości pól?
 Tak, wartości pól można ustawiać programowo na podstawie danych wprowadzonych przez użytkownika, rekordów bazy danych lub innych dynamicznych źródeł.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

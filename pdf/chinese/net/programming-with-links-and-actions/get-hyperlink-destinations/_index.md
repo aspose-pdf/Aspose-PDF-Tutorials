@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取 PDF 文件中的超链接目标
 
 ## 介绍
@@ -161,11 +155,3 @@ C# 或其他 .NET 语言的基本编程技能将帮助您更好地浏览示例�
 
 ### 在哪里可以找到额外的支持和文档？
 您可以浏览 [文档](https://reference.aspose.com/pdf/net/) 或 [支持论坛](https://forum.aspose.com/c/pdf/10) 寻求帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte PDF s obdélníky a alfa barvami v Aspose.PDF
 
 Aspose.PDF pro .NET je výkonná knihovna pro vytváření, manipulaci a převod PDF dokumentů v jazyce C#. V tomto příkladu se naučíte, jak vytvořit PDF soubor a kreslit obdélníky s alfa barvami. Používáme... `Aspose.Pdf.Drawing.Graph` třída pro přidávání tvarů a aplikaci efektů průhlednosti pomocí barev ARGB. Tento tutoriál poskytuje podrobný návod s ukázkovým kódem, který vám zajistí snadnou implementaci ve vašich aplikacích .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/graphs/create-rectangle-with-alpha-color" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 Chcete-li ve svém projektu použít Aspose.PDF pro .NET, postupujte takto:  
 
@@ -41,11 +30,3 @@ using Aspose.Pdf.Drawing;
 Podrobnou dokumentaci naleznete na adrese:  
 [Dokumentace k souboru Aspose.PDF pro .NET](https://docs.aspose.com/pdf/net/)  
 [Aspose.PDF pro referenční příručku k .NET API](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

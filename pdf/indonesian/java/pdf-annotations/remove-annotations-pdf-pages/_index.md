@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Anotasi dari Halaman PDF
-
 
 ## Pengantar Aspose.PDF untuk Java
 
@@ -36,7 +29,6 @@ Document pdfDocument = new Document("example.pdf");
 ```
 
 Mengganti `"example.pdf"` dengan jalur ke berkas PDF Anda.
-
 
 ## Mengidentifikasi dan Mengakses Anotasi
 
@@ -95,11 +87,3 @@ Ya, Aspose.PDF untuk Java mendukung pekerjaan dengan PDF terenkripsi dan menyedi
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi untuk Aspose.PDF untuk Java?
 
 Anda dapat menjelajahi dokumentasi dan contoh terperinci di halaman dokumentasi Aspose.PDF untuk Java: [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

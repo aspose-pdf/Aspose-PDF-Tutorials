@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение управления количеством страниц PDF с помощью Aspose.PDF для .NET
 
 В современном цифровом ландшафте эффективное управление документами имеет решающее значение. Если вы работаете с PDF-файлами — автоматизируете ли вы процесс подсчета или изменения страниц — вы найдете мощное решение в Aspose.PDF для .NET. Это руководство поможет вам легко получить и подготовиться к изменению количества страниц в документах PDF.
@@ -153,11 +146,3 @@ pdfDocument.Save(outputDir);
 - **Бесплатная пробная версия**: [Начать бесплатную пробную версию](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

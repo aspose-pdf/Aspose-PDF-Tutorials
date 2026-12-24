@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod HTML do PDF v C# pomocí Aspose.PDF: Kompletní průvodce
 ## Zavedení
 Vítejte! Chcete bez problémů převést webový obsah do profesionálně vypadajících dokumentů PDF pomocí jazyka C#? Jste na správném místě. Tento tutoriál vás provede vytvářením HTTP požadavků s přihlašovacími údaji, převodem HTML do PDF a využitím výkonné knihovny Aspose.PDF .NET k dosažení tohoto cíle. Ať už jste vývojář, který chce automatizovat generování sestav nebo integrovat webová data do svých aplikací, tento průvodce je pro vás.
@@ -158,11 +151,3 @@ Gratulujeme! Nyní jste zvládli vytváření ověřených HTTP požadavků a p�
    - Přizpůsobte si pomocí rozsáhlého API Aspose.PDF pro úpravu stylů, písem, rozvržení atd.
 5. **Mohu tuto metodu použít s jinými programovacími jazyky?**
    - Ano, Aspose.PDF je k dispozici pro Javu, C++ a další. Koncepty jsou napříč platformami podobné.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

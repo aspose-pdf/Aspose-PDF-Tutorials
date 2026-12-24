@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera kantlinje i PDF-fil
 
 ## Introduktion
@@ -42,7 +36,6 @@ using Aspose.Pdf.Annotations;
 ```
 
 Nu när vi har täckt grunderna, låt oss gå vidare till steg-för-steg-guiden där vi kommer att bryta ner varje del av koden för att förklara den i detalj.
-
 
 ## Steg 1: Ladda PDF-dokumentet
 
@@ -77,7 +70,6 @@ Här är en sammanfattning:
 - Matrisen definierar hur grafik ska transformeras; vi behöver en inversionsmatris eftersom PDF och .NET har olika koordinatsystem.
 
 ## Steg 3: Bearbeta PDF-innehåll
-
 
 PDF-filen är en serie ritkommandon, och vi behöver bearbeta vart och ett av dessa kommandon för att identifiera och extrahera kantinformationen.
 
@@ -172,11 +164,3 @@ Om din PDF inte innehåller några synliga ramar kanske grafikextraheringen inte
 
 ### Kan jag spara resultatet i andra format än PNG?  
 Ja, ändra bara `ImageFormat.Png` till ett annat format som stöds, t.ex. `ImageFormat.Jpeg`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

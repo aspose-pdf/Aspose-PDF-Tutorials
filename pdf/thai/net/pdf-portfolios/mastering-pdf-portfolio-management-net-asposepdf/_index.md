@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการพอร์ตโฟลิโอ PDF ใน .NET ด้วย Aspose.PDF
 
 ## การแนะนำ
@@ -178,11 +171,3 @@ Aspose.PDF สำหรับ .NET มีความหลากหลายแ
 - **ทดลองใช้งานฟรี:** ทดสอบคุณสมบัติต่างๆ ผ่านการทดลองใช้ฟรีได้ที่ [หน้าเผยแพร่ฟรีของ Aspose](https://releases-aspose.com/pdf/net/).
 - **ใบอนุญาตชั่วคราว:** รับใบอนุญาตประเมินผลจาก [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน:** สำหรับคำถามและการสนับสนุน โปรดไปที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

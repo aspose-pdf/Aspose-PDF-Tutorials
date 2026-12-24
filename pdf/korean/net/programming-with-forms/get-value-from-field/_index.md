@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서의 필드에서 값 가져오기
 
 ## 소개
@@ -111,11 +105,3 @@ Console.WriteLine("Value : {0} ", textBoxField.Value);
 
 ### Aspose.PDF는 .NET Core와 호환됩니까?  
 물론입니다! Aspose.PDF for .NET은 .NET Framework 및 .NET Core와 완벽하게 호환됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text a obrázek jako odstavec v souboru PDF
 
 ## Zavedení
@@ -172,11 +166,3 @@ Ano, Aspose.PDF umožňuje přidávat hypertextové odkazy do textových fragmen
 
 ### Mohu si přizpůsobit písmo a styl textu?  
 Rozhodně! Písma, barvy a další stylistické vlastnosti textových fragmentů si můžete snadno přizpůsobit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

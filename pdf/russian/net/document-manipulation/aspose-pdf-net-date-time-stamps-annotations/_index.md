@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Добавление отметок даты и времени в PDF-файлы с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -182,11 +175,3 @@ document.Save(outputDir);
 Интеграция Aspose.PDF для .NET позволяет добавлять функции отметки даты и аннотации в документы PDF, улучшая функциональность. Эти инструменты улучшают целостность данных и упрощают управление документами.
 
 Поэкспериментируйте с различными конфигурациями и изучите дополнительные функции, предоставляемые Aspose.PDF, которые соответствуют вашим конкретным потребностям.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

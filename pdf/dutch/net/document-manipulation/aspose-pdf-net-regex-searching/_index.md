@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-manipulatie onder de knie krijgen met Aspose.PDF .NET: laden en regex-zoeken in uw documenten
 
 ## Invoering
@@ -169,11 +162,3 @@ Je beheerst nu het laden en doorzoeken van PDF-documenten met Aspose.PDF voor .N
 - [Gratis proeflicentie](https://releases.aspose.com/pdf/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

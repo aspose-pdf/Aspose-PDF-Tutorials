@@ -56,10 +56,6 @@ title: 加载 PDF 文档并转换为 PDF/X‑4 – 完整指南
 url: /zh/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加载 PDF 文档并转换为 PDF/X‑4 – 完整指南
 
 是否曾经需要在 .NET 应用中 **加载 PDF 文档**，却不确定如何使其符合 PDF/X‑4 标准？你并不孤单——许多开发者在满足印刷标准时都会遇到这个难题。在本教程中，我们将一步步演示 **如何转换 pdfx4**，并展示在过程结束时 **保存转换后的 pdf** 的代码。
@@ -219,8 +215,3 @@ Conversion complete! File saved to YOUR_DIRECTORY\converted-pdfx4.pdf
 
 - [How to Convert PDFs to PDF/X-4 Using Aspose.PDF for .NET: Step-by-Step Guide](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step‑By‑Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

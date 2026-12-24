@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un PDF con tabella a doppio bordo usando Aspose.PDF
 
 Questo esempio illustra come creare un documento PDF utilizzando Aspose.PDF per .NET, con una tabella con doppi bordi sui lati superiore e inferiore delle celle. Seguite le istruzioni passo passo per implementare questa funzionalità nelle vostre applicazioni senza problemi.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/set-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Istruzioni per l'installazione
 Per iniziare a utilizzare Aspose.PDF per .NET, seguire queste istruzioni di installazione:
@@ -46,11 +34,3 @@ Per iniziare a utilizzare Aspose.PDF per .NET, seguire queste istruzioni di inst
 ## Per maggiori dettagli:  
 [Documentazione di Aspose.PDF per .NET](https://docs.aspose.com/pdf/net/)  
 [Riferimento API Aspose.PDF per .NET](https://reference.aspose.com/pdf/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Ruang Warna Dokumen PDF menggunakan Java
-
 
 ## Pengantar untuk Mengubah Ruang Warna Dokumen PDF menggunakan Java
 
@@ -122,11 +115,3 @@ Keterampilan pemrograman Java dasar diperlukan untuk menggunakan Aspose.PDF untu
 ### Bisakah saya mengonversi beberapa dokumen PDF sekaligus?
 
 Ya, Anda dapat mengotomatiskan pemrosesan batch beberapa dokumen PDF menggunakan Aspose.PDF untuk Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

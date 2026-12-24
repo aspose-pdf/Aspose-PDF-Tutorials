@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET에서 사용자 정의 이미지 경로를 사용하여 PDF를 HTML로 변환
 
 ## Aspose.PDF for .NET을 사용하여 PDF를 대화형 HTML로 변환
@@ -184,11 +177,3 @@ Aspose.PDF로 작업할 때:
 
 ## 결론
 이 튜토리얼에서는 Aspose.PDF를 사용하여 .NET에서 PDF를 HTML로 변환하고 이미지 경로를 사용자 지정하는 방법을 알아보았습니다. 이 기능은 효율적인 리소스 관리와 표현 품질을 보장하여 PDF 콘텐츠를 웹 애플리케이션에 더욱 효과적으로 통합할 수 있도록 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

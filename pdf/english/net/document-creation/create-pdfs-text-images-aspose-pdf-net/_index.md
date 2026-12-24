@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create Professional PDFs with Text & Images Using Aspose.PDF for .NET
 
 ## Introduction
@@ -211,11 +204,3 @@ Try implementing these techniques in your projects today and see the difference 
 - "Create PDFs .NET"
 - "Aspose.PDF text images"
 - "Document generation with Aspose"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

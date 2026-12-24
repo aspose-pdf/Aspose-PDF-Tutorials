@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Di chuyển trường biểu mẫu
 
 ## Giới thiệu
@@ -122,11 +116,3 @@ Có, Aspose.PDF yêu cầu giấy phép để sử dụng cho mục đích sản
 
 ### Tôi có thể di chuyển nhiều trường biểu mẫu cùng lúc không?
 Có, bằng cách truy cập vào từng trường biểu mẫu và sửa đổi nó `Rect` thuộc tính, bạn có thể di chuyển nhiều trường cùng lúc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

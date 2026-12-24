@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用して PDF フォーム フィールドにカスタム フォントを設定する方法
 
 ## 導入
@@ -163,11 +158,3 @@ pdfDocument.save(outputDir);
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 このガイドを活用すれば、カスタムフォントを使ってPDFをカスタマイズし、アプリケーションのユーザーエクスペリエンスを向上させることができます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

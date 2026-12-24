@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्टाम्प एनोटेशन से टेक्स्ट निकालें
 
 ## परिचय
@@ -128,11 +122,3 @@ PDF दस्तावेज़ों में एनोटेशन के स
 
 ### क्या .NET के लिए Aspose.PDF निःशुल्क है?  
 .NET के लिए Aspose.PDF निःशुल्क परीक्षण प्रदान करता है, लेकिन सभी सुविधाओं तक पहुँचने के लिए, आपको लाइसेंस खरीदना होगा। आप इसके लिए आवेदन भी कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

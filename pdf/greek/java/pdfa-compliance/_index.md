@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά σεμινάρια συμμόρφωσης PDF/A για το Aspose.PDF Java
 
 Μάθετε να δημιουργείτε έγγραφα PDF αρχειακής ποιότητας με τα ολοκληρωμένα εκπαιδευτικά μας βοηθήματα Aspose.PDF για συμμόρφωση PDF/A σε Java. Αυτοί οι λεπτομερείς οδηγοί δείχνουν πώς να δημιουργείτε έγγραφα συμβατά με PDF/A-1b, PDF/A-2b και PDF/A-3b, να επικυρώνετε υπάρχοντα PDF σε σχέση με τα πρότυπα συμμόρφωσης, να μετατρέπετε τυπικά PDF σε αρχειακή μορφή και να αντιμετωπίζετε συνηθισμένα προβλήματα συμμόρφωσης. Κάθε εκπαιδευτικό βοήθημα παρέχει λειτουργικά παραδείγματα κώδικα Java για σενάρια αρχειακών εγγράφων, βοηθώντας σας να δημιουργήσετε εφαρμογές που παράγουν έγγραφα μακροπρόθεσμης διατήρησης που πληρούν τα διεθνή πρότυπα.
@@ -32,11 +27,3 @@
 - [Λήψη Aspose.PDF για Java](https://releases.aspose.com/pdf/java/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

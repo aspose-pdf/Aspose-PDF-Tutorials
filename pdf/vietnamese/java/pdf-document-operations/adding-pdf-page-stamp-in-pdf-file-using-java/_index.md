@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Dấu Trang PDF vào Tệp PDF bằng Java
-
 
 ## Giới thiệu về cách thêm dấu trang PDF vào tệp PDF bằng Java
 
@@ -128,11 +121,3 @@ Aspose.PDF for Java là một thư viện thương mại, nhưng bạn có thể
 ### Tôi có thể tìm thêm tài liệu và ví dụ ở đâu?
 
 Bạn có thể tìm thấy tài liệu và ví dụ toàn diện trên trang tài liệu Aspose.PDF cho Java: [đây](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

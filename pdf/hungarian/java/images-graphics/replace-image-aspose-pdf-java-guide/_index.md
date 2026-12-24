@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan cseréljünk ki egy képet PDF-ben az Aspose.PDF for Java használatával: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -160,11 +155,3 @@ Megtanultad, hogyan cserélhetsz hatékonyan egy képet egy PDF-ben az Aspose.PD
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével zökkenőmentesen kezelheted a képek PDF-ekben történő cseréjét. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

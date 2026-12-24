@@ -40,11 +40,6 @@ url: /it/java/bookmarks-navigation/master-aspose-pdf-java-open-save-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Apri PDF Java e crea segnalibri con Aspose.PDF per Java
 
 In questo tutorial scoprirai come **aprire PDF Java** file, **salvare PDF Java** documenti e **generare PDF con segnalibri** usando Aspose.PDF per Java. Che tu stia costruendo un sistema di gestione dei contenuti, un generatore di e‑book o un portale di documenti legali, questi passaggi ti danno il pieno controllo sulla navigazione e sull'output dei PDF.
@@ -235,17 +230,8 @@ R: Visita la [Documentazione Aspose](https://reference.aspose.com/pdf/java/) o i
 **Tested With:** Aspose.PDF 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come creare segnalibri PDF e gestire la navigazione usando Aspose.PDF per Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Come eliminare i segnalibri in PDF con Aspose.PDF per Java](/pdf/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/)
 - [Tutorial Aspose PDF Java: Come controllare le azioni di apertura PDF – Guida avanzata](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

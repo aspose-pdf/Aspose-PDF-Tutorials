@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ersätt tabell i PDF-dokument
 
 ## Introduktion
@@ -164,11 +158,3 @@ Du kan få support via Aspose-forumet [här](https://forum.aspose.com/c/pdf/10).
 
 ### Hur får jag en tillfällig licens?  
 Du kan begära en tillfällig licens för att utvärdera produkten innan du genomför ett köp. [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraction de contenu PDF balisé à l'aide de Java
-
 
 Les PDF balisés sont structurés de manière à être accessibles aux personnes en situation de handicap et à faciliter l'extraction automatique de contenu. Dans ce guide étape par étape, nous découvrirons comment extraire du contenu de PDF balisés à l'aide de Java et de la bibliothèque Aspose.PDF pour Java. Des exemples de code source seront fournis pour rendre le processus clair et accessible.
 
@@ -93,7 +86,6 @@ Compilez votre projet Java et exécutez-le. Le contenu balisé extrait du PDF s'
 
 L'extraction de contenu de PDF balisés à l'aide de Java et d'Aspose.PDF pour Java est essentielle pour diverses applications, notamment la conformité en matière d'accessibilité et l'analyse de données. En suivant ce guide étape par étape et en utilisant le code source fourni, vous pouvez facilement intégrer l'extraction de contenu PDF balisé à vos applications Java.
 
-
 ## FAQ
 
 ### Qu'est-ce qu'un PDF balisé ?
@@ -110,11 +102,3 @@ L'extraction de contenu de PDF balisés à l'aide de Java et d'Aspose.PDF pour J
 
 ### Où puis-je trouver plus d'informations sur Aspose.PDF pour Java ?
    Consultez la documentation de l'API à l'adresse [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) pour des informations détaillées et des exemples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

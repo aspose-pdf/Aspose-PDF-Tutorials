@@ -52,10 +52,6 @@ title: Získání PDF podpisů v C# – kompletní programovací průvodce
 url: /cs/net/programming-with-security-and-signatures/retrieve-pdf-signatures-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání PDF podpisů v C# – Kompletní programovací průvodce
 
 Už jste se někdy zamysleli, jak **získat PDF podpisy** z podepsaného dokumentu, aniž byste si trhali vlasy? Nejste v tom sami. Ať už vytváříte dashboard pro shodu nebo jen potřebujete auditovat sadu PDF souborů, schopnost **číst pdf digitální podpisy** je užitečná dovednost pro každého .NET vývojáře.
@@ -297,8 +293,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Check PDF Signatures in C# – How to Read Signed PDF Files](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Mastering Aspose.PDF .NET&#58; How to Verify Digital Signatures in PDF Files](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

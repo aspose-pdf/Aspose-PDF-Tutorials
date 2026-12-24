@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # विंडो पर ऑटो फिट
 
 ## परिचय
@@ -166,11 +160,3 @@ The `doc.Save()` विधि पीडीएफ को निर्दिष्
 
 ### क्या इस तालिका को पीडीएफ के अलावा अन्य प्रारूपों में निर्यात करना संभव है?  
 बिल्कुल! Aspose.PDF HTML, DOCX, आदि जैसे विभिन्न प्रारूपों में निर्यात का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

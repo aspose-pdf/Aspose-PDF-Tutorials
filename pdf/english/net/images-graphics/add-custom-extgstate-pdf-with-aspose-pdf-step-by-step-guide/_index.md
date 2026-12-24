@@ -37,10 +37,6 @@ title: Add custom ExtGState PDF with Aspose.PDF – step‑by‑step guide
 url: /net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add custom ExtGState PDF with Aspose.PDF – step‑by‑step guide
 
 If you need to **add custom ExtGState PDF** to control opacity and blend modes, this tutorial shows you exactly how. You’ll see a complete, runnable example that demonstrates **how to set transparency PDF** using Aspose.PDF for .NET.
@@ -287,16 +283,9 @@ Next, you might explore:
 
 Feel free to experiment with the values, rename the graphics state, or
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Add a Page Stamp to PDFs Using Aspose.PDF for Java (2023 Guide)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [How to Add a Text Stamp to PDF Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PCL в PDF
 
 ## Введение
@@ -117,11 +111,3 @@ Aspose.PDF предлагает бесплатную пробную версию
 
 ### Что делать, если во время конвертации возникнет ошибка?
 Подробную информацию см. в сообщении об исключении и обратитесь за помощью на форум поддержки Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

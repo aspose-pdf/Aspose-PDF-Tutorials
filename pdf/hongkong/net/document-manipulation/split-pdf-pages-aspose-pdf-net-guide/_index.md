@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 分割 PDF 頁面：逐步指南
 
 歡迎閱讀我們使用 Aspose.PDF for .NET 分割 PDF 頁面的詳細教學。無論您是開發人員還是需要高效的文件管理，掌握 PDF 操作都是必不可少的。本指南提供了使用 Aspose.PDF 強大功能的清晰說明和最佳實務。
@@ -121,11 +114,3 @@ pdfEditor.SplitToEnd(dataDir + "MultiplePages.pdf", 3, dataDir + "SplitPagesToEn
 - **支援論壇**： [Aspose PDF 支持](https://forum.aspose.com/c/pdf/10)
 
 現在您已經掌握了使用 Aspose.PDF 分割 PDF 頁面的知識，請嘗試在下一個專案中實施此解決方案。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

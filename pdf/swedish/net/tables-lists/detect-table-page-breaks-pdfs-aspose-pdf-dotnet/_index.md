@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här identifierar du sidbrytningar i tabeller i PDF-filer med Aspose.PDF .NET
 
 ## Introduktion
@@ -228,11 +221,3 @@ Genom att följa den här handledningen har du lärt dig hur du identifierar sid
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Genom att utrusta dig med dessa färdigheter är du nu redo att ta itu med komplexa PDF-genereringsuppgifter med Aspose.PDF för .NET. Njut av att skapa sömlösa och professionella dokument!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

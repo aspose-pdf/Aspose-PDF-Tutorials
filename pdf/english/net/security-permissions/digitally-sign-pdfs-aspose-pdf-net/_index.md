@@ -12,13 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Digitally Sign PDFs with Timestamps Using Aspose.PDF .NET
 
 ## Introduction
@@ -175,11 +168,3 @@ Ensure your timestamp server URL is correct and accessible. Check firewall setti
 - **Free Trial**: [Aspose Free Trial](https://releases.aspose.com/pdf/net/)
 - **Temporary License**: [Aspose Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/pdf/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

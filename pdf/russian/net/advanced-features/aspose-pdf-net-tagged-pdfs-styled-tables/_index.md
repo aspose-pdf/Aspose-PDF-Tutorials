@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастерство создания доступных PDF-файлов с помощью Aspose.PDF .NET: создание тегированных PDF-файлов с использованием стилизованных таблиц
 
 ## Введение
@@ -156,11 +149,3 @@ for (int colIndex = 0; colIndex < 3; colIndex++) {
 
 ## Рекомендации по ключевым словам:
 ["Доступный тегированный PDF", "Aspose.PDF .NET", "Стилизованные таблицы в PDF", "Соответствие PDF/UA", "Создание структурированного PDF"]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

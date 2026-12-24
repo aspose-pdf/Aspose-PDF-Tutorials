@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργήστε PDF με ετικέτες βελτιστοποιημένα για SEO με το Aspose.PDF για .NET: Ένας ολοκληρωμένος οδηγός
 
 Η δημιουργία προσβάσιμων και καλά δομημένων εγγράφων είναι ζωτικής σημασίας στο σημερινό ψηφιακό τοπίο, ειδικά όταν πρόκειται για αρχεία PDF. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στη διαδικασία δημιουργίας PDF με ετικέτες χρησιμοποιώντας το Aspose.PDF για .NET, εστιάζοντας στην προσβασιμότητα για την ενίσχυση των δυνατοτήτων SEO και της χρηστικότητας του εγγράφου σας σε όλες τις πλατφόρμες.
@@ -199,11 +192,3 @@ document.Save("PDFwithTaggedText.pdf");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Με αυτούς τους πόρους, μπορείτε να εμβαθύνετε την κατανόησή σας και να βελτιώσετε περαιτέρω τις δεξιότητές σας στη δημιουργία προσβάσιμων εγγράφων PDF χρησιμοποιώντας το Aspose.PDF για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

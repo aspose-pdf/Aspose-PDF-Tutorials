@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment modifier les mots de passe PDF avec Aspose.PDF pour .NET : guide complet
 
 ## Introduction
@@ -187,11 +180,3 @@ Nous vous encourageons à essayer d'implémenter ces solutions dans vos projets.
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Grâce à ce guide complet, vous êtes désormais équipé pour gérer les changements de mots de passe PDF avec Aspose.PDF pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

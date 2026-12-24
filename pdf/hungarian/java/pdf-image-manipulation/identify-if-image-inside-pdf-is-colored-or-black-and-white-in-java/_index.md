@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A PDF-ben található kép színes vagy fekete-fehér Java-ban történő azonosítása
-
 
 ## Bevezetés
 
@@ -129,11 +122,3 @@ Igen, az Aspose.PDF for Java képszerkesztési funkciókat kínál, beleértve a
 ### Hol találok további forrásokat és dokumentációt az Aspose.PDF for Java-hoz?
 
 Az Aspose.PDF for Java átfogó dokumentációját és forrásait itt érheti el: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

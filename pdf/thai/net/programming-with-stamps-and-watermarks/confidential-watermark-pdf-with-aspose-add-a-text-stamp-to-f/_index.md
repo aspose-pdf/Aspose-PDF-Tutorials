@@ -23,10 +23,6 @@ title: 'ลายน้ำความลับ PDF ด้วย Aspose: เพ�
 url: /th/net/programming-with-stamps-and-watermarks/confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใบ PDF มีลายน้ำลับ – วิธีเพิ่มแสตมป์ข้อความบนหน้าแรก
 
 เคยต้องการ **confidential watermark PDF** แต่ไม่แน่ใจว่าจะใส่ป้ายบนหน้าแรกอย่างไร? คุณไม่ได้เป็นคนเดียว—นักพัฒนาจำนวนมากกำลังต่อสู้กับคำถาม “จะเพิ่มป้ายลับโดยไม่ทำให้การจัดหน้าเสียหายได้อย่างไร?”
@@ -246,8 +242,3 @@ class Program
 * ผสานโค้ดเข้ากับ ASP.NET Core API เพื่อให้ผู้ใช้อัปโหลด PDF และรับไฟล์ที่มีลายน้ำแบบเรียลไทม์
 
 ลองทำดู ปรับขนาดตามต้องการ แล้วให้เทคนิค **add text stamp pdf** กลายเป็นเครื่องมือสำคัญในกล่องเครื่องมือด้านความปลอดภัยของเอกสารของคุณ Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

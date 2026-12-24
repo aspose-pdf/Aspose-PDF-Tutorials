@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # صور PDF
-
 
 في عالم مستندات PDF، غالبًا ما تكون الصور جزءًا لا يتجزأ من نقل المعلومات بفعالية. في سلسلة دروسنا التعليمية، سنكشف النقاب عن فن معالجة صور PDF باستخدام Aspose.PDF لجافا. سواء كنت مطورًا تسعى لتحسين مهاراتك في التعامل مع الصور أو ببساطة ترغب في إنشاء ملفات PDF جذابة بصريًا، ستكون هذه الدروس التعليمية دليلك لإتقان فن التعامل مع الصور في ملفات PDF المبنية على جافا.
 
@@ -47,11 +40,3 @@
 تعلّم كيفية استخراج الصور من ملف PDF باستخدام جافا مع Aspose.PDF لجافا. دليل خطوة بخطوة مع الكود المصدري. تمكّن من استخراج صور PDF الآن.
 ### [الحصول على أسماء الصور المضمنة في ملف PDF باستخدام Java](./get-name-of-images-embedded-in-pdf-file-using-java/)
 تعلّم كيفية استخراج أسماء الصور المضمنة من ملفات PDF باستخدام جافا وبرنامج Aspose.PDF لجافا. دليل خطوة بخطوة مع الكود المصدري لاستخراج بيانات PDF بكفاءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

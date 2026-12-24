@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle tekst uit PDF-bestand extraheren
 
 ## Invoering
@@ -147,11 +141,3 @@ Je kunt ondersteuning en discussies in de community vinden op de [Aspose-forum](
 
 ### In welke formaten kan ik de geëxtraheerde tekst opslaan?
 U kunt de tekst in verschillende formaten opslaan, zoals: `.txt`, `.docx`, of zelfs rechtstreeks in een database.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

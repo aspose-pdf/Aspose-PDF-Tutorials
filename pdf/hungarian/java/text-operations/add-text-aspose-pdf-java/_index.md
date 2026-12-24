@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szöveg hozzáadása PDF-hez az Aspose.PDF segítségével Java-ban: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -184,11 +179,3 @@ V: Igen, híváskor adja meg a kívánt oldalszámot `addText`.
 - **Letöltés:** [Aspose PDF kiadások](https://releases.aspose.com/pdf/java/)
 - **Vásárlás:** [Aspose licenc vásárlása](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** [Próbálja ki az ingyenes licencet](https://www.aspose.com/purchase/free-trial.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

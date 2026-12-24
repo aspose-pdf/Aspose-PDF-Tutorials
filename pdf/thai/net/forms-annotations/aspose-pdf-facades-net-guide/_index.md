@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ปรับปรุงฟิลด์ PDF ด้วย Aspose.PDF Facades ใน .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -202,11 +195,3 @@ Aspose นำเสนอ [ฟอรั่มสนับสนุน](https://f
 - **ซื้อใบอนุญาต:** ซื้อใบอนุญาตเพื่อเข้าถึงคุณสมบัติเต็มรูปแบบ [ที่นี่](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อทดสอบความสามารถ [ที่นี่](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว:** รับใบอนุญาตทดลองใช้แบบขยายเวลา [ที่นี่](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

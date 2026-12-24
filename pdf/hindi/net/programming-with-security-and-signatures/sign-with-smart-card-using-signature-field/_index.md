@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हस्ताक्षर फ़ील्ड का उपयोग करके स्मार्ट कार्ड से हस्ताक्षर करें
 
 ## परिचय
@@ -197,11 +191,3 @@ Aspose.PDF एक निःशुल्क परीक्षण प्रदा
 
 ### मैं Aspose.PDF पर अधिक दस्तावेज़ कहां पा सकता हूं?
 आप जाँच कर सकते हैं [Aspose.PDF दस्तावेज़ीकरण](https://reference.aspose.com/pdf/net/) अधिक जानकारी और उदाहरण के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सभी पेज TIFF में
 
 ## परिचय
@@ -163,11 +157,3 @@ Aspose.PDF विभिन्न प्रारूपों का समर्
 
 ### मुझे Aspose.PDF के लिए समर्थन कहां मिल सकता है?
 आप Aspose फ़ोरम पर जाकर सहायता प्राप्त कर सकते हैं [यहाँ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

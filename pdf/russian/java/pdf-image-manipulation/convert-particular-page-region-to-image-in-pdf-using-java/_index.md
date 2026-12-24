@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование определенной области страницы в изображение в формате PDF с помощью Java
-
 
 ## Введение в преобразование определенной области страницы в изображение в PDF с использованием Java
 
@@ -97,11 +90,3 @@ Aspose.PDF для Java предоставляет широкий спектр ф
 ### Существуют ли какие-либо лицензионные требования для использования Aspose.PDF для Java?
 
 Да, Aspose.PDF для Java — это коммерческая библиотека, и для ее использования в производственных приложениях вам понадобится действующая лицензия. Вы можете получить лицензию на веб-сайте Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากคำอธิบายแสตมป์ใน PDF โดยใช้ Java
-
 
 ## บทนำการแยกข้อความจากคำอธิบายแสตมป์ใน PDF โดยใช้ Java
 
@@ -115,11 +108,3 @@ Aspose.PDF สำหรับ Java ได้รับการออกแบบ
 ### ฉันสามารถเข้าถึงทรัพยากรและเอกสารเพิ่มเติมสำหรับ Aspose.PDF สำหรับ Java ได้อย่างไร
 
 สำหรับเอกสารประกอบที่ครอบคลุมและทรัพยากรเพิ่มเติม โปรดไปที่เอกสาร Aspose.PDF สำหรับ Java ได้ที่ [ที่นี่](https://reference-aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

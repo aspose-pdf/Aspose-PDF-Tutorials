@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dátum-időbélyeg hozzáadása PDF fájlhoz
 
 ## Bevezetés
@@ -192,11 +186,3 @@ Bármilyen C# IDE-t vagy szövegszerkesztőt használhatsz, de a projekt futtat�
 
 ### Hol találok további példákat az Aspose.PDF használatára?
 További példákat és oktatóanyagokat találhatsz a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

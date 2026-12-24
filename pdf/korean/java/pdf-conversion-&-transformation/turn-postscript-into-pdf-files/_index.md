@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript를 PDF 파일로 변환
-
 
 오늘날의 디지털 시대에는 다양한 파일 형식을 변환하는 능력이 필수적입니다. 페이지 기술 언어인 PostScript는 인쇄 및 그래픽 업계에서 널리 사용됩니다. 하지만 문서를 공유하거나 보관할 때는 PDF가 가장 많이 사용되는 형식입니다. 이 단계별 가이드에서는 Aspose.PDF for Java를 사용하여 PostScript 파일을 PDF로 변환하는 과정을 안내합니다. 
 
@@ -92,11 +85,3 @@ Aspose.PDF for Java를 사용하면 PostScript 파일을 PDF로 간편하게 변
 이제 이러한 변환을 수행하는 방법을 배웠으므로 문서 관리 프로세스를 간소화하고 더 많은 사람이 콘텐츠에 접근할 수 있도록 할 수 있습니다.
 
 자세한 내용과 Java 문서에 대한 Aspose.PDF에 액세스하려면 다음을 방문하세요. [여기](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

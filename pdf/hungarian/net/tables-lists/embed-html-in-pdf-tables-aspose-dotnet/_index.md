@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # HTML beágyazása PDF táblázatokba az Aspose.PDF for .NET használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -210,12 +203,3 @@ További információkért és támogatásért:
 - **Ingyenes próbaverzió:** [Ingyenes próbaverzió](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Kérdéseket tehet fel és segítséget kaphat](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

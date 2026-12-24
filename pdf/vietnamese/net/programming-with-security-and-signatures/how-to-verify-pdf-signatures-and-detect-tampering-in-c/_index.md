@@ -34,10 +34,6 @@ title: Cách xác minh chữ ký PDF và phát hiện việc giả mạo trong C
 url: /vi/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-and-detect-tampering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xác minh chữ ký PDF và phát hiện thay đổi trong C#
 
 Nếu bạn cần **how to verify pdf** các tệp một cách lập trình, hướng dẫn này cho bạn cách đáng tin cậy để **validate pdf signature** và **check pdf for changes** bằng thư viện Aspose.Pdf. Khi kết thúc bài học, bạn sẽ có thể phát hiện xem tài liệu có bị thay đổi sau khi đã ký hay không.
@@ -223,8 +219,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Check PDF for Signatures – How to List Signatures in C# with Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Címkézett PDF-ek létrehozása és ellenőrzése akadálymentesítés céljából az Aspose.PDF for .NET segítségével
 
 Akadálymentes PDF dokumentumok létrehozása elengedhetetlen a képernyőolvasókkal való kompatibilitáshoz, és az olyan akadálymentesítési szabványoknak való megfeleléshez, mint a PDF/UA. Ez az útmutató segít az Aspose.PDF for .NET használatában címkézett PDF dokumentumok létrehozásához és megfelelőségük érvényesítéséhez, javítva a dokumentumok akadálymentességét.
@@ -180,11 +173,3 @@ Fedezze fel az Aspose.PDF speciális funkcióit, vagy integrálja ezeket a funkc
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Használja az akadálymentes PDF-eket, és tegye tartalmát univerzálisan érthetővé az Aspose.PDF for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

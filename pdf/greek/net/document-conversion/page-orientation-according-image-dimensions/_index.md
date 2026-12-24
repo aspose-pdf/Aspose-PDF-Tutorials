@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσανατολισμός σελίδας σύμφωνα με τις διαστάσεις της εικόνας
 
 ## Εισαγωγή
@@ -149,11 +143,3 @@ doc.Save(dataDir + "SetPageOrientation_out.pdf");
 
 ### Τι είδους αρχεία μπορώ να μετατρέψω σε PDF χρησιμοποιώντας το Aspose;
 Το Aspose.PDF υποστηρίζει ένα ευρύ φάσμα μορφών αρχείων, όπως εικόνες, έγγραφα Word, υπολογιστικά φύλλα Excel και πολλά άλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

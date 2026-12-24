@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera all text i PDF-fil
 
 ## Introduktion
@@ -147,11 +141,3 @@ Du kan hitta stöd och diskussioner i gemenskapen på [Aspose-forumet](https://f
 
 ### vilka format kan jag spara den extraherade texten?
 Du kan spara texten i olika format, t.ex. `.txt`, `.docx`, eller till och med direkt i en databas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

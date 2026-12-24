@@ -36,10 +36,6 @@ title: เพิ่ม ExtGState แบบกำหนดเองใน PDF ด
 url: /th/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่ม ExtGState PDF แบบกำหนดเองด้วย Aspose.PDF – คู่มือขั้นตอนต่อขั้นตอน
 
 หากคุณต้องการ **เพิ่ม ExtGState PDF แบบกำหนดเอง** เพื่อควบคุมความโปร่งใสและโหมดการผสมสี คู่มือฉบับนี้จะแสดงให้คุณเห็นอย่างละเอียด คุณจะได้เห็นตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งสาธิต **วิธีตั้งค่าความโปร่งใส PDF** ด้วย Aspose.PDF สำหรับ .NET
@@ -292,8 +288,3 @@ class Program
 
 - [วิธีเพิ่มตราประทับหน้าใน PDF ด้วย Aspose.PDF for Java (คู่มือ 2023)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [วิธีเพิ่มตราประทับข้อความใน PDF ด้วย Aspose.PDF for Java: คู่มือฉบับสมบูรณ์](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

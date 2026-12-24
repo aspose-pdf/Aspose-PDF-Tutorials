@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stijl tabelcel
 
 ## Invoering
@@ -190,11 +184,3 @@ Absoluut! Je kunt verschillende lettertypen opgeven met behulp van de `TextState
 
 ### Hoe download ik Aspose.PDF voor .NET?  
 Je kunt het downloaden van de [releases pagina](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

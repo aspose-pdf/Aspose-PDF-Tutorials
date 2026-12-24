@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Açıklamalarla Programlama
 
 .NET için Aspose.PDF kullanarak PDF belgelerindeki açıklamalarla nasıl çalışılacağını gösteren kapsamlı bir eğitim koleksiyonu. Metin, çizgi, daire, dikdörtgen, çokgen, köprü metni ve daha fazlası gibi çeşitli açıklama türlerinin nasıl oluşturulacağını ve işleneceğini gösteren çok çeşitli kod parçacıkları sağlar. Her örnek, kodun işlevselliğinin ve beklenen çıktının ayrıntılı bir açıklamasıyla birlikte eksiksiz C# kodunu içerir. Aspose.PDF kullanarak PDF belgelerindeki açıklamalarla nasıl çalışılacağını öğrenmek isteyen .NET geliştiricileri için mükemmel bir kaynaktır.
@@ -35,11 +29,3 @@
 | [Serbest Metin Açıklama Biçimlendirmesini Ayarla](./setfreetextannotationformatting/) | Bu adım adım kılavuzla Aspose.PDF for .NET kullanarak PDF belgelerinde serbest metin açıklama biçimlendirmesini nasıl ayarlayacağınızı öğrenin. |
 | [Kelimeleri Sil](./strikeoutwords/) | Bu kapsamlı adım adım kılavuzla .NET için Aspose.PDF'yi kullanarak bir PDF'deki kelimeleri nasıl çizeceğinizi öğrenin. Belge düzenleme becerilerinizi geliştirin. |
 | [Ücretsiz Metin PDF Açıklamasını Güncelle](./updatefreetextannotation/) Bu adım adım kılavuzla Aspose.PDF for .NET'i kullanarak PDF belgelerindeki serbest metin açıklamalarını nasıl güncelleyeceğinizi öğrenin.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

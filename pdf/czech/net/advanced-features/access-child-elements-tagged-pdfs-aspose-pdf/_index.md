@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přístup k podřízeným prvkům a jejich úprava v tagovaných PDF souborech pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -178,12 +171,3 @@ A: Ano, podporu můžete získat prostřednictvím fór Aspose nebo kontaktovat 
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu jste na dobré cestě k efektivní správě a vylepšování tagovaných PDF souborů pomocí Aspose.PDF pro .NET. Přeji vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

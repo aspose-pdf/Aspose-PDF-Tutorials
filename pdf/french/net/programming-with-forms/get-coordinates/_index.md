@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir les coordonnées du champ du formulaire PDF
 
 ## Introduction
@@ -153,11 +147,3 @@ Aspose.PDF est compatible avec les applications .NET Framework et .NET Core. Pou
 
 ### Où puis-je obtenir de l'aide pour Aspose.PDF ?
 Vous pouvez trouver du soutien et poser des questions dans l'Aspose [forum d'assistance](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

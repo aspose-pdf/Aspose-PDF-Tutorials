@@ -66,10 +66,6 @@ title: Cách tóm tắt PDF bằng Aspose.Pdf.AI – hướng dẫn đầy đủ
 url: /vi/net/text-operations/how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tóm tắt PDF với Aspose.Pdf.AI – hướng dẫn đầy đủ
 
 Nếu bạn cần **cách tóm tắt PDF** trong một ứng dụng .NET, hướng dẫn này sẽ cho bạn một giải pháp sẵn sàng chạy. Bạn sẽ thấy cách chuyển đổi PDF thành bản tóm tắt, tạo file PDF tóm tắt, và trích xuất tóm tắt từ PDF bằng Aspose.Pdf.AI và dịch vụ OpenAI.
@@ -263,17 +259,10 @@ Thử nghiệm với các giá trị temperature khác nhau, kỹ thuật prompt
 
 *Bạn đã có một giải pháp hoàn chỉnh, sẵn sàng sản xuất để tóm tắt PDF bằng Aspose.Pdf.AI và OpenAI. Triển khai, tùy biến và để AI thực hiện phần công việc nặng nhọc của việc trích xuất nội dung.*
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Extract PDF Page Properties Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
 - [How to Extract Images from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
 - [How to Extract Hyperlinks from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

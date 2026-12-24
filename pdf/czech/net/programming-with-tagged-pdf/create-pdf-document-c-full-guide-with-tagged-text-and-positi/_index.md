@@ -29,10 +29,6 @@ title: Vytvoření PDF dokumentu v C# – Kompletní průvodce s označeným tex
 url: /cs/net/programming-with-tagged-pdf/create-pdf-document-c-full-guide-with-tagged-text-and-positi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF dokumentu C# – Kompletní průvodce s označeným textem a umístěním
 
 Už jste se někdy zamýšleli, jak **vytvořit PDF dokument C#**, který nejen dobře vypadá, ale také obsahuje správnou strukturu pro přístupnost? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují přidat prázdnou stránku pdf, vložit označený obsah a přesně umístit text – a to vše najednou.
@@ -179,13 +175,7 @@ Neváhejte upravit souřadnice, vyměnit písma nebo rozšířit hierarchii tag�
 
 Šťastné kódování!
 
-
 ## Související tutoriály
 
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Create Tagged PDFs with Aspose.PDF for .NET&#58; A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

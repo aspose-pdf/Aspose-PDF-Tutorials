@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF ファイルに添付ファイルを追加する方法
 
 ## 導入
@@ -167,11 +160,3 @@ A: `RemoveAttachments` 以前に追加されたファイルをデタッチする
 - **サポート**： [Aspose PDF フォーラム](https://forum.aspose.com/c/pdf/10)
 
 これらのリソースを参照して理解を深め、アプリケーションで Aspose.PDF for .NET の可能性を最大限に活用してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

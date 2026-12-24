@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة حدود نصية في ملف PDF
 
 ## مقدمة
@@ -161,11 +155,3 @@ Aspose.PDF for .NET هي مكتبة قوية تسمح للمطورين بإنش�
 
 ### ماذا لو كنت بحاجة إلى ترخيص مؤقت؟
 يوفر Aspose [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) خيار للمطورين الذين يحتاجون إلى تقييم المكتبة لفترة محدودة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

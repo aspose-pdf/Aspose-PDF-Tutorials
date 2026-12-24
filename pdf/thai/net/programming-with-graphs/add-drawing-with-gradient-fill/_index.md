@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มภาพวาดด้วยการเติมแบบไล่เฉดสี
 
 ## การแนะนำ
@@ -139,11 +133,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีอันท
 
 ### จะเกิดอะไรขึ้นหากฉันต้องการความช่วยเหลือในการใช้ Aspose.PDF?
 หากคุณประสบปัญหาใดๆ คุณสามารถขอความช่วยเหลือได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

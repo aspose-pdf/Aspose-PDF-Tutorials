@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till lager i en PDF-fil med Java
 
 I den här steg-för-steg-guiden ska vi utforska hur man lägger till lager i en PDF-fil med hjälp av Java och Aspose.PDF för Java-biblioteket. Lager, även kända som valfria innehållsgrupper (OCG), låter dig organisera innehåll i ett PDF-dokument och kontrollera dess synlighet. Detta kan vara särskilt användbart när du vill skapa interaktiva PDF-filer eller ge olika vyer av samma dokument.
@@ -116,13 +110,4 @@ Du kan tillämpa olika egenskaper på enskilda lager genom att komma åt deras r
 ### Var kan jag hitta mer dokumentation och exempel för Aspose.PDF för Java?
 Du hittar omfattande dokumentation och kodexempel för Aspose.PDF för Java på Asposes webbplats: [Aspose.PDF för Java-dokumentation](https://reference.aspose.com/pdf/java/).
 
-
 den här omfattande guiden har vi gått igenom processen att lägga till lager i en PDF-fil med hjälp av Java och Aspose.PDF för Java. Du har lärt dig hur du konfigurerar din utvecklingsmiljö, integrerar biblioteket, skapar ett PDF-dokument, lägger till lager, organiserar dem och sparar den modifierade PDF-filen. Vi hoppas att den här handledningen har varit informativ och hjälpsam för dina PDF-hanteringsbehov. Om du har ytterligare frågor kan du läsa Vanliga frågor eller besöka dokumentationen för Aspose.PDF för Java för mer information.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

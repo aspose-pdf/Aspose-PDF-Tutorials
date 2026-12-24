@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java 向け PDF 透かしと背景のチュートリアル
 
 Java開発者向けのAspose.PDFの透かしと背景に関するチュートリアルで、ドキュメントのブランディングと保護をマスターしましょう。これらの実践的なガイドでは、テキストと画像の透かしの追加、カスタム背景の実装、ページ装飾要素の適用、透明度と位置の調整方法を説明します。各チュートリアルには、実用的なJavaコードサンプルが含まれており、読みやすさを維持しながら、ドキュメントのステータス、所有権、機密性を示すプロフェッショナルな透かしと背景でPDFドキュメントを強化する方法を示します。
@@ -29,11 +24,3 @@ Aspose.PDF for Java を使って、PDF ドキュメントにページスタン�
 - [Aspose.PDF for Javaをダウンロード](https://releases.aspose.com/pdf/java/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

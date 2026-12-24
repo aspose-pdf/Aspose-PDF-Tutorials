@@ -31,10 +31,6 @@ title: 在 C# 中验证 PDF 数字签名 – 验证 PDF 签名
 url: /zh/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-validate-pdf-signature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中验证 PDF 数字签名 – 验证 PDF 签名
 
 如果您需要在 .NET 应用程序中 **验证 PDF 数字签名**，本指南将向您展示如何使用 Aspose.PDF 以编程方式 **验证 PDF 签名**。您将看到一个完整且可运行的示例，该示例加载已签名的 PDF，检查每个签名，并报告是否有签名被篡改。
@@ -230,8 +226,3 @@ Signature ID: 1, Compromised: False
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

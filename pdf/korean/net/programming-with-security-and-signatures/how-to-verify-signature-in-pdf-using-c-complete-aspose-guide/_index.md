@@ -23,10 +23,6 @@ title: C#를 사용하여 PDF에서 서명 검증하기 – 완전한 Aspose 가
 url: /ko/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 PDF에서 서명을 검증하는 방법 – 완전한 Aspose 가이드
 
 Ever wondered **how to verify signature** in a PDF without pulling your hair out? You're not alone. Many developers hit a wall when they need to **pdf signature verification** for compliance or audit reasons, and the usual “just trust the library” approach can backfire.  
@@ -189,8 +185,3 @@ using (var pdfDocument = new Document(pdfPath))
 **요약하면**, 이제 C#와 Aspose를 사용해 PDF에서 **how to verify signature**하는 방법, 손상된 서명을 감지하는 방법, 검증이 실패했을 때 대처 방법을 정확히 알게 되었습니다. 이 접근 방식은 견고하며, 다중 서명을 지원하고, 더 큰 문서 처리 파이프라인에 통합할 수 있습니다.
 
 이 시나리오에 변형이 있나요? 검증이 아니라 PDF에 서명해야 하거나, 암호화된 PDF를 다루고 있다면 댓글을 남겨 주세요. 함께 그 방안을 살펴보겠습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

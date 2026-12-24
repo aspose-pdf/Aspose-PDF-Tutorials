@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πλήρης οδηγός: Μετατροπή PDF σε HTML χρησιμοποιώντας το Aspose.PDF .NET με προσαρμοσμένες στρατηγικές
 
 ## Εισαγωγή
@@ -229,11 +222,3 @@ private static string CustomSaveOfFontsAndImages(SaveOptions.ResourceSavingInfo 
    - Ανατρέξτε στην τεκμηρίωση του Aspose.PDF για συμβουλές αντιμετώπισης προβλημάτων και στα φόρουμ κοινότητας για υποστήριξη.
 5. **Υπάρχει τρόπος να κάνω προεπισκόπηση του HTML που έχει μετατραπεί πριν το αποθηκεύσω;**
    - Ενώ η άμεση προεπισκόπηση δεν είναι διαθέσιμη, μπορείτε να αποθηκεύσετε ενδιάμεσα αποτελέσματα και να τα δείτε σε ένα πρόγραμμα περιήγησης ιστού για επικύρωση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

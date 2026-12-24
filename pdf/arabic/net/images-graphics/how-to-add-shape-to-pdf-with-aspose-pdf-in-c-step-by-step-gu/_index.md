@@ -44,10 +44,6 @@ title: كيفية إضافة شكل إلى ملف PDF باستخدام Aspose.PD
 url: /ar/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة شكل إلى PDF باستخدام Aspose.PDF في C# – دليل كامل
 
 هل تساءلت يومًا **كيفية إضافة شكل إلى PDF** دون التعامل مع تدفقات البايت منخفضة المستوى؟ في العديد من التطبيقات الواقعية تحتاج إلى تمييز منطقة، تسطير فقرة، أو ببساطة رسم مربع حدود لحقل التوقيع. الخبر السار هو أن Aspose.PDF يجعل ذلك سهلًا. في هذا الدليل سنقوم بتحميل مستند PDF في C#، رسم مستطيل، وحفظ النتيجة—لا أكثر ولا أقل.
@@ -264,8 +260,3 @@ Document pdfDoc = new Document(inputPath, new LoadOptions { Password = "mySecret
 - [إنشاء مستند PDF باستخدام Aspose.PDF – إضافة صفحة، شكل وحفظ](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [كيفية إضافة وتخصيص أرقام الصفحات في ملفات PDF باستخدام Aspose.PDF لـ .NET | دليل تعديل المستندات](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [كيفية إضافة روابط تشعبية في ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

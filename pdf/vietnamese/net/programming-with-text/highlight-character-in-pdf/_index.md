@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm nổi bật ký tự trong tệp PDF
 
 ## Giới thiệu
@@ -167,11 +161,3 @@ Có, cần phải có giấy phép hợp lệ để sử dụng cho mục đích
 
 ### Tôi có thể tìm thêm tài liệu ở đâu?
 Bạn có thể tham khảo [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) để biết thông tin chi tiết hơn về cách triển khai và các tính năng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

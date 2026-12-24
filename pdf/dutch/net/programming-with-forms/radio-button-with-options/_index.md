@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Keuzerondje met opties
 
 ## Invoering
@@ -208,11 +202,3 @@ Ja, u kunt de functionaliteiten van Aspose.PDF verkennen door een [gratis proefv
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.PDF?
 Voor ondersteuning kunt u terecht op de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor hulp van experts en leden van de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

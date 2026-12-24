@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo một tập sách PDF bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -152,12 +145,3 @@ Hãy thoải mái thử áp dụng những gì bạn đã học vào một dự 
 - **Ủng hộ**: Tham gia thảo luận và nhận trợ giúp tại [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10). 
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn cải thiện tài liệu PDF của mình bằng cách định dạng sách nhỏ chuyên nghiệp bằng Aspose.PDF .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

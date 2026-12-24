@@ -29,10 +29,6 @@ title: C# ile PDF Belgesi Oluşturma – Etiketli Metin ve Konumlandırma İçer
 url: /tr/net/programming-with-tagged-pdf/create-pdf-document-c-full-guide-with-tagged-text-and-positi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesi Oluşturma C# – Etiketli Metin ve Konumlandırma ile Tam Kılavuz
 
 Hiç **PDF belge oluşturma C#** ile sadece güzel görünen değil, aynı zamanda erişilebilirlik için uygun bir yapı içeren bir PDF oluşturmayı merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, boş bir sayfa eklemek, etiketli içerik gömmek ve metni tam olarak konumlandırmak gerektiğinde zorlanıyor.
@@ -179,13 +175,7 @@ Koordinatları, yazı tiplerini değiştirin ya da etiket hiyerarşisini genişl
 
 İyi kodlamalar!
 
-
 ## İlgili Öğreticiler
 
 - [Aspose.PDF ile PDF Belgesi Oluşturma – Sayfa, Şekil Ekleme ve Kaydetme](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Aspose.PDF for .NET ile Etiketli PDF’ler Oluşturma: Erişilebilirlik ve Belge Yapısını Geliştirme İçin Tam Kılavuz](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

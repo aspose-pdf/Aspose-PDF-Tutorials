@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst roteren met behulp van een tekstfragment in een PDF-bestand
 
 ## Invoering
@@ -175,11 +169,3 @@ Nee, je kunt zoveel tekstfragmenten toevoegen als je wilt. Zorg er alleen voor d
 
 ### Kan ik tekstfragmenten nog wijzigen nadat ik ze heb toegevoegd?
 Ja, nadat u een tekstfragment hebt toegevoegd, kunt u de eigenschappen ervan nog bijwerken of het van de pagina verwijderen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

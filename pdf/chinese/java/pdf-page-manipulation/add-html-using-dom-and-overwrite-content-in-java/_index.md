@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 DOM 添加 HTML 并在 Java 中覆盖内容
-
 
 ## 介绍
 
@@ -105,12 +98,3 @@ pdfDocument.save("output.pdf");
 
 ### 5. 还有其他可用于处理 PDF 的 Java 库吗？
    虽然 Aspose.PDF for Java 是一个强大的选择，但您也可以探索其他库，例如 iText 和 PDFBox，以便在 Java 中处理 PDF。每个库都有其独特的特性和功能，因此请选择最适合您项目需求的库。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

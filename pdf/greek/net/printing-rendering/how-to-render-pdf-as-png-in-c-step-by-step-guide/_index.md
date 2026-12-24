@@ -24,10 +24,6 @@ title: Πώς να αποδώσετε PDF ως PNG σε C# – Οδηγός βή
 url: /el/net/printing-rendering/how-to-render-pdf-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Μετατρέψετε PDF σε PNG σε C# – Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποδώσετε PDF** σελίδες σε καθαρά αρχεία PNG χωρίς να ασχοληθείτε με κλήσεις χαμηλού επιπέδου GDI+; Δεν είστε μόνοι. Σε πολλά έργα—σκεφτείτε γεννήτριες τιμολογίων, υπηρεσίες μικρογραφιών ή αυτοματοποιημένες προεπισκοπήσεις εγγράφων—χρειάζεται να μετατρέψετε ένα PDF σε εικόνα που οι φυλλομετρητές και οι κινητές εφαρμογές μπορούν να εμφανίσουν αμέσως.
@@ -241,8 +237,3 @@ namespace PdfToPngDemo
 ---
 
 ![how to render pdf example](image.png){alt="πώς να αποδώσετε pdf παράδειγμα"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

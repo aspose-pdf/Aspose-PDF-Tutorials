@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดการจัดตำแหน่งสำหรับวัตถุแสตมป์ข้อความใน PDF โดยใช้ Java
-
 
 ## การแนะนำ
 
@@ -117,11 +110,3 @@ textStamp.setHorizontalAlignment(HorizontalAlignment.Center);
 ### มีตัวเลือกการจัดตำแหน่งขั้นสูงให้เลือกใช้หรือไม่
 
 ใช่ Aspose.PDF สำหรับ Java นำเสนอตัวเลือกการจัดตำแหน่งขั้นสูง รวมถึงการจัดตำแหน่งข้อความให้ตรงกลางทั้งในแนวนอนและแนวตั้ง การจัดตำแหน่งให้ตรงกับขอบที่กำหนด และอื่นๆ อีกมากมาย สำรวจเอกสารประกอบเพื่อดูตัวอย่างโดยละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

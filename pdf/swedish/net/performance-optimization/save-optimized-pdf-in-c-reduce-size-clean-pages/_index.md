@@ -22,10 +22,6 @@ title: Spara optimerad PDF i C# – Minska storlek och rensa sidor
 url: /sv/net/performance-optimization/save-optimized-pdf-in-c-reduce-size-clean-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara optimerad PDF – Komplett C#‑handledning
 
 Har du någonsin undrat hur man **sparar optimerad PDF** utan att spendera timmar på att justera inställningar? Du är inte ensam. Många utvecklare stöter på problem när en genererad PDF blåser upp till flera megabyte, eller när kvarvarande resurser gör filen svullen. Den goda nyheten? Med några få rader kod kan du rensa en PDF‑sida, krympa filen och få ett slimmat, produktionsklart dokument.
@@ -202,8 +198,3 @@ Genom att följa dessa steg kommer du konsekvent att **optimera PDF‑storlek**,
 **Nästa steg** du kan utforska inkluderar batch‑bearbetning av hela mappar, integrering av optimeraren i ett ASP.NET‑API, eller experimentera med lösenordsskydd efter komprimering. Varje av dessa ämnen bygger naturligt på de koncept vi har diskuterat—så var gärna experimentell och dela dina resultat.  
 
 Har du frågor eller en knepig PDF som vägrar krympa? Lägg en kommentar nedan så felsöker vi tillsammans. Lycka till med kodandet, och njut av de slankare PDF‑filerna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

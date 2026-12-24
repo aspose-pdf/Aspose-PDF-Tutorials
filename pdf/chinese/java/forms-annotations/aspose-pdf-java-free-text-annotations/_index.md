@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 向 PDF 添加自由文本注释
 
 ## 介绍
@@ -202,11 +197,3 @@ class SavePDF {
 
 **第四季度**：如何高效处理大型 PDF 文件？
 **A4**：通过分块处理文档并及时释放资源来优化内存使用情况。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

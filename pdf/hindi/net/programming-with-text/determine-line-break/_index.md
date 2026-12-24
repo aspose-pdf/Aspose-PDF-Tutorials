@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में लाइन ब्रेक निर्धारित करें
 
 ## परिचय
@@ -108,11 +102,3 @@ Aspose.PDF .NET का उपयोग करके PDF दस्तावेज
 
 ### क्या मैं खरीदने से पहले Aspose.PDF आज़मा सकता हूँ?
 ज़रूर! आप अनुरोध कर सकते हैं [मुफ्त परीक्षण](https://releases.aspose.com/) पुस्तकालय की विशेषताओं का परीक्षण करने के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

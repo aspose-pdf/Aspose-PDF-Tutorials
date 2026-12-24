@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить целевую ссылку в PDF-файле
 
 ## Введение
@@ -164,11 +158,3 @@ Aspose.PDF для .NET — это библиотека, которая позв�
 
 ### Где я могу найти больше примеров или поддержку для Aspose.PDF?
 Вы можете найти подробную документацию и поддержку сообщества на [Страница документации Aspose PDF](https://reference.aspose.com/pdf/net/) и [Форум поддержки](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET'te Gömülü Kaynak Yoluyla Aspose.PDF Lisansı Nasıl Kurulur
 
 ## giriiş
@@ -183,12 +176,3 @@ Artık Aspose.PDF .NET için gömülü bir kaynak lisansı kurma konusunda ustal
 - **Ücretsiz Deneme**: [Aspose Ücretsiz Deneme](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans**: [Geçici Lisans Başvurusu Yapın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

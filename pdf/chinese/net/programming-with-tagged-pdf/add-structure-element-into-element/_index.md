@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将结构元素添加到元素中
 
 ## 介绍
@@ -199,11 +193,3 @@ Aspose.PDF for .NET 是一个库，使开发人员能够以编程方式创建、
 
 ### 如何购买 Aspose.PDF 的许可证？
 您可以直接从 Aspose 网站购买许可证 [这里](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

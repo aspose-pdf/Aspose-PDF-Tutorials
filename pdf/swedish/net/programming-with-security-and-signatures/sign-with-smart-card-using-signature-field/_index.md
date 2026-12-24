@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Signera med smartkort med hjälp av signaturfältet
 
 ## Introduktion
@@ -197,11 +191,3 @@ Du kan använda `PdfFileSignature` klassen i Aspose.PDF för att verifiera signa
 
 ### Var kan jag hitta mer dokumentation om Aspose.PDF?
 Du kan kontrollera [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/) för mer information och exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

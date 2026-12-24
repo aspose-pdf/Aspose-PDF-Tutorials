@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 將 XML 轉換為 PDF：逐步指南
 
 ## 介紹
@@ -211,11 +204,3 @@ namespace XMLToPDFConversion
 - **購買：** 訪問 [Aspose 購買頁面](https://purchase.aspose.com/buy) 了解更多。
 - **免費試用：** 開始免費試用 [Aspose 免費試用](https://downloads。aspose.com/pdf/net/).
 - **臨時執照：** 申請臨時許可證 [Aspose 臨時許可證](https://purchase。aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

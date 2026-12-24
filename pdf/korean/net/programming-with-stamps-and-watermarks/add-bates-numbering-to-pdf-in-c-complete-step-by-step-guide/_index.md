@@ -29,10 +29,6 @@ title: C#에서 PDF에 베이츠 번호 추가 – 완전 단계별 가이드
 url: /ko/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF에 베이츠 번호 추가 – 완전 단계별 가이드
 
 PDF에 **베이츠 번호(bates numbering)** 를 추가해야 하는데 C#에서는 어디서 시작해야 할지 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다. 많은 법률, 의료, 보관 워크플로우에서 각 페이지에 고유 식별자를 스탬프하는 것은 필수이며, 이를 프로그래밍으로 처리하면 수작업을 크게 줄일 수 있습니다.
@@ -204,8 +200,3 @@ class Program
 - [Add page numbers pdf with C# – Full Step‑by‑Step Guide](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET \| Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Add Images & Page Numbers to PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

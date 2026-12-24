@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java Kullanarak PDF Sayfasından Belirli Bir Görüntüyü Nasıl Kaldırabilirsiniz
 
 ## giriiş
@@ -169,11 +164,3 @@ A5: Şunu kullanın: `decrypt` Herhangi bir değişiklik yapmadan önce şifreni
 - **Destek**: [Aspose Topluluk Forumu](https://forum.aspose.com/c/pdf/10)
 
 Artık bu bilgiye sahip olduğunuza göre, hadi bunu projelerinize uygulamaya çalışın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

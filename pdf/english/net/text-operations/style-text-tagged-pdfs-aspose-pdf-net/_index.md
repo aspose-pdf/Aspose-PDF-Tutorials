@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Styling Text in Tagged PDFs with Aspose.PDF for .NET
 
 ## Introduction
@@ -168,11 +161,3 @@ We encourage you to try out the solution discussed today in your projects and se
 - **Purchase**: Buy a license through [Aspose Purchase Portal](https://purchase.aspose.com/buy)
 - **Free Trial**: Start with a free trial via [Aspose Free Trials](https://releases.aspose.com/pdf/net/)
 - **Temporary License**: Obtain a temporary license at [Aspose Temporary Licenses](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

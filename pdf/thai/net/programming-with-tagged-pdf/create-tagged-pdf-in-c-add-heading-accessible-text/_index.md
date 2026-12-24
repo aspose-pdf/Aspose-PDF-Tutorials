@@ -22,10 +22,6 @@ title: สร้าง PDF ที่มีแท็กใน C# – เพิ่
 url: /th/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessible-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่มีแท็กใน C# – เพิ่มหัวเรื่องและข้อความที่เข้าถึงได้
 
 เคยต้อง **สร้างไฟล์ PDF ที่มีแท็ก** แต่ไม่รู้ว่าจะเริ่มจากตรงไหนหรือไม่? ในบทเรียนนี้เราจะพาคุณผ่านขั้นตอนทั้งหมดเพื่อเพิ่มหัวเรื่องใน PDF, ตั้งค่าข้อความที่เข้าถึงได้, และแม้แต่เพิ่มหน้าใหม่ใน PDF — ทั้งหมดโดยใช้ Aspose.Pdf สำหรับ .NET  
@@ -190,8 +186,3 @@ using (MemoryStream ms = new MemoryStream())
 ### TL;DR
 
 คุณได้เรียนรู้วิธี **สร้าง PDF ที่มีแท็ก** ด้วย Aspose.Pdf, **เพิ่มหัวเรื่องใน PDF**, **ตั้งค่าข้อความที่เข้าถึงได้**, และ **เพิ่มหน้าใน PDF** เมื่อจำเป็น ตัวอย่างที่สมบูรณ์และทำงานได้ด้านบนพร้อมใช้งานในโครงการ .NET ใด ๆ ทดลองเปลี่ยนระดับหัวเรื่อง, ฟอนต์, และแท็กเพิ่มเติม — PDF ที่เข้าถึงได้ต่อไปของคุณอยู่แค่ไม่กี่บรรทัดโค้ดเท่านั้น ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

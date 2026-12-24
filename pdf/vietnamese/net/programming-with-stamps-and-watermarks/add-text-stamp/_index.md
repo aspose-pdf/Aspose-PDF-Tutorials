@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Dấu Văn Bản Vào Tệp PDF
 
 ## Giới thiệu
@@ -165,11 +159,3 @@ Bạn có thể nộp đơn xin giấy phép tạm thời bằng cách truy cậ
 
 ### Tôi có thể tìm hỗ trợ cho Aspose.PDF ở đâu?
 Hỗ trợ cho Aspose.PDF có sẵn trên [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

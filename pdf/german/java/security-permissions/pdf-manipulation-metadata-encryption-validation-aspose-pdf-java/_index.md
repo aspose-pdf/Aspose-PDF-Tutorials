@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-Manipulation meistern: Metadaten extrahieren und Verschlüsselung validieren mit Aspose.PDF für Java
 
 ## Einführung
@@ -185,11 +180,3 @@ Sie beherrschen nun die Extraktion von Metadaten und die Validierung der Verschl
 - **Kostenlose Testversion:** Testen Sie die Funktionen mit einer kostenlosen Testversion auf der [Seite „Kostenlose Testversionen“](https://releases.aspose.com/pdf/java/)
 
 Fühlen Sie sich ermutigt, diese Lösungen in Ihren Projekten zu erkunden und umzusetzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

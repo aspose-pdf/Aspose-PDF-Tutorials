@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF にテキスト スタンプを追加する方法
 
 ## 導入
@@ -208,11 +201,3 @@ Aspose.PDF での作業中に最適なパフォーマンスを確保するには
 - **サポートフォーラム**： [Aspose PDF コミュニティフォーラム](https://forum.aspose.com/c/pdf/10)
 
 これらのテクニックを習得することで、ドキュメントワークフローを強化し、特定のニーズに合わせてプロフェッショナルにマークされたPDFを提供できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

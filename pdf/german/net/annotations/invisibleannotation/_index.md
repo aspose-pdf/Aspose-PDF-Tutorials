@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unsichtbare Anmerkungen in PDF-Dateien
 
 ## Einführung
@@ -124,11 +118,3 @@ Wiederholen Sie den Vorgang zum Erstellen einer Anmerkung einfach für jede Anme
 
 ### Was ist, wenn mein PDF-Dokument mehrere Seiten hat?  
 Sie können die Seitenzahl beim Erstellen der Anmerkung angeben, indem Sie die `doc.Pages[1]` zum gewünschten Seitenindex.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

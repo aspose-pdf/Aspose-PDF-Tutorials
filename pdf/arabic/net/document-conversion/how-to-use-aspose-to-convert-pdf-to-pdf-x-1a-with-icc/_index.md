@@ -53,10 +53,6 @@ title: كيفية استخدام Aspose لتحويل PDF إلى PDF/X‑1A مع 
 url: /ar/net/document-conversion/how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تستخدم Aspose لتحويل PDF إلى PDF/X‑1A مع ICC
 
 إذا كنت بحاجة إلى **how to use Aspose** لتحويل PDF موثوق، فإن هذا الدليل يوضح لك بالضبط كيفية تحويل ملف PDF عادي إلى ملف PDF/X‑1A مع **specifying an ICC profile**. تعمل الطريقة مع أحدث نسخة من Aspose.Pdf لـ .NET وتحتاج فقط إلى بضع أسطر من الشيفرة.
@@ -141,8 +137,6 @@ class PdfX1AConverter
 
 جمع الخطوات الثلاث معًا ينتج برنامجًا مكتملًا يمكنك نسخه ولصقه في Visual Studio أو Rider أو أي محرر .NET.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -150,8 +144,3 @@ class PdfX1AConverter
 - [كيفية ضبط ICC في تحويل Aspose PDF – دليل كامل](/pdf/english/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
 - [كيفية تحويل ملفات PDF إلى PDF/A باستخدام Aspose.PDF للـ Java : دليل خطوة بخطوة](/pdf/english/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
 - [كيفية تتبع تقدم تحويل PDF باستخدام Aspose.PDF لـ .NET : دليل خطوة بخطوة](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

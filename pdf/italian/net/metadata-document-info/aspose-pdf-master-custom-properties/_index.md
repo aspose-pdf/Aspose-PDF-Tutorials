@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le proprietà personalizzate nei PDF con Aspose.PDF per .NET
 
 ## Introduzione
@@ -158,12 +151,3 @@ Esplora ulteriormente integrando queste tecniche nei tuoi progetti esistenti o s
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Seguendo questa guida, ora sarai pronto a gestire facilmente le proprietà personalizzate dei PDF utilizzando Aspose.PDF per .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

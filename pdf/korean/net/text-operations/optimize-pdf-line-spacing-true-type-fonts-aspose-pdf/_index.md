@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 TrueType 글꼴로 PDF 줄 간격 조정
 
 ## 소개
@@ -169,12 +162,3 @@ Aspose.PDF는 개발자가 다양한 프로그래밍 환경에서 PDF 파일을 
 - **무료 체험:** [여기에서 다운로드하세요](https://releases.aspose.com/pdf/net/)
 - **임시 면허:** [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 커뮤니티 지원](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

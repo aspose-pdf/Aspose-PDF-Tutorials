@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عنصر جدول الأنماط في PDF باستخدام Java
-
 
 ## مقدمة
 
@@ -147,11 +140,3 @@ pdfDocument.save("styled_table_example.pdf");
 ### أين يمكنني العثور على مزيد من الوثائق الخاصة بـ Aspose.PDF لـ Java؟
 
 يمكنك العثور على وثائق مفصلة ومراجع API لـ Aspose.PDF لـ Java على [توثيق Aspose.PDF لـ Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

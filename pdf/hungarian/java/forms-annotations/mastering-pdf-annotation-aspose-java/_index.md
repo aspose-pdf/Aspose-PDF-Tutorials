@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-jegyzetek kezelésének elsajátítása Aspose.PDF Java-val: Átfogó útmutató
 
 ## Bevezetés
@@ -181,11 +176,3 @@ Mostanra már alaposan ismernie kell a PDF-jegyzetek megnyitásának és cikluso
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el az Aspose.PDF PDF-manipuláció elsajátításának útját Java nyelven, és bontsa ki dokumentumkezelési megoldásaiban rejlő összes lehetőséget!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

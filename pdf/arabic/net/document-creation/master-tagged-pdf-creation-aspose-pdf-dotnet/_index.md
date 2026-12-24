@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء ملفات PDF المميزة باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -189,11 +182,3 @@ public class AddImageAsLink
 - **تحسين أحجام الصور**:استخدم صورًا ذات حجم مناسب لتقليل أوقات التحميل وأحجام الملفات.
 ## خاتمة
 إنشاء ملفات PDF مُعلَّمة باستخدام Aspose.PDF لـ .NET سهلٌ للغاية باتباع الإرشادات الصحيحة. من خلال ضبط خصائص المستند، وإضافة الروابط، وتضمين الصور، يمكنك إنشاء مستندات سهلة الوصول ومتوافقة مع محركات البحث. واصل استكشاف إمكانيات Aspose.PDF من خلال التعمق في وثائقه الشاملة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 70
 url: /net/programming-with-security-and-signatures/extracting-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extracting Image
 
 ## Introduction
@@ -142,11 +136,3 @@ You can save extracted images in various formats, including JPEG, PNG, BMP, etc.
 
 ### Where can I find more resources for Aspose.PDF?  
 You can check the [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/) for further resources and examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

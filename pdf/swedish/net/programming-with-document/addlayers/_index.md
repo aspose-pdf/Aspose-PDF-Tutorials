@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till lager i PDF-fil
 
 ## Introduktion
@@ -157,11 +151,3 @@ Ja, du kan få tillgång till en gratis provversion [här](https://releases.aspo
 
 ### Var kan jag hitta stöd för Aspose.PDF?
 Du kan be om hjälp i Aspose supportforum [här](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

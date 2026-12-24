@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET में कस्टम इमेज पथ के साथ PDF को HTML में बदलें
 
 ## .NET के लिए Aspose.PDF का उपयोग करके अपने PDF को इंटरैक्टिव HTML में बदलें
@@ -184,11 +177,3 @@ Aspose.PDF के साथ काम करते समय:
 
 ## निष्कर्ष
 इस ट्यूटोरियल में, आपने सीखा है कि इमेज पथों को कस्टमाइज़ करते हुए Aspose.PDF का उपयोग करके .NET में PDF को HTML में कैसे परिवर्तित किया जाए। यह क्षमता कुशल संसाधन प्रबंधन और प्रस्तुति गुणवत्ता सुनिश्चित करके वेब अनुप्रयोगों में PDF सामग्री के एकीकरण को बढ़ाती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

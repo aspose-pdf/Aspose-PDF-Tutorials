@@ -7,12 +7,6 @@ weight: 400
 url: /net/programming-with-text/rotate-text-using-text-fragment-and-paragraph/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotate Text Using Text Fragment And Paragraph
 
 ## Introduction
@@ -191,11 +185,3 @@ You can rotate text by setting the `Rotation` property of a `TextFragment` objec
 ### Where can I find support for Aspose.PDF?
 
 For any support or queries, you can visit the [Aspose Support Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

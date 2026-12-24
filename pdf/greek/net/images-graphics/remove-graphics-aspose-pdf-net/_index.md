@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αφαιρέσετε αντικείμενα γραφικών από PDF χρησιμοποιώντας το Aspose.PDF .NET
 
 ## Εισαγωγή
@@ -154,11 +147,3 @@ doc.Save(dataDir + "No_Graphics_out.pdf");
 - **Δωρεάν δοκιμή:** [Ξεκινήστε τη δωρεάν δοκιμή σας](https://releases.aspose.com/pdf/net/)
 - **Προσωρινή Άδεια:** [Αίτηση για προσωρινή άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Γίνετε μέλος της υποστήριξης της κοινότητας](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

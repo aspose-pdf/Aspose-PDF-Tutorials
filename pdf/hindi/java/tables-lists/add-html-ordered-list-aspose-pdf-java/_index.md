@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF के साथ PDF में HTML ऑर्डर की गई सूची कैसे जोड़ें
 ## परिचय
 आज के डिजिटल परिदृश्य में गतिशील और आकर्षक PDF दस्तावेज़ बनाना आवश्यक है। यह ट्यूटोरियल आपको Aspose.PDF for Java का उपयोग करके एक नए PDF दस्तावेज़ में HTML क्रमबद्ध सूची जोड़ने की प्रक्रिया के माध्यम से मार्गदर्शन करेगा, जिससे आपके दस्तावेज़ीकरण वर्कफ़्लो में वृद्धि होगी।
@@ -111,11 +106,3 @@ doc.save(outputDir + "/AddHTMLOrderedListIntoDocuments_out.pdf");
 - **खरीदना**: [Aspose लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: [Aspose को निःशुल्क आज़माएँ](https://releases.aspose.com/pdf/java/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

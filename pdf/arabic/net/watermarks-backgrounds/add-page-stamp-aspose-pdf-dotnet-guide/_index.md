@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة طوابع الصفحات في ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -153,11 +146,3 @@ license.SetLicense("path_to_your_license_file.lic");
 - **نسخة تجريبية مجانية**:ابدأ بالتجربة مع [تجارب مجانية لـ Aspose](https://releases.aspose.com/pdf/net/) 
 
 نأمل أن يساعدك هذا الدليل على دمج ختم الصفحات بسلاسة في تطبيقاتك. إذا وجدته مفيدًا، شاركه مع الآخرين الذين قد يستفيدون منه!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

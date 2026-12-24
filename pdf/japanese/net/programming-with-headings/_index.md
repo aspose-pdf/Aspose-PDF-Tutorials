@@ -6,12 +6,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 見出しを使ったプログラミング
 
 Aspose.PDF for .NET のチュートリアルでは、PDF ドキュメントの見出しを使ったプログラミングをステップバイステップで習得できます。見出しの追加、スタイル設定、操作方法を学び、PDF ファイルの構造を改善しましょう。
@@ -21,15 +15,5 @@ Aspose.PDF for .NET のチュートリアルでは、PDF ドキュメントの�
 ## チュートリアル
 タイトル | 説明 |
 
-{{< tutorial-card link="./add-heading/" title="Aspose.PDF for .NET を使用して PDF に見出し、言語、タイトルを追加する" imgSrc="./add-heading/images/thumb.png" >}}
-
 | --- | --- | 
 | [PDF ファイルに番号スタイルを適用する](./apply-number-style/) このステップバイステップ ガイドでは、Aspose.PDF for .NET を使用して PDF の見出しにさまざまな数値スタイル (ローマ数字、アルファベット) を適用する方法を学習します。 |   
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

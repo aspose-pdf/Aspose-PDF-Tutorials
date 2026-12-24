@@ -7,12 +7,6 @@
 "weight": 470
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszegmensek keresése oldal PDF fájlban
 
 ## Bevezetés
@@ -42,7 +36,6 @@ using System;
 ```
 
 Miután a lényeg megvan, ugorjunk is bele a lépésről lépésre szóló útmutatóba.
-
 
 ## 1. lépés: Töltse be a PDF dokumentumot
 
@@ -161,11 +154,3 @@ Igen, miután megtaláltad a `TextFragment`, módosíthatja a szöveges tulajdon
 
 ### Ez a módszer titkosított PDF-ekre is alkalmazható?
 Igen, amennyiben a megfelelő jelszóval oldja fel a PDF zárolását.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

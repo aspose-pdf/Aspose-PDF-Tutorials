@@ -45,11 +45,6 @@ url: /hi/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java का उपयोग करके PDF में बुकमार्क कैसे विस्तारित करें
 
 यदि आपने कभी बड़े PDF को खोला है और मैन्युअल रूप से आउटलाइन पेन पर क्लिक किया है, तो आप जानते हैं कि यह कितना निराशाजनक हो सकता है। इस **Aspose PDF Java tutorial** में हम आपको **बुकमार्क को स्वचालित रूप से विस्तारित करने** का तरीका दिखाएंगे ताकि पाठकों को फ़ाइल खुलते ही पूरी सामग्री तालिका दिखाई दे। आप PDF लोड करना, व्यूअर का पेज मोड कॉन्फ़िगर करना, प्रत्येक आउटलाइन एंट्री को विस्तारित करना, और परिणाम को सहेजना सीखेंगे—सिर्फ कुछ ही Java कोड लाइनों के साथ।
@@ -201,11 +196,3 @@ A5: बिल्कुल। उत्पादन उपयोग के लि
 - [How to Create PDF Bookmarks and Manage Navigation Using Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [How to Update PDF Bookmarks Using Aspose.PDF for Java: A Step-by-Step Guide](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Retrieve PDF Bookmarks Java with Aspose.PDF – Full Guide](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

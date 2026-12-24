@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การจัดรูปแบบข้อความใน PDF ที่มีแท็กด้วย Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -163,11 +156,3 @@ document.Save(dataDir + "StyledTaggedPdf.pdf");
 - **ซื้อ**:ซื้อใบอนุญาตผ่านทาง [พอร์ทัลการซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีผ่านทาง [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว**:รับใบอนุญาตชั่วคราวได้ที่ [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

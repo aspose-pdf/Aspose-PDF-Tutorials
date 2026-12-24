@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adicionar campos de formulário a PDFs usando Aspose.PDF para .NET: um guia completo
 
 ## Introdução
@@ -200,11 +193,3 @@ Este guia oferece uma abordagem abrangente para adicionar vários campos de form
 
 **T4: Posso adicionar campos de formulário programaticamente sem modificar o conteúdo existente?**
 - Sim, você pode adicionar campos de formulário sem alterar o conteúdo existente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

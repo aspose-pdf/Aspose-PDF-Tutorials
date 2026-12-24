@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xử lý chú thích PDF hiệu quả với Aspose.PDF .NET
 
 ## Giới thiệu
@@ -169,12 +162,3 @@ A5: Đảm bảo đường dẫn tệp là chính xác và kiểm tra các trư�
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hướng dẫn toàn diện này sẽ giúp bạn bắt đầu sử dụng Aspose.PDF cho .NET và khai thác sức mạnh của việc xử lý chú thích PDF. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

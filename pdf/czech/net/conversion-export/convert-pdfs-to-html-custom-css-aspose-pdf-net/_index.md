@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod PDF do interaktivního HTML s vlastním CSS pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -207,11 +200,3 @@ Při práci s velkými soubory PDF zvažte následující:
 Tento tutoriál vás provedl kroky pro převod PDF souborů do interaktivního HTML pomocí Aspose.PDF .NET. Naučili jste se, jak vyčistit cílové adresáře, inicializovat a konfigurovat nastavení převodu dokumentů a aplikovat vlastní CSS strategie pro vytříbenou webovou prezentaci.
 
 Jste připraveni jít ještě dál? Prozkoumejte další funkce Aspose.PDF a zvažte integraci těchto řešení do širších systémů, jako jsou platformy CMS nebo e-commerce weby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

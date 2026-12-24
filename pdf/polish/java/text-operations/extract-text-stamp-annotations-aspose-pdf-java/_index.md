@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyodrębnianie tekstu z adnotacji stempli w plikach PDF przy użyciu Aspose.PDF Java
 
 ## Wstęp
@@ -169,11 +164,3 @@ Gotowy, aby zacząć? Zanurz się w [Dokumentacja Aspose.PDF](https://reference.
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Życzymy przyjemnego kodowania i poznajemy świat edycji plików PDF z Aspose.PDF dla Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

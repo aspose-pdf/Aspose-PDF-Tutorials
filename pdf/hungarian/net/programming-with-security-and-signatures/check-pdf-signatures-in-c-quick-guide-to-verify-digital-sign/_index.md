@@ -21,10 +21,6 @@ title: PDF-aláírások ellenőrzése C#‑ban – Gyors útmutató a digitális
 url: /hu/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-quick-guide-to-verify-digital-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-aláírások ellenőrzése C#‑ban – Gyors útmutató a digitális aláírások ellenőrzéséhez
 
 Gondolkodtál már azon, hogyan **check PDF signatures** anélkül, hogy a hajadhoz nyúlnál? Nem vagy egyedül. Sok fejlesztőnek gyorsan kell **extract digital signature pdf** információt kinyerni, különösen a dokumentumfolyamatok automatizálásakor. Ebben az útmutatóban egy teljes, azonnal futtatható megoldást láthatsz, amely betölti a PDF‑et, kiolvassa minden aláírás nevét, és kiírja a konzolra. Nincs homályos hivatkozás – csak konkrét kód és világos magyarázat.
@@ -219,8 +215,3 @@ Ne feledd, az aláírások felsorolása csak az első lépés; a teljes ellenőr
 Van kérdésed, vagy találtál egy olyan esetet, amit nem fedtünk le? Írj egy megjegyzést alább, vagy jelezd a GitHub‑on. Boldog kódolást, és legyenek a PDF‑eid mindig megfelelően aláírva!
 
 ![Check PDF signatures example](/images/check-pdf-signatures.png "Screenshot showing console output of check pdf signatures")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

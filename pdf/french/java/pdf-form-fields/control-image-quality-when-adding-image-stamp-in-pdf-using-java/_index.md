@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contrôler la qualité de l'image lors de l'ajout d'un tampon d'image dans un PDF à l'aide de Java
-
 
 ## Introduction au contrôle de la qualité d'image lors de l'ajout d'un tampon d'image dans un PDF à l'aide de Java
 
@@ -102,11 +95,3 @@ Vous pouvez intégrer ce processus d'estampillage d'image à votre application J
 ### Où puis-je trouver plus de documentation sur Aspose.PDF pour Java ?
 
 Vous pouvez vous référer à la documentation Aspose.PDF pour Java [ici](https://reference.aspose.com/pdf/java/) pour des informations détaillées sur ses fonctionnalités et son utilisation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

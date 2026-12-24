@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับบุ๊กมาร์กเด็กในไฟล์ PDF
 
 ## การแนะนำ
@@ -132,11 +126,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีอันท
 
 ### จะเกิดอะไรขึ้นถ้าฉันต้องการการสนับสนุน?
 หากคุณมีคำถามหรือต้องการความช่วยเหลือ คุณสามารถเยี่ยมชมฟอรัมสนับสนุน Aspose ได้ [ที่นี่](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

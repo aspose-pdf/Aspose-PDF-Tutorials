@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ルート構造
 
 ## 導入
@@ -165,11 +159,3 @@ Aspose.PDF for .NET を使ったタグ付き PDF の作成は、見た目ほど�
 
 5. Aspose.PDF は .NET のすべてのバージョンと互換性がありますか?  
    はい、Aspose.PDF for .NET は .NET Core および .NET Framework と互換性があります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

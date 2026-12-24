@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przechowuj obraz w kolekcji XImage
 
 ## Wstęp
@@ -169,11 +163,3 @@ Możesz zwrócić się o pomoc do społeczności Aspose [Tutaj](https://forum.as
 
 ### Czy istnieje sposób na zastosowanie kompresji obrazów dodanych do pliku PDF?
 Tak, dodając obrazy do pliku PDF, możesz określić typ filtra obrazu, aby zastosować metodę kompresji, np. Flate.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

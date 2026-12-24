@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm tiền tố tên lớp CSS vào tệp PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -173,11 +166,3 @@ Sẵn sàng dùng thử chưa? Hãy thử nghiệm các dự án của bạn và
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và mở rộng khả năng của Aspose.PDF cho .NET trong các dự án của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'lerdeki Yer İşaretlerini Güncelle
-
 
 ## giriiş
 
@@ -116,11 +109,3 @@ Java için Aspose.PDF çok yönlü bir kütüphane olsa da, belgeleri incelemek 
 ### Java için Aspose.PDF hakkında daha fazla kaynak ve belgeyi nerede bulabilirim?
 
 Aspose.PDF for Java için kapsamlı belgeleri, eğitimleri ve ek kaynakları Aspose web sitesinde bulabilirsiniz: [Burada](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

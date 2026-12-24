@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Kullanılmayan Akışları Kaldır
 
 ## giriiş
@@ -27,7 +21,6 @@ Adım adım kılavuza dalmadan önce, başlamak için ihtiyaç duyacağınız te
 2. .NET Framework: .NET framework'ün yüklü olduğundan emin olun. Aspose.PDF for .NET, .NET'in çeşitli sürümleriyle sorunsuz bir şekilde çalışır.
 3. C# Hakkında Temel Bilgi: Kod parçacıklarını ve açıklamaları takip edebilmek için C# ve nesne yönelimli programlama hakkında temel bilgiye sahip olmanız gerekir.
 4. Geçici Lisans (İsteğe bağlı): Sınırlama olmaksızın gelişmiş işlevler için bir lisans talebinde bulunabilirsiniz. [geçici lisans](https://purchase.aspose.com/temporary-license/).
-
 
 ## Paketleri İçe Aktar
 
@@ -116,11 +109,3 @@ Aspose.PDF for .NET, sınırlı işlevselliğe sahip ücretsiz bir deneme sunar.
 
 ### Geçici ehliyet nasıl alınır?
 Kolayca bir talepte bulunabilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) .NET için Aspose.PDF'in tüm yeteneklerini satın almadan önce test etmek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

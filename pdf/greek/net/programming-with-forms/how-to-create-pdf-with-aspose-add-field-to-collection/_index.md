@@ -24,10 +24,6 @@ title: Πώς να δημιουργήσετε PDF με το Aspose – Προσ�
 url: /el/net/programming-with-forms/how-to-create-pdf-with-aspose-add-field-to-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε PDF με το Aspose – Προσθήκη πεδίου στη συλλογή
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε PDF** αρχεία προγραμματιστικά και χρειάζεστε ένα πεδίο φόρμας που εμφανίζεται σε πολλές σελίδες; Δεν είστε ο μόνος. Σε πολλές εφαρμογές επιχειρηματικού επιπέδου πρέπει να δημιουργούμε τιμολόγια, συμβάσεις ή αναφορές που επιτρέπουν στον χρήστη να συμπληρώνει τις ίδιες πληροφορίες σε πολλές σελίδες. Τα καλά νέα; Το Aspose.PDF το κάνει παιχνιδάκι.
@@ -230,8 +226,3 @@ pdfDocument.Save("multiWidget.pdf");
 ## Τελευταίες Σκέψεις
 
 Έχετε τώρα ένα ολοκληρωμένο παράδειγμα **how to create PDF** με το Aspose, πώς να **add field to collection**, πώς να **add widget**, και πώς να **save PDF**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

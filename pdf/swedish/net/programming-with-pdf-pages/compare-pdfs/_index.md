@@ -78,23 +78,11 @@ og_description: Steg‑för‑steg‑guide för att justera sidstorlekar och mar
 og_image_alt: Guide som visar hur man synkroniserar sidstorlekar och jämför två PDF‑filer med Aspose.PDF för .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jämför PDF‑filer med olika sidstorlekar med Aspose.PDF för .NET
 I den här handledningen kommer du att lära dig hur man jämför två PDF‑dokument som har olika sidmått. Vi synkroniserar först storleken på de första sidorna, ställer sedan in en GraphicalPdfComparer för att upptäcka förändringar och genererar slutligen en PDF som visuellt markerar skillnaderna. Detta tillvägagångssätt låter dig exakt upptäcka innehållsvariationer även när källfilerna inte har enhetliga storlekar.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -132,12 +120,3 @@ A: Kopiering av `PageInfo` överför MediaBox, CropBox och rotation, så sidorna
 
 **Q: Kan jag öka detekteringsnoggrannheten utöver standardupplösningen på 200 dpi?**  
 A: Ja, du kan ange en högre `Resolution` (t.ex. `new Resolution(300)`) på `GraphicalPdfComparer`; detta ger en finare pixeljämförelse men med kostnaden av långsammare bearbetning och större minnesanvändning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

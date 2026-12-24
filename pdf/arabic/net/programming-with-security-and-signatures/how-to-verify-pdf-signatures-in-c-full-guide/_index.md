@@ -24,10 +24,6 @@ title: كيفية التحقق من توقيعات PDF في C# – دليل كا
 url: /ar/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التحقق من توقيعات PDF في C# – دليل كامل
 
 هل تساءلت يومًا **how to verify pdf** عن توقيعات PDF دون أن تشعر بالإحباط؟ لست وحدك — يواجه العديد من المطورين صعوبة عندما يحتاجون إلى التأكد مما إذا كان الختم الرقمي للـ PDF لا يزال موثوقًا. الخبر السار هو أنه ببضع أسطر من C# والمكتبة المناسبة، يمكنك **validate pdf signature** البيانات، **verify digital signature pdf** الملفات، وحتى **read pdf signatures** لأغراض التدقيق.  
@@ -221,8 +217,3 @@ Console.WriteLine($"Certificate Valid: {info.IsCertificateValid}");
 جرّبه، عدّل سجلاتك لتناسب احتياجات التدقيق، ثم انتقل إلى مهام ذات صلة مثل **validate pdf signature** للطوابع الزمنية أو إتاحة الفحص عبر نقطة نهاية REST. كما هو الحال دائمًا، حافظ على تحديث مكتباتك، وتمنّى لك برمجة سعيدة!
 
 ![Diagram showing the verification flow](/images/verify-pdf.png){alt="كيفية التحقق من pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

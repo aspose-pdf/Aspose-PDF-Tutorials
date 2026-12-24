@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF Belgesinin Renk Alanını Değiştirme
-
 
 ## Java kullanarak PDF Belgesinin Renk Alanını Değiştirmeye Giriş
 
@@ -122,11 +115,3 @@ Aspose.PDF for Java'yı etkili bir şekilde kullanmak için temel Java programla
 ### Birden fazla PDF belgesini toplu olarak dönüştürebilir miyim?
 
 Evet, Aspose.PDF for Java'yı kullanarak birden fazla PDF belgesinin toplu işlenmesini otomatikleştirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

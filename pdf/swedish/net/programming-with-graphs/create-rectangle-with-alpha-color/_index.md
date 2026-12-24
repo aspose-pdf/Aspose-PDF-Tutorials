@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa rektangel med alfafärg
 
 ## Introduktion
@@ -139,11 +133,3 @@ Aspose.PDF för .NET erbjuder en gratis provperiod. För fullständig åtkomst m
 ### Hur kan jag få stöd om jag stöter på problem?
 
 För stöd kan du besöka [Aspose-forumet](https://forum.aspose.com/c/pdf/10) där du kan ställa frågor och hitta svar på vanliga problem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

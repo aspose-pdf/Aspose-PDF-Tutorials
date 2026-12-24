@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF 북마크를 XML로 내보내는 방법: 단계별 가이드
 
 ## 소개
@@ -175,11 +168,3 @@ Aspose.PDF를 사용할 때 성능을 최적화하려면 다음이 필요합니�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 따라 하면 이제 Aspose.PDF for .NET을 사용하여 PDF 북마크를 XML로 효과적으로 내보내는 방법을 익힐 수 있을 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

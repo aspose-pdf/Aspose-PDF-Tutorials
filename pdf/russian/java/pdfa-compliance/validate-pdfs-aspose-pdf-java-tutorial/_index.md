@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как проверить PDF-документы на соответствие PDF/A-1b с помощью Aspose.PDF для Java
 
 ## Введение
@@ -156,11 +151,3 @@ pdfDocument.validate(outputDir + "/validation-result-A1B.xml", PdfFormat.PDF_A_1
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Начните свой путь к совершенствованию проверки PDF-файлов с помощью Aspose.PDF для Java и повысьте надежность своих цифровых документов уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

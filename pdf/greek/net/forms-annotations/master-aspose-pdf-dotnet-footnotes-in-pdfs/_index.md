@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.PDF .NET για την προσθήκη και προσαρμογή υποσημειώσεων σε PDF
 
 Η δημιουργία δυναμικών και ενημερωτικών εγγράφων PDF συχνά απαιτεί πρόσθετο περιεχόμενο ή αναφορές που μπορούν να παρέχουν οι υποσημειώσεις. Είτε πρόκειται για αναφορά πηγών, είτε για παροχή εξηγήσεων είτε για προσθήκη συμπληρωματικών δεδομένων, οι υποσημειώσεις είναι απαραίτητα στοιχεία για λεπτομερή τεκμηρίωση. Αυτό το σεμινάριο θα σας καθοδηγήσει στη διαδικασία χρήσης. **Aspose.PDF για .NET** για να προσθέσετε και να προσαρμόσετε εύκολα υποσημειώσεις στα PDF σας.
@@ -232,11 +225,3 @@ public void CreateEndNotes()
 ### Πρόσθετοι Πόροι
 - [Τεκμηρίωση Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/pdf/9) για υποστήριξη και συζητήσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la gestione dei font PDF con Aspose.PDF .NET
 
 ## Introduzione
@@ -146,11 +139,3 @@ A5: Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.c
   - Acquistare: [Acquista ora](https://purchase.aspose.com/buy)
   - Licenza temporanea: [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: Ricevi aiuto dalla comunità su [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

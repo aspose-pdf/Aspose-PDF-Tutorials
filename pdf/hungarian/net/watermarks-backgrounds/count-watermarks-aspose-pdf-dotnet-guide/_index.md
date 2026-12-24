@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vízjelek számlálása PDF-ekben az Aspose.PDF for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -178,12 +171,3 @@ A5: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/ne
 - **Támogatási fórumok:** https://forum.aspose.com/c/pdf/10
 
 Vezesse be ezt a megoldást projektjeibe még ma, és egyszerűsítse dokumentumkezelési folyamatát úgy, mint még soha!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

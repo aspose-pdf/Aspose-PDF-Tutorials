@@ -20,10 +20,6 @@ title: บันทึกแต่ละเลเยอร์ของ PDF ด�
 url: /th/net/advanced-features/save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกแต่ละชั้นของ PDF – คำแนะนำเต็ม C#
 
 เคยต้อง **save each PDF layer** จากเอกสารหลายชั้นแต่ไม่รู้จะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อ PDF มีชั้นการออกแบบ (เช่น แผนภาพ CAD หรือแผนผังสถาปัตยกรรม) และต้องการส่งออกแต่ละชั้นเป็นไฟล์แยก ในบทความนี้เราจะพาคุณผ่านวิธีแก้ปัญหาที่ใช้งานได้จริงซึ่งทำให้คุณ **save each PDF layer** ได้ด้วยเพียงไม่กี่บรรทัดของโค้ด C# พร้อมทั้งแสดงวิธี **split PDF by layers** และตอบคำถามที่พบบ่อย **how to extract PDF layers**.
@@ -278,8 +274,3 @@ namespace PdfLayerExtractor
 เราได้ครอบคลุมทุกอย่างที่คุณต้องการเพื่อ **save each PDF layer** ด้วย Aspose.Pdf, แสดงวิธีที่สะอาดในการ **split PDF by layers**, และตอบคำถามที่พบบ่อย **how to extract PDF layers** ในสภาพแวดล้อม C# ที่ใช้งานจริง ตัวอย่างโค้ดเต็มพร้อมคัดลอก‑วาง และคำอธิบายให้คุณเข้าใจ “ทำไม” ของแต่ละบรรทัด เพื่อให้คุณปรับใช้กับเอกสารหลายหน้า, การตั้งชื่อแบบกำหนดเอง, หรือแม้กระทั่งรวมเข้าใน pipeline การประมวลผลเอกสารที่ใหญ่ขึ้น
 
 พร้อมก้าวต่อไปหรือยัง? ลองผสานการแยกชั้นนี้กับฟีเจอร์การดึงข้อความของ Aspose.Pdf เพื่อสร้างรายงานเฉพาะชั้นโดยอัตโนมัติ หรือสำรวจ API ของ **Aspose.Pdf** เพื่อรวม PDF ที่สร้างใหม่กลับเป็นไฟล์เดียวอีกครั้ง ความเป็นไปได้ไม่มีที่สิ้นสุด และตอนนี้คุณทำได้แล้ว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

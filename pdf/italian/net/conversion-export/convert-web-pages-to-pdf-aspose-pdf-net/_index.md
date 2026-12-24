@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come convertire le pagine Web in PDF utilizzando Aspose.PDF .NET: una guida completa
 
 ## Introduzione
@@ -177,11 +170,3 @@ R5: Aspose.PDF si concentra sui contenuti statici. Gli elementi interattivi in g
 - **Supporto**: [Forum di Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ora che hai acquisito queste conoscenze, perché non provarci? Sperimenta la conversione di pagine web in PDF e scopri i mille modi in cui puoi sfruttare questa potente funzionalità nei tuoi progetti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

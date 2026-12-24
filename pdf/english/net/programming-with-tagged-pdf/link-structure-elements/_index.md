@@ -7,12 +7,6 @@ weight: 120
 url: /net/programming-with-tagged-pdf/link-structure-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link Structure Elements
 
 ## Introduction
@@ -208,11 +202,3 @@ Yes, you can apply text styles using the span elements.
 
 ### Is it possible to create internal document links?  
 Absolutely! You can link to specific sections within the same document.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

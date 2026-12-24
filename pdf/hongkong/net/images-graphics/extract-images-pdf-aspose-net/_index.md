@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 從 PDF 中提取圖像：逐步指南
 
 ## 介紹
@@ -180,11 +173,3 @@ A5：雖然 Aspose.PDF 專注於光柵圖像，但它也可以處理某些向量
 - **下載最新版本**： [Aspose 發佈 PDF .NET 版本](https://releases.aspose.com/pdf/net/)
 - **購買許可證**： [購買 Aspose 產品](https://purchase.aspose.com/buy)
 - **免費試用**： [取得 Aspose.PDF 免費試用版](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

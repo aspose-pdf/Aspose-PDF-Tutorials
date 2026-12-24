@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werte aus allen Feldern im PDF-Dokument abrufen
 
 ## Einführung
@@ -108,11 +102,3 @@ Sie können eine Lizenz für Aspose.PDF erwerben, indem Sie die Kaufseite besuch
 
 ### Was ist, wenn ich Unterstützung brauche?
 Wenn Sie Fragen haben oder Hilfe benötigen, können Sie das Aspose-Supportforum besuchen [Hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

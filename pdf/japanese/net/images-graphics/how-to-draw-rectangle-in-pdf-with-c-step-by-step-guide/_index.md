@@ -22,10 +22,6 @@ title: C#でPDFに矩形を描く方法 – ステップバイステップガイ
 url: /ja/net/images-graphics/how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF に矩形を描く方法 – ステップバイステップガイド
 
 PDF の低レベル構文と格闘せずに **矩形の描き方** を疑問に思ったことはありませんか？ あなただけではありません。多くの開発者が、生成されたドキュメント内でバウンディングボックスやハイライト領域、あるいはシンプルな装飾要素を可視化する必要があるときに壁にぶつかります。良いニュースは、Aspose.Pdf for .NET を使えばこのプロセスはとても簡単です。
@@ -222,8 +218,3 @@ Aspose.Pdf バージョン 23.9（2026 年初頭リリース）は、上記の
 次のステップとして、矩形以外の **PDF 上にシェイプを描く** 方法を探求できます—円やポリライン、カスタム SVG パスなどを考えてみてください。また、テキスト描画、画像挿入、PDF フォーム操作に取り組めば、フル機能のレポートを構築できます。Aspose.Pdf ライブラリは豊富な API を提供しており、ここで基礎を学んだので、自由に実験できます。
 
 コーディングを楽しんで、作成する PDF が常に思い描いた通りになることを願っています！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

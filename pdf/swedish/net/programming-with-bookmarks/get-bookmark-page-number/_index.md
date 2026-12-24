@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta bokmärkessidnummer i PDF-fil
 
 ## Introduktion
@@ -121,11 +115,3 @@ Du kan köpa en licens från [köpsida](https://purchase.aspose.com/buy).
 
 ### Vad ska jag göra om jag stöter på problem?
 Om du stöter på några problem kan du söka hjälp på [Aspose supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

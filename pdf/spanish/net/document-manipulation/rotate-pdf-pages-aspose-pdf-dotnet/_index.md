@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Girar páginas PDF con Aspose.PDF en .NET: Guía para desarrolladores
 
 ## Introducción
@@ -215,11 +208,3 @@ Sí, Aspose ofrece una API en la nube que se puede integrar en aplicaciones aloj
 - [Versión de prueba gratuita](https://releases.aspose.com/pdf/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Documentación de la API de la nube](https://products.aspose.cloud/pdf/family/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Быстрое сжатие изображений в PDF-файлах с помощью Aspose.PDF .NET: подробное руководство
 ## Введение
 Вы боретесь с раздутыми файлами PDF, которые загружаются вечно или занимают слишком много места? Это руководство знакомит вас с мощью Aspose.PDF для .NET, библиотеки, разработанной для оптимизации управления PDF за счет эффективного сжатия изображений. Благодаря быстрым методам сжатия вы значительно сократите размеры файлов, сохранив при этом высокое качество изображений.
@@ -120,11 +113,3 @@ pdfDocument.Save(outputPath);
 - **Покупка**: Купить лицензию для полного доступа [здесь](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия**: Начните с временной лицензии [здесь](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к обсуждениям и получайте помощь в [Форум Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

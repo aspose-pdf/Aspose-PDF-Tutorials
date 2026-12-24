@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αντικαταστήσετε γραμματοσειρές σε PDF χρησιμοποιώντας το Aspose.PDF για Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ System.out.println("Document Saved Successfully!");
 - **Δωρεάν δοκιμή:** [Αποκτήστε Δωρεάν Δοκιμή του Aspose](https://releases.aspose.com/pdf/java/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF 在 .NET 中建立 N-Up 頁面
 
 ## 介紹
@@ -183,11 +176,3 @@ pdfEditor.MakeNUp(inputStream, outputStream, columns, rows);
 - 免費試用： [開始](https://releases.aspose.com/pdf/net/)
 - 臨時執照： [在此請求](https://purchase.aspose.com/temporary-license/)
 - 支持： [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

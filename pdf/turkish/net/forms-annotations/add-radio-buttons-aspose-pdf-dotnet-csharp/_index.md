@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'lere Radyo Düğmeleri Nasıl Eklenir (C# Kılavuzu)
 
 ## giriiş
@@ -187,11 +180,3 @@ Bir sonraki adımı atmaya hazır mısınız? Bunu gerçek bir projede uygulamay
 - **Destek**: [Aspose Forum - PDF Bölümü](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu takip ederek, .NET için Aspose.PDF ile PDF'lerde radyo düğmesi uygulamasında ustalaşma yolunda iyi bir mesafe kat etmiş olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

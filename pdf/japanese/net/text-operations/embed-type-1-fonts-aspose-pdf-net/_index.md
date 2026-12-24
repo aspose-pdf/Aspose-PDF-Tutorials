@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET を使用して PDF に Type 1 フォントを埋め込む
 
 ## 導入
@@ -175,12 +168,3 @@ PDF 処理スキルを次のレベルに引き上げる準備はできていま�
 - **サポート**： [Aspose PDF フォーラム](https://forum.aspose.com/c/pdf/10)
 
 今すぐ Aspose.PDF for .NET をマスターする旅に乗り出し、ドキュメント処理のニーズを完全に制御しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

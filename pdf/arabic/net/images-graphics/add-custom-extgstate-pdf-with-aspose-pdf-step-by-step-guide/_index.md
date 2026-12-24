@@ -36,10 +36,6 @@ title: إضافة ExtGState مخصص إلى PDF باستخدام Aspose.PDF – 
 url: /ar/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ExtGState مخصص إلى PDF باستخدام Aspose.PDF – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إضافة ExtGState مخصص إلى PDF** للتحكم في الشفافية وأنماط الدمج، فإن هذا الدليل يوضح لك بالضبط كيف تفعل ذلك. سترى مثالًا كاملًا قابلاً للتنفيذ يُظهر **كيفية ضبط شفافية PDF** باستخدام Aspose.PDF for .NET.
@@ -290,8 +286,3 @@ class Program
 
 - [كيفية إضافة ختم صفحة إلى ملفات PDF باستخدام Aspose.PDF للـ Java (دليل 2023)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [كيفية إضافة ختم نص إلى PDF باستخدام Aspose.PDF للـ Java: دليل شامل](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonal rajzolása az oldalon keresztül PDF-ben Java-val
-
 
 ## Bevezetés a PDF oldalon átívelő vonal rajzolásába Java segítségével
 
@@ -137,11 +130,3 @@ A sor fölé szöveg hozzáadásához használhatja a `TextFragment` Az Aspose.P
 ### Hol találok további példákat és dokumentációt az Aspose.PDF for Java-hoz?
 
 Átfogó dokumentációt és további példákat az Aspose.PDF for Java dokumentációs oldalán talál: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

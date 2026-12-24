@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Μετατροπή PDF σε HTML με Ενσωμάτωση Πόρων Χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -184,11 +177,3 @@ A5: Δημιουργήστε προφίλ για την εφαρμογή σας,
 - **Φόρουμ Υποστήριξης**: [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε σε καλό δρόμο για να τελειοποιήσετε τις μετατροπές PDF σε HTML με ενσωματωμένους πόρους χρησιμοποιώντας το Aspose.PDF για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

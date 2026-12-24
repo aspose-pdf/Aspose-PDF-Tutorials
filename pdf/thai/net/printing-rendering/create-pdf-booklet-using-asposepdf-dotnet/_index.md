@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้าง PDF Booklet โดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -152,12 +145,3 @@ pdfEditor.MakeBooklet(inputFilePath, outputFilePath, PageSize.A5);
 - **สนับสนุน**:เข้าร่วมการสนทนาและรับความช่วยเหลือได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/pdf/10). 
 
 เราหวังว่าคู่มือนี้จะช่วยให้คุณปรับปรุงเอกสาร PDF ของคุณให้มีประสิทธิภาพยิ่งขึ้นด้วยการจัดรูปแบบหนังสือเล่มเล็กอย่างมืออาชีพโดยใช้ Aspose.PDF .NET ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

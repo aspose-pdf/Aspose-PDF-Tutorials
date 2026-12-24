@@ -49,10 +49,6 @@ title: Lägg till Bates‑nummerering i PDF med Aspose – steg‑för‑steg‑
 url: /sv/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till Bates‑numrering pdf med Aspose – steg‑för‑steg guide
 
 Att lägga till Bates‑numrering pdf med Aspose.Pdf är enkelt när du förstår de grundläggande stegen. Om du också behöver lägga till en tom sida pdf eller generera pdf programatiskt, täcker den här guiden allt du behöver.
@@ -266,8 +262,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man lägger till och anpassar sidnummer i PDF:er med Aspose.PDF för .NET | Guide för dokumentmanipulation](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Hur man lägger till en tom sida i slutet av en PDF med Aspose.PDF för .NET | Steg‑för‑steg‑guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Skapa PDF-dokument med Aspose.PDF – Lägg till sida, form & spara](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

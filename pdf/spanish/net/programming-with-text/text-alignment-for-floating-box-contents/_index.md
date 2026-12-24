@@ -7,12 +7,6 @@
 "weight": 520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alineación de texto para contenido de cuadro flotante en archivo PDF
 
 ## Introducción
@@ -140,11 +134,3 @@ Aspose.PDF ofrece una prueba gratuita, pero se requiere una licencia paga para o
 
 ### ¿Dónde puedo encontrar más información sobre Aspose.PDF?  
 La documentación detallada se puede encontrar [aquí](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

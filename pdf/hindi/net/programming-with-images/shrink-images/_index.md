@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में छवियों को छोटा करें
 
 ## परिचय
@@ -161,11 +155,3 @@ Aspose.PDF निःशुल्क परीक्षण संस्करण 
 
 ### मुझे आगे की सहायता या दस्तावेज कहां मिल सकते हैं?  
 आप यहाँ पर व्यापक संसाधन पा सकते हैं [Aspose PDF दस्तावेज़न पृष्ठ](https://reference.aspose.com/pdf/net/) और प्रश्न पूछें [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

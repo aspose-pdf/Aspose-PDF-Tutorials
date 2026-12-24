@@ -31,10 +31,6 @@ title: OpenAIクライアントを初期化し、AIでPDFを要約する方法
 url: /ja/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OpenAI クライアントの初期化と AI を使った PDF の要約方法
 
 .NET プロジェクトで **OpenAI クライアントを初期化** し、**AI で PDF を要約** したい場合、このガイドは完全で実行可能なソリューションを提供します。クライアントの設定方法、サマリーコパイロットの作成、PDF から簡潔な要約を抽出する方法、そして最終的に **要約を PDF に変換** する方法を、明確なコードと解説とともに学べます。
@@ -205,8 +201,3 @@ temperature の値やカスタムプロンプト、多言語要約を試して�
 - [Aspose.PDF を使用した PDF 領域の抽出と画像への変換](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Aspose Net で PDF 領域を抽出・変換](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Aspose Net で PDF 領域を抽出・変換（フランス語）](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

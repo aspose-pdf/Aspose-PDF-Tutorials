@@ -20,10 +20,6 @@ title: 在 C# 中添加贝茨编号 – 步骤指南
 url: /zh/net/programming-with-pdf-pages/add-bates-numbering-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中添加 Bates 编号 – 步骤指南
 
 有没有想过如何 **添加 Bates 编号** 到 Word 文档而不抓狂？你并不是唯一的困惑者。在许多法律或合规项目中，每页都需要一个唯一标识，手工操作简直是噩梦。
@@ -181,8 +177,3 @@ class Program
 准备好迎接下一个挑战了吗？尝试将其与批处理器结合，对文件夹中的多个文件循环处理，或在页眉/页脚中 **添加自定义页码** 以获得更精致的效果。无论哪种方式，你都已经为任何法律科技或合规自动化任务奠定了坚实基础。
 
 有问题或酷炫的使用案例？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

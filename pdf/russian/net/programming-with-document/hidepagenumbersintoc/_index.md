@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Скрыть номера страниц в оглавлении
 
 ## Введение
@@ -43,7 +37,6 @@ using Aspose.Pdf.Text;
 ## Шаг 1: Инициализируйте ваш PDF-документ
 
 Первое, что нам нужно сделать, это создать новый PDF-документ и добавить страницу для оглавления (TOC).
-
 
 ```csharp
 // Путь к каталогу документов.
@@ -157,11 +150,3 @@ doc.Save(outFile);
 
 ### Нужна ли мне лицензия для Aspose.PDF?
 Да, для использования в производстве требуется действующая лицензия. Вы можете получить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/) для проверки функций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@ url: /net/programming-with-tables/
 description: Learn how to program with tables in Aspose.PDF for .NET with step-by-step tutorials.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programming with Tables
 
 Programming with Tables tutorials guide you through the essential concepts and techniques for working with tables in Aspose.PDF. These tutorials will help you understand how to create and customize tables, add cells, set styles, and format data. You'll also learn how to merge and split cells, add column and row headers, and apply calculations to table data. Clear code examples and step-by-step explanations will help you quickly master table manipulation in Aspose.PDF for .NET.
@@ -42,11 +36,3 @@ Whether you are a beginner or an experienced developer, the Programming with Tab
 | [Rounded Corner Table In PDF Document](./rounded-corner-table/) | Learn how to create a beautiful rounded corner table in your PDF documents using Aspose.PDF for .NET with this step-by-step guide. |  
 | [Set Border In PDF To Table](./set-border/) | Learn how to set borders in a PDF table using Aspose.PDF for .NET with our step-by-step guide. Enhance your document's appearance easily. |  
 | [Text Alignment For Table Row Content](./text-alignment-for-table-row-content/) | Learn how to align text in table rows using Aspose.PDF for .NET. Step-by-step guide with code examples to create professional PDF documents. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

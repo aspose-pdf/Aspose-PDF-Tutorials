@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 다국어 태그가 지정된 PDF 만들기: 포괄적인 가이드
 
 ## 소개
@@ -212,11 +205,3 @@ Aspose.PDF for .NET을 사용하여 다국어 태그가 지정된 PDF를 만들�
 - **지원 포럼**: [Aspose PDF 커뮤니티 지원](https://forum.aspose.com/c/pdf/10)
 
 오늘부터 Aspose.PDF for .NET을 사용하여 문서 워크플로를 개선하는 기능을 구현해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trích xuất văn bản từ chú thích tem trong PDF bằng Aspose.PDF Java
 
 ## Giới thiệu
@@ -169,11 +164,3 @@ Sẵn sàng để bắt đầu? Hãy tham gia [Tài liệu Aspose.PDF](https://r
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Chúc bạn viết mã vui vẻ và khám phá thế giới thao tác PDF với Aspose.PDF cho Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

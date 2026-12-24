@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัปเดตสีข้อความลิงก์ในไฟล์ PDF
 
 ## การแนะนำ
@@ -139,11 +133,3 @@ Aspose.PDF มีทั้งเวอร์ชันทดลองใช้ง
 
 ### ฉันจะย้อนกลับการเปลี่ยนแปลงได้อย่างไรหากมีบางอย่างผิดพลาด?  
 การบันทึกเอกสารที่แก้ไขแล้วเป็นไฟล์ใหม่โดยไม่เปลี่ยนแปลงไฟล์ต้นฉบับถือเป็นแนวทางที่ดีเสมอ วิธีนี้จะช่วยให้คุณกลับไปใช้ไฟล์ต้นฉบับได้เสมอหากจำเป็น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

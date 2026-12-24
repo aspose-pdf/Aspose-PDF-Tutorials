@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác định ngắt dòng trong tệp PDF
 
 ## Giới thiệu
@@ -108,11 +102,3 @@ Có, bạn có thể tìm thấy sự hỗ trợ thông qua [Diễn đàn PDF As
 
 ### Tôi có thể dùng thử Aspose.PDF trước khi mua không?
 Chắc chắn rồi! Bạn có thể yêu cầu một [dùng thử miễn phí](https://releases.aspose.com/) để kiểm tra các tính năng của thư viện.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

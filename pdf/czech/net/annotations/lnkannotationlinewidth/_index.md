@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Šířka čáry anotace lnk
 
 ## Zavedení
@@ -156,11 +150,3 @@ Rozhodně! Na jednu stránku můžete přidat libovolný počet poznámek s ruko
 
 ### Jak odstraním inkoustovou poznámku z PDF?  
 Anotaci můžete odstranit pomocí `doc.Pages[1].Annotations.Delete(a1)` metoda, kde `a1` je váš objekt anotace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

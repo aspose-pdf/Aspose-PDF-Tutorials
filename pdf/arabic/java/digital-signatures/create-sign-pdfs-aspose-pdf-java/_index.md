@@ -69,11 +69,6 @@ url: /ar/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء وتوقيع ملفات PDF رقمياً باستخدام Aspose.PDF for Java
 
 ## مقدمة
@@ -282,11 +277,3 @@ public class PDFManager {
 - [كيفية تعيين صلاحيات PDF باستخدام Aspose.PDF Java: دليل آمن لإدارة المستندات](/pdf/java/security-permissions/set-pdf-privileges-aspose-pdf-java-guide/)
 - [كيفية إضافة أرقام الصفحات إلى PDFs باستخدام Aspose.PDF for Java: دليل كامل](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
 - [Aspose.PDF Java: إضافة ختم صورة إلى PDF - دليل لتعديل المستندات](/pdf/java/document-manipulation/aspose-pdf-java-add-image-stamp-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET'i C# ile kullanarak PDF'lere Resim Altbilgileri Nasıl Eklenir
 
 ## giriiş
@@ -171,12 +164,3 @@ PDF'lerinizi geliştirmeye başlamaya hazır mısınız? Bugün deneyin!
 - **Destek Forumu**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Bu eğitimi yararlı bulmanızı umuyoruz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

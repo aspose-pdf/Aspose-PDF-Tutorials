@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set Duplex Print Properties in PDFs Using Aspose.PDF for .NET
 
 ## Introduction
@@ -181,11 +174,3 @@ For more detailed examples and advanced functionalities, visit the [Aspose.PDF d
 - **Support:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey to mastering PDF manipulations with Aspose.PDF for .NET and enhance your document handling capabilities today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

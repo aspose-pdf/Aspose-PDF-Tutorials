@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menambahkan Lapisan Garis Berwarna ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -197,11 +190,3 @@ Anda kini telah mempelajari cara menambahkan lapisan garis merah, hijau, dan bir
 - "Tingkatkan Dokumen PDF"
 - "Tambahkan Baris ke PDF"
 - "Teknik Visualisasi PDF"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

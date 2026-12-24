@@ -45,10 +45,6 @@ title: Comparer deux documents PDF – Guide complet C#
 url: /fr/net/advanced-features/compare-two-pdf-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comparer deux documents PDF – Guide complet C#
 
 Vous êtes‑vous déjà demandé comment **comparer deux documents PDF** sans tourner manuellement les pages ? Vous n'êtes pas le seul. Que vous auditéz des contrats, vérifiiez des révisions de conception, ou simplement vous assuriez que deux rapports correspondent, une comparaison PDF côte à côte fiable peut vous faire gagner des heures.
@@ -261,8 +257,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer des PDF à plusieurs couches avec Aspose.PDF pour .NET : Guide complet](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
 - [Comment ajouter plusieurs fichiers PDF avec Aspose.PDF pour .NET : Guide étape par étape](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
 - [Comment modifier les mots de passe PDF avec Aspose.PDF pour .NET : Sécurisez facilement vos documents](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

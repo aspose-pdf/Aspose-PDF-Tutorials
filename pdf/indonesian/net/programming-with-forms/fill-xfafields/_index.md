@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Isi XFAFields
 
 ## Perkenalan
@@ -131,11 +125,3 @@ Anda dapat dengan mudah mengulang beberapa PDF dalam kode Anda dan menerapkan lo
 
 ### Bisakah saya menyesuaikan nilai bidang secara dinamis?
 Ya, Anda dapat mengatur nilai bidang secara terprogram berdasarkan masukan pengguna, catatan basis data, atau sumber dinamis lainnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

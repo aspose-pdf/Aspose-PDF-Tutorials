@@ -78,23 +78,11 @@ og_description: Δείτε πώς να παραλείψετε επιλεγμέν
 og_image_alt: Οδηγός που δείχνει σύγκριση PDF πλάι-πλάι με εξαιρούμενες ορθογώνιες περιοχές χρησιμοποιώντας το Aspose.Pdf για .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σύγκριση PDF ενώ αγνοούνται συγκεκριμένες περιοχές με χρήση του Aspose.Pdf για .NET
 Αυτό το σεμινάριο δείχνει πώς να συγκρίνετε δύο έγγραφα PDF πλάι-πλάι με το Aspose.Pdf για .NET, εξαιρώντας καθορισμένες ορθογώνιες περιοχές από την ανάλυση. Ορίζοντας περιοχές εξαίρεσης σε κάθε αρχείο, το παραγόμενο diff PDF επισημαίνει μόνο τις αλλαγές που έχουν σημασία, καθιστώντας πιο εύκολο να εστιάσετε στις σχετικές διαφορές.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/exclude-areas" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -135,12 +123,3 @@ A: Το Aspose.Pdf αγνοεί σιωπηλά τα ορθογώνια που π
 
 **Q: Πώς μπορώ να εξαιρέσω την ίδια περιοχή σε κάθε σελίδα ενός PDF;**  
 A: Οι πίνακες `ExcludeAreas` εφαρμόζονται ανά σελίδα, επομένως πρέπει να προσθέσετε το ίδιο `Rectangle` στη συλλογή κάθε σελίδας (π.χ., επαναλάβετε μέσω `pdf.Pages` και αναθέστε τον πίνακα) πριν καλέσετε το `SideBySidePdfComparer.Compare`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

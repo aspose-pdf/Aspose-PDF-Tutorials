@@ -46,10 +46,6 @@ title: C# में Aspose.Pdf के साथ मल्टी पेज फॉ
 url: /hi/net/programming-with-forms/create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.Pdf के साथ मल्टी पेज फ़ॉर्म बनाएं – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि C# में **मल्टी पेज फ़ॉर्म** कैसे बनाएं बिना लो‑लेवल PDF स्पेसिफिकेशन्स से जूझे? आप अकेले नहीं हैं। चाहे आप जॉब‑एप्लिकेशन पोर्टल बना रहे हों या टैक्स‑रिटर्न विज़ार्ड, एक मल्टी‑पेज PDF फ़ॉर्म डेटा संग्रह को सुगम और प्रोफ़ेशनल बना सकता है।
@@ -227,8 +223,3 @@ class Program
 निम्नलिखित ट्यूटोरियल्स करीबी संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच का अन्वेषण कर सकें।
 
 - [Aspose.PDF for .NET का उपयोग करके PDF फ़ॉर्म फ़ील्ड कैसे जोड़ें और निकालें: एक व्यापक गाइड](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

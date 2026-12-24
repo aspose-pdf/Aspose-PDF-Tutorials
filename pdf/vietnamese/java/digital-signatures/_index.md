@@ -46,11 +46,6 @@ url: /vi/java/digital-signatures/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách ký PDF bằng chữ ký số Aspose.PDF cho Java
 
 Trong hướng dẫn này, bạn sẽ khám phá **cách ký PDF** một cách lập trình bằng Aspose.PDF cho Java. Dù bạn cần bảo vệ hợp đồng, hoá đơn hay bất kỳ tài liệu mật nào, chữ ký số đảm bảo tính xác thực và toàn vẹn. Các tutorial dưới đây sẽ hướng dẫn bạn tạo chữ ký, tùy chỉnh giao diện, xác minh chữ ký, thêm dấu thời gian và xác thực các PDF đã ký — tất cả đều kèm ví dụ mã Java rõ ràng.
@@ -139,12 +134,3 @@ A: Có, thư viện có thể nhúng thông tin thu hồi và dấu thời gian 
 - [Tạo và ký PDF bằng Aspose.PDF cho Java: Hướng dẫn đầy đủ về chữ ký số trong Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [Cách triển khai chữ ký số PDF tùy chỉnh bằng Aspose.PDF cho Java](/pdf/java/digital-signatures/custom-pdf-digital-signatures-aspose-java/)
 - [Ẩn vị trí chữ ký trong PDF bằng Java sử dụng Aspose.PDF](/pdf/java/digital-signatures/suppress-signature-location-pdf-java-aspose/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

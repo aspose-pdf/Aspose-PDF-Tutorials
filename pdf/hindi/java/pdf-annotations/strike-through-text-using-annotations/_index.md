@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एनोटेशन का उपयोग करके टेक्स्ट को स्ट्राइक करें
-
 
 ## एनोटेशन का उपयोग करके टेक्स्ट को स्ट्राइक थ्रू करने का परिचय
 
@@ -103,11 +96,3 @@ Aspose.PDF for Java विभिन्न Java संस्करणों क�
 ### मैं Java के लिए Aspose.PDF के लिए अधिक संसाधन और दस्तावेज़ कहां पा सकता हूं?
 
 विस्तृत दस्तावेज़ीकरण और आगे के संसाधनों के लिए, Aspose.PDF for Java दस्तावेज़ीकरण पृष्ठ पर जाएँ: [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Поворот страниц PDF в альбомную ориентацию с помощью Aspose.PDF для Java: подробное руководство
 
 ## Введение
@@ -158,11 +153,3 @@ A: Да, хотя доступна бесплатная пробная верс�
 - **Поддерживать**: [Форум сообщества Aspose](https://forum.aspose.com/c/pdf/10)
 
 Мы надеемся, что это руководство было полезным для начала работы с Aspose.PDF для Java. Если у вас есть какие-либо вопросы, не стесняйтесь обращаться по каналам поддержки, указанным выше. Счастливого кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

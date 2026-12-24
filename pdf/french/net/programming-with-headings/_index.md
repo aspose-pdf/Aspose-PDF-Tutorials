@@ -6,12 +6,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmation avec des titres
 
 Les tutoriels Aspose.PDF pour .NET vous guident pas à pas pour maîtriser la programmation avec des titres dans vos documents PDF. Apprenez à ajouter, styliser et manipuler des titres pour améliorer la structure de vos fichiers PDF.
@@ -20,16 +14,6 @@ Explorez les fonctionnalités d'Aspose.PDF pour .NET grâce à des tutoriels dé
 
 ## Tutoriels
 
-{{< tutorial-card link="./add-heading/" title="Ajouter un en-tête, une langue et un titre à un PDF avec Aspose.PDF for .NET" imgSrc="./add-heading/images/thumb.png" >}}
-
 | Titre | Description |
 | --- | --- | 
 | [Appliquer le style de numéro dans un fichier PDF](./apply-number-style/) | Apprenez à appliquer différents styles de nombres (chiffres romains, alphabétiques) aux en-têtes d'un PDF à l'aide d'Aspose.PDF pour .NET avec ce guide étape par étape. |   
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

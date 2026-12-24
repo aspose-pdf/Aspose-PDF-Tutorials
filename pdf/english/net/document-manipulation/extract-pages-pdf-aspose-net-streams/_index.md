@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Extract Pages from a PDF Using Streams in .NET with Aspose.PDF
 
 ## Introduction
@@ -162,12 +155,3 @@ Explore other features of Aspose.PDF such as merging PDFs or adding watermarks. 
 - **Support Forum**: [Aspose PDF Support](https://forum.aspose.com/c/pdf/10)
 
 We hope you found this tutorial helpful. If you have any questions or need further assistance, don't hesitate to reach out through the support forum. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

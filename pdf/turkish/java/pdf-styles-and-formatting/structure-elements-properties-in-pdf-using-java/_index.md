@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'de Yapı Elemanları Özellikleri
-
 
 ## PDF Yapı Elemanlarına Giriş
 
@@ -119,11 +112,3 @@ Evet, verimli veri yapıları, önbelleğe alma ve G/Ç işlemlerini en aza indi
 ### Aspose.PDF ticari projeler için uygun mudur?
 
 Evet, Aspose.PDF hem kişisel hem de ticari projeler için uygun, Java'da PDF düzenleme için kapsamlı özellikler sunan güçlü bir kütüphanedir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

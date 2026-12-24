@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF'yi Kullanarak PDF'leri Açıklamalarla Geliştirin: Kapsamlı Bir Kılavuz
 ## giriiş
 PDF belgelerinizi bilgilendirici ve görsel olarak ilgi çekici açıklamalarla zenginleştirmek, bunların netliğini ve kullanışlılığını büyük ölçüde artırabilir. İster önemli noktaları vurgulayın ister ek bağlam sağlayın, açıklama açıklamaları etkili bir çözümdür. Bu eğitimde, açıklama açıklamalarıyla FreeTextAnnotations oluşturmak ve XFDF açıklamalarını içe aktarmak için Aspose.PDF for .NET'i kullanma konusunda size rehberlik edeceğiz.
@@ -161,12 +154,3 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak açıklama notlarının nasıl ek
 ## SSS Bölümü
 **S: Aspose.PDF for .NET'in kullanılmasının temel amacı nedir?**
 A: Geliştiricilerin PDF dosyalarını programlı bir şekilde oluşturmasına, düzenlemesine ve açıklama eklemesine olanak tanır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

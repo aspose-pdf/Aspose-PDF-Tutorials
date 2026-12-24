@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉन्ट प्रतिस्थापन के साथ PDF को HTML में बदलें
-
 
 इस चरण-दर-चरण मार्गदर्शिका में, हम यह पता लगाएंगे कि Aspose.PDF for Java का उपयोग करके फ़ॉन्ट प्रतिस्थापन के साथ PDF दस्तावेज़ को HTML में कैसे परिवर्तित किया जाए। फ़ॉन्ट प्रतिस्थापन एक महत्वपूर्ण विशेषता है जब PDF दस्तावेज़ों से निपटने की बात आती है जो HTML में आसानी से उपलब्ध नहीं होने वाले फ़ॉन्ट का उपयोग करते हैं। इस ट्यूटोरियल के अंत तक, आप दस्तावेज़ की अखंडता को बनाए रखते हुए सहज रूपांतरण करने में सक्षम होंगे।
 
@@ -120,11 +113,3 @@ Aspose.PDF for Java स्वचालित रूप से PDF दस्त�
 ### क्या Aspose.PDF for Java बड़े पैमाने पर PDF से HTML रूपांतरण के लिए उपयुक्त है?
 
 हां, Aspose.PDF for Java छोटे पैमाने और बड़े पैमाने पर PDF से HTML रूपांतरणों के लिए उपयुक्त है। इसका मजबूत प्रदर्शन और अनुकूलन विकल्प इसे विभिन्न परियोजनाओं के लिए एक विश्वसनीय विकल्प बनाते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

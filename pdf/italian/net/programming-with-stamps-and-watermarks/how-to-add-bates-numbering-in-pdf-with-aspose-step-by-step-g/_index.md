@@ -46,10 +46,6 @@ title: Come aggiungere la numerazione Bates in PDF con Aspose – Guida passo pa
 url: /it/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere la numerazione Bates in PDF con Aspose – Guida passo‑passo
 
 Ti sei mai chiesto **come aggiungere la numerazione bates** a un documento legale senza passare ore su una GUI? Non sei l'unico. In molti studi legali, agenzie governative e persino grandi imprese, timbrare ogni pagina con un identificatore unico è un compito quotidiano—eppure una singola riga di C# può renderlo un gioco da ragazzi.
@@ -271,8 +267,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come aggiungere timbri di pagina nei PDF usando Aspose.PDF per .NET: Guida completa](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Come aggiungere timbri di numeri di pagina nei PDF usando Aspose.PDF per .NET | Filigrane e sfondi](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [Come aggiungere e personalizzare i numeri di pagina nei PDF usando Aspose.PDF per .NET | Guida alla manipolazione dei documenti](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

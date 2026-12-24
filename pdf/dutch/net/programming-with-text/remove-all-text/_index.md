@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwijder alle tekst in een PDF-bestand
 
 ## Invoering
@@ -148,11 +142,3 @@ Ja! U kunt beginnen met een gratis proefperiode die beschikbaar is [hier](https:
 
 ### Waar kan ik Aspose.PDF kopen?
 Je kunt het kopen [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

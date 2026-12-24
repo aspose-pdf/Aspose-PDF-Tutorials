@@ -7,18 +7,11 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fonte do campo de formulário 14
 
 ## Introdução
 
 Ao trabalhar com documentos PDF, é comum interagir com campos de formulário, como caixas de texto, menus suspensos ou caixas de seleção. Mas o que acontece quando você precisa alterar a aparência desses campos? Por exemplo, e se você quiser atualizar a fonte de uma caixa de texto em um formulário PDF para melhorar a legibilidade ou dar a ele uma aparência profissional? O Aspose.PDF para .NET facilita essa tarefa. 
-
 
 ## Pré-requisitos
 
@@ -124,11 +117,3 @@ Sim, você pode aplicar estilos de fonte como negrito ou itálico modificando as
 
 ### Como posso verificar a fonte atual de um campo de formulário antes de fazer alterações?
 Você pode recuperar as configurações atuais da fonte acessando o `DefaultAppearance` propriedade do campo de formulário.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

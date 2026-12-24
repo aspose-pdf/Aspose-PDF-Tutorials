@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 글꼴 포함 해제 및 PDF 파일 최적화
 
 ## 소개
@@ -136,11 +130,3 @@ PDF 파일을 최적화하기 위해 글꼴을 삭제하고, 이미지를 압축
 
 ### .NET용 Aspose.PDF는 어디서 구매할 수 있나요?
 라이센스는 다음에서 구매할 수 있습니다. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

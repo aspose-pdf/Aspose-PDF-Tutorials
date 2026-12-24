@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την ασφάλεια PDF σε Java: Χειρισμός δικαιωμάτων εγγράφων με το Aspose.PDF
 
 ## Εισαγωγή
@@ -213,11 +208,3 @@ fileSecurity.save(outputDir + "/output.pdf");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Αυτός ο ολοκληρωμένος οδηγός σας εξοπλίζει με τις γνώσεις για τη διαχείριση και την ασφάλεια εγγράφων PDF χρησιμοποιώντας το Aspose.PDF για Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

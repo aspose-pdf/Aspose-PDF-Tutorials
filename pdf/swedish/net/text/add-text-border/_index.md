@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa stiliserad text med ramar i PDF-dokument
 
 Aspose.PDF för .NET är ett kraftfullt PDF-bearbetnings-API som låter utvecklare skapa, redigera, manipulera och konvertera PDF-dokument utan att behöva Adobe Acrobat. Det här exemplet visar hur man skapar ett PDF-dokument med ett textfragment som har en specifik stil och en kantlinje, vilket är särskilt användbart för att markera viktigt innehåll i dina dokument.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/add-text-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Installationsanvisningar
 
@@ -43,11 +31,3 @@ Aspose.PDF för .NET är ett kraftfullt PDF-bearbetnings-API som låter utveckla
 
 - [Aspose.PDF för .NET-dokumentation](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF för .NET API-referens](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

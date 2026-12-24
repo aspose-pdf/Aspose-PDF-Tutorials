@@ -29,10 +29,6 @@ title: Aspose.Pdf로 PDF 파일을 수정하는 방법 – 완전 가이드
 url: /ko/net/document-manipulation/how-to-fix-pdf-files-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf로 PDF 파일 복구하기 – 완전 가이드
 
 열리지 않는 PDF 파일을 복구하는 것은 특히 문서가 핵심적인 경우 큰 골칫거리가 될 수 있습니다. 다행히도 Aspose.Pdf for .NET을 사용하면 손상된 PDF를 열고, 손상된 PDF를 복구하며, 별다른 노력 없이 깨끗한 사본을 얻을 수 있습니다. 이 튜토리얼에서는 **PDF 복구 방법**을 단계별로 살펴보며, 손상된 파일을 로드하고 모든 PDF 리더가 받아들일 수 있는 복구된 버전을 저장하는 과정을 안내합니다.
@@ -202,8 +198,6 @@ IsPdfValid(outputPath);
 
 아래는 앞서 논의한 모든 모범 사례를 포함한 완전한 프로그램입니다. 새 콘솔 프로젝트에 복사‑붙여넣기하고 실행하면 성공 여부를 콘솔에 출력합니다.
 
-
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하므로, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -211,8 +205,3 @@ IsPdfValid(outputPath);
 - [How to Repair PDF Files – Complete C# Guide with Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
 - [How to Merge PDF Files Using Aspose.PDF for .NET&#58; Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
 - [How to Append PDF Files Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

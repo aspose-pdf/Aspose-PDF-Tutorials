@@ -24,10 +24,6 @@ title: Vérifier la signature PDF en C# – Guide complet pour valider la signat
 url: /fr/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # vérifier la signature PDF en C# – Guide complet pour valider la signature numérique PDF
 
 Besoin de **vérifier la signature PDF** dans votre application .NET ? Vérifier une signature PDF garantit que le document n’a pas été altéré et que l’identité du signataire reste fiable. Que vous construisiez un workflow d’approbation de factures ou un portail de documents juridiques, vous voudrez **valider la signature numérique PDF** avant qu’elle n’atteigne l’utilisateur final.  
@@ -207,8 +203,3 @@ Nous venons de **vérifier la signature PDF** avec Aspose.Pdf, d’**valider la 
 Ensuite, pensez à intégrer cette logique dans une Web API afin que votre front‑end puisse afficher le statut de vérification en temps réel, ou explorez les vérifications de révocation de certificat pour une couche de sécurité supplémentaire. Le même schéma fonctionne pour le traitement par lots — il suffit de parcourir un dossier de PDFs et d’enregistrer chaque résultat.
 
 Des questions sur la gestion des chaînes de certificats ou la signature de PDFs par programme ? Laissez un commentaire ou consultez notre guide connexe sur **comment vérifier la signature PDF dans un service web**. Bon codage, et gardez vos PDFs sécurisés !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

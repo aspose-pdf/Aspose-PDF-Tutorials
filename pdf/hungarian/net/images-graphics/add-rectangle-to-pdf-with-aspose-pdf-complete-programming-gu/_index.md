@@ -63,10 +63,6 @@ title: Téglalap hozzáadása PDF-hez az Aspose.PDF segítségével – Teljes p
 url: /hu/net/images-graphics/add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap hozzáadása PDF-hez az Aspose.PDF‑el – Teljes programozási útmutató
 
 Valaha is szükséged volt **téglalap hozzáadására PDF‑hez**, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő ütközik ebbe a helyzetbe, amikor először PDF‑könyvtárakkal dolgozik. A jó hír, hogy az Aspose.PDF minden lépést egyszerűvé tesz, és közben **PDF aláírás ellenőrzését** is elvégezheted extra eszközök nélkül.
@@ -250,8 +246,3 @@ Próbáld ki ezeket az ötleteket, módosítsd a téglalap koordinátáit, vagy 
 - [How to Add a Line Object in PDF Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
 - [How to Add Page Stamps in PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [How to Add a Text Stamp Footer in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een afbeelding in een tabelcel insluiten met Aspose.PDF voor .NET: een praktische handleiding
 
 ## Invoering
@@ -199,11 +192,3 @@ A5: Absoluut! Pas de randstijlen en -diktes aan met behulp van de `BorderInfo` k
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Ga aan de slag met het beheersen van PDF-manipulatie met Aspose.PDF en til uw applicaties naar een hoger niveau!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

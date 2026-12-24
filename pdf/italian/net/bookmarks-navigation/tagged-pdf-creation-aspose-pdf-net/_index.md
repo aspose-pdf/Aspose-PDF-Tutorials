@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare PDF con tag con Aspose.PDF per .NET: migliorare l'accessibilità
 
 ## Introduzione
@@ -177,11 +170,3 @@ A5: Utilizzare tag appropriati, fornire testo alternativo per le immagini e stru
 - **Prova gratuita**: [Inizia una prova gratuita](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea**: [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

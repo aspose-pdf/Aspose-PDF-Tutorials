@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des numéros de page dans les fichiers PDF avec Aspose.PDF pour .NET
 
 À l'ère du numérique, une gestion efficace des documents est essentielle pour les entreprises. Numéroter les pages des PDF améliore la lisibilité et l'organisation. Ce guide vous explique comment ajouter facilement un numéro de page à vos documents PDF avec Aspose.PDF pour .NET.
@@ -161,11 +154,3 @@ Pour explorer davantage les capacités d'Aspose.PDF, pensez à sa documentation 
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 En suivant ce guide, vous serez bien équipé pour implémenter et personnaliser les horodatages de numérotation de page dans vos documents PDF avec Aspose.PDF pour .NET. Explorez davantage de fonctionnalités de traitement de documents avec Aspose.PDF !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

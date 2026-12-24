@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vizuálisan vonzó PDF dokumentumok létrehozása szegélykiemelésekkel az Aspose.PDF .NET használatával
 ## Bevezetés
 A mai digitális világban a strukturált és vizuálisan vonzó dokumentumok létrehozása elengedhetetlen a hatékony kommunikációhoz. Akár jelentéseket, számlákat vagy prezentációkat készít, kulcsfontosságú, hogy a tartalom kitűnjön. Az Aspose.PDF .NET könyvtárral zökkenőmentesen kinyerhet bekezdéseket PDF-ekből, és egyéni szegélyekkel emelheti ki azokat, így dokumentumai vonzóbbak és professzionálisabbak lesznek. Ez az oktatóanyag végigvezeti Önt a funkció C# használatával történő megvalósításán.
@@ -153,11 +146,3 @@ V5: Természetesen. A módosított PDF-et exportálhatja, vagy integrálhatja we
 - Szöveg körüli szegély rajzolása
 - PDF megjelenésének testreszabása
 - Hatékony PDF-szerkesztés
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

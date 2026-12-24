@@ -7,18 +7,11 @@ weight: 270
 url: /net/programming-with-images/set-image-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Image Size In PDF File
 
 ## Introduction
 
 Working with PDFs is a common requirement for many applications, and the ability to manipulate elements within a PDF file can be crucial. Whether you're building a report generator or adding dynamic content to your PDF, controlling the size of images within your document is an essential feature. In this tutorial, we'll walk you through how to set the image size in a PDF file using Aspose.PDF for .NET. This powerful library offers extensive control over PDF content, and we'll break it down step by step to show you how easy it can be. By the end, you’ll be confidently resizing images and understanding how this functionality can enhance your PDF workflows.
-
 
 ## Prerequisites
 
@@ -166,11 +159,3 @@ Aspose.PDF works primarily with points, but you can convert other units like inc
 
 ### How do I position an image at a specific location on the page?  
 You can set the `Image.LowerLeftX` and `Image.LowerLeftY` properties to position the image on the page.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

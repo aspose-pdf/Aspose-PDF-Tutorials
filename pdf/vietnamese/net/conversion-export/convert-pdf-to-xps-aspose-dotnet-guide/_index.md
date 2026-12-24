@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi PDF sang XPS bằng Aspose.PDF cho .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -143,11 +136,3 @@ A5: Ghé thăm [Tham khảo Aspose.PDF .NET](https://reference.aspose.com/pdf/ne
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí từ [Trang phát hành của Aspose](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: Yêu cầu tại đây: [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: Tham gia thảo luận và nhận trợ giúp về [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

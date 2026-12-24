@@ -32,10 +32,6 @@ title: C# में Aspose.Pdf के साथ PDF में आयत कै�
 url: /hi/net/images-graphics/how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.Pdf के साथ PDF में आयत कैसे जोड़ें
 
 यदि आपको C# एप्लिकेशन में **PDF में आयत जोड़नी** है, तो यह गाइड सटीक चरण दिखाता है। आप एक PDF दस्तावेज़ लोड करेंगे, पहले पृष्ठ तक पहुँचेंगे, एक आयत आकार बनाएँगे, और परिवर्तन को डिस्क पर लिखेंगे। यह समाधान Aspose.Pdf .NET 2024‑R2 के साथ काम करता है और किसी बाहरी टूल की आवश्यकता नहीं है।
@@ -210,9 +206,3 @@ class AddRectangleExample
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

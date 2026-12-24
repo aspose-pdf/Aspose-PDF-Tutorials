@@ -24,10 +24,6 @@ title: Создание тегированного PDF в C# – Добавл�
 url: /ru/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessible-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание помеченного PDF в C# – Добавление заголовка и доступного текста
 
 Когда‑нибудь вам нужно было **create tagged PDF** файлы, но вы не знали, с чего начать? В этом руководстве мы пройдем точные шаги по добавлению заголовка в PDF, установке доступного текста и даже добавлению новой страницы в PDF — всё с использованием Aspose.Pdf для .NET.  
@@ -190,8 +186,3 @@ using (MemoryStream ms = new MemoryStream())
 ### TL;DR
 
 Теперь вы знаете, как **create tagged pdf** с помощью Aspose.Pdf, **add heading to pdf**, **set accessible text** и **add page to pdf**, когда это необходимо. Полный, исполняемый пример выше готов к использованию в любом .NET‑проекте. Экспериментируйте с различными уровнями заголовков, шрифтами и дополнительными тегами — ваш следующий доступный PDF будет всего в нескольких строках кода. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

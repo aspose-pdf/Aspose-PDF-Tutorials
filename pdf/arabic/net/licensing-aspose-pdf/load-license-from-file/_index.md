@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل الترخيص من الملف
 
 ## مقدمة
@@ -111,11 +105,3 @@ Console.WriteLine("License set successfully.");
 
 ### هل من الممكن التقدم بطلب للحصول على رخصة قياس؟  
 نعم، يدعم Aspose.PDF الترخيص المحدود، ما يسمح لك بالدفع مقابل الموارد التي تستهلكها فقط. يمكن إعداد ذلك بطريقة مماثلة عن طريق تهيئة `Metered` الصف وضبط المفاتيح.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover anotações de páginas PDF
-
 
 ## Introdução ao Aspose.PDF para Java
 
@@ -36,7 +29,6 @@ Document pdfDocument = new Document("example.pdf");
 ```
 
 Substituir `"example.pdf"` com o caminho para seu arquivo PDF.
-
 
 ## Identificando e acessando anotações
 
@@ -95,11 +87,3 @@ Sim, o Aspose.PDF para Java suporta trabalhar com PDFs criptografados e fornece 
 ### Onde posso encontrar mais exemplos e documentação do Aspose.PDF para Java?
 
 Você pode explorar documentação detalhada e exemplos na página de documentação do Aspose.PDF para Java: [aqui](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

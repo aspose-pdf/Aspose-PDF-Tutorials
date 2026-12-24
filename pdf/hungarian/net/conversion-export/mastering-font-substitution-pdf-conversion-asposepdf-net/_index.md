@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Fő betűtípus-helyettesítés és PDF-konverzió az Aspose.PDF .NET segítségével a megfelelőség és a márkakonzisztencia érdekében
 
 ## Bevezetés
@@ -199,11 +192,3 @@ Készen állsz arra, hogy PDF-kezelési készségeidet a következő szintre eme
 - **Ingyenes próbaverzió**: [Aspose.PDF Ingyenes próbaverzió](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

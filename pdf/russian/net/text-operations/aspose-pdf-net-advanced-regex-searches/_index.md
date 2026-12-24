@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Расширенный поиск регулярных выражений в PDF-файлах с помощью Aspose.PDF .NET: подробное руководство
 
 ## Введение
@@ -206,11 +199,3 @@ TextFragmentAbsorber textFragmentAbsorber = new TextFragmentAbsorber(@"(http|ftp
 - **Бесплатная пробная версия:** [Начните с бесплатной пробной версии](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Сообщество поддержки Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

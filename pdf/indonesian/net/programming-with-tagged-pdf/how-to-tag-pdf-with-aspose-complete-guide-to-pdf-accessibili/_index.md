@@ -24,10 +24,6 @@ title: Cara Menandai PDF dengan Aspose – Panduan Lengkap Tag Aksesibilitas PDF
 url: /id/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menandai PDF dengan Aspose – Panduan Lengkap Tag Aksesibilitas PDF
 
 Pernah bertanya‑tanya **cara menandai PDF** sehingga pembaca layar dapat membacanya seperti buku? Anda tidak sendirian—banyak pengembang menemui kebuntuan ketika harus membuat PDF yang dapat diakses tetapi tidak tahu panggilan API mana yang sebenarnya membuat struktur logis. Dalam tutorial ini kami akan menelusuri contoh praktis end‑to‑end yang menunjukkan secara tepat cara menandai file PDF dengan Aspose, mengatur urutan elemen, dan menambahkan elemen PDF heading. Pada akhir tutorial Anda akan memiliki dokumen yang sepenuhnya ditandai dan siap untuk pemeriksaan kepatuhan.
@@ -246,8 +242,3 @@ Ada pertanyaan lebih lanjut? Silakan tinggalkan komentar atau lihat dokumentasi 
 ![contoh cara menandai pdf](/images/how-to-tag-pdf.png "Tangkapan layar yang menunjukkan outline PDF yang ditandai – cara menandai pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

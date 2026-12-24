@@ -57,11 +57,6 @@ url: /el/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αποθηκεύσετε PDF χωρίς συνημμένα αποδοτικά χρησιμοποιώντας το Aspose.PDF for Java
 
 ## Εισαγωγή
@@ -229,17 +224,8 @@ A: Δημοσιεύστε ερωτήσεις ή αναφορές σφαλμάτ�
 **Δοκιμάστηκε με:** Aspose.PDF for Java 25.3  
 **Συγγραφέας:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Κατακτήστε το Aspose.PDF Java: Πρόσβαση και Διαχείριση Ενσωματωμένων Αρχείων σε PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [Πώς να εξάγετε ενσωματωμένα αρχεία από ένα PDF Portfolio χρησιμοποιώντας το Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [Βελτιστοποίηση Αρχείων PDF γρήγορα με το Aspose.PDF for Java: Ένας ολοκληρωμένος οδηγός](/pdf/java/performance-optimization/master-aspose-pdf-java-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

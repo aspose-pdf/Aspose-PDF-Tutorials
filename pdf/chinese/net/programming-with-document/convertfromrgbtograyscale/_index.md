@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 RGB 转换为灰度
 
 ## 介绍
@@ -127,11 +121,3 @@ Aspose.PDF for .NET 需要许可证。您可以获取 [临时执照](https://pur
 ### 将 PDF 转换为灰度有什么好处？
 
 将 PDF 转换为灰度可以减少打印时的墨水使用量、减小文件大小并创建专业、简约的外观。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

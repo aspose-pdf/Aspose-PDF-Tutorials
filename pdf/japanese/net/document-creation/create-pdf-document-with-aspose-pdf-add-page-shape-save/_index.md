@@ -20,10 +20,6 @@ title: Aspose.PDFでPDFドキュメントを作成 – ページ、シェイプ�
 url: /ja/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF で PDF ドキュメントを作成 – ページ追加、シェイプ描画、保存
 
 C# で **pdf document** を作成したいと思ったことはありませんか？ でもどこから始めればいいか分からない… 開発者はよく「pdf にページを追加してシェイプを描くときにファイルが肥大化しない方法は？」と質問します。 良いニュースは、Aspose.PDF を使えばこのプロセスがとても簡単になるということです。
@@ -206,8 +202,3 @@ Shape exceeds page boundaries – adjust before saving.
 次のステップに進みませんか？ 赤い矩形をロゴ画像に置き換えてみたり、異なるページ向きで実験したり、目次を自動生成したりしてみてください。Aspose.PDF API は請求書、レポート、インタラクティブフォームまで対応できるほど豊富です。ぜひ活用して PDF を思い通りに作成しましょう。
 
 問題が発生した場合は、下にコメントを残してください。コーディングを楽しんで、PDF が常に余白内に収まりますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

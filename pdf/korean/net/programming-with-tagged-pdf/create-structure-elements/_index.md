@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 구조 요소 만들기
 
 ## 소개
@@ -202,11 +196,3 @@ Aspose.PDF for .NET을 사용하여 구조화된 PDF를 만들면 문서 제작�
 
 ### 무료 체험판이 있나요?
 물론입니다! 무료 체험판을 확인해 보세요 [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

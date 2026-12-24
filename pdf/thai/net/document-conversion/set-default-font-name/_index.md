@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าชื่อฟอนต์เริ่มต้น
 
 ## การแนะนำ
@@ -141,11 +135,3 @@ pdfDocument.Dispose();
 
 ### ฉันสามารถเรนเดอร์ PDF เป็นรูปแบบภาพอื่นนอกจาก PNG ได้หรือไม่
 ใช่ Aspose.PDF รองรับการเรนเดอร์เป็นรูปแบบภาพต่างๆ เช่น JPEG, BMP และ TIFF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

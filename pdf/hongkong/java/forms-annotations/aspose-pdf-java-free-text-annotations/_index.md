@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 為 PDF 新增自由文字註釋
 
 ## 介紹
@@ -202,11 +197,3 @@ class SavePDF {
 
 **第四季**：如何高效處理大型 PDF 檔案？
 **A4**：透過分塊處理文件並及時釋放資源來優化記憶體使用量。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

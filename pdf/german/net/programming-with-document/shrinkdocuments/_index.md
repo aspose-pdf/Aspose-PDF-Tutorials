@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Dokumente verkleinern
 
 ## Einführung
@@ -29,7 +23,6 @@ Bevor wir ins Detail gehen, stellen wir sicher, dass Sie alles haben, was Sie zu
 4. Beispiel-PDF: Sie benötigen außerdem eine Beispiel-PDF-Datei. In diesem Tutorial verwenden wir „ShrinkDocument.pdf“.
 
 Sobald Sie über all dies verfügen, können Sie mit dem Codieren beginnen!
-
 
 ## Pakete importieren
 
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 Der `"YOUR DOCUMENT DIRECTORY"` ist nur ein Platzhalter. Ersetzen Sie ihn durch den tatsächlichen Pfad, in dem Ihr PDF-Dokument gespeichert ist.
 
 Durch die Angabe des Dateipfads stellen Sie sicher, dass das Programm weiß, wo sich das zu verkleinernde Dokument befindet. Ohne diesen Pfad weiß das Programm nicht, welche Datei optimiert werden soll.
-
 
 ## Schritt 2: Öffnen Sie das PDF-Dokument
 
@@ -124,11 +116,3 @@ Absolut! Sie können ein PDF-Verzeichnis durchlaufen und die Optimierungsmethode
 
 ### Gibt es eine Möglichkeit, PDFs weiter zu verkleinern, wenn diese Methode die Größe nicht ausreichend reduziert?
 Ja, Sie können die Dateigröße weiter reduzieren, indem Sie Bilder komprimieren, die Auflösung reduzieren oder unnötige Metadaten entfernen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

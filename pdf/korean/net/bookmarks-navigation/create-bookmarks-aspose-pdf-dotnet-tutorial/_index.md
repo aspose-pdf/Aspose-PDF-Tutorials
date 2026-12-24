@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 북마크를 만드는 방법: 단계별 가이드
 
 ## 소개
@@ -180,11 +173,3 @@ A4: 명시적인 제한은 없습니다. 하지만 북마크가 너무 많으면
 - **구매 옵션:** [Aspose 라이선스 구매](https://purchase.aspose.com/buy)
 - **무료 체험판 및 임시 라이센스:** [Aspose PDF for .NET을 사용해 보세요](https://releases.aspose.com/pdf/net/), [임시 면허 정보](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 커뮤니티 지원](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

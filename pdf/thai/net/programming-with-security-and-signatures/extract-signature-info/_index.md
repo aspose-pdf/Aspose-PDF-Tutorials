@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อมูลลายเซ็น
 
 ## การแนะนำ
@@ -148,11 +142,3 @@ if (cerStream != null)
 
 ### ฉันสามารถดูรายละเอียดใบรับรองที่แยกออกมาได้อย่างไร
 เมื่อใบรับรองได้รับการบันทึกเป็น `.cer` ไฟล์ คุณสามารถเปิดได้โดยใช้โปรแกรมดูใบรับรองใดๆ หรือจะนำเข้าไปในที่เก็บใบรับรองของระบบเพื่อตรวจสอบเพิ่มเติมได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

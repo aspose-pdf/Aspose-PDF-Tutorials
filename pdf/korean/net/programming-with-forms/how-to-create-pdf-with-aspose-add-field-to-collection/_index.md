@@ -22,10 +22,6 @@ title: Aspose로 PDF 만들기 – 컬렉션에 필드 추가
 url: /ko/net/programming-with-forms/how-to-create-pdf-with-aspose-add-field-to-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose로 PDF 만들기 – 컬렉션에 필드 추가
 
 프로그래밍 방식으로 **PDF를 만드는 방법**을 궁금해 본 적 있나요? 그리고 여러 페이지에 나타나는 폼 필드가 필요하신가요? 당신만 그런 것이 아닙니다. 많은 라인‑오브‑비즈니스 애플리케이션에서 우리는 청구서, 계약서, 보고서 등을 생성해야 하며, 사용자가 여러 페이지에 동일한 정보를 입력할 수 있도록 해야 합니다. 좋은 소식은? Aspose.PDF가 이를 아주 쉽게 만들어 줍니다.
@@ -228,8 +224,3 @@ Aspose.PDF는 다양한 출력 형식(PDF/A, PDF/E, 스트림, 바이트 배열 
 ## 최종 생각
 
 이제 **PDF를 만드는 방법**에 대한 견고하고 완전한 예제를 보유하게 되었으며, **컬렉션에 필드 추가**, **위젯 추가**, **PDF 저장**까지 전체 흐름을 이해하게 되었습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

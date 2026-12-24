@@ -5,12 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس معالجة نصوص PDF لـ Aspose.PDF .NET
 
 تقدم دروسنا التعليمية حول عمليات النصوص إرشادات مفصلة للتعامل مع محتوى النصوص في مستندات PDF باستخدام .NET. اتبع هذه الأدلة العملية لتتعلم كيفية إضافة النصوص وتنسيقها واستبدالها واستخراجها، والعمل مع مختلف الخطوط وأنماط النصوص، وتطبيق خاصية البحث عن النصوص، وإنشاء مستندات PDF غنية بالنصوص. تتضمن هذه الدروس أمثلة كاملة لأكواد C# لعمليات النصوص الشائعة، مما يساعدك على بناء تطبيقات تتحكم بدقة في محتوى النصوص في ملفات PDF.
@@ -166,7 +160,6 @@
 ### [تنسيق النصوص في ملفات PDF المُعلَّمة باستخدام Aspose.PDF .NET | دليل لإنشاء ملفات PDF سهلة الوصول وذات مظهر جمالي](./style-text-tagged-pdfs-aspose-pdf-net/)
 تعرّف على كيفية تنسيق النصوص في مستندات PDF المُعلَّمة باستخدام Aspose.PDF .NET. يغطي هذا الدليل التثبيت والتقنيات والتطبيقات العملية لتحسين إمكانية الوصول.
 
-
 ### [كيفية تلخيص ملفات PDF باستخدام Aspose.Pdf.AI – دليل شامل](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 
 ### [كيفية تحويل PDF إلى ملخص باستخدام Aspose.Pdf.AI في C#](./how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
@@ -179,11 +172,3 @@
 - [تنزيل Aspose.PDF للشبكة](https://releases.aspose.com/pdf/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So löschen Sie Bilder aus PDF mit Aspose.PDF für .NET: Eine umfassende Anleitung
 
 ## Einführung
@@ -176,11 +169,3 @@ Ja, Aspose.PDF bietet Cloud-basierte APIs, die die Integration mit verschiedenen
 - **Unterstützung**: [Besuchen Sie das Aspose-Forum](https://forum.aspose.com/c/pdf/10)
 
 Wenn Sie dieser Anleitung folgen, sollten Sie das Löschen von Bildern aus PDFs mit Aspose.PDF für .NET beherrschen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

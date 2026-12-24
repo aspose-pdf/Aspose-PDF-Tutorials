@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java: Cách thiết lập và nhận mức thu phóng PDF để trình bày tài liệu nâng cao
 
 ## Giới thiệu
@@ -185,11 +180,3 @@ Thao tác mở áp dụng chế độ thu phóng khi tài liệu mở ra. Thu ph
 - **Tải xuống Aspose.PDF**: Nhận phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/pdf/java/).
 - **Mua và dùng thử miễn phí**: Bắt đầu bằng bản dùng thử hoặc mua giấy phép qua [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
 - **Ủng hộ**: Tham gia thảo luận và nhận trợ giúp tại [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

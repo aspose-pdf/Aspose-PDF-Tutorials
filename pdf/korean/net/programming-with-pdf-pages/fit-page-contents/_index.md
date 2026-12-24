@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 페이지 내용 맞춤
 
 ## 소개
@@ -135,11 +129,3 @@ PDF 문서를 만들고, 편집하고, 변환하고, 보호하는 등 다양한 
 
 ### Aspose.PDF에 대한 지원을 요청하려면 어떻게 해야 하나요?
 지원 포럼에 접속할 수 있습니다 [여기](https://forum.aspose.com/c/pdf/10) 문의사항이 있으시면 도움을 드리겠습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

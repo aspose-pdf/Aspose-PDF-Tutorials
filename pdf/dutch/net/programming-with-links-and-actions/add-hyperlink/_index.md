@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hyperlink toevoegen in PDF-bestand
 
 ## Invoering
@@ -159,11 +153,3 @@ U kunt een tijdelijke vergunning verkrijgen door naar [deze link](https://purcha
 
 ### Waar kan ik meer Aspose.PDF-tutorials vinden?  
 Meer tutorials vindt u in de [documentatie](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,11 +26,6 @@ title: Cómo etiquetar PDF con Aspose – Guía completa de etiquetas de accesib
 url: /es/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo etiquetar PDF con Aspose – Guía completa de etiquetas de accesibilidad PDF
 
 ¿Alguna vez te has preguntado **cómo etiquetar PDF** para que los lectores de pantalla lo lean como un libro? No estás solo: muchos desarrolladores se quedan atascados cuando necesitan hacer PDFs accesibles pero no saben qué llamadas a la API crean realmente la estructura lógica. En este tutorial recorreremos un ejemplo práctico, de extremo a extremo, que muestra exactamente **cómo etiquetar archivos PDF con Aspose**, establecer el orden de los elementos y añadir un elemento de encabezado PDF. Al final tendrás un documento completamente etiquetado listo para las verificaciones de cumplimiento.
@@ -249,8 +244,3 @@ A continuación, podrías explorar el etiquetado de tablas, figuras y estructura
 ![how to tag pdf example](/images/how-to-tag-pdf.png "Screenshot showing a tagged PDF outline – how to tag pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

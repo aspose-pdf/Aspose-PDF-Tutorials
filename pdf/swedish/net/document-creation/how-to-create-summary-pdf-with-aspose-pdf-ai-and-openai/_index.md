@@ -36,10 +36,6 @@ title: Hur man skapar en sammanfattnings‑PDF med Aspose.Pdf.AI och OpenAI
 url: /sv/net/document-creation/how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du en sammanfattnings‑PDF med Aspose.Pdf.AI och OpenAI
 
 Om du behöver **skapa sammanfattnings‑PDF**‑filer automatiskt, gör Aspose.Pdf.AI det enkelt. Den här handledningen guidar dig genom att ställa in OpenAI‑API‑nyckeln, konfigurera sammanfattning och generera en PDF‑sammanfattning i C#. I slutet kommer du att veta **hur man sammanfattar PDF**‑dokument, **hur man skapar sammanfattnings‑filer** och hur man **sätter OpenAI‑API‑nyckeln** säkert.
@@ -250,16 +246,9 @@ class Program
 
 **Förväntad output**
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
 - [Hur man skapar OpenAI‑klient och genererar en PDF‑sammanfattning i C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Generera en sammanfattnings‑PDF med Aspose.Pdf.AI‑API i C# – steg‑för‑steg‑guide](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

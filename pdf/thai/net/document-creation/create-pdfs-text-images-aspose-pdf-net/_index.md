@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้าง PDF มืออาชีพด้วยข้อความและรูปภาพโดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -201,11 +194,3 @@ Install-Package Aspose.PDF
 - “สร้าง PDF .NET”
 - "Aspose.PDF ข้อความรูปภาพ"
 - “การสร้างเอกสารด้วย Aspose”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

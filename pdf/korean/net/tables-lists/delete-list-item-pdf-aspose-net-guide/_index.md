@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에서 목록 항목을 삭제하는 방법: 단계별 가이드
 
 ## 소개
@@ -172,12 +165,3 @@ A5: 라이선스 경로가 올바른지 확인하고 위에 표시된 대로 코
 - **지원하다**: [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10)
 
 이러한 리소스를 탐색하고 문서 처리 역량을 향상시켜 Aspose.PDF for .NET을 완벽하게 활용하는 여정을 시작하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET でタグ付き PDF にアクセス可能な表を作成する
 
 **導入**
@@ -223,12 +216,3 @@ Aspose.PDF for .NET を使用して、タグ付きPDFにスタイル付き表を
 
 ## リソース
 - [Aspose.PDF ドキュメント](https://docs.aspose.com/pdf/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

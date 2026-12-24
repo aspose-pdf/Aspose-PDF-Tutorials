@@ -61,10 +61,6 @@ title: Thêm Hình Chữ Nhật vào PDF với Aspose.PDF – Hướng Dẫn L�
 url: /vi/net/images-graphics/add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Hình Chữ Nhật vào PDF với Aspose.PDF – Hướng Dẫn Lập Trình Đầy Đủ
 
 Bạn đã bao giờ cần **add rectangle to PDF** nhưng không biết bắt đầu từ đâu? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn này khi mới làm việc với các thư viện PDF. Tin tốt là Aspose.PDF giúp toàn bộ quá trình trở nên dễ dàng, và trong khi làm vậy bạn còn có thể **validate PDF signature** mà không cần công cụ bổ sung nào.
@@ -248,8 +244,3 @@ Hãy thử các ý tưởng này, điều chỉnh tọa độ hình chữ nhật
 - [How to Add a Line Object in PDF Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
 - [How to Add Page Stamps in PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [How to Add a Text Stamp Footer in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

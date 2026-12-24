@@ -65,11 +65,6 @@ url: /zh-hant/java/conversion-export/convert-postscript-to-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 將 PostScript 轉換為 PDF
 
 ## 介紹
@@ -238,17 +233,8 @@ A: 確認 Java 程序對包含 .ps 原始檔與 PDF 目的地的目錄具有讀�
 **測試環境：** Aspose.PDF for Java 24.11  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [PDF 轉換與匯出教學（使用 Aspose.PDF Java）](/pdf/java/conversion-export/)
 - [PDF 效能最佳化教學（使用 Aspose.PDF Java）](/pdf/java/performance-optimization/)
 - [如何使用 Aspose.PDF for Java 將 PCL 轉換為 PDF - 步驟指南](/pdf/java/conversion-export/convert-pcl-to-pdf-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

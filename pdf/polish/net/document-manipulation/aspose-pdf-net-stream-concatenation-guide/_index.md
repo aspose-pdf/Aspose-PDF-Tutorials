@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak łączyć strumienie PDF za pomocą Aspose.PDF dla .NET: Kompletny przewodnik
 
 ## Wstęp
@@ -157,12 +150,3 @@ A5: Zapoznaj się z obszerną biblioteką Aspose obsługującą różne formaty 
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, powinieneś teraz mieć solidne rozwiązanie do łączenia plików PDF za pomocą strumieni z `Aspose.PDF for .NET`. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel toevoegen aan bestaand PDF-document met behulp van Java
-
 
 ## Inleiding tot het toevoegen van een tabel aan een bestaand PDF-document met behulp van Java
 
@@ -144,11 +137,3 @@ U kunt celranden aanpassen door de `BorderInfo` eigenschappen. Raadpleeg de Aspo
 ### Kan ik gegevens uit bestaande tabellen in een PDF-document halen?
 
 Ja, u kunt gegevens uit bestaande tabellen in een PDF-document extraheren met Aspose.PDF voor Java. Raadpleeg de documentatie voor extractiemethoden en voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

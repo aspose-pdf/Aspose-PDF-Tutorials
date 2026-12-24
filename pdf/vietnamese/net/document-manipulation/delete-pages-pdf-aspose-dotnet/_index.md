@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa hiệu quả các trang cụ thể khỏi PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -170,12 +163,3 @@ Hãy thử áp dụng giải pháp này vào ứng dụng .NET tiếp theo của
 - **Diễn đàn hỗ trợ**: [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Với những tài nguyên này, bạn đã được trang bị đầy đủ để bắt đầu sử dụng Aspose.PDF cho .NET trong các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

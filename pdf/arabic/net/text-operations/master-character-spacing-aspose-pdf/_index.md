@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان المسافات بين الأحرف في ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -221,11 +214,3 @@ pdfDocument.Save(dataDir);
 
 **4. هل هناك تأثير على الأداء عند استخدام Aspose.PDF للمستندات الكبيرة؟**
 على الرغم من أن Aspose.PDF مُحسَّن للأداء، إلا أن التعامل مع مستندات كبيرة الحجم قد يتطلب اعتبارات إضافية مثل إدارة الذاكرة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

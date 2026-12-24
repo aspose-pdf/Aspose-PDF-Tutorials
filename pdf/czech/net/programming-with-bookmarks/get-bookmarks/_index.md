@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte záložky v souboru PDF
 
 ## Zavedení
@@ -114,11 +108,3 @@ Můžete požádat o dočasnou licenci [zde](https://purchase.aspose.com/tempora
 
 ### Je možné koupit Aspose.PDF?
 Ano, soubor Aspose.PDF si můžete zakoupit z jejich webových stránek. [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

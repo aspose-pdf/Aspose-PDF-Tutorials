@@ -24,10 +24,6 @@ title: Ajouter un tampon au PDF – Appliquer un filigrane PDF sur la première 
 url: /fr/net/programming-with-stamps-and-watermarks/add-stamp-to-pdf-apply-watermark-pdf-on-first-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un tampon au PDF – Appliquer un filigrane PDF sur la première page
 
 Vous avez déjà eu besoin d'**add stamp to PDF** mais vous ne saviez pas par où commencer ? Peut‑être voulez‑vous aussi **apply watermark PDF** sur la même page, ou simplement ajouter rapidement une **add note to PDF** pour les relecteurs. Dans ce tutoriel, nous parcourrons un exemple complet, prêt à l'exécution en C#, qui fait exactement cela, et nous expliquerons le « pourquoi » de chaque ligne afin que vous puissiez l'adapter à n'importe quel scénario.
@@ -210,8 +206,3 @@ Nous venons de démontrer comment **add stamp to pdf** et **apply watermark pdf*
 Vous avez un autre cas d'utilisation, comme tamponner une étiquette confidentielle sur des dizaines de PDF dans un travail par lots ? Essayez d'envelopper la logique ci‑dessus dans un `foreach` qui parcourt un dossier de fichiers. Ou, si vous devez **add note to pdf** de façon conditionnelle en fonction du contenu de la page, consultez le `TextFragmentAbsorber` d'Aspose pour rechercher du texte avant de tamponner.
 
 Bon codage, et que vos PDF soient toujours tamponnés exactement comme vous le souhaitez !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

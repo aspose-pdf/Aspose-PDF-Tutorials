@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grande image CGM au format PDF
 
 ## Introduction
@@ -122,11 +116,3 @@ Le [forum d'assistance](https://forum.aspose.com/c/pdf/10) est une excellente re
 
 ### Existe-t-il une licence temporaire pour Aspose.PDF ?
 Oui, vous pouvez obtenir un [permis temporaire](https://purchase.aspose.com/temporary-license/) pour évaluer l'ensemble des fonctionnalités.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesindeki Tabloyu Değiştir
 
 ## giriiş
@@ -164,11 +158,3 @@ Aspose forumundan destek alabilirsiniz [Burada](https://forum.aspose.com/c/pdf/1
 
 ### Geçici ehliyet nasıl alınır?  
 Satın alma işlemini yapmadan önce ürünü değerlendirmek için geçici bir lisans talep edebilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

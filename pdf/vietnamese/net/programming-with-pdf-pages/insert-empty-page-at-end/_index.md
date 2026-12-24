@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn trang trống vào cuối
 
 ## Giới thiệu
@@ -133,11 +127,3 @@ Chắc chắn rồi! Thư viện có thể chỉnh sửa tệp PDF, bao gồm c�
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.PDF ở đâu?
 Bạn có thể đặt câu hỏi của mình trên diễn đàn hỗ trợ Aspose [đây](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

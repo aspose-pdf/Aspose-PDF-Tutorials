@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la conversione da PDF a HTML con l'incorporamento delle risorse utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -184,11 +177,3 @@ A5: Profila la tua applicazione, gestisci la memoria in modo efficiente e, ove p
 - **Forum di supporto**: [Comunità di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguendo questa guida, sarai sulla buona strada per padroneggiare le conversioni da PDF a HTML con risorse incorporate utilizzando Aspose.PDF per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

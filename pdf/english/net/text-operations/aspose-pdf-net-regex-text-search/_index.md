@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering PDF Text Searches with Regular Expressions Using Aspose.PDF .NET
 
 **Introduction**
@@ -192,11 +185,3 @@ Next steps could include exploring more advanced features of Aspose.PDF or integ
 - **Support:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 This comprehensive guide should equip you with the knowledge to integrate regex-based text searches in your PDF processing tasks using Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

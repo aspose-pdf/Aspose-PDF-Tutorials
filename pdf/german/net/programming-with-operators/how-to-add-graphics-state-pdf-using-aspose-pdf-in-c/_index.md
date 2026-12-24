@@ -36,10 +36,6 @@ title: Wie man den Grafikzustand einer PDF mit Aspose.PDF in C# hinzufügt
 url: /de/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man graphics state pdf mit Aspose.PDF in C# hinzufügt
 
 Wenn Sie **add graphics state pdf** benötigen, um die Deckkraft oder den Mischmodus zu steuern, zeigt Ihnen dieser Leitfaden genau, wie das geht. Mit Aspose.PDF können Sie das Ressourcenwörterbuch einer Seite bearbeiten und einen benutzerdefinierten Graphics State mit nur wenigen Codezeilen einfügen.
@@ -204,8 +200,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man einen Stempel zu PDF mit Aspose.Pdf hinzufügt – Schritt‑für‑Schritt-Anleitung](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
 - [Wie man Bilder zu PDFs mit Aspose.PDF für .NET hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
 - [Wie man Grafiken aus PDFs mit Aspose.PDF .NET entfernt: Ein vollständiger Leitfaden](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

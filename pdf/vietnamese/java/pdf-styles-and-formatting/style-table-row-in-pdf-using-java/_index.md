@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng hàng bảng trong PDF bằng Java
-
 
 ## Giới thiệu về Aspose.PDF cho Java
 
@@ -134,11 +127,3 @@ Mặc dù Aspose.PDF for Java cung cấp nhiều tùy chọn tùy chỉnh cho c�
 ### Tôi có thể tìm thêm tài nguyên cho Aspose.PDF cho Java ở đâu?
 
 Để có tài liệu toàn diện và các nguồn bổ sung, hãy truy cập [đây](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

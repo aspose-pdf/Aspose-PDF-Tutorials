@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 添加矩形并配置页面
 
 ## 掌握 PDF 操作：分步指南
@@ -208,12 +201,3 @@ doc.Save(outputFilePath);
 - [Aspose.PDF文档](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF for .NET API参考](https://apireference.aspose.com/pdf/net) 
 - [Aspose.PDF许可信息](https://purchase.aspose.com/buy-pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

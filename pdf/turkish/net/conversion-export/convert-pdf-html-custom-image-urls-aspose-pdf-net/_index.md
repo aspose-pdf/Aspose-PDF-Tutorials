@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak Özel Görüntü URL'leriyle PDF'yi HTML'ye Nasıl Dönüştürebilirsiniz
 
 ## giriiş
@@ -192,11 +185,3 @@ Bu çözümü projelerinize uygulamayı ve Aspose.PDF for .NET'in kapsamlı yete
    - Evet, kullanarak `CustomResourceSavingStrategy`Dönüştürülen HTML dosyalarınızdaki görüntüleri kaydetmek ve referanslamak için özel mantık tanımlayabilirsiniz.
 3. **Aspose.PDF for .NET'i diğer diller veya platformlarla kullanmak mümkün müdür?**
    - Bu eğitim C# ve .NET'e odaklansa da, Aspose.PDF, Java, Python, PHP vb. gibi birden fazla programlama dili ve platformu için kullanılabilir ve benzer yetenekler sunar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

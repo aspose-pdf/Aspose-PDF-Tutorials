@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perbarui Warna Teks Tautan Dalam File PDF
 
 ## Perkenalan
@@ -139,11 +133,3 @@ Ya, selain warna, Anda dapat mengubah berbagai properti seperti ukuran font, gay
 
 ### Bagaimana saya dapat mengembalikan perubahan jika terjadi kesalahan?  
 Sebaiknya simpan dokumen yang dimodifikasi sebagai file baru, dan biarkan dokumen asli tidak berubah. Dengan cara ini, Anda selalu dapat kembali ke dokumen asli jika perlu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

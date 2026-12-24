@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj znacznik daty i godziny do pliku PDF
 
 ## Wstęp
@@ -192,11 +186,3 @@ Możesz wykorzystać dowolne środowisko IDE języka C# lub edytor tekstu, ale d
 
 ### Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF?
 Więcej przykładów i samouczków znajdziesz w [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF Dosyasının Üstbilgisine veya Altbilgisine Metin Ekleme
-
 
 ## Java kullanarak PDF Dosyasının Başlığına veya Altbilgisine Metin Eklemeye Giriş
 
@@ -94,11 +87,3 @@ Kesinlikle! Java için Aspose.PDF, yer tutucular ve değişkenler kullanarak üs
 ### Java için Aspose.PDF hakkında daha fazla bilgi ve örneği nerede bulabilirim?
 
 Java için Aspose.PDF belgelerini şu adreste inceleyebilirsiniz: [Burada](https://reference.aspose.com/pdf/java/) Ayrıntılı bilgi ve kod örnekleri için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

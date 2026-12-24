@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ajouter du texte avec dégradé dans Aspose.PDF pour .NET : guide étape par étape
 
 ## Introduction
@@ -156,11 +149,3 @@ A : Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10) po
 - **Licence temporaire**: Demander un permis temporaire [ici](https://purchase.aspose.com/temporary-license/)
 
 Lancez-vous dès aujourd'hui dans votre voyage vers la maîtrise de la manipulation PDF dans .NET et débloquez des possibilités infinies avec Aspose.PDF !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vylepšení PDF souborů pomocí anotací pomocí Aspose.PDF pro .NET: Komplexní průvodce
 ## Zavedení
 Vylepšení PDF dokumentů informativními a vizuálně poutavými anotacemi může výrazně zlepšit jejich srozumitelnost a užitečnost. Ať už zvýrazňujete klíčové body nebo poskytujete další kontext, popisky jsou efektivním řešením. V tomto tutoriálu vás provedeme používáním Aspose.PDF pro .NET k vytváření FreeTextAnnotations s popisky a importu XFDF anotací.
@@ -161,12 +154,3 @@ tomto tutoriálu jsme se seznámili s tím, jak přidat anotace s popisky pomoc�
 ## Sekce Často kladených otázek
 **Otázka: Jaký je primární účel použití Aspose.PDF pro .NET?**
 A: Umožňuje vývojářům programově vytvářet, manipulovat a anotovat soubory PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

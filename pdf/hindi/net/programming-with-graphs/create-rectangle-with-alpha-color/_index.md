@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # अल्फा रंग के साथ आयत बनाएँ
 
 ## परिचय
@@ -139,11 +133,3 @@ Console.WriteLine("\nRectangle object created successfully with alpha color.\nFi
 ### यदि मुझे कोई समस्या आती है तो मैं सहायता कैसे प्राप्त कर सकता हूँ?
 
 सहायता के लिए आप यहां जा सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10) जहां आप प्रश्न पूछ सकते हैं और सामान्य मुद्दों के उत्तर पा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

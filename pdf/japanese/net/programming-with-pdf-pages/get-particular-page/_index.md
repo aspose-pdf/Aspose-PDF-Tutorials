@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 特定のページを取得
 
 ## 導入
@@ -142,11 +136,3 @@ Aspose.PDFの全機能を利用するにはライセンスが必要ですが、 
 
 ### 抽出できるページ数に制限はありますか?  
 いいえ、ライセンスがサポートしている限り、抽出または操作できるページ数に制限はありません。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rozdělení stránek PDF z konkrétní stránky pomocí .NET streamů s Aspose.PDF
 
 ## Zavedení
@@ -155,12 +148,3 @@ Dodržováním tohoto návodu jste se naučili, jak rozdělovat PDF soubory od k
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí a otestujte všechny funkce: [Stáhnout bezplatnou zkušební verzi](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence**Žádost o dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora**Potřebujete pomoc? Navštivte fórum podpory Aspose na adrese [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

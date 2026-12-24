@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń adnotacje ze stron PDF
-
 
 ## Wprowadzenie do Aspose.PDF dla Java
 
@@ -36,7 +29,6 @@ Document pdfDocument = new Document("example.pdf");
 ```
 
 Zastępować `"example.pdf"` ze ścieżką do pliku PDF.
-
 
 ## Identyfikowanie i uzyskiwanie dostępu do adnotacji
 
@@ -95,11 +87,3 @@ Tak, Aspose.PDF for Java obsługuje pracę z zaszyfrowanymi plikami PDF i zapewn
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji dla Aspose.PDF dla Java?
 
 Szczegółową dokumentację i przykłady można znaleźć na stronie dokumentacji Aspose.PDF dla języka Java: [Tutaj](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

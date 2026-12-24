@@ -7,12 +7,6 @@ weight: 230
 url: /net/programming-with-images/page-to-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Page To TIFF
 
 ## Introduction
@@ -142,11 +136,3 @@ Yes, by adjusting the page range and TIFF settings, you can generate a multi-pag
 
 ### How can I skip blank pages during conversion?
 Set the `SkipBlankPages` property in the `TiffSettings` to `true` to automatically omit blank pages.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

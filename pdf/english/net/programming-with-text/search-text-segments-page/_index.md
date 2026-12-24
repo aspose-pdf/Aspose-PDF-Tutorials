@@ -7,12 +7,6 @@ weight: 470
 url: /net/programming-with-text/search-text-segments-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Search Text Segments Page In PDF File
 
 ## Introduction
@@ -42,7 +36,6 @@ using System;
 ```
 
 With the essentials in place, let's jump right into the step-by-step guide.
-
 
 ## Step 1: Load the PDF Document
 
@@ -161,11 +154,3 @@ Yes, once you’ve located a `TextFragment`, you can modify its text properties.
 
 ### Is this method applicable to encrypted PDFs?
 Yes, as long as you unlock the PDF using the correct password.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

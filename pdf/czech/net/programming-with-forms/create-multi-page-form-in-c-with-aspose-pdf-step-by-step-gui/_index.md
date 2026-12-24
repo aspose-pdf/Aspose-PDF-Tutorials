@@ -46,10 +46,6 @@ title: Vytvořte vícestránkový formulář v C# s Aspose.Pdf – krok za kroke
 url: /cs/net/programming-with-forms/create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření vícestránkového formuláře v C# s Aspose.Pdf – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit vícestránkový formulář** v C# bez zápasu s nízkoúrovňovými specifikacemi PDF? Nejste v tom sami. Ať už budujete portál pro podání žádosti o práci nebo průvodce daňovým přiznáním, vícestránkový PDF formulář může sběr dat učinit elegantním a profesionálním.
@@ -227,8 +223,3 @@ Máte vlastní tip nebo trik? Zanechte komentář níže a šťastné programov�
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Jak přidat a extrahovat PDF formulářová pole pomocí Aspose.PDF pro .NET: Komplexní průvodce](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

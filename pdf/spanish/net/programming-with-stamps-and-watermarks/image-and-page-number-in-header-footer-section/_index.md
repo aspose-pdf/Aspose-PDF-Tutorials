@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imagen y número de página en la sección de encabezado y pie de página
 
 ## Introducción
@@ -165,11 +159,3 @@ Sí, puede personalizar fácilmente el texto y el formato del pie de página seg
 
 ### ¿Hay soporte técnico disponible?
 Sí, Aspose ofrece soporte especializado a través de su foro. Puedes contactarnos para obtener ayuda. [aquí](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

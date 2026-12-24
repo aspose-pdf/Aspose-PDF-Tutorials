@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak otevřít a extrahovat vložené soubory z PDF pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -182,12 +175,3 @@ A5: Ano, je to široce kompatibilní, ale vždy si ověřte kompatibilitu konkr�
 - **Fórum podpory:** [Podpora PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu s Aspose.PDF pro .NET ještě dnes a zefektivnite své procesy správy dokumentů!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

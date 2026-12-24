@@ -28,10 +28,6 @@ title: Create PDF Document C# – Full Guide with Tagged Text and Positioning
 url: /net/programming-with-tagged-pdf/create-pdf-document-c-full-guide-with-tagged-text-and-positi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF Document C# – Full Guide with Tagged Text and Positioning
 
 Ever wondered how to **create PDF document C#** that not only looks good but also contains proper structure for accessibility? You're not alone. Many developers hit a wall when they need to add a blank page pdf, embed tagged content, and precisely position text—all in one go.
@@ -178,13 +174,7 @@ Feel free to tweak the coordinates, swap fonts, or expand the tag hierarchy—yo
 
 Happy coding!
 
-
 ## Related Tutorials
 
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Create Tagged PDFs with Aspose.PDF for .NET&#58; A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить границу текста в файл PDF
 
 ## Введение
@@ -161,11 +155,3 @@ Aspose.PDF для .NET — это мощная библиотека, котор�
 
 ### Что делать, если мне нужна временная лицензия?
 Aspose предоставляет [временная лицензия](https://purchase.aspose.com/temporary-license/) вариант для разработчиков, которым необходимо оценить библиотеку в течение ограниченного времени.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

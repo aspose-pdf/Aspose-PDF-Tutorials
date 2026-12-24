@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML rendezett lista hozzáadása dokumentumokhoz
 
 ## Bevezetés
@@ -139,11 +133,3 @@ Nem, a telepítés után a könyvtár offline módon működik.
 
 ### Hol találok támogatást az Aspose.PDF-hez?
 Támogatást kérhetsz és kapcsolatba léphetsz más felhasználókkal a következő oldalon: [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

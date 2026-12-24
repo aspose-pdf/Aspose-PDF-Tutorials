@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment signer numériquement des PDF avec des horodatages à l'aide d'Aspose.PDF .NET
 
 ## Introduction
@@ -169,11 +162,3 @@ Assurez-vous que l'URL de votre serveur d'horodatage est correcte et accessible.
 - **Essai gratuit**: [Essai gratuit d'Aspose](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**: [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/pdf/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

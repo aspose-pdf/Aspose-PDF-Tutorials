@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XFA mezők kitöltése
 
 ## Bevezetés
@@ -131,11 +125,3 @@ Könnyedén végigmehetsz több PDF-en a kódodban, és ugyanazt a logikát alka
 
 ### Dinamikusan testreszabhatom a mezőértékeket?
 Igen, programozottan is beállíthatja a mezőértékeket felhasználói bevitel, adatbázisrekordok vagy más dinamikus források alapján.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

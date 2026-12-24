@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Images to PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -230,13 +223,3 @@ Check coordinate values and ensure they align with your PDF’s dimensions; use 
 - **Purchase License**: [Aspose Purchase](https://purchase.aspose.com/buy)
 - **Free Trial**: [Aspose PDF Free Trial](https://releases.aspose.com/pdf/net/)
 - **Temporary License**: [Aspose Purchase Temporary License](https://purchase.aspose.com/temporary-license)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

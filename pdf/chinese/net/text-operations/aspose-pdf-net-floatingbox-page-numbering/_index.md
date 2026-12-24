@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 FloatingBox 和 Aspose.PDF for .NET 在 PDF 中实现页码
 
 ## 介绍
@@ -173,12 +166,3 @@ document.Save(outputPath);
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 本教程将帮助您掌握如何使用 Aspose.PDF 的强大功能增强您的 PDF 文档。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: PDFファイルの修復方法 – Aspose.Pdfを使用したステップ�
 url: /ja/net/programming-with-document/how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルの修復方法 – 完全な Aspose.Pdf チュートリアル
 
 PDF ファイルが開けないという問題は、多くの開発者にとって共通の頭痛の種です。「ファイルが破損しています」という警告が表示されたことがあるなら、その苛立ちをご存知でしょう。このチュートリアルでは、**Aspose.Pdf** ライブラリを使って壊れた PDF ファイルを実用的かつシンプルに修復する方法を解説し、破損した PDF を利用可能な形式に変換する手順にも触れます。
@@ -221,8 +217,3 @@ Aspose.Pdf を使った **pdf の修復方法** を、パッケージのイン�
 この知識を活かして大規模バッチで実験し、既存のドキュメント処理パイプラインに組み込んでみてください。次はスキャン画像の **repair corrupted pdf** に挑戦したり、OCR と組み合わせて検索可能テキストを抽出したりするのも良いでしょう。可能性は無限です—ハッピーコーディング！
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

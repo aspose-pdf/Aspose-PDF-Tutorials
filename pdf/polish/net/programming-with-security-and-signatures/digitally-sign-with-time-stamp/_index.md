@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podpisz cyfrowo z znacznikiem czasu w pliku PDF
 
 ## Wstęp
@@ -149,11 +143,3 @@ Jeśli hasło będzie nieprawidłowe, pojawi się wyjątek, dlatego upewnij się
 
 ### Czy mogę sprawić, że podpis będzie niewidoczny?  
 Tak, możesz przejść `false` do `Sign` parametr widoczności metody, który sprawia, że podpis staje się niewidoczny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

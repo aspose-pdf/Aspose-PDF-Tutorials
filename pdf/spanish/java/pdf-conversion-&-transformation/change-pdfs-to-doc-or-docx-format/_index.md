@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar archivos PDF a formato DOC o DOCX
-
 
 ## 1. Introducción
 
@@ -87,11 +80,3 @@ Sí, Aspose.PDF para Java admite varios formatos de salida, incluidos DOCX, HTML
 ### ¿Dónde puedo encontrar la documentación de Aspose.PDF para Java?
 
 Puede encontrar la documentación de Aspose.PDF para Java en [aquí](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

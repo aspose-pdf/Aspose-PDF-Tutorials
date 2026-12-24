@@ -7,14 +7,7 @@ weight: 10
 url: /java/pdf-page-manipulation/get-pdf-hyperlink-destination-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get PDF Hyperlink Destination using Java
-
 
 ## Introduction
 
@@ -93,11 +86,3 @@ You can modify or remove hyperlinks by accessing the link annotations and their 
 ### Where can I find more documentation on Aspose.PDF for Java?
 
 You can find detailed documentation for Aspose.PDF for Java at [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

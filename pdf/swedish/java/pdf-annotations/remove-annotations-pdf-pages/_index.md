@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort anteckningar från PDF-sidor
-
 
 ## Introduktion till Aspose.PDF för Java
 
@@ -36,7 +29,6 @@ Document pdfDocument = new Document("example.pdf");
 ```
 
 Ersätta `"example.pdf"` med sökvägen till din PDF-fil.
-
 
 ## Identifiera och komma åt anteckningar
 
@@ -95,11 +87,3 @@ Ja, Aspose.PDF för Java stöder arbete med krypterade PDF-filer och erbjuder kr
 ### Var kan jag hitta fler exempel och dokumentation för Aspose.PDF för Java?
 
 Du kan utforska detaljerad dokumentation och exempel på dokumentationssidan Aspose.PDF för Java: [här](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

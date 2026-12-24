@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando encabezados PDF dinámicos con tablas e imágenes usando Aspose.PDF .NET
 
 ## Introducción
@@ -160,11 +153,3 @@ Para una exploración más profunda, considere experimentar con diferentes eleme
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 
 ¡Embárquese hoy mismo en su viaje para crear archivos PDF dinámicos y visualmente atractivos con Aspose.PDF para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

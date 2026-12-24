@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서 축소
 
 ## 소개
@@ -29,7 +23,6 @@ PDF 파일 크기를 손쉽게 줄이고 싶으신가요? 잘 찾아오셨습니
 4. 샘플 PDF: 작업할 샘플 PDF 파일도 필요합니다. 이 튜토리얼에서는 "ShrinkDocument.pdf"를 사용합니다.
 
 이 모든 것이 준비되면 코딩을 시작할 준비가 된 것입니다!
-
 
 ## 패키지 가져오기
 
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 그만큼 `"YOUR DOCUMENT DIRECTORY"` 는 자리 표시자일 뿐입니다. PDF 문서가 저장된 실제 경로로 바꾸세요.
 
 파일 경로를 지정하면 프로그램이 축소하려는 문서의 위치를 파악할 수 있습니다. 이 경로가 없으면 프로그램이 어떤 파일을 최적화해야 할지 알 수 없습니다.
-
 
 ## 2단계: PDF 문서 열기
 
@@ -124,11 +116,3 @@ pdfDocument.Save(dataDir);
 
 ### 이 방법으로 PDF 크기를 충분히 줄일 수 없다면 PDF를 더 줄일 수 있는 방법이 있습니까?
 네, 이미지를 압축하거나, 해상도를 낮추거나, 불필요한 메타데이터를 제거하면 파일 크기를 더욱 줄일 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

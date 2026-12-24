@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการฝังแบบอักษรลงในไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET: บทช่วยสอนที่ครอบคลุม
 
 ## การแนะนำ
@@ -177,11 +170,3 @@ doc.Save(outputDir);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 การนำฟอนต์มาฝังในไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET จะช่วยเพิ่มความน่าเชื่อถือของเอกสารและคุณภาพการนำเสนอได้อย่างมาก ศึกษาทรัพยากรด้านบนเพื่อศึกษาเพิ่มเติมเกี่ยวกับไลบรารีอันทรงพลังนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

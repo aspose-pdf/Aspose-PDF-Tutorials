@@ -34,10 +34,6 @@ title: Aspose.PDF का उपयोग करके C# में PDF में
 url: /hi/net/images-graphics/how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF में Aspose.PDF का उपयोग करके C# में ट्रांसपेरेंसी कैसे जोड़ें
 
 यदि आपको प्रोग्रामेटिक रूप से **PDF में ट्रांसपेरेंसी जोड़ें** फ़ाइलें जोड़नी है, तो यह गाइड Aspose.PDF for .NET के साथ एक स्पष्ट, एंड‑टू‑एंड समाधान दिखाता है। आप सीखेंगे कि **PDF संसाधनों को संपादित करें**, एक कस्टम ग्राफ़िक्स स्टेट बनाएं, और **संशोधित PDF सहेजें** आउटपुट को बिना अपने C# प्रोजेक्ट से बाहर निकले कैसे सहेजें।
@@ -191,8 +187,6 @@ PDF पृष्ठ ग्राफ़िक्स ऑब्जेक्ट्�
 
 ## पूर्ण, चलाने योग्य उदाहरण
 
-
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स इस गाइड में प्रदर्शित तकनीकों पर आधारित निकट संबंधी विषयों को कवर करते हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगाने में मदद करती हैं।
@@ -200,8 +194,3 @@ PDF पृष्ठ ग्राफ़िक्स ऑब्जेक्ट्�
 - [Aspose.PDF के साथ PDF में ट्रांसपेरेंसी जोड़ें – पूर्ण C# गाइड](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [Aspose.PDF for .NET का उपयोग करके PDFs में पेज स्टैम्प कैसे जोड़ें: एक पूर्ण गाइड](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Aspose.PDF for .NET का उपयोग करके PDFs में इमेजेज कैसे जोड़ें: एक पूर्ण गाइड](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

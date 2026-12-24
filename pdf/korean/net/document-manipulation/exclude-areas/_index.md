@@ -54,23 +54,11 @@ og_description: 나란히 PDF 비교에서 선택된 영역을 건너뛰고 깔�
 og_image_alt: Aspose.Pdf for .NET을 사용하여 제외된 사각형 영역과 함께 나란히 PDF 비교를 보여주는 가이드
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET을 사용하여 특정 영역을 무시하면서 PDF 비교하기
 이 튜토리얼에서는 Aspose.Pdf for .NET을 사용하여 두 PDF 문서를 나란히 비교하면서 지정된 사각형 영역을 분석에서 제외하는 방법을 보여줍니다. 각 파일에 제외 영역을 정의하면 생성된 diff PDF가 중요한 변경 사항만 강조 표시하여 관련 차이에 집중하기 쉽습니다.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/exclude-areas" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -111,12 +99,3 @@ A: Aspose.Pdf는 페이지 밖에 완전히 위치한 사각형을 조용히 무
 
 **Q: PDF의 모든 페이지에서 동일한 영역을 제외하려면 어떻게 해야 하나요?**  
 A: `ExcludeAreas` 배열은 페이지별로 적용되므로 `SideBySidePdfComparer.Compare`를 호출하기 전에 각 페이지의 컬렉션에 동일한 `Rectangle`을 추가해야 합니다(예: `pdf.Pages`를 반복하면서 배열을 할당).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

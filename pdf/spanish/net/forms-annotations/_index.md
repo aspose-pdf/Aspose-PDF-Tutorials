@@ -5,20 +5,12 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriales de formularios y anotaciones PDF para Aspose.PDF .NET
 
 Domine las funciones interactivas de PDF con nuestros completos tutoriales de formularios y anotaciones de Aspose.PDF para desarrolladores .NET. Estas guías prácticas le muestran cómo crear y rellenar formularios PDF, implementar las funciones de AcroForms y XFA, y agregar y administrar anotaciones, comentarios y elementos de marcado. Cada tutorial proporciona ejemplos detallados de código C# para crear documentos PDF interactivos que facilitan la entrada de datos del usuario, la colaboración y la presentación dinámica de contenido.
 
 ## Tutoriales disponibles
 
-
-{{< tutorial-card link="./exclude-annotations/" title="Comparación PDF lado a lado excluyendo anotaciones con Aspose.Pdf for .NET" imgSrc="./exclude-annotations/images/thumb.png" >}}
 ### [Cómo agregar campos de formulario a archivos PDF con Aspose.PDF para .NET: una guía completa](./add-pdf-form-fields-aspose-pdf-dotnet/)
 Aprenda a agregar texto, casillas de verificación, cuadros combinados, cuadros de lista y campos multilínea a archivos PDF con Aspose.PDF para .NET. Esta guía abarca la configuración, ejemplos de código y consejos de integración.
 
@@ -36,7 +28,6 @@ Un tutorial de código para Aspose.PDF Net
 
 ### [Cómo agregar campos de texto a formularios PDF con Aspose.PDF para .NET: una guía completa](./add-textfields-pdf-aspose-dotnet-guide/)
 Aprenda a agregar dinámicamente campos de texto a formularios PDF existentes utilizando Aspose.PDF para .NET, mejorando la gestión de sus documentos con facilidad y precisión.
-
 
 ### [Automatizar el llenado de formularios PDF con datos XML utilizando Aspose.PDF para .NET](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Aprenda a automatizar el llenado de formularios PDF con Aspose.PDF y datos XML. Siga esta guía para obtener una implementación eficiente, consejos de rendimiento y aplicaciones prácticas.
@@ -233,7 +224,6 @@ Aprenda a cargar, acceder y manipular anotaciones PDF de forma eficiente con Asp
 ### [Domine la manipulación de campos PDF con Aspose.PDF para .NET: una guía completa para desarrolladores](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Aprenda a automatizar la lectura, adición, modificación y eliminación de campos en archivos PDF con Aspose.PDF para .NET. Ideal para desarrolladores que buscan optimizar sus flujos de trabajo con documentos.
 
-
 ### [Domine la manipulación de formularios PDF en .NET con texto en árabe usando Aspose.PDF](./aspose-pdf-net-arabic-text-manipulation/)
 Aprenda a cargar y modificar eficientemente formularios PDF con texto en árabe usando Aspose.PDF para .NET. Optimice la gestión de documentos multilingües sin esfuerzo.
 
@@ -276,7 +266,6 @@ Aprenda a establecer y recuperar límites de caracteres en campos PDF con Aspose
 ### [Actualizar anotaciones de PDF con Aspose.PDF para .NET: una guía completa](./update-pdf-annotations-aspose-pdf-dotnet/)
 Aprenda a actualizar anotaciones de PDF mediante programación con Aspose.PDF para .NET. Esta guía incluye consejos de configuración, implementación y rendimiento.
 
-
 ## Recursos adicionales
 
 - [Documentación de Aspose.PDF para la red](https://docs.aspose.com/pdf/net/)
@@ -284,11 +273,3 @@ Aprenda a actualizar anotaciones de PDF mediante programación con Aspose.PDF pa
 - [Descargar Aspose.PDF para Net](https://releases.aspose.com/pdf/net/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

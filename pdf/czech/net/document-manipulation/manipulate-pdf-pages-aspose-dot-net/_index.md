@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní manipulace se stránkami PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -190,11 +183,3 @@ Nyní jste zvládli základní techniky pro manipulaci s PDF soubory pomocí kni
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Začněte efektivně manipulovat s PDF soubory s Aspose.PDF ještě dnes a odhalte nový potenciál ve svých úkolech s dokumenty!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

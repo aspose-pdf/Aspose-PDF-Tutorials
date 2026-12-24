@@ -7,15 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un élément de tableau dans un PDF à l'aide de Java
-
-
 
 Les tableaux sont un élément fondamental des documents PDF, permettant de présenter des données de manière structurée et organisée. Dans ce guide complet, nous vous expliquerons comment créer et personnaliser des tableaux dans des documents PDF à l'aide de Java et de la puissante bibliothèque Aspose.PDF pour Java. À la fin de ce tutoriel, vous maîtriserez parfaitement la création de tableaux adaptés à vos besoins spécifiques.
 
@@ -126,11 +118,3 @@ En suivant ces étapes, vous pouvez créer des tableaux adaptés à vos besoins 
 
 ### Où puis-je trouver des options de personnalisation de table avancées ?
    Explorez le [Documentation Aspose.PDF pour Java](https://reference.aspose.com/pdf/java/) pour une liste complète des fonctionnalités et des options de personnalisation des tableaux PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

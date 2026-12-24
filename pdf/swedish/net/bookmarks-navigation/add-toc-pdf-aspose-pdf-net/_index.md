@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra PDF-manipulation: Hur man lägger till en innehållsförteckning med Aspose.PDF .NET
 
 ## Introduktion
@@ -169,12 +162,3 @@ Redo att prova det? Gå till resurserna nedan för mer information.
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Börja implementera dessa lösningar idag och ta din dokumenthantering till nästa nivå!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

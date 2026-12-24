@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Stempel Halaman dalam PDF Menggunakan Aspose.PDF untuk .NET
 
 Dalam lanskap digital saat ini, memodifikasi dokumen PDF secara terprogram sangat penting bagi bisnis dan pengembang. Menambahkan tanda air, logo, atau stempel memastikan konsistensi di seluruh dokumen. Tutorial ini memandu Anda menambahkan stempel halaman menggunakan Aspose.PDF untuk .NET, pustaka yang tangguh untuk manipulasi PDF.
@@ -154,11 +147,3 @@ Jelajahi fitur tambahan Aspose.PDF untuk .NET seperti menggabungkan PDF atau men
 - **Uji Coba Gratis**: [Uji Coba Gratis Aspose](https://releases.aspose.com/pdf/net/)
 - **Lisensi Sementara**: [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

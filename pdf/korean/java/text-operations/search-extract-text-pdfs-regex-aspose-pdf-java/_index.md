@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 정규 표현식을 사용하여 텍스트를 검색하고 추출하는 방법
 
 ## 소개
@@ -174,11 +169,3 @@ Aspose.PDF는 강력하지만, 복잡한 레이아웃이나 비표준 글꼴을 
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
 
 지금 당장 Aspose.PDF for Java를 사용해 PDF 처리 작업을 간소화해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

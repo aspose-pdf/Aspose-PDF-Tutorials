@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen in PDF-bestand identificeren
 
 ## Invoering
@@ -155,11 +149,3 @@ Ja, Aspose.PDF ondersteunt andere kleurruimten, zoals CMYK.
 
 ### Kan ik Aspose.PDF gebruiken om afbeeldingen te extraheren en naar een ander formaat te converteren?  
 Ja, u kunt afbeeldingen extraheren en opslaan in verschillende formaten, zoals PNG, JPEG, enz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

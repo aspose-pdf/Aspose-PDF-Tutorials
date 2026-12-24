@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anhang zu PDFA hinzufügen
 
 ## Einführung
@@ -131,11 +125,3 @@ Sie können die Konformität einer PDF-Datei mit den PDF/A-Standards mithilfe ve
 
 ### Ist es möglich, einen Anhang aus einem PDF-Dokument zu entfernen?  
 Ja, Sie können einen Anhang aus einem PDF-Dokument mit Aspose.PDF entfernen, indem Sie auf die `EmbeddedFiles` Sammlung und Entfernung der spezifischen `FileSpecification`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

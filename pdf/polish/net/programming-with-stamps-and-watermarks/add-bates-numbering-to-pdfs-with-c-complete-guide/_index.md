@@ -24,10 +24,6 @@ title: Dodaj numerację Bates do plików PDF w C# – Kompletny przewodnik
 url: /pl/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdfs-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj numerację Bates do plików PDF w C# – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **dodać numerację bates** do PDF, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — zespoły prawne, audytorzy i każdy, kto pracuje z dużymi zestawami dokumentów, regularnie napotyka ten problem. Dobra wiadomość? Kilka linijek C# pozwoli Ci automatycznie oznaczyć każdą stronę własnym identyfikatorem, a przy okazji dowiesz się **jak dodać własne numery stron**.
@@ -217,8 +213,3 @@ Właśnie omówiliśmy, jak **add bates numbering** do PDF przy użyciu C#. Konf
 Co dalej? Spróbuj połączyć to z procesorem wsadowym, który przechodzi przez folder PDF‑ów, lub poeksperymentuj z różnymi prefiksami dla poszczególnych typów spraw. Warto też przyjrzeć się łączeniu wielu PDF‑ów po ich numeracji — przydatne przy tworzeniu kompleksowych pakietów dokumentów.
 
 Masz pytania dotyczące przypadków brzegowych lub chcesz zobaczyć, jak osadzić liczby w stopce zamiast w nagłówku? zostaw komentarz i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

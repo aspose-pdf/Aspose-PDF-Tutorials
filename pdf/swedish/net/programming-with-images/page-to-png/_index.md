@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sida till PNG
 
 ## Introduktion
@@ -143,11 +137,3 @@ Ja! Du kan få ett tillfälligt körkort [här](https://purchase.aspose.com/temp
 
 ### Hur felsöker jag problem när jag använder Aspose.PDF?  
 För support kan du besöka Aspose-forumet [här](https://forum.aspose.com/c/pdf/10), där medlemmar i gemenskapen och utvecklare diskuterar problem och lösningar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

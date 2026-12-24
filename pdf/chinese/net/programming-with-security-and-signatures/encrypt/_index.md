@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加密PDF文件
 
 ## 介绍
@@ -120,11 +114,3 @@ Aspose.PDF支持多种算法，包括RC4，AES等。您可以选择适合您需�
 
 ### 我可以在哪里找到进一步的帮助或支持？
 如有任何疑问或需要帮助，欢迎访问 [Aspose 支持论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

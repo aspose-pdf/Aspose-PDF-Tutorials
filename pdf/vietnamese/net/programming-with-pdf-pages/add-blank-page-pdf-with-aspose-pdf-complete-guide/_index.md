@@ -46,10 +46,6 @@ title: Thêm Trang Trống vào PDF với Aspose.PDF – Hướng Dẫn Toàn Di
 url: /vi/net/programming-with-pdf-pages/add-blank-page-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Trang Trống PDF với Aspose.PDF – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **add blank page PDF** một cách nhanh chóng nhưng không chắc gọi API nào sẽ thực hiện được? Bạn không phải là người duy nhất—các nhà phát triển luôn phải cân bằng việc chèn trang, sao chép phần, và sắp xếp lại nội dung khi tự động hoá báo cáo hoặc hoá đơn. Tin tốt? Với Aspose.PDF cho .NET, bạn có thể xử lý tất cả chỉ trong vài dòng mã.
@@ -182,8 +178,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Thêm Trang Trống Vào Cuối PDF Sử Dụng Aspose.PDF cho .NET | Hướng Dẫn Từng Bước](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Thêm Ngắt Trang trong PDF Sử Dụng Aspose.PDF cho .NET: Hướng Dẫn Toàn Diện](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
 - [Cách Thêm và Tùy Chỉnh Số Trang trong PDF Sử Dụng Aspose.PDF cho .NET | Hướng Dẫn Manipulation Tài Liệu](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

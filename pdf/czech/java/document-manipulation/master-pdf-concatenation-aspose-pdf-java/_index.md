@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní zřetězení PDF pomocí Aspose.PDF v Javě: Komplexní průvodce
 
 ## Zavedení
@@ -157,11 +152,3 @@ Jste připraveni ponořit se hlouběji? Implementujte toto řešení do svých p
 - [Bezplatná zkušební verze](https://releases.aspose.com/pdf/java/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fóra podpory](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

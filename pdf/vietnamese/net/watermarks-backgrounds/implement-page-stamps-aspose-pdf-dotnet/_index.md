@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm dấu trang vào PDF bằng Aspose.PDF cho .NET
 
 Trong bối cảnh kỹ thuật số ngày nay, việc chỉnh sửa tài liệu PDF theo chương trình là điều cần thiết đối với các doanh nghiệp và nhà phát triển. Thêm hình mờ, logo hoặc tem đảm bảo tính nhất quán trên các tài liệu. Hướng dẫn này hướng dẫn bạn cách thêm tem trang bằng Aspose.PDF cho .NET, một thư viện mạnh mẽ để thao tác PDF.
@@ -154,11 +147,3 @@ Khám phá các tính năng bổ sung của Aspose.PDF cho .NET như hợp nhấ
 - **Dùng thử miễn phí**: [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

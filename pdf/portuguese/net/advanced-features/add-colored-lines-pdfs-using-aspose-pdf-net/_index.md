@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adicionar camadas de linhas coloridas a PDFs usando Aspose.PDF para .NET: um guia completo
 
 ## Introdução
@@ -197,11 +190,3 @@ Agora você aprendeu a adicionar camadas de linhas vermelhas, verdes e azuis a u
 - "Aprimorar documentos PDF"
 - "Adicionar linhas ao PDF"
 - "Técnicas de visualização de PDF"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

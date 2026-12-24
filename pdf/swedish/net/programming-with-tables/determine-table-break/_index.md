@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestäm tabellbrytning i PDF-fil
 
 ## Introduktion
@@ -200,11 +194,3 @@ Om du överskrider det tillgängliga utrymmet kommer din tabell inte att få pla
 
 ### Var kan jag köpa Aspose.PDF-biblioteket?
 Du kan köpa biblioteket från [köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

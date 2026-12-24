@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF 的 .NET Streams 從特定頁面分割 PDF 頁面
 
 ## 介紹
@@ -155,12 +148,3 @@ PdfFileEditor pdfEditor = new PdfFileEditor();
 - **免費試用**：從免費試用開始測試所有功能： [下載免費試用版](https://releases.aspose.com/pdf/net/)
 - **臨時執照**申請臨時執照 [這裡](https://purchase.aspose.com/temporary-license/)
 - **支援**：需要幫助嗎？造訪 Aspose 支援論壇 [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

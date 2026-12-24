@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een roterend afbeeldingswatermerk toevoegen aan PDF's met Aspose.PDF voor .NET
 
 ## Invoering
@@ -175,12 +168,3 @@ Voor meer inzicht kunt u de volgende bronnen raadplegen:
 - **Steun**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Met deze handleiding bent u goed toegerust om roterende afbeeldingswatermerken in uw PDF's te implementeren met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

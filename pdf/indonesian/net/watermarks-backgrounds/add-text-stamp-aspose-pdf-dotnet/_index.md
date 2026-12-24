@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan dan Menyelaraskan Stempel Teks dalam PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -189,11 +182,3 @@ Memproses file secara berurutan dan memanfaatkan `using` pernyataan untuk manaje
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Dengan panduan ini, Anda akan siap untuk mulai menambahkan dan menyelaraskan stempel teks dalam dokumen PDF Anda menggunakan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

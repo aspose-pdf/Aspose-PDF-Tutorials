@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar extraheringsannoteringar med Aspose.PDF för .NET: En utvecklarguide
 
 ## Introduktion
@@ -163,11 +156,3 @@ Som nästa steg, överväg att utforska andra funktioner i Aspose.PDF, såsom at
 - **Gratis provperiod**Prova biblioteket med en gratis provperiod på [Aspose-utgåvor](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**: Skaffa en tillfällig licens från [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**För ytterligare hjälp, besök [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

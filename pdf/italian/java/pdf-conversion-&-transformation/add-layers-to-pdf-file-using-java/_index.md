@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere livelli a un file PDF utilizzando Java
 
 In questa guida passo passo, esploreremo come aggiungere livelli a un file PDF utilizzando Java con la libreria Aspose.PDF per Java. I livelli, noti anche come gruppi di contenuto opzionali (OCG), consentono di organizzare il contenuto all'interno di un documento PDF e di controllarne la visibilità. Questo può essere particolarmente utile quando si desidera creare PDF interattivi o fornire diverse visualizzazioni dello stesso documento.
@@ -116,13 +110,4 @@ Sì, Aspose.PDF per Java supporta diverse versioni di PDF, tra cui PDF 1.5 e ver
 ### Dove posso trovare ulteriore documentazione ed esempi per Aspose.PDF per Java?
 È possibile trovare documentazione completa ed esempi di codice per Aspose.PDF per Java sul sito web di Aspose: [Documentazione di Aspose.PDF per Java](https://reference.aspose.com/pdf/java/).
 
-
 In questa guida completa, abbiamo illustrato il processo di aggiunta di livelli a un file PDF utilizzando Java con Aspose.PDF per Java. Hai imparato come configurare l'ambiente di sviluppo, integrare la libreria, creare un documento PDF, aggiungere livelli, organizzarli e salvare il PDF modificato. Ci auguriamo che questo tutorial sia stato informativo e utile per le tue esigenze di manipolazione dei PDF. Per ulteriori domande, consulta le FAQ o la documentazione di Aspose.PDF per Java per maggiori dettagli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

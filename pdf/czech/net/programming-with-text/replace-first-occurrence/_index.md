@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nahradit první výskyt
 
 ## Zavedení
@@ -154,11 +148,3 @@ Rozhodně! Můžete manipulovat s mnoha vlastnostmi `TextFragment`, včetně pol
 
 ### Kde najdu další příklady použití Aspose.PDF?
 Zkontrolujte [Stránka s tutoriálem Aspose](https://releases.aspose.com/pdf/net/) pro rozsáhlé příklady a úryvky kódu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

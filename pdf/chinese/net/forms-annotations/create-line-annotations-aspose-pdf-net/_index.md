@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 创建行注释：综合指南
 
 ## 介绍
@@ -204,11 +197,3 @@ doc.Save(dataDir);
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/pdf/10)
 
 通过遵循本综合指南，您应该能够在项目中使用 Aspose.PDF for .NET 实现行注释。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

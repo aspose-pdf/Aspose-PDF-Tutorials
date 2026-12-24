@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.PDF .NET: Ομαλή ενσωμάτωση LaTeX σε πίνακες και κελιά PDF
 ## Εισαγωγή
 Η δημιουργία επαγγελματικών και δυναμικών εγγράφων PDF είναι απαραίτητη, ειδικά όταν περιλαμβάνει σύνθετο περιεχόμενο όπως μαθηματικές εκφράσεις και επιστημονικούς τύπους. Αυτό το σεμινάριο θα σας καθοδηγήσει στο πώς να ενσωματώσετε απρόσκοπτα το LaTeX στα PDF σας χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.PDF για .NET. Ακολουθώντας αυτόν τον οδηγό, θα βελτιώσετε τα έγγραφά σας PDF ενσωματώνοντας κείμενο LaTeX μέσα σε πίνακες και κελιά, καθιστώντας τα πιο ενημερωτικά και οπτικά ελκυστικά.
@@ -148,11 +141,3 @@ document.Save("YOUR_DOCUMENT_DIRECTORY/LatextScriptInPdf_withTable_out.pdf");
    - Βελτιστοποιήστε το περιεχόμενο πριν από την ενσωμάτωση και διαχειριστείτε προσεκτικά τους πόρους.
 4. **Ποιοι τύποι περιεχομένου LaTeX μπορούν να ενσωματωθούν;**
    - Οποιοδήποτε κείμενο σε μορφοποίηση LaTeX, συμπεριλαμβανομένων μαθηματικών εκφράσεων και επιστημονικών σημειώσεων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

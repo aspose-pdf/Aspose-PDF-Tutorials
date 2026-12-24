@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manipulasi Anotasi PDF dengan Aspose.PDF .NET
 
 ## Perkenalan
@@ -213,12 +206,3 @@ Dalam panduan ini, kami telah membahas cara menggunakan Aspose.PDF untuk .NET gu
 Untuk eksplorasi lebih lanjut mengenai fitur Aspose.PDF, lihat situs web resmi [Dokumentasi Aspose.PDF](https://docs.aspose.com/pdf/net/).
 
 **Kata kunci:** Menguasai anotasi PDF dengan Aspose.PDF .NET, memanipulasi anotasi PDF, memuat dan mengakses PDF dalam .NET
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

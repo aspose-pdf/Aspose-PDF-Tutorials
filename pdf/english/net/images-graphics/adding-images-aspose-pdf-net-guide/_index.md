@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Images to a PDF Using Aspose.PDF for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -185,11 +178,3 @@ Ready to try it out? Implement this solution in your next project and transform 
 - [Free Trial Offer](https://releases.aspose.com/pdf/net/)
 - [Obtain a Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

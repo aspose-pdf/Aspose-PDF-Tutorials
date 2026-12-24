@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener recursos de anotación
 
 ## Introducción
@@ -195,11 +189,3 @@ Para obtener ayuda, visite el foro de Aspose dedicado a PDF [aquí](https://foru
 
 ### ¿Puedo comprar Aspose.PDF directamente?
 ¡Por supuesto! Puedes comprar el producto a través de [página de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chọn nút radio trong tài liệu PDF
 
 ## Giới thiệu
@@ -117,11 +111,3 @@ Có, bạn có thể kiểm tra nút radio nào hiện đang được chọn b�
 
 ### Tôi có cần giấy phép để sử dụng Aspose.PDF cho .NET không?  
 Có, Aspose.PDF yêu cầu giấy phép để có đầy đủ chức năng. Bạn có thể có được một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) hoặc sử dụng một [dùng thử miễn phí](https://releases.aspose.com/) để bắt đầu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

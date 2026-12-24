@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में परतें जोड़ें
 
 ## परिचय
@@ -157,11 +151,3 @@ Console.WriteLine("\nLayers added successfully to PDF file.\nFile saved at " + d
 
 ### मैं Aspose.PDF के लिए समर्थन कहां पा सकता हूं?
 आप Aspose सहायता फ़ोरम में सहायता मांग सकते हैं [यहाँ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

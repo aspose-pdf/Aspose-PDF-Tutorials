@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elementos de estrutura de texto em arquivo PDF
 
 ## Introdução
@@ -165,11 +159,3 @@ O uso de conteúdo marcado melhora efetivamente a acessibilidade do PDF ao forne
 
 ### Posso criar PDFs em outras linguagens de programação com o Aspose?  
 Sim, o Aspose oferece bibliotecas para várias linguagens de programação, incluindo Java, Python e muito mais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Sayfa Bölgesinden Metni Çıkar
 
 ## giriiş
@@ -131,11 +125,3 @@ Evet, kullanabilirsiniz `TextFragmentAbsorber` Anahtar kelime tabanlı metin ç�
 
 ### Şifrelenmiş bir PDF'den metni nasıl çıkarabilirim?
 Öncelikle doğru şifreyi girerek PDF'i şifresini çözmeniz, ardından metin çıkarma işlemine geçmeniz gerekecektir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

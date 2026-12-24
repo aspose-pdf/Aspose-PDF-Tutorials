@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SWF-Datei als PDF-Anmerkung hinzufügen
 
 ## Einführung
@@ -126,11 +120,3 @@ Die Größe der SWF-Datei kann sich auf die Gesamtgröße des PDF-Dokuments ausw
 
 ### Kann ich eine vorhandene SWF-Anmerkung in einer PDF entfernen oder ersetzen?
 Ja, Sie können Anmerkungen entfernen oder ersetzen, indem Sie auf die `Annotations` Sammlung einer Seite und Verwendung der entsprechenden Methoden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

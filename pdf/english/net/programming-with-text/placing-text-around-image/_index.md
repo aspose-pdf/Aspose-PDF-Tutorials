@@ -7,12 +7,6 @@ weight: 260
 url: /net/programming-with-text/placing-text-around-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Placing Text Around Image In PDF File
 
 ## Introduction
@@ -193,11 +187,3 @@ Yes, using the `MarginInfo` object allows you to control the padding and margins
 
 ### Is it possible to add links to the text?
 Definitely! You can embed hyperlinks in the HTML-formatted text using the `<a>` tag.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

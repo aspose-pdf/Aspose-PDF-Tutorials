@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az összes könyvjelző törlése a PDF fájlban
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Természetesen! Új könyvjelzőket adhatsz hozzá a következővel: `Outlines` 
 
 ### Hol találok további dokumentációt az Aspose.PDF-ről?
 Átfogó dokumentációt találhat a [Aspose weboldal](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

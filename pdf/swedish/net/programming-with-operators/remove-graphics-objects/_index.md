@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort grafikobjekt i PDF-fil
 
 ## Introduktion
@@ -159,11 +153,3 @@ Ja, Aspose.PDF stöder ett brett utbud av bildmanipuleringsfunktioner, inklusive
 ### Hur kontaktar jag supporten för Aspose.PDF?
 
 För teknisk support, besök [Aspose.PDF supportforum](https://forum.aspose.com/c/pdf/10) att få hjälp från teamet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta proprietà per la finestra di dialogo Stampa
 
 ## Introduzione
@@ -128,11 +122,3 @@ La stampa fronte-retro consiste nella stampa su entrambi i lati di una pagina, c
 
 ### Dove posso trovare supporto per Aspose.PDF?
 Puoi accedere al supporto tramite [Forum di Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

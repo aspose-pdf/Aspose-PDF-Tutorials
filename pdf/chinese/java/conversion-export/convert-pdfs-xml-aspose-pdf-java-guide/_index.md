@@ -39,11 +39,6 @@ url: /zh/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # pdf to xml aspose: 使用 Aspose PDF Java 将 PDF 转换为 XML
 
 ## 介绍
@@ -208,11 +203,3 @@ A: 请查阅 [官方文档](https://reference.aspose.com/pdf/java/) 获取完整
 - [使用 Aspose.PDF for Java 导出 PDF 书签为 XML：综合指南](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 从 PDF 提取文本段落：分步指南](/pdf/java/text-operations/aspose-pdf-java-extract-text-segments-guide/)
 - [在 Aspose.PDF for Java 中实现计量授权：分步指南](/pdf/java/getting-started/implement-metered-license-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

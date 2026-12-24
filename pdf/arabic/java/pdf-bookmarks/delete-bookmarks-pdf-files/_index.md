@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف الإشارات المرجعية من ملفات PDF
-
 
 ## مقدمة لحذف الإشارات المرجعية من ملفات PDF باستخدام Aspose.PDF لـ Java
 
@@ -154,11 +147,3 @@ Aspose.PDF لجافا هي مكتبة تجارية، وقد تتطلب ترخي�
 ### أين يمكنني العثور على المزيد من وثائق وموارد Aspose.PDF لـ Java؟
 
 يمكنك العثور على وثائق وموارد شاملة لـ Aspose.PDF لـ Java في رابط وثائق Aspose: [توثيق Aspose.PDF لـ Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

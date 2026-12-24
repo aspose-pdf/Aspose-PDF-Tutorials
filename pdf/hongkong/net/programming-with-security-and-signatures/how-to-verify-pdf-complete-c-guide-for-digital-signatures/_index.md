@@ -20,10 +20,6 @@ title: 如何驗證 PDF – 完整 C# 數位簽章指南
 url: /zh-hant/net/programming-with-security-and-signatures/how-to-verify-pdf-complete-c-guide-for-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何驗證 PDF – 完整的 C# 數位簽章指南
 
 有沒有想過 **如何驗證 PDF** 檔案是從合作夥伴或客戶那裡收到的？也許你收到了一份合約，需要確保內嵌的數位簽章仍然可信。**這是處理自動化工作流程中已簽署 PDF 的人常見的痛點**。
@@ -233,8 +229,3 @@ Signature 'Signature1' validation result: True
 如果你覺得本教學有幫助，請在 GitHub 上給予星標，與同事分享，或在下方留言分享你的技巧。祝開發順利，願你的 PDF 永遠可信！  
 
 ![how to verify pdf example](/images/verify-pdf.png "how to verify pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

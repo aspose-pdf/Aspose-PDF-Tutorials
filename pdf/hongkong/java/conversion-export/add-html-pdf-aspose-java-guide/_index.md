@@ -57,11 +57,6 @@ url: /zh-hant/java/conversion-export/add-html-pdf-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 從 HTML 建立 PDF
 
 ## 介紹
@@ -235,17 +230,8 @@ A: 可以——建立 `HeaderFooter` 物件，將其附加至 `doc.getPages().ad
 **測試環境：** Aspose.PDF for Java 25.3  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [精通使用 Aspose.PDF for Java 進行 HTML 轉 PDF：完整指南](/pdf/java/conversion-export/html-to-pdf-aspose-java-tutorial/)
 - [aspose pdf html fragment – 使用 Java 將 HTML 加入 PDF](/pdf/java/conversion-export/add-html-to-pdf-aspose-java/)
 - [使用 Aspose.PDF for Java 將 PDF 轉為多頁 HTML：完整指南](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

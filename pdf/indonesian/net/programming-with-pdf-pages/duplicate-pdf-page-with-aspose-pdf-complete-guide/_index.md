@@ -46,10 +46,6 @@ title: Duplikat Halaman PDF dengan Aspose.Pdf – Panduan Lengkap
 url: /id/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Duplikat Halaman PDF dengan Aspose.Pdf – Panduan Lengkap
 
 Pernah membutuhkan untuk **duplicate pdf page** dalam sebuah dokumen tetapi tidak yakin panggilan API mana yang dapat melakukannya? Anda tidak sendirian—para pengembang terus menanyakan cara menyalin, memindahkan, atau menambahkan halaman tanpa merusak paginasi yang ada. Dalam tutorial ini kami akan membimbing Anda melalui contoh praktis yang menunjukkan cara menduplikasi halaman, **insert page into pdf**, **add blank page pdf**, **reorder pdf pages**, dan akhirnya **save modified pdf** kembali ke disk.
@@ -247,8 +243,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Menyisipkan Halaman Kosong dalam PDF menggunakan Aspose.PDF .NET: Panduan Komprehensif](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
 - [Cara Menambahkan Halaman Kosong di Akhir PDF Menggunakan Aspose.PDF untuk .NET | Panduan Langkah demi Langkah](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Menambahkan Pemisah Halaman dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

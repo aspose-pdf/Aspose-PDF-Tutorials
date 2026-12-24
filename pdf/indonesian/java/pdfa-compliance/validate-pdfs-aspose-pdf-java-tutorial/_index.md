@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memvalidasi Dokumen PDF untuk Kepatuhan PDF/A-1b Menggunakan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -156,11 +151,3 @@ Untuk mengeksplorasi fitur Aspose.PDF lebih lanjut, pertimbangkan untuk berekspe
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda untuk menguasai validasi PDF dengan Aspose.PDF untuk Java dan tingkatkan keandalan dokumen digital Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Simpan Dokumen PDF – Cara Menambahkan Elips & Mengonversi DOCX ke PDF
 url: /id/net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Dokumen PDF – Cara Menambahkan Elips dan Mengonversi DOCX ke PDF
 
 Pernahkah Anda perlu **save document pdf** setelah mengubah file Word, tetapi tidak yakin cara menambahkan bentuk ke PDF akhir? Anda tidak sendirian. Dalam banyak proyek – faktur, kontrak, atau mock‑up desain – Anda harus **convert docx to pdf** *dan* menggambar grafik pada file yang dihasilkan.  
@@ -197,8 +193,3 @@ Kami memulai dengan masalah: **save document pdf** setelah menambahkan grafik kh
 Silakan ubah koordinat, ganti elips dengan bentuk lain, atau rangkaian beberapa halaman bersama. Tidak ada batasan ketika Anda menggabungkan **convert docx to pdf** dengan gambar programatik.
 
 Ada pertanyaan? Tinggalkan komentar, atau lihat dokumentasi resmi pustaka untuk kustomisasi lebih dalam. Selamat coding, dan nikmati PDF baru Anda yang bergaya!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

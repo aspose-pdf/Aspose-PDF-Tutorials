@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elementos da estrutura de links
 
 ## Introdução
@@ -208,11 +202,3 @@ Sim, você pode aplicar estilos de texto usando os elementos span.
 
 ### É possível criar links internos para documentos?  
 Com certeza! Você pode criar links para seções específicas dentro do mesmo documento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

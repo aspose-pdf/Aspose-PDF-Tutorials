@@ -83,23 +83,11 @@ og_description: Szybko formatuj komórki tabeli w PDF przy użyciu niestandardow
 og_image_alt: Przewodnik pokazujący, jak stylizować kolor tła, obramowanie i wypełnienie komórek tabeli w PDF przy użyciu Aspose.Pdf dla .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosuj tło, obramowania i wypełnienie komórek tabeli w PDF‑ach za pomocą Aspose.Pdf dla .NET
 W tym samouczku zobaczysz, jak wygenerować dokument PDF, dodać tabelę dwukolumnową i precyzyjnie kontrolować wygląd każdej komórki. Ustawiając kolory tła, definiując obramowania i regulując wypełnienie, możesz wyróżnić dane w tabeli i nadać im elegancki wygląd. Przykład używa klas Aspose.Pdf Document i Table, aby zademonstrować każdą opcję stylizacji.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -137,12 +125,3 @@ A: Tak, utwórz `BorderInfo` z określoną `BorderSide` (np. `new BorderInfo(Bor
 
 **Q: Jak dodać trzeci wiersz do tabeli po pokazanym kodzie?**  
 A: Zainicjalizuj nowy `Row` za pomocą `Row newRow = dataTable.Rows.Add();`, a następnie dodaj komórki do `newRow.Cells` tak jak w poprzednich wierszach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

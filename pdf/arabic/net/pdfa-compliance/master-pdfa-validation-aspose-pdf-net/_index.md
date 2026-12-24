@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # التحقق من صحة ملفات PDF/A الرئيسية باستخدام Aspose.PDF لـ .NET في C#
 
 ## مقدمة
@@ -165,11 +158,3 @@ document.Validate(dataDir + "validation-result-A1A.xml", PdfFormat.PDF_A_1B);
 - **نسخة تجريبية مجانية:** [جرب Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة:** [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [دعم Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

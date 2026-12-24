@@ -19,11 +19,6 @@ title: Edytuj przezroczystość PDF w C# – Przewodnik krok po kroku
 url: /pl/net/advanced-features/edit-pdf-transparency-in-c-step-by-step-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edytowanie przezroczystości PDF – Kompletny samouczek C#
 
 Kiedykolwiek potrzebowałeś **edytować przezroczystość PDF**, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — wielu programistów napotyka trudności, gdy chce uczynić części PDF‑a półprzezroczystymi bez przepisywania całego pliku. Dobra wiadomość? Dzięki Aspose.Pdf możesz modyfikować krycie i tryby mieszania bezpośrednio w słowniku zasobów, a następnie **zapisz zmodyfikowany PDF** w zaledwie kilku linijkach kodu.
@@ -179,8 +174,3 @@ Te tematy naturalnie rozszerzają podstawową technikę i utrzymują Twój przep
 ---
 
 *Miłego kodowania! Jeśli napotkasz problemy, zostaw komentarz poniżej lub zajrzyj do dokumentacji API Aspose.Pdf, aby zgłębić szczegóły.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

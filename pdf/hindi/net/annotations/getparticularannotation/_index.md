@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # विशेष एनोटेशन को पीडीएफ फाइल में प्राप्त करें
 
 ## परिचय
@@ -126,11 +120,3 @@ Aspose.PDF के साथ एनोटेशन जोड़ना भी स�
 
 ### क्या मैं किसी एनोटेशन को प्राप्त करने के बाद उसके गुणों को संपादित कर सकता हूँ?  
 बिलकुल! एक बार जब आपके पास एनोटेशन हो जाए, तो आप इसके गुणों को इस तरह संशोधित कर सकते हैं `Title`, `Subject`, और `Contents` दस्तावेज़ को पुनः सहेजने से पहले.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

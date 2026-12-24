@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adnotacje PDF
-
 
 Adnotacje PDF ożywiają statyczne dokumenty, czyniąc je dynamicznymi i interaktywnymi. W naszej kompleksowej serii samouczków, zasilanych przez Aspose.PDF for Java, odkryjesz sztukę dodawania adnotacji do plików PDF. Niezależnie od tego, czy chodzi o wyróżnianie kluczowych punktów, dodawanie komentarzy czy osadzanie elementów multimedialnych, te samouczki wyposażą Cię w umiejętności angażowania odbiorców za pomocą wzbogaconych plików PDF.
 
@@ -41,11 +34,3 @@ Dowiedz się, jak wyodrębnić określone adnotacje z plików PDF za pomocą Asp
 Odkryj możliwości redagowania poufnych treści w plikach PDF za pomocą Aspose.PDF dla Java.
 ### [Przekreśl tekst za pomocą adnotacji](./strike-through-text-using-annotations/)
 Dowiedz się, jak dodawać przekreślone adnotacje tekstowe do dokumentów PDF za pomocą Aspose.PDF dla Java. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby precyzyjnie manipulować dokumentami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

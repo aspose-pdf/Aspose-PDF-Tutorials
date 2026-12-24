@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでPDF内の画像がカラーか白黒かを識別する
-
 
 ## 導入
 
@@ -129,11 +122,3 @@ Aspose.PDF for Java は、PDF ドキュメント内の画像に対して高精�
 ### Aspose.PDF for Java に関するその他のリソースやドキュメントはどこで入手できますか?
 
 Aspose.PDF for Javaの包括的なドキュメントとリソースは以下からアクセスできます。 [ここ](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

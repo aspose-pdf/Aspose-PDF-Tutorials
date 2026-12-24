@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Megnyitott művelet eltávolítása
 
 ## Bevezetés
@@ -132,11 +126,3 @@ Nyisd meg a mentett PDF fájlt, és ellenőrizd, hogy végrehajtódnak-e a korá
 
 ### Hol találok támogatást, ha problémával szembesülök?
 Látogassa meg az Aspose fórumot a PDF-fel kapcsolatos problémák megoldásához. [itt](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

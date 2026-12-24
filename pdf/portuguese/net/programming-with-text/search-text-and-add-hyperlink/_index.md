@@ -7,12 +7,6 @@
 "weight": 450
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pesquisar texto e adicionar hiperlink
 
 ## Introdução
@@ -172,11 +166,3 @@ Sim, você pode encontrar suporte e discussões na comunidade [aqui](https://for
 
 ### Como posso obter uma licença temporária para o Aspose.PDF?  
 Você pode solicitar uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

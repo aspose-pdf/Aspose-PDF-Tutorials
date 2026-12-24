@@ -52,11 +52,6 @@ url: /th/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลงหน้ PDF เป็นภาพและครอปด้วย Aspose.PDF Java
 
 หากคุณต้องการ **แปลงหน้ PDF เป็นภาพ** พร้อมกับการครอปส่วนที่กำหนดไว้ คุณมาถูกที่แล้ว คู่มือนี้จะพาคุณผ่านขั้นตอนการครอปสี่เหลี่ยมจากหน้ PDF แล้วเรนเดอร์ส่วนนั้นเป็นภาพ BMP ความละเอียดสูงโดยใช้ Aspose.PDF for Java เมื่อเสร็จคุณจะได้โค้ดสั้นที่นำกลับมาใช้ใหม่ได้ซึ่งสามารถใส่ลงในสายงานการประมวลผลเอกสารใด ๆ
@@ -226,17 +221,8 @@ A: เรนเดอร์หน้าเป็นภาพก่อน, แส
 **ทดสอบด้วย:** Aspose.PDF for Java 25.3  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [Extract PDF Page Image to BMP with Aspose.PDF for Java](/pdf/java/conversion-export/convert-pdf-pages-to-bmp-aspose-java/)
 - [Convert PDF to HTML in Java with Embedded PNG Images using Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [Convert PDF to PNG Using Aspose.PDF for Java – A Comprehensive Guide](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -41,10 +41,6 @@ title: Importar FDF para PDF com C# – Guia Completo Passo a Passo
 url: /pt/net/programming-with-forms/import-fdf-into-pdf-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importar FDF para PDF com C# – Guia Completo Passo a Passo
 
 Já se perguntou como **importar FDF para PDF** sem abrir o Acrobat manualmente? Você não está sozinho. Em muitos fluxos de trabalho corporativos você recebe um arquivo FDF que contém valores inseridos pelo usuário, e precisa inserir esses valores diretamente em um formulário PDF preenchível. A boa notícia? Com algumas linhas de C# e a biblioteca Aspose.PDF para .NET você pode automatizar tudo—sem necessidade de interface gráfica.
@@ -213,8 +209,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como importar dados XFDF para PDFs usando Aspose.PDF .NET: Um guia abrangente](/pdf/english/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
 - [Como importar dados de formulário PDF usando C# e Aspose.PDF para .NET: Um guia completo](/pdf/english/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
 - [Exportar dados de PDF para FDF usando Aspose.PDF para Java: Um guia abrangente](/pdf/english/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

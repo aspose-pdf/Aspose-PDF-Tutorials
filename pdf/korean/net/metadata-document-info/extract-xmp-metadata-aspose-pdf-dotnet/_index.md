@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에서 XMP 메타데이터를 추출하는 방법: 완전한 가이드
 
 ## 소개
@@ -159,11 +152,3 @@ A5: 네, Aspose.PDF는 ASP.NET 애플리케이션과 호환되며 웹 기반 프
 - **지원 포럼**: [Aspose PDF 지원](https://forum.aspose.com/c/pdf/10)
 
 이 튜토리얼이 Aspose.PDF를 사용하여 XMP 메타데이터를 처리하는 방법을 이해하는 데 도움이 되었기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

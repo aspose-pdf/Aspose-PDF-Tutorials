@@ -41,10 +41,6 @@ title: 在 C# 中合併 PDF 圖層 – 如何結合 PDF 圖層
 url: /zh-hant/net/document-manipulation/merge-pdf-layers-in-c-how-to-combine-pdf-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中合併 PDF 圖層 – 如何結合 PDF 圖層
 
 是否曾需要 **merge pdf layers** 但不知從何開始？你並非唯一遇到此問題的人——許多開發人員在嘗試整理用於列印或存檔的多圖層 PDF 時都會卡住。好消息是？只需幾行 C# 及 Aspose.PDF，即可在數秒內將圖層合併成新的合併圖層，甚至 **access first pdf page** 來驗證結果。
@@ -211,8 +207,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Merge PDFs in .NET Using Aspose.PDF: A Comprehensive Guide](/pdf/english/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/)
 - [How to Merge Multiple PDFs Efficiently Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/append-multiple-pdfs-aspose-pdf-dotnet/)
 - [How to Merge PDF Files Using Aspose.PDF for .NET: Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

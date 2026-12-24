@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Tabel ke PDF Anda Menggunakan Aspose.PDF untuk .NET
 ## Perkenalan
 Apakah Anda kesulitan memasukkan tabel ke dalam dokumen PDF menggunakan .NET? Panduan lengkap ini akan memandu Anda melalui proses penambahan tabel ke file PDF dengan mudah menggunakan Aspose.PDF untuk .NET. Baik Anda seorang pengembang yang mengotomatiskan pembuatan laporan atau perlu menyempurnakan presentasi dokumen, tutorial ini menyediakan semua alat dan wawasan yang diperlukan.
@@ -192,12 +185,3 @@ Untuk lebih mengeksplorasi kemampuan Aspose.PDF, pertimbangkan untuk mempelajari
    - Ya, Anda dapat menyesuaikan gaya, lebar, dan warna batas menggunakan `BorderInfo` kelas untuk penyesuaian lebih lanjut.
 3. **Apakah mungkin untuk menambahkan tabel ke beberapa halaman?**
    - Tentu saja! Anda dapat mengulangi beberapa halaman dan menambahkan tabel sesuai kebutuhan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

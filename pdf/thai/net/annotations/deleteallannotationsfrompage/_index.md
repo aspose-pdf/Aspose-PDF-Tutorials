@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบคำอธิบายทั้งหมดจากหน้า
 
 ## การแนะนำ
@@ -113,11 +107,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ใ
 
 ### ฉันสามารถลบคำอธิบายประเภทบางประเภทออกโดยเลือกได้หรือไม่
 ใช่ Aspose.PDF ช่วยให้คุณกรองและลบประเภทคำอธิบายประกอบที่เจาะจงได้หากจำเป็น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

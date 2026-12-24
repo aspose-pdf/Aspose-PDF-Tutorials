@@ -6,12 +6,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmeren met bijlagen
 
 De Aspose.PDF voor .NET-tutorials over programmeren met bijlagen bieden stapsgewijze instructies voor het werken met bijlagen in PDF-documenten. Leer hoe u bijlagen kunt toevoegen, extraheren en verwijderen, en hoe u hun eigenschappen kunt beheren.
@@ -27,11 +21,3 @@ Deze tutorials begeleiden u door de verschillende stappen voor het bewerken van 
 | [Ontvang alle bijlagen in een PDF-bestand](./get-all-the-attachments/) | Leer in deze stapsgewijze zelfstudie hoe u alle bijlagen uit een PDF-bestand kunt extraheren met Aspose.PDF voor .NET. |  
 | [Bijlage-info ophalen](./get-attachment-info/) | Leer hoe u bijlage-informatie uit PDF-bestanden kunt ophalen met Aspose.PDF voor .NET in deze uitgebreide tutorial. |  
 | [Ontvang individuele bijlagen in PDF-bestand](./get-individual-attachment/) | Leer in deze stapsgewijze zelfstudie hoe u afzonderlijke bijlagen uit PDF-bestanden kunt extraheren met Aspose.PDF voor .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

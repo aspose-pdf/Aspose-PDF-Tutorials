@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF naar HTML converteren met aangepaste afbeeldings-URL's met Aspose.PDF .NET
 
 ## Invoering
@@ -192,11 +185,3 @@ Wij moedigen u aan om deze oplossing in uw projecten te implementeren en de uitg
    - Ja, met behulp van de `CustomResourceSavingStrategy`kunt u aangepaste logica definiëren voor het opslaan en verwijzen naar afbeeldingen in uw geconverteerde HTML-bestanden.
 3. **Is het mogelijk om Aspose.PDF voor .NET te gebruiken met andere talen of platforms?**
    - Hoewel deze tutorial zich richt op C# en .NET, is Aspose.PDF beschikbaar voor meerdere programmeertalen en platforms, zoals Java, Python, PHP, etc., en biedt het vergelijkbare mogelijkheden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

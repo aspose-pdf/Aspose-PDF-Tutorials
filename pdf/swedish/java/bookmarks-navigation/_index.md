@@ -51,11 +51,6 @@ url: /sv/java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till PDF‑bokmärken i Java med Aspose.PDF
 
 Att programatiskt lägga till PDF‑bokmärken låter dig förvandla ett statiskt dokument till en interaktiv, lättnavigerad resurs. I den här guiden lär du dig **hur man lägger till PDF‑bokmärken** med Aspose.PDF för Java, skapa en innehållsförteckning (TOC), redigera visningsinställningar och spara den uppdaterade filen – allt utan manuell redigering eller tredjepartsverktyg.
@@ -181,12 +176,3 @@ A: En enda licens täcker alla applikationer på samma maskin, men granska licen
 - [Hur man uppdaterar PDF‑bokmärken med Aspose.PDF för Java API: En steg‑för‑steg‑guide](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Skapa en innehållsförteckning (TOC) i PDF‑filer med Aspose.PDF för Java: En utvecklarguide](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Hämta PDF‑bokmärken i Java med Aspose.PDF – Fullständig guide](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

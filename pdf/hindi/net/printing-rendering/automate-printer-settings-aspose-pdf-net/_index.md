@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # उन्नत PDF प्रिंटिंग के लिए Aspose.PDF .NET के साथ प्रिंटर सेटिंग्स को स्वचालित करना
 
 हर बार PDF प्रिंट करते समय प्रिंटर सेटिंग को मैन्युअल रूप से एडजस्ट करने से थक गए हैं? यह व्यापक गाइड दिखाता है कि शक्तिशाली Aspose.PDF for .NET लाइब्रेरी का उपयोग करके अपनी प्रिंटिंग प्रक्रिया को कैसे स्वचालित किया जाए। जानें कि ऑटो-रीसाइज़, ऑटो-रोटेट पेज, प्रिंटर निर्दिष्ट करने और फ़ॉन्ट रेंडरिंग को आसानी से कॉन्फ़िगर कैसे करें।
@@ -153,11 +146,3 @@ viewer.RenderingOptions.SystemFontsNativeRendering = true;
 - मुफ्त परीक्षण: [Aspose.PDF परीक्षण](https://releases.aspose.com/pdf/net/)
 - अस्थायी लाइसेंस: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - सहायता: [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

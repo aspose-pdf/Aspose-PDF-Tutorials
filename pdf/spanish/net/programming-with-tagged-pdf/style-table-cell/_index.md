@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Celda de tabla de estilos
 
 ## Introducción
@@ -190,11 +184,3 @@ Sí, como se demuestra en esta guía, puede garantizar la conformidad con PDF/UA
 
 ### ¿Cómo descargo Aspose.PDF para .NET?  
 Puedes descargarlo desde [página de lanzamientos](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

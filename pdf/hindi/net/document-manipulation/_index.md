@@ -5,23 +5,11 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET के लिए पीडीएफ दस्तावेज़ हेरफेर ट्यूटोरियल
 
 हमारे विस्तृत Aspose.PDF .NET ट्यूटोरियल के साथ PDF दस्तावेज़ हेरफेर में महारत हासिल करें। ये चरण-दर-चरण मार्गदर्शिकाएँ प्रदर्शित करती हैं कि दस्तावेज़ संरचना के साथ कैसे काम करें, मौजूदा PDF को संशोधित करें, दस्तावेज़ों को विभाजित और मर्ज करें, पृष्ठ जोड़ें और निकालें, और अपने PDF सामग्री को प्रोग्रामेटिक रूप से व्यवस्थित करें। प्रत्येक ट्यूटोरियल में काम करने वाले C# कोड उदाहरण, कार्यान्वयन नोट्स और सर्वोत्तम अभ्यास शामिल हैं जो आपको ऐसे एप्लिकेशन बनाने में मदद करते हैं जो स्वच्छ, रखरखाव योग्य कोड के साथ कुशलतापूर्वक PDF दस्तावेज़ों में हेरफेर करते हैं।
 
 ## उपलब्ध ट्यूटोरियल
-
-{{< tutorial-card link="./compare-pdfs/" title="Aspose.PDF for .NET का उपयोग करके PDF की तुलना करें और हाइलाइटेड डिफ़ दस्तावेज़ बनाएं।" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-forms/" title="Aspose.Pdf for .NET का उपयोग करके PDF फ़ॉर्म की तुलना करें और JSON एवं विज़ुअल डिफ़ उत्पन्न करें" imgSrc="./compare-pdf-forms/images/thumb.png" >}}
-
-{{< tutorial-card link="./exclude-areas/" title="Aspose.Pdf for .NET का उपयोग करके विशिष्ट क्षेत्रों को अनदेखा करते हुए PDF की तुलना करें" imgSrc="./exclude-areas/images/thumb.png" >}}
 
 ### [.NET के लिए Aspose.PDF का उपयोग करके PDF में दिनांक और समय टिकट जोड़ें](./aspose-pdf-net-date-time-stamps-annotations/)
 जानें कि .NET के लिए Aspose.PDF का उपयोग करके अपने PDF दस्तावेज़ों में दिनांक और समय स्टैम्प या एनोटेशन को कुशलतापूर्वक कैसे जोड़ा जाए। इन आसान चरणों के साथ दस्तावेज़ प्रबंधन को बेहतर बनाएँ।
@@ -269,7 +257,6 @@ Aspose.PDF नेट के लिए एक कोड ट्यूटोरि�
 ### [.NET के लिए Aspose.PDF के साथ PDF संयोजन में महारत हासिल करना: एक व्यापक गाइड](./mastering-pdf-concatenation-aspose-net-guide/)
 जानें कि .NET के लिए Aspose.PDF का उपयोग करके एकाधिक PDF फ़ाइलों को कैसे सहजता से संयोजित किया जाए। यह मार्गदर्शिका सेटअप, संयोजन और दूषित फ़ाइलों को संभालने के बारे में बताती है।
 
-
 ### [पीडीएफ हेरफेर में महारत हासिल करना: .NET के लिए Aspose.PDF का उपयोग करने के लिए एक व्यापक गाइड](./aspose-pdf-net-manipulation-guide/)
 जानें कि .NET के लिए Aspose.PDF के साथ PDF को कुशलतापूर्वक कैसे मैनिपुलेट करें। सेटअप से लेकर उन्नत सुविधाओं तक, यह गाइड दस्तावेज़ स्वचालन के लिए आपकी सभी ज़रूरतों को पूरा करता है।
 
@@ -317,7 +304,6 @@ Aspose.PDF नेट के लिए एक कोड ट्यूटोरि�
 ### [C# में PDF लेयर को फ्लैटन करें – निर्यात एवं निष्कर्षण गाइड](./flatten-pdf-layers-in-c-export-extract-guide/)
 C# में Aspose.PDF का उपयोग करके PDF लेयर को फ्लैटन करने, निर्यात करने और निकालने की प्रक्रिया सीखें।
 
-
 ### [PDF में एम्बेडेड फ़ॉन्ट हटाने का तरीका – चरण‑दर‑चरण C# गाइड](./how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/)
 C# में Aspose.PDF का उपयोग करके PDF से एम्बेडेड फ़ॉन्ट को हटाने की प्रक्रिया सीखें।
 
@@ -345,8 +331,6 @@ C# में Aspose.PDF का उपयोग करके PDF फ़ाइल�
 ### [Aspose.Pdf के साथ PDF फ़ाइलों को ठीक करने का तरीका – पूर्ण गाइड](./how-to-fix-pdf-files-with-aspose-pdf-complete-guide/)
 Aspose.Pdf का उपयोग करके PDF फ़ाइलों की त्रुटियों को पहचानें और ठीक करें, इस व्यापक गाइड में चरण-दर-चरण समाधान देखें।
 
-
-
 ### [C# में PDF को सहेजें और Bates नंबरिंग जोड़ें](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 
 ## अतिरिक्त संसाधन
@@ -356,11 +340,3 @@ Aspose.Pdf का उपयोग करके PDF फ़ाइलों की 
 - [नेट के लिए Aspose.PDF डाउनलोड करें](https://releases.aspose.com/pdf/net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

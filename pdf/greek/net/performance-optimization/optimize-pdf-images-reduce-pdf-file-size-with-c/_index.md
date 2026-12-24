@@ -25,10 +25,6 @@ title: Βελτιστοποίηση εικόνων PDF – Μείωση μεγέ
 url: /el/net/performance-optimization/optimize-pdf-images-reduce-pdf-file-size-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βελτιστοποίηση Εικόνων PDF – Μείωση Μεγέθους Αρχείου PDF με C#
 
 Έχετε χρειαστεί ποτέ να **βελτιστοποιήσετε εικόνες PDF** αλλά τα έγγραφά σας παραμένουν τεράστια; Η βελτιστοποίηση εικόνων PDF μπορεί να αφαιρέσει megabytes από ένα αρχείο διατηρώντας την οπτική ποιότητα που περιμένετε. Σε αυτό το tutorial θα ανακαλύψετε έναν απλό τρόπο να **μειώσετε το μέγεθος αρχείου PDF**, **αποθηκεύσετε βελτιστοποιημένο PDF**, και ακόμη να απαντήσετε στην επίμονη ερώτηση “**πώς να συμπιέσετε εικόνες PDF**” που πολλοί προγραμματιστές κάνουν.
@@ -212,8 +208,3 @@ class OptimizePdfImagesDemo
 Δοκιμάστε το, προσαρμόστε τις επιλογές, και παρακολουθήστε τα PDF σας να μειώνονται χωρίς απώλεια ποιότητας. Καλή προγραμματιστική!
 
 ![Στιγμιότυπο οθόνης που δείχνει τα μεγέθη αρχείων πριν‑και‑μετά όταν βελτιστοποιούνται εικόνες pdf](/images/optimize-pdf-images-example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

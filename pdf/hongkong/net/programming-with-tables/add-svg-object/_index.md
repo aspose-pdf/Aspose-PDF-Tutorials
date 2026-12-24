@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 檔案中新增 SVG 對象
 
 ## 介紹
@@ -198,11 +192,3 @@ SVG 具有可擴展性且不會損失質量，因此非常適合高解析度文�
 
 ### Aspose.PDF 是否與所有版本的 .NET 相容？
 Aspose.PDF 支援各種.NET框架；查看文件以取得具體的兼容性資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

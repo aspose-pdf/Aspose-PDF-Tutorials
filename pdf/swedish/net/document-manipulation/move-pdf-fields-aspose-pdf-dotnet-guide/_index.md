@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Flytta PDF-formulärfält i .NET med Aspose.PDF: En steg-för-steg-guide
 
 ## Introduktion
@@ -189,12 +182,3 @@ För mer information och ytterligare hjälp:
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Genom att behärska dessa färdigheter är du väl rustad att hantera PDF-manipulationsuppgifter med lätthet. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

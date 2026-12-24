@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bladwijzerpaginanummer in PDF-bestand ophalen
 
 ## Invoering
@@ -121,11 +115,3 @@ U kunt een licentie kopen bij de [aankooppagina](https://purchase.aspose.com/buy
 
 ### Wat moet ik doen als ik problemen ondervind?
 Als u problemen ondervindt, kunt u hulp zoeken op de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

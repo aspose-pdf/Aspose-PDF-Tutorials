@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Change PDF Passwords Using Aspose.PDF for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -194,11 +187,3 @@ We encourage you to try implementing these solutions in your projects. Explore m
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 With this comprehensive guide, you're now equipped to handle PDF password changes using Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna hesla v PDF souboru
 
 ## Zavedení
@@ -129,11 +123,3 @@ Smyčku můžete použít ke zpracování více PDF souborů, pokud jsou v adres
 
 ### Kde najdu více informací o souboru Aspose.PDF?
 Pro podrobnou dokumentaci přejděte na [Aspose.Reference](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

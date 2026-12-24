@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat PDF Bertag yang Dapat Diakses di Java Menggunakan Aspose.PDF
 
 ## Perkenalan
@@ -188,11 +183,3 @@ Langkah selanjutnya termasuk bereksperimen dengan fitur-fitur Aspose.PDF yang le
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci di [Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/java/)
 - **Unduh**:Akses versi terbaru melalui [Rilis Aspose](https://releases.aspos)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

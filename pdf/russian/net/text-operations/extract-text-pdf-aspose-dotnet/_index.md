@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Извлечение текста из PDF с помощью Aspose.PDF для .NET
 
 В цифровую эпоху извлечение текста из документов PDF является общим требованием в таких отраслях, как финансы, издательское дело и юридические услуги. Независимо от того, работаете ли вы со счетами, отчетами или рукописями, это руководство проведет вас через использование Aspose.PDF для .NET для эффективного извлечения текста.
@@ -145,11 +138,3 @@ using (TextWriter tw = new StreamWriter(dataDir))
 - **Бесплатная пробная версия**: [Начните с бесплатных пробных версий](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия**: [Подать заявку на временные лицензии](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

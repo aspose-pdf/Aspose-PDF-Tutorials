@@ -6,12 +6,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用標籤的 PDF 進行編程
 
 Aspose.PDF for .NET 的「使用標記 PDF 進行程式設計」教學課程將引導您使用此程式庫來操作和產生標記 PDF。了解如何建立內容結構、管理標記元素、驗證 PDF/UA 合規性以及提高 PDF 文件的可存取性。這些教學讓您深入了解使用標記 PDF 進行編程，並協助您充分利用 Aspose.PDF for .NET 的強大功能。
@@ -53,11 +47,3 @@ Aspose.PDF for .NET 的「使用標記 PDF 進行程式設計」教學課程將�
 
 | [如何使用 Aspose 標記 PDF – PDF 可存取性標籤完整指南](./how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/) |本完整指南說明如何使用 Aspose.PDF 為 PDF 添加可存取性標籤，提升文件的可讀性與合規性。 |  
 | [在 C# 中建立標記 PDF – 新增標題與可存取文字](./create-tagged-pdf-in-c-add-heading-accessible-text/) |學習如何使用 Aspose.PDF for .NET 在 C# 中建立標記 PDF，並加入標題與可存取的文字內容。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

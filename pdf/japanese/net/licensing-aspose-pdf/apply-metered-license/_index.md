@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF ファイルで従量制ライセンス キーを構成する
 
 ## 導入
@@ -117,12 +111,3 @@ Console.WriteLine(doc.Pages.Count);
 
 ### Aspose.PDF で異なるライセンス タイプを切り替えることはできますか?  
 はい、Aspose.PDF では、アプリケーションで適切なライセンス キーを構成することで、さまざまなライセンス タイプ (通常ライセンスや従量制ライセンスなど) を切り替えることができます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Свойства элементов структуры в файле PDF
 
 ## Введение
@@ -172,11 +166,3 @@ Aspose.PDF для .NET — это библиотека, которая позв�
 
 ### Как я могу узнать больше о работе с Aspose.PDF?
 Проверьте [документация](https://reference.aspose.com/pdf/net/) для получения подробных рекомендаций и дополнительных функций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

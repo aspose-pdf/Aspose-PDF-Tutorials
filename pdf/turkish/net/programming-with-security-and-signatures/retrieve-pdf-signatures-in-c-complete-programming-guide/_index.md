@@ -53,10 +53,6 @@ title: C# ile PDF İmzalarını Alın – Tam Programlama Rehberi
 url: /tr/net/programming-with-security-and-signatures/retrieve-pdf-signatures-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF İmzalarını Al – Tam Programlama Rehberi
 
 Saçlarınızı çekmeden imzalı bir belgeden **PDF imzalarını almayı** hiç merak ettiniz mi? Tek başınıza değilsiniz. İster bir uyumluluk panosu oluşturuyor olun, ister sadece bir PDF topluluğunu denetlemeniz gerekiyor olsun, **pdf dijital imzalarını okumak**, herhangi bir .NET geliştiricisi için kullanışlı bir beceridir.
@@ -308,8 +304,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [C#'ta PDF İmzalarını Kontrol Et – İmzalı PDF Dosyalarını Nasıl Okursunuz](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Aspose.PDF .NET'de Uzmanlaşma: PDF Dosyalarında Dijital İmzaları Nasıl Doğrularsınız](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Aspose.PDF .NET Kullanarak PDF Dijital İmzalarını Nasıl Kaldırırsınız | Tam Kılavuz](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

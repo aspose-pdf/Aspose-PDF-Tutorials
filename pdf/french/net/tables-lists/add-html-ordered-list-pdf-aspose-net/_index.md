@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer un guide optimisé pour le référencement : ajouter une liste HTML ordonnée à un document PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -219,11 +212,3 @@ Prêt à l'essayer ? Implémentez la solution et découvrez comment elle améli
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 En suivant ce guide, vous pourrez ajouter en toute confiance des listes HTML ordonnées à vos documents PDF et explorer les vastes fonctionnalités d'Aspose.PDF pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

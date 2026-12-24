@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Könyvjelző címek és stílusok frissítése PDF-ekben az Aspose.PDF for .NET használatával
 ## Bevezetés
 Fokozza PDF-dokumentumai vizuális vonzerejét könyvjelzők testreszabásával. Az Aspose.PDF for .NET segítségével zökkenőmentesen frissítheti a könyvjelzőcímeket, és olyan stílusokat alkalmazhat, mint a dőlt és a félkövér. Ez az oktatóanyag végigvezeti Önt az Aspose.PDF használatán a PDF-könyvjelzők hatékony frissítéséhez.
@@ -141,11 +134,3 @@ A4: Az Aspose.PDF számos .NET platformot támogat, beleértve a .NET Core-t, a 
 - **Ingyenes próbaverzió:** [Aspose.PDF Ingyenes próbaverziók](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Csatlakozz az Aspose PDF fórumhoz](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

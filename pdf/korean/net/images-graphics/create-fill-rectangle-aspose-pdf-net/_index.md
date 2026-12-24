@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에서 사각형 만들기 및 채우기: 단계별 가이드
 
 ## 소개
@@ -183,11 +176,3 @@ A5: 표준 PDF 기능에 집중하고 Adobe Reader, Foxit, 브라우저 기반 P
 ## 자원
 - **선적 서류 비치:** [Aspose.PDF .NET 문서](https://reference.aspose.com/pdf/net/)
 - **라이브러리 다운로드:** [.NET용 Aspose.PDF 릴리스](https://releases.aspose.com/pdf/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

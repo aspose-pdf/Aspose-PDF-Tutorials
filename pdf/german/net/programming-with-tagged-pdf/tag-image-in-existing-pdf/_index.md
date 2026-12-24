@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild in vorhandenem PDF taggen
 
 ## Einführung
@@ -165,11 +159,3 @@ Ja, mit Aspose.PDF können Sie Tabellen, Bereiche und andere strukturierte Eleme
 
 ### Wo kann ich Aspose.PDF für .NET herunterladen?
 Sie können die neueste Version von Aspose.PDF für .NET herunterladen [Hier](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

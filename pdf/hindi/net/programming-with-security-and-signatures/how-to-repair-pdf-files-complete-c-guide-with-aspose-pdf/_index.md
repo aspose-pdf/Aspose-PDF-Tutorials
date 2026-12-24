@@ -23,10 +23,6 @@ title: PDF फ़ाइलों की मरम्मत कैसे कर�
 url: /hi/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF फ़ाइलों की मरम्मत कैसे करें – Aspose.Pdf के साथ पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है **how to repair pdf** फ़ाइलों के बारे में जो खोलने से इनकार करती हैं या एनोटेशन त्रुटियाँ देती हैं? आप अकेले नहीं हैं—डेवलपर्स अक्सर दस्तावेज़ पाइपलाइन को स्वचालित करते समय टूटे हुए PDFs का सामना करते हैं। इस ट्यूटोरियल में हम एक व्यावहारिक समाधान पर चलेंगे जो न केवल PDF को मरम्मत करता है बल्कि डिजिटल सिग्नेचर निकालता है, दस्तावेज़ को PDF/X‑4 में बदलता है, सभी सिग्नेचर की सूची बनाता है, और अंत में **save processed pdf** फ़ाइलें उत्पादन के लिए तैयार करता है।
@@ -243,8 +239,3 @@ A: स्रोत को `MemoryStream` में लोड करें, स�
 PDF मैनिपुलेशन, लाइसेंसिंग, या किनारे के मामलों के बारे में और सवाल हैं? नीचे टिप्पणी करें या Aspose फ़ोरम पर नया इश्यू खोलें। कोडिंग का आनंद लें, और आपकी PDFs हमेशा स्वस्थ रहें! 
 
 ![how to repair pdf example](/images/repair-pdf.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

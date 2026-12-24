@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Conversion de pages PDF en images dans .NET avec Aspose.PDF
 
 **Titre:** Maîtriser la conversion PDF en images avec Aspose.PDF .NET : définissez facilement les polices par défaut
@@ -177,11 +170,3 @@ Pour une exploration plus approfondie, envisagez d'approfondir les fonctionnalit
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 Essayez de mettre en œuvre ces étapes dès aujourd'hui et faites passer vos compétences en traitement de documents au niveau supérieur avec Aspose.PDF pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

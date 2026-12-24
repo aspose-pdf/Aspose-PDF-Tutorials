@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra PDF-anteckningar med Aspose.PDF .NET: Lägga till fritext i dina dokument
 
 ## Introduktion
@@ -184,11 +177,3 @@ Utforska ytterligare funktioner som erbjuds av Aspose.PDF, som att lägga till o
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden är du på god väg att förbättra PDF-dokument med fritextanteckningar med Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء ملفات PDF مُعلَّمة باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -177,11 +170,3 @@ document.Save(dataDir + "IllustrationStructureElements.pdf");
 - **شراء**:اشترِ ترخيصًا للوصول الكامل إلى [موقع شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية في [هذا الرابط](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت من [هنا](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

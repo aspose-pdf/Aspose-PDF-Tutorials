@@ -22,10 +22,6 @@ title: Vytvořit označený PDF v C# – Kompletní průvodce Aspose PDF
 url: /cs/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření označeného PDF v C# – Kompletní průvodce Aspose PDF
 
 Už jste někdy potřebovali **create tagged PDF** soubory, ale nebyli jste si jisti, kde začít? V mnoha scénářích souladu – například PDF/UA nebo Section 508 – budete muset **how to tag PDF**, aby čtečky obrazovky mohly procházet obsah.  
@@ -196,8 +192,3 @@ Nyní víte, jak **create tagged PDF** soubory s Aspose.PDF, **how to tag PDF** 
 Další kroky? Zkuste nahradit span značkou `/P` (odstavec), experimentujte s vícejazyčným textem nebo vygenerujte obsah, který také respektuje hierarchii značek. Čím více si pohráváte s API **create tagged pdf**, tím přístupnější se vaše dokumenty stávají – žádné další náklady, jen pár řádků kódu.
 
 Šťastné programování a neváhejte zanechat komentář, pokud narazíte na potíže!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

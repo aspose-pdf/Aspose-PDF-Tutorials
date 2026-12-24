@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir des fichiers HTML en fichiers PDF
-
 
 ## Introduction à la conversion de fichiers HTML en PDF
 
@@ -108,11 +101,3 @@ Vous pouvez définir les marges de page dans le PDF à l'aide d'Aspose.PDF pour 
 ### Existe-t-il des limitations à la conversion HTML en PDF ?
 
 Bien qu'Aspose.PDF pour Java soit polyvalent, les pages Web complexes avec du contenu dynamique peuvent nécessiter une configuration supplémentaire pour une conversion optimale.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

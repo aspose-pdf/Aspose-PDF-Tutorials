@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Etiketli PDF İçeriği
 
 ## giriiş
@@ -136,11 +130,3 @@ Evet! Ücretsiz deneme sürümünü ziyaret ederek başlayabilirsiniz. [Ücretsi
 
 ### Aspose.PDF için nasıl destek alabilirim?
 Herhangi bir destek sorusu veya sorunu için şuraya gidin: [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

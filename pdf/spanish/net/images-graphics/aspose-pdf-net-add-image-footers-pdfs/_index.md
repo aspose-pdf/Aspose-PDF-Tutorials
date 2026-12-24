@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar pies de página de imágenes a archivos PDF con Aspose.PDF .NET en C#
 
 ## Introducción
@@ -171,12 +164,3 @@ fileStamp.Close();
 - **Foro de soporte**: [Foro de PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Esperamos que este tutorial te haya sido útil. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

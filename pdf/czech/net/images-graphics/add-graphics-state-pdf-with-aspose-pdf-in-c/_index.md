@@ -32,10 +32,6 @@ title: Přidat grafický stav PDF pomocí Aspose.Pdf v C#
 url: /cs/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání grafického stavu PDF pomocí Aspose.Pdf v C#
 
 Pokud potřebujete **přidat grafický stav PDF** do dokumentu, tento tutoriál vám přesně ukáže, jak to provést pomocí Aspose.Pdf pro .NET. Na konci průvodce také budete vědět, jak **upravit průhlednost PDF**, což vám umožní nastavit vlastní hodnoty opacity pro jakoukoli kreslicí operaci.
@@ -185,16 +181,9 @@ Otevřete `output.pdf` v Adobe Acrobat nebo jakémkoli PDF prohlížeči. Pokud 
 
 Níže je kompletní program, který můžete zkopírovat a vložit do konzolové aplikace. Obsahuje načítání licence, ošetření chyb a komentáře, které vysvětlují každý ne zcela zřejmý krok.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Přidání průhlednosti do PDF pomocí Aspose PDF v C# – krok za krokem](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Jak přidat obrázkový razítko do PDF pomocí Aspose.PDF pro .NET: komplexní průvodce](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

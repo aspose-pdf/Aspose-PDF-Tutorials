@@ -36,10 +36,6 @@ title: Come estrarre le firme da un PDF in C# – guida passo passo
 url: /it/net/programming-with-security-and-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come estrarre le firme da un PDF in C# – guida passo‑passo
 
 Se hai bisogno di **come estrarre le firme** da un file PDF in C#, questo tutorial mostra il codice esatto da scrivere. Imparerai a **caricare un documento pdf c#**, a recuperare ogni firma digitale e a **stampare i nomi delle firme** sulla console.
@@ -242,14 +238,8 @@ Sentiti libero di adattare il codice al tuo flusso di lavoro specifico e sperime
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to Implement Digital Signatures in .NET with Aspose.PDF: A Comprehensive Guide](/pdf/english/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
 - [Mastering Aspose.PDF .NET: How to Verify Digital Signatures in PDF Files](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용한 PDF의 루트 구조
-
 
 ## 소개
 
@@ -102,11 +95,3 @@ PDF 문서에서 텍스트 조각을 반복하고 텍스트 내용을 추출하�
 ### Aspose.PDF for Java를 사용하여 PDF 문서를 Word나 Excel 등 다른 형식으로 변환할 수 있나요?
 
 네, Aspose.PDF for Java는 Word, Excel 등 다양한 형식으로 PDF 문서를 변환하는 기능을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF에 폴리라인 주석을 만들고 구성하는 방법
 
 프로그래밍 방식으로 폴리라인 주석을 생성하고 구성하면 PDF 문서의 기능을 크게 향상시킬 수 있습니다. 이 튜토리얼에서는 개발자가 PDF 파일을 원활하게 조작할 수 있도록 지원하는 강력한 라이브러리인 Aspose.PDF for .NET을 사용하는 방법을 안내합니다.
@@ -172,12 +165,3 @@ A5: Aspose.PDF는 클라우드 서비스 및 문서 관리 시스템을 포함�
 - **지원하다:** [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET을 활용하면 문서 처리 작업을 간소화하고 더욱 역동적이고 유익한 PDF를 만들 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

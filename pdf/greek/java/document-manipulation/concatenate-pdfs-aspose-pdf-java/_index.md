@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να συνενώσετε PDF χρησιμοποιώντας το Aspose.PDF για Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -150,11 +145,3 @@ A5. Βελτιστοποιήστε τις ρυθμίσεις μνήμης της
 - **Δωρεάν δοκιμή**: [Δωρεάν Λήψεις Aspose](https://releases.aspose.com/pdf/java/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

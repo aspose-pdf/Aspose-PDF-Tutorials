@@ -22,10 +22,6 @@ title: Tạo PDF từ JPG trong C# – Hướng Dẫn Đầy Đủ với Cắt X
 url: /vi/net/document-conversion/create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ JPG trong C# – Hướng dẫn đầy đủ với Cắt và Thêm Trang mới
 
 Bạn đã bao giờ cần **create PDF from JPG** nhưng không chắc làm sao để chỉ giữ phần bạn thực sự muốn không? Bạn không phải là người duy nhất. Trong nhiều ứng dụng—như hoá đơn, biên lai, hoặc sách ảnh—các nhà phát triển phải chuyển một bức ảnh thành PDF trong khi loại bỏ các phần không mong muốn.  
@@ -238,8 +234,3 @@ Hãy thử: thay đổi logic cắt, thử nghiệm với trang A4, hoặc nối
 - **Kết hợp nhiều PDF** bằng cách sử dụng `pdfDocument.Pages.AddRange(otherDoc.Pages);`.  
 
 Mỗi chủ đề này dựa trên những kiến thức cơ bản bạn vừa nắm vững, vì vậy bạn đã sẵn sàng để khám phá chúng
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

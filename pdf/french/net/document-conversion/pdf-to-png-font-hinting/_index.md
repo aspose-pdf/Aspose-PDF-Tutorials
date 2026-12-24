@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion de polices PDF en PNG
 
 ## Introduction
@@ -134,11 +128,3 @@ Oui ! Vous pouvez bénéficier d'un essai gratuit. [ici](https://releases.aspos
 
 ### Où puis-je obtenir de l'aide pour Aspose.PDF ?
 Vous pouvez trouver du soutien et des discussions communautaires [ici](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

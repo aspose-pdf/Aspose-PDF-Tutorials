@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서에 반복 열 추가
 
 ## 소개
@@ -185,11 +179,3 @@ doc.Save(outFile);
 
 ### 테이블 레이아웃을 추가로 사용자 지정할 수 있나요?
 물론입니다! Aspose.PDF는 테두리, 패딩, 정렬 등 표 스타일을 사용자 정의하는 다양한 기능을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

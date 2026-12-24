@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF का उपयोग करके PDF पृष्ठों का आकार बदलें जावा: स्वचालित लेआउट प्रबंधन के लिए डेवलपर गाइड
 
 ## परिचय
@@ -196,11 +191,3 @@ A2: आप कॉल करते समय पृष्ठ संख्या �
 
 **प्रश्न 3: मैं पीडीएफ प्रसंस्करण के दौरान अपवादों को कैसे संभालूँ?**
 A3: किसी भी संभावित त्रुटि को सुचारू रूप से संभालने और समस्या निवारण के लिए सूचनात्मक संदेश प्रदान करने के लिए अपने कोड के चारों ओर try-catch ब्लॉक का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 替换 PDF 中第一次出现的文本
 
 ## 介绍
@@ -172,12 +165,3 @@ Aspose.PDF的文本替换功能可以应用于多种场景：
 - **支持论坛**： [在这里提问](https://forum.aspose.com/c/pdf/10)
 
 使用 Aspose.PDF for .NET 开始您的 PDF 操作之旅并简化应用程序中的文档处理！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

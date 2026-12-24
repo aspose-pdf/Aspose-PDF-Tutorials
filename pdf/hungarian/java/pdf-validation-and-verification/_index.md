@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-érvényesítés és -ellenőrzés
-
 
 PDF dokumentumok világában kiemelkedő fontosságú azok érvényességének és integritásának biztosítása. Az Aspose.PDF for Java használatával a PDF-érvényesítésről és -ellenőrzésről kínált oktatóanyag-sorozatunk felvértezi Önt a PDF-fájlok hitelességének ellenőrzéséhez, a módosítások észleléséhez és az iparági szabványoknak való megfelelés biztosításához szükséges szakértelemmel. Ezek az oktatóanyagok fejlesztőknek, minőségbiztosítási szakembereknek és bárkinek szólnak, akit érdekel a PDF-dokumentumaik megbízhatósága.
 
@@ -33,11 +26,3 @@ Oktatóanyagaink utolsó része a dokumentumok integritásával és megfelelős�
 ## PDF-érvényesítési és -ellenőrzési oktatóanyagok
 ### [PDF validálása Java-ban](./validate-pdf-in-java/)
 Ismerje meg, hogyan validálhatja a PDF dokumentumokat Java nyelven az Aspose.PDF segítségével, biztosítva a PDF fájlok integritását és megfelelőségét.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

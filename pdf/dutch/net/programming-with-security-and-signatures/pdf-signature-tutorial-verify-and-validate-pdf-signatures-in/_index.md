@@ -24,10 +24,6 @@ title: PDF-handtekening tutorial – PDF-handtekeningen verifiëren en valideren
 url: /nl/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf signature tutorial – PDF‑handtekeningen verifiëren en valideren in C#
 
 Heb je je ooit afgevraagd hoe je **handtekeninggeldigheid** van een PDF die je van een klant hebt ontvangen kunt **controleren**? Misschien heb je naar een ondertekend document gekeken en gedacht: “Is dit echt ondertekend door de juiste autoriteit?” Dat is een veelvoorkomend pijnpunt, vooral wanneer je compliance‑controles moet automatiseren. In deze **pdf signature tutorial** lopen we een **digital signature example** door die precies laat zien hoe je **pdf signature verifieert** en **pdf signature valideert** tegen een Certificate Authority (CA)‑server—geen giswerk meer.
@@ -247,8 +243,3 @@ Je hebt nu een solide basis om **pdf signature te verifiëren** en **pdf signatu
 Voel je vrij om te experimenteren—vervang de CA‑URL, probeer verschillende handtekeningnamen, of onderteken zelfs je eigen PDF’s om de volledige cyclus in actie te zien. Als je ergens vastloopt, wijzen de opmerkingen in de code je de juiste kant op, en de community is altijd een zoekopdracht verwijderd.
 
 Happy coding, en moge al je PDF’s tamper‑proof blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

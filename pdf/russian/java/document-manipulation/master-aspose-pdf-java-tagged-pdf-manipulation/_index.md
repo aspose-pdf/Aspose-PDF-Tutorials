@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение манипуляций с тегированными PDF-файлами в Java с помощью Aspose.PDF
 
 ## Введение
@@ -191,11 +186,3 @@ document.save(dataDir + "/ModifiedTaggedPDF.pdf");
 - [Загрузить последнюю версию](https://releases.aspose.com/pdf/java/)
 - [Покупка подписки](https://purchase.aspose.com/buy)
 - [Информация о бесплатной пробной версии](https://releases.aspose.com/pdf/java/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

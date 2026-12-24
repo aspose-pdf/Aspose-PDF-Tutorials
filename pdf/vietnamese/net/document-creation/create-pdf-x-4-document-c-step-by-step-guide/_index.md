@@ -38,10 +38,6 @@ title: Tạo tài liệu PDF/X‑4 bằng C# – hướng dẫn từng bước
 url: /vi/net/document-creation/create-pdf-x-4-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu PDF/X‑4 bằng C# – hướng dẫn từng bước
 
 Nếu bạn cần **tạo tài liệu PDF/X‑4 bằng C#**, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Bạn sẽ thấy cách chuyển đổi một PDF thông thường sang PDFX4, thêm một trạng thái đồ họa tùy chỉnh, và tạo một bản tóm tắt dựa trên AI — tất cả đều với Aspose.Pdf cho .NET.
@@ -279,8 +275,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Tạo PDF có thẻ với Aspose.PDF cho .NET: Hướng dẫn đầy đủ để nâng cao khả năng truy cập và cấu trúc tài liệu](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Cách chuyển đổi kích thước trang PDF sang A4 bằng Aspose.PDF .NET | Hướng dẫn thao tác tài liệu](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

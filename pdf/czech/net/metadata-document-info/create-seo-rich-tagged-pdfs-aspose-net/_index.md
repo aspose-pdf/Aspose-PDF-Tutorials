@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvářejte SEO optimalizované a tagované PDF soubory s Aspose.PDF pro .NET: Komplexní průvodce
 
 Vytváření přístupných a dobře strukturovaných dokumentů je v dnešní digitální krajině klíčové, zejména při práci s PDF soubory. Tato komplexní příručka vás provede procesem vytváření tagovaných PDF souborů pomocí Aspose.PDF pro .NET se zaměřením na přístupnost pro zvýšení SEO potenciálu a použitelnosti vašeho dokumentu napříč platformami.
@@ -199,11 +192,3 @@ Jste připraveni to vyzkoušet? Využijte to, co jste se naučili, a sledujte, j
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 S těmito zdroji si můžete prohloubit znalosti a dále zdokonalit své dovednosti v oblasti vytváření přístupných PDF dokumentů pomocí Aspose.PDF pro .NET. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

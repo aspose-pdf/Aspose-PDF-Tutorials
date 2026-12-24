@@ -7,12 +7,6 @@ weight: 120
 url: /net/annotations/redactpage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Redact Page
 
 ## Introduction
@@ -155,11 +149,3 @@ Yes, Aspose.PDF can be used for commercial purposes, but you will need to purcha
 
 ### Where can I find support for Aspose.PDF issues?
 You can find support and ask questions in the Aspose support forum at [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add a Footer to Each Page of a PDF Document Using Aspose.PDF for .NET
 
 ## Introduction
@@ -194,11 +187,3 @@ A: Absolutely. Aspose.PDF can be integrated with various systems for enhanced do
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Explore these resources to deepen your understanding and enhance your use of Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara Menyensor PDF di C# – Sembunyikan Teks PDF & Hapus Konten PDF
 url: /id/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyunting PDF di C# – Sembunyikan Teks PDF & Hapus Konten PDF
 
 Pernah bertanya-tanya **bagaimana cara menyunting pdf** tanpa menghabiskan berjam‑jam bermain dengan alat pihak ketiga? Anda tidak sendirian. Dalam banyak proyek yang berat pada kepatuhan, Anda perlu menyembunyikan teks pdf, menghapus data rahasia, dan tetap menjaga sisa dokumen tetap utuh.  
@@ -221,8 +217,3 @@ Cobalah pada file Anda sendiri, bereksperimen dengan beberapa persegi panjang, d
 --- 
 
 ![contoh cara menyunting pdf](redaction-example.png){: .align-center alt="contoh cara menyunting pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

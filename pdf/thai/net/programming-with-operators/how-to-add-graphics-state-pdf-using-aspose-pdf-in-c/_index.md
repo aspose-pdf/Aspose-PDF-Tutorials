@@ -34,10 +34,6 @@ title: วิธีเพิ่มสถานะกราฟิก PDF ด้�
 url: /th/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่ม graphics state pdf ด้วย Aspose.PDF ใน C#
 
 หากคุณต้องการ **add graphics state pdf** เพื่อควบคุมความทึบแสงหรือโหมดการผสมสี คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด ด้วย Aspose.PDF คุณสามารถแก้ไข resource dictionary ของหน้าและแทรก graphics state ที่กำหนดเองได้เพียงไม่กี่บรรทัดของโค้ด
@@ -195,7 +191,6 @@ pdfDocument.Save(outputPath);
 
 ---
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
@@ -203,8 +198,3 @@ pdfDocument.Save(outputPath);
 - [How to Add Stamp to PDF with Aspose.Pdf – Step‑by‑Step Guide](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
 - [How to Add Images to PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
 - [How to Remove Graphics from PDFs Using Aspose.PDF .NET&#58; A Complete Guide](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

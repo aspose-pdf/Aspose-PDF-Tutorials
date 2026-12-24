@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή δεδομένων φύλλου εργασίας Excel σε πίνακα
 
 ## Εισαγωγή
@@ -201,11 +195,3 @@ pdfDocument.Save(dataDir + "Exceldata_toPdf_table.pdf");
 
 ### Πώς μπορώ να προσθέσω περισσότερες σελίδες στο PDF;
 Μπορείτε να χρησιμοποιήσετε `pdfDocument.Pages.Add()` για να προσθέσετε όσες σελίδες χρειάζεστε.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

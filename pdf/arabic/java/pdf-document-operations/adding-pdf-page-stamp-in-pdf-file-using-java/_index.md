@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ختم صفحة PDF في ملف PDF باستخدام Java
-
 
 ## مقدمة حول إضافة ختم صفحة PDF في ملف PDF باستخدام Java
 
@@ -128,11 +121,3 @@ Aspose.PDF for Java هي مكتبة تجارية، ولكن يمكنك تقيي�
 ### أين يمكنني العثور على مزيد من الوثائق والأمثلة؟
 
 يمكنك العثور على وثائق وأمثلة شاملة على صفحة وثائق Aspose.PDF لـ Java: [هنا](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

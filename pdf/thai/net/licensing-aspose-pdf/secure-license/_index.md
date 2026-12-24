@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใบอนุญาตที่ปลอดภัยในไฟล์ PDF
 
 ## การแนะนำ
@@ -68,7 +62,6 @@ using (Stream zip = new SecureLicense().GetType().Assembly.GetManifestResourceSt
 }
 ```
 
-
 - สตรีม zip: บรรทัดนี้จะเริ่มต้นสตรีมเพื่ออ่านไฟล์ใบอนุญาตที่ฝังอยู่ในแอสเซมบลี
 - ZipFile zf: ที่นี่ เราสร้างอินสแตนซ์ใหม่ของ `ZipFile` เพื่ออ่านเนื้อหาของไฟล์ zip
 - MemoryStream ms: สตรีมหน่วยความจำนี้จะเก็บไฟล์ใบอนุญาตที่แยกออกมา
@@ -121,11 +114,3 @@ Aspose นำเสนอเวอร์ชันทดลองใช้งา�
 
 ### ฉันควรทำอย่างไรหากประสบปัญหาเกี่ยวกับใบอนุญาตของฉัน?
 หากคุณประสบปัญหาใดๆ คุณสามารถขอความช่วยเหลือได้จาก [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

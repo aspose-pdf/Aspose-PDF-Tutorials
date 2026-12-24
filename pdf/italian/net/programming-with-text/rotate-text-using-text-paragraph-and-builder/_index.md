@@ -7,12 +7,6 @@
 "weight": 410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ruota il testo utilizzando il paragrafo di testo e il generatore nel file PDF
 
 ## Introduzione
@@ -161,11 +155,3 @@ Sì, puoi trovare supporto e pubblicare le tue domande su [Forum Aspose](https:/
 
 ### Come posso ottenere una licenza temporanea per Aspose.PDF?
 È possibile ottenere una licenza temporanea per scopi di prova da [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

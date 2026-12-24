@@ -5,23 +5,11 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentumkezelési oktatóanyagok az Aspose.PDF .NET-hez
 
 Sajátítsa el a PDF dokumentumok manipulálásának mesteri szintjét részletes Aspose.PDF .NET oktatóanyagainkkal. Ezek a lépésről lépésre bemutatják, hogyan dolgozhat a dokumentumstruktúrával, módosíthatja a meglévő PDF fájlokat, oszthatja fel és egyesítheti a dokumentumokat, adhat hozzá és távolíthat el oldalakat, valamint hogyan rendszerezheti programozottan a PDF tartalmait. Minden oktatóanyag működő C# kódpéldákat, megvalósítási megjegyzéseket és ajánlott gyakorlatokat tartalmaz, amelyek segítenek olyan alkalmazások létrehozásában, amelyek hatékonyan, letisztult, karbantartható kóddal manipulálják a PDF dokumentumokat.
 
 ## Elérhető oktatóanyagok
-
-{{< tutorial-card link="./compare-pdfs/" title="PDF-ek összehasonlítása és kiemelt diff dokumentum generálása az Aspose.PDF for .NET használatával" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-forms/" title="PDF űrlapok összehasonlítása és JSON & vizuális diff generálása az Aspose.Pdf for .NET használatával" imgSrc="./compare-pdf-forms/images/thumb.png" >}}
-
-{{< tutorial-card link="./exclude-areas/" title="PDF-ek összehasonlítása meghatározott területek figyelmen kívül hagyásával az Aspose.Pdf for .NET segítségével" imgSrc="./exclude-areas/images/thumb.png" >}}
 
 ### [Dátum- és időbélyegek hozzáadása PDF-ekhez az Aspose.PDF for .NET használatával](./aspose-pdf-net-date-time-stamps-annotations/)
 Ismerje meg, hogyan adhat hatékonyan dátum- és időbélyegeket vagy megjegyzéseket PDF-dokumentumaihoz az Aspose.PDF for .NET segítségével. Javítsa dokumentumkezelését ezekkel a könnyen követhető lépésekkel.
@@ -43,7 +31,6 @@ Tanuld meg, hogyan adhatsz hozzá oldaltöréseket PDF dokumentumokhoz az Aspose
 
 ### [Téglalapok hozzáadása és PDF-oldalak konfigurálása az Aspose.PDF .NET segítségével: Átfogó útmutató](./aspose-pdf-net-add-rectangles-configure-pages/)
 Sajátítsd el a téglalapok hozzáadását és az oldalak konfigurálását PDF-ekben az Aspose.PDF for .NET használatával. Kövesd ezt az útmutatót a dokumentumkezelési technikák hatékony elsajátításához.
-
 
 ### [Aspose.PDF .NET: PDF margók beállítása és fejlécek/láblécek testreszabása](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
 Sajátítsd el az oldalmargók beállításának és a fejlécek/láblécek testreszabásának művészetét PDF-fájljaidban az Aspose.PDF for .NET segítségével. Kövesd ezt a részletes útmutatót a dokumentum elrendezésének egységességének javításához.
@@ -71,7 +58,6 @@ Tanulja meg, hogyan oszthatja fel PDF-fájlokat .NET-ben az Aspose.PDF használa
 
 ### [PDF mezők másolása Aspose.PDF használatával C#-ban: Átfogó útmutató](./copy-pdf-fields-aspose-pdf-csharp/)
 Tanuld meg, hogyan másolhatsz hatékonyan mezőket PDF-eken belül az Aspose.PDF segítségével C#-ban. Ez az útmutató a beállítást, a kód megvalósítását és a gyakorlati alkalmazásokat ismerteti.
-
 
 ### [N-Up PDF fájlok hatékony létrehozása az Aspose.PDF for .NET használatával: lépésről lépésre útmutató](./create-n-up-pdfs-aspose-pdf-net-guide/)
 Ismerje meg, hogyan egyesíthet több PDF-fájlt egyetlen fájlba az Aspose.PDF for .NET N-Up funkciójával. Kövesse ezt az átfogó útmutatót a dokumentumfeldolgozás egyszerűsítéséhez.
@@ -279,7 +265,6 @@ Tanuld meg, hogyan hozhatsz létre dinamikus PDF-fejléceket táblázatokkal és
 ### [PDF-összefűzés elsajátítása az Aspose.PDF for .NET segítségével: Átfogó útmutató](./mastering-pdf-concatenation-aspose-net-guide/)
 Ismerje meg, hogyan fűzhet össze zökkenőmentesen több PDF-fájlt az Aspose.PDF for .NET használatával. Ez az útmutató a beállítást, az összefűzést és a sérült fájlok kezelését ismerteti.
 
-
 ### [PDF-manipuláció elsajátítása: Átfogó útmutató az Aspose.PDF .NET-hez való használatához](./aspose-pdf-net-manipulation-guide/)
 Ismerje meg, hogyan manipulálhatja hatékonyan a PDF-fájlokat az Aspose.PDF for .NET segítségével. A beállítástól a speciális funkciókig ez az útmutató mindent tartalmaz, amire a dokumentumautomatizáláshoz szüksége lehet.
 
@@ -329,8 +314,6 @@ Ismerje meg, hogyan távolíthatja el vagy takarhatja el a PDF dokumentumok érz
 
 ### [PDF-fájlok javítása Aspose.PDF segítségével – Teljes útmutató](./how-to-fix-pdf-files-with-aspose-pdf-complete-guide/)
 
-
-
 ### [Módosított PDF mentése és Bates-számozás hozzáadása C#-ban](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 
 ## További források
@@ -345,14 +328,5 @@ Ismerje meg, hogyan távolíthatja el a betűtípusokat PDF-fájlokból az Aspos
 ### [PDF rétegek laposítása C#-ban – Exportálási és kinyerési útmutató](./flatten-pdf-layers-in-c-export-extract-guide/)
 Ismerje meg, hogyan laposíthatja a PDF rétegeket C#-ban, és exportálhatja vagy kinyerheti őket az Aspose.PDF for .NET segítségével.
 
-
 ### [Vizualizált PDF-eltérés C#-ban – Teljes útmutató két PDF összehasonlításához](./visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/)
 Ismerje meg, hogyan hasonlíthat össze két PDF-et vizuálisan C#-ban az Aspose.PDF segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

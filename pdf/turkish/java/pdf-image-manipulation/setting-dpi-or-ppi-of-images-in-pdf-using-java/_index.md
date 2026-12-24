@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'deki Görüntülerin DPI veya PPI'sini Ayarlama
-
 
 ## Java kullanarak PDF'deki Görüntülerin DPI veya PPI Ayarına Giriş
 
@@ -91,11 +84,3 @@ Elbette! Aspose.PDF for Java kullanarak DPI/PPI'yi etkili bir şekilde nasıl ay
 ### PDF görüntüleri için önerilen DPI/PPI değerleri nelerdir?
 
 Önerilen DPI/PPI değerleri PDF'nin amaçlanan kullanımına bağlıdır. Web gösterimi için 72 DPI genellikle yeterlidir. Yüksek kaliteli baskı için 300 DPI veya daha yüksek önerilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

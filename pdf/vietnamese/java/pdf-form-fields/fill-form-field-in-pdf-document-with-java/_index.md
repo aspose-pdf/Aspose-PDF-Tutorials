@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điền trường biểu mẫu trong tài liệu PDF bằng Java
-
 
 ## Giới thiệu
 
@@ -125,11 +118,3 @@ Có, có phí cấp phép khi sử dụng Aspose.PDF cho Java trong các dự á
 ### Tôi có thể tìm thêm ví dụ mã và tài liệu về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu toàn diện và ví dụ mã cho Aspose.PDF dành cho Java trên [trang tài liệu](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

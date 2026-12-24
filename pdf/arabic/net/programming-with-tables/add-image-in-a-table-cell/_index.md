@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة صورة في خلية جدول
 
 ## مقدمة
@@ -212,11 +206,3 @@ Aspose.PDF for .NET هي مكتبة مصممة لإنشاء مستندات PDF �
 
 ### أين يمكنني العثور على الدعم فيما يتعلق بـ Aspose.PDF؟  
 يمكنك زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10) للحصول على مساعدة المجتمع واستكشاف الأخطاء وإصلاحها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

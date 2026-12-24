@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraire les polices d'un PDF avec Aspose.PDF Java : guide complet
 
 ## Introduction
@@ -138,11 +133,3 @@ A5 : Oui, Aspose offre des fonctionnalités similaires en .NET et C++, entre au
 - **Essai gratuit :** [Essai gratuit d'Aspose.PDF](https://releases.aspose.com/pdf/java/)
 - **Licence temporaire :** [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

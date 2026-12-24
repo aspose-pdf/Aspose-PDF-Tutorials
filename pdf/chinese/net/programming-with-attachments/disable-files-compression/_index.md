@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 禁用 PDF 文件中的文件压缩
 
 ## 介绍
@@ -130,11 +124,3 @@ Aspose.PDF for .NET 是一个库，允许开发人员以编程方式创建、操
 
 ### 如何获得 Aspose.PDF 的支持？
 您可以通过访问 [Aspose 论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

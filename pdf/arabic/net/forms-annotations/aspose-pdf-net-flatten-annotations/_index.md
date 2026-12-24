@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تسطيح تعليقات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل
 ## مقدمة
 يُعد التعامل مع ملفات PDF المزدحمة بالتعليقات التوضيحية تحديًا شائعًا للعديد من المحترفين. سيوضح لك هذا البرنامج التعليمي الشامل كيفية استخدام Aspose.PDF لـ .NET لتنسيق جميع التعليقات التوضيحية في مستند PDF بسلاسة، مما يضمن أن تكون ملفاتك نظيفة واحترافية وجاهزة للتوزيع النهائي.
@@ -117,11 +110,3 @@ Next steps include experimenting with other features offered by Aspose.PDF, such
 - [Free Trial Download](https://releases.aspose.com/pdf/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

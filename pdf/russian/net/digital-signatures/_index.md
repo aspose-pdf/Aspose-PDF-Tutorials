@@ -5,12 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебники по цифровым подписям в формате PDF для Aspose.PDF .NET
 
 Наши руководства по цифровой подписи предоставляют исчерпывающее руководство по внедрению возможностей подписи документов с использованием Aspose.PDF в .NET. Эти пошаговые руководства охватывают применение цифровых подписей, работу с сертификатами, внедрение визуализации подписей, проверку подписанных документов и внедрение функциональности временных меток. Каждое руководство включает подробные примеры кода C# для безопасных рабочих процессов подписи, помогая вам создавать приложения, которые могут аутентифицировать источник документа и гарантировать целостность содержимого с помощью криптографически безопасных методов.
@@ -23,7 +17,6 @@
 ### [Извлечение информации о цифровой подписи из PDF-файлов с помощью Aspose.PDF](./extract-digital-signature-info-from-pdfs-aspose-pdf/)
 
 ### [Как изменить язык подписи PDF с помощью Aspose.PDF для .NET](./change-pdf-signature-language-aspose-net/)
-
 
 ### [Как извлечь информацию из подписи PDF с помощью Aspose.PDF .NET: пошаговое руководство](./extract-pdf-signature-info-aspose-pdf-net/)
 
@@ -80,8 +73,6 @@
 
 Узнайте, как извлечь имена цифровых подписей из PDF-файлов с помощью C# и Aspose.PDF.
 
-
-
 Подробное руководство по извлечению всех подписей из PDF‑документов с использованием Aspose.Pdf.
 
 ### [Как извлечь подписи из PDF в C# – пошаговое руководство](./how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
@@ -109,11 +100,3 @@
 - [Загрузить Aspose.PDF для Net](https://releases.aspose.com/pdf/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

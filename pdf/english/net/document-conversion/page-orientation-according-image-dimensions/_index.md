@@ -7,12 +7,6 @@ weight: 80
 url: /net/document-conversion/page-orientation-according-image-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Page Orientation According Image Dimensions
 
 ## Introduction
@@ -149,11 +143,3 @@ You can find support on the [Aspose forum](https://forum.aspose.com/c/pdf/10).
 
 ### What types of files can I convert to PDF using Aspose?
 Aspose.PDF supports a wide range of file formats, including images, Word documents, Excel spreadsheets, and more.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

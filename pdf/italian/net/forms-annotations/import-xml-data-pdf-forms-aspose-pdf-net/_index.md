@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automazione della compilazione di moduli PDF con dati XML tramite Aspose.PDF per .NET
 
 ## Introduzione
@@ -159,11 +152,3 @@ Pronti a migliorare le vostre applicazioni? Implementate questa soluzione e scop
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Implementare l'importazione di dati XML in moduli PDF con Aspose.PDF per .NET è semplice e può migliorare notevolmente la produttività. Inizia a sperimentare oggi stesso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

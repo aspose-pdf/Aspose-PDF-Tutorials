@@ -61,23 +61,11 @@ og_description: Podrobný návod krok za krokem, jak vytvořit PDF, přidat str�
 og_image_alt: Průvodce ukazující, jak vytvořit PDF, přidat tři stránky, převést do PDF/X‑3 a uložit pomocí Aspose.Pdf pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte PDF/X‑3 dokument se třemi stránkami pomocí Aspose.Pdf pro .NET
 V tomto tutoriálu se naučíte, jak pomocí Aspose.Pdf pro .NET vytvořit nový PDF dokument, vložit tři prázdné stránky, převést soubor do souladu s PDF/X‑3 a zachytit případné chyby převodu, a nakonec výsledek zapsat na disk. Tento postup je užitečný, když potřebujete od nuly vytvořit soubory PDF/X‑3 podle průmyslových standardů.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-creation/create-pdf-x-3-document" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -115,12 +103,3 @@ A: Ano, metoda `pdfDoc.Convert` vytvoří nebo přepíše soubor určený v `con
 
 **Q: Co se stane, pokud dokument nelze po odstranění problematických objektů přizpůsobit požadavkům PDF/X‑3?**  
 A: Pokud převod stále selže, Aspose.Pdf vyhodí výjimku; blok `using` i nadále uvolní `Document` a jakýkoli částečný výstup nebude uložen, protože `pdfDoc.Save` se zavolá pouze po úspěšném převodu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

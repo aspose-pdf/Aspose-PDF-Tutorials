@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как удалить весь текст из PDF-файлов с помощью Aspose.PDF .NET
 
 В сегодняшнюю цифровую эпоху эффективное управление и манипулирование PDF-документами имеет решающее значение как для предприятий, так и для частных лиц. Независимо от того, хотите ли вы защитить конфиденциальную информацию или просто удалить ненужный текстовый контент, изучение того, как удалить весь текст из PDF-файла с помощью Aspose.PDF .NET, может быть невероятно полезным. Это пошаговое руководство проведет вас через весь процесс, гарантируя, что ваши документы будут точно соответствовать вашим потребностям.
@@ -183,11 +176,3 @@ A5: К распространенным проблемам относятся п
 - **Бесплатная пробная версия**: [Попробуйте Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

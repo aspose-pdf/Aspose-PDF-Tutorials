@@ -20,10 +20,6 @@ title: PDFの検証方法 – デジタル署名の完全C#ガイド
 url: /ja/net/programming-with-security-and-signatures/how-to-verify-pdf-complete-c-guide-for-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF の検証方法 – デジタル署名のための完全な C# ガイド
 
 パートナーやクライアントから届く **PDF の検証方法** について考えたことはありませんか？契約書を受け取り、埋め込まれたデジタル署名がまだ信頼できるか確認する必要があるかもしれません。**これは、署名された PDF を自動化されたワークフローで扱うすべての人に共通の課題** です。
@@ -231,8 +227,3 @@ C# を使用した **PDF の検証方法** のエンドツーエンドの手順�
 この手順が役に立ったと思ったら、GitHub でスターを付けたり、チームメンバーと共有したり、以下にコメントであなたのヒントを残したりしてください。コーディングを楽しんで、PDF が信頼できるままでありますように！  
 
 ![how to verify pdf example](/images/verify-pdf.png "how to verify pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

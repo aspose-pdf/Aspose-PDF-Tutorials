@@ -31,10 +31,6 @@ title: PDF-kép létrehozása az Aspose.Pdf segítségével – Lépésről lép
 url: /hu/net/document-conversion/create-pdf-image-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF‑kép létrehozása – Teljes C#‑tutorial
 
 Gondolkodtál már azon, hogyan **hozz létre PDF képet** egy JPEG‑ből anélkül, hogy a hajad kihúznád? Nem vagy egyedül. Legyen szó jelentéskészítő eszköz fejlesztéséről vagy csak egy gyors módjáról, hogy egy fényképet beágyazz egy PDF‑be, a folyamat meglepően egyszerű lehet – ha ismered a helyes lépéseket. Ebben az útmutatóban érintjük a **blank page pdf hozzáadását**, végigvezetünk egy tiszta **jpg to pdf konverzión**, megmutatjuk, hogyan **crop jpg pdf**‑et végzünk, és egy megbízható **save pdf file** rutinra zárunk.
@@ -204,7 +200,6 @@ Készen állsz a következő kihívásra? Próbálj meg egy PDF‑jelentést gen
 
 Boldog kódolást, és legyenek a PDF‑eid mindig élesek!
 
-
 ## Mit érdemes még tanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhass.
@@ -212,8 +207,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [How to Add an Image Header to PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo & Xoay Văn Bản Trong PDF Sử Dụng Aspose.PDF .NET: Hướng Dẫn Toàn Diện Cho Nhà Phát Triển
 
 ## Giới thiệu
@@ -221,11 +214,3 @@ Trong hướng dẫn này, bạn đã học cách tạo và thao tác văn bản
 - **Tài liệu**: Khám phá tài liệu API toàn diện tại [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/).
 - **Tải về**: Nhận phiên bản thư viện mới nhất từ [Tải xuống Aspose](https://downloads.aspose.com/pdf/net).
 - **Diễn đàn hỗ trợ**:Tham gia thảo luận và đặt câu hỏi trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

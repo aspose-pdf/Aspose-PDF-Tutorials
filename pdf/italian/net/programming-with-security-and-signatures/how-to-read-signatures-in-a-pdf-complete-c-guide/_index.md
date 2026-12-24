@@ -24,10 +24,6 @@ title: Come leggere le firme in un PDF – Guida completa C#
 url: /it/net/programming-with-security-and-signatures/how-to-read-signatures-in-a-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come leggere le firme in un PDF – Guida completa C#
 
 Ti è mai capitato di dover **leggere le firme** da un file PDF senza sapere da dove cominciare? Non sei l’unico: gli sviluppatori spesso si trovano di fronte a un ostacolo quando cercano di estrarre le informazioni delle firme digitali per la convalida o per scopi di audit. La buona notizia è che, con poche righe di C#, puoi recuperare ogni nome di firma incorporato in un documento firmato, e vedrai esattamente come funziona in tempo reale.
@@ -230,8 +226,3 @@ Abbiamo coperto **come leggere le firme** da un PDF usando C#. Installando Aspos
 Pronto per il passo successivo? Prova a estrarre i byte del certificato reale, integra il nome del firmatario in una UI, o invia il risultato della validazione a un flusso di lavoro automatizzato. Lo stesso schema scala—basta sostituire l’output della console con la destinazione che la tua applicazione richiede.
 
 Buon coding, e che i tuoi PDF rimangano sempre firmati in modo sicuro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

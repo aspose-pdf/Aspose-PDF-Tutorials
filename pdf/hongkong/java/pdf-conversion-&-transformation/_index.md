@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 轉換與變換
-
 
 ## Aspose.PDF for Java簡介
 
@@ -75,11 +68,3 @@ Aspose.PDF for Java 的突出特點之一是它能夠將 PDF 文件無縫轉換�
 了解如何使用 Java 和 Aspose.PDF for Java 為 PDF 檔案新增圖層。本逐步指南包含原始程式碼並輕鬆涵蓋 PDF 操作。
 ### [使用 Java 將目錄新增至現有 PDF](./add-table-of-contents-to-existing-pdf-in-java/)
 了解如何使用 Aspose.PDF for Java 在 Java 中為 PDF 新增目錄。透過本逐步指南增強文件導覽。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

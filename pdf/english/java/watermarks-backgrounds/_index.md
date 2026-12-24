@@ -5,11 +5,6 @@ weight: 15
 url: "/java/watermarks-backgrounds/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF Watermarks and Backgrounds Tutorials for Aspose.PDF Java
 
 Master document branding and protection with our Aspose.PDF watermarks and backgrounds tutorials for Java developers. These practical guides demonstrate how to add text and image watermarks, implement custom backgrounds, apply page decoration elements, and control transparency and positioning. Each tutorial includes working Java code examples that show how to enhance your PDF documents with professional-looking watermarks and backgrounds to indicate document status, ownership, or confidentiality while maintaining readability.
@@ -29,11 +24,3 @@ Learn how to easily add page stamps to your PDF documents using Aspose.PDF for J
 - [Download Aspose.PDF for Java](https://releases.aspose.com/pdf/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

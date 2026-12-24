@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ एनोटेशन जोड़ें
 
 ## परिचय
@@ -134,11 +128,3 @@ PDF में एनोटेशन जोड़ना सिर्फ़ एक
 
 ### क्या मुझे .NET के लिए Aspose.PDF का उपयोग करने के लिए लाइसेंस की आवश्यकता है?
 हां, सभी सुविधाओं को अनलॉक करने और किसी भी सीमा से बचने के लिए, आपको एक की आवश्यकता होगी [लाइसेंस](https://purchase.aspose.com/buy). आप भी प्राप्त कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) मूल्यांकन हेतु.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegankelijke PDF's met afbeeldingen maken met Aspose.PDF voor Java
 
 ## Invoering
@@ -176,11 +171,3 @@ A5: Sluit je aan bij forums, geef feedback en deel je ervaringen en oplossingen!
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met Aspose.PDF voor Java en transformeer de manier waarop u toegankelijke content maakt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

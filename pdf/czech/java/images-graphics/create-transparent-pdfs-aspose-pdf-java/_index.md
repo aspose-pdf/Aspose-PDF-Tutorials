@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvářejte průhledné PDF soubory s Aspose.PDF pro Javu: Kompletní průvodce
 
 ## Zavedení
@@ -205,11 +200,3 @@ Naučili jste se, jak vytvořit PDF s průhlednými prvky pomocí Aspose.PDF pro
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí na [Stránka s bezplatnou zkušební verzí](https://releases.aspose.com/pdf/java/).
 - **Dočasná licence**Získejte dočasnou licenci k otestování všech funkcí [strana](https://purchase.aspose.com/temporary-license/).
 - **Fórum podpory**Zapojte se do diskusí a vyhledejte pomoc na [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเขียนโปรแกรมด้วยข้อความ
 
 บทช่วยสอน "การเขียนโปรแกรมด้วยข้อความ" ของ Aspose.PDF สำหรับ .NET นำเสนอคำแนะนำที่ครอบคลุมสำหรับการทำงานกับข้อความในเอกสาร PDF ของคุณ คุณจะได้เรียนรู้วิธีการเพิ่มข้อความ จัดรูปแบบข้อความด้วยแบบอักษรและสไตล์ แก้ไขเนื้อหาที่มีอยู่ และแยกข้อมูลข้อความ บทช่วยสอนยังครอบคลุมหัวข้อขั้นสูง เช่น การจัดการการจัดตำแหน่ง ตารางข้อความ และการค้นหาคำสำคัญ ทรัพยากรทีละขั้นตอนเหล่านี้จะช่วยให้คุณเชี่ยวชาญทุกแง่มุมของการจัดการข้อความด้วย Aspose.PDF สำหรับ .NET
@@ -76,11 +70,3 @@
 | [เพิ่มหมายเลข Bates ลงใน PDF โดยใช้ Aspose.PDF ใน C#](./add-bates-numbering-to-pdf-using-aspose-pdf-in-c/) | เรียนรู้วิธีเพิ่มหมายเลข Bates ลงในไฟล์ PDF ด้วย C# และ Aspose.PDF สำหรับ .NET |
 | [วิธีเพิ่มข้อความใน PDF ด้วย Aspose.PDF ใน C#](./how-to-add-text-pdf-with-aspose-pdf-in-c/) | เรียนรู้วิธีเพิ่มข้อความลงในไฟล์ PDF ด้วย Aspose.PDF ใน C# |
 | [วิธีสร้างไคลเอนต์ OpenAI และสรุป PDF ด้วย AI](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | เรียนรู้วิธีสร้างไคลเอนต์ OpenAI และสรุปเนื้อหา PDF ด้วย AI โดยใช้ Aspose.PDF สำหรับ .NET |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

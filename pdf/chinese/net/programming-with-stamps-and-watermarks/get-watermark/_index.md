@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 PDF 文件获取水印
 
 ## 介绍
@@ -121,11 +115,3 @@ Console.WriteLine(artifact.Subtype + " " + artifact.Text + " " + artifact.Rectan
 
 ### Aspose.PDF 与 .NET Core 兼容吗？
 是的，Aspose.PDF 与 .NET Framework 和 .NET Core 兼容，使其适用于各种项目类型。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,21 +5,11 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس تعليمية حول الصور والرسومات بصيغة PDF باستخدام Aspose.PDF لـ .NET
 
 اكتشف كيفية تحسين مستندات PDF بعناصر بصرية باستخدام دروسنا التعليمية الشاملة حول Aspose.PDF .NET. تُعلّمك هذه الأدلة خطوة بخطوة كيفية إدراج الصور واستخراجها ومعالجتها، وإنشاء الرسومات المتجهة وتعديلها، وتطبيق الشفافية والتأثيرات، والعمل مع مساحات الألوان. يوفر كل درس أمثلة عملية على أكواد C# لعمليات الرسومات الشائعة، مما يساعدك على إنشاء مستندات PDF غنية بصريًا تجمع بفعالية بين العناصر النصية والرسومية.
 
 ## البرامج التعليمية المتاحة
-
-
-
-
 
 ### [إضافة طوابع الصور إلى ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](./add-image-stamp-to-pdf-aspose-dotnet/)
 تعرّف على كيفية إضافة طوابع الصور، مثل الشعارات، بسلاسة إلى كل صفحة من ملف PDF باستخدام Aspose.PDF لـ .NET. حسّن مستنداتك بعلامة تجارية احترافية.
@@ -48,7 +38,6 @@
 ### [إضافة ExtGState مخصص إلى PDF باستخدام Aspose.PDF – دليل خطوة بخطوة](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 ### [كيفية إضافة مستطيل إلى PDF باستخدام C# مع Aspose.Pdf – دليل خطوة بخطوة](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 
-
 ### [التعرف على صور PDF بكفاءة باستخدام Aspose.PDF لـ .NET](./master-image-identification-aspose-pdf-net/)
 تعرّف على كيفية تحديد صور تدرجات الرمادي وألوان RGB في ملفات PDF باستخدام Aspose.PDF لـ .NET. يغطي هذا البرنامج التعليمي التثبيت، واستخراج الصور، ونصائح الأداء.
 
@@ -60,7 +49,6 @@
 ### [كيفية حذف الصور من ملفات PDF باستخدام Aspose.PDF لـ .NET - دليل كامل](./delete-images-aspose-pdf-net/)
 تعرّف على كيفية حذف الصور بكفاءة من ملفات PDF باستخدام Aspose.PDF لـ .NET. يغطي هذا الدليل الإعداد، وأمثلة التعليمات البرمجية، وأفضل الممارسات.
 ### [تعيين خلفيات الصور في ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل](./aspose-pdf-net-set-image-backgrounds/)
-
 
 ### [دليل تراكب الصور في PDF – إضافة قناع وتمكين اختيار الصينية تلقائيًا](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)
 
@@ -76,7 +64,6 @@
 
 ### [إنشاء ملفات PDF مع تمييز الحدود باستخدام Aspose.PDF .NET: دليل شامل للمطورين](./create-pdf-borders-highlight-aspose-pdf-net/)
 تعلّم كيفية إنشاء مستندات PDF جذابة بصريًا عن طريق استخراج الفقرات وتمييزها باستخدام Aspose.PDF .NET. حسّن قابلية قراءة مستندك باستخدام حدود مخصصة.
-
 
 ### [كيفية إضافة رأس صورة إلى ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](./add-image-header-pdf-aspose-dotnet/)
 تعرف على كيفية إضافة رؤوس الصور إلى مستندات PDF الخاصة بك باستخدام Aspose.PDF لـ .NET باستخدام هذا الدليل الشامل خطوة بخطوة.
@@ -129,11 +116,6 @@
 ### [كيفية استخراج معلومات صفحة PDF وعرض الصور باستخدام Aspose.PDF لـ .NET (دليل 2023)](./extract-pdf-info-render-images-aspose-dotnet/)
 تعرّف على كيفية استخراج أبعاد الصفحات وعرض الصور من ملفات PDF باستخدام Aspose.PDF .NET. يغطي هذا الدليل الإعداد والتنفيذ والتطبيقات العملية.
 
-
-
-
-
-
 ### [إتقان وضع الصور في ملفات PDF باستخدام Aspose.PDF لـ .NET](./optimize-image-placement-aspose-pdf-net/)
 تعلّم كيفية تحسين وضع الصور في مستندات PDF باستخدام Aspose.PDF لـ .NET. حسّن جودة مستنداتك وكفاءتها من خلال أدلة عملية.
 ### [كيفية تحسين صور PDF باستخدام Aspose.PDF لـ .NET](./optimize-pdf-images-aspose-dotnet/)
@@ -154,7 +136,6 @@
 تعرف على كيفية ضبط أحجام الصور في ملفات PDF باستخدام Aspose.PDF .NET، وهو مثالي لإنشاء المستندات والعروض التقديمية الاحترافية.
 ### [إضافة حالة الرسومات إلى ملف PDF باستخدام Aspose.PDF في C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 
-
 ## موارد إضافية
 
 - [توثيق Aspose.PDF للشبكة](https://docs.aspose.com/pdf/net/)
@@ -162,11 +143,3 @@
 - [تنزيل Aspose.PDF للشبكة](https://releases.aspose.com/pdf/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

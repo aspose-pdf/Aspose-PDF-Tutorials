@@ -7,12 +7,6 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suchen und Text abrufen
 
 ## Einführung
@@ -145,11 +139,3 @@ Aspose.PDF unterstützt keine OCR. Für gescannte PDFs benötigen Sie ein OCR-To
 
 ### Wie gehe ich mit verschlüsselten PDFs um?  
 Wenn Ihre PDF-Datei passwortgeschützt ist, können Sie sie mit Aspose.PDF entsperren, indem Sie beim Laden des Dokuments das Passwort eingeben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

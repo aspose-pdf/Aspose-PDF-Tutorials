@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Structuurelement toevoegen aan element
 
 ## Invoering
@@ -199,11 +193,3 @@ Uitgebreide documentatie voor Aspose.PDF vindt u hier [hier](https://reference.a
 
 ### Hoe koop ik een licentie voor Aspose.PDF?
 U kunt een licentie rechtstreeks via de Aspose-website kopen [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#'te PDF imzasını doğrulama – Dijital PDF imzasını doğrulamak i�
 url: /tr/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF imzasını doğrulama – Dijital PDF İmzasını Doğrulama İçin Tam Kılavuz
 
 .NET uygulamanızda **pdf imzasını doğrulamanız** mı gerekiyor? Bir PDF imzasını doğrulamak, belgenin değiştirilmediğini ve imzalayanın kimliğinin güvenilir kaldığını garanti eder. Fatura‑onay iş akışı ya da yasal‑belge portalı oluşturuyor olun, **digital signature pdf** dosyalarını son kullanıcıya ulaşmadan önce **doğrulamak** isteyeceksiniz.  
@@ -206,8 +202,3 @@ Aspose.Pdf kullanarak **pdf imzasını doğruladık**, **digital signature pdf**
 Sonraki adım olarak bu mantığı bir Web API’ye entegre edip ön‑uçunuzun gerçek‑zaman doğrulama durumu göstermesini sağlayabilir ya da ek bir güvenlik katmanı için sertifika iptal kontrollerini keşfedebilirsiniz. Aynı desen toplu işleme için de geçerlidir—sadece bir klasördeki PDF’ler üzerinde döngü kurup her sonucu loglayın.
 
 Sertifika zincirleriyle ilgili sorularınız mı var ya da PDF’leri programatik olarak imzalama konusunda yardıma mı ihtiyacınız var? Yorum bırakın ya da **web servisinde pdf imzasını nasıl doğrularınız** konulu ilgili rehberimize göz atın. Mutlu kodlamalar ve PDF’lerinizi güvende tutun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ के शीर्षक में नंबरिंग शैली लागू करें
-
 
 ## Java के लिए Aspose.PDF का परिचय
 
@@ -123,11 +116,3 @@ Aspose.PDF for Java एक निःशुल्क परीक्षण सं
 ### मैं Java के लिए Aspose.PDF के अधिक उदाहरण और दस्तावेज़ कहां पा सकता हूं?
 
 आप जावा के लिए Aspose.PDF के लिए विस्तृत दस्तावेज़ीकरण, कोड उदाहरण और API संदर्भ दस्तावेज़ीकरण वेबसाइट पर पा सकते हैं [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

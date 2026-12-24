@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggambar Garis Melintasi Halaman dalam PDF dengan Java
-
 
 ## Pengantar Menggambar Garis Melintasi Halaman dalam PDF dengan Java
 
@@ -137,11 +130,3 @@ Untuk menambahkan teks di atas baris, Anda dapat menggunakan `TextFragment` kela
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi untuk Aspose.PDF untuk Java?
 
 Anda dapat menemukan dokumentasi lengkap dan contoh lebih lanjut di halaman dokumentasi Aspose.PDF untuk Java: [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

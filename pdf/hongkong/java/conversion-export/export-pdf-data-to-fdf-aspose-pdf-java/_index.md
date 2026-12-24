@@ -72,11 +72,6 @@ url: /zh-hant/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 將 PDF 表單資料匯出為 FDF
 
 ## 簡介
@@ -237,12 +232,3 @@ A: 會 – Aspose.PDF 會記錄勾選與未勾選的狀態，保留原始使用�
 - [使用 Aspose.PDF 在 Java 中修改 PDF 表單欄位：完整指南](/pdf/java/forms-annotations/aspose-pdf-java-modify-form-fields/)
 - [如何在 Java 中使用 Aspose.PDF 為 PDF 表單欄位設定自訂字型](/pdf/java/forms-annotations/aspose-pdf-java-custom-font-pdf-forms/)
 - [Aspose PDF Java 教學：存取與管理 PDF 中的嵌入檔案](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer des PDF structurés et accessibles avec Aspose.PDF pour .NET
 
 Dans le paysage numérique actuel, garantir l'accessibilité des documents est crucial. Ce tutoriel vous guide dans la création de documents PDF structurés et balisés avec Aspose.PDF pour .NET, améliorant ainsi l'accessibilité et la lisibilité de vos PDF.
@@ -230,11 +223,3 @@ Vous pouvez l'installer via l'interface de ligne de commande .NET, le gestionnai
 
 **Q3 : Puis-je utiliser Aspose.PDF gratuitement ?**
 Oui, vous pouvez commencer avec une licence temporaire pour évaluer ses fonctionnalités.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

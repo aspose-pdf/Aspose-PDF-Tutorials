@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flate dekódolás tömörítés
 
 ## Bevezetés
@@ -116,11 +110,3 @@ Igen, kereskedelmi használatra vásárolhat licencet [itt](https://purchase.asp
 
 ### Milyen típusú dokumentumokkal dolgozhatok az Aspose-ban?  
 Az Aspose.PDF különféle típusú PDF dokumentumokat képes kezelni, beleértve a szöveget, képeket és összetettebb elrendezéseket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

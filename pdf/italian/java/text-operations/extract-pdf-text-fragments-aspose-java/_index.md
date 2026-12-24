@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre frammenti di testo PDF con Aspose.PDF per Java: una guida completa
 
 ## Introduzione
@@ -219,11 +214,3 @@ Seguendo questa guida, ora avrai le competenze per estrarre e stampare frammenti
    - È disponibile una prova gratuita, ma per sfruttare tutte le funzionalità, si consiglia di acquistare una licenza o di ottenerne una temporanea.
 5. **Dove posso trovare risorse aggiuntive e supporto per Aspose.PDF?**
    - Visita il sito ufficiale [Documentazione di Aspose](https://docs.aspose.com/pdf/java/) e forum della comunità per ulteriori informazioni e assistenza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

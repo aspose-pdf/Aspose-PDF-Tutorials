@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Acessando e modificando elementos filho em PDFs marcados usando Aspose.PDF para .NET
 
 ## Introdução
@@ -178,12 +171,3 @@ R: Sim, você pode acessar o suporte pelos fóruns da Aspose ou entrar em contat
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este guia, você estará no caminho certo para gerenciar e aprimorar PDFs marcados com eficiência usando o Aspose.PDF para .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

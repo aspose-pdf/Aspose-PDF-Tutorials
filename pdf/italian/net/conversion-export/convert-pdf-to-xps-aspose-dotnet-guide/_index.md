@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come convertire PDF in XPS utilizzando Aspose.PDF per .NET: guida per sviluppatori
 
 ## Introduzione
@@ -143,11 +136,3 @@ A5: Visita il [Riferimento Aspose.PDF .NET](https://reference.aspose.com/pdf/net
 - **Prova gratuita**: Inizia con una prova gratuita da [Pagina di rilascio di Aspose](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea**: Richiedi qui: [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: Partecipa alle discussioni e ricevi aiuto su [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

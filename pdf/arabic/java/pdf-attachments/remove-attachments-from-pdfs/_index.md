@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة المرفقات من ملفات PDF
-
 
 ## مقدمة لإزالة المرفقات من ملفات PDF
 
@@ -94,11 +87,3 @@ Aspose.PDF for Java هي مكتبة تجارية، ولكنها تقدم نسخ�
 ### كيف يمكنني الحصول على مزيد من المساعدة مع Aspose.PDF لـJava؟
 
 يمكنك زيارة ملف Aspose.PDF للحصول على وثائق Java على [هنا](https://reference.aspose.com/pdf/java/) لمزيد من المعلومات والأمثلة التفصيلية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

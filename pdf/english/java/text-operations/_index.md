@@ -5,11 +5,6 @@ weight: 4
 url: "/java/text-operations/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF Text Manipulation Tutorials for Aspose.PDF Java
 
 Our text operations tutorials provide detailed guidance for manipulating text content in PDF documents with Java. Follow these practical guides to learn how to add, format, replace, and extract text, work with different fonts and text styles, implement text search functionality, and create text-rich PDF documents. These tutorials include complete Java code examples for common text operations, helping you build applications that can precisely control text content in PDF files.
@@ -107,11 +102,3 @@ Learn how to set a default font and extract metadata like page count from PDFs u
 - [Download Aspose.PDF for Java](https://releases.aspose.com/pdf/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

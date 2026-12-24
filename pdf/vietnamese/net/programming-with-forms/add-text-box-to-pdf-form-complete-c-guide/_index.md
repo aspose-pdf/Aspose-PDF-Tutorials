@@ -63,10 +63,6 @@ title: Thêm Hộp Văn Bản vào Form PDF – Hướng Dẫn C# Đầy Đủ
 url: /vi/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Hộp Văn Bản vào Mẫu PDF – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ cần **add text box to PDF form** nhưng không chắc nên gọi API nào? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một công cụ thu thập phản hồi, một cổng ký hợp đồng, hay một trường bình luận đơn giản, một hộp văn bản có thể điền được luôn là giải pháp ưu tiên. Trong hướng dẫn này, chúng tôi sẽ đi qua các bước chính xác để **create fillable PDF textbox** và đồng thời trả lời câu hỏi thường gặp **how to add comment field PDF** bằng cách sử dụng Aspose.PDF for .NET.
@@ -266,8 +262,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Add TextBox Fields in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [How to Add Tooltips to PDF Text Using Aspose.PDF for .NET ( Forms & Annotations )](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

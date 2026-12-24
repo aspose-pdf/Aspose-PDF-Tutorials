@@ -22,10 +22,6 @@ title: كيفية إصلاح ملفات PDF – دليل كامل بلغة C# م
 url: /ar/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إصلاح ملفات PDF – دليل C# كامل مع Aspose.Pdf
 
 هل تساءلت يومًا **how to repair pdf** عن ملفات ترفض الفتح أو تُظهر أخطاء في التعليقات التوضيحية؟ لست وحدك—المطورون يواجهون ملفات PDF مكسورة باستمرار عند أتمتة خطوط معالجة المستندات. في هذا الدرس سنستعرض حلًا عمليًا لا يصلح فقط ملف PDF بل يستخرج أيضًا التوقيعات الرقمية، يحول المستند إلى PDF/X‑4، يسرد جميع التوقيعات، وأخيرًا **save processed pdf** ملفات جاهزة للإنتاج.
@@ -222,8 +218,3 @@ Processed PDF saved to: YOUR_DIRECTORY/final_output.pdf
 هل لديك أسئلة إضافية حول معالجة PDF، الترخيص، أو التعامل مع الحالات الطرفية؟ اترك تعليقًا أدناه أو افتح قضية جديدة في منتديات Aspose. برمجة سعيدة، ولتظل ملفات PDF لديك دائمًا بصحة جيدة! 
 
 ![how to repair pdf example](/images/repair-pdf.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

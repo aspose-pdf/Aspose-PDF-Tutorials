@@ -6,12 +6,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmieren mit Anhängen
 
 Die Aspose.PDF für .NET-Tutorials zur Programmierung mit Anhängen bieten Schritt-für-Schritt-Anleitungen für die Arbeit mit Anhängen in PDF-Dokumenten. Erfahren Sie, wie Sie Anhänge hinzufügen, extrahieren und löschen sowie deren Eigenschaften verwalten.
@@ -27,11 +21,3 @@ Diese Tutorials führen Sie durch die verschiedenen Schritte zur Bearbeitung von
 | [Alle Anhänge als PDF-Datei abrufen](./get-all-the-attachments/) | Erfahren Sie in diesem Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.PDF für .NET alle Anhänge aus einer PDF-Datei extrahieren. |  
 | [Anhangsinformationen abrufen](./get-attachment-info/) | Erfahren Sie in diesem umfassenden Tutorial, wie Sie mit Aspose.PDF für .NET Anhangsinformationen aus PDF-Dateien abrufen. |  
 | [Einzelne Anhänge in PDF-Datei abrufen](./get-individual-attachment/) | Erfahren Sie in diesem Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.PDF für .NET einzelne Anhänge aus PDF-Dateien extrahieren. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Đếm hình mờ trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -178,12 +171,3 @@ A5: Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để
 - **Diễn đàn hỗ trợ:** https://forum.aspose.com/c/pdf/10
 
 Triển khai giải pháp này vào dự án của bạn ngay hôm nay và hợp lý hóa quy trình quản lý tài liệu của bạn hơn bao giờ hết!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

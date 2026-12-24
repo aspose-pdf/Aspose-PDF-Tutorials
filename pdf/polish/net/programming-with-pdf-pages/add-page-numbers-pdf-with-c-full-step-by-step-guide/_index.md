@@ -24,10 +24,6 @@ title: Dodaj numery stron do PDF w C# – Pełny przewodnik krok po kroku
 url: /pl/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie numerów stron PDF w C# – Kompletny samouczek programistyczny
 
 Czy kiedykolwiek potrzebowałeś **add page numbers pdf** plików, ale nie wiedziałeś, od czego zacząć? Nie jesteś jedyny — programiści ciągle pytają, jak nanieść numery, stopki lub nawet identyfikator w stylu Batesa na każdą stronę PDF.  
@@ -220,8 +216,3 @@ Omówiliśmy wszystko, co potrzebne, aby **add page numbers pdf** przy użyciu A
 Następnie możesz chcieć zbadać bardziej zaawansowane scenariusze — np. pobieranie tekstu stopki z bazy danych, stosowanie różnych czcionek w poszczególnych sekcjach lub generowanie osobnego indeksu PDF, który wymienia wszystkie numery Batesa. Wszystkie te rozszerzenia opierają się na tych samych podstawowych koncepcjach, które tutaj przedstawiliśmy, więc jesteś dobrze przygotowany, aby rozbudować rozwiązanie w miarę rosnących wymagań.  
 
 Spróbuj, dostosuj stylizację i daj znać w komentarzach, jak Ci poszło. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

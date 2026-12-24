@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till Ta bort Javascript till PDF-dokument
 
 ## Introduktion
@@ -148,11 +142,3 @@ Ja, du kan läsa in en befintlig PDF, komma åt dess JavaScript, ändra koden oc
 
 ### Påverkar borttagning av JavaScript resten av PDF-innehållet?
 Nej, att ta bort JavaScript påverkar bara skriptet. Innehållet i PDF-filen förblir oförändrat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,11 +64,6 @@ url: /ko/java/attachments-embedded-files/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java를 사용하여 PDF에 포함된 파일 추출 방법
 
 이 포괄적인 튜토리얼에서는 Aspose.PDF for Java를 사용하여 PDF 문서에 포함된 **pdf 추출 방법** 파일을 추출하는 방법을 배웁니다. 보조 보고서, 사용자 정의 글꼴 또는 기타 리소스를 가져와야 하든, 명확하고 대화형 설명을 통해 각 단계를 안내하므로 추출을 자동화하고, 새 파일을 삽입하며, Java 스타일로 PDF 첨부 파일을 추가할 수 있습니다.
@@ -169,11 +164,3 @@ PDF 포트폴리오는 여러 PDF 및 기타 파일 유형을 보관할 수 있�
 - [Aspose.PDF for Java를 사용하여 PDF 임베디드 첨부 파일 만들기 - 개발자 가이드](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Aspose PDF Java 튜토리얼: PDF에서 임베디드 파일 접근 및 관리](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [Aspose.PDF Java를 사용하여 PDF 포트폴리오에서 임베디드 파일 추출하기](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo iterar marcadores PDF con Aspose.PDF para .NET
 
 Bienvenido a esta guía completa sobre cómo iterar a través de marcadores en un documento PDF con Aspose.PDF para .NET. Este tutorial le ayudará a cargar y analizar archivos PDF de forma eficaz, extraer datos de marcadores y explorar aplicaciones prácticas de estas funciones.
@@ -180,12 +173,3 @@ A: Itere recursivamente a través de los marcadores secundarios utilizando un m�
 - **Foro de soporte**: [Soporte para PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Comience a implementar estas técnicas hoy mismo y descubra todo el potencial de la gestión de marcadores PDF en sus aplicaciones .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

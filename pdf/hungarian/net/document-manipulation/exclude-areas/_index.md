@@ -77,23 +77,11 @@ og_description: Tekintse meg, hogyan lehet kihagyni a kiválasztott területeket
 og_image_alt: Útmutató az egymás melletti PDF-összehasonlításról kizárt téglalap alakú területekkel az Aspose.Pdf for .NET használatával
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-ek összehasonlítása meghatározott területek figyelmen kívül hagyásával az Aspose.Pdf for .NET segítségével
 Ez a bemutató azt mutatja be, hogyan lehet két PDF-dokumentumot egymás mellett összehasonlítani az Aspose.Pdf for .NET használatával, miközben a meghatározott téglalap alakú területeket kizárja az elemzésből. Az egyes fájlokban megadott kizárási területek révén a létrehozott diff PDF csak a lényeges változásokat emeli ki, így könnyebb a releváns különbségekre koncentrálni.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/exclude-areas" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -134,12 +122,3 @@ A: Az Aspose.Pdf csendben figyelmen kívül hagyja a teljesen a lapon kívül es
 
 **Q: Hogyan zárhatom ki ugyanazt a területet egy PDF minden oldalán?**  
 A: A `ExcludeAreas` tömbök oldalanként érvényesek, ezért ugyanazt a `Rectangle`-t minden oldal gyűjteményéhez hozzá kell adni (például a `pdf.Pages` ciklusával, és a tömb hozzárendelésével), mielőtt meghívná a `SideBySidePdfComparer.Compare`-t.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

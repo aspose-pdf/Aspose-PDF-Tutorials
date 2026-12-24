@@ -22,10 +22,6 @@ title: Cómo optimizar PDF en C# – Reducir el tamaño del archivo rápidamente
 url: /es/net/performance-optimization/how-to-optimize-pdf-in-c-reduce-file-size-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo optimizar PDF en C# – Reducir el tamaño del archivo rápidamente
 
 ¿Alguna vez te has preguntado **how to optimize pdf** archivos que siguen inflándose en tamaño? No estás solo—los desarrolladores luchan constantemente contra PDFs que son mucho más grandes de lo necesario, especialmente cuando las imágenes y fuentes se incrustan a resolución completa. ¿La buena noticia? Con solo unas pocas líneas de C# puedes reducir archivos PDF grandes, disminuir el ancho de banda y mantener tu almacenamiento ordenado.
@@ -166,8 +162,3 @@ Ahora tienes una solución completa, lista‑para‑copiar y pegar para **how to
 ¿Próximos pasos? Prueba procesar una carpeta completa de PDFs, experimenta con diferentes `OptimizationOptions`, o combina el optimizador con OCR para hacer que los PDFs escaneados sean buscables—todo mientras mantienes tus archivos ligeros.  
 
 ¿Tienes preguntas sobre casos límite o configuraciones específicas de la biblioteca? Deja un comentario abajo, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

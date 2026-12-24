@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 表の行コンテンツのテキスト配置
 
 ## 導入
@@ -144,11 +138,3 @@ Aspose.PDFは無料トライアルを提供していますが、長期使用に�
 
 ### Aspose.PDF のサポートはどこで受けられますか?
 ご質問や問題がある場合は、Asposeコミュニティサポートにお問い合わせください。 [ここ](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

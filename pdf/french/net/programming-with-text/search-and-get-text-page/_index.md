@@ -7,12 +7,6 @@
 "weight": 430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechercher et obtenir une page de texte dans un fichier PDF
 
 ## Introduction
@@ -141,11 +135,3 @@ Oui, Aspose.PDF vous permet d'extraire des images en plus du texte. Vérifiez le
 
 ### Que faire si j’ai besoin de plus d’aide ou de soutien ?  
 Vous pouvez toujours obtenir de l'aide auprès du [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ दस्तावेज़ में फ़ॉर्म फ़ील्ड जोड़ें
-
 
 ## परिचय
 
@@ -217,11 +210,3 @@ PDF फ़ॉर्म के ज़रिए सबमिट किए गए �
 ### क्या मैं उपयोगकर्ता इनपुट के आधार पर गतिशील रूप से पीडीएफ फॉर्म तैयार कर सकता हूं?
 
 हां, आप जावा के लिए Aspose.PDF का उपयोग करके उपयोगकर्ता इनपुट के आधार पर गतिशील रूप से PDF फ़ॉर्म जेनरेट कर सकते हैं। उपयोगकर्ता इनपुट या एप्लिकेशन लॉजिक के आधार पर, आप अलग-अलग फ़ॉर्म फ़ील्ड और लेआउट के साथ PDF दस्तावेज़ बना सकते हैं। यह लचीलापन विशिष्ट उपयोगकर्ता आवश्यकताओं या परिदृश्यों के अनुरूप अनुकूलित फ़ॉर्म जेनरेट करना संभव बनाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

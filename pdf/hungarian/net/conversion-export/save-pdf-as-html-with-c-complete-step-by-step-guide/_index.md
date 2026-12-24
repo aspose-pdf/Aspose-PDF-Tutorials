@@ -25,10 +25,6 @@ title: PDF mentése HTML‑ként C#‑al – Teljes lépésről‑lépésre útm
 url: /hu/net/conversion-export/save-pdf-as-html-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF mentése HTML‑ként C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Szükséged volt már **PDF mentésére HTML‑ként**, de nem tudtad, hogyan tartsd meg a layoutot, miközben a forrásdokumentumot is módosítod? Nem vagy egyedül – a fejlesztők gyakran küzdenek oldalszámozási hibákkal, üres oldalakkal és digitális aláírásokkal a konvertálás előtt. Ebben a tutorialban egy egységes munkafolyamatot mutatunk be, amely mindezt megteszi, és közben belevesszük, hogyan **oldal beszúrása PDF‑be**, **üres PDF oldal hozzáadása**, és **PKCS7 leválasztott aláírás létrehozása**.
@@ -251,8 +247,3 @@ Próbáld ki ezeket, és egy robusztus PDF‑to‑HTML csővezetéked lesz, amel
 ![Diagram showing PDF loaded, pages inserted, signature applied, then HTML output](/images/save-pdf-as-html-workflow.png "save pdf as html workflow")
 
 *Image alt text:* **save pdf as html workflow diagram**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

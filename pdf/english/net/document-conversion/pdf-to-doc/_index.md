@@ -7,12 +7,6 @@ weight: 110
 url: /net/document-conversion/pdf-to-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF To DOC
 
 ## Introduction
@@ -100,11 +94,3 @@ You can find support and ask questions on the [Aspose forum](https://forum.aspos
 
 ### How do I get a temporary license for Aspose.PDF?
 You can request a temporary license through the [temporary license link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

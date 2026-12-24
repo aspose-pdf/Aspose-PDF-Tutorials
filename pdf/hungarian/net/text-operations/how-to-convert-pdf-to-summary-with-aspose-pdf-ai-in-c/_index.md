@@ -36,10 +36,6 @@ title: Hogyan konvertáljunk PDF-et összefoglalóvá az Aspose.Pdf.AI segítsé
 url: /hu/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk PDF-et összefoglalóvá az Aspose.Pdf.AI használatával C#-ban
 
 Ha gyorsan **PDF-et összefoglalóvá** szeretnél konvertálni, ez az útmutató egy teljes, futtatható megoldást mutat be. Megmutatjuk, hogyan **összefoglalhatod a nagy PDF** dokumentumokat, **mentheted az összefoglalót PDF-ként**, és **létrehozhatod az összefoglaló copilotot** az Aspose.Pdf.AI SDK for .NET használatával.
@@ -196,8 +192,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan konvertáljunk MHT fájlokat PDF-be az Aspose.PDF for .NET használatával – Lépésről‑lépésre útmutató](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
 - [Hogyan konvertáljunk CGM fájlokat PDF-be az Aspose.PDF for .NET használatával](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
 - [Hogyan konvertáljunk CGM fájlokat PDF-be az Aspose.PDF for .NET: Fejlesztői útmutató](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET के साथ मास्टर पीडीएफ हेरफेर: लोड, खोज, एनोटेट गाइड
 ## परिचय
 PDF को प्रभावी ढंग से प्रबंधित करने में संघर्ष कर रहे हैं? चाहे आपको फ़ाइलें लोड करनी हों, विशिष्ट टेक्स्ट खोजना हो या स्ट्राइकआउट जैसे एनोटेशन लागू करने हों, Aspose.PDF for .NET शक्तिशाली समाधान प्रदान करता है। यह गाइड तीन आवश्यक कार्यक्षमताओं को कवर करता है: PDF दस्तावेज़ लोड करना, उसके भीतर टेक्स्ट खोजना और स्ट्राइकआउट एनोटेशन लागू करना। ये क्षमताएँ कुशल दस्तावेज़ प्रसंस्करण को सक्षम बनाती हैं।
@@ -160,11 +153,3 @@ Aspose.PDF .NET की लोडिंग, खोज और एनोटेश�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 आज ही अपने अनुप्रयोगों में Aspose.PDF .NET की पूरी क्षमता का लाभ उठाना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

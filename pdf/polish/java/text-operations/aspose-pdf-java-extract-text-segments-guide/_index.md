@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyodrębnianie segmentów tekstu z plików PDF za pomocą Aspose.PDF dla Java: przewodnik krok po kroku
 
 ## Wstęp
@@ -201,11 +196,3 @@ Spróbuj wdrożyć to rozwiązanie w jednym ze swoich projektów! Jeśli masz py
 
 5. **Jak mogę poprawić wydajność mojej aplikacji do przetwarzania plików PDF?**  
    Zoptymalizuj wykorzystanie pamięci, przetwarzaj w partiach i rozważ zastosowanie operacji asynchronicznych, jeśli jest to możliwe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

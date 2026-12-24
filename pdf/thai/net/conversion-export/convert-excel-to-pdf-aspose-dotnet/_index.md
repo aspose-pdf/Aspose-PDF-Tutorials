@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลงแผ่นงาน Excel เป็นตาราง PDF ด้วย Aspose.PDF สำหรับ .NET
 
 ในโลกปัจจุบันที่ข้อมูลถูกขับเคลื่อน การแปลงเวิร์กชีต Excel เป็นรูปแบบที่เข้าถึงได้และพกพาสะดวก เช่น PDF ถือเป็นสิ่งสำคัญสำหรับการแบ่งปันข้อมูลอย่างราบรื่นบนแพลตฟอร์มและอุปกรณ์ต่างๆ คู่มือที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับการส่งออกข้อมูลเวิร์กชีต Excel ไปยังตาราง PDF โดยใช้ Aspose.PDF สำหรับ .NET ซึ่งเป็นไลบรารีที่มีประสิทธิภาพที่ช่วยลดความซับซ้อนในการสร้างและจัดการเอกสารในสภาพแวดล้อม .NET
@@ -190,12 +183,3 @@ pdfDocument.Save("Exceldata_toPdf_table.pdf");
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 การใช้ประโยชน์จากทรัพยากรเหล่านี้และความรู้จากบทช่วยสอนนี้ จะช่วยให้คุณผสานการแปลง Excel เป็น PDF เข้ากับแอปพลิเคชัน .NET ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

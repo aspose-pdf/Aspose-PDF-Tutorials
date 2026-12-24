@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrakce textu z anotací razítek pomocí Aspose.PDF .NET: Komplexní průvodce pro vývojáře v C#
 
 ## Zavedení
@@ -153,11 +146,3 @@ Prozkoumejte další funkce Aspose.PDF, jako je vodoznak nebo vyplňování form
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

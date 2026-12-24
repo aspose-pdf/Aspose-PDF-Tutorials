@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PDF 中的邊框設定為表格
 
 ## 介紹
@@ -184,11 +178,3 @@ doc.Save(dataDir);
 
 ### 有沒有辦法將樣式套用到表格儲存格？  
 當然！您可以設定各種屬性，如背景顏色、文字樣式和對齊方式 `Cell` 目的。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

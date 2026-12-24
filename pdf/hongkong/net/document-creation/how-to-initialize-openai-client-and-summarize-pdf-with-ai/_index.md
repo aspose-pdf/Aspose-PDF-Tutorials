@@ -31,10 +31,6 @@ title: 如何初始化 OpenAI 客戶端並以 AI 摘要 PDF
 url: /zh-hant/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何初始化 OpenAI 客戶端並使用 AI 摘要 PDF
 
 如果您需要在 .NET 專案中 **initialize OpenAI client** 並 **summarize PDF with AI**，本指南將提供完整、可執行的解決方案。您將學習如何設定客戶端、建立 summary copilot、從 PDF 中提取簡潔摘要，最後 **convert summary to PDF**——全部附有清晰的程式碼與說明。
@@ -205,8 +201,3 @@ Summary saved to Summary_out.pdf
 - [Extract & Convert PDF Regions to Images with Aspose.PDF](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

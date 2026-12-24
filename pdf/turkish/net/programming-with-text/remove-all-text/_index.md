@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Tüm Metni Kaldır
 
 ## giriiş
@@ -148,11 +142,3 @@ Evet! Ücretsiz denemeyle başlayabilirsiniz [Burada](https://releases.aspose.co
 
 ### Aspose.PDF'i nereden satın alabilirim?
 Bunu satın alabilirsin [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

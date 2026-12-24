@@ -24,10 +24,6 @@ title: PowerShell के माध्यम से NuGet पैकेज कै�
 url: /hi/net/getting-started/how-to-install-nuget-packages-via-powershell-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerShell के माध्यम से NuGet पैकेज कैसे इंस्टॉल करें – चरण दर चरण
 
 क्या आपने कभी सोचा है **how to install nuget** पैकेज Visual Studio खोले बिना? आप अकेले नहीं हैं। कई CI पाइपलाइन या नई मशीनों पर सबसे तेज़ तरीका है PowerShell खोलना—बेहतर होगा *run powershell as admin*—और पैकेज मैनेजर को अपना काम करने देना।
@@ -156,8 +152,3 @@ Install-Package MyCompany.Logging -Source https://nuget.mycompany.local/api/v2
 अगले कदम? कई पैकेज को एक ही स्क्रिप्ट में जोड़ने की कोशिश करें, `-Scope` पैरामीटर को एक्सप्लोर करें ताकि प्रोजेक्ट के लिए स्थानीय रूप से इंस्टॉल हो, या इन कमांड्स को `Invoke-Expression` के साथ मिलाकर अपनी टीम के लिए एक हल्का इंस्टॉलर बनाएं। और यदि कोई समस्या आती है, तो **पैकेज कैसे सत्यापित करें** चरण को याद रखें—`Get-Package` में संस्करण देखना अक्सर समस्या को जल्दी पहचानने का सबसे तेज़ तरीका होता है।
 
 PowerShell का आनंद लें! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

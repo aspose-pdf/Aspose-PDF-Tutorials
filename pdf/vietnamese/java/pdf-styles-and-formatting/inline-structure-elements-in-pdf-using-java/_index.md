@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Các thành phần cấu trúc nội tuyến trong PDF sử dụng Java
-
 
 ## Giới thiệu về các thành phần cấu trúc nội tuyến trong PDF bằng Java
 
@@ -220,11 +213,3 @@ Tệp PDF có thể truy cập mang lại lợi ích cho người dùng khuyết
 ### Làm thế nào để tạo siêu liên kết trong PDF?
 
 Để tạo siêu liên kết trong PDF, hãy sử dụng Aspose.PDF cho Java để tạo `LinkAnnotation` và liên kết nó với văn bản hoặc thành phần mong muốn. Chỉ định URL mục tiêu hoặc hành động cho siêu liên kết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

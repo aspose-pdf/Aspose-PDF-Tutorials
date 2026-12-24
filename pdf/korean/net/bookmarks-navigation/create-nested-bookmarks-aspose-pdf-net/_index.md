@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.PDF를 사용하여 중첩된 북마크를 만드는 방법: 포괄적인 가이드
 
 ## 소개
@@ -196,11 +189,3 @@ Aspose.PDF의 기능을 더 자세히 알아보려면 다음을 살펴보세요.
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 더 많은 질문이나 도움이 필요하시면 지원 포럼을 통해 문의해 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

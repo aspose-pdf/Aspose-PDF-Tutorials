@@ -22,10 +22,6 @@ title: إنشاء مستند PDF باستخدام Aspose.PDF – إضافة صف
 url: /ar/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF باستخدام Aspose.PDF – إضافة صفحة، شكل وحفظه
 
 هل احتجت يوماً إلى **إنشاء مستند pdf** بلغة C# لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—المطورون يسألون باستمرار، *“كيف أضيف صفحة إلى pdf وأرسم أشكالًا دون أن يزداد حجم الملف بشكل كبير؟”* الخبر السار هو أن Aspose.PDF يجعل العملية بأكملها تشبه نزهة في الحديقة.
@@ -207,8 +203,3 @@ Shape exceeds page boundaries – adjust before saving.
 هل أنت مستعد للخطوة التالية؟ جرّب استبدال المستطيل الأحمر بصورة شعار، جرب أوضاع صفحة مختلفة، أو أنشئ جدول محتويات تلقائيًا. API الخاص بـ Aspose.PDF غني بما يكفي للتعامل مع الفواتير، التقارير، وحتى النماذج التفاعلية—فابدأ الآن واجعل ملفات PDF تعمل لصالحك.
 
 إذا واجهت أي صعوبات، اترك تعليقًا أدناه. برمجة سعيدة، ولتظل ملفات PDF دائمًا داخل الهوامش!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

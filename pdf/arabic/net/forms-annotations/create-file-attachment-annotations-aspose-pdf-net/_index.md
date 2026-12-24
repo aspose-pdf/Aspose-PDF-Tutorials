@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة تعليقات توضيحية لمرفقات الملفات في ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -160,12 +153,3 @@ Replace "YOUR_OUTPUT_DIRECTORY\\PdfWith_Transparent_Annotation_out.pdf" with you
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك مع Aspose.PDF لـ .NET واكتشف إمكانات التعامل الديناميكي مع ملفات PDF!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

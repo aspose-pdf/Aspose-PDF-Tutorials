@@ -31,10 +31,6 @@ title: Bates-számozás hozzáadása PDF-hez C#-ban – Teljes lépésről‑lé
 url: /hu/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Bates Numbering to PDF in C# – Complete Step‑by‑Step Guide
 
 Ever needed to **add bates numbering** to a PDF but weren’t sure where to start in C#? You’re not alone. In many legal, medical, or archival workflows, stamping each page with a unique identifier is a must, and doing it programmatically saves endless manual effort.
@@ -206,8 +202,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Add page numbers pdf with C# – Full Step‑by‑Step Guide](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Add Images & Page Numbers to PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

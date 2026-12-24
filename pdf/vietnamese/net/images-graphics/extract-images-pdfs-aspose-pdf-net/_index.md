@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Trích xuất hình ảnh từ luồng PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -180,11 +173,3 @@ A: Có, bạn có thể chỉnh sửa hình ảnh bằng các thư viện .NET n
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Hãy thoải mái khám phá các tài nguyên này để biết thêm thông tin chi tiết và hỗ trợ. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

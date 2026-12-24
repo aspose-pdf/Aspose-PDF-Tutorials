@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyesuaikan Kolom Formulir PDF dengan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -168,11 +161,3 @@ Cobalah menerapkan teknik ini dalam proyek Anda berikutnya, dan lihat bagaimana 
 - **Lisensi Sementara**: [Minta di sini](https://purchase.aspose.com/temporary-license/)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan memperluas kemampuan Anda dengan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

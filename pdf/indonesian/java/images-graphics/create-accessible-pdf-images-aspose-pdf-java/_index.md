@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Buat PDF yang Mudah Diakses dengan Gambar Menggunakan Aspose.PDF untuk Java
 
 **Panduan Lengkap untuk Pembuatan PDF Berlabel dengan Fitur Aksesibilitas**
@@ -122,11 +117,3 @@ Jelajahi lebih banyak fitur Aspose.PDF dengan mempelajarinya [dokumentasi kompre
 - [Forum Dukungan Komunitas Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan ini, Anda sudah berada di jalur yang tepat untuk membuat dokumen PDF yang mudah diakses dan profesional dengan Aspose.PDF untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

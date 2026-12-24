@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man bäddar in teckensnitt i PDF-filer med Aspose.PDF för Java: En omfattande guide
 
 ## Introduktion
@@ -178,11 +173,3 @@ den här handledningen har vi gått igenom hur man bäddar in teckensnitt i PDF-
 - **Stöd**: [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10)
 
 Med dessa resurser är du väl rustad för att ta itu med alla utmaningar och utforska de stora möjligheterna hos Aspose.PDF för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

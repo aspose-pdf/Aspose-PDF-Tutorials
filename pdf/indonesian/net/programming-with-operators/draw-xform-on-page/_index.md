@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggambar XForm Di Halaman
 
 ## Perkenalan
@@ -199,11 +193,3 @@ Meskipun Aspose.PDF menawarkan uji coba gratis, namun memerlukan lisensi untuk p
 
 ### Di mana saya dapat menemukan dokumentasi yang lebih rinci?
 Anda dapat menemukan dokumentasi Aspose.PDF lengkap [Di Sini](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stijl tabelrij
 
 ## Invoering
@@ -196,11 +190,3 @@ Absoluut! Je kunt gegevens uit een database of een andere bron halen en het aant
 
 ### Is Aspose.PDF voor .NET gratis te gebruiken?  
 Aspose.PDF voor .NET is een gelicentieerd product, maar u kunt het uitproberen met een [gratis proefperiode](https://releases.aspose.com/) of krijg een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

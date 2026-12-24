@@ -22,10 +22,6 @@ title: إضافة ترقيم بايتس إلى ملفات PDF باستخدام C
 url: /ar/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdfs-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ترقيم Bates إلى ملفات PDF باستخدام C# – دليل كامل
 
 هل احتجت يومًا إلى **add bates numbering** إلى ملف PDF لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—ففرق القانونية، المدققون، وأي شخص يتعامل مع مجموعات مستندات كبيرة يواجه هذه المشكلة بانتظام. الخبر السار؟ ببضع أسطر من C# يمكنك تلقائيًا وضع ختم على كل صفحة بمعرف مخصص، وستتعلم أيضًا **how to add custom page numbers** على طول الطريق.
@@ -215,8 +211,3 @@ class Program
 الخطوات التالية؟ حاول دمج هذا مع معالج دفعي يتنقل عبر مجلد من ملفات PDF، أو جرب بادئات مختلفة لكل نوع قضية. يمكنك أيضًا استكشاف دمج ملفات PDF متعددة بعد ترقيمها—مفيد لإنشاء حزم قضايا شاملة.
 
 هل لديك أسئلة حول الحالات الخاصة، أو تريد معرفة كيفية تضمين الأرقام في التذييل بدلاً من الرأس؟ اترك تعليقًا، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

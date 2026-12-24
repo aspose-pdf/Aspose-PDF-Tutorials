@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat vlastnosti PDF
 
 ## Zavedení
@@ -149,11 +143,3 @@ Můžete navštívit fórum Aspose, kde vám poskytneme podporu a položíme ot�
 
 ### Je k dispozici dočasná licence?  
 Ano, můžete požádat o dočasnou licenci k vyhodnocení na adrese [tento odkaz](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET ile PDF Görüntüleme Ayarlarını Özelleştirin: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -180,11 +173,3 @@ C: Evet, nesneleri uygun şekilde imha ederek bellek sızıntılarını önlemek
 - **Destek**: [Aspose Forumları](https://forum.aspose.com/c/pdf/10)
 
 Bu ayarları deneyip PDF'lerinizi nasıl geliştirebileceğinizi keşfetmekten çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

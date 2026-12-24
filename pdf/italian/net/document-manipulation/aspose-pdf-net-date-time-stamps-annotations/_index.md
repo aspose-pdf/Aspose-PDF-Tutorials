@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aggiungere data e ora ai PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -182,11 +175,3 @@ Per prestazioni ottimali quando si utilizza Aspose.PDF per .NET:
 L'integrazione di Aspose.PDF per .NET consente di aggiungere funzionalità di datazione e annotazione ai documenti PDF, migliorandone le funzionalità. Questi strumenti migliorano l'integrità dei dati e semplificano la gestione dei documenti.
 
 Sperimenta diverse configurazioni ed esplora le funzionalità aggiuntive fornite da Aspose.PDF per soddisfare le tue esigenze specifiche.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Liczenie znaków wodnych w plikach PDF za pomocą Aspose.PDF dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -178,12 +171,3 @@ A5: Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) Aby uz
 - **Fora wsparcia:** https://forum.aspose.com/c/pdf/10
 
 Wdróż to rozwiązanie w swoich projektach już dziś i usprawnij proces zarządzania dokumentacją, jak nigdy dotąd!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

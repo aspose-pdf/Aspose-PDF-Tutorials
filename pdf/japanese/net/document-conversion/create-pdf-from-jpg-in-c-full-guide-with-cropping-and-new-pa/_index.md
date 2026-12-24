@@ -21,10 +21,6 @@ title: C#でJPGからPDFを作成 – トリミングと新しいページを含
 url: /ja/net/document-conversion/create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で JPG から PDF を作成 – クロップと新規ページ付きフルガイド
 
 実際に必要な部分だけを残して **create PDF from JPG** したいこと、ありませんか？同じ悩みを抱える人は多いです。請求書や領収書、フォトブックなど、さまざまなアプリで開発者は画像を PDF に変換し、不要な余白を取り除く必要があります。  
@@ -253,8 +249,3 @@ Aspose.Pdf は PNG も JPEG と同様に扱います。ソースにアルファ�
 - **Merge multiple PDFs** using `pdfDocument.Pages.AddRange(otherDoc.Pages);`。  
 
 これらのトピックは、今回学んだ基礎の上に構築できるので、次のステップへ進む準備は万全です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

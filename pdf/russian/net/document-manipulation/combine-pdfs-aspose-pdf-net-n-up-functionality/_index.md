@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освойте искусство объединения PDF-файлов с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -175,12 +168,3 @@ using (FileStream inputStream1 = new FileStream(dataDir + "input.pdf", FileMode.
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Мы надеемся, что этот урок поможет вам освоить искусство объединения PDF-файлов с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

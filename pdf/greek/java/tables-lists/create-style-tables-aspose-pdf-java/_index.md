@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία και διαμόρφωση πινάκων PDF με το Aspose.PDF για Java: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -214,11 +209,3 @@ A4: Χρησιμοποιήστε μεθόδους όπως `setColSpan()` και
 **Ε5: Μπορώ να προσθέσω εικόνες στους πίνακες PDF μου;**
 
 A5: Ναι, μπορείτε να εισαγάγετε εικόνες σε κελιά πίνακα χρησιμοποιώντας το API του Aspose.PDF. Ανατρέξτε στην τεκμηρίωσή τους για λεπτομερείς οδηγίες σχετικά με την προσθήκη εικόνων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

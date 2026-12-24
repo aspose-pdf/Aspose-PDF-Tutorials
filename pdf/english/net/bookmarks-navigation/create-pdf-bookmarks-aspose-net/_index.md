@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create Bookmark Pages in a PDF Using Aspose.PDF for .NET
 
 ## Introduction
@@ -165,11 +158,3 @@ Next steps might include exploring additional PDF manipulation capabilities or a
 - **Free Trial**: [Start Free Trial](https://releases.aspose.com/pdf/net/)
 - **Temporary License**: [Get Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

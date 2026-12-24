@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中添加绘图
 
 ## 介绍
@@ -180,11 +174,3 @@ Aspose 提供 Aspose.PDF for .NET 的免费试用版。您可以从 [免费试�
 ### 如何获得 Aspose.PDF for .NET 的支持？
 
 如需支持，您可以访问 [Aspose 论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

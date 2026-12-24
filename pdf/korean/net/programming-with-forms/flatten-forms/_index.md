@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서에서 양식 병합
 
 ## 소개
@@ -122,11 +116,3 @@ Aspose.PDF는 무료 체험판을 제공하지만, 모든 기능을 사용하려
 
 ### 문제가 발생하면 어떻게 하나요?
 문제가 발생하면 언제든지 지원을 요청하세요. [Aspose 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

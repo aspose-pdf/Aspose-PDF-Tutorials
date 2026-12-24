@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF का उपयोग करके PDF दस्तावेज़ में तालिकाएँ बनाना और उन्हें स्टाइल करना
 
 ## परिचय
@@ -212,11 +207,3 @@ for (int colIndex = 0; colIndex < colCount; colIndex++) {
 
 **प्रश्न 5: मैं Java के लिए Aspose.PDF के साथ PDF में तालिकाएँ बनाते समय बड़े डेटासेट को कैसे संभालूँ?**
 उत्तर: यदि आवश्यक हो तो डेटा को पृष्ठांकित करके तथा कुशल मेमोरी प्रबंधन तकनीकों का लाभ उठाकर प्रदर्शन को अनुकूलित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

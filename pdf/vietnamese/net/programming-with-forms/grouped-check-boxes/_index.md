@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhóm các hộp kiểm trong tài liệu PDF
 
 ## Giới thiệu
@@ -166,11 +160,3 @@ Có, bạn có thể sửa đổi các thuộc tính như kiểu đường viề
 
 ### Có thể sử dụng hình ảnh làm nút radio không?
 Có, Aspose.PDF cho phép bạn sử dụng hình ảnh tùy chỉnh làm nút radio bằng cách thiết lập `Appearance` thuộc tính của mỗi tùy chọn nút radio.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

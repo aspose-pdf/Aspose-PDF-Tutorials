@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xoay trang PDF theo chiều ngang bằng Aspose.PDF cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -158,11 +153,3 @@ A: Có, mặc dù có bản dùng thử miễn phí, nhưng để truy cập đ�
 - **Ủng hộ**: [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích trong việc giúp bạn bắt đầu với Aspose.PDF cho Java. Nếu bạn có bất kỳ câu hỏi nào, hãy liên hệ qua các kênh hỗ trợ được liệt kê ở trên. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmation avec sécurité et signatures
 
 Ce tutoriel sur la programmation avec sécurité et signatures vous présente les fonctionnalités de sécurité et de signature des documents PDF. Vous apprendrez à protéger vos fichiers PDF par mot de passe, à ajouter des signatures numériques et à vérifier l'intégrité des documents signés.
@@ -19,8 +13,6 @@ Ce tutoriel sur la programmation avec sécurité et signatures vous présente le
 Ce tutoriel vous offre un aperçu détaillé des méthodes et techniques permettant de garantir la confidentialité et l'authenticité de vos fichiers PDF. Vous apprendrez à gérer les certificats numériques, à ajouter des autorisations de sécurité, à appliquer des politiques de sécurité, et bien plus encore. Grâce à ces tutoriels, vous pourrez sécuriser vos documents PDF de manière fiable et professionnelle.
 
 ## Tutoriels
-
-{{< tutorial-card link="./encrypt-pdf/" title="Chiffrer un PDF avec des mots de passe utilisateur et propriétaire à l’aide d’Aspose.PDF pour .NET" imgSrc="./encrypt-pdf/images/thumb.png" >}}
 
 | Titre | Description |
 | --- | --- | 
@@ -74,10 +66,3 @@ Ce tutoriel vous offre un aperçu détaillé des méthodes et techniques permett
 | [Vérifier la signature PDF en C# – Guide étape par étape](./verify-pdf-signature-in-c-step-by-step-guide/) | Apprenez à vérifier les signatures PDF en C# avec Aspose.PDF pour .NET. Guide complet étape par étape. |
 | [Vérifier la signature PDF avec Aspose.Pdf – Guide étape par étape](./verify-pdf-signature-with-aspose-pdf-step-by-step-guide/) | Apprenez à vérifier la signature d'un PDF avec Aspose.PDF pour .NET. Guide étape par étape pour assurer l'authenticité du document. |  
 | [Comment vérifier un PDF – Guide complet C# pour les signatures numériques](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) | Apprenez à vérifier les signatures numériques d'un PDF avec Aspose.PDF pour .NET en suivant ce guide complet en C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

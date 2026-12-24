@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การแยกบุ๊คมาร์ก PDF โดยใช้ Aspose.PDF ใน C#: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -161,12 +154,3 @@ Aspose.PDF รองรับหลายแพลตฟอร์มผ่าน
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose.PDF ฟรี](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

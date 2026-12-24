@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF'yi Kullanarak PDF'lere Damga Nasıl Eklenir ve Belge Özellikleri Nasıl Yapılandırılır
 
 ## giriiş
@@ -182,11 +175,3 @@ Sonraki adımlar arasında PDF'leri birleştirme, bölme veya güvenceye alma gi
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Aspose Ücretsiz Denemeler](https://releases.aspose.com/pdf/net/).
 - **Geçici Lisans**: Değerlendirme için geçici bir lisans alın [Aspose Geçici Lisanslar](https://purchase.aspose.com/temporary-license/).
 - **Destek**Yardıma mı ihtiyacınız var? Aspose destek forumunu ziyaret edin [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

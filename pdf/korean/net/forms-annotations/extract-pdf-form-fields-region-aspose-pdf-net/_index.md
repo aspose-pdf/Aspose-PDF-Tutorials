@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 특정 지역에서 PDF 양식 필드를 추출하는 방법
 
 ## 소개
@@ -166,12 +159,3 @@ A5: iTextSharp와 Pdfium을 대체할 수 있는 프로그램이 있습니다. �
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF로 여정을 시작하고 오늘부터 PDF 처리 작업을 간소화하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@ weight: 12
 url: /java/pdf-text-extraction/tagged-pdf-content-extraction-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tagged PDF Content Extraction using Java
-
 
 Tagged PDFs are structured in a way that makes them accessible for individuals with disabilities and also aids in automated content extraction. In this step-by-step guide, we will explore how to extract content from tagged PDFs using Java and the Aspose.PDF for Java library. We will provide source code examples to make the process clear and accessible.
 
@@ -93,7 +86,6 @@ Compile your Java project and run it. The extracted tagged content from the PDF 
 
 Extracting content from tagged PDFs using Java and Aspose.PDF for Java is essential for various applications, including accessibility compliance and data analysis. By following this step-by-step guide and utilizing the provided source code, you can easily incorporate tagged PDF content extraction into your Java applications.
 
-
 ## FAQs
 
 ### What is a tagged PDF?
@@ -110,11 +102,3 @@ Extracting content from tagged PDFs using Java and Aspose.PDF for Java is essent
 
 ### Where can I find more information about Aspose.PDF for Java?
    Refer to the API documentation at [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) for detailed information and examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak efektivně sloučit více PDF souborů pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -172,11 +165,3 @@ Jste připraveni převzít kontrolu nad svými úlohami slučování PDF? Vyzkou
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 S těmito dostupnými zdroji jste dobře vybaveni k řešení jakýchkoli problémů se slučováním PDF souborů pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

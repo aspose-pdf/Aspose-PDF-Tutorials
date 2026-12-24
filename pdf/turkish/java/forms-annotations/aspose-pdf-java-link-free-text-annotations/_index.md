@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF Kullanarak PDF'ye Bağlantı ve Serbest Metin Açıklamaları Nasıl Eklenir
 
 ## giriiş
@@ -200,11 +195,3 @@ Bu çözümleri kendiniz uygulamaya hazırsanız, daha fazla yardım için aşa�
 ## Kaynaklar
 - **Belgeler:** [Java Referansı için Aspose.PDF](https://reference.aspose.com/pdf/java/)
 - **İndirmek:** [Son Sürümler](https://releases.aspose.com/PDF/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác PDF với Aspose.PDF .NET: Hướng dẫn tải, tìm kiếm, chú thích
 ## Giới thiệu
 Bạn đang gặp khó khăn trong việc quản lý PDF hiệu quả? Cho dù bạn cần tải tệp, tìm kiếm văn bản cụ thể hay áp dụng chú thích như gạch bỏ, Aspose.PDF cho .NET đều cung cấp các giải pháp mạnh mẽ. Hướng dẫn này bao gồm ba chức năng thiết yếu: tải tài liệu PDF, tìm kiếm văn bản trong đó và áp dụng chú thích gạch bỏ. Các khả năng này cho phép xử lý tài liệu hiệu quả.
@@ -160,11 +153,3 @@ Bằng cách thành thạo các chức năng tải, tìm kiếm và chú thích 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu tận dụng toàn bộ tiềm năng của Aspose.PDF .NET trong ứng dụng của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ पीडीएफ में पृष्ठ पर रेखा खींचना
-
 
 ## जावा के साथ पीडीएफ में पृष्ठ पर रेखा खींचने का परिचय
 
@@ -137,11 +130,3 @@ line.getGraphInfo().getDashArray().add(2f);
 ### मैं Java के लिए Aspose.PDF के अधिक उदाहरण और दस्तावेज़ कहां पा सकता हूं?
 
 आप Aspose.PDF for Java दस्तावेज़ीकरण पृष्ठ पर व्यापक दस्तावेज़ीकरण और अधिक उदाहरण पा सकते हैं: [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

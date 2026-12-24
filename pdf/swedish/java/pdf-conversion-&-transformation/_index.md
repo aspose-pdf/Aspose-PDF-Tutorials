@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-konvertering och transformation
-
 
 ## Introduktion till Aspose.PDF för Java
 
@@ -75,11 +68,3 @@ Lär dig hur du förbättrar PDF-interaktivitet med JavaScript med hjälp av Asp
 Lär dig hur du lägger till lager i en PDF-fil med hjälp av Java och Aspose.PDF för Java. Den här steg-för-steg-guiden innehåller källkod och täcker PDF-manipulation med lätthet.
 ### [Lägg till innehållsförteckning till en befintlig PDF i Java](./add-table-of-contents-to-existing-pdf-in-java/)
 Lär dig hur du lägger till en innehållsförteckning i en PDF i Java med hjälp av Aspose.PDF för Java. Förbättra dokumentnavigeringen med den här steg-för-steg-guiden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

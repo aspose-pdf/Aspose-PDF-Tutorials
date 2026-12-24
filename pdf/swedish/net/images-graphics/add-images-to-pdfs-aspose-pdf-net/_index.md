@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här lägger du till bilder i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -225,13 +218,3 @@ Kontrollera koordinatvärdena och se till att de överensstämmer med PDF-filens
 - **Köplicens**: [Aspose-köp](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Aspose PDF Gratis provperiod](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**: [Aspose Köp tillfällig licens](https://purchase.aspose.com/temporary-license)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PDF 轉換為 XML 格式
-
 
 ## 使用 Aspose.PDF for Java 將 PDF 轉換為 XML 格式的簡介
 
@@ -117,11 +110,3 @@ Aspose.PDF for Java 提供各種選項來客製化 XML 輸出以滿足您的特�
 ### 在哪裡可以找到更多有關 Aspose.PDF for Java 的資源？
 
 訪問 Aspose.PDF for Java 文檔 [這裡](https://reference.aspose.com/pdf/java/) 提供全面的資源、教學和 API 參考。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

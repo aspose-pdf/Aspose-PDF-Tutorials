@@ -6,12 +6,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmieren mit Sicherheit und Signaturen
 
 Das Tutorial „Programmieren mit Sicherheit und Signaturen“ führt Sie durch die Sicherheits- und Signaturfunktionen für PDF-Dokumente. Sie lernen, wie Sie Ihre PDF-Dateien mit Passwörtern schützen, digitale Signaturen hinzufügen und die Integrität signierter Dokumente überprüfen.
@@ -19,8 +13,6 @@ Das Tutorial „Programmieren mit Sicherheit und Signaturen“ führt Sie durch 
 Das Tutorial gibt Ihnen einen detaillierten Überblick über Methoden und Techniken zur Gewährleistung der Vertraulichkeit und Authentizität Ihrer PDF-Dateien. Sie lernen, wie Sie digitale Zertifikate verwalten, Sicherheitsberechtigungen hinzufügen, Sicherheitsrichtlinien anwenden und vieles mehr. Mit diesen Tutorials können Sie Ihre PDF-Dokumente zuverlässig und professionell sichern.
 
 ## Anleitungen
-
-{{< tutorial-card link="./encrypt-pdf/" title="PDF mit Benutzer‑ und Eigentümer‑Passwörtern verschlüsseln mit Aspose.PDF für .NET" imgSrc="./encrypt-pdf/images/thumb.png" >}}
 
 | Titel | Beschreibung |
 | --- | --- | 
@@ -81,9 +73,3 @@ Das Tutorial gibt Ihnen einen detaillierten Überblick über Methoden und Techni
 | [PDF‑Signatur mit Aspose.Pdf überprüfen – Schritt‑für‑Schritt‑Anleitung](./verify-pdf-signature-with-aspose-pdf-step-by-step-guide/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET die Signatur einer PDF‑Datei überprüfen. |
 | [Wie man PDF überprüft – Vollständiger C#‑Leitfaden für digitale Signaturen](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF‑Dateien vollständig prüfen und digitale Signaturen validieren – Schritt‑für‑Schritt‑Anleitung. |
 | [PDF‑Signatur in C# validieren – vollständiger Aspose.Pdf Leitfaden](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF‑Signaturen in C# vollständig prüfen und validieren. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

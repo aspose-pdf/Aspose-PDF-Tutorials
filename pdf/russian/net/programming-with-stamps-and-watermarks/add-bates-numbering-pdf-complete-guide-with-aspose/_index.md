@@ -52,10 +52,6 @@ title: Добавление нумерации Бейтса в PDF – Полн�
 url: /ru/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление нумерации Бейтса в PDF – Полное руководство по программированию
 
 Когда‑нибудь нужно было **add bates numbering pdf**, но вы не знали, с чего начать? Если вы задавались вопросом *how to add bates* в юридический документ, вы попали по адресу. В этом руководстве мы пошагово пройдем через практический пример от начала до конца, который не только добавляет нумерацию Бейтса, но и показывает, как **add page numbers pdf**, **add sequential numbers pdf**, а также предоставляет готовый к запуску **bates number pdf example**.
@@ -242,8 +238,3 @@ bates.Separator = "-";
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [How to Add Page Number Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: Add Page Numbers to PDFs Using FloatingBox](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

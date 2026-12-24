@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding instellen als pagina-achtergrond in PDF-bestand
 
 ## Invoering
@@ -126,11 +120,3 @@ Als u geen achtergrond meer wilt, verwijdert u eenvoudigweg BackgroundArtifact u
 
 ### Kan ik tekst of andere inhoud over de achtergrond toevoegen?
 Ja, de achtergrondafbeelding blijft op de achtergrond, zodat u tekst, tabellen of andere elementen eroverheen kunt toevoegen, net als lagen in Photoshop.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

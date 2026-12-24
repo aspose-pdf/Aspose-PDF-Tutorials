@@ -7,12 +7,6 @@ weight: 160
 url: /net/programming-with-forms/get-xfaproperties/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get XFAProperties
 
 ## Introduction
@@ -133,12 +127,3 @@ You can get support by visiting the Aspose forum [here](https://forum.aspose.com
 
 ### Is there a temporary license available?
 Yes, you can request a temporary license for Aspose.PDF [here](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

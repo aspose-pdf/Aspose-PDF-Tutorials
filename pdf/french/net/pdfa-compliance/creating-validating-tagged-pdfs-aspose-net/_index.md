@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créez et validez des PDF balisés pour l'accessibilité avec Aspose.PDF pour .NET
 
 Créer des documents PDF accessibles est essentiel pour la compatibilité avec les lecteurs d'écran et le respect des normes d'accessibilité comme PDF/UA. Ce guide vous aidera à utiliser Aspose.PDF pour .NET pour créer des PDF balisés et valider leur conformité, améliorant ainsi l'accessibilité des documents.
@@ -180,11 +173,3 @@ Explorez les fonctionnalités avancées d'Aspose.PDF ou intégrez ces fonctionna
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 Adoptez des PDF accessibles et rendez votre contenu universellement compréhensible avec Aspose.PDF pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

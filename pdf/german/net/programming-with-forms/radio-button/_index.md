@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optionsfeld
 
 ## Einführung
@@ -148,11 +142,3 @@ Absolut! Aspose.PDF unterstützt verschiedene Formularfelder, darunter Textfelde
 
 ### Wo kann ich Aspose.PDF für .NET kaufen?
 Sie können eine Lizenz für Aspose.PDF erwerben [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

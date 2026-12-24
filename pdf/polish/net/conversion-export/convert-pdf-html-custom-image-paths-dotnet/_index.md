@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwertuj pliki PDF do HTML za pomocą niestandardowych ścieżek obrazów w .NET
 
 ## Przekształć swoje pliki PDF w interaktywny HTML za pomocą Aspose.PDF dla .NET
@@ -184,11 +177,3 @@ Podczas pracy z Aspose.PDF:
 
 ## Wniosek
 W tym samouczku dowiedziałeś się, jak konwertować pliki PDF do HTML w .NET przy użyciu Aspose.PDF, jednocześnie dostosowując ścieżki obrazów. Ta możliwość zwiększa integrację zawartości PDF z aplikacjami internetowymi, zapewniając wydajne zarządzanie zasobami i jakość prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Campi modulo PDF
-
 
 I moduli PDF sono uno strumento essenziale per la raccolta e l'elaborazione dei dati. Con Aspose.PDF per Java, puoi creare, personalizzare e manipolare facilmente i campi modulo nei tuoi documenti PDF. In questa serie di tutorial, ti guideremo attraverso le complessità della gestione dei campi modulo PDF utilizzando Java. Dai campi modulo di base come caselle di testo e pulsanti a elementi più avanzati come le firme digitali, i nostri tutorial coprono ogni aspetto.
 
@@ -51,11 +44,3 @@ Scopri come controllare la qualità delle immagini quando aggiungi timbri immagi
 Scopri come allineare con precisione gli oggetti di testo nei PDF utilizzando Java con Aspose.PDF per Java. Migliora l'aspetto e la leggibilità dei documenti.
 ### [Estrarre il testo dall'annotazione del timbro in PDF utilizzando Java](./extract-text-from-stamp-annotation-in-pdf-using-java/)
 Scopri come estrarre il testo dalle annotazioni dei timbri in PDF usando Java con questa guida completa. Utilizza Aspose.PDF per Java per un'elaborazione efficiente dei documenti PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

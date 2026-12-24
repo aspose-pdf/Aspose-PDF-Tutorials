@@ -57,11 +57,6 @@ url: /th/java/conversion-export/add-html-pdf-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีสร้าง PDF จาก HTML ด้วย Aspose.PDF for Java
 
 ## บทนำ
@@ -233,17 +228,8 @@ A: Yes—create a `HeaderFooter` object, attach it to `doc.getPages().addHeaderF
 **ทดสอบด้วย:** Aspose.PDF for Java 25.3  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [คู่มือการแปลง HTML เป็น PDF ด้วย Aspose.PDF for Java: แนวทางครบถ้วน](/pdf/java/conversion-export/html-to-pdf-aspose-java-tutorial/)
 - [aspose pdf html fragment – เพิ่ม HTML ลงใน PDF ด้วย Java](/pdf/java/conversion-export/add-html-to-pdf-aspose-java/)
 - [แปลง PDF เป็น HTML หลายหน้าโดยใช้ Aspose.PDF for Java: คู่มือเต็ม](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

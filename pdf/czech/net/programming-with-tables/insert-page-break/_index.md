@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit zalomení stránky do souboru PDF
 
 ## Zavedení
@@ -160,11 +154,3 @@ Rozhodně! Zalomení stránek můžete vložit přímým přidáním nových str
 
 ### Je možné dynamicky spravovat rozvržení PDF?  
 Ano, Aspose.PDF poskytuje různé nástroje pro dynamickou správu rozvržení, včetně zpracování zalomení stránek, okrajů a dalších prvků.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

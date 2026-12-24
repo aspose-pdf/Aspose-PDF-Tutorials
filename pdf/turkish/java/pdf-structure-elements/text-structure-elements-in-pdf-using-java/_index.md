@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'deki Metin Yapısı Öğeleri
-
 
 ## Java kullanarak PDF'deki Metin Yapısı Öğelerine Giriş
 
@@ -138,11 +131,3 @@ Kesinlikle! Aspose.PDF for Java, faturalar, raporlar ve diğer belge türleri ol
 ### Java için Aspose.PDF hakkında daha fazla doküman ve kaynağı nerede bulabilirim?
 
 Java için Aspose.PDF'e ilişkin kapsamlı dokümanları ve kaynakları şu web sitesinde bulabilirsiniz: [Burada](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

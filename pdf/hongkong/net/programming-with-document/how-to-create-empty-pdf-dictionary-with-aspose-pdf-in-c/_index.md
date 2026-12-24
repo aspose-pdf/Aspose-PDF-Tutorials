@@ -33,10 +33,6 @@ title: 如何在 C# 中使用 Aspose.PDF 建立空的 PDF 字典
 url: /zh-hant/net/programming-with-document/how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.PDF 建立空的 PDF 字典
 
 如果您需要在處理 PDF 檔案時 **create empty PDF dictionary**，本指南將精確說明如何使用 Aspose.PDF for .NET 來完成。無論您是調整透明度、混合模式，或任何自訂圖形狀態，以下步驟都能讓您安全且有效地編輯 `ExtGState` 字典。
@@ -223,8 +219,3 @@ class Program
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

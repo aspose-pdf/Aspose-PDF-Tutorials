@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Coret Kata-kata
 
 ## Perkenalan
@@ -178,11 +172,3 @@ Anda dapat menyesuaikan ketebalan garis coretan dengan memodifikasi `Border` mil
 ### Apakah ada cara untuk membatalkan coretan setelah menyimpan dokumen?
 
 Setelah dokumen disimpan, coretan tersebut bersifat permanen. Jika Anda perlu mempertahankan teks asli tanpa coretan, pertimbangkan untuk menyimpan salinan cadangan dokumen asli sebelum menerapkan modifikasi apa pun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

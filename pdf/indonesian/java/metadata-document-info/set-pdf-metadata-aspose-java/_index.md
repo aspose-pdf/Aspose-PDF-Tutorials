@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Metadata PDF Menggunakan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -156,11 +151,3 @@ Selanjutnya, pertimbangkan untuk menjelajahi fitur-fitur canggih Aspose.PDF atau
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda menuju manajemen PDF yang efisien dengan Aspose.PDF untuk Java hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

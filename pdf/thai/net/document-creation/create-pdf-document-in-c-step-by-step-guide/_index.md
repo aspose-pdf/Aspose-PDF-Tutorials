@@ -22,11 +22,6 @@ title: สร้างเอกสาร PDF ด้วย C# – คู่มื
 url: /th/net/document-creation/create-pdf-document-in-c-step-by-step-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร PDF ด้วย C# – คู่มือการเขียนโปรแกรมแบบครบถ้วน
 
 เคยต้อง **create PDF document** ด้วย C# แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาส่วนใหญ่เจออุปสรรคนี้เมื่อลองทำอัตโนมัติรายงาน ใบแจ้งหนี้ หรือสัญญาครั้งแรก ข่าวดีคือ? ในไม่กี่นาทีคุณจะได้ PDF ที่เต็มคุณสมบัติหลายหน้าและฟิลด์ฟอร์มที่ซิงโครไนซ์กัน และคุณจะเข้าใจ **how to add field** ที่ทำงานข้ามหน้าได้
@@ -250,8 +245,3 @@ firstPageField.BorderColor = Color.Black;
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองเพิ่ม Dropdown List, กลุ่ม Radio Button, หรือแม้กระทั่ง JavaScript ที่คำนวณยอดรวม ทั้งหมดนี้สร้างบนพื้นฐานเดียวกับที่เราได้ครอบคลุมไว้ที่นี่
 
 หากบทแนะนำนี้เป็นประโยชน์ อย่าลืมแชร์ให้ทีมงานหรือกดดาวที่รีโพสิตอรีที่คุณเก็บยูทิลิตี้ PDF ของคุณ ขอให้เขียนโค้ดอย่างสนุกและ PDF ของคุณสวยงามพร้อมใช้งานเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

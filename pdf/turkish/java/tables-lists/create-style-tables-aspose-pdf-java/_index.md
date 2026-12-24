@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF ile PDF Tabloları Oluşturma ve Şekillendirme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -214,11 +209,3 @@ A4: Şu yöntemleri kullanın: `setColSpan()` Ve `setBackgroundColor()` Başlık
 **S5: PDF tablolarıma resim ekleyebilir miyim?**
 
 C5: Evet, Aspose.PDF'nin API'sini kullanarak tablo hücrelerine resim ekleyebilirsiniz. Resim ekleme hakkında ayrıntılı talimatlar için belgelerine bakın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

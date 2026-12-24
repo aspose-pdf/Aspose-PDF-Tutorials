@@ -63,11 +63,6 @@ url: /ja/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java を使用して PDF ポートフォリオから埋め込みファイル PDF を抽出する方法
 
 ## はじめに
@@ -292,16 +287,8 @@ A5: もちろんです！商用で使用する際はライセンス条件を遵�
 **テスト環境:** Aspose.PDF 25.3 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.PDF for Java を使用した PDF 埋め込み添付ファイルの作成方法 - 開発者ガイド](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Aspose.PDF for Java を使用した PDF 添付ファイルの効率的な削除方法](/pdf/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/)
 - [Aspose PDF Java チュートリアル：PDF の埋め込みファイルへのアクセスと管理](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

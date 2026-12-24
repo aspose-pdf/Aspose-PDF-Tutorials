@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML do PDF souborů
-
 
 ## Úvod do převodu souborů HTML do PDF
 
@@ -108,11 +101,3 @@ Okraje stránky v PDF můžete nastavit pomocí Aspose.PDF pro Javu úpravou vla
 ### Existují nějaká omezení pro převod HTML do PDF?
 
 Přestože je Aspose.PDF pro Javu všestranný, složité webové stránky s dynamickým obsahem mohou pro optimální konverzi vyžadovat dodatečnou konfiguraci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

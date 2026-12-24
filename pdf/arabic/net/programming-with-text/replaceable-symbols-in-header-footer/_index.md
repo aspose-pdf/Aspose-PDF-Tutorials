@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الرموز القابلة للاستبدال في رأس وتذييل الصفحة
 
 ## مقدمة
@@ -213,11 +207,3 @@ Console.WriteLine("Symbols replaced successfully in header and footer. File save
 
 ### كيف يمكنني تعديل مواضع الرأس والتذييل؟  
 يمكنك ضبط الهوامش وخصائص المحاذاة للتحكم في موضع الرؤوس والتذييلات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

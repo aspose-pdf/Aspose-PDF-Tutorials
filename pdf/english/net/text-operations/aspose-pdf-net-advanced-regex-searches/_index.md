@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Advanced Regex Searches in PDFs with Aspose.PDF .NET: A Comprehensive Guide
 
 ## Introduction
@@ -211,11 +204,3 @@ Explore more about Aspose.PDF and enhance your skills:
 - **Free Trial:** [Get Started with a Free Trial](https://releases.aspose.com/pdf/net/)
 - **Temporary License:** [Acquire a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum:** [Aspose Support Community](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

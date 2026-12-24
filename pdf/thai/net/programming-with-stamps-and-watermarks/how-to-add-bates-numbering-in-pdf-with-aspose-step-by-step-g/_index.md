@@ -44,10 +44,6 @@ title: วิธีเพิ่มหมายเลข Bates ใน PDF ด้�
 url: /th/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มหมายเลข Bates ใน PDF ด้วย Aspose – คู่มือขั้นตอนโดยละเอียด
 
 เคยสงสัย **วิธีเพิ่มหมายเลข bates** ลงในเอกสารทางกฎหมายโดยไม่ต้องใช้เวลานานใน GUI หรือไม่? คุณไม่ได้เป็นคนเดียว ที่หลายสำนักงานกฎหมาย หน่วยงานรัฐบาล และแม้แต่บริษัทขนาดใหญ่ การปั๊มทุกหน้าให้มีตัวระบุที่ไม่ซ้ำกันเป็นงานประจำวัน—แต่เพียงบรรทัดเดียวของ C# ก็ทำให้เป็นเรื่องง่าย
@@ -265,8 +261,3 @@ Saved Bates-numbered PDF to 'C:\Temp\BatesNumbered.pdf'.
 - [วิธีเพิ่ม Page Stamps ใน PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [วิธีเพิ่ม Page Number Stamps ใน PDF ด้วย Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [วิธีเพิ่มและปรับแต่ง Page Numbers ใน PDF ด้วย Aspose.PDF for .NET | คู่มือการจัดการเอกสาร](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

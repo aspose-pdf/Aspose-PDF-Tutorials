@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملفات متوافقة مع PDF/A
-
 
 ## مقدمة
 
@@ -163,11 +156,3 @@ pdfDocument.getPages().accept(textAbsorber);
 // احصل على النص المستخرج
 String extractedText = textAbsorber.getText();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

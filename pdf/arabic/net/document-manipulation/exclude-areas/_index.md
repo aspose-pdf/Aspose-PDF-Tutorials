@@ -64,23 +64,11 @@ og_description: اطلع على كيفية تخطي المناطق المختا�
 og_image_alt: دليل يوضح مقارنة PDF جنبًا إلى جنب مع استبعاد المناطق المستطيلة باستخدام Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قارن ملفات PDF مع تجاهل مناطق محددة باستخدام Aspose.Pdf
 يُظهر هذا البرنامج التعليمي كيفية مقارنة مستندي PDF جنبًا إلى جنب باستخدام Aspose.Pdf for .NET مع استبعاد المناطق المستطيلة المحددة من التحليل. من خلال تعريف مناطق الاستبعاد في كل ملف، يبرز ملف PDF الفرق الناتج فقط التغييرات المهمة، مما يسهل التركيز على الاختلافات ذات الصلة.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/exclude-areas" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -121,12 +109,3 @@ A: يتجاهل Aspose.Pdf المستطيلات التي تقع خارج الص�
 
 **Q: كيف يمكنني استبعاد نفس المنطقة في كل صفحة من ملف PDF؟**  
 A: تُطبق مصفوفات `ExcludeAreas` على كل صفحة، لذا عليك إضافة نفس `Rectangle` إلى مجموعة كل صفحة (مثلاً، كرر عبر `pdf.Pages` وعيّن المصفوفة) قبل استدعاء `SideBySidePdfComparer.Compare`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

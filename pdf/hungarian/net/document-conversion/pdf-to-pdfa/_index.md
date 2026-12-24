@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-ből PDFFA-ba
 
 ## Bevezetés
@@ -117,7 +111,6 @@ Ez az üzenet egyszerűen azt jelzi, hogy a folyamat befejeződött, és az új 
 
 És íme, itt van – egy egyszerű, lépésről lépésre útmutató PDF fájlok PDF/A-kompatibilis dokumentummá konvertálásához az Aspose.PDF for .NET segítségével. Mindössze néhány sornyi kóddal biztosíthatod, hogy fájljaid egy kompatibilis formátumban maradjanak, amely kiállja az idő próbáját.
 
-
 ## GYIK
 
 ### Mi az a PDF/A?
@@ -134,11 +127,3 @@ Igényei szerint naplózhatja a hibákat, dobhat kivételeket, vagy letilthatja 
 
 ### Hol kaphatok támogatást az Aspose.PDF-hez?
 Bármilyen segítségért látogassa meg a [Aspose támogatói fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

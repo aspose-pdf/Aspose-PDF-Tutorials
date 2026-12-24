@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adatok exportálása PDF-be az Aspose.PDF for .NET használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -153,11 +146,3 @@ Nyugodtan alkalmazd ezt a megoldást a projektjeidben, és figyeld, hogyan javul
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/pdf/net/)
 
 További segítségért látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10) hogy kapcsolatba lépj más fejlesztőkkel, vagy segítséget kérj az Aspose támogató csapatától. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

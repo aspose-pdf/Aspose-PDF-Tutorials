@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe de tekenreeksbreedte in Aspose.PDF voor .NET te meten: een handleiding voor het gebruik van lettertypen en TextState
 
 ## Invoering
@@ -199,11 +192,3 @@ A5: Aspose.PDF ondersteunt een breed scala aan .NET-versies, zowel oudere als re
 - **Steun**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met Aspose.PDF voor .NET en verander de manier waarop u tekst in PDF's verwerkt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

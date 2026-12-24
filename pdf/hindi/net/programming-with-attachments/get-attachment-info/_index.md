@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # अनुलग्नक जानकारी प्राप्त करें
 
 ## परिचय
@@ -127,11 +121,3 @@ if (fileSpecification.Params != null)
 
 ### मैं पीडीएफ में किस प्रकार की फाइलें एम्बेड कर सकता हूं?
 आप छवियों, दस्तावेजों और स्प्रेडशीट सहित विभिन्न फ़ाइल प्रकारों को एम्बेड कर सकते हैं, बशर्ते वे पीडीएफ प्रारूप द्वारा समर्थित हों।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

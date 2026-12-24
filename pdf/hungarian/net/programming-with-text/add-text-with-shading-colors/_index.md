@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Árnyékoló színekkel ellátott szöveg hozzáadása PDF fájlban
 
 ## Bevezetés
@@ -124,7 +118,6 @@ A módosított PDF fájl a következő néven lesz mentve: `"text_out.pdf"` a ko
 
 És íme! Néhány egyszerű lépésben sikeresen alkalmaztál árnyékolást egy PDF-ben lévő szövegre az Aspose.PDF for .NET segítségével. Ez a funkció nemcsak a szövegrészek kiemelésében segít, hanem kifinomult, professzionális megjelenést is kölcsönöz a dokumentumoknak. Akár vizuálisan meggyőző jelentéseket készítesz, akár csak a szöveg bizonyos részeit szeretnéd kiemelni, ez a technika mindent megváltoztat.
 
-
 ## GYIK
 
 ### Alkalmazhatok árnyékolást egyszerre több szövegrészletre?
@@ -141,11 +134,3 @@ TextState objektumon keresztül módosíthatja a betűméretet, stílust és sú
 
 ### Hozzáadhatok árnyékolást az újonnan hozzáadott szöveghez?
 Igen, új szöveget adhatsz hozzá egy PDF-hez, és árnyékolást is alkalmazhatsz ugyanazzal a módszerrel, amelyet ebben az útmutatóban ismertetünk.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

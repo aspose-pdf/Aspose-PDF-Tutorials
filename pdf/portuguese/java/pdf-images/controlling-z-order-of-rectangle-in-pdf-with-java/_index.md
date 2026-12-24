@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controlando a ordem Z do retângulo em PDF com Java
-
 
 ## Introdução
 
@@ -111,11 +104,3 @@ Sim, o Aspose.PDF para Java é versátil e pode ser usado tanto para tarefas bá
 ### Onde posso encontrar mais exemplos e documentação do Aspose.PDF para Java?
 
 Você pode explorar documentação detalhada e mais exemplos de código em [Documentação do Aspose.PDF para Java](https://reference.aspose.com/pdf/java/) página.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

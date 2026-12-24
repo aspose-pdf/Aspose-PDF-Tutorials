@@ -7,12 +7,6 @@
 "weight": 470
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 텍스트 세그먼트 페이지 검색
 
 ## 소개
@@ -42,7 +36,6 @@ using System;
 ```
 
 기본적인 사항을 파악했으니, 바로 단계별 가이드로 들어가 보겠습니다.
-
 
 ## 1단계: PDF 문서 로드
 
@@ -161,11 +154,3 @@ Foreground Color : System.Drawing.Color [Black]
 
 ### 이 방법을 암호화된 PDF에도 적용할 수 있나요?
 네, 올바른 비밀번호를 사용하여 PDF 잠금을 해제하면 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

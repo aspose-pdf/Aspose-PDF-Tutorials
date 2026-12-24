@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更改 PDF 文件中的密码
 
 ## 介绍
@@ -129,11 +123,3 @@ Console.WriteLine("\nPDF file password changed successfully.\nFile saved at " + 
 
 ### 在哪里可以找到有关 Aspose.PDF 的更多信息？
 如需详细文档，请访问 [Aspose.Reference](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

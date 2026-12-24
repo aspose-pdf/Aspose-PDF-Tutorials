@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le intestazioni PDF dinamiche con tabelle e immagini utilizzando Aspose.PDF .NET
 
 ## Introduzione
@@ -160,11 +153,3 @@ Per ulteriori approfondimenti, si consiglia di sperimentare con diversi elementi
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Intraprendi oggi stesso il tuo viaggio per creare PDF dinamici e visivamente accattivanti con Aspose.PDF per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

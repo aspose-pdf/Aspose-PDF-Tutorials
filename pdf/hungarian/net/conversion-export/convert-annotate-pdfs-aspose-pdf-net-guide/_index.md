@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-ek konvertálása és jegyzetekkel való ellátása az Aspose.PDF for .NET segítségével: Átfogó útmutató
 
 A digitális dokumentumok hatékony kezelése ma már elengedhetetlen a vállalkozások és a magánszemélyek számára. A PDF-fájlok képpé konvertálása vagy a szöveg kiemelése javítja a dokumentumok láthatóságát és használhatóságát. Ez az útmutató bemutatja, hogyan használható... **Aspose.PDF .NET-hez** ezekhez a feladatokhoz.
@@ -187,11 +180,3 @@ A következő lépések magukban foglalhatják az Aspose.PDF által biztosított
 ## GYIK szekció
 1. **Átalakíthatom egy PDF összes oldalát képpé?**
    Igen, ismételje meg az egyes oldalakat, és alkalmazza az átalakítási folyamatot a képek kinyeréséhez minden oldalról.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

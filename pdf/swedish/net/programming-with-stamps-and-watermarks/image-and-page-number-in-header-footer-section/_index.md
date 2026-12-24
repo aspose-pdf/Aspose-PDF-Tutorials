@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild och sidnummer i sidhuvuds- och sidfotssektionen
 
 ## Introduktion
@@ -165,11 +159,3 @@ Ja, du kan enkelt anpassa sidfotstexten och formatet efter dina behov.
 
 ### Finns teknisk support tillgänglig?
 Ja, Aspose erbjuder dedikerad support via sitt forum. Du kan kontakta dem för att få hjälp. [här](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

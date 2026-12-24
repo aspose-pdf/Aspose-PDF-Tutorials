@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Edit Bidang PDF dengan Aspose.PDF untuk Java: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -153,11 +148,3 @@ Untuk informasi lebih rinci dan bantuan lebih lanjut:
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan pengetahuan ini dan sumber daya yang disediakan, Anda diperlengkapi dengan baik untuk menangani tugas manipulasi PDF di aplikasi Java Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

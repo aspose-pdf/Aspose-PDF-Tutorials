@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 从 PDF 中提取文本
 
 在数字时代，从 PDF 文档中提取文本是金融、出版和法律服务等行业的常见需求。无论您处理的是发票、报告还是手稿，本教程都将指导您使用 Aspose.PDF for .NET 高效地提取文本。
@@ -145,11 +138,3 @@ using (TextWriter tw = new StreamWriter(dataDir))
 - **免费试用**： [开始免费试用](https://releases.aspose.com/pdf/net/)
 - **临时执照**： [申请临时执照](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

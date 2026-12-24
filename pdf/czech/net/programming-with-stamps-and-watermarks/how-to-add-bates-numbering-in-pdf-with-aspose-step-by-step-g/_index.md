@@ -45,10 +45,6 @@ title: Jak přidat Batesovo číslování do PDF pomocí Aspose – krok za krok
 url: /cs/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat Batesovo číslování do PDF pomocí Aspose – krok za krokem
 
 Už jste se někdy zamysleli nad **jak přidat bates numbering** do právního dokumentu, aniž byste strávili hodiny v GUI? Nejste v tom sami. V mnoha advokátních kancelářích, vládních agenturách i velkých podnicích je označování každé stránky unikátním identifikátorem každodenní prací – přesto může jediný řádek C# udělat z toho jednoduchou záležitost.
@@ -266,8 +262,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak přidat razítka stránek do PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Jak přidat číslování stránek do PDF pomocí Aspose.PDF pro .NET | Vodoznaky a pozadí](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [Jak přidat a přizpůsobit číslování stránek v PDF pomocí Aspose.PDF pro .NET | Průvodce manipulací s dokumenty](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال النص بالكامل في ملف PDF
 
 ## مقدمة
@@ -170,11 +164,3 @@ Console.WriteLine("\nText replaced successfully.\nFile saved at " + dataDir);
 
 ### هل هناك تكلفة لاستخدام Aspose.PDF بعد الفترة التجريبية؟
 نعم، Aspose.PDF منتج مدفوع. يمكنك الاطلاع على خيارات الشراء. [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخدام Aspose.PDF .NET لإنشاء إشارات مرجعية في ملفات PDF
 
 ## مقدمة
@@ -141,11 +134,3 @@ bookmarkEditor.Save(dataDir + "CreateBookmarks-PagesProperties_out.pdf");
 - [نسخة تجريبية مجانية](https://releases.aspose.com/pdf/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort bild från PDF-resurser med Java
-
 
 I den här steg-för-steg-guiden guidar vi dig genom processen att ta bort bilder från ett PDF-dokument med hjälp av Aspose.PDF för Java-biblioteket. Aspose.PDF är ett kraftfullt Java API som låter dig manipulera PDF-filer programmatiskt. Oavsett om du behöver lägga till, ändra eller ta bort innehåll från en PDF, tillhandahåller Aspose.PDF de verktyg du behöver.
 
@@ -128,11 +121,3 @@ Ja, du kan ta bort specifika bilder från en PDF med Aspose.PDF för Java. Du ka
 ### Är Aspose.PDF för Java lämplig för andra PDF-manipulationsuppgifter?
 
 Ja, Aspose.PDF för Java är ett mångsidigt bibliotek som kan hantera olika PDF-manipulationsuppgifter, inklusive att lägga till text, bilder, anteckningar och mer. Det är en omfattande lösning för att arbeta med PDF-filer i Java-applikationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

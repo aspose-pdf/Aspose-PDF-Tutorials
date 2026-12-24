@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İmza Alanını Kullanarak Akıllı Kartla İmzalayın
 
 ## giriiş
@@ -197,11 +191,3 @@ Kullanabilirsiniz `PdfFileSignature` PDF belgenizdeki imzaları doğrulamak içi
 
 ### Aspose.PDF hakkında daha fazla dokümanı nerede bulabilirim?
 Kontrol edebilirsiniz [Aspose.PDF belgeleri](https://reference.aspose.com/pdf/net/) Daha fazla ayrıntı ve örnek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

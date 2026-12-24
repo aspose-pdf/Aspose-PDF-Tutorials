@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Add Form Fields to PDFs Using Aspose.PDF for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -205,11 +198,3 @@ This guide provided a comprehensive approach to adding various form fields using
 
 **Q4: Can I add form fields programmatically without modifying existing content?**
 - Yes, you can add form fields without altering the existing content.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

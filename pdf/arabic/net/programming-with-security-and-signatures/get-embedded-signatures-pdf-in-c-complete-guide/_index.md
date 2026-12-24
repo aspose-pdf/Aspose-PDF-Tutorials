@@ -55,10 +55,6 @@ title: الحصول على توقيعات مدمجة في PDF باستخدام C
 url: /ar/net/programming-with-security-and-signatures/get-embedded-signatures-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على توقيعات PDF المدمجة في C# – دليل كامل
 
 هل تساءلت يومًا كيف **تحصل على توقيعات PDF المدمجة** دون الغوص في وثائق غامضة؟ لست وحدك. سواء كنت تبني أداة فحص امتثال أو تحتاج فقط إلى تدقيق العقود الموقعة، استخراج تلك الحقول الموقعة المخفية هو نقطة ألم شائعة.
@@ -327,8 +323,3 @@ class SignatureExtractor
 
 - [How to Verify PDF Signatures Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

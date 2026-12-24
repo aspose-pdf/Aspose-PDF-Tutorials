@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Création et mise en forme de tableaux PDF avec Aspose.PDF pour Java : guide complet
 
 ## Introduction
@@ -214,11 +209,3 @@ A4 : Utiliser des méthodes telles que `setColSpan()` et `setBackgroundColor()` 
 **Q5 : Puis-je ajouter des images à mes tableaux PDF ?**
 
 A5 : Oui, vous pouvez insérer des images dans les cellules d'un tableau grâce à l'API d'Aspose.PDF. Consultez leur documentation pour obtenir des instructions détaillées sur l'ajout d'images.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

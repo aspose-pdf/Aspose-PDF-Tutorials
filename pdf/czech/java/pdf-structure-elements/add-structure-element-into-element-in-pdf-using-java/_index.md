@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání strukturního prvku do prvku v PDF pomocí Javy
-
 
 ## Úvod do přidání strukturního prvku do prvku v PDF pomocí Javy
 
@@ -125,11 +118,3 @@ Ano, existují i další knihovny jako Apache PDFBox a iText, které také posky
 ### Kde najdu další dokumentaci k Aspose.PDF pro Javu?
 
 Dokumentaci k souboru Aspose.PDF pro Javu naleznete na adrese [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

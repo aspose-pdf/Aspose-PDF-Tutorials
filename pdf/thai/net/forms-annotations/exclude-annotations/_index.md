@@ -70,23 +70,11 @@ og_description: ดำเนินการ diff PDF แบบ side‑by‑side 
 og_image_alt: คำแนะนำที่แสดงการเปรียบเทียบ PDF แบบ side‑by‑side ที่ยกเว้นพื้นที่หมายเหตุโดยใช้ Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปรียบเทียบ PDF แบบ Side‑by‑Side โดยยกเว้นหมายเหตุด้วย Aspose.Pdf
 บทแนะนำนี้แสดงวิธีเปรียบเทียบไฟล์ PDF สองไฟล์ด้วย Aspose.Pdf for .NET โดยไม่สนใจเนื้อหาหมายเหตุใด ๆ มันดึงกล่องขอบเขตของหมายเหตุทั้งหมดจากแต่ละเอกสาร, ส่งพื้นที่เหล่านั้นเข้าไปใน SideBySideComparisonOptions, แล้วดำเนินการเปรียบเทียบแบบ side‑by‑side ผลลัพธ์คือไฟล์ diff PDF ที่เน้นการเปลี่ยนแปลงที่ไม่ใช่หมายเหตุเท่านั้น
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/forms-annotations/exclude-annotations" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -127,12 +115,3 @@ A: ใช่, ตั้งค่า `compareOpts.ExcludeTables = true;` – ธ�
 
 **Q: ถ้าคุณสมบัติ `Rect` ของหมายเหตุเป็น null จะเกิดข้อยกเว้นในโค้ดหรือไม่?**  
 A: โค้ดจะตรวจสอบ `if (a != null && a.Rect != null)` ก่อนเพิ่มลงในรายการ, ดังนั้นสี่เหลี่ยมที่เป็น null จะถูกข้ามไปโดยไม่มีการโยนข้อยกเว้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

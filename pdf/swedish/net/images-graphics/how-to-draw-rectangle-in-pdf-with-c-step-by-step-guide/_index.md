@@ -23,10 +23,6 @@ title: Hur man ritar en rektangel i PDF med C# – Steg‑för‑steg‑guide
 url: /sv/net/images-graphics/how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ritar rektangel i PDF med C# – Steg‑för‑steg guide
 
 Har du någonsin undrat **hur man ritar rektangel** i en PDF utan att kämpa med låg‑nivå PDF‑syntax? Du är inte ensam. Många utvecklare stöter på problem när de behöver visualisera en avgränsningsruta, ett markeringsområde eller ett enkelt dekorativt element i ett genererat dokument. Den goda nyheten? Med Aspose.Pdf för .NET är processen en barnlek.
@@ -223,8 +219,3 @@ Vi har gått igenom **hur man ritar rektangel** i en PDF med Aspose.Pdf för C#.
 Därefter kan du utforska **draw shape on pdf** bortom rektanglar—tänk cirklar, polylinjer eller till och med anpassade SVG‑vägar. Eller fördjupa dig i textrendering, bildinfogning och PDF‑formulärshantering för att bygga fullständiga rapporter. Aspose.Pdf‑biblioteket erbjuder ett rikt API, och med grunderna täckta här är du redo att experimentera.
 
 Lycka till med kodandet, och må dina PDF‑filer alltid se exakt ut som du föreställer dig!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

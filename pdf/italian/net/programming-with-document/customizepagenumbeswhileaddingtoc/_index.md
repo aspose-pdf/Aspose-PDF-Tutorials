@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizza i numeri di pagina durante l'aggiunta del sommario
 
 ## Introduzione
@@ -144,11 +138,3 @@ Sì, puoi richiedere una licenza temporanea per Aspose.PDF [Qui](https://purchas
 
 ### Dove posso acquistare Aspose.PDF per .NET?
 Puoi acquistare Aspose.PDF per .NET [Qui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

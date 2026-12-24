@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přílohy PDF
-
 
 Přílohy PDF jsou cennou funkcí pro vylepšení obsahu a interaktivity vašich dokumentů PDF. V naší sérii tutoriálů, které využívá platformu Aspose.PDF pro Javu, vás provedeme procesem snadné správy příloh PDF. Ať už chcete do PDF souborů přidávat soubory, obrázky nebo jiná data, nebo extrahovat přílohy ze stávajících dokumentů, tyto tutoriály vás vybaví dovednostmi, které vám pomohou tak učinit efektivně.
 
@@ -35,11 +28,3 @@ Naučte se, jak v Javě odstranit přílohy z PDF souborů pomocí Aspose.PDF. P
 Naučte se, jak načíst přílohy PDF v Javě pomocí Aspose.PDF. Podrobný návod s příklady kódu pro správu příloh PDF dokumentů.
 ### [Seznam všech příloh v dokumentech PDF](./list-all-attachments-pdf-documents/)
 Objevte, jak zobrazit přílohy v PDF pomocí Aspose.PDF pro Javu. Podrobný návod pro snadné extrahování PDF příloh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

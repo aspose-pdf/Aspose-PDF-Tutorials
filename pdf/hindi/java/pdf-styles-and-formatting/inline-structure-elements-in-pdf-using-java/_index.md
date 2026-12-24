@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में इनलाइन संरचना तत्व
-
 
 ## जावा का उपयोग करके पीडीएफ में इनलाइन संरचना तत्वों का परिचय
 
@@ -220,11 +213,3 @@ Java के लिए Aspose.PDF स्थापित करने के ल�
 ### मैं पीडीएफ में हाइपरलिंक कैसे बना सकता हूं?
 
 पीडीएफ में हाइपरलिंक बनाने के लिए, जावा के लिए Aspose.PDF का उपयोग करें `LinkAnnotation` और इसे वांछित टेक्स्ट या तत्व से संबद्ध करें। हाइपरलिंक के लिए लक्ष्य URL या क्रिया निर्दिष्ट करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

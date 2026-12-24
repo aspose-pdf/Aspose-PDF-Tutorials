@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar texto al encabezado o pie de página de un archivo PDF usando Java
-
 
 ## Introducción a cómo agregar texto en el encabezado o pie de página de un archivo PDF usando Java
 
@@ -94,11 +87,3 @@ Sí, puedes tener diferentes encabezados y pies de página en diferentes página
 ### ¿Dónde puedo encontrar más información y ejemplos de Aspose.PDF para Java?
 
 Puede explorar la documentación de Aspose.PDF para Java en [aquí](https://reference.aspose.com/pdf/java/) para obtener información detallada y ejemplos de código.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

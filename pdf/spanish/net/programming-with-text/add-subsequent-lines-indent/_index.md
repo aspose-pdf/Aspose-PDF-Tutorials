@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar sangría a líneas posteriores en un archivo PDF
 
 ## Introducción
@@ -150,11 +144,3 @@ No hay un límite estricto, pero para facilitar la legibilidad, se recomienda ma
 
 ### ¿Puedo combinar esto con otras opciones de formato de texto?  
 ¡Sí! Puedes combinar el `SubsequentLinesIndent` propiedad con otras opciones de formato de texto, como tamaño de fuente, color y alineación para personalizar aún más su texto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

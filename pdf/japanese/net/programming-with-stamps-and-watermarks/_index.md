@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スタンプと透かしを使ったプログラミング
-
 
 Aspose.PDF の .NET 向けチュートリアル「スタンプと透かしを使ったプログラミング」では、PDF ドキュメントにスタンプや透かしを追加する手順を詳しく説明します。スタンプのカスタマイズ、テキストやグラフィックの透かしの適用、位置や外観の管理方法を学ぶことができます。これらのチュートリアルは、PDF ファイルにセキュリティと識別機能を簡単に効果的に追加するのに役立ちます。
 
@@ -45,11 +38,3 @@ Aspose.PDF の .NET 向けチュートリアル「スタンプと透かしを使
 | [Bates番号付け PDF – 完全な C# ガイド](./add-bates-numbering-pdf-complete-c-guide/) Aspose.PDF for .NET を使用して PDF に Bates 番号付けを追加する方法を、ステップバイステップで解説します。 |  
 | [Aspose を使用して PDF にベーツ番号を追加する方法 – ステップバイステップ ガイド](./how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/) Aspose.PDF for .NET を使用して PDF にベーツ番号を追加する手順を、ステップバイステップで解説します。 |  
 | [C#でBates番号付けオプションを設定する – 完全ガイド](./how-to-set-bates-numbering-options-in-c-complete-guide/) Aspose.PDF for .NET を使用して C# で Bates 番号付けオプションを設定する方法をステップバイステップで解説します。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

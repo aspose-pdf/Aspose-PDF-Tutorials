@@ -22,10 +22,6 @@ title: Tạo tài liệu PDF với Aspose.PDF – Thêm trang, hình dạng và 
 url: /vi/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu PDF với Aspose.PDF – Thêm Trang, Hình dạng & Lưu
 
 Bạn đã bao giờ cần **tạo tài liệu pdf** trong C# nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—các nhà phát triển thường hỏi, *“làm sao thêm trang vào pdf và vẽ các hình dạng mà không làm tăng kích thước file?”* Tin tốt là Aspose.PDF khiến toàn bộ quá trình trở nên dễ dàng như đi dạo trong công viên.
@@ -207,8 +203,3 @@ Bạn đã biết cách **tạo pdf document** với Aspose.PDF, **add page to p
 Sẵn sàng cho bước tiếp theo? Hãy thử thay hình chữ nhật đỏ bằng một logo, thử nghiệm các hướng trang khác nhau, hoặc tự động tạo mục lục. API Aspose.PDF đủ mạnh để xử lý hoá đơn, báo cáo, và thậm chí các form tương tác—vì vậy hãy bắt tay vào tạo những PDF phục vụ nhu cầu của bạn.
 
 Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ, và mong các PDF của bạn luôn nằm trong lề!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

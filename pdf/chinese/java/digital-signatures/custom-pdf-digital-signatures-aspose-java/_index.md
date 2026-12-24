@@ -45,11 +45,6 @@ url: /zh/java/digital-signatures/custom-pdf-digital-signatures-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 对 PDF 进行自定义数字签名
 
 ## 介绍
@@ -196,16 +191,8 @@ A: Aspose.PDF for Java 支持 Java 8、11 和 17。
 **测试环境：** Aspose.PDF for Java 25.3  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.PDF for Java 创建和签署 PDF：Java 中数字签名完整指南](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 精通 PDF 中的数字签名：综合指南](/pdf/java/digital-signatures/master-digital-signatures-pdf-java-guide/)
 - [Aspose.PDF Java 的 PDF 数字签名教程](/pdf/java/digital-signatures/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

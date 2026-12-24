@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 掌握 PDF 书签管理：导入和导出 XML 书签
 
 在数字文档管理领域，高效地组织和访问内容是提高生产力的关键。无论您是负责系统自动化的开发人员，还是需要快速访问文档各个部分的专业人士，管理 PDF 文件中的书签都能显著提升效率。本指南将指导您如何使用 Aspose.PDF for .NET 导入和导出书签，并通过 XML 实现无缝的书签管理。
@@ -183,11 +176,3 @@ bookmarkEditor.ExportBookmarksToXML(xmlOutputPath);
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 有了本指南，您现在就能像专业人士一样处理 PDF 书签了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

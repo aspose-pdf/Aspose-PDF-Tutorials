@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi PDF ke HTML dengan Substitusi Font
-
 
 Dalam panduan langkah demi langkah ini, kita akan menjelajahi cara mengonversi dokumen PDF ke HTML dengan substitusi font menggunakan Aspose.PDF untuk Java. Substitusi font merupakan fitur penting saat menangani dokumen PDF yang menggunakan font yang tidak tersedia dalam HTML. Di akhir tutorial ini, Anda akan dapat melakukan konversi tanpa hambatan sambil menjaga integritas dokumen.
 
@@ -120,11 +113,3 @@ Meskipun penggantian font merupakan fitur yang berharga, fitur ini mungkin tidak
 ### Apakah Aspose.PDF untuk Java cocok untuk konversi PDF ke HTML skala besar?
 
 Ya, Aspose.PDF untuk Java sangat cocok untuk konversi PDF ke HTML skala kecil maupun besar. Performanya yang tangguh dan opsi penyesuaiannya menjadikannya pilihan yang andal untuk berbagai proyek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

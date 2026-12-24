@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.PDF .NET：在 C# 中设置 PDF 提交按钮 URL
 
 ## 介绍
@@ -172,11 +165,3 @@ form.Save("path/to/SetSubmitButtonURL_out.pdf");
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 立即利用 Aspose.PDF for .NET 的强大功能来简化您的文档工作流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

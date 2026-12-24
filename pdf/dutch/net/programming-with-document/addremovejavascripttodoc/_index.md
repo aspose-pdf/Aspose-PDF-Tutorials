@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javascript toevoegen en verwijderen aan PDF-document
 
 ## Invoering
@@ -148,11 +142,3 @@ Ja, u kunt een bestaand PDF-bestand laden, toegang krijgen tot de JavaScript-cod
 
 ### Heeft het verwijderen van JavaScript invloed op de rest van de PDF-inhoud?
 Nee, het verwijderen van JavaScript heeft alleen invloed op het script. De inhoud van de PDF blijft ongewijzigd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

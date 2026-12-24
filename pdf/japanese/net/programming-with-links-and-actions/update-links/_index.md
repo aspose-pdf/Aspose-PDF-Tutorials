@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のリンクを更新する
 
 ## 導入
@@ -167,11 +161,3 @@ Aspose.PDF はさまざまなバージョンの .NET Framework をサポート�
 
 ### テスト用の一時ライセンスを取得するにはどうすればよいですか?
 一時ライセンスを申請できます [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

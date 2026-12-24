@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 N-up PDF 레이아웃을 만드는 방법
 
 ## 소개
@@ -162,11 +155,3 @@ Aspose.PDF의 기능에 대한 이해를 심화하려면 PDF 병합, 분할, 주
 - **지원하다**: Aspose 포럼에서 커뮤니티로부터 도움을 받으세요 [여기](https://forum.aspose.com/c/pdf/10). 
 
 오늘부터 N-up PDF 레이아웃을 구현하고 Aspose.PDF for .NET으로 문서 관리 프로세스를 간소화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

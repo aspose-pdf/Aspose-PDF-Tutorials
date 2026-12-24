@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meistern Sie die PDF-Textbearbeitung mit Aspose.PDF für .NET: Drehen und Anpassen von Text in PDFs
 
 ## Einführung
@@ -201,12 +194,3 @@ A: Überprüfen Sie noch einmal Ihre `Position` Koordinaten und stellen Sie sich
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF für .NET-Dokumentation](https://www.aspose.com/docs/display/pdfnet/Home)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

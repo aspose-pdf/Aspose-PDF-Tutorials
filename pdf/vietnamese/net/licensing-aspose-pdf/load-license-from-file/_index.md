@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Giấy phép Từ Tệp
 
 ## Giới thiệu
@@ -111,11 +105,3 @@ Bạn có thể mua giấy phép từ [Trang web Aspose](https://purchase.aspose
 
 ### Có thể áp dụng giấy phép tính cước không?  
 Có, Aspose.PDF hỗ trợ cấp phép theo định mức, cho phép bạn chỉ trả tiền cho các tài nguyên bạn sử dụng. Điều này có thể được thiết lập tương tự bằng cách khởi tạo `Metered` lớp và thiết lập các phím.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

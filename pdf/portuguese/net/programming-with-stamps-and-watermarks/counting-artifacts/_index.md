@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contagem de artefatos em arquivo PDF
 
 ## Introdução
@@ -122,11 +116,3 @@ Você pode conferir o Aspose's [documentação](https://reference.aspose.com/pdf
 
 ### Como faço para comprar uma licença para o Aspose.PDF?  
 Você pode comprar uma licença para Aspose.PDF em seu [página de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prvky struktury textových bloků v PDF pomocí Javy
-
 
 ## Úvod do prvků struktury textových bloků v PDF pomocí Javy
 
@@ -94,11 +87,3 @@ Text v textovém bloku můžete formátovat pomocí Aspose.PDF pro Javu úpravou
 ### Kde najdu další zdroje a dokumentaci k Aspose.PDF pro Javu?
 
 Komplexní dokumentaci a zdroje pro soubor Aspose.PDF pro Javu naleznete na adrese [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

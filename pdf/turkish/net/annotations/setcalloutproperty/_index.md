@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Çağrı Özelliğini Ayarla
 
 ## giriiş
@@ -160,11 +154,3 @@ Evet, Aspose.PDF vurgulamalar, damgalar ve dosya ekleri dahil olmak üzere çeş
 ### Zengin metin içeriği HTML ile mi sınırlı?
 
 The `RichText` özellik, biçimlendirilmiş metin ve temel biçimlendirme eklemenize olanak tanıyan HTML'nin bir alt kümesini destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

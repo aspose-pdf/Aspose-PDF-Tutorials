@@ -59,10 +59,6 @@ title: Cách Gắn Thẻ PDF bằng Aspose.Pdf – Hướng Dẫn Lập Trình T
 url: /vi/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Gắn Thẻ PDF với Aspose.Pdf – Hướng Dẫn Lập Trình Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách gắn thẻ PDF** để các trình đọc màn hình có thể đọc nó như một tài liệu gốc chưa? Bạn không phải là người duy nhất. Khả năng truy cập không còn là một tính năng “nice‑to‑have”; nó đã trở thành điều bắt buộc đối với các ứng dụng hiện đại, và cách nhanh nhất để đạt được điều này là **thêm thẻ vào PDF** một cách lập trình. Trong hướng dẫn này, chúng ta sẽ đi qua các bước chính xác để **tạo PDF có khả năng truy cập** và **lưu PDF có khả năng truy cập** bằng thư viện mạnh mẽ Aspose.Pdf cho .NET.
@@ -264,14 +260,8 @@ Bạn có cách tiếp cận nào khác? Hãy chia sẻ trong phần bình luậ
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Tag PDF with Aspose.PDF for Java - Accessible PDFs](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
 - [How to Tag PDF in Java using Aspose.PDF: A Complete Guide for Accessibility and Structuring](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
 - [How to Create Accessible PDFs with Images Using Aspose.PDF for Java](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

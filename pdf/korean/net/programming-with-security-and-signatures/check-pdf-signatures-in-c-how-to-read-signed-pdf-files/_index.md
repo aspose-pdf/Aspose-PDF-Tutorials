@@ -19,10 +19,6 @@ title: C#에서 PDF 서명 확인 – 서명된 PDF 파일 읽는 방법
 url: /ko/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 서명 확인 – 서명된 PDF 파일 읽는 방법
 
 머리카락을 뽑지 않고도 **PDF 서명 확인** 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 PDF에 디지털 서명이 포함되어 있는지, 포함되어 있다면 그 서명의 이름이 무엇인지 확인하려 할 때 벽에 부딪히곤 합니다. 좋은 소식은? 몇 줄의 C# 코드와 **Aspose.Pdf** 라이브러리만 있으면 **서명된 PDF** 문서를 순식간에 **읽을 수** 있다는 것입니다.
@@ -221,8 +217,3 @@ C#에서 Aspose.Pdf를 사용해 **PDF 서명을 확인**하고 **서명된 PDF*
 자유롭게 실험해 보세요—예를 들어 로깅을 추가하거나 로직을 재사용 가능한 서비스 클래스로 감싸는 식으로. 가능성은 마주하게 될 PDF만큼이나 다양합니다.
 
 질문이 있거나 문제가 발생하거나, 이 스니펫을 확장한 경험을 공유하고 싶다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, PDF 안에 어떤 서명이 들어있는지 정확히 알 수 있는 안심을 누리세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

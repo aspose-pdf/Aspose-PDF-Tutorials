@@ -22,10 +22,6 @@ title: สร้าง PDF จาก JPG ด้วย C# – คู่มือ�
 url: /th/net/document-conversion/create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก JPG ด้วย C# – คู่มือเต็มพร้อมการครอปและเพิ่มหน้าใหม่
 
 เคยต้อง **สร้าง PDF จาก JPG** แต่ไม่แน่ใจว่าจะเก็บเฉพาะส่วนที่ต้องการได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายแอป—เช่น ใบแจ้งหนี้, ใบเสร็จ, หรืออัลบั้มรูป—นักพัฒนาต้องแปลงภาพเป็น PDF พร้อมตัดขอบที่ไม่ต้องการออก  
@@ -256,8 +252,3 @@ Aspose.Pdf จัดการ PNG เหมือน JPEG หากต้นท�
 - **รวม PDF หลายไฟล์** ด้วย `pdfDocument.Pages.AddRange(otherDoc.Pages);`  
 
 หัวข้อเหล่านี้ต่อยอดจากพื้นฐานที่คุณเพิ่งเรียนรู้ ทำให้คุณพร้อมสำรวจต่อไป
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

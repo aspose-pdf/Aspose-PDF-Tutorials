@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF 掌握 Java 中的带标签 PDF 操作
 
 ## 介绍
@@ -191,11 +186,3 @@ document.save(dataDir + "/ModifiedTaggedPDF.pdf");
 - [下载最新版本](https://releases.aspose.com/pdf/java/)
 - [购买订阅](https://purchase.aspose.com/buy)
 - 免费试用信息
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

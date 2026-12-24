@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مرفق في ملف PDF
 
 ## مقدمة
@@ -127,11 +121,3 @@ Console.WriteLine("\nSample text file attached successfully.\nFile saved at " + 
 
 ### كيف أحصل على الدعم لـ Aspose.PDF؟
 يمكنك الحصول على الدعم من خلال زيارة [منتدى Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

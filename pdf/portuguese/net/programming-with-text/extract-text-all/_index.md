@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair texto inteiro em arquivo PDF
 
 ## Introdução
@@ -147,11 +141,3 @@ Você pode encontrar suporte e discussões na comunidade em [Fórum Aspose](http
 
 ### Em quais formatos posso salvar o texto extraído?
 Você pode salvar o texto em vários formatos, como `.txt`, `.docx`, ou mesmo diretamente em um banco de dados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

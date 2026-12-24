@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عناصر هيكل PDF
-
 
 ## استكشف أساسيات بنية PDF
 
@@ -44,11 +37,3 @@
 إتقان عناصر بنية كتلة النص في PDF في Java - دليل خطوة بخطوة باستخدام Aspose.PDF لـ Java.
 ### [عناصر بنية النص في PDF باستخدام Java](./text-structure-elements-in-pdf-using-java/)
 تعلّم كيفية التعامل مع هياكل نصوص PDF في جافا باستخدام Aspose.PDF لجافا. استكشف أدلةً خطوة بخطوة مع الكود المصدري لمعالجة نصوص PDF بكفاءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer un champ de formulaire dans un document PDF
 
 ## Introduction
@@ -103,11 +97,3 @@ Vous pouvez lister tous les champs de formulaire dans le document à l'aide de l
 
 ### Où puis-je obtenir de l'aide pour Aspose.PDF ?
 Vous pouvez obtenir de l'aide sur le forum communautaire Aspose [ici](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

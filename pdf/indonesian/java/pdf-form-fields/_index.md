@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bidang Formulir PDF
-
 
 Formulir PDF merupakan alat penting untuk mengumpulkan dan memproses data. Dengan Aspose.PDF untuk Java, Anda dapat dengan mudah membuat, menyesuaikan, dan memanipulasi kolom formulir dalam dokumen PDF Anda. Dalam rangkaian tutorial ini, kami akan memandu Anda melalui seluk-beluk manajemen kolom formulir PDF menggunakan Java. Dari kolom formulir dasar seperti kotak teks dan tombol hingga elemen yang lebih canggih seperti tanda tangan digital, tutorial kami mencakup semuanya.
 
@@ -51,11 +44,3 @@ Pelajari cara mengontrol kualitas gambar saat menambahkan stempel gambar ke PDF 
 Pelajari cara menyelaraskan objek stempel teks dengan tepat dalam PDF menggunakan Java dengan Aspose.PDF untuk Java. Tingkatkan tampilan dan keterbacaan dokumen.
 ### [Ekstrak Teks dari Anotasi Stempel di PDF menggunakan Java](./extract-text-from-stamp-annotation-in-pdf-using-java/)
 Pelajari cara mengekstrak teks dari Stamp Annotations dalam PDF menggunakan Java dengan panduan lengkap ini. Gunakan Aspose.PDF untuk Java untuk pemrosesan dokumen PDF yang efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

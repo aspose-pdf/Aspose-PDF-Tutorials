@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera bilder från en PDF-fil med hjälp av Java
-
 
 I den här steg-för-steg-guiden utforskar vi hur man extraherar bilder från en PDF-fil med hjälp av Java och Aspose.PDF för Java-biblioteket. Bildextrahering från PDF-filer kan vara en värdefull uppgift i olika applikationer, från innehållsanalys till bildmanipulation. I slutet av den här handledningen kommer du att kunna extrahera bilder från PDF-filer effektivt med hjälp av Java.
 
@@ -88,11 +81,3 @@ Aspose.PDF för Java stöder olika PDF-format och är kompatibelt med en mängd 
 ### Var kan jag hitta fler resurser och dokumentation?
 
 Du hittar omfattande dokumentation, handledningar och exempel för Aspose.PDF för Java på webbplatsen: [Aspose.PDF för Java-dokumentation](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

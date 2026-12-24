@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF ファイルに XMPMetadata を設定する
 
 ## 導入
@@ -109,7 +103,6 @@ Console.WriteLine("\nXMP metadata in a pdf file setup successfully.\nFile saved 
 
 これで完了です！Aspose.PDF for .NET を使って、ほんの数ステップで PDF ファイルに XMP メタデータを設定する方法を学びました。これは、作成日、カスタムプロパティ、その他ドキュメントにとって重要なメタデータなど、PDF ファイルに追加情報を追加するのに最適な方法です。
 
-
 ## よくある質問
 
 ### PDF ファイルの XMP メタデータとは何ですか?  
@@ -126,11 +119,3 @@ XMP メタデータとは、作成日、作成者、カスタム プロパティ
 
 ### 暗号化された PDF のメタデータを変更できますか?  
 PDF が暗号化されている場合は、メタデータを変更する前にまず復号化する必要があります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

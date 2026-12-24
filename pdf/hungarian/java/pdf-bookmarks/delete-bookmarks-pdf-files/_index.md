@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvjelzők törlése PDF fájlokból
-
 
 ## Bevezetés a könyvjelzők PDF fájlokból való törléséhez az Aspose.PDF for Java használatával
 
@@ -154,11 +147,3 @@ Az Aspose.PDF for Java egy kereskedelmi célú könyvtár, és bizonyos felhaszn
 ### Hol találok további Aspose.PDF Java dokumentációt és forrásokat?
 
 Az Aspose.PDF for Java fájl átfogó dokumentációját és forrásait az Aspose dokumentációs linken találja: [Aspose.PDF Java dokumentációhoz](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

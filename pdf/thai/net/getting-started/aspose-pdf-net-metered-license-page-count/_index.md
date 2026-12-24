@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้ Aspose.PDF .NET: การใช้สิทธิ์ใช้งานแบบวัดปริมาณและการเรียกค้นจำนวนหน้า PDF
 
 ## การแนะนำ
@@ -179,11 +172,3 @@ Console.WriteLine(doc.Pages.Count);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 บทช่วยสอนนี้มีวัตถุประสงค์เพื่อให้คำแนะนำที่ครอบคลุมสำหรับนักพัฒนาที่ต้องการใช้ประโยชน์จากความสามารถของ Aspose.PDF ในแอปพลิเคชัน .NET ของตน ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

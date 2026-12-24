@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF에서 내장 파일을 열고 추출하는 방법
 
 ## 소개
@@ -182,12 +175,3 @@ A5: 네, 대체로 호환됩니다. 하지만 공식 문서에서 특정 버전�
 - **지원 포럼:** [Aspose PDF 지원](https://forum.aspose.com/c/pdf/10)
 
 지금 당장 Aspose.PDF for .NET으로 여정을 시작하고 문서 관리 프로세스를 간소화하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

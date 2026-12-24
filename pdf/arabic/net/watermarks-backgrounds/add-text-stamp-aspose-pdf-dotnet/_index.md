@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة ومحاذاة طوابع النص في ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -189,11 +182,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY/StampedPDF_out.pdf");
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 مع هذا الدليل، أنت جاهز تمامًا لبدء إضافة وتنسيق طوابع النصوص في مستندات PDF باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как рисовать диагональные линии на странице PDF с помощью Aspose.PDF для Java
 
 ## Введение
@@ -176,11 +171,3 @@ doc.save(outputDir + "Line_Across_Page.pdf");
 - **Скачать**: Получите последнюю версию с сайта [Центр выпуска Aspose](https://releases.aspose.com/pdf/java/).
 - **Покупка и пробная версия**: Посещать [Покупка Aspose](https://purchase.aspose.com/buy) для лицензий и испытаний.
 - **Поддерживать**Присоединяйтесь к обсуждениям или обратитесь за помощью по адресу [Форумы Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

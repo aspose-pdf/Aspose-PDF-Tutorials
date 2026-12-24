@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SWF 파일을 PDF 주석으로 추가
 
 ## 소개
@@ -126,11 +120,3 @@ SWF 파일의 크기는 PDF 문서의 전체 크기에 영향을 미칠 수 있�
 
 ### PDF에서 기존 SWF 주석을 제거하거나 바꿀 수 있나요?
 예, 주석을 제거하거나 교체하려면 다음 위치에 액세스하세요. `Annotations` 페이지를 수집하고 적절한 방법을 사용합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

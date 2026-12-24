@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zamienić pierwsze wystąpienie tekstu w pliku PDF za pomocą Aspose.PDF dla platformy .NET
 
 ## Wstęp
@@ -172,12 +165,3 @@ A: Sprawdź kryteria wyszukiwania, upewnij się, że używasz właściwej wersji
 - **Forum wsparcia**: [Zadaj pytanie tutaj](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę z przetwarzaniem plików PDF dzięki Aspose.PDF dla platformy .NET i usprawnij przetwarzanie dokumentów w swoich aplikacjach!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

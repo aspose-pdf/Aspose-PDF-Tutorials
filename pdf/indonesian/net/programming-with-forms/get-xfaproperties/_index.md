@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan XFAProperties
 
 ## Perkenalan
@@ -133,12 +127,3 @@ Anda bisa mendapatkan dukungan dengan mengunjungi forum Aspose [Di Sini](https:/
 
 ### Apakah ada lisensi sementara yang tersedia?
 Ya, Anda dapat meminta lisensi sementara untuk Aspose.PDF [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

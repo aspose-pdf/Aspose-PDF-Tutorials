@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengekstrak Teks dari Kolom PDF menggunakan Aspose.PDF untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -204,12 +197,3 @@ Apa selanjutnya? Jelajahi lebih banyak fitur di [Dokumentasi Aspose](https://ref
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah memanfaatkan potensi penuh Aspose.PDF untuk .NET hari ini, dan ubah cara Anda menangani data PDF di aplikasi Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

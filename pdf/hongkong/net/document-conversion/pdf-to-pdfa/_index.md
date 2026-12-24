@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 轉 PDFA
 
 ## 介紹
@@ -117,7 +111,6 @@ Console.WriteLine("\nPDF file converted to PDF/A-1b compliant PDF.\nFile saved a
 
 現在您已經擁有了它——一個簡單、循序漸進的指南，使用 Aspose.PDF for .NET 將 PDF 轉換為符合 PDF/A 標準的文件。只需幾行程式碼，您就可以確保您的檔案以符合要求的格式保存，經得起時間的考驗。
 
-
 ## 常見問題解答
 
 ### 什麼是 PDF/A？
@@ -134,11 +127,3 @@ PDF/A 是 PDF 的 ISO 標準化版本，專為電子文件的數位保存而設�
 
 ### 我可以在哪裡獲得 Aspose.PDF 的支援？
 如需任何協助，請隨時訪問 [Aspose 支援論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

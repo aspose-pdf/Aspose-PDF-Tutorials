@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw łącze docelowe w pliku PDF
 
 ## Wstęp
@@ -134,11 +128,3 @@ Bardziej szczegółową dokumentację można znaleźć [Tutaj](https://reference
 
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.PDF?
 Możesz uzyskać dostęp do [forum wsparcia](https://forum.aspose.com/c/pdf/10) w celu uzyskania pomocy lub zapytania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

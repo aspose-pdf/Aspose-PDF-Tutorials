@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stiltabellcell
 
 ## Introduktion
@@ -190,11 +184,3 @@ Absolut! Du kan ange olika teckensnitt med hjälp av `TextState` objekt för var
 
 ### Hur laddar jag ner Aspose.PDF för .NET?  
 Du kan ladda ner den från [utgivningssida](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

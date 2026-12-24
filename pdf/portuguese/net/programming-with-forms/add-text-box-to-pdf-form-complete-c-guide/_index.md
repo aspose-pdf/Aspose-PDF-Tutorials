@@ -64,10 +64,6 @@ title: Adicionar Caixa de Texto ao Formulário PDF – Guia Completo em C#
 url: /pt/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Caixa de Texto a Formulário PDF – Guia Completo em C#
 
 Já precisou **adicionar caixa de texto a um formulário PDF** mas não tinha certeza de quais chamadas de API usar? Você não está sozinho. Seja construindo um coletor de feedback, um portal de assinatura de contratos ou um simples campo de comentário, uma caixa de texto preenchível é a solução ideal. Neste guia vamos percorrer os passos exatos para **criar caixa de texto PDF preenchível** e também responder à pergunta comum **como adicionar campo de comentário PDF** usando Aspose.PDF para .NET.
@@ -267,8 +263,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como Adicionar Campos TextBox em PDFs Usando Aspose.PDF para .NET&#58; Um Guia Passo a Passo](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [Como Adicionar e Extrair Campos de Formulário PDF Usando Aspose.PDF para .NET&#58; Um Guia Abrangente](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [Como Adicionar Dicas de Ferramentas ao Texto PDF Usando Aspose.PDF para .NET (Formulários & Anotações)](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

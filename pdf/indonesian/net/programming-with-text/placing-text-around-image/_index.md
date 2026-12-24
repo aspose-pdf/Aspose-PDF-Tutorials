@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menempatkan Teks di Sekitar Gambar dalam File PDF
 
 ## Perkenalan
@@ -193,11 +187,3 @@ Ya, menggunakan `MarginInfo` Objek ini memungkinkan Anda untuk mengontrol paddin
 
 ### Apakah mungkin untuk menambahkan tautan ke teks?
 Tentu saja! Anda dapat menyematkan hyperlink dalam teks berformat HTML menggunakan `<a>` menandai.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

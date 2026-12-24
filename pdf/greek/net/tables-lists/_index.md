@@ -5,20 +5,12 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οδηγοί για πίνακες και λίστες σε PDF για το Aspose.PDF .NET
 
 Μάθετε πώς να δημιουργείτε καλά δομημένα έγγραφα PDF με τα εκπαιδευτικά μας σεμινάρια Aspose.PDF .NET για πίνακες και λίστες. Αυτοί οι λεπτομερείς οδηγοί δείχνουν πώς να δημιουργείτε και να μορφοποιείτε πίνακες, να εφαρμόζετε λίστες και περιεχόμενο με κουκκίδες, να εξάγετε δεδομένα σε πίνακες και να διαχειρίζεστε στυλ πινάκων μέσω προγραμματισμού. Κάθε εκπαιδευτικό σεμινάριο περιλαμβάνει λειτουργικά παραδείγματα κώδικα C# που δείχνουν πώς να δημιουργείτε επαγγελματικά έγγραφα PDF με συνεπή μορφοποίηση και δομημένο περιεχόμενο που βελτιώνει την αναγνωσιμότητα και την παρουσίαση των δεδομένων.
 
 ## Διαθέσιμα εκπαιδευτικά βίντεο
 
-
-{{< tutorial-card link="./style-table-cells/" title="Προσαρμόστε το φόντο, τα περιγράμματα και το padding των κελιών πίνακα σε PDF με το Aspose.Pdf for .NET" imgSrc="./style-table-cells/images/thumb.png" >}}
 ### [Προσθήκη λίστας με ταξινόμηση HTML σε PDF με το Aspose.PDF .NET](./add-html-ordered-list-pdf-aspose-net/)
 Ένα σεμινάριο κώδικα για το Aspose.PDF Net
 
@@ -98,11 +90,3 @@
 - [Λήψη Aspose.PDF για το Διαδίκτυο](https://releases.aspose.com/pdf/net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

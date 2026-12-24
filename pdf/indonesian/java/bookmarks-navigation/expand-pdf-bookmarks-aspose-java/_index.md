@@ -45,11 +45,6 @@ url: /id/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memperluas Bookmark di PDF menggunakan Aspose.PDF untuk Java
 
 Jika Anda pernah membuka PDF yang sangat besar dan harus mengklik panel outline secara manual, Anda tahu betapa menjengkelkannya hal itu. Dalam **tutorial Aspose PDF Java** ini kami akan menunjukkan **cara memperluas bookmark** secara otomatis sehingga pembaca melihat seluruh daftar isi saat file dibuka. Anda akan belajar memuat PDF, mengonfigurasi mode halaman penampil, memperluas setiap entri outline, dan menyimpan hasilnya — hanya dengan beberapa baris kode Java.
@@ -201,12 +196,3 @@ A5: Tentu saja. Dapatkan lisensi dari [Halaman Pembelian Aspose](https://purchas
 - [Cara Membuat Bookmark PDF dan Mengelola Navigasi Menggunakan Aspose.PDF untuk Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Cara Memperbarui Bookmark PDF Menggunakan Aspose.PDF untuk Java: Panduan Langkah demi Langkah](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Mengambil Bookmark PDF Java dengan Aspose.PDF – Panduan Lengkap](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

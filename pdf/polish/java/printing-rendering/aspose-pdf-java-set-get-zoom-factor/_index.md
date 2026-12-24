@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java: Jak ustawić i uzyskać poziomy powiększenia PDF w celu udoskonalenia prezentacji dokumentu
 
 ## Wstęp
@@ -185,11 +180,3 @@ Akcja otwierania stosuje powiększenie, gdy dokument jest otwierany. Powiększen
 - **Pobierz Aspose.PDF**:Pobierz najnowszą wersję z [Wydania Aspose](https://releases.aspose.com/pdf/java/).
 - **Zakup i bezpłatna wersja próbna**:Rozpocznij od wersji próbnej lub kup licencję za pośrednictwem [Strona zakupu Aspose](https://purchase.aspose.com/buy).
 - **Wsparcie**:Dołącz do dyskusji i uzyskaj pomoc na [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

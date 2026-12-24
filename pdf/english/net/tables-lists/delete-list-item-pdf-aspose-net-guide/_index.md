@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Delete List Items from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -174,12 +167,3 @@ A4: Ensure that your license path is correct and that you've properly initialize
 - **Support**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey to mastering Aspose.PDF for .NET by exploring these resources and enhancing your document handling capabilities!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

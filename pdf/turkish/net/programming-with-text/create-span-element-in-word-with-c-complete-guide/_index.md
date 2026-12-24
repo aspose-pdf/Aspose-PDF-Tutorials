@@ -44,10 +44,6 @@ title: C# ile Word'de Span Öğesi Oluşturma – Tam Kılavuz
 url: /tr/net/programming-with-text/create-span-element-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'de C# ile Span Elementi Oluşturma – Tam Kılavuz
 
 Word belgesi içinde **span element** oluşturmanız gerektiğinde, nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz—birçok geliştirici, programatik Word manipülasyonuna ilk kez göz attıklarında bu sorunu yaşar. Bu rehberde **span ekleme**, onu hassas bir şekilde konumlandırma ve hatta özel bir etiket ekleme konularını, temiz C# kodu ile adım adım göstereceğiz.
@@ -212,8 +208,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [PDF'de Java Kullanarak Element İçine Yapı Elemanı Ekleme](/pdf/english/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
 - [Aspose.PDF for Java Kullanarak PDF'lere Metin Ekleme: Kapsamlı Kılavuz](/pdf/english/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
 - [Aspose.PDF for Java Kullanarak PDF'lere Metin Damgası Ekleme](/pdf/english/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

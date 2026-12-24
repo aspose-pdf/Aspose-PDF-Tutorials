@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用註釋刪除文本
-
 
 ## 使用註釋刪除文字的簡介
 
@@ -103,11 +96,3 @@ Aspose.PDF for Java 與各種 Java 版本相容。確保選擇與您的 Java 環
 ### 在哪裡可以找到有關 Aspose.PDF for Java 的更多資源和文件？
 
 如需全面的文件和更多資源，請造訪 Aspose.PDF for Java 文件頁面： [這裡](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

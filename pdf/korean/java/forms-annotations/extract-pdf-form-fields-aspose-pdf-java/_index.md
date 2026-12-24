@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 PDF 양식 필드를 추출하는 방법
 
 ## 소개
@@ -147,11 +142,3 @@ Aspose.PDF로 더 많은 도전을 해볼 준비가 되셨나요? 다양한 기�
 - [무료 체험판](https://releases.aspose.com/pdf/java/)
 - [임시 면허 정보](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

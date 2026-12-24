@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textausrichtung für Tabellenzeileninhalte
 
 ## Einführung
@@ -144,11 +138,3 @@ Ja, Aspose.PDF kann nahtlos in Webanwendungen integriert werden, die auf .NET-Fr
 
 ### Wo erhalte ich Support für Aspose.PDF?
 Bei Fragen oder Problemen können Sie sich an den Aspose-Community-Support wenden [Hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

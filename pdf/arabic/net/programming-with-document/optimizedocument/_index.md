@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين مستند PDF
 
 ## مقدمة
@@ -117,11 +111,3 @@ pdfDocument.Save(dataDir);
 
 ### هل يمكنني التراجع عن التحسين؟
 لا، بمجرد تحسين ملف PDF وحفظه، تصبح التغييرات دائمة. يُنصح دائمًا بالاحتفاظ بنسخة احتياطية من الملف الأصلي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,23 +74,11 @@ og_description: Podívejte se, jak přeskočit vybrané oblasti při porovnání
 og_image_alt: Průvodce ukazující porovnání PDF vedle sebe s vyloučenými obdélníkovými oblastmi pomocí Aspose.Pdf pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Porovnejte PDF soubory při ignorování konkrétních oblastí pomocí Aspose.Pdf pro .NET
 Tento tutoriál ukazuje, jak porovnat dva PDF dokumenty vedle sebe pomocí Aspose.Pdf pro .NET při vyloučení určených obdélníkových oblastí z analýzy. Definováním vylučovacích oblastí v každém souboru se vytvořený diff PDF zvýrazní pouze změny, které jsou podstatné, což usnadňuje soustředit se na relevantní rozdíly.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/exclude-areas" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -131,12 +119,3 @@ A: Aspose.Pdf tiše ignoruje obdélníky, které jsou zcela mimo stránku; nemaj
 
 **Q: Jak mohu vyloučit stejnou oblast na každé stránce PDF?**  
 A: Pole `ExcludeAreas` se vztahují na každou stránku, takže je potřeba přidat stejný `Rectangle` do kolekce každé stránky (např. projít `pdf.Pages` a přiřadit pole) před voláním `SideBySidePdfComparer.Compare`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

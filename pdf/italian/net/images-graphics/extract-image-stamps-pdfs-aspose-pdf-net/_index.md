@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial: Estrazione di timbri immagine da PDF utilizzando Aspose.PDF .NET
 
 ## Introduzione
@@ -180,11 +173,3 @@ Per esplorare ulteriormente le capacità di Aspose.PDF, ti consigliamo di consul
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Padroneggiando queste tecniche, puoi migliorare le tue capacità di elaborazione PDF e semplificare i flussi di lavoro documentali utilizzando Aspose.PDF per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

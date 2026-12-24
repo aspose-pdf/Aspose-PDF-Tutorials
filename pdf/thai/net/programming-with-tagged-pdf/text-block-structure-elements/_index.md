@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # องค์ประกอบโครงสร้างบล็อกข้อความ
 
 ## การแนะนำ
@@ -162,11 +156,3 @@ PDF ที่มีแท็กจะมีข้อมูลเมตาที�
 
 ### ฉันจะปรับปรุงการเข้าถึง PDF ของฉันเพิ่มเติมได้อย่างไร
 คุณสามารถปรับปรุงการเข้าถึงได้โดยการเพิ่มแท็กที่ละเอียดมากขึ้น ข้อความอื่นสำหรับรูปภาพ และใช้องค์ประกอบโครงสร้างความหมายเพื่อมอบประสบการณ์ที่สมบูรณ์ยิ่งขึ้นสำหรับเทคโนโลยีช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

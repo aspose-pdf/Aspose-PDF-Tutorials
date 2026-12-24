@@ -25,10 +25,6 @@ title: Cách redact PDF trong C# – Ẩn văn bản PDF & Xóa nội dung PDF
 url: /vi/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xóa thông tin trong PDF bằng C# – Ẩn Văn bản PDF & Xóa Nội dung PDF
 
 Bạn đã bao giờ tự hỏi **cách xóa thông tin trong pdf** mà không phải mất hàng giờ chơi với các công cụ của bên thứ ba? Bạn không phải là người duy nhất. Trong nhiều dự án yêu cầu tuân thủ nghiêm ngặt, bạn cần ẩn văn bản pdf, loại bỏ dữ liệu mật, và vẫn giữ phần còn lại của tài liệu nguyên vẹn.  
@@ -210,8 +206,3 @@ Bây giờ bạn đã có một giải pháp vững chắc, sẵn sàng cho môi
 Hãy thử trên các tệp của bạn, thử nghiệm với nhiều hình chữ nhật, và thậm chí tự động hoá quy trình cho các pipeline xóa thông tin hàng loạt. Nếu gặp bất kỳ vấn đề nào, hãy để lại bình luận bên dưới – chúc lập trình vui!
 
 ![ví dụ cách xóa thông tin pdf](redaction-example.png){: .align-center alt="ví dụ cách xóa thông tin pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

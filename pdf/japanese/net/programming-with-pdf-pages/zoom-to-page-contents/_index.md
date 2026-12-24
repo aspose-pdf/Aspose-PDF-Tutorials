@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルのページコンテンツにズーム
 
 ## 導入
@@ -166,11 +160,3 @@ Aspose.PDF には、PDF 操作スキルを飛躍的に向上させる豊富な�
 
 ### Aspose 製品のサポートはどこで受けられますか?
 サポートはAsposeフォーラムから受けられます [ここ](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

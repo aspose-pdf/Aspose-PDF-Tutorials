@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFのタグと構造
 
 PDFのタグと構造は、アクセシビリティが高く整理されたPDFドキュメントを作成する上で重要な役割を果たします。このチュートリアルシリーズでは、Aspose.PDF for Javaのパワーを活用して、PDFのタグと構造要素を効率的に操作する方法を解説します。これらのチュートリアルは、初心者から経験豊富な開発者まで、PDFのアクセシビリティの重要性と、Javaを使用してシームレスに実現する方法を理解するのに役立ちます。
@@ -42,11 +36,3 @@ JavaとAspose.PDF for Javaを使用して、PDFドキュメント内の表を作
 Aspose.PDF for Java を使用して、Java で PDF ドキュメントのカスタム タグ名を設定する方法を学習します。
 ### [Javaを使用したPDFのイラスト構造要素](./illustration-structure-elements-in-pdf-using-java/)
 Aspose.PDF で Java を使用して PDF ファイルにイラストや構造要素を作成する方法を学習します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

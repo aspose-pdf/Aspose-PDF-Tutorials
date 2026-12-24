@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Linkszerkezeti elemek
 
 ## Bevezetés
@@ -208,11 +202,3 @@ Igen, a span elemek használatával alkalmazhatsz szövegstílusokat.
 
 ### Lehetséges belső dokumentumhivatkozásokat létrehozni?  
 Természetesen! Hivatkozhatsz ugyanazon dokumentum egyes szakaszaira.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

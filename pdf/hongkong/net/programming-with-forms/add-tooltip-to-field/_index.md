@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在欄位中新增工具提示
 
 ## 介紹
@@ -119,11 +113,3 @@ Console.WriteLine("\nTooltip added successfully.\nFile saved at " + dataDir);
 
 ### 新增工具提示會增加 PDF 檔案的大小嗎？  
 新增工具提示對檔案大小的影響很小，因此您不會注意到任何明顯的差異。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

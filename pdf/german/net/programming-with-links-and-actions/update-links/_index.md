@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Links in PDF-Datei aktualisieren
 
 ## Einführung
@@ -167,11 +161,3 @@ Sie können Unterstützung in ihren [Forum](https://forum.aspose.com/c/pdf/10).
 
 ### Wie erhalte ich eine temporäre Lizenz zum Testen?
 Sie können eine temporäre Lizenz anfordern [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

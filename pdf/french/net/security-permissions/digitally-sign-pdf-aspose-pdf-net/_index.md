@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment signer numériquement un document PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -188,11 +181,3 @@ Prêt à améliorer vos capacités de traitement PDF ? Essayez ces solutions d�
    - Oui, vous pouvez parcourir plusieurs fichiers PDF en appliquant le processus de signature de manière itérative à l'aide de techniques de traitement par lots.
 3. **Comment gérer les différents types d’autorisations d’accès lors de la vérification de la signature ?**
    - Utiliser `DocMDPAccessPermissions` pour spécifier et vérifier différents niveaux d'autorisation lors de la vérification des documents signés.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

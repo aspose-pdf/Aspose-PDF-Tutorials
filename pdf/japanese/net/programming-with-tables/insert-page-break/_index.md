@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルに改ページを挿入する
 
 ## 導入
@@ -160,11 +154,3 @@ PDF の改ページは目に見える線を作成しません。単にコンテ�
 
 ### PDF レイアウトを動的に管理することは可能ですか?  
 はい、Aspose.PDF には、改ページや余白などの処理を含め、レイアウトを動的に管理するためのさまざまなツールが用意されています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

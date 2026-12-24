@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.PDF का उपयोग करके PDF से टेक्स्ट निकालें: एक डेवलपर गाइड
 
 आज के डिजिटल युग में, डेटा प्रोसेसिंग या सामग्री विश्लेषण को स्वचालित करने की चाह रखने वाले डेवलपर्स के लिए PDF दस्तावेज़ों से टेक्स्ट निकालना एक महत्वपूर्ण कार्य है। यह ट्यूटोरियल आपको बताएगा कि जावा के लिए Aspose.PDF का उपयोग करके इसे कैसे प्राप्त किया जाए, जो न्यूनतम परेशानी के साथ एक मजबूत समाधान प्रदान करता है।
@@ -158,11 +153,3 @@ A5. हां, अपाचे पीडीएफबॉक्स और आई�
 - **डाउनलोड करना**: [Aspose.PDF रिलीज़](https://releases.aspose.com/pdf/)
 - **लाइसेंस**: [लाइसेंस प्राप्त करें](https://purchase.aspose.com/buy)
 - **सामुदायिक मंच**: [चर्चा में शामिल हों](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

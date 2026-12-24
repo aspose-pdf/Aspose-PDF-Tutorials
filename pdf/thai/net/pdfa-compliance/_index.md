@@ -5,12 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทช่วยสอนการปฏิบัติตาม PDF/A สำหรับ Aspose.PDF .NET
 
 เรียนรู้การสร้างเอกสาร PDF คุณภาพระดับเอกสารเก็บถาวรด้วยบทช่วยสอน Aspose.PDF ที่ครอบคลุมของเราเพื่อให้เป็นไปตามมาตรฐาน PDF/A ใน .NET คำแนะนำโดยละเอียดเหล่านี้จะแสดงวิธีการสร้างเอกสารที่เป็นไปตามมาตรฐาน PDF/A-1b, PDF/A-2b และ PDF/A-3b ตรวจสอบ PDF ที่มีอยู่ให้สอดคล้องกับมาตรฐานการปฏิบัติตาม แปลง PDF มาตรฐานเป็นรูปแบบเอกสารเก็บถาวร และแก้ไขปัญหาการปฏิบัติตามมาตรฐานทั่วไป บทช่วยสอนแต่ละบทมีตัวอย่างโค้ด C# ที่ใช้งานได้จริงสำหรับสถานการณ์เอกสารเก็บถาวร ช่วยให้คุณสร้างแอปพลิเคชันที่สร้างเอกสารที่เก็บรักษาได้ในระยะยาวซึ่งเป็นไปตามมาตรฐานสากล
@@ -34,21 +28,17 @@
 ### [Aspose.pdf บันทึกเป็น PDF/X-4: คู่มือทีละขั้นตอน](./aspose-pdf-save-as-pdfx4-step-by-step-guide/)
 บทช่วยสอนขั้นตอนการบันทึกไฟล์เป็น PDF/X-4 ด้วย Aspose.PDF
 
-
 ### [วิธีการตรวจสอบ PDF/A-1a ด้วย Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์](./validate-pdf-a-1a-aspose-pdf-dotnet/)
 เรียนรู้วิธีการตรวจสอบการปฏิบัติตามมาตรฐาน PDF/A-1a โดยใช้ Aspose.PDF สำหรับ .NET คู่มือนี้มีคำแนะนำทีละขั้นตอน ตัวอย่างโค้ด และเคล็ดลับการผสานรวม
 
 ### [การตรวจสอบ PDF/A แบบมืออาชีพโดยใช้ Aspose.PDF สำหรับ .NET ใน C#](./master-pdfa-validation-aspose-pdf-net/)
 เรียนรู้วิธีการตรวจสอบเอกสาร PDF ตามมาตรฐาน PDF/A โดยใช้ Aspose.PDF .NET รับรองความสอดคล้องและเพิ่มความน่าเชื่อถือของเอกสารด้วยคู่มือทีละขั้นตอนของเรา
 
-
-
 ### [วิธีสร้าง PDF/A ด้วย C# – คู่มือ Aspose ทีละขั้นตอน](./how-to-create-pdf-a-in-c-step-by-step-aspose-guide/)
 เรียนรู้วิธีสร้างไฟล์ PDF/A ด้วย C# โดยใช้ Aspose.PDF .NET ผ่านขั้นตอนละเอียดและตัวอย่างโค้ด
 
 ### [แปลง PDF เป็น PDF/A ด้วย C# – คู่มือขั้นตอนเต็ม](./convert-pdf-to-pdf-a-in-c-complete-step-by-step-guide/)
 เรียนรู้วิธีแปลงไฟล์ PDF เป็น PDF/A อย่างละเอียดด้วย C# และ Aspose.PDF .NET ในขั้นตอนที่ครบถ้วน
-
 
 ### [วิธีตั้งค่า ICC ใน Aspose PDF – คู่มือ C# ฉบับสมบูรณ์](./how-to-set-icc-in-aspose-pdf-complete-c-guide/)
 คู่มือขั้นตอนเต็มสำหรับการตั้งค่า ICC ใน Aspose.PDF ด้วย C#
@@ -60,11 +50,3 @@
 - [ดาวน์โหลด Aspose.PDF สำหรับ Net](https://releases.aspose.com/pdf/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

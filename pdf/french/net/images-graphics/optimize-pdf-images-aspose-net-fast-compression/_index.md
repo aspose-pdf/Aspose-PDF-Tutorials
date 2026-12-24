@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Réduire rapidement les images dans les PDF avec Aspose.PDF .NET : guide complet
 ## Introduction
 Vous rencontrez des difficultés avec des fichiers PDF volumineux qui mettent un temps fou à charger ou consomment trop d'espace de stockage ? Ce guide présente la puissance d'Aspose.PDF pour .NET, une bibliothèque conçue pour simplifier la gestion de vos PDF en réduisant efficacement la taille des images. Grâce à des techniques de compression rapides, vous réduirez considérablement la taille de vos fichiers tout en conservant des images de haute qualité.
@@ -120,11 +113,3 @@ Ensuite, explorez des fonctionnalités plus avancées de la bibliothèque Aspose
 - **Achat**: Achetez une licence pour un accès complet [ici](https://purchase.aspose.com/buy).
 - **Essai gratuit**:Commencez avec une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Rejoignez les discussions et obtenez de l'aide dans le [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

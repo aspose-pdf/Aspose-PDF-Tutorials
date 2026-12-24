@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un fichier SWF comme annotation PDF
 
 ## Introduction
@@ -126,11 +120,3 @@ La taille du fichier SWF peut affecter la taille globale du document PDF, mais A
 
 ### Puis-je supprimer ou remplacer une annotation SWF existante dans un PDF ?
 Oui, vous pouvez supprimer ou remplacer des annotations en accédant à la `Annotations` collecte d'une page et utilisation des méthodes appropriées.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

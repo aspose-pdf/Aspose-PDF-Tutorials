@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 텍스트 테두리 추가
 
 ## 소개
@@ -161,11 +155,3 @@ Aspose.PDF for .NET을 직접 구매할 수 있습니다. [구매 페이지](htt
 
 ### 임시 면허가 필요한 경우는 어떻게 되나요?
 Aspose는 다음을 제공합니다. [임시 면허](https://purchase.aspose.com/temporary-license/) 제한된 시간 동안 라이브러리를 평가해야 하는 개발자를 위한 옵션입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

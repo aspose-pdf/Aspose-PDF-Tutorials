@@ -53,11 +53,6 @@ url: /vi/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Truy xuất Dấu trang PDF bằng Java với Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -229,9 +224,3 @@ A: Sử dụng `outlineItem.setTitle("New Title")` và sau đó gọi `document.
 - [Thành thạo Trích xuất và Lưu Siêu dữ liệu PDF với Aspose.PDF cho Java](/pdf/java/metadata-document-info/aspose-pdf-java-metadata-extraction-saves/)
 - [Cách Tạo Dấu trang PDF và Quản lý Điều hướng bằng Aspose.PDF cho Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Cách Nhập Dấu trang vào PDF bằng Aspose.PDF cho Java](/pdf/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraire et répertorier des images à partir de fichiers PDF avec Aspose.PDF pour Java : un guide complet
 
 ## Introduction
@@ -167,11 +162,3 @@ A5 : Aspose.PDF est conçu pour fonctionner parfaitement avec les frameworks Ja
 - **Soutien**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Commencez votre voyage avec Aspose.PDF dès aujourd'hui et prenez le contrôle de vos tâches de traitement PDF en Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

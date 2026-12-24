@@ -31,10 +31,6 @@ title: Επικύρωση υπογραφής PDF σε C# – Πλήρης οδη
 url: /el/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επικύρωση Υπογραφής PDF σε C# – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε ποτέ χρειαστεί να **επικυρώσετε υπογραφή PDF** σε μια εφαρμογή .NET αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε ο μόνος—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν δημιουργούν ροές εργασίας εγγράφων που απαιτούν εμπιστοσύνη. Τα καλά νέα είναι ότι με λίγες γραμμές κώδικα μπορείτε να **επαληθεύσετε ψηφιακή υπογραφή PDF**, να ελέγξετε την ακεραιότητά της και ακόμη να αντλήσετε δεδομένα ανάκλησης από έναν διακομιστή OCSP.
@@ -230,8 +226,3 @@ Sig1: Valid ✅
 
 - [verify pdf signature in C# – Πλήρης Οδηγός για Επικύρωση Ψηφιακής Υπογραφής PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Επαλήθευση Ψηφιακής Υπογραφής](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

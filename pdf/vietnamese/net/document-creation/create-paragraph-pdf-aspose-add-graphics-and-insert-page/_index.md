@@ -33,10 +33,6 @@ title: 'Tạo đoạn văn PDF bằng Aspose: thêm đồ họa và chèn trang'
 url: /vi/net/document-creation/create-paragraph-pdf-aspose-add-graphics-and-insert-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo đoạn văn PDF aspose: thêm đồ họa và chèn trang
 
 Nếu bạn cần **create paragraph PDF aspose** khi làm việc với các PDF hiện có, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy cách thêm graphics pdf, thêm đoạn văn vào trang pdf, và truy cập trang pdf cụ thể chỉ trong vài dòng C#.
@@ -176,8 +172,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Tạo tài liệu PDF với Aspose.PDF – Thêm trang, hình dạng & Lưu](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Cách tạo PDF trong C# – Thêm trang, vẽ hình chữ nhật & Lưu](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [Cách thêm một trang trống vào cuối PDF bằng Aspose.PDF for .NET | Hướng dẫn từng bước](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

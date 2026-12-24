@@ -34,10 +34,6 @@ title: Как инициализировать клиент OpenAI и резюм
 url: /ru/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как инициализировать клиент OpenAI и суммировать PDF с помощью ИИ
 
 Если вам нужно **initialize OpenAI client** в проекте .NET и **summarize PDF with AI**, это руководство предоставляет полное, готовое к запуску решение. Вы узнаете, как настроить клиент, создать **summary copilot**, извлечь лаконичное **summary** из PDF и, наконец, **convert summary to PDF** — всё с понятным кодом и объяснениями.
@@ -208,8 +204,3 @@ Summary saved to Summary_out.pdf
 - [Извлечение и конвертация регионов PDF в изображения с Aspose.PDF](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Извлечение и конвертация регионов PDF Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Извлечение и конвертация регионов PDF Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

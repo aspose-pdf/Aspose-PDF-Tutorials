@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 高效删除 PDF 中的所有书签
 
 ## 介绍
@@ -144,12 +137,3 @@ pdfDocument.Save(outputDir + "/DeleteAllBookmarks_out.pdf");
 - **支持论坛：** [Aspose PDF 社区支持](https://forum.aspose.com/c/pdf/10)
 
 立即踏上掌握 Aspose.PDF for .NET 的旅程，并简化您的文档管理流程！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

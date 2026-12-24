@@ -34,10 +34,6 @@ title: Hoe maak je een lege PDF-dictionary met Aspose.PDF in C#
 url: /nl/net/programming-with-document/how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een leeg PDF-dictionary met Aspose.PDF in C#
 
 Als je een **leeg PDF-dictionary** moet **maken** tijdens het verwerken van een PDF‑bestand, laat deze gids je precies zien hoe je dit doet met Aspose.PDF voor .NET. Of je nu transparantie, blend‑modi of een aangepaste graphics‑state aanpast, de onderstaande stappen laten je de `ExtGState`‑dictionary veilig en efficiënt bewerken.
@@ -224,8 +220,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Rechthoeken maken en vullen in PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
 - [Hoe gestippelde lijnen te maken in PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Hoe een lege pagina toevoegen aan het einde van een PDF met Aspose.PDF voor .NET | Stapsgewijze gids](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

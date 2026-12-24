@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chú thích ẩn trong tệp PDF
 
 ## Giới thiệu
@@ -124,11 +118,3 @@ Chỉ cần lặp lại quy trình tạo chú thích cho mỗi chú thích bạn
 
 ### Nếu tài liệu PDF của tôi có nhiều trang thì sao?  
 Bạn có thể chỉ định số trang khi tạo chú thích bằng cách thay đổi `doc.Pages[1]` đến trang chỉ mục mong muốn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cách thiết lập ICC trong chuyển đổi PDF của Aspose – Hướ
 url: /vi/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập ICC trong chuyển đổi Aspose PDF – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách thiết lập ICC** khi chuyển đổi PDF bằng Aspose chưa? Có thể bạn đã gặp phải cơn ác mộng màu sắc lệch sau khi xuất một brochure, hoặc khách hàng yêu cầu tuân thủ PDF/X‑1a cho việc in. Tin tốt là giải pháp khá đơn giản một khi bạn biết các tùy chọn phù hợp.
@@ -183,8 +179,3 @@ Chúng ta vừa trình bày **cách thiết lập ICC** trong quy trình chuyể
 Sẵn sàng cho bước tiếp theo? Hãy thử thay đổi ICC profile sang tiêu chuẩn in khác, hoặc thử nghiệm với `PdfFormat.PDF_A_2U` cho PDF lưu trữ. Mẫu tương tự vẫn áp dụng—chỉ cần điều chỉnh `PdfFormat` và cung cấp profile phù hợp.
 
 Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới hoặc xem tài liệu Aspose.PDF để tìm hiểu sâu hơn về quản lý màu sắc. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

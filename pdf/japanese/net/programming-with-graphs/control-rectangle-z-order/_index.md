@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF ファイル内の四角形の Z 順序を制御する
 
 ## 導入
@@ -147,11 +141,3 @@ Zオーダーとは、視覚要素の重なり順を指します。Zオーダー
 
 ### Aspose.PDF の一時ライセンスを取得できますか?
 もちろんです！臨時免許を申請できます [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

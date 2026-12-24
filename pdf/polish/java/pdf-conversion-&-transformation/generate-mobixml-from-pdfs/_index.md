@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generuj MobiXML z plików PDF
-
 
 ## Wstęp
 
@@ -80,11 +73,3 @@ MobiXML ma pewne ograniczenia w porównaniu do innych formatów e-booków. Upewn
 ### Gdzie mogę znaleźć więcej dokumentacji i zasobów dla pliku Aspose.PDF dla języka Java?
 
 Pełną dokumentację i zasoby dotyczące Aspose.PDF dla języka Java można znaleźć pod adresem [Aspose.PDF dla odniesień do interfejsu API Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

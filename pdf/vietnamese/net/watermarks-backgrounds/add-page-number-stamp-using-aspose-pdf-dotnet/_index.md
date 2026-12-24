@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm dấu số trang vào PDF bằng Aspose.PDF cho .NET
 
 Trong thời đại kỹ thuật số ngày nay, việc quản lý tài liệu hiệu quả là rất quan trọng đối với các doanh nghiệp. Thêm số trang vào PDF giúp tăng khả năng đọc và sắp xếp. Hướng dẫn này sẽ chỉ cho bạn cách thêm dấu số trang vào tài liệu PDF của bạn một cách liền mạch bằng Aspose.PDF cho .NET.
@@ -161,11 +154,3 @@ Bạn đã thành thạo cách thêm dấu số trang vào PDF bằng Aspose.PDF
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để triển khai và tùy chỉnh tem số trang trong tài liệu PDF của mình bằng Aspose.PDF cho .NET. Khám phá thêm để mở khóa các tính năng xử lý tài liệu mạnh mẽ hơn với Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

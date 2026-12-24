@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη συμβουλής εργαλείου σε πεδίο φόρμας PDF με Java
-
 
 ## Εισαγωγή στην Προσθήκη Επεξήγησης Εργαλείου σε Πεδίο Φόρμας PDF με Java
 
@@ -101,11 +94,3 @@ pdfDocument.save("sample.pdf");
 ### Μπορώ να προσθέσω tooltips σε στοιχεία που δεν ανήκουν στη φόρμα σε ένα PDF;
 
 Όχι, οι συμβουλές εργαλείων συνήθως σχετίζονται με πεδία φόρμας σε έγγραφα PDF. Εάν χρειάζεται να προσθέσετε συμβουλές εργαλείων σε στοιχεία που δεν ανήκουν στη φόρμα, ίσως χρειαστεί να εξερευνήσετε άλλες τεχνικές επεξεργασίας PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriels de conversion et d'exportation PDF avec Aspose.PDF .NET
 
 Nos tutoriels de conversion et d'exportation fournissent des conseils complets pour convertir des documents PDF vers et depuis différents formats à l'aide d'Aspose.PDF dans .NET. Ces guides pas à pas couvrent la conversion de PDF vers Word, HTML, images, SVG, XPS et autres formats, ainsi que la création de PDF à partir de ces types de fichiers. Chaque tutoriel inclut des exemples pratiques de code C# pour différents scénarios de conversion, vous aidant à créer des pipelines de traitement de documents robustes qui préservent la fidélité de la mise en forme et l'intégrité du contenu pendant les opérations de conversion.
@@ -281,11 +275,3 @@ Apprenez à sauvegarder un PDF au format HTML puis à le convertir en PDF/X‑4 
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 ### [Comment convertir un PDF en XML avec Aspose.PDF pour .NET : guide étape par étape](./pdf-to-xml-conversion-aspose-pdf-net/)
 Maîtrisez l'art de convertir des documents PDF en XML avec Aspose.PDF pour .NET. Suivez ce guide complet et optimisez la gestion de vos documents.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

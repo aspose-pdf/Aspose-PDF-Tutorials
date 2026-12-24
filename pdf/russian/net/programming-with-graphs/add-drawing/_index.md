@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить рисунок в PDF-файл
 
 ## Введение
@@ -180,11 +174,3 @@ Aspose предлагает бесплатную пробную версию Asp
 ### Как получить поддержку по Aspose.PDF для .NET?
 
 Для получения поддержки вы можете посетить [Форум Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

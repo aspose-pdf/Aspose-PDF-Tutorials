@@ -35,10 +35,6 @@ title: Προσθήκη αρίθμησης Bates σε PDF χρησιμοποιώ
 url: /el/net/programming-with-text/add-bates-numbering-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη αρίθμησης Bates σε PDF χρησιμοποιώντας το Aspose.PDF σε C#
 
 Αν χρειάζεστε **προσθήκη αρίθμησης Bates** σε ένα αρχείο PDF, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δείτε πώς να **φορτώσετε ένα έγγραφο PDF**, να διαμορφώσετε τις επιλογές αρίθμησης Bates και να γράψετε το αριθμημένο αρχείο ξανά στο δίσκο—όλα με το Aspose.PDF για .NET.
@@ -215,8 +211,3 @@ static void ApplyBatesNumbering(string src, string dst, string prefix, int start
 
 - [Δημιουργία PDF Εγγράφου C# – Προσθήκη Αρίθμησης Bates](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
 - [Προσθήκη Αρίθμησης Bates PDF – Οδηγός Βήμα‑Βήμα για Αρίθμηση Σελίδων PDF](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

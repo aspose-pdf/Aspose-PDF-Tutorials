@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elementos de estructura en línea
 
 ## Introducción
@@ -187,11 +181,3 @@ Se puede acceder al soporte a través de [Foro de soporte de Aspose](https://for
 
 ### ¿Cómo puedo comprar la licencia de Aspose.PDF para .NET?
 Puede comprar una licencia directamente desde [página de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

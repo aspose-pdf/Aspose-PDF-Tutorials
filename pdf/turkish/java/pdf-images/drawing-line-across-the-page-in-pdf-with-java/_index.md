@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile PDF'de Sayfa Boyunca Çizgi Çizme
-
 
 ## Java ile PDF'de Sayfa Boyunca Çizgi Çizmeye Giriş
 
@@ -137,11 +130,3 @@ Satırın üstüne metin eklemek için şunu kullanabilirsiniz: `TextFragment` A
 ### Java için Aspose.PDF için daha fazla örnek ve dokümanı nerede bulabilirim?
 
 Aspose.PDF for Java dokümantasyon sayfasında kapsamlı dokümantasyon ve daha fazla örnek bulabilirsiniz: [Burada](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Como marcar PDF com Aspose.Pdf – Guia completo de programação
 url: /pt/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como marcar PDF com Aspose.Pdf – Guia completo de programação
 
 Já se perguntou **como marcar PDF** para que leitores de tela possam lê‑lo como um documento nativo? Você não está sozinho. A acessibilidade não é mais um recurso opcional; é essencial para aplicativos modernos, e a maneira mais rápida de chegar lá é **adicionar tags ao PDF** programaticamente. Neste tutorial, percorreremos os passos exatos para **gerar PDFs acessíveis** e **salvar PDF acessível** usando a poderosa biblioteca Aspose.Pdf para .NET.
@@ -269,8 +265,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Tag PDF with Aspose.PDF for Java - Accessible PDFs](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
 - [How to Tag PDF in Java using Aspose.PDF: A Complete Guide for Accessibility and Structuring](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
 - [How to Create Accessible PDFs with Images Using Aspose.PDF for Java](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

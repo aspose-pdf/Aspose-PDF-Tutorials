@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till indrag i efterföljande rader i PDF-fil
 
 ## Introduktion
@@ -150,11 +144,3 @@ Det finns ingen hård gräns, men för läsbarhetens skull rekommenderas att hå
 
 ### Kan jag kombinera detta med andra textformateringsalternativ?  
 Ja! Du kan kombinera `SubsequentLinesIndent` egenskap med andra textformateringsalternativ som teckenstorlek, färg och justering för att anpassa din text ytterligare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

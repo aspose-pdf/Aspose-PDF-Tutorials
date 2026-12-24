@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에서 공백을 제거하는 방법: 종합 가이드
 
 ## 소개
@@ -197,11 +190,3 @@ A: 네, 각 페이지를 반복하면서 동일한 논리를 적용해 빈 공�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 오늘 솔루션을 구현하여 Aspose.PDF for .NET으로 간소화된 PDF 처리를 경험해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

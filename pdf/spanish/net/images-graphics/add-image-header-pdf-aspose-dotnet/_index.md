@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar un encabezado de imagen a archivos PDF con Aspose.PDF para .NET: una guía completa paso a paso
 ## Introducción
 La personalización de marca y el formato de documentos PDF pueden ser complejos, especialmente cuando se necesitan encabezados de imagen, como logotipos o títulos de empresas, en cada página. Esta guía le guiará en el uso de Aspose.PDF para .NET para agregar un encabezado de imagen a sus archivos PDF de forma eficiente.
@@ -122,11 +115,3 @@ A5: Hay una prueba gratuita disponible. Considere adquirir una licencia para uso
 - **Prueba gratuita:** [Pruebe Aspose.PDF gratis](https://releases.aspose.com/pdf/net/)
 - **Licencia temporal:** [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foros de Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

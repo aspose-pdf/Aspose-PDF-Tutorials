@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere piè di pagina alle immagini nei PDF utilizzando Aspose.PDF .NET in C#
 
 ## Introduzione
@@ -171,12 +164,3 @@ Pronti a iniziare a migliorare i vostri PDF? Provatelo oggi stesso!
 - **Forum di supporto**: [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10)
 
 Speriamo che questo tutorial ti sia stato utile. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

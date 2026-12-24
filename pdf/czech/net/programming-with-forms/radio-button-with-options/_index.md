@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přepínač s možnostmi
 
 ## Zavedení
@@ -208,11 +202,3 @@ Ano, funkce souboru Aspose.PDF si můžete prohlédnout stažením [bezplatná z
 
 ### Kde mohu získat podporu pro Aspose.PDF?
 Pro podporu můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10) o pomoc od odborníků a členů komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

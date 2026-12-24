@@ -55,10 +55,6 @@ title: Wie man Aspose verwendet, um PDF in PDF/X‑1A mit ICC zu konvertieren
 url: /de/net/document-conversion/how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Aspose verwendet, um PDF in PDF/X‑1A mit ICC zu konvertieren
 
 Wenn Sie **how to use Aspose** für zuverlässige PDF‑Konvertierung benötigen, zeigt Ihnen dieser Leitfaden genau, wie Sie ein normales PDF in eine PDF/X‑1A‑Datei konvertieren, während Sie **ein ICC‑Profil angeben**. Der Ansatz funktioniert mit dem neuesten Aspose.Pdf für .NET und erfordert nur wenige Codezeilen.
@@ -145,8 +141,6 @@ Das Objekt **pdf conversion options** ist dort, wo Sie Aspose mitteilen, welchen
 
 Die drei Schritte zusammen ergeben ein eigenständiges Programm, das Sie in Visual Studio, Rider oder jedem .NET‑Editor einfügen können.
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -154,8 +148,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ICC in Aspose PDF‑Konvertierung einstellt – Komplett‑Leitfaden](/pdf/english/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
 - [Wie man PDFs in PDF/A mit Aspose.PDF für Java konvertiert : Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
 - [Wie man den Fortschritt der PDF‑Konvertierung mit Aspose.PDF für .NET verfolgt : Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

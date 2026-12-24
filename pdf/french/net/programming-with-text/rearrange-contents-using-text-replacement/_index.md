@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Réorganiser le contenu à l'aide du remplacement de texte
 
 ## Introduction
@@ -138,11 +132,3 @@ Aspose.PDF fournit également diverses méthodes pour manipuler les images.
 
 ### Comment obtenir de l'aide pour Aspose.PDF ?
 Vous pouvez trouver de l'aide sur leur [forum d'assistance](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

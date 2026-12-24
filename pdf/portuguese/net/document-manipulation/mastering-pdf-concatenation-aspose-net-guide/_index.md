@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a concatenação de PDF com Aspose.PDF para .NET: um guia para desenvolvedores
 
 ## Introdução
@@ -186,12 +179,3 @@ Explore estes recursos para saber mais sobre o Aspose.PDF:
 - **Teste grátis**: [Experimente o Aspose PDF gratuitamente](https://releases.aspose.com/pdf/net/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Suporte Aspose](https://www.aspose.com/community/forums/aspose.pdf-product-family/29.aspx)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

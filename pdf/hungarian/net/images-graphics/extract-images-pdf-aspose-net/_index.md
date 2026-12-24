@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Képek kinyerése PDF-ekből az Aspose.PDF .NET használatával: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -180,11 +173,3 @@ További információkért és támogatásért:
 - **Legújabb verzió letöltése**: [Aspose kiadások PDF .NET-hez](https://releases.aspose.com/pdf/net/)
 - **Licenc vásárlása**: [Vásároljon Aspose termékeket](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Szerezd meg az Aspose.PDF ingyenes próbaverzióját](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

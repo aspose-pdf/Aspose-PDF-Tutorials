@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere la data di scadenza ai PDF utilizzando Aspose.PDF Java
 
 ## Introduzione
@@ -130,11 +125,3 @@ Per migliorare ulteriormente le tue competenze, valuta la possibilità di esplor
 - **Prova gratuita**: Prova le funzionalità con una prova gratuita disponibile [Qui](https://releases.aspose.com/pdf/java/).
 - **Licenza temporanea**: Richiedi un'estensione temporanea dell'accesso completo alle funzionalità su [Pagina delle licenze di Aspose](https://purchase.aspose.com/temporary-license/).
 - **Supporto**Per assistenza, visita il [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

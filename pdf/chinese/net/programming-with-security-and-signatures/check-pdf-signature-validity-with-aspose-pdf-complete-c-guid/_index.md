@@ -45,10 +45,6 @@ title: 使用 Aspose.PDF 检查 PDF 签名有效性 – 完整 C# 指南
 url: /zh/net/programming-with-security-and-signatures/check-pdf-signature-validity-with-aspose-pdf-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF 检查 PDF 签名有效性 – 完整 C# 指南
 
 有没有想过如何在不抓狂的情况下 **check PDF signature validity**？你并不是唯一的困惑者。无论你需要 **verify digital signature pdf**、**validate pdf signature**，还是仅仅 **load signed pdf** 进行检查，这个过程都可能显得有些神秘。  
@@ -247,8 +243,3 @@ class Program
 
 - [在 C# 中验证 PDF 签名 – 完整的数字签名 PDF 验证指南](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [使用 Aspose.PDF .NET 提取 PDF 签名信息：一步步指南](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF Dosyaları Nasıl Birleştirilir: Akış Birleştirme ve Mantıksal Yapı Koruma
 
 ## giriiş
@@ -190,11 +183,3 @@ Bu eğitimde, giriş akışlarını kullanarak PDF dosyalarını birleştirmeyi 
 
 3. **Birleştirme sırasında hatalarla karşılaşırsam ne yapmalıyım?**
    - Giriş dosyalarınızın bozulmadığından ve tüm dosya yollarının doğru şekilde belirtildiğinden emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

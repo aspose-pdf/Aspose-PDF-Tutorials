@@ -37,10 +37,6 @@ title: Hur man skapar en anpassad grafikstatus i en PDF med Aspose.Pdf
 url: /sv/net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar anpassat grafikstatus i en PDF med Aspose.Pdf
 
 Om du behöver **skapa anpassat grafikstatus** i en PDF, visar den här handledningen hela processen med Aspose.Pdf för .NET. Du kommer att se hur du redigerar sidans resursdictionary, definierar transparens- och blandningslägesparametrar, och skriver den uppdaterade filen tillbaka till disken.
@@ -206,8 +202,3 @@ Känn dig fri att anpassa koden för flersidiga dokument, olika opacitetsvärden
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man skapar tom grafikstatus i en PDF med C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

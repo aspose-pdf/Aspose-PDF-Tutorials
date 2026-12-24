@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 中新增旋轉文本
-
 
 ## 介紹
 
@@ -122,11 +115,3 @@ pdfDocument.save("output.pdf");
 
 ### 5. Java 中還有其他處理 PDF 的函式庫嗎？
    是的，有幾個函式庫可用於 Java 中的 PDF 操作，例如 iText 和 PDFBox。每個庫都有其獨特的特性和功能，因此請選擇最適合您專案需求的庫。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

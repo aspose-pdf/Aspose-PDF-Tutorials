@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvářejte a spravujte záložky v PDF pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -187,11 +180,3 @@ Jste připraveni vyzkoušet si přidávání záložek do vlastních PDF soubor�
 - **Podpora**: [Fórum komunity](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu jste odemkli účinný způsob, jak vylepšit své PDF dokumenty záložkami pomocí Aspose.PDF pro .NET. Prozkoumejte dále a integrujte další funkce dle potřeby!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

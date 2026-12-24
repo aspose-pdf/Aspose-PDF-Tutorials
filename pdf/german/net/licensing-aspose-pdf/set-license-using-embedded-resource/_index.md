@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lizenz mithilfe eingebetteter Ressourcen festlegen
 
 ## Einführung
@@ -112,11 +106,3 @@ Die Dokumentation finden Sie [Hier](https://reference.aspose.com/pdf/net/).
 
 ### Was soll ich tun, wenn ich auf Probleme stoße?
 Wenn Sie auf Probleme stoßen, können Sie Hilfe suchen auf der [Aspose-Supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

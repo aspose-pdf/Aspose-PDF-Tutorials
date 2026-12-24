@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aggiungere testo a PDF con Aspose.PDF per Java: una guida passo passo
 
 ## Introduzione
@@ -184,11 +179,3 @@ A: Sì, specificare il numero di pagina desiderato quando si chiama `addText`.
 - **Scaricamento:** [Versioni PDF di Aspose](https://releases.aspose.com/pdf/java/)
 - **Acquistare:** [Acquista la licenza Aspose](https://purchase.aspose.com/buy)
 - **Prova gratuita:** [Prova la licenza gratuita](https://www.aspose.com/purchase/free-trial.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

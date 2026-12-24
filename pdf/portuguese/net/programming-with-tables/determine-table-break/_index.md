@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Determinar quebra de tabela em arquivo PDF
 
 ## Introdução
@@ -200,11 +194,3 @@ Se você exceder o espaço disponível, sua tabela não caberá na página e voc
 
 ### Onde posso comprar a biblioteca Aspose.PDF?
 Você pode comprar a biblioteca no [página de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

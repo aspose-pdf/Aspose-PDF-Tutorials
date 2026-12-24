@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 태그가 지정된 이미지로 PDF 만들기
-
 
 ## Aspose.PDF for Java를 사용하여 태그가 지정된 이미지로 PDF를 만드는 방법 소개
 
@@ -103,11 +96,3 @@ Aspose.PDF for Java는 상용 라이브러리이며, 체험판이 제공됩니�
 ### Java용 Aspose.PDF에 대한 추가 문서는 어디에서 찾을 수 있나요?
 
 Java용 Aspose.PDF에 대한 포괄적인 설명서는 다음에서 찾을 수 있습니다. [Aspose 문서 웹사이트](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

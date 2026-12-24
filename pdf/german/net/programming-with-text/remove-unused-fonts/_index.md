@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entfernen Sie nicht verwendete Schriftarten in der PDF-Datei
 
 ## Einführung
@@ -151,11 +145,3 @@ Dies ist möglich, je nachdem, welche Schriftarten entfernt und wie Textfragment
 
 ### Gibt es eine alternative Methode zum Entfernen nicht verwendeter Schriftarten?
 Aspose.PDF für .NET ist für diesen Zweck hocheffizient, obwohl andere Bibliotheken oder Tools möglicherweise ähnliche Funktionen bieten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

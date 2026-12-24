@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thay đổi hướng trang PDF bằng Aspose.PDF trong .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -156,11 +149,3 @@ Khám phá các chức năng bổ sung của Aspose.PDF như hợp nhất, chia 
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

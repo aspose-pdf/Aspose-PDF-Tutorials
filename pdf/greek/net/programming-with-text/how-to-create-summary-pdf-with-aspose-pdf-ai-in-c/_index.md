@@ -59,10 +59,6 @@ title: Πώς να δημιουργήσετε PDF περίληψης με το A
 url: /el/net/programming-with-text/how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε PDF σύνοψη με Aspose.Pdf.AI σε C#
 
 Αν χρειάζεστε να **δημιουργήσετε PDF σύνοψη** αυτόματα, αυτό το tutorial σας δείχνει ακριβώς πώς. Χρησιμοποιώντας το Aspose.Pdf.AI μπορείτε να **συνοψίσετε PDF** έγγραφα, να ανακτήσετε περιλήψεις σε απλό κείμενο και να δημιουργήσετε ένα νέο PDF που περιέχει μόνο τις πιο σημαντικές πληροφορίες.
@@ -282,8 +278,3 @@ class Program
 
 - [Πώς να δημιουργήσετε Tagged PDFs με Aspose.PDF για .NET: Ένας προχωρημένος οδηγός](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [Πώς να δημιουργήσετε ένα PDF Portfolio χρησιμοποιώντας Aspose.PDF για .NET: Ένας ολοκληρωμένος οδηγός](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

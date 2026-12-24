@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 從 PDF 中刪除所有文本
 
 在當今數位時代，高效管理和處理 PDF 文件對於企業和個人來說都至關重要。無論您的目的是保護敏感資訊還是僅刪除不必要的文字內容，學習如何使用 Aspose.PDF .NET 從 PDF 文件中刪除所有文字都會非常有益。本逐步教學將引導您完成整個過程，確保您的文件完全滿足您的需求。
@@ -183,11 +176,3 @@ A5：常見的挑戰包括記憶體使用量增加和處理時間延長，可以
 - **免費試用**： [試試 Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose PDF 論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

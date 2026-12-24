@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.PDF का उपयोग करके PDF व्यूअर प्राथमिकताएँ कैसे बदलें: एक व्यापक गाइड
 
 ## परिचय
@@ -176,11 +171,3 @@ Java के लिए Aspose.PDF के साथ काम करते सम�
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड का पालन करके, आप Aspose.PDF for Java का उपयोग करके PDF व्यूअर वरीयताओं को संशोधित करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ अनुकूलित करें
 
 ## परिचय
@@ -117,11 +111,3 @@ pdfDocument.Save(dataDir);
 
 ### क्या मैं अनुकूलन को पूर्ववत कर सकता हूँ?
 नहीं, एक बार PDF को ऑप्टिमाइज़ करके सेव कर लेने के बाद, उसमें किए गए बदलाव स्थायी हो जाते हैं। आपको हमेशा मूल फ़ाइल का बैकअप रखना चाहिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

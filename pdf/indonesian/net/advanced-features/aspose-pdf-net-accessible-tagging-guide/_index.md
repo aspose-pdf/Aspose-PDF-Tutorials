@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meningkatkan Aksesibilitas PDF dengan Aspose.PDF .NET
 
 Dalam lanskap digital, membuat dokumen yang mudah diakses sangatlah penting. Baik Anda mengerjakan laporan resmi atau materi pendidikan, memastikan PDF Anda mudah diakses dapat menjadi hal yang rumit tanpa alat yang sesuai. Panduan ini menjelaskan cara menggunakan Aspose.PDF .NET untuk menandai dokumen PDF secara efektif demi aksesibilitas. Dengan mengikuti langkah-langkah ini, Anda akan belajar mengatur judul dan bahasa dokumen, membuat struktur yang logis, dan banyak lagi.
@@ -177,11 +170,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menggunakan Aspose.PDF
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengintegrasikan teknik ini ke dalam alur kerja Anda, Anda memastikan bahwa PDF Anda tidak hanya mematuhi standar aksesibilitas tetapi juga menawarkan pengalaman pengguna yang lebih baik untuk semua orang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

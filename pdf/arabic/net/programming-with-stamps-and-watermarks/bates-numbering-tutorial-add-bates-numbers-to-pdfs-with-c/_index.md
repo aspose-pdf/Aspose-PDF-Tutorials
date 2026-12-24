@@ -21,10 +21,6 @@ title: 'دليل ترقيم بايتس: إضافة أرقام بايتس إلى 
 url: /ar/net/programming-with-stamps-and-watermarks/bates-numbering-tutorial-add-bates-numbers-to-pdfs-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل ترقيم Bates – إضافة أرقام Bates إلى ملفات PDF بلغة C#
 
 هل تساءلت يومًا كيف تضيف أرقام صفحات إلى PDF مع تضمين رقم Bates بأسلوب قانوني؟ لست وحدك. في هذا **bates numbering tutorial** سنستعرض كل ما تحتاج معرفته لوضع ختم على كل صفحة من PDF ببادئة مخصصة، أصفار بادئة، وتحديد موضع دقيق — باستخدام Aspose.Pdf for .NET.
@@ -196,8 +192,3 @@ namespace BatesNumberingDemo
 جميع هذه المواضيع تبني على نفس المفاهيم التي تعلمتها للتو، لذا أنت في موقع جيد لتوسيع مجموعة أدوات أتمتة PDF الخاصة بك.
 
 *برمجة سعيدة! إذا واجهت أي صعوبات أو كان لديك أفكار لتخصيص إضافي، لا تتردد في ترك تعليق أدناه. عالم معالجة PDF واسع، ولكن مع **bates numbering tutorial** قوي تحت حزامك، أنت بالفعل متقدم على المنحنى.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

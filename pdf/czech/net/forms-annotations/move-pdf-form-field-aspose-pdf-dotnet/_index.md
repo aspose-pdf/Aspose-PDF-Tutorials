@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přesouvat pole formuláře PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -159,12 +152,3 @@ Chcete-li si dále rozšířit dovednosti, prozkoumejte celou škálu funkcí, k
 - **Fórum podpory**: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu budete dobře vybaveni k vylepšení svých aplikací dynamickou manipulací s PDF pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

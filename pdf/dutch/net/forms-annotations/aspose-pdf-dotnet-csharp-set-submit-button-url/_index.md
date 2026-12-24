@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET onder de knie krijgen: URL's voor PDF-verzendknoppen instellen in C#
 
 ## Invoering
@@ -172,11 +165,3 @@ Voor meer informatie kunt u zich ook verdiepen in de andere functionaliteiten va
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Omarm vandaag nog de kracht van Aspose.PDF voor .NET om uw documentworkflows te stroomlijnen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

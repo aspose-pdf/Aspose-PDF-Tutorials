@@ -5,22 +5,12 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handledningar för att skapa PDF-dokument med Aspose.PDF för .NET
 
 Våra handledningar för dokumentskapande ger omfattande vägledning för att generera PDF-filer programmatiskt i .NET. Följ dessa steg-för-steg-guider för att lära dig hur du skapar PDF-dokument från grunden, använder mallar, konverterar från andra format och implementerar egenskaper på dokumentnivå. Dessa praktiska handledningar innehåller kompletta kodexempel för olika scenarier för dokumentskapande, vilket hjälper dig att bygga robusta PDF-genereringsfunktioner i dina .NET-applikationer.
 
 ## Tillgängliga handledningar
 
-
-
-{{< tutorial-card link="./create-pdf-x-3-document/" title="Skapa PDF/X‑3‑dokument med tre sidor med Aspose.Pdf för .NET" imgSrc="./create-pdf-x-3-document/images/thumb.png" >}}
-{{< tutorial-card link="./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/" title="Hur man skapar PDF/X‑1‑dokument med Aspose.PDF för .NET" imgSrc="./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/images/thumb.png" >}}
 ### [Skapa PDF-häften med Aspose.PDF för .NET: En steg-för-steg-guide](./aspose-pdf-net-create-booklets-tutorial/)
 Lär dig hur du skapar professionella PDF-häften med Aspose.PDF för .NET. Den här handledningen täcker installation, implementering och praktiska tillämpningar.
 ### [Skapa PDF-filer från XML och XSLT med Aspose.PDF .NET: En steg-för-steg-guide](./aspose-pdf-net-xml-xslt-to-pdfs-guide/)
@@ -128,11 +118,3 @@ Lär dig hur du använder Aspose.Pdf.AI tillsammans med OpenAI för att skapa en
 - [Ladda ner Aspose.PDF för nätet](https://releases.aspose.com/pdf/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 轉換與註解 PDF：綜合指南
 
 如今，高效管理數位文件對於企業和個人來說至關重要。將 PDF 文件轉換為圖像或突出顯示文字可增強文件的可見性和可用性。本指南示範如何使用 **Aspose.PDF for .NET** 完成這些任務。
@@ -187,11 +180,3 @@ using (MemoryStream ms = new MemoryStream())
 ## 常見問題部分
 1. **我可以將 PDF 的所有頁面轉換為圖像嗎？**
    是的，循環遍歷每個頁面並應用轉換過程從每個頁面中提取圖像。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

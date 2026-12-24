@@ -33,10 +33,6 @@ title: Πώς να αρχικοποιήσετε τον πελάτη OpenAI κα�
 url: /el/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αρχικοποιήσετε τον πελάτη OpenAI και να συνοψίσετε PDF με AI
 
 Αν χρειάζεστε **αρχικοποίηση πελάτη OpenAI** σε ένα έργο .NET και **συνοψίσετε PDF με AI**, αυτός ο οδηγός παρέχει μια πλήρη, εκτελέσιμη λύση. Θα μάθετε πώς να ρυθμίσετε τον πελάτη, να δημιουργήσετε έναν συνοπτικό copilot, να εξάγετε μια σύντομη σύνοψη από ένα PDF και, τέλος, **να μετατρέψετε τη σύνοψη σε PDF**—όλα με σαφή κώδικα και επεξηγήσεις.
@@ -209,8 +205,3 @@ Summary saved to Summary_out.pdf
 - [Extract & Convert PDF Regions to Images with Aspose.PDF](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configureer gemeten licentiesleutels in PDF-bestand
 
 ## Invoering
@@ -117,12 +111,3 @@ Als de gemeten licentie niet correct is ingesteld, heeft uw toepassing mogelijk 
 
 ### Kan ik in Aspose.PDF schakelen tussen verschillende licentietypen?  
 Ja, met Aspose.PDF kunt u schakelen tussen verschillende licentietypen (zoals regulier en gemeten) door de juiste licentiesleutels in uw toepassing te configureren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

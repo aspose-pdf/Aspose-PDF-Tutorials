@@ -67,11 +67,6 @@ url: /el/java/attachments-embedded-files/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να Εξάγετε Ενσωματωμένα Αρχεία PDF με το Aspose.PDF για Java
 
 Σε αυτό το ολοκληρωμένο tutorial θα μάθετε **πώς να εξάγετε pdf** αρχεία που είναι ενσωματωμένα μέσα σε ένα έγγραφο PDF χρησιμοποιώντας το Aspose.PDF για Java. Είτε χρειάζεστε πρόσθετες αναφορές, προσαρμοσμένες γραμματοσειρές ή οποιοδήποτε άλλο πόρο, θα περάσουμε από κάθε βήμα με σαφείς, συνομιλητικές εξηγήσεις ώστε να μπορείτε να αυτοματοποιήσετε την εξαγωγή, να ενσωματώσετε νέα αρχεία και να προσθέσετε συνημμένα PDF σε στυλ Java.
@@ -170,11 +165,3 @@ weight: 11
 - [Πώς να Δημιουργήσετε Ενσωματωμένα Συνημμένα PDF με το Aspose.PDF για Java - Οδηγός Προγραμματιστή](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Aspose PDF Java Tutorial: Πρόσβαση και Διαχείριση Ενσωματωμένων Αρχείων σε PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [Εξαγωγή ενσωματωμένων αρχείων pdf από PDF Portfolio με Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

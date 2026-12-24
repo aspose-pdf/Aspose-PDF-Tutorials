@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create PDF Booklets with Aspose.PDF .NET in C#: Step-by-Step Guide
 
 ## Introduction
@@ -186,11 +179,3 @@ For further reading and resources:
 - **Support Forum**: [Aspose PDF Community](https://forum.aspose.com/c/pdf/10)
 
 By following this tutorial, you're now equipped to create professional PDF booklets using Aspose.PDF for .NET in your C# projects. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

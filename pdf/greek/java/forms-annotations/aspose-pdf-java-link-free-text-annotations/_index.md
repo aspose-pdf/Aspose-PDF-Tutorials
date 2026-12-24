@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε σχολιασμούς συνδέσμων και ελεύθερου κειμένου σε ένα PDF χρησιμοποιώντας το Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -200,11 +195,3 @@ document.save(outputDir);
 ## Πόροι
 - **Απόδειξη με έγγραφα:** [Aspose.PDF για αναφορά σε Java](https://reference.aspose.com/pdf/java/)
 - **Λήψη:** [Τελευταίες κυκλοφορίες](https://releases.aspose.com/PDF/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

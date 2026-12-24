@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 페이지에서 주석 검색
-
 
 ## 소개
 
@@ -90,11 +83,3 @@ Aspose.PDF for Java는 텍스트 주석, 강조 주석 등 다양한 주석 유�
 ### Java용 Aspose.PDF를 사용하여 주석 검색 프로세스를 자동화할 수 있나요?
 
 네, Aspose.PDF for Java를 사용하여 주석 검색 프로세스를 자동화할 수 있습니다. PDF 문서에서 주석을 프로그래밍 방식으로 검색하는 스크립트나 애플리케이션을 만들 수 있으므로 문서 처리 워크플로에 유용한 도구가 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สืบทอดการซูมเข้าไฟล์ PDF
 
 ## การแนะนำ
@@ -139,11 +133,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีอันท
 
 ### จะเกิดอะไรขึ้นถ้าฉันต้องการการสนับสนุน?
 หากคุณต้องการความช่วยเหลือ คุณสามารถไปที่ฟอรัมสนับสนุน Aspose ได้ [ที่นี่](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

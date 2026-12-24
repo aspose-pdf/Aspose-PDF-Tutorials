@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός μεταδεδομένων XMP σε αρχείο PDF
 
 ## Εισαγωγή
@@ -109,7 +103,6 @@ Console.WriteLine("\nXMP metadata in a pdf file setup successfully.\nFile saved 
 
 Και να το! Σε λίγα μόνο απλά βήματα, μάθαμε πώς να ορίζουμε μεταδεδομένα XMP σε ένα αρχείο PDF χρησιμοποιώντας το Aspose.PDF για .NET. Είναι ένας εξαιρετικός τρόπος για να προσθέσετε επιπλέον πληροφορίες στα αρχεία PDF σας, είτε πρόκειται για την ημερομηνία δημιουργίας, μια προσαρμοσμένη ιδιότητα είτε για οποιαδήποτε άλλα μεταδεδομένα που είναι σημαντικά για το έγγραφό σας.
 
-
 ## Συχνές ερωτήσεις
 
 ### Τι είναι τα μεταδεδομένα XMP σε ένα αρχείο PDF;  
@@ -126,11 +119,3 @@ Console.WriteLine("\nXMP metadata in a pdf file setup successfully.\nFile saved 
 
 ### Μπορώ να τροποποιήσω τα μεταδεδομένα ενός κρυπτογραφημένου PDF;  
 Εάν το PDF είναι κρυπτογραφημένο, θα πρέπει πρώτα να το αποκρυπτογραφήσετε πριν τροποποιήσετε τα μεταδεδομένα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

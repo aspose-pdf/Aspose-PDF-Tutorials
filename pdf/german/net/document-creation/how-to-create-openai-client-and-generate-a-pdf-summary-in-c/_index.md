@@ -53,10 +53,6 @@ title: Wie man einen OpenAI-Client erstellt und eine PDF‑Zusammenfassung in C#
 url: /de/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen OpenAI‑Client erstellt und eine PDF‑Zusammenfassung in C# generiert
 
 Wenn Sie in einer .NET‑Anwendung **einen OpenAI‑Client erstellen** müssen, zeigt Ihnen dieses Tutorial genau, wie das geht und wie Sie jedes PDF in eine prägnante, KI‑generierte Zusammenfassung verwandeln. Sie sehen, wie Sie **PDF in Zusammenfassung konvertieren**, den Text abrufen und die **Zusammenfassung speichern** als neue PDF‑Datei – alles mit Aspose.Pdf.AI.
@@ -258,17 +254,10 @@ Falls die Zusammenfassung unvollständig erscheint:
 1. Die `WithTemperature` auf 0,2 senken für deterministischere Ausgabe.
 2. **Erhöhen Sie das**
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Create PDF in C# – Add Page, Draw Rectangle & Save](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [Learn How to Generate PDF Documents with Aspose.PDF for .NET](/pdf/english/net/document-creation/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET – Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

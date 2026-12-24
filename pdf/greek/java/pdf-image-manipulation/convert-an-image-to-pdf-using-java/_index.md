@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή εικόνας σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή
 
@@ -99,11 +92,3 @@ pdfDocument.save("output.pdf");
 ### Μπορώ να προστατεύσω με κωδικό πρόσβασης το δημιουργημένο έγγραφο PDF;
 
 Ναι, μπορείτε να προσθέσετε προστασία με κωδικό πρόσβασης στο δημιουργημένο έγγραφο PDF χρησιμοποιώντας το Aspose.PDF για Java. Ανατρέξτε στην τεκμηρίωση της βιβλιοθήκης για οδηγίες σχετικά με την προσθήκη λειτουργιών ασφαλείας στα έγγραφά σας PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

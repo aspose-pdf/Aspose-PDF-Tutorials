@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить таблицу в документе PDF
 
 ## Введение
@@ -140,11 +134,3 @@ pdfDocument.Save(dataDir + "Table_out.pdf");
 
 ### Нужна ли мне платная лицензия для использования Aspose.PDF для .NET?  
 Aspose.PDF предлагает бесплатную пробную версию, но для полной функциональности вам необходимо приобрести [лицензия](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

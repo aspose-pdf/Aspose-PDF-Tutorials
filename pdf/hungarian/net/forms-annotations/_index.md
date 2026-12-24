@@ -5,20 +5,12 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF űrlapok és jegyzetek oktatóanyagai az Aspose.PDF .NET-hez
 
 Sajátítsa el a PDF interaktív funkcióit átfogó Aspose.PDF űrlap- és megjegyzéskészítő oktatóanyagainkkal .NET fejlesztőknek. Ezek a gyakorlati útmutatók bemutatják, hogyan hozhat létre és tölthet ki PDF űrlapokat, hogyan valósíthat meg AcroForms és XFA funkciókat, hogyan adhat hozzá és kezelhet megjegyzéseket, megjegyzéseket és jelölőelemeket. Minden oktatóanyag részletes C# kódpéldákat tartalmaz interaktív PDF dokumentumok létrehozásához, amelyek támogatják a felhasználói bevitelt, az együttműködést és a dinamikus tartalommegjelenítést.
 
 ## Elérhető oktatóanyagok
 
-
-{{< tutorial-card link="./exclude-annotations/" title="Side‑by‑Side PDF összehasonlítás annotációk kizárásával az Aspose.Pdf for .NET segítségével" imgSrc="./exclude-annotations/images/thumb.png" >}}
 ### [Űrlapmezők hozzáadása PDF-ekhez az Aspose.PDF for .NET használatával: Átfogó útmutató](./add-pdf-form-fields-aspose-pdf-dotnet/)
 Ismerje meg, hogyan adhat hozzá szöveget, jelölőnégyzetet, kombinált listát, listát és többsoros mezőket PDF-ekhez az Aspose.PDF for .NET használatával. Ez az útmutató a beállítást, a kódpéldákat és az integrációs tippeket ismerteti.
 
@@ -36,7 +28,6 @@ Kód oktatóanyag az Aspose.PDF Nethez
 
 ### [Szövegmezők hozzáadása PDF űrlapokhoz az Aspose.PDF for .NET használatával: Átfogó útmutató](./add-textfields-pdf-aspose-dotnet-guide/)
 Ismerje meg, hogyan adhat hozzá dinamikusan szövegmezőket meglévő PDF űrlapokhoz az Aspose.PDF for .NET segítségével, így könnyedén és precízen javíthatja dokumentumkezelését.
-
 
 ### [PDF űrlapok kitöltésének automatizálása XML adatokkal az Aspose.PDF for .NET használatával](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Ismerje meg, hogyan automatizálhatja a PDF űrlapok kitöltését Aspose.PDF és XML adatok használatával. Kövesse ezt az útmutatót a hatékony megvalósításhoz, a teljesítményre vonatkozó tippekhez és a valós alkalmazásokhoz.
@@ -233,7 +224,6 @@ Tanulja meg, hogyan tölthet be hatékonyan, férhet hozzá és kezelhet PDF-jeg
 ### [PDF mezőmanipuláció mesterfokon az Aspose.PDF for .NET segítségével: Átfogó útmutató fejlesztőknek](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Tanulja meg, hogyan automatizálhatja a PDF-ek mezőinek olvasását, hozzáadását, módosítását és törlését az Aspose.PDF for .NET segítségével. Tökéletes megoldás azoknak a fejlesztőknek, akik egyszerűsíteni szeretnék a dokumentumokkal kapcsolatos munkafolyamatokat.
 
-
 ### [PDF űrlapkezelés mesterszinten .NET-ben arab szöveggel az Aspose.PDF használatával](./aspose-pdf-net-arabic-text-manipulation/)
 Tanulja meg, hogyan tölthet be és módosíthat hatékonyan arab szöveget tartalmazó PDF űrlapokat az Aspose.PDF for .NET segítségével. Egyszerűsítse többnyelvű dokumentumainak kezelését erőfeszítés nélkül.
 
@@ -276,7 +266,6 @@ Tanulja meg, hogyan állíthat be és kérhet le karakterkorlátokat PDF mezőkb
 ### [PDF-jegyzetek frissítése az Aspose.PDF for .NET segítségével: Átfogó útmutató](./update-pdf-annotations-aspose-pdf-dotnet/)
 Ismerje meg, hogyan frissítheti programozottan a PDF-jegyzeteket az Aspose.PDF for .NET használatával. Ez az útmutató a beállítással, a megvalósítással és a teljesítménnyel kapcsolatos tippeket ismerteti.
 
-
 ## További források
 
 - [Aspose.PDF a hálózati dokumentációhoz](https://docs.aspose.com/pdf/net/)
@@ -284,11 +273,3 @@ Ismerje meg, hogyan frissítheti programozottan a PDF-jegyzeteket az Aspose.PDF 
 - [Aspose.PDF letöltése netre](https://releases.aspose.com/pdf/net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

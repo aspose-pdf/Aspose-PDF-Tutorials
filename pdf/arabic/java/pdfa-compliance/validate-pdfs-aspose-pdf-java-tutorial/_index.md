@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية التحقق من صحة مستندات PDF للتأكد من توافقها مع معايير PDF/A-1b باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -156,11 +151,3 @@ pdfDocument.validate(outputDir + "/validation-result-A1B.xml", PdfFormat.PDF_A_1
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك نحو إتقان التحقق من صحة ملفات PDF باستخدام Aspose.PDF لـ Java وعزز موثوقية مستنداتك الرقمية اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

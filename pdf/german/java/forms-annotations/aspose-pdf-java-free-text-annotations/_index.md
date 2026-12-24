@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.PDF für Java kostenlose Textanmerkungen zu PDFs hinzu
 
 ## Einführung
@@ -202,11 +197,3 @@ Versuchen Sie, diese Techniken in Ihren Projekten zu implementieren, um Dokument
 
 **Viertes Quartal**: Wie gehe ich effizient mit großen PDF-Dateien um?
 **A4**: Optimieren Sie die Speichernutzung, indem Sie Dokumente in Blöcken verarbeiten und Ressourcen umgehend freigeben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

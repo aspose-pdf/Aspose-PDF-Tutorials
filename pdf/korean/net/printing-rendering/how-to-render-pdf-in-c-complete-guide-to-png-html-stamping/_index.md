@@ -22,10 +22,6 @@ title: C#에서 PDF 렌더링 방법 – PNG, HTML 및 스탬핑 완전 가이�
 url: /ko/net/printing-rendering/how-to-render-pdf-in-c-complete-guide-to-png-html-stamping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 렌더링하기 – PNG, HTML 및 스탬핑 완전 가이드
 
 한 번이라도 **PDF를 렌더링하는 방법**을 .NET 애플리케이션에서 글리프 하나도 놓치지 않고 궁금해 본 적 있나요? 빠른 `PdfRenderer`를 사용해 보았지만 문자 누락이 발생했거나, 썸네일용 선명한 PNG가 필요했지만 출력이 거칠게 보였을 수도 있습니다. 제 경험에 따르면, 올바른 렌더링 옵션과 폰트 처리가 깨진 미리보기와 픽셀‑완벽 이미지 사이의 차이를 만듭니다.
@@ -269,8 +265,3 @@ A: 약간 늘어나는데, Aspose가 각 폰트 스트림을 스캔하기 때문
 A: 물론 가능합니다. `sourcePdf.Pages`를 순회하면서 `pngDevice.Process(page, $"page{page.Number}.png")`를 호출하면 됩니다. 별도로 PDF를 열 경우 각 `Document`를 해제하는 것을 잊지 마세요.
 
 **Q: 만약**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

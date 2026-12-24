@@ -34,10 +34,6 @@ title: Cara menginisialisasi klien OpenAI dan merangkum PDF dengan AI
 url: /id/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menginisialisasi OpenAI client dan merangkum PDF dengan AI
 
 Jika Anda perlu **initialize OpenAI client** dalam proyek .NET dan **summarize PDF with AI**, panduan ini memberikan solusi lengkap yang dapat dijalankan. Anda akan belajar cara menyiapkan klien, membuat summary copilot, mengekstrak ringkasan singkat dari PDF, dan akhirnya **convert summary to PDF**—semua dengan kode yang jelas dan penjelasan.
@@ -208,8 +204,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Ekstrak & Konversi Region PDF ke Gambar dengan Aspose.PDF](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Ekstrak Konversi Region PDF Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Ekstrak Konversi Region PDF Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

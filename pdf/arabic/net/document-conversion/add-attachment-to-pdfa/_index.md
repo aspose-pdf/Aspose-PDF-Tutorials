@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مرفق إلى PDFA
 
 ## مقدمة
@@ -131,11 +125,3 @@ PDF/A هو إصدار من PDF مُحسّن للأرشفة والحفظ طويل
 
 ### هل من الممكن إزالة المرفق من مستند PDF؟  
 نعم، يمكنك إزالة المرفق من مستند PDF باستخدام Aspose.PDF من خلال الوصول إلى `EmbeddedFiles` جمع وإزالة العناصر المحددة `FileSpecification`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

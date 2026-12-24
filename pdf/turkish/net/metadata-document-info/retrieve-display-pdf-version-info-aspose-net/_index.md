@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanılarak PDF Sürüm Bilgileri Nasıl Alınır ve Görüntülenir
 
 ## giriiş
@@ -163,12 +156,3 @@ Bir sonraki adımı atmaya hazır mısınız? Bu çözümü bugün projenizde uy
 - [Destek ve Topluluk Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kapsamlı kılavuzla, Aspose.PDF kullanarak .NET uygulamalarınızdaki sürüm bilgilerini yönetmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

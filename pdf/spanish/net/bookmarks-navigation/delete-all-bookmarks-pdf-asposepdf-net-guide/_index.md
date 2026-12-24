@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Eliminación eficiente de todos los marcadores de archivos PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -144,12 +137,3 @@ R: Pueden surgir problemas debido a rutas de archivos incorrectas o al intentar 
 - **Foro de soporte:** [Soporte de la comunidad Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ¡Embárquese hoy mismo en su viaje hacia el dominio de Aspose.PDF para .NET y optimice sus procesos de gestión de documentos!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ปรับปรุงแบบฟอร์ม PDF ด้วย JavaScript โดยใช้ Aspose.PDF สำหรับ .NET
 ## การแนะนำ
 คุณกำลังมองหาวิธีเพิ่มการโต้ตอบในแบบฟอร์ม PDF ของคุณด้วยฟีเจอร์เช่นการตรวจสอบอินพุตหรือการจัดรูปแบบแบบกำหนดเองหรือไม่ นักพัฒนาหลายคนพบความท้าทายในการนำพฤติกรรมแบบไดนามิกไปใช้ในฟิลด์แบบฟอร์ม PDF คู่มือนี้จะช่วยให้คุณตั้งค่าการดำเนินการ JavaScript ในฟิลด์แบบฟอร์ม PDF โดยใช้ไลบรารี Aspose.PDF สำหรับ .NET ที่มีประสิทธิภาพ ทำให้เอกสารของคุณโต้ตอบและใช้งานง่ายยิ่งขึ้น
@@ -153,11 +146,3 @@ doc.Save(outputPath + "/Restricted_out.pdf");
 - **ทดลองใช้งานฟรี**- [Aspose.PDF ทดลองใช้งานฟรี](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [การสนับสนุนฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

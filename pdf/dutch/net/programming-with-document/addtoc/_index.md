@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhoudsopgave toevoegen aan PDF-bestand
 
 ## Invoering
@@ -161,11 +155,3 @@ Ja, u kunt hyperlinks gebruiken om inhoudsopgave-items te koppelen aan externe P
 
 ### Ondersteunt Aspose.PDF inhoudsopgaven met meerdere niveaus?  
 Ja, Aspose.PDF ondersteunt inhoudsopgaven op meerdere niveaus voor complexe documenten met subsecties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rejtett és kereshető szöveg megvalósítása PDF-ekben az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -188,11 +181,3 @@ További információért és támogatásért:
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Induljon el az utazásra az Aspose.PDF for .NET segítségével, és aknázza ki a PDF-manipuláció teljes potenciálját alkalmazásaiban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

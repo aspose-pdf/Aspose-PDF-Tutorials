@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में छवियों का आकार बदलें
 
 ## परिचय
@@ -167,11 +161,3 @@ Console.WriteLine("\nImage resized successfully.\nFile saved at " + dataDir);
 
 ### मुझे Aspose.PDF समस्याओं के लिए सहायता कहां मिल सकती है?
 आप Aspose फ़ोरम पर सहायता पा सकते हैं [यहाँ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

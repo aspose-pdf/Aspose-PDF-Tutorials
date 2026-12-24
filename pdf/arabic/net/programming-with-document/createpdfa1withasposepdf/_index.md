@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF A1 باستخدام Aspose Pdf
 
 ## مقدمة
@@ -134,11 +128,3 @@ PDF/A-1 هو تنسيق موحد مصمم للحفاظ على المستندات
 
 ### ما هي فوائد استخدام PDF/A-1؟  
 يضمن تنسيق PDF/A-1 سلامة المستندات، ويتم قبوله على نطاق واسع للأرشفة، ويضمن أن تظل مستنداتك قابلة للوصول في المستقبل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

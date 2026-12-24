@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření PDF souborů s textovými okraji pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 Vytváření profesionálních a přizpůsobených PDF dokumentů je pro vývoj softwaru zásadní. Tento tutoriál vás provede vytvořením PDF dokumentu od nuly pomocí **Aspose.PDF pro .NET**se zaměřením na přidávání textu s okrajem na stránky PDF.
@@ -178,11 +171,3 @@ Jste připraveni ponořit se hlouběji? Zkuste implementovat svá řešení a pr
 - **Bezplatná zkušební verze:** [Vyzkoušejte Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence:** [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Aspose Community](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

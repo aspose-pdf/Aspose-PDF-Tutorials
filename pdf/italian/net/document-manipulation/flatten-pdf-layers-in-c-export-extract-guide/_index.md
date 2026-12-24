@@ -53,10 +53,6 @@ title: Appiattire i livelli PDF in C# – Guida all'esportazione e all'estrazion
 url: /it/net/document-manipulation/flatten-pdf-layers-in-c-export-extract-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appiattire i livelli PDF in C# – Guida all'esportazione e all'estrazione
 
 Ti è mai capitato di dover **flatten PDF layers** ma non sapevi da dove cominciare? Non sei solo. Che tu stia pulendo un file di design a più livelli o preparando un PDF per l'archiviazione, imparare **how to flatten layers** ti farà risparmiare molti mal di testa in seguito.
@@ -246,8 +242,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Aggiungere livelli a un file PDF](/pdf/english/net/programming-with-document/addlayers/)
 - [Aggiungere livelli di linee colorate ai PDF usando Aspose.PDF per .NET: Guida completa](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
 - [Come creare livelli PDF con Aspose.PDF per Java – Guida passo‑passo](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

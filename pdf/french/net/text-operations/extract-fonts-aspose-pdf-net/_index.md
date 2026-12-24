@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extraire les polices des fichiers PDF à l'aide d'Aspose.PDF pour .NET
 
 L'extraction des polices de vos documents PDF est essentielle pour analyser la cohérence des documents, préparer les fichiers pour la conservation numérique ou explorer la typographie de vos documents. Ce guide complet vous explique comment utiliser Aspose.PDF pour .NET pour extraire efficacement toutes les polices de vos PDF.
@@ -147,11 +140,3 @@ L'extraction de polices de PDF avec Aspose.PDF pour .NET est une fonctionnalité
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ce didacticiel fournit un guide complet pour extraire des polices à partir de fichiers PDF à l'aide d'Aspose.PDF pour .NET, garantissant une intégration fluide de cette fonctionnalité dans vos projets.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

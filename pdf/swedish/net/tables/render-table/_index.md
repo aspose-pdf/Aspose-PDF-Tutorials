@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa en PDF med tabeller med Aspose.PDF
 
 Aspose.PDF för .NET låter utvecklare generera PDF-dokument programmatiskt med omfattande funktioner som tabellskapande, sidformatering och mer. I den här handledningen lär du dig hur du skapar en PDF med tabeller, ställer in marginaler och infogar flera tabeller på olika sidor. Oavsett om du behöver strukturerade rapporter, fakturor eller datatabeller, hjälper den här guiden dig att komma igång effektivt.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/render-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar:  
 För att använda Aspose.PDF för .NET, följ dessa steg:  
 
@@ -41,11 +30,3 @@ För att använda Aspose.PDF för .NET, följ dessa steg:
 ## För mer information:  
 [Aspose.PDF för .NET-dokumentation](https://docs.aspose.com/pdf/net/)  
 [Aspose.PDF för .NET API-referens](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

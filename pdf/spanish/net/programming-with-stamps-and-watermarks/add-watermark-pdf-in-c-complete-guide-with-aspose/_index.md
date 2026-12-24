@@ -23,10 +23,6 @@ title: Añadir marca de agua a PDF en C# – Guía completa con Aspose
 url: /es/net/programming-with-stamps-and-watermarks/add-watermark-pdf-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Añadir marca de agua PDF en C# – Guía completa con Aspose
 
 ¿Alguna vez necesitaste **añadir marca de agua PDF** a un informe, contrato o factura pero no sabías por dónde empezar? No estás solo. En muchos proyectos el requisito aparece justo después de generar un PDF, y la forma más rápida de cumplirlo en C# es con `TextStamp` de Aspose.Pdf.  
@@ -260,8 +256,3 @@ Acabamos de mostrarte cómo **añadir marca de agua PDF** usando C# y Aspose.Pdf
 ¿Listo para el próximo desafío? Prueba combinar esta técnica con **add text stamp pdf** en facturas generadas dinámicamente, o explora **load pdf document c#** para combinar varios PDFs antes de aplicar la marca. Las posibilidades son infinitas, y con los fundamentos cubiertos aquí te sentirás seguro abordando cualquier tarea relacionada con PDFs en .NET.
 
 ¿Tienes preguntas o descubriste un atajo ingenioso? Deja un comentario abajo – me encanta saber cómo los desarrolladores llevan estos fragmentos más allá. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

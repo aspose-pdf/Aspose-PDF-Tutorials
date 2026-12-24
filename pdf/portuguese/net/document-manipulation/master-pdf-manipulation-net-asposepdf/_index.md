@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine a manipulação de PDF em .NET usando Aspose.PDF
 ## Introdução
 Na era digital atual, gerenciar arquivos PDF com eficiência é essencial para empresas e indivíduos. Seja para mesclar documentos, extrair páginas específicas ou criar livretos, essas tarefas podem ser desafiadoras sem as ferramentas certas. Este tutorial utiliza o Aspose.PDF para .NET para simplificar essas tarefas, tornando seu fluxo de trabalho fluido e eficiente.
@@ -174,11 +167,3 @@ By now, you should have a solid understanding of how to manipulate PDF files usi
 - Experiment with different file manipulation techniques using the Aspose.PDF library.
 - Explore additional resources and documentation provided by Aspose for more complex use cases.
 - Share your experiences or questions in developer forums to learn from others.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

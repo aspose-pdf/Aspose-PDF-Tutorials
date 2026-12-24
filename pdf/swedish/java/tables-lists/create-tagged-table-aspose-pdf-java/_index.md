@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa tillgängliga taggade tabeller i PDF-filer med Aspose.PDF för Java
 
 Att skapa tillgängliga dokument är avgörande för att säkerställa att alla användare, oavsett förmåga, kan interagera effektivt med ditt innehåll. Den här handledningen guidar dig genom att skapa och konfigurera tabeller i taggade PDF-filer med hjälp av det kraftfulla Aspose.PDF för Java-biblioteket. Genom att följa dessa steg lär du dig hur du förbättrar dokumenttillgängligheten samtidigt som du utnyttjar Aspose.PDFs robusta funktioner.
@@ -233,11 +228,3 @@ document.save("AccessibleTaggedTable.pdf");
 ## Slutsats
 
 Genom att följa den här handledningen har du lärt dig hur du skapar tillgängliga taggade tabeller i PDF-filer med Aspose.PDF för Java. Den här processen förbättrar inte bara användbarheten hos dina dokument utan säkerställer också att tillgänglighetsstandarder följs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

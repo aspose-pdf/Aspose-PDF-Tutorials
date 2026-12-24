@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi XPS sang PDF bằng Aspose.PDF .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -144,12 +137,3 @@ Sẵn sàng bắt đầu chưa? Hãy thử chuyển đổi các loại tài li�
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình cùng Aspose.PDF ngay hôm nay và hợp lý hóa quy trình chuyển đổi tài liệu của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java PDF-creatie met Aspose: een dynamische gids voor beeldoriëntatie
 
 ## Invoering
@@ -195,11 +188,3 @@ A: Absoluut, deze gids voorziet al in dynamische oriëntatie voor elke afbeeldin
 - **Gratis proefperiode**: [Aspose PDF gratis proefversie](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

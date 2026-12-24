@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přesun polí formuláře PDF v .NET pomocí Aspose.PDF: Podrobný návod
 
 ## Zavedení
@@ -189,12 +182,3 @@ Pro více informací a další pomoc:
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Zvládnutím těchto dovedností budete dobře vybaveni k snadné manipulaci s PDF soubory. Přeji vám hodně štěstí při programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

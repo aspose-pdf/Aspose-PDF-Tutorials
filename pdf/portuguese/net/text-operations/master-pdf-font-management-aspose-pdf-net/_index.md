@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o gerenciamento de fontes de PDF com Aspose.PDF .NET
 
 ## Introdução
@@ -146,11 +139,3 @@ A5: Visita [Página de licença temporária da Aspose](https://purchase.aspose.c
   - Comprar: [Comprar agora](https://purchase.aspose.com/buy)
   - Licença temporária: [Solicite aqui](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: Obtenha ajuda da comunidade em [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

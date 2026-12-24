@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajout d'un tampon d'image dans un fichier PDF à l'aide de Java
-
 
 ## Introduction à l'ajout d'un tampon d'image dans un fichier PDF à l'aide de Java
 
@@ -97,11 +90,3 @@ Aspose.PDF pour Java prend en charge différents formats d'image comme PNG, JPEG
 ### Où puis-je trouver plus d'exemples et de documentation pour Aspose.PDF pour Java ?
 
 Vous pouvez trouver une documentation complète et des exemples sur le site Web Aspose.PDF pour Java à l'adresse [ici](https://reference.aspose.com/pdf/java/.)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

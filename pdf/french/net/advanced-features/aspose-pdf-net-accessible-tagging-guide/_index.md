@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Améliorer l'accessibilité des PDF avec Aspose.PDF .NET
 
 Dans le paysage numérique, créer des documents accessibles est essentiel. Que vous travailliez sur des rapports officiels ou des supports pédagogiques, garantir l'accessibilité de vos PDF peut s'avérer complexe sans outils adaptés. Ce guide explique comment utiliser Aspose.PDF .NET pour baliser efficacement vos documents PDF afin de les rendre accessibles. En suivant ces étapes, vous apprendrez à définir les titres et les langues des documents, à créer des structures logiques, et bien plus encore.
@@ -177,11 +170,3 @@ En suivant ce guide, vous avez appris à utiliser Aspose.PDF .NET pour améliore
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 En intégrant ces techniques à votre flux de travail, vous vous assurez que vos PDF sont non seulement conformes aux normes d’accessibilité, mais offrent également une meilleure expérience utilisateur pour tous.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

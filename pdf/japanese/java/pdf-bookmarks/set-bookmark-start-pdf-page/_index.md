@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ブックマークをPDFページの先頭に設定
-
 
 ## PDFページの先頭にブックマークを設定する方法の紹介
 
@@ -106,11 +99,3 @@ Aspose.PDF for JavaはJava 1.6以降と互換性があります。Java環境が�
 ### Aspose.PDF for Java のその他のチュートリアルはどこで見つかりますか?
 
 Aspose.PDF for Java に関するその他のチュートリアルとドキュメントは、Aspose の Web サイトをご覧ください。また、Aspose.PDF のドキュメントを参照して、その機能と使用方法について詳しく学ぶこともできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

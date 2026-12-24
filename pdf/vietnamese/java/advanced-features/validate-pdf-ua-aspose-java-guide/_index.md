@@ -71,12 +71,6 @@ url: /vi/java/advanced-features/validate-pdf-ua-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Kiểm Tra PDF với Giấy Phép Aspose PDF Java – Hướng Dẫn Từng Bước
 
 ## Giới thiệu
@@ -233,17 +227,8 @@ Bắt đầu hành trình hướng tới khả năng truy cập PDF của bạn 
 **Kiểm tra với:** Aspose.PDF for Java 25.3  
 **Tác giả:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo PDF có thẻ truy cập được với Aspose.PDF cho Java: Hướng dẫn Từng Bước](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [Cách xuất PDF sang XML bằng Aspose.PDF cho Java: Hướng dẫn đầy đủ](/pdf/java/conversion-export/export-pdf-xml-aspose-pdf-java-guide/)
 - [Cách chuyển PDF sang XML bằng Aspose.PDF cho Java: Hướng dẫn Từng Bước](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

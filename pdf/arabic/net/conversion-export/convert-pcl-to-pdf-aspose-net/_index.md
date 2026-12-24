@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحويل PCL إلى PDF باستخدام Aspose.PDF لـ .NET: دليل كامل
 
 ## مقدمة
@@ -151,11 +144,3 @@ memoryStream.Seek(0, SeekOrigin.Begin);
 - **شراء ترخيص**: اشتري مباشرة من خلال [صفحة شراء Aspose](https://purchase.aspose.com/buy).
 - **النسخة التجريبية المجانية والتراخيص المؤقتة**:يمكنك الوصول إلى الإصدارات التجريبية على [تجارب أسبوزي](https://releases.aspose.com/pdf/net/) أو الحصول على تراخيص مؤقتة عبر [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:لأي استفسارات، تواصل معنا على [منتديات دعم Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

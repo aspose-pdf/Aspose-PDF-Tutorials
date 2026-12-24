@@ -24,10 +24,6 @@ title: Как редактировать PDF в C# – скрыть текст
 url: /ru/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как редактировать PDF в C# – Скрыть текст PDF и удалить содержимое PDF
 
 Когда‑нибудь задавались вопросом **how to redact pdf** без того, чтобы тратить часы на работу с сторонними инструментами? Вы не одиноки. Во многих проектах с высокой степенью соответствия требованиям вам нужно hide text pdf, удалить конфиденциальные данные и при этом сохранить остальную часть документа нетронутой.  
@@ -221,8 +217,3 @@ class Program
 --- 
 
 ![пример того, как скрыть текст pdf](redaction-example.png){: .align-center alt="пример того, как скрыть текст pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,82 +5,22 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF für .NET Visual Tutorials
 Die visuellen Tutorials von Aspose.PDF für .NET bieten umfassende Schritt-für-Schritt-Anleitungen, die Entwicklern helfen, die PDF-Verarbeitung mit C# zu meistern. Egal, ob Sie PDFs erstellen, bearbeiten, konvertieren oder manipulieren möchten – diese Tutorials bieten klare Erklärungen und praktische Codebeispiele. Mit ihrem Fokus auf reale Szenarien machen sie komplexe PDF-Aufgaben einfach und effizient.  
 
 Jedes Tutorial behandelt wesentliche Aspekte der Arbeit mit PDFs in .NET, darunter Text- und Bildverarbeitung, Formularausfüllung, Anmerkungen, Sicherheit und digitale Signaturen. Egal, ob Sie Anfänger oder erfahrener Entwickler sind, diese Anleitungen erweitern Ihre Fähigkeiten und optimieren Ihren PDF-Entwicklungsworkflow.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Erstellen von Diagrammen in PDF mit Aspose.PDF für .NET](./graphs/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET Diagramme in PDF erstellen und anpassen. Fügen Sie mühelos Linien-, Balken- und Kreisdiagramme mit C#-Codebeispielen hinzu.
 
-{{< tutorial-card link="./graphs/add-drawing/" title="Erstellen Sie mit Aspose.PDF ein PDF mit transparenten Diagrammen" imgSrc="./graphs/add-drawing/images/thumb.png" >}}
-
-{{< tutorial-card link="./graphs/control-rectangle-z-order/" title="Erstellen und Anpassen von PDFs mit Rechtecken in .NET" imgSrc="./graphs/control-rectangle-z-order/images/thumb.png" >}}
-
-{{< tutorial-card link="./graphs/create-rectangle-with-alpha-color/" title="Erstellen Sie PDF mit Rechtecken und Alphafarben in Aspose.PDF" imgSrc="./graphs/create-rectangle-with-alpha-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./graphs/drawing-line/" title="Zeichnen Sie diagonale Linien in PDF mit Aspose.PDF für .NET" imgSrc="./graphs/drawing-line/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Generieren Sie Bilder aus PDF mit Aspose.PDF für .NET](./images/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET Bilder aus PDF-Dateien erstellen. Konvertieren Sie PDF-Seiten mühelos in C# in JPEG, PNG oder BMP mit hoher Qualität.
 
-{{< tutorial-card link="./images/extract-image/" title="Extrahieren Sie Bilder aus PDF in C# mit Aspose.PDF" imgSrc="./images/extract-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./images/resize-image/" title="Optimieren Sie PDF-Bilder mit Aspose.PDF für .NET" imgSrc="./images/resize-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./images/set-image-size/" title="Erstellen und ändern Sie eine PDF-Datei mit Bildern mit Aspose.PDF" imgSrc="./images/set-image-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./images/shrink-image/" title="Optimieren Sie PDF durch Komprimieren von Bildern in Aspose.PDF" imgSrc="./images/shrink-image/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Umfassende Tabellen-Tutorials in Aspose.PDF für .NET](./tables/)
 Erfahren Sie anhand von Schritt-für-Schritt-Tutorials und Codebeispielen, wie Sie mit Aspose.PDF für .NET Tabellen in PDF-Dokumenten erstellen, formatieren und bearbeiten.
 
-{{< tutorial-card link="./tables/add-table/" title="Hinzufügen einer Tabelle zu einer vorhandenen PDF-Datei mit Aspose.PDF für .NET" imgSrc="./tables/add-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/insert-page-break/" title="Erstellen Sie mit Aspose.PDF ein PDF mit Tabellen und Seitennummerierung" imgSrc="./tables/insert-page-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/render-table/" title="Erstellen Sie ein PDF mit Tabellen mit Aspose.PDF für .NET" imgSrc="./tables/render-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/set-border/" title="Erstellen Sie PDF mit einer Tabelle mit doppeltem Rand mit Aspose.PDF" imgSrc="./tables/set-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/text-alignment-for-table-row-content/" title="Erstellen Sie ein PDF mit Textausrichtung für Tabellenzeileninhalte" imgSrc="./tables/text-alignment-for-table-row-content/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Umfassende Tutorials zur Textverarbeitung in Aspose.PDF für .NET](./text/)
 Erfahren Sie anhand von Schritt-für-Schritt-Tutorials und Codebeispielen, wie Sie mit Aspose.PDF für .NET Tabellen in PDF-Dokumenten erstellen, formatieren und bearbeiten.
-
-{{< tutorial-card link="./text/add-text/" title="Hinzufügen von Text zu PDF-Dokumenten mit Aspose.PDF" imgSrc="./text/add-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/add-text-border/" title="Erstellen von formatiertem Text mit Rahmen in PDF-Dokumenten mit Aspose.PDF" imgSrc="./text/add-text-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/add-transparent-text/" title="Erstellen transparenter Texteffekte in PDF mit Aspose.PDF" imgSrc="./text/add-transparent-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/add-underline-text/" title="Hinzufügen von unterstrichenem Text in PDF mit Aspose.PDF" imgSrc="./text/add-underline-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/create-multi-column/" title="Erstellen Sie ein mehrspaltiges PDF mit Aspose.PDF für .NET" imgSrc="./text/create-multi-column/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/multicolumn-paragraphs/" title="Mehrspaltige Absätze in PDF mit Aspose.PDF" imgSrc="./text/multicolumn-paragraphs/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Anleitungen
 | Titel | Beschreibung |
@@ -103,11 +43,3 @@ Erfahren Sie anhand von Schritt-für-Schritt-Tutorials und Codebeispielen, wie S
 | [Programmieren mit Stempeln und Wasserzeichen](./programming-with-stamps-and-watermarks/) Die Tutorials „Programmieren mit Stempeln und Wasserzeichen“ von Aspose.PDF für .NET zeigen Ihnen, wie Sie Ihren PDF-Dokumenten Sicherheits- und Personalisierungselemente hinzufügen. |
 | [Programmieren mit Tagged PDF](./programming-with-tagged-pdf/) | Sehen Sie sich die Tutorials „Programmieren mit getaggten PDFs“ von Aspose.PDF für .NET an, um die Bearbeitung und Generierung getaggter PDFs zu meistern. |
 | [Programmieren mit Text](./programming-with-text/) | Sehen Sie sich die Tutorials „Programmieren mit Text“ von Aspose.PDF für .NET an, die Sie durch die erweiterte Textbearbeitung in Ihren PDF-Dokumenten führen. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

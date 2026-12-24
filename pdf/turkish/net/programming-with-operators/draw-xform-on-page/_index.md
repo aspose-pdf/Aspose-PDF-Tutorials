@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sayfada XForm Çiz
 
 ## giriiş
@@ -199,11 +193,3 @@ Aspose.PDF ücretsiz deneme sunsa da deneme süresinin ötesinde sürekli kullan
 
 ### Daha detaylı dokümanları nerede bulabilirim?
 Tam Aspose.PDF dokümantasyonunu bulabilirsiniz [Burada](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

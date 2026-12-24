@@ -59,11 +59,6 @@ url: /vi/java/bookmarks-navigation/extract-hyperlinks-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn Aspose PDF Java – Trích xuất liên kết PDF từ các trang
 
 ## Giới thiệu
@@ -236,12 +231,3 @@ Sau khi trích xuất, sử dụng `HttpURLConnection` hoặc một client HTTP 
 - [Thêm liên kết vào PDF với Aspose.PDF cho Java – Hướng dẫn nhanh](/pdf/java/bookmarks-navigation/link-pdfs-aspose-pdf-java/)
 - [Cách tạo dấu trang PDF và quản lý điều hướng bằng Aspose.PDF cho Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Trích xuất hình ảnh từ tệp PDF bằng Aspose.PDF cho Java: Hướng dẫn từng bước](/pdf/java/images-graphics/extract-images-pdf-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Dodaj pole tekstowe do formularza PDF – Kompletny przewodnik C#
 url: /pl/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj pole tekstowe do formularza PDF – Kompletny przewodnik C#
 
 Czy kiedykolwiek potrzebowałeś **dodać pole tekstowe do formularza PDF**, ale nie wiedziałeś, które wywołania API użyć? Nie jesteś sam. Niezależnie od tego, czy tworzysz zbieracz opinii, portal do podpisywania umów, czy po prostu pole komentarza, wypełnialne pole tekstowe jest rozwiązaniem numer 1. W tym przewodniku przeprowadzimy Cię krok po kroku przez **tworzenie wypełnialnego pola tekstowego PDF** i odpowiemy na częste pytanie **jak dodać pole komentarza PDF** przy użyciu Aspose.PDF dla .NET.
@@ -267,8 +263,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Add TextBox Fields in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [How to Add Tooltips to PDF Text Using Aspose.PDF for .NET ( Forms & Annotations )](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

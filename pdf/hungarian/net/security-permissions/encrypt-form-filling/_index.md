@@ -84,23 +84,11 @@ og_description: Védje meg PDF‑jét úgy, hogy a felhasználók csak űrlapoka
 og_image_alt: Képernyőkép, amely bemutatja a PDF titkosításának és űrlapkitöltésre korlátozásának lépéseit az Aspose.Pdf for .NET használatával
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF titkosítása kizárólag űrlapkitöltéshez AES‑256‑al az Aspose.Pdf for .NET használatával
 Ez a bemutató azt mutatja be, hogyan lehet egy meglévő PDF‑et úgy védeni, hogy a felhasználók csak a benne lévő űrlapokat tölthessék ki. Lépésről lépésre bemutatja a dokumentum megnyitását az Aspose.Pdf for .NET‑tel, a jogosultságok űrlapkitöltésre való korlátozását, az AES‑256 titkosítás alkalmazását, a nézői és tulajdonosi jelszavak beállítását, majd a védett fájl mentését.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -138,12 +126,3 @@ A: A nézői jelszó (`readPass`) szükséges a PDF megnyitásához és a megado
 
 **Q: Ha kihagyom a `permissionSet` argumentumot, vagy `Permissions.None`‑t adok meg, milyen jogosultságokkal rendelkezik majd a PDF a titkosítás után?**  
 A: `Permissions.None` átadása (vagy az argumentum kihagyása) olyan PDF‑et eredményez, amelynek nincsenek speciális korlátozásai, vagyis a nézői jelszó továbbra is védi a fájlt, de a felhasználók minden szokásos műveletet végrehajthatnak, például nyomtatást és másolást.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

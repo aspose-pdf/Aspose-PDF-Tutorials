@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasına Köprü Ekle
 
 ## giriiş
@@ -159,11 +153,3 @@ Geçici lisans almak için şu adresi ziyaret edebilirsiniz: [bu bağlantı](htt
 
 ### Daha fazla Aspose.PDF eğitimini nerede bulabilirim?  
 Daha fazla öğreticiyi şurada bulabilirsiniz: [belgeleme](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

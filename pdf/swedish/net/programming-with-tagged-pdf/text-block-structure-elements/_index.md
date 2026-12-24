@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Element i textblockstrukturen
 
 ## Introduktion
@@ -162,11 +156,3 @@ Du kan prova det gratis med hjälp av en [tillfällig licens](https://purchase.a
 
 ### Hur förbättrar jag tillgängligheten för min PDF ytterligare?
 Du kan förbättra tillgängligheten genom att lägga till mer detaljerad taggning, alt-text för bilder och använda semantiska strukturelement för att ge en rikare upplevelse för hjälpmedelstekniker.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

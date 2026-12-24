@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire le texte des colonnes dans un fichier PDF
 
 ## Introduction
@@ -139,11 +133,3 @@ Oui, mais vous devrez utiliser la technologie OCR (reconnaissance optique de car
 
 ### Comment gérer des fichiers PDF volumineux contenant des milliers de pages ?  
 Pour les fichiers PDF volumineux, traitez le document par morceaux en extrayant le texte de quelques pages à la fois pour éviter une utilisation élevée de la mémoire.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

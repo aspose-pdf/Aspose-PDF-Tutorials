@@ -44,10 +44,6 @@ title: Como adicionar marca d'água em PDF – Adicionar sobreposição de texto
 url: /pt/net/programming-with-stamps-and-watermarks/how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Adicionar Marca d'Água em PDF – Sobrepor Texto em PDF com Aspose
 
 Já se perguntou **como adicionar marca d'água em PDF** sem precisar de um editor pesado? Você não está sozinho. Em muitos projetos — pense em geração automática de relatórios ou processamento em lote de notas fiscais — uma marca d'água sutil ou uma sobreposição de texto personalizada pode fazer a diferença entre um entregável profissional e um amontoado confuso de páginas.
@@ -285,8 +281,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como Adicionar e Alinhar Selos de Texto em PDFs Usando Aspose.PDF para .NET | Marcas d'Água & Fundos](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [Como Adicionar uma Marca d'Água de Imagem Rotativa em PDFs Usando Aspose.PDF para .NET](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
 - [Como Adicionar um Selo de Texto a PDF Usando Aspose.PDF .NET: Guia Abrangente](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -68,11 +68,6 @@ url: /ar/java/conversion-export/add-html-to-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة محتوى HTML إلى ملف PDF باستخدام Aspose.PDF للـ Java
 
 ## مقدمة
@@ -298,17 +293,8 @@ Document doc = new Document();
 - [ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [دروس تحويل وتصدير PDF باستخدام Aspose.PDF Java](/pdf/java/conversion-export/)
 - [إتقان تحويل HTML إلى PDF باستخدام Aspose.PDF للـ Java: دليل شامل](/pdf/java/conversion-export/html-to-pdf-aspose-java-tutorial/)
 - [كيفية إعداد ترخيص Aspose.PDF باستخدام تدفق في Java: دليل شامل](/pdf/java/getting-started/aspose-pdf-license-setup-java-stream/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till underordnade bokmärken till PDF-filer
-
 
 ## Introduktion till att lägga till underordnade bokmärken till PDF-filer
 
@@ -199,11 +192,3 @@ Förutom "Gå till"-åtgärder kan du lägga till åtgärder som "URI"-åtgärde
 ### Är Aspose.PDF för Java lämplig för kommersiella projekt?
 
 Ja, Aspose.PDF för Java är lämpligt för både personliga och kommersiella projekt, och det erbjuder ett brett utbud av funktioner för PDF-manipulation och generering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

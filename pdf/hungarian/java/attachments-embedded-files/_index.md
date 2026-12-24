@@ -67,11 +67,6 @@ url: /hu/java/attachments-embedded-files/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan vonjunk ki PDF-beágyazott fájlokat az Aspose.PDF for Java segítségével
 
 Ebben az átfogó útmutatóban megtanulja, **hogyan vonjon ki pdf** fájlokat, amelyek egy PDF-dokumentumba vannak beágyazva az Aspose.PDF for Java használatával. Akár kiegészítő jelentéseket, egyedi betűtípusokat vagy bármilyen más erőforrást kell kinyernie, lépésről lépésre, érthető, beszélgetős magyarázatokkal vezetjük végig, hogy automatizálhassa a kinyerést, beágyazhasson új fájlokat, és PDF‑csatolmányokat adjon hozzá java‑stílusban.
@@ -172,12 +167,3 @@ A PDF‑portfóliók olyan tárolók, amelyek több PDF‑et és egyéb fájltí
 - [Hogyan hozzunk létre PDF‑beágyazott csatolmányokat az Aspose.PDF for Java‑val - Fejlesztői útmutató](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Aspose PDF Java tutorial: Beágyazott fájlok elérése és kezelése PDF‑ekben](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [Beágyazott fájlok kinyerése PDF‑portfólióból az Aspose.PDF Java‑val](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

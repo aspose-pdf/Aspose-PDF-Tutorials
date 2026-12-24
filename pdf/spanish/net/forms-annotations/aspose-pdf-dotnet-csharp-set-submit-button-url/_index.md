@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.PDF .NET: Configurar las URL del botón de envío de PDF en C#
 
 ## Introducción
@@ -172,11 +165,3 @@ Para explorar más a fondo, considere profundizar en otras funcionalidades que o
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Aproveche el poder de Aspose.PDF para .NET para optimizar sus flujos de trabajo de documentos hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

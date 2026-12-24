@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавлять вложения в PDF-файлы с помощью Aspose.PDF для .NET в C#
 
 В цифровом мире эффективное управление документами необходимо как для личного, так и для профессионального использования. Разработчики часто сталкиваются с трудностями при добавлении вложений в файлы PDF без использования стороннего программного обеспечения, такого как Adobe Acrobat. В этом руководстве показано, как программно добавлять вложения в файл PDF с помощью библиотеки Aspose.PDF для .NET в C#, что упрощает процесс управления документами.
@@ -160,12 +153,3 @@ contentEditor.Save(dataDir + "AddAttachment-Stream_out.pdf");
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Это руководство должно послужить всеобъемлющей отправной точкой для тех, кто хочет улучшить свои возможности управления PDF с помощью Aspose.PDF в .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

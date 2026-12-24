@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF A1 dengan Aspose Pdf
 
 ## Perkenalan
@@ -134,11 +128,3 @@ Tentu saja! Aspose menawarkan [uji coba gratis](https://releases.aspose.com/) da
 
 ### Apa keuntungan menggunakan PDF/A-1?  
 PDF/A-1 memastikan integritas dokumen, diterima secara luas untuk pengarsipan, dan memastikan dokumen Anda tetap dapat diakses di masa mendatang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

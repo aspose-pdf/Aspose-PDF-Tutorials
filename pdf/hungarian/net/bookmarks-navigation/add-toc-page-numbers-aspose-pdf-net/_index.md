@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatunk hozzá tartalomjegyzéket oldalszámokkal PDF-ekhez az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -167,12 +160,3 @@ Igen, az Aspose.PDF for .NET jól működik webes környezetekben, mint példáu
 - **Támogatási fórum**: [Csatlakozz az Aspose közösséghez](https://forum.aspose.com/c/pdf/10)
 
 Reméljük, hogy ez az útmutató segített a PDF dokumentumkezelési képességeid fejlesztésében. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

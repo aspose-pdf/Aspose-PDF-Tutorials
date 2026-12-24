@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปลี่ยนพื้นที่สีของเอกสาร PDF โดยใช้ Java
-
 
 ## บทนำเกี่ยวกับการเปลี่ยนพื้นที่สีของเอกสาร PDF โดยใช้ Java
 
@@ -122,11 +115,3 @@ Aspose.PDF สำหรับ Java เป็นไลบรารีเชิง
 ### ฉันสามารถแปลงเอกสาร PDF หลายฉบับในชุดเดียวได้ไหม
 
 ใช่ คุณสามารถทำการประมวลผลเอกสาร PDF หลายฉบับแบบแบตช์อัตโนมัติได้โดยใช้ Aspose.PDF สำหรับ Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

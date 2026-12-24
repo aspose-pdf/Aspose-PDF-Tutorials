@@ -7,14 +7,7 @@ weight: 13
 url: /java/pdf-styles-and-formatting/style-table-cell-in-pdf-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Style Table Cell in PDF using Java
-
 
 ## Introduction
 
@@ -106,11 +99,3 @@ Yes, Aspose.PDF for Java is a commercial product. You may need to obtain a licen
 ### Where can I find more Aspose.PDF for Java tutorials and resources?
 
 For comprehensive tutorials and documentation, visit the Aspose.PDF for Java documentation at [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

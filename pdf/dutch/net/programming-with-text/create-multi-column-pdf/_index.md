@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een PDF met meerdere kolommen
 
 ## Invoering
@@ -186,11 +180,3 @@ Ja, u kunt HTML-tags gebruiken binnen `HtmlFragment` Objecten om uw tekst te sty
 
 ### Hoe kan ik meer pagina's toevoegen met dezelfde kolomindeling?
 U kunt extra pagina's toevoegen met behulp van `doc.Pages.Add()` en herhaal het proces van het toevoegen van kolommen en inhoud voor elke pagina.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

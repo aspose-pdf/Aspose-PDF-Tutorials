@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 分割 PDF 頁面
 
 ## 介紹
@@ -195,11 +188,3 @@ A5：雖然功能強大，但在處理非常大的文件時要注意許可模式
 - **支援論壇：** [Aspose PDF 支持](https://forum.aspose.com/c/pdf/10)
 
 現在您已經掌握了知識和工具，為什麼不嘗試在您的專案中實施此解決方案呢？探索有關 Aspose.PDF for .NET 的更多信息，以釋放其全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

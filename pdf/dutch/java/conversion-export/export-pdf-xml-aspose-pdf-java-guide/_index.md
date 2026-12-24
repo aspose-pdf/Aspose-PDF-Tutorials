@@ -73,11 +73,6 @@ url: /nl/java/conversion-export/export-pdf-xml-aspose-pdf-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF naar XML exporteren met Aspose.PDF voor Java: Een volledige gids
 
 ## Inleiding
@@ -286,12 +281,3 @@ Je hebt nu een volledige, productie‑klare workflow voor het exporteren van PDF
 - [Hoe PDF's naar XML converteren met Aspose.PDF voor Java: Stapsgewijze gids](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [PDF-bladwijzers exporteren naar XML met Aspose.PDF voor Java: Een uitgebreide gids](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [PDF-conversie en export tutorials met Aspose.PDF Java](/pdf/java/conversion-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

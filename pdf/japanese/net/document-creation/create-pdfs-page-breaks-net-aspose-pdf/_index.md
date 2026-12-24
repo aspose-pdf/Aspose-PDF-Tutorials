@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF を使用して .NET で自動改ページ機能を備えた構造化 PDF を作成する
 
 ## 導入
@@ -195,11 +188,3 @@ Aspose.PDF を使って、.NET で自動改ページ機能付きの PDF を作�
 - [無料トライアルアクセス](https://releases.aspose.com/pdf/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

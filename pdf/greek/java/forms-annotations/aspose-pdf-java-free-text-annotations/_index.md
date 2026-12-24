@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε δωρεάν σχολιασμούς κειμένου σε PDF χρησιμοποιώντας το Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -202,11 +197,3 @@ class SavePDF {
 
 **Τρίμηνο 4**Πώς μπορώ να χειριστώ αποτελεσματικά μεγάλα αρχεία PDF;
 **Α4**Βελτιστοποιήστε τη χρήση μνήμης επεξεργάζοντας έγγραφα σε τμήματα και απελευθερώνοντας πόρους άμεσα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

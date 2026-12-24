@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CGM σε αρχεία PDF
 
 ## Εισαγωγή
@@ -109,11 +103,3 @@ doc.Save(dataDir + "TECHDRAW_out.pdf");
 
 ### Πώς μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.PDF;
 Μπορείτε να αγοράσετε μια άδεια χρήσης από το [Σελίδα αγοράς Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

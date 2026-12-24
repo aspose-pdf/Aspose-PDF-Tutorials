@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET で PDF ブックマークを管理する
 
 ## 導入
@@ -151,11 +144,3 @@ PDF 管理についてさらに詳しく知りたいですか？これらのソ�
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/pdf/10)
 
 このガイドに従うことで、Aspose.PDF を使用して PDF ブックマーク管理を .NET アプリケーションに効果的に統合できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

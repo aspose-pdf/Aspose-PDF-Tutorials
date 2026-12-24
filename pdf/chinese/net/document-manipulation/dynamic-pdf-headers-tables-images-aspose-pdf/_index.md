@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 掌握带有表格和图像的动态 PDF 标题
 
 ## 介绍
@@ -160,11 +153,3 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/TableInHeaderFooterSection_out.pdf");
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 
 立即使用 Aspose.PDF for .NET 开始创建动态、视觉上吸引人的 PDF 的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

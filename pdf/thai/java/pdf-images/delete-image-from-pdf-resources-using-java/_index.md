@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบภาพออกจากแหล่งข้อมูล PDF โดยใช้ Java
-
 
 ในคู่มือทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการลบรูปภาพจากเอกสาร PDF โดยใช้ไลบรารี Aspose.PDF สำหรับ Java Aspose.PDF เป็น Java API ที่ทรงพลังซึ่งช่วยให้คุณสามารถจัดการไฟล์ PDF ได้ด้วยโปรแกรม ไม่ว่าคุณจะต้องเพิ่ม แก้ไข หรือลบเนื้อหาจาก PDF Aspose.PDF ก็มีเครื่องมือที่คุณต้องการ
 
@@ -128,11 +121,3 @@ public class DeleteImagesFromPDF {
 ### Aspose.PDF สำหรับ Java เหมาะกับงานจัดการ PDF อื่นๆ หรือไม่
 
 ใช่ Aspose.PDF สำหรับ Java เป็นไลบรารีที่มีความยืดหยุ่นที่สามารถจัดการงานจัดการ PDF ต่างๆ ได้ เช่น การเพิ่มข้อความ รูปภาพ คำอธิบายประกอบ และอื่นๆ อีกมากมาย นอกจากนี้ยังเป็นโซลูชันที่ครอบคลุมสำหรับการทำงานกับไฟล์ PDF ในแอปพลิเคชัน Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

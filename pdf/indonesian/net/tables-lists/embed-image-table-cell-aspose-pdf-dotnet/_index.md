@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyisipkan Gambar di Sel Tabel Menggunakan Aspose.PDF untuk .NET: Panduan Praktis
 
 ## Perkenalan
@@ -199,11 +192,3 @@ A5: Tentu saja! Sesuaikan gaya dan ketebalan border menggunakan `BorderInfo` kel
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda untuk menguasai manipulasi PDF dengan Aspose.PDF dan bawa aplikasi Anda ke tingkat berikutnya!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

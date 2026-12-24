@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF पृष्ठों को घुमाएँ और आयाम प्राप्त करें
 
 ### परिचय
@@ -159,12 +152,3 @@ var doc = new Document();
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 अपनी परियोजनाओं में Aspose.PDF के साथ काम करते समय अधिक विस्तृत जानकारी और सहायता के लिए इन संसाधनों का उपयोग करने में संकोच न करें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

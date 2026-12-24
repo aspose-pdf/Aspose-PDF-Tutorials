@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Acceso y modificación de elementos secundarios en archivos PDF etiquetados mediante Aspose.PDF para .NET
 
 ## Introducción
@@ -178,12 +171,3 @@ R: Sí, puede acceder al soporte a través de los foros de Aspose o comunicarse 
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Siguiendo esta guía, estarás en el camino correcto para gestionar y mejorar eficazmente tus PDF etiquetados con Aspose.PDF para .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

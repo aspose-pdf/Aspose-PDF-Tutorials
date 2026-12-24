@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera specifika anteckningar från PDF-filer
-
 
 ## Introduktion
 
@@ -120,11 +113,3 @@ Ja, Aspose.PDF för Java är utformat för att hantera både små och stora PDF-
 ### Kan jag anpassa utdataformatet när jag extraherar anteckningar?
 
 Ja, du kan anpassa utdataformatet när du extraherar annoteringar baserat på dina behov. Aspose.PDF för Java erbjuder flexibilitet vid bearbetning och formatering av extraherade annoteringsdata.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

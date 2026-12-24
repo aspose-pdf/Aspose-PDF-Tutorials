@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.PDF .NET per PDF accessibili: convalidare ed elaborare documenti PDF/UA-1
 
 ## Introduzione
@@ -185,11 +178,3 @@ Per ulteriori approfondimenti e supporto, prendi in considerazione queste risors
 - **Forum di supporto:** [Supporto della community Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Intraprendi il tuo viaggio verso una gestione PDF accessibile ed efficiente con Aspose.PDF per .NET, assicurandoti di creare esperienze digitali inclusive.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

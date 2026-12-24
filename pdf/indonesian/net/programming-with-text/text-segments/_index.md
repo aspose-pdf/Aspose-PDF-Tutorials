@@ -7,12 +7,6 @@
 "weight": 540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Segmen Teks Dalam File PDF
 
 ## Perkenalan
@@ -147,11 +141,3 @@ Anda dapat menghubungi komunitas dukungan Aspose [Di Sini](https://forum.aspose.
 
 ### Bagaimana cara membeli lisensi untuk Aspose.PDF?
 Anda dapat membeli lisensi [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

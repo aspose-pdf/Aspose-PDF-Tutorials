@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 列出 PDF 文件中的所有附件
-
 
 ## 列出 PDF 文件中所有附件的介紹
 
@@ -102,11 +95,3 @@ Aspose.PDF for Java 可以處理各種大小的 PDF，但效能可能會因文�
 ### 在哪裡可以找到有關 Aspose.PDF for Java 的更多資源和文件？
 
 您可以在以下位置找到 Aspose.PDF for Java 的綜合文件和資源 [這裡](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

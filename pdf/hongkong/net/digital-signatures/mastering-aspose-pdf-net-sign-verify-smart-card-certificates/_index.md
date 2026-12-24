@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 掌握 PDF 簽名與驗證：綜合指南
 
 ## 介紹
@@ -224,11 +217,3 @@ Aspose.PDF 的 PDF 簽章功能可應用於各種實際情境：
 - **支援**： [Aspose 論壇支持](https://forum.aspose.com/c/pdf/10)
 
 透過掌握這些技術，您將能夠使用 Aspose.PDF for .NET 實現安全且高效的 PDF 簽章解決方案。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

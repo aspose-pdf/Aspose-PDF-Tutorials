@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δομή ρίζας
 
 ## Εισαγωγή
@@ -165,11 +159,3 @@ document.Save(dataDir + "TaggedPdfDocument.pdf");
 
 5. Είναι το Aspose.PDF συμβατό με όλες τις εκδόσεις του .NET;  
    Ναι, το Aspose.PDF για .NET είναι συμβατό με το .NET Core και το .NET Framework.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

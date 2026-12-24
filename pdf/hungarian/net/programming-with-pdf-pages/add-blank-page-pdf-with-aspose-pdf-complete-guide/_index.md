@@ -47,10 +47,6 @@ title: Üres oldal hozzáadása PDF-hez az Aspose.PDF-vel – Teljes útmutató
 url: /hu/net/programming-with-pdf-pages/add-blank-page-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres oldal PDF hozzáadása Aspose.PDF‑vel – Teljes útmutató
 
 Valaha szükséged volt **add blank page PDF** fájlok hozzáadására menet közben, de nem tudtad, melyik API hívás segít? Nem vagy egyedül – a fejlesztők folyamatosan oldják meg oldalak beszúrását, szakaszok másolását és a tartalom átrendezését jelentések vagy számlák automatizálásakor. A jó hír? Az Aspose.PDF for .NET‑tel mindezt néhány sorban megoldhatod.
@@ -183,8 +179,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan adjunk hozzá üres oldalt a PDF végéhez az Aspose.PDF for .NET használatával | Lépésről‑lépésre útmutató](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Oldaltörések hozzáadása PDF‑hez az Aspose.PDF for .NET használatával: Teljes útmutató](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
 - [Hogyan adjunk hozzá és testre szabjuk az oldalszámokat PDF‑ekben az Aspose.PDF for .NET használatával | Dokumentummanipulációs útmutató](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

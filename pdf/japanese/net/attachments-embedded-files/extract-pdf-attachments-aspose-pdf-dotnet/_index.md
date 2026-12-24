@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF 添付ファイルを抽出する方法: ステップバイステップガイド
 
 ## 導入
@@ -189,11 +182,3 @@ Aspose.PDF は、AWS Lambda や Azure Functions などのクラウド サービ�
 - **サポートフォーラム**： [Aspose コミュニティ サポート](https://forum.aspose.com/c/pdf/10)
 
 このガイドに従うことで、Aspose.PDF for .NET を使用してPDF添付ファイルを効率的に処理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

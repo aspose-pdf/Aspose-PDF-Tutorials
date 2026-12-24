@@ -25,10 +25,6 @@ title: Cara Mengoptimalkan PDF di C# Tambah Halaman Kosong, Ekspor HTML, Tanda T
 url: /id/net/performance-optimization/how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoptimalkan PDF di C# – Tambah Halaman Kosong, Ekspor HTML, Tanda Tangan
 
 Pernah bertanya‑tanya **bagaimana mengoptimalkan PDF** dalam proyek .NET tanpa mengorbankan kualitas? Anda tidak sendirian. Banyak pengembang menemui kendala ketika harus memperkecil PDF yang berat, menyisipkan halaman tambahan, atau menambahkan tanda tangan digital—sementara tetap dapat menyajikan versi HTML ke browser.  
@@ -204,8 +200,3 @@ class Program
         var signature = new PdfFileSignature(pdfDocument);
         var pkcs7 = new PKCS7Detached("YOUR_DIRECTORY/mycert.pfx", "pwd", DigestHashAlgorithm.Sha3_256
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

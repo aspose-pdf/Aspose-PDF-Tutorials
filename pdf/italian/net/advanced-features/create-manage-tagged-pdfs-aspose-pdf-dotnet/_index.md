@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crea e gestisci PDF con tag utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -189,11 +182,3 @@ Esplora le funzionalità più avanzate di Aspose.PDF, come l'aggiunta di immagin
 - **Licenza temporanea:** [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 
 Prova a implementare queste soluzioni oggi stesso per potenziare le tue capacità di gestione dei documenti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

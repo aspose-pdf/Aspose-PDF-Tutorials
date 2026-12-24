@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Улучшение производительности TIFF в PDF
 
 ## Введение
@@ -205,11 +199,3 @@ Aspose.PDF может обрабатывать многостраничные и
 
 ### Можно ли добавить водяные знаки в созданный PDF-файл?  
 Да, Aspose.PDF позволяет добавлять водяные знаки в ваш PDF. Это можно сделать после добавления всех изображений в документ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

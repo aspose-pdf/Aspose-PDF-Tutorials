@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการรวมไฟล์ PDF ใน .NET โดยใช้ Aspose.PDF กับ File Arrays
 
 ## การแนะนำ
@@ -161,11 +154,3 @@ A5: ตรวจสอบเส้นทางไฟล์ สิทธิ์ �
 - **ฟอรั่มการสนับสนุน:** [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 ด้วยคู่มือนี้ คุณจะพร้อมแล้วที่จะรวมไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET เขียนโค้ดให้สนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 掌握標記 PDF 建立：增強可存取性和導航
 
 在當今的數位環境中，確保文件的可訪問性至關重要。無論您是開發人員還是內容管理員，建立標籤的 PDF 對於使文件可由螢幕閱讀器導航和閱讀至關重要，從而促進包容性。本教學將指導您使用 Aspose.PDF .NET 有效地建立和配置標記的 PDF 內容。
@@ -173,11 +166,3 @@ bool isPdfUaCompliance = document.Validate(logFile, PdfFormat.PDF_UA_1);
 - **支援和論壇：** [Aspose PDF 論壇](https://forum.aspose.com/c/pdf/10)
 
 祝您編碼愉快，並記住將可訪問性放在數位專案的首位！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

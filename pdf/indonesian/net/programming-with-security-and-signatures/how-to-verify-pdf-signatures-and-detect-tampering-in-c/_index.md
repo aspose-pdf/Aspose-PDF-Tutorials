@@ -35,10 +35,6 @@ title: Cara memverifikasi tanda tangan PDF dan mendeteksi manipulasi di C#
 url: /id/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-and-detect-tampering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memverifikasi tanda tangan PDF dan mendeteksi manipulasi di C#
 
 Jika Anda perlu **cara memverifikasi pdf** secara programatis, panduan ini menunjukkan cara yang dapat diandalkan untuk memvalidasi tanda tangan PDF dan memeriksa PDF untuk perubahan menggunakan pustaka Aspose.Pdf. Pada akhir tutorial Anda akan dapat mendeteksi apakah dokumen telah diubah setelah ditandatangani.
@@ -218,16 +214,9 @@ Untuk eksplorasi lebih lanjut, pertimbangkan:
 
 Silakan bereksperimen dengan banyak tanda tangan, PDF terenkripsi, atau pencatatan khusus. Jika Anda merasa panduan ini membantu, bagikan kepada tim Anda atau kontribusikan pull request untuk meningkatkan contoh. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Check PDF for Signatures – How to List Signatures in C# with Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

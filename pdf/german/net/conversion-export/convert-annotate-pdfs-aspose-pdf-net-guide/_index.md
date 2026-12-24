@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren und Kommentieren von PDFs mit Aspose.PDF für .NET: Ein umfassender Leitfaden
 
 Die effiziente Verwaltung digitaler Dokumente ist heute für Unternehmen und Privatpersonen unerlässlich. Das Konvertieren von PDF-Dateien in Bilder oder das Hervorheben von Text verbessert die Sichtbarkeit und Benutzerfreundlichkeit von Dokumenten. Diese Anleitung zeigt, wie Sie **Aspose.PDF für .NET** für diese Aufgaben.
@@ -187,11 +180,3 @@ Die nächsten Schritte könnten das Erkunden zusätzlicher Funktionen von Aspose
 ## FAQ-Bereich
 1. **Kann ich alle Seiten einer PDF-Datei in Bilder umwandeln?**
    Ja, durchlaufen Sie jede Seite und wenden Sie den Konvertierungsprozess an, um Bilder von jeder Seite zu extrahieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

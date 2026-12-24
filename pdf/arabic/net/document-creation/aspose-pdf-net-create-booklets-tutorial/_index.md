@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء كتيبات PDF باستخدام Aspose.PDF لـ .NET: برنامج تعليمي شامل
 
 ## مقدمة
@@ -154,11 +147,3 @@ public class Feature2_MakeBookletFromPDF
 - **رخصة مؤقتة**: [التقدم بطلب للحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) 
 
 مع هذا الدليل الشامل، أنت جاهز للاستفادة من إمكانيات Aspose.PDF لـ .NET في تطبيقاتك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

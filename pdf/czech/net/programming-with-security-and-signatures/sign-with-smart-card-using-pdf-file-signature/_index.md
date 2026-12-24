@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podepsat pomocí čipové karty s použitím podpisu PDF souboru
 
 ## Zavedení
@@ -174,11 +168,3 @@ Digitální certifikát můžete získat od důvěryhodné certifikační autori
 
 ### Je k dispozici zkušební verze souboru Aspose.PDF?
 Ano, můžete si stáhnout bezplatnou zkušební verzi z [Webové stránky Aspose](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Petunjuk Font PDF Ke PNG
 
 ## Perkenalan
@@ -134,11 +128,3 @@ Ya! Anda bisa mendapatkan uji coba gratis [Di Sini](https://releases.aspose.com/
 
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.PDF?
 Anda dapat menemukan dukungan dan diskusi komunitas [Di Sini](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

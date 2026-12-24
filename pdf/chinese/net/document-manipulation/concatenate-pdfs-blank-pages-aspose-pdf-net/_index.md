@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 将 PDF 文档与空白页连接起来
 
 在当今的数字时代，高效的 PDF 文档管理对企业和个人都至关重要。无论是合并报告、组合演示文稿还是准备提交文件，合并 PDF 文档都能显著简化您的工作流程。本指南将指导您如何使用 Aspose.PDF for .NET 在合并 PDF 文档时添加空白页，确保合并后文件的格式一致。
@@ -174,12 +167,3 @@ using Aspose.Pdf.Facades;
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 通过本指南，您已准备好在项目中使用 Aspose.PDF for .NET。立即尝试执行这些步骤，看看您管理 PDF 文档的方式有何不同！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج الروابط في ملف PDF
 
 ## مقدمة
@@ -151,11 +145,3 @@ Aspose.PDF هو منتج تجاري، ولكن يمكنك تنزيل نسخة ت
 
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.PDF؟
 إذا كنت بحاجة إلى ترخيص مؤقت، يمكنك طلبه من خلال هذا [وصلة](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

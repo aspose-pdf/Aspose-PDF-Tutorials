@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg a PDF fájl láblécében
 
 ## Bevezetés
 
 Egyéni szöveget szeretne hozzáadni egy PDF-fájl láblécéhez az Aspose.PDF for .NET segítségével? Jó helyen jár! Akár oldalszámokat, dátumokat vagy bármilyen más egyéni szöveget szeretne hozzáadni, ez az oktatóanyag végigvezeti Önt a teljes folyamaton. Az Aspose.PDF segítségével, egy robusztus PDF-manipulációs könyvtárral, a lábléc hozzáadása hihetetlenül egyszerű. Ebben a cikkben lépésről lépésre bemutatjuk, hogyan adhat hozzá szöveget a PDF-fájl minden oldalának láblécéhez. Gyors, egyszerű és tökéletes azok számára, akik automatizálni szeretnék a PDF-testreszabásokat a .NET-alkalmazásaikban.
-
 
 ## Előfeltételek
 
@@ -143,11 +136,3 @@ Természetesen! Megadhatod az oldalszámokat, ahová a láblécet szeretnéd hel
 
 ### Hogyan távolíthatok el egy meglévő láblécet egy PDF-ből?  
 A meglévő bélyegzőket a következővel törölheti: `Page.DeleteStampById` módszerrel vagy használatával `RemoveStamp` hogy eltávolítsa az összes bélyegzőt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

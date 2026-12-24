@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF kullanarak C# ile PDF'den Görüntüleri Çıkarın
  
 PDF belgesinden görüntü çıkarmak, arşivleme, işleme veya paylaşım olsun, birçok uygulama için ortak bir gerekliliktir. [.NET için Aspose.PDF](https://docs.aspose.com/pdf/net/), bir PDF'den görüntüleri kolayca çıkarabilir ve bunları JPEG gibi çeşitli biçimlerde kaydedebilirsiniz. Bu eğitim, C# kullanarak bir PDF'den görüntüleri çıkarmak için basit, adım adım bir kılavuz sağlar. Bir PDF'yi nasıl açacağınızı, görüntüleri nasıl alacağınızı, kaydedeceğinizi ve orijinal PDF belgesini nasıl güncelleyeceğinizi öğreneceksiniz. Bu işlevselliği .NET uygulamalarınıza sorunsuz bir şekilde entegre etmek için örnek kodu takip edin.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/images/extract-image/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları:  
 
 C# projenizde Aspose.PDF for .NET'i kullanmak için şu adımları izleyin:  
@@ -46,11 +35,3 @@ C# projenizde Aspose.PDF for .NET'i kullanmak için şu adımları izleyin:
 
 ## Ayrıntılı API referansları için
 [Aspose.PDF for .NET API Belgeleri](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

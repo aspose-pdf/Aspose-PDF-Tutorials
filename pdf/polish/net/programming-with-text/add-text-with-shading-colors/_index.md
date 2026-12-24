@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj tekst z kolorami cieniowania w pliku PDF
 
 ## Wstęp
@@ -124,7 +118,6 @@ Zmodyfikowany plik PDF zostanie zapisany pod nazwą `"text_out.pdf"` w katalogu,
 
 masz to! W zaledwie kilku prostych krokach udało Ci się zastosować cieniowanie do tekstu w pliku PDF przy użyciu Aspose.PDF dla .NET. Ta funkcja nie tylko pomaga wyróżnić konkretny tekst, ale także dodaje Twoim dokumentom dopracowany, profesjonalny akcent. Niezależnie od tego, czy tworzysz wizualnie atrakcyjne raporty, czy po prostu musisz wyróżnić pewne części tekstu, ta technika zmienia zasady gry.
 
-
 ## Najczęściej zadawane pytania
 
 ### Czy mogę zastosować cieniowanie do wielu fragmentów tekstu jednocześnie?
@@ -141,11 +134,3 @@ Możesz modyfikować właściwości, takie jak rozmiar czcionki, styl i gruboś�
 
 ### Czy mogę dodać cieniowanie do nowo dodanego tekstu?
 Tak, możesz dodać nowy tekst do pliku PDF i zastosować cieniowanie, korzystając z tej samej metody, która została opisana w tym przewodniku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

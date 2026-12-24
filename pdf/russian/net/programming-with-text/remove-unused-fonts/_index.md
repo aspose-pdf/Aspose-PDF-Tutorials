@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить неиспользуемые шрифты в PDF-файле
 
 ## Введение
@@ -151,11 +145,3 @@ catch (Exception ex)
 
 ### Есть ли альтернативный метод удаления неиспользуемых шрифтов?
 Aspose.PDF для .NET весьма эффективен для этой цели, хотя другие библиотеки или инструменты могут предлагать схожие функции.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

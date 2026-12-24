@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekspor Bookmark PDF ke XML Menggunakan Aspose.PDF .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -175,11 +168,3 @@ Langkah selanjutnya termasuk bereksperimen dengan berbagai metode yang tersedia 
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan ini, Anda sekarang akan dapat mengekspor bookmark PDF ke XML secara efektif menggunakan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

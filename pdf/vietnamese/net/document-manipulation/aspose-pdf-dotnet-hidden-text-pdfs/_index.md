@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai văn bản ẩn và có thể tìm kiếm trong PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -188,11 +181,3 @@ Bạn đã sẵn sàng thử chưa? Hãy áp dụng những kỹ thuật này v�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình của bạn với Aspose.PDF cho .NET và khai thác toàn bộ tiềm năng của việc xử lý PDF trong các ứng dụng của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange autentiseringsuppgifter under HTML till PDF
 
 ## Introduktion
@@ -143,11 +137,3 @@ Du kan skapa en mängd olika dokument, inklusive rapporter, fakturor och blanket
 
 ### Var kan jag hitta stöd för Aspose.PDF?
 Du kan hitta stöd och ställa frågor på [Aspose supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

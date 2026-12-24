@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε αρίθμηση σελίδων σε PDF χρησιμοποιώντας το FloatingBox με το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -173,12 +166,3 @@ document.Save(outputPath);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Αυτό το σεμινάριο σας έχει εξοπλίσει με τις γνώσεις για να βελτιώσετε τα έγγραφά σας PDF χρησιμοποιώντας τις ισχυρές λειτουργίες του Aspose.PDF. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

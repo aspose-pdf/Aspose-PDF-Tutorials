@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Digitales Signieren einer PDF-Datei mit benutzerdefiniertem Erscheinungsbild mit Aspose.PDF für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -183,11 +176,3 @@ A: Überprüfen Sie Ihre PFX-Anmeldeinformationen und stellen Sie sicher, dass a
 - [Kostenlose Testversion](https://releases.aspose.com/pdf/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose-Supportforen](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đăng nhập kỹ thuật số vào tệp PDF
 
 ## Giới thiệu
@@ -177,11 +171,3 @@ Có! Bạn có thể tải xuống phiên bản dùng thử miễn phí từ [Tr
 
 ### Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?
 Để được hỗ trợ, bạn có thể truy cập [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

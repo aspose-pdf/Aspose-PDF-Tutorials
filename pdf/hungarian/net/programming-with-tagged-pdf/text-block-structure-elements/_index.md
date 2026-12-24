@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegblokk szerkezeti elemei
 
 ## Bevezetés
@@ -162,11 +156,3 @@ Ingyenesen kipróbálhatod egy [ideiglenes engedély](https://purchase.aspose.co
 
 ### Hogyan javíthatom tovább a PDF-fájljaim akadálymentesítését?
 A hozzáférhetőséget részletesebb címkézés, képekhez tartozó alt szövegek hozzáadásával és szemantikai szerkezeti elemek használatával javíthatja, hogy gazdagabb élményt nyújtson a segítő technológiák használatához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

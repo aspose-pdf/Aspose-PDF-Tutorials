@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export XML do PDF dokumentů
-
 
 ## Export XML do PDF dokumentů pomocí Aspose.PDF pro Javu
 
@@ -87,11 +80,3 @@ Ano, Aspose.PDF pro Javu nabízí šifrovací a bezpečnostní funkce pro ochran
 ### Mohu převést soubory XML se složitými strukturami do formátu PDF?
 
 Jistě! Aspose.PDF pro Javu zvládá soubory XML se složitými strukturami. Můžete mapovat prvky XML na prvky PDF a vytvářet vysoce přizpůsobitelná rozvržení PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

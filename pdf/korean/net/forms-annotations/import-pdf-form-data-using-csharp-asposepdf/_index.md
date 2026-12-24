@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# 및 Aspose.PDF for .NET을 사용하여 PDF 양식 데이터를 가져오는 방법: 완전한 가이드
 
 ## 소개
@@ -156,11 +149,3 @@ form.Save(dataDir + "ImportDataFromPdf_out.pdf");
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET으로 여정을 시작하고 오늘부터 애플리케이션에서 PDF 양식을 처리하는 방식을 혁신해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

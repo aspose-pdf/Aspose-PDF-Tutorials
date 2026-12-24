@@ -56,11 +56,6 @@ url: /vi/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Lưu PDF Không Có Tệp Đính Kèm Một Cách Hiệu Quả Sử Dụng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -228,17 +223,8 @@ A: Đăng câu hỏi hoặc báo cáo lỗi trên [Aspose Support Forum](https:/
 **Được kiểm tra với:** Aspose.PDF cho Java 25.3  
 **Tác giả:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Thành thạo Aspose.PDF Java: Truy cập và Quản lý Các Tệp Nhúng trong PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [Cách Trích xuất Các Tệp Nhúng từ PDF Portfolio Sử dụng Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [Tối ưu nhanh các Tệp PDF với Aspose.PDF cho Java: Hướng dẫn Toàn diện](/pdf/java/performance-optimization/master-aspose-pdf-java-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

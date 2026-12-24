@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# dilinde .NET için Aspose.PDF kullanarak tüm PDF açıklamalarını nasıl silerim
 
 ## giriiş
@@ -187,11 +180,3 @@ Bu çözümleri uygulamaya çalışmanızı ve Aspose.PDF for .NET'in daha fazla
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu izleyerek Aspose.PDF for .NET ile PDF açıklama süreçlerinizi etkin bir şekilde yönetebilir ve kolaylaştırabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

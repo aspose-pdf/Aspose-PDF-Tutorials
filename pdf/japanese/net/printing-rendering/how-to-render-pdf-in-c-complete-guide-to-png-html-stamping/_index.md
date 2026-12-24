@@ -20,10 +20,6 @@ title: C#でPDFをレンダリングする方法 – PNG、HTML、スタンプ�
 url: /ja/net/printing-rendering/how-to-render-pdf-in-c-complete-guide-to-png-html-stamping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF をレンダリングする方法 – PNG、HTML、スタンプの完全ガイド
 
 .NET アプリケーションで **PDF をレンダリング** するときに、文字が欠けてしまったことはありませんか？`PdfRenderer` を手早く試したら文字が抜けていたり、サムネイル用にきれいな PNG が必要なのに出力がギザギザだったりした経験があるかもしれません。実際のところ、適切なレンダリングオプションとフォント処理の組み合わせが、壊れたプレビューとピクセルパーフェクトな画像の差を生み出します。
@@ -267,8 +263,3 @@ A: 若干増加します。Aspose が各フォントストリームを走査す�
 A: もちろん可能です。`sourcePdf.Pages` を走査し、`pngDevice.Process(page, $"page{page.Number}.png")` のように呼び出してください。別々に `Document` を開く場合は、各インスタンスを必ず破棄してください。
 
 **Q: もし
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

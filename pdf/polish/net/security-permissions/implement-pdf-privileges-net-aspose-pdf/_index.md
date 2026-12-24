@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć uprawnienia PDF w .NET przy użyciu Aspose.PDF w celu zwiększenia bezpieczeństwa
 
 ## Wstęp
@@ -174,11 +167,3 @@ Zapraszamy do zapoznania się z dalszymi funkcjami oferowanymi przez Aspose.PDF 
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny na [Strona wydania Aspose](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa**:Prośba poprzez [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**:Dołącz do dyskusji lub zadawaj pytania na [Fora Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF에 구조 요소 만들기
 
 이 튜토리얼에서는 Java와 Aspose.PDF 라이브러리를 사용하여 PDF에 구조 요소를 생성하는 방법을 살펴보겠습니다. 구조 요소는 PDF 문서의 접근성을 높이고 콘텐츠에 논리적 구조를 제공하는 데 필수적입니다.
@@ -93,11 +87,3 @@ CSS 스타일과 속성을 사용하여 PDF 문서에서 구조 요소의 모양
 ### 모든 PDF에 구조 요소가 필요합니까?
 
 구조 요소는 접근성에 필수적이지만, 그 사용 방법은 PDF 문서의 특정 요구 사항에 따라 달라집니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

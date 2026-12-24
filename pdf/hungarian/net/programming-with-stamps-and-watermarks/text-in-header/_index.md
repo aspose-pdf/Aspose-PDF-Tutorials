@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg a PDF fájl fejlécében
 
 ## Bevezetés
@@ -150,11 +144,3 @@ Meghatározott oldalakat célozhatsz meg a ciklusodban lévő feltételek haszn�
 
 ### Hol találok további példákat és oktatóanyagokat?
 A [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) Rengeteg példával és oktatóanyaggal rendelkezik, amelyek segítenek mélyebbre merülni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

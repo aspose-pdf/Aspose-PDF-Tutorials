@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-sidmanipulation
-
 
 Inom PDF-dokumenthantering är möjligheten att kontrollera och optimera enskilda sidor av största vikt. Med Aspose.PDF för Java blir dessa uppgifter enkla. Våra handledningar guidar dig genom invecklingen av PDF-sidhantering, så att du enkelt kan ordna om, extrahera och förbättra sidor. Oavsett om du behöver slå samman flera PDF-filer, dela ett dokument eller lägga till vattenstämplar, kommer våra steg-för-steg-instruktioner och källkodsexempel att ge dig möjlighet att effektivt uppnå dina mål för PDF-sidhantering.
 
@@ -47,11 +40,3 @@ Lär dig hur du manipulerar HTML-innehåll i Java med hjälp av DOM (Document Ob
 Lär dig hur du lägger till HTML-strängar i PDF-dokument med hjälp av Aspose.PDF för Java-biblioteket. Den här steg-för-steg-guiden visar dig processen med exempel på källkod.
 ### [Lägg till roterad text i PDF med Java](./add-rotated-text-in-pdf-using-java/)
 Lär dig hur du infogar roterad text i ett PDF-dokument med Java. Följ den här detaljerade steg-för-steg-guiden med kodexempel för att förbättra dina PDF-filer med roterad text.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

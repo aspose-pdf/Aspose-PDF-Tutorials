@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 標籤和結構
 
 PDF 標籤和結構在建立可存取且組織良好的 PDF 文件中起著關鍵作用。在本系列教學中，我們將探討如何利用 Aspose.PDF for Java 的強大功能來有效處理 PDF 標籤和結構元素。這些教程旨在幫助新手和經驗豐富的開發人員了解 PDF 可訪問性的重要性以及如何使用 Java 無縫實現它。
@@ -42,11 +36,3 @@ PDF 標籤為 PDF 文件提供了結構層次，使殘障人士可以存取它�
 了解如何使用 Java 和 Aspose.PDF for Java 為 PDF 文件設定自訂標籤名稱。
 ### [使用 Java 在 PDF 中建立插圖結構元素](./illustration-structure-elements-in-pdf-using-java/)
 了解如何使用 Java 和 Aspose.PDF 在 PDF 檔案中建立插圖和結構元素。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

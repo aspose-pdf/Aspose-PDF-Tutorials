@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में ज़ूम फैक्टर प्राप्त करें
 
 ## परिचय
@@ -119,11 +113,3 @@ else
 
 ### क्या मैं वेब अनुप्रयोगों में Aspose.PDF का उपयोग कर सकता हूँ?
 बिल्कुल! Aspose.PDF का उपयोग डेस्कटॉप और वेब अनुप्रयोगों दोनों में किया जा सकता है, जिससे यह विभिन्न विकास आवश्यकताओं के लिए बहुमुखी बन जाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

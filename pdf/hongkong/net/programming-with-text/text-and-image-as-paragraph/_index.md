@@ -7,12 +7,6 @@
 "weight": 530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 檔案中的文字和圖像作為段落
 
 ## 介紹
@@ -172,11 +166,3 @@ Console.WriteLine("\nText and image added successfully as inline paragraphs.\nFi
 
 ### 我可以自訂文字的字體和樣式嗎？  
 絕對地！您可以輕鬆自訂文字片段的字體、顏色和其他樣式屬性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

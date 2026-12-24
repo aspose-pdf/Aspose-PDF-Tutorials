@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwijder alle annotaties van de pagina
 
 ## Invoering
@@ -113,11 +107,3 @@ Hoewel u de bibliotheek zonder licentie kunt gebruiken, moet u een [tijdelijke o
 
 ### Kan ik bepaalde typen aantekeningen selectief verwijderen?
 Ja, met Aspose.PDF kunt u indien nodig specifieke annotatietypen filteren en verwijderen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất đường viền trong tệp PDF
 
 ## Giới thiệu
@@ -42,7 +36,6 @@ using Aspose.Pdf.Annotations;
 ```
 
 Bây giờ chúng ta đã nắm được những kiến thức cơ bản, hãy cùng chuyển sang hướng dẫn từng bước, trong đó chúng tôi sẽ phân tích từng phần của mã để giải thích chi tiết.
-
 
 ## Bước 1: Tải tài liệu PDF
 
@@ -77,7 +70,6 @@ Sau đây là thông tin chi tiết:
 - Ma trận xác định cách đồ họa sẽ được chuyển đổi; chúng ta cần một ma trận đảo ngược vì PDF và .NET có hệ tọa độ khác nhau.
 
 ## Bước 3: Xử lý nội dung PDF
-
 
 Tệp PDF là một chuỗi các lệnh vẽ và chúng ta cần xử lý từng lệnh này để xác định và trích xuất thông tin đường viền.
 
@@ -172,11 +164,3 @@ Nếu PDF của bạn không có đường viền hiển thị, quá trình trí
 
 ### Tôi có thể lưu đầu ra ở định dạng khác ngoài PNG không?  
 Vâng, chỉ cần thay đổi `ImageFormat.Png` sang một định dạng được hỗ trợ khác như `ImageFormat.Jpeg`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

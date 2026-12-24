@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Footer Gambar ke PDF Menggunakan Aspose.PDF .NET di C#
 
 ## Perkenalan
@@ -171,12 +164,3 @@ Siap untuk mulai menyempurnakan PDF Anda? Cobalah hari ini!
 - **Forum Dukungan**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Kami harap tutorial ini bermanfaat bagi Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

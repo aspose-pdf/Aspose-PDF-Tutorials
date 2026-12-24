@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحويل ملفات PDF إلى صيغة TIFF ثنائية باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -206,12 +199,3 @@ using (FileStream inStream = new FileStream(outputImageFile, FileMode.Open))
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 جرّب تطبيق هذا الحل في مشاريعك لتبسيط معالجة المستندات وتحليلها. إذا واجهت أي مشاكل، فلا تتردد في التواصل معنا عبر منتديات دعم Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

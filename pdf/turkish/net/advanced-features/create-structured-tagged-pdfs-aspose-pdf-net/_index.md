@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak Erişilebilir Yapılandırılmış Etiketli PDF'ler Oluşturun
 
 Günümüzün dijital ortamında, belgelerin erişilebilir olduğundan emin olmak hayati önem taşır. Bu eğitim, PDF'lerinizin erişilebilirliğini ve okunabilirliğini artıran .NET için Aspose.PDF kullanarak yapılandırılmış etiketli PDF belgeleri oluşturmanızda size rehberlik eder.
@@ -230,11 +223,3 @@ Kurulum bölümünde ayrıntılı olarak açıklandığı gibi .NET CLI, Paket Y
 
 **S3: Aspose.PDF'yi ücretsiz kullanabilir miyim?**
 Evet, özelliklerini değerlendirmek için geçici bir lisansla başlayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

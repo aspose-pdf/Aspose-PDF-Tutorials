@@ -55,10 +55,6 @@ title: C#에서 임베디드 서명 PDF 가져오기 – 완전 가이드
 url: /ko/net/programming-with-security-and-signatures/get-embedded-signatures-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 임베디드 서명 PDF 가져오기 – 완전 가이드
 
 모호한 문서를 뒤져보지 않고도 **get embedded signatures PDF**를 어떻게 가져오는지 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 컴플라이언스 검사기를 만들든, 서명된 계약서를 감사하든, 숨겨진 서명 필드를 추출하는 것은 흔한 어려움입니다.
@@ -316,8 +312,3 @@ class SignatureExtractor
 
 - [Aspose.PDF for .NET를 사용한 PDF 서명 검증 방법&#58; 종합 가이드](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [Aspose.PDF .NET를 사용한 PDF 디지털 서명 제거 방법 | 완전 가이드](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

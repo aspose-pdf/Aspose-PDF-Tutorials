@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 將 PDF 轉換為具有自訂 CSS 的互動式 HTML
 
 ## 介紹
@@ -207,11 +200,3 @@ private static string Strategy_5_CSS_MAKING_CUSTOM_URL_FOR_MULTIPAGING(HtmlSaveO
 本教學將引導您完成使用 Aspose.PDF .NET 將 PDF 轉換為互動式 HTML 的步驟。您學習如何清理目標目錄、初始化和配置文件轉換設定以及如何應用自訂 CSS 策略來實現精美的網頁演示。
 
 準備好進一步了解嗎？探索 Aspose.PDF 的其他功能，並考慮將這些解決方案整合到更廣泛的系統（如 CMS 平台或電子商務網站）中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

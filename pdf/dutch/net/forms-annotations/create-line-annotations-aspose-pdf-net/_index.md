@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lijnannotaties maken met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -204,11 +197,3 @@ Je hebt nu geleerd hoe je lijnannotaties maakt met Aspose.PDF voor .NET. Door de
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/pdf/10)
 
 Als u deze uitgebreide handleiding volgt, bent u goed toegerust om lijnannotaties met Aspose.PDF voor .NET in uw projecten te implementeren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

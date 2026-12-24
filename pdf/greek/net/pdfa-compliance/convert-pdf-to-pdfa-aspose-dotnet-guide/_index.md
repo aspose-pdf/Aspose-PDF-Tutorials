@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή PDF σε PDF/A χρησιμοποιώντας το Aspose.PDF .NET: Ένας οδηγός βήμα προς βήμα για συμμόρφωση
 
 ## Εισαγωγή
@@ -201,11 +194,3 @@ Console.WriteLine("Output Directory: "+ PathPlaceholders.OutputDirectory);
 
 **5. Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με τον χειρισμό διαφορετικών προτύπων PDF/A;**
    - Επισκεφθείτε το [Τεκμηρίωση Aspose.PDF](https://reference.aspose.com/pdf/net/) για ολοκληρωμένους οδηγούς σχετικά με διάφορα πρότυπα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

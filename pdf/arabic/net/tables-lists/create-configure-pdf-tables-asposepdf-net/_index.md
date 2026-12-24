@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء جداول PDF وتكوينها باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -146,11 +139,3 @@ double tableWidth = table.GetWidth();
 - **تنزيل Aspose.PDF**: https://releases.aspose.com/pdf/net/
 - **شراء التراخيص**: https://purchase.aspose.com/buy
 - **نسخة تجريبية مجانية وترخيص مؤقت**: https://releases.aspose.com/pdf/net/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

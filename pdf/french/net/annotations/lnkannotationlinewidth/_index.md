@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Largeur de ligne d'annotation lnk
 
 ## Introduction
@@ -156,11 +150,3 @@ Absolument ! Vous pouvez ajouter autant d'annotations manuscrites que vous le s
 
 ### Comment supprimer une annotation à l'encre d'un PDF ?  
 Vous pouvez supprimer une annotation à l'aide de l' `doc.Pages[1].Annotations.Delete(a1)` méthode, où `a1` est votre objet d'annotation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

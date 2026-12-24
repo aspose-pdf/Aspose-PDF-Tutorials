@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление Z-порядком прямоугольника в PDF с помощью Java
-
 
 ## Введение
 
@@ -111,11 +104,3 @@ pdfDocument.save("output.pdf");
 ### Где я могу найти больше примеров и документации по Aspose.PDF для Java?
 
 Подробную документацию и больше примеров кода вы можете изучить на [Документация Aspose.PDF для Java](https://reference.aspose.com/pdf/java/) страница.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahieren Sie PDF-Seiteneigenschaften mit Aspose.PDF für Java
 
 ## Einführung
@@ -170,11 +165,3 @@ Optimieren Sie, indem Sie den Speicher effizient verwalten, integrierte Methoden
 - **Support-Forum:** [Aspose PDF-Unterstützung](https://forum.aspose.com/c/pdf/10)
 
 Beginnen Sie mit der Implementierung dieser Lösung in Ihren Java-Projekten und nutzen Sie das volle Potenzial von Aspose.PDF für ein verbessertes Dokumentenmanagement!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Aspose.Pdf로 PDF 레이어별 저장 – 단계별 가이드
 url: /ko/net/advanced-features/save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 각 PDF 레이어 저장 – 완전한 C# 튜토리얼
 
 멀티 레이어 문서에서 **save each PDF layer**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 PDF에 디자인 레이어(예: CAD 도면이나 건축 설계)가 포함되어 있을 때 벽에 부딪히곤 합니다. 이 레이어들을 각각 별도 파일로 내보내야 할 때가 많죠. 이 가이드에서는 몇 줄의 C# 코드만으로 **save each PDF layer**를 수행하는 실용적인 솔루션을 단계별로 안내하고, **split PDF by layers** 방법과 흔히 묻는 **how to extract PDF layers** 질문에 대한 답을 제공합니다.
@@ -278,8 +274,3 @@ namespace PdfLayerExtractor
 우리는 Aspose.Pdf를 사용해 **save each PDF layer**를 수행하는 모든 과정을 살펴보고, **split PDF by layers**를 구현하는 깔끔한 방법을 보여주었으며, 실제 C# 환경에서 자주 묻는 **how to extract PDF layers** 질문에 답했습니다. 완전한 코드 샘플은 바로 복사·붙여넣기 할 수 있으며, 각 라인 뒤에 있는 설명을 통해 “왜” 그런 코드를 쓰는지 이해할 수 있어 다중 페이지 문서, 사용자 정의 명명 규칙, 혹은 더 큰 문서 처리 파이프라인에 쉽게 적용할 수 있습니다.
 
 다음 단계가 준비되셨나요? 이 레이어 추출 기능을 Aspose.Pdf의 텍스트 추출 기능과 결합해 레이어별 자동 보고서를 생성하거나, 새로 만든 PDF들을 다시 하나의 아카이브로 병합하는 **Aspose.Pdf** API를 탐색해 보세요. 가능성은 무한하며, 이제 당신은
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

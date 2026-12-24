@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用文本設備提取文本
 
 ## 介紹
@@ -149,11 +143,3 @@ Aspose.PDF提供兩種模式：Raw和Pure。原始模式嘗試保留原始佈局
 
 ### Aspose.PDF for .NET 是否與 .NET Core 相容？
 是的，Aspose.PDF for .NET 與 .NET Core 和 .NET Framework 完全相容。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

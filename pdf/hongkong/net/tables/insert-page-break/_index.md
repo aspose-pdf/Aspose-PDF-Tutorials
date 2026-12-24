@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立帶有表格和分頁的 PDF
  
 Aspose.PDF for .NET 是一個強大的程式庫，可讓開發人員以程式設計方式建立、操作和轉換 PDF 文件。在這個範例中，我們示範如何產生一個 PDF 文件，新增一個帶有紅色邊框的表格，填入 200 行，並在每 10 行後插入自動分頁符號。這種方法可確保大型資料集的結構化內容格式和無縫分頁。  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/insert-page-break/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 安裝說明  
 若要開始使用 Aspose.PDF for .NET，請依照下列步驟操作：  
@@ -52,11 +40,3 @@ Aspose.PDF for .NET 是一個強大的程式庫，可讓開發人員以程式設
 ## 詳細
 文檔，訪問 [Aspose.PDF for .NET 文檔](https://docs。aspose.com/pdf/net/).  
 查看 API 參考 [Aspose.PDF for .NET API參考](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

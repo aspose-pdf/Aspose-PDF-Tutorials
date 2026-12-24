@@ -49,10 +49,6 @@ title: Cara menambahkan stempel PDF – Panduan lengkap dengan teks auto‑fit
 url: /id/net/programming-with-stamps-and-watermarks/how-to-add-stamp-pdf-complete-guide-with-auto-fit-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan stamp pdf – Panduan Lengkap dengan Auto‑Fit Text
 
 Cara menambahkan stamp pdf adalah pertanyaan yang sering muncul setiap kali Anda perlu memberi anotasi pada dokumen tanpa membuka editor GUI. Pernah mencoba menaruh label panjang pada halaman PDF dan melihatnya meluber ke tepi? Dalam tutorial ini kami akan menyelesaikan masalah tersebut dengan menggunakan **Aspose.PDF for .NET** dan menunjukkan cara **menyesuaikan ukuran font agar pas** secara otomatis.
@@ -199,8 +195,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menambahkan Text Stamp ke PDF Menggunakan Aspose.PDF untuk .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
 - [Cara Menambahkan dan Menyelaraskan Text Stamp di PDF Menggunakan Aspose.PDF untuk .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [Cara Menambahkan Image Stamp ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

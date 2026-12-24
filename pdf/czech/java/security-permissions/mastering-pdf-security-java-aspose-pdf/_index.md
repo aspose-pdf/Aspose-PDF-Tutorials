@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zabezpečení PDF v Javě: Manipulace s oprávněními dokumentů pomocí Aspose.PDF
 
 ## Zavedení
@@ -213,11 +208,3 @@ Zkuste implementovat oprávnění k dokumentům ve svém dalším projektu pomoc
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Tato komplexní příručka vás vybaví znalostmi pro správu a zabezpečení PDF dokumentů pomocí Aspose.PDF pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

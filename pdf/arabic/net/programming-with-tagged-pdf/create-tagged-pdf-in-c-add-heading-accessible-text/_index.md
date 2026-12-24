@@ -22,10 +22,6 @@ title: إنشاء PDF مُوسوم في C# – إضافة عنوان ونص قا
 url: /ar/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessible-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF مع علامات في C# – إضافة عنوان ونص قابل للوصول
 
 هل احتجت يومًا إلى **إنشاء PDF مع علامات** لكن لم تكن متأكدًا من أين تبدأ؟ في هذا الدرس سنستعرض الخطوات الدقيقة لإضافة عنوان إلى PDF، ضبط نص قابل للوصول، وحتى إضافة صفحة جديدة إلى PDF — كل ذلك باستخدام Aspose.Pdf لـ .NET.  
@@ -188,8 +184,3 @@ using (MemoryStream ms = new MemoryStream())
 ### ملخص
 
 أنت الآن تعرف كيف **إنشاء PDF مع علامات** باستخدام Aspose.Pdf، **إضافة عنوان إلى pdf**، **ضبط نص قابل للوصول**، و**إضافة صفحة إلى pdf** عند الحاجة. المثال الكامل القابل للتنفيذ أعلاه جاهز للإدراج في أي مشروع .NET. جرّب مستويات عناوين مختلفة، خطوط، وعلامات إضافية — PDF القابل للوصول التالي لك على بعد بضع أسطر فقط. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

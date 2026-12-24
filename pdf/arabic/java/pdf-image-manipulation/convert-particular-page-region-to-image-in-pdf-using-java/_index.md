@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل منطقة صفحة معينة إلى صورة في PDF باستخدام Java
-
 
 ## مقدمة لتحويل منطقة صفحة معينة إلى صورة في PDF باستخدام Java
 
@@ -97,11 +90,3 @@ ImageIO.write(image, "PNG", new File("captured_region.png"));
 ### هل هناك أي متطلبات ترخيص لاستخدام Aspose.PDF لـ Java؟
 
 نعم، Aspose.PDF لجافا مكتبة تجارية، وستحتاج إلى ترخيص ساري المفعول لاستخدامها في تطبيقات الإنتاج. يمكنك الحصول على الترخيص من موقع Aspose الإلكتروني.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

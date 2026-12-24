@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahování písem z PDF pomocí Aspose.PDF pro .NET
 
 Extrakce písem z dokumentů PDF je klíčová pro úkoly, jako je analýza konzistence dokumentů, příprava souborů pro digitální uchování nebo zkoumání typografie v dokumentech. Tato komplexní příručka vás provede používáním Aspose.PDF pro .NET k efektivní extrakci všech písem z PDF.
@@ -147,11 +140,3 @@ Extrakce písem z PDF souborů pomocí Aspose.PDF pro .NET je výkonná funkce, 
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Tento tutoriál poskytuje komplexního průvodce extrakcí písem z PDF souborů pomocí Aspose.PDF pro .NET a zajišťuje tak hladkou integraci této funkce do vašich projektů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

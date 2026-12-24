@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แท็ก HTML ภายในตารางในไฟล์ PDF
 
 ## การแนะนำ
@@ -159,11 +153,3 @@ doc.Save(dataDir + "HTMLInsideTableCell_out.pdf");
 
 ### ฉันสามารถเพิ่มตารางมากกว่าหนึ่งตารางลงในเอกสาร PDF ได้หรือไม่  
 ใช่ คุณสามารถเพิ่มตารางหลายตารางในเอกสาร PDF ได้โดยการทำซ้ำขั้นตอนการเพิ่มตารางในหน้าหรือส่วนใหม่ของ PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

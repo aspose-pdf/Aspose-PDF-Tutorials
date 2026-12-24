@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come estrarre paragrafi da un PDF utilizzando Aspose.PDF .NET: una guida completa
 
 ## Introduzione
@@ -173,11 +166,3 @@ A5: L'esempio fornito si concentra sul testo. Per l'estrazione delle immagini, f
 - **Documentazione**: [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **Scaricamento**: [Ultime uscite](https://releases.aspose.com/pdf/net/)
 - **Acquistare**: [Acquista una licenza](https://purchase.aspose.com/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

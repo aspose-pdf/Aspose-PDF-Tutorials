@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تعليق توضيحي للرابط
 
 ## مقدمة
@@ -160,11 +154,3 @@ Aspose.PDF هي مكتبة لإنشاء ومعالجة وتحويل مستندا
 
 ### ماذا أفعل إذا كنت بحاجة إلى الدعم؟
 إذا واجهت أي مشاكل، يمكنك طلب المساعدة على [منتدى الدعم](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vonalobjektum hozzáadása PDF-ben az Aspose.PDF for .NET használatával: Lépésről lépésre útmutató
 vizuálisan vonzó PDF dokumentumok létrehozása gyakran grafikus elemek, például vonalak vagy alakzatok hozzáadását jelenti. Ez a lépésről lépésre szóló útmutató segít vonalas objektumok létrehozásában és PDF-fájlokhoz való hozzáadásában az Aspose.PDF for .NET segítségével, lehetővé téve dokumentumok hatékony kiegészítését egyedi grafikákkal.
 
@@ -143,11 +136,3 @@ V: Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/pdf/
 - **Ingyenes próbaverzió**https://releases.aspose.com/pdf/net/
 - **Ideiglenes engedély**https://purchase.aspose.com/temporary-license/
 - **Támogatás**https://forum.aspose.com/c/pdf/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

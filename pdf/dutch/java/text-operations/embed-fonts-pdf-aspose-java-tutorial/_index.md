@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lettertypen in PDF-bestanden insluiten met Aspose.PDF voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -178,11 +173,3 @@ In deze tutorial hebben we uitgelegd hoe je lettertypen in PDF-bestanden kunt in
 - **Steun**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Met deze hulpmiddelen bent u goed toegerust om elke uitdaging aan te gaan en de uitgebreide mogelijkheden van Aspose.PDF voor Java te verkennen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

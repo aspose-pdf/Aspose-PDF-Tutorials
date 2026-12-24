@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-manipulatie onder de knie krijgen met Aspose.PDF .NET: handleiding voor laden, zoeken en annoteren
 ## Invoering
 Heb je moeite met het effectief beheren van PDF's? Of je nu bestanden moet laden, naar specifieke tekst moet zoeken of annotaties zoals doorhalingen moet toepassen, Aspose.PDF voor .NET biedt krachtige oplossingen. Deze handleiding behandelt drie essentiële functies: een PDF-document laden, zoeken naar tekst erin en doorhalingen toepassen. Deze mogelijkheden maken efficiënte documentverwerking mogelijk.
@@ -160,11 +153,3 @@ Door de laad-, zoek- en annotatiefuncties van Aspose.PDF .NET onder de knie te k
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met het volledig benutten van het potentieel van Aspose.PDF .NET in uw applicaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

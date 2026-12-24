@@ -24,16 +24,6 @@ title: Создание PDF‑документа с несколькими ви�
 url: /ru/net/programming-with-forms/create-pdf-document-with-multiple-textbox-widgets-step-by-st/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF‑документа с несколькими виджетами TextBox – Полный учебник
 
 Когда‑нибудь вам нужно было **создать PDF‑документ**, содержащий форму с более чем одним виджетом TextBox? Вы не одиноки — разработчики часто спрашивают: *«как добавить textbox pdf‑поля, которые отображаются в двух местах?»* Хорошая новость в том, что Aspose.Pdf делает это проще простого. В этом руководстве мы пройдемся по созданию PDF, добавлению пустой страницы PDF, построению поля формы и, наконец, покажем **как добавить textbox pdf** виджеты программно.
@@ -215,8 +205,3 @@ namespace AsposePdfMultiWidget
 ---
 
 *Счастливого кодинга! Если возникнут трудности, оставьте комментарий ниже или изучите документацию Aspose.Pdf для более глубокого погружения. Помните, лучший способ освоить генерацию PDF — экспериментировать, поэтому меняйте координаты, добавляйте новые виджеты и наблюдайте, как ваша форма оживает.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

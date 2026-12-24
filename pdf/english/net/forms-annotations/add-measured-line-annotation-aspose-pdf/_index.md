@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add a Measured Line Annotation to a PDF with Aspose.PDF .NET
 
 ## Introduction
@@ -202,11 +195,3 @@ Explore other features offered by Aspose.PDF .NET, such as text annotations or f
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 We hope this tutorial has been helpful in your quest to add measured line annotations to PDFs. Experiment with the various features of Aspose.PDF .NET to unlock even more potential for your documents!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

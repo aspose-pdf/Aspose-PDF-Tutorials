@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe PDF-formuliervelden uit een specifiek gebied te extraheren met Aspose.PDF .NET
 
 ## Invoering
@@ -166,12 +159,3 @@ A5: Alternatieven zijn onder andere iTextSharp en Pdfium. Aspose.PDF biedt echte
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Ga vandaag nog aan de slag met Aspose.PDF en stroomlijn uw PDF-verwerkingstaken!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

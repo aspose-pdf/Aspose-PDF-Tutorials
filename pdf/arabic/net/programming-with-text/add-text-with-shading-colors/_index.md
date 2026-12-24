@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة نص بألوان التظليل في ملف PDF
 
 ## مقدمة
@@ -124,7 +118,6 @@ pdfDocument.Save(dataDir + "text_out.pdf");
 
 وها قد انتهيت! بخطوات بسيطة، نجحت في تطبيق التظليل على نص في ملف PDF باستخدام Aspose.PDF لـ .NET. لا تساعد هذه الميزة على إبراز نص معين فحسب، بل تُضفي أيضًا لمسةً أنيقةً واحترافيةً على مستنداتك. سواءً كنت تُنشئ تقارير جذابة بصريًا أو ترغب ببساطة في إبراز أجزاء معينة من نصك، فإن هذه التقنية تُحدث فرقًا كبيرًا.
 
-
 ## الأسئلة الشائعة
 
 ### هل يمكنني تطبيق التظليل على أجزاء نصية متعددة في وقت واحد؟
@@ -141,11 +134,3 @@ pdfDocument.Save(dataDir + "text_out.pdf");
 
 ### هل يمكنني إضافة تظليل إلى النص المضاف حديثًا؟
 نعم، يمكنك إضافة نص جديد إلى ملف PDF وتطبيق التظليل باستخدام نفس الطريقة الموضحة في هذا الدليل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

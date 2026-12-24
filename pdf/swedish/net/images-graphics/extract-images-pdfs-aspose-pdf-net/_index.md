@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahera bilder från PDF-strömmar med Aspose.PDF för .NET
 
 ## Introduktion
@@ -180,11 +173,3 @@ A: Ja, du kan manipulera bilder med hjälp av .NET-bibliotek som System.Drawing 
 - **Supportforum:** [Aspose PDF-stöd](https://forum.aspose.com/c/pdf/10)
 
 Utforska gärna dessa resurser för mer detaljerad information och hjälp. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,11 +71,6 @@ url: /cs/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-em
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat přílohy pomocí Aspose PDF pro Java
 
 ## Úvod
@@ -269,12 +264,3 @@ A: Navštivte [fórum podpory Aspose](https://forum.aspose.com/c/pdf/10) nebo si
 - [Jak vytvořit PDF vložené přílohy pomocí Aspose.PDF pro Java – Průvodce vývojáře](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Jak efektivně odstranit PDF přílohy pomocí Aspose.PDF pro Java](/pdf/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/)
 - [Extrahovat vložené soubory pdf z PDF portfolia pomocí Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

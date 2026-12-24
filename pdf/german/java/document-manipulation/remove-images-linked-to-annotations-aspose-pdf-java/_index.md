@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So entfernen Sie mit Anmerkungen verknüpfte Bilder in PDFs mit Aspose.PDF für Java
 
 ## Einführung
@@ -183,11 +178,3 @@ Um die Möglichkeiten von Aspose.PDF weiter zu erkunden, sollten Sie sich auch m
 - [Dokumentation](https://reference.aspose.com/pdf/java/)
 - [Download-Bibliothek](https://releases.aspose.com/pdf/java/)
 - [Lizenz erwerben](https://www.aspose.com/purchase-pdf.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

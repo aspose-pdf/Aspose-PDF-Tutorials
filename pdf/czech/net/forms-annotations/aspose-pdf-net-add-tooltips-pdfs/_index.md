@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat popisky do PDF textu pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -186,11 +179,3 @@ Zkuste tyto techniky implementovat do svých projektů a uvidíte, jak transform
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Začněte integrovat tyto funkce do svých PDF aplikací a vylepšete uživatelský zážitek s Aspose.PDF pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

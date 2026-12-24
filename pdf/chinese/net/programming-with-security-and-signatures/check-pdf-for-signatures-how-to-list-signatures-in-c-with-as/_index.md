@@ -19,10 +19,6 @@ title: 检查 PDF 中的签名 – 如何在 C# 中使用 Aspose.PDF 列出签�
 url: /zh/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检查 PDF 签名 – 完整 C# 指南
 
 是否曾经需要**检查 PDF 签名**却不确定哪个 API 调用能够真正获取它们？你并不孤单。许多开发者在收到带有未知数字签名的合同或报告时会卡住，需要以编程方式验证签名的存在。  
@@ -272,8 +268,3 @@ class Program
 - 将此逻辑与 PDF 渲染结合，在 UI 中高亮已签字段。
 
 动手试试，针对你的场景调整代码，让签名为你发声。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

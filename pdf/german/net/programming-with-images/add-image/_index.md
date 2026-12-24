@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild in PDF-Datei hinzufügen
 
 ## Einführung
@@ -181,11 +175,3 @@ Ja, Sie können Bilder dynamisch laden und einfügen, indem Sie den Dateipfad an
 
 ### Ermöglicht Aspose.PDF das Hinzufügen von Bildern in großen Mengen zu mehreren Seiten?  
 Ja, Sie können mit demselben Ansatz die Seiten in einem Dokument durchlaufen und mehreren Seiten Bilder hinzufügen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

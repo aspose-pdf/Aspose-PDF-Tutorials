@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # Aspose.PDF for .NET を使用して PDF に斜めの線を描く
 
 Aspose.PDF for .NET を使用すると、開発者は PDF ドキュメントを簡単に作成、操作、編集できます。この例では、C# を使用してプログラム的に PDF ページに 2 本の対角線を描画する方法を紹介します。PDF ドキュメントの初期化、ページプロパティの設定、グラフィカル要素の追加、そして最終出力の保存方法を学習します。このガイドでは、ステップバイステップのアプローチで、この機能を .NET アプリケーションに簡単に統合できます。  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/graphs/drawing-line" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順:  
 
 プロジェクトで Aspose.PDF for .NET を使用するには、次の手順に従います。  
@@ -48,11 +37,3 @@ using Aspose.Pdf.Drawing;
 ## 便利なリンク:  
 - ドキュメント: [Aspose.PDF for .NET ドキュメント](https://docs.aspose.com/pdf/net/)  
 - APIリファレンス: [Aspose.PDF for .NET API リファレンス](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

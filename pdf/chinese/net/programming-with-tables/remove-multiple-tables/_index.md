@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 删除 PDF 文档中的多个表格
 
 ## 介绍
@@ -136,11 +130,3 @@ pdfDocument.Save(dataDir + "Table2_out.pdf");
 
 ### 如何安装 Aspose.PDF for .NET？
 您可以通过 Visual Studio 中的 NuGet 安装 Aspose.PDF 或从 [Aspose 发布页面](https://releases。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

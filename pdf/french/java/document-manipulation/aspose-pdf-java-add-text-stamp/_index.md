@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter un tampon de texte à un PDF avec Aspose.PDF pour Java
 
 ## Introduction
@@ -182,11 +177,3 @@ Pour explorer davantage les fonctionnalités d'Aspose.PDF, visitez les liens sui
 - **Télécharger:** [Télécharger Aspose.PDF pour Java](https://releases.aspose.com/pdf/java/)
 - **Achat:** [Acheter une licence](https://purchase.aspose.com/buy)
 - **Essai gratuit :** [Commencez par un essai gratuit](https://releases.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

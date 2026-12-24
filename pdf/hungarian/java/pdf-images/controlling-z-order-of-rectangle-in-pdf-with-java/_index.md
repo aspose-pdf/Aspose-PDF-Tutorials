@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap Z-sorrendjének szabályozása PDF-ben Java segítségével
-
 
 ## Bevezetés
 
@@ -111,11 +104,3 @@ Igen, az Aspose.PDF Java-hoz sokoldalú, és mind alapvető PDF-feladatokhoz, mi
 ### Hol találok további példákat és dokumentációt az Aspose.PDF for Java-hoz?
 
 Részletes dokumentációt és további kódpéldákat találhatsz a következő címen: [Aspose.PDF Java dokumentációhoz](https://reference.aspose.com/pdf/java/) oldal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

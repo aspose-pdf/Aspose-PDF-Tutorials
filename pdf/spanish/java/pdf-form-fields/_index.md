@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Campos de formulario PDF
-
 
 Los formularios PDF son una herramienta esencial para recopilar y procesar datos. Con Aspose.PDF para Java, puede crear, personalizar y manipular fácilmente campos de formulario en sus documentos PDF. En esta serie de tutoriales, le guiaremos a través de los entresijos de la gestión de campos de formularios PDF con Java. Desde campos básicos como cuadros de texto y botones hasta elementos más avanzados como firmas digitales, nuestros tutoriales lo abarcan todo.
 
@@ -51,11 +44,3 @@ Aprenda a controlar la calidad de la imagen al agregar sellos de imagen a archiv
 Aprenda a alinear con precisión los objetos de sello de texto en archivos PDF usando Java con Aspose.PDF para Java. Mejore la apariencia y la legibilidad del documento.
 ### [Extraer texto de la anotación del sello en un PDF usando Java](./extract-text-from-stamp-annotation-in-pdf-using-java/)
 Aprenda a extraer texto de las anotaciones de sellos en PDF con Java con esta guía completa. Utilice Aspose.PDF para Java para un procesamiento eficiente de documentos PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

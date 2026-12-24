@@ -75,11 +75,6 @@ url: /nl/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe bladwijzers te verwijderen in PDF met Aspose.PDF voor Java
 
 ## Introductie
@@ -261,17 +256,8 @@ A: Bezoek de officiële [Aspose‑documentatie](https://reference.aspose.com/pdf
 **Getest met:** Aspose.PDF voor Java 25.3  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [PDF‑bladwijzers ophalen Java met Aspose.PDF – Volledige gids](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Hoe PDF‑bladwijzers maken en navigatie beheren met Aspose.PDF voor Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Hoe PDF‑bladwijzers bijwerken met Aspose.PDF voor Java API: Een stap‑voor‑stap‑gids](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

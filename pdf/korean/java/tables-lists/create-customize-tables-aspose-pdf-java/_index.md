@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 PDF 테이블 만들기 및 사용자 지정
 
 오늘날의 디지털 환경에서 효과적인 문서 구성은 기업과 개발자 모두에게 매우 중요합니다. 보고서를 생성하든 문서 생성을 자동화하든, 표는 PDF의 가독성과 전문성을 크게 향상시킬 수 있습니다. 이 튜토리얼에서는 Aspose.PDF for Java를 사용하여 PDF 문서에서 표를 손쉽게 만들고 사용자 지정하는 방법을 안내합니다.
@@ -206,11 +201,3 @@ Java용 Aspose.PDF를 사용할 때 최적의 성능을 보장하려면 다음�
 - [선적 서류 비치](https://reference.aspose.com/pdf/java/)
 - [Java용 Aspose PDF GitHub 저장소](https://github.com/aspose-pdf/Aspose.Pdf-for-Java)
 - [Maven 중앙 저장소 - Java용 Aspose.PDF](https://search.maven.org/artifact/com.aspose/aspose-pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

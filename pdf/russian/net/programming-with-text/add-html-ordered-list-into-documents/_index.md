@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить упорядоченный список HTML в документы
 
 ## Введение
@@ -139,11 +133,3 @@ Aspose.PDF для .NET — это библиотека, которая позв�
 
 ### Где я могу найти поддержку по Aspose.PDF?
 Вы можете обратиться за поддержкой и пообщаться с другими пользователями на [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

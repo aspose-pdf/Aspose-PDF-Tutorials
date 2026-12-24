@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cải thiện các trường PDF với Aspose.PDF Facades trong .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -202,11 +195,3 @@ Aspose cung cấp một [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf
 - **Mua giấy phép:** Mua giấy phép để có quyền truy cập đầy đủ tính năng [đây](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí để kiểm tra khả năng [đây](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời:** Nhận giấy phép dùng thử mở rộng [đây](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

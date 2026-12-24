@@ -7,12 +7,6 @@
 "weight": 430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyszukaj i uzyskaj stronę tekstową w pliku PDF
 
 ## Wstęp
@@ -141,11 +135,3 @@ Tak, Aspose.PDF pozwala na wyodrębnianie obrazów oprócz tekstu. Sprawdź [dok
 
 ### A co jeśli będę potrzebować dodatkowej pomocy lub wsparcia?  
 Zawsze możesz uzyskać pomoc od [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

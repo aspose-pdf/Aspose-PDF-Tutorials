@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm tệp Swf dưới dạng chú thích PDF
 
 ## Giới thiệu
@@ -126,11 +120,3 @@ Kích thước của tệp SWF có thể ảnh hưởng đến kích thước t�
 
 ### Tôi có thể xóa hoặc thay thế chú thích SWF hiện có trong PDF không?
 Có, bạn có thể xóa hoặc thay thế chú thích bằng cách truy cập `Annotations` thu thập một trang và sử dụng các phương pháp thích hợp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

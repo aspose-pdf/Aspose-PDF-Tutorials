@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Элементы структуры PDF
-
 
 ## Изучите основы структуры PDF-файлов
 
@@ -44,11 +37,3 @@
 Освойте элементы структуры текстового блока PDF на Java — пошаговое руководство с использованием Aspose.PDF для Java.
 ### [Элементы структуры текста в PDF с использованием Java](./text-structure-elements-in-pdf-using-java/)
 Узнайте, как манипулировать структурами текста PDF в Java с помощью Aspose.PDF для Java. Изучите пошаговые руководства с исходным кодом для эффективной обработки текста PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

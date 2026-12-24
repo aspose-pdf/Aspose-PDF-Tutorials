@@ -23,10 +23,6 @@ title: PDF-handtekening verifiëren en Bates-nummering toevoegen – Complete C#
 url: /nl/net/digital-signatures/verify-pdf-signature-and-add-bates-numbering-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-handtekening verifiëren en Bates-nummering toevoegen – Complete C# gids
 
 Heb je ooit **PDF-handtekening moeten verifiëren** voordat je een contract verzendt, maar wist je niet welke API‑aanroep je moest gebruiken? Je bent niet de enige—veel ontwikkelaars lopen tegen dit obstakel aan bij het verwerken van juridisch bindende PDF‑bestanden. In deze tutorial lopen we stap voor stap door **PDF-handtekening verifiëren** met Aspose.Pdf en laten we je vervolgens zien **hoe je Bates‑nummering kunt toevoegen** zodat je bestanden audit‑klaar blijven.  
@@ -216,8 +212,3 @@ Je weet nu **hoe je PDF-handtekening kunt verifiëren** met Aspose.Pdf, begrijpt
 Vervolgens kun je **hoe je handtekening verifiëren** tegen een vertrouwde root‑store onderzoeken, of experimenteren met aangepaste **add bates numbering**‑stijlen zoals diagonale stempels of per‑sectie prefixes. Beide onderwerpen bouwen voort op de basis die je nu beheerst, en ze maken je document‑verwerkings‑pipeline nog robuuster.
 
 Veel programmeerplezier, en onthoud—handtekeningen controleren en pagina’s nummeren is een eitje zodra je de juiste code hebt! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kreslení čáry
 
 ## Zavedení
@@ -155,11 +149,3 @@ Ano, text můžete přidat vytvořením `TextFragment` předměty a jejich umís
 
 ### Co když chci přidat řádky do existujícího PDF souboru, místo abych vytvořil nový?
 Existující PDF soubor můžete načíst pomocí `Document` a poté použijte podobné metody k přidání řádků na existující stránky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

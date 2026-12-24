@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo eliminar anotaciones específicas en un PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -149,11 +142,3 @@ Has aprendido a eliminar anotaciones específicas de un PDF con Aspose.PDF para 
 - **Compra**:Comprar una licencia en [Página de compra de Aspose](https://purchase.aspose.com/buy)
 - **Prueba gratuita y licencia temporal**Pruebe Aspose.PDF con versiones de prueba o solicite licencias temporales.
 - **Apoyo**Únase a la comunidad y obtenga ayuda en el [Foro de Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd Latex-skript i PDF-fil
 
 ## Introduktion
@@ -175,11 +169,3 @@ Ja, för att kunna använda det fullt ut behöver du en aktiv licens. Du kan doc
 
 ### Kan jag redigera LaTeX-skript när de har lagts till i PDF-filen?
 När ett LaTeX-skript har lagts till och sparats i PDF-filen måste du ändra källkoden och generera dokumentet på nytt för att göra ändringar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

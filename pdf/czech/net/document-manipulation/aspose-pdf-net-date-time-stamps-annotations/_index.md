@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přidání datových a časových razítek do PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -182,11 +175,3 @@ Pro optimální výkon při použití Aspose.PDF pro .NET:
 Integrace Aspose.PDF pro .NET umožňuje přidat do dokumentů PDF funkce pro datové razítko a anotace, což vylepšuje jejich funkčnost. Tyto nástroje zlepšují integritu dat a zefektivňují správu dokumentů.
 
 Experimentujte s různými konfiguracemi a prozkoumejte další funkce, které Aspose.PDF nabízí, aby vyhovovaly vašim specifickým potřebám.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

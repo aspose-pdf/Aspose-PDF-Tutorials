@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 텍스트 필드를 복사하는 방법: 단계별 가이드
 
 ## 소개
@@ -167,11 +160,3 @@ using (var formEditor = new FormEditor())
 - **무료 체험**: 무료 평가판을 통해 Aspose.PDF 기능을 테스트해 보세요. [Aspose 무료 체험판](https://releases.aspose.com/pdf/net/).
 - **임시 면허**: 모든 기능을 탐색하기 위해 임시 라이센스를 신청하세요.
 - **지원하다**: 토론에 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/pdf/10) 도움과 팁을 얻으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

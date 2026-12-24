@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عناصر بنية النص في PDF باستخدام Java
-
 
 ## مقدمة لعناصر بنية النص في PDF باستخدام Java
 
@@ -138,11 +131,3 @@ Aspose.PDF لجافا هي مكتبة جافا تُمكّن المطورين م�
 ### أين يمكنني العثور على مزيد من الوثائق والموارد الخاصة بـ Aspose.PDF لـ Java؟
 
 يمكنك العثور على وثائق وموارد شاملة لـ Aspose.PDF لـ Java على الموقع الإلكتروني: [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

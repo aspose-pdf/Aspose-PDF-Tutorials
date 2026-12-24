@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak extrahovat informace z dokumentu pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -192,11 +185,3 @@ A5: Návštěva [Oficiální dokumentace Aspose](https://reference.aspose.com/pd
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 tímto komplexním průvodcem jste dobře vybaveni k využití Aspose.PDF pro .NET ve vašich projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

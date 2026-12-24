@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como extrair metadados XMP de PDFs usando Aspose.PDF para .NET: um guia completo
 
 ## Introdução
@@ -159,11 +152,3 @@ R5: Sim, o Aspose.PDF é compatível com aplicativos ASP.NET e pode ser integrad
 - **Fórum de Suporte**: [Suporte para Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Esperamos que este tutorial tenha sido útil para você entender como trabalhar com metadados XMP usando o Aspose.PDF. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

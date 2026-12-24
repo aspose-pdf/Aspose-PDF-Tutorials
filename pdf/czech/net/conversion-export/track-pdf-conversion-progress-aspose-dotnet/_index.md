@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak sledovat průběh konverze PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -173,11 +166,3 @@ A: Ujistěte se, že vaše `CustomProgressHandler` je správně nastaveno a typy
 - **Podpora**případě dotazů a potřeby pomoci navštivte [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Nyní, když máte všechny potřebné informace, integrujte sledování průběhu Aspose.PDF do svých projektů a vylepšete tak své možnosti zpracování dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir página em branco no arquivo PDF
 
 ## Introdução
@@ -127,7 +121,6 @@ Depois que o script for executado, você deverá ver esta mensagem no console.
 
 E pronto! Você adicionou com sucesso uma página em branco ao seu documento PDF usando o Aspose.PDF para .NET. Seja para automatizar documentos, adicionar separadores ou simplesmente modificar PDFs rapidamente, o Aspose.PDF oferece uma maneira simples e eficiente de fazer isso.
 
-
 ## Perguntas frequentes
 
 ### Posso inserir várias páginas de uma vez?
@@ -144,11 +137,3 @@ Sim, o Aspose.PDF suporta o .NET Framework e o .NET Core.
 
 ### Como posso testar o código sem limitações?
 Você pode solicitar um [licença temporária](https://purchase.aspose.com/temporary-license/) para uma versão totalmente funcional do Aspose.PDF para fins de teste.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: 使用 Aspose.Pdf 在 C# 中创建多页表单 – 步骤指南
 url: /zh/net/programming-with-forms/create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Pdf 在 C# 中创建多页表单 – 完整指南
 
 是否曾想过在 C# 中**创建多页表单**而不必与底层 PDF 规范搏斗？你并不是唯一的。无论是构建求职申请门户还是报税向导，多页 PDF 表单都能让数据收集显得流畅且专业。
@@ -225,8 +221,3 @@ class Program
 以下教程与本指南紧密相关，基于相同技术实现，提供完整代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
 - [How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

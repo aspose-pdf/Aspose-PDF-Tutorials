@@ -23,10 +23,6 @@ title: Cómo verificar la firma en PDF usando Aspose – Guía
 url: /es/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo verificar la firma en PDF usando Aspose – Guía
 
 ¿Alguna vez te has preguntado **cómo verificar una firma** en un PDF sin volverte loco? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan *comprobar la validez de la firma PDF* en una aplicación .NET, especialmente cuando la firma depende de una Autoridad de Certificación (CA) y respuestas OCSP.
@@ -233,8 +229,3 @@ Hemos cubierto **cómo verificar una firma** en un PDF usando Aspose.Pdf, desde 
 ¿Listo para el siguiente paso? Prueba cambiar la URL OCSP por la de tu propia CA, experimenta con múltiples firmas o integra la lógica de verificación en una API ASP.NET que valide PDFs subidos por usuarios en tiempo real. Los conceptos que has aprendido aquí—*verificación de firma digital PDF*, *comprobar la validez de la firma PDF* y *cómo validar una firma*—son portables a muchos proyectos .NET, por lo que los encontrarás útiles una y otra vez.
 
 ¿Tienes más preguntas? Deja un comentario, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

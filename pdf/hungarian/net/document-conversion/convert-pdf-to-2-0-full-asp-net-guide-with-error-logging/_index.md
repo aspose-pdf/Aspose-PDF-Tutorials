@@ -56,10 +56,6 @@ title: PDF konvertálása 2.0-ra – Teljes ASP.NET útmutató hibák naplózás
 url: /hu/net/document-conversion/convert-pdf-to-2-0-full-asp-net-guide-with-error-logging/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF konvertálása 2.0‑ra – Teljes ASP.NET útmutató
 
 Valaha is elgondolkodtál **hogyan konvertálj PDF** fájlokat a legújabb PDF 2.0 szabványra anélkül, hogy a minőség romlana? Ha ASP.NET alkalmazásban kezeled a dokumentumokat, a válasz itt van. Ebben az útmutatóban végigvezetünk a PDF 2.0‑ra konvertálás folyamatán, majd PDF/A‑4 kompatibilitásra emelésen, a konverziós hibák XML naplóba mentésén, és végül a **PDF dokumentum** lemezre mentésén – mindezt az Aspose.Pdf segítségével.
@@ -258,8 +254,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan konvertáljunk PDF‑et XML‑re az Aspose.PDF for .NET segítségével: Lépésről‑lépésre útmutató](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [Hogyan konvertáljunk PDF oldalakat képekké az Aspose.PDF for .NET segítségével (Lépésről‑lépésre útmutató)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
 - [Hogyan konvertáljunk PDF‑et TIFF‑re az Aspose.PDF for .NET segítségével: Lépésről‑lépésre útmutató](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

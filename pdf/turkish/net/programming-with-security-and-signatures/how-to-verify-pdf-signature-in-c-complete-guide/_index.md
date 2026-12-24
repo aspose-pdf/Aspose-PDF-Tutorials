@@ -24,10 +24,6 @@ title: C#'ta PDF İmzasını Doğrulama – Tam Rehber
 url: /tr/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF İmzasını Doğrulama – Tam Kılavuz
 
 Hiç .NET projesinde **pdf imzasını nasıl doğrularsınız** diye merak ettiniz mi, saçınızı yolmak zorunda kalmadan? Tek başınıza değilsiniz. Birçok düzenlenmiş sektörde imzalı bir PDF son sözdür, bu yüzden imzanın hâlâ güvenilir olduğunu doğrulamak sadece hoş bir özellik değil—bir zorunluluktur.  
@@ -241,8 +237,3 @@ C# console uygulamasında **pdf imzasını nasıl doğrularsınız** konusunu el
 Bir sonraki adıma hazır mısınız? Bu kontrolü bir ASP.NET Core API'ye entegre ederek yüklenen PDF'lerin otomatik olarak incelenmesini sağlayabilir, ya da bir belge yönetim sistemiyle birleştirerek kompromize dosyaları inceleme için işaretleyebilirsiniz. Ayrıca, **pdf'de dijital imzayı doğrulama**yı özel bir PKI'ye karşı nasıl yapacağınızı keşfetmek, iç sertifika otoriteleri olan işletmeler için doğal bir genişletmedir.
 
 Denemeler yapmaktan, log eklemekten ya da konsol çıktısı etrafında bir UI oluşturmaktan çekinmeyin. Temel bilgiler artık arac kutunuzda ve sınır yok.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

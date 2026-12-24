@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extraer archivos de un portafolio PDF con Aspose.PDF para .NET
 ## Introducción
 ¿Tiene problemas para extraer archivos incrustados en portafolios PDF? Ya sean facturas, imágenes o documentos ocultos en sus PDF, gestionarlos puede ser complicado sin las herramientas adecuadas. Esta guía completa le mostrará cómo extraer estos archivos eficientemente con Aspose.PDF para .NET, una potente biblioteca que simplifica el trabajo con PDF en C#. Al aprovechar las capacidades de Aspose.PDF, optimizará su flujo de trabajo y ahorrará tiempo valioso.
@@ -149,12 +142,3 @@ R: Verifique la configuración de su entorno, asegúrese de que todas las depend
 - **Foro de soporte:** [Soporte para PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Con esta guía, estará bien preparado para aprovechar Aspose.PDF para .NET y optimizar sus tareas de procesamiento de documentos. ¡Que disfrute programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,23 +64,11 @@ og_description: Tekintse meg pontosan, mi változott a két PDF között egy gyo
 og_image_alt: Útmutató, amely bemutatja, hogyan lehet oldalanként párhuzamosan összehasonlítani a PDF‑oldalakat, és diff jelentést készíteni az Aspose.Pdf for .NET használatával
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF oldalak oldalankénti összehasonlítása az Aspose.Pdf for .NET segítségével
 Ez a bemutató azt mutatja be, hogyan kell használni az Aspose.Pdf TextPdfComparer osztályát két PDF dokumentum oldalankénti összehasonlításához. Megtanulja, hogyan lehet észlelni az egyes oldalak közti eltéréseket, és hogyan generálhat diff‑jelentés PDF‑et, amely kiemeli ezeket a változásokat. A példa bemutatja a forrás‑PDF‑ek betöltését, az összehasonlítás futtatását és a kapott jelentés mentését.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdf-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -118,12 +106,3 @@ A: A példa a fájlok létezését a jelenlegi munkakönyvtárhoz viszonyítva e
 
 **Q: Összehasonlíthatok jelszóval védett PDF‑eket ezzel a kóddal?**  
 A: Igen, de minden Document‑et egy LoadOptions objektummal kell betölteni, amely tartalmazza a jelszót (pl. `new Document(path, new LoadOptions { Password = "pwd" })`), mielőtt meghívná az összehasonlítót.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

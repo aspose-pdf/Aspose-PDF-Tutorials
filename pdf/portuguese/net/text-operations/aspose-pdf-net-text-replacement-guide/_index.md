@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a substituição de texto em PDFs com Aspose.PDF .NET: um guia para desenvolvedores
 
 ## Introdução
@@ -171,11 +164,3 @@ A5: Visite os fóruns do Aspose em [Suporte Aspose](https://forum.aspose.com/c/p
 - **Teste gratuito e licença temporária**: Comece com o teste gratuito ou solicite uma licença temporária [aqui](https://releases.aspose.com/pdf/net/) ou [aqui](https://purchase.aspose.com/temporary-license/)
 
 Esperamos que este guia tenha sido útil. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

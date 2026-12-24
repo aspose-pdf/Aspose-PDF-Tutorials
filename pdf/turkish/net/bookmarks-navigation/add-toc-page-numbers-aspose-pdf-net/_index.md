@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET kullanarak PDF'lere Sayfa Numaralarıyla İçindekiler Tablosu Nasıl Eklenir
 
 ## giriiş
@@ -167,12 +160,3 @@ Evet, Aspose.PDF for .NET, ASP.NET gibi web ortamlarında iyi çalışır ve PDF
 - **Destek Forumu**: [Aspose Topluluğuna Katılın](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzun PDF belge yönetimi yeteneklerinizi geliştirmenizde yardımcı olmasını umuyoruz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF oldalakkal programozás
 
 Az Aspose.PDF for .NET „Programozás PDF oldalakkal” című dokumentációja lépésről lépésre bemutatja a PDF fájlok oldalainak kezelését és manipulálását. Megtanulod, hogyan adhatsz hozzá, távolíthatsz el, vonhatsz ki és rendezhetsz át oldalakat, valamint hogyan konfigurálhatod az oldal tulajdonságait, például a méretet, a tájolást és a margókat. Ezek az oktatóanyagok gyakorlati példákon keresztül kalauzolnak el, és felvértezik a tudást a PDF oldalakkal való hatékony munkához a .NET alkalmazásokban.
@@ -19,16 +13,6 @@ Az Aspose.PDF for .NET „Programozás PDF oldalakkal” című dokumentációja
 Az oktatóanyagok lépésről lépésre bemutatják az utasításokat, részletes kódpéldákat és világos magyarázatokat, hogy könnyen érthetőek legyenek. Akár kezdő, akár tapasztalt fejlesztő vagy, ezek az anyagok segítenek elsajátítani az Aspose.PDF for .NET által kínált PDF-oldalmanipulációs funkciókat, új lehetőségeket nyitva meg alkalmazásfejlesztési projektjeid számára.
 
 ## Oktatóanyagok
-
-{{< tutorial-card link="./rotate-pdf-page/" title="Egyetlen PDF oldal 180 fokos elforgatása az Aspose.PDF for .NET segítségével" imgSrc="./rotate-pdf-page/images/thumb.png" >}}
-
-{{< tutorial-card link="./split-pdf/" title="PDF felosztása a tizedik oldal után az Aspose.Pdf for .NET használatával" imgSrc="./split-pdf/images/thumb.png" >}}
-
-{{< tutorial-card link="./rotate-pages/" title="Minden PDF oldal 180°-os elforgatása az Aspose.Pdf for .NET segítségével" imgSrc="./rotate-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-pages/" title="PDF oldalak oldalankénti összehasonlítása az Aspose.Pdf for .NET segítségével" imgSrc="./compare-pdf-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdfs/" title="PDF-ek összehasonlítása különböző oldalméretekkel az Aspose.PDF for .NET használatával" imgSrc="./compare-pdfs/images/thumb.png" >}}
 
 | Cím | Leírás |
 | --- | --- | 
@@ -58,11 +42,3 @@ Az oktatóanyagok lépésről lépésre bemutatják az utasításokat, részlete
 | [Bates számozás hozzáadása PDF-hez Aspose‑val – lépésről‑lépésre útmutató](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Ismerje meg, hogyan adhat hozzá Bates‑számozást PDF dokumentumokhoz az Aspose.PDF for .NET segítségével. |
 
 | [PDF oldal erőforrásainak szerkesztése Aspose.PDF használatával C#-ban](./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/) | Lépésről lépésre útmutató a PDF oldal erőforrásainak módosításához az Aspose.PDF for .NET segítségével C#-ban. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

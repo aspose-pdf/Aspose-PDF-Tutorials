@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخراج وحفظ صفحات PDF محددة باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -157,11 +150,3 @@ newDocument.Save(dataDir);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 انغمس في هذه الموارد لتوسيع معرفتك وقدراتك مع Aspose.PDF لـ .NET، مما يضمن لك جاهزية تامة لمواجهة أي تحديات في استخدام PDF. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

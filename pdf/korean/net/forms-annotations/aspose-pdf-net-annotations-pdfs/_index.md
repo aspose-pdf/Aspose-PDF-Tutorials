@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.PDF를 사용하여 주석으로 PDF 향상: 포괄적인 가이드
 ## 소개
 PDF 문서에 유익하고 시각적으로 매력적인 주석을 추가하면 명확성과 유용성을 크게 향상시킬 수 있습니다. 핵심 내용을 강조하거나 추가적인 맥락을 제공할 때 콜아웃 주석은 효과적인 솔루션입니다. 이 튜토리얼에서는 Aspose.PDF for .NET을 사용하여 콜아웃이 포함된 FreeTextAnnotations을 만들고 XFDF 주석을 가져오는 방법을 안내합니다.
@@ -161,12 +154,3 @@ static void CreateXfdf(ref StringBuilder pXfdf)
 ## FAQ 섹션
 **질문: .NET에서 Aspose.PDF를 사용하는 주요 목적은 무엇입니까?**
 답변: 개발자는 PDF 파일을 프로그래밍 방식으로 만들고, 조작하고, 주석을 달 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

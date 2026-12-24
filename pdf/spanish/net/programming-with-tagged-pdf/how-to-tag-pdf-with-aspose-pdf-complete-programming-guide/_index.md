@@ -60,10 +60,6 @@ title: Cómo etiquetar PDF con Aspose.Pdf – Guía completa de programación
 url: /es/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo etiquetar PDF con Aspose.Pdf – Guía completa de programación
 
 ¿Alguna vez te has preguntado **cómo etiquetar PDF** para que los lectores de pantalla lo lean como un documento nativo? No eres el único. La accesibilidad ya no es un extra; es una necesidad para las aplicaciones modernas, y la forma más rápida de lograrlo es **añadir etiquetas a PDF** de forma programática. En este tutorial recorreremos paso a paso los pasos exactos para **generar PDF accesibles** y **guardar PDF accesible** usando la poderosa biblioteca Aspose.Pdf para .NET.
@@ -270,8 +266,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Tag PDF with Aspose.PDF for Java - Accessible PDFs](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
 - [How to Tag PDF in Java using Aspose.PDF: A Complete Guide for Accessibility and Structuring](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
 - [How to Create Accessible PDFs with Images Using Aspose.PDF for Java](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

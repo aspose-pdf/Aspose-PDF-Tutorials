@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận Điểm Đến Siêu Liên Kết Trong Tệp PDF
 
 ## Giới thiệu
@@ -161,11 +155,3 @@ Các kỹ năng lập trình cơ bản bằng C# hoặc ngôn ngữ .NET khác s
 
 ### Tôi có thể tìm thêm hỗ trợ và tài liệu ở đâu?
 Bạn có thể duyệt [tài liệu](https://reference.aspose.com/pdf/net/) hoặc [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) để được giúp đỡ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,11 +52,6 @@ url: /it/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aggiungi indice al PDF usando Aspose.PDF per Java: Guida per sviluppatori
 
 ## Introduzione
@@ -224,17 +219,8 @@ import com.aspose.pdf.Heading;
 import com.aspose.pdf.TextSegment;
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come creare segnalibri PDF e gestire la navigazione usando Aspose.PDF per Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Crea segnalibri PDF con Aspose.PDF per Java - Apri, salva e aggiungi segnalibri](/pdf/java/bookmarks-navigation/master-aspose-pdf-java-open-save-bookmarks/)
 - [Come aggiornare i segnalibri PDF usando Aspose.PDF per Java: Guida passo‑passo](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

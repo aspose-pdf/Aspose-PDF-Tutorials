@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení XMPMetadata v souboru PDF
 
 ## Zavedení
@@ -109,7 +103,6 @@ Tento řádek vypíše v konzoli zprávu s informací, že metadata byla úspě�
 
 A tady to máte! V několika jednoduchých krocích jsme se naučili, jak nastavit metadata XMP v souboru PDF pomocí Aspose.PDF pro .NET. Je to skvělý způsob, jak do souborů PDF přidat další informace, ať už se jedná o datum vytvoření, vlastní vlastnost nebo jakákoli jiná metadata, která jsou pro váš dokument důležitá.
 
-
 ## Často kladené otázky
 
 ### Co jsou metadata XMP v souboru PDF?  
@@ -126,11 +119,3 @@ Pokud je cesta k souboru nesprávná, program vyvolá chybu, že soubor nebyl na
 
 ### Mohu upravit metadata šifrovaného PDF souboru?  
 Pokud je PDF šifrovaný, budete ho muset před úpravou metadat nejprve dešifrovat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

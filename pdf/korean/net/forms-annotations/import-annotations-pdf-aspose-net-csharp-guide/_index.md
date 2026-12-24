@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET 및 C#을 사용하여 PDF에 주석을 가져오는 방법 가이드
 
 ## 소개
@@ -156,11 +149,3 @@ Aspose.PDF로 작업할 때 애플리케이션이 효율적으로 실행되도�
 - [무료 체험판](https://releases.aspose.com/pdf/net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

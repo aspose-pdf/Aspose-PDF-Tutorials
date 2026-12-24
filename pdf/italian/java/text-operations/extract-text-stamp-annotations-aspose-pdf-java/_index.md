@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Estrazione del testo dalle annotazioni dei timbri nei PDF utilizzando Aspose.PDF Java
 
 ## Introduzione
@@ -169,11 +164,3 @@ Pronti a iniziare? Immergetevi nel [Documentazione Aspose.PDF](https://reference
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Buona programmazione ed esplora il mondo della manipolazione dei PDF con Aspose.PDF per Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

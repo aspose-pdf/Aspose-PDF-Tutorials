@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF için Özel Etiket Adı
-
 
 Bu adım adım kılavuzda, Java ile Aspose.PDF for Java kullanarak PDF belgeleri için özel etiket adları ayarlama sürecinde size yol göstereceğiz. Özel etiket adları, PDF belgelerinizin erişilebilirliğini iyileştirmeye yardımcı olur ve bunları engelli bireyler için daha kullanıcı dostu hale getirir.
 
@@ -111,11 +104,3 @@ Evet, yapı elemanlarına erişip etiket özelliklerini güncelleyerek istediği
 
 ### 5. Özel etiket adlarını seçmek için en iyi uygulamalar var mı?
 İçeriği doğru bir şekilde tanımlayan etiket adları seçin ve tutarlılık ve açıklık için erişilebilirlik yönergelerini izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

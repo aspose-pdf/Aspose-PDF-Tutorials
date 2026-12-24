@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wielowarstwowy plik PDF Pierwsze podejście
 
 ## Wstęp
@@ -160,11 +154,3 @@ Możesz używać popularnych formatów obrazów, takich jak PNG, JPEG, BMP i GIF
 
 ### Czy istnieje możliwość podglądu pliku PDF przed zapisaniem?  
 Aspose.PDF sam w sobie nie posiada funkcji podglądu, ale zapisany plik można otworzyć w dowolnej przeglądarce PDF i sprawdzić jego dane wyjściowe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

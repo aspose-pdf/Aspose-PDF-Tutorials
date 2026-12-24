@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية فتح واستخراج الملفات المضمنة من ملف PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -182,12 +175,3 @@ A2: نعم، يمكنك تكرار جميع الإدخالات في `document.Em
 - **منتدى الدعم:** [دعم Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك مع Aspose.PDF لـ .NET اليوم وقم بتبسيط عمليات إدارة المستندات الخاصة بك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

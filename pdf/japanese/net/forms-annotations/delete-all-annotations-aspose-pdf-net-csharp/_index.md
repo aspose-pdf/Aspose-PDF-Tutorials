@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# で Aspose.PDF for .NET を使用してすべての PDF 注釈を削除する方法
 
 ## 導入
@@ -187,11 +180,3 @@ PDF から注釈を削除すると特に役立つ実際のシナリオをいく�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 このガイドに従うことで、Aspose.PDF for .NET を使用して PDF 注釈プロセスを効率的に管理および合理化できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

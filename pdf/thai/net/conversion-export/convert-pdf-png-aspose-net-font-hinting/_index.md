@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลงไฟล์ PDF เป็นรูปภาพ PNG โดยใช้ Aspose.PDF .NET พร้อมคำแนะนำแบบอักษรที่ได้รับการปรับปรุง
 
 ## การแนะนำ
@@ -157,11 +150,3 @@ A5: เยี่ยมชม [เอกสารประกอบ Aspose](https
 - **ทดลองใช้งานฟรี**:ทดสอบความสามารถด้วยการดาวน์โหลดทดลองใช้งานจาก [ทดลองใช้ Aspose PDF ฟรี](https://releases-aspose.com/pdf/net/).
 - **ใบอนุญาตชั่วคราว**: การขอใบอนุญาตชั่วคราวผ่านทาง [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:ขอความช่วยเหลือในการ [ฟอรั่ม Aspose](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

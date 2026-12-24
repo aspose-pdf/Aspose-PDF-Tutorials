@@ -50,10 +50,6 @@ url: /pl/java/document-creation/create-professional-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić niestandardowy rozmiar strony PDF przy użyciu Aspose.PDF dla Javy
 
 ## Wprowadzenie
@@ -313,12 +309,3 @@ W razie dalszych pytań lub potrzeby szczegółowych wskazówek, zajrzyj na [for
 - [Opanowanie tworzenia i dostosowywania PDF przy użyciu Aspose.PDF dla Javy: Tworzenie niestandardowych PDF bez wysiłku](/pdf/java/document-creation/aspose-pdf-java-create-custom-pdfs/)
 - [Jak dodać numery stron do PDF przy użyciu Aspose.PDF dla Javy: Kompletny przewodnik](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
 - [Kompleksowy przewodnik: Tworzenie i stylizacja PDF przy użyciu Aspose.PDF dla Javy](/pdf/java/document-creation/create-style-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

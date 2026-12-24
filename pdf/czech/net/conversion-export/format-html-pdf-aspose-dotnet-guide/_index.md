@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Formátování HTML do PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 ## Zavedení
 Chcete převést HTML text do profesionálně formátovaných PDF dokumentů pomocí jazyka C#? Mnoho vývojářů se potýká s problémy s udržením konzistentního stylu během této konverze. Tato příručka představuje výkonnou funkci Aspose.PDF pro .NET, která zjednodušuje formátování HTML obsahu ve vašich PDF souborech.
@@ -121,11 +114,3 @@ Naučili jste se, jak formátovat HTML řetězce v PDF dokumentech pomocí Aspos
 - **Bezplatná zkušební verze:** [Začít](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence:** [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** Připojte se ke komunitě na [Fórum Aspose](https://forum.aspose.com/c/pdf/10) pro dotazy nebo problémy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

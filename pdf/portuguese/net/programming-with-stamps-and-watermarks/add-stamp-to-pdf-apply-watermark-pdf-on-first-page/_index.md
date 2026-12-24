@@ -24,10 +24,6 @@ title: Adicionar selo ao PDF – Aplicar marca d'água ao PDF na primeira págin
 url: /pt/net/programming-with-stamps-and-watermarks/add-stamp-to-pdf-apply-watermark-pdf-on-first-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Selo ao PDF – Aplicar Marca d'água PDF na Primeira Página
 
 Já precisou **add stamp to PDF** mas não sabia por onde começar? Talvez você também queira **apply watermark PDF** naquela mesma página, ou simplesmente inserir uma rápida **add note to PDF** para revisores. Neste tutorial vamos percorrer um exemplo completo, pronto‑para‑executar em C# que faz exatamente isso, e explicaremos o “porquê” de cada linha para que você possa adaptá‑lo a qualquer cenário.
@@ -210,8 +206,3 @@ A partir daqui você pode explorar adicionar selos a todas as páginas, trocar p
 Tem um caso de uso diferente, como aplicar um rótulo confidencial em dezenas de PDFs em um trabalho em lote? Tente envolver a lógica acima em um `foreach` que itere sobre uma pasta de arquivos. Ou, se precisar **add note to pdf** condicionalmente com base no conteúdo da página, confira o `TextFragmentAbsorber` da Aspose para buscar texto antes de aplicar o selo.
 
 Feliz codificação, e que seus PDFs estejam sempre selados exatamente como você precisa! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除打開的動作
 
 ## 介紹
@@ -132,11 +126,3 @@ Aspose 提供免費試用。你可以下載 [這裡](https://releases。aspose.c
 
 ### 如果我遇到問題，我可以在哪裡找到支援？
 請造訪 Aspose 論壇以取得有關 PDF 相關問題的支持 [這裡](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

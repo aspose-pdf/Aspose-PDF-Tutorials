@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So passen Sie PDF-Formularfelder mit Aspose.PDF für .NET an: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -168,11 +161,3 @@ Versuchen Sie, diese Techniken in Ihrem nächsten Projekt zu implementieren, und
 - **Temporäre Lizenz**: [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 
 Erkunden Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und Ihre Fähigkeiten mit Aspose.PDF für .NET zu erweitern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản cột trong tệp PDF
 
 ## Giới thiệu
@@ -139,11 +133,3 @@ Có, nhưng bạn sẽ cần sử dụng công nghệ OCR (Nhận dạng ký t�
 
 ### Làm thế nào để xử lý các tập tin PDF lớn có hàng nghìn trang?  
 Đối với các tệp PDF lớn, hãy xử lý tài liệu thành từng phần bằng cách trích xuất văn bản từ một vài trang cùng một lúc để tránh sử dụng nhiều bộ nhớ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

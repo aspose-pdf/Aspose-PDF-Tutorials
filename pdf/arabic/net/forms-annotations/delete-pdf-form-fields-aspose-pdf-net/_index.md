@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية حذف حقول نماذج PDF باستخدام Aspose.PDF في .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -195,11 +188,3 @@ A5: تأكد من الإشارة إلى ملف الترخيص الخاص بك و
 - **يدعم**: [منتدى مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
 
 لا تتردد في استكشاف Aspose.PDF لـ .NET والاستفادة منه لتحسين قدرات إدارة ملفات PDF الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

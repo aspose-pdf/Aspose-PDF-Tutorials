@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa mục danh sách khỏi tệp PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -172,12 +165,3 @@ A5: Đảm bảo đường dẫn giấy phép của bạn là chính xác và b�
 - **Ủng hộ**: [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình làm chủ Aspose.PDF cho .NET bằng cách khám phá các tài nguyên này và nâng cao khả năng xử lý tài liệu của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

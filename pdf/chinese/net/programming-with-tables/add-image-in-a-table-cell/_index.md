@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在表格单元格中添加图像
 
 ## 介绍
@@ -212,11 +206,3 @@ Aspose.PDF 提供免费试用，方便您探索其功能。如果您计划将其
 
 ### 在哪里可以找到有关 Aspose.PDF 的支持？  
 您可以访问 [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10) 寻求社区帮助和故障排除。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

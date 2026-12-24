@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering XFA Form Automation med Aspose.PDF för .NET: En omfattande guide
 
 ## Introduktion
@@ -176,11 +169,3 @@ A: Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) för omf
 - **Stöd:** Besök [Aspose-forumet](https://forum.aspose.com/c/pdf/10) för hjälp.
 
 Genom att följa den här guiden får du en solid grund i att använda Aspose.PDF för att effektivt fylla i XFA-fält. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

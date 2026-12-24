@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận XFAProperties
 
 ## Giới thiệu
@@ -133,12 +127,3 @@ Bạn có thể nhận được hỗ trợ bằng cách truy cập diễn đàn 
 
 ### Có giấy phép tạm thời không?
 Có, bạn có thể yêu cầu cấp giấy phép tạm thời cho Aspose.PDF [đây](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ thao tác PDF trong Java bằng Aspose.PDF
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ Bây giờ bạn đã nắm vững những điều cơ bản khi sử dụng Asp
 - [Truy cập dùng thử miễn phí](https://releases.aspose.com/pdf/java/)
 - [Yêu cầu cấp phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ và cộng đồng](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

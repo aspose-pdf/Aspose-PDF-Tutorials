@@ -62,12 +62,6 @@ url: /hu/java/conversion-export/convert-pdf-html-aspose-java-images-folder/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose PDF Java licenc – PDF konvertálása HTML-re képekkel
 
 ## Bevezetés
@@ -248,11 +242,3 @@ A: A `setSpecialFolderForAllImages` opció a 25.3-as verziótól támogatott; ko
 - [PDF konvertálása HTML-re Java-ban beágyazott PNG képekkel az Aspose.PDF használatával](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [PDF konvertálása HTML-re beágyazott erőforrásokkal az Aspose.PDF for Java használatával](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 - [PDF konvertálása többoldalas HTML-re az Aspose.PDF for Java használatával: Teljes útmutató](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

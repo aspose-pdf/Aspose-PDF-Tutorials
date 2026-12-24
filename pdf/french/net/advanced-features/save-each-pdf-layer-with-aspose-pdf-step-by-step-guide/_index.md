@@ -21,10 +21,6 @@ title: Enregistrez chaque couche PDF avec Aspose.Pdf – Guide pas à pas
 url: /fr/net/advanced-features/save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrez chaque couche PDF – Tutoriel complet C#
 
 Vous avez déjà eu besoin d'**enregistrer chaque couche PDF** d'un document multi‑couches sans savoir par où commencer ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'un PDF contient des couches de conception (pensons aux dessins CAD ou aux plans d'architecture) et qu'ils doivent exporter chacune d'elles comme fichier séparé. Dans ce guide, nous parcourrons une solution pratique qui vous permet d'**enregistrer chaque couche PDF** avec quelques lignes de code C#, tout en vous montrant comment **diviser un PDF par couches** et en répondant à la question fréquente **comment extraire les couches PDF**.
@@ -279,8 +275,3 @@ Comprendre **comment extraire les couches PDF** vous permet de créer des pipeli
 Nous avons couvert tout ce dont vous avez besoin pour **enregistrer chaque couche PDF** avec Aspose.Pdf, démontré une méthode propre pour **diviser le PDF par couches**, et répondu à la question fréquente **comment extraire les couches PDF** dans un environnement C# réel. L'exemple complet est prêt à copier‑coller, et les explications vous donnent le « pourquoi » derrière chaque ligne — ainsi vous pouvez adapter la solution aux documents multi‑pages, aux conventions de nommage personnalisées, ou même l'intégrer dans un pipeline de traitement de documents plus vaste.
 
 Prêt pour l'étape suivante ? Essayez de combiner cette extraction de couches avec les fonctionnalités d'extraction de texte d'Aspose.Pdf pour générer automatiquement des rapports spécifiques à chaque couche, ou explorez l'API **Aspose.Pdf** pour fusionner les PDF nouvellement créés en une archive unique. Les possibilités sont infinies, et maintenant vous
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как заменить таблицы в PDF-файлах с помощью Aspose.PDF .NET: подробное руководство
 
 ## Введение
@@ -207,11 +200,3 @@ Install-Package Aspose.PDF
 
 4. **Что делать, если мой документ слишком большой для эффективной обработки?**
    - Рассмотрите возможность разделения документа или оптимизации кода путем обработки только необходимых страниц.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

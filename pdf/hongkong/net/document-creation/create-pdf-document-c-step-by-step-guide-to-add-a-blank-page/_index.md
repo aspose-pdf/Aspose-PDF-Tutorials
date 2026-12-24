@@ -21,10 +21,6 @@ title: C# 建立 PDF 文件 – 步驟指南：新增空白頁並繪製矩形
 url: /zh-hant/net/document-creation/create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 PDF 文件 C# – 完整教學
 
 是否曾經需要 **create PDF document C#** 來實作報告功能，但不知從何開始？你並不孤單。在許多專案中，第一個障礙就是取得一個乾淨的空白頁 PDF，然後繪製簡單的圖形，例如矩形。  
@@ -169,8 +165,3 @@ namespace PdfRectangleDemo
 ---
 
 *祝開發順利！* 若遇到任何問題，歡迎在下方留言。記住——一旦掌握基礎，產生複雜的 PDF 將變得輕而易舉。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

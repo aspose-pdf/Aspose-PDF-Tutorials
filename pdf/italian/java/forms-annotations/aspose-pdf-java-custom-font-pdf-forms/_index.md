@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare font personalizzati nei campi dei moduli PDF utilizzando Aspose.PDF per Java
 
 ## Introduzione
@@ -163,11 +158,3 @@ Pronti ad approfondire? Esplorate le risorse qui sotto o partecipate alle discus
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Con questa guida, sarai pronto a personalizzare i tuoi PDF con font personalizzati e migliorare l'esperienza utente nelle tue applicazioni. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

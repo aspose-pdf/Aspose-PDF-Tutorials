@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF を使用して .NET で PDF 権限を実装し、セキュリティを強化する方法
 
 ## 導入
@@ -174,11 +167,3 @@ Aspose.PDFが提供するその他の機能については、 [公式文書](htt
 - **無料トライアル**無料トライアルで始めましょう [Aspose のリリースページ](https://releases.aspose.com/pdf/net/)
 - **一時ライセンス**リクエスト [一時ライセンスページ](https://purchase.aspose.com/temporary-license/)
 - **サポート**ディスカッションに参加したり質問したりするには [Aspose フォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

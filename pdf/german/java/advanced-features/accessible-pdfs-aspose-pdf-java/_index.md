@@ -77,10 +77,6 @@ url: /de/java/advanced-features/accessible-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDF in Java mit Aspose.PDF taggt – vollständige Anleitung
 
 In diesem umfassenden Tutorial lernen Sie **how to tag PDF** Dokumente mit Aspose.PDF für Java zu taggen und erstellen vollständig barrierefreie Dateien, die die WCAG PDF‑Barrierefreiheitsanforderungen erfüllen. Wir führen Sie durch das Festlegen des PDF‑Titels, das Definieren der Dokumentensprache und das Erstellen eines **tagged PDF** mit korrekten Überschriften (H1‑H6) und Absatzstrukturen, sodass Screenreader Ihre Dateien mühelos navigieren können. Am Ende wissen Sie außerdem, wie Sie **add alt text pdf** für Bilder und **add paragraph pdf java** hinzufügen, um reichhaltige, barrierefreie Inhalte zu erzeugen.
@@ -312,10 +308,3 @@ A: Absolut. Die API ist rückwärtskompatibel mit JDK 8 und funktioniert nahtl
 - [Erstellen von barrierefreien getaggten PDFs mit Aspose.PDF für Java: Schritt‑für‑Schritt‑Anleitung](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [Erstellen von barrierefreien PDFs mit Bildern unter Verwendung von Aspose.PDF für Java: Ein vollständiger Leitfaden zur Erstellung getaggter PDFs](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Erstellen und Verwalten von getaggten PDFs mit Aspose.PDF für Java: Barrierefreiheit in Ihren Dokumenten verbessern](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

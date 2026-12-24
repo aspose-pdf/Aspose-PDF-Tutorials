@@ -7,12 +7,6 @@ weight: 240
 url: /net/programming-with-images/replace-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Replace Image In PDF File
 
 ## Introduction
@@ -146,11 +140,3 @@ You’ll need to ensure that the PDF is not password-protected or encrypted. Oth
 
 ### Can I use Aspose.PDF with other languages?
 Aspose.PDF is primarily for .NET, but there are versions available for other programming languages as well, such as Java or Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

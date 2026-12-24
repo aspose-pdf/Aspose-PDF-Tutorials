@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm siêu liên kết vào tệp PDF bằng Java
-
 
 ## Giới thiệu về cách thêm siêu liên kết vào tệp PDF bằng Java
 
@@ -107,11 +100,3 @@ Có, còn có các thư viện khác như iText và PDFBox cũng có thể đư�
 ### Làm thế nào để tùy chỉnh giao diện của siêu liên kết trong PDF?
 
 Bạn có thể thiết lập nhiều thuộc tính khác nhau của siêu liên kết, chẳng hạn như màu sắc, kiểu đường viền và tô sáng để tùy chỉnh giao diện của chúng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

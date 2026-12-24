@@ -6,12 +6,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ रूपांतरण
 
 .NET के लिए Aspose.PDF दस्तावेज़ रूपांतरण ट्यूटोरियल में, आप सीखेंगे कि विभिन्न प्रकार के दस्तावेज़ों जैसे कि Word, Excel, HTML, इमेज आदि को PDF फ़ाइलों में कैसे परिवर्तित किया जाए। आप सीखेंगे कि लेआउट, फ़ॉन्ट, इमेज, टेबल आदि जैसे उन्नत रूपांतरण विकल्पों का उपयोग करके किसी मौजूदा दस्तावेज़ को कैसे परिवर्तित किया जाए। ट्यूटोरियल आपको PDF दस्तावेज़ों को Word, Excel, HTML, इमेज आदि जैसे अन्य प्रारूपों में परिवर्तित करने के बारे में भी मार्गदर्शन करेंगे। 
@@ -79,11 +73,3 @@
 | [Aspose के साथ PDF कैसे सहेजें – पूर्ण C# रूपांतरण गाइड](./how-to-save-pdf-with-aspose-complete-c-conversion-guide/) | इस चरण-दर-स्तर गाइड में .NET के लिए Aspose का उपयोग करके PDF को सहेजने और C# में रूपांतरण करने के तरीके सीखें। |
 | [Aspose PDF रूपांतरण में ICC सेट करें – पूर्ण गाइड](./how-to-set-icc-in-aspose-pdf-conversion-complete-guide/) | इस चरण‑दर‑चरण मार्गदर्शिका के साथ .NET के लिए Aspose.PDF का उपयोग करके PDF रूपांतरण में ICC प्रोफ़ाइल सेट करना सीखें। |
 | [Aspose का उपयोग करके PDF को PDF/X‑1A में ICC के साथ कैसे बदलें](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | Aspose का उपयोग करके PDF को ICC प्रोफ़ाइल के साथ PDF/X‑1A में परिवर्तित करने का तरीका सीखें। |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

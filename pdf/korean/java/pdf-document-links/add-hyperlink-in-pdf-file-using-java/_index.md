@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF 파일에 하이퍼링크 추가
-
 
 ## Java를 사용하여 PDF 파일에 하이퍼링크를 추가하는 방법 소개
 
@@ -107,11 +100,3 @@ Aspose.PDF for Java는 무료 평가판 버전과 추가 기능과 지원이 포
 ### PDF에서 하이퍼링크의 모양을 사용자 지정하려면 어떻게 해야 하나요?
 
 하이퍼링크의 다양한 속성(색상, 테두리 스타일, 강조 표시 등)을 설정하여 모양을 사용자 지정할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

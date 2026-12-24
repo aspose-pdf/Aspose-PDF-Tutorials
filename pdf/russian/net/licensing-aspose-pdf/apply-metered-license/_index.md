@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка лицензионных ключей с фиксированным лимитом в PDF-файле
 
 ## Введение
@@ -117,12 +111,3 @@ Console.WriteLine(doc.Pages.Count);
 
 ### Могу ли я переключаться между различными типами лицензий в Aspose.PDF?  
 Да, Aspose.PDF позволяет переключаться между различными типами лицензий (например, обычной и лимитной) путем настройки соответствующих лицензионных ключей в вашем приложении.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

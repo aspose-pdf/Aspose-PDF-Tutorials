@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Yapı Elemanları
-
 
 ## PDF Yapısının Temellerini Keşfedin
 
@@ -44,11 +37,3 @@ Java'da Aspose.PDF for Java ile etiketli PDF'lerin nasıl oluşturulacağını �
 Java'da PDF Metin Bloğu Yapı Elemanlarında Ustalaşma - Java için Aspose.PDF'yi kullanarak adım adım kılavuz.
 ### [Java kullanarak PDF'deki Metin Yapısı Öğeleri](./text-structure-elements-in-pdf-using-java/)
 Java'da Aspose.PDF for Java kullanarak PDF metin yapılarını nasıl düzenleyeceğinizi öğrenin. Verimli PDF metin işleme için kaynak kodlu adım adım kılavuzları keşfedin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare PDF con testo rientrato in .NET utilizzando Aspose.PDF
 
 ## Introduzione
@@ -179,11 +172,3 @@ Ora hai imparato a creare PDF con righe di testo rientrate utilizzando Aspose.PD
 - **Supporto:** [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ora sei pronto per creare PDF con testo indentato con facilità. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

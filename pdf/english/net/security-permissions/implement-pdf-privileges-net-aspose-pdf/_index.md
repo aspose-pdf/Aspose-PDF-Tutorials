@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement PDF Privileges in .NET Using Aspose.PDF for Enhanced Security
 
 ## Introduction
@@ -179,11 +172,3 @@ Feel free to explore further features offered by Aspose.PDF in the [official doc
 - **Free Trial**: Start with a free trial on [Aspose's Release Page](https://releases.aspose.com/pdf/net/)
 - **Temporary License**: Request through the [Temporary License Page](https://purchase.aspose.com/temporary-license/)
 - **Support**: Join discussions or ask questions at [Aspose Forums](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

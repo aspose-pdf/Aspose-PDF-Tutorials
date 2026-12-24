@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.PDF .NET: Thiết lập phông chữ cho các trường biểu mẫu PDF dễ dàng
 
 ## Giới thiệu
@@ -145,11 +138,3 @@ A5: Mặc dù Aspose.PDF mạnh mẽ, nhưng giới hạn xử lý phụ thuộc
 - **Dùng thử miễn phí**: Hãy thử Aspose.PDF với bản dùng thử miễn phí từ [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: Bắt đầu với giấy phép tạm thời tại [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: Tham gia thảo luận cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

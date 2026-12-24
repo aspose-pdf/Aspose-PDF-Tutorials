@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सभी अनुलग्नकों को पीडीएफ फाइल में प्राप्त करें
 
 ## परिचय
@@ -160,11 +154,3 @@ count += 1;
 
 ### मैं दस्तावेज कहां पा सकता हूं?
 .NET के लिए Aspose.PDF का दस्तावेज़ यहां पाया जा सकता है [यहाँ](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

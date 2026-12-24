@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 為 PDF 檔案新增圖層
 
 在本逐步指南中，我們將探討如何使用 Java 和 Aspose.PDF for Java 程式庫為 PDF 檔案新增圖層。圖層，也稱為可選內容群組 (OCG)，可讓您組織 PDF 文件中的內容並控制其可見性。當您想要建立互動式 PDF 或提供相同文件的不同視圖時，這會特別有用。
@@ -116,13 +110,4 @@ pdfDocument.save("document_with_layers.pdf");
 ### 在哪裡可以找到有關 Aspose.PDF for Java 的更多文件和範例？
 您可以在 Aspose 網站上找到 Aspose.PDF for Java 的全面文件和程式碼範例： [Aspose.PDF for Java 文檔](https://reference。aspose.com/pdf/java/).
 
-
 在本綜合指南中，我們介紹了使用 Java 和 Aspose.PDF for Java 為 PDF 檔案新增圖層的過程。您已經了解如何設定開發環境、整合庫、建立 PDF 文件、新增圖層、組織它們以及儲存修改後的 PDF。我們希望本教學能為您的 PDF 操作需求提供資訊並提供協助。如果您有任何其他問題，請參閱常見問題或造訪 Aspose.PDF for Java 文件以取得更多詳細資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

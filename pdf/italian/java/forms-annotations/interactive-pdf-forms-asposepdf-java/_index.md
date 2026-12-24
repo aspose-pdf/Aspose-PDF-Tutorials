@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea moduli PDF interattivi con facilità utilizzando Aspose.PDF Java
 
 ## Introduzione
@@ -267,11 +262,3 @@ doc.save(outputDir + "/RadioButtonTableSample.pdf");
 - Se le opzioni non vengono visualizzate correttamente, ricontrollare le coordinate della tabella e della cella.
 
 Questa guida fornisce gli strumenti necessari per creare moduli PDF interattivi utilizzando Aspose.PDF per Java. Sperimenta diversi tipi di campo e configurazioni per adattare i tuoi documenti a esigenze specifiche.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

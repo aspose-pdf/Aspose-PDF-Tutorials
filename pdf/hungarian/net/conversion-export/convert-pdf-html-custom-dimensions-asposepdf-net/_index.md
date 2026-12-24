@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF oldalméretek beállítása és HTML-be konvertálása az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -205,11 +198,3 @@ Következő lépésként fedezze fel az Aspose.PDF által kínált további funk
 - **Ingyenes próbaverzió és ideiglenes licenc**: Tesztelje a funkciókat ingyenes próbaverzióval, vagy kérjen ideiglenes licencet a következő címen: [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)
 
 Ez az oktatóanyag célja, hogy felvértezze Önt az Aspose.PDF for .NET hatékony használatához szükséges ismeretekkel és eszközökkel a projektjeiben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

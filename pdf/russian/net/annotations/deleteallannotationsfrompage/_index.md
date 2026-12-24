@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить все аннотации со страницы
 
 ## Введение
@@ -113,11 +107,3 @@ Aspose.PDF для .NET — это универсальная библиотек�
 
 ### Могу ли я выборочно удалить определенные типы аннотаций?
 Да, Aspose.PDF позволяет фильтровать и удалять определенные типы аннотаций при необходимости.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

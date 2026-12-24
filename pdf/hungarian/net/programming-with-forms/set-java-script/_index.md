@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java szkript beállítása
 
 ## Bevezetés
@@ -147,11 +141,3 @@ Támogatást kérhetsz rajtuk keresztül [fórum](https://forum.aspose.com/c/pdf
 
 ### Van mód az Aspose.PDF tesztelésére vásárlás nélkül?  
 Igen! Az Aspose egy [ingyenes próba](https://releases.aspose.com/) hogy a vásárlás előtt kipróbálhassa a könyvtár funkcióit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

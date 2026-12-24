@@ -46,10 +46,6 @@ title: Дублирование страницы PDF с Aspose.Pdf – Полн
 url: /ru/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Дублирование страницы PDF с Aspose.Pdf – Полное руководство
 
 Когда‑то вам нужно было **дублировать страницу pdf** в документе, но вы не знали, какой вызов API выполнить? Вы не одиноки — разработчики постоянно спрашивают, как копировать, перемещать или добавлять страницы, не нарушая существующую нумерацию. В этом руководстве мы пройдем практический пример, показывающий, как дублировать страницу, вставить страницу в pdf, добавить пустую страницу pdf, переупорядочить страницы pdf и, наконец, **сохранить изменённый pdf** на диск.
@@ -247,8 +243,3 @@ PDF manipulation completed. Check YOUR_DIRECTORY/updated.pdf
 - [Insert an Empty Page in PDF using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Add Page Breaks in PDF Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

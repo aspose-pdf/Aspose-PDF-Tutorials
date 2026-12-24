@@ -7,12 +7,6 @@ weight: 100
 url: /net/programming-with-text/add-transparent-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Transparent Text In PDF File
 
 ## Introduction
@@ -163,11 +157,3 @@ Simply modify the RGB values in the `FromArgb` method to set any color you like.
 
 ### Can I add multiple transparent text fragments?  
 Absolutely! You can create and add multiple `TextFragment` instances with different transparency levels and text content.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

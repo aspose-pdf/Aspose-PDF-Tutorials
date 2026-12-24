@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtrisez la manipulation PDF avec Aspose.PDF .NET : chargez et modifiez facilement des documents
 
 ## Introduction
@@ -169,11 +162,3 @@ Vous maîtrisez désormais les bases du chargement et de la manipulation de PDF 
 - [Accès d'essai gratuit](https://releases.aspose.com/pdf/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

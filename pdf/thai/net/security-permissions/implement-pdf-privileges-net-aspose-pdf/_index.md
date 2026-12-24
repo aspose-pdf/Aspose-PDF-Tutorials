@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้สิทธิ์ PDF ใน .NET โดยใช้ Aspose.PDF เพื่อความปลอดภัยขั้นสูง
 
 ## การแนะนำ
@@ -174,11 +167,3 @@ document.Save(dataDir + "SetPrivileges_out.pdf");
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีบน [หน้าการเปิดตัวของ Aspose](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว**: ขอความผ่านทาง [หน้าใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**:เข้าร่วมการสนทนาหรือถามคำถามได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

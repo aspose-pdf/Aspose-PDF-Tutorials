@@ -24,10 +24,6 @@ title: Přidejte Batesovo číslování do PDF pomocí C# – Kompletní průvod
 url: /cs/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdfs-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání Bates Numbering do PDF pomocí C# – Kompletní průvodce
 
 Už jste někdy potřebovali **add bates numbering** do PDF, ale nevedeli jste, kde začít? Nejste sami – právní týmy, auditoři a všichni, kteří pracují s velkými sadami dokumentů, tuto překážku potkávají pravidelně. Dobrá zpráva? Několika řádky C# můžete automaticky razítkovat každou stránku vlastním identifikátorem a také se naučíte **how to add custom page numbers**.
@@ -217,8 +213,3 @@ Právě jsme prošli, jak **add bates numbering** do PDF pomocí C#. Konfigurac�
 Další kroky? Zkuste kombinovat toto s dávkovým procesorem, který prochází složku PDF, nebo experimentujte s různými prefixy pro každý typ případu. Můžete také prozkoumat sloučení více PDF po jejich číslování – užitečné pro tvorbu komplexních balíčků případů.
 
 Máte otázky ohledně okrajových případů, nebo chcete vidět, jak vložit čísla do zápatí místo záhlaví? Zanechte komentář a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

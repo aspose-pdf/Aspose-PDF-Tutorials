@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF के साथ सुलभ टैग किए गए PDF बनाएं: चरण-दर-चरण मार्गदर्शिका
 
 सुलभ PDF दस्तावेज़ बनाना यह सुनिश्चित करने के लिए आवश्यक है कि विकलांग उपयोगकर्ताओं सहित हर कोई आपकी सामग्री तक प्रभावी ढंग से पहुँच सके। यह ट्यूटोरियल आपको Aspose.PDF for Java का उपयोग करके टैग किए गए PDF दस्तावेज़ बनाने की प्रक्रिया के माध्यम से मार्गदर्शन करेगा। इन चरणों का पालन करके, आप सीखेंगे कि कैसे पहुँच को बढ़ाया जाए और अपनी PDF फ़ाइलों की संरचना में सुधार किया जाए।
@@ -179,11 +174,3 @@ Aspose.PDF के साथ काम करते समय:
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 आज ही सुलभ पीडीएफ बनाना शुरू करें और अपने दस्तावेजों की पहुंच बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

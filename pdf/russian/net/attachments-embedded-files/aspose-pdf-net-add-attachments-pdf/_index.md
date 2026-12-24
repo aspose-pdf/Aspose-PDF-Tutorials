@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавлять вложения в PDF-файлы с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -167,11 +160,3 @@ A: Хотя Aspose.PDF не накладывает строгих огранич
 - **Поддерживать**: [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Изучите эти ресурсы, чтобы углубить свои знания и использовать весь потенциал Aspose.PDF для .NET в своих приложениях.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

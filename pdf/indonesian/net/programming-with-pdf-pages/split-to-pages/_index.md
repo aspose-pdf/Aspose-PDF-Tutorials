@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dibagi Menjadi Halaman
 
 ## Perkenalan
@@ -128,11 +122,3 @@ Aspose.PDF dioptimalkan untuk kinerja, menyediakan pemrosesan yang lebih cepat d
 
 ### Bisakah saya menggunakan Aspose.PDF di Azure Functions?
 Tentu saja! Sebagai pustaka .NET, Anda dapat menggunakannya dalam Azure Functions dengan lancar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

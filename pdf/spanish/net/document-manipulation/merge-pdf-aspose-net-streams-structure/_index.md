@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo fusionar archivos PDF con Aspose.PDF para .NET: concatenación de secuencias y preservación de la estructura lógica
 
 ## Introducción
@@ -190,11 +183,3 @@ En este tutorial, aprendió a fusionar archivos PDF mediante flujos de entrada y
 
 3. **¿Qué debo hacer si encuentro errores durante la concatenación?**
    - Asegúrese de que sus archivos de entrada no estén dañados y que todas las rutas de archivos estén especificadas correctamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

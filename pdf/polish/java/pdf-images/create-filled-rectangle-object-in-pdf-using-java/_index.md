@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wypełniony obiekt prostokątny w pliku PDF za pomocą języka Java
-
 
 ## Wprowadzenie do tworzenia wypełnionego obiektu prostokątnego w formacie PDF przy użyciu języka Java
 
@@ -113,11 +106,3 @@ Aspose.PDF for Java jest biblioteką komercyjną i może być konieczne zakupien
 ### Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.PDF w Javie?
 
 Więcej przykładów i szczegółową dokumentację dotyczącą korzystania z Aspose.PDF dla języka Java można znaleźć na stronie internetowej Aspose pod adresem [Tutaj](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

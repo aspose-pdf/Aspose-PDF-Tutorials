@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Штампы номеров страниц в файле PDF
 
 ## Введение
@@ -162,11 +156,3 @@ Aspose.PDF предлагает бесплатную пробную версию
 
 ### Могу ли я использовать Aspose.PDF на других языках программирования?  
 Хотя в этом руководстве основное внимание уделяется .NET, в Aspose есть библиотеки для Java, Python и других платформ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

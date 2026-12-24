@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convalida file PDF
 
 ## Introduzione
@@ -142,11 +136,3 @@ Esaminare il file di registro di output (`ua-20.xml`) per problemi specifici, qu
 
 ### Posso ottenere una versione di prova di Aspose.PDF?  
 Sì! Puoi scaricare una versione di prova gratuita da [Pagina delle release di Aspose](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

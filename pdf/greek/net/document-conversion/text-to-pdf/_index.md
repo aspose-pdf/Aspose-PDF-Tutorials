@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κείμενο σε PDF
 
 ## Εισαγωγή
@@ -140,11 +134,3 @@ catch (Exception ex)
 
 ### Τι πρέπει να κάνω εάν αντιμετωπίσω προβλήματα;
 Εάν αντιμετωπίσετε οποιοδήποτε πρόβλημα, μπορείτε να ζητήσετε υποστήριξη από την κοινότητα Aspose [εδώ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

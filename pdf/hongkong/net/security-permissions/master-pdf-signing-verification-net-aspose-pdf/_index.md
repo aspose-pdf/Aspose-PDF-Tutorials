@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF 掌握 .NET 中的 PDF 簽章與驗證
 
 在當今數位時代，確保文件的真實性和完整性至關重要。無論您是致力於安全文件管理系統的開發人員，還是尋求可靠電子簽名解決方案的商業專業人士，掌握 PDF 簽名和驗證都可以改變遊戲規則。本綜合指南將引導您使用 Aspose.PDF for .NET（一個可簡化這些任務的強大函式庫）來實現 PDF 簽章和驗證。
@@ -230,11 +223,3 @@ bool isSignatureVerified2 = pdfVerify.VerifySignature("Signature from Alice");
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 本綜合指南將協助您有效地使用 Aspose.PDF for .NET 實作 PDF 簽章和驗證解決方案。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

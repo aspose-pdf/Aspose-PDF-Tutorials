@@ -26,10 +26,6 @@ title: PDF-dokumentum létrehozása az Aspose.PDF segítségével – Oldal, ala
 url: /hu/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum létrehozása Aspose.PDF‑vel – Oldal, alakzat hozzáadása és mentés
 
 Valaha is szükséged volt **pdf dokumentum** létrehozására C#‑ban, de nem tudtad, hol kezdjed? Nem vagy egyedül – a fejlesztők gyakran kérdezik: *„hogyan adhatok oldalt a pdf‑hez és rajzolhatok alakzatokat anélkül, hogy a fájl felrobbanna?”* A jó hír, hogy az Aspose.PDF a teljes folyamatot olyan egyszerűvé teszi, mint egy séta a parkban.
@@ -211,8 +207,3 @@ Most már tudod, hogyan **hozz létre pdf dokumentumot** az Aspose.PDF‑vel, ho
 Készen állsz a következő lépésre? Próbáld ki a piros téglalap helyett egy logó képet, kísérletezz különböző oldalorientációkkal, vagy generálj automatikusan egy tartalomjegyzéket. Az Aspose.PDF API elég gazdag ahhoz, hogy számlákat, jelentéseket és még interaktív űrlapokat is kezeljen – szóval vágj bele, és hozd létre a saját PDF‑jeidet.
 
 Ha bármilyen problémába ütköztél, írj egy megjegyzést alább. Jó kódolást, és legyenek a PDF‑eid mindig a margók között!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

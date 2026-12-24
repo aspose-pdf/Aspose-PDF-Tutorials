@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie komentarzy do dokumentów PDF
-
 
 ## Wprowadzenie do dodawania komentarzy do dokumentów PDF
 
@@ -91,11 +84,3 @@ Liczba komentarzy, które możesz dodać do dokumentu PDF, zależy od różnych 
 ### W jaki sposób mogę programowo wyodrębnić komentarze z pliku PDF?
 
 Możesz wyodrębnić komentarze z dokumentu PDF za pomocą Aspose.PDF dla Java, przechodząc iteracyjnie przez adnotacje dokumentu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

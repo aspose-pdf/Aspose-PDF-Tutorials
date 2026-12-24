@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác PDF trong .NET: Kết hợp các trang PDF với MakeNUp bằng Aspose.PDF
 
 ## Giới thiệu
@@ -186,12 +179,3 @@ Sẵn sàng dùng thử chưa? Hãy bắt đầu bằng cách tải xuống bả
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu thực hiện các kỹ thuật này ngay hôm nay và nâng cao kỹ năng xử lý PDF của bạn lên một tầm cao mới với Aspose.PDF cho .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

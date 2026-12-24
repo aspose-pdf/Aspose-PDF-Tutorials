@@ -46,10 +46,6 @@ title: วิธีค้นหา PDF ด้วย Aspose.Pdf – คู่ม�
 url: /th/net/text-operations/how-to-search-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีค้นหา PDF ด้วย Aspose.Pdf – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีค้นหา PDF** เพื่อหาคำที่ต้องการโดยไม่ต้องโหลดเอกสารทั้งหมดเข้าหน่วยความจำหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่นการประมวลผลใบแจ้งหนี้อัตโนมัติหรือการตรวจสอบความสอดคล้อง—คุณต้องการวิธีที่เร็วและเชื่อถือได้ในการค้นหาข้อความภายใน PDF  
@@ -266,8 +262,3 @@ Aspose.Pdf จะอ่านตามลำดับข้อความเช
 - [How to Extract Text from Specific Regions in PDFs Using Aspose.PDF for .NET](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
 - [How to Extract Highlighted Text from PDFs Using Aspose.PDF for .NET](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
 - [How to Extract PDF Metadata Using Aspose.PDF for .NET (C# Tutorial)](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

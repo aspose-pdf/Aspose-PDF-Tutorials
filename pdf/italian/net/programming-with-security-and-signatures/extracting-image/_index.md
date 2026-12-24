@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrazione dell'immagine
 
 ## Introduzione
@@ -142,11 +136,3 @@ Sì, puoi modificare il codice per scorrere più campi ed estrarre tutte le imma
 
 ### Dove posso trovare altre risorse per Aspose.PDF?  
 Puoi controllare il [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/) per ulteriori risorse ed esempi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Speichern einer signierten PDF mit einer benutzerdefinierten digitalen Si
 url: /de/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Signiertes PDF mit einer benutzerdefinierten digitalen Signatur in C# speichern
 
 Wenn Sie **signierte PDF**‑Dateien programmgesteuert speichern müssen, zeigt Ihnen diese Anleitung eine vollständige Lösung. Sie lernen, wie Sie mit Aspose.PDF eine digitale Signatur‑PDF hinzufügen, Ihre eigene Private‑Key‑Logik einbinden und das fertige Dokument auf die Festplatte schreiben.
@@ -208,14 +204,8 @@ Bereit, Ihre PDFs zu sichern? Implementieren Sie den Code, ersetzen Sie die Plat
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Verify Signature in PDF using C# – Complete Aspose Guide](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Validate Digital Signature PDF in C# – Complete Aspose-Pdf Guide](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

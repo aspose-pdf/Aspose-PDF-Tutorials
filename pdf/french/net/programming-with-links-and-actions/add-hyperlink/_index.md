@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un lien hypertexte dans un fichier PDF
 
 ## Introduction
@@ -159,11 +153,3 @@ Vous pouvez obtenir un permis temporaire en visitant [ce lien](https://purchase.
 
 ### Où puis-je trouver plus de tutoriels Aspose.PDF ?  
 Vous pouvez trouver plus de tutoriels dans le [documentation](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

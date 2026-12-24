@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie warstw do pliku PDF za pomocą języka Java
 
 W tym przewodniku krok po kroku pokażemy, jak dodawać warstwy do pliku PDF za pomocą języka Java z biblioteką Aspose.PDF for Java. Warstwy, znane również jako opcjonalne grupy treści (OCG), umożliwiają organizowanie treści w dokumencie PDF i kontrolowanie jej widoczności. Może to być szczególnie przydatne, gdy chcesz tworzyć interaktywne pliki PDF lub udostępniać różne widoki tego samego dokumentu.
@@ -116,13 +110,4 @@ Możesz stosować różne właściwości do poszczególnych warstw, uzyskując d
 ### Gdzie mogę znaleźć więcej dokumentacji i przykładów dla Aspose.PDF dla Java?
 Pełną dokumentację i przykłady kodu dla Aspose.PDF dla języka Java można znaleźć na stronie internetowej Aspose: [Aspose.PDF dla dokumentacji Java](https://reference.aspose.com/pdf/java/).
 
-
 tym kompleksowym przewodniku omówiliśmy proces dodawania warstw do pliku PDF przy użyciu języka Java z Aspose.PDF for Java. Nauczyłeś się, jak skonfigurować środowisko programistyczne, zintegrować bibliotekę, utworzyć dokument PDF, dodać warstwy, zorganizować je i zapisać zmodyfikowany plik PDF. Mamy nadzieję, że ten samouczek był pouczający i pomocny w zakresie manipulacji plikami PDF. Jeśli masz dalsze pytania, zapoznaj się z często zadawanymi pytaniami lub odwiedź dokumentację Aspose.PDF for Java, aby uzyskać więcej szczegółów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

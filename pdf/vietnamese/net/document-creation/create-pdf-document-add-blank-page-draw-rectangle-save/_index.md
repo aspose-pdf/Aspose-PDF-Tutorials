@@ -23,10 +23,6 @@ title: Tạo tài liệu PDF – Thêm trang trắng, Vẽ hình chữ nhật & 
 url: /vi/net/document-creation/create-pdf-document-add-blank-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài liệu PDF – Thêm Trang Trống, Vẽ Hình Chữ Nhật & Lưu
 
 Bạn đã bao giờ cần **tạo tài liệu PDF** trong C# mà không biết bắt đầu từ đâu chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp cùng một khó khăn khi họ lần đầu tự động tạo báo cáo. Tin tốt là với Aspose.PDF, bạn có thể nhanh chóng tạo một PDF, thêm một trang trống, vẽ một hình chữ nhật PDF, và cuối cùng lưu tệp PDF chỉ trong vài dòng mã.
@@ -209,8 +205,3 @@ Chúng tôi vừa cho bạn thấy cách **tạo tài liệu PDF**, **thêm tran
 Từ đây, bạn có thể khám phá việc thêm văn bản, hình ảnh, hoặc thậm chí bảng vào cùng một trang—mỗi thứ đều tuân theo mẫu “tạo → thêm → xác minh → vẽ → lưu”. Hãy thử nghiệm các màu sắc, độ dày đường viền, hoặc hướng trang khác nhau để làm cho PDF thực sự là của bạn.
 
 Nếu bạn gặp bất kỳ vấn đề nào, hãy kiểm tra lại rằng gói Aspose.PDF NuGet phù hợp với framework mục tiêu của bạn, và đảm bảo thư mục đầu ra tồn tại trước khi gọi `Save`. Chúc bạn xây dựng PDF vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

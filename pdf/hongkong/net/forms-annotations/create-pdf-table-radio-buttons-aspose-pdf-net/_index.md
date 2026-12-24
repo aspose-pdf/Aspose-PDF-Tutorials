@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 建立具有表格和單選按鈕的 PDF
 ## 逐步指南
 ### 介紹
@@ -150,11 +143,3 @@ Aspose.PDF for .NET 的靈活性使其能夠整合到各種系統中：
 - **臨時執照**： [在此請求](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose PDF 論壇](https://forum.aspose.com/c/pdf/10)
 立即開始在您的專案中實現這些功能，並使用 Aspose.PDF for .NET 充分發揮 PDF 操作的潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

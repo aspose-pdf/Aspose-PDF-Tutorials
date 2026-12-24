@@ -6,14 +6,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmering med bilder
-
 
 Aspose.PDF för .NET:s handledningar "Programmering med bilder" guidar dig genom stegen för att manipulera och hantera bilder i dina PDF-dokument. Lär dig hur du infogar, extraherar, ändrar storlek på och redigerar bilder för att skapa visuellt rika PDF-dokument. Dessa steg-för-steg-handledningar ger tydliga kodexempel och djupgående förklaringar som hjälper dig att bemästra de bildrelaterade funktionerna i Aspose.PDF för .NET. Förbättra dina PDF-programmeringskunskaper med dessa praktiska handledningar och berika dina dokument med attraktiva och informativa bilder.
 
@@ -51,11 +44,3 @@ Aspose.PDF för .NET:s handledningar "Programmering med bilder" guidar dig genom
 | [Krympa bilder i PDF-fil](./shrink-images/) | Krymp enkelt bilder i PDF-filer med Aspose.PDF för .NET med den här steg-för-steg-guiden, vilket säkerställer mindre filstorlekar samtidigt som kvaliteten bibehålls. |  
 | [Lagra bilden i XImage-samlingen](./store-image-in-ximage-collection/) | Lär dig hur du lagrar bilder i XImage-samlingen med hjälp av Aspose.PDF för .NET i den här kompletta steg-för-steg-guiden. |  
 | [Skapa tom PDF-sida – Fullständig guide för att lägga till, beskära och ändra storlek på bilder](./create-blank-pdf-page-full-guide-to-adding-cropping-resizing/) | Lär dig hur du skapar en tom PDF-sida och lägger till, beskär samt ändrar storlek på bilder med Aspose.PDF för .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

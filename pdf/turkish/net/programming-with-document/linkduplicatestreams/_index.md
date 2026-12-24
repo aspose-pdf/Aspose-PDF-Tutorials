@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bağlantı Yinelenen Akışlar
 
 ## giriiş
@@ -129,11 +123,3 @@ Yinelenen akışlar, bir PDF dosyası içindeki aynı veri akışlarıdır. Bunl
 
 ### Daha fazla dokümanı nerede bulabilirim?
 .NET için Aspose.PDF'de kapsamlı belgeler bulabilirsiniz [Burada](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

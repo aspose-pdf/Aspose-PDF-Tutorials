@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 確定 PDF 檔案中的表格中斷
 
 ## 介紹
@@ -200,11 +194,3 @@ Aspose.PDF for .NET 是一個強大的程式庫，可讓開發人員直接在其
 
 ### 哪裡可以買到 Aspose.PDF 庫？
 您可以從 [購買頁面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

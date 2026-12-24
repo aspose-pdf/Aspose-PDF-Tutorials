@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على إحداثيات حقل نموذج PDF
 
 ## مقدمة
@@ -153,11 +147,3 @@ Aspose.PDF for .NET هي مكتبة تسمح للمطورين بإنشاء مس�
 
 ### أين يمكنني الحصول على الدعم لـ Aspose.PDF؟
 يمكنك العثور على الدعم وطرح الأسئلة في Aspose [منتدى الدعم](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

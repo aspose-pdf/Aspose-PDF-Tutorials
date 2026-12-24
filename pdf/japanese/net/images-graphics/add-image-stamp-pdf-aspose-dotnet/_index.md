@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF ドキュメントに画像スタンプを追加する方法
 
 ## 導入
@@ -177,11 +170,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY/" + "AddImageStampAsBackgroundInFloatingBox
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/pdf/10)
 
 これらのリソースを活用することで、Aspose.PDF for .NET の理解と能力をさらに高めることができます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

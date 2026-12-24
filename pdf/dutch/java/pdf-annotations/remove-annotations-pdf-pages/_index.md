@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Annotaties van PDF-pagina's verwijderen
-
 
 ## Inleiding tot Aspose.PDF voor Java
 
@@ -36,7 +29,6 @@ Document pdfDocument = new Document("example.pdf");
 ```
 
 Vervangen `"example.pdf"` met het pad naar uw PDF-bestand.
-
 
 ## Annotaties identificeren en openen
 
@@ -95,11 +87,3 @@ Ja, Aspose.PDF voor Java ondersteunt het werken met gecodeerde PDF's en biedt co
 ### Waar kan ik meer voorbeelden en documentatie voor Aspose.PDF voor Java vinden?
 
 Gedetailleerde documentatie en voorbeelden vindt u op de Aspose.PDF voor Java-documentatiepagina: [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

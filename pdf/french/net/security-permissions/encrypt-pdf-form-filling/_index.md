@@ -78,23 +78,11 @@ og_description: Sécurisez votre PDF avec AES‑256 et laissez les utilisateurs 
 og_image_alt: Capture d'écran montrant le code Aspose.Pdf pour .NET qui chiffre un PDF et le restreint au seul remplissage de formulaire
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chiffrer un PDF pour n'autoriser que le remplissage de formulaire avec Aspose.Pdf pour .NET
 Dans ce tutoriel, vous apprendrez comment ouvrir un PDF existant avec Aspose.Pdf pour .NET, appliquer le chiffrement AES‑256, définir les mots de passe visualiseur et propriétaire, et restreindre les autorisations du document afin que les destinataires ne puissent remplir que les champs de formulaire. Cette approche est utile lorsque vous devez protéger le contenu tout en permettant aux utilisateurs de compléter des formulaires interactifs. Le code parcourt chaque étape et enregistre le PDF sécurisé, prêt à être distribué.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -132,12 +120,3 @@ A: Oui. Le premier argument est le mot de passe utilisateur (visualiseur) qui ac
 
 **Q: Que se passe-t-il si le PDF source est déjà protégé par un mot de passe ?**  
 A: Aspose.Pdf lèvera une exception en essayant d'ouvrir un fichier déjà chiffré ; vous devez d'abord l'ouvrir avec son mot de passe existant, supprimer ou modifier la protection, puis appliquer les nouveaux paramètres de chiffrement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

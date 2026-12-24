@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hantera PDF-bokmärken med Aspose.PDF för .NET
 
 ## Introduktion
@@ -151,11 +144,3 @@ Redo att fördjupa dig i PDF-hantering? Försök att implementera dessa lösning
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden kan du effektivt integrera PDF-bokmärkeshantering i dina .NET-applikationer med hjälp av Aspose.PDF. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

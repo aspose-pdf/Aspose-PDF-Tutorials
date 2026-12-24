@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obróć tekst za pomocą fragmentu tekstu i akapitu
 
 ## Wstęp
@@ -191,11 +185,3 @@ Możesz obrócić tekst, ustawiając `Rotation` własność `TextFragment` obiek
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.PDF?
 
 W przypadku pytań lub potrzeby uzyskania wsparcia możesz odwiedzić stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

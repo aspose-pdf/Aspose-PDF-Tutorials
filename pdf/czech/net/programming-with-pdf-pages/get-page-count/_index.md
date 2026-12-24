@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte počet stránek v souboru PDF
 
 ## Zavedení
@@ -119,11 +113,3 @@ Ano, Aspose.PDF nabízí několik optimalizačních technik, jako je komprese ob
 
 ### Potřebuji licenci k používání Aspose.PDF pro .NET?  
 Můžete si to vyzkoušet s [bezplatná zkušební verze](https://releases.aspose.com/), ale pro plnou funkčnost budete potřebovat licenci. Můžete si také pořídit [dočasná licence](https://purchase.aspose.com/temporary-license/) pro účely hodnocení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

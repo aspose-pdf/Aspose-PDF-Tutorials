@@ -76,11 +76,6 @@ url: /fr/java/conversion-export/convert-images-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer un PDF à partir d'images avec Aspose.PDF pour Java
 
 ## Réponses rapides
@@ -273,20 +268,11 @@ Prêt à l'essayer ? Implémentez cette solution dans votre projet dès aujour
 **Testé avec :** Aspose.PDF for Java 25.3  
 **Auteur :** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Ajouter et modifier des images dans les PDF avec Aspose.PDF pour Java : guide complet](/pdf/java/images-graphics/add-change-images-aspose-pdf-java/)
 - [Convertir un PDF en PNG avec Aspose.PDF pour Java – guide complet](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
 - [Convertir un PDF en TIFF en Java : guide complet avec Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-tiff-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 page.getPageInfo().getMargin().setBottom(0);

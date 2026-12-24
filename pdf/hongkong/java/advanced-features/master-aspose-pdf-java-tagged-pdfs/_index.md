@@ -44,10 +44,6 @@ url: /zh-hant/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspise.PDF for Java 建立標記 PDF
 
 在本教學中，您將學習 **如何建立標記 PDF** 檔案，使用 Aspose.PDF for Java。標記會加入螢幕閱讀器可解讀的邏輯結構，使您能符合 PDF/UA 標準、設定 PDF 語言，並嵌入標題與段落，以打造完整可存取的文件。讓我們一步一步完成此流程。
@@ -212,10 +208,3 @@ A: 前往 [Aspose 的官方文件](https://reference.aspose.com/pdf/java/) 取�
 - [使用 Aspose.PDF for Java 建立與管理標記 PDF：提升文件可存取性](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 以圖像建立可存取 PDF：標記 PDF 完整指南](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 建立可存取的標記表格](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

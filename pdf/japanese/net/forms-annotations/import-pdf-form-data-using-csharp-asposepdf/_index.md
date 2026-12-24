@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# と Aspose.PDF for .NET を使用して PDF フォームデータをインポートする方法: 完全ガイド
 
 ## 導入
@@ -156,11 +149,3 @@ Aspose.PDF for .NET を使用する場合:
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET を導入して、アプリケーションでの PDF フォームの処理方法を今すぐ変革しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -82,23 +82,11 @@ og_description: Formatera snabbt tabellceller i en PDF med anpassade färger, ka
 og_image_alt: Guide som visar hur du formaterar bakgrundsfärg, kantlinje och utfyllnad för tabellceller i en PDF med Aspose.Pdf för .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa tabellcellers bakgrund, kantlinjer och utfyllnad i PDF‑filer med Aspose.Pdf för .NET
 I den här handledningen får du se hur du genererar ett PDF‑dokument, lägger till en tvåkolumnstabell och exakt styr varje cells utseende. Genom att ange bakgrundsfärger, definiera kantlinjer och justera utfyllnad kan du få tabelldata att sticka ut och se professionella ut. Exemplet använder Aspose.Pdf Document‑ och Table‑klasserna för att demonstrera varje formateringsalternativ.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -136,12 +124,3 @@ A: Ja, skapa en `BorderInfo` med en specifik `BorderSide` (t.ex. `new BorderInfo
 
 **Q: Hur lägger jag till en tredje rad i tabellen efter den visade koden?**  
 A: Instansiera en ny `Row` med `Row newRow = dataTable.Rows.Add();` och lägg sedan till celler i `newRow.Cells` på samma sätt som i de tidigare raderna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: How to Render PDF as PNG in C# – Step‑by‑Step Guide
 url: /net/printing-rendering/how-to-render-pdf-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Render PDF as PNG in C# – Step‑by‑Step Guide
 
 Ever wondered **how to render PDF** pages into crisp PNG files without fiddling with low‑level GDI+ calls? You're not alone. In many projects—think invoice generators, thumbnail services, or automated document previews—you need to turn a PDF into an image that browsers and mobile apps can display instantly.
@@ -230,8 +226,3 @@ Got questions or a tricky PDF that refuses to render? Drop a comment below, and 
 ---
 
 ![how to render pdf example](image.png){alt="how to render pdf example"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire le texte d'une annotation de tampon dans un PDF à l'aide de Java
-
 
 ## Introduction à l'extraction de texte à partir d'annotations de tampons dans un PDF à l'aide de Java
 
@@ -115,11 +108,3 @@ Aspose.PDF pour Java est conçu pour gérer des documents PDF de différentes ta
 ### Comment puis-je accéder à des ressources et à de la documentation supplémentaires pour Aspose.PDF pour Java ?
 
 Pour une documentation complète et des ressources supplémentaires, visitez la documentation Aspose.PDF pour Java à l'adresse [ici](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

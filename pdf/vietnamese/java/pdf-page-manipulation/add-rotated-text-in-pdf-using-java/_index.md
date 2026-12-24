@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm văn bản xoay trong PDF bằng Java
-
 
 ## Giới thiệu
 
@@ -122,11 +115,3 @@ Cải thiện tài liệu PDF của bạn bằng cách dễ dàng kết hợp v�
 
 ### 5. Có thư viện nào khác để làm việc với PDF trong Java không?
    Có, một số thư viện, chẳng hạn như iText và PDFBox, có sẵn để thao tác PDF trong Java. Mỗi thư viện có các tính năng và khả năng riêng, vì vậy hãy chọn thư viện phù hợp nhất với nhu cầu của dự án bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

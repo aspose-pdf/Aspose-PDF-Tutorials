@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استرداد تعليقات PDF باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -159,11 +154,3 @@ System.out.printf("Title: %s%nSubject: %s%nContents: %s%n", title, subject, cont
 - **نسخة تجريبية مجانية**: [جرب Aspose PDF لـ Java](https://releases.aspose.com/pdf/java/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

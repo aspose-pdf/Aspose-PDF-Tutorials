@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σφραγίδας κειμένου σε αρχείο PDF
 
 ## Εισαγωγή
@@ -165,11 +159,3 @@ Console.WriteLine("\nText stamp added successfully.\nFile saved at " + dataDir);
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.PDF;
 Υποστήριξη για το Aspose.PDF είναι διαθέσιμη στο [φόρουμ υποστήριξης](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

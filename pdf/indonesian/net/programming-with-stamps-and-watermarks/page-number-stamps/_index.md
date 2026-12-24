@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stempel Nomor Halaman Dalam File PDF
 
 ## Perkenalan
@@ -162,11 +156,3 @@ Kode panduan secara otomatis menghitung jumlah total halaman, sehingga memudahka
 
 ### Bisakah saya menggunakan Aspose.PDF dalam bahasa pemrograman lain?  
 Meskipun panduan ini berfokus pada .NET, Aspose memiliki pustaka untuk Java, Python, dan banyak lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

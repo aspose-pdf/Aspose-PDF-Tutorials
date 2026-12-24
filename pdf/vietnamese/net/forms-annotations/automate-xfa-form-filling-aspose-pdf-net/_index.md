@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Tự động hóa Biểu mẫu XFA với Aspose.PDF cho .NET: Hướng dẫn Toàn diện
 
 ## Giới thiệu
@@ -176,11 +169,3 @@ A: Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để 
 - **Ủng hộ:** Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ.
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ có nền tảng vững chắc trong việc sử dụng Aspose.PDF để điền các trường XFA một cách hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odzyskać adnotacje PDF za pomocą Aspose.PDF dla Java
 
 ## Wstęp
@@ -159,11 +154,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak pobierać i manipulować adnota
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose PDF dla Java](https://releases.aspose.com/pdf/java/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

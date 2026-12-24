@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo PDF có gắn thẻ bằng Aspose.PDF cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -177,11 +170,3 @@ Bạn đã sẵn sàng thử chưa? Hãy áp dụng những gì bạn đã học
 - **Mua**: Mua giấy phép để truy cập đầy đủ tại [Trang web mua hàng Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí tại [liên kết này](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời từ [đây](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

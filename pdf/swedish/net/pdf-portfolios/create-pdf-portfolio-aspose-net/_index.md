@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar en PDF-portfölj med Aspose.PDF för .NET
 
 ## Introduktion
@@ -168,12 +161,3 @@ För att utforska Aspose.PDFs möjligheter ytterligare, överväg att experiment
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Den här omfattande guiden bör ge dig de färdigheter som behövs för att effektivt skapa och hantera PDF-portföljer med Aspose.PDF för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

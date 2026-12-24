@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มการลบ Javascript ลงในเอกสาร PDF
 
 ## การแนะนำ
@@ -148,11 +142,3 @@ Console.WriteLine("Javascript added/removed successfully.");
 
 ### การลบ JavaScript ออกไปจะส่งผลต่อเนื้อหา PDF ส่วนที่เหลือหรือไม่?
 ไม่ การลบ JavaScript จะส่งผลต่อสคริปต์เท่านั้น เนื้อหาของ PDF ยังคงไม่เปลี่ยนแปลง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

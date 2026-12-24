@@ -38,10 +38,6 @@ title: Hoe maak je een aangepaste grafische toestand in een PDF met Aspose.Pdf
 url: /nl/net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een aangepaste graphics state te maken in een PDF met Aspose.Pdf
 
 Als u een **custom graphics state** in een PDF moet **maken**, laat deze tutorial het volledige proces zien met Aspose.Pdf voor .NET. U ziet hoe u het resource‑dictionary van de pagina bewerkt, transparantie‑ en blend‑mode‑parameters definieert, en het bijgewerkte bestand terug naar schijf schrijft.
@@ -207,8 +203,3 @@ Voel u vrij om de code aan te passen voor documenten met meerdere pagina’s, an
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om u te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in uw eigen projecten te verkennen.
 
 - [How to create empty graphics state in a PDF with C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

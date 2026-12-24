@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi suggerimento al testo nel file PDF
 
 ## Introduzione
@@ -185,11 +179,3 @@ Assolutamente sì! Aspose.PDF consente di aggiungere vari elementi interattivi c
 
 ### Dove posso trovare ulteriore documentazione su Aspose.PDF?
 Puoi consultare la documentazione [Qui](https://reference.aspose.com/pdf/net/) per una guida più approfondita.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

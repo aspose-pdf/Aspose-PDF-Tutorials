@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác thực PDF AB Standard
 
 ## Giới thiệu
@@ -20,7 +14,6 @@
 Trong thế giới kỹ thuật số phát triển nhanh như hiện nay, các tiêu chuẩn tuân thủ PDF đóng vai trò quan trọng trong việc đảm bảo tuổi thọ, khả năng truy cập và độ tin cậy của các tài liệu kỹ thuật số. Nếu bạn thường xuyên làm việc với PDF, có lẽ bạn đã từng gặp tiêu chuẩn PDF/A, được thiết kế để lưu trữ các tài liệu điện tử theo cách bảo toàn nội dung và hình thức của chúng trong thời gian dài. Nhưng làm thế nào để bạn xác thực xem PDF có đáp ứng tiêu chuẩn này không?
 
 Sử dụng Aspose.PDF cho .NET, việc xác thực PDF để tuân thủ PDF/A dễ hơn bạn nghĩ. Hãy cùng tìm hiểu cách bạn có thể xác thực PDF theo tiêu chuẩn PDF/A chỉ trong vài dòng mã. 
-
 
 ## Điều kiện tiên quyết
 
@@ -106,11 +99,3 @@ Có, bạn sẽ cần giấy phép để mở khóa toàn bộ tiềm năng củ
 
 ### Nếu tệp PDF của tôi không vượt qua được xác thực PDF/A thì sao?
 Nếu PDF của bạn không xác thực được, tệp kết quả XML sẽ cung cấp thông tin chi tiết về các vấn đề cụ thể. Sau đó, bạn có thể sửa đổi tài liệu cho phù hợp bằng các tính năng chỉnh sửa mạnh mẽ của Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

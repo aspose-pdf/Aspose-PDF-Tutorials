@@ -36,10 +36,6 @@ title: C# में Aspose.Pdf के साथ PDF दस्तावेज़ 
 url: /hi/net/document-creation/create-pdf-document-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.Pdf के साथ PDF दस्तावेज़ बनाएं
 
 यदि आपको प्रोग्रामेटिक रूप से **pdf दस्तावेज़ बनाना** है, तो यह गाइड आपको बिल्कुल वही दिखाता है। Aspose.Pdf for .NET का उपयोग करके आप एक खाली पेज pdf जोड़ सकते हैं, pdf में एक पैराग्राफ डाल सकते हैं, और pdf में टेक्स्ट को पिक्सेल‑परफेक्ट सटीकता के साथ स्थित कर सकते हैं—सिर्फ कुछ ही पंक्तियों के C# कोड में।
@@ -228,8 +224,3 @@ PDF created successfully at: C:\YourProject\bin\Debug\net6.0\output.pdf
 - [Aspose.PDF के साथ PDF दस्तावेज़ बनाएं – पेज, शैप जोड़ें और सहेजें](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Aspose.PDF for .NET का उपयोग करके PDF के अंत में एक खाली पेज कैसे जोड़ें | चरण‑दर‑चरण गाइड](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Aspose.PDF .NET का उपयोग करके PDF में टेक्स्ट स्टैंप कैसे जोड़ें&#58; व्यापक गाइड](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

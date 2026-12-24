@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在現有 PDF 文件中新增表格
-
 
 ## 使用 Java 在現有 PDF 文件中新增表格的簡介
 
@@ -144,11 +137,3 @@ pdfDocument.save("modified-document.pdf");
 ### 我可以從 PDF 文件中的現有表中提取資料嗎？
 
 是的，您可以使用 Aspose.PDF for Java 從 PDF 文件中的現有表格中提取資料。有關提取方法和範例，請參閱文件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

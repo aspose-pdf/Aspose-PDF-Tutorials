@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat SVG rozměry
 
 ## Zavedení
@@ -121,11 +115,3 @@ Podporu můžete získat od [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
 
 ### Jak získám dočasnou licenci pro Aspose.PDF?
 Můžete požádat o [dočasná licence](https://purchase.aspose.com/temporary-license/) z webových stránek Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

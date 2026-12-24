@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มรายการลงในแบบฟอร์ม PDF โดยใช้ Aspose.PDF .NET: คู่มือฉบับสมบูรณ์
 ## การแนะนำ
 ในยุคดิจิทัล การปรับปรุงแบบฟอร์ม PDF ด้วยการเพิ่มตัวเลือกรายการแบบไดนามิกถือเป็นสิ่งสำคัญสำหรับการทำงานอัตโนมัติของเอกสาร การอัปเดตแบบฟอร์มสำรวจ หรือการเพิ่มการโต้ตอบ คู่มือนี้จะสอนวิธีการเพิ่มรายการลงในแบบฟอร์ม PDF ที่มีอยู่โดยใช้ Aspose.PDF สำหรับ .NET
@@ -138,11 +131,3 @@ form.Save("YOUR_OUTPUT_DIRECTORY\\AddListItem_out.pdf");
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและขยายขีดความสามารถของคุณด้วย Aspose.PDF สำหรับ .NET สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

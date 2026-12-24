@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как изменить закладки PDF с помощью Aspose.PDF для .NET: руководство разработчика
 
 ## Введение
@@ -188,11 +181,3 @@ Aspose.PDF для .NET предлагает универсальные прил�
 - **Форум поддержки:** [Присоединяйтесь к сообществу](https://forum.aspose.com/c/pdf/10)
 
 С этими инструментами и знаниями вы хорошо подготовлены к более эффективному управлению вашими PDF-файлами. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

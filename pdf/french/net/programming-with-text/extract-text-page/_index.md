@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire la page de texte dans un fichier PDF
 
 ## Introduction
@@ -140,11 +134,3 @@ Absolument ! Vous pouvez tester leurs fonctionnalités grâce à un essai gratu
 
 ### Où puis-je trouver un support technique pour Aspose.PDF ?
 Vous pouvez demander de l'aide et du soutien [ici](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

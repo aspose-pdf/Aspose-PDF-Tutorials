@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trích xuất hình ảnh từ chữ ký PDF bằng Aspose.PDF Java: Hướng dẫn toàn diện
 
 Tự động trích xuất hình ảnh từ các trường chữ ký trong tài liệu PDF bằng Java có thể cải thiện đáng kể hiệu quả quy trình làm việc để quản lý hợp đồng, tài liệu pháp lý hoặc bất kỳ biểu mẫu nào bao gồm chữ ký điện tử. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách tận dụng thư viện Aspose.PDF trong Java để trích xuất hiệu quả các hình ảnh nhúng này.
@@ -169,11 +164,3 @@ Các bước tiếp theo có thể bao gồm tích hợp các chức năng này 
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/pdf/java/)
 - [Yêu cầu cấp phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

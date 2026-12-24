@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zašifrovat PDF soubor
 
 ## Zavedení
@@ -120,11 +114,3 @@ Během šifrování můžete určit úrovně oprávnění, které povolují nebo
 
 ### Kde mohu najít další pomoc nebo podporu?
 V případě jakýchkoli dotazů nebo podpory neváhejte navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

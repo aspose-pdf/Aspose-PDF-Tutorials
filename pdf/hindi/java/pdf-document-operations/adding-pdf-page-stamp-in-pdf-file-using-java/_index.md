@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ फाइल में पीडीएफ पेज स्टैम्प जोड़ना
-
 
 ## जावा का उपयोग करके पीडीएफ फाइल में पीडीएफ पेज स्टैम्प जोड़ने का परिचय
 
@@ -128,11 +121,3 @@ Java के लिए Aspose.PDF एक वाणिज्यिक लाइब
 ### मैं अधिक दस्तावेज और उदाहरण कहां पा सकता हूं?
 
 आप Aspose.PDF for Java दस्तावेज़ीकरण पृष्ठ पर व्यापक दस्तावेज़ीकरण और उदाहरण पा सकते हैं: [यहाँ](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

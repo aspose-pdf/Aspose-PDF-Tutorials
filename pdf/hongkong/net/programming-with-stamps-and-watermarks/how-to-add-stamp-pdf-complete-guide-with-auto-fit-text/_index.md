@@ -45,10 +45,6 @@ title: 如何在 PDF 中加入印章 – 完整指南（自動適應文字）
 url: /zh-hant/net/programming-with-stamps-and-watermarks/how-to-add-stamp-pdf-complete-guide-with-auto-fit-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何新增印章 PDF – 完整指南與自動調整文字大小
 
 如何新增印章 PDF 是在不開啟 GUI 編輯器的情況下為文件加註時常見的問題。曾經嘗試把一段很長的標籤拖到 PDF 頁面上，結果文字溢出邊緣嗎？在本教學中，我們將透過 **Aspose.PDF for .NET** 解決這個問題，示範如何 **自動調整字型大小以適應**。
@@ -191,7 +187,6 @@ document.Pages[1].AddStamp(imgStamp);
 
 有任何想法想分享嗎？留下評論，或開啟新專案讓自動適配的魔法發揮作用。祝開發愉快！
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南所示技術密切相關，能進一步深化您對 API 功能的掌握，並在專案中探索其他實作方式。
@@ -199,8 +194,3 @@ document.Pages[1].AddStamp(imgStamp);
 - [如何使用 Aspose.PDF for .NET 為 PDF 加入文字印章](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
 - [如何使用 Aspose.PDF for .NET 為 PDF 加入並對齊文字印章 | 水印與背景](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [如何使用 Aspose.PDF for .NET 為 PDF 加入圖片印章：完整指南](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

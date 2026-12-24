@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG'yi PDF Formatına Dönüştür
-
 
 ## giriiş
 
@@ -125,11 +118,3 @@ Evet, sayfa boyutunu, kenar boşluklarını, yazı tiplerini ve diğer ayarları
 ### Daha fazla doküman ve örneği nerede bulabilirim?
 
 Java için Aspose.PDF'ye ilişkin kapsamlı belgeleri ve örnekleri Aspose web sitesinde bulabilirsiniz. [Burada](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: 保存无图像的 PDF – 使用 Aspose 将 PDF 转换为 HTML
 url: /zh/net/conversion-export/save-pdf-without-images-convert-pdf-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保存 PDF（不含图片） – 使用 Aspose 将 PDF 转换为 HTML
 
 是否曾经想过在需要轻量级网页的 HTML 版本时 **保存 PDF（不含图片）**？你并不是唯一遇到这种情况的人。许多开发者在 PDF 中嵌入的图片导致输出文件体积膨胀，尤其是针对移动优先的网站时更是如此。
@@ -243,8 +239,3 @@ class PdfToHtmlWithoutImages
 - [PDF to HTML Conversion Using Aspose.PDF .NET&#58; Save Images as External PNGs](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
 - [Convert PDF to HTML in .NET with Custom Image Paths Using Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
 - [Comprehensive Guide&#58; Convert PDF to HTML Using Aspose.PDF .NET with Custom Strategies](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

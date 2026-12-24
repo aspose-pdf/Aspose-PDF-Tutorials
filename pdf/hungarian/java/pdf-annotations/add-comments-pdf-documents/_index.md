@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Megjegyzések hozzáadása PDF dokumentumokhoz
-
 
 ## Bevezetés a PDF dokumentumokhoz megjegyzések hozzáfűzésébe
 
@@ -91,11 +84,3 @@ A PDF dokumentumhoz hozzáadható megjegyzések száma számos tényezőtől fü
 ### Hogyan tudok programozottan megjegyzéseket kinyerni egy PDF-ből?
 
 Az Aspose.PDF for Java segítségével kinyerhet megjegyzéseket egy PDF dokumentumból a dokumentum megjegyzésein keresztüli iterációval.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

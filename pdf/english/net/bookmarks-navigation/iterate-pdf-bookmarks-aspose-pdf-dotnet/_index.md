@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Iterate PDF Bookmarks Using Aspose.PDF for .NET
 
 Welcome to this comprehensive guide on iterating through bookmarks in a PDF document using Aspose.PDF for .NET. This tutorial will help you effectively load and parse PDF files, extract bookmark data, and explore practical applications of these capabilities.
@@ -185,12 +178,3 @@ A: Recursively iterate through child bookmarks using a method similar to what's 
 - **Support Forum**: [Aspose PDF Support](https://forum.aspose.com/c/pdf/10)
 
 Start implementing these techniques today, and unlock the full potential of managing PDF bookmarks in your .NET applications!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

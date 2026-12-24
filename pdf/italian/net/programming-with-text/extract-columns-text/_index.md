@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai il testo delle colonne nel file PDF
 
 ## Introduzione
@@ -139,11 +133,3 @@ Sì, ma è necessario utilizzare la tecnologia OCR (riconoscimento ottico dei ca
 
 ### Come posso gestire file PDF di grandi dimensioni con migliaia di pagine?  
 Per i PDF di grandi dimensioni, elaborare il documento in blocchi estraendo il testo da poche pagine alla volta per evitare un utilizzo eccessivo di memoria.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

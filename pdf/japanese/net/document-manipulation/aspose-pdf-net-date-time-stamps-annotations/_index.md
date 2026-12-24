@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF に日付と時刻のスタンプを追加する
 
 ## 導入
@@ -182,11 +175,3 @@ Aspose.PDF for .NET を使用する際の最適なパフォーマンス:
 Aspose.PDF for .NET を統合することで、PDF ドキュメントに日付スタンプや注釈機能を追加し、機能性を強化できます。これらのツールは、データの整合性を向上させ、ドキュメント管理を効率化します。
 
 さまざまな構成を試して、特定のニーズを満たすために Aspose.PDF が提供する追加機能を調べてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

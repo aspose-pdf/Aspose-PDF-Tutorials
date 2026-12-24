@@ -20,10 +20,6 @@ title: PDFドキュメント作成（C#） – ベーツ番号付与ガイド
 url: /ja/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF ドキュメント C# の作成 – ベーツ番号付与ガイド
 
 ページごとにユニークな識別子が付いた **create PDF document C#** を作成したことがありますか？ これは、法的ファイルや裁判所への提出書類、番号で検索可能な PDF のバッチを追跡する必要がある場合によくある課題です。 良いニュースは、Aspose.PDF を使用すれば、数行のコードでベーツ番号を追加でき、手動での編集は不要です。
@@ -203,8 +199,3 @@ var pdfDocument = new Document("protected.pdf", new LoadOptions { Password = "my
 この基盤を活用して実験してみてください。部門ごとに異なるプレフィックスを試したり、複数ファイルにわたって番号付与を連結したり、ベーツ番号とともに QR コードを埋め込んで追跡性を高めることもできます。コアワークフローが確立すれば、可能性は無限です。
 
 このチュートリアルが役立ったと思ったら、シェアやコメントを残すか、C# を使った PDF 操作に関する他のガイドもご覧ください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

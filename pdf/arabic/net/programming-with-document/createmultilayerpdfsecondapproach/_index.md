@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF متعدد الطبقات - النهج الثاني
 
 ## مقدمة
@@ -153,11 +147,3 @@ doc.Save(dataDir + @"Multilayer-2ndApproach_out.pdf");
 
 ### كيف يمكنني نقل العناصر إلى مواضع مختلفة في ملف PDF؟  
 يمكنك تعديل `Left` و `Top` خصائص `FloatingBox` لإعادة وضع أي عنصر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

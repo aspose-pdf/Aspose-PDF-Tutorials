@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.PDF .NET: Ορισμός URL κουμπιών υποβολής PDF σε C#
 
 ## Εισαγωγή
@@ -172,11 +165,3 @@ form.Save("path/to/SetSubmitButtonURL_out.pdf");
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Αγκαλιάστε τη δύναμη του Aspose.PDF για .NET για να βελτιστοποιήσετε τις ροές εργασίας των εγγράφων σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

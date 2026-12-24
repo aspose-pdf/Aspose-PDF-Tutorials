@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF konvertálása bináris TIFF formátumba az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -206,12 +199,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan konvertálhatsz PDF fájlokat biná
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Próbálja meg ezt a megoldást bevezetni a projektjeiben a dokumentumok feldolgozásának és elemzésének egyszerűsítése érdekében. Ha bármilyen problémába ütközik, forduljon bizalommal az Aspose támogatási fórumaihoz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

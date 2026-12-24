@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera Excel-kalkylbladsdata till tabell
 
 ## Introduktion
@@ -201,11 +195,3 @@ Ja, Aspose.Cells är utformat för att hantera stora Excel-filer effektivt.
 
 ### Hur kan jag lägga till fler sidor i PDF-filen?
 Du kan använda `pdfDocument.Pages.Add()` för att lägga till så många sidor som du behöver.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

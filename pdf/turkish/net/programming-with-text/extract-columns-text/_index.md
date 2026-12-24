@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Sütun Metnini Çıkar
 
 ## giriiş
@@ -139,11 +133,3 @@ Evet, ancak OCR (Optik Karakter Tanıma) teknolojisini kullanmanız gerekecek. A
 
 ### Binlerce sayfadan oluşan büyük PDF dosyalarını nasıl işlerim?  
 Büyük PDF'ler için, yüksek bellek kullanımını önlemek amacıyla metni birkaç sayfadan tek tek çıkararak belgeyi parçalar halinde işleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

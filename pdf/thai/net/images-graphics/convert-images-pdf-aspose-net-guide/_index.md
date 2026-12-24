@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลงรูปภาพเป็น PDF โดยใช้ Aspose.PDF สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -173,12 +166,3 @@ Console.WriteLine("\nImage converted to PDF successfully.\nFile saved at " + out
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/pdf/net/)
 
 หากทำตามคำแนะนำนี้ คุณจะพร้อมที่จะผสานการแปลงรูปภาพเป็น PDF ในโครงการของคุณโดยใช้ Aspose.PDF สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

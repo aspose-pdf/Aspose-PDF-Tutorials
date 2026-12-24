@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.PDF के साथ नियमित अभिव्यक्तियों का उपयोग करके पाठ कैसे खोजें और निकालें
 
 ## परिचय
@@ -174,11 +169,3 @@ Aspose.PDF दस्तावेज़ आरंभीकरण के दौर
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
 
 आज ही Java के लिए Aspose.PDF का प्रयोग करें और अपने PDF प्रसंस्करण कार्यों को सरल बनाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 70
 url: /net/programming-with-document/createmultilayerpdffirstapproach/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Multilayer PDF File First Approach
 
 ## Introduction
@@ -160,11 +154,3 @@ You can use popular image formats such as PNG, JPEG, BMP, and GIF.
 
 ### Is there a way to preview the PDF before saving?  
 Aspose.PDF itself doesn’t provide a preview feature, but you can open the saved file in any PDF viewer to check the output.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

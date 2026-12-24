@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przekreśl tekst za pomocą adnotacji
-
 
 ## Wprowadzenie do przekreślania tekstu za pomocą adnotacji
 
@@ -103,11 +96,3 @@ Tak, Aspose.PDF dla Java obsługuje różne typy adnotacji, w tym tekst, wyróż
 ### Gdzie mogę znaleźć więcej materiałów i dokumentacji dla pliku Aspose.PDF dla języka Java?
 
 Aby uzyskać pełną dokumentację i dodatkowe zasoby, odwiedź stronę dokumentacji Aspose.PDF dla języka Java: [Tutaj](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

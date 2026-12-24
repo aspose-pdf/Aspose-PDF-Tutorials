@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání tabulky do existujícího dokumentu PDF pomocí Javy
-
 
 ## Úvod do přidání tabulky do existujícího PDF dokumentu pomocí Javy
 
@@ -144,11 +137,3 @@ Okraje buněk můžete přizpůsobit úpravou `BorderInfo` vlastnosti. Podrobné
 ### Mohu extrahovat data z existujících tabulek v dokumentu PDF?
 
 Ano, data z existujících tabulek v dokumentu PDF můžete extrahovat pomocí Aspose.PDF pro Javu. Metody extrakce a příklady naleznete v dokumentaci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

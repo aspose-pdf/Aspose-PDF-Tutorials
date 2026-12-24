@@ -20,10 +20,6 @@ title: PDFにベーツ番号を付ける – ベーツ番号付け PDF
 url: /ja/net/programming-with-text/add-bates-numbers-to-pdf-bates-numbering-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFにベーツ番号を追加する – 完全ガイド
 
 PDFに **ベーツ番号を追加** したいと思ったことはありますか、でもどこから始めればいいか分からなかったことはありませんか？ あなた一人ではありません—法務チーム、監査人、そして大量の文書を扱うすべての人が日々この問題に直面しています。 良いニュースは、Aspose.Pdf for .NET を使えば、数行のコードで各ページに番号を付けることができます。
@@ -178,8 +174,3 @@ class Program
 次は何をしますか？`BottomCenter` の配置をヘッダーに変更してみたり、動的なプレフィックス（例: データベースから取得したケース ID）を試したり、Aspose のテキスト抽出機能と組み合わせて新しく番号付けした文書の検索可能なインデックスを生成したりしてください。可能性は無限大です。これで文書管理の強力なツールを手に入れました。
 
 コーディングを楽しんで、PDF が常に完璧に番号付けされますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange callout-egenskap i PDF-fil
 
 ## Introduktion
@@ -160,11 +154,3 @@ Ja, Aspose.PDF stöder olika anteckningstyper, inklusive markeringar, stämplar 
 ### Är RTF-innehållet begränsat till HTML?
 
 De `RichText` egenskapen stöder en delmängd av HTML, vilket gör att du kan inkludera formaterad text och grundläggande formatering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

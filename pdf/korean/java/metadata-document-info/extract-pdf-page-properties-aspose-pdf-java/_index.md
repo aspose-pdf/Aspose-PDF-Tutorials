@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 PDF 페이지 속성 추출
 
 ## 소개
@@ -170,11 +165,3 @@ Aspose.PDF를 사용하려면 프로젝트의 빌드 파일(Maven 또는 Gradle)
 - **지원 포럼:** [Aspose PDF 지원](https://forum.aspose.com/c/pdf/10)
 
 Java 프로젝트에 이 솔루션을 구현하고 Aspose.PDF의 모든 잠재력을 활용하여 향상된 문서 관리를 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

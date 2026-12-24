@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечь выделенный текст в файл PDF
 
 ## Введение
@@ -120,11 +114,3 @@ The `GetMarkedTextFragments()` метод возвращает коллекци�
 
 ### Поддерживает ли Aspose.PDF другие платформы, помимо .NET?  
 Да, Aspose.PDF также поддерживает Java и другие платформы, предлагая схожую функциональность в различных средах.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение поиска текста в PDF-файлах с помощью регулярных выражений с использованием Aspose.PDF .NET
 
 **Введение**
@@ -185,11 +178,3 @@ using Aspose.Pdf;
 - **Поддерживать:** [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Это всеобъемлющее руководство должно снабдить вас знаниями для интеграции текстового поиска на основе регулярных выражений в ваши задачи обработки PDF с использованием Aspose.PDF для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

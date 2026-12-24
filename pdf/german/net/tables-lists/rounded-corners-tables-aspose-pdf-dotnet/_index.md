@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie abgerundete Ecken in Tabellen mit Aspose.PDF für .NET: Ein umfassendes Entwicklerhandbuch
 
 ## Einführung
@@ -169,11 +162,3 @@ Um weiter zu erkunden, was Aspose.PDF zu bieten hat, sollten Sie tiefer in die D
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Beginnen Sie noch heute mit der Implementierung dieser Techniken, um Ihre Dokumentverarbeitungs-Workflows mit Aspose.PDF für .NET zu verbessern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

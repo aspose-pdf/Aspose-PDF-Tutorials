@@ -30,10 +30,6 @@ title: Как редактировать помеченный PDF с помощ�
 url: /ru/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как редактировать помеченный PDF с помощью Aspose.Pdf – Полное руководство
 
 Когда‑нибудь задумывались **как редактировать помеченный PDF** без нарушения структуры? Возможно, вам нужно вставить скрытую заметку, скорректировать теги доступности или просто переместить часть текста для соответствия требованиям. Как бы то ни было, вы попали в нужное место. В этом руководстве мы пройдем практический пример с использованием **Aspose.Pdf**, показывая основы *редактирования помеченных PDF*, сохраняя логический поток документа.
@@ -217,8 +213,3 @@ class TaggedPdfEditor
 - [Как создавать помеченные PDF с изображениями в .NET с помощью Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
 - [Как создавать помеченные PDF с Aspose.PDF для .NET: продвинутый гид](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [Как создавать помеченные PDF с Aspose.PDF для .NET: улучшение доступности](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

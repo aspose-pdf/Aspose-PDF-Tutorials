@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dibujar una línea a lo largo de la página en un PDF con Java
-
 
 ## Introducción al dibujo de líneas a lo largo de la página en PDF con Java
 
@@ -137,11 +130,3 @@ Para agregar texto encima de la línea, puede utilizar el `TextFragment` Clase p
 ### ¿Dónde puedo encontrar más ejemplos y documentación de Aspose.PDF para Java?
 
 Puede encontrar documentación completa y más ejemplos en la página de documentación de Aspose.PDF para Java: [aquí](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

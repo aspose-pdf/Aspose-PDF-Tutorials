@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 Aspose.Pdf for .NET 中测量字符串宽度：字体和 TextState 使用指南
 
 ## 介绍
@@ -199,11 +192,3 @@ A5：Aspose.PDF 支持多种 .NET 版本，包括旧版本和最新版本。请�
 - **支持**： [Aspose PDF 论坛](https://forum.aspose.com/c/pdf/10)
 
 立即开始使用 Aspose.PDF for .NET 之旅，彻底改变您处理 PDF 中文本的方式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

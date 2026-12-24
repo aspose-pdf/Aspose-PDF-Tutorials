@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bladwijzertitels en -stijlen in PDF's bijwerken met Aspose.PDF voor .NET
 ## Invoering
 Verbeter de visuele aantrekkingskracht van uw PDF-documenten door bladwijzers aan te passen. Met Aspose.PDF voor .NET verloopt het bijwerken van bladwijzertitels en het toepassen van stijlen zoals cursief en vetgedrukt naadloos. Deze tutorial begeleidt u bij het efficiënt bijwerken van PDF-bladwijzers met Aspose.PDF.
@@ -141,11 +134,3 @@ A5: Implementeer try-catch-blokken rond uw opslaglogica om fouten die tijdens be
 - **Gratis proefperiode:** [Aspose.PDF Gratis proefversies](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Word lid van het Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

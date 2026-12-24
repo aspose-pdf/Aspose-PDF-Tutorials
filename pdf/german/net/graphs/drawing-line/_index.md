@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # Zeichnen Sie diagonale Linien in PDF mit Aspose.PDF für .NET
 
 Mit Aspose.PDF für .NET können Entwickler PDF-Dokumente mühelos erstellen, bearbeiten und bearbeiten. In diesem Beispiel zeigen wir, wie Sie mit C# programmgesteuert zwei diagonale Linien über eine PDF-Seite zeichnen. Sie lernen, wie Sie ein PDF-Dokument initialisieren, Seiteneigenschaften festlegen, grafische Elemente hinzufügen und die endgültige Ausgabe speichern. Diese Anleitung bietet eine Schritt-für-Schritt-Anleitung, die die Integration dieser Funktionalität in Ihre .NET-Anwendungen erleichtert.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/graphs/drawing-line" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen:  
 
 Um Aspose.PDF für .NET in Ihrem Projekt zu verwenden, gehen Sie folgendermaßen vor:  
@@ -48,11 +37,3 @@ using Aspose.Pdf.Drawing;
 ## Nützliche Links:  
 - Dokumentation: [Aspose.PDF für .NET-Dokumentation](https://docs.aspose.com/pdf/net/)  
 - API-Referenz: [Aspose.PDF für .NET API-Referenz](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

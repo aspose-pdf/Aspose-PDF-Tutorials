@@ -6,12 +6,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmering med länkar och åtgärder
 
 Handledningssidan "Programmering med länkar och åtgärder" på Aspose.PDF för .NET erbjuder en värdefull resurs för utvecklare som vill bemästra hur man skapar och hanterar länkar och åtgärder i PDF-dokument. Dessa djupgående handledningar ger kodexempel och steg-för-steg-förklaringar som hjälper dig att lägga till hyperlänkar, formuläråtgärder och mer i dina PDF-dokument. Oavsett om du är nybörjare eller en erfaren användare kommer dessa handledningar att guida dig genom den effektiva användningen av länk- och åtgärdsfunktionerna i Aspose.PDF för .NET, så att du kan skapa interaktiva och dynamiska PDF-dokument.
@@ -30,11 +24,3 @@ Handledningssidan "Programmering med länkar och åtgärder" på Aspose.PDF för
 | [Ange sida vid visning](./specify-page-when-viewing/) | Lär dig hur du anger en sida som ska visas i en PDF med Aspose.PDF för .NET. Förbättra användarnavigeringen med den här enkla guiden. |  
 | [Uppdatera länkar i PDF-filen](./update-links/) Lär dig hur du uppdaterar länktextfärgen i en PDF-fil med Aspose.PDF för .NET. Den här steg-för-steg-guiden guidar dig genom varje detalj med lättförståeliga exempel. |  
 | [Uppdatera länktextfärg i PDF-fil](./update-link-text-color/) | Uppdatera enkelt länkar i dina PDF-filer med Aspose.PDF för .NET med den här omfattande steg-för-steg-guiden. Förenkla din PDF-redigering. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

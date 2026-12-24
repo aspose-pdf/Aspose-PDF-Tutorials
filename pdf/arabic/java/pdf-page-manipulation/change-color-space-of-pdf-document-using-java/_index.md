@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير مساحة اللون لمستند PDF باستخدام Java
-
 
 ## مقدمة لتغيير مساحة الألوان في مستند PDF باستخدام Java
 
@@ -122,11 +115,3 @@ Aspose.PDF for Java هي مكتبة تجارية، ولكنها تقدم نسخ�
 ### هل يمكنني تحويل عدة مستندات PDF دفعة واحدة؟
 
 نعم، يمكنك أتمتة المعالجة الدفعية لمستندات PDF المتعددة باستخدام Aspose.PDF لـ Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

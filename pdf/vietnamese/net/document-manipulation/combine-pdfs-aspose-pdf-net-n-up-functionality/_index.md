@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ nghệ thuật kết hợp PDF với Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -175,12 +168,3 @@ Bạn đã sẵn sàng thử chưa? Hãy tìm hiểu các nguồn tài nguyên c
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Chúng tôi hy vọng hướng dẫn này sẽ giúp bạn thành thạo nghệ thuật kết hợp PDF bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

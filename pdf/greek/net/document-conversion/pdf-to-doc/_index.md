@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF σε DOC
 
 ## Εισαγωγή
@@ -100,11 +94,3 @@ pdfDocument.Save(dataDir + "PDFToDOC_out.doc", SaveFormat.Doc);
 
 ### Πώς μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.PDF;
 Μπορείτε να ζητήσετε προσωρινή άδεια μέσω του [σύνδεσμος προσωρινής άδειας χρήσης](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

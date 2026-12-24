@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak PDF'lerdeki Tabloları Nasıl Değiştirirsiniz: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -207,11 +200,3 @@ Bir sonraki adım olarak, Aspose.PDF'nin metin çıkarma veya açıklama işleme
 
 4. **Belgem verimli bir şekilde işlenemeyecek kadar büyükse ne yapmalıyım?**
    - Belgeyi bölmeyi veya yalnızca gerekli sayfaları işleyerek kodunuzu optimize etmeyi düşünün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

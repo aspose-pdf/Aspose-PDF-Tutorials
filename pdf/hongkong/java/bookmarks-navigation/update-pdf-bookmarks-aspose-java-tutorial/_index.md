@@ -67,10 +67,6 @@ url: /zh-hant/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutoria
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PDF for Java 設定 PDF 書籤頁面：逐步指南
 
 ## 介紹
@@ -276,11 +272,3 @@ A: 它提供 [免費試用](https://releases.aspose.com/pdf/java/)（功能受�
 - [How to Create PDF Bookmarks and Manage Navigation Using Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Retrieve PDF Bookmarks Java with Aspose.PDF – Full Guide](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Export PDF Bookmarks to XML Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET を使用して PDF から段落を抽出する方法: 包括的なガイド
 
 ## 導入
@@ -173,11 +166,3 @@ A5: 提供されている例はテキストに重点を置いています。画�
 - **ドキュメント**： [Aspose.PDF ドキュメント](https://reference.aspose.com/pdf/net/)
 - **ダウンロード**： [最新リリース](https://releases.aspose.com/pdf/net/)
 - **購入**： [ライセンスを購入する](https://purchase.aspose.com/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

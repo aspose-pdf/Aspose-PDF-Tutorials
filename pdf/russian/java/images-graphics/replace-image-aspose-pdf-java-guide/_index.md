@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как заменить изображение в PDF-файле с помощью Aspose.PDF для Java: пошаговое руководство
 
 ## Введение
@@ -160,11 +155,3 @@ pdfContentEditor.save(outputDir + "/Output.pdf");
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы будете готовы без проблем справляться с заменой изображений в PDF-файлах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

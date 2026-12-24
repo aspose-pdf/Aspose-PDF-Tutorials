@@ -7,12 +7,6 @@ weight: 60
 url: /net/programming-with-bookmarks/get-bookmark-page-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Bookmark Page Number In PDF File
 
 ## Introduction
@@ -121,11 +115,3 @@ You can buy a license from the [purchase page](https://purchase.aspose.com/buy).
 
 ### What should I do if I encounter issues?
 If you face any problems, you can seek help on the [Aspose support forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

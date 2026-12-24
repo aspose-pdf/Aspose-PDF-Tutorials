@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lesezeichen aus PDF-Dateien löschen
-
 
 ## Einführung zum Löschen von Lesezeichen aus PDF-Dateien mit Aspose.PDF für Java
 
@@ -154,11 +147,3 @@ Aspose.PDF für Java ist eine kommerzielle Bibliothek und erfordert möglicherwe
 ### Wo finde ich weitere Dokumentationen und Ressourcen zu Aspose.PDF für Java?
 
 Umfassende Dokumentation und Ressourcen für Aspose.PDF für Java finden Sie unter dem Aspose-Dokumentationslink: [Aspose.PDF für Java-Dokumentation](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

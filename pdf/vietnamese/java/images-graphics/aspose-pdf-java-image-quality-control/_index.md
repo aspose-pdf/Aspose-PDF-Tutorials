@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Kiểm soát Chất lượng Hình ảnh trong PDF với Aspose.PDF Java
 
 ## Giới thiệu
@@ -174,11 +169,3 @@ Khám phá thêm bằng cách thử nghiệm với các chất lượng hình �
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy khám phá thế giới chỉnh sửa PDF và cải thiện các ứng dụng Java của bạn với Aspose.PDF ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

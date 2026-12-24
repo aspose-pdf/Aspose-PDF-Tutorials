@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tích hợp với cơ sở dữ liệu trong tệp PDF
 
 ## Giới thiệu
@@ -164,7 +158,6 @@ Mã này chỉ định đường dẫn lưu tệp PDF của bạn và thực hi�
 Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDir);
 ```
 
-
 ## Phần kết luận
 
 Và bạn đã có nó! Bạn đã học cách tích hợp dữ liệu từ cơ sở dữ liệu vào tệp PDF một cách liền mạch bằng Aspose.PDF cho .NET. Bằng cách làm theo các bước này, bạn có thể tạo các tài liệu động không chỉ có chức năng mà còn hấp dẫn về mặt hình ảnh. Vì vậy, lần tới khi bạn cần tạo báo cáo hoặc bất kỳ tài liệu nào yêu cầu dữ liệu có cấu trúc, hãy nhớ hướng dẫn này.
@@ -185,11 +178,3 @@ Giấy phép tạm thời cho phép bạn sử dụng phần mềm với tất c
 
 ### Định dạng dữ liệu trong PDF có thể tùy chỉnh được không?
 Có! Aspose.PDF cung cấp nhiều tùy chọn tùy chỉnh cho bảng, bao gồm định dạng ô, phông chữ, màu sắc, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: PDF-handtekeningen controleren in C# – Snelle gids voor het verifiëren
 url: /nl/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-quick-guide-to-verify-digital-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-handtekeningen controleren in C# – Snelle gids om digitale handtekeningen te verifiëren
 
 Heb je je ooit afgevraagd hoe je **PDF-handtekeningen kunt controleren** zonder je haar uit te trekken? Je bent niet de enige. Veel ontwikkelaars moeten snel **extract digital signature pdf** informatie extraheren, vooral bij het automatiseren van documentworkflows. In deze tutorial zie je een complete, kant‑klaar oplossing die een PDF laadt, elke handtekeningnaam haalt en deze naar de console print. Geen vage verwijzingen—alleen concrete code en duidelijke uitleg.
@@ -210,8 +206,3 @@ Onthoud dat het opsommen van handtekeningen slechts de eerste stap is; voor voll
 Heb je vragen, of een randgeval ontdekt dat we niet hebben behandeld? Laat een reactie achter of ping me op GitHub. Veel plezier met coderen, en moge je PDF's altijd correct ondertekend zijn!
 
 ![Check PDF signatures example](/images/check-pdf-signatures.png "Screenshot showing console output of check pdf signatures")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

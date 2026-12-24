@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建多层 PDF 文件的第一种方法
 
 ## 介绍
@@ -160,11 +154,3 @@ pdf.Save(dataDir + "CreateMultiLayerPdf_out.pdf");
 
 ### 有没有办法在保存之前预览 PDF？  
 Aspose.PDF 本身不提供预览功能，但您可以在任何 PDF 查看器中打开保存的文件来检查输出。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

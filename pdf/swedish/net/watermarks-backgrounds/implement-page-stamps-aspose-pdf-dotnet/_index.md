@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till sidstämplar i PDF-filer med Aspose.PDF för .NET
 
 dagens digitala landskap är det viktigt för företag och utvecklare att programmatiskt modifiera PDF-dokument. Att lägga till vattenstämplar, logotyper eller stämplar säkerställer enhetlighet i alla dokument. Den här handledningen guidar dig genom att lägga till sidstämplar med Aspose.PDF för .NET, ett robust bibliotek för PDF-manipulation.
@@ -154,11 +147,3 @@ Utforska ytterligare funktioner i Aspose.PDF för .NET, som att sammanfoga PDF-f
 - **Gratis provperiod**: [Aspose Gratis Testperioder](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**: [Ansök om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

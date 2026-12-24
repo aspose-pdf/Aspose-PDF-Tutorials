@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF'yi Kullanarak Etiketli PDF'lerdeki Alt Öğelere Erişim ve Bunları Değiştirme
 
 ## giriiş
@@ -178,12 +171,3 @@ C: Evet, Aspose forumları aracılığıyla desteğe ulaşabilir veya yardım i�
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu takip ederek, Aspose.PDF for .NET kullanarak etiketli PDF'leri etkili bir şekilde yönetme ve geliştirme yolunda iyi bir mesafe kat etmiş olacaksınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

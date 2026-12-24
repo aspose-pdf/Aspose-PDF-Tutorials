@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить количество страниц в PDF-файле
 
 ## Введение
@@ -119,11 +113,3 @@ The `Pages.Count` Свойство возвращает общее количе�
 
 ### Нужна ли мне лицензия для использования Aspose.PDF для .NET?  
 Вы можете попробовать это с [бесплатная пробная версия](https://releases.aspose.com/), но для полной функциональности вам понадобится лицензия. Вы также можете получить [временная лицензия](https://purchase.aspose.com/temporary-license/) для целей оценки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

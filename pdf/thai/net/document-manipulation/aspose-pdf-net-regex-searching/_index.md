@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการ PDF ด้วย Aspose.PDF .NET: การโหลดและการค้นหา Regex ในเอกสารของคุณ
 
 ## การแนะนำ
@@ -169,11 +162,3 @@ foreach (TextFragment textFragment in textFragmentCollection)
 - [ใบอนุญาตทดลองใช้งานฟรี](https://releases.aspose.com/pdf/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

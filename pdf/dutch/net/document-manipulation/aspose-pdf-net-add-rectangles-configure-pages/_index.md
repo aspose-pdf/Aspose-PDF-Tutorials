@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rechthoeken toevoegen en pagina's configureren met Aspose.PDF .NET
 
 ## PDF-manipulatie onder de knie krijgen: een stapsgewijze handleiding
@@ -208,12 +201,3 @@ Klaar om dieper te duiken? Implementeer deze technieken in uw volgende project o
 - [Aspose.PDF-documentatie](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF voor .NET API-referentie](https://apireference.aspose.com/pdf/net) 
 - [Aspose.PDF Licentie-informatie](https://purchase.aspose.com/buy-pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

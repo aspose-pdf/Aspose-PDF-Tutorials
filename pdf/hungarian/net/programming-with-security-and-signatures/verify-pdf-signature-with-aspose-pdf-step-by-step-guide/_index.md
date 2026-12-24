@@ -22,10 +22,6 @@ title: PDF-aláírás ellenőrzése az Aspose.Pdf segítségével – Lépésrő
 url: /hu/net/programming-with-security-and-signatures/verify-pdf-signature-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF aláírás ellenőrzése – Teljes programozási útmutató
 
 Valaha szükséged volt **PDF aláírás ellenőrzésére**, de nem tudtad, melyik API hívás mondja meg, hogy az aláírás még megbízható‑e? Nem vagy egyedül. Sok vállalati munkafolyamatban egy aláírt PDF a végső lépés, és egy hibás aláírás megállíthatja az egész folyamatot.  
@@ -257,8 +253,3 @@ Most már **ellenőrizted a PDF aláírás** integritását az Aspose.Pdf for .N
 Ezzel a tudással beépítheted az aláírás‑ellenőrzést automatizált dokumentum‑folyamatokba, megfelelőségi csővezetékekbe vagy bármely C# alkalmazásba, amelynek szüksége van a PDF‑ek megbízhatóságára. Következő lépésként érdemes lehet **az aláírás időbélyegének validálását** felfedezni, PKI szolgáltatással integrálni, vagy ha licencelés kérdés, akkor az Aspose‑t nyílt forráskódú alternatívával helyettesíteni.
 
 Van kérdésed a speciális esetekkel kapcsolatban, vagy szeretnéd látni, hogyan **validáld a digitális PDF aláírást** egy web API‑ban? Írj egy megjegyzést alább, és jó kódolást kívánunk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

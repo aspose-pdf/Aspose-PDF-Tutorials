@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF का उपयोग करके .NET में स्क्रीन एनोटेशन के साथ इंटरैक्टिव PDFs
 ## परिचय
 स्क्रीन एनोटेशन के माध्यम से वीडियो या ऑडियो जैसी मल्टीमीडिया सामग्री एम्बेड करके अपने स्थिर PDF दस्तावेज़ों को गतिशील अनुभवों में बदलें। यह व्यापक ट्यूटोरियल आपको शक्तिशाली Aspose.PDF लाइब्रेरी का उपयोग करके .NET में स्क्रीन एनोटेशन को लागू करने के तरीके के बारे में मार्गदर्शन करेगा।
@@ -143,11 +136,3 @@ PDF में मल्टीमीडिया के साथ काम क�
 - [मुफ्त परीक्षण](https://releases.aspose.com/pdf/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

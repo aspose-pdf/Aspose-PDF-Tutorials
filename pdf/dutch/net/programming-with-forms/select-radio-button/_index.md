@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Keuzerondje selecteren in PDF-document
 
 ## Invoering
@@ -117,11 +111,3 @@ Ja, u kunt controleren welke keuzerondje momenteel is geselecteerd door de `Sele
 
 ### Heb ik een licentie nodig om Aspose.PDF voor .NET te gebruiken?  
 Ja, Aspose.PDF vereist een licentie voor volledige functionaliteit. U kunt een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) of gebruik een [gratis proefperiode](https://releases.aspose.com/) om te beginnen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

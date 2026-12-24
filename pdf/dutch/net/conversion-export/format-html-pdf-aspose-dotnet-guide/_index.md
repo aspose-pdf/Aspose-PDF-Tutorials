@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # HTML naar PDF opmaken met Aspose.PDF voor .NET: een stapsgewijze handleiding
 ## Invoering
 Wilt u HTML-tekst converteren naar professioneel opgemaakte PDF-documenten met C#? Veel ontwikkelaars ondervinden problemen bij het behouden van een consistente stijl tijdens deze conversie. Deze handleiding introduceert de krachtige functie van Aspose.PDF voor .NET, die het opmaken van HTML-inhoud in uw PDF's vereenvoudigt.
@@ -121,11 +114,3 @@ U hebt geleerd hoe u HTML-strings in uw PDF-documenten kunt opmaken met Aspose.P
 - **Gratis proefperiode:** [Aan de slag](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie:** [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun:** Sluit je aan bij de community op de [Aspose Forum](https://forum.aspose.com/c/pdf/10) voor vragen of problemen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

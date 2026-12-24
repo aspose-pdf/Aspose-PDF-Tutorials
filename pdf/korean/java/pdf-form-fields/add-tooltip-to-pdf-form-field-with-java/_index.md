@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF 양식 필드에 도구 설명 추가
-
 
 ## Java를 사용하여 PDF 양식 필드에 도구 설명 추가 소개
 
@@ -101,11 +94,3 @@ Aspose 웹사이트에서 Java용 Aspose.PDF를 다운로드할 수 있습니다
 ### PDF의 비양식 요소에 도구 설명을 추가할 수 있나요?
 
 아니요, 도구 설명은 일반적으로 PDF 문서의 양식 필드와 연결됩니다. 양식이 아닌 요소에 도구 설명을 추가해야 하는 경우 다른 PDF 편집 기술을 살펴보는 것이 좋습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

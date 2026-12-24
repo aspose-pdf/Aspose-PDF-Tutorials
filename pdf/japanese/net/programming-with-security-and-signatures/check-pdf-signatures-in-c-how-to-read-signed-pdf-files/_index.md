@@ -17,10 +17,6 @@ title: C#でPDF署名をチェック – 署名されたPDFファイルの読み
 url: /ja/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF 署名をチェック – 署名付き PDF の読み取り方法
 
 PDF の **署名をチェック** する方法で、髪の毛をむしりたくなることはありませんか？ あなた一人だけではありません。多くの開発者が、PDF にデジタル署名が含まれているか、そしてその署名が何と呼ばれるかを確認しようとして壁にぶつかります。朗報です！ 数行の C# と **Aspose.Pdf** ライブラリさえあれば、**署名付き PDF** をサクッと読み取れます。
@@ -219,8 +215,3 @@ Aspose.Pdf と C# を使って **PDF 署名をチェック** し、**署名付�
 ぜひ実験してみてください。ロギングを追加したり、ロジックを再利用可能なサービスクラスにラップしたりすれば、PDF の多様なシナリオに対応できます。
 
 質問や問題があればコメントで教えてください。コードを拡張した例や成功体験もぜひ共有してください。楽しいコーディングを！そして、PDF 内の署名を正確に把握できる安心感を手に入れましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

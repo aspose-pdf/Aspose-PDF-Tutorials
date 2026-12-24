@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.PDF dla .NET: Jak skutecznie wypełniać i łączyć formularze PDF
 
 ## Wstęp
@@ -190,11 +183,3 @@ Dzięki Aspose.PDF dla .NET wypełnianie i łączenie formularzy PDF jest dzieci
 - **Forum wsparcia**: [Wsparcie Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę z Aspose.PDF dla platformy .NET i zmień sposób obsługi plików PDF w swoich aplikacjach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

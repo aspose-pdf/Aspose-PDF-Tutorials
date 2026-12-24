@@ -46,10 +46,6 @@ url: /es/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear PDF etiquetado con Aspise.PDF para Java
 
 En este tutorial aprenderá **cómo crear PDF etiquetado** usando Aspose.PDF para Java. El etiquetado agrega una estructura lógica que los lectores de pantalla pueden interpretar, lo que le permite cumplir con la normativa PDF/UA, establecer el idioma del PDF e incrustar encabezados y párrafos para un documento totalmente accesible. Repasemos el proceso paso a paso.
@@ -215,10 +211,3 @@ R: Visite la [documentación oficial de Aspose](https://reference.aspose.com/pdf
 - [Crear y gestionar PDFs etiquetados usando Aspose.PDF para Java: Mejore la accesibilidad en sus documentos](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Crear PDFs accesibles con imágenes usando Aspose.PDF para Java: Guía completa para la creación de PDF etiquetado](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Crear tablas etiquetadas accesibles en PDFs usando Aspose.PDF para Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

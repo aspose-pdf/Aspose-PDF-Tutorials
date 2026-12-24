@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 스트림에서 이미지 추출
 
 ## 소개
@@ -180,11 +173,3 @@ A: 청크 단위로 처리하거나 비동기 메서드를 사용하여 작업 �
 - **지원 포럼:** [Aspose PDF 지원](https://forum.aspose.com/c/pdf/10)
 
 더 자세한 정보와 도움이 필요하시면 다음 자료를 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

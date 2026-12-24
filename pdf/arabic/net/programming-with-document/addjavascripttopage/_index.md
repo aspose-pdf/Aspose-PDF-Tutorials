@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة Java Script إلى ملف PDF
 
 ## مقدمة
@@ -135,11 +129,3 @@ Console.WriteLine("\nJavaScript added successfully to the PDF.\nFile saved at " 
 
 ### هل يمكنني تشغيل إجراءات JavaScript استنادًا إلى إدخال المستخدم في ملف PDF؟
 نعم، يمكنك ربط JavaScript بحقول النموذج لتشغيل الإجراءات استنادًا إلى إدخال المستخدم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

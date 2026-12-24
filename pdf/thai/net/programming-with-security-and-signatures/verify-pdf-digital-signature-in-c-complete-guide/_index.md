@@ -24,10 +24,6 @@ title: ตรวจสอบลายเซ็นดิจิทัล PDF ใ�
 url: /th/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบลายเซ็นดิจิทัลของ PDF ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **ตรวจสอบลายเซ็นดิจิทัลของ PDF** แต่ไม่รู้ว่าจะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องยืนยันว่า PDF ที่ลงลายเซ็นยังคงน่าเชื่อถือหรือไม่ โดยเฉพาะเมื่อเอกสารถูกส่งผ่านหลายระบบ  
@@ -271,8 +267,3 @@ Log.Information("Signature {Name} status: {Status}", sigName, compromised ? "Com
 ---
 
 ![แผนภาพการตรวจสอบลายเซ็นดิจิทัลของ PDF](verify-pdf-signature.png "แผนภาพการตรวจสอบลายเซ็นดิจิทัลของ PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

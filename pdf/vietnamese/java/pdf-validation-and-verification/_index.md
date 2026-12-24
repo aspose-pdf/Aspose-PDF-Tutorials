@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác thực và xác minh PDF
-
 
 Trong lĩnh vực tài liệu PDF, việc đảm bảo tính hợp lệ và toàn vẹn của chúng là tối quan trọng. Chuỗi hướng dẫn chúng tôi cung cấp về Xác thực và Xác minh PDF bằng Aspose.PDF cho Java sẽ trang bị cho bạn chuyên môn để xác minh tính xác thực của tệp PDF, phát hiện các thay đổi và đảm bảo tuân thủ các tiêu chuẩn của ngành. Các hướng dẫn này dành cho các nhà phát triển, chuyên gia đảm bảo chất lượng và bất kỳ ai quan tâm đến độ tin cậy của tài liệu PDF của họ.
 
@@ -33,11 +26,3 @@ Phần cuối cùng trong hướng dẫn của chúng tôi sẽ đề cập đ�
 ## Hướng dẫn xác thực và xác minh PDF
 ### [Xác thực PDF trong Java](./validate-pdf-in-java/)
 Tìm hiểu cách xác thực tài liệu PDF trong Java bằng Aspose.PDF, đảm bảo tính toàn vẹn và tuân thủ của tệp PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

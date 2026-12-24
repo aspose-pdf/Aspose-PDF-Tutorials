@@ -6,12 +6,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi tài liệu
 
 Trong hướng dẫn chuyển đổi tài liệu Aspose.PDF cho .NET, bạn sẽ học cách chuyển đổi các loại tài liệu khác nhau như Word, Excel, HTML, hình ảnh, v.v. sang tệp PDF. Bạn sẽ học cách chuyển đổi tài liệu hiện có bằng các tùy chọn chuyển đổi nâng cao như bố cục, phông chữ, hình ảnh, bảng, v.t. Các hướng dẫn cũng sẽ hướng dẫn bạn cách chuyển đổi tài liệu PDF sang các định dạng khác, chẳng hạn như Word, Excel, HTML, hình ảnh, v.t. 
@@ -79,11 +73,3 @@ Bạn sẽ học cách chỉ định cài đặt chuyển đổi, trích xuất 
 | [Chuyển đổi docx sang pdf trong C# – Hướng dẫn chi tiết từng bước](./convert-docx-to-pdf-in-c-complete-step-by-step-guide/) | Tìm hiểu cách chuyển đổi tệp docx sang pdf bằng Aspose.PDF cho .NET trong hướng dẫn chi tiết từng bước. |
 | [Cách thiết lập ICC trong chuyển đổi Aspose PDF – Hướng dẫn đầy đủ](./how-to-set-icc-in-aspose-pdf-conversion-complete-guide/) | Tìm hiểu cách thiết lập ICC trong quá trình chuyển đổi PDF bằng Aspose.PDF cho .NET trong hướng dẫn chi tiết này. |
 | [Hướng dẫn chuyển đổi PDF Aspose trong C# – Bước‑bước](./aspose-pdf-conversion-in-c-step-by-step-guide/) | Tìm hiểu cách chuyển đổi PDF bằng thư viện Aspose.PDF trong C# qua hướng dẫn chi tiết từng bước. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

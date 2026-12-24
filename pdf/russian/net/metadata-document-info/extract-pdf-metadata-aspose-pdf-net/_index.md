@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как извлечь информацию из документа с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -192,11 +185,3 @@ A4: Бесплатная версия имеет некоторые ограни
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 С этим всеобъемлющим руководством вы хорошо подготовлены к использованию Aspose.PDF для .NET в своих проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

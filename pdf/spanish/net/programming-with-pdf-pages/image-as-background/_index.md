@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer imagen como fondo de página en un archivo PDF
 
 ## Introducción
@@ -126,11 +120,3 @@ Simplemente elimine el BackgroundArtifact de la colección Artefactos de la pág
 
 ### ¿Puedo agregar texto u otro contenido sobre el fondo?
 Sí, la imagen de fondo permanece atrás, lo que te permite agregar texto, tablas u otros elementos sobre ella, al igual que las capas en Photoshop.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

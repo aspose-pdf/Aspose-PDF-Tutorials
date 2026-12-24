@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření hlavních tagovaných PDF souborů pomocí Aspose.PDF .NET: Vylepšení přístupnosti a navigace
 
 V dnešní digitální krajině je zajištění přístupnosti dokumentů zásadní. Ať už jste vývojář nebo správce obsahu, vytváření tagovaných PDF souborů je klíčové pro to, aby byly dokumenty snadno procházitelné a čitelné čtečkami obrazovky, a tím se podpořila inkluzivita. Tento tutoriál vás provede používáním Aspose.PDF .NET pro efektivní vytváření a konfiguraci tagovaného obsahu PDF.
@@ -173,11 +166,3 @@ A: Pro optimální výkon využívejte efektivní postupy správy paměti a udr�
 - **Podpora a fóra:** [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Přeji vám šťastné programování a nezapomeňte, že přístupnost je v popředí vašich digitálních projektů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

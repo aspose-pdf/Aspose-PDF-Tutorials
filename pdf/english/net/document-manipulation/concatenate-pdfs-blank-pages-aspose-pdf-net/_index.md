@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Concatenate PDF Documents with Blank Pages Using Aspose.PDF for .NET
 
 In today's digital landscape, efficient PDF document management is essential for both businesses and individuals. Whether merging reports, combining presentations, or preparing files for submission, concatenating PDFs can significantly streamline your workflow. This comprehensive guide will walk you through using Aspose.PDF for .NET to add blank pages when concatenating PDF documents, ensuring consistent formatting across combined files.
@@ -165,12 +158,3 @@ For further exploration, consider diving deeper into other features offered by A
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 With this guide, you're ready to start using Aspose.PDF for .NET in your projects. Try implementing these steps today and see the difference in how you manage PDF documents!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

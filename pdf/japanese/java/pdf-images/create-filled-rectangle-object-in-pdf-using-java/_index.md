@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFに塗りつぶされた長方形オブジェクトを作成する
-
 
 ## Javaを使用してPDFに塗りつぶされた長方形オブジェクトを作成する方法の紹介
 
@@ -113,11 +106,3 @@ Aspose.PDF for Javaは商用ライブラリであり、プロジェクトで使�
 ### Aspose.PDF for Java を使用した他の例はどこで見つかりますか?
 
 Aspose.PDF for Java の使用方法に関する詳細な例とドキュメントは、Aspose の Web サイトから参照できます。 [ここ](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

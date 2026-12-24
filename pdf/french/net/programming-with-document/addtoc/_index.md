@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter la table des matières au fichier PDF
 
 ## Introduction
@@ -161,11 +155,3 @@ Oui, vous pouvez utiliser des hyperliens pour lier les entrées de la table des 
 
 ### Aspose.PDF prend-il en charge les tables des matières à plusieurs niveaux ?  
 Oui, Aspose.PDF prend en charge les tables des matières à plusieurs niveaux pour les documents complexes avec des sous-sections.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

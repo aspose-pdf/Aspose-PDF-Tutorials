@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างและปรับแต่งตาราง PDF ด้วย Aspose.PDF สำหรับ Java
 
 ในสภาพแวดล้อมดิจิทัลของวันนี้ การจัดโครงสร้างเอกสารอย่างมีประสิทธิผลถือเป็นสิ่งสำคัญสำหรับธุรกิจและนักพัฒนา ไม่ว่าคุณจะสร้างรายงานหรือสร้างเอกสารอัตโนมัติ ตารางสามารถปรับปรุงการอ่านและความเป็นมืออาชีพของ PDF ได้อย่างมาก บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.PDF สำหรับ Java เพื่อสร้างและปรับแต่งตารางในเอกสาร PDF ได้อย่างง่ายดาย
@@ -206,11 +201,3 @@ row2.getCells().add("item3");
 - [เอกสารประกอบ](https://reference.aspose.com/pdf/java/)
 - [Aspose PDF สำหรับ Java GitHub Repository](https://github.com/aspose-pdf/Aspose.Pdf-for-Java)
 - [Maven Central Repository - Aspose.PDF สำหรับ Java](https://search.maven.org/artifact/com.aspose/aspose-pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

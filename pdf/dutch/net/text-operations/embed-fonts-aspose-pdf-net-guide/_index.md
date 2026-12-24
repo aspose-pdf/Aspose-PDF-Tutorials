@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lettertypen in PDF's insluiten met Aspose.PDF voor .NET: een uitgebreide tutorial
 
 ## Invoering
@@ -177,11 +170,3 @@ Klaar om het uit te proberen? Implementeer deze stappen vandaag nog in uw projec
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Het implementeren van lettertype-embedding in uw PDF's met Aspose.PDF voor .NET kan de betrouwbaarheid van uw documenten en de presentatiekwaliteit aanzienlijk verbeteren. Duik in de bovenstaande bronnen om meer te weten te komen over deze krachtige bibliotheek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: PDF दस्तावेज़ बनाएं – खाली पृ�
 url: /hi/net/document-creation/create-pdf-document-add-blank-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF दस्तावेज़ बनाएं – खाली पेज जोड़ें, आयत बनाएं और सहेजें
 
 क्या आपको C# में **PDF दस्तावेज़ बनाना** पड़ा है और आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं—कई डेवलपर्स को पहली बार रिपोर्ट जनरेशन ऑटोमेट करते समय यही समस्या आती है। अच्छी खबर यह है कि Aspose.PDF के साथ आप कुछ ही लाइनों में PDF बना सकते हैं, एक खाली पेज जोड़ सकते हैं, एक आयत PDF आकार बना सकते हैं, और अंत में PDF फ़ाइल सहेज सकते हैं।
@@ -209,8 +205,3 @@ byte[] pdfBytes = ms.ToArray(); // send this over HTTP
 अब आप उसी पेज पर टेक्स्ट, इमेज या यहाँ तक कि टेबल जोड़ने का अन्वेषण कर सकते हैं—हर एक “create → add → verify → draw → save” पैटर्न का पालन करता है। विभिन्न रंगों, लाइन की चौड़ाई, या पेज ओरिएंटेशन के साथ प्रयोग करें ताकि PDF वास्तव में आपका बन सके।
 
 यदि आपको कोई समस्या आती है, तो दोबारा जांचें कि Aspose.PDF NuGet पैकेज आपके टार्गेट फ्रेमवर्क से मेल खाता है, और `Save` कॉल करने से पहले आउटपुट फ़ोल्डर मौजूद है या नहीं। PDF‑बिल्डिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

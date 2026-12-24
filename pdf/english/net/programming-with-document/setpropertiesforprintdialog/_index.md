@@ -7,12 +7,6 @@ weight: 320
 url: /net/programming-with-document/setpropertiesforprintdialog/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Properties For Print Dialog
 
 ## Introduction
@@ -128,11 +122,3 @@ Duplex printing refers to printing on both sides of a page, which can save paper
 
 ### Where can I find support for Aspose.PDF?
 You can access support through the [Aspose forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

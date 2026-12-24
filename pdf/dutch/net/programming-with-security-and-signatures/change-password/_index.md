@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wachtwoord wijzigen in PDF-bestand
 
 ## Invoering
@@ -129,11 +123,3 @@ U kunt een lus gebruiken om meerdere PDF's te verwerken als deze zich in een map
 
 ### Waar kan ik meer informatie vinden over Aspose.PDF?
 Voor gedetailleerde documentatie, ga naar [Aspose.Referentie](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

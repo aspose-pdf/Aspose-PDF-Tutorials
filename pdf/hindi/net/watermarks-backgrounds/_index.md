@@ -5,12 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET के लिए पीडीएफ वॉटरमार्क और पृष्ठभूमि ट्यूटोरियल
 
 .NET डेवलपर्स के लिए हमारे Aspose.PDF वॉटरमार्क और बैकग्राउंड ट्यूटोरियल के साथ दस्तावेज़ ब्रांडिंग और सुरक्षा में महारत हासिल करें। ये व्यावहारिक गाइड प्रदर्शित करते हैं कि टेक्स्ट और इमेज वॉटरमार्क कैसे जोड़ें, कस्टम बैकग्राउंड लागू करें, पेज डेकोरेशन एलिमेंट्स लागू करें और पारदर्शिता और पोजिशनिंग को नियंत्रित करें। प्रत्येक ट्यूटोरियल में काम करने वाले C# कोड उदाहरण शामिल हैं जो दिखाते हैं कि पठनीयता बनाए रखते हुए दस्तावेज़ की स्थिति, स्वामित्व या गोपनीयता को इंगित करने के लिए पेशेवर दिखने वाले वॉटरमार्क और बैकग्राउंड के साथ अपने PDF दस्तावेज़ों को कैसे बढ़ाया जाए।
@@ -54,11 +48,3 @@ Aspose.PDF नेट के लिए एक कोड ट्यूटोरि�
 - [नेट के लिए Aspose.PDF डाउनलोड करें](https://releases.aspose.com/pdf/net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

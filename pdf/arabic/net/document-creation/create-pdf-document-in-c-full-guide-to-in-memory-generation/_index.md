@@ -22,10 +22,6 @@ title: إنشاء مستند PDF في C# – دليل كامل للتوليد د
 url: /ar/net/document-creation/create-pdf-document-in-c-full-guide-to-in-memory-generation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF في C# – دليل كامل لإنشاء الذاكرة داخلية
 
 هل تساءلت يوماً كيف **تنشئ مستند pdf** بالكامل في الذاكرة دون لمس نظام الملفات؟ لست وحدك—المطورون الذين يبنون خدمات ويب، عمال خلفية، أو وظائف خالية من الخادم يسألون ذلك باستمرار. الخبر السار هو أنه باستخدام Aspose.Pdf يمكنك إنشاء PDF، إضافة صفحة PDF فارغة، تعديل قاموس الموارد الخاص بها، والاحتفاظ بكل ذلك في الذاكرة RAM حتى تقرر ما ستفعله به.
@@ -249,8 +245,3 @@ resourcesEditor["ExtGState2"] = new CosPdfDictionary { {"ca", new CosPdfNumber(0
 لا تتردد في التجربة، كسر الأشياء، ثم إصلاحها—هذه أسرع طريقة لاستيعاب معالجة PDF. إذا واجهت أي عائق، توثيق Aspose.Pdf هو رفيق ممتاز، لكن النمط الموضح هنا يغطي حوالي 90 % من السيناريوهات اليومية.
 
 برمجة سعيدة، واستمتع بحرية **إنشاء pdf في الذاكرة** دون الحاجة إلى لمس نظام الملفات!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Chiều Rộng Bảng Trong Tệp PDF
 
 ## Giới thiệu
@@ -140,11 +134,3 @@ Bạn có thể mua giấy phép thông qua [trang mua hàng](https://purchase.a
 
 ### Yêu cầu hệ thống cho Aspose.PDF là gì?  
 Bạn cần một môi trường phát triển tương thích với .NET. Các yêu cầu cụ thể có thể được tìm thấy trên [Trang tài liệu Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

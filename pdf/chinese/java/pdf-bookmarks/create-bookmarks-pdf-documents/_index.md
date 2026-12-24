@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文档中创建书签
-
 
 ## 介绍
 
@@ -107,11 +100,3 @@ pdfDocument.save("output.pdf");
 ### 在哪里可以找到更多文档和示例？
 
 您可以在 Aspose 文档网站上访问全面的文档和各种示例 [这里](https://reference.aspose.com/pdf/java/)。它是掌握 Aspose.PDF for Java 的宝贵资源。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

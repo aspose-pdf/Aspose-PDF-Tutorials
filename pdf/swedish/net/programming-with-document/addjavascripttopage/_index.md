@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till Java-skript till PDF-fil
 
 ## Introduktion
@@ -135,11 +129,3 @@ De flesta JavaScript-åtgärder fungerar i PDF-läsare som stöder interaktiva P
 
 ### Kan jag utlösa JavaScript-åtgärder baserat på användarinmatning i PDF-filen?
 Ja, du kan binda JavaScript till formulärfält för att utlösa åtgärder baserat på användarinmatning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

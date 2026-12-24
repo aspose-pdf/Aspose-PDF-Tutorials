@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chiều rộng dòng chú thích lnk
 
 ## Giới thiệu
@@ -156,11 +150,3 @@ Chắc chắn rồi! Bạn có thể thêm bao nhiêu chú thích mực tùy th�
 
 ### Làm thế nào để xóa chú thích bằng mực khỏi tệp PDF?  
 Bạn có thể xóa chú thích bằng cách sử dụng `doc.Pages[1].Annotations.Delete(a1)` phương pháp, nơi `a1` là đối tượng chú thích của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

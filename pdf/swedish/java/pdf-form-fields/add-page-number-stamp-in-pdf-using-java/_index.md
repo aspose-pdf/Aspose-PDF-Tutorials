@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till sidnummerstämpel i PDF med Java
-
 
 ## Introduktion till att lägga till sidnummerstämpel i PDF med Java
 
@@ -111,11 +104,3 @@ Ja, Aspose.PDF för Java tillåter omfattande anpassning av sidnummerstämpeln. 
 ### Är Aspose.PDF för Java kompatibel med olika PDF-versioner?
 
 Absolut! Aspose.PDF för Java stöder olika PDF-versioner, vilket säkerställer kompatibilitet med en mängd olika dokument, oavsett PDF-version.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

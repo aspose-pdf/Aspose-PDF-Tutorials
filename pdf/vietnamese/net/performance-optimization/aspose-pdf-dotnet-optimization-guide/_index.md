@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn toàn diện về tối ưu hóa PDF trong .NET bằng Aspose.PDF
 
 ## Giới thiệu
@@ -215,12 +208,3 @@ Khám phá các tính năng nâng cao hơn như điền biểu mẫu, trích xu�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để tối ưu hóa PDF hiệu quả bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skonfiguruj klucze licencyjne z licznikiem w pliku PDF
 
 ## Wstęp
@@ -117,12 +111,3 @@ Jeśli licencja licznikowa nie jest ustawiona prawidłowo, Twoja aplikacja może
 
 ### Czy mogę przełączać się między różnymi typami licencji w Aspose.PDF?  
 Tak, Aspose.PDF pozwala na przełączanie się pomiędzy różnymi typami licencji (zwykłą i taryfikowaną) poprzez skonfigurowanie odpowiednich kluczy licencyjnych w aplikacji.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

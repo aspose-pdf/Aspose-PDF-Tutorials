@@ -63,11 +63,6 @@ url: /it/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere segnalibri ai PDF usando Aspose.PDF per Java
 
 ## Introduzione
@@ -246,17 +241,8 @@ A: Dopo il salvataggio, apri il PDF in qualsiasi visualizzatore e controlla il p
 **Testato con:** Aspose.PDF for Java v25.3  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come creare segnalibri PDF e gestire la navigazione usando Aspose.PDF per Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Esportare segnalibri PDF in XML usando Aspose.PDF per Java: Guida completa](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [Creare indice PDF Java – Segnalibri e navigazione Aspose.PDF](/pdf/java/bookmarks-navigation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

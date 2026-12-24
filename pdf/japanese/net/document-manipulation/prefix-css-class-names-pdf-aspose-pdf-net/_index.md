@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF に CSS クラス名をプレフィックスとして追加する方法
 
 ## 導入
@@ -173,11 +166,3 @@ CSS クラス名にプレフィックスを付けると便利な実際の使用�
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 これらのリソースを参照して理解を深め、プロジェクトで Aspose.PDF for .NET の機能を拡張してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

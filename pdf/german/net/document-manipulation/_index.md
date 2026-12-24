@@ -5,23 +5,11 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorials zur PDF-Dokumentbearbeitung für Aspose.PDF .NET
 
 Meistern Sie die PDF-Dokumentenbearbeitung mit unseren ausführlichen Aspose.PDF .NET-Tutorials. Diese Schritt-für-Schritt-Anleitungen zeigen Ihnen, wie Sie mit der Dokumentstruktur arbeiten, vorhandene PDFs ändern, Dokumente teilen und zusammenführen, Seiten hinzufügen und entfernen sowie Ihre PDF-Inhalte programmgesteuert organisieren. Jedes Tutorial enthält funktionierende C#-Codebeispiele, Implementierungshinweise und Best Practices, die Ihnen helfen, Anwendungen zu erstellen, die PDF-Dokumente effizient mit sauberem, wartungsfreundlichem Code bearbeiten.
 
 ## Verfügbare Tutorials
-
-{{< tutorial-card link="./compare-pdfs/" title="PDFs vergleichen und ein hervorgehobenes Diff‑Dokument mit Aspose.PDF für .NET erzeugen" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-forms/" title="PDF‑Formulare vergleichen und JSON‑ & visuelles Diff mit Aspose.Pdf für .NET erzeugen" imgSrc="./compare-pdf-forms/images/thumb.png" >}}
-
-{{< tutorial-card link="./exclude-areas/" title="PDFs vergleichen, während bestimmte Bereiche ignoriert werden, mit Aspose.Pdf für .NET" imgSrc="./exclude-areas/images/thumb.png" >}}
 
 ### [Fügen Sie mit Aspose.PDF für .NET Datums- und Zeitstempel zu PDFs hinzu](./aspose-pdf-net-date-time-stamps-annotations/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET effizient Datums- und Zeitstempel sowie Anmerkungen in Ihre PDF-Dokumente einfügen. Optimieren Sie Ihr Dokumentenmanagement mit diesen leicht verständlichen Schritten.
@@ -43,7 +31,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET Seitenumbrüche in PDF-Dokumente 
 
 ### [Rechtecke hinzufügen und PDF-Seiten konfigurieren mit Aspose.PDF .NET: Ein umfassender Leitfaden](./aspose-pdf-net-add-rectangles-configure-pages/)
 Meistern Sie das Hinzufügen von Rechtecken und Konfigurieren von Seiten in PDFs mit Aspose.PDF für .NET. Folgen Sie dieser Anleitung, um Techniken zur Dokumentbearbeitung effektiv zu erlernen.
-
 
 ### [Aspose.PDF .NET: PDF-Ränder festlegen und Kopf-/Fußzeilen anpassen](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
 Meistern Sie das Festlegen von Seitenrändern und Anpassen von Kopf- und Fußzeilen in Ihren PDFs mit Aspose.PDF für .NET. Folgen Sie dieser ausführlichen Anleitung, um die Konsistenz des Dokumentlayouts zu verbessern.
@@ -273,7 +260,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET dynamische PDF-Kopfzeilen mit Tab
 ### [PDF-Verkettung mit Aspose.PDF für .NET meistern: Ein umfassender Leitfaden](./mastering-pdf-concatenation-aspose-net-guide/)
 Erfahren Sie, wie Sie mehrere PDF-Dateien mit Aspose.PDF für .NET nahtlos verketten. Diese Anleitung behandelt die Einrichtung, Verkettung und den Umgang mit beschädigten Dateien.
 
-
 ### [PDF-Manipulation meistern: Ein umfassender Leitfaden zur Verwendung von Aspose.PDF für .NET](./aspose-pdf-net-manipulation-guide/)
 Erfahren Sie, wie Sie PDFs mit Aspose.PDF für .NET effizient bearbeiten. Von der Einrichtung bis zu erweiterten Funktionen deckt dieser Leitfaden alles ab, was Sie für die Dokumentenautomatisierung benötigen.
 
@@ -316,7 +302,6 @@ Erfahren Sie, wie Sie PDF-Seiten mit Aspose.PDF für .NET in separate Dateien au
 ### [PDF-Dateien mit Aspose.PDF .NET teilen und erstellen | Handbuch zur Dokumentbearbeitung](./split-create-pdf-aspose-pdf-net/)
 Erfahren Sie, wie Sie mehrseitige PDFs mit Aspose.PDF für .NET aufteilen und neue PDF-Dateien erstellen. Folgen Sie dieser umfassenden Anleitung mit Codebeispielen.
 
-
 ### [PDFs mit Aspose vergleichen – Schritt‑für‑Schritt‑Anleitung](./how-to-compare-pdfs-with-aspose-step-by-step-guide/)
 Erfahren Sie, wie Sie PDFs mit Aspose vergleichen, um Unterschiede zu erkennen, mithilfe von C#‑Beispielen Schritt für Schritt.
 
@@ -347,9 +332,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF-Layer in C# zusammenführen u
 ### [Wie man PDF-Dateien mit Aspose.Pdf repariert – Vollständige Anleitung](./how-to-fix-pdf-files-with-aspose-pdf-complete-guide/)
 Erfahren Sie, wie Sie beschädigte PDF-Dateien mit Aspose.Pdf reparieren und wiederherstellen – Schritt‑für‑Schritt‑Anleitung.
 
-
-
-
 ### [Wie Sie ein modifiziertes PDF speichern und Bates-Nummerierung in C# hinzufügen](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 
 ## Weitere Ressourcen
@@ -359,11 +341,3 @@ Erfahren Sie, wie Sie beschädigte PDF-Dateien mit Aspose.Pdf reparieren und wie
 - [Laden Sie Aspose.PDF für Net herunter](https://releases.aspose.com/pdf/net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

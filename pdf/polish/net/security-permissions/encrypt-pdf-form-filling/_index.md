@@ -71,23 +71,11 @@ og_description: Zabezpiecz swój PDF przy użyciu AES‑256 i pozwól użytkowni
 og_image_alt: Zrzut ekranu przedstawiający kod Aspose.Pdf dla .NET, który szyfruje plik PDF i ogranicza go wyłącznie do wypełniania formularzy
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaszyfruj PDF, aby zezwalał wyłącznie na wypełnianie formularzy, używając Aspose.Pdf dla .NET
 W tym samouczku dowiesz się, jak otworzyć istniejący plik PDF za pomocą Aspose.Pdf dla .NET, zastosować szyfrowanie AES‑256, ustawić hasła widza i właściciela oraz ograniczyć uprawnienia dokumentu tak, aby odbiorcy mogli jedynie wypełniać pola formularza. Takie podejście jest przydatne, gdy trzeba zabezpieczyć zawartość, jednocześnie pozwalając użytkownikom na wypełnianie interaktywnych formularzy. Kod przeprowadza przez każdy krok i zapisuje zabezpieczony plik PDF gotowy do dystrybucji.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -125,12 +113,3 @@ A: Tak. Pierwszy argument to hasło użytkownika (widza), które przyznaje ogran
 
 **Q: Co się stanie, jeśli plik PDF źródłowy jest już zabezpieczony hasłem?**  
 A: Aspose.Pdf zgłosi wyjątek przy próbie otwarcia już zaszyfrowanego pliku; najpierw należy otworzyć go przy użyciu istniejącego hasła, usunąć lub zmodyfikować ochronę, a następnie zastosować nowe ustawienia szyfrowania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET onder de knie krijgen: digitale handtekeningen in PDF-bestanden verifiëren
 
 In het huidige digitale tijdperk is het cruciaal om de authenticiteit en integriteit van uw documenten te garanderen. Of u nu een ontwikkelaar bent die werkt aan beveiligde documentbeheersystemen of iemand die digitale handtekeningen moet verifiëren voor compliance-doeleinden, de juiste tools kunnen het verschil maken. Deze tutorial begeleidt u bij het gebruik van Aspose.PDF .NET om digitale handtekeningen in PDF-bestanden te verifiëren, zodat uw documenten authentiek en fraudebestendig zijn.
@@ -152,12 +145,3 @@ Als volgende stap kunt u overwegen om meer functies te verkennen die Aspose.PDF 
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 
 Met deze hulpmiddelen bent u goed toegerust om digitale handtekeningen in uw PDF-documenten te verifiëren met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

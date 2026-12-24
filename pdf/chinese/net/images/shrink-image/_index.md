@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PDF 中通过压缩图像来优化 PDF
  
 优化 PDF 文件对于减小文件大小并保持文档质量至关重要。使用 Aspose.PDF for .NET，您可以使用内置的优化选项高效地压缩 PDF 中的图像。本指南演示了一个简单的 C# 示例，其中加载 PDF 文件、启用图像压缩、调整质量设置并保存优化后的文档。按照这些步骤操作，您可以确保您的 PDF 保持轻量且易于共享，同时又不影响清晰度。  
  
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/images/shrink-image" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 安装说明：  
 要使用 Aspose.PDF for .NET，请按照以下步骤操作：  
@@ -54,11 +42,3 @@
 API 参考： [Aspose.PDF for .NET API](https://reference.aspose.com/pdf/net/)  
 免费试用： [Aspose 免费试用](https://releases.aspose.com/)  
 支持论坛： [Aspose 支持](https://forum.aspose.com/c/pdf/10) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

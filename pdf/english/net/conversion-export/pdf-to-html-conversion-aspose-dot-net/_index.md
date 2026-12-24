@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering PDF to HTML Conversion with Resource Embedding Using Aspose.PDF for .NET
 
 ## Introduction
@@ -190,11 +183,3 @@ A5: Profile your application, manage memory efficiently, and consider reducing t
 - **Support Forum**: [Aspose Support Community](https://forum.aspose.com/c/pdf/10)
 
 By following this guide, you're well on your way to mastering PDF to HTML conversions with embedded resources using Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

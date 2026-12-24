@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszerkezeti elemek PDF fájlban
 
 ## Bevezetés
@@ -165,11 +159,3 @@ A címkézett tartalom használata hatékonyan javítja a PDF-ek akadálymentes�
 
 ### Létrehozhatok PDF fájlokat más programozási nyelveken az Aspose segítségével?  
 Igen, az Aspose különféle programozási nyelvekhez kínál könyvtárakat, beleértve a Java-t, a Python-t és egyebeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

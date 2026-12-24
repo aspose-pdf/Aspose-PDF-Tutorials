@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar HTML usando DOM
 
 ## Introducción
@@ -145,11 +139,3 @@ Puede controlar el posicionamiento mediante propiedades de margen como `Margin.T
 
 ### ¿Qué tipos de etiquetas HTML son compatibles?
 La mayoría de las etiquetas HTML estándar como `<p>`, `<b>`, `<i>`, `<table>`, y otros son compatibles, lo que lo hace flexible para distintos tipos de contenido.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

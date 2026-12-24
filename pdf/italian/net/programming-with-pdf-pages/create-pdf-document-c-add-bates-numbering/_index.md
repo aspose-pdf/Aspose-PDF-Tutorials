@@ -22,10 +22,6 @@ title: Crea documento PDF in C# – Aggiungi numerazione Bates
 url: /it/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea documento PDF C# – Aggiungi numerazione Bates
 
 Ti è mai capitato di **creare un documento PDF C#** e poi etichettare ogni pagina con un identificatore univoco per scopi legali o di archiviazione? Non sei l’unico: studi legali, tribunali e grandi aziende chiedono costantemente “Come aggiungo i numeri Bates ai miei PDF automaticamente?”. La buona notizia è che, con poche righe di codice, puoi generare un PDF, spargere i numeri Bates su ogni pagina e salvare il risultato senza aprire mai un editor.
@@ -185,8 +181,3 @@ Pronto per il passo successivo? Prova a combinarlo con la funzionalità **waterm
 Buona programmazione, e che i tuoi PDF siano sempre perfettamente numerati! 
 
 ![Screenshot di un visualizzatore PDF che mostra create pdf document c# with Bates numbers applied](image-placeholder.png "create pdf document c# with Bates numbers")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

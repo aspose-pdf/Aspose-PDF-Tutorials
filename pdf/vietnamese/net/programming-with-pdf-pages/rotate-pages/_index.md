@@ -64,23 +64,11 @@ og_description: Tìm hiểu cách lật ngược tất cả các trang của PDF
 og_image_alt: Hướng dẫn cách xoay mỗi trang của PDF 180 độ bằng Aspose.Pdf cho .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xoay Mỗi Trang PDF 180° Bằng Aspose.Pdf cho .NET
 Hướng dẫn này cho thấy cách xoay mỗi trang của một tài liệu PDF hiện có 180 độ bằng lớp Aspose.Pdf Document. Bằng cách áp dụng phép quay toàn trang, bạn có thể nhanh chóng sửa các bản quét ngược hoặc định hướng lại tài liệu mà không cần tạo lại. Ví dụ được viết bằng C# và chạy trên nền tảng .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -118,12 +106,3 @@ A: Bộ sưu tập `Pages` của Aspose.Pdf bắt đầu từ 1, nhưng iterator
 
 **Q: PDF gốc có bị ghi đè nếu tôi dùng cùng tên tệp cho `destinationFile` không?**  
 A: Gọi `pdfDoc.Save(destinationFile)` sẽ ghi đè bất kỳ tệp nào đã tồn tại cùng tên, vì vậy hãy dùng tên tệp khác hoặc sao lưu bản gốc nếu bạn cần giữ lại.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

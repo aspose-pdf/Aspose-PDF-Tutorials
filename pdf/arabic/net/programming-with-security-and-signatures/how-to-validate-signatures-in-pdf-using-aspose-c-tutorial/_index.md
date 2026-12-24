@@ -23,10 +23,6 @@ title: كيفية التحقق من صحة التوقيعات في ملفات PD
 url: /ar/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التحقق من صحة التوقيعات في PDF باستخدام Aspose – دليل C#  
 
 هل تساءلت يومًا **كيف تتحقق من صحة التوقيعات** داخل ملف PDF استلمته للتو؟ ربما الملف يدعي أنه موقع، لكنك تحتاج إلى التأكد من أن التوقيع لم يتعرض للتلاعب. في هذا الدليل سنستعرض مثالًا كاملًا جاهزًا للتنفيذ ي **يفحص حالة توقيع PDF الرقمي**، **يُصادق على توقيعات PDF**، وحتى يوضح لك كيفية **التحقق من كود توقيع PDF بـ C#** باستخدام Aspose.PDF.  
@@ -222,8 +218,3 @@ dotnet run
 
 - **توقيع ملفات PDF بنفسك** – راجع دليلنا “Add a Digital Signature to PDF using Aspose”.  
 - **التحقق من توقيع PDF الرقمي** باستخدام مكتبات أخرى (مثلاً  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

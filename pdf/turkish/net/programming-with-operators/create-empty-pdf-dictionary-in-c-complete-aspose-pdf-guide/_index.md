@@ -36,10 +36,6 @@ title: C#'ta Boş PDF Sözlüğü Oluşturma – Tam Aspose.Pdf Rehberi
 url: /tr/net/programming-with-operators/create-empty-pdf-dictionary-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Boş PDF Sözlüğü Oluşturma – Tam Aspose.Pdf Rehberi
 
 Bir PDF'in grafik durumunu ayarlarken **boş PDF sözlüğü** girdileri oluşturmanız gerektiğini hiç merak ettiniz mi? Tek değilsiniz—birçok geliştirici, opaklık ya da karışım modlarını programatik olarak ayarlamaya çalışırken bu soruna takılıyor. Bu öğreticide, mevcut bir PDF'in *ExtGState* sözlüğüne yeni bir grafik durumu enjekte etmenin tam çözümünü Aspose.Pdf for C# kullanarak adım adım göstereceğiz.
@@ -254,8 +250,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak ya
 
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

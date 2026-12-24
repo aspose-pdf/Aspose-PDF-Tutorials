@@ -46,10 +46,6 @@ title: Aspose.Pdf.AI ile özet PDF oluşturma – adım adım rehber
 url: /tr/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf.AI ile Özet PDF Oluşturma – Adım Adım Kılavuz
 
 Mevcut bir belgeden **özet PDF oluşturmanız** gerekiyorsa, Aspose.Pdf.AI bunu basitleştirir. Bu kılavuz, **AI ile PDF özetleme**, düz metin özetini almayı ve sonucu yeni bir PDF dosyası olarak kaydetmeyi gösterir.
@@ -272,8 +268,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 
 - [C#'ta OpenAI istemcisi oluşturma ve PDF özeti üretme](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [C#'ta Aspose.Pdf.AI ile PDF'yi özetleme](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

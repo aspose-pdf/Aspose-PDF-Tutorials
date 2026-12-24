@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir l'alignement dans le fichier PDF
 
 ## Introduction
@@ -183,11 +177,3 @@ Absolument ! Vous pouvez accéder à une version d'essai gratuite d'Aspose.PDF 
 
 ### Où puis-je trouver de l'aide pour Aspose.PDF ?  
 Vous pouvez trouver de l'aide et du soutien sur le [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

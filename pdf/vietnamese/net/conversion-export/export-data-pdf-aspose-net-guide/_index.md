@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xuất dữ liệu sang PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -153,11 +146,3 @@ Hãy thoải mái triển khai giải pháp này vào dự án của bạn và x
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/pdf/net/)
 
 Để được hỗ trợ thêm, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10) để kết nối với các nhà phát triển khác hoặc tìm kiếm sự trợ giúp từ nhóm hỗ trợ của Aspose. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

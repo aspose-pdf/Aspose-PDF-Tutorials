@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แยกแบบอักษรจากไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 การแยกแบบอักษรออกจากเอกสาร PDF เป็นสิ่งสำคัญสำหรับงานต่างๆ เช่น การวิเคราะห์ความสอดคล้องของเอกสาร การเตรียมไฟล์สำหรับการเก็บรักษาในรูปแบบดิจิทัล หรือการสำรวจการจัดพิมพ์ในเอกสารของคุณ คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.PDF สำหรับ .NET เพื่อแยกแบบอักษรทั้งหมดจาก PDF อย่างมีประสิทธิภาพ
@@ -147,11 +140,3 @@ foreach (Aspose.Pdf.Text.Font font in fonts)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 บทช่วยสอนนี้ให้คำแนะนำที่ครอบคลุมเกี่ยวกับการแยกแบบอักษรจาก PDF โดยใช้ Aspose.PDF สำหรับ .NET ช่วยให้มั่นใจได้ว่าฟังก์ชันการทำงานนี้จะบูรณาการเข้ากับโปรเจ็กต์ของคุณได้อย่างราบรื่น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

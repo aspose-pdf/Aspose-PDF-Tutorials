@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'de Satır İçi Yapı Elemanları
-
 
 ## Java kullanarak PDF'de Satır İçi Yapı Elemanlarına Giriş
 
@@ -220,11 +213,3 @@ Erişilebilir PDF'ler, ekran okuyucu uyumluluğu, gezinme seçenekleri ve erişi
 ### PDF'de köprü metinleri nasıl oluşturabilirim?
 
 PDF'de köprüler oluşturmak için Java için Aspose.PDF'yi kullanın `LinkAnnotation` ve bunu istediğiniz metin veya öğeyle ilişkilendirin. Köprü metni için hedef URL'yi veya eylemi belirtin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل ملفات PDF وإضافة التعليقات التوضيحية عليها باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 تُعدّ إدارة المستندات الرقمية بكفاءة أمرًا بالغ الأهمية للشركات والأفراد اليوم. يُحسّن تحويل ملفات PDF إلى صور أو تمييز النصوص من وضوح المستندات وسهولة استخدامها. يوضح هذا الدليل كيفية استخدام **Aspose.PDF لـ .NET** لهذه المهام.
@@ -187,11 +180,3 @@ using (MemoryStream ms = new MemoryStream())
 ## قسم الأسئلة الشائعة
 1. **هل يمكنني تحويل كافة صفحات ملف PDF إلى صور؟**
    نعم، قم بالمرور على كل صفحة وتطبيق عملية التحويل لاستخراج الصور من كل صفحة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

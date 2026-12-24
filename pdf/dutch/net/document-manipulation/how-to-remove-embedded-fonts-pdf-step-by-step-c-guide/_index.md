@@ -48,10 +48,6 @@ title: Hoe ingesloten lettertypen uit PDF te verwijderen – Stapsgewijze C#‑g
 url: /nl/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Embedded Fonts PDF te Verwijderen – Complete C# Tutorial
 
 Heb je je ooit afgevraagd **how to remove embedded fonts PDF** bestanden die steeds groter worden? Je bent niet de enige. In veel projecten—denk aan geautomatiseerde rapportgeneratoren of batch‑verwerkings‑pipelines—kunnen die verborgen font‑streams megabytes toevoegen zonder goede reden. Het goede nieuws? Met een paar regels C# en Aspose.Pdf kun je die fonts netjes strippen, en het resultaat is een slanker, draagbaarder document.
@@ -235,8 +231,3 @@ Heb je een ander gebruiksscenario? Misschien moet je bepaalde fonts behouden ter
 - [Unembed Fonts in PDFs Using Aspose.PDF for .NET&#58; Reduce File Size and Improve Performance](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [How to Embed and Subset Fonts in PDFs Using Aspose.PDF for .NET - A Comprehensive Guide](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [How to Remove All Attachments from a PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

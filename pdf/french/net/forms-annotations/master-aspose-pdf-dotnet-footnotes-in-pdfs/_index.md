@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.PDF .NET pour ajouter et personnaliser des notes de bas de page dans les PDF
 
 Créer des documents PDF dynamiques et informatifs nécessite souvent un contexte ou des références supplémentaires, fournis par les notes de bas de page. Qu'il s'agisse de citer des sources, de fournir des explications ou d'ajouter des données supplémentaires, les notes de bas de page sont des éléments essentiels à une documentation détaillée. Ce tutoriel vous guidera dans leur utilisation. **Aspose.PDF pour .NET** pour ajouter et personnaliser facilement des notes de bas de page dans vos PDF.
@@ -232,11 +225,3 @@ Envisagez d’explorer d’autres fonctionnalités telles que l’ajout d’hype
 ### Ressources supplémentaires
 - [Documentation Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [Forum communautaire Aspose](https://forum.aspose.com/c/pdf/9) pour du soutien et des discussions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

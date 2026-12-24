@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF의 테두리를 표로 설정
 
 ## 소개
@@ -184,11 +178,3 @@ doc.Save(dataDir);
 
 ### 표 셀에 스타일을 적용할 수 있는 방법이 있나요?  
 물론입니다! 배경색, 텍스트 스타일, 정렬 등 다양한 속성을 설정할 수 있습니다. `Cell` 물체.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

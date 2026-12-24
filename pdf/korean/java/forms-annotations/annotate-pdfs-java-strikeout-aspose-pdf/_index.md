@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF를 사용하여 Java에서 PDF에 취소선 주석을 추가하는 방법
 
 Aspose.PDF for Java를 사용하여 PDF 편집의 잠재력을 최대한 활용하세요. PDF 파일에 주석을 달고 취소선 주석을 저장하는 방법을 알아보세요. 이 종합 가이드는 문서 초기화, 텍스트 조각 검색, 주석 생성, 주석이 달린 문서 저장 방법을 안내합니다.
@@ -193,11 +188,3 @@ Aspose.PDF for Java를 사용하여 PDF에 취소선 주석을 다는 방법을 
 
 **2. Aspose.PDF for Java를 사용하여 취소선 외에도 PDF에 주석을 달 수 있나요?**
 네, 강조 표시, 밑줄 등 다양한 주석을 만들 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

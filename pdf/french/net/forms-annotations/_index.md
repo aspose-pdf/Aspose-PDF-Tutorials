@@ -5,20 +5,12 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriels sur les formulaires et annotations PDF pour Aspose.PDF .NET
 
 Maîtrisez les fonctionnalités interactives des PDF grâce à nos tutoriels complets sur les formulaires et les annotations Aspose.PDF destinés aux développeurs .NET. Ces guides pratiques vous expliquent comment créer et remplir des formulaires PDF, implémenter les fonctionnalités AcroForms et XFA, et ajouter et gérer des annotations, des commentaires et des éléments de balisage. Chaque tutoriel fournit des exemples détaillés de code C# pour la création de documents PDF interactifs prenant en charge la saisie utilisateur, la collaboration et la présentation dynamique du contenu.
 
 ## Tutoriels disponibles
 
-
-{{< tutorial-card link="./exclude-annotations/" title="Comparaison PDF côte à côte excluant les annotations avec Aspose.Pdf for .NET" imgSrc="./exclude-annotations/images/thumb.png" >}}
 ### [Ajouter des champs de formulaire aux fichiers PDF avec Aspose.PDF pour .NET : guide complet](./add-pdf-form-fields-aspose-pdf-dotnet/)
 Découvrez comment ajouter du texte, des cases à cocher, des zones de liste déroulante, des zones de liste et des champs multilignes à vos PDF avec Aspose.PDF pour .NET. Ce guide présente la configuration, des exemples de code et des conseils d'intégration.
 
@@ -36,7 +28,6 @@ Un tutoriel de code pour Aspose.PDF Net
 
 ### [Ajouter des champs de texte aux formulaires PDF avec Aspose.PDF pour .NET : guide complet](./add-textfields-pdf-aspose-dotnet-guide/)
 Découvrez comment ajouter dynamiquement des champs de texte aux formulaires PDF existants à l'aide d'Aspose.PDF pour .NET, améliorant ainsi la gestion de vos documents avec facilité et précision.
-
 
 ### [Automatisez le remplissage des formulaires PDF avec des données XML à l'aide d'Aspose.PDF pour .NET](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Apprenez à automatiser le remplissage de formulaires PDF avec Aspose.PDF et les données XML. Suivez ce guide pour une mise en œuvre efficace, des conseils de performance et des applications concrètes.
@@ -64,7 +55,6 @@ Apprenez à créer des PDF dynamiques avec des tableaux et des boutons radio ave
 
 ### [Créer un champ ComboBox PDF avec Aspose.PDF pour .NET : Guide du développeur](./create-pdf-combobox-aspose-pdf-net/)
 Apprenez à créer des documents PDF interactifs avec des champs ComboBox grâce à Aspose.PDF pour .NET. Ce guide couvre la configuration, la mise en œuvre et le dépannage.
-
 
 ### [Création de PDF interactifs avec Aspose.PDF .NET : implémentation d'actions de survol pour un engagement accru](./interactive-pdfs-aspose-pdf-net-hover-actions/)
 Apprenez à créer des PDF interactifs avec Aspose.PDF pour .NET en ajoutant des actions de survol. Améliorez l'engagement et la compréhension des utilisateurs dans des documents tels que des rapports, des formulaires et des manuels.
@@ -234,7 +224,6 @@ Apprenez à charger, consulter et manipuler efficacement les annotations PDF ave
 ### [Maîtriser la manipulation des champs PDF avec Aspose.PDF pour .NET : Guide complet du développeur](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Apprenez à automatiser la lecture, l'ajout, la modification et la suppression de champs dans vos PDF avec Aspose.PDF pour .NET. Idéal pour les développeurs souhaitant optimiser leurs flux de travail documentaires.
 
-
 ### [Maîtriser la manipulation des formulaires PDF dans .NET avec du texte arabe grâce à Aspose.PDF](./aspose-pdf-net-arabic-text-manipulation/)
 Apprenez à charger et modifier efficacement des formulaires PDF contenant du texte arabe avec Aspose.PDF pour .NET. Simplifiez la gestion de vos documents multilingues en toute simplicité.
 
@@ -284,11 +273,3 @@ Découvrez comment mettre à jour les annotations PDF par programmation avec Asp
 - [Télécharger Aspose.PDF pour Internet](https://releases.aspose.com/pdf/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

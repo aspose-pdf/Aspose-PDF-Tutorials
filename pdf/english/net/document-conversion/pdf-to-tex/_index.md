@@ -7,12 +7,6 @@ weight: 190
 url: /net/document-conversion/pdf-to-tex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF to TeX
 
 ## Introduction
@@ -122,12 +116,3 @@ You can find support and ask questions on the [Aspose forum](https://forum.aspos
 
 ### How do I obtain a temporary license for Aspose.PDF?
 You can request a temporary license from the [purchase page](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

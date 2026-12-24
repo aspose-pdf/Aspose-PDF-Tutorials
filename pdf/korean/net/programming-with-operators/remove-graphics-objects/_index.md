@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 그래픽 개체 제거
 
 ## 소개
@@ -159,11 +153,3 @@ Aspose.PDF는 다운로드할 수 있는 무료 평가판을 제공합니다. [�
 ### Aspose.PDF에 대한 지원팀에 어떻게 문의할 수 있나요?
 
 기술 지원을 받으려면 다음을 방문하세요. [Aspose.PDF 지원 포럼](https://forum.aspose.com/c/pdf/10) 팀으로부터 도움을 받으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

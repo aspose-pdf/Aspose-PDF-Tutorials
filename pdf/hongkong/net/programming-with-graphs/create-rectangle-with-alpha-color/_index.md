@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立具有 Alpha 顏色的矩形
 
 ## 介紹
@@ -139,11 +133,3 @@ Aspose.PDF for .NET 提供免費試用。要獲得完全存取權限，您需要
 ### 如果我遇到問題，如何獲得支援？
 
 如需支持，您可以訪問 [Aspose 論壇](https://forum.aspose.com/c/pdf/10) 您可以在這裡提出問題並找到常見問題的答案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

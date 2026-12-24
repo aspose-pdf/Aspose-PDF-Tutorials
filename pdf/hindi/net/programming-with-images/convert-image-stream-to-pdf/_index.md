@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि स्ट्रीम को पीडीएफ फाइल में बदलें
 
 ## परिचय
@@ -172,11 +166,3 @@ Aspose.PDF एक सशुल्क उत्पाद है, लेकिन 
 
 ### क्या Aspose.PDF पासवर्ड-संरक्षित PDF का समर्थन करता है?
 हां, Aspose.PDF आपको पासवर्ड-संरक्षित पीडीएफ फाइलें बनाने और उनमें परिवर्तन करने की अनुमति देता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

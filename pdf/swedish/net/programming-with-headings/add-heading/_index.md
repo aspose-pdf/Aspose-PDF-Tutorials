@@ -65,23 +65,11 @@ og_description: Lär dig att skapa en PDF, ange dess språk och titel och sedan 
 og_image_alt: Guide som visar hur man lägger till en rubrik, anger språk och titel i en PDF med Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till rubrik, språk och titel i en PDF med Aspose.PDF
 Den här handledningen guidar dig genom att skapa ett nytt PDF‑dokument med Aspose.PDF for .NET, tilldela ett standardspråk och en dokumenttitel samt infoga en rubrik på nivå 1. Du får se hur du arbetar med klasserna Document, ITaggedContent, StructureElement och HeaderElement för att producera en korrekt taggad PDF som är lämplig för tillgänglighetsverktyg.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -122,12 +110,3 @@ A: `SetTitle` skriver den angivna strängen till PDF‑filens dokumentmetadata�
 
 **Q: Vad händer om jag utelämnar `rootElement.AppendChild(header)`?**  
 A: Rubrik‑elementet kommer inte att läggas till i det logiska strukturträdet, så det visas inte i PDF‑utdata och känns inte igen som en rubrik av tillgänglighetsverktyg.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

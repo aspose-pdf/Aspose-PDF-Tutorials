@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm tệp đính kèm vào PDFA
 
 ## Giới thiệu
@@ -131,11 +125,3 @@ Bạn có thể kiểm tra tính tuân thủ của PDF với các tiêu chuẩn 
 
 ### Có thể xóa tệp đính kèm khỏi tài liệu PDF không?  
 Có, bạn có thể xóa tệp đính kèm khỏi tài liệu PDF bằng Aspose.PDF bằng cách truy cập `EmbeddedFiles` thu thập và loại bỏ cụ thể `FileSpecification`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

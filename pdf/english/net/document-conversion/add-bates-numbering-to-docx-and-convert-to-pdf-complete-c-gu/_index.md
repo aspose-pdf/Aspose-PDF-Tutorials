@@ -23,10 +23,6 @@ title: Add Bates Numbering to DOCX and Convert to PDF – Complete C# Guide
 url: /net/document-conversion/add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Bates Numbering to DOCX and Convert to PDF – Complete C# Guide
 
 Ever needed to **add bates numbering** to a legal brief but weren’t sure how to automate it? You’re not the only one. In many firms the manual process of stamping each page is a real time‑suck, and the risk of a missed number can be costly.  
@@ -228,8 +224,3 @@ Each of these topics builds on the same core concepts—loading a document, conf
 We’ve walked through a complete, end‑to‑end solution for **add bates numbering** to a DOCX file, **convert docx to pdf**, and **save document as pdf** with custom, sequential page numbers. The code is short, the dependencies are minimal, and the approach is flexible enough for both small law‑firm projects and large‑scale enterprise pipelines.
 
 Give it a spin, tweak the prefix, experiment with number formats, and you’ll have a robust tool in your developer toolbox. If you run into quirks or have ideas for further automation, drop a comment below—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

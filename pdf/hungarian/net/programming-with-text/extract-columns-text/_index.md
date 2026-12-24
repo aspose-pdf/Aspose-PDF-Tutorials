@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oszlopok szövegének kinyerése PDF fájlból
 
 ## Bevezetés
@@ -139,11 +133,3 @@ Igen, de OCR (optikai karakterfelismerő) technológiát kell használnod. Az As
 
 ### Hogyan kezeljek több ezer oldalas, nagyméretű PDF fájlokat?  
 Nagy PDF-ek esetén a dokumentumot darabokban dolgozza fel, egyszerre csak néhány oldalról nyerve ki a szöveget, így elkerülhető a magas memóriahasználat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία συνδέσμου εφαρμογής σε αρχείο PDF
 
 ## Εισαγωγή
@@ -159,11 +153,3 @@ Console.WriteLine("\nApplication link created successfully.\nFile saved at " + d
 
 ### Πώς μπορώ να λάβω προσωρινή άδεια για την Aspose;  
 Μπορείτε να λάβετε προσωρινή άδεια από [αυτή η σελίδα](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

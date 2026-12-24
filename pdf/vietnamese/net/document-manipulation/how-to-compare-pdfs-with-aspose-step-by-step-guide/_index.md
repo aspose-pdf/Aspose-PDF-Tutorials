@@ -23,10 +23,6 @@ title: Cách so sánh PDF với Aspose – Hướng dẫn từng bước
 url: /vi/net/document-manipulation/how-to-compare-pdfs-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách so sánh pdf với Aspose – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách so sánh pdf** mà không cần lật trang thủ công chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—đánh giá tài liệu pháp lý, kiểm thử QA, hay kiểm soát phiên bản cho hợp đồng—bạn cần một công cụ so sánh trực quan đáng tin cậy, có thể phát hiện ngay cả những thay đổi nhỏ nhất. Tin tốt là gì? `GraphicalPdfComparer` của Aspose.Pdf sẽ làm phần việc nặng, và bạn có thể **lưu pdf diff** chỉ với vài dòng code.
@@ -184,8 +180,3 @@ Nếu gặp các trường hợp đặc biệt—như so sánh PDF đã quét ho
 ---
 
 *Bạn đã sẵn sàng đưa giải pháp này vào production? Tải phiên bản Aspose.Pdf NuGet mới nhất, chèn code vào dự án, và bắt đầu tự động hoá việc so sánh PDF ngay hôm nay.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

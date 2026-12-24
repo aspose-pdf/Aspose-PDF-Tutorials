@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET'i Ekler Eklemek ve PDF'leri PDF/A'ya Dönüştürmek İçin Nasıl Kullanabilirsiniz
 
 ## giriiş
@@ -182,11 +175,3 @@ Daha fazla bilgi için şu kaynaklara bakın:
 - [Destek Forumları](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu takip ederek, Aspose.PDF for .NET kütüphanesini kullanarak PDF eklerini ve dönüşümlerini idare edebilecek donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

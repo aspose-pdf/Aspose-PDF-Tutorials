@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automaticky přizpůsobit oknu
 
 ## Zavedení
@@ -166,11 +160,3 @@ Styly tabulek a buněk můžete dále přizpůsobit pomocí vlastností, jako je
 
 ### Je možné exportovat tuto tabulku do jiných formátů než PDF?  
 Rozhodně! Aspose.PDF podporuje export do různých formátů, jako je HTML, DOCX a další.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

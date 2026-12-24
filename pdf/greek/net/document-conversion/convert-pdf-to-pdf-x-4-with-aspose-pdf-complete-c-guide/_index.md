@@ -62,10 +62,6 @@ title: Μετατροπή PDF σε PDF/X-4 με το Aspose.PDF – Πλήρης
 url: /el/net/document-conversion/convert-pdf-to-pdf-x-4-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή PDF σε PDF/X-4 με Aspose.PDF – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **μετατρέψετε PDF σε PDF/X-4** αλλά δεν ήσασταν σίγουροι ποια κλήση API θα το έκανε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν αρχίζουν να ασχολούνται με πρότυπα PDF έτοιμα για εκτύπωση.  
@@ -256,8 +252,3 @@ class ConvertToPdfX4
 - [Πώς να Μετατρέψετε PDF σε PDF/X-4 Χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Βήμα-Βήμα](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [Πώς να Μετατρέψετε PDF σε Πολυ-Σελίδα TIFF Χρησιμοποιώντας Aspose.PDF .NET - Οδηγός Βήμα-Βήμα](/pdf/english/net/conversion-export/convert-pdf-to-multi-page-tiff-aspose-dotnet/)
 - [Πώς να Μετατρέψετε Σελίδες PDF σε Εικόνες Χρησιμοποιώντας Aspose.PDF για .NET (Οδηγός Βήμα-Βήμα)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

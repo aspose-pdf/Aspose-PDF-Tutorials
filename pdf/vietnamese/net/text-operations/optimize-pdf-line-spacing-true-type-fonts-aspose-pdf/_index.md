@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ khoảng cách dòng PDF với phông chữ TrueType bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -169,12 +162,3 @@ Tối ưu hóa bằng cách quản lý tài nguyên hiệu quả, lưu trữ ph�
 - **Dùng thử miễn phí:** [Tải xuống tại đây](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời:** [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

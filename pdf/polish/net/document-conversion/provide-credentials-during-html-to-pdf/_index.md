@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podaj dane uwierzytelniające podczas konwersji HTML na PDF
 
 ## Wstęp
@@ -143,11 +137,3 @@ Za pomocą Aspose.PDF można tworzyć szeroką gamę dokumentów, w tym raporty,
 
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.PDF?
 Wsparcie i zadawanie pytań można znaleźć na stronie [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

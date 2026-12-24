@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a rotação de texto em PDFs com Aspose.PDF para .NET
 
 ## Introdução
@@ -202,11 +195,3 @@ Seguindo este guia, você aprendeu a criar e manipular texto rotacionado em um d
 - **Teste gratuito:** [Obtenha seu teste gratuito](https://releases.aspose.com/pdf/net/)
 - **Licença temporária:** [Solicitar uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** [Suporte para Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

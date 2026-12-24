@@ -7,12 +7,6 @@ weight: 80
 url: /net/programming-with-text/add-text-with-shading-colors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Text With Shading Colors In PDF File
 
 ## Introduction
@@ -124,7 +118,6 @@ The modified PDF will be saved with the name `"text_out.pdf"` in the directory y
 
 And there you have it! In just a few easy steps, you’ve successfully applied shading to text in a PDF using Aspose.PDF for .NET. Not only does this feature help highlight specific text, but it also adds a polished, professional touch to your documents. Whether you're creating visually compelling reports or simply need to make certain parts of your text stand out, this technique is a game-changer.
 
-
 ## FAQ's
 
 ### Can I apply shading to multiple text fragments at once?
@@ -141,11 +134,3 @@ You can modify properties like font size, style, and weight through the TextStat
 
 ### Can I add shading to newly added text?
 Yes, you can add new text to a PDF and apply shading using the same method covered in this guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

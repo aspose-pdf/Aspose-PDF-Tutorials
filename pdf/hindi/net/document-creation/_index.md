@@ -5,21 +5,12 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.PDF के साथ PDF दस्तावेज़ निर्माण ट्यूटोरियल
 
 हमारे दस्तावेज़ निर्माण ट्यूटोरियल .NET में प्रोग्रामेटिक रूप से PDF फ़ाइलें बनाने के लिए व्यापक मार्गदर्शन प्रदान करते हैं। स्क्रैच से PDF दस्तावेज़ बनाने, टेम्प्लेट का उपयोग करने, अन्य प्रारूपों से कनवर्ट करने और दस्तावेज़-स्तरीय गुणों को लागू करने के तरीके जानने के लिए इन चरण-दर-स्टेप मार्गदर्शिकाओं का पालन करें। इन व्यावहारिक ट्यूटोरियल में विभिन्न दस्तावेज़ निर्माण परिदृश्यों के लिए पूर्ण कोड उदाहरण शामिल हैं, जो आपको अपने .NET अनुप्रयोगों में मज़बूत PDF जनरेशन क्षमताएँ बनाने में मदद करते हैं।
 
 ## उपलब्ध ट्यूटोरियल
 
-
-{{< tutorial-card link="./create-pdf-x-3-document/" title="Aspose.Pdf for .NET का उपयोग करके तीन पृष्ठों वाला PDF/X‑3 दस्तावेज़ बनाएं" imgSrc="./create-pdf-x-3-document/images/thumb.png" >}}
-{{< tutorial-card link="./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/" title="Aspose.PDF for .NET के साथ PDF/X‑1 दस्तावेज़ कैसे बनाएं" imgSrc="./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/images/thumb.png" >}}
 ### [.NET के लिए Aspose.PDF का उपयोग करके PDF पुस्तिकाएँ बनाएँ: एक चरण-दर-स्तर मार्गदर्शिका](./aspose-pdf-net-create-booklets-tutorial/)
 .NET के लिए Aspose.PDF के साथ पेशेवर PDF पुस्तिकाएँ बनाना सीखें। यह ट्यूटोरियल सेटअप, कार्यान्वयन और व्यावहारिक अनुप्रयोगों को कवर करता है।
 ### [Aspose.PDF .NET का उपयोग करके XML और XSLT से PDF बनाएं: एक चरण-दर-चरण मार्गदर्शिका](./aspose-pdf-net-xml-xslt-to-pdfs-guide/)
@@ -63,7 +54,6 @@ PDF दस्तावेज़ बनाना, पृष्ठ जोड़न
 ### [Aspose.PDF .NET के साथ PDF बुकलेट निर्माण में महारत हासिल करें](./aspose-pdf-net-create-booklet-page-arrangement/)
 Aspose.PDF नेट के लिए एक कोड ट्यूटोरियल
 
-
 ### [खाली पृष्ठ और आयत के साथ PDF दस्तावेज़ कैसे बनाएं](./how-to-create-pdf-document-with-a-blank-page-and-rectangle/)
 खाली पृष्ठ और आयत के साथ PDF दस्तावेज़ बनाने की प्रक्रिया सीखें।
 
@@ -79,7 +69,6 @@ C# में चरण‑दर‑स्टेप PDF दस्तावेज�
 
 ### [C# में PDF दस्तावेज़ बनाना – Bates नंबरिंग जोड़ने का गाइड](./create-pdf-document-c-add-bates-numbering-guide/)
 Aspose.PDF के साथ C# में PDF में Bates नंबरिंग कैसे जोड़ें, सीखें।
-
 
 ### [PDF दस्तावेज़ बनाएं – खाली पृष्ठ जोड़ें, आयत बनाएं और सहेजें](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 Aspose.PDF .NET का उपयोग करके नया PDF बनाएं, खाली पृष्ठ जोड़ें, आयत बनाएं और फ़ाइल सहेजें।
@@ -112,11 +101,3 @@ Aspose.PDF का उपयोग करके HEIC फ़ॉर्मेट क
 - [नेट के लिए Aspose.PDF डाउनलोड करें](https://releases.aspose.com/pdf/net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

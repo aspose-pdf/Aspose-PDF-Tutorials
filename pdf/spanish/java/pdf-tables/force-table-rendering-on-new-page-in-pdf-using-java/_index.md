@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Forzar la representación de una tabla en una nueva página de un PDF mediante Java
-
 
 ## Introducción a la representación forzada de tablas en una nueva página de un PDF con Java
 
@@ -132,11 +125,3 @@ Sí, Aspose.PDF para Java es adecuado para la generación de PDF a gran escala y
 ### ¿Puedo forzar saltos de página en puntos específicos del documento PDF?
 
 Sí, puedes forzar saltos de página en puntos específicos del documento PDF manipulando el `IsInNewPage` propiedad como se demuestra en este artículo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

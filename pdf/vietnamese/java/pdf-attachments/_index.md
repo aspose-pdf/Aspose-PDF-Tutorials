@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tệp đính kèm PDF
-
 
 Tệp đính kèm PDF là một tính năng có giá trị để nâng cao nội dung và tính tương tác của tài liệu PDF của bạn. Trong loạt bài hướng dẫn của chúng tôi, được hỗ trợ bởi Aspose.PDF cho Java, chúng tôi sẽ hướng dẫn bạn quy trình quản lý tệp đính kèm PDF một cách dễ dàng. Cho dù bạn muốn thêm tệp, hình ảnh hoặc dữ liệu khác vào PDF của mình hay trích xuất tệp đính kèm từ các tài liệu hiện có, các bài hướng dẫn này sẽ trang bị cho bạn các kỹ năng để thực hiện việc đó một cách hiệu quả.
 
@@ -35,11 +28,3 @@ Tìm hiểu cách xóa tệp đính kèm khỏi PDF trong Java bằng Aspose.PDF
 Tìm hiểu cách lấy tệp đính kèm PDF trong Java bằng Aspose.PDF. Hướng dẫn từng bước với các ví dụ mã để quản lý tệp đính kèm tài liệu PDF.
 ### [Liệt kê tất cả các tệp đính kèm trong tài liệu PDF](./list-all-attachments-pdf-documents/)
 Khám phá cách liệt kê các tệp đính kèm trong PDF bằng Aspose.PDF cho Java. Hướng dẫn từng bước để trích xuất tệp đính kèm PDF dễ dàng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

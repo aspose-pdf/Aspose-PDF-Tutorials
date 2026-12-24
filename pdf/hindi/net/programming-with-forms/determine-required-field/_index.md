@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फॉर्म में आवश्यक फ़ील्ड निर्धारित करें
 
 ## परिचय
@@ -111,11 +105,3 @@ foreach (Field field in pdf.Form.Fields)
 
 ### क्या मैं संपूर्ण PDF लोड किए बिना यह निर्धारित कर सकता हूं कि कोई फ़ील्ड आवश्यक है या नहीं?
 नहीं, आपको .NET के लिए Aspose.PDF का उपयोग करके PDF के फ़ील्ड तक पहुंचने और उसका विश्लेषण करने के लिए उसे मेमोरी में लोड करना होगा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

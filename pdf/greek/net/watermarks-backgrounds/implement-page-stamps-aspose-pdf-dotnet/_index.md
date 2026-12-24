@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε σφραγίδες σελίδας σε PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 Στο σημερινό ψηφιακό τοπίο, η προγραμματιστική τροποποίηση εγγράφων PDF είναι απαραίτητη για τις επιχειρήσεις και τους προγραμματιστές. Η προσθήκη υδατογραφημάτων, λογοτύπων ή σφραγίδων διασφαλίζει τη συνέπεια σε όλα τα έγγραφα. Αυτό το σεμινάριο σας καθοδηγεί στην προσθήκη σφραγίδων σελίδας χρησιμοποιώντας το Aspose.PDF για .NET, μια ισχυρή βιβλιοθήκη για χειρισμό PDF.
@@ -154,11 +147,3 @@ fileStamp.Close();
 - **Δωρεάν δοκιμή**: [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/pdf/net/)
 - **Προσωρινή Άδεια**: [Αίτηση για Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

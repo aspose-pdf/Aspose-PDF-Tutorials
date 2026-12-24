@@ -24,10 +24,6 @@ title: Bates-számozás hozzáadása PDF-ekhez C#-val – Teljes útmutató
 url: /hu/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdfs-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates-számozás hozzáadása PDF-ekhez C#-ban – Teljes útmutató
 
 Valaha szükséged volt **add bates numbering** egy PDF-re, de nem tudtad, hol kezdjed? Nem vagy egyedül – jogi csapatok, auditorok és mindenki, aki nagy dokumentumkészletekkel dolgozik, rendszeresen szembesül ezzel a problémával. A jó hír? Néhány C# sorral automatikusan fel tudod tüntetni minden oldalra egy egyedi azonosítót, és közben megtanulod, **how to add custom page numbers**.
@@ -217,8 +213,3 @@ Most megmutattuk, hogyan lehet **add bates numbering** egy PDF-re C# használat�
 Mi a következő lépés? Próbáld meg kombinálni egy kötegelt feldolgozóval, amely végigjár egy PDF-mappát, vagy kísérletezz különböző előtagokkal minden eset típushoz. Érdemes lehet több PDF-et egyesíteni a számozás után – hasznos átfogó ügyféltárgyak összeállításához.
 
 Van kérdésed a szélsőséges esetekkel kapcsolatban, vagy szeretnéd látni, hogyan lehet a számokat a láblécbe helyezni a fejléc helyett? Hagyj egy megjegyzést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

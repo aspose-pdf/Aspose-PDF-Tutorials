@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betűtípusok kinyerése PDF-ből Aspose.PDF Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -138,11 +133,3 @@ V5: Igen, az Aspose hasonló funkciókat kínál többek között .NET-ben és C
 - **Ingyenes próbaverzió:** [Aspose.PDF Ingyenes próbaverzió](https://releases.aspose.com/pdf/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

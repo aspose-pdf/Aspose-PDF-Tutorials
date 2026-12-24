@@ -86,23 +86,11 @@ og_description: Tüm açıklama işaretlerini atlayan yan yana bir PDF diff'i ç
 og_image_alt: Aspose.Pdf for .NET kullanarak açıklama bölgelerini hariç tutan yan yana PDF karşılaştırmasını gösteren rehber
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET ile Açıklamaları Hariç Tutan Yan Yana PDF Karşılaştırması
 Bu öğretici, Aspose.Pdf for .NET kullanarak iki PDF dosyasını herhangi bir açıklama içeriğini yok sayarak nasıl karşılaştıracağınızı gösterir. Her belgeden tüm açıklamaların sınırlama kutularını çıkarır, bu bölgeleri SideBySideComparisonOptions'a aktarır ve ardından yan yana bir karşılaştırma çalıştırır. Sonuç, yalnızca açıklama dışı değişiklikleri vurgulayan bir diff PDF'dir.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/forms-annotations/exclude-annotations" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -143,12 +131,3 @@ A: Evet, `compareOpts.ExcludeTables = true;` olarak ayarlayın – bu bayrak `Ex
 
 **Q: Bir açıklamanın `Rect` özelliği null ise – kod bir istisna fırlatır mı?**  
 A: Kod, listeye eklemeden önce `if (a != null && a.Rect != null)` kontrolünü yapar, bu yüzden null dikdörtgenler basitçe atlanır ve hiçbir istisna fırlatılmaz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

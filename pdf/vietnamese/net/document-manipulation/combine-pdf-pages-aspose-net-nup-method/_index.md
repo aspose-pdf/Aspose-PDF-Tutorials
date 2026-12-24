@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kết hợp hiệu quả các trang PDF bằng Aspose.PDF cho .NET: Hướng dẫn phương pháp N-Up
 
 ## Giới thiệu
@@ -148,11 +141,3 @@ Sẵn sàng áp dụng những gì đã học vào thực tế? Hãy thử nghi�
 - **Mua**: Nhận giấy phép cho các sản phẩm Aspose thông qua [Trang mua hàng](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí**: Hãy thử các tính năng của Aspose.PDF với bản dùng thử miễn phí từ [Trang phát hành](https://releases.aspose.com/pdf/net/).
 - **Ủng hộ**: Nhận trợ giúp và chia sẻ các truy vấn trên [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

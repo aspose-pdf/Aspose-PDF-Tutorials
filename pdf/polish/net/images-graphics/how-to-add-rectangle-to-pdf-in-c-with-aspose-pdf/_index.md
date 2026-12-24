@@ -33,10 +33,6 @@ title: Jak dodać prostokąt do PDF w C# przy użyciu Aspose.Pdf
 url: /pl/net/images-graphics/how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać prostokąt do PDF w C# przy użyciu Aspose.Pdf
 
 Jeśli potrzebujesz **dodać prostokąt do PDF** w aplikacji C#, ten przewodnik pokaże dokładne kroki. Załadujesz dokument PDF, uzyskasz dostęp do pierwszej strony, utworzysz kształt prostokąta i zapiszesz zmiany na dysku. Rozwiązanie działa z Aspose.Pdf .NET 2024‑R2 i nie wymaga dodatkowych narzędzi.
@@ -211,9 +207,3 @@ Teraz wiesz, jak **dodać prostokąt do PDF** w C# poprzez załadowanie
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

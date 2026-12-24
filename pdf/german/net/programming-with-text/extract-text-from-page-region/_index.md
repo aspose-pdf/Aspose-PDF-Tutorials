@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Seitenbereich in PDF-Datei extrahieren
 
 ## Einführung
@@ -131,11 +125,3 @@ Ja, Sie können `TextFragmentAbsorber` zur schlüsselwortbasierten Textextraktio
 
 ### Wie extrahiere ich Text aus einer verschlüsselten PDF-Datei?
 Sie müssen die PDF-Datei zuerst durch Eingabe des richtigen Kennworts entschlüsseln und dann mit der Textextraktion fortfahren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

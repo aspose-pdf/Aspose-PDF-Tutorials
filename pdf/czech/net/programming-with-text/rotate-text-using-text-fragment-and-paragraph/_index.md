@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otočení textu pomocí fragmentu textu a odstavce
 
 ## Zavedení
@@ -191,11 +185,3 @@ Text můžete otočit nastavením `Rotation` majetek `TextFragment` objekt, jak 
 ### Kde najdu podporu pro Aspose.PDF?
 
 V případě jakékoli podpory nebo dotazů můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

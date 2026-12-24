@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meningkatkan PDF dengan Anotasi Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap
 ## Perkenalan
 Meningkatkan dokumen PDF Anda dengan anotasi yang informatif dan menarik secara visual dapat meningkatkan kejelasan dan kegunaannya secara signifikan. Baik Anda menyoroti poin-poin penting atau memberikan konteks tambahan, anotasi keterangan merupakan solusi yang efektif. Dalam tutorial ini, kami akan memandu Anda menggunakan Aspose.PDF untuk .NET guna membuat FreeTextAnnotations dengan keterangan dan mengimpor anotasi XFDF.
@@ -161,12 +154,3 @@ Dalam tutorial ini, kami mengeksplorasi cara menambahkan anotasi callout menggun
 ## Bagian FAQ
 **T: Apa tujuan utama menggunakan Aspose.PDF untuk .NET?**
 A: Memungkinkan pengembang membuat, memanipulasi, dan memberi anotasi pada berkas PDF secara terprogram.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

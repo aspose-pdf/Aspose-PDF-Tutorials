@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc biên tập PDF với Aspose.PDF .NET: Hướng dẫn toàn diện để xử lý tài liệu an toàn
 
 Trong thời đại kỹ thuật số, việc xử lý thông tin nhạy cảm một cách an toàn là tối quan trọng, đặc biệt là khi xử lý các tài liệu PDF có chứa dữ liệu bí mật. Nếu bạn đã từng đối mặt với thách thức trong việc biên tập các khu vực cụ thể trong PDF mà không làm thay đổi cấu trúc hoặc định dạng của nó, thì hướng dẫn này dành cho bạn. Bằng cách tận dụng Aspose.PDF .NET, bạn có thể triển khai hiệu quả các tính năng biên tập đảm bảo tài liệu của bạn vẫn an toàn và tuân thủ.
@@ -185,11 +178,3 @@ Các bước tiếp theo có thể bao gồm tự động hóa quy trình biên 
 - [Truy cập dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - [Thông tin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

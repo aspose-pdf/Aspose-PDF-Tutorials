@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить определенные аннотации в PDF-файлах
-
 
 ## Введение в удаление определенных аннотаций в файлах PDF
 
@@ -97,11 +90,3 @@ Aspose.PDF для Java может работать без проблем с др
 ### Где я могу найти дополнительную документацию и ресурсы по Aspose.PDF для Java?
 
 Вы можете получить доступ к полной документации и ресурсам для Aspose.PDF для Java по адресу [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

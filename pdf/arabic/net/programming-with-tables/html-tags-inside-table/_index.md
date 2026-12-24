@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # علامات HTML داخل الجدول في ملف PDF
 
 ## مقدمة
@@ -159,11 +153,3 @@ doc.Save(dataDir + "HTMLInsideTableCell_out.pdf");
 
 ### هل يمكنني إضافة أكثر من جدول إلى مستند PDF؟  
 نعم، يمكنك إضافة جداول متعددة إلى مستند PDF ببساطة عن طريق تكرار الخطوات الخاصة بإضافة الجداول، كل منها على صفحة أو قسم جديد من ملف PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

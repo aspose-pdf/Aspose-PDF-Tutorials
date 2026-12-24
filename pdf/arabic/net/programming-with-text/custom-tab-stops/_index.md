@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # علامات التبويب المخصصة في ملف PDF
 
 ## مقدمة
@@ -169,11 +163,3 @@ Console.WriteLine("\nCustom tab stops setup successfully.\nFile saved at " + dat
 
 ### هل يمكنني تخصيص موضع علامات التبويب؟  
 نعم، يمكنك تحديد موضع البكسل الدقيق لكل علامة تبويب لتناسب تخطيطك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

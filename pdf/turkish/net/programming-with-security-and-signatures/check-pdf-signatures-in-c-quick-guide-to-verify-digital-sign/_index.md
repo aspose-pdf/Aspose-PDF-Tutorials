@@ -20,10 +20,6 @@ title: C#'de PDF İmzalarını Kontrol Et – Dijital İmzaları Doğrulamak İ�
 url: /tr/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-quick-guide-to-verify-digital-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF İmzalarını Kontrol Et – Dijital İmzaları Doğrulamak İçin Hızlı Kılavuz
 
 PDF imzalarını **kontrol etmenin** nasıl olduğunu hiç merak ettiniz mi? Saçınızı çekip atmak zorunda kalmadan! Yalnız değilsiniz. Birçok geliştirici, belge iş akışlarını otomatikleştirirken **digital signature pdf** bilgilerini hızlıca **extract digital signature pdf** etmek zorunda kalıyor. Bu öğreticide, bir PDF'i yükleyen, tüm imza adlarını çıkaran ve bunları konsola yazdıran tamamen çalışır bir çözümü göreceksiniz. Belirsiz referanslar yok – sadece somut kod ve net açıklamalar.
@@ -226,8 +222,3 @@ Unutmayın, imzaları listelemek sadece ilk adımdır; tam doğrulama için sert
 Sorularınız mı var, yoksa ele almadığımız bir köşe durumu mu var? Aşağıya yorum bırakın ya da GitHub üzerinden bana ulaşın. İyi kodlamalar, PDF'leriniz her zaman düzgün imzalı olsun!
 
 ![Check PDF signatures example](/images/check-pdf-signatures.png "Screenshot showing console output of check pdf signatures")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Tạo tài liệu PDF bằng C# – Hướng dẫn thêm số Bates
 url: /vi/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Document C# – Hướng dẫn Thêm Số Bates
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create PDF document C#** mà đã có sẵn một định danh duy nhất trên mỗi trang chưa? Đó là một vấn đề phổ biến khi bạn cần theo dõi các hồ sơ pháp lý, hồ sơ tòa án, hoặc bất kỳ lô PDF nào cần có thể tìm kiếm bằng một số. Tin tốt là gì? Với Aspose.PDF bạn có thể thêm số Bates chỉ trong vài dòng mã—không cần chỉnh sửa thủ công.
@@ -205,8 +201,3 @@ Chúng tôi vừa trình diễn cách **create PDF document C#** và ngay lập 
 Hãy lấy nền tảng này và thử nghiệm: thử các tiền tố khác nhau cho các phòng ban, chuỗi đánh số qua nhiều tệp, hoặc nhúng mã QR bên cạnh số Bates để tăng khả năng truy xuất. Không gì là không thể khi bạn đã nắm vững quy trình cốt lõi.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ, để lại bình luận, hoặc khám phá các hướng dẫn khác của chúng tôi về thao tác PDF với C#. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,11 +43,6 @@ schemas:
     answer: Yes, but consider processing outlines in batches and tuning JVM memory.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Expand Bookmarks in PDF using Aspose.PDF for Java
 
 If you’ve ever opened a massive PDF and had to click through the outline pane manually, you know how frustrating it can be. In this **Aspose PDF Java tutorial** we’ll show you **how to expand bookmarks** automatically so readers see the full table of contents the moment the file opens. You’ll learn to load a PDF, configure the viewer’s page mode, expand every outline entry, and save the result—all with just a few lines of Java code.
@@ -199,12 +194,3 @@ A5: Absolutely. Acquire a license from the [Aspose Purchase page](https://purcha
 - [How to Create PDF Bookmarks and Manage Navigation Using Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [How to Update PDF Bookmarks Using Aspose.PDF for Java: A Step-by-Step Guide](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Retrieve PDF Bookmarks Java with Aspose.PDF – Full Guide](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -21,10 +21,6 @@ title: เพิ่มลายน้ำ PDF ใน C# – คู่มือฉ
 url: /th/net/programming-with-stamps-and-watermarks/add-watermark-pdf-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มลายน้ำ PDF ใน C# – คู่มือฉบับสมบูรณ์กับ Aspose
 
 เคยต้องการ **add watermark PDF** ในรายงาน, สัญญา หรือใบแจ้งหนี้แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการความต้องการนี้ปรากฏขึ้นทันทีหลังจากสร้าง PDF และวิธีที่เร็วที่สุดในการทำใน C# คือการใช้ `TextStamp` ของ Aspose.Pdf.  
@@ -262,8 +258,3 @@ Document pdfDocument = new Document(sourcePath, loadOptions);
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองผสานเทคนิคนี้กับ **add text stamp pdf** บนใบแจ้งหนี้ที่สร้างแบบไดนามิก, หรือสำรวจ **load pdf document c#** เพื่อรวมหลาย PDF ก่อนสแตมป์. ความเป็นไปได้ไม่มีที่สิ้นสุด, และด้วยพื้นฐานที่ครอบคลุมที่นี่ คุณจะมั่นใจในการจัดการงานที่เกี่ยวกับ PDF ใด ๆ ใน .NET.
 
 มีคำถามหรือพบทางลัดที่เจ๋ง? ฝากคอมเมนต์ด้านล่าง – ฉันชอบได้ยินว่าผู้พัฒนานำโค้ดนี้ไปต่อยอดอย่างไร. โค้ดดิ้งอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

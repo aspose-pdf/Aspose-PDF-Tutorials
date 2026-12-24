@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra lösenord i PDF-fil
 
 ## Introduktion
@@ -129,11 +123,3 @@ Du kan använda en loop för att bearbeta flera PDF-filer om de finns i en katal
 
 ### Var kan jag hitta mer information om Aspose.PDF?
 För detaljerad dokumentation, gå till [Aspose.Referens](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

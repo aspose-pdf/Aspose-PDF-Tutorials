@@ -25,10 +25,6 @@ title: C# में PDF से हस्ताक्षर निकालने
 url: /hi/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF से सिग्नेचर कैसे निकालें C# में – पूर्ण ट्यूटोरियल
 
 क्या आपने कभी **PDF से सिग्नेचर निकालने** के बारे में सोचा है बिना सिर दर्द हुए? आप अकेले नहीं हैं। कई डेवलपर्स को साइन किए गए कॉन्ट्रैक्ट्स का ऑडिट करना, प्रामाणिकता सत्यापित करना, या रिपोर्ट में साइनर की सूची बनानी होती है। अच्छी खबर? कुछ ही C# लाइनों और Aspose.PDF लाइब्रेरी के साथ आप PDF सिग्नेचर पढ़ सकते हैं, C# शैली में PDF डॉक्यूमेंट लोड कर सकते हैं, और फाइल में एम्बेडेड हर डिजिटल सिग्नेचर निकाल सकते हैं।
@@ -251,8 +247,3 @@ No digital signatures were detected in this PDF.
 कोडिंग का आनंद लें, और आपके PDFs हमेशा सही तरीके से साइन रहें! 
 
 ![how to extract signatures from a PDF using C#](/images/how-to-extract-signatures-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

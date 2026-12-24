@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een PDF-document maken met een tabel uit DataTable met Aspose.PDF voor .NET
 
 ## Invoering
@@ -193,12 +186,3 @@ U hebt nu gezien hoe u de kracht van Aspose.PDF voor .NET kunt benutten om dynam
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)
 - [Download Aspose.PDF](https://products.aspose.com/pdf/net)
 - [NuGet-pakket voor Aspose.PDF](https://www.nuget.org/packages/Aspose.Pdf/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

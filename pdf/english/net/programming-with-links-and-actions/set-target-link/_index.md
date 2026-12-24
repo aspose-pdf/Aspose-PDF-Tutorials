@@ -7,12 +7,6 @@ weight: 100
 url: /net/programming-with-links-and-actions/set-target-link/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Target Link In PDF File
 
 ## Introduction
@@ -164,11 +158,3 @@ You can create, edit, and manipulate PDF documents, including adding images, ann
 
 ### Where can I find more examples or support for Aspose.PDF?
 You can find extensive documentation and community support on the [Aspose PDF Documentation Page](https://reference.aspose.com/pdf/net/) and the [Support Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

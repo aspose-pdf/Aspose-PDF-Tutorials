@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # Rysowanie linii ukośnych w PDF za pomocą Aspose.PDF dla .NET
 
 Aspose.PDF dla .NET umożliwia programistom łatwe tworzenie, manipulowanie i edytowanie dokumentów PDF. W tym przykładzie pokazujemy, jak programowo narysować dwie linie ukośne na stronie PDF przy użyciu języka C#. Dowiesz się, jak zainicjować dokument PDF, ustawić właściwości strony, dodać elementy graficzne i zapisać ostateczny wynik. Ten przewodnik przedstawia podejście krok po kroku, ułatwiając integrację tej funkcjonalności z aplikacjami .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/graphs/drawing-line" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji:  
 
 Aby użyć Aspose.PDF dla .NET w swoim projekcie, wykonaj następujące kroki:  
@@ -48,11 +37,3 @@ using Aspose.Pdf.Drawing;
 ## Przydatne linki:  
 - Dokumentacja: [Aspose.PDF dla dokumentacji .NET](https://docs.aspose.com/pdf/net/)  
 - Dokumentacja API: [Aspose.PDF dla .NET API Reference](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

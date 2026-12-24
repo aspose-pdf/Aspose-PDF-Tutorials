@@ -67,23 +67,11 @@ og_description: Leer hoe je alle pagina's van een PDF ondersteboven kunt draaien
 og_image_alt: Gids die laat zien hoe je elke pagina van een PDF met 180 graden draait met Aspose.Pdf voor .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Draai elke PDF-pagina 180° met Aspose.Pdf voor .NET
 Deze tutorial laat zien hoe je elke pagina van een bestaande PDF‑document met 180 graden kunt roteren met de Aspose.Pdf Document-klasse. Door een volledige paginaverdraaiing toe te passen kun je snel ondersteboven scans corrigeren of documenten opnieuw oriënteren zonder ze opnieuw te maken. Het voorbeeld is geschreven in C# en werkt op het .NET‑platform.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -121,12 +109,3 @@ A: De `Pages`‑collectie van Aspose.Pdf is 1‑gebaseerd, maar de `foreach`‑i
 
 **Q: Wordt de originele PDF overschreven als ik dezelfde bestandsnaam gebruik voor `destinationFile`?**  
 A: Het aanroepen van `pdfDoc.Save(destinationFile)` zal elk bestaand bestand met die naam overschrijven, dus gebruik een andere bestandsnaam of maak een back‑up van het origineel als je het wilt behouden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

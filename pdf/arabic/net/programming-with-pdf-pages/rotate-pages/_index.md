@@ -55,23 +55,11 @@ og_description: تعلم كيفية قلب جميع صفحات PDF رأسًا ع
 og_image_alt: دليل يوضح كيفية تدوير كل صفحة من PDF بمقدار 180 درجة باستخدام Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تدوير كل صفحة PDF بمقدار 180° باستخدام Aspose.Pdf
 يوضح هذا البرنامج التعليمي كيفية تدوير كل صفحة من مستند PDF موجود بمقدار 180 درجة باستخدام فئة Aspose.Pdf Document. من خلال تطبيق تدوير كامل للصفحة يمكنك بسرعة تصحيح المسحات المقلوبة أو إعادة توجيه المستندات دون الحاجة إلى إعادة إنشائها. المثال مكتوب بلغة C# ويعمل على منصة .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -109,12 +97,3 @@ A: مجموعة `Pages` في Aspose.Pdf تبدأ من 1، لكن مكرر `forea
 
 **Q: هل سيتم استبدال ملف PDF الأصلي إذا استخدمت نفس اسم الملف لـ `destinationFile`؟**  
 A: استدعاء `pdfDoc.Save(destinationFile)` سيستبدل أي ملف موجود بهذا الاسم، لذا استخدم اسم ملف مختلف أو احفظ نسخة احتياطية من الأصلي إذا كنت بحاجة إلى الاحتفاظ به.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

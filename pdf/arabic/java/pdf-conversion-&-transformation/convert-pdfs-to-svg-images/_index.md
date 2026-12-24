@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ملفات PDF إلى صور SVG
-
 
 ## مقدمة لتحويل ملفات PDF إلى صور SVG باستخدام Aspose.PDF لـ Java
 
@@ -129,11 +122,3 @@ Aspose.PDF لجافا هي مكتبة تجارية متوفرة بنسخة تج�
 ### هل برنامج Aspose.PDF لـ Java مناسب لمعالجة ملفات PDF دفعة واحدة؟
 
 نعم، يعد برنامج Aspose.PDF for Java مناسبًا جدًا لمهام معالجة ملفات PDF دفعة واحدة، مما يجعله فعالًا في التعامل مع مستندات متعددة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

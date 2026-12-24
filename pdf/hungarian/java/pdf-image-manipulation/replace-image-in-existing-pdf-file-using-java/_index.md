@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép cseréje meglévő PDF fájlban Java használatával
-
 
 ## Bevezetés a kép cseréjébe meglévő PDF fájlban Java használatával
 
@@ -114,11 +107,3 @@ Az Aspose.PDF for Java számos képformátumot támogat, beleértve a JPEG, PNG,
 ### Hogyan kaphatok támogatást vagy további segítséget?
 
 További támogatásért és forrásokért látogassa meg az Aspose.PDF for Java dokumentációját a következő címen: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

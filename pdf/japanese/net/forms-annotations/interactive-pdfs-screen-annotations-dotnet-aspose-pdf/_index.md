@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF を使用して .NET で画面注釈付きのインタラクティブ PDF を作成する
 ## 導入
 画面注釈を通して動画や音声などのマルチメディアコンテンツを埋め込むことで、静的なPDFドキュメントを動的なエクスペリエンスに変えることができます。この包括的なチュートリアルでは、強力なAspose.PDFライブラリを用いて.NETで画面注釈を実装する方法を解説します。
@@ -143,11 +136,3 @@ SWF ファイル (ビデオ)、オーディオ クリップ、その他のサポ
 - [無料トライアル](https://releases.aspose.com/pdf/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer des documents PDF balisés avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -175,12 +168,3 @@ Prêt à mettre en œuvre ces techniques ? Commencez à expérimenter vos proje
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 En suivant ce guide, vous serez bien équipé pour créer des PDF accessibles et structurés avec Aspose.PDF pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

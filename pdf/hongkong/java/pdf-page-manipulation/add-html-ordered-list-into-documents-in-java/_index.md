@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 將 HTML 有序清單新增至文件中
-
 
 在本教學中，我們將指導您使用 Aspose.PDF for Java 將 HTML 有序清單新增至文件中的過程。 Aspose.PDF for Java 是一個功能強大的程式庫，可讓您在 Java 應用程式中建立、操作和轉換 PDF 文件。 
 
@@ -92,11 +85,3 @@ Aspose.PDF for Java 是一個商業庫，您可能需要為某些使用情境購
 ### Aspose.PDF for Java 還提供了其他功能嗎？
 
 是的，Aspose.PDF for Java 提供了處理 PDF 文件的廣泛功能，包括文字擷取、PDF 轉換等。您可以在以下位置瀏覽文檔 [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) 了解詳細資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

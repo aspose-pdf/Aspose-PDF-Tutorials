@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elemento de tabela de estilo
 
 ## Introdução
@@ -198,11 +192,3 @@ Sim, você pode personalizar linhas ou células individuais ajustando suas `Text
 
 ### Qual é o benefício de usar conteúdo marcado?
 O conteúdo marcado melhora a acessibilidade do documento e ajuda a garantir a conformidade com padrões como PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

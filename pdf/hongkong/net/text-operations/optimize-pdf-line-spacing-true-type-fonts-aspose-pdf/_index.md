@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 掌握 PDF 行距與 TrueType 字體
 
 ## 介紹
@@ -169,12 +162,3 @@ Aspose.PDF 是一個強大的 PDF 操作庫，可讓開發人員在各種程式�
 - **免費試用：** [點此下載](https://releases.aspose.com/pdf/net/)
 - **臨時執照：** [在此請求](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [Aspose 社區支持](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

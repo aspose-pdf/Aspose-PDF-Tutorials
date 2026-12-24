@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thay đổi kích thước trang PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -178,12 +171,3 @@ Sẵn sàng bắt đầu triển khai giải pháp này trong các dự án củ
 
 **5. Tôi phải xử lý các vấn đề cấp phép khi sử dụng Aspose.PDF như thế nào?**
 - Thực hiện theo các bước để có được giấy phép tạm thời hoặc đầy đủ từ [Đặt ra](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

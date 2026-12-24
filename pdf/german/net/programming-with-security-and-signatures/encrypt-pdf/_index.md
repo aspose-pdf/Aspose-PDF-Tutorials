@@ -73,23 +73,11 @@ og_description: Sichere dein PDF, indem du innerhalb weniger Minuten sowohl Benu
 og_image_alt: Anleitung, die zeigt, wie man ein PDF mit Benutzer‑ und Eigentümer‑Passwörtern mittels AES‑256 in Aspose.PDF für .NET verschlüsselt
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF mit Benutzer‑ und Eigentümer‑Passwörtern verschlüsseln mit Aspose.PDF für .NET
 Dieses Tutorial führt dich Schritt für Schritt durch das Laden eines vorhandenen PDFs mit Aspose.PDF, das Anwenden von Berechtigungseinschränkungen und das Sichern des Dokuments, indem es mit sowohl einem Benutzer‑ (Client‑) als auch einem Eigentümer‑ (Admin‑) Passwort mittels des AES‑256‑Algorithmus verschlüsselt wird, bevor die geschützte Datei gespeichert wird.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-security-and-signatures/encrypt-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -127,12 +115,3 @@ A: Das Benutzer‑Passwort (`clientPwd`) ist zum Öffnen des PDFs erforderlich u
 
 **Q: Was passiert, wenn ich denselben String sowohl für das Client‑ als auch das Admin‑Passwort festlege?**  
 A: Das PDF wird weiterhin verschlüsselt, aber die Unterscheidung zwischen Benutzer‑ und Eigentümer‑Privilegien entfällt; jeder, der das einzige Passwort kennt, erhält vollen Zugriff, wodurch die Berechtigungseinstellungen praktisch bedeutungslos werden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

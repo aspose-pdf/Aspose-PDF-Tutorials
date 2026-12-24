@@ -54,11 +54,6 @@ schemas:
       where the product team and community members respond promptly.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Save PDF Without Attachments Efficiently Using Aspose.PDF for Java
 
 ## Introduction
@@ -226,17 +221,8 @@ A: Post questions or bug reports on the [Aspose Support Forum](https://forum.asp
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Master Aspose.PDF Java: Access and Manage Embedded Files in PDFs](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [How to Extract Embedded Files from a PDF Portfolio Using Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [Optimize PDF Files Quickly with Aspose.PDF for Java: A Comprehensive Guide](/pdf/java/performance-optimization/master-aspose-pdf-java-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

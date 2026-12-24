@@ -32,10 +32,6 @@ title: Πώς να αφαιρέσετε ευαίσθητες πληροφορί�
 url: /el/net/security-permissions/how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επεξεργαστείτε PDF με Aspose.Pdf – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να επεξεργαστείτε PDF** αρχεία χωρίς κόπο; Είτε αφαιρείτε προσωπικά αναγνωριστικά από μια σύμβαση είτε διαγράφετε εμπιστευτικούς πίνακες πριν τη διανομή, η ανάγκη για αφαίρεση ευαίσθητων δεδομένων PDF είναι καθημερινή πραγματικότητα για πολλούς προγραμματιστές.  
@@ -234,8 +230,3 @@ namespace PdfRedactionDemo
 - [Πώς να Αφαιρέσετε Σχόλια PDF Χρησιμοποιώντας το Aspose.PDF για .NET: Ένας Πλήρης Οδηγός](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
 - [Πώς να Αφαιρέσετε Συγκεκριμένα Μεταδεδομένα από PDFs Χρησιμοποιώντας το Aspose.PDF για Java: Ένας Εκτενής Οδηγός](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
 - [Πώς να Αφαιρέσετε Όλα τα Συνημμένα από ένα PDF Χρησιμοποιώντας το Aspose.PDF .NET: Ένας Εκτενής Οδηγός](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

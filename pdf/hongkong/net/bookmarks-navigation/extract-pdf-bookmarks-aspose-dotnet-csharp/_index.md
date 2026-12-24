@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 擷取 PDF 書籤
 
 歡迎閱讀使用 C# 中的 Aspose.PDF 庫從 PDF 文件中提取書籤的綜合指南。本教學課程非常適合希望增強其應用程式的文件處理功能的開發人員或對高效文件管理感興趣的任何人。
@@ -161,12 +154,3 @@ namespace Aspose.Pdf.Examples.CSharp.AsposePDFFacades.Bookmarks
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 探索這些資源以加深您的理解並增強您對 Aspose.PDF for .NET 的實作。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

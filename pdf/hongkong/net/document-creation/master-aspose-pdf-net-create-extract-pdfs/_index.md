@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.PDF for .NET：建立並擷取 PDF 文檔
 
 ## 介紹
@@ -172,11 +165,3 @@ File.WriteAllText("path/to/output/notifications_out.txt", notifications);
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 使用 Aspose.PDF for .NET 深入 PDF 操作的世界並立即增強您的文件處理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

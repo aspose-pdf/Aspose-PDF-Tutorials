@@ -5,23 +5,11 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทช่วยสอนการจัดการเอกสาร PDF สำหรับ Aspose.PDF .NET
 
 เรียนรู้การจัดการเอกสาร PDF ด้วยบทช่วยสอน Aspose.PDF .NET ของเรา คำแนะนำทีละขั้นตอนเหล่านี้จะแสดงวิธีการทำงานกับโครงสร้างเอกสาร ปรับเปลี่ยน PDF ที่มีอยู่ แยกและรวมเอกสาร เพิ่มและลบหน้า และจัดระเบียบเนื้อหา PDF ของคุณตามโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# ที่ใช้งานได้ บันทึกการใช้งาน และแนวทางปฏิบัติที่ดีที่สุดเพื่อช่วยให้คุณสร้างแอปพลิเคชันที่จัดการเอกสาร PDF ได้อย่างมีประสิทธิภาพด้วยโค้ดที่สะอาดและบำรุงรักษาได้
 
 ## บทช่วยสอนที่พร้อมใช้งาน
-
-{{< tutorial-card link="./compare-pdfs/" title="เปรียบเทียบ PDF และสร้างเอกสาร Diff ที่เน้นด้วย Aspose.PDF for .NET" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-forms/" title="เปรียบเทียบฟอร์ม PDF และสร้าง JSON & การเปรียบต่างแบบภาพโดยใช้ Aspose.Pdf for .NET" imgSrc="./compare-pdf-forms/images/thumb.png" >}}
-
-{{< tutorial-card link="./exclude-areas/" title="เปรียบเทียบ PDF โดยละเว้นพื้นที่เฉพาะด้วย Aspose.Pdf for .NET" imgSrc="./exclude-areas/images/thumb.png" >}}
 
 ### [เพิ่มวันที่และเวลาลงใน PDF โดยใช้ Aspose.PDF สำหรับ .NET](./aspose-pdf-net-date-time-stamps-annotations/)
 เรียนรู้วิธีการเพิ่มวันที่และเวลาหรือคำอธิบายประกอบลงในเอกสาร PDF อย่างมีประสิทธิภาพโดยใช้ Aspose.PDF สำหรับ .NET ปรับปรุงการจัดการเอกสารด้วยขั้นตอนที่ทำตามได้ง่ายเหล่านี้
@@ -43,7 +31,6 @@
 
 ### [เพิ่มรูปสี่เหลี่ยมผืนผ้าและกำหนดค่าหน้า PDF ด้วย Aspose.PDF .NET: คู่มือที่ครอบคลุม](./aspose-pdf-net-add-rectangles-configure-pages/)
 เรียนรู้การเพิ่มรูปสี่เหลี่ยมผืนผ้าและกำหนดค่าหน้าต่างๆ ใน PDF โดยใช้ Aspose.PDF สำหรับ .NET ปฏิบัติตามคู่มือนี้เพื่อเรียนรู้เทคนิคการจัดการเอกสารอย่างมีประสิทธิภาพ
-
 
 ### [Aspose.PDF .NET: ตั้งค่าระยะขอบ PDF และปรับแต่งส่วนหัว/ส่วนท้าย](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
 เรียนรู้ศิลปะในการตั้งค่าระยะขอบหน้าและปรับแต่งส่วนหัว/ส่วนท้ายในไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET ปฏิบัติตามคำแนะนำโดยละเอียดนี้เพื่อปรับปรุงความสอดคล้องของเค้าโครงเอกสาร
@@ -219,10 +206,8 @@
 ### [ลบแบบอักษรจาก PDF ด้วย Aspose – คู่มือทีละขั้นตอน](./remove-font-from-pdf-with-aspose-step-by-step-guide/)
 เรียนรู้วิธีลบแบบอักษรจากไฟล์ PDF ด้วย Aspose อย่างง่ายและละเอียดในขั้นตอนเดียว
 
-
 ### [แทรกหน้าใน PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือครอบคลุมสำหรับการจัดการเอกสารอย่างราบรื่น](./aspose-pdf-net-insert-pages-between-numbers/)
 เรียนรู้วิธีการแทรกหน้าลงใน PDF โดยใช้ Aspose.PDF สำหรับ .NET ด้วยคำแนะนำทีละขั้นตอนนี้ ปรับปรุงเวิร์กโฟลว์เอกสารของคุณอย่างมีประสิทธิภาพ
-
 
 ### [วิธีบันทึก PDF ที่แก้ไขแล้วและเพิ่มหมายเลข Bates ใน C#](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 เรียนรู้วิธีบันทึก PDF ที่แก้ไขแล้วและเพิ่มหมายเลข Bates ใน C# อย่างละเอียด
@@ -241,7 +226,6 @@
 
 ### [เรียนรู้การต่อไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์](./mastering-pdf-concatenation-aspose-net-guide/)
 เรียนรู้วิธีเชื่อมโยงไฟล์ PDF หลายไฟล์เข้าด้วยกันอย่างราบรื่นโดยใช้ Aspose.PDF สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การเชื่อมโยง และการจัดการไฟล์ที่เสียหาย
-
 
 ### [การเรียนรู้การจัดการ PDF อย่างเชี่ยวชาญ: คู่มือฉบับสมบูรณ์สำหรับการใช้ Aspose.PDF สำหรับ .NET](./aspose-pdf-net-manipulation-guide/)
 เรียนรู้วิธีการจัดการ PDF อย่างมีประสิทธิภาพด้วย Aspose.PDF สำหรับ .NET คู่มือนี้ครอบคลุมทุกอย่างที่คุณต้องการสำหรับการจัดการเอกสารอัตโนมัติ ตั้งแต่การตั้งค่าไปจนถึงฟีเจอร์ขั้นสูง
@@ -318,11 +302,3 @@
 เรียนรู้วิธีรวมเลเยอร์ PDF ด้วย C# และ Aspose.PDF สำหรับ .NET เพื่อสร้างไฟล์ PDF ที่มีหลายเลเยอร์อย่างง่าย
 ### [แทรกหน้าว่างใน PDF โดยใช้ Aspose.PDF .NET: คู่มือฉบับสมบูรณ์](./aspose-pdf-net-insert-empty-page/)
 เรียนรู้วิธีแทรกหน้าว่างในเอกสาร PDF ได้อย่างง่ายดายโดยใช้ Aspose.PDF สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนนี้เพื่อพัฒนาทักษะการจัดการเอกสารของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

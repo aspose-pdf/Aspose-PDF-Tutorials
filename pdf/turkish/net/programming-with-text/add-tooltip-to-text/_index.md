@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Metne İpucu Ekle
 
 ## giriiş
@@ -185,11 +179,3 @@ Kesinlikle! Aspose.PDF, köprü metinleri, düğmeler ve formlar gibi çeşitli 
 
 ### Aspose.PDF hakkında daha fazla dokümanı nerede bulabilirim?
 Belgeleri kontrol edebilirsiniz [Burada](https://reference.aspose.com/pdf/net/) Daha detaylı rehberlik için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF注釈
-
 
 PDF注釈は、静的なドキュメントに命を吹き込み、ダイナミックでインタラクティブなドキュメントを実現します。Aspose.PDF for Javaを活用した包括的なチュートリアルシリーズでは、PDFファイルに注釈を追加するテクニックを習得できます。重要なポイントを強調表示したり、コメントを追加したり、マルチメディア要素を埋め込んだりと、これらのチュートリアルを通して、充実したPDFで読者を魅了するスキルを身につけることができます。
 
@@ -41,11 +34,3 @@ Aspose.PDF for Java を使用して、PDF から特定の注釈を抽出する�
 Aspose.PDF for Java を使用して PDF 内の機密コンテンツを編集する機能をご確認ください。
 ### [注釈を使用してテキストに取り消し線を引く](./strike-through-text-using-annotations/)
 Aspose.PDF for Java を使用して、PDF ドキュメントに取り消し線付きのテキスト注釈を追加する方法を学びます。正確なドキュメント操作については、ステップバイステップのガイドをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

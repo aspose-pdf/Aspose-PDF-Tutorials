@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay thế phông chữ trong tệp PDF
 
 ## Giới thiệu
@@ -144,11 +138,3 @@ Có, nhưng trước tiên bạn cần phải giải mã PDF bằng cách sử d
 
 ### Tôi có thể nhận được trợ giúp như thế nào nếu gặp vấn đề?
 Bạn có thể kiểm tra [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) để được hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

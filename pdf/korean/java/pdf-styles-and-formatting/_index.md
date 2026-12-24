@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 스타일 및 서식
-
 
 PDF 스타일과 서식은 시각적으로 매력적이고 전문적인 PDF 문서를 만드는 데 필수적인 요소입니다. 이 튜토리얼 시리즈에서는 Aspose.PDF for Java의 강력한 기능을 활용하여 이러한 주제를 심도 있게 다룹니다. PDF 조작 능력을 향상시키고자 하는 개발자든, 문서의 미적 감각을 미세하게 조정하고자 하는 디자이너든, 이 튜토리얼은 Java를 활용한 PDF 스타일과 서식 지정을 마스터하는 데 도움이 될 것입니다.
 
@@ -45,11 +38,3 @@ Aspose.PDF를 사용하여 Java를 사용하여 PDF 문서의 표 스타일을 �
 Aspose.PDF for Java를 사용하여 Java에서 PDF 표 행의 스타일을 지정하는 방법을 알아보세요. 이 종합 가이드에서 색상 사용자 지정, 테두리 추가 등 다양한 기능을 활용하세요.
 ### [Java를 사용하여 PDF의 텍스트 구조 스타일 지정](./style-text-structure-in-pdf-using-java/)
 단계별 가이드를 통해 Java를 사용하여 PDF의 텍스트 구조에 스타일을 적용하는 방법을 알아보세요. 전문적인 문서를 위해 글꼴, 색상, 하이퍼링크 등을 사용자 정의하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

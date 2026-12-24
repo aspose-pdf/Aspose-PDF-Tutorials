@@ -34,10 +34,6 @@ title: สร้างสถานะกราฟิกแบบกำหนด�
 url: /th/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างกราฟิกสเตตส์แบบกำหนดเองใน PDF ด้วย Aspose.Pdf
 
 หากคุณต้องการ **สร้างกราฟิกสเตตส์แบบกำหนดเอง** ใน PDF คู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียดว่าทำอย่างไรด้วย Aspose.Pdf สำหรับ .NET เมื่อจบบทเรียนคุณจะสามารถ **แก้ไขทรัพยากร PDF**, แทรกพจนานุกรมกราฟิก‑สเตตส์ใหม่, และ **เพิ่มเนื้อหา PDF ที่มีความโปร่งใส** ได้โดยไม่ต้องออกจากโปรเจกต์ C# ของคุณ
@@ -238,15 +234,9 @@ class Program
             extGStateDict.Add(graphicsStateName, newGraphics
 ```
 
-
 ## สิ่งที่คุณควรเรียนต่อไป
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณเอง
 
 - [วิธีสร้างตารางแบบกำหนดเองใน PDF ด้วย Aspose.PDF .NET](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [สร้างตรา PDF แบบกำหนดเอง Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

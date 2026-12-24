@@ -67,10 +67,6 @@ url: /vi/java/conversion-export/convert-pdf-to-html-with-png-images-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng hình ảnh PNG trong HTML từ PDF bằng Aspose.PDF Java
 
 ### Giới thiệu
@@ -241,11 +237,3 @@ A: Có – Aspose cung cấp công cụ chuyển đổi trực tuyến để th�
 - [Chuyển PDF sang PNG bằng Aspose.PDF cho Java – Hướng dẫn toàn diện](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
 - [Chuyển PDF sang HTML đa trang bằng Aspose.PDF cho Java: Hướng dẫn đầy đủ](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [Trích xuất và liệt kê hình ảnh từ PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện](/pdf/java/images-graphics/aspose-pdf-java-extract-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

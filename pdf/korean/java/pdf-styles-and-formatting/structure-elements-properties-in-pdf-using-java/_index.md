@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF의 구조 요소 속성
-
 
 ## PDF 구조 요소 소개
 
@@ -119,11 +112,3 @@ PDF 작업 시 오류가 발생할 수 있습니다. 원활한 사용자 경험�
 ### Aspose.PDF는 상업 프로젝트에 적합합니까?
 
 네, Aspose.PDF는 개인 및 상업 프로젝트 모두에 적합한 강력한 라이브러리로, Java에서 PDF를 조작할 수 있는 광범위한 기능을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

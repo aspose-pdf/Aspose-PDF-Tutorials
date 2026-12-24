@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crypter le fichier PDF
 
 ## Introduction
@@ -120,11 +114,3 @@ Lors du chiffrement, vous pouvez spécifier des niveaux d'autorisation autorisan
 
 ### Où puis-je trouver de l’aide ou du soutien supplémentaire ?
 Pour toute question ou assistance, n'hésitez pas à visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

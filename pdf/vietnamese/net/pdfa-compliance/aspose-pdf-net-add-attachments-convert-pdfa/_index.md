@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách sử dụng Aspose.PDF .NET để thêm tệp đính kèm và chuyển đổi PDF sang PDF/A
 
 ## Giới thiệu
@@ -182,11 +175,3 @@ Sẵn sàng nâng cao kỹ năng của bạn? Hãy thử triển khai các giả
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị tốt để xử lý các tệp đính kèm PDF và chuyển đổi bằng thư viện Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поля или отступы
 
 ## Введение
@@ -207,11 +201,3 @@ Aspose.PDF для .NET — это мощная библиотека, котор�
 
 ### Есть ли способ получить временную лицензию?
 Конечно! Для целей тестирования вы можете подать заявку на временную лицензию [здесь](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

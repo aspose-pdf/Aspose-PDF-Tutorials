@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta en specifik sida
 
 ## Introduktion
@@ -142,11 +136,3 @@ Ja, det kan du. Aspose.PDF låter dig konvertera PDF-sidor till olika bildformat
 
 ### Finns det en gräns för hur många sidor jag kan extrahera?  
 Nej, det finns ingen gräns för hur många sidor du kan extrahera eller arbeta med, så länge din licens stöder det.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 快速縮小 PDF 影像：綜合指南
 ## 介紹
 您是否正在為 PDF 文件體積過大、加載時間過長或占用過多存儲空間而苦惱？本指南介紹了 Aspose.PDF for .NET 的強大功能，這是一個旨在透過有效縮小影像尺寸來簡化 PDF 管理的程式庫。利用快速壓縮技術，您可以顯著減小檔案大小，同時保持高品質的影像。
@@ -120,11 +113,3 @@ pdfDocument.Save(outputPath);
 - **購買**：購買許可證以獲得完全存取權限 [這裡](https://purchase。aspose.com/buy).
 - **免費試用**：從臨時駕照開始 [這裡](https://purchase。aspose.com/temporary-license/).
 - **支援**：參與討論並獲得協助 [Aspose 論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

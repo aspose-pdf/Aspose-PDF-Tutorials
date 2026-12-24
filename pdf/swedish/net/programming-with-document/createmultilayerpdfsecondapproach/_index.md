@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa flerskiktad PDF-fil Andra metoden
 
 ## Introduktion
@@ -153,11 +147,3 @@ Ja, du kan ändra opaciteten genom att justera `Alpha` komponent av `Color` obje
 
 ### Hur kan jag flytta element till olika positioner i PDF-filen?  
 Du kan justera `Left` och `Top` egenskaper hos `FloatingBox` att omplacera valfritt element.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

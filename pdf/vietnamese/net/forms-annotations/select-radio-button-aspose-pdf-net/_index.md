@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chọn RadioButton trong PDF bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -133,11 +126,3 @@ A5: Mặc dù không có giới hạn nghiêm ngặt nào, hiệu suất có th�
 - **Dùng thử miễn phí**: Kiểm tra với bản dùng thử miễn phí có sẵn [đây](https://releases.aspose.com/pdf/net/).
 - **Giấy phép tạm thời**: Yêu cầu cho mục đích phát triển tại [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/).
 - **Diễn đàn hỗ trợ**: Tham gia thảo luận hoặc tìm kiếm sự trợ giúp trong [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

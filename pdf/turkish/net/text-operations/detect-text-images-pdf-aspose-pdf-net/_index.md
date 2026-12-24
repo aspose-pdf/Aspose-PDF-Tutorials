@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF'lerde Metin ve Görüntüler Nasıl Algılanır: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -183,11 +176,3 @@ Aspose.PDF, DOCX, HTML ve daha fazlası gibi çeşitli biçimlere dönüştürme
 - **Ücretsiz Deneme**: 30 günlük denemeyle başlayın [Aspose Ücretsiz Deneme](https://releases.aspose.com/pdf/net/).
 - **Geçici Lisans**:Test sürenizi uzatmak için geçici ehliyet başvurusunda bulunun.
 - **Destek**: Topluluğa katılın [Aspose Forum](https://forum.aspose.com/c/pdf/10) yardım ve tartışmalar için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kolommentekst uit PDF-bestand extraheren
 
 ## Invoering
@@ -139,11 +133,3 @@ Ja, maar je hebt OCR-technologie (Optical Character Recognition) nodig. Aspose b
 
 ### Hoe ga ik om met grote PDF-bestanden met duizenden pagina's?  
 Bij grote PDF-bestanden kunt u het document in delen verwerken door tekst uit een paar pagina's tegelijk te halen. Zo voorkomt u een hoog geheugengebruik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

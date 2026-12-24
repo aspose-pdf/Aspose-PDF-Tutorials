@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET ile PDF Font Yönetiminde Ustalaşma
 
 ## giriiş
@@ -146,11 +139,3 @@ A5: Ziyaret [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/tem
   - Satın almak: [Şimdi al](https://purchase.aspose.com/buy)
   - Geçici Lisans: [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek**: Topluluktan yardım alın [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

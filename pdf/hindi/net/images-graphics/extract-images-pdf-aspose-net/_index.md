@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF से छवियाँ कैसे निकालें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -180,11 +173,3 @@ A5: जबकि Aspose.PDF रास्टर छवियों पर ध्�
 - **नवीनतम संस्करण डाउनलोड करें**: [PDF .NET के लिए Aspose रिलीज़](https://releases.aspose.com/pdf/net/)
 - **खरीद लाइसेंस**: [Aspose उत्पाद खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: [Aspose.PDF का निःशुल्क परीक्षण प्राप्त करें](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

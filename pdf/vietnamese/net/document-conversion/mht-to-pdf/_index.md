@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHT sang PDF
 
 ## Giới thiệu
@@ -114,11 +108,3 @@ Kiểm tra diễn đàn hỗ trợ Aspose để được trợ giúp. Bạn có 
 
 ### Tôi có thể sử dụng Aspose.PDF cho các định dạng tệp khác không?
 Chắc chắn rồi! Aspose.PDF hỗ trợ nhiều định dạng khác nhau, bao gồm HTML, DOCX, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

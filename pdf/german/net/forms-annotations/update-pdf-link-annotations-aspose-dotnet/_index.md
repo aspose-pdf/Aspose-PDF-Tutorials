@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So aktualisieren Sie PDF-Linkanmerkungen mit Aspose.PDF für .NET: Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -156,12 +149,3 @@ A: Zu den häufigsten Problemen zählen eine falsche Indizierung von Seiten/Anme
 - **Support-Forum**: [Fragen stellen](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser umfassenden Anleitung sind Sie bestens gerüstet, um Link-Anmerkungen in PDFs mit Aspose.PDF für .NET zu bearbeiten. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

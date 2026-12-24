@@ -58,11 +58,6 @@ url: /tr/java/attachments-embedded-files/extract-embedded-files-pdf-aspose-java-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF'lerden Gömülü Dosyaları Aspose.PDF for Java Kullanarak Nasıl Çıkarılır: Kapsamlı Bir Rehber
 
 ## Giriş
@@ -192,8 +187,6 @@ C: Kaydetmeden önce `FileSpecification` nesnelerini MIME türlerine (`image/*`)
 **Test Edilen Versiyon:** Aspose.PDF for Java 25.3  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String fileName = fileSpecification.getName();
 String description = fileSpecification.getDescription();
@@ -205,10 +198,3 @@ String mimeType = fileSpecification.getMIMEType();
 - [Aspose.PDF for Java ile PDF Gömülü Ekler Nasıl Oluşturulur - Geliştirici Rehberi](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Aspose.PDF Java Kullanarak PDF Portföyünden Gömülü Dosyalar Nasıl Çıkarılır](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [Aspose.PDF Java'da Uzmanlaşın: PDF'lerde Gömülü Dosyalara Erişim ve Yönetim](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

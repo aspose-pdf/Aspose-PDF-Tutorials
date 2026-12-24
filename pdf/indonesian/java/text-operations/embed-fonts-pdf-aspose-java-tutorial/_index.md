@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memasukkan Font ke dalam File PDF Menggunakan Aspose.PDF untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -178,11 +173,3 @@ Dalam tutorial ini, kami telah membahas cara menyematkan font dalam file PDF men
 - **Mendukung**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan sumber daya ini, Anda akan siap menghadapi tantangan apa pun dan menjelajahi berbagai kemampuan Aspose.PDF untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

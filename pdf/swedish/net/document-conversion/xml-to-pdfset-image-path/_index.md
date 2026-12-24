@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML till PDFSet-bildsökväg
 
 ## Introduktion
@@ -140,11 +134,3 @@ För stora XML-filer kan du överväga att dela upp dem i mindre avsnitt eller a
 
 ### Kan jag använda Aspose.PDF med andra programmeringsspråk?
 Aspose.PDF är tillgänglig för flera plattformar, inklusive Java, men .NET-versionen är specifikt utformad för C# och VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

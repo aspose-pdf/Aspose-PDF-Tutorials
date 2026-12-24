@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dziedzicz Powiększ w pliku PDF
 
 ## Wstęp
@@ -139,11 +133,3 @@ Możesz kupić licencję na Aspose.PDF dla .NET [Tutaj](https://purchase.aspose.
 
 ### A co jeśli będę potrzebować wsparcia?
 Jeśli potrzebujesz pomocy, możesz odwiedzić forum pomocy technicznej Aspose [Tutaj](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

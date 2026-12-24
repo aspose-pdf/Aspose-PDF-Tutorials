@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET: Mengatur Margin PDF & Menyesuaikan Header/Footer
 
 ## Perkenalan
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### Kesimpulan
 Panduan ini menjelaskan pengaturan margin halaman, menambahkan header/footer, dan menyesuaikan tabel dalam PDF menggunakan Aspose.PDF untuk .NET. Dengan mengikuti langkah-langkah ini, Anda dapat menyempurnakan tata letak dokumen dan meningkatkan penyajian konten PDF Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

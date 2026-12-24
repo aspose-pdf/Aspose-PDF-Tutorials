@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-ek digitális aláírása időbélyegzővel az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -169,11 +162,3 @@ Győződjön meg arról, hogy az időbélyeg-kiszolgáló URL-címe helyes és e
 - **Ingyenes próbaverzió**: [Aspose ingyenes próbaverzió](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/pdf/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

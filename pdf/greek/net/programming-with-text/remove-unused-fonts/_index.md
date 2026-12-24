@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση αχρησιμοποίητων γραμματοσειρών σε αρχείο PDF
 
 ## Εισαγωγή
@@ -151,11 +145,3 @@ catch (Exception ex)
 
 ### Υπάρχει κάποια εναλλακτική μέθοδος για την αφαίρεση αχρησιμοποίητων γραμματοσειρών;
 Το Aspose.PDF για .NET είναι εξαιρετικά αποτελεσματικό για αυτόν τον σκοπό, αν και άλλες βιβλιοθήκες ή εργαλεία μπορεί να προσφέρουν παρόμοιες λειτουργίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

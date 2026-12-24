@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างส่วนหัว PDF แบบไดนามิกด้วยตารางและรูปภาพโดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -160,11 +153,3 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/TableInHeaderFooterSection_out.pdf");
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 เริ่มต้นการเดินทางของคุณในการสร้าง PDF ที่สวยงามมีชีวิตชีวาด้วย Aspose.PDF สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

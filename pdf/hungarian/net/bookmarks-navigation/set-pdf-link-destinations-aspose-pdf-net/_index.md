@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-hivatkozások célállomásainak beállítása az Aspose.PDF for .NET segítségével
 
 ## Bevezetés
@@ -179,11 +172,3 @@ Készen állsz további kihívásokra? Vezesd be ezt a megoldást még ma!
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Böngészd át ezeket az anyagokat, hogy jobban megértsd és jobban megismerd az Aspose.PDF for .NET fájlt. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

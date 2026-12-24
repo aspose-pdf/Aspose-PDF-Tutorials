@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать цифровые подписи в .NET с помощью Aspose.PDF: пошаговое руководство
 
 ## Введение
@@ -175,12 +168,3 @@ A5: Установите эти поля на пустые строки в `Sign
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Это руководство дало вам полное понимание того, как реализовать цифровые подписи с помощью Aspose.PDF для .NET. С этими навыками вы теперь готовы улучшить безопасность документов и возможности автоматизации рабочих процессов. Счастливого кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

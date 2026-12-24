@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение оптимизации размещения изображений с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -185,12 +178,3 @@ using (MemoryStream imageStream = new MemoryStream())
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Отправьтесь в путешествие по оптимизации размещения изображений в PDF-файлах с уверенностью, используя Aspose.PDF для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

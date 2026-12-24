@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till verktygstips till PDF-text med Aspose.PDF för .NET
 
 ## Introduktion
@@ -186,11 +179,3 @@ Försök att implementera dessa tekniker i dina projekt och se hur de förändra
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Börja integrera dessa funktioner i dina PDF-program och förbättra användarupplevelsen med Aspose.PDF för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

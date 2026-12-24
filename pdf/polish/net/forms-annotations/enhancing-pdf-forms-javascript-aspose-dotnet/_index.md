@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ulepsz formularze PDF za pomocą JavaScript przy użyciu Aspose.PDF dla .NET
 ## Wstęp
 Czy chcesz dodać interaktywność do swoich formularzy PDF za pomocą funkcji, takich jak walidacja danych wejściowych lub niestandardowe formatowanie? Wielu deweloperów napotyka wyzwania przy implementacji dynamicznych zachowań w polach formularzy PDF. Ten przewodnik pomoże Ci ustawić akcje JavaScript w polach formularzy PDF przy użyciu potężnej biblioteki Aspose.PDF dla .NET, dzięki czemu Twoje dokumenty będą bardziej interaktywne i przyjazne dla użytkownika.
@@ -153,11 +146,3 @@ Spróbuj zastosować te techniki w swoich projektach i zobacz, jak mogą usprawn
 - **Bezpłatna wersja próbna**: [Aspose.PDF Bezpłatna wersja próbna](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Wsparcie forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

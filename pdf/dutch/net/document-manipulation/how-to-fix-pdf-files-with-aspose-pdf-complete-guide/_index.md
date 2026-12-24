@@ -29,10 +29,6 @@ title: Hoe PDF‑bestanden te repareren met Aspose.Pdf – Complete gids
 url: /nl/net/document-manipulation/how-to-fix-pdf-files-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF‑bestanden te repareren met Aspose.Pdf – Complete gids
 
 Hoe je PDF‑bestanden die weigeren te openen kunt repareren, kan een echte hoofdpijn zijn, vooral wanneer het document mission‑critical is. Gelukkig kun je met Aspose.Pdf for .NET een beschadigde PDF openen, een beschadigde PDF repareren en een schone kopie krijgen zonder al te veel moeite. In deze tutorial lopen we stap voor stap door **hoe PDF te repareren**, van het laden van het kapotte bestand tot het opslaan van een gerepareerde versie die elke PDF‑lezer accepteert.
@@ -277,8 +273,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Repair PDF Files – Complete C# Guide with Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
 - [How to Merge PDF Files Using Aspose.PDF for .NET&#58; Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
 - [How to Append PDF Files Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

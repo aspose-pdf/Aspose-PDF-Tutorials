@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός προεπιλεγμένης γραμματοσειράς σε αρχείο PDF
 
 ## Εισαγωγή
@@ -135,11 +129,3 @@ document.Save(Path.Combine(dataDir, "output_out.pdf"), pdfSaveOptions);
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.PDF;
 Μπορείτε να λάβετε υποστήριξη μέσω του φόρουμ Aspose [εδώ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

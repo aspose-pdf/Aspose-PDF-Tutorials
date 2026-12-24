@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excluir anotações específicas em arquivos PDF
-
 
 ## Introdução à exclusão de anotações específicas em arquivos PDF
 
@@ -97,11 +90,3 @@ Sim, o Aspose.PDF para Java requer uma licença válida para uso comercial. Voc�
 ### Onde posso encontrar mais documentação e recursos para Aspose.PDF para Java?
 
 Você pode acessar documentação e recursos abrangentes para Aspose.PDF para Java em [aqui](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

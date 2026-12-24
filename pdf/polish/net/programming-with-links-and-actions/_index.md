@@ -6,12 +6,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programowanie z linkami i akcjami
 
 Strona samouczka „Programowanie z linkami i akcjami” na temat Aspose.PDF dla .NET oferuje cenne źródło dla deweloperów, którzy chcą opanować tworzenie i zarządzanie linkami i akcjami w dokumentach PDF. Te szczegółowe samouczki zawierają przykłady kodu i wyjaśnienia krok po kroku, które pomogą Ci dodawać hiperłącza, akcje formularzy i inne elementy do dokumentów PDF. Niezależnie od tego, czy jesteś początkującym, czy doświadczonym użytkownikiem, te samouczki poprowadzą Cię przez efektywne wykorzystanie funkcji linków i akcji Aspose.PDF dla .NET, umożliwiając tworzenie interaktywnych i dynamicznych dokumentów PDF.
@@ -30,11 +24,3 @@ Strona samouczka „Programowanie z linkami i akcjami” na temat Aspose.PDF dla
 | [Określ stronę podczas przeglądania](./specify-page-when-viewing/) | Dowiedz się, jak określić stronę do wyświetlenia w pliku PDF za pomocą Aspose.PDF dla platformy .NET. Ulepsz nawigację użytkownika dzięki temu prostemu przewodnikowi. |  
 | [Aktualizuj łącza w pliku PDF](./update-links/) Dowiedz się, jak zaktualizować kolor tekstu łącza w pliku PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik krok po kroku przeprowadzi Cię przez każdy szczegół za pomocą łatwych do naśladowania przykładów. |  
 | [Aktualizuj kolor tekstu łącza w pliku PDF](./update-link-text-color/) | Bezproblemowo aktualizuj linki w plikach PDF za pomocą Aspose.PDF dla .NET dzięki temu kompleksowemu przewodnikowi krok po kroku. Uprość edycję plików PDF. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

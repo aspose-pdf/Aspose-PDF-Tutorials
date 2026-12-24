@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 實作 PDF 到 HTML 的資源嵌入轉換
 
 ## 介紹
@@ -184,11 +177,3 @@ A5：分析您的應用程序，有效管理內存，並考慮盡可能減少嵌
 - **支援論壇**： [Aspose 支持社區](https://forum.aspose.com/c/pdf/10)
 
 遵循本指南，您可以順利掌握使用 Aspose.PDF for .NET 將 PDF 轉換為具有嵌入式資源的 HTML 的方法。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

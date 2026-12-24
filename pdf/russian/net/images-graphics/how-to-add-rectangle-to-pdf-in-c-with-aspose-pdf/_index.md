@@ -33,10 +33,6 @@ title: Как добавить прямоугольник в PDF на C# с по
 url: /ru/net/images-graphics/how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить rectangle to PDF в C# с Aspose.Pdf
 
 Если вам нужно **add rectangle to PDF** в приложении C#, это руководство показывает точные шаги. Вы загрузите PDF‑документ, получите доступ к первой странице, создадите форму прямоугольника и запишете изменения обратно на диск. Решение работает с Aspose.Pdf .NET 2024‑R2 и не требует внешних инструментов.
@@ -211,9 +207,3 @@ class AddRectangleExample
 ## What Should You Learn Next?
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

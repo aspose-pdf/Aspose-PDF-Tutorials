@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creare documenti PDF multicolonna utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -187,11 +180,3 @@ Per esplorare ulteriormente le potenzialit√† di Aspose.PDF, valuta l'opportunit√
 - [Ottieni una prova gratuita](https://releases.aspose.com/pdf/net/)
 - [Acquisire una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

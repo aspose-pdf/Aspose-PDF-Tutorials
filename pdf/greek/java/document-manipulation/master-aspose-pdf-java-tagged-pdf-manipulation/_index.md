@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον χειρισμό ετικετών PDF σε Java με το Aspose.PDF
 
 ## Εισαγωγή
@@ -191,11 +186,3 @@ document.save(dataDir + "/ModifiedTaggedPDF.pdf");
 - [Λήψη τελευταίας έκδοσης](https://releases.aspose.com/pdf/java/)
 - [Αγορά Συνδρομών](https://purchase.aspose.com/buy)
 - [Πληροφορίες για τη δωρεάν δοκιμή] (https://releases.aspose.com/pdf/java/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

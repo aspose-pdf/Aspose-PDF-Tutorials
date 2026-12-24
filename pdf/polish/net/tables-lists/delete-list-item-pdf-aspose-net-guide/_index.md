@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak usunąć elementy listy z plików PDF za pomocą Aspose.PDF dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -172,12 +165,3 @@ A5: Upewnij się, że ścieżka licencji jest poprawna i że została prawidłow
 - **Wsparcie**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę ze znajomością programu Aspose.PDF dla platformy .NET, zapoznając się z tymi zasobami i udoskonalając swoje umiejętności obsługi dokumentów!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

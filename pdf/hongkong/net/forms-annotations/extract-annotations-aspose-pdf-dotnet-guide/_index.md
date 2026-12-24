@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Pdf for .NET 實作註解擷取：開發人員指南
 
 ## 介紹
@@ -163,11 +156,3 @@ namespace PdfAnnotationExtractor
 - **免費試用**：免費試用該庫 [Aspose 版本](https://releases.aspose.com/pdf/net/)
 - **臨時執照**：從 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**：如需更多幫助，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

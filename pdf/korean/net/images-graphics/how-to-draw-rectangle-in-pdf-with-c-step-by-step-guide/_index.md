@@ -22,10 +22,6 @@ title: C#로 PDF에 사각형 그리기 – 단계별 가이드
 url: /ko/net/images-graphics/how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 PDF에 사각형 그리기 – 단계별 가이드
 
 Ever wondered **how to draw rectangle** in a PDF without wrestling with low‑level PDF syntax? You're not the only one. Many developers hit a wall when they need to visualise a bounding box, a highlight area, or a simple decorative element inside a generated document. The good news? With Aspose.Pdf for .NET the process is a piece of cake.
@@ -222,8 +218,3 @@ Aspose.Pdf 버전 23.9(2026년 초 출시)는 위에 표시된 API를 완전�
 다음으로, 사각형을 넘어 **draw shape on pdf**를 탐색해 볼 수 있습니다—예를 들어 원, 폴리라인 또는 사용자 정의 SVG 경로 등을 생각해 보세요. 또는 텍스트 렌더링, 이미지 삽입, PDF 양식 조작 등을 파고들어 전체 기능을 갖춘 보고서를 만들 수 있습니다. Aspose.Pdf 라이브러리는 풍부한 API를 제공하며, 여기서 다룬 기본을 바탕으로 실험을 시작할 준비가 되었습니다.
 
 코딩을 즐기세요, 그리고 여러분의 PDF가 언제나 원하는 대로 정확히 보이길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

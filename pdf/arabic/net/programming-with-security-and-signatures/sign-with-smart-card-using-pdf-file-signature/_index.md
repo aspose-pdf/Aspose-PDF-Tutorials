@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التوقيع باستخدام البطاقة الذكية باستخدام توقيع ملف PDF
 
 ## مقدمة
@@ -174,11 +168,3 @@ Aspose.PDF for .NET هي مكتبة قوية تسمح للمطورين بإنش�
 
 ### هل هناك نسخة تجريبية من Aspose.PDF متاحة؟
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من [موقع Aspose](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

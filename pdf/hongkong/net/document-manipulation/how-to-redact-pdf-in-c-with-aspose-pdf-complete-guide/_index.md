@@ -21,10 +21,6 @@ title: 如何在 C# 中使用 Aspose PDF 進行 PDF 敏感資訊遮蔽 – 完�
 url: /zh-hant/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 使用 Aspose PDF 進行 PDF 遮蔽 – 完整指南
 
 有沒有想過 **如何遮蔽 PDF** 檔案而不費吹灰之力？也許你收到的合約隱藏了機密標誌，或是報告中仍顯示需要抹除的佔位圖像。在這種情況下，你會想要一個可靠且程式化的方式來移除該內容——不需要手動使用 Acrobat 的魔法。  
@@ -224,8 +220,3 @@ foreach (Page page in pdfDocument.Pages)
 - 在遮蔽後 **嵌入浮水印**，以標示「已清理」狀態。
 
 試著執行看看，並依你的檔案調整圖像名稱的判斷邏輯，
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

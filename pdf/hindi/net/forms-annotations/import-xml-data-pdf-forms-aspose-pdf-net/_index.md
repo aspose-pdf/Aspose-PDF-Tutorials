@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके XML डेटा के साथ PDF फ़ॉर्म भरना स्वचालित करना
 
 ## परिचय
@@ -159,11 +152,3 @@ using Aspose.Pdf.Facades;
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF के साथ PDF फ़ॉर्म में XML डेटा आयात करना सरल है और उत्पादकता को बहुत बढ़ा सकता है। आज ही प्रयोग करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

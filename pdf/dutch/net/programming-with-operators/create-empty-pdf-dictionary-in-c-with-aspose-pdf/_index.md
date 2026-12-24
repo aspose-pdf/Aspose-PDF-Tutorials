@@ -46,10 +46,6 @@ title: Maak een leeg PDF‑woordenboek in C# met Aspose.Pdf
 url: /nl/net/programming-with-operators/create-empty-pdf-dictionary-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een lege PDF-dictionary in C# met Aspose.Pdf
 
 Als je **lege PDF-dictionary** objecten moet maken tijdens het werken met PDF‑bestanden, laat deze gids je precies zien hoe je dat doet in C# met de Aspose.Pdf‑bibliotheek. Of je nu een aangepaste graphics‑state bouwt, een nieuwe resource toevoegt, of een sjabloon voorbereidt voor later gebruik, de onderstaande stappen bieden een complete, uitvoerbare oplossing.
@@ -265,8 +261,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe je gestippelde lijnen maakt in PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Hoe je graphics verwijdert uit PDF's met Aspose.PDF .NET: Een complete gids](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [Hoe je multi‑layer PDF's maakt met Aspose.PDF voor .NET: Een uitgebreide gids](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

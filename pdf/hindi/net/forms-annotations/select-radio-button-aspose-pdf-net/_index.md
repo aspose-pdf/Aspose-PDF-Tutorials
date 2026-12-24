@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF में रेडियो बटन का चयन कैसे करें
 
 ## परिचय
@@ -133,11 +126,3 @@ A4: हाँ, जावा, PHP, पायथन, आदि के लिए �
 - **मुफ्त परीक्षण**: निःशुल्क परीक्षण उपलब्ध है, इसका परीक्षण करें [यहाँ](https://releases.aspose.com/pdf/net/).
 - **अस्थायी लाइसेंस**: विकास प्रयोजनों के लिए अनुरोध [Aspose का अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 - **सहयता मंच**: चर्चा में शामिल हों या मदद लें [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

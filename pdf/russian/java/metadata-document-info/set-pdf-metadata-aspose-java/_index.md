@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как установить метаданные PDF с помощью Aspose.PDF для Java
 
 ## Введение
@@ -156,11 +151,3 @@ license.setLicense("path/to/your/license.lic");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Начните свой путь к эффективному управлению PDF-файлами с Aspose.PDF для Java уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีฝังภาพลงในเซลล์ตารางโดยใช้ Aspose.PDF สำหรับ .NET: คู่มือปฏิบัติ
 
 ## การแนะนำ
@@ -199,11 +192,3 @@ A5: แน่นอน! ปรับแต่งรูปแบบและค�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญการจัดการ PDF ด้วย Aspose.PDF และยกระดับแอปพลิเคชันของคุณสู่ระดับต่อไป!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

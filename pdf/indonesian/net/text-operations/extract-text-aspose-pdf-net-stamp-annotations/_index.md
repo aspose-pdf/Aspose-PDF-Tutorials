@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ekstrak Teks dari Anotasi Stamp Menggunakan Aspose.PDF .NET: Panduan Lengkap untuk Pengembang C#
 
 ## Perkenalan
@@ -153,11 +146,3 @@ Jelajahi lebih banyak fitur Aspose.PDF, seperti pemberian tanda air atau pengisi
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

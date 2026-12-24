@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में पेज सामग्री तक ज़ूम करें
 
 ## परिचय
@@ -166,11 +160,3 @@ Aspose.PDF की अन्य क्षमताओं का पता लग�
 
 ### मैं Aspose उत्पादों के लिए समर्थन कहां से प्राप्त कर सकता हूं?
 सहायता Aspose फ़ोरम के माध्यम से पाई जा सकती है [यहाँ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

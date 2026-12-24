@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.PDF لـ .NET: إنشاء مستندات PDF واستخراجها
 
 ## مقدمة
@@ -172,11 +165,3 @@ File.WriteAllText("path/to/output/notifications_out.txt", notifications);
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 انغمس في عالم معالجة ملفات PDF باستخدام Aspose.PDF لـ .NET وقم بتعزيز قدراتك في التعامل مع المستندات اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

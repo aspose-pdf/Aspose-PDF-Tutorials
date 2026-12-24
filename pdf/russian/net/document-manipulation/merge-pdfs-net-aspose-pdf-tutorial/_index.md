@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как объединить PDF-файлы в .NET с помощью Aspose.PDF с файловыми массивами
 
 ## Введение
@@ -161,11 +154,3 @@ A5: Проверьте пути к файлам, разрешения и убе�
 - **Форум поддержки:** [Сообщество поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 С этим руководством вы хорошо подготовлены к объединению PDF-файлов с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

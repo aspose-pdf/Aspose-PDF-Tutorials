@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 大型 CGM 图像转为 PDF
 
 ## 介绍
@@ -122,11 +116,3 @@ CGM（计算机图形元文件）是一种用于存储矢量图形的文件格�
 
 ### Aspose.PDF 有临时许可证吗？
 是的，您可以获得 [临时执照](https://purchase.aspose.com/temporary-license/) 评估完整的功能集。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

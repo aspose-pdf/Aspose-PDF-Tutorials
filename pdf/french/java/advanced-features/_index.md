@@ -49,10 +49,6 @@ url: /fr/java/advanced-features/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des calques PDF java – fonctionnalités avancées d'Aspose.PDF
 
 Si vous cherchez à **créer des calques PDF en Java**, vous êtes au bon endroit. Ce hub rassemble les tutoriels les plus complets d'Aspose.PDF pour Java qui vous guident à travers des techniques PDF sophistiquées — des groupes de contenu optionnel (calques) à la validation d'accessibilité PDF/UA, les portefeuilles, et plus encore. Que vous construisiez des documents interactifs, des PDF accessibles ou des packages multimédias riches, ces guides vous fournissent du code Java prêt à l'emploi et des explications claires étape par étape. Aspose.PDF prend en charge **plus de 50 formats d'entrée et de sortie**, vous permettant de travailler avec pratiquement n'importe quel type de document tout en gardant votre application légère.
@@ -127,17 +123,8 @@ R : Absolument. Vous pouvez baliser le contenu de chaque calque, permettant au
 **Testé avec :** Aspose.PDF for Java 24.11  
 **Auteur :** Aspose
 
-
-
 ## Tutoriels associés
 
 - [Convertir PDF en HTML et rendre les calques avec Aspose.PDF Java](/pdf/java/advanced-features/aspose-pdf-java-layer-rendering-guide/)
 - [Tutoriel Aspose PDF Java : comment contrôler les actions d'ouverture PDF – Guide avancé](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Comment vérifier l'accessibilité PDF avec Aspose.PDF Java pour la conformité PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

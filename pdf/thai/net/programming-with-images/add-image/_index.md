@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มรูปภาพในไฟล์ PDF
 
 ## การแนะนำ
@@ -181,11 +175,3 @@ pdfDocument.Save(dataDir);
 
 ### Aspose.PDF อนุญาตให้เพิ่มรูปภาพจำนวนมากในหลายหน้าได้หรือไม่  
 ใช่ คุณสามารถวนซ้ำผ่านหน้าต่างๆ ในเอกสารและเพิ่มรูปภาพลงในหลายหน้าโดยใช้วิธีการเดียวกันได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

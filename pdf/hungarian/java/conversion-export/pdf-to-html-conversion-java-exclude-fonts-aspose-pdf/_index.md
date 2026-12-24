@@ -71,11 +71,6 @@ url: /hu/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertáljunk PDF-et HTML-re Java-ban az Aspose.PDF használatával: Specifikus betűtípusok kizárása
 
 ## Bevezetés
@@ -279,17 +274,8 @@ V: Látogassa meg az Aspose dokumentációs portált vagy vegye fel közvetlenü
 **Tesztelve ezzel:** Aspose.PDF for Java 25.3  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan konvertáljunk PDF-et HTML-re beágyazott erőforrásokkal az Aspose.PDF for Java használatával](/pdf/java/conversion-export/convert-pdf-to-html-embedded-resources-aspose-java/)
 - [PDF konvertálása többoldalas HTML-re az Aspose.PDF for Java használatával: Teljes útmutató](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [PDF konvertálása JPEG-re az Aspose.PDF for Java használatával: Lépésről‑lépésre útmutató](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

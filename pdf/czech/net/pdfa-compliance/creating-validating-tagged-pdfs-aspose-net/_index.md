@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvářejte a ověřujte tagované PDF soubory pro přístupnost pomocí Aspose.PDF pro .NET
 
 Vytváření přístupných PDF dokumentů je nezbytné pro kompatibilitu s čtečkami obrazovky a splnění standardů přístupnosti, jako je PDF/UA. Tato příručka vám pomůže používat Aspose.PDF pro .NET k vytváření tagovaných PDF souborů a ověření jejich shody, čímž se zlepší přístupnost dokumentů.
@@ -180,11 +173,3 @@ Prozkoumejte pokročilé funkce Aspose.PDF nebo integrujte tyto funkce do větš
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Využijte přístupné PDF soubory a udělejte svůj obsah univerzálně srozumitelným s Aspose.PDF pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

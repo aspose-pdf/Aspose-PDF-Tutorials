@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Конвертируйте Markdown в PDF в .NET с помощью Aspose.PDF: подробное руководство
 
 ## Введение
@@ -131,11 +124,3 @@ doc.Save("YOUR_OUTPUT_DIRECTORY/MarkdownToPDF.pdf");
 - **Бесплатная пробная версия:** [Получите бесплатную пробную версию](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

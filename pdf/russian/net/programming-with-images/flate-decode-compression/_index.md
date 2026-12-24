@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сжатие декодирования Flate
 
 ## Введение
@@ -116,11 +110,3 @@ Flate Decode Compression — это метод сжатия данных изо�
 
 ### С какими типами документов я могу работать в Aspose?  
 Aspose.PDF может обрабатывать различные типы PDF-документов, включая текст, изображения и более сложные макеты.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

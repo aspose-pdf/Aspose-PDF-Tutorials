@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Determina la password corretta nel file PDF
 
 ## Introduzione
@@ -145,11 +139,3 @@ Sbloccare un PDF è legale solo se si ha il diritto di accedervi. Assicurarsi se
 
 ### Dove posso ottenere supporto per Aspose.PDF?
 Per domande e supporto, puoi visitare il [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

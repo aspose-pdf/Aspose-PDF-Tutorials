@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đính kèm tập tin vào tài liệu PDF
-
 
 ## Giới thiệu về Aspose.PDF cho Java
 
@@ -102,11 +95,3 @@ Có, Aspose.PDF for Java tương thích với nhiều phiên bản Java. Hãy đ
 ### Tôi có thể tìm thêm tài nguyên và tài liệu về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu toàn diện và các nguồn bổ sung cho Aspose.PDF cho Java tại [đây](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

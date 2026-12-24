@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルに添付ファイルを追加する
 
 ## 導入
@@ -127,11 +121,3 @@ Aspose.PDF では無料試用版を提供していますが、完全な機能を
 
 ### Aspose.PDF のサポートを受けるにはどうすればよいですか?
 サポートを受けるには、 [Asposeフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

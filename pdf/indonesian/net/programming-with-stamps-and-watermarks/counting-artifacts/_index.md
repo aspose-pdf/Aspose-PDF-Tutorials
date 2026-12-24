@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghitung Artefak dalam File PDF
 
 ## Perkenalan
@@ -122,11 +116,3 @@ Anda dapat memeriksa Aspose's [dokumentasi](https://reference.aspose.com/pdf/net
 
 ### Bagaimana cara membeli lisensi untuk Aspose.PDF?  
 Anda dapat membeli lisensi untuk Aspose.PDF dari mereka [halaman pembelian](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

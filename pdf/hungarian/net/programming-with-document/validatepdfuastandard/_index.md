@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF UA szabvány validálása
 
 ## Bevezetés
@@ -103,7 +97,6 @@ Ez egy üzenetet nyomtat a konzolra, amely tájékoztat arról, hogy a PDF megfe
 
 PDF-ek akadálymentesítési ellenőrzése kulcsfontosságú a mai digitális-központú környezetben. Azzal, hogy biztosítod, hogy a PDF-ek megfeleljenek a PDF/UA szabványnak, a tartalmad mindenki számára hozzáférhetővé válik, beleértve a fogyatékkal élőket is. Az Aspose.PDF for .NET használatával a folyamat egyszerű és hatékony, lehetővé téve a dokumentumok gyors ellenőrzését.
 
-
 ## GYIK
 
 ### Mi az a PDF/UA, és miért fontos?  
@@ -120,11 +113,3 @@ Hivatkozhat a [dokumentáció](https://reference.aspose.com/pdf/net/) részletes
 
 ### Mi a validációs eredmények kimeneti formátuma?  
 Az ellenőrzési eredményeket egy XML fájlban menti a rendszer, amely részletes információkat nyújt a PDF/UA szabvánnyal kapcsolatos esetleges megfelelőségi problémákról.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

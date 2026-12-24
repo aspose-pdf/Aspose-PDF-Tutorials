@@ -24,10 +24,6 @@ title: Wie man ein PDF mit Aspose erstellt – Feld zur Sammlung hinzufügen
 url: /de/net/programming-with-forms/how-to-create-pdf-with-aspose-add-field-to-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDFs mit Aspose erstellt – Feld zur Sammlung hinzufügen
 
 Haben Sie sich jemals gefragt, **wie man PDFs** programmgesteuert erstellt und ein Formularfeld benötigt, das auf mehreren Seiten erscheint? Sie sind nicht allein. In vielen Line‑of‑Business‑Anwendungen müssen wir Rechnungen, Verträge oder Berichte generieren, die es dem Benutzer ermöglichen, dieselben Informationen auf mehreren Seiten einzugeben. Die gute Nachricht? Aspose.PDF macht das kinderleicht.
@@ -230,8 +226,3 @@ Jeder dieser Punkte baut auf den Grundlagen auf, die wir behandelt haben, also e
 ## Abschließende Gedanken
 
 Sie haben jetzt ein solides End‑zu‑End‑Beispiel, wie man **PDFs erstellt** mit Aspose, wie man **Feld zur Sammlung hinzufügt**, wie man **Widget hinzufügt** und wie man **PDF speichert**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

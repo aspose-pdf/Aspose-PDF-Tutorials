@@ -55,11 +55,6 @@ url: /hi/java/bookmarks-navigation/edit-pdf-bookmarks-viewer-settings-aspose-pdf
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में सिंगल पेज व्यू PDF – लेआउट बदलें और बुकमार्क संपादित करें
 
 ## परिचय
@@ -249,10 +244,3 @@ pdfDocument.save(outputDir);
 - [Aspose.PDF for Java का उपयोग करके PDF व्यूअर प्रेफ़रेंसेज़ कैसे बदलें: एक व्यापक गाइड](/pdf/java/printing-rendering/modify-pdf-viewer-preferences-aspose-pdf-java/)
 - [Aspose.PDF for Java का उपयोग करके PDF बुकमार्क बनाना और नेविगेशन प्रबंधित करना](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Aspose.PDF Java के लिए PDF बुकमार्क और नेविगेशन ट्यूटोरियल](/pdf/java/bookmarks-navigation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

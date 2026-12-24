@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapande av Java PDF med Aspose: En guide till dynamisk bildorientering
 
 ## Introduktion
@@ -195,11 +188,3 @@ A: Absolut, den här guiden har redan dynamisk orientering för varje bild!
 - **Gratis provperiod**: [Aspose PDF Gratis provperiod](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**: [Ansök om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

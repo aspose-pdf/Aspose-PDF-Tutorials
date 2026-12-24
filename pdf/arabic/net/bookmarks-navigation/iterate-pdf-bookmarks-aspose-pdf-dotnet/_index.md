@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تكرار الإشارات المرجعية في ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 مرحبًا بكم في هذا الدليل الشامل حول إدارة الإشارات المرجعية في مستندات PDF باستخدام Aspose.PDF لـ .NET. سيساعدك هذا البرنامج التعليمي على تحميل ملفات PDF وتحليلها بكفاءة، واستخراج بيانات الإشارات المرجعية، واستكشاف التطبيقات العملية لهذه الإمكانيات.
@@ -180,12 +173,3 @@ foreach (OutlineItemCollection outlineItem in pdfDocument.Outlines)
 - **منتدى الدعم**: [دعم Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ابدأ بتنفيذ هذه التقنيات اليوم، واكتشف الإمكانات الكاملة لإدارة إشارات مرجعية PDF في تطبيقات .NET الخاصة بك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

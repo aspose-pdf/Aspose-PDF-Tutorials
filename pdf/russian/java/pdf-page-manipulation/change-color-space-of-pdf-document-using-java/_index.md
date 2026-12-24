@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение цветового пространства PDF-документа с помощью Java
-
 
 ## Введение в изменение цветового пространства PDF-документа с помощью Java
 
@@ -122,11 +115,3 @@ Aspose.PDF для Java — это коммерческая библиотека,
 ### Могу ли я конвертировать несколько PDF-документов одновременно?
 
 Да, вы можете автоматизировать пакетную обработку нескольких PDF-документов с помощью Aspose.PDF для Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

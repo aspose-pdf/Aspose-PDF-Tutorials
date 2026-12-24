@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ダイナミック XFA から Acro フォームへ
 
 ## 導入
@@ -115,11 +109,3 @@ AcroForm に変換すると互換性が向上し、さまざまな PDF ビュー
 
 ### 問題が発生した場合はどうすればよいですか?
 Asposeコミュニティからサポートを受けることができます [ここ](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

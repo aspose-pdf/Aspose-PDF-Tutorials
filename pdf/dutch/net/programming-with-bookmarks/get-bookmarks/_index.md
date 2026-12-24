@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bladwijzers in PDF-bestand ophalen
 
 ## Invoering
@@ -114,11 +108,3 @@ U kunt een tijdelijke vergunning aanvragen [hier](https://purchase.aspose.com/te
 
 ### Is het mogelijk om Aspose.PDF te kopen?
 Ja, u kunt Aspose.PDF op hun website kopen [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

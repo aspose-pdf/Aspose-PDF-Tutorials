@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod PDF do HTML s nahrazením písma
-
 
 tomto podrobném návodu se podíváme na to, jak převést dokument PDF do HTML s nahrazením písma pomocí Aspose.PDF pro Javu. Nahrazení písma je klíčová funkce při práci s dokumenty PDF, které používají písma, jež nejsou v HTML snadno dostupná. Po dokončení tohoto tutoriálu budete schopni provádět bezproblémové převody a zároveň zachovat integritu dokumentu.
 
@@ -120,11 +113,3 @@ když je nahrazování písem cennou funkcí, nemusí dokonale odpovídat esteti
 ### Je Aspose.PDF pro Javu vhodný pro rozsáhlé převody PDF do HTML?
 
 Ano, Aspose.PDF pro Javu je vhodný pro malé i velké převody PDF do HTML. Díky robustnímu výkonu a možnostem přizpůsobení je spolehlivou volbou pro různé projekty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verborgen tekstblok in PDF-bestand
 
 ## Invoering
@@ -197,11 +191,3 @@ Absoluut! Je kunt een gratis proefperiode krijgen van de [Aspose releases pagina
 
 ### Wat als ik hulp nodig heb met Aspose.PDF?  
 U kunt gerust ondersteuning zoeken op de [Aspose-forum](https://forum.aspose.com/c/pdf/10) voor eventuele vragen of problemen die u tegenkomt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

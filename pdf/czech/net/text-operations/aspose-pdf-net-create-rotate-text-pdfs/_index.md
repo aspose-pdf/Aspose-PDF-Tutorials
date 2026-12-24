@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte manipulaci s textem v PDF pomocí Aspose.PDF pro .NET: Otáčení a úprava textu v PDF
 
 ## Zavedení
@@ -201,12 +194,3 @@ A: Znovu si zkontrolujte `Position` souřadnice a ujistěte se, že se nacházej
 
 ## Zdroje
 - **Dokumentace**: [Dokumentace k souboru Aspose.PDF pro .NET](https://www.aspose.com/docs/display/pdfnet/Home)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

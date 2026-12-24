@@ -24,10 +24,6 @@ title: Ajouter des numéros Bates au PDF – numérotation Bates PDF
 url: /fr/net/programming-with-text/add-bates-numbers-to-pdf-bates-numbering-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des numéros Bates à un PDF – Guide complet
 
 Vous avez déjà eu besoin d'**add bates numbers** à un PDF mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul — les équipes juridiques, les auditeurs et toute personne manipulant d'énormes ensembles de documents rencontrent ce problème quotidiennement. La bonne nouvelle ? Avec Aspose.Pdf for .NET, vous pouvez parsemer ces numéros sur chaque page en quelques lignes seulement.
@@ -182,8 +178,3 @@ Vous disposez maintenant d'une recette solide, de bout en bout, pour **add bates
 Et ensuite ? Essayez de remplacer le placement `BottomCenter` par un style d'en‑tête, expérimentez des préfixes dynamiques (par ex., des identifiants de dossiers provenant d'une base de données), ou combinez cela avec les fonctionnalités d'extraction de texte d'Aspose pour générer un index consultable de vos documents nouvellement numérotés. Le ciel est la limite, et vous venez d'acquérir un outil puissant pour le contrôle des documents.
 
 Bon codage, et que vos PDF restent toujours parfaitement numérotés !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

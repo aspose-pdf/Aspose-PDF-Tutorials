@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni le destinazioni dei collegamenti ipertestuali nel file PDF
 
 ## Introduzione
@@ -161,11 +155,3 @@ Le competenze di programmazione di base in C# o in un altro linguaggio .NET ti a
 
 ### Dove posso trovare ulteriore supporto e documentazione?
 Puoi navigare nel [documentazione](https://reference.aspose.com/pdf/net/) o il [forum di supporto](https://forum.aspose.com/c/pdf/10) per chiedere aiuto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

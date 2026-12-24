@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafikus objektumok eltávolítása PDF fájlból
 
 ## Bevezetés
@@ -159,11 +153,3 @@ Igen, az Aspose.PDF számos képszerkesztési funkciót támogat, beleértve a k
 ### Hogyan vehetem fel a kapcsolatot az Aspose.PDF támogatási szolgálatával?
 
 Technikai támogatásért látogasson el a következő oldalra: [Aspose.PDF támogatói fórum](https://forum.aspose.com/c/pdf/10) hogy segítséget kapjak a csapattól.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

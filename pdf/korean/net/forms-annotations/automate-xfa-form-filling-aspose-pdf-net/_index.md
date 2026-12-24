@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.PDF를 사용한 XFA 양식 자동화 마스터링: 종합 가이드
 
 ## 소개
@@ -176,11 +169,3 @@ A: 방문하세요 [Aspose 문서](https://reference.aspose.com/pdf/net/) 포괄
 - **지원하다:** 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/pdf/10) 도움이 필요하면.
 
 이 가이드를 따라 하면 Aspose.PDF를 사용하여 XFA 필드를 효과적으로 채우는 데 필요한 탄탄한 기초를 쌓을 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

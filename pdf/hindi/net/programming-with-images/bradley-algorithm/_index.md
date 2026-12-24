@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ब्रैडली एल्गोरिदम
 
 ## परिचय
@@ -161,11 +155,3 @@ System.Console.WriteLine("Conversion using Bradley algorithm performed successfu
 
 ### क्या ब्रैडली एल्गोरिथ्म OCR के लिए उपयुक्त है?
 हां, ब्रैडली एल्गोरिथ्म का उपयोग अक्सर ओसीआर प्रीप्रोसेसिंग में किया जाता है क्योंकि यह स्कैन किए गए दस्तावेजों में पाठ के कंट्रास्ट को बढ़ाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cara menginstal Aspose – Panduan PowerShell untuk Versi Tertentu
 url: /id/net/getting-started/how-to-install-aspose-powershell-guide-for-specific-versions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menginstal aspose – panduan langkah demi langkah PowerShell
 
 Pernah bertanya-tanya **how to install aspose** pada mesin Windows yang baru? Anda bukan satu-satunya. Dalam banyak proyek .NET paket NuGet Aspose.PDF adalah perpustakaan utama untuk manipulasi PDF, namun langkah instalasi dapat terasa agak kabur—terutama ketika Anda membutuhkan versi tertentu atau bekerja dari server yang terkunci.
@@ -209,8 +205,3 @@ Selanjutnya, Anda dapat menjelajahi **install nuget package powershell** untuk p
 Selamat coding, semoga instalasi NuGet Anda selalu bebas error! 
 
 ![how to install aspose PowerShell screenshot](https://example.com/images/install-aspose-powershell.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

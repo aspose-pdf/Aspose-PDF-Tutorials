@@ -22,10 +22,6 @@ title: Mở PDF đã ký – Cách đọc chữ ký số của nó
 url: /vi/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở PDF Đã Ký – Hướng Dẫn Toàn Diện Đọc Chữ Ký Số
 
 Bạn đã bao giờ cần **mở file PDF đã ký** và tự hỏi liệu có thực sự có chữ ký không? Bạn không phải là người duy nhất. Trong nhiều quy trình doanh nghiệp—như hợp đồng, hoá đơn, hay báo cáo tuân thủ—biết *có* một PDF chứa chữ ký số quan trọng không kém gì dữ liệu bên trong. May mắn là, chỉ với vài dòng C# và thư viện Aspose.Pdf, bạn có thể **kiểm tra PDF có chữ ký**, **đọc chữ ký PDF**, và thậm chí **lấy chữ ký PDF** mà không rời khỏi mã của mình.
@@ -211,8 +207,3 @@ Bây giờ bạn có thể nhúng logic này vào bất kỳ backend C# nào—d
 Hãy thoải mái thử nghiệm, điều chỉnh mã cho quy trình của bạn, và chia sẻ bất kỳ khó khăn nào bạn gặp phải. Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn được ký một cách an toàn!
 
 ![ví dụ mở pdf đã ký](open-signed-pdf.png "mở pdf đã ký")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

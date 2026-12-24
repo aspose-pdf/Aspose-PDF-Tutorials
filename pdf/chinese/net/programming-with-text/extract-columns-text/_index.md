@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提取 PDF 文件中的列文本
 
 ## 介绍
@@ -139,11 +133,3 @@ Console.WriteLine("\nColumns text extracted successfully from Pages of PDF Docum
 
 ### 如何处理包含数千页的大型 PDF 文件？  
 对于大型 PDF，通过一次从几页中提取文本来分块处理文档，以避免高内存占用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

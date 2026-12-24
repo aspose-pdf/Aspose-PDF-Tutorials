@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barrer du texte à l'aide d'annotations
-
 
 ## Introduction au texte barré à l'aide d'annotations
 
@@ -103,11 +96,3 @@ Oui, Aspose.PDF pour Java prend en charge différents types d'annotations, notam
 ### Où puis-je trouver plus de ressources et de documentation pour Aspose.PDF pour Java ?
 
 Pour une documentation complète et des ressources supplémentaires, visitez la page de documentation Aspose.PDF pour Java : [ici](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

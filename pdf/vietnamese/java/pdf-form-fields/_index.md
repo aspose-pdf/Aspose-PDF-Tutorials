@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Các trường biểu mẫu PDF
-
 
 Biểu mẫu PDF là công cụ thiết yếu để thu thập và xử lý dữ liệu. Với Aspose.PDF for Java, bạn có thể dễ dàng tạo, tùy chỉnh và thao tác các trường biểu mẫu trong tài liệu PDF của mình. Trong loạt bài hướng dẫn này, chúng tôi sẽ hướng dẫn bạn tìm hiểu về sự phức tạp của việc quản lý trường biểu mẫu PDF bằng Java. Từ các trường biểu mẫu cơ bản như hộp văn bản và nút đến các thành phần nâng cao hơn như chữ ký số, các bài hướng dẫn của chúng tôi sẽ đề cập đến tất cả.
 
@@ -51,11 +44,3 @@ Tìm hiểu cách kiểm soát chất lượng hình ảnh khi thêm tem hình �
 Tìm hiểu cách căn chỉnh chính xác các đối tượng đóng dấu văn bản trong PDF bằng Java với Aspose.PDF cho Java. Cải thiện giao diện và khả năng đọc của tài liệu.
 ### [Trích xuất văn bản từ chú thích tem trong PDF bằng Java](./extract-text-from-stamp-annotation-in-pdf-using-java/)
 Tìm hiểu cách trích xuất văn bản từ Stamp Annotations trong PDF bằng Java với hướng dẫn toàn diện này. Sử dụng Aspose.PDF cho Java để xử lý tài liệu PDF hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

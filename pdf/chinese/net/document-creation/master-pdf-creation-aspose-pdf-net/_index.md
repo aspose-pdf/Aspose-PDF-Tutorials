@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.PDF for .NET 创建和操作 PDF：综合指南
 
 ## 介绍
@@ -223,11 +216,3 @@ Aspose.PDF for .NET 为各个行业提供了无限可能：
 1. **财务报告**：使用 PDF 中的嵌套表和重复列生成详细的财务报告。
 2. **自动发票生成**：使用动态数据条目和表格布局创建复杂的发票。
 3. **动态报告创建**：设计和生成需要在 PDF 文档中以编程方式管理内容的自定义报告。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

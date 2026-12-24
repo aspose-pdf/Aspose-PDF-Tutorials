@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění hypertextových odkazů po převodu z HTML
 
 ## Zavedení
@@ -171,11 +165,3 @@ Ano, Aspose podporuje různé formáty souborů pro převod do PDF.
 
 ### Kde si mohu stáhnout Aspose.PDF pro .NET?
 Můžete si ho stáhnout z [odkaz ke stažení](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

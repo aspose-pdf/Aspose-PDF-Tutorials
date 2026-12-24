@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός άδειας χρήσης χρησιμοποιώντας ενσωματωμένο πόρο
 
 ## Εισαγωγή
@@ -112,11 +106,3 @@ Console.WriteLine("License set successfully.");
 
 ### Τι πρέπει να κάνω εάν αντιμετωπίσω προβλήματα;
 Αν αντιμετωπίσετε οποιοδήποτε πρόβλημα, μπορείτε να ζητήσετε βοήθεια στο [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

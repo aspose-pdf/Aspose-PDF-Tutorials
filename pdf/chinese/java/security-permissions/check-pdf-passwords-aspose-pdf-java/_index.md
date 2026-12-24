@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 检查和管理 PDF 密码
 
 您的业务流程中是否需要处理安全的 PDF 文档，或者需要自动化访问检查？本指南将向您展示如何使用 Aspose.PDF for Java 判断 PDF 是否受密码保护、检索安全详细信息以及从数组中识别正确的密码。
@@ -174,11 +169,3 @@ import com.aspose.pdf.exceptions.InvalidPasswordException;
 - [免费试用](https://releases.aspose.com/pdf/java/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

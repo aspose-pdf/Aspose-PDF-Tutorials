@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 헤더 푸터 섹션의 테이블
 
 ## 소개
@@ -257,11 +251,3 @@ pdfDocument.Save(dataDir + "TableInHeaderFooterSection_out.pdf");
 
 ### PDF의 다른 섹션에서 표를 만들 수 있나요?
 물론입니다! 바닥글과 본문 섹션에도 표를 만들 수 있습니다. 비슷한 단계를 따르세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

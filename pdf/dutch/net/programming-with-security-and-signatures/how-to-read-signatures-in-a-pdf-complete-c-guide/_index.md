@@ -24,10 +24,6 @@ title: Hoe handtekeningen in een PDF lezen – Complete C#-gids
 url: /nl/net/programming-with-security-and-signatures/how-to-read-signatures-in-a-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe handtekeningen in een PDF te lezen – Complete C# gids
 
 Heb je ooit **handtekeningen** uit een PDF‑bestand moeten lezen maar wist je niet waar je moest beginnen? Je bent niet de enige—ontwikkelaars lopen vaak tegen een muur aan wanneer ze digitale handtekeninginformatie willen ophalen voor validatie of auditdoeleinden. Het goede nieuws is dat je met een paar regels C# elke handtekeningnaam die in een ondertekend document is ingebed kunt ophalen, en je zult precies zien hoe het in realtime werkt.
@@ -232,8 +228,3 @@ We hebben behandeld **how to read signatures** uit een PDF met C#. Door Aspose.P
 Klaar voor de volgende stap? Probeer de daadwerkelijke certificaat‑bytes te extraheren, de naam van de ondertekenaar in een UI te embedden, of het validatieresultaat in een geautomatiseerde workflow te voeren. Hetzelfde patroon schaalt—vervang simpelweg de console‑output door de bestemming die jouw applicatie nodig heeft.
 
 Happy coding, en moge je PDF‑bestanden altijd veilig ondertekend blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 添加目录时自定义页码
 
 ## 介绍
@@ -144,11 +138,3 @@ Aspose.PDF for .NET 是一个库，允许开发人员以编程方式创建、操
 
 ### 在哪里可以购买 Aspose.PDF for .NET？
 您可以购买 Aspose.PDF for .NET [这里](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Membuat Dokumen PDF C# – Panduan Langkah-demi-Langkah untuk Menambahkan
 url: /id/net/document-creation/create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Dokumen PDF C# – Panduan Lengkap
 
 Pernah perlu **membuat dokumen PDF C#** untuk fitur pelaporan tetapi tidak tahu harus mulai dari mana? Anda tidak sendirian. Dalam banyak proyek, hambatan pertama adalah mendapatkan PDF halaman kosong yang bersih lalu menggambar grafik sederhana seperti persegi panjang.  
@@ -174,8 +170,3 @@ Semua topik ini secara alami memperluas fondasi **menambahkan persegi panjang ke
 ---
 
 *Selamat coding!* Jika Anda mengalami kendala, silakan tinggalkan komentar di bawah. Dan ingat—setelah menguasai dasar‑dasarnya, menghasilkan PDF yang kompleks menjadi sangat mudah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

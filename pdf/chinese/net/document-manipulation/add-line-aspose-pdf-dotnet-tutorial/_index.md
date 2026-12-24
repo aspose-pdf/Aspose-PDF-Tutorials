@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 中添加线条对象：分步指南
 创建美观的 PDF 文档通常需要添加线条或形状等图形元素。本分步指南将帮助您使用 Aspose.PDF for .NET 创建并添加线条对象到 PDF 文件，从而高效地使用自定义图形增强文档效果。
 
@@ -143,11 +136,3 @@ doc.Save(outputDir + dataDir);
 - **免费试用**：https://releases.aspose.com/pdf/net/
 - **临时执照**：https://purchase.aspose.com/temporary-license/
 - **支持**：https://forum.aspose.com/c/pdf/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

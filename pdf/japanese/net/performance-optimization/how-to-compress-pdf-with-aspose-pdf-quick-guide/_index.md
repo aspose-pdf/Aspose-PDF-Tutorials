@@ -21,10 +21,6 @@ title: Aspose.PdfでPDFを圧縮する方法 – クイックガイド
 url: /ja/net/performance-optimization/how-to-compress-pdf-with-aspose-pdf-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PdfでPDFを圧縮する方法 – クイックガイド
 
 **PDFをぼやけさせずに圧縮**したいと思ったことはありませんか？ あなたは一人ではありません。多くの開発者は、メール添付やウェブアップロード、ストレージ制限のために **PDFファイルサイズを削減** しなければならない場面で壁にぶつかりますが、画像品質が失われることを恐れています。
@@ -193,8 +189,3 @@ Aspose.Pdf の組み込みオプティマイザを使った **PDF圧縮方法** 
 次のステップに挑戦したいですか？ オプティマイザをバッチスクリプトと組み合わせてフォルダ全体を一括処理したり、オプションの `OptimizationOptions` を試して最後の数キロバイトを絞り出したりしてみてください。デスクトップツール、Web API、サーバーサイドバッチのいずれでも同じ原則が適用できます。
 
 PDF の取り扱いや Aspose.Pdf の細かな挙動、.NET のファイル I/O についてさらに質問があれば、下のコメント欄に書き込んでください。会話を続けましょう。圧縮、楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกข้อความโดยใช้ Text Device
 
 ## การแนะนำ
@@ -149,11 +143,3 @@ Aspose.PDF มีสองโหมด: Raw และ Pure โหมด Raw จ�
 
 ### Aspose.PDF สำหรับ .NET เข้ากันได้กับ .NET Core หรือไม่
 ใช่ Aspose.PDF สำหรับ .NET เข้ากันได้อย่างสมบูรณ์กับ .NET Core และ .NET Framework
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

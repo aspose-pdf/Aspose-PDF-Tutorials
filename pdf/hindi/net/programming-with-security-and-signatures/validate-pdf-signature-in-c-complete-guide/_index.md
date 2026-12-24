@@ -25,10 +25,6 @@ title: C# में PDF हस्ताक्षर को सत्यापि
 url: /hi/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF हस्ताक्षर को सत्यापित करें – पूर्ण गाइड
 
 क्या आपको कभी **PDF हस्ताक्षर को सत्यापित** करने की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं। कई एंटरप्राइज़ एप्लिकेशन्स में हमें यह साबित करना पड़ता है कि PDF वास्तव में एक विश्वसनीय स्रोत से आया है, और सबसे सरल तरीका है C# से Certificate Authority (CA) को कॉल करना।  
@@ -256,8 +252,3 @@ class Program
 बिना झिझक प्रयोग करें—प्लेसहोल्डर CA URL को अपने वास्तविक एंडपॉइंट से बदलें, कई हस्ताक्षर वाले PDFs आज़माएँ, या इस लॉजिक को एक वेब API के साथ मिलाएँ जो अपलोड को तुरंत सत्यापित करता है। संभावनाएँ असीमित हैं, और अब आपके पास एक ठोस, उद्धरण‑योग्य आधार है जिस पर आप निर्माण कर सकते हैं।
 
 कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

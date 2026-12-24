@@ -51,10 +51,6 @@ title: C#'ta Görsel PDF Farkı – İki PDF'yi Karşılaştırma İçin Tam Reh
 url: /tr/net/document-manipulation/visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'de Visual PDF Diff – İki PDF'yi Karşılaştırma İçin Tam Kılavuz
 
 Her dosyayı manuel olarak açmadan **visual pdf diff** oluşturmanın nasıl mümkün olduğunu hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak PDF sürümleri arasında düzen değişikliklerini, metin ince ayarlarını veya grafik güncellemelerini tespit edebilecek güvenilir bir yol arıyor.  
@@ -249,8 +245,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 
 - [Aspose.PDF .NET Kullanarak PDF'lerde Metin Vurgulama: Kapsamlı Bir Kılavuz](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
 - [Aspose.PDF for .NET Kullanarak PDF'leri Şifreleme ve Şifre Çözme: Belgelerinizi Kolayca Güvenceye Alın](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#로 PDF 서명 읽는 방법 – 단계별 가이드
 url: /ko/net/digital-signatures/how-to-read-signatures-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에서 서명 읽는 방법 C# – 완전 가이드
 
 PDF 파일에 이미 삽입된 **서명을 읽는 방법**을 궁금해 본 적 있나요? 아마도 컴플라이언스 대시보드를 구축하고 있거나, 데이터베이스에 들어가기 전에 서명된 계약서를 감사해야 할 수도 있습니다. 좋은 소식은 몇 줄의 C# 코드와 Aspose.Pdf 라이브러리를 사용하면 파일에서 바로 서명 이름을 추출할 수 있다는 것입니다—수동 검사가 필요 없습니다.
@@ -225,8 +221,3 @@ Signature1, Signature2, Signature3
 다음 단계가 준비되셨나요? Aspose의 `DigitalSignatureUtil`과 결합해 서명자 인증서를 추출하거나, 서명 목록을 컴플라이언스 대시보드에 연결해 서명되지 않은 계약서를 표시해 보세요. 가능성은 무한합니다—빠른 감사를 위해 **load PDF document C#**, **list PDF signatures**, **get digital signatures PDF**를 기억하세요.
 
 행복한 코딩 되시고, PDF가 언제나 안전하게 서명되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

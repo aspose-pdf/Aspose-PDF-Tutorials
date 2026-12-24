@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Anhänge
-
 
 PDF-Anhänge sind eine wertvolle Funktion zur Verbesserung des Inhalts und der Interaktivität Ihrer PDF-Dokumente. In unserer Tutorial-Reihe, unterstützt von Aspose.PDF für Java, führen wir Sie durch die einfache Verwaltung von PDF-Anhängen. Ob Sie Dateien, Bilder oder andere Daten zu Ihren PDFs hinzufügen oder Anhänge aus vorhandenen Dokumenten extrahieren möchten – diese Tutorials vermitteln Ihnen die nötigen Fähigkeiten, um dies effizient zu tun.
 
@@ -35,11 +28,3 @@ Erfahren Sie, wie Sie mit Aspose.PDF in Java Anhänge aus PDFs entfernen. Schrit
 Erfahren Sie, wie Sie PDF-Anhänge in Java mit Aspose.PDF abrufen. Schritt-für-Schritt-Anleitung mit Codebeispielen zum Verwalten von PDF-Dokumentanhängen.
 ### [Alle Anhänge in PDF-Dokumenten auflisten](./list-all-attachments-pdf-documents/)
 Entdecken Sie, wie Sie mit Aspose.PDF für Java Anhänge in PDFs auflisten. Schritt-für-Schritt-Anleitung zum einfachen Extrahieren von PDF-Anhängen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

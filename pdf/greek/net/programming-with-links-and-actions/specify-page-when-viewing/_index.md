@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορισμός σελίδας κατά την προβολή
 
 ## Εισαγωγή
@@ -174,11 +168,3 @@ doc.Save(dataDir + "goto2page_out.pdf");
 
 ### Υπάρχει διαθέσιμη δωρεάν δοκιμαστική έκδοση για το Aspose.PDF για .NET;
 Ναι! Μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση του Aspose.PDF [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

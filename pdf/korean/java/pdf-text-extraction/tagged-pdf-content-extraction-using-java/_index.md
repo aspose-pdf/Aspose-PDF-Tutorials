@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용한 태그가 지정된 PDF 콘텐츠 추출
-
 
 태그가 지정된 PDF는 장애가 있는 사용자도 쉽게 접근할 수 있도록 구조화되어 있으며, 자동 콘텐츠 추출에도 도움이 됩니다. 이 단계별 가이드에서는 Java와 Aspose.PDF for Java 라이브러리를 사용하여 태그가 지정된 PDF에서 콘텐츠를 추출하는 방법을 살펴보겠습니다. 과정을 명확하고 이해하기 쉽게 설명하기 위해 소스 코드 예제도 제공합니다.
 
@@ -93,7 +86,6 @@ Java 프로젝트를 컴파일하고 실행하세요. PDF에서 추출된 태그
 
 Java와 Aspose.PDF for Java를 사용하여 태그가 지정된 PDF에서 콘텐츠를 추출하는 것은 접근성 준수 및 데이터 분석을 포함한 다양한 애플리케이션에 필수적입니다. 이 단계별 가이드를 따르고 제공된 소스 코드를 활용하면 태그가 지정된 PDF 콘텐츠 추출 기능을 Java 애플리케이션에 쉽게 통합할 수 있습니다.
 
-
 ## 자주 묻는 질문
 
 ### 태그가 지정된 PDF란 무엇입니까?
@@ -110,11 +102,3 @@ Java와 Aspose.PDF for Java를 사용하여 태그가 지정된 PDF에서 콘텐
 
 ### Java용 Aspose.PDF에 대한 자세한 정보는 어디에서 찾을 수 있나요?
    API 설명서를 참조하세요. [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) 자세한 정보와 예를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

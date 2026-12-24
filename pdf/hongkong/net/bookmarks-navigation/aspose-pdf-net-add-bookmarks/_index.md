@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 在 PDF 中建立和管理書籤
 
 ## 介紹
@@ -187,11 +180,3 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY\\AddBookmark_out.pdf");
 - **支援**： [社群論壇](https://forum.aspose.com/c/pdf/10)
 
 透過遵循本指南，您將獲得使用 Aspose.PDF for .NET 透過書籤增強 PDF 文件的強大方法。進一步探索並根據需要整合更多功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

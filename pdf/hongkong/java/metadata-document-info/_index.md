@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java 的 PDF 元資料和文件資訊教學課程
 
 我們的元資料和文件資訊教學課程向您展示如何使用 Java 中的 Aspose.PDF 管理 PDF 文件屬性。這些實用指南介紹如何存取和修改標準文件元資料、建立自訂元資料欄位、實作 XMP 元資料以及使用文件資訊字典。每個教學課程都包含詳細的 Java 程式碼範例，用於按照 PDF 標準操作元數據，幫助您建立維護正確文件歸屬和分類的應用程式。
@@ -53,11 +48,3 @@
 - [下載 Aspose.PDF for Java](https://releases.aspose.com/pdf/java/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

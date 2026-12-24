@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come modificare i segnalibri PDF utilizzando Aspose.PDF per .NET: guida per sviluppatori
 
 ## Introduzione
@@ -188,11 +181,3 @@ Pronti a fare il passo successivo? Implementate queste soluzioni nei vostri prog
 - **Forum di supporto:** [Unisciti alla comunità](https://forum.aspose.com/c/pdf/10)
 
 Con questi strumenti e queste conoscenze, sarai pronto a gestire i tuoi PDF in modo più efficace. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

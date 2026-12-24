@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF から画像情報を抽出する方法
 
 ## 導入
@@ -163,13 +156,3 @@ Aspose.PDF は、埋め込まれた画像形式 (JPEG、PNG など) に関係な
 
 ## リソース
 - **ドキュメント**包括的なガイドとAPIリファレンスは以下にあります。 [Aspose.PDF for .NET ドキュメント](https://docs.aspose.com/pdf/net/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

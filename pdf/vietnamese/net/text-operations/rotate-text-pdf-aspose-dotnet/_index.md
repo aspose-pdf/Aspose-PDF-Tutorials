@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc xoay văn bản trong PDF với Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -202,11 +195,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo và tha
 - **Dùng thử miễn phí:** [Nhận bản dùng thử miễn phí của bạn](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời:** [Nộp đơn xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

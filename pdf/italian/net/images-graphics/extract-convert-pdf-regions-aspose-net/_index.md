@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la manipolazione dei PDF: estrarre e convertire specifiche regioni di pagine PDF in immagini utilizzando Aspose.PDF .NET
 
 ## Introduzione
@@ -204,11 +197,3 @@ Pronti a portare le vostre competenze di elaborazione PDF a un livello superiore
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Sfrutta la potenza di Aspose.PDF .NET per potenziare le tue capacità di gestione dei PDF e semplificare i flussi di lavoro di elaborazione dei documenti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

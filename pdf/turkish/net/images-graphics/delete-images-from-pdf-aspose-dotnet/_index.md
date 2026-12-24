@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF'den Görüntüler Nasıl Silinir: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -176,11 +169,3 @@ Evet, Aspose.PDF belge işleme görevleri için çeşitli bulut platformlarıyla
 - **Destek**: [Aspose Forum'u ziyaret edin](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu takip ederek, .NET için Aspose.PDF kullanarak PDF'lerden resim silme konusunda ustalaşma yolunda iyi bir mesafe kat etmiş olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

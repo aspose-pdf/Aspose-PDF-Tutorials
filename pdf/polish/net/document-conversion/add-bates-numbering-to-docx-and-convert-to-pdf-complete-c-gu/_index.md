@@ -25,10 +25,6 @@ title: Dodaj numerację Bates do pliku DOCX i konwertuj na PDF – Kompletny prz
 url: /pl/net/document-conversion/add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj numerację Bates do DOCX i konwertuj do PDF – Kompletny przewodnik C#
 
 Czy kiedykolwiek potrzebowałeś **add bates numbering** do dokumentu prawnego, ale nie wiedziałeś, jak to zautomatyzować? Nie jesteś jedyny. W wielu kancelariach ręczny proces znakowania każdej strony jest prawdziwym pochłaniaczem czasu, a ryzyko pominięcia numeru może być kosztowne.  
@@ -228,8 +224,3 @@ Każdy z tych tematów opiera się na tych samych podstawowych koncepcjach — w
 Przeszliśmy przez kompletną, kompleksową metodę **add bates numbering** w pliku DOCX, **convert docx to pdf** oraz **save document as pdf** z niestandardowymi, kolejno numerowanymi stronami. Kod jest krótki, zależności minimalne, a podejście wystarczająco elastyczne zarówno dla małych projektów kancelarii, jak i dużych przedsiębiorstw.
 
 Wypróbuj go, dostosuj prefiks, eksperymentuj z formatami numerów i będziesz mieć solidne narzędzie w swoim zestawie programistycznym. Jeśli napotkasz problemy lub masz pomysły na dalszą automatyzację, zostaw komentarz poniżej — miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

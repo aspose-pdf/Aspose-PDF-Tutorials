@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 C# 中使用 Aspose.PDF for .NET 从 PDF 打印特定页面
 
 ## 介绍
@@ -179,12 +172,3 @@ namespace PdfPrintingExample
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/pdf/10)
 
 探索这些资源以加深您的理解并使用 Aspose.PDF for .NET 增强您的 PDF 打印功能。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

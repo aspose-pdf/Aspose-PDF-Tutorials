@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับปัจจัยการซูมในไฟล์ PDF
 
 ## การแนะนำ
@@ -119,11 +113,3 @@ else
 
 ### ฉันสามารถใช้ Aspose.PDF ในแอพพลิเคชันเว็บได้หรือไม่
 แน่นอน! Aspose.PDF สามารถใช้ได้ทั้งในเดสก์ท็อปและแอพพลิเคชันบนเว็บ ทำให้มีความยืดหยุ่นสำหรับความต้องการการพัฒนาที่หลากหลาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

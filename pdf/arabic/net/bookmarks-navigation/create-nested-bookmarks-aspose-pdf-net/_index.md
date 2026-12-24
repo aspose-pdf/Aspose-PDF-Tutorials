@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء إشارات مرجعية متداخلة باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -196,11 +189,3 @@ using (PdfContentEditor editor = new PdfContentEditor())
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 لا تتردد في التواصل معنا في منتدى الدعم لأي استفسار أو مساعدة. نتمنى لك برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara Merender PDF di C# – Panduan Lengkap untuk PNG, HTML, dan Stempel
 url: /id/net/printing-rendering/how-to-render-pdf-in-c-complete-guide-to-png-html-stamping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Merender PDF di C# – Panduan Lengkap ke PNG, HTML & Stamping
 
 Pernah bertanya-tanya **bagaimana cara merender PDF** dalam aplikasi .NET tanpa kehilangan satu pun glyph? Mungkin Anda mencoba `PdfRenderer` cepat hanya untuk melihat karakter yang hilang, atau Anda membutuhkan PNG yang tajam untuk thumbnail tetapi hasilnya terlihat bergerigi. Menurut pengalaman saya, kombinasi yang tepat antara opsi rendering dan penanganan font membuat perbedaan antara pratinjau yang rusak dan gambar yang pixel‑perfect.  
@@ -271,8 +267,3 @@ J: Sedikit, karena Aspose memindai setiap aliran font. Pertukaran ini biasanya s
 J: Tentu saja. Cukup iterasi melalui `sourcePdf.Pages` dan panggil `pngDevice.Process(page, $"page{page.Number}.png")`. Ingat untuk dispose setiap `Document` jika Anda membukanya secara terpisah.
 
 **T: Bagaimana jika**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

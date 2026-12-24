@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj podpowiedź do pola
 
 ## Wstęp
@@ -119,11 +113,3 @@ Nie, każde pole formularza może mieć tylko jedną podpowiedź. Jeśli chcesz 
 
 ### Czy dodanie podpowiedzi zwiększa rozmiar pliku PDF?  
 Dodanie podpowiedzi ma minimalny wpływ na rozmiar pliku, nie powinieneś więc zauważyć żadnej znaczącej różnicy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

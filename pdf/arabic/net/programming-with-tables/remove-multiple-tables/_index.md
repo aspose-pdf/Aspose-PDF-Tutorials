@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة جداول متعددة في مستند PDF
 
 ## مقدمة
@@ -136,11 +130,3 @@ pdfDocument.Save(dataDir + "Table2_out.pdf");
 
 ### كيف أقوم بتثبيت Aspose.PDF لـ .NET؟
 يمكنك تثبيت Aspose.PDF عبر NuGet في Visual Studio أو تنزيله من [صفحة إصدارات Aspose](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

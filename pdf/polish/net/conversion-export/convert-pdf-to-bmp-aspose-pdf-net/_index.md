@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwertuj strony PDF na obrazy BMP za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -182,11 +175,3 @@ Ten samouczek przeprowadził Cię przez konwersję stron PDF do obrazów BMP prz
 - [Bezpłatna wersja próbna do pobrania](https://releases.aspose.com/pdf/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

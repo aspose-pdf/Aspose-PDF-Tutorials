@@ -64,10 +64,6 @@ title: Como adicionar tags de acessibilidade a PDF usando Aspose.PDF
 url: /pt/net/programming-with-tagged-pdf/how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como adicionar tags de acessibilidade a PDF usando Aspose.PDF
 
 Se você precisa **adicionar tags de acessibilidade a arquivos PDF**, este guia mostra uma solução completa com Aspose.PDF para .NET. Seja preparando documentos legais, e‑books ou relatórios que precisam atender à conformidade PDF/UA, você aprenderá como criar um PDF marcado que leitores de tela podem interpretar.
@@ -264,8 +260,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Create Tagged PDFs with Aspose.PDF for .NET: A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Create and Manage Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility and SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: Enhancing PDF Accessibility through Tagging](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

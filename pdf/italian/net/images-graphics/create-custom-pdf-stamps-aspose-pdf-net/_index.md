@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creare timbri PDF personalizzati con Aspose.PDF in .NET: guida per sviluppatori
 
 ## Introduzione
@@ -225,11 +218,3 @@ Per ulteriori informazioni e supporto:
 - **Forum di supporto**: [Supporto alla comunità Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguendo questa guida, sarai pronto a iniziare a utilizzare Aspose.PDF per .NET nei tuoi progetti. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

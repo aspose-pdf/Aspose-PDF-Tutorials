@@ -64,10 +64,6 @@ title: 如何在 Aspose PDF 中设置 ICC – 完整 C# 指南
 url: /zh/net/pdfa-compliance/how-to-set-icc-in-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose PDF 中设置 ICC – 完整 C# 指南
 
 是否曾经想过在使用 Aspose PDF 转换 PDF 时 **如何设置 ICC**？你并不是唯一遇到这个问题的人。许多开发者在需要符合印前色彩标准的 PDF/X‑1A 文件时会卡住，而缺少 ICC 配置文件通常是罪魁祸首。  
@@ -250,8 +246,3 @@ A: 将 `PdfFormat.PDF_X_1A` 替换为 `PdfFormat.PDF_A_1B`（或其他 PDF/A 级
 - [如何在 .NET 中通过嵌入资源设置 Aspose.PDF 许可证](/pdf/english/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
 - [如何使用 Aspose.PDF for .NET 跟踪 PDF 转换进度：分步指南](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
 - [如何在 PDF 中使用 Aspose.PDF 设置 XMP 元数据](/pdf/english/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

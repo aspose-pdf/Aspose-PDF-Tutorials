@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalrégió konvertálása DOM-ra
 
 ## Bevezetés
@@ -149,11 +143,3 @@ Az Aspose.PDF támogatja a .NET Framework, a .NET Core és a .NET Standard szabv
 
 ### Hogyan kaphatok támogatást, ha problémákba ütközöm?  
 A támogatást a következőn keresztül veheti igénybe: [Aspose fórum](https://forum.aspose.com/c/pdf/10), ahol kérdéseket tehet fel és megoszthatja tapasztalatait más felhasználókkal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

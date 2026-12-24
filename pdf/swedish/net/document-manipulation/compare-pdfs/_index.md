@@ -68,23 +68,11 @@ og_description: Skapa en markerad diff‑PDF för att se förändringar mellan t
 og_image_alt: Guide som visar hur du jämför två PDF‑filer och producerar en diff‑PDF som markerar förändringar med Aspose.PDF för .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jämför PDF‑filer och generera ett markerat diff‑dokument med Aspose.PDF för .NET
 Denna handledning demonstrerar hur du använder Aspose.Pdf.Comparison för att jämföra två PDF‑filer och skapa en diff‑PDF som tydligt markerar skillnaderna. Du kommer att lära dig hur du laddar de ursprungliga och modifierade dokumenten, kör jämförelsen och sparar den resulterande diff‑filen. Steg‑för‑steg‑koden visar den exakta processen för att generera en visuell jämförelsrapport.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -122,12 +110,3 @@ A: `TextPdfComparer.CompareFlatDocuments(sourceDoc, targetDoc, compareOpts, outp
 
 **Q: Behöver jag disponera `Document`‑objekten manuellt?**  
 A: `using`‑satserna anropar automatiskt `Dispose` på både `sourceDoc` och `targetDoc` när blocket avslutas, så ingen extra disponeringskod behövs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

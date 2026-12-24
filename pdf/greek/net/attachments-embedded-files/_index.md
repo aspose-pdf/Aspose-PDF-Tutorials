@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συνημμένα PDF και Ενσωματωμένα Αρχεία - Οδηγοί για το Aspose.PDF .NET
 
 Εξασκηθείτε στη λειτουργικότητα των συνημμένων PDF με τα λεπτομερή εκπαιδευτικά μας βοηθήματα Aspose.PDF για προγραμματιστές .NET. Αυτοί οι αναλυτικοί οδηγοί δείχνουν πώς να προσθέτετε, να εξάγετε και να διαχειρίζεστε συνημμένα αρχεία, να ενσωματώνετε πόρους όπως γραμματοσειρές και εικόνες, να εργάζεστε με συνδεδεμένο περιεχόμενο και να δημιουργείτε σύνθετα έγγραφα μέσω προγραμματισμού. Κάθε εκπαιδευτικό βοήθημα παρέχει πρακτικά παραδείγματα κώδικα C# που δείχνουν πώς να υλοποιείτε πλούσια έγγραφα PDF που περιέχουν ενσωματωμένο περιεχόμενο από διάφορες πηγές, βελτιώνοντας τα έγγραφά σας με συμπληρωματικό υλικό και πόρους.
@@ -57,11 +51,3 @@
 - [Λήψη Aspose.PDF για το Διαδίκτυο](https://releases.aspose.com/pdf/net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ซูมเข้าเนื้อหาหน้าในไฟล์ PDF
 
 ## การแนะนำ
@@ -166,11 +160,3 @@ System.Console.WriteLine("\nZoom to page contents applied successfully.\nFile sa
 
 ### ฉันจะได้รับการสนับสนุนสำหรับผลิตภัณฑ์ Aspose ได้จากที่ไหน
 สามารถขอความช่วยเหลือได้ผ่านฟอรั่ม Aspose [ที่นี่](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

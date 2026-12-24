@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال الجدول في مستند PDF
 
 ## مقدمة
@@ -164,11 +158,3 @@ Aspose.PDF for .NET هي مكتبة قوية تسمح للمطورين بمعا�
 
 ### كيف أحصل على ترخيص مؤقت؟  
 يمكنك طلب ترخيص مؤقت لتقييم المنتج قبل إجراء عملية الشراء [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Hur man lägger till en stämpel i PDF – Komplett guide med automatisk 
 url: /sv/net/programming-with-stamps-and-watermarks/how-to-add-stamp-pdf-complete-guide-with-auto-fit-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till stämpel pdf – Komplett guide med Auto‑Fit Text
 
 Hur man lägger till stämpel pdf är en vanlig fråga när du behöver kommentera ett dokument utan att öppna en GUI‑redigerare. Har du någonsin försökt släppa en lång etikett på en PDF‑sida och sett den rinna över kanterna? I den här handledningen löser vi det problemet med **Aspose.PDF for .NET** och visar dig hur du **justerar teckenstorlek för att passa** automatiskt.
@@ -200,8 +196,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Hur man lägger till en textstämpel i PDF‑filer med Aspose.PDF för .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
 - [Hur man lägger till och justerar textstämplar i PDF‑filer med Aspose.PDF för .NET | Vattenstämplar & bakgrunder](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [Hur man lägger till en bildstämpel i en PDF med Aspose.PDF för .NET: En omfattande guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

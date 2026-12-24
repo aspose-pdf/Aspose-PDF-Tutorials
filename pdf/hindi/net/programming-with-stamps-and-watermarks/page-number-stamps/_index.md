@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में पेज नंबर स्टाम्प
 
 ## परिचय
@@ -162,11 +156,3 @@ Aspose.PDF निःशुल्क परीक्षण प्रदान क
 
 ### क्या मैं अन्य प्रोग्रामिंग भाषाओं में Aspose.PDF का उपयोग कर सकता हूँ?  
 जबकि यह गाइड .NET पर केंद्रित है, Aspose में Java, Python और अन्य के लिए लाइब्रेरीज़ हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

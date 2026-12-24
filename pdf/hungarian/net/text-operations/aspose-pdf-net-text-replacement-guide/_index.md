@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szövegcsere elsajátítása PDF-ekben az Aspose.PDF .NET segítségével: Fejlesztői útmutató
 
 ## Bevezetés
@@ -171,11 +164,3 @@ A5: Látogassa meg az Aspose fórumokat a következő címen: [Aspose támogatá
 - **Ingyenes próbaverzió és ideiglenes licenc**: Kezdje az ingyenes próbaverzióval, vagy igényeljen ideiglenes licencet [itt](https://releases.aspose.com/pdf/net/) vagy [itt](https://purchase.aspose.com/temporary-license/)
 
 Reméljük, hasznosnak találtad ezt az útmutatót. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

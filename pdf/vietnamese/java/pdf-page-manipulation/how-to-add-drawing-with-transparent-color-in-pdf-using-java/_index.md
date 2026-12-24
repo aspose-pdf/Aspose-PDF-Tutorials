@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm bản vẽ có màu trong suốt vào PDF bằng Java
-
 
 ## Giới thiệu
 
@@ -111,11 +104,3 @@ Bạn có thể chỉ định đường dẫn và tên tệp mong muốn khi g�
 ### Tôi có thể tìm thêm thông tin và tài liệu về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể tham khảo tài liệu Aspose.PDF cho Java tại [đây](https://reference.aspose.com/pdf/java/) để biết thông tin toàn diện về cách sử dụng API, bao gồm các ví dụ mã chi tiết và hướng dẫn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

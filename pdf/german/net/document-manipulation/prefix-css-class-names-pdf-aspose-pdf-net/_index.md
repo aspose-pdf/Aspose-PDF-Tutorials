@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie CSS-Klassennamen in PDFs mit Aspose.PDF für .NET ein Präfix hinzu
 
 ## Einführung
@@ -173,11 +166,3 @@ Bereit zum Ausprobieren? Tauchen Sie ein in Ihre Projekte und sehen Sie, wie die
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Erkunden Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und die Funktionen von Aspose.PDF für .NET in Ihren Projekten zu erweitern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

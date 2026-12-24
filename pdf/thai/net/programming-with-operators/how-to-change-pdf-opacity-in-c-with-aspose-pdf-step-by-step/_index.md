@@ -64,10 +64,6 @@ title: วิธีเปลี่ยนความทึบของ PDF ใ�
 url: /th/net/programming-with-operators/how-to-change-pdf-opacity-in-c-with-aspose-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการเปลี่ยนความทึบของ PDF ใน C# ด้วย Aspose.Pdf – คู่มือขั้นตอนต่อขั้นตอน
 
 หากคุณต้องการ **วิธีการเปลี่ยนความทึบของ PDF** สำหรับองค์ประกอบเฉพาะ คู่มือฉบับนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และสามารถรันได้ คุณจะได้เห็นวิธีแก้ไขพจนานุกรม ExtGState ตั้งค่าความทึบของเส้นและการเติมสี และเลือกโหมดการผสมสี — ทั้งหมดด้วยไม่กี่บรรทัดของโค้ด C# ที่ชัดเจน
@@ -245,8 +241,3 @@ var fillOpacity = ((CosPdfNumber)gs["ca"]).Value; // Should be 0.5
 
 - [Change PDF Opacity with Aspose.PDF – Complete C# Guide](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [How to change PDF transparency in C# using Aspose.Pdf](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

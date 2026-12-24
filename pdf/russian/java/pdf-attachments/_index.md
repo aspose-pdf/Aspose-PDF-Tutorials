@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-вложения
-
 
 Вложения PDF — это ценная функция для улучшения содержания и интерактивности ваших документов PDF. В нашей серии руководств, созданных на основе Aspose.PDF для Java, мы проведем вас через процесс управления вложениями PDF с легкостью. Хотите ли вы добавлять файлы, изображения или другие данные в свои файлы PDF или извлекать вложения из существующих документов, эти руководства дадут вам навыки, позволяющие делать это эффективно.
 
@@ -35,11 +28,3 @@
 Узнайте, как извлекать вложения PDF в Java с помощью Aspose.PDF. Пошаговое руководство с примерами кода для управления вложениями PDF-документов.
 ### [Список всех вложений в PDF-документах](./list-all-attachments-pdf-documents/)
 Узнайте, как составить список вложений в PDF-файлах с помощью Aspose.PDF для Java. Пошаговое руководство по простому извлечению вложений PDF-файлов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

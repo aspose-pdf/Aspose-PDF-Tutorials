@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างสี่เหลี่ยมด้วยสีอัลฟ่า
 
 ## การแนะนำ
@@ -139,11 +133,3 @@ Aspose.PDF สำหรับ .NET นำเสนอรุ่นทดลอง
 ### ฉันจะได้รับการสนับสนุนได้อย่างไรหากประสบปัญหา?
 
 หากต้องการความช่วยเหลือ สามารถเข้าไปเยี่ยมชมได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10) ซึ่งคุณสามารถถามคำถามและหาคำตอบสำหรับปัญหาทั่วไปได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

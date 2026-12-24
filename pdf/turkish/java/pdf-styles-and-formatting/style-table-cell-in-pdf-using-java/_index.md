@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'de Tablo Hücresini Biçimlendirin
-
 
 ## giriiş
 
@@ -106,11 +99,3 @@ Evet, Aspose.PDF for Java ticari bir üründür. Kullanımınıza bağlı olarak
 ### Aspose.PDF for Java hakkında daha fazla öğretici ve kaynağı nerede bulabilirim?
 
 Kapsamlı eğitimler ve belgeler için Java belgeleri için Aspose.PDF'i ziyaret edin [Burada](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: كيفية الحصول على التوقيعات من مستند Word ب
 url: /ar/net/digital-signatures/how-to-get-signatures-from-a-word-document-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على التوقيعات من مستند Word باستخدام C#
 
 إذا كنت بحاجة إلى **كيفية الحصول على التوقيعات** من ملف Microsoft Word، فإن هذا الدليل يوضح لك الشيفرة الدقيقة ويشرح لماذا كل خطوة مهمة. ستتعلم أيضًا كيفية **قراءة التوقيعات الرقمية** التي تم تطبيقها باستخدام Microsoft Office أو أداة توقيع من طرف ثالث.
@@ -238,8 +234,3 @@ class SignatureReader
 
 - [Open Signed PDF – How to Read Its Digital Signatures](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 - [How to Extract Signatures from a PDF in C# – Step‑by‑Step Guide](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

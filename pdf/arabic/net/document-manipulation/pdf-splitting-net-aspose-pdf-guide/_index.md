@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دليل شامل لتقسيم ملفات PDF في .NET باستخدام Aspose.PDF
 
 في العصر الرقمي، تُعدّ إدارة المستندات بكفاءة أمرًا بالغ الأهمية للشركات والأفراد على حد سواء. سواء كنت تتعامل مع تقارير شاملة أو بيانات مُجزأة، فإن تعلّم كيفية تقسيم ملفات PDF إلى أقسام أصغر يُمكن أن يُحسّن الإنتاجية بشكل كبير. سيُرشدك هذا الدليل إلى كيفية التعامل مع تدفقات الملفات وتقسيم الصفحات في ملف PDF باستخدام Aspose.PDF .NET.
@@ -148,11 +141,3 @@ using (FileStream inputStream = new FileStream(inputDataPath, FileMode.Open))
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك لتصبح خبيرًا في معالجة ملفات PDF اليوم باستخدام Aspose.PDF لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

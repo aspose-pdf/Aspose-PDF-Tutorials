@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में संरेखण परिभाषित करें
 
 ## परिचय
@@ -183,11 +177,3 @@ Console.WriteLine("\nAlignment defined successfully for text stamp.\nFile saved 
 
 ### मैं Aspose.PDF के लिए समर्थन कहां पा सकता हूं?  
 आप यहां सहायता और समर्थन पा सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

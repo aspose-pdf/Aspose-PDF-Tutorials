@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 将多个 TIFF 图像转换为单个 PDF：综合指南
 
 ## 介绍
@@ -164,11 +157,3 @@ A5：检查页面尺寸，确保其与 TIFF 图像的分辨率匹配。根据需
 - **支持论坛**： [Aspose PDF 社区论坛](https://forum.aspose.com/c/pdf/10)
 
 快乐编码，并使用 Aspose.PDF for .NET 使您的文档管理流程更加高效！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

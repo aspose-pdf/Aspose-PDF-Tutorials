@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างและจัดการ PDF ที่มีแท็กโดยใช้ Aspose.PDF สำหรับ Java: เพิ่มการเข้าถึงในเอกสารของคุณ
 
 ## การแนะนำ
@@ -195,11 +190,3 @@ note2.setId("note_002");
 
 ## ทรัพยากร
 - [เอกสาร Aspose.PDF](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

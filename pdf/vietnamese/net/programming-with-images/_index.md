@@ -6,14 +6,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lập trình với hình ảnh
-
 
 Hướng dẫn "Lập trình với hình ảnh" của Aspose.PDF cho .NET hướng dẫn bạn từng bước để thao tác và quản lý hình ảnh trong tài liệu PDF của bạn. Tìm hiểu cách chèn, trích xuất, thay đổi kích thước và chỉnh sửa hình ảnh để tạo tài liệu PDF trực quan phong phú. Các hướng dẫn từng bước này cung cấp các ví dụ mã rõ ràng và giải thích chi tiết để giúp bạn nắm vững các tính năng liên quan đến hình ảnh của Aspose.PDF cho .NET. Cải thiện kỹ năng lập trình PDF của bạn bằng các hướng dẫn thực tế này và làm phong phú tài liệu của bạn bằng các hình ảnh hấp dẫn và nhiều thông tin.
 
@@ -51,11 +44,3 @@ Hướng dẫn "Lập trình với hình ảnh" của Aspose.PDF cho .NET hướ
 | [Thu nhỏ hình ảnh trong tệp PDF](./shrink-images/) | Dễ dàng thu nhỏ hình ảnh trong tệp PDF bằng Aspose.PDF cho .NET với hướng dẫn từng bước này, đảm bảo kích thước tệp nhỏ hơn trong khi vẫn duy trì chất lượng. |  
 | [Lưu trữ hình ảnh trong bộ sưu tập XImage](./store-image-in-ximage-collection/) | Tìm hiểu cách lưu trữ hình ảnh trong bộ sưu tập XImage bằng Aspose.PDF cho .NET trong hướng dẫn từng bước đầy đủ này. |  
 | [Cắt hình ảnh trong PDF bằng Aspose.PDF – Hướng dẫn đầy đủ](./crop-image-in-pdf-with-aspose-pdf-complete-guide/) | Hướng dẫn chi tiết cách cắt hình ảnh trong tài liệu PDF bằng Aspose.PDF cho .NET, bao gồm mã mẫu và các lưu ý quan trọng. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

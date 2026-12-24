@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавлять аннотации к вложенным файлам в PDF-файлы с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -160,12 +153,3 @@ Replace "YOUR_OUTPUT_DIRECTORY\\PdfWith_Transparent_Annotation_out.pdf" with you
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Отправьтесь в путешествие с Aspose.PDF для .NET и раскройте потенциал динамической обработки PDF-файлов!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

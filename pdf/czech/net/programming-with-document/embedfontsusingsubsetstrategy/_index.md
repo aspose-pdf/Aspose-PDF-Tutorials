@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení písem do PDF souboru pomocí strategie podmnožin
 
 ## Zavedení
@@ -123,11 +117,3 @@ Kompletní dokumentaci k Aspose.PDF pro .NET si můžete prohlédnout zde. [zde]
 
 ### Co když narazím na problémy?
 Pokud narazíte na nějaké problémy, můžete vyhledat pomoc na fóru podpory Aspose. [zde](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

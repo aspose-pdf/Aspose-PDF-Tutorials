@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ondertekenen met smartcard met behulp van handtekeningveld
 
 ## Invoering
@@ -197,11 +191,3 @@ Je kunt de `PdfFileSignature` klasse in Aspose.PDF om de handtekeningen in uw PD
 
 ### Waar kan ik meer documentatie over Aspose.PDF vinden?
 Je kunt de [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) voor meer details en voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

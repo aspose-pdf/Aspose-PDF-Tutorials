@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับหน้าต่างเอกสาร
 
 # การแนะนำ
 
 คุณกำลังทำงานกับ PDF และต้องการควบคุมเพิ่มเติมว่าไฟล์จะปรากฏอย่างไรเมื่อเปิดขึ้นมาหรือไม่ ไม่ว่าจะเป็นการซ่อนแถบเมนูหรือการปรับขนาดหน้าต่างให้พอดีกับหน้าแรก Aspose.PDF สำหรับ .NET มอบเครื่องมือทั้งหมดที่คุณต้องการเพื่อปรับแต่งลักษณะการทำงานของ PDF เมื่อเปิดในโปรแกรมดู ในบทช่วยสอนนี้ เราจะอธิบายวิธีการเรียกค้นและจัดการการตั้งค่าหน้าต่างเอกสารใน Aspose.PDF สำหรับ .NET
-
 
 # ข้อกำหนดเบื้องต้น
 
@@ -184,11 +177,3 @@ Console.WriteLine("PageMode : {0}", pdfDocument.PageMode);
 
 ### ฉันสามารถจัดหน้าต่างเอกสารให้ตรงกลางเมื่อเปิดได้หรือไม่
 ใช่ คุณสามารถควบคุมสิ่งนี้ได้โดยตั้งค่า `CenterWindow` คุณสมบัติ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

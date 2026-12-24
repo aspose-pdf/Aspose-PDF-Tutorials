@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF for .NET 在 PDF 文件中新增文本
 
 Aspose.PDF for .NET 是一個強大的 PDF 處理 API，允許開發人員創建、修改和轉換 PDF 文檔，而無需依賴 Adobe Acrobat。此範例示範如何將具有精確定位、自訂字體和顏色屬性的樣式文字新增至現有 PDF 文件中。 Aspose.PDF 庫透過簡單直覺的程式設計介面為 PDF 文件中的文字操作提供了全面的功能。
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/add-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 安裝說明
 
@@ -46,11 +34,3 @@ PM> Install-Package Aspose.PDF
 ## 其他資源
 - [Aspose.PDF for .NET 文檔](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF for .NET API參考](https://reference.aspose.com/pdf/net/)
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

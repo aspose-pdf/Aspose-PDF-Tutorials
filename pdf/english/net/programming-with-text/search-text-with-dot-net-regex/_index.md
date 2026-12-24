@@ -7,12 +7,6 @@ weight: 480
 url: /net/programming-with-text/search-text-with-dot-net-regex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Search Text With Dot Net Regex
 
 ## Introduction
@@ -160,11 +154,3 @@ You can access support at the [Aspose PDF Forum](https://forum.aspose.com/c/pdf/
 
 ### Is there a trial version available for Aspose.PDF?
 Yes, you can download a free trial from the [Aspose Releases page](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

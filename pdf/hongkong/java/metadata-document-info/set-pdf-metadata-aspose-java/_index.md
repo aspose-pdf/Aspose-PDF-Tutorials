@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 設定 PDF 元數據
 
 ## 介紹
@@ -156,11 +151,3 @@ license.setLicense("path/to/your/license.lic");
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 立即使用 Aspose.PDF for Java 踏上高效能 PDF 管理之旅！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

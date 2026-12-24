@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Überspannte Zellränder in PDF mit Java ausblenden
-
 
 ## Einführung in das Ausblenden von übergreifenden Zellrändern in PDF mit Java
 
@@ -118,11 +111,3 @@ Ja, es gibt andere Bibliotheken wie Apache PDFBox und iText, die Sie zur PDF-Bea
 ### Kann ich die Ränder bestimmter Zellen gezielt ausblenden?
 
 Natürlich! Sie können die Logik zum Ausblenden von Rändern selektiv basierend auf Ihrer Tabellenstruktur und Ihrem Design anwenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Οδηγός Java για το Aspose.PDF: Κύρια περιστρεφόμενη μετάφραση κειμένου σε PDF για βελτιωμένη σχεδίαση εγγράφων
 
 **Βελτιώστε τη σχεδίαση των εγγράφων σας δημιουργώντας και διαμορφώνοντας περιστρεφόμενα τμήματα κειμένου σε PDF χρησιμοποιώντας το Aspose.PDF για Java. Αυτός ο πλήρης οδηγός θα σας καθοδηγήσει στη διαδικασία, από την εγκατάσταση έως την υλοποίηση.**
@@ -160,11 +155,3 @@ A5: Βεβαιωθείτε ότι οι διαδρομές αρχείων είν�
 - **Δωρεάν δοκιμή:** [Δωρεάν δοκιμές Aspose.PDF](https://releases.aspose.com/pdf/java/)
 - **Προσωρινή Άδεια:** [Απόκτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

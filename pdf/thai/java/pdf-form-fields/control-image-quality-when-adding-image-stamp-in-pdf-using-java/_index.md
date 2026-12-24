@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ควบคุมคุณภาพรูปภาพเมื่อเพิ่มตราประทับรูปภาพใน PDF โดยใช้ Java
-
 
 ## บทนำเกี่ยวกับการควบคุมคุณภาพรูปภาพเมื่อเพิ่มตราประทับรูปภาพใน PDF โดยใช้ Java
 
@@ -102,11 +95,3 @@ pdfDocument.getPages().get_Item(1).addStamp(imageStamp);
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.PDF สำหรับ Java ได้ที่ไหน
 
 คุณสามารถดูเอกสาร Aspose.PDF สำหรับ Java ได้ [ที่นี่](https://reference.aspose.com/pdf/java/) เพื่อดูข้อมูลโดยละเอียดเกี่ยวกับคุณสมบัติและการใช้งาน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#에서 PDF 서명 검증 방법 – 완전 가이드
 url: /ko/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 서명 검증 방법 – 완전 가이드
 
 머리카락을 뽑을 정도로 .NET 프로젝트에서 **pdf 서명을 검증하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 규제 산업에서 서명된 PDF는 최종적인 판단이므로, 서명이 여전히 신뢰할 수 있는지 확인하는 것은 선택이 아니라 필수입니다.  
@@ -241,8 +237,3 @@ dotnet run
 자유롭게 실험하고, 로깅을 추가하거나, 콘솔 출력에 UI를 구축해 보세요. 기본 지식이 이제 도구 상자에 들어갔으니 무한한 가능성이 열려 있습니다.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

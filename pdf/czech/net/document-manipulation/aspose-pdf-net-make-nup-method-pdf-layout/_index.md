@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí metody MakeNUp v Aspose.PDF .NET pro efektivní rozvržení PDF
 
 ## Zavedení
@@ -151,11 +144,3 @@ Využijte tyto znalosti a začněte transformovat své pracovní postupy s PDF j
 - **Nákup:** Získejte licenci pro přístup k plným funkcím na adrese [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí a otestujte funkce na [stránka ke stažení](https://releases.aspose.com/pdf/net/).
 - **Dočasná licence:** Získejte dočasnou licenci tímto způsobem [odkaz](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

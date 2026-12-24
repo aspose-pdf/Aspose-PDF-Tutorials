@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie interaktywnych plików PDF za pomocą Aspose.PDF .NET: wdrażanie akcji najechania kursorem w celu zwiększenia zaangażowania
 
 ## Wstęp
@@ -199,11 +192,3 @@ Gotowy na głębsze zanurzenie? Wdrażaj te pomysły w swoich projektach i zobac
 
 3. **Jakie są najczęstsze problemy przy dodawaniu interaktywności do plików PDF?**
    - Typowe problemy obejmują nieprawidłowe pozycjonowanie elementów lub akcje nieaktywujące się z powodu nieprawidłowo skonfigurowanych właściwości. Upewnij się, że wszystkie współrzędne i ustawienia są zweryfikowane względem układu dokumentu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

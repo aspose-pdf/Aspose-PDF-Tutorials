@@ -74,23 +74,11 @@ og_description: Leer hoe je een PDF maakt, de taal en titel instelt, en vervolge
 og_image_alt: Gids die laat zien hoe je een kop, taal en titel toevoegt aan een PDF met Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kop, taal en titel toevoegen aan een PDF met Aspose.PDF
 Deze tutorial leidt je stap voor stap door het maken van een nieuw PDF‑document met Aspose.PDF for .NET, het toewijzen van een standaardtaal en documenttitel, en het invoegen van een niveau‑1‑kop. Je ziet hoe je met de Document-, ITaggedContent-, StructureElement- en HeaderElement‑klassen werkt om een correct getagde PDF te produceren die geschikt is voor toegankelijkheidstools.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -131,12 +119,3 @@ A: `SetTitle` schrijft de opgegeven tekenreeks naar het titel‑metadata‑veld 
 
 **Q: Wat gebeurt er als ik `rootElement.AppendChild(header)` weglaten?**  
 A: Het kop‑element wordt niet toegevoegd aan de logische structuurboom, waardoor het niet in de PDF‑output verschijnt en niet wordt herkend als een kop voor toegankelijkheidstools.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 確定頁面顏色
 
 ## 介紹
@@ -132,11 +126,3 @@ Aspose.PDF for .NET 是一個功能強大的處理 PDF 檔案的程式庫，允�
 
 ### 如果我遇到困難，可以去哪裡尋求協助？
 您可以使用 Aspose 支援論壇 [這裡](https://forum.aspose.com/c/pdf/10) 為您遇到的任何挑戰提供協助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

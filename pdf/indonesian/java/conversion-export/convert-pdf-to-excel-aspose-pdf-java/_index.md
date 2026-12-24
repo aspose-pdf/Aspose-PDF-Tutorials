@@ -70,10 +70,6 @@ url: /id/java/conversion-export/convert-pdf-to-excel-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan PDF sebagai XLSX di Java menggunakan Aspose.PDF
 
 ## Pendahuluan
@@ -266,11 +262,3 @@ A: `ExcelSaveOptions` menyediakan properti seperti `setColumnWidth()` dan `setCe
 - [Cara Mengonversi PDF ke XML Menggunakan Aspose.PDF untuk Java: Panduan Langkah‑per‑Langkah](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [Konversi PDF ke PPTX Menggunakan Aspose.PDF untuk Java - Panduan Lengkap](/pdf/java/conversion-export/aspose-pdf-java-convert-pdfs-to-pptx/)
 - [Konversi PDF ke JPEG menggunakan Aspose.PDF untuk Java: Panduan Langkah‑per‑Langkah](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

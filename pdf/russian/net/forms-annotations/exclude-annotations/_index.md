@@ -86,23 +86,11 @@ og_description: Выполните сравнение PDF бок о бок, ко
 og_image_alt: Руководство, показывающее сравнение PDF бок о бок с исключением областей аннотаций с помощью Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сравнение PDF бок о бок с исключением аннотаций с помощью Aspose.Pdf
 В этом учебнике показано, как сравнивать два PDF‑файла с помощью Aspose.Pdf for .NET, игнорируя содержимое аннотаций. Он извлекает ограничивающие рамки всех аннотаций из каждого документа, передаёт эти области в SideBySideComparisonOptions и затем выполняет сравнение бок о бок. В результате получается diff PDF, в котором выделены только изменения, не связанные с аннотациями.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/forms-annotations/exclude-annotations" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -143,12 +131,3 @@ A: Да, установите `compareOpts.ExcludeTables = true;` — этот �
 
 **Q: Что если свойство `Rect` у аннотации равно null – вызовет ли код исключение?**  
 A: Код проверяет `if (a != null && a.Rect != null)` перед добавлением в список, поэтому null‑прямоугольники просто пропускаются и исключение не выбрасывается.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

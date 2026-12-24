@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة مرفقات إلى ملفات PDF باستخدام Aspose.PDF .NET: دليل شامل للمطورين
 
 ## مقدمة
@@ -160,12 +153,3 @@ pdfDocument.Save(dataDir);
 - **منتدى الدعم والمجتمع**: [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
 
 نأمل أن يكون هذا الدليل مفيدًا. انغمس في Aspose.PDF .NET، وحسّن قدراتك على التعامل مع ملفات PDF، وسهّل سير عمل مستنداتك اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

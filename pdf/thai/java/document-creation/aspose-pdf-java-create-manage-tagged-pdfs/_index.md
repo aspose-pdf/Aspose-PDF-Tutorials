@@ -88,10 +88,6 @@ url: /th/java/document-creation/aspose-pdf-java-create-manage-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชี่ยวชาญการสร้างและแท็ก PDF ด้วย Aspose.PDF สำหรับ Java
 
 ## บทนำ
@@ -307,11 +303,3 @@ document.save(outputDir + "/TextStructureElementsAdded.pdf");
 - [สร้างและจัดการ PDF ที่มีแท็กด้วย Aspose.PDF สำหรับ Java&#58; เพิ่มการเข้าถึงในเอกสารของคุณ](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [สร้าง PDF ที่เข้าถึงได้ด้วยรูปภาพโดยใช้ Aspose.PDF สำหรับ Java&#58; คู่มือครบวงจรสำหรับการสร้าง PDF ที่มีแท็ก](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [สร้างสารบัญ (TOC) ใน PDF ด้วย Aspose.PDF สำหรับ Java&#58; คู่มือสำหรับนักพัฒนา](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

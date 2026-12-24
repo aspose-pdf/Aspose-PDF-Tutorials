@@ -23,10 +23,6 @@ title: Dodaj przezroczystość do PDF za pomocą Aspose PDF w C# – Przewodnik 
 url: /pl/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj przezroczystość do PDF przy użyciu Aspose PDF w C# – Kompletny tutorial
 
 Zastanawiałeś się kiedyś, **jak dodać przezroczystość do plików PDF** bez walki z niskopoziomową składnią PDF? Nie jesteś sam. Wielu programistów potrzebuje szybkiego sposobu na uczynienie kształtów lub tekstu półprzezroczystymi — pomyśl o znakach wodnych, nakładkach graficznych lub subtelnym wskazaniu UI wewnątrz dokumentu.  
@@ -243,8 +239,3 @@ Otwarcie `ExtGStateAdded.pdf` pokazuje niebieski prostokąt w pozycji (100, 50
 
 ### Czy to działa w starszych przeglądarkach PDF?
 Większość nowoczesnych przeglądarek (Adobe Reader, Foxit, Chrome) obsługuje podstawowe klucze `ca`/`CA`. Bardzo stare czytniki mogą je zignorować i renderować kształt jako w pełni nieprzezroczysty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

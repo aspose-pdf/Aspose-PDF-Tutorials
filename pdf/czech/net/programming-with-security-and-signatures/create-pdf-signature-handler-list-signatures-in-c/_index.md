@@ -21,10 +21,6 @@ title: Vytvořit obslužný program pro PDF podpisy – Vypsat podpisy v C#
 url: /cs/net/programming-with-security-and-signatures/create-pdf-signature-handler-list-signatures-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte PDF Signature Handler – Vylistování podpisů v C#
 
 Už jste někdy potřebovali **create pdf signature handler** pro podepsaný dokument, ale nevedeli jste, kde začít? Nejste v tom sami. V mnoha podnikových pracovních postupech—například schvalování faktur nebo právní smlouvy—je každodenní požadavek umět vytáhnout každý digitální podpis z PDF. Dobrá zpráva? S Aspose.Pdf můžete rychle vytvořit handler, vyjmenovat všechny názvy podpisů a dokonce ověřit podepisujícího, a to během několika řádků.
@@ -219,8 +215,3 @@ Dále můžete zkoumat:
 Vyzkoušejte to a brzy budete mít plnohodnotný PDF podepisovací nástroj po ruce. Máte otázky nebo narazíte na podivný PDF okrajový případ? Zanechte komentář níže—šťastné programování!  
 
 ![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

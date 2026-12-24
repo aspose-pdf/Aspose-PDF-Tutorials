@@ -47,10 +47,6 @@ title: 스탬프 PDF 추가 방법 – 자동 맞춤 텍스트 완전 가이드
 url: /ko/net/programming-with-stamps-and-watermarks/how-to-add-stamp-pdf-complete-guide-with-auto-fit-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to add stamp pdf – Complete Guide with Auto‑Fit Text
 
 How to add stamp pdf는 GUI 편집기를 열지 않고 문서에 주석을 달아야 할 때 자주 묻는 질문입니다. 긴 레이블을 PDF 페이지에 떨어뜨려 가장자리를 넘어가는 상황을 겪어본 적 있나요? 이 튜토리얼에서는 **Aspose.PDF for .NET**을 사용해 **텍스트를 자동으로 맞추도록 폰트 크기를 조정**하는 방법을 보여드리며 그 문제를 해결합니다.
@@ -200,8 +196,3 @@ document.Pages[1].AddStamp(imgStamp);
 - [How to Add a Text Stamp to PDFs Using Aspose.PDF for .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
 - [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

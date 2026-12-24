@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie PDF mit einer Tabelle mit doppeltem Rand mit Aspose.PDF
 
 Dieses Beispiel zeigt, wie Sie mit Aspose.PDF für .NET ein PDF-Dokument mit einer Tabelle und doppelten Rahmen an der Ober- und Unterseite der Zellen erstellen. Folgen Sie den Schritt-für-Schritt-Anleitungen, um diese Funktion nahtlos in Ihre Anwendungen zu implementieren.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/set-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Installationsanweisungen
 Um mit Aspose.PDF für .NET zu beginnen, befolgen Sie bitte diese Installationsanweisungen:
@@ -46,11 +34,3 @@ Um mit Aspose.PDF für .NET zu beginnen, befolgen Sie bitte diese Installationsa
 ## Weitere Einzelheiten:  
 [Aspose.PDF für .NET-Dokumentation](https://docs.aspose.com/pdf/net/)  
 [Aspose.PDF für .NET API-Referenz](https://reference.aspose.com/pdf/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

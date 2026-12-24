@@ -7,12 +7,6 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναζήτηση και λήψη κειμένου σε όλα
 
 ## Εισαγωγή
@@ -145,11 +139,3 @@ foreach (TextFragment textFragment in textFragmentCollection)
 
 ### Πώς μπορώ να χειριστώ κρυπτογραφημένα PDF;  
 Εάν το PDF σας προστατεύεται με κωδικό πρόσβασης, μπορείτε να το ξεκλειδώσετε χρησιμοποιώντας το Aspose.PDF παρέχοντας τον κωδικό πρόσβασης κατά τη φόρτωση του εγγράφου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

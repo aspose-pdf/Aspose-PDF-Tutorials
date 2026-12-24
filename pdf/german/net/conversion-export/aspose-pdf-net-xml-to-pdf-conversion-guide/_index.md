@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET beherrschen: XML in PDF-Dokumente konvertieren
 
 ## Einführung
@@ -190,11 +183,3 @@ So erweitern Sie Ihr Fachwissen:
    - Ja, Sie können eine vorhandene PDF-Datei laden und Änderungen mit ähnlichen Methoden wie hier gezeigt anwenden.
 3. **Welche Lizenzierungsoptionen gibt es für Aspose.PDF?**
    - Sie können eine kostenlose Testversion zum Testen der Funktionen erhalten oder eine Lizenz für den Produktionseinsatz erwerben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

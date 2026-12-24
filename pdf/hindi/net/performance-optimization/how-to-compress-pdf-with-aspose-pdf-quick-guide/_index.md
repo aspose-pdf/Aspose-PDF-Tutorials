@@ -23,10 +23,6 @@ title: Aspose.Pdf के साथ PDF को कैसे संकुचित
 url: /hi/net/performance-optimization/how-to-compress-pdf-with-aspose-pdf-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf के साथ PDF को कैसे कॉम्प्रेस करें – त्वरित गाइड
 
 क्या आपने कभी **PDF को कैसे कॉम्प्रेस करें** फ़ाइलों को धुंधला किए बिना सोच रखा है? आप अकेले नहीं हैं। अधिकांश डेवलपर्स को ई‑मेल अटैचमेंट, वेब अपलोड या स्टोरेज लिमिट के लिए **PDF फ़ाइल का आकार घटाएँ** की आवश्यकता पड़ने पर रुकावट आती है, फिर भी वे इमेज़ क्वालिटी खोने से डरते हैं।  
@@ -195,8 +191,3 @@ class Program
 अगली चुनौती के लिए तैयार हैं? इस ऑप्टिमाइज़र को बैच स्क्रिप्ट के साथ जोड़ें ताकि पूरी फ़ोल्डर प्रोसेस हो सके, या वैकल्पिक `OptimizationOptions` के साथ अंतिम कुछ किलॉबाइट्स निकालें। वही सिद्धांत डेस्कटॉप टूल, वेब API, या सर्वर‑साइड बैच जॉब में लागू होते हैं।
 
 PDF हैंडलिंग, Aspose.Pdf की बारीकियों, या .NET फ़ाइल I/O के बारे में और प्रश्न हैं? नीचे टिप्पणी छोड़ें, और बातचीत जारी रखें। खुशहाल कॉम्प्रेशन!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 添加附件并将 PDF 转换为 PDF/A
 
 ## 介绍
@@ -182,11 +175,3 @@ doc.Save("YOUR_OUTPUT_DIRECTORY/ConvertedToPDF_A_out.pdf");
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 按照本指南操作，您将能够熟练使用 Aspose.PDF for .NET 库处理 PDF 附件和转换。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

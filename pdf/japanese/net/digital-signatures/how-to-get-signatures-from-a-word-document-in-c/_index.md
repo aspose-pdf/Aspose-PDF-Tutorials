@@ -30,10 +30,6 @@ title: C#でWord文書から署名を取得する方法
 url: /ja/net/digital-signatures/how-to-get-signatures-from-a-word-document-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Word 文書から署名を取得する方法
 
 Microsoft Word ファイルから **署名の取得方法** が必要な場合、本チュートリアルでは正確なコードを示し、各手順の重要性を解説します。また、Microsoft Office やサードパーティの署名ツールで適用された **デジタル署名の読み取り** 方法も学べます。
@@ -238,8 +234,3 @@ class SignatureReader
 
 - [Open Signed PDF – How to Read Its Digital Signatures](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 - [How to Extract Signatures from a PDF in C# – Step‑by‑Step Guide](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

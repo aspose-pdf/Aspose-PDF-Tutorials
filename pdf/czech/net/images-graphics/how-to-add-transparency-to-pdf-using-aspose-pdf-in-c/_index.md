@@ -34,10 +34,6 @@ title: Jak přidat průhlednost do PDF pomocí Aspose.PDF v C#
 url: /cs/net/images-graphics/how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat průhlednost do PDF pomocí Aspose.PDF v C#
 
 Pokud potřebujete **přidat průhlednost do PDF** souborů programově, tento návod vám ukáže jasné, kompletní řešení s Aspose.PDF pro .NET. Naučíte se, jak **editovat PDF zdroje**, vytvořit vlastní grafický stav a **uložit upravené PDF** výstup, aniž byste opustili svůj C# projekt.
@@ -191,8 +187,6 @@ Otevřete `output.pdf` v libovolném PDF prohlížeči (Adobe Reader, Chrome atd
 
 ## Kompletní, spustitelný příklad
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -200,8 +194,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Přidat průhlednost do PDF s Aspose.PDF – Kompletní C# průvodce](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [Jak přidat razítka na stránky v PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Jak přidat obrázky do PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

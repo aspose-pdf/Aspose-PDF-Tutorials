@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Välj radioknapp i PDF-dokument
 
 ## Introduktion
@@ -117,11 +111,3 @@ Ja, du kan kontrollera vilken alternativknapp som är vald för närvarande geno
 
 ### Behöver jag en licens för att använda Aspose.PDF för .NET?  
 Ja, Aspose.PDF kräver en licens för full funktionalitet. Du kan få en [tillfällig licens](https://purchase.aspose.com/temporary-license/) eller använd en [gratis provperiod](https://releases.aspose.com/) att komma igång.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

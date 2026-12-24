@@ -51,10 +51,6 @@ url: /java/advanced-features/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF layers java – advanced Aspose.PDF features
 
 If you’re looking to **create PDF layers in Java**, you’ve come to the right place. This hub gathers the most comprehensive Aspose.PDF for Java tutorials that walk you through sophisticated PDF techniques—from optional content groups (layers) to PDF/UA accessibility validation, portfolios, and more. Whether you’re building interactive documents, accessible PDFs, or rich‑media packages, these guides give you ready‑to‑run Java code and clear step‑by‑step explanations. Aspose.PDF supports **50+ input and output formats**, so you can work with virtually any document type while keeping your application lightweight.
@@ -156,17 +152,8 @@ A: Absolutely. You can tag each layer’s content, allowing screen readers to na
 **Tested With:** Aspose.PDF for Java 24.11  
 **Author:** Aspose
 
-
-
 ## Related tutorials
 
 - [Convert PDF to HTML and Render Layers with Aspose.PDF Java](/pdf/java/advanced-features/aspose-pdf-java-layer-rendering-guide/)
 - [Aspose PDF Java Tutorial: How to Control PDF Open Actions – Advanced Guide](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [How to check PDF accessibility with Aspose.PDF Java for PDF/UA-1 compliance](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

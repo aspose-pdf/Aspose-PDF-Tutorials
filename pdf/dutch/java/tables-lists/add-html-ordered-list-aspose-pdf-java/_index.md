@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een geordende HTML-lijst toevoegen aan een PDF met Aspose.PDF voor Java
 ## Invoering
 Het creëren van dynamische en visueel aantrekkelijke PDF-documenten is essentieel in het huidige digitale landschap. Deze tutorial begeleidt u bij het toevoegen van een geordende HTML-lijst aan een nieuw PDF-document met Aspose.PDF voor Java, wat uw documentatieworkflow verbetert.
@@ -111,11 +106,3 @@ Probeer deze oplossing in uw volgende project! Ontdek verschillende HTML-formate
 - **Aankoop**: [Koop Aspose-licentie](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Probeer Aspose gratis](https://releases.aspose.com/pdf/java/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke vergunning aan](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí automatizace formulářů XFA s Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -176,11 +169,3 @@ A: Navštivte [Dokumentace Aspose](https://reference.aspose.com/pdf/net/) pro ko
 - **Podpora:** Navštivte [Fórum Aspose](https://forum.aspose.com/c/pdf/10) pomoc.
 
 Dodržováním tohoto návodu získáte solidní základ pro efektivní používání Aspose.PDF k vyplňování polí XFA. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

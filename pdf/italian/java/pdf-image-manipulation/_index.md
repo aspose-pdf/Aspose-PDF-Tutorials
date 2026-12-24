@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipolazione delle immagini PDF
-
 
 Nell'ambito della manipolazione di documenti PDF, le immagini rivestono un'importanza fondamentale. Con Aspose.PDF per Java, puoi accedere a un mondo di possibilità per la manipolazione delle immagini PDF. Nella nostra serie di tutorial, ti guideremo attraverso le complessità della manipolazione delle immagini nei file PDF utilizzando Java. Che tu voglia estrarre, modificare, sostituire o ottimizzare le immagini, questi tutorial ti forniranno le conoscenze e l'esperienza pratica necessarie per raggiungere i tuoi obiettivi in modo efficiente.
 
@@ -49,11 +42,3 @@ Scopri come identificare immagini a colori o in bianco e nero nei PDF utilizzand
 Scopri come sostituire le immagini nei file PDF con Java utilizzando Aspose.PDF per Java. Guida passo passo con esempi di codice per una sostituzione delle immagini impeccabile.
 ### [Impostazione di DPI o PPI delle immagini in PDF tramite Java](./setting-dpi-or-ppi-of-images-in-pdf-using-java/)
 Ottimizza la qualità delle immagini PDF con la nostra guida dettagliata sull'impostazione di DPI/PPI nei PDF utilizzando Java. Scopri come migliorare i tuoi documenti per la stampa e la visualizzazione digitale.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

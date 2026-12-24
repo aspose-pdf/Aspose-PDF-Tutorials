@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Halaman Ke Gambar
 
 ## Perkenalan
@@ -164,11 +158,3 @@ Ya, Anda bisa mendapatkan uji coba gratis dari [Di Sini](https://releases.aspose
 
 ### Di mana saya dapat menemukan dukungan untuk Aspose.PDF?
 Anda dapat mengunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan terkait masalah atau pertanyaan apa pun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

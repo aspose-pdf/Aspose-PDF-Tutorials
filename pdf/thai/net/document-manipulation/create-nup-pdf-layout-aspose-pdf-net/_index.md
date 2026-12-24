@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างเค้าโครง PDF แบบ N-up โดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -162,11 +155,3 @@ pdfEditor.MakeNUp(
 - **สนับสนุน**:รับความช่วยเหลือจากชุมชนบนฟอรั่ม Aspose [ที่นี่](https://forum-aspose.com/c/pdf/10). 
 
 เริ่มใช้งานเค้าโครง PDF แบบ N-up วันนี้ และปรับปรุงกระบวนการจัดการเอกสารของคุณให้มีประสิทธิภาพด้วย Aspose.PDF สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

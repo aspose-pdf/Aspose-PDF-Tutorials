@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điền nét chữ vào tệp PDF
 
 ## Giới thiệu
@@ -198,11 +192,3 @@ Bạn có thể truy cập vào tài liệu đầy đủ [đây](https://referen
 
 ### Tôi có được hỗ trợ nếu gặp vấn đề không?
 Chắc chắn rồi! Bạn có thể nhận được hỗ trợ trên diễn đàn Aspose [đây](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

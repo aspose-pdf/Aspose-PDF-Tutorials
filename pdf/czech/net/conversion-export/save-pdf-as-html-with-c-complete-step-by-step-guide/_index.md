@@ -24,10 +24,6 @@ title: Uložte PDF jako HTML pomocí C# – Kompletní průvodce krok za krokem
 url: /cs/net/conversion-export/save-pdf-as-html-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení PDF jako HTML pomocí C# – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **save PDF as HTML**, ale nebyli jste si jisti, jak zachovat rozložení a zároveň upravit zdrojový dokument? Nejste v tom sami — vývojáři často řeší opravy stránkování, prázdné stránky a digitální podpisy před konverzí. V tomto tutoriálu projdeme jedním koherentním pracovním postupem, který přesně to dělá, a zároveň ukážeme, jak **insert page into PDF**, **add blank PDF page** a **create PKCS7 detached signature**.
@@ -229,8 +225,3 @@ Vyzkoušejte je a získáte robustní pipeline PDF‑to‑HTML, která je jak SE
 ![Diagram ukazující načtení PDF, vložené stránky, aplikovaný podpis a výstup HTML](/images/save-pdf-as-html-workflow.png "save pdf as html workflow")
 
 *Alternativní text obrázku:* **diagram pracovního postupu uložení pdf jako html**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างบุ๊กมาร์ก PDF ใน .NET โดยใช้ Aspose.PDF: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -166,11 +159,3 @@ A5: เยี่ยมชมเว็บไซต์อย่างเป็น�
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [การสนับสนุนฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

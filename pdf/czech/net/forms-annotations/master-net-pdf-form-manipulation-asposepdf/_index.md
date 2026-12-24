@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manipulace s hlavními PDF formuláři v .NET s Aspose.PDF: Kompletní průvodce
 
 ## Zavedení
@@ -193,11 +186,3 @@ Nyní jste prozkoumali, jak manipulovat s PDF formuláři pomocí Aspose.PDF pro
 - [Bezplatná zkušební verze](https://releases.aspose.com/pdf/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: كيفية حفظ ملف PDF المعدل وإضافة ترقيم بيت�
 url: /ar/net/document-manipulation/how-to-save-modified-pdf-and-add-bates-numbering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ PDF المعدل وإضافة ترقيم Bates في C#
 
 إذا كنت بحاجة إلى **حفظ ملفات PDF المعدلة** بعد تطبيق ترقيم Bates بأسلوب قانوني، فإن الحل موجود هنا. يشرح هذا الدرس كيفية تحميل مستند PDF في C#، إضافة أرقام Bates، إدراج شكل مخصص، وأخيرًا **حفظ PDF المعدل** باستخدام Aspose.PDF. سواءً كنت تُعد ملفات القضايا أو تُؤتمت سير عمل المستندات، ستحصل على مثال كامل وقابل للتنفيذ.
@@ -246,8 +242,3 @@ namespace PdfProcessingDemo
 
 - [كيفية إضافة شكل إلى PDF باستخدام Aspose.PDF في C# – دليل خطوة بخطوة](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [إنشاء مستند PDF باستخدام Aspose.PDF – إضافة صفحة، شكل وحفظ](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

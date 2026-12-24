@@ -24,10 +24,6 @@ title: บทเรียนการสกัดลายเซ็น PDF – �
 url: /th/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทเรียนการสกัดลายเซ็น PDF – รายการลายเซ็น PDF ด้วย Aspose.PDF
 
 เคยต้องการ **pdf signature extraction tutorial** เพราะลูกค้าส่งสัญญาที่ลงลายเซ็นให้คุณและคุณไม่แน่ใจว่าฟิลด์ใดถูกใช้หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการสิ่งแรกที่นักพัฒนาถามคือ “ฉันจะรายการลายเซ็น PDF และตรวจสอบได้โดยไม่ต้องเปิดไฟล์อย่างไร?”
@@ -221,8 +217,3 @@ class Program
 ลองทดลองดู—เปลี่ยนการพิมพ์ผลลัพธ์จากคอนโซลเป็น JSON หากคุณกำลังสร้างเว็บเซอร์วิส หรือรวมโค้ดนี้เข้าไปใน Azure Function เพื่อประมวลผลตามต้องการ ความเป็นไปได้เปิดกว้างเท่ากับสเปค PDF เอง
 
 มีคำถามเพิ่มเติมเกี่ยวกับลายเซ็นดิจิทัล การจัดการ PDF หรือฟีเจอร์อื่นของ Aspose? แสดงความคิดเห็นด้านล่างหรือดูบทเรียนต่อไปของเราที่ **validating PDF signatures in .NET**. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

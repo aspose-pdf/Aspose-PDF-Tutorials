@@ -23,12 +23,6 @@ title: كيفية إصلاح PDF في C# – إصلاح ملفات PDF التا�
 url: /ar/net/document-manipulation/how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إصلاح ملفات PDF في C# – إصلاح ملفات PDF التالفة بسرعة
 
 هل تساءلت يومًا **كيفية إصلاح PDF** التي ترفض الفتح؟ لست الوحيد الذي يواجه هذه المشكلة—تظهر ملفات PDF التالفة أكثر مما تتوقع، خاصةً عندما تنتقل الملفات عبر الشبكات أو يتم تعديلها بأدوات متعددة. الخبر السار؟ ببضع أسطر من كود C# يمكنك **إصلاح PDF التالف** دون مغادرة بيئة التطوير الخاصة بك.
@@ -202,8 +196,3 @@ newDoc.Save("cleaned.pdf");
 لقد غطينا **كيفية إصلاح pdf** في C# من لحظة *load pdf c#* حتى حصولك على مستند نظيف وقابل للعرض. باستخدام طريقة Aspose.Pdf `Repair()` يمكنك **إصلاح pdf التالف**، استعادة عدد الصفحات، وحتى تمهيد الطريق لعمليات **تحويل pdf التالف** الموثوقة. المثال الكامل أعلاه جاهز للإدراج في أي مشروع .NET، والنصائح حول كلمات المرور، الملفات الكبيرة، واستراتيجيات الطوارئ تجعل الحل قويًا للسيناريوهات الواقعية.
 
 هل أنت مستعد للتحدي التالي؟ جرّب استخراج النص من PDF المُصلح، أو أتمتة عملية دفعة‑دفعة تفحص مجلدًا وتُصلح كل
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

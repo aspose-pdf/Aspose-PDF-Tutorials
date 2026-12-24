@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Označit obrázek v existujícím PDF
 
 ## Zavedení
@@ -165,11 +159,3 @@ Ano, Aspose.PDF umožňuje manipulovat s tabulkami, rozsahy a dalšími struktur
 
 ### Kde si mohu stáhnout Aspose.PDF pro .NET?
 Nejnovější verzi souboru Aspose.PDF pro .NET si můžete stáhnout. [zde](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

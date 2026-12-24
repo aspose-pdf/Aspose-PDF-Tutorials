@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF űrlapok tabulációs sorrendjének optimalizálása az Aspose.PDF .NET segítségével
 
 ## Bevezetés
@@ -196,11 +189,3 @@ Készen állsz arra, hogy PDF-kezelési készségeidet a következő szintre eme
 
 4. **Ingyenesen használható az Aspose.PDF?**
    Bár elérhető egy ingyenes próbaverzió, a teljes funkcionalitás eléréséhez licencet kell vásárolni, vagy ideiglenes licencet kell beszerezni a következő helyről: [Aspose weboldala](https://purchase.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

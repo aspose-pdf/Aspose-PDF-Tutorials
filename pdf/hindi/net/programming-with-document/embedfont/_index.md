@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में फ़ॉन्ट एम्बेड करें
 
 ## परिचय
@@ -154,11 +148,3 @@ PDF फ़ाइलों में फ़ॉन्ट एम्बेड कर
 
 ### मैं Aspose.PDF के लिए समर्थन कहां पा सकता हूं?
 आप सहायता पा सकते हैं और प्रश्न पूछ सकते हैं [Aspose फ़ोरम](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

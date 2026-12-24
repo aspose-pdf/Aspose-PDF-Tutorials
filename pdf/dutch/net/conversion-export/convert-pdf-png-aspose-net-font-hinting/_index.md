@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converteer PDF naar PNG-afbeeldingen met Aspose.PDF .NET met verbeterde lettertype-aanwijzingen
 
 ## Invoering
@@ -157,11 +150,3 @@ A5: Bezoek [Aspose-documentatie](https://reference.aspose.com/pdf/net/) voor uit
 - **Gratis proefperiode**: Test de mogelijkheden met een proefdownload van [Aspose PDF gratis proefversie](https://releases.aspose.com/pdf/net/).
 - **Tijdelijke licentie**: Verkrijg een tijdelijke licentie via [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Zoek hulp in de [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

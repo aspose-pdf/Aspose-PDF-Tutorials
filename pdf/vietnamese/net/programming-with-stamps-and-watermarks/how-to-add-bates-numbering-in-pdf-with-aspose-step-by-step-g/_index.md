@@ -44,10 +44,6 @@ title: Cách Thêm Đánh Số Bates vào PDF bằng Aspose – Hướng Dẫn T
 url: /vi/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Số Bates vào PDF với Aspose – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách thêm số bates** vào một tài liệu pháp lý mà không phải tốn hàng giờ trong giao diện người dùng? Bạn không phải là người duy nhất. Ở nhiều công ty luật, cơ quan chính phủ và thậm chí các doanh nghiệp lớn, việc dán tem mỗi trang với một định danh duy nhất là công việc hàng ngày—nhưng chỉ một dòng C# có thể làm cho việc này trở nên dễ dàng.
@@ -265,8 +261,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Thêm Tem Trang trong PDF Sử Dụng Aspose.PDF cho .NET&#58; Hướng Dẫn Toàn Diện](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Cách Thêm Tem Số Trang trong PDF Sử Dụng Aspose.PDF cho .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [Cách Thêm và Tùy Chỉnh Số Trang trong PDF Sử Dụng Aspose.PDF cho .NET | Hướng Dẫn Manipulation Tài Liệu](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

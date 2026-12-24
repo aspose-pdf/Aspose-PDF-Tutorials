@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Estrarre i valori dei campi PDF con Aspose.PDF per .NET: una guida passo passo
 
 ## Introduzione
@@ -178,11 +171,3 @@ Pronti per iniziare? Andate su [Documentazione di Aspose](https://reference.aspo
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Intraprendi oggi stesso il tuo viaggio per padroneggiare la manipolazione dei PDF con Aspose.PDF per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

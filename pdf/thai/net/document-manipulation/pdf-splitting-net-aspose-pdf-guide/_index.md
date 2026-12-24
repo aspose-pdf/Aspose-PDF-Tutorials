@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # คู่มือครอบคลุมการแยก PDF ใน .NET โดยใช้ Aspose.PDF
 
 ในยุคดิจิทัล การจัดการเอกสารอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับทั้งธุรกิจและบุคคล ไม่ว่าคุณจะต้องจัดการกับรายงานจำนวนมากหรือข้อมูลแบบแบ่งส่วน การเรียนรู้วิธีแบ่งไฟล์ PDF ออกเป็นส่วนย่อยๆ จะช่วยเพิ่มประสิทธิภาพการทำงานได้อย่างมาก คู่มือนี้จะแนะนำคุณเกี่ยวกับการจัดการสตรีมไฟล์และการแบ่งหน้าใน PDF โดยใช้ Aspose.PDF .NET
@@ -148,11 +141,3 @@ using (FileStream inputStream = new FileStream(inputDataPath, FileMode.Open))
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางของคุณเพื่อเป็นผู้เชี่ยวชาญด้านการจัดการ PDF วันนี้ด้วย Aspose.PDF สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

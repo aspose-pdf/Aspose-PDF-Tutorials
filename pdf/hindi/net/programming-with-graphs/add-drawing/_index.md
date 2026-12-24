@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में ड्राइंग जोड़ें
 
 ## परिचय
@@ -180,11 +174,3 @@ Aspose .NET के लिए Aspose.PDF का निःशुल्क पर�
 ### मैं .NET के लिए Aspose.PDF का समर्थन कैसे प्राप्त करूं?
 
 सहायता के लिए आप यहां जा सकते हैं [Aspose फ़ोरम](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

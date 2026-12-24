@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adhatunk hozzá rajzot átlátszó színnel PDF-hez Java használatával
-
 
 ## Bevezetés
 
@@ -111,11 +104,3 @@ A híváskor megadhatja a kívánt fájl elérési útját és nevét. `save` m�
 ### Hol találok további információkat és dokumentációt az Aspose.PDF for Java-hoz?
 
 A Java dokumentációért tekintse meg az Aspose.PDF fájlt a következő címen: [itt](https://reference.aspose.com/pdf/java/) az API használatáról szóló átfogó információkért, beleértve a részletes kódpéldákat és útmutatókat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

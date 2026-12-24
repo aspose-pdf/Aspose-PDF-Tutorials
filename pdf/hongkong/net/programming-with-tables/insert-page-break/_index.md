@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 檔案中插入分頁符
 
 ## 介紹
@@ -160,11 +154,3 @@ PDF 中的分頁符號不會建立可見的線條。他們只是將內容移至�
 
 ### 是否可以動態管理 PDF 佈局？  
 是的，Aspose.PDF 提供了各種工具來動態管理佈局，包括處理分頁符號、邊距等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

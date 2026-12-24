@@ -24,10 +24,6 @@ title: Adicionar assinatura digital PDF em C# – Guia completo
 url: /pt/net/digital-signatures/add-digital-signature-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Assinatura Digital PDF em C# – Guia Completo
 
 Já precisou **adicionar assinatura digital PDF** em um projeto .NET mas não sabia por onde começar? Você não está sozinho – muitos desenvolvedores encontram a mesma barreira ao tentar assinar um PDF com um certificado. A boa notícia? É bem simples quando você tem as peças certas, e você poderá **sign PDF with certificate** em apenas algumas linhas de código.
@@ -204,8 +200,3 @@ Você acabou de aprender como **add digital signature PDF** em C# usando um cert
 Pronto para o próximo passo? Experimente assinar PDFs em uma API web para que usuários possam enviar um documento e receber uma cópia assinada instantaneamente, ou explore serviços de timestamp para incorporar uma fonte de tempo confiável nas suas assinaturas. Ambos os tópicos ampliam naturalmente os conceitos de **sign PDF with certificate** e **create PKCS7 detached signature** abordados aqui.
 
 Tem perguntas ou encontrou algum obstáculo? Deixe um comentário, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

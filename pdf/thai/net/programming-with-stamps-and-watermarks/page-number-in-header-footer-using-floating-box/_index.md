@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # หมายเลขหน้าในส่วนหัวส่วนท้ายโดยใช้กล่องลอย
 
 ## การแนะนำ
@@ -153,11 +147,3 @@ pdf.Save(dataDir + "PageNumberinHeaderFooterUsingFloatingBox_out.pdf");
 
 ### จะเกิดอะไรขึ้นถ้าฉันต้องการการสนับสนุนสำหรับฟีเจอร์เพิ่มเติม?  
 หากมีคำถามหรือต้องการความช่วยเหลือเพิ่มเติม คุณสามารถเยี่ยมชมได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

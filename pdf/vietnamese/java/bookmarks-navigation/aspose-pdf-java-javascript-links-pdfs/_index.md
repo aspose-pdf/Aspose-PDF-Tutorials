@@ -55,11 +55,6 @@ url: /vi/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Thêm Liên Kết JavaScript Tương Tác trong PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -236,12 +231,3 @@ Sẵn sàng tiến một bước nữa? Tích hợp các PDF tương tác này v
 - [Hướng dẫn toàn diện tích hợp JavaScript trong PDF với Aspose.PDF cho Java](/pdf/java/forms-annotations/master-javascript-integration-aspose-pdf-java/)
 - [Hướng dẫn toàn diện tạo biểu mẫu PDF tương tác với Aspose.PDF Java](/pdf/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [Cách tạo dấu trang PDF và quản lý điều hướng bằng Aspose.PDF cho Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

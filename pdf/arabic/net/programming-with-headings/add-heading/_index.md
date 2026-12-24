@@ -64,23 +64,11 @@ og_description: تعلم كيفية إنشاء ملف PDF، تعيين لغته 
 og_image_alt: دليل يوضح كيفية إضافة عنوان، تعيين اللغة، والعنوان في ملف PDF باستخدام Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة عنوان، لغة، وعنوان إلى ملف PDF باستخدام Aspose.PDF
 يُرشدك هذا البرنامج التعليمي إلى إنشاء مستند PDF جديد باستخدام Aspose.PDF for .NET، وتعيين لغة افتراضية وعنوان للمستند، وإدراج عنوان من المستوى‑1. ستتعرف على كيفية العمل مع الفئات Document و ITaggedContent و StructureElement و HeaderElement لإنتاج PDF مُوسوم بشكل صحيح ومناسب لأدوات إمكانية الوصول.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -121,12 +109,3 @@ A: `SetTitle` يكتب السلسلة المقدمة إلى حقل عنوان ب
 
 **Q: ماذا يحدث إذا حذفت `rootElement.AppendChild(header)`؟**  
 A: لن يتم إضافة عنصر العنوان إلى شجرة البنية المنطقية، وبالتالي لن يظهر في مخرجات PDF ولن يتم التعرف عليه كعنوان لأدوات إمكانية الوصول.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

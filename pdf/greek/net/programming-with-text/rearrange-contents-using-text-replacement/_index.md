@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναδιάταξη περιεχομένων χρησιμοποιώντας αντικατάσταση κειμένου
 
 ## Εισαγωγή
@@ -138,11 +132,3 @@ catch (Exception ex)
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.PDF;
 Μπορείτε να βρείτε βοήθεια στο δικό τους [φόρουμ υποστήριξης](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

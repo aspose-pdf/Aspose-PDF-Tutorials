@@ -23,10 +23,6 @@ title: Aspose.Pdf के साथ C# में PDF डिजिटल हस्
 url: /hi/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF डिजिटल सिग्नेचर को सत्यापित करें – पूर्ण गाइड
 
 क्या आपको कभी **PDF डिजिटल सिग्नेचर को सत्यापित** करने की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं; कई डेवलपर्स को स्वचालित वर्कफ़्लो में साइन किए गए PDFs के साथ काम करते समय यही समस्या आती है। अच्छी खबर? Aspose.Pdf for .NET के साथ आप दस्तावेज़ में मौजूद हर सिग्नेचर की सूची बना सकते हैं और केवल कुछ लाइनों के कोड से उसकी वैधता जांच सकते हैं।  
@@ -246,8 +242,3 @@ A: हाँ। `SignatureInfo.SignerInfo.Email` प्रॉपर्टी म
 आगे आप **कॉर्पोरेट PKI के खिलाफ सिग्नेचर को सत्यापित** करने, या **सैकड़ों PDFs को रात‑भर स्कैन** करने वाली बैच‑प्रोसेसिंग सर्विस में **सिग्नेचर की सूची** बनाने का अन्वेषण कर सकते हैं। चाहे जो भी हो, आपने अभी जो मूलभूत अवधारणाएँ सीखी हैं, वे एक ठोस आधार बनेंगी।
 
 और सवाल हों या कोई कूल यूज़‑केस शेयर करना चाहें? नीचे कमेंट करें या मुझे GitHub पर ping करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 470
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sök textsegmentsida i PDF-fil
 
 ## Introduktion
@@ -42,7 +36,6 @@ using System;
 ```
 
 Med det viktigaste på plats, låt oss hoppa direkt in i steg-för-steg-guiden.
-
 
 ## Steg 1: Ladda PDF-dokumentet
 
@@ -161,11 +154,3 @@ Ja, när du väl har hittat en `TextFragment`, kan du ändra dess textegenskaper
 
 ### Är den här metoden tillämplig på krypterade PDF-filer?
 Ja, så länge du låser upp PDF-filen med rätt lösenord.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

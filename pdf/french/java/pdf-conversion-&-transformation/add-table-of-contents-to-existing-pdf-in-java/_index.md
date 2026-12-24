@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une table des matières à un PDF existant en Java
-
 
 ## Introduction
 Dans ce guide étape par étape, nous allons apprendre à ajouter une table des matières à un PDF existant en Java grâce à la bibliothèque Aspose.PDF pour Java. La table des matières est une fonctionnalité utile des documents PDF qui permet aux lecteurs de naviguer rapidement dans le document.
@@ -106,11 +99,3 @@ Oui, vous pouvez télécharger une version d'essai d'Aspose.PDF pour Java à par
 Vous pouvez trouver des tutoriels complets et de la documentation pour Aspose.PDF pour Java sur le site Web à l'adresse [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
 
 Dans cet article, nous avons exploré comment ajouter une table des matières à un document PDF existant à l'aide de la bibliothèque Aspose.PDF pour Java. Cette fonctionnalité améliore considérablement l'ergonomie de vos documents PDF, permettant aux lecteurs de naviguer facilement vers des sections ou des chapitres spécifiques. Nous avons également expliqué comment personnaliser l'apparence de la table des matières et générer des numéros de page. Aspose.PDF pour Java offre un large éventail de fonctionnalités de manipulation de PDF, ce qui en fait un outil puissant pour travailler avec des PDF dans des applications Java. Pour plus d'informations ou pour explorer d'autres fonctionnalités d'Aspose.PDF pour Java, consultez leur documentation et leurs tutoriels.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

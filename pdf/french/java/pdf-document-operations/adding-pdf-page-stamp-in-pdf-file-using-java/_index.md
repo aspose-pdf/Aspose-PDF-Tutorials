@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajout d'un tampon de page PDF dans un fichier PDF à l'aide de Java
-
 
 ## Introduction à l'ajout d'un tampon de page PDF dans un fichier PDF à l'aide de Java
 
@@ -128,11 +121,3 @@ Aspose.PDF pour Java est une bibliothèque commerciale, mais vous pouvez l'éval
 ### Où puis-je trouver plus de documentation et d'exemples ?
 
 Vous pouvez trouver une documentation complète et des exemples sur la page de documentation Aspose.PDF pour Java : [ici](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

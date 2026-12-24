@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # HTML-inhoud toevoegen aan PDF's met Aspose.PDF .NET: een complete handleiding
 
 ## Invoering
@@ -205,11 +198,3 @@ Voor verdere verkenning en ondersteuning kunt u de volgende bronnen raadplegen:
 - **Steun**: Betrek de gemeenschap bij [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Ga aan de slag met het maken van dynamische PDF's en ontdek nieuwe mogelijkheden voor documentbeheer en -presentatie. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить свободное форматирование текстовых аннотаций
 
 ## Введение
@@ -155,11 +149,3 @@ Aspose.PDF для .NET — это библиотека, которая позв�
 
 ### Где можно купить Aspose.PDF для .NET?
 Вы можете приобрести лицензию на Aspose.PDF [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

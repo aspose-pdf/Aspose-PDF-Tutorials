@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка языка и заголовка
 
 ## Введение
@@ -164,7 +158,6 @@ document.Save(dataDir + "SetupLanguageAndTitle.pdf");
 
 Создание тегированных PDF-файлов с помощью Aspose.PDF для .NET — это не просто кодирование; это создание доступных и удобных для всех читателей документов. Вы узнали, как устанавливать заголовки, языки и даже добавлять несколько многоязычных абзацев в ваш PDF-файл. С этими навыками вы на верном пути к созданию инклюзивного цифрового контента. 
 
-
 ## Часто задаваемые вопросы
 
 ### Что такое PDF-файл с тегами?
@@ -181,11 +174,3 @@ Aspose.PDF для .NET предоставляет различные класс�
 
 ### Где я могу найти более подробную информацию об Aspose.PDF?
 Вы можете найти полную документацию и поддержку для Aspose.PDF [здесь](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

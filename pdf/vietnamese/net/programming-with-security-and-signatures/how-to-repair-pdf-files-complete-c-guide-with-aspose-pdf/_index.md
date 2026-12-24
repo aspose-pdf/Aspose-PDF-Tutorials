@@ -22,10 +22,6 @@ title: Cách sửa chữa tệp PDF – Hướng dẫn C# đầy đủ với Asp
 url: /vi/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sửa Các Tệp PDF – Hướng Dẫn Toàn Diện C# với Aspose.Pdf
 
 Bạn đã bao giờ tự hỏi **cách sửa pdf** các tệp không mở được hoặc gây lỗi chú thích chưa? Bạn không phải là người duy nhất—các nhà phát triển thường gặp PDF bị hỏng khi tự động hoá quy trình tài liệu. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp thực tế không chỉ sửa PDF mà còn trích xuất chữ ký số, chuyển đổi tài liệu sang PDF/X‑4, liệt kê tất cả chữ ký, và cuối cùng **lưu tệp pdf đã xử lý** sẵn sàng cho sản xuất.
@@ -222,8 +218,3 @@ Bước tiếp theo? Hãy thử tích hợp quy trình này vào một dịch v�
 Có thêm câu hỏi về thao tác PDF, giấy phép, hoặc xử lý các trường hợp đặc biệt? Để lại bình luận bên dưới hoặc mở một issue mới trên diễn đàn Aspose. Chúc lập trình vui vẻ, và chúc các PDF của bạn luôn khỏe mạnh!
 
 ![how to repair pdf example](/images/repair-pdf.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

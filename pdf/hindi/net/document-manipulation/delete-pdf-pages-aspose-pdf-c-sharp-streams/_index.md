@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF और C# स्ट्रीम का उपयोग करके PDF पेजों को हटाएं: एक संपूर्ण गाइड
 .NET के लिए Aspose.PDF में महारत हासिल करने से आप PDF फ़ाइलों को कुशलतापूर्वक प्रबंधित और हेरफेर कर सकते हैं। यह गाइड आपको दिखाएगा कि C# में स्ट्रीम का उपयोग करके विशिष्ट पृष्ठों को कैसे हटाया जाए। चाहे आप फ़ाइल का आकार कम करना चाहते हों या दस्तावेज़ों को सुव्यवस्थित करना चाहते हों, यह ट्यूटोरियल आपके लिए है।
 
@@ -156,11 +149,3 @@ Aspose.PDF सुविधाओं का अन्वेषण जारी �
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF की मजबूत सुविधाओं का उपयोग करके, आत्मविश्वास के साथ अपनी PDF हेरफेर यात्रा शुरू करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 텍스트 단락 및 빌더를 사용하여 텍스트 회전
 
 ## 소개
@@ -161,11 +155,3 @@ Aspose.PDF를 사용하면 이미지도 조작할 수 있습니다! 다음을 �
 
 ### Aspose.PDF에 대한 임시 라이선스를 받으려면 어떻게 해야 하나요?
 테스트 목적으로 임시 라이센스를 얻을 수 있습니다. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

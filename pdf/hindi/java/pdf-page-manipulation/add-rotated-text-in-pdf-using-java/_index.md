@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में घुमाया गया टेक्स्ट जोड़ें
-
 
 ## परिचय
 
@@ -122,11 +115,3 @@ Java के लिए Aspose.PDF की क्षमताओं का उप�
 
 ### 5. क्या जावा में पीडीएफ के साथ काम करने के लिए अन्य लाइब्रेरीज़ हैं?
    हां, जावा में पीडीएफ हेरफेर के लिए iText और PDFBox जैसी कई लाइब्रेरी उपलब्ध हैं। प्रत्येक लाइब्रेरी की अपनी अनूठी विशेषताएं और क्षमताएं होती हैं, इसलिए वह चुनें जो आपके प्रोजेक्ट की ज़रूरतों के हिसाब से सबसे उपयुक्त हो।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

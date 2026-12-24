@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hatékony PDF-kezelés .NET-ben az Aspose.PDF használatával
 ## Teljesítményoptimalizálás
 **Jelenlegi SEO URL:** aspose-pdf-net-optimalizált-pdf-ek-stream-oldalak beszúrása
@@ -179,11 +172,3 @@ A5: Használat `using` nyilatkozatok a streamek azonnali lezárása és az erőf
 - **Ingyenes próbaverzió:** [Próbálja ki az Aspose.PDF-et ingyen](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

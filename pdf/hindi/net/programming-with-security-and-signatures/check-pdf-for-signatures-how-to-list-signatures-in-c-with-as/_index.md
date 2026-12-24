@@ -24,10 +24,6 @@ title: PDF में हस्ताक्षर जांचें – C# क�
 url: /hi/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF में हस्ताक्षर जाँचें – पूर्ण C# गाइड
 
 क्या आपको कभी **PDF में हस्ताक्षर जाँचने** की जरूरत पड़ी, लेकिन यह नहीं पता था कि कौन‑सा API कॉल वास्तव में उन्हें दिखाएगा? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब कोई अनुबंध या रिपोर्ट अज्ञात डिजिटल हस्ताक्षर के साथ आती है और उन्हें प्रोग्रामेटिक रूप से उसकी उपस्थिति सत्यापित करनी होती है।  
@@ -277,8 +273,3 @@ class Program
 - इस लॉजिक को PDF रेंडरिंग के साथ जोड़ना ताकि UI में साइन किए गए फ़ील्ड हाइलाइट हो सकें।
 
 इसे आज़माएँ, अपने परिदृश्य के अनुसार कोड को ट्यून करें, और हस्ताक्षरों को अपना काम करने दें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

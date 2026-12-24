@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение печати PDF-файлов .NET с помощью Aspose.PDF: настройки принтера по умолчанию и пользовательские настройки
 
 ## Введение
@@ -191,12 +184,3 @@ if (printDialog.ShowDialog() == DialogResult.OK)
 - **Поддерживать**: [Форум сообщества Aspose](https://forum.aspose.com/c/pdf/10)
 
 Используя мощные функции Aspose.PDF, вы можете улучшить свои приложения .NET с помощью надежных возможностей печати PDF, адаптированных под ваши потребности. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

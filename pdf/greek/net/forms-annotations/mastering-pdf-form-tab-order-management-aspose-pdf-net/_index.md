@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Βελτιστοποιήστε τη σειρά καρτελών φόρμας PDF με το Aspose.PDF .NET
 
 ## Εισαγωγή
@@ -196,11 +189,3 @@ foreach (Field field in fields)
 
 4. **Είναι το Aspose.PDF δωρεάν στη χρήση;**
    Ενώ διατίθεται μια δωρεάν δοκιμαστική έκδοση, η πλήρης λειτουργικότητα απαιτεί την αγορά άδειας χρήσης ή την απόκτηση μιας προσωρινής από [Ιστότοπος του Aspose](https://purchase.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

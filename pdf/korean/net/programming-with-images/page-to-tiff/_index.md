@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 페이지를 TIFF로
 
 ## 소개
@@ -142,11 +136,3 @@ Aspose.PDF for .NET을 사용하여 PDF 페이지를 TIFF 이미지로 변환하
 
 ### 변환하는 동안 빈 페이지를 건너뛰려면 어떻게 해야 하나요?
 설정하다 `SkipBlankPages` 에 있는 재산 `TiffSettings` 에게 `true` 빈 페이지를 자동으로 생략합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

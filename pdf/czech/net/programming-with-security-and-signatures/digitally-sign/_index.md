@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Soubor PDF pro digitální přihlášení
 
 ## Zavedení
@@ -177,11 +171,3 @@ Ano! Zkušební verzi zdarma si můžete stáhnout z [Stránka s vydáním Aspos
 
 ### Jak mohu získat podporu, pokud narazím na problémy?
 Pro podporu můžete navštívit [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

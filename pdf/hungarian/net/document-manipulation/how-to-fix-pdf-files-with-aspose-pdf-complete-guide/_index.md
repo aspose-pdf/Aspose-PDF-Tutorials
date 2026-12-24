@@ -31,10 +31,6 @@ title: Hogyan javítsuk a PDF-fájlokat az Aspose.Pdf segítségével – Teljes
 url: /hu/net/document-manipulation/how-to-fix-pdf-files-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF fájlok javítása Aspose.Pdf segítségével – Teljes útmutató
 
 A megnyitásra nem hajlandó PDF fájlok javítása komoly fejfájást okozhat, különösen, ha a dokumentum kulcsfontosságú. Szerencsére az Aspose.Pdf for .NET segítségével megnyithatod a sérült PDF-et, javíthatod a hibás PDF-et, és egy tiszta másolatot kaphatsz anélkül, hogy izzadnál. Ebben az útmutatóban lépésről‑lépésre végigvezetünk a **hogyan javítsuk a PDF-et** folyamatán, a hibás fájl betöltésétől a javított verzió mentéséig, amelyet bármely PDF‑olvasó elfogad.
@@ -279,8 +275,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan javítsuk a PDF fájlokat – Teljes C# útmutató Aspose.Pdf segítségével](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
 - [PDF fájlok egyesítése Aspose.PDF for .NET: adatfolyam összefűzés és logikai struktúra megőrzése](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
 - [PDF fájlok hozzáfűzése Aspose.PDF for .NET: átfogó útmutató](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

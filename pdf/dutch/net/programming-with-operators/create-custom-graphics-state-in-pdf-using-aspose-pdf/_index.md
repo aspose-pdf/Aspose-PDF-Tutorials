@@ -35,10 +35,6 @@ title: Aangepaste grafische toestand maken in PDF met Aspose.Pdf
 url: /nl/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste graphics state maken in PDF met Aspose.Pdf
 
 Als je een **aangepaste graphics state** in een PDF moet **maken**, laat deze gids je precies zien hoe je dat doet met Aspose.Pdf voor .NET. Aan het einde van de tutorial kun je **PDF‑resources bewerken**, een nieuw graphics‑state‑woordenboek injecteren en **transparantie‑PDF**‑inhoud toevoegen zonder je C#‑project te verlaten.
@@ -241,15 +237,9 @@ class Program
             extGStateDict.Add(graphicsStateName, newGraphics
 ```
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Create Custom Tables in PDFs Using Aspose.PDF .NET](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Create Custom Pdf Stamps Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

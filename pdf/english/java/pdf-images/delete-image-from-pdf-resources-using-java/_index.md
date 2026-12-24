@@ -7,14 +7,7 @@ weight: 21
 url: /java/pdf-images/delete-image-from-pdf-resources-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete Image from PDF Resources using Java
-
 
 In this step-by-step guide, we will walk you through the process of deleting images from a PDF document using the Aspose.PDF for Java library. Aspose.PDF is a powerful Java API that allows you to manipulate PDF files programmatically. Whether you need to add, modify, or remove content from a PDF, Aspose.PDF provides the tools you need.
 
@@ -128,11 +121,3 @@ Yes, you can delete specific images from a PDF using Aspose.PDF for Java. You ca
 ### Is Aspose.PDF for Java suitable for other PDF manipulation tasks?
 
 Yes, Aspose.PDF for Java is a versatile library that can handle various PDF manipulation tasks, including adding text, images, annotations, and more. It's a comprehensive solution for working with PDF files in Java applications.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

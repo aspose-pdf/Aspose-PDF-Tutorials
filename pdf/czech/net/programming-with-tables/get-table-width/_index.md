@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte šířku tabulky v souboru PDF
 
 ## Zavedení
@@ -140,11 +134,3 @@ Licenci si můžete zakoupit prostřednictvím [stránka nákupu](https://purcha
 
 ### Jaké jsou systémové požadavky pro Aspose.PDF?  
 Potřebujete vývojové prostředí kompatibilní s .NET. Konkrétní požadavky naleznete na [Stránka s dokumentací k Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

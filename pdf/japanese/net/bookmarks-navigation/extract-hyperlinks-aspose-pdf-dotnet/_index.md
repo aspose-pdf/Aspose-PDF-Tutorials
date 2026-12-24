@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF からハイパーリンクを抽出する方法
 
 ## 導入
@@ -149,11 +142,3 @@ A: ドキュメントが適切に読み込まれていることを確認し、�
 - **サポート：** [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 このチュートリアルがお役に立てば幸いです。コーディングを楽しんで、Aspose.PDF のさまざまな機能をぜひご体験ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

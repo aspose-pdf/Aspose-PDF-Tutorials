@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak usunąć pola formularza PDF za pomocą Aspose.PDF w .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -195,11 +188,3 @@ Więcej informacji znajdziesz w następujących zasobach:
 - **Wsparcie**: [Forum społeczności Aspose](https://forum.aspose.com/c/pdf/10)
 
 Zachęcamy do zapoznania się z narzędziem Aspose.PDF for .NET i skorzystania z niego, aby udoskonalić swoje możliwości zarządzania plikami PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

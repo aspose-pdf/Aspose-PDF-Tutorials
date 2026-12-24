@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB naar PDF
 
 ## Invoering
@@ -115,11 +109,3 @@ U kunt het Aspose-ondersteuningsforum bezoeken [hier](https://forum.aspose.com/c
 
 ### Hoe verkrijg ik een tijdelijk rijbewijs?
 U kunt een tijdelijke vergunning aanvragen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

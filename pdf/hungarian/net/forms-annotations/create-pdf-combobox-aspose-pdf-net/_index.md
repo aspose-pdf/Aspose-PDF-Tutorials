@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF ComboBox mező létrehozása az Aspose.PDF for .NET használatával: Átfogó fejlesztői útmutató
 
 ## Bevezetés
@@ -167,11 +160,3 @@ Készen állsz, hogy a következő szintre emeld a képességeidet? Merülj el m
 - **Ingyenes próbaverzió**: Kezdje egy ingyenes próbaverzióval az Aspose.PDF képességeinek teszteléséhez
 - **Ideiglenes engedély**: Korlátozások nélküli kiterjesztett hozzáférés
 - **Támogatás**: Segítségkérés és problémák megvitatása a közösségi fórumon
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

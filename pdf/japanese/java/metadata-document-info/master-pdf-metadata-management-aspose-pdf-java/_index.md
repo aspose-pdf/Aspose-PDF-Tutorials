@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java による PDF メタデータ管理の習得
 
 ## 導入
@@ -194,11 +189,3 @@ Aspose.PDF for Java を使った PDF メタデータの管理方法をマスタ�
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 今すぐ Aspose.PDF for Java を使用して、ドキュメント管理を効率化する旅に出ましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

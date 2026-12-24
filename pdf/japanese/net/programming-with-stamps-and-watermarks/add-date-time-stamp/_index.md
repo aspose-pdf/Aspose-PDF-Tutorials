@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルに日付タイムスタンプを追加する
 
 ## 導入
@@ -192,11 +186,3 @@ Aspose.PDFは無料トライアルを提供していますが、フル機能を�
 
 ### Aspose.PDF の使用例をもっと知りたい場合は、どこに行けばよいですか?
 さらに多くの例とチュートリアルについては、 [Aspose.PDF ドキュメント](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

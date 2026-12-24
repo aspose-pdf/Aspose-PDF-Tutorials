@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία PDF με ετικέτες Master με το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -189,11 +182,3 @@ public class AddImageAsLink
 - **Βελτιστοποίηση μεγεθών εικόνων**Χρησιμοποιήστε εικόνες κατάλληλου μεγέθους για να μειώσετε τους χρόνους φόρτωσης και το μέγεθος των αρχείων.
 ## Σύναψη
 Η δημιουργία PDF με ετικέτες χρησιμοποιώντας το Aspose.PDF για .NET είναι απλή με την κατάλληλη καθοδήγηση. Ορίζοντας ιδιότητες εγγράφου, προσθέτοντας συνδέσμους και ενσωματώνοντας εικόνες, μπορείτε να δημιουργήσετε προσβάσιμα, φιλικά προς τις μηχανές αναζήτησης έγγραφα. Συνεχίστε να εξερευνάτε τις δυνατότητες του Aspose.PDF εμβαθύνοντας στην ολοκληρωμένη τεκμηρίωσή του.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

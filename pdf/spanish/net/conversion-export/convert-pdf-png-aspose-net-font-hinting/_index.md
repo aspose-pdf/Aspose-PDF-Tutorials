@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convierta imágenes PDF a PNG con Aspose.PDF .NET con sugerencias de fuentes mejoradas
 
 ## Introducción
@@ -157,11 +150,3 @@ A5: Visita [Documentación de Aspose](https://reference.aspose.com/pdf/net/) par
 - **Prueba gratuita**:Pruebe las capacidades con una descarga de prueba desde [Prueba gratuita de Aspose PDF](https://releases.aspose.com/pdf/net/).
 - **Licencia temporal**:Obtener una licencia temporal a través de [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Buscar ayuda en el [Foro de Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # فك تشفير ملفات PDF باستخدام كلمة مرور المالك مع Aspose.PDF لـ Java: دليل كامل
 
 ## مقدمة
@@ -180,11 +175,3 @@ document.save(outputPath);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/pdf/java/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

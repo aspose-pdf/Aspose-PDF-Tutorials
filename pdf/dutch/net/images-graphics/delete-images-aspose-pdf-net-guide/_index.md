@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeeldingen uit een PDF verwijderen met Aspose.PDF .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -191,11 +184,3 @@ A5: Sluit je aan bij de [Aspose Forum](https://forum.aspose.com/c/pdf/10) voor o
 - **Gratis proefperiode**: Begin met een gratis proefperiode om de functies te evalueren [Aspose gratis proefperiode](https://releases.aspose.com/pdf/net/) 
 
 Omarm de kracht van Aspose.PDF voor .NET en verbeter vandaag nog uw documentverwerkingsmogelijkheden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

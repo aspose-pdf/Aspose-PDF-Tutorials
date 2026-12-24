@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set an Expiry Date on PDFs Using Aspose.PDF for .NET (C# Tutorial)
 
 ## Introduction
@@ -182,7 +175,6 @@ Ready to try it out? Start implementing this solution today!
 **Q3: Is it possible to set an expiry date based on a user's timezone?**
 - A3: Yes, but you'll need to adjust the JavaScript logic to consider time zone differences.
 
-
 ## Resources
 
 - **Documentation:** [Aspose.PDF for .NET Documentation](https://reference.aspose.com/pdf/net/)
@@ -193,12 +185,3 @@ Ready to try it out? Start implementing this solution today!
 - **Support Forum:** [Aspose PDF Support Forum](https://forum.aspose.com/c/pdf/10)
 
 We hope this tutorial has been helpful. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

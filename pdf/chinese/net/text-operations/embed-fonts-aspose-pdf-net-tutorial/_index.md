@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 中嵌入自定义字体
 
 ## 介绍
@@ -173,11 +166,3 @@ doc.Save(dataDir);
 - **支持论坛：** [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 立即开始在您的 PDF 中嵌入字体并控制文档的呈现方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'den PPT'ye
 
 ## giriiş
@@ -115,11 +109,3 @@ Evet, özelleştirebilirsiniz `PptxSaveOptions` çıktı dosyası için çeşitl
 
 ### Daha fazla dokümanı nerede bulabilirim?
 .NET için Aspose.PDF'de kapsamlı belgeler bulabilirsiniz [Burada](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

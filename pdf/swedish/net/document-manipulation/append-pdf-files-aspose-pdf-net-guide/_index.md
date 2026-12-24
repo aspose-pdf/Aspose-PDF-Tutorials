@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här lägger du till PDF-filer med Aspose.PDF för .NET: En omfattande guide
 
 ## Introduktion
@@ -146,11 +139,3 @@ Redo att testa att implementera den här lösningen i dina projekt? Gå till [As
 - **Gratis provperiod:** [Kom igång](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens:** [Ansök här](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiser les formulaires PDF avec Aspose.PDF pour .NET : un guide complet
 
 ## Introduction
@@ -157,12 +150,3 @@ Dans ce tutoriel, vous avez appris à utiliser Aspose.PDF pour .NET pour automat
 - **Soutien:** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Nous espérons que ce guide vous aura permis de bien comprendre l'utilisation d'Aspose.PDF pour .NET et d'optimiser vos capacités de traitement PDF. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

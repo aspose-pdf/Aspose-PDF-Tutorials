@@ -23,10 +23,6 @@ title: 베이츠 번호 추가 방법 – PDF 단계별 가이드
 url: /ko/net/programming-with-stamps-and-watermarks/how-to-add-bates-step-by-step-guide-for-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates 번호 추가 – 전체 PDF 가이드
 
 법적 PDF에 검색 가능한 텍스트를 손상시키지 않고 **how to add bates**를 추가하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 로펌과 e‑discovery 프로젝트에서 Bates 번호는 필수 푸터이지만, OCR 도구에는 보이지 않게 하길 원합니다. 이 튜토리얼은 Aspose.Pdf for .NET을 사용하여 **how to add bates**를 보여주며, 진행하면서 **add bates number pdf**, **add custom stamp pdf**, **add invisible watermark pdf**, 그리고 **add page footer pdf**까지 한 번에 다룹니다.
@@ -218,8 +214,3 @@ page.AddStamp(footerStamp);
 다음 단계는? 텍스트 스탬프를 이미지 스탬프로 교체해 보거나, 다양한 아티팩트 유형을 실험하거나, 이 로직을 배치 처리 서비스에 통합해 폴더 내 모든 문서에 자동으로 Bates 번호를 부여해 보세요. 가능성은 무한하며, 이제 튼튼한 기반을 갖추었습니다.
 
 행복한 코딩 되세요, 그리고 여러분의 PDF가 언제나 완벽하게 번호 매겨지길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

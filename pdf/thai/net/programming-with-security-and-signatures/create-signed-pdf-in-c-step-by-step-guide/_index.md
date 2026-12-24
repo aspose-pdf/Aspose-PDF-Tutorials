@@ -22,10 +22,6 @@ title: สร้าง PDF ที่ลงลายเซ็นใน C# – ค
 url: /th/net/programming-with-security-and-signatures/create-signed-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่ลงลายเซ็นใน C# – คู่มือขั้นตอนโดยละเอียด
 
 เคยต้อง **สร้างไฟล์ PDF ที่ลงลายเซ็น** จากแอปพลิเคชัน .NET หรือไม่? คุณไม่ได้เป็นคนเดียว—บริษัทต่าง ๆ มักต้องการ PDF ที่ไม่สามารถแก้ไขได้สำหรับสัญญา ใบแจ้งหนี้ หรือรายงานตามกฎระเบียบ ข่าวดีคือด้วย Aspose.Pdf คุณทำได้เพียงไม่กี่บรรทัด และจะได้ลายเซ็นที่มีผลทางกฎหมายซึ่งสามารถตรวจสอบได้ในโปรแกรมอ่าน PDF ใดก็ได้
@@ -224,8 +220,3 @@ class Program
 ลองลงลายเซ็นบนสัญญาทดสอบ ตรวจสอบใน Adobe Acrobat แล้วนำโค้ดไปผสานใน workflow ของคุณ หากเจอปัญหาใด ๆ คอมเมนต์ด้านล่างหรือดูเอกสารอย่างเป็นทางการของ Aspose สำหรับตัวอย่างเพิ่มเติม
 
 ขอให้โค้ดของคุณทำงานได้อย่างสนุกสนานและ PDF ของคุณปลอดภัยจากการดัดแปลง!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

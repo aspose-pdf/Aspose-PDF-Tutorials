@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή όλων των συνημμένων σε αρχείο PDF
 
 ## Εισαγωγή
@@ -128,11 +122,3 @@ Console.WriteLine("\nAll attachments deleted successfully.\nFile saved at " + da
 
 ### Πώς μπορώ να λάβω υποστήριξη εάν αντιμετωπίσω προβλήματα;
 Μπορείτε να ζητήσετε βοήθεια από την κοινότητα Aspose στο [φόρουμ υποστήριξης](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

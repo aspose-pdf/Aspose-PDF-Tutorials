@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание файлов, совместимых с PDF/A
-
 
 ## Введение
 
@@ -163,11 +156,3 @@ pdfDocument.getPages().accept(textAbsorber);
 // Получить извлеченный текст
 String extractedText = textAbsorber.getText();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

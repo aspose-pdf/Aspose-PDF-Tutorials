@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में स्ट्रोक टेक्स्ट भरें
 
 ## परिचय
@@ -198,11 +192,3 @@ fileStamp.Close();
 
 ### यदि मुझे कोई समस्या आती है तो क्या कोई सहायता उपलब्ध है?
 बिलकुल! आप Aspose फ़ोरम पर सहायता प्राप्त कर सकते हैं [यहाँ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

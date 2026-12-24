@@ -47,10 +47,6 @@ title: Leeres PDF‑Wörterbuch in C# mit Aspose.Pdf erstellen
 url: /de/net/programming-with-operators/create-empty-pdf-dictionary-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leeres PDF‑Wörterbuch in C# mit Aspose.Pdf erstellen
 
 Wenn Sie **leere PDF‑Wörterbuch**‑Objekte benötigen, während Sie mit PDF‑Dateien arbeiten, zeigt Ihnen diese Anleitung genau, wie Sie das in C# mit der Aspose.Pdf‑Bibliothek tun. Egal, ob Sie einen benutzerdefinierten Grafik‑Zustand erstellen, eine neue Ressource hinzufügen oder eine Vorlage für die spätere Verwendung vorbereiten – die nachfolgenden Schritte liefern eine vollständige, ausführbare Lösung.
@@ -268,8 +264,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [How to Remove Graphics from PDFs Using Aspose.PDF .NET&#58; A Complete Guide](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [How to Create Multi-Layer PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

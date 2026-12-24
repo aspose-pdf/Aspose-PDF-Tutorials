@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में छवियाँ और पृष्ठ संख्याएँ जोड़ें: एक संपूर्ण मार्गदर्शिका
 
 आज की डिजिटल दुनिया में, चाहे आप रिपोर्ट, न्यूज़लेटर या कोई भी व्यावसायिक दस्तावेज़ तैयार कर रहे हों, पेशेवर दिखने वाले PDF दस्तावेज़ बनाना ज़रूरी है। छवियों और पृष्ठ संख्याओं जैसे वैयक्तिकृत स्पर्श जोड़ने से आपके दस्तावेज़ों की प्रस्तुति में काफ़ी सुधार हो सकता है। यह मार्गदर्शिका आपको .NET के लिए Aspose.PDF का उपयोग करके इन सुविधाओं को अपने PDF में सहजता से एकीकृत करने में मदद करेगी।
@@ -174,11 +167,3 @@ doc.Save(outputFilePath);
 - [मुफ्त परीक्षण](https://releases.aspose.com/pdf/net/)
 - [अस्थायी लाइसेंस अधिग्रहण](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

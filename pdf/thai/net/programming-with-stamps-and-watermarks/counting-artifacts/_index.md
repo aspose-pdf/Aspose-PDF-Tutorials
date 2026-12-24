@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การนับสิ่งประดิษฐ์ในไฟล์ PDF
 
 ## การแนะนำ
@@ -122,11 +116,3 @@ Aspose.PDF เป็นผลิตภัณฑ์เชิงพาณิชย
 
 ### ฉันจะซื้อใบอนุญาตสำหรับ Aspose.PDF ได้อย่างไร  
 คุณสามารถซื้อใบอนุญาตสำหรับ Aspose.PDF ได้จาก [หน้าการซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

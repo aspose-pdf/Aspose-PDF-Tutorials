@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF का उपयोग करके PDF में फ़ाइल संपीड़न अक्षम करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -136,11 +131,3 @@ pdfDocument.save(outputDir + "outputNoCompression.pdf");
 - **मुफ्त परीक्षण:** [अपना निःशुल्क परीक्षण प्राप्त करें](https://releases.aspose.com/pdf/java/)
 - **अस्थायी लाइसेंस:** [यहां आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

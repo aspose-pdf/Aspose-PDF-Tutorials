@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 PDF 操作：如何使用 Aspose.PDF .NET 添加目录
 
 ## 介绍
@@ -169,12 +162,3 @@ Aspose.PDF for .NET 可自动化这些应用程序，节省时间并提高文档
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 立即开始实施这些解决方案，将您的文档管理提升到新的水平！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

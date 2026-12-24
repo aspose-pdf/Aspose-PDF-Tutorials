@@ -6,12 +6,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiklerle Programlama
 
 Grafiklerle Programlama eğitimleri, PDF dosyalarınızda grafikler oluşturma ve düzenleme konusunda size rehberlik edecektir. Çizgiler, dikdörtgenler, özel şekiller çizmeyi ve renkleri ve dolgu desenlerini nasıl yapılandıracağınızı öğreneceksiniz. Ayrıca, eğitimler size nesnelerin Z sırasını nasıl kontrol edeceğinizi, çizgilerin uzunluğunu nasıl özelleştireceğinizi ve şeffaf renkleri nasıl kullanacağınızı gösterecektir. Bu bilgiyle, .NET için Aspose.PDF kullanarak PDF belgelerinizde görsel olarak çekici ve etkileşimli sunumlar oluşturabileceksiniz.
@@ -29,11 +23,3 @@ Aspose.PDF for .NET'ten grafiklerle programlama eğitimleri, yeni başlayanlarda
 | [Alfa Rengiyle Dikdörtgen Oluştur](./create-rectangle-with-alpha-color/) | Bu adım adım eğitimle .NET için Aspose.PDF kullanarak PDF'lerde şeffaf dikdörtgenler oluşturmayı öğrenin. PDF'lerinizi zahmetsizce alfa renklerle geliştirin. |  
 | [Çizgi Uzunluğu](./dash-length/) Aspose.PDF for .NET'i kullanarak PDF'lerdeki çizgi desenlerini adım adım nasıl özelleştireceğinizi öğrenin. Belgelerinize stil katmak için mükemmeldir. |  
 | [Çizgi Çizimi](./drawing-line/) | .NET için Aspose.PDF kullanarak bir PDF belgesinde çizgilerin nasıl çizileceğini öğrenin. Bu adım adım kılavuz, belgenizi ayarlamayı, çizgiler eklemeyi ve dosyayı kaydetmeyi kapsar. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

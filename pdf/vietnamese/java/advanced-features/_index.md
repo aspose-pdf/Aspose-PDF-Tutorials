@@ -49,10 +49,6 @@ url: /vi/java/advanced-features/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo lớp PDF trong Java – các tính năng nâng cao của Aspose.PDF
 
 Nếu bạn đang muốn **tạo lớp PDF trong Java**, bạn đã đến đúng nơi. Trung tâm này tập hợp các hướng dẫn Aspose.PDF cho Java toàn diện nhất, hướng dẫn bạn qua các kỹ thuật PDF tinh vi—từ nhóm nội dung tùy chọn (layers) đến kiểm tra khả năng truy cập PDF/UA, danh mục và hơn thế nữa. Dù bạn đang xây dựng tài liệu tương tác, PDF có khả năng truy cập, hoặc các gói đa phương tiện phong phú, những hướng dẫn này cung cấp mã Java sẵn sàng chạy và giải thích chi tiết từng bước. Aspose.PDF hỗ trợ **hơn 50 định dạng đầu vào và đầu ra**, vì vậy bạn có thể làm việc với hầu hết mọi loại tài liệu trong khi giữ cho ứng dụng của mình nhẹ nhàng.
@@ -132,10 +128,3 @@ A: Chắc chắn. Bạn có thể gắn thẻ nội dung của mỗi lớp, cho 
 - [Chuyển đổi PDF sang HTML và Render Lớp với Aspose.PDF Java](/pdf/java/advanced-features/aspose-pdf-java-layer-rendering-guide/)
 - [Hướng dẫn Aspose PDF Java: Cách kiểm soát hành động mở PDF – Hướng dẫn nâng cao](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Cách kiểm tra khả năng truy cập PDF với Aspose.PDF Java cho tuân thủ PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

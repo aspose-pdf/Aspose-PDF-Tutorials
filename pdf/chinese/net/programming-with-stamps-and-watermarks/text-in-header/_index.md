@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 文件标题中的文本
 
 ## 介绍
@@ -150,11 +144,3 @@ Aspose 提供免费试用，但如需长期使用，可能需要付费许可证�
 
 ### 在哪里可以找到更多示例和教程？
 这 [Aspose.PDF文档](https://reference.aspose.com/pdf/net/) 有大量的示例和教程可以帮助您深入了解！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

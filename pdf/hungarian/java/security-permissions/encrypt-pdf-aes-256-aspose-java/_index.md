@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF dokumentum titkosítása AES-256 titkosítással az Aspose.PDF for Java segítségével
 
 ## Bevezetés
@@ -33,7 +28,6 @@ Mielőtt folytatná, győződjön meg arról, hogy a következő beállításokk
 
 - **Aspose.PDF Java-hoz**: Használja a 25.3-as vagy újabb verziót.
   
-
 ### Környezeti beállítási követelmények
 
 - Telepítse a Java Development Kitet (JDK) a rendszerére
@@ -100,11 +94,3 @@ import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

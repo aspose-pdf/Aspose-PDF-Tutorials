@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment concaténer des formulaires PDF avec des identifiants de champ uniques à l'aide d'Aspose.PDF .NET
 
 ## Introduction
@@ -170,11 +163,3 @@ Ensuite, explorez les fonctionnalités plus avancées d'Aspose.PDF pour .NET et 
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 En exploitant Aspose.PDF pour .NET, vous pouvez rationaliser la gestion de vos formulaires PDF et garantir l'exactitude des données dans toutes les applications. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

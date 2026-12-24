@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fornecer credenciais durante a conversão de HTML para PDF
 
 ## Introdução
@@ -143,11 +137,3 @@ Você pode criar uma ampla variedade de documentos, incluindo relatórios, fatur
 
 ### Onde posso encontrar suporte para o Aspose.PDF?
 Você pode encontrar suporte e fazer perguntas no [Fórum de suporte Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoom naar pagina-inhoud in PDF-bestand
 
 ## Invoering
@@ -166,11 +160,3 @@ Met een tijdelijke licentie kunt u Aspose.PDF met alle functies gedurende een be
 
 ### Waar kan ik ondersteuning krijgen voor Aspose-producten?
 Ondersteuning is te vinden via het Aspose forum [hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

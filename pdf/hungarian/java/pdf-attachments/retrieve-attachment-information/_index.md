@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mellékletinformációk lekérése
-
 
 ## Bevezetés
 
@@ -89,11 +82,3 @@ Az Aspose.PDF for Java számos mellékletformátumot támogat, beleértve a PDF-
 ### Hogyan adhatok hozzá új mellékleteket egy PDF-hez?
 
 PDF dokumentumokhoz mellékleteket adhat hozzá a következővel: `AttachmentCollection.add()` metódus. Egyszerűen adja meg a melléklet nevét, leírását és tartalmát, és az hozzáadódik a dokumentumhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

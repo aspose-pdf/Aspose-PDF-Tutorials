@@ -69,10 +69,6 @@ title: 使用 Aspose.PDF 为 PDF 添加透明度 – 完整 C# 指南
 url: /zh/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF 为 PDF 添加透明度 – 完整 C# 指南
 
 有没有想过如何在不使用重量级图形编辑器的情况下 **为 PDF 添加透明度**？你并不孤单。许多开发者需要在运行时微调 PDF——比如水印、叠加图形或细微的阴影——最简单的办法就是直接编辑底层的 PDF 资源。
@@ -255,8 +251,3 @@ using (var pdfDocument = new Document(inputPath))
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET&#58; Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [How to Add Page Stamps in PDFs Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [How to Add a Line Object in PDF Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

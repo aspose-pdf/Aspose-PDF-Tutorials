@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Управление метаданными PDF с помощью Aspose.PDF для .NET: полное руководство разработчика
 
 ## Введение
@@ -170,11 +163,3 @@ Console.WriteLine("File information setup successfully.\nFile saved at " + outpu
 - **Поддерживать**: Получите доступ к поддержке сообщества на [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10).
 
 Сделайте следующий шаг в освоении Aspose.PDF для .NET и расширьте свои возможности управления документами уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

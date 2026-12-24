@@ -23,10 +23,6 @@ title: Kiểm tra PDF để tìm chữ ký – Cách liệt kê chữ ký trong 
 url: /vi/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm tra PDF để tìm chữ ký – Hướng dẫn đầy đủ C#  
 
 Bạn đã bao giờ cần **kiểm tra PDF để tìm chữ ký** nhưng không chắc API nào sẽ thực sự hiển thị chúng? Bạn không cô đơn. Nhiều nhà phát triển gặp khó khăn khi một hợp đồng hoặc báo cáo xuất hiện với chữ ký số không rõ và họ cần xác minh sự tồn tại của nó một cách lập trình.  
@@ -276,8 +272,3 @@ Các bước tiếp theo có thể bao gồm:
 - Kết hợp logic này với việc render PDF để làm nổi bật các trường đã ký trong UI.
 
 Hãy thử, tùy chỉnh mã cho kịch bản của bạn, và để các chữ ký tự nói lên mình. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

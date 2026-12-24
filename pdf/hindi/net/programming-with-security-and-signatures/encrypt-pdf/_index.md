@@ -69,23 +69,11 @@ og_description: मिनटों में AES‑256 एन्क्रिप�
 og_image_alt: Aspose.PDF for .NET में AES‑256 का उपयोग करके उपयोगकर्ता और मालिक पासवर्ड से PDF को एन्क्रिप्ट करने का मार्गदर्शन।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET का उपयोग करके उपयोगकर्ता और मालिक पासवर्ड के साथ PDF एन्क्रिप्ट करें
 यह ट्यूटोरियल आपको Aspose.PDF के साथ मौजूदा PDF लोड करने, अनुमतियों को प्रतिबंधित करने, और AES‑256 एल्गोरिद्म का उपयोग करके उपयोगकर्ता (क्लाइंट) और मालिक (एडमिन) पासवर्ड दोनों से एन्क्रिप्ट करके दस्तावेज़ को सुरक्षित करने, तथा संरक्षित फ़ाइल को सहेजने की प्रक्रिया दिखाता है।
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-security-and-signatures/encrypt-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -123,12 +111,3 @@ A: उपयोगकर्ता पासवर्ड (`clientPwd`) PDF खो
 
 **Q: यदि मैं क्लाइंट और एडमिन दोनों पासवर्ड के लिए एक ही स्ट्रिंग सेट करूँ तो क्या होता है?**  
 A: PDF अभी भी एन्क्रिप्ट रहेगा, लेकिन उपयोगकर्ता और मालिक विशेषाधिकारों के बीच अंतर समाप्त हो जाएगा; जो भी एकल पासवर्ड जानता है उसे पूर्ण पहुँच मिल जाएगी, जिससे अनुमतियों की सेटिंग व्यर्थ हो जाएगी।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

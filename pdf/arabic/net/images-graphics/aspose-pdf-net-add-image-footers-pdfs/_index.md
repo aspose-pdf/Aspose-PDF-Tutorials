@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة تذييلات الصور إلى ملفات PDF باستخدام Aspose.PDF .NET في C#
 
 ## مقدمة
@@ -171,12 +164,3 @@ fileStamp.Close();
 - **منتدى الدعم**: [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 نأمل أن يكون هذا البرنامج التعليمي مفيدًا. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

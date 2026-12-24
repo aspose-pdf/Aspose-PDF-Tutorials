@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oldalszámbélyegzők hozzáadása PDF-ekhez az Aspose.PDF for .NET használatával
 
 A mai digitális korban a hatékony dokumentumkezelés kulcsfontosságú a vállalkozások számára. Az oldalszámok hozzáadása a PDF-ekhez javítja az olvashatóságot és a szervezettséget. Ez az útmutató bemutatja, hogyan adhatsz zökkenőmentesen oldalszámbélyegzőt a PDF-dokumentumaidhoz az Aspose.PDF for .NET segítségével.
@@ -161,11 +154,3 @@ Az Aspose.PDF képességeinek további felfedezéséhez tekintse meg a kiterjedt
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével felkészült leszel arra, hogy az Aspose.PDF for .NET segítségével oldalszámbélyegzőket valósíts meg és testreszabhass PDF-dokumentumaidban. Fedezz fel többet, hogy még hatékonyabb dokumentumfeldolgozási funkciókat oldhass fel az Aspose.PDF segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Persegi Panjang Transparan dalam PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -187,12 +180,3 @@ Tersedia uji coba gratis. Untuk akses penuh, pertimbangkan untuk membeli lisensi
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan menguasai teknik-teknik ini, Anda sudah berada di jalur yang tepat untuk membuat dokumen PDF yang dinamis dan kaya secara visual. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

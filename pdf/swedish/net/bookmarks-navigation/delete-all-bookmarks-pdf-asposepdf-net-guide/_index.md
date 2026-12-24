@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effektiv borttagning av alla bokmärken från PDF-filer med Aspose.PDF för .NET
 
 ## Introduktion
@@ -144,12 +137,3 @@ A: Problem kan uppstå på grund av felaktiga sökvägar eller försök att ta b
 - **Supportforum:** [Aspose PDF Community Support](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din resa mot att bemästra Aspose.PDF för .NET och effektivisera dina dokumenthanteringsprocesser idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

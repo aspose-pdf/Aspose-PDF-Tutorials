@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specifieke annotaties in PDF-bestanden verwijderen
-
 
 ## Inleiding tot het verwijderen van specifieke annotaties in PDF-bestanden
 
@@ -97,11 +90,3 @@ Ja, Aspose.PDF voor Java vereist een geldige licentie voor commercieel gebruik. 
 ### Waar kan ik meer documentatie en bronnen vinden voor Aspose.PDF voor Java?
 
 U kunt uitgebreide documentatie en bronnen voor Aspose.PDF voor Java raadplegen op [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

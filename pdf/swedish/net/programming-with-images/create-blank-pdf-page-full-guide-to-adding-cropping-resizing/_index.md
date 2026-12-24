@@ -25,10 +25,6 @@ title: Skapa tom PDF-sida – Fullständig guide för att lägga till, beskära 
 url: /sv/net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tom PDF‑sida – Komplett C#‑handledning
 
 Har du någonsin behövt **skapa en tom PDF‑sida** och sedan lägga en bild på den, men inte vetat var du ska börja? Du är inte ensam. I många verkliga applikationer – tänk fakturor, produktkataloger eller snabba rapportgeneratorer – kommer du behöva ett fräscht PDF‑canvas, släppa in en bild, eventuellt beskära den och slutligen justera dess storlek.  
@@ -263,8 +259,3 @@ Nästa steg kan vara att lägga till textanteckningar, generera tabeller eller s
 Har du någon twist du är nyfiken på? Lämna en kommentar så fortsätter vi diskussionen. Lycka till med kodandet!  
 
 ![Skapa tom PDF‑sida med beskuren bild med C#](https://example.com/placeholder-image.png "Skapa tom PDF‑sida med beskuren bild med C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Wie man ein PDF‑Stempel hinzufügt – Vollständige Anleitung mit auto
 url: /de/net/programming-with-stamps-and-watermarks/how-to-add-stamp-pdf-complete-guide-with-auto-fit-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Stempel‑PDF hinzufügt – Vollständige Anleitung mit Auto‑Fit‑Text
 
 Wie man ein Stempel‑PDF hinzufügt ist eine häufige Frage, wenn Sie ein Dokument annotieren müssen, ohne einen GUI‑Editor zu öffnen. Haben Sie schon einmal versucht, ein langes Etikett auf eine PDF‑Seite zu legen und dabei beobachtet, wie es über die Ränder hinausläuft? In diesem Tutorial lösen wir dieses Problem mit **Aspose.PDF for .NET** und zeigen Ihnen, wie Sie **die Schriftgröße automatisch anpassen**.
@@ -199,8 +195,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man einen Textstempel zu PDFs mit Aspose.PDF für .NET hinzufügt](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
 - [Wie man Textstempel in PDFs mit Aspose.PDF für .NET hinzufügt und ausrichtet | Wasserzeichen & Hintergründe](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [Wie man einen Bildstempel zu einem PDF mit Aspose.PDF für .NET hinzufügt: Ein umfassender Leitfaden](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

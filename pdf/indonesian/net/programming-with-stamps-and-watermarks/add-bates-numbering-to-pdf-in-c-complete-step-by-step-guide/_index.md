@@ -31,10 +31,6 @@ title: Tambahkan Penomoran Bates ke PDF dengan C# – Panduan Lengkap Langkah de
 url: /id/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Penomoran Bates ke PDF dalam C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernahkah Anda perlu **add bates numbering** ke PDF tetapi tidak yakin harus mulai dari mana di C#? Anda tidak sendirian. Dalam banyak alur kerja hukum, medis, atau arsip, menempelkan setiap halaman dengan pengenal unik adalah keharusan, dan melakukannya secara programatik menghemat upaya manual yang tak terhitung.
@@ -206,8 +202,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Tambahkan nomor halaman pdf dengan C# – Panduan Langkah‑per‑Langkah Lengkap](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [Cara Menambahkan dan Menyesuaikan Nomor Halaman dalam PDF Menggunakan Aspose.PDF untuk .NET | Panduan Manipulasi Dokumen](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Tambahkan Gambar & Nomor Halaman ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

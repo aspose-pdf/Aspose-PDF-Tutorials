@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε μια σχολίαση μετρημένης γραμμής σε ένα PDF με το Aspose.PDF .NET
 
 ## Εισαγωγή
@@ -195,11 +188,3 @@ using Aspose.Pdf;
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Ελπίζουμε ότι αυτό το σεμινάριο σας βοήθησε στην προσπάθειά σας να προσθέσετε σχολιασμούς μετρούμενων γραμμών σε PDF. Πειραματιστείτε με τις διάφορες λειτουργίες του Aspose.PDF .NET για να ξεκλειδώσετε ακόμη περισσότερες δυνατότητες για τα έγγραφά σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF's valideren tegen de PDF/UA-standaard met Aspose.PDF voor .NET
 
 ## Invoering
@@ -179,12 +172,3 @@ Absoluut, de bibliotheek kan naadloos worden geïntegreerd met .NET-toepassingen
 - **Tijdelijke licentie:** Vraag een tijdelijke vergunning aan via [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/)
 
 Deze tutorial biedt alles wat je nodig hebt om PDF's te valideren aan de hand van toegankelijkheidsnormen met Aspose.PDF in .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

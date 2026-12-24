@@ -7,12 +7,6 @@ weight: 240
 url: /net/programming-with-text/highlight-character-in-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Highlight Character In PDF File
 
 ## Introduction
@@ -167,11 +161,3 @@ Yes, a valid license is required for commercial use, but you can acquire a 30-da
 
 ### Where can I find more documentation?
 You can refer to the [Aspose.PDF documentation](https://reference.aspose.com/pdf/net/) for more detailed information on implementation and features.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

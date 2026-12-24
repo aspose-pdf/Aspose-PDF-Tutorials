@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak extrahovat informace o digitálním podpisu z PDF souborů pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -238,11 +231,3 @@ Pro více informací a podporu:
 - [Fórum podpory komunity](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu jste nyní vybaveni k sebejisté extrakci a ověřování digitálních podpisů v PDF dokumentech pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

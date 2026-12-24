@@ -7,14 +7,7 @@ weight: 11
 url: /java/pdf-attachments/remove-attachments-from-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Attachments from PDFs
-
 
 ## Introduction to Remove Attachments from PDFs
 
@@ -94,11 +87,3 @@ Yes, Aspose.PDF is available for multiple programming languages, making it versa
 ### How can I get more help with Aspose.PDF for Java?
 
 You can visit the Aspose.PDF for Java documentation at [here](https://reference.aspose.com/pdf/java/) for detailed information and examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

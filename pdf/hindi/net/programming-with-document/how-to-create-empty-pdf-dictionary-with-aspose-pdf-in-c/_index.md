@@ -34,10 +34,6 @@ title: Aspose.PDF का उपयोग करके C# में खाली 
 url: /hi/net/programming-with-document/how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create empty PDF dictionary with Aspose.PDF in C#
 
 यदि आपको PDF फ़ाइल को प्रोसेस करते समय **खाली PDF डिक्शनरी** बनानी है, तो यह गाइड Aspose.PDF for .NET का उपयोग करके इसे कैसे किया जाए, यह बिल्कुल दिखाता है। चाहे आप ट्रांसपरेंसी, ब्लेंड मोड, या कोई भी कस्टम ग्राफ़िक्स स्टेट समायोजित कर रहे हों, नीचे दिए गए चरण आपको `ExtGState` डिक्शनरी को सुरक्षित और कुशलता से संपादित करने की अनुमति देंगे।
@@ -224,8 +220,3 @@ class Program
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل تدفق الصور إلى ملف PDF
 
 ## مقدمة
@@ -172,11 +166,3 @@ Aspose.PDF هو منتج مدفوع، ولكن يمكنك تجربته مجان�
 
 ### هل يدعم Aspose.PDF ملفات PDF المحمية بكلمة مرور؟
 نعم، يسمح لك Aspose.PDF بإنشاء ملفات PDF محمية بكلمة مرور ومعالجتها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

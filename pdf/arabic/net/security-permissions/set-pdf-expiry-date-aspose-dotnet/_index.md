@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعيين تاريخ انتهاء الصلاحية لملفات PDF باستخدام Aspose.PDF لـ .NET (دورة تدريبية C#)
 
 ## مقدمة
@@ -196,12 +189,3 @@ Console.WriteLine(\nPDF expiry date setup successfully.\nFile saved at " + dataD
 - **منتدى الدعم:** [منتدى دعم Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 نأمل أن يكون هذا البرنامج التعليمي مفيدًا. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

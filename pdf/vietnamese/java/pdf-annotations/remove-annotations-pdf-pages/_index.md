@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa chú thích khỏi trang PDF
-
 
 ## Giới thiệu về Aspose.PDF cho Java
 
@@ -36,7 +29,6 @@ Document pdfDocument = new Document("example.pdf");
 ```
 
 Thay thế `"example.pdf"` với đường dẫn đến tệp PDF của bạn.
-
 
 ## Xác định và truy cập chú thích
 
@@ -95,11 +87,3 @@ Có, Aspose.PDF for Java hỗ trợ làm việc với các tệp PDF được m�
 ### Tôi có thể tìm thêm ví dụ và tài liệu về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể khám phá tài liệu chi tiết và ví dụ trên trang tài liệu Aspose.PDF cho Java: [đây](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

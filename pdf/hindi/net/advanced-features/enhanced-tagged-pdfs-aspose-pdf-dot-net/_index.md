@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके सुलभ टैग किए गए PDF बनाएं: शीर्षक, Alt टेक्स्ट और लेआउट को बेहतर बनाएं
 
 ## परिचय
@@ -202,11 +195,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY/TH_out_movedspan.pdf");
 - [प्रलेखन](https://reference.aspose.com/pdf/net/)
 - [डाउनलोड करना](https://releases.aspose.com/pdf/net/)
 - [खरीद लाइसेंस](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

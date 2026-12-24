@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie barrierefreie PDFs mit Bildern mit Aspose.PDF für Java
 
 **Eine vollständige Anleitung zur Erstellung getaggter PDF-Dateien mit Barrierefreiheitsfunktionen**
@@ -122,11 +117,3 @@ Entdecken Sie weitere Funktionen von Aspose.PDF, indem Sie in ihre [umfassende D
 - [Aspose Community Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Wenn Sie dieser Anleitung folgen, sind Sie auf dem besten Weg, mit Aspose.PDF für Java zugängliche und professionelle PDF-Dokumente zu erstellen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

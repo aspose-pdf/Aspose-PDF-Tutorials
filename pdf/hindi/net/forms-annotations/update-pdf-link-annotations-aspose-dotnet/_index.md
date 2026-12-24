@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF लिंक एनोटेशन को कैसे अपडेट करें: चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -156,12 +149,3 @@ document.Save(outputPath);
 - **सहयता मंच**: [प्रश्न पूछें](https://forum.aspose.com/c/pdf/10)
 
 इस व्यापक गाइड का पालन करके, आपको .NET के लिए Aspose.PDF का उपयोग करके PDF में लिंक एनोटेशन को संभालने के लिए अच्छी तरह से सुसज्जित होना चाहिए। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

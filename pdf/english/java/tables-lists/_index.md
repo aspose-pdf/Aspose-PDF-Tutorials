@@ -5,11 +5,6 @@ weight: 6
 url: "/java/tables-lists/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF Tables and Lists Tutorials for Aspose.PDF Java
 
 Learn how to create well-structured PDF documents with our Aspose.PDF Java tutorials for tables and lists. These detailed guides demonstrate how to create and format tables, implement lists and bulleted content, extract tabular data, and manage table styles programmatically. Each tutorial includes working Java code examples that show how to create professional PDF documents with consistent formatting and structured content that enhances data readability and presentation.
@@ -53,11 +48,3 @@ Learn how to seamlessly add and adjust tables in PDF documents using Aspose.PDF 
 - [Download Aspose.PDF for Java](https://releases.aspose.com/pdf/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

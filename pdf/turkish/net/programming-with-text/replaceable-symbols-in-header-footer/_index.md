@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Başlık Altbilgisindeki Değiştirilebilir Semboller
 
 ## giriiş
@@ -213,11 +207,3 @@ Evet, Aspose.PDF tek ve çift sayfalar için farklı üstbilgi ve altbilgi belir
 
 ### Üstbilgi ve altbilgi konumlarını nasıl ayarlarım?  
 Üstbilgilerinizin ve altbilgilerinizin konumunu kontrol etmek için kenar boşluklarını ve hizalama özelliklerini ayarlayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,12 +24,6 @@ title: Φόρτωση PDF Εγγράφου C# – Πλήρης Οδηγός γι
 url: /el/net/programming-with-security-and-signatures/load-pdf-document-c-complete-guide-to-reading-and-listing-si/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση εγγράφου PDF C# – Πώς να διαβάσετε και να καταγράψετε όλες τις ψηφιακές υπογραφές
 
 Έχετε χρειαστεί ποτέ να **φορτώσετε ένα έγγραφο PDF C#** μόνο για να δείτε ποιος το υπέγραψε; Ίσως κάνετε έλεγχο συμβάσεων ή δημιουργείτε μια ροή εργασίας που εμποδίζει αρχεία χωρίς υπογραφή. Ό,τι και να είναι το σενάριο, το πρόβλημα είναι το ίδιο: έχετε ένα PDF, θέλετε να **διαβάσετε τις υπογραφές PDF**, και δεν θέλετε να γράψετε έναν ημιτελή parser.
@@ -261,8 +255,3 @@ class Program
 ![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
 
 *Image alt text: load pdf document c# console output displaying list of signature names*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

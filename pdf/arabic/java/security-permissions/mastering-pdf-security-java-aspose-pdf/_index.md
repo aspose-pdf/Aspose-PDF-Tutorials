@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان أمان ملفات PDF في Java: التعامل مع امتيازات المستندات باستخدام Aspose.PDF
 
 ## مقدمة
@@ -213,11 +208,3 @@ fileSecurity.save(outputDir + "/output.pdf");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 يُزوِّدك هذا الدليل الشامل بالمعرفة اللازمة لإدارة مستندات PDF وتأمينها باستخدام Aspose.PDF لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

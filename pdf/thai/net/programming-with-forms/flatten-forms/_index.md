@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำให้แบบฟอร์มแบนราบในเอกสาร PDF
 
 ## การแนะนำ
@@ -122,11 +116,3 @@ Aspose.PDF เสนอให้ทดลองใช้งานฟรี แ�
 
 ### หากฉันประสบปัญหาจะทำอย่างไร?
 หากคุณประสบปัญหาใดๆ โปรดติดต่อขอความช่วยเหลือได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

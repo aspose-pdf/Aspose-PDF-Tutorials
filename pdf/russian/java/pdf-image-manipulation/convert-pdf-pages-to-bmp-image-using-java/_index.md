@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать PDF-страницы в изображения BMP с помощью Java
-
 
 ## Введение в преобразование страниц PDF в изображение BMP с помощью Java
 
@@ -110,11 +103,3 @@ Aspose.PDF для Java — мощная библиотека, но важно п
 ### Могу ли я настроить параметры преобразования изображений BMP?
 
 Да, вы можете настраивать различные параметры, такие как разрешение и качество изображения, при конвертации страниц PDF в изображения BMP с помощью Aspose.PDF для Java. Проверьте документацию для получения более подробной информации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

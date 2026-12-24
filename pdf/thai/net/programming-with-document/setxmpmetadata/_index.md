@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่า XMPMetadata ในไฟล์ PDF
 
 ## การแนะนำ
@@ -109,7 +103,6 @@ Console.WriteLine("\nXMP metadata in a pdf file setup successfully.\nFile saved 
 
 และแล้วคุณก็ทำได้! เราได้เรียนรู้วิธีตั้งค่าเมตาข้อมูล XMP ในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET เพียงไม่กี่ขั้นตอนง่ายๆ ซึ่งเป็นวิธีที่ยอดเยี่ยมในการเพิ่มข้อมูลเพิ่มเติมลงในไฟล์ PDF ไม่ว่าจะเป็นวันที่สร้าง คุณสมบัติที่กำหนดเอง หรือเมตาข้อมูลอื่นๆ ที่สำคัญต่อเอกสารของคุณ
 
-
 ## คำถามที่พบบ่อย
 
 ### เมตาข้อมูล XMP ในไฟล์ PDF คืออะไร  
@@ -126,11 +119,3 @@ Console.WriteLine("\nXMP metadata in a pdf file setup successfully.\nFile saved 
 
 ### ฉันสามารถปรับเปลี่ยนข้อมูลเมตาของ PDF ที่เข้ารหัสได้หรือไม่  
 หาก PDF ถูกเข้ารหัส คุณจะต้องถอดรหัสก่อนจึงจะแก้ไขข้อมูลเมตาได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

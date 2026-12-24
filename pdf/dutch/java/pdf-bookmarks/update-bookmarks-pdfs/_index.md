@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bladwijzers in PDF's bijwerken
-
 
 ## Invoering
 
@@ -116,11 +109,3 @@ Hoewel Aspose.PDF voor Java een veelzijdige bibliotheek is, is het essentieel om
 ### Waar kan ik meer bronnen en documentatie vinden voor Aspose.PDF voor Java?
 
 Uitgebreide documentatie, tutorials en aanvullende bronnen voor Aspose.PDF voor Java vindt u op de Aspose-website: [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

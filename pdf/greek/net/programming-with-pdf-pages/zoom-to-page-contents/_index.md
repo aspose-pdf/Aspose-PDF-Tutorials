@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μεγέθυνση στα περιεχόμενα της σελίδας σε αρχείο PDF
 
 ## Εισαγωγή
@@ -166,11 +160,3 @@ System.Console.WriteLine("\nZoom to page contents applied successfully.\nFile sa
 
 ### Πού μπορώ να λάβω υποστήριξη για τα προϊόντα Aspose;
 Υποστήριξη μπορείτε να βρείτε μέσω του φόρουμ Aspose [εδώ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiornare il colore del testo del collegamento PDF utilizzando Aspose.PDF .NET: una guida completa
 
 ## Introduzione
@@ -159,11 +152,3 @@ Come passaggi successivi, valuta la possibilit√† di esplorare altre funzionalit√
 - **Prova gratuita**: [Prova Aspose.PDF gratuitamente](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea**: [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

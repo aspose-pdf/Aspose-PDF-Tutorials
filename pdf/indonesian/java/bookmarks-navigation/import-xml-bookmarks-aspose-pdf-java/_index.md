@@ -63,11 +63,6 @@ url: /id/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Penanda Buku ke PDF Menggunakan Aspose.PDF untuk Java
 
 ## Pendahuluan
@@ -246,17 +241,8 @@ A: Setelah menyimpan, buka PDF di penampil apa pun dan periksa panel penanda buk
 **Diuji Dengan:** Aspose.PDF for Java v25.3  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Membuat Penanda Buku PDF dan Mengelola Navigasi Menggunakan Aspose.PDF untuk Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Ekspor Penanda Buku PDF ke XML Menggunakan Aspose.PDF untuk Java: Panduan Komprehensif](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [Buat PDF TOC Java – Penanda Buku & Navigasi Aspose.PDF](/pdf/java/bookmarks-navigation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Segmentos de texto em arquivo PDF
 
 ## Introdução
@@ -147,11 +141,3 @@ Você pode entrar em contato com a comunidade de suporte do Aspose [aqui](https:
 
 ### Como faço para comprar uma licença para o Aspose.PDF?
 Você pode comprar uma licença [aqui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

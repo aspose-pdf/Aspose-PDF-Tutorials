@@ -63,23 +63,11 @@ og_description: Bảo mật PDF của bạn bằng cách thêm cả mật khẩu
 og_image_alt: Hướng dẫn cách mã hóa PDF bằng mật khẩu người dùng và chủ sở hữu sử dụng AES‑256 trong Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã hóa PDF bằng mật khẩu Người dùng và Chủ sở hữu bằng Aspose.PDF
 Hướng dẫn này đưa bạn qua các bước tải một PDF hiện có bằng Aspose.PDF, áp dụng các hạn chế quyền, và bảo mật tài liệu bằng cách mã hóa nó với cả mật khẩu người dùng (client) và mật khẩu chủ sở hữu (admin) sử dụng thuật toán AES‑256, trước khi lưu tệp đã được bảo vệ.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-security-and-signatures/encrypt-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -117,12 +105,3 @@ A: Mật khẩu người dùng (`clientPwd`) cần để mở PDF và áp dụng
 
 **Q: Điều gì sẽ xảy ra nếu tôi đặt cùng một chuỗi cho cả mật khẩu client và admin?**  
 A: PDF vẫn sẽ được mã hóa, nhưng sự phân biệt giữa quyền người dùng và chủ sở hữu sẽ biến mất; bất kỳ ai biết mật khẩu duy nhất sẽ có quyền truy cập đầy đủ, khiến cài đặt quyền trở nên vô nghĩa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

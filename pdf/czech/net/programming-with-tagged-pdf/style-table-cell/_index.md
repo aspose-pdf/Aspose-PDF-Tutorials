@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buňka tabulky stylů
 
 ## Zavedení
@@ -190,11 +184,3 @@ Rozhodně! Můžete zadat různá písma pomocí `TextState` objekt pro každou 
 
 ### Jak si stáhnu soubor Aspose.PDF pro .NET?  
 Můžete si ho stáhnout z [stránka s vydáními](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

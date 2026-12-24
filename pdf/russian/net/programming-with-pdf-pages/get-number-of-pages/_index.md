@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить количество страниц в PDF-файле
 
 ## Введение
@@ -114,11 +108,3 @@ Aspose предоставляет всеобъемлющий форум подд
 
 ### Могу ли я подать заявление на получение временной лицензии?
 Конечно! Вы можете запросить временную лицензию, чтобы опробовать все функции Aspose.PDF, посетив [временная страница лицензии](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

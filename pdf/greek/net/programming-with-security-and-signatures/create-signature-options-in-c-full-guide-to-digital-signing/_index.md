@@ -50,10 +50,6 @@ title: Δημιουργία επιλογών υπογραφής σε C# – πλ
 url: /el/net/programming-with-security-and-signatures/create-signature-options-in-c-full-guide-to-digital-signing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία επιλογών υπογραφής σε C# – πλήρης οδηγός ψηφιακής υπογραφής
 
 Δημιουργήστε επιλογές υπογραφής σε C# για να διαμορφώσετε μια ροή εργασίας ψηφιακής υπογραφής. Αυτό το tutorial δείχνει πώς να εφαρμόσετε ψηφιακή υπογραφή, να υλοποιήσετε μια προσαρμοσμένη συνάρτηση κατακερματισμού και να υπογράψετε ένα έγγραφο χρησιμοποιώντας την κλάση `SignatureOptions`. Αν ποτέ χρειαστείτε να υπογράψετε ένα PDF, XML ή οποιοδήποτε δυαδικό payload από μια εφαρμογή .NET, τα παρακάτω βήματα σας παρέχουν μια έτοιμη προς εκτέλεση λύση.
@@ -324,8 +320,3 @@ Signature verified successfully.
 - [Πώς να αλλάξετε τη γλώσσα υπογραφής PDF με το Aspose.PDF για .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
 - [Tutorial ψηφιακής υπογραφής Aspose Pdf Net](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
 - [Tutorial ψηφιακής υπογραφής Aspose Pdf Net](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 이미지 추가
 
 ## 소개
@@ -181,11 +175,3 @@ Aspose.PDF for .NET을 사용하여 PDF 파일에 이미지를 삽입하는 것�
 
 ### Aspose.PDF를 사용하면 여러 페이지에 대량으로 이미지를 추가할 수 있나요?  
 네, 같은 방법을 사용하면 문서의 페이지를 반복하고 여러 페이지에 이미지를 추가할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

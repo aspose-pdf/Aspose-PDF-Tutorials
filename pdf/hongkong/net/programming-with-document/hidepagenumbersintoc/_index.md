@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 隱藏目錄中的頁碼
 
 ## 介紹
@@ -43,7 +37,6 @@ using Aspose.Pdf.Text;
 ## 步驟 1：初始化您的 PDF 文檔
 
 我們需要做的第一件事是建立一個新的 PDF 文件並新增一個目錄 (TOC) 頁面。
-
 
 ```csharp
 // 文檔目錄的路徑。
@@ -157,11 +150,3 @@ doc.Save(outFile);
 
 ### 我需要 Aspose.PDF 的授權嗎？
 是的，生產使用需要有效的許可證。您可以獲得臨時駕照 [這裡](https://purchase.aspose.com/temporary-license/) 測試功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak osadzić obraz SVG w komórce tabeli PDF przy użyciu Aspose.PDF dla .NET
 
 ## Wstęp
@@ -171,12 +164,3 @@ Otwórz plik PDF za pomocą Aspose.PDF, zmodyfikuj go według potrzeb, dodając 
 - **Wsparcie:** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ten kompleksowy przewodnik ma na celu wyposażenie Cię w wiedzę i narzędzia potrzebne do ulepszenia Twoich plików PDF przy użyciu Aspose.PDF dla .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

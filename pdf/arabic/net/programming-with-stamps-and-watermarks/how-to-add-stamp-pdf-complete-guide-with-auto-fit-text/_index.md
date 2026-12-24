@@ -47,10 +47,6 @@ title: كيفية إضافة ختم PDF – دليل كامل مع ضبط الن
 url: /ar/net/programming-with-stamps-and-watermarks/how-to-add-stamp-pdf-complete-guide-with-auto-fit-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة ختم PDF – دليل كامل مع النص المتكيف تلقائيًا
 
 إن سؤال "كيفية إضافة ختم PDF" يتكرر كثيرًا كلما احتجت إلى توضيح مستند دون فتح محرر رسومي. هل جربت وضع تسمية طويلة على صفحة PDF ولاحظت أنها تمتد خارج الحدود؟ في هذا الدرس سنحل هذه المشكلة باستخدام **Aspose.PDF for .NET** وسنوضح لك كيفية **ضبط حجم الخط ليتناسب** تلقائيًا.
@@ -200,8 +196,3 @@ document.Pages[1].AddStamp(imgStamp);
 - [How to Add a Text Stamp to PDFs Using Aspose.PDF for .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
 - [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

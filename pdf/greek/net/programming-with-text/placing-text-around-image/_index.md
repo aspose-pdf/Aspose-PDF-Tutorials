@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τοποθέτηση κειμένου γύρω από εικόνα σε αρχείο PDF
 
 ## Εισαγωγή
@@ -193,11 +187,3 @@ doc.Save(dataDir + "PlacingTextAroundImage_out.pdf");
 
 ### Είναι δυνατή η προσθήκη συνδέσμων στο κείμενο;
 Σίγουρα! Μπορείτε να ενσωματώσετε υπερσυνδέσμους στο κείμενο με μορφοποίηση HTML χρησιμοποιώντας το `<a>` ετικέτα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

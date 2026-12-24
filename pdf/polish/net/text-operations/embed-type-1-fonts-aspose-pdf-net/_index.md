@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Osadzanie czcionek Type 1 w plikach PDF przy użyciu Aspose.PDF .NET
 
 ## Wstęp
@@ -175,12 +168,3 @@ Gotowy, aby przenieść swoje umiejętności przetwarzania PDF na wyższy poziom
 - **Wsparcie**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij już dziś przygodę z Aspose.PDF for .NET i przejmij pełną kontrolę nad przetwarzaniem dokumentów!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

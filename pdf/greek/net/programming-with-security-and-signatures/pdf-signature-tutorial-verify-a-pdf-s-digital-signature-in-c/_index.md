@@ -25,10 +25,6 @@ title: 'Οδηγός υπογραφής PDF: Επαλήθευση της ψηφ�
 url: /el/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-a-pdf-s-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf signature tutorial – Επαλήθευση της Ψηφιακής Υπογραφής PDF σε C#
 
 Σας έχει ποτέ λείψει ένα **pdf signature tutorial** επειδή δεν ήσασταν σίγουροι αν ένα υπογεγραμμένο PDF ήταν ακόμη αξιόπιστο; Δεν είστε μόνοι. Σε πολλά έργα με αυστηρές απαιτήσεις συμμόρφωσης πρέπει να **check pdf signature** την κατάσταση πριν προχωρήσουμε το έγγραφο προς τα κάτω.  
@@ -249,8 +245,3 @@ dotnet run
 Μη διστάσετε να προσαρμόσετε το παράδειγμα – ίσως να αλλάξετε σε `ValidationMode.Integrity` για πιο ελαφριά επαλήθευση, ή να ενσωματώσετε τον κώδικα σε ένα endpoint ASP.NET που επαληθεύει τα ανεβασμένα αρχεία άμεσα. Οι βασικές έννοιες παραμένουν ίδιες, και τώρα έχετε μια σταθερή βάση για οποιαδήποτε πρόκληση **validate pdf digital signature** που μπορεί να αντιμετωπίσετε.
 
 Έχετε ερωτήσεις ή αντιμετωπίζετε κάποιο δύσκολο PDF; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

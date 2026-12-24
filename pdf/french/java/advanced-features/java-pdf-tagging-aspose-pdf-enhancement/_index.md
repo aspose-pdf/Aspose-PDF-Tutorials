@@ -147,13 +147,6 @@ url: /fr/java/advanced-features/java-pdf-tagging-aspose-pdf-enhancement/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # Mise en œuvre du balisage PDF Java avec Aspose.PDF : améliorer l'accessibilité
 
 ## Introduction
@@ -369,10 +362,3 @@ En suivant ce guide, vous savez maintenant **comment baliser un PDF en Java** et
 - [Créer et gérer des PDF balisés avec Aspose.PDF pour Java : améliorer l’accessibilité de vos documents](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Créer un PDF accessible avec du contenu balisé en Java en utilisant Aspose.PDF](/pdf/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspose-pdf/)
 - [Comment vérifier l’accessibilité d’un PDF avec Aspose.PDF Java pour la conformité PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

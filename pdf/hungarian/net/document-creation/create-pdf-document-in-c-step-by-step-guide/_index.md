@@ -25,10 +25,6 @@ title: PDF-dokumentum létrehozása C#‑ban – Lépésről lépésre útmutat�
 url: /hu/net/document-creation/create-pdf-document-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum létrehozása C#‑ban – Lépésről‑lépésre útmutató
 
 Valaha szükséged volt **PDF dokumentum létrehozására** C#‑ban, de nem tudtad, hol kezdjed? Nem vagy egyedül — a fejlesztők gyakran kérdezik, hogyan lehet PDF‑eket generálni helyben számlák, jelentések vagy interaktív űrlapok számára. Ebben az útmutatóban egy teljes, futtatható példán keresztül mutatjuk be, hogyan lehet oldalak hozzáadni a PDF‑hez, mezőket összekapcsolni az oldalak között, és végül **PDF‑t menteni C#‑ban** a lemezre.
@@ -245,8 +241,3 @@ namespace PdfDemo
 
             // Step 6: Save the PDF document
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

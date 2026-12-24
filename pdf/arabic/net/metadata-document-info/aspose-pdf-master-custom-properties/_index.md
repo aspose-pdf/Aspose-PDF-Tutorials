@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان الخصائص المخصصة في ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -158,12 +151,3 @@ Console.WriteLine($"Retrieved Value: {value}"); // الإخراج: قيمة ال
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، ستكون الآن جاهزًا لإدارة خصائص PDF المخصصة بسهولة باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

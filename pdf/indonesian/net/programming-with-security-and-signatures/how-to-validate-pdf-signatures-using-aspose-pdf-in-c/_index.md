@@ -59,10 +59,6 @@ title: Cara memvalidasi tanda tangan PDF menggunakan Aspose.PDF di C#
 url: /id/net/programming-with-security-and-signatures/how-to-validate-pdf-signatures-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memvalidasi tanda tangan PDF menggunakan Aspose.PDF di C#
 
 Jika Anda perlu **cara memvalidasi pdf** yang berisi tanda tangan digital, panduan ini memberikan solusi lengkap yang siap dijalankan. Anda akan belajar cara **memverifikasi tanda tangan digital pdf**, mengambil objek tanda tangan tertentu, dan mengekstrak informasi berguna setelah validasi—semua dengan library Aspose.PDF untuk .NET.
@@ -236,8 +232,3 @@ Anda kini mengetahui **cara memvalidasi pdf** dengan Aspose.PDF untuk .NET, cara
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Cara Mengekstrak Informasi Tanda Tangan PDF Menggunakan Aspose.PDF .NET: Panduan Langkah‑per‑Langkah](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

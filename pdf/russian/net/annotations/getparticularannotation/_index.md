@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить конкретную аннотацию в PDF-файле
 
 ## Введение
@@ -126,11 +120,3 @@ Aspose.PDF для .NET предлагает бесплатную пробную 
 
 ### Могу ли я редактировать свойства аннотации после ее получения?  
 Конечно! После того, как у вас есть аннотация, вы можете изменить ее свойства, например: `Title`, `Subject`, и `Contents` перед повторным сохранением документа.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

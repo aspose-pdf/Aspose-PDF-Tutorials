@@ -63,11 +63,6 @@ url: /ja/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用して PDF にブックマークを追加する方法
 
 ## はじめに
@@ -246,16 +241,8 @@ A: After saving, open the PDF in any viewer and check the bookmark pane; program
 **Tested With:** Aspose.PDF for Java v25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.PDF for Java を使用して PDF ブックマークを作成し、ナビゲーションを管理する方法](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Aspose.PDF for Java を使用して PDF ブックマークを XML にエクスポートする包括的ガイド](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [PDF TOC Java の作成 – Aspose.PDF ブックマークとナビゲーション](/pdf/java/bookmarks-navigation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

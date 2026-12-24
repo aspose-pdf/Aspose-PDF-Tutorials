@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF 内のテキストと画像を検出する方法: 包括的なガイド
 
 ## 導入
@@ -183,11 +176,3 @@ Aspose.PDFは、DOCX、HTMLなど、さまざまな形式への変換をサポ�
 - **無料トライアル**30日間のトライアルを始めましょう [Aspose 無料トライアル](https://releases。aspose.com/pdf/net/).
 - **一時ライセンス**テスト期間を延長するには、一時ライセンスを申請してください。
 - **サポート**コミュニティに参加する [Asposeフォーラム](https://forum.aspose.com/c/pdf/10) ヘルプとディスカッションのため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

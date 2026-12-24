@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 표 셀에 이미지 추가
 
 ## 소개
@@ -212,11 +206,3 @@ Aspose.PDF는 기능을 체험해 볼 수 있는 무료 체험판을 제공합�
 
 ### Aspose.PDF에 대한 지원은 어디에서 받을 수 있나요?  
 방문할 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10) 커뮤니티의 도움과 문제 해결을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

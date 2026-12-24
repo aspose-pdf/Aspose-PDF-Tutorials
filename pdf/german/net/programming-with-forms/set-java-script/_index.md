@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-Skript festlegen
 
 ## Einführung
@@ -147,11 +141,3 @@ Sie können auf Support zugreifen über [Forum](https://forum.aspose.com/c/pdf/1
 
 ### Gibt es eine Möglichkeit, Aspose.PDF zu testen, ohne es zu kaufen?  
 Ja! Aspose bietet eine [kostenlose Testversion](https://releases.aspose.com/) um die Funktionen der Bibliothek zu testen, bevor Sie einen Kauf tätigen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan cseréljünk ki egy képet egy PDF dokumentumban az Aspose.PDF for .NET használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -148,12 +141,3 @@ A4: Igen, a PDF-specifikációk széles skáláját támogatja.
 - **Támogatás**: [Aspose Közösségi Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezzel az útmutatóval most már profi módon kezelheted a PDF-ekben lévő képek cseréjét. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

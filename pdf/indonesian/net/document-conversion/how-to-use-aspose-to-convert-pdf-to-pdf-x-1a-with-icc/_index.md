@@ -55,10 +55,6 @@ title: Cara menggunakan Aspose untuk mengonversi PDF ke PDF/X‑1A dengan ICC
 url: /id/net/document-conversion/how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggunakan Aspose untuk mengonversi PDF ke PDF/X‑1A dengan ICC
 
 Jika Anda perlu **how to use Aspose** untuk konversi PDF yang andal, panduan ini menunjukkan secara tepat cara mengonversi PDF biasa menjadi file PDF/X‑1A sambil **menentukan profil ICC**. Pendekatan ini bekerja dengan Aspose.Pdf untuk .NET terbaru dan hanya memerlukan beberapa baris kode.
@@ -143,8 +139,6 @@ Objek **pdf conversion options** adalah tempat Anda memberi tahu Aspose ruang wa
 
 Menggabungkan ketiga langkah menghasilkan program mandiri yang dapat Anda salin‑tempel ke Visual Studio, Rider, atau editor .NET apa pun.
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -152,8 +146,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara mengatur ICC dalam konversi PDF Aspose – Panduan Lengkap](/pdf/english/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
 - [Cara Mengonversi PDF ke PDF/A Menggunakan Aspose.PDF untuk Java : Panduan Langkah‑ demi‑Langkah](/pdf/english/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
 - [Cara Melacak Kemajuan Konversi PDF dengan Aspose.PDF untuk .NET : Panduan Langkah‑ demi‑Langkah](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

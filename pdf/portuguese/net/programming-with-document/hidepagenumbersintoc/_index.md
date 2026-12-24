@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar números de página no TOC
 
 ## Introdução
@@ -43,7 +37,6 @@ Agora que seu ambiente está pronto e os pacotes foram importados, vamos detalha
 ## Etapa 1: inicialize seu documento PDF
 
 A primeira coisa que precisamos fazer é criar um novo documento PDF e adicionar uma página para o Índice (TOC).
-
 
 ```csharp
 // O caminho para o diretório de documentos.
@@ -157,11 +150,3 @@ Sim, você pode vincular cada entrada do TOC a uma seção específica do docume
 
 ### Preciso de uma licença para o Aspose.PDF?
 Sim, é necessária uma licença válida para uso em produção. Você pode obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/) para testar os recursos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

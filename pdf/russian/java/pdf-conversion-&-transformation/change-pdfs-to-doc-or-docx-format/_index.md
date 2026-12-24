@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменить формат PDF на DOC или DOCX
-
 
 ## 1. Введение
 
@@ -87,11 +80,3 @@ Aspose.PDF для Java — это коммерческая библиотека,
 ### Где я могу найти документацию по Aspose.PDF для Java?
 
 Документацию по Aspose.PDF для Java можно найти по адресу [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

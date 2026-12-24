@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Contare le filigrane nei PDF utilizzando Aspose.PDF per .NET: una guida passo passo
 
 ## Introduzione
@@ -178,12 +171,3 @@ A5: Visita il [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) 
 - **Forum di supporto:** https://forum.aspose.com/c/pdf/10
 
 Implementa questa soluzione nei tuoi progetti oggi stesso e semplifica il processo di gestione dei documenti come mai prima d'ora!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

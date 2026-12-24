@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تعديل حقول نموذج PDF في Java باستخدام Aspose.PDF: دليل شامل
 ## مقدمة
 هل تبحث عن أتمتة تعديل حقول نماذج PDF؟ مع **Aspose.PDF لـ Java**تصبح هذه المهمة سهلة، مما يُمكّن المطورين من تبسيط معالجة المستندات. سيرشدك هذا الدليل خلال تعديل حقول نماذج PDF باستخدام Aspose.PDF في Java، مما يوفر لك الكفاءة والدقة.
@@ -125,11 +120,3 @@ document.save(outputDir + "/output.pdf");
 - [نسخة تجريبية مجانية](https://releases.aspose.com/pdf/java/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء ملفات PDF في .NET باستخدام Aspose: إضافة الجداول والصور بسهولة
 
 في عصرنا الرقمي، تُعدّ إدارة سير عمل المستندات بكفاءة أمرًا بالغ الأهمية في مختلف القطاعات. سواءً كنت تُنشئ تقارير أو فواتير أو عروضًا تقديمية، فإن إنشاء ملفات PDF احترافية تتضمن محتوى مُضمّنًا كالجداول والصور يُعدّ أمرًا بالغ الأهمية. يُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.PDF لـ .NET لإنشاء ملفات PDF ديناميكية بسهولة.
@@ -206,11 +199,3 @@ doc.Save(outputDirectory + "/PlacingTextAroundImage.pdf");
 
 ## خاتمة
 إنشاء ملفات PDF تحتوي على جداول وصور باستخدام Aspose.PDF لـ .NET سهلٌ للغاية بمجرد فهم الأساسيات. باتباع هذا الدليل، يمكنك إنشاء مستندات احترافية بكفاءة عالية، مُصممة خصيصًا لتلبية احتياجاتك. استكشف المزيد من ميزات Aspose.PDF لتحسين قدراتك في معالجة المستندات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

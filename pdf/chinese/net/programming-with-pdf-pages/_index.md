@@ -6,12 +6,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 PDF 页面进行编程
 
 Aspose.PDF for .NET 的“使用 PDF 页面进行编程”文档提供了分步教程，帮助您掌握 PDF 文件中页面的操作和管理。您将学习如何添加、删除、提取和重新排列页面，以及如何配置页面属性，例如大小、方向和边距。这些教程将指导您完成实际示例，并为您提供在 .NET 应用程序中有效使用 PDF 页面的知识。
@@ -20,20 +14,6 @@ Aspose.PDF for .NET 的“使用 PDF 页面进行编程”文档提供了分步�
 
 ## 教程
 标题 | 描述 |
-
-{{< tutorial-card link="./rotate-pdf-page/" title="使用 Aspose.PDF for .NET 将单个 PDF 页面旋转 180 度" imgSrc="./rotate-pdf-page/images/thumb.png" >}}
-
-{{< tutorial-card link="./split-pdf/" title="使用 Aspose.Pdf for .NET 在第十页后拆分 PDF" imgSrc="./split-pdf/images/thumb.png" >}}
-
-{{< tutorial-card link="./rotate-pages/" title="使用 Aspose.Pdf for .NET 将每页 PDF 旋转 180°" imgSrc="./rotate-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-pages/" title="使用 Aspose.Pdf for .NET 逐页比较 PDF 页面" imgSrc="./compare-pdf-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdfs/" title="使用 Aspose.PDF for .NET 比较页面尺寸不同的 PDF" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-bates-numbering-pdf-with-aspose-step-by-step-guide/" title="使用 Aspose 为 PDF 添加 Bates 编号 – 完整分步指南" imgSrc="./add-bates-numbering-pdf-with-aspose-step-by-step-guide/images/thumb.png" >}}
-
-{{< tutorial-card link="./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/" title="使用 Aspose.PDF for .NET 在 C# 中编辑 PDF 页面资源" imgSrc="./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/images/thumb.png" >}}
 
 | --- | --- | 
 | [改变方向](./change-orientation/) 使用 Aspose.PDF for .NET 更改 PDF 页面方向的分步指南。易于遵循并在您的项目中实施。|  
@@ -60,11 +40,3 @@ Aspose.PDF for .NET 的“使用 PDF 页面进行编程”文档提供了分步�
 | [使用 Aspose.Pdf 复制 PDF 页面 – 完整指南](./duplicate-pdf-page-with-aspose-pdf-complete-guide/) 使用 Aspose.PDF for .NET 完整分步指南，帮助您轻松复制 PDF 页面。|  
 | [使用 Aspose.PDF 添加空白页 PDF – 完整指南](./add-blank-page-pdf-with-aspose-pdf-complete-guide/) 使用 Aspose.PDF for .NET 完整分步指南，帮助您在 PDF 中添加空白页。|  
 | [使用 Aspose 为 PDF 添加 Bates 编号 – 完整分步指南](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) 使用 Aspose.PDF for .NET 为 PDF 文档添加 Bates 编号的完整分步指南，易于实现。|  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

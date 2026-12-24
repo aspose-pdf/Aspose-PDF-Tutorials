@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Komplexní průvodce odstraněním veškerého textu z PDF souborů pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -178,11 +171,3 @@ A5: Navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10) za pom
 - **Zakoupení licence:** Zajistěte si licenci [zde](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasné licence:** K dispozici na [Bezplatné zkušební verze Aspose](https://releases.aspose.com/pdf/net/) a [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** Potřebujete pomoc? Kontaktujte nás prostřednictvím [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

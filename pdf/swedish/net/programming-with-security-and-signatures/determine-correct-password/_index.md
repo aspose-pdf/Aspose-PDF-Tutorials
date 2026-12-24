@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestäm rätt lösenord i PDF-filen
 
 ## Introduktion
@@ -145,11 +139,3 @@ Att låsa upp en PDF är endast lagligt om du har åtkomsträtt till innehållet
 
 ### Var kan jag få support för Aspose.PDF?
 För frågor och support kan du besöka [Aspose Supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

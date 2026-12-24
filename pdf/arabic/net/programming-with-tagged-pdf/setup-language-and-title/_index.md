@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعداد اللغة والعنوان
 
 ## مقدمة
@@ -164,7 +158,6 @@ document.Save(dataDir + "SetupLanguageAndTitle.pdf");
 
 إنشاء ملفات PDF مُعلَّمة باستخدام Aspose.PDF لـ .NET لا يقتصر على البرمجة فحسب، بل يهدف أيضًا إلى جعل مستنداتك سهلة الوصول والاستخدام لجميع القراء. لقد تعلمت كيفية تحديد العناوين واللغات، بل وإضافة عدة فقرات متعددة اللغات إلى ملف PDF. بهذه المهارات، أنت على الطريق الصحيح لإنتاج محتوى رقمي شامل. 
 
-
 ## الأسئلة الشائعة
 
 ### ما هو ملف PDF المُعَلَّم؟
@@ -181,11 +174,3 @@ document.Save(dataDir + "SetupLanguageAndTitle.pdf");
 
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.PDF؟
 يمكنك العثور على وثائق ودعم شامل لـ Aspose.PDF [هنا](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

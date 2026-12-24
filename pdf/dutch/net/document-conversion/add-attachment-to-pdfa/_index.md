@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bijlage toevoegen aan PDFA
 
 ## Invoering
@@ -131,11 +125,3 @@ kunt controleren of een PDF voldoet aan de PDF/A-normen met verschillende PDF-to
 
 ### Is het mogelijk om een bijlage uit een PDF-document te verwijderen?  
 Ja, u kunt een bijlage uit een PDF-document verwijderen met Aspose.PDF door de `EmbeddedFiles` verzameling en verwijdering van de specifieke `FileSpecification`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

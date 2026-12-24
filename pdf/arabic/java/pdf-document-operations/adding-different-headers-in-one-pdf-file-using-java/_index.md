@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة عناوين مختلفة في ملف PDF واحد باستخدام Java
-
 
 ## مقدمة حول إضافة عناوين مختلفة في ملف PDF واحد باستخدام Java
 
@@ -118,11 +111,3 @@ pdfDocument.save("output.pdf");
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق الخاصة بـ Aspose.PDF لـ Java؟
 
 يمكنك استكشاف الوثائق الشاملة والأمثلة على [مراجع Aspose.PDF لـ Java API](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

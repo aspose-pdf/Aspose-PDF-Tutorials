@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определить цвет страницы
 
 ## Введение
@@ -132,11 +126,3 @@ Aspose.PDF для .NET — это мощная библиотека для об�
 
 ### Где я могу найти помощь, если я застряну?
 Вы можете воспользоваться форумом поддержки Aspose. [здесь](https://forum.aspose.com/c/pdf/10) за помощь в решении любых проблем, с которыми вы можете столкнуться.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

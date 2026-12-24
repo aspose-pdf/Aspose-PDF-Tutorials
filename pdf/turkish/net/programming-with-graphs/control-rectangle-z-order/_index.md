@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Kontrol Dikdörtgeni Z Sırası
 
 ## giriiş
@@ -147,11 +141,3 @@ Ziyaret edebilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/pdf/10) 
 
 ### Aspose.PDF için geçici lisans alabilir miyim?
 Kesinlikle! Geçici lisans için başvurabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

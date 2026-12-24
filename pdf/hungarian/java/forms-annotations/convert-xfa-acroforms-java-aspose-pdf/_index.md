@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # XFA konvertálása AcroForms-ba Java-ban az Aspose.PDF segítségével
 ## Bevezetés
 Nehezen tud dolgozni az XML Forms Architecture (XFA) alapú PDF űrlapokon, amelyek nem felelnek meg az igényeinek? Ezek univerzálisan kompatibilis AcroForm formátumba konvertálása egyszerűsítheti a munkafolyamatait. Ez az átfogó útmutató bemutatja, hogyan konvertálhat egy XFA űrlapot szabványos AcroForm formátumba Java nyelven az Aspose.PDF segítségével.
@@ -111,11 +106,3 @@ Az útmutató követésével megtanultad, hogyan konvertálhatsz XFA űrlapokat 
 - **Vásárlás**: [Aspose licenc vásárlása](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc**: [Ismerkedés az Aspose-szal](https://releases.aspose.com/pdf/java/), [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose PDF-támogatás](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

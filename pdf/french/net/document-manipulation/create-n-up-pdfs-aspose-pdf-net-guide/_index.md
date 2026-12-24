@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer des PDF multi-pages avec Aspose.PDF pour .NET : guide complet
 
 ## Introduction
@@ -192,12 +185,3 @@ A5 : Assurez-vous que votre licence est valide et correctement configurée lors 
 - **Forum d'assistance :** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Explorez ces ressources pour approfondir votre compréhension et développer vos compétences avec Aspose.PDF pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تسطيح التعليقات التوضيحية في ملف PDF
 
 ## مقدمة
@@ -125,11 +119,3 @@ Console.WriteLine("\nFlattened annotations successfully.\nFile saved at " + data
 
 ### هل يمكنني إرجاع التعليقات التوضيحية المسطحة إلى التعليقات التفاعلية؟
 لا، فبمجرد تسوية التعليقات التوضيحية، تصبح جزءًا من المحتوى الثابت ولا يمكن إرجاعها إلى شكلها التفاعلي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图章注释中提取文本
 
 ## 介绍
@@ -128,11 +122,3 @@ Aspose.PDF for .NET 提供了广泛的功能，包括文本操作、表单字段
 
 ### Aspose.PDF for .NET 免费吗？  
 Aspose.PDF for .NET 提供免费试用，但要使用全套功能，您需要购买许可证。您也可以申请 [临时执照](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

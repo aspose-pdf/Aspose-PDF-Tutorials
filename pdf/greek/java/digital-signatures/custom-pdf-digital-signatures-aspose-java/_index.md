@@ -50,11 +50,6 @@ url: /el/java/digital-signatures/custom-pdf-digital-signatures-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να υπογράψετε PDF με προσαρμοσμένες ψηφιακές υπογραφές χρησιμοποιώντας το Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -201,16 +196,8 @@ pdfDoc.save("signed_output.pdf");
 **Δοκιμάστηκε με:** Aspose.PDF for Java 25.3  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Δημιουργία και Υπογραφή PDF με Aspose.PDF για Java: Ένας Πλήρης Οδηγός για Ψηφιακές Υπογραφές σε Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [Κατακτήστε τις Ψηφιακές Υπογραφές σε PDF χρησιμοποιώντας Aspose.PDF για Java: Ένας Εκτενής Οδηγός](/pdf/java/digital-signatures/master-digital-signatures-pdf-java-guide/)
 - [Μαθήματα Ψηφιακών Υπογραφών PDF για Aspose.PDF Java](/pdf/java/digital-signatures/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanılarak PDF'lerden Dijital İmza Bilgileri Nasıl Çıkarılır
 
 ## giriiş
@@ -238,11 +231,3 @@ Daha fazla bilgi ve destek için:
 - [Topluluk Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu takip ederek, artık Aspose.PDF for .NET kullanarak PDF belgelerindeki dijital imzaları güvenle çıkarabilir ve doğrulayabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

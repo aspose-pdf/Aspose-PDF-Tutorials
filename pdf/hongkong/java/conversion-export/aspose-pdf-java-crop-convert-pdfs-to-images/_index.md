@@ -51,11 +51,6 @@ url: /zh-hant/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 將 PDF 頁面轉換為圖像並使用 Aspose.PDF Java 進行裁剪
 
 如果您需要在裁剪特定區域的同時 **將 PDF 頁面轉換為圖像**，那麼您來對地方了。本指南將帶您一步步從 PDF 頁面裁剪矩形區域，然後使用 Aspose.PDF for Java 將該區域渲染為高解析度 BMP 圖像。完成後，您將擁有一段可重用的程式碼片段，能夠輕鬆整合到任何文件處理流程中。
@@ -225,17 +220,8 @@ A: 先將頁面渲染為圖像，顯示於 UI 元件中，視覺確認裁剪框�
 **測試環境：** Aspose.PDF for Java 25.3  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.PDF for Java 將 PDF 頁面圖像匯出為 BMP](/pdf/java/conversion-export/convert-pdf-pages-to-bmp-aspose-java/)
 - [使用 Aspose.PDF 在 Java 中將 PDF 轉換為內嵌 PNG 圖像的 HTML](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [使用 Aspose.PDF for Java 將 PDF 轉換為 PNG 的完整指南](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

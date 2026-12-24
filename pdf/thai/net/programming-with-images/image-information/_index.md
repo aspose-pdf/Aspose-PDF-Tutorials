@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ข้อมูลรูปภาพในไฟล์ PDF
 
 ## การแนะนำ
@@ -150,7 +144,6 @@ else if (opDo != null)
 
 ขอแสดงความยินดี! คุณเพิ่งสร้างตัวอย่างการใช้งานในการดึงข้อมูลภาพจากไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET ความสามารถนี้มีประโยชน์อย่างยิ่งสำหรับนักพัฒนาที่ต้องการวิเคราะห์หรือแก้ไขเอกสาร PDF สำหรับแอปพลิเคชันต่างๆ เช่น การรายงาน การดึงข้อมูล หรือแม้แต่โปรแกรมดู PDF แบบกำหนดเอง 
 
-
 ## คำถามที่พบบ่อย
 
 ### ไลบรารี Aspose.PDF คืออะไร
@@ -167,11 +160,3 @@ else if (opDo != null)
 
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose ได้อย่างไร
 คุณสามารถเข้าถึงฟอรั่มการสนับสนุนได้ [ที่นี่](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

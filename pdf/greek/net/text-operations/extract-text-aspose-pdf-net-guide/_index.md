@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξαγωγή κειμένου από PDF χρησιμοποιώντας το Aspose.PDF για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -187,11 +180,3 @@ A5: Το Aspose.PDF υποστηρίζει Unicode και μπορεί να εξ
 - **Υποστήριξη**: Επικοινωνήστε με την κοινότητα για βοήθεια μέσω [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10).
 
 Ελπίζουμε ότι αυτός ο οδηγός θα σας δώσει τη δυνατότητα να διαχειριστείτε αποτελεσματικά την εξαγωγή κειμένου PDF στα έργα .NET σας χρησιμοποιώντας το Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar um índice com números de página em PDFs usando Aspose.PDF .NET
 
 ## Introdução
@@ -167,12 +160,3 @@ Sim, o Aspose.PDF para .NET funciona bem em ambientes web como o ASP.NET, permit
 - **Fórum de Suporte**: [Junte-se à Comunidade Aspose](https://forum.aspose.com/c/pdf/10)
 
 Esperamos que este guia tenha sido útil para aprimorar seus recursos de gerenciamento de documentos PDF. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

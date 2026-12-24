@@ -22,10 +22,6 @@ title: PDF에 베이츠 번호 추가 – 베이츠 번호 매기기 PDF
 url: /ko/net/programming-with-text/add-bates-numbers-to-pdf-bates-numbering-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에 베이츠 번호 추가 – 완전 가이드
 
 PDF에 **베이츠 번호**를 추가해야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—법무팀, 감사인, 그리고 방대한 문서 세트를 다루는 모든 사람들이 매일 이 문제에 직면합니다. 좋은 소식은? Aspose.Pdf for .NET을 사용하면 몇 줄의 코드만으로 모든 페이지에 번호를 삽입할 수 있습니다.
@@ -180,8 +176,3 @@ class Program
 다음은? `BottomCenter` 위치를 헤더 스타일로 바꾸어 보거나, 동적 접두사(예:의 케이스 ID)를 실험해 보세요. 혹은 이를 Aspose의 텍스트 추출 기능과 결합해 새로 번호가 매겨진 문서의 검색 가능한 인덱스를 생성할 수도 있습니다. 가능성은 무한하며, 이제 문서 관리에 강력한 도구를 손에 넣었습니다.
 
 코딩을 즐기세요, 그리고 여러분의 PDF가 언제나 정확히 번호 매겨지길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

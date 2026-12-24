@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo và quản lý dấu trang trong PDF với Aspose.PDF .NET
 
 ## Giới thiệu
@@ -187,11 +180,3 @@ Bạn đã sẵn sàng thử thêm dấu trang vào PDF của mình chưa? Hãy 
 - **Ủng hộ**: [Diễn đàn cộng đồng](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách làm theo hướng dẫn này, bạn đã mở khóa một cách mạnh mẽ để cải thiện tài liệu PDF của mình bằng dấu trang sử dụng Aspose.PDF cho .NET. Khám phá thêm và tích hợp thêm nhiều tính năng khi cần!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

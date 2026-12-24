@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie broszury PDF za pomocą Aspose.PDF .NET przy użyciu strumieni: przewodnik krok po kroku
 
 ## Wstęp
@@ -170,11 +163,3 @@ Gotowy, aby zacząć tworzyć własne broszury PDF? Zanurz się w poniższych za
 - **Wsparcie**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę ze znajomością programu Aspose.PDF for .NET i udoskonal swoje rozwiązania do zarządzania dokumentami już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

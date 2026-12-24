@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF टेक्स्ट एक्सट्रैक्शन में महारत हासिल करें: एक डेवलपर गाइड
 
 ## परिचय
@@ -148,11 +141,3 @@ using (TextWriter tw = new StreamWriter("YOUR_OUTPUT_DIRECTORY\extracted-text.tx
 - [निःशुल्क परीक्षण पहुँच](https://releases.aspose.com/pdf/net/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [समर्थन और मंच](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /fr/java/advanced-features/aspose-pdf-java-create-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment baliser un PDF à l'aide d'une licence temporaire Aspose.PDF en Java
 
 ## Introduction
@@ -287,10 +283,3 @@ Absolument – consultez le [forum de support d'Aspose](https://forum.aspose.com
 - [Créer et gérer des PDF balisés avec Aspose.PDF pour Java : améliorer l'accessibilité de vos documents](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Créer des PDF accessibles avec des images en utilisant Aspose.PDF pour Java : guide complet de création de PDF balisés](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Créer des tableaux balisés accessibles dans les PDF avec Aspose.PDF pour Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

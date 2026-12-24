@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till fritextanteckningar till PDF-filer med Aspose.PDF för Java
 
 ## Introduktion
@@ -202,11 +197,3 @@ Försök att implementera dessa tekniker i dina projekt för att effektivisera d
 
 **Q4**Hur hanterar jag stora PDF-filer effektivt?
 **A4**Optimera minnesanvändningen genom att bearbeta dokument i block och frigöra resurser snabbt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

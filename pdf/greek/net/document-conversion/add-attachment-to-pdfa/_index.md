@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη συνημμένου σε PDFA
 
 ## Εισαγωγή
@@ -131,11 +125,3 @@ Console.WriteLine("\nAttachment added successfully to PDF/A file.\nFile saved at
 
 ### Είναι δυνατή η αφαίρεση ενός συνημμένου από ένα έγγραφο PDF;  
 Ναι, μπορείτε να αφαιρέσετε ένα συνημμένο από ένα έγγραφο PDF χρησιμοποιώντας το Aspose.PDF αποκτώντας πρόσβαση στο `EmbeddedFiles` συλλογή και αφαίρεση του συγκεκριμένου `FileSpecification`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

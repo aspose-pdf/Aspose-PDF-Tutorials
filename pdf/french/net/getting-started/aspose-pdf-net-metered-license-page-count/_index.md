@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.PDF .NET : Application d'une licence mesurée et récupération du nombre de pages PDF
 
 ## Introduction
@@ -179,11 +172,3 @@ Prêt à mettre en œuvre ces solutions ? Commencez à expérimenter et découv
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ce tutoriel vise à fournir un guide complet aux développeurs souhaitant exploiter les fonctionnalités d'Aspose.PDF dans leurs applications .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

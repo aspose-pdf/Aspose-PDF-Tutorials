@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat prvek struktury do prvku
 
 ## Zavedení
@@ -199,11 +193,3 @@ Komplexní dokumentaci k Aspose.PDF naleznete [zde](https://reference.aspose.com
 
 ### Jak si zakoupím licenci pro Aspose.PDF?
 Licenci si můžete zakoupit přímo na webových stránkách Aspose [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

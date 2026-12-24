@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 PDF 操作：使用 Aspose.PDF for .NET 設定自訂縮放比例
 
 ## 介紹
@@ -139,11 +132,3 @@ Console.WriteLine("\nZoom factor setup successfully.\nFile saved at " + outputDi
 - **免費試用**： [開始免費試用](https://releases.aspose.com/pdf/net/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [提出問題並獲得協助](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

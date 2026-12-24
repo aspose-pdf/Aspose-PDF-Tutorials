@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kelimeleri Sil
 
 ## giriiş
@@ -178,11 +172,3 @@ Sayfalar arasında yineleme yapan döngüyü yalnızca değiştirmek istediğini
 ### Belgeyi kaydettikten sonra çizili metni geri almanın bir yolu var mı?
 
 Belge kaydedildikten sonra, üstü çizili metin kalıcıdır. Üstü çizili metin olmadan orijinal metni saklamanız gerekiyorsa, herhangi bir değişiklik uygulamadan önce orijinal belgenin bir yedeğini kaydetmeyi düşünün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Hapus Javascript Ke Dokumen PDF
 
 ## Perkenalan
@@ -148,11 +142,3 @@ Ya, Anda dapat memuat PDF yang ada, mengakses JavaScript-nya, mengubah kode, dan
 
 ### Apakah menghapus JavaScript memengaruhi konten PDF lainnya?
 Tidak, menghapus JavaScript hanya akan memengaruhi skrip. Konten PDF tetap tidak berubah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hogyan ellenőrizhetjük egy NuGet csomag telepítését PowerShell segí
 url: /hu/net/getting-started/how-to-verify-installation-of-a-nuget-package-with-powershel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ellenőrizhetjük egy NuGet csomag telepítését PowerShellben
 
 A NuGet csomag telepítésének ellenőrzése PowerShellben gyakori feladat a Windows adminisztrátorok számára. Ha valaha is azon tűnődtél, hogy a csomag valóban megérkezett-e a rendszeredre, ez az útmutató pontosan megmutatja, hogyan ellenőrizheted a telepítést – találgatás nélkül.  
@@ -185,8 +181,3 @@ Most már tudod, **hogyan ellenőrizheted egy NuGet csomag telepítését** Powe
 Mi a következő? Próbáld ki a `Aspose.PDF` helyett egy másik könyvtárat, kísérletezz a `-Scope CurrentUser` kapcsolóval, vagy írd meg a szkriptedet több csomag tömeges telepítésére egy új munkaállomáson. Ha bármilyen furcsaságba ütközöl, ne feledd a fentebb leírt hibaelhárítási tippeket – különösen a szolgáltató és az execution‑policy ellenőrzéseket.
 
 Boldog szkriptelést, és legyenek a telepítéseid mindig ellenőrizhetők!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

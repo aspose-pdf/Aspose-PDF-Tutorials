@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.PDF .NET: Ställa in URL:er för PDF-knappar i C#
 
 ## Introduktion
@@ -172,11 +165,3 @@ För vidare utforskning, överväg att dyka djupare in i andra funktioner som er
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Omfamna kraften i Aspose.PDF för .NET för att effektivisera dina dokumentarbetsflöden idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

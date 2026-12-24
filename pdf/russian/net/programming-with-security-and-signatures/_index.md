@@ -6,12 +6,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программирование с безопасностью и подписями
 
 Учебник «Программирование с безопасностью и подписями» проведет вас через функции безопасности и подписей для документов PDF. Вы узнаете, как защитить файлы PDF с помощью паролей, добавить цифровые подписи и проверить целостность подписанных документов.
@@ -19,8 +13,6 @@
 В руководстве дается подробный обзор методов и приемов обеспечения конфиденциальности и подлинности ваших файлов PDF. Вы узнаете, как управлять цифровыми сертификатами, добавлять разрешения безопасности, применять политики безопасности и многое другое. Используя эти руководства, вы сможете надежно и профессионально защитить свои документы PDF.
 
 ## Учебники
-
-{{< tutorial-card link="./encrypt-pdf/" title="Шифрование PDF с паролями пользователя и владельца с помощью Aspose.PDF for .NET" imgSrc="./encrypt-pdf/images/thumb.png" >}}
 
 | Название | Описание |
 | --- | --- | 
@@ -280,10 +272,3 @@
 | [Проверка подписи PDF в C# – полное руководство Aspose.Pdf](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) | Подробное руководство по проверке цифровой подписи PDF в C# с использованием Aspose.Pdf. |
 | [Проверка подписи PDF в C# – полное руководство Aspose.Pdf](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) | Подробное руководство по проверке цифровой подписи PDF в C# с использованием Aspose.Pdf. |
 | [Проверка подписи PDF в C# – полное руководство Aspose.Pdf](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) | Подробное руководство по проверке цифровой подписи PDF в C# с использованием Aspose.Pdf. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit licenci Aspose.PDF pomocí streamu v Javě
 
 ## Zavedení
@@ -185,11 +180,3 @@ tomto tutoriálu jste se naučili, jak nastavit licenci Aspose.PDF pomocí strea
 - **Fórum podpory:** [Podpora komunity Aspose](https://forum.aspose.com/c/pdf/10)
 
 Tento tutoriál si klade za cíl poskytnout vám solidní základ pro práci s Aspose.PDF pro Javu a zajistit, aby vaše projekty byly efektivní a snadno udržovatelné. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

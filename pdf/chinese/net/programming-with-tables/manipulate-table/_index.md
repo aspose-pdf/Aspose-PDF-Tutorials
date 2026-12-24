@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 操作 PDF 文件中的表格
 
 ## 介绍
@@ -150,11 +144,3 @@ Aspose.PDF 不是免费的，但你可以尝试一下 [临时执照](https://pur
 
 ### 如何安装 Aspose.PDF for .NET？  
 您可以通过 Visual Studio 中的 NuGet 包管理器轻松安装 Aspose.PDF，或者从 [Aspose PDF下载页面](https://releases。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

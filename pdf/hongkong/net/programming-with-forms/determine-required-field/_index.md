@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 確定 PDF 表單中的必填字段
 
 ## 介紹
@@ -111,11 +105,3 @@ foreach (Field field in pdf.Form.Fields)
 
 ### 我可以在不載入整個 PDF 的情況下確定某個欄位是否為必填項嗎？
 不可以，您必須將 PDF 載入到記憶體中才能使用 Aspose.PDF for .NET 存取和分析其欄位。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

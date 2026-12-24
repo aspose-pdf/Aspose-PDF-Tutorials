@@ -52,11 +52,6 @@ url: /tr/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF Sayfasını Görüntüye Dönüştürme ve Aspose.PDF Java ile Kırpma
 
 Belirli bir bölgeyi kırparken **PDF sayfasını görüntüye dönüştürmeniz** gerekiyorsa, doğru yerdesiniz. Bu kılavuz, bir PDF sayfasından bir dikdörtgeni kırpmayı ve ardından bu bölgeyi Aspose.PDF for Java kullanarak yüksek çözünürlüklü BMP görüntüsü olarak render etmeyi adım adım gösterir. Sonunda, herhangi bir belge‑işleme hattına uyan yeniden kullanılabilir bir kod parçacığına sahip olacaksınız.
@@ -226,17 +221,8 @@ Bu kılavuzu izleyerek, Aspose.PDF for Java kullanarak **pdf page to image** dö
 **Test Edilen Versiyon:** Aspose.PDF for Java 25.3  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.PDF for Java ile PDF Sayfa Görüntüsünü BMP'ye Dönüştürme](/pdf/java/conversion-export/convert-pdf-pages-to-bmp-aspose-java/)
 - [Aspose.PDF Kullanarak Java'da Gömülü PNG Görüntülerle PDF'yi HTML'ye Dönüştürme](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [Aspose.PDF for Java ile PDF'yi PNG'ye Dönüştürme – Kapsamlı Rehber](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

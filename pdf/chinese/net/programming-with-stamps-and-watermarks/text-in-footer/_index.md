@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 文件页脚中的文本
 
 ## 介绍
 
 您是否正在考虑使用 Aspose.PDF for .NET 在 PDF 文件的页脚中添加自定义文本？您来对地方了！无论您是想添加页码、日期还是其他自定义文本，本教程都将引导您完成整个过程。借助 Aspose.PDF 这个强大的 PDF 操作库，添加页脚变得非常简单。在本文中，我们将逐步探索如何在 PDF 文件的每个页面的页脚中添加文本。它快速、简单，非常适合那些想要在 .NET 应用程序中自动执行 PDF 自定义操作的用户。
-
 
 ## 先决条件
 
@@ -143,11 +136,3 @@ Console.WriteLine("\nText in footer added successfully.\nFile saved at " + dataD
 
 ### 如何从 PDF 中删除现有的页脚？  
 您可以使用 `Page.DeleteStampById` 方法或使用 `RemoveStamp` 删除所有邮票。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

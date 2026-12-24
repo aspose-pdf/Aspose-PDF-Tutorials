@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-ek exportálása Excel-munkafüzetekbe
-
 
 ## PDF-ek exportálása Excel-munkafüzetekbe az Aspose.PDF for Java használatával
 
@@ -113,11 +106,3 @@ Az Aspose.PDF for Java elsősorban PDF fájlokkal foglalkozik, de lehetőséget 
 ### Hol találok további dokumentációt és forrásokat?
 
 Az Aspose.PDF for Java fájlhoz átfogó dokumentációt és további forrásokat talál a weboldalukon: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

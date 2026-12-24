@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat odsazení následujících řádků v souboru PDF
 
 ## Zavedení
@@ -150,11 +144,3 @@ Neexistuje žádný pevný limit, ale z důvodu čitelnosti se doporučuje udrž
 
 ### Mohu to kombinovat s jinými možnostmi formátování textu?  
 Ano! Můžete to kombinovat `SubsequentLinesIndent` vlastnost s dalšími možnostmi formátování textu, jako je velikost písma, barva a zarovnání, pro další přizpůsobení textu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

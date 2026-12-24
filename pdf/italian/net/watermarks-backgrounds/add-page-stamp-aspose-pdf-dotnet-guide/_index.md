@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere timbri di pagina nei PDF utilizzando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -153,11 +146,3 @@ In questa guida abbiamo spiegato come aggiungere timbri di pagina utilizzando As
 - **Prova gratuita**: Inizia a sperimentare con [Prove gratuite di Aspose](https://releases.aspose.com/pdf/net/) 
 
 Ci auguriamo che questa guida ti aiuti a integrare perfettamente la timbratura delle pagine nelle tue applicazioni. Se l'hai trovata utile, condividila con altre persone che potrebbero trarne beneficio!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

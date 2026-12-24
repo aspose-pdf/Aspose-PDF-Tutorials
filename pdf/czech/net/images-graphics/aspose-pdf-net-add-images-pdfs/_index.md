@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidávat obrázky do PDF pomocí Aspose.PDF .NET: Komplexní průvodce
 
 ## Zavedení
@@ -179,12 +172,3 @@ A5: Ujistěte se, že cesty k souborům jsou správné, obrázky jsou v podporov
 - **Dokumentace**: [Dokumentace Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **Stáhnout**: [Vydání Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Forum**Připojte se k fóru komunity Aspose, kde najdete podporu a diskuze.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

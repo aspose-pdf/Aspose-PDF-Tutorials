@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zmiana rozmiaru stron PDF za pomocą Aspose.PDF Java: Podręcznik programisty dotyczący automatycznego zarządzania układem
 
 ## Wstęp
@@ -196,11 +191,3 @@ A2: Możesz wybrać zmianę rozmiaru wszystkich stron lub określonych stron, po
 
 **P3: Jak radzić sobie z wyjątkami podczas przetwarzania plików PDF?**
 A3: Stosuj w kodzie bloki try-catch, aby sprawnie obsługiwać potencjalne błędy i wyświetlać komunikaty informacyjne ułatwiające rozwiązywanie problemów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

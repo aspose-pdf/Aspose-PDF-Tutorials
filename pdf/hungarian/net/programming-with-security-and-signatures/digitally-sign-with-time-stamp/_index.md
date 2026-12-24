@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitális aláírás időbélyeggel PDF fájlban
 
 ## Bevezetés
@@ -149,11 +143,3 @@ Kivételt kapsz, ha a jelszó helytelen, ezért ellenőrizd, hogy helyesen adtad
 
 ### Láthatatlanná tehetem az aláírást?  
 Igen, átmehetsz `false` a `Sign` a metódus láthatósági paramétere az aláírás láthatatlanná tételéhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

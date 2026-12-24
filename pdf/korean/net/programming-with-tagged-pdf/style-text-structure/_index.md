@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 텍스트 구조 스타일 지정
 
 ## 소개
@@ -151,11 +145,3 @@ Aspose.PDF for .NET을 사용하여 PDF 파일에 텍스트를 만들고 스타�
 
 ### 임시면허가 있나요?
 네, 임시 면허를 신청할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

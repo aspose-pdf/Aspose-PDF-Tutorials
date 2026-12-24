@@ -70,12 +70,6 @@ url: /ko/java/advanced-features/validate-pdf-ua-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose PDF Java 라이선스로 PDF 검증하기 – 단계별 가이드
 
 ## 소개
@@ -233,17 +227,8 @@ A: 예, 유효한 **Aspose PDF Java 라이선스**는 평가 제한을 제거하
 **테스트 환경:** Aspose.PDF for Java 25.3  
 **작성자:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.PDF for Java로 접근 가능한 태그 PDF 만들기: 단계별 가이드](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [Aspose.PDF for Java를 사용하여 PDF를 XML로 내보내는 방법: 완전 가이드](/pdf/java/conversion-export/export-pdf-xml-aspose-pdf-java-guide/)
 - [Aspose.PDF for Java를 사용하여 PDF를 XML로 변환하는 방법: 단계별 가이드](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

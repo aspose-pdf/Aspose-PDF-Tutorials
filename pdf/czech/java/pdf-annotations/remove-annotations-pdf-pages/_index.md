@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění anotací ze stránek PDF
-
 
 ## Úvod do Aspose.PDF pro Javu
 
@@ -36,7 +29,6 @@ Document pdfDocument = new Document("example.pdf");
 ```
 
 Nahradit `"example.pdf"` s cestou k vašemu PDF souboru.
-
 
 ## Identifikace a přístup k anotacím
 
@@ -95,11 +87,3 @@ Ano, Aspose.PDF pro Javu podporuje práci se šifrovanými PDF soubory a poskytu
 ### Kde najdu další příklady a dokumentaci k Aspose.PDF pro Javu?
 
 Podrobnou dokumentaci a příklady si můžete prohlédnout na stránce s dokumentací k souboru Aspose.PDF pro Javu: [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

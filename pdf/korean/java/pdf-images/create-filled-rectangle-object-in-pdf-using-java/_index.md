@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF에 채워진 사각형 객체 만들기
-
 
 ## Java를 사용하여 PDF에 채워진 사각형 객체를 만드는 방법 소개
 
@@ -113,11 +106,3 @@ Aspose.PDF for Java는 상용 라이브러리이므로 프로젝트에 사용하
 ### Java에서 Aspose.PDF를 사용하는 더 많은 예제는 어디에서 찾을 수 있나요?
 
 Aspose.PDF for Java를 사용하는 방법에 대한 더 많은 예제와 자세한 문서는 Aspose 웹사이트에서 찾을 수 있습니다. [여기](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Jak usunąć osadzone czcionki z PDF – Przewodnik krok po kroku w C#
 url: /pl/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak usunąć osadzone czcionki PDF – Kompletny samouczek C#
 
 Zastanawiałeś się kiedyś **jak usunąć osadzone czcionki PDF** w plikach, które nieustannie rosną? Nie jesteś jedyny. W wielu projektach — myśl o generatorach raportów automatycznych lub potokach przetwarzania wsadowego — te ukryte strumienie czcionek mogą dodać megabajty bez powodu. Dobra wiadomość? Kilka linii C# i Aspose.Pdf pozwala czysto usunąć te czcionki, a wynik to lżejszy, bardziej przenośny dokument.
@@ -234,8 +230,3 @@ Masz inny scenariusz? Może chcesz zachować niektóre czcionki, a usunąć inne
 - [Unembed Fonts in PDFs Using Aspose.PDF for .NET&#58; Reduce File Size and Improve Performance](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [How to Embed and Subset Fonts in PDFs Using Aspose.PDF for .NET - A Comprehensive Guide](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [How to Remove All Attachments from a PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

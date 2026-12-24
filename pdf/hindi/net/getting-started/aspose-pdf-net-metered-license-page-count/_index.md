@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET में महारत हासिल करना: मीटर्ड लाइसेंस लागू करना और PDF पृष्ठ गणना प्राप्त करना
 
 ## परिचय
@@ -179,11 +172,3 @@ Aspose.PDF के साथ काम करते समय, प्रदर्
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 इस ट्यूटोरियल का उद्देश्य उन डेवलपर्स के लिए एक व्यापक गाइड प्रदान करना है जो अपने .NET अनुप्रयोगों में Aspose.PDF की क्षमताओं का लाभ उठाना चाहते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

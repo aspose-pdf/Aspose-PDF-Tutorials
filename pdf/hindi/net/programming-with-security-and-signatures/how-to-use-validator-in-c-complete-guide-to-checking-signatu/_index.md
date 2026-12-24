@@ -33,10 +33,6 @@ title: C# में वैलिडेटर का उपयोग कैसे
 url: /hi/net/programming-with-security-and-signatures/how-to-use-validator-in-c-complete-guide-to-checking-signatu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में वैलिडेटर का उपयोग कैसे करें – सिग्नेचर वैधता जांचने के लिए पूर्ण गाइड
 
 क्या आपने कभी **वैलिडेटर का उपयोग कैसे करें** इस बात पर विचार किया है कि Word दस्तावेज़ की डिजिटल सिग्नेचर अभी भी भरोसेमंद है या नहीं? आप अकेले नहीं हैं। कई अनुपालन‑भारी प्रोजेक्ट्स में, टूटी या जाली सिग्नेचर पूरे वर्कफ़्लो को रोक सकती है। अच्छी खबर? कुछ ही पंक्तियों के C# कोड से आप DOCX लोड कर सकते हैं, `SignatureValidator` को एक CA सर्वर की ओर इंगित कर सकते हैं, और तुरंत जान सकते हैं कि सिग्नेचर पास होती है या नहीं।
@@ -252,15 +248,9 @@ Press any key to exit...
 
 *हैप्पी कोडिंग! अगर कोई समस्या आती है, तो नीचे कमेंट करें या ट्विटर पर मुझे टैग करें। चलिए सिग्नेचर को भरोसेमंद बनाते रहें।*
 
-
 ## आप अगला क्या सीखें?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

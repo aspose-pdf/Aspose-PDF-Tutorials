@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Halaman PDF ke Gambar BMP menggunakan Java
-
 
 ## Pengantar Konversi Halaman PDF ke Gambar BMP menggunakan Java
 
@@ -110,11 +103,3 @@ Aspose.PDF untuk Java adalah pustaka yang hebat, tetapi penting untuk menyadari 
 ### Bisakah saya menyesuaikan pengaturan konversi gambar BMP?
 
 Ya, Anda dapat menyesuaikan berbagai pengaturan, seperti resolusi dan kualitas gambar, saat mengonversi halaman PDF ke gambar BMP menggunakan Aspose.PDF untuk Java. Periksa dokumentasi untuk keterangan lebih rinci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

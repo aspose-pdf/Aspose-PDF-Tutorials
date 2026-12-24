@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elemen Struktur Tautan
 
 ## Perkenalan
@@ -208,11 +202,3 @@ Ya, Anda dapat menerapkan gaya teks menggunakan elemen span.
 
 ### Apakah mungkin untuk membuat tautan dokumen internal?  
 Tentu saja! Anda dapat menautkan ke bagian tertentu dalam dokumen yang sama.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

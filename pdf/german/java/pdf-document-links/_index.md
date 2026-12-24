@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Dokument-Links
-
 
 In der Welt der PDF-Dokumente sind Links für Navigation und Interaktivität unerlässlich. Mit Aspose.PDF für Java ist die Beherrschung von PDF-Dokumentverknüpfungen so einfach wie nie zuvor. Unsere Tutorials führen Sie durch die Erstellung von Hyperlinks, Lesezeichen und interaktiven Elementen in Ihren PDFs – alles mit Java. Egal, ob Sie erfahrener Entwickler oder Neuling sind – diese Tutorials ermöglichen es Ihnen, Ihre PDF-Dokumente mit anklickbaren Links zu erweitern und ein ansprechendes Benutzererlebnis zu bieten.
 
@@ -37,11 +30,3 @@ Nutzen Sie das Potenzial von PDF-Dokumentverknüpfungen in Java mit Aspose.PDF f
 Erfahren Sie, wie Sie mit Java Hyperlinks in PDF-Dateien einfügen – mit Schritt-für-Schritt-Anleitung und Quellcode. Optimieren Sie Ihre PDF-Dokumente mit Interaktivität.
 ### [Erstellen Sie mit Java einen Link zu einem anderen PDF-Dokument](./create-a-link-to-another-pdf-document-using-java/)
 Erfahren Sie, wie Sie mit Aspose.PDF für Java mühelos PDF-Dokumentlinks in Java erstellen. Schritt-für-Schritt-Anleitung für PDF-Interaktivität.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání pole formuláře do dokumentu PDF pomocí Javy
-
 
 ## Zavedení
 
@@ -217,11 +210,3 @@ Chcete-li extrahovat data odeslaná prostřednictvím formuláře PDF, budete mu
 ### Mohu dynamicky generovat PDF formuláře na základě uživatelského vstupu?
 
 Ano, pomocí Aspose.PDF pro Javu můžete dynamicky generovat PDF formuláře na základě uživatelského vstupu. V závislosti na uživatelském vstupu nebo logice aplikace můžete vytvářet PDF dokumenty s různými poli formuláře a rozvrženími. Tato flexibilita umožňuje generovat přizpůsobené formuláře přizpůsobené specifickým potřebám nebo scénářům uživatelů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

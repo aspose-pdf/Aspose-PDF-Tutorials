@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить определенную страницу в PDF-файле
 
 ## Введение
@@ -60,7 +54,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 Мы используем `Document` класс из Aspose.PDF для открытия файла PDF. Обязательно замените `"DeleteParticularPage.pdf"` с именем вашего фактического файла PDF. Этот код считывает PDF и подготавливает его к редактированию.
 
 ## Шаг 3: Удалить определенную страницу
@@ -71,7 +64,6 @@ Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 // Удалить определенную страницу
 pdfDocument.Pages.Delete(2);
 ```
-
 
 В этой строке `Delete` метод вызывается на `Pages` коллекция `pdfDocument`. Мы удаляем вторую страницу, передавая `2` как аргумент. Вы можете изменить это на номер страницы по вашему выбору. И вот так страница исчезла!
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 Здесь мы сохраняем измененный PDF-файл под новым именем: `"DeleteParticularPage_out.pdf"`. Таким образом, вы не перезапишете исходный PDF. Конечно, вы можете свободно выбрать другое имя или путь, если хотите.
 
 ## Шаг 5: Подтвердите успех
@@ -95,7 +86,6 @@ pdfDocument.Save(dataDir);
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 Эта строка выводит на консоль сообщение с подтверждением. Оно сообщает, что страница была успешно удалена, и указывает местоположение сохраненного файла PDF. Считайте это милым похлопыванием по спине!
 
@@ -121,11 +111,3 @@ System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at
 
 ### Можно ли восстановить удаленную страницу?
 После удаления страницы и сохранения файла восстановить его невозможно. Убедитесь, что у вас есть резервная копия исходного документа, если это необходимо.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

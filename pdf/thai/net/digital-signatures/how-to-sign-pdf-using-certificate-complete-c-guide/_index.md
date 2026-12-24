@@ -39,10 +39,6 @@ title: วิธีลงนาม PDF ด้วยใบรับรอง – 
 url: /th/net/digital-signatures/how-to-sign-pdf-using-certificate-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีลงนาม PDF ด้วยใบรับรอง – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **how to sign pdf using certificate** ว่าจะทำอย่างไรโดยไม่ต้องต่อสู้กับเครื่องมือบรรทัดคำสั่งที่ซับซ้อนหรือไม่? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาจำนวนมากต้องการฝังลายเซ็นดิจิทัลที่เชื่อถือได้ลงใน PDF—เช่น สัญญา ใบแจ้งหนี้ หรือรายงานการปฏิบัติตามกฎระเบียบ—และต้องการวิธีที่สะอาดและโปรแกรมได้  
@@ -261,7 +257,6 @@ Console.WriteLine(isValid ? "Signature is valid." : "Signature failed validation
 
 ![วิธีลงนาม PDF ด้วยใบรับรอง](/images/how-to-sign-pdf-using-certificate.png "วิธีลงนาม PDF ด้วยใบรับรอง")
 
-
 ## What Should You Learn Next?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -269,8 +264,3 @@ Console.WriteLine(isValid ? "Signature is valid." : "Signature failed validation
 - [วิธีลงนาม PDF ดิจิทัลด้วย Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
 - [วิธีลงนาม PDF ดิจิทัลพร้อม Timestamp ด้วย Aspose.PDF .NET | คู่มือด้านความปลอดภัยและสิทธิ](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
 - [ลงนาม PDF ด้วยลักษณะการแสดงผลแบบกำหนดเองด้วย Aspose.PDF สำหรับ .NET: คู่มือขั้นตอนต่อขั้นตอน](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

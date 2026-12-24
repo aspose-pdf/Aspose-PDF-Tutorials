@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar carimbo de imagem como plano de fundo em caixa flutuante de PDF usando Java
-
 
 ## Introdução aos carimbos de imagem
 
@@ -114,11 +107,3 @@ Claro! Você pode adicionar carimbos de texto junto com carimbos de imagem para 
 ### Onde posso encontrar mais exemplos e documentação do Aspose.PDF para Java?
 
 Você pode encontrar documentação abrangente e exemplos na página de documentação do Aspose.PDF para Java: [aqui](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

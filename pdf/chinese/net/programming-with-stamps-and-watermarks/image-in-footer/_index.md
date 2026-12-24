@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 页脚中的图片
 
 ## 介绍
@@ -140,11 +134,3 @@ Console.WriteLine("\nImage in footer added successfully.\nFile saved at " + data
 
 ### 我可以针对多个 PDF 自动执行此过程吗？
 是的！您可以循环遍历多个文件，并对每个文件应用相同的过程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

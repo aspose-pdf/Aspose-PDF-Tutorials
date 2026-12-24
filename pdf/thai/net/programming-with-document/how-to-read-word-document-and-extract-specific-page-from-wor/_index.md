@@ -22,10 +22,6 @@ title: วิธีอ่านไฟล์ Word และดึงหน้า�
 url: /th/net/programming-with-document/how-to-read-word-document-and-extract-specific-page-from-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่านไฟล์ Word และดึงหน้าที่เฉพาะจาก Word – คำแนะนำ C# ฉบับสมบูรณ์  
 
 เคยสงสัยไหมว่า **how to read word document** อย่างโปรแกรมและดึงเฉพาะส่วนที่ต้องการ? บางทีคุณอาจกำลังสร้างระบบจัดการคดีที่ต้องดึงหมายเลข Bates จากหน้า 2 ของเอกสารกฎหมาย. ในสถานการณ์นั้นคุณจะต้อง **extract specific page from word** โดยไม่ต้องโหลดไฟล์ทั้งหมดเข้าสู่หน่วยความจำทุกครั้ง.  
@@ -208,8 +204,3 @@ namespace WordPageExtractor
 
 * **Pro tip:** หากคุณประมวลผลเอกสารหลายไฟล์เป็นชุด, ให้ใช้อินสแตนซ์ไลเซนส์ `Annotation` เพียงครั้งเดียวเพื่อหลีกเลี่ยงการตรวจสอบไลเซนส์ซ้ำ.  
 * **Watch out for:** Word files that contain hidden sections (e.g., footnotes
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

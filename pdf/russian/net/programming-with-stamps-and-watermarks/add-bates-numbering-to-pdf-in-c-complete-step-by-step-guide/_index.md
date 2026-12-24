@@ -31,10 +31,6 @@ title: Добавьте нумерацию Бейтса в PDF на C# – п�
 url: /ru/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление нумерации Бейтса к PDF в C# – Полное пошаговое руководство
 
 Когда‑нибудь вам нужно было **add bates numbering** в PDF, но вы не знали, с чего начать в C#? Вы не одиноки. Во многих юридических, медицинских или архивных процессах проставление уникального идентификатора на каждой странице является обязательным, а автоматизация этого процесса экономит бесконечные ручные усилия.
@@ -206,8 +202,3 @@ class Program
 - [Добавить номера страниц в PDF с C# — Полное пошаговое руководство](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [Как добавить и настроить номера страниц в PDF с помощью Aspose.PDF для .NET | Руководство по работе с документами](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Добавить изображения и номера страниц в PDF с помощью Aspose.PDF для .NET: Полное руководство](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

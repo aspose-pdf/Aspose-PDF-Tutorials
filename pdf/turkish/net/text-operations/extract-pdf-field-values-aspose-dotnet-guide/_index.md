@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF ile PDF Alan Değerlerini Çıkarma: Adım Adım Kılavuz
 
 ## giriiş
@@ -178,11 +171,3 @@ Başlamaya hazır mısınız? Şuraya gidin: [Aspose Belgeleri](https://referenc
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET ile PDF düzenlemede ustalaşma yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přizpůsobit pole formuláře PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -168,11 +161,3 @@ Zkuste tyto techniky implementovat ve svém dalším projektu a uvidíte, jak mo
 - **Dočasná licence**: [Žádost zde](https://purchase.aspose.com/temporary-license/)
 
 Prozkoumejte tyto zdroje, abyste si prohloubili znalosti a rozšířili své schopnosti s Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

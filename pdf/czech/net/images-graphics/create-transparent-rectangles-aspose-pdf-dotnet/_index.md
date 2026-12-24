@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit průhledné obdélníky v PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -187,12 +180,3 @@ K dispozici je bezplatná zkušební verze. Pro plný přístup zvažte po vyzko
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Zvládnutím těchto technik jste na dobré cestě k vytváření dynamických a vizuálně bohatých PDF dokumentů. Přeji vám hodně štěstí při programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得 PDF 檔案的頁數
 
 ## 介紹
@@ -114,11 +108,3 @@ Aspose 提供了一個全面的支援論壇，您可以在其中提出問題並�
 
 ### 我可以申請臨時駕照嗎？
 絕對地！您可以透過存取申請臨時許可證來試用 Aspose.PDF 的全部功能 [臨時執照頁面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

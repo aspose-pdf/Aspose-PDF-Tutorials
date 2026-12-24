@@ -23,10 +23,6 @@ title: إضافة ختم إلى PDF – تطبيق علامة مائية على 
 url: /ar/net/programming-with-stamps-and-watermarks/add-stamp-to-pdf-apply-watermark-pdf-on-first-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ختم إلى PDF – تطبيق علامة مائية PDF على الصفحة الأولى
 
 هل احتجت يوماً إلى **add stamp to PDF** لكن لم تكن متأكدًا من أين تبدأ؟ ربما تريد أيضًا **apply watermark PDF** على نفس الصفحة، أو فقط إضافة **add note to PDF** سريعة للمراجعين. في هذا الدرس سنستعرض مثالًا كاملًا وجاهزًا للتنفيذ بلغة C# يقوم بذلك بالضبط، وسنشرح “السبب” وراء كل سطر حتى تتمكن من تكييفه مع أي سيناريو.
@@ -208,8 +204,3 @@ class PdfStampDemo
 هل لديك حالة استخدام مختلفة، مثل ختم علامة “سري” على العشرات من ملفات PDF في مهمة دفعة؟ جرّب تغليف المنطق السابق داخل حلقة `foreach` تت iterates over a folder of files. أو إذا كنت تحتاج إلى **add note to pdf** بشكل شرطي بناءً على محتوى الصفحة، اطلع على `TextFragmentAbsorber` من Aspose للبحث عن النص قبل الختم.
 
 برمجة سعيدة، ولتكن ملفات PDF الخاصة بك دائمًا مختومة بالضبط كما تحتاج! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

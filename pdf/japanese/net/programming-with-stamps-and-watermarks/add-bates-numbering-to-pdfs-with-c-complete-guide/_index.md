@@ -20,10 +20,6 @@ title: C#でPDFにベーツ番号を付ける – 完全ガイド
 url: /ja/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdfs-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF に Bates Numbering を追加する – 完全ガイド
 
 PDF に **add bates numbering** を追加したいと思ったことはありますか、でもどこから始めればいいか分からなかったことはありませんか？ あなたは一人ではありません—法務チーム、監査人、大量の文書を扱うすべての人がこの障壁に頻繁に直面します。良いニュースは、数行の C# で各ページにカスタム識別子を自動的にスタンプでき、さらに **how to add custom page numbers** も学べます。
@@ -211,8 +207,3 @@ class Program
 C# を使って PDF に **add bates numbering** を追加する方法を解説しました。`BatesNumberingOptions` を構成し、スタンプを適用し、ドキュメントを保存することで、**add custom page numbers** や **how to number pdf** ファイル、**apply bates numbering** を任意のプロジェクトで繰り返し利用できるソリューションが完成しました。
 
 次のステップは、フォルダー内の複数 PDF を一括処理するバッチ プロセッサと組み合わせたり、ケースタイプごとに異なるプレフィックスを試したりすることです。また、番号をヘッダーではなくフッターに埋め込む方法などもぜひ探求してみてください。質問やエッジケースに関する相談があればコメントで教えてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

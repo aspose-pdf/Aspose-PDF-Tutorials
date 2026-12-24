@@ -85,10 +85,6 @@ url: /zh/java/document-creation/aspose-pdf-java-create-manage-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握使用 Aspose.PDF for Java 创建和标记 PDF
 
 ## 介绍
@@ -311,11 +307,3 @@ A: 使用 `document.compress()` 或 `document.optimizeResources()` 删除未使�
 - [使用 Aspose.PDF for Java 创建和管理标记 PDF：提升文档可访问性](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 创建带图像的可访问 PDF：标记 PDF 创建完整指南](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 在 PDF 中创建目录（TOC）：开发者指南](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

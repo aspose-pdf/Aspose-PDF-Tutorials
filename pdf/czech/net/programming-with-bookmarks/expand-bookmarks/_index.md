@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozbalit záložky v souboru PDF
 
 ## Zavedení
@@ -131,11 +125,3 @@ Rozhodně! Podporu můžete získat od komunity Aspose. [zde](https://forum.aspo
 
 ### Jak si zakoupím licenci pro Aspose.PDF?
 Můžete si koupit licenci pro Aspose.PDF [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

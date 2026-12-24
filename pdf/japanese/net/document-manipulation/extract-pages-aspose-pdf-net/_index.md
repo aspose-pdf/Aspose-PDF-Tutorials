@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET で Aspose.PDF を使用してページを抽出する
 
 ## 導入
@@ -154,12 +147,3 @@ Aspose.PDF for .NET を使用して PDF から特定のページを抽出する�
 - **サポートフォーラム**： [Aspose コミュニティ サポート](https://forum.aspose.com/c/pdf/10)
 
 今すぐ Aspose.PDF for .NET を使用して、ドキュメント ワークフローを合理化する旅に出ましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

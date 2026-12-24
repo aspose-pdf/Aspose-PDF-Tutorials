@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'lerde Genişletilmiş Yer İşaretlerini Görüntüle
-
 
 ## giriiş
 
@@ -90,11 +83,3 @@ Evet, Aspose.PDF for Java, yer imlerinin görünümünü ve davranışını ihti
 ### Aspose.PDF'in Java için deneme sürümü var mı?
 
 Evet, satın alma kararı vermeden önce Aspose.PDF for Java'nın ücretsiz değerlendirme sürümünü deneyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

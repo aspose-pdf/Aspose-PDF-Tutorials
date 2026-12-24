@@ -52,10 +52,6 @@ title: Hogyan készítsünk PDF dokumentumot üres oldallal és téglalappal
 url: /hu/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum létrehozása üres oldallal és téglalappal
 
 Ha programozott módon **PDF dokumentumot** kell létrehoznod, ez az útmutató egy teljes megoldást mutat be C#-ban. Megtanulod, hogyan adj hozzá egy üres oldalt, hogyan rajzolj egy téglalapot az oldalra, és végül hogyan mentsd el a PDF fájlt. A példa az Aspose.PDF könyvtárat használja, amely a .NET 6+ és a .NET Framework 4.5+ verziókkal működik.
@@ -240,9 +236,3 @@ Ezután fedezd fel a kapcsolódó témákat, mint a **szöveg hozzáadása**, **
 ## Mit érdemes következőként megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

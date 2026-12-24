@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF से टेक्स्ट निष्कर्षण में निपुणता: C# में .NET के लिए Aspose.PDF का उपयोग करने की सम्पूर्ण मार्गदर्शिका
 
 ## परिचय
@@ -155,12 +148,3 @@ File.WriteAllText(dataDir + "/output_out.txt", text);
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/pdf/net/) 
 
 Aspose.PDF for .NET के साथ PDF दस्तावेज़ों को कुशलतापूर्वक प्रबंधित करने की अपनी यात्रा शुरू करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

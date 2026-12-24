@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Extract Annotations with Aspose.PDF for .NET: A Developer's Guide
 
 ## Introduction
@@ -168,11 +161,3 @@ As a next step, consider exploring other features of Aspose.PDF such as PDF crea
 - **Free Trial**: Try out the library with a free trial at [Aspose Releases](https://releases.aspose.com/pdf/net/)
 - **Temporary License**: Acquire a temporary license from [Aspose Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: For additional help, visit the [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

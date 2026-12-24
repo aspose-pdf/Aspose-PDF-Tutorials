@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java で PDF ヘッダーのカスタマイズをマスターする
 
 ## 導入
@@ -191,11 +186,3 @@ Aspose.PDF for Javaを使ってPDFドキュメントにヘッダーを追加す�
 - **無料トライアル**Aspose.PDF の Web サイトで提供されている無料トライアルをお試しください。
 - **一時ライセンス**開発中にすべての機能のロックを解除するには、一時ライセンスを取得します。
 - **サポート**ご質問がありましたら、 [Aspose PDF フォーラム](https://forum.aspose.com/c/pdf/) コミュニティのサポートと援助のため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

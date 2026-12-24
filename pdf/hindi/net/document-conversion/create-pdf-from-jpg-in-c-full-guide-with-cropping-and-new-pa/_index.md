@@ -22,10 +22,6 @@ title: C# में JPG से PDF बनाएं – क्रॉपिंग 
 url: /hi/net/document-conversion/create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में JPG से PDF बनाएं – क्रॉपिंग और नई पेजेस के साथ पूर्ण गाइड
 
 क्या आपको कभी **create PDF from JPG** करने की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि केवल वही भाग कैसे रखें जो आप वास्तव में चाहते हैं? आप अकेले नहीं हैं। कई ऐप्स में—जैसे इनवॉइस, रसीदें, या फोटो‑बुक्स—डेवलपर्स को एक तस्वीर को PDF में बदलना पड़ता है जबकि अनचाहे किनारों को हटाना पड़ता है।  
@@ -238,8 +234,3 @@ Aspose.Pdf PNG को JPEG की तरह ही संभालता है�
 - **Merge multiple PDFs** `pdfDocument.Pages.AddRange(otherDoc.Pages);` का उपयोग करके।
 
 इनमें से प्रत्येक विषय उन मूलभूत बातों पर आधारित है जो आपने अभी सीखी हैं, इसलिए आप इन्हें खोजने के लिए अच्छी तरह तैयार हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

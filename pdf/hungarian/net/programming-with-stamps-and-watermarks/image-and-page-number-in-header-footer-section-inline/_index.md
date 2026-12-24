@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép és oldalszám a fejléc és lábléc szakaszban beágyazva
 
 ## Bevezetés
@@ -166,11 +160,3 @@ Igen, használhatod a `TextState` objektum a szöveg betűtípusának, méretén
 
 ### Szükségem van licencre az Aspose.PDF for .NET használatához?
 Igen, az Aspose.PDF licencet igényel a termelési használathoz, de elkezdheted egy [ingyenes próba itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

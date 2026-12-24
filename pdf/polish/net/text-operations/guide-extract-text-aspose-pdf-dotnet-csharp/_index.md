@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie wyodrębniania tekstu z plików PDF: kompletny przewodnik korzystania z Aspose.PDF dla .NET w języku C#
 
 ## Wstęp
@@ -155,12 +148,3 @@ Zachęcamy do wdrożenia tego rozwiązania w swoich projektach. Jeśli masz pyta
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/pdf/net/) 
 
 Rozpocznij swoją podróż, aby skutecznie zarządzać dokumentami PDF z Aspose.PDF dla .NET. Udanego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

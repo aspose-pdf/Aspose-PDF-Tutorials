@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सीजीएम से पीडीएफ फाइल
 
 ## परिचय
@@ -109,11 +103,3 @@ doc.Save(dataDir + "TECHDRAW_out.pdf");
 
 ### मैं Aspose.PDF के लिए लाइसेंस कैसे खरीदूं?
 आप यहां से लाइसेंस खरीद सकते हैं [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

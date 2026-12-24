@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Добавление текста и невидимых аннотаций в PDF-файлы с помощью Aspose.PDF для Java
 
 ## Введение
@@ -170,11 +165,3 @@ A: Да, Aspose.PDF поддерживает различные типы инт�
 - **Форум поддержки:** [Форум поддержки Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 С этим руководством вы теперь готовы улучшить свои приложения Java с помощью расширенных возможностей аннотирования PDF с помощью Aspose.PDF. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

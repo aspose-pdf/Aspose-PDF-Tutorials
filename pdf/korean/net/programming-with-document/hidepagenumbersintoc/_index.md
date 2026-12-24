@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TOC에서 페이지 번호 숨기기
 
 ## 소개
@@ -43,7 +37,6 @@ using Aspose.Pdf.Text;
 ## 1단계: PDF 문서 초기화
 
 가장 먼저 해야 할 일은 새 PDF 문서를 만들고 목차(TOC) 페이지를 추가하는 것입니다.
-
 
 ```csharp
 // 문서 디렉토리의 경로입니다.
@@ -157,11 +150,3 @@ PDF에 목차를 만들고 페이지 번호를 숨기는 것은 까다로울 수
 
 ### Aspose.PDF를 사용하려면 라이선스가 필요합니까?
 네, 프로덕션 용도로는 유효한 라이선스가 필요합니다. 임시 라이선스를 받으실 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/) 기능을 테스트하려면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

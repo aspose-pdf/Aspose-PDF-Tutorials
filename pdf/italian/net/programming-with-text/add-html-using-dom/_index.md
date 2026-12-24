@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere HTML utilizzando DOM
 
 ## Introduzione
@@ -145,11 +139,3 @@ Assolutamente! Puoi ripetere il processo di creazione e aggiunta `HtmlFragment` 
 
 ### Quali tipi di tag HTML sono supportati?
 La maggior parte dei tag HTML standard come `<p>`, `<b>`, `<i>`, `<table>`, e altri sono supportati, rendendolo flessibile per vari tipi di contenuto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

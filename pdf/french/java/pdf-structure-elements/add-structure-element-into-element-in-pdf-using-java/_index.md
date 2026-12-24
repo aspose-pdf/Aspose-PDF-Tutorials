@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un élément de structure à un élément dans un PDF à l'aide de Java
-
 
 ## Introduction à l'ajout d'éléments de structure dans un élément PDF à l'aide de Java
 
@@ -125,11 +118,3 @@ Oui, il existe d’autres bibliothèques comme Apache PDFBox et iText qui offren
 ### Où puis-je trouver plus de documentation sur Aspose.PDF pour Java ?
 
 Vous pouvez accéder à la documentation d'Aspose.PDF pour Java à l'adresse [ici](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

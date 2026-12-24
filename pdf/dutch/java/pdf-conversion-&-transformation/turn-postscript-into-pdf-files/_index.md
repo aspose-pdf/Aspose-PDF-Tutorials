@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript omzetten in PDF-bestanden
-
 
 In het digitale tijdperk van vandaag is de mogelijkheid om verschillende bestandsformaten te converteren essentieel. PostScript, een paginabeschrijvingstaal, wordt veel gebruikt in de drukkerij- en grafische industrie. Voor het delen of archiveren van documenten is PDF echter hét formaat. In deze stapsgewijze handleiding leiden we u door het proces van het converteren van PostScript-bestanden naar PDF's met behulp van Aspose.PDF voor Java. 
 
@@ -92,11 +85,3 @@ Het converteren van PostScript-bestanden naar PDF's is eenvoudig met Aspose.PDF 
 Nu u weet hoe u deze conversie kunt uitvoeren, kunt u uw documentbeheerprocessen stroomlijnen en ervoor zorgen dat uw content toegankelijk is voor een breder publiek.
 
 Voor meer informatie en toegang tot de Aspose.PDF voor Java-documentatie, bezoek [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

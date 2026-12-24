@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Lampiran ke PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap untuk Pengembang
 
 ## Perkenalan
@@ -160,12 +153,3 @@ A: Alirkan data alih-alih memuat seluruh berkas ke dalam memori saat menangani b
 - **Forum Dukungan dan Komunitas**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Kami harap panduan ini bermanfaat. Pelajari Aspose.PDF .NET, tingkatkan kemampuan penanganan PDF Anda, dan sederhanakan alur kerja dokumen Anda hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

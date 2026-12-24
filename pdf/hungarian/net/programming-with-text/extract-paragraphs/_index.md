@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekezdések kinyerése PDF fájlból
 
 ## Bevezetés
@@ -149,11 +143,3 @@ Segítséget kérhetsz az Aspose Támogatási Fórumon [itt](https://forum.aspos
 
 ### Van ingyenes próbaverzió az Aspose.PDF-hez?
 Igen, letölthet egy ingyenes próbaverziót az Aspose weboldaláról. [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

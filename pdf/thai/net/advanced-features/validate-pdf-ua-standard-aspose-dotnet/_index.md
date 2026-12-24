@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการตรวจสอบ PDF ตามมาตรฐาน PDF/UA โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -179,12 +172,3 @@ bool isValidPdfUa = pdfDocument.Validate(
 - **ใบอนุญาตชั่วคราว:** ขอใบอนุญาตชั่วคราวได้โดย [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/)
 
 บทช่วยสอนนี้ให้ทุกสิ่งที่คุณต้องการเพื่อเริ่มตรวจสอบ PDF ตามมาตรฐานการเข้าถึงโดยใช้ Aspose.PDF ใน .NET ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

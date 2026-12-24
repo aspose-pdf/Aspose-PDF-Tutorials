@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET : définir les marges PDF et personnaliser les en-têtes et pieds de page
 
 ## Introduction
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### Conclusion
 Ce guide détaille la définition des marges, l'ajout d'en-têtes et de pieds de page et la personnalisation des tableaux dans les PDF avec Aspose.PDF pour .NET. En suivant ces étapes, vous pouvez améliorer la mise en page de vos documents et la présentation de votre contenu PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

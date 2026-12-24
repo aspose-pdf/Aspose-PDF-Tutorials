@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στοιχεία Δομής Μπλοκ Κειμένου
 
 ## Εισαγωγή
@@ -162,11 +156,3 @@ document.Save(dataDir + "TextBlockStructureElements.pdf");
 
 ### Πώς μπορώ να βελτιώσω περαιτέρω την προσβασιμότητα του PDF μου;
 Μπορείτε να βελτιώσετε την προσβασιμότητα προσθέτοντας πιο λεπτομερείς ετικέτες, εναλλακτικό κείμενο για εικόνες και χρησιμοποιώντας στοιχεία σημασιολογικής δομής για να παρέχετε μια πλουσιότερη εμπειρία για τις υποστηρικτικές τεχνολογίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

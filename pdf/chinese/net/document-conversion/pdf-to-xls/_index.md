@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 转 XLS
 
 ## 介绍
@@ -105,12 +99,3 @@ Aspose.PDF for .NET 是一个库，允许开发人员在 .NET 应用程序中创
 
 ### 我可以在哪里购买 Aspose.PDF for .NET？
 您可以购买 Aspose.PDF for .NET [这里](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

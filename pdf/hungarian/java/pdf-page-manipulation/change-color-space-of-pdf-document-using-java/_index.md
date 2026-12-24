@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum színterének módosítása Java használatával
-
 
 ## Bevezetés a PDF dokumentum színterének módosításába Java használatával
 
@@ -122,11 +115,3 @@ Az Aspose.PDF hatékony Java használatához alapvető Java programozási ismere
 ### Konvertálhatok több PDF dokumentumot kötegelt formában?
 
 Igen, automatizálhatja több PDF dokumentum kötegelt feldolgozását az Aspose.PDF for Java használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء ملفات PDF ديناميكية بسهولة باستخدام Aspose.PDF .NET: إضافة محتوى HTML
 
 في عصرنا الرقمي، يُعدّ إنشاء مستندات PDF ديناميكية وجذابة بصريًا أمرًا بالغ الأهمية للشركات التي تسعى إلى جذب جمهورها بفعالية. سواء كنت تُنشئ تقارير أو فواتير أو مواد تسويقية، فإن دمج محتوى HTML غني في ملفات PDF يُحسّن تجربة المستخدم بشكل كبير. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.PDF .NET لإضافة شظايا HTML بسلاسة إلى مستندات PDF، مما يُحسّن كلًا من الوظائف والجماليات.
@@ -181,11 +174,3 @@ public class SavePDFDocument
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 الآن بعد أن أصبحت لديك الأدوات والمعرفة، لماذا لا تبدأ تجربة Aspose.PDF لـ .NET اليوم؟
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

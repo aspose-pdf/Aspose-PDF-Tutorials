@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Watermerken uit PDF's extraheren met Aspose.PDF .NET
 
 ## Invoering
@@ -155,11 +148,3 @@ Ontdek de verdere mogelijkheden van Aspose.PDF door te experimenteren met andere
 - **Gratis proefperiode**: [Probeer Aspose.PDF gratis](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

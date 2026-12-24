@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir l'image comme arrière-plan de la page dans un fichier PDF
 
 ## Introduction
@@ -126,11 +120,3 @@ Supprimez simplement le BackgroundArtifact de la collection Artifacts de la page
 
 ### Puis-je ajouter du texte ou d’autres contenus sur l’arrière-plan ?
 Oui, l'image d'arrière-plan reste à l'arrière, ce qui vous permet d'ajouter du texte, des tableaux ou d'autres éléments par-dessus, tout comme les calques dans Photoshop.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

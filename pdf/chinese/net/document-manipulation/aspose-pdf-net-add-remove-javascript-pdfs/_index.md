@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 在 PDF 中添加和删除 JavaScript 函数
 
 ## 介绍
@@ -188,12 +181,3 @@ A5：虽然主要是为了交互，但您可以使用 JavaScript 来操作 PDF �
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/pdf/10)
 
 探索这些资源，加深您对 Aspose.PDF for .NET 的理解，并提升您的技能。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

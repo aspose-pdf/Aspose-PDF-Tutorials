@@ -7,12 +7,6 @@
 "weight": 360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 檔案中以正規表示式取代文本
 
 ## 介紹
@@ -147,11 +141,3 @@ Console.WriteLine("\nText replaced successfully based on a regular expression.\n
 
 ### 我可以替換 PDF 文件中的圖像嗎？
 是的，Aspose.PDF for .NET 也支援 PDF 文件中的影像替換和操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

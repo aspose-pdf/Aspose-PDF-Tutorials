@@ -7,12 +7,6 @@
 "weight": 440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 檔案中搜尋正規表示式
 
 ## 介紹
@@ -154,11 +148,3 @@ foreach (TextFragment textFragment in textFragmentCollection)
 
 ### 如果找不到模式，我該如何處理錯誤？
 如果沒有找到匹配項， `TextFragmentCollection` 將為空。您可以在循環遍歷結果之前透過簡單的檢查來處理這種情況。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

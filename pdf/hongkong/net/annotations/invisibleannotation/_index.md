@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF文件中的隱形註釋
 
 ## 介紹
@@ -124,11 +118,3 @@ Aspose.PDF 支援各種註釋，包括文字、連結、反白和圖章註釋等
 
 ### 如果我的 PDF 文件有多頁怎麼辦？  
 您可以在建立註釋時透過更改 `doc.Pages[1]` 到所需的頁面索引。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

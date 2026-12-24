@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में संरचना तत्व के बच्चों के तत्वों तक पहुंचें
-
 
 ## जावा का उपयोग करके पीडीएफ में स्ट्रक्चर एलिमेंट के चिल्ड्रन एलिमेंट तक पहुंचने का परिचय
 
@@ -125,11 +118,3 @@ Aspose.PDF for Java एक व्यावसायिक लाइब्रे�
 ### मैं Java के लिए Aspose.PDF के साथ काम करने के लिए और अधिक उदाहरण और संसाधन कहां पा सकता हूं?
 
 जावा के लिए Aspose.PDF का उपयोग करने के अतिरिक्त उदाहरण, दस्तावेज़ीकरण और संसाधनों के लिए, यहां जाएं [जावा के लिए Aspose.PDF दस्तावेज़](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

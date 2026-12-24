@@ -7,12 +7,6 @@
 "weight": 470
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Metin Segmentleri Sayfasını Ara
 
 ## giriiş
@@ -42,7 +36,6 @@ using System;
 ```
 
 Temel bilgileri tamamladıktan sonra adım adım rehberimize geçelim.
-
 
 ## Adım 1: PDF Belgesini Yükleyin
 
@@ -161,11 +154,3 @@ Evet, bir tane bulduğunuzda `TextFragment`, metin özelliklerini değiştirebil
 
 ### Bu yöntem şifreli PDF'ler için de geçerli mi?
 Evet, PDF'i doğru şifreyi kullanarak açtığınız sürece.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

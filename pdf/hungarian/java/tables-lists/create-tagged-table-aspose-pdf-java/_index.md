@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Akadálymentesített címkézett táblázatok létrehozása PDF-ekben az Aspose.PDF for Java használatával
 
 A hozzáférhető dokumentumok létrehozása elengedhetetlen annak biztosításához, hogy minden felhasználó – képességeitől függetlenül – hatékonyan tudjon interakcióba lépni a tartalommal. Ez az oktatóanyag végigvezeti Önt a címkézett PDF-ekben lévő táblázatok létrehozásán és konfigurálásán a hatékony Aspose.PDF for Java könyvtár használatával. A következő lépéseket követve megtudhatja, hogyan javíthatja a dokumentumok akadálymentesítését az Aspose.PDF robusztus funkcióinak kihasználásával.
@@ -233,11 +228,3 @@ document.save("AccessibleTaggedTable.pdf");
 ## Következtetés
 
 Ezzel az oktatóanyaggal megtanultad, hogyan hozhatsz létre akadálymentesített címkézett táblázatokat PDF-ekben az Aspose.PDF for Java használatával. Ez a folyamat nemcsak a dokumentumok használhatóságát javítja, hanem biztosítja az akadálymentesítési szabványoknak való megfelelést is.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

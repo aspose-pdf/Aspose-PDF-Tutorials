@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa tillgängliga taggade PDF-filer i Java med hjälp av Aspose.PDF
 
 ## Introduktion
@@ -188,11 +183,3 @@ Nästa steg inkluderar att experimentera med mer avancerade funktioner i Aspose.
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Aspose PDF-dokumentation](https://reference.aspose.com/pdf/java/)
 - **Ladda ner**Få tillgång till de senaste versionerna via [Aspose-utgåvor](https://releases.aspos)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

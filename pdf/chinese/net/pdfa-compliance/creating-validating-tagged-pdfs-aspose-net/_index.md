@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 创建并验证带标签的 PDF 以实现可访问性
 
 创建可访问的 PDF 文档对于屏幕阅读器兼容性至关重要，并符合 PDF/UA 等可访问性标准。本指南将帮助您使用 Aspose.PDF for .NET 创建带标签的 PDF 并验证其合规性，从而增强文档的可访问性。
@@ -180,11 +173,3 @@ Ensuring tagged PDFs comply with PDF/UA standards is vital for accessibility.
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 使用 Aspose.PDF for .NET 拥抱可访问的 PDF 并使您的内容被普遍理解！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.PDF Java: добавление и настройка таблиц в PDF-документах
 
 ## Введение
@@ -195,11 +190,3 @@ A: Используйте API для экспорта данных непоср�
 
 **В: Есть ли способ автоматизировать генерацию таблиц в пакетных процессах?**
 A: Да, вы можете создавать сценарии и автоматизировать эти задачи с помощью библиотек Java Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

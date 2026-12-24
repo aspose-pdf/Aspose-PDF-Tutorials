@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manipulasi PDF Menjadi Mudah: Panduan Aspose.PDF .NET
 
 Di era digital, penanganan berkas PDF sangat penting di berbagai industri, mulai dari penerbitan akademis hingga dokumentasi hukum. Dengan Aspose.PDF for .NET, Anda dapat memuat, menyimpan, dan menyesuaikan pengaturan tampilan dokumen dengan mudah. Tutorial ini akan memandu Anda dalam memuat dan menyimpan PDF, mengekstrak dimensi halaman, dan mengonfigurasi pembesaran halaman menggunakan Aspose.PDF for .NET.
@@ -163,12 +156,3 @@ Siap untuk melangkah ke tahap berikutnya? Pelajari lebih dalam dokumentasi Aspos
 - **Forum Dukungan**: [Dukungan Komunitas Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda dengan Aspose.PDF untuk .NET dan ubah cara Anda menangani PDF di aplikasi Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

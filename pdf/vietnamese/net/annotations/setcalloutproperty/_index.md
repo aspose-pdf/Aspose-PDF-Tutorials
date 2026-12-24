@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Thuộc Tính Callout Trong Tệp PDF
 
 ## Giới thiệu
@@ -160,11 +154,3 @@ Có, Aspose.PDF hỗ trợ nhiều loại chú thích khác nhau, bao gồm đá
 ### Nội dung văn bản phong phú có giới hạn ở HTML không?
 
 Các `RichText` Thuộc tính này hỗ trợ một tập hợp con của HTML, cho phép bạn đưa vào văn bản có kiểu và định dạng cơ bản.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

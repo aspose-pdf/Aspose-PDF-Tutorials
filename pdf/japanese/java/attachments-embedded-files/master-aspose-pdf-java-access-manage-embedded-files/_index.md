@@ -69,11 +69,6 @@ url: /ja/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-em
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose PDF for Javaで添付ファイルを抽出する方法
 
 ## はじめに
@@ -267,12 +262,3 @@ A: [Aspose's support forum](https://forum.aspose.com/c/pdf/10) を訪れるか�
 - [Aspose.PDF for Java を使用した PDF 埋め込み添付ファイルの作成方法 - 開発者ガイド](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Aspose.PDF for Java を使用した PDF 添付ファイルの効率的な削除方法](/pdf/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/)
 - [Aspose.PDF Java で PDF ポートフォリオから埋め込みファイルを抽出する方法](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

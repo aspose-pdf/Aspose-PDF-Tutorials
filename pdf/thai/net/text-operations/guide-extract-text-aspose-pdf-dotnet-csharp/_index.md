@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การแยกข้อความจาก PDF: คู่มือฉบับสมบูรณ์ในการใช้ Aspose.PDF สำหรับ .NET ใน C#
 
 ## การแนะนำ
@@ -155,12 +148,3 @@ File.WriteAllText(dataDir + "/output_out.txt", text);
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/pdf/net/) 
 
 เริ่มต้นการเดินทางเพื่อจัดการเอกสาร PDF อย่างมีประสิทธิภาพด้วย Aspose.PDF สำหรับ .NET สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

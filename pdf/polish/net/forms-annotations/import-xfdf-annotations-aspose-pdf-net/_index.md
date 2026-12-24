@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak importować adnotacje XFDF do plików PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -178,11 +171,3 @@ Gotowy, aby wykorzystać swoje nowe umiejętności w działaniu? Spróbuj wdroż
 - **Bezpłatna wersja próbna**:Wypróbuj funkcje za pomocą bezpłatnej wersji próbnej dostępnej pod adresem [Strona do pobrania](https://releases.aspose.com/pdf/net/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję na rozszerzone testy w [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:W przypadku pytań lub problemów odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.PDF .NET untuk Menambahkan dan Menyesuaikan Catatan Kaki dalam PDF
 
 Membuat dokumen PDF yang dinamis dan informatif sering kali memerlukan konteks atau referensi tambahan yang dapat diberikan oleh catatan kaki. Baik itu mengutip sumber, memberikan penjelasan, atau menambahkan data tambahan, catatan kaki merupakan elemen penting untuk dokumentasi terperinci. Tutorial ini akan memandu Anda melalui proses penggunaan **Aspose.PDF untuk .NET** untuk menambahkan dan menyesuaikan catatan kaki di PDF Anda dengan mudah.
@@ -232,11 +225,3 @@ Pertimbangkan untuk menjelajahi fitur lebih lanjut seperti menambahkan hyperlink
 ### Sumber Daya Tambahan
 - [Dokumentasi Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [Forum Komunitas Aspose](https://forum.aspose.com/c/pdf/9) untuk dukungan dan diskusi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

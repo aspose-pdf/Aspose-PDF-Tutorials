@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bradley algoritmus
 
 ## Bevezetés
@@ -161,11 +155,3 @@ Az 1bpp (1 bit pixelenként) azt jelenti, hogy a kép fekete-fehér lesz, minden
 
 ### Alkalmas a Bradley algoritmus OCR-re?
 Igen, a Bradley algoritmust gyakran használják az OCR előfeldolgozásban, mivel javítja a szöveg kontrasztját a beolvasott dokumentumokban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

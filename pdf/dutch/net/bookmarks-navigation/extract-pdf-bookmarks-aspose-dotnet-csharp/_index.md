@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-bladwijzers extraheren met Aspose.PDF voor .NET
 
 Welkom bij een uitgebreide handleiding over het extraheren van bladwijzers uit PDF-documenten met behulp van de Aspose.PDF-bibliotheek in C#. Deze tutorial is perfect voor ontwikkelaars die de documentverwerkingsmogelijkheden van hun applicatie willen verbeteren of voor iedereen die geïnteresseerd is in efficiënt documentbeheer.
@@ -161,12 +154,3 @@ Ontdek andere functies van Aspose.PDF, zoals bewerken of bladwijzers toevoegen, 
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Ontdek deze bronnen om uw begrip te verdiepen en uw implementatie van Aspose.PDF voor .NET te verbeteren. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

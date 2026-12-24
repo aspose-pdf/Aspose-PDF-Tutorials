@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에서 숨겨진 텍스트와 검색 가능한 텍스트를 구현하는 방법
 
 ## 소개
@@ -188,11 +181,3 @@ Aspose.PDF를 사용하여 .NET에서 PDF 작업을 수행할 때 성능을 최�
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET으로 여정을 시작하고 애플리케이션에서 PDF 조작의 모든 잠재력을 활용하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

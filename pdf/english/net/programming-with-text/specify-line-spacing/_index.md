@@ -7,12 +7,6 @@ weight: 510
 url: /net/programming-with-text/specify-line-spacing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specify Line Spacing In PDF File
 
 ## Introduction
@@ -154,11 +148,3 @@ Yes, for full functionality, you’ll need a license, which you can obtain [here
 
 ### How do I set the line spacing for multiple paragraphs?  
 You can apply `TextFormattingOptions` to each `TextFragment` or `TextParagraph` to control the spacing for multiple lines or paragraphs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

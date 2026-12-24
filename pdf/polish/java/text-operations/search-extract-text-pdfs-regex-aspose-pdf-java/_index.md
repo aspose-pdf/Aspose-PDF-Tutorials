@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyszukiwać i wyodrębniać tekst za pomocą wyrażeń regularnych w Aspose.PDF dla Java
 
 ## Wstęp
@@ -174,11 +169,3 @@ Chociaż Aspose.PDF jest potężny, niektóre złożone układy lub niestandardo
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Poeksperymentuj już dziś z Aspose.PDF dla Java i usprawnij przetwarzanie plików PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

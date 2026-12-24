@@ -46,11 +46,6 @@ url: /ar/java/digital-signatures/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية توقيع ملفات PDF باستخدام توقيعات Aspose.PDF for Java الرقمية
 
 في هذا الدليل ستكتشف **كيفية توقيع ملفات PDF** برمجياً باستخدام Aspose.PDF for Java. سواء كنت بحاجة لحماية العقود أو الفواتير أو أي مستند سري، فإن التوقيعات الرقمية تضمن الأصالة والintegrity. الدروس أدناه تُرشدك إلى إنشاء التوقيعات، تخصيص مظهرها، التحقق من التوقيعات، إضافة طوابع زمنية، والتحقق من صحة ملفات PDF الموقعة — جميعها مع أمثلة واضحة بلغة Java.
@@ -139,12 +134,3 @@ weight: 16
 - [إنشاء وتوقيع ملفات PDF باستخدام Aspose.PDF for Java: دليل شامل لتوقيعات الرقمية في Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [كيفية تنفيذ توقيعات PDF الرقمية المخصصة باستخدام Aspose.PDF for Java](/pdf/java/digital-signatures/custom-pdf-digital-signatures-aspose-java/)
 - [إخفاء موقع التوقيع في PDF باستخدام Java و Aspose.PDF](/pdf/java/digital-signatures/suppress-signature-location-pdf-java-aspose/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

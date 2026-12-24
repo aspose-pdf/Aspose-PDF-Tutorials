@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตรวจสอบและยืนยัน PDF
-
 
 ในแวดวงของเอกสาร PDF การรับรองความถูกต้องและความสมบูรณ์ของเอกสารถือเป็นสิ่งสำคัญที่สุด ชุดบทช่วยสอนที่เรานำเสนอเกี่ยวกับการตรวจสอบและยืนยัน PDF โดยใช้ Aspose.PDF สำหรับ Java จะช่วยให้คุณมีความเชี่ยวชาญในการตรวจสอบความถูกต้องของไฟล์ PDF ตรวจจับการเปลี่ยนแปลง และรับรองความสอดคล้องกับมาตรฐานอุตสาหกรรม บทช่วยสอนเหล่านี้เหมาะสำหรับนักพัฒนา ผู้เชี่ยวชาญด้านการรับรองคุณภาพ และใครก็ตามที่กังวลเกี่ยวกับความน่าเชื่อถือของเอกสาร PDF
 
@@ -33,11 +26,3 @@
 ## บทช่วยสอนการตรวจสอบและยืนยัน PDF
 ### [ตรวจสอบ PDF ใน Java](./validate-pdf-in-java/)
 เรียนรู้วิธีตรวจสอบเอกสาร PDF ใน Java โดยใช้ Aspose.PDF เพื่อให้แน่ใจว่าไฟล์ PDF ของคุณมีความสมบูรณ์และเป็นไปตามข้อกำหนด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

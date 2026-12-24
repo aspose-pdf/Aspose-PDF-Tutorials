@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσδιορισμός αλλαγής πίνακα σε αρχείο PDF
 
 ## Εισαγωγή
@@ -200,11 +194,3 @@ Console.WriteLine($"\nTable break determined successfully.\nFile saved at {dataD
 
 ### Πού μπορώ να αγοράσω τη βιβλιοθήκη Aspose.PDF;
 Μπορείτε να αγοράσετε τη βιβλιοθήκη από το [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

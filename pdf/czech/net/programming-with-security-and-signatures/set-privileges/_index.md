@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení oprávnění v souboru PDF
 
 ## Zavedení
@@ -137,11 +131,3 @@ Aspose.PDF podporuje různé algoritmy, včetně AES-128, AES-256 a RC4 (40bitov
 
 ### Existuje zkušební verze souboru Aspose.PDF?  
 Ano, můžete získat bezplatnou zkušební verzi od [Zkušební verze PDF Aspose zdarma](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

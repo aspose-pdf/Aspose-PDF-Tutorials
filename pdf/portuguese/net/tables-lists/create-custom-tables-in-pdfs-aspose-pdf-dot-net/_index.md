@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar tabelas personalizadas em PDFs usando Aspose.PDF .NET
 ## Introdução
 Criar documentos PDF com aparência profissional programaticamente é essencial no mundo digital de hoje. Seja gerando relatórios, faturas ou qualquer documento que exija apresentação estruturada de dados, ter as ferramentas certas faz toda a diferença. **Aspose.PDF para .NET** simplifica a criação e manipulação de PDF com facilidade.
@@ -136,11 +129,3 @@ Verifique o Aspose [fórum de suporte](https://forum.aspose.com/c/pdf/10) para s
 - **Comprar:** [Compre Aspose.PDF](https://purchase.aspose.com/buy)
 - **Teste gratuito:** [Iniciar teste gratuito](https://releases.aspose.com/pdf/net/)
 - **Licença temporária:** [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

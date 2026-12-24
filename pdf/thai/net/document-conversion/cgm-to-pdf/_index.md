@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงไฟล์ CGM เป็น PDF
 
 ## การแนะนำ
@@ -109,11 +103,3 @@ CGM ย่อมาจาก Computer Graphics Metafile ซึ่งเป็น
 
 ### ฉันจะซื้อใบอนุญาตสำหรับ Aspose.PDF ได้อย่างไร
 คุณสามารถซื้อใบอนุญาตได้จาก [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

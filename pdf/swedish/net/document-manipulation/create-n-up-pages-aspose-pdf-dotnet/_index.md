@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa N-upp-sidor i .NET med hjälp av Aspose.PDF
 
 ## Introduktion
@@ -183,11 +176,3 @@ Redo att omsätta denna kunskap i praktiken? Fördjupa dig genom att utforska [A
 - Gratis provperiod: [Kom igång](https://releases.aspose.com/pdf/net/)
 - Tillfällig licens: [Begär här](https://purchase.aspose.com/temporary-license/)
 - Stöd: [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

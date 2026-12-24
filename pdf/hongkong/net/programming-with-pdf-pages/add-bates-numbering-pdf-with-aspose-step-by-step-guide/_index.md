@@ -46,10 +46,6 @@ title: 使用 Aspose 為 PDF 添加 Bates 編號 – 步驟教學
 url: /zh-hant/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 為 PDF 添加 bates 編號 – 步驟指南
 
 使用 Aspose.Pdf 為 PDF 添加 bates 編號一旦了解核心步驟就相當簡單。如果您還需要添加空白頁 PDF 或以程式方式產生 PDF，本指南將涵蓋所有需求。
@@ -263,8 +259,3 @@ Document pdfDocument = new Document("input.pdf");
 - [如何使用 Aspose.PDF for .NET 為 PDF 添加與自訂頁碼 | 文件操作指南](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [如何使用 Aspose.PDF for .NET 在 PDF 結尾添加空白頁 | 步驟指南](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [使用 Aspose.PDF 建立 PDF 文件 – 添加頁面、圖形與儲存](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

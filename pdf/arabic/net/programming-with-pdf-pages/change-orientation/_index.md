@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير التوجه
 
 ## مقدمة
@@ -143,11 +137,3 @@ System.Console.WriteLine("\nPage orientation changed successfully.\nFile saved a
 
 ### هل يمكنني التراجع عن التغييرات بعد حفظها؟  
 بمجرد حفظ المستند، تصبح التغييرات دائمة. تأكد من العمل على نسخة أو الاحتفاظ بنسخة احتياطية من الملف الأصلي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

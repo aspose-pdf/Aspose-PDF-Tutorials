@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crie documentos PDF visualmente atraentes com realces de borda usando Aspose.PDF .NET
 ## Introdução
 No mundo digital de hoje, criar documentos estruturados e visualmente atraentes é essencial para uma comunicação eficaz. Seja preparando relatórios, faturas ou apresentações, garantir que seu conteúdo se destaque é fundamental. Com a biblioteca Aspose.PDF .NET, você pode extrair parágrafos de PDFs e destacá-los com bordas personalizadas, tornando seus documentos mais envolventes e profissionais. Este tutorial guiará você na implementação desse recurso usando C#.
@@ -153,11 +146,3 @@ R5: Com certeza. Você pode exportar o PDF modificado ou integrá-lo a aplicativ
 - Desenhar bordas ao redor do texto
 - Personalizar a aparência do PDF
 - Manipulação eficiente de PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

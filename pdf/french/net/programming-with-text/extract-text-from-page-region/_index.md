@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire le texte d'une zone de page dans un fichier PDF
 
 ## Introduction
@@ -131,11 +125,3 @@ Oui, vous pouvez utiliser `TextFragmentAbsorber` pour l'extraction de texte bas�
 
 ### Comment extraire du texte d'un PDF crypté ?
 Vous devrez d'abord décrypter le PDF en fournissant le mot de passe correct, puis procéder à l'extraction du texte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

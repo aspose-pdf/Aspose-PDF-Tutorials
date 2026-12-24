@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση αχρησιμοποίητων ροών σε αρχείο PDF
 
 ## Εισαγωγή
@@ -27,7 +21,6 @@
 2. .NET Framework: Βεβαιωθείτε ότι έχετε εγκαταστήσει το .NET framework. Το Aspose.PDF για .NET λειτουργεί άψογα με διάφορες εκδόσεις του .NET.
 3. Βασική Κατανόηση της C#: Θα πρέπει να έχετε βασική κατανόηση της C# και του αντικειμενοστρεφούς προγραμματισμού για να την παρακολουθείτε μαζί με τα αποσπάσματα κώδικα και τις εξηγήσεις.
 4. Προσωρινή Άδεια (Προαιρετική): Για προηγμένες λειτουργίες χωρίς περιορισμούς, μπορείτε να ζητήσετε μια [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/).
-
 
 ## Εισαγωγή πακέτων
 
@@ -116,11 +109,3 @@ pdfDocument.Save(dataDir);
 
 ### Πώς μπορώ να αποκτήσω προσωρινή άδεια οδήγησης;
 Μπορείτε εύκολα να ζητήσετε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) για να δοκιμάσετε όλες τις δυνατότητες του Aspose.PDF για .NET πριν κάνετε μια αγορά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

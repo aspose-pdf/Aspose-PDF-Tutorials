@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF RGB konvertálása szürkeárnyalatosra az Aspose.PDF for Java használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -154,11 +149,3 @@ Az Aspose.PDF fájllal kapcsolatos további információkért és eszközökért
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/pdf/10)
 
 Ezt az útmutatót követve hatékonyan konvertálhatod RGB-ből szürkeárnyalatossá PDF-fájljaidat az Aspose.PDF for Java segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

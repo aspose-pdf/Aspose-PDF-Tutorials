@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Sayfası Verilerini Tabloya Aktar
 
 ## giriiş
@@ -201,11 +195,3 @@ Evet, Aspose.Cells büyük Excel dosyalarını etkili bir şekilde işleyecek ş
 
 ### PDF'e nasıl daha fazla sayfa ekleyebilirim?
 Kullanabilirsiniz `pdfDocument.Pages.Add()` İhtiyacınız kadar sayfa ekleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

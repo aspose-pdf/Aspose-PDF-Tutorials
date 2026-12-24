@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine a edição de formulários PDF com Aspose.PDF para Java
 
 ## Introdução
@@ -171,11 +166,3 @@ Agora você domina o carregamento, a modificação e o salvamento de formulário
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
 
 Comece a aprimorar seus aplicativos Java com o Aspose.PDF hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

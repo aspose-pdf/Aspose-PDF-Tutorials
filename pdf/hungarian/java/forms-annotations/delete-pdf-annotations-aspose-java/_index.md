@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-jegyzetek törlése az Aspose.PDF for Java használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -130,11 +125,3 @@ Az útmutató követésével megtanultad, hogyan távolíthatsz el hatékonyan m
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 További tanulásért és segítségért nyugodtan böngészd át ezeket az anyagokat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

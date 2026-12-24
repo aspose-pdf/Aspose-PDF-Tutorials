@@ -26,10 +26,6 @@ title: Проверка цифровой подписи PDF в C# — полн�
 url: /ru/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверка цифровой подписи PDF в C# – Полное руководство
 
 Когда‑то вам нужно было **проверить цифровую подпись PDF**, но вы не знали, с чего начать? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно убедиться, что подписанный PDF по‑прежнему надёжен, особенно когда документ проходит через несколько систем.  
@@ -273,8 +269,3 @@ Log.Information("Signature {Name} status: {Status}", sigName, compromised ? "Com
 ---
 
 ![Схема проверки цифровой подписи PDF](verify-pdf-signature.png "Проверка цифровой подписи PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

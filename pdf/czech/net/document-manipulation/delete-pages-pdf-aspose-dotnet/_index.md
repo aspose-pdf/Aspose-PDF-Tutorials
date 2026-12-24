@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak efektivně odstranit konkrétní stránky z PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -170,12 +163,3 @@ Neváhejte a zkuste toto řešení implementovat do své další .NET aplikace!
 - **Fórum podpory**: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 S těmito zdroji jste dobře vybaveni k tomu, abyste mohli začít používat Aspose.PDF pro .NET ve svých projektech. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Semua Teks Dalam File PDF
 
 ## Perkenalan
@@ -148,11 +142,3 @@ Ya! Anda dapat memulai dengan uji coba gratis yang tersedia [Di Sini](https://re
 
 ### Di mana saya dapat membeli Aspose.PDF?
 Kamu bisa membelinya [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

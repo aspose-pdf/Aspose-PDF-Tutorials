@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose Pdf 建立 A1 版 PDF
 
 ## 介紹
@@ -134,11 +128,3 @@ PDF/A-1 是專為長期保存文件而設計的標準化格式，可確保文件
 
 ### 使用 PDF/A-1 有哪些好處？  
 PDF/A-1 確保文件完整性，被廣泛接受用於存檔，並確保您的文件在將來仍然可存取。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xoay văn bản bằng cách sử dụng đoạn văn bản và đoạn văn
 
 ## Giới thiệu
@@ -191,11 +185,3 @@ Bạn có thể xoay văn bản bằng cách thiết lập `Rotation` tài sản
 ### Tôi có thể tìm hỗ trợ cho Aspose.PDF ở đâu?
 
 Để được hỗ trợ hoặc thắc mắc, bạn có thể truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

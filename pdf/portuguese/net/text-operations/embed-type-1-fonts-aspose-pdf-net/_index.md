@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Incorporando fontes Tipo 1 em PDFs usando Aspose.PDF .NET
 
 ## Introdução
@@ -175,12 +168,3 @@ Pronto para levar suas habilidades de processamento de PDF para o próximo níve
 - **Apoiar**: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Embarque hoje mesmo em sua jornada para dominar o Aspose.PDF para .NET e assuma o controle total de suas necessidades de processamento de documentos!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

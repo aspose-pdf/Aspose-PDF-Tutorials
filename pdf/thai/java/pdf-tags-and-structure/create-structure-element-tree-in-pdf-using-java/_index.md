@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างโครงสร้างองค์ประกอบต้นไม้ใน PDF โดยใช้ Java
 
 ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับขั้นตอนการสร้าง Structure Element Tree ในเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ Java Structure Element Tree เป็นสิ่งสำคัญสำหรับการสร้างเอกสาร PDF ให้เข้าถึงได้และมีโครงสร้างที่ดี โดยเฉพาะสำหรับผู้ใช้ที่มีความบกพร่องทางสายตาซึ่งต้องใช้โปรแกรมอ่านหน้าจอ เราจะให้คำแนะนำแบบทีละขั้นตอนและโค้ดต้นฉบับของ Java แก่คุณเพื่อให้บรรลุสิ่งนี้
@@ -105,11 +99,3 @@ pdfDocument.save("output.pdf");
 ### แนวทางปฏิบัติที่ดีที่สุดในการสร้างเอกสาร PDF ที่สามารถเข้าถึงได้มีอะไรบ้าง
 
 แนวทางปฏิบัติที่ดีบางประการได้แก่ การเพิ่มข้อความทางเลือกลงในรูปภาพ การใช้โครงสร้างหัวเรื่องที่เหมาะสม การจัดเตรียมลิงก์ที่อธิบาย และการทำให้แน่ใจว่ามีลำดับการอ่านเนื้อหาอย่างมีเหตุผล
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

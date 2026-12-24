@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak mevcut PDF'deki Tabloları düzenleyin
-
 
 ## Java kullanarak Mevcut PDF'deki Tabloları İşleme Girişi
 
@@ -140,11 +133,3 @@ Evet, Java için Aspose.PDF, birleştirilmiş hücrelerle karmaşık tablolar ol
 ### Aspose.PDF for Java, PDF tablolarının diğer formatlara aktarılmasını destekliyor mu?
 
 Evet, Aspose.PDF for Java, PDF tablolarını Excel ve CSV gibi diğer biçimlere aktarmayı destekler. Tablo verilerini daha fazla analiz veya işleme için bu biçimlere dönüştürebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer des rectangles transparents dans un fichier PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -187,12 +180,3 @@ Un essai gratuit est disponible. Pour un accès complet, pensez à acheter une l
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 En maîtrisant ces techniques, vous serez sur la bonne voie pour créer des documents PDF dynamiques et visuellement riches. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับทรัพยากรของคำอธิบายประกอบ
 
 ## การแนะนำ
@@ -195,11 +189,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่อ
 
 ### ฉันสามารถซื้อ Aspose.PDF โดยตรงได้หรือไม่?
 แน่นอนค่ะ! สามารถซื้อสินค้าได้ผ่านทาง [หน้าการซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงฟอร์ม XFA แบบไดนามิกเป็น AcroForm มาตรฐานใน PDF
-
 
 ## บทนำสู่การแปลงฟอร์ม XFA แบบไดนามิกเป็น AcroForm มาตรฐานใน PDF
 
@@ -94,11 +87,3 @@ pdfDocument.save(dataDir + "output.pdf");
 ### ฉันสามารถดาวน์โหลด Aspose.PDF สำหรับ Java ได้ที่ไหน
 
 คุณสามารถดาวน์โหลดไลบรารี Aspose.PDF สำหรับ Java ได้จาก [ลิงค์นี้](https://releases-aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

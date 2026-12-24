@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF A1 ด้วย Aspose Pdf
 
 ## การแนะนำ
@@ -134,11 +128,3 @@ PDF/A-1 เป็นรูปแบบมาตรฐานที่ออกแ
 
 ### PDF/A-1 มีประโยชน์อะไรบ้าง?  
 PDF/A-1 รับประกันความสมบูรณ์ของเอกสาร เป็นที่ยอมรับอย่างกว้างขวางในการจัดเก็บถาวร และทำให้แน่ใจว่าเอกสารของคุณยังคงสามารถเข้าถึงได้ในอนาคต
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

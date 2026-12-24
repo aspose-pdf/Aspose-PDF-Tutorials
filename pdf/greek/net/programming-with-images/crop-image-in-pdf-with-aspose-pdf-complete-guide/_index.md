@@ -43,10 +43,6 @@ title: Περικοπή εικόνας σε PDF με το Aspose.PDF – Πλή�
 url: /el/net/programming-with-images/crop-image-in-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κόψιμο εικόνας σε PDF με Aspose.PDF – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **crop image in PDF** χωρίς να βγείτε από έναν επεξεργαστή γραφικών; Δεν είστε μόνος/μόνη. Σε πολλές αναφορές, τιμολόγια ή e‑books χρειάζεστε μόνο ένα κομμάτι μιας εικόνας — ίσως τη γωνία του λογότυπου ή ένα τμήμα διαγράμματος — και θέλετε να το έχετε απευθείας μέσα στο PDF.  
@@ -257,8 +253,3 @@ namespace CropImageInPdfDemo
 - [Πώς να Ορίσετε το Μέγεθος Εικόνας σε PDF Χρησιμοποιώντας Aspose.PDF για .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
 - [Πώς να Προσθέσετε Σφραγίδα Εικόνας σε PDF Χρησιμοποιώντας Aspose.PDF για .NET&#58; Ένας Πλήρης Οδηγός](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Πώς να Εξάγετε Πληροφορίες Εικόνας από PDFs Χρησιμοποιώντας Aspose.PDF για .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

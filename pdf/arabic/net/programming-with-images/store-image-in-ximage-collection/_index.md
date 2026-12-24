@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخزين الصورة في مجموعة XImage
 
 ## مقدمة
@@ -169,11 +163,3 @@ document.Save(dataDir + "FlateDecodeCompression.pdf");
 
 ### هل هناك طريقة لتطبيق الضغط على الصور المضافة إلى ملف PDF؟
 نعم، عند إضافة الصور إلى ملف PDF، يمكنك تحديد نوع مرشح الصورة لاستخدام طرق الضغط مثل Flate.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

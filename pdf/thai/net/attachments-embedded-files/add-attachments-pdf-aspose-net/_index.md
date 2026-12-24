@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มไฟล์แนบในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET ใน C#
 
 ในโลกดิจิทัล การจัดการเอกสารอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับทั้งการใช้งานส่วนตัวและการทำงาน นักพัฒนาซอฟต์แวร์มักเผชิญกับความท้าทายเมื่อเพิ่มไฟล์แนบในไฟล์ PDF โดยไม่ต้องพึ่งพาซอฟต์แวร์ของบริษัทอื่น เช่น Adobe Acrobat บทช่วยสอนนี้สาธิตวิธีการเพิ่มไฟล์แนบในไฟล์ PDF โดยใช้โปรแกรม Aspose.PDF สำหรับไลบรารี .NET ใน C# เพื่อปรับปรุงกระบวนการจัดการเอกสารของคุณ
@@ -160,12 +153,3 @@ contentEditor.Save(dataDir + "AddAttachment-Stream_out.pdf");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 คู่มือนี้ควรเป็นจุดเริ่มต้นที่ครอบคลุมสำหรับผู้ที่ต้องการปรับปรุงความสามารถในการจัดการ PDF โดยใช้ Aspose.PDF ใน .NET ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

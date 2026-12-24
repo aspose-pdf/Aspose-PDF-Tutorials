@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.PDF .NET для доступных PDF-файлов: проверка и обработка документов PDF/UA-1
 
 ## Введение
@@ -185,11 +178,3 @@ A5: Aspose.PDF предлагает обширные API-интерфейсы, �
 - **Форум поддержки:** [Поддержка сообщества Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Начните свой путь к доступному и эффективному управлению PDF-файлами с помощью Aspose.PDF для .NET, гарантируя создание инклюзивного цифрового опыта.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

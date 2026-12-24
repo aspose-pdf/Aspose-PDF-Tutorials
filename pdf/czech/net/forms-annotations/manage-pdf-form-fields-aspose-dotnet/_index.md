@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidávat a extrahovat pole formulářů PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -184,11 +177,3 @@ Zkontrolujte, zda je PDF správně naformátován, a ujistěte se, že jsou nast
 - **Podpora:** [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu k zvládnutí manipulace s PDF s Aspose.PDF pro .NET a odemkněte potenciál automatizovaného zpracování dokumentů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

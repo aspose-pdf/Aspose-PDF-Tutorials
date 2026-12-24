@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte PDF s tagovaným textem v Javě
-
 
 ## Úvod do vytváření PDF s tagovaným textem v Javě
 
@@ -95,11 +88,3 @@ Aspose.PDF pro Javu je komerční knihovna, která ale nabízí zkušební verzi
 ### Kde najdu další zdroje a dokumentaci k Aspose.PDF pro Javu?
 
 Komplexní dokumentaci a reference k souboru Aspose.PDF pro Javu naleznete na stránkách společnosti Aspose. [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

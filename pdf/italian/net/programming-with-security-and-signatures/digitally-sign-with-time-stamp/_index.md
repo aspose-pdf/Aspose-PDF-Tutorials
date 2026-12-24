@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Firma digitale con marca temporale nel file PDF
 
 ## Introduzione
@@ -149,11 +143,3 @@ Se la password è errata riceverai un'eccezione, quindi assicurati di averla ins
 
 ### Posso rendere invisibile la firma?  
 Sì, puoi passare `false` al `Sign` parametro visibility del metodo per rendere invisibile la firma.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

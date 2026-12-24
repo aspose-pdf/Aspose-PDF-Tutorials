@@ -28,10 +28,6 @@ title: Aspose.Pdfでタグ付きPDFを編集する方法 – 完全ガイド
 url: /ja/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf を使用したタグ付き PDF の編集方法 – 完全ガイド
 
 タグ付き PDF を構造を壊さずに **編集する方法** を考えたことはありますか？ 隠しノートを挿入したり、アクセシビリティタグを調整したり、単にコンプライアンスのためにテキストの位置を変更したりしたいかもしれません。どんなケースでも、ここが正解です。このチュートリアルでは **Aspose.Pdf** を使った実践的な例を通じて、*タグ付き PDF 編集* の要点を、文書の論理的な流れを保ったまま解説します。
@@ -213,8 +209,3 @@ class TaggedPdfEditor
 - [Aspose.PDF を使用した .NET で画像付きタグ付き PDF の作成方法](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
 - [Aspose.PDF for .NET を使用したタグ付き PDF の作成: 上級ガイド](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [Aspose.PDF for .NET を使用したタグ付き PDF の作成: アクセシビリティ強化](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stylizační prvek tabulky v PDF pomocí Javy
-
 
 ## Zavedení
 
@@ -147,11 +140,3 @@ Ano, Aspose.PDF pro Javu je kompatibilní s různými integrovanými vývojovým
 ### Kde najdu další dokumentaci k Aspose.PDF pro Javu?
 
 Podrobnou dokumentaci a reference API pro soubor Aspose.PDF pro Javu naleznete na adrese [Aspose.PDF pro dokumentaci k Javě](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

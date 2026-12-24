@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF 操作をマスターする: Aspose.PDF for Java を使用してメタデータを抽出し、暗号化を検証する
 
 ## 導入
@@ -185,11 +180,3 @@ Aspose.PDF for Javaを使用したメタデータの抽出と暗号化の検証�
 - **無料トライアル:** 無料トライアルで機能をお試しください [無料トライアルページ](https://releases.aspose.com/pdf/java/)
 
 これらのソリューションをぜひご自身のプロジェクトで探求し、実装してみてください。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

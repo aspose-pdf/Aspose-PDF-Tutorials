@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo eliminar todas las anotaciones de PDF con Aspose.PDF para .NET en C#
 
 ## Introducción
@@ -187,11 +180,3 @@ Te animamos a que pruebes estas soluciones y explores más funciones de Aspose.P
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Siguiendo esta guía, podrá administrar y optimizar de manera eficiente sus procesos de anotación de PDF con Aspose.PDF para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

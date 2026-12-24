@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creare e riempire rettangoli nei PDF utilizzando Aspose.PDF per .NET: una guida passo passo
 
 ## Introduzione
@@ -183,11 +176,3 @@ A5: Utilizza le funzionalità PDF standard e testa i tuoi documenti in diversi v
 ## Risorse
 - **Documentazione:** [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)
 - **Scarica la libreria:** [Rilascia Aspose.PDF per .NET](https://releases.aspose.com/pdf/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

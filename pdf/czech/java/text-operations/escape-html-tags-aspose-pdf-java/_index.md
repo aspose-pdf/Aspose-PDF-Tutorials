@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak uniknout HTML tagům a speciálním znakům pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -149,11 +144,3 @@ Chcete-li si vylepšit dovednosti s Aspose.PDF pro Javu, prozkoumejte další fu
 - **Nákup nebo bezplatná zkušební verze**Zjistěte více o získání licence prostřednictvím [Nákup Aspose](https://purchase.aspose.com/buy) a začněte s [Bezplatná zkušební verze](https://releases.aspose.com/pdf/java/).
 
 Pokud máte jakékoli dotazy, kontaktujte nás prostřednictvím [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-annotaties exporteren met Aspose.PDF .NET
 
 **Exporteer PDF-annotaties efficiënt met Aspose.PDF .NET**
@@ -163,12 +156,3 @@ Ervoor zorgen `SetLicense` wordt aangeroepen vóór bewerkingen en controleert h
 - **Licentie kopen**: [Nu kopen](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Ontvang uw gratis proefperiode](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tối ưu hóa hình ảnh PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -186,11 +179,3 @@ Sử dụng các kỹ thuật đo thời gian như được trình bày trong h�
 - **Dùng thử miễn phí**: [Dùng thử miễn phí Aspose PDF](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

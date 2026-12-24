@@ -43,10 +43,6 @@ title: Aspose.PDF के साथ PDF में छवि को क्रॉ�
 url: /hi/net/programming-with-images/crop-image-in-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF में इमेज को क्रॉप करें – Aspose.PDF के साथ पूरा गाइड
 
 क्या आपने कभी सोचा है कि **PDF में इमेज को क्रॉप** कैसे किया जाए बिना किसी ग्राफ़िक्स एडिटर के? आप अकेले नहीं हैं। कई रिपोर्ट, इनवॉइस या ई‑बुक्स में आपको सिर्फ एक हिस्से की ज़रूरत होती है—शायद लोगो का कोना या चार्ट का टुकड़ा—और आप इसे सीधे PDF में चाहते हैं।  
@@ -257,8 +253,3 @@ namespace CropImageInPdfDemo
 - [Aspose.PDF for .NET का उपयोग करके PDF में इमेज साइज सेट करना](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
 - [Aspose.PDF for .NET का उपयोग करके PDF में इमेज स्टैम्प जोड़ना: एक व्यापक गाइड](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Aspose.PDF for .NET का उपयोग करके PDFs से इमेज जानकारी निकालना](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

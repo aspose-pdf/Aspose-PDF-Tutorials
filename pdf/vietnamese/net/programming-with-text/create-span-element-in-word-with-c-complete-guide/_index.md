@@ -43,10 +43,6 @@ title: Tạo phần tử Span trong Word bằng C# – Hướng dẫn chi tiết
 url: /vi/net/programming-with-text/create-span-element-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Phần tử Span trong Word bằng C# – Hướng dẫn Đầy đủ
 
 Bạn đã bao giờ cần **tạo phần tử span** trong tài liệu Word nhưng không biết bắt đầu từ đâu? Bạn không cô đơn—nhiều nhà phát triển gặp khó khăn này khi lần đầu khám phá việc thao tác Word bằng mã. Trong hướng dẫn này, chúng ta sẽ đi qua **cách thêm span**, định vị nó một cách chính xác, và thậm chí gắn một thẻ tùy chỉnh, tất cả bằng mã C# sạch sẽ.
@@ -211,8 +207,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Thêm Phần tử Cấu trúc vào Phần tử trong PDF bằng Java](/pdf/english/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
 - [Cách Thêm Văn bản vào PDF bằng Aspose.PDF for Java: Hướng dẫn Toàn diện](/pdf/english/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
 - [Cách Thêm Dấu Văn bản vào PDF bằng Aspose.PDF for Java](/pdf/english/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

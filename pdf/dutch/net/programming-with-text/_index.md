@@ -6,12 +6,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmeren met tekst
 
 De tutorials "Programmeren met tekst" van Aspose.PDF voor .NET bieden een uitgebreide reeks instructies voor het werken met tekst in uw PDF-documenten. U leert hoe u tekst toevoegt, opmaakt met lettertypen en stijlen, bestaande content bewerkt en tekstuele informatie extraheert. De tutorials behandelen ook geavanceerde onderwerpen zoals het beheren van uitlijningen, teksttabellen en trefwoordenonderzoek. Deze stapsgewijze bronnen helpen u alle aspecten van het bewerken van tekst met Aspose.PDF voor .NET onder de knie te krijgen.
@@ -78,11 +72,3 @@ De tutorials "Programmeren met tekst" van Aspose.PDF voor .NET bieden een uitgeb
 | [Bates-nummers toevoegen aan PDF met Aspose.PDF in C#](./add-bates-numbering-to-pdf-using-aspose-pdf-in-c/) | Leer hoe u Bates-nummers aan PDF-documenten kunt toevoegen met Aspose.PDF voor .NET in C#. |
 | [Hoe maak je een OpenAI-client en genereer je een PDF-samenvatting in C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/) | Leer hoe je een OpenAI-client instelt en met Aspose.PDF een PDF-samenvatting genereert in C#. |
 | [Hoe maak je een OpenAI-client en een PDF samenvatten met AI](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Leer hoe je een OpenAI-client maakt en een PDF samenvat met AI in Aspose.PDF voor .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

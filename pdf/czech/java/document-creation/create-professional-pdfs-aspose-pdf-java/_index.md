@@ -49,10 +49,6 @@ url: /cs/java/document-creation/create-professional-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit vlastní velikost PDF stránky pomocí Aspose.PDF pro Java
 
 ## Úvod
@@ -312,12 +308,3 @@ Pro další otázky nebo podrobnější návod navštivte [fórum podpory Aspose
 - [Mistrovství tvorby a přizpůsobení PDF s Aspose.PDF pro Java: Vytvářejte vlastní PDF bez námahy](/pdf/java/document-creation/aspose-pdf-java-create-custom-pdfs/)
 - [Jak přidat číslování stránek do PDF pomocí Aspose.PDF pro Java: Kompletní průvodce](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
 - [Komplexní průvodce: Vytvářejte a stylujte PDF s Aspose.PDF pro Java](/pdf/java/document-creation/create-style-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

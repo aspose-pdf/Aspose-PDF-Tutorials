@@ -26,10 +26,6 @@ title: Πώς να αποκρύψετε PDF σε C# – Απόκρυψη κει�
 url: /el/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαγράψετε PDF σε C# – Απόκρυψη κειμένου PDF & Αφαίρεση περιεχομένου PDF
 
 Έχετε αναρωτηθεί ποτέ **πώς να διαγράψετε pdf** χωρίς να ξοδεύετε ώρες παίζοντας με εργαλεία τρίτων; Δεν είστε μόνοι. Σε πολλά έργα με αυστηρές απαιτήσεις συμμόρφωσης χρειάζεται να αποκρύψετε κείμενο pdf, να αφαιρέσετε εμπιστευτικά δεδομένα, και να διατηρήσετε το υπόλοιπο του εγγράφου ανέπαφο.
@@ -212,8 +208,3 @@ class Program
 Δοκιμάστε το στα δικά σας αρχεία, πειραματιστείτε με πολλαπλά ορθογώνια, και ίσως αυτοματοποιήσετε τη διαδικασία για δέσμες διαγραφής. Αν αντιμετωπίσετε προβλήματα, αφήστε ένα σχόλιο παρακάτω – καλή προγραμματιστική!
 
 ![παράδειγμα πώς να διαγράψετε pdf](redaction-example.png){: .align-center alt="παράδειγμα πώς να διαγράψετε pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

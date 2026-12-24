@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Veilige licentie in PDF-bestand
 
 ## Invoering
@@ -68,7 +62,6 @@ using (Stream zip = new SecureLicense().GetType().Assembly.GetManifestResourceSt
 }
 ```
 
-
 - Stream zip: Deze regel initialiseert een stream om het licentiebestand te lezen dat in de assembly is ingesloten.
 - ZipFile zf: Hier maken we een nieuw exemplaar van `ZipFile` om de inhoud van het zip-bestand te lezen.
 - MemoryStream ms: Deze geheugenstroom bevat het uitgepakte licentiebestand.
@@ -121,11 +114,3 @@ De documentatie is te vinden op [Aspose PDF-documentatie](https://reference.aspo
 
 ### Wat moet ik doen als ik problemen ondervind met mijn licentie?
 Als u problemen ondervindt, kunt u hulp zoeken bij de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

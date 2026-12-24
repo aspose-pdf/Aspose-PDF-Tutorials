@@ -41,10 +41,6 @@ title: Πώς να υπογράψετε PDF με πιστοποιητικό – 
 url: /el/net/digital-signatures/how-to-sign-pdf-using-certificate-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Υπογράψετε PDF με Πιστοποιητικό – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να υπογράψετε pdf με πιστοποιητικό** χωρίς να παλεύετε με ασαφή εργαλεία γραμμής εντολών; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να ενσωματώσουν μια αξιόπιστη ψηφιακή υπογραφή σε ένα PDF—συμβόλαια, τιμολόγια ή αναφορές συμμόρφωσης—και θέλουν έναν καθαρό, προγραμματιζόμενο τρόπο για να το κάνουν.  
@@ -247,7 +243,6 @@ Console.WriteLine(isValid ? "Signature is valid." : "Signature failed validation
 
 ![πώς να υπογράψετε pdf με πιστοποιητικό](/images/how-to-sign-pdf-using-certificate.png "πώς να υπογράψετε pdf με πιστοποιητικό")
 
-
 ## Τι Θα Πρέπει Να Μάθετε Στη Σειρά;
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
@@ -255,8 +250,3 @@ Console.WriteLine(isValid ? "Signature is valid." : "Signature failed validation
 - [Πώς να Υπογράψετε Ψηφιακά PDFs Χρησιμοποιώντας Aspose.PDF για .NET: Ένας Πλήρης Οδηγός](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
 - [Πώς να Υπογράψετε Ψηφιακά PDFs με Χρονικές Σφραγίδες χρησιμοποιώντας Aspose.PDF .NET | Οδηγός Ασφαλείας & Δικαιωμάτων](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
 - [Ψηφιακή Υπογραφή PDF με Προσαρμοσμένη Εμφάνιση Χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o estilo de tabelas em PDFs marcados com Aspose.PDF para .NET: um guia completo
 ## Introdução
 Criar documentos PDF visualmente atraentes e acessíveis é essencial, especialmente ao lidar com dados complexos, como tabelas. Criar tabelas estilizadas que sejam esteticamente agradáveis e compatíveis com os padrões de acessibilidade pode ser desafiador. Este tutorial orienta você na criação de células de tabela estilizadas em PDFs marcados usando o Aspose.PDF para .NET — uma ferramenta poderosa projetada para tornar essa tarefa simples e eficiente.
@@ -189,11 +182,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ## Conclusão
 Este guia oferece uma abordagem abrangente para estilizar tabelas em PDFs marcados usando o Aspose.PDF para .NET. Seguindo essas etapas, você pode aprimorar a estética e a acessibilidade dos seus documentos PDF, garantindo a conformidade com os padrões do setor, como PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ek Bilgilerini Al
-
 
 ## giriiş
 
@@ -89,11 +82,3 @@ Java için Aspose.PDF, PDF, resimler, belgeler ve daha fazlası dahil olmak üze
 ### PDF'e yeni ekler nasıl ekleyebilirim?
 
 Bir PDF belgesine eklentileri şu şekilde ekleyebilirsiniz: `AttachmentCollection.add()` yöntem. Sadece ekin adını, açıklamasını ve içeriğini sağlayın, böylece belgeye eklenecektir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

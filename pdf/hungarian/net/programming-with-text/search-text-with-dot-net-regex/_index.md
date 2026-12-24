@@ -7,12 +7,6 @@
 "weight": 480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg keresése Dot Net regex segítségével
 
 ## Bevezetés
@@ -160,11 +154,3 @@ A támogatást a következő címen veheti igénybe: [Aspose PDF Fórum](https:/
 
 ### Van elérhető próbaverzió az Aspose.PDF-hez?
 Igen, letölthetsz egy ingyenes próbaverziót innen: [Aspose Kiadások oldal](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

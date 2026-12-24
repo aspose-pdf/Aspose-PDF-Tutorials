@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra PDF-manipulation: Ställ in anpassad zoomfaktor med Aspose.PDF för .NET
 
 ## Introduktion
@@ -139,11 +132,3 @@ A: Ja, iterera över filer i en katalog och tillämpa samma logik på varje fil 
 - **Gratis provperiod**: [Starta din gratis provperiod](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Ställ frågor och få hjälp](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

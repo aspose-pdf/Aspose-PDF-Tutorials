@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как подписать PDF-документ цифровой подписью с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -188,11 +181,3 @@ using (PdfFileSignature signature = new PdfFileSignature(document))
    - Да, вы можете циклически обрабатывать несколько PDF-файлов, применяя процесс подписания итеративно, используя методы пакетной обработки.
 3. **Как обрабатывать различные типы разрешений доступа при проверке подписи?**
    - Использовать `DocMDPAccessPermissions` для указания и проверки различных уровней разрешений при проверке подписанных документов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

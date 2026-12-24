@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ फाइल से छवियाँ निकालें
-
 
 इस चरण-दर-चरण मार्गदर्शिका में, हम जावा और Aspose.PDF for Java लाइब्रेरी का उपयोग करके PDF फ़ाइल से छवियों को निकालने का तरीका जानेंगे। PDF से छवि निकालना विभिन्न अनुप्रयोगों में एक मूल्यवान कार्य हो सकता है, सामग्री विश्लेषण से लेकर छवि हेरफेर तक। इस ट्यूटोरियल के अंत तक, आप जावा का उपयोग करके PDF से छवियों को कुशलतापूर्वक निकालने में सक्षम होंगे।
 
@@ -88,11 +81,3 @@ Aspose.PDF for Java विभिन्न PDF प्रारूपों का
 ### मैं अधिक संसाधन और दस्तावेज कहां पा सकता हूं?
 
 आप वेबसाइट पर Java के लिए Aspose.PDF के लिए विस्तृत दस्तावेज, ट्यूटोरियल और उदाहरण पा सकते हैं: [जावा दस्तावेज़ीकरण के लिए Aspose.PDF](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

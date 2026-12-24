@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การทำให้คำอธิบายประกอบ PDF แบนราบโดยใช้ Aspose.PDF สำหรับ .NET: คู่มือที่ครอบคลุม
 ## การแนะนำ
 การดิ้นรนกับไฟล์ PDF ที่เต็มไปด้วยคำอธิบายประกอบเป็นความท้าทายทั่วไปสำหรับผู้เชี่ยวชาญหลายคน บทช่วยสอนที่ครอบคลุมนี้จะแสดงวิธีใช้ Aspose.PDF สำหรับ .NET เพื่อจัดเรียงคำอธิบายประกอบทั้งหมดในเอกสาร PDF ได้อย่างราบรื่น ช่วยให้มั่นใจได้ว่าไฟล์ของคุณจะสะอาด เป็นมืออาชีพ และพร้อมสำหรับการแจกจ่ายขั้นสุดท้าย
@@ -117,11 +110,3 @@ Next steps include experimenting with other features offered by Aspose.PDF, such
 - [Free Trial Download](https://releases.aspose.com/pdf/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

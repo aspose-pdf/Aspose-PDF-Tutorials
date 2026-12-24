@@ -63,11 +63,6 @@ url: /sv/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till bokmärken i PDF-filer med Aspose.PDF för Java
 
 ## Introduktion
@@ -246,17 +241,8 @@ A: Efter sparande, öppna PDF‑filen i en valfri visare och kontrollera bokmär
 **Tested With:** Aspose.PDF for Java v25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man skapar PDF-bokmärken och hanterar navigation med Aspose.PDF för Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Exportera PDF-bokmärken till XML med Aspose.PDF för Java: En omfattande guide](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [Skapa PDF TOC Java – Aspose.PDF Bokmärken & Navigation](/pdf/java/bookmarks-navigation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการวัดความกว้างของสตริงใน Aspose.PDF สำหรับ .NET: คำแนะนำเกี่ยวกับการใช้งาน Font และ TextState
 
 ## การแนะนำ
@@ -199,11 +192,3 @@ A5: Aspose.PDF รองรับ .NET เวอร์ชันต่างๆ �
 - **สนับสนุน**- [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.PDF สำหรับ .NET วันนี้ และปฏิวัติวิธีการจัดการข้อความใน PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

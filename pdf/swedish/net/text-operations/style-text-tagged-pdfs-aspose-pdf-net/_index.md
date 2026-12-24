@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Styla text i taggade PDF-filer med Aspose.PDF för .NET
 
 ## Introduktion
@@ -163,11 +156,3 @@ Vi uppmuntrar er att prova lösningen som diskuterats idag i era projekt och se 
 - **Köpa**Köp en licens via [Aspose köpportal](https://purchase.aspose.com/buy)
 - **Gratis provperiod**Börja med en gratis provperiod via [Aspose Gratis Testperioder](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**Skaffa ett tillfälligt körkort på [Aspose tillfälliga licenser](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

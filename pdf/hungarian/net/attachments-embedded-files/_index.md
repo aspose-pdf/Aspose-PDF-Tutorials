@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF mellékletek és beágyazott fájlok – oktatóanyagok az Aspose.PDF .NET-hez
 
 Sajátítsa el a PDF-mellékletek funkcióit részletes Aspose.PDF oktatóanyagainkkal .NET fejlesztőknek. Ezek a lépésről lépésre bemutatják, hogyan adhat hozzá, kinyerhet és kezelhet fájlmellékleteket, hogyan ágyazhat be erőforrásokat, például betűtípusokat és képeket, hogyan dolgozhat hivatkozott tartalommal, és hogyan hozhat létre összetett dokumentumokat programozottan. Minden oktatóanyag gyakorlati C# kódpéldákat tartalmaz, amelyek bemutatják, hogyan valósíthat meg gazdag PDF-dokumentumokat, amelyek különböző forrásokból származó beágyazott tartalmat tartalmaznak, és hogyan gazdagíthatja dokumentumait kiegészítő anyagokkal és erőforrásokkal.
@@ -57,11 +51,3 @@ Tanulja meg, hogyan kinyerheti és kezelheti könnyedén a PDF-ekbe ágyazott f�
 - [Aspose.PDF letöltése netre](https://releases.aspose.com/pdf/net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 最佳化 Web 版 PDF 文件：綜合教學課程
 
 ## 介紹
@@ -125,12 +118,3 @@ pdfDocument.Save(outputPath);
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 探索這些資源以加深您的理解並增強使用 Aspose.PDF for .NET 的 PDF 最佳化技能。祝您優化愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

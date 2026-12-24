@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 從.NET檔案載入Aspose.PDF許可證：綜合指南
 
 ## 介紹
@@ -154,11 +147,3 @@ public static void Run()
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 本指南旨在為您提供使用 Aspose.PDF 有效管理 .NET 應用程式中的許可證所需的知識和技能。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

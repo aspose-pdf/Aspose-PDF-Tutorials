@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textblockstrukturelemente in PDF mit Java
-
 
 ## Einführung in Textblockstrukturelemente in PDF mit Java
 
@@ -94,11 +87,3 @@ Sie können Text innerhalb eines Textblocks mit Aspose.PDF für Java formatieren
 ### Wo finde ich weitere Ressourcen und Dokumentation für Aspose.PDF für Java?
 
 Sie können auf umfassende Dokumentation und Ressourcen für Aspose.PDF für Java zugreifen unter [Hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

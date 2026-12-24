@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 수평 및 수직 라디오 버튼
 
 ## 소개
@@ -141,11 +135,3 @@ Aspose.PDF for .NET을 사용하여 PDF에 라디오 버튼을 만드는 것은 
 
 ### .NET용 Aspose.PDF를 어디에서 구매할 수 있나요?
 .NET용 Aspose.PDF를 다음에서 구매할 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

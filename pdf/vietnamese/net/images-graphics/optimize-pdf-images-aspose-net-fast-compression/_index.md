@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thu nhỏ hình ảnh nhanh trong PDF với Aspose.PDF .NET: Hướng dẫn toàn diện
 ## Giới thiệu
 Bạn có đang gặp khó khăn với các tệp PDF cồng kềnh mất nhiều thời gian để tải hoặc chiếm quá nhiều dung lượng lưu trữ không? Hướng dẫn này giới thiệu sức mạnh của Aspose.PDF cho .NET, một thư viện được thiết kế để hợp lý hóa việc quản lý PDF của bạn bằng cách thu nhỏ kích thước hình ảnh một cách hiệu quả. Với các kỹ thuật nén nhanh, bạn sẽ giảm đáng kể kích thước tệp trong khi vẫn duy trì hình ảnh chất lượng cao.
@@ -120,11 +113,3 @@ Tiếp theo, hãy khám phá các tính năng nâng cao hơn của thư viện A
 - **Mua**: Mua giấy phép để có quyền truy cập đầy đủ [đây](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí**: Bắt đầu với giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Tham gia thảo luận và nhận trợ giúp trong [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

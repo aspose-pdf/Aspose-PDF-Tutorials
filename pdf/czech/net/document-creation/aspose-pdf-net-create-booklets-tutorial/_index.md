@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření PDF brožur s Aspose.PDF pro .NET: Komplexní tutoriál
 
 ## Zavedení
@@ -154,11 +147,3 @@ Tento tutoriál vás vybaví dovednostmi pro vytváření a konfiguraci objektu 
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/) 
 
 S tímto komplexním průvodcem jste připraveni využít sílu Aspose.PDF pro .NET ve svých aplikacích. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

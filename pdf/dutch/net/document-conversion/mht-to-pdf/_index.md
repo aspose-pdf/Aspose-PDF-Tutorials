@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHT naar PDF
 
 ## Invoering
@@ -114,11 +108,3 @@ Raadpleeg het Aspose-ondersteuningsforum voor hulp. U kunt het vinden [hier](htt
 
 ### Kan ik Aspose.PDF gebruiken voor andere bestandsformaten?
 Absoluut! Aspose.PDF ondersteunt verschillende formaten, waaronder HTML, DOCX en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

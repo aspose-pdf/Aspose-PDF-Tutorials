@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kılavuz: Aspose.PDF .NET ile XMP Meta Verilerini Ayarlama
 
 ## giriiş
@@ -159,11 +152,3 @@ Projelerinizde Aspose.PDF'nin yeteneklerinden daha fazla yararlanmak için kapsa
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/pdf/net/)
 
 Anlayışınızı derinleştirmek ve projelerinizde Aspose.PDF'nin tüm potansiyelinden yararlanmak için bu kaynakları keşfedin. Ek destek için şurayı ziyaret edin: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

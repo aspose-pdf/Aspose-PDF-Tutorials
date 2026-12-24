@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handledningar för PDF-bilagor och inbäddade filer för Aspose.PDF .NET
 
 Bemästra PDF-bilagor med våra detaljerade Aspose.PDF-handledningar för .NET-utvecklare. Dessa steg-för-steg-guider visar hur du lägger till, extraherar och hanterar filbilagor, bäddar in resurser som teckensnitt och bilder, arbetar med länkat innehåll och skapar sammansatta dokument programmatiskt. Varje handledning ger praktiska C#-kodexempel som visar hur du implementerar omfattande PDF-dokument som innehåller inbäddat innehåll från olika källor och förbättrar dina dokument med kompletterande material och resurser.
@@ -57,11 +51,3 @@ Lär dig hur du enkelt extraherar och hanterar inbäddad filinformation i PDF-fi
 - [Ladda ner Aspose.PDF för nätet](https://releases.aspose.com/pdf/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tekst opmaken in gelabelde PDF's met Aspose.PDF voor .NET
 
 ## Invoering
@@ -163,11 +156,3 @@ We moedigen u aan om de vandaag besproken oplossing in uw projecten uit te probe
 - **Aankoop**: Koop een licentie via [Aspose Aankoopportaal](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: Begin met een gratis proefperiode via [Aspose gratis proefversies](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: Verkrijg een tijdelijke licentie bij [Aspose Tijdelijke Licenties](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

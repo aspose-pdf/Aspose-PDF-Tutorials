@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till en ritning med transparent färg i en PDF med Java
-
 
 ## Introduktion
 
@@ -111,11 +104,3 @@ Du kan ange önskad filsökväg och namn när du anropar `save` metod på `Docum
 ### Var kan jag hitta mer information och dokumentation för Aspose.PDF för Java?
 
 Du kan se Aspose.PDF för Java-dokumentationen på [här](https://reference.aspose.com/pdf/java/) för omfattande information om hur man använder API:et, inklusive detaljerade kodexempel och guider.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

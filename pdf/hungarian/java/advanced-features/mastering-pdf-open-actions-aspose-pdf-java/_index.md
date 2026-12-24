@@ -69,11 +69,6 @@ url: /hu/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF megnyitási viselkedés vezérlése Aspose PDF Java-val – Haladó útmutató
 
 A PDF megnyitásakor (PDF open behavior) megjelenő viselkedés szabályozása jelentősen javíthatja a végfelhasználói élményt. Ebben a **aspose pdf java tutorial**‑ban megtanulja, hogyan töltsön be egy PDF‑et, távolítsa el az alapértelmezett nyitási műveletet, és mentse el az eredményt a **Aspose.PDF for Java** segítségével. Legyen szó egy egyedi megjelenítő, egy automatizált jelentéskészítő folyamat vagy egy e‑learning platform építéséről, a PDF megnyitási viselkedésének mesteri kezelése pontos irányítást biztosít a dokumentum megjelenítéséhez.
@@ -239,16 +234,8 @@ Az Apache PDFBox és az iText képes manipulálni a nyitási műveleteket, de t�
 **Tesztelve:** Aspose.PDF for Java 25.3  
 **Szerző:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Aspose.PDF Java oktatóanyag: PDF-ek megnyitása, betöltése és XMP metaadatok hatékony elérése](/pdf/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/)
 - [Táblázat létrehozása (TOC) PDF‑ekben az Aspose.PDF for Java használatával: Fejlesztői útmutató](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Hogyan titkosítsuk a PDF‑eket AES‑256‑os kulccsal az Aspose.PDF for Java segítségével: Lépésről‑lépésre útmutató](/pdf/java/security-permissions/encrypt-pdf-aes-256-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

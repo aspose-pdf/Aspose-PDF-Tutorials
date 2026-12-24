@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment charger et parcourir un document PDF et extraire des liens à l'aide d'Aspose.PDF pour .NET
 
 À l'ère du numérique, gérer et extraire efficacement les informations des fichiers PDF est essentiel pour les entreprises comme pour les développeurs. Ce tutoriel complet vous guidera étape par étape pour charger un document PDF, parcourir ses pages et extraire les annotations des hyperliens avec Aspose.PDF pour .NET.
@@ -170,12 +163,3 @@ R : Utilisez des blocs try-catch autour de votre code et enregistrez les détai
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 En suivant ce guide, vous maîtriserez les compétences nécessaires pour gérer efficacement vos documents PDF avec Aspose.PDF pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifiera bilder i PDF-fil
 
 ## Introduktion
@@ -155,11 +149,3 @@ Ja, Aspose.PDF stöder andra färgrymder som CMYK.
 
 ### Kan jag använda Aspose.PDF för att extrahera bilder och konvertera dem till ett annat format?  
 Ja, du kan extrahera bilder och spara dem i olika format som PNG, JPEG, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

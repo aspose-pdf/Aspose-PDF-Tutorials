@@ -23,10 +23,6 @@ title: Jak naprawić pliki PDF – Przewodnik krok po kroku z użyciem Aspose.Pd
 url: /pl/net/programming-with-document/how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak naprawić pliki PDF – Kompletny samouczek Aspose.Pdf
 
 Naprawa plików pdf, które odmawiają otwarcia, jest powszechną bolączką wielu programistów. Jeśli kiedykolwiek próbowałeś otworzyć dokument i zobaczyłeś ostrzeżenie „plik jest uszkodzony”, znasz frustrację. W tym samouczku przeprowadzimy praktyczne, bezkompromisowe podejście do naprawy uszkodzonych plików PDF przy użyciu biblioteki **Aspose.Pdf**, a także wspomnimy o konwersji uszkodzonego PDF do użytecznego formatu.
@@ -223,8 +219,3 @@ Omówiliśmy **how to repair pdf** pliki przy użyciu Aspose.Pdf, od instalacji 
 Wykorzystaj tę wiedzę, eksperymentuj z większymi partiami i zintegrować procedurę z istniejącym potokiem przetwarzania dokumentów. Następnie możesz zbadać **repair corrupted pdf** dla zeskanowanych obrazów lub połączyć to z OCR, aby wyodrębnić tekst przeszukiwalny. Możliwości są nieograniczone — miłego kodowania!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

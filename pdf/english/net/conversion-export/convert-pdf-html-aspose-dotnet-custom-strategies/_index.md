@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comprehensive Guide: Convert PDF to HTML Using Aspose.PDF .NET with Custom Strategies
 
 ## Introduction
@@ -234,11 +227,3 @@ Ready to take it further? Try implementing this solution in your projects!
    - Check Aspose.PDF documentation for troubleshooting tips and community forums for support.
 5. **Is there a way to preview the converted HTML before saving it?**
    - While direct preview isn't available, you can save interim results and view them in a web browser for validation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

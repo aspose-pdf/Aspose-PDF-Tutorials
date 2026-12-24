@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeichnungslinie
 
 ## Einführung
@@ -155,11 +149,3 @@ Ja, Sie können Text hinzufügen, indem Sie `TextFragment` Objekte und deren Pla
 
 ### Was ist, wenn ich einer vorhandenen PDF-Datei Zeilen hinzufügen möchte, anstatt eine neue zu erstellen?
 Sie können eine vorhandene PDF-Datei laden mit `Document` und verwenden Sie dann ähnliche Methoden, um den vorhandenen Seiten Zeilen hinzuzufügen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

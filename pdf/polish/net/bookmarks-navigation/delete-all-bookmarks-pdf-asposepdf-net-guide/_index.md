@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektywne usuwanie wszystkich zakładek z plików PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -144,12 +137,3 @@ A: Problemy mogą wynikać z nieprawidłowych ścieżek plików lub próby usuni
 - **Forum wsparcia:** [Wsparcie społeczności Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę ze znajomością programu Aspose.PDF dla platformy .NET i usprawnij procesy zarządzania dokumentami już dziś!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

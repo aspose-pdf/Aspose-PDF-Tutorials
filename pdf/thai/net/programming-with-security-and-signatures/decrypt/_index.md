@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ถอดรหัสไฟล์ PDF
 
 ## การแนะนำ
@@ -140,11 +134,3 @@ Aspose.PDF ไม่ฟรี แต่คุณสามารถลองใ�
 
 ### ฉันสามารถขอความช่วยเหลือได้ที่ไหน หากต้องการ?
 คุณสามารถเยี่ยมชม [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10) เพื่อขอความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

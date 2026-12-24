@@ -56,11 +56,6 @@ url: /pl/java/bookmarks-navigation/edit-pdf-bookmarks-viewer-settings-aspose-pdf
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Widok jednej strony PDF w Javie – Zmiana układu i edycja zakładek
 
 ## Wprowadzenie
@@ -251,10 +246,3 @@ O: Przelicz ponownie cele, używając aktualnych indeksów stron po wszelkich zm
 - [Jak zmienić preferencje podglądu PDF przy użyciu Aspose.PDF for Java: Kompletny przewodnik](/pdf/java/printing-rendering/modify-pdf-viewer-preferences-aspose-pdf-java/)
 - [Jak tworzyć zakładki PDF i zarządzać nawigacją przy użyciu Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Samouczki dotyczące zakładek PDF i nawigacji dla Aspose.PDF Java](/pdf/java/bookmarks-navigation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

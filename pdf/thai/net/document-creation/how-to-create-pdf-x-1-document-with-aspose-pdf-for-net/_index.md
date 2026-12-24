@@ -48,10 +48,6 @@ title: วิธีสร้างเอกสาร PDF/X‑1 ด้วย Aspo
 url: /th/net/document-creation/how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสาร PDF/X‑1 ด้วย Aspose.PDF for .NET
 
 หากคุณต้องการ **สร้างเอกสาร PDF/X‑1** ด้วยโปรแกรม คำแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด โดยทำตามขั้นตอนด้านล่างคุณจะสามารถ **แปลง PDF เป็น PDF/X‑1** พร้อมควบคุม ICC profile ได้ทั้งหมดด้วยเพียงไม่กี่บรรทัดของโค้ด C#
@@ -199,8 +195,3 @@ foreach (string file in Directory.GetFiles(dataDir, "*.pdf"))
 - [วิธีแปลง PDF เป็น PDF/X-4 ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนต่อขั้นตอน](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [วิธีแปลง PDF เป็น XML ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนต่อขั้นตอน](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [วิธีแปลงหน้าของ PDF เป็นภาพด้วย Aspose.PDF for .NET (คู่มือขั้นตอนต่อขั้นตอน)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

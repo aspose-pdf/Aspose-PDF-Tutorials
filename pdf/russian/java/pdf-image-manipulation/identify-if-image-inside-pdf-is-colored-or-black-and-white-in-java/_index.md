@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определите, является ли изображение внутри PDF-файла цветным или черно-белым в Java
-
 
 ## Введение
 
@@ -129,11 +122,3 @@ Aspose.PDF для Java обеспечивает высокоточное опр�
 ### Где я могу найти дополнительные ресурсы и документацию по Aspose.PDF для Java?
 
 Вы можете получить доступ к полной документации и ресурсам для Aspose.PDF для Java по адресу [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

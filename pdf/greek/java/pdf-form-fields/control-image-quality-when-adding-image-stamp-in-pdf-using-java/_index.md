@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος ποιότητας εικόνας κατά την προσθήκη σφραγίδας εικόνας σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στον έλεγχο της ποιότητας εικόνας κατά την προσθήκη σφραγίδας εικόνας σε PDF χρησιμοποιώντας Java
 
@@ -102,11 +95,3 @@ pdfDocument.getPages().get_Item(1).addStamp(imageStamp);
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.PDF για Java;
 
 Μπορείτε να ανατρέξετε στο Aspose.PDF για την τεκμηρίωση Java. [εδώ](https://reference.aspose.com/pdf/java/) για λεπτομερείς πληροφορίες σχετικά με τα χαρακτηριστικά και τη χρήση του.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

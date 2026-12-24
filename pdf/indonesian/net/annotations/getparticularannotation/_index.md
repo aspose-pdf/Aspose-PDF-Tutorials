@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Anotasi Khusus Dalam File PDF
 
 ## Perkenalan
@@ -126,11 +120,3 @@ Menambahkan anotasi juga mudah dengan Aspose.PDF. Anda dapat menggunakan metode 
 
 ### Bisakah saya mengedit properti anotasi setelah mengambilnya?  
 Tentu saja! Setelah Anda memiliki anotasi, Anda dapat mengubah propertinya seperti `Title`Bahasa Indonesia: `Subject`, Dan `Contents` sebelum menyimpan dokumen lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

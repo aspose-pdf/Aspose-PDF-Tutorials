@@ -21,10 +21,6 @@ title: Добавление прозрачности в PDF с помощью As
 url: /ru/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление прозрачности в PDF с помощью Aspose PDF на C# – Полный учебник
 
 Когда‑нибудь задавались вопросом **как добавить прозрачность в PDF**‑файлы, не вдаваясь в низкоуровневый синтаксис PDF? Вы не одиноки. Многие разработчики ищут быстрый способ сделать формы или текст полупрозрачными — подумайте о водяных знаках, наложенных графиках или тонких подсказках UI внутри документа.  
@@ -241,8 +237,3 @@ class AddTransparencyDemo
 
 ### Работает ли это со старыми просмотрщиками PDF?
 Большинство современных просмотрщиков (Adobe Reader, Foxit, Chrome) поддерживают базовые ключи `ca`/`CA`. Очень старые программы могут их игнорировать и отрисовывать форму полностью непрозрачной.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

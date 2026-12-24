@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.PDF Java: Adición y ajuste de tablas en documentos PDF
 
 ## Introducción
@@ -195,11 +190,3 @@ A: Utilice API para exportar datos directamente a archivos PDF desde bases de da
 
 **P: ¿Existe alguna manera de automatizar la generación de tablas en procesos por lotes?**
 R: Sí, puedes crear scripts y automatizar estas tareas utilizando las bibliotecas Java de Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

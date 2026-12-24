@@ -22,10 +22,6 @@ title: C#에서 JPG를 PDF로 만들기 – 자르기 및 새 페이지 포함 �
 url: /ko/net/document-conversion/create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 JPG로 PDF 만들기 – 자르기 및 새 페이지 포함 전체 가이드
 
 Ever needed to **create PDF from JPG** but weren’t sure how to keep only the part you actually want? You’re not alone. In many apps—think invoices, receipts, or photo‑books—developers must turn a picture into a PDF while discarding the unwanted edges.  
@@ -250,8 +246,3 @@ Aspose.Pdf는 PNG를 JPEG와 동일하게 처리합니다. 소스에 알파 채�
 - `pdfDocument.Pages.AddRange(otherDoc.Pages);` 를 사용해 **Merge multiple PDFs**.
 
 이러한 주제들은 방금 익힌 기본에 기반하므로, 여러분은 이를 탐구할 준비가 잘 되어 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

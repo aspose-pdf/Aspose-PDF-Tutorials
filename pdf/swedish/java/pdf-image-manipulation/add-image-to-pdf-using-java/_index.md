@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till bild till PDF med Java
-
 
 ## Introduktion till att lägga till bild till PDF med Java
 
@@ -118,11 +111,3 @@ Aspose.PDF för Java stöder ett brett utbud av bildformat, inklusive PNG, JPEG,
 ### Kan jag lägga till bilder på specifika platser på PDF-sidan?
 
 Ja, du kan ange bildens exakta position på PDF-sidan genom att ställa in övre och vänstra marginaler, som visas i steg 4.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

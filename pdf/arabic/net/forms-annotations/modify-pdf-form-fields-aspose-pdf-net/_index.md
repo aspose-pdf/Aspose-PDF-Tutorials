@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعديل حقول نموذج PDF باستخدام Aspose.PDF لـ .NET
 
 في البيئة الرقمية الحالية، يُعدّ تعديل حقول نماذج PDF بكفاءة أمرًا بالغ الأهمية في مختلف القطاعات. أتمتة إدخال البيانات أو تحديث قوالب المستندات برمجيًا يُوفّر الوقت ويُقلّل الأخطاء. يستكشف هذا الدليل الشامل كيفية تعديل حقول نماذج PDF باستخدام Aspose.PDF لـ .NET.
@@ -156,12 +149,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY/UpdatedFillFormField.pdf");
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/pdf/net/)
 
 استكشف هذه الموارد لتعميق فهمك لمعالجة ملفات PDF باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

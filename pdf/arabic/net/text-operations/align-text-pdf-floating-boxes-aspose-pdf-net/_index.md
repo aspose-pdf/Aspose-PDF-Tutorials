@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # محاذاة النص الرئيسية في مربعات PDF العائمة باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -199,12 +192,3 @@ doc.Save(dataDir + "FloatingBox_alignment_review_out.pdf");
 - **يدعم:** للحصول على المساعدة، قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
 
 مع هذا الدليل، أنت جاهز تمامًا لتنفيذ محاذاة النص داخل المربعات العائمة باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

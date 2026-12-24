@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Página PDF a TIFF
 
 ## Introducción
@@ -142,11 +136,3 @@ Sí, al ajustar el rango de páginas y la configuración TIFF, puede generar un 
 
 ### ¿Cómo puedo omitir páginas en blanco durante la conversión?
 Establezca el `SkipBlankPages` propiedad en el `TiffSettings` a `true` para omitir automáticamente las páginas en blanco.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

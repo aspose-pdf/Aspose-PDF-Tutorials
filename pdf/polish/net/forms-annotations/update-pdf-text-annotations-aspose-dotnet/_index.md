@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak aktualizować adnotacje tekstowe w plikach PDF za pomocą Aspose.PDF dla platformy .NET
 
 ## Wstęp
@@ -179,12 +172,3 @@ Gotowy, aby wprowadzić tę wiedzę w życie? Spróbuj wdrożyć te rozwiązania
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/pdf/net/)
 
 Aby uzyskać dalszą pomoc, dołącz do [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10). Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

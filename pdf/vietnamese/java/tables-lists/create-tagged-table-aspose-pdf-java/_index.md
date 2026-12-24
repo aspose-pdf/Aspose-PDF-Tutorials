@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo bảng có gắn thẻ có thể truy cập được trong PDF bằng Aspose.PDF cho Java
 
 Tạo tài liệu có thể truy cập được là rất quan trọng để đảm bảo rằng tất cả người dùng, bất kể khả năng nào, đều có thể tương tác hiệu quả với nội dung của bạn. Hướng dẫn này sẽ hướng dẫn bạn cách tạo và cấu hình các bảng trong các tệp PDF được gắn thẻ bằng thư viện Aspose.PDF mạnh mẽ dành cho Java. Bằng cách làm theo các bước này, bạn sẽ học cách tăng cường khả năng truy cập tài liệu trong khi tận dụng các tính năng mạnh mẽ của Aspose.PDF.
@@ -233,11 +228,3 @@ document.save("AccessibleTaggedTable.pdf");
 ## Phần kết luận
 
 Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo các bảng có gắn thẻ có thể truy cập được trong PDF bằng Aspose.PDF for Java. Quá trình này không chỉ nâng cao khả năng sử dụng tài liệu của bạn mà còn đảm bảo tuân thủ các tiêu chuẩn về khả năng truy cập.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

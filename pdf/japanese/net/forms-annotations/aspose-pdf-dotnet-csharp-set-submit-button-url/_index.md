@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET をマスターする: C# で PDF 送信ボタンの URL を設定する
 
 ## 導入
@@ -172,11 +165,3 @@ Aspose.PDF を使用する際に最適なパフォーマンスを確保するに
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET のパワーを活用して、今すぐドキュメント ワークフローを効率化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

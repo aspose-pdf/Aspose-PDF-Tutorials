@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF ファイル内のリンクを更新する方法
 
 ## 導入
@@ -135,12 +128,3 @@ Aspose.PDF for .NET を使って PDF リンクを更新すると、ドキュメ�
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 このチュートリアルが、Aspose.PDF for .NET を使用して PDF ドキュメント内のリンクを効率的に管理および更新するのに役立つことを願っています。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

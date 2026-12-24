@@ -33,10 +33,6 @@ title: Comment ajouter un rectangle à un PDF en C# avec Aspose.Pdf
 url: /fr/net/images-graphics/how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter un rectangle à un PDF en C# avec Aspose.Pdf
 
 Si vous devez **add rectangle to PDF** dans une application C#, ce guide montre les étapes exactes. Vous chargerez un document PDF, accéderez à la première page, créerez une forme rectangle et enregistrerez les modifications sur le disque. La solution fonctionne avec Aspose.Pdf .NET 2024‑R2 et ne nécessite aucun outil externe.
@@ -211,9 +207,3 @@ Vous savez maintenant comment **add rectangle to PDF** en C# en chargeant un
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

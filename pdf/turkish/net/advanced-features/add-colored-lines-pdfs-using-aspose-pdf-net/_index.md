@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'lere Renkli Çizgi Katmanları Ekleme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -197,11 +190,3 @@ Artık Aspose.PDF for .NET kullanarak bir PDF'e kırmızı, yeşil ve mavi çizg
 - "PDF Belgelerini Geliştir"
 - "PDF'ye Satır Ekle"
 - "PDF Görselleştirme Teknikleri"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

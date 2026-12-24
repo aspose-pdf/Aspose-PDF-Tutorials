@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استرداد حقل النموذج في ترتيب علامات التبويب
 
 ## مقدمة
@@ -148,11 +142,3 @@ foreach (Field field in doc1.Form)
 
 ### هل من الممكن إضافة حقول نموذج جديدة برمجيًا؟  
 نعم، يسمح لك Aspose.PDF بإنشاء حقول نماذج جديدة وإضافتها برمجيًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

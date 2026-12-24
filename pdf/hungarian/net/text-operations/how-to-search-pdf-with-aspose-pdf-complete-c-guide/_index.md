@@ -48,10 +48,6 @@ title: Hogyan keressünk PDF-et az Aspose.Pdf segítségével – Teljes C# útm
 url: /hu/net/text-operations/how-to-search-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan keressünk PDF-et az Aspose.Pdf segítségével – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan keressünk PDF** fájlokban konkrét kifejezéseket anélkül, hogy az egész dokumentumot a memóriába töltenénk? Nem vagy egyedül. Sok valós projektben – gondolj az automatizált számlafeldolgozásra vagy a megfelelőségi auditokra – gyors és megbízható módra van szükség a szöveg megtalálásához a PDF-ekben.  
@@ -266,8 +262,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan nyerjünk ki szöveget meghatározott területekről PDF‑ekben az Aspose.PDF for .NET használatával](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
 - [Hogyan nyerjünk ki kiemelt szöveget PDF‑ekből az Aspose.PDF for .NET használatával](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
 - [Hogyan nyerjünk ki PDF metaadatokat az Aspose.PDF for .NET (C# oktatóanyag) segítségével](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

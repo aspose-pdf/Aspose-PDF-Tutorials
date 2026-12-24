@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nahradit obrázek v souboru PDF
 
 ## Zavedení
@@ -146,11 +140,3 @@ Budete se muset ujistit, že PDF není chráněn heslem ani šifrován. Jinak na
 
 ### Mohu použít Aspose.PDF s jinými jazyky?
 Aspose.PDF je primárně pro .NET, ale existují verze i pro jiné programovací jazyky, jako je Java nebo Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

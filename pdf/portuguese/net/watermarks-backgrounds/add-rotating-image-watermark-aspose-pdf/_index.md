@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar uma marca d'água de imagem rotativa a PDFs usando Aspose.PDF para .NET
 
 ## Introdução
@@ -175,12 +168,3 @@ Para aprofundar seu conhecimento, consulte estes recursos:
 - **Apoiar**: [Fórum da Comunidade Aspose](https://forum.aspose.com/c/pdf/10)
 
 Com este guia, você estará bem equipado para implementar marcas d'água de imagem rotativas em seus PDFs usando o Aspose.PDF para .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

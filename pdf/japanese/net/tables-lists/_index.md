@@ -5,20 +5,12 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET の PDF テーブルとリストのチュートリアル
 
 Aspose.PDF .NETの表とリストに関するチュートリアルで、構造化されたPDFドキュメントの作成方法を学びましょう。これらの詳細なガイドでは、表の作成と書式設定、リストと箇条書きコンテンツの実装、表形式のデータの抽出、プログラムによる表スタイルの管理方法を説明します。各チュートリアルには、一貫性のある書式と構造化されたコンテンツを備えたプロフェッショナルなPDFドキュメントの作成方法を示すC#のコード例が含まれており、データの読みやすさとプレゼンテーション性を向上させます。
 
 ## 利用可能なチュートリアル
 
-
-{{< tutorial-card link="./style-table-cells/" title="Aspose.Pdf for .NET で PDF のテーブルセルの背景、枠線、パディングをカスタマイズする" imgSrc="./style-table-cells/images/thumb.png" >}}
 ### [Aspose.PDF .NET で HTML 順序付きリストを PDF に追加する](./add-html-ordered-list-pdf-aspose-net/)
 Aspose.PDF Net のコードチュートリアル
 
@@ -98,11 +90,3 @@ Aspose.PDF Net のコードチュートリアル
 - [Aspose.PDF for Net をダウンロード](https://releases.aspose.com/pdf/net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.PDF .NET: Použití měřené licence a načítání počtu stránek PDF
 
 ## Zavedení
@@ -179,11 +172,3 @@ Jste připraveni implementovat tato řešení? Začněte experimentovat a zjist�
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Tento tutoriál si klade za cíl poskytnout komplexní průvodce vývojářům, kteří chtějí využít možnosti Aspose.PDF ve svých .NET aplikacích. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

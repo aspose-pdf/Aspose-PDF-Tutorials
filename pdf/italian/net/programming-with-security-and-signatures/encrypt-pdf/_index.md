@@ -71,23 +71,11 @@ og_description: Proteggi il tuo PDF aggiungendo sia la password utente sia quell
 og_image_alt: Guida che mostra come crittografare un PDF con password utente e proprietario usando AES‑256 in Aspose.PDF per .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crittografa PDF con password utente e proprietario usando Aspose.PDF per .NET
 Questo tutorial ti guida nel caricamento di un PDF esistente con Aspose.PDF, nell'applicazione di restrizioni di autorizzazione e nella protezione del documento crittografandolo con entrambe le password, utente (client) e proprietario (admin), usando l'algoritmo AES‑256, prima di salvare il file protetto.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-security-and-signatures/encrypt-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -125,12 +113,3 @@ A: La password utente (`clientPwd`) è necessaria per aprire il PDF e applica le
 
 **Q: Cosa succede se imposto la stessa stringa sia per la password client sia per quella admin?**  
 A: Il PDF sarà comunque crittografato, ma la distinzione tra i privilegi utente e proprietario scompare; chiunque conosca la singola password ottiene pieno accesso, rendendo di fatto inutile la configurazione delle autorizzazioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

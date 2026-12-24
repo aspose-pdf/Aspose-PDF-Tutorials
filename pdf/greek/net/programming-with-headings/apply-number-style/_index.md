@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή στυλ αριθμού σε αρχείο PDF
 
 ## Εισαγωγή
@@ -177,11 +171,3 @@ Console.WriteLine("\nNumber style applied successfully in headings.\nFile saved 
 
 ### Πώς μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.PDF;  
 Μπορείτε να λάβετε προσωρινή άδεια από [εδώ](https://purchase.aspose.com/temporary-license/) για να δοκιμάσετε το Aspose.PDF χωρίς περιορισμούς.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

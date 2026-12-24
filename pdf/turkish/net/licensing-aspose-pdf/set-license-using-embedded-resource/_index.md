@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gömülü Kaynak Kullanarak Lisans Ayarla
 
 ## giriiş
@@ -112,11 +106,3 @@ Belgeler bulunabilir [Burada](https://reference.aspose.com/pdf/net/).
 
 ### Sorunla karşılaşırsam ne yapmalıyım?
 Herhangi bir sorunla karşılaşırsanız, yardım isteyebilirsiniz. [Aspose destek forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

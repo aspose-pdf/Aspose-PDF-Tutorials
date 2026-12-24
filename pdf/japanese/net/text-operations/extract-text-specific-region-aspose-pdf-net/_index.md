@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF の特定の領域からテキストを抽出する方法
 
 PDFファイル内の特定の領域からテキストを抽出するのは複雑な作業ですが、データ抽出やコンテンツ分析といったタスクには不可欠です。このチュートリアルでは、Aspose.PDF for .NETを使用して、ページ上の特定の領域からテキストを抽出する方法を説明します。
@@ -149,12 +142,3 @@ A: 例外を効果的に管理および記録するには、コードの周囲�
 - [無料トライアル](https://releases.aspose.com/pdf/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

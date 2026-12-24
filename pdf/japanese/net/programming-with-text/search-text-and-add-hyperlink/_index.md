@@ -7,12 +7,6 @@
 "weight": 450
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テキストを検索してハイパーリンクを追加する
 
 ## 導入
@@ -172,11 +166,3 @@ Aspose.PDF for .NET は、開発者が .NET アプリケーションで PDF ド�
 
 ### Aspose.PDF の一時ライセンスを取得するにはどうすればよいですか?  
 一時ライセンスを申請できます [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

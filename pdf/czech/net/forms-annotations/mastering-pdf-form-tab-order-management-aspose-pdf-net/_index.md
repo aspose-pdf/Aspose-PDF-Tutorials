@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizace pořadí tabulací ve formulářích PDF pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -196,11 +189,3 @@ Jste připraveni posunout své dovednosti ve správě PDF na další úroveň? Z
 
 4. **Je Aspose.PDF zdarma k použití?**
    I když je k dispozici bezplatná zkušební verze, pro plnou funkčnost je nutné zakoupit licenci nebo získat dočasnou od [Asposeův web](https://purchase.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

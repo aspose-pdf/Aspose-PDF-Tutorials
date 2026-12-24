@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verbetering van PDF-toegankelijkheid met Aspose.PDF .NET
 
 In het digitale landschap is het creëren van toegankelijke documenten essentieel. Of u nu werkt aan officiële rapporten of educatief materiaal, het toegankelijk maken van uw PDF's kan complex zijn zonder geschikte tools. Deze handleiding legt uit hoe u Aspose.PDF .NET kunt gebruiken om PDF-documenten effectief te taggen voor toegankelijkheid. Door deze stappen te volgen, leert u hoe u documenttitels en talen instelt, logische structuren creëert en meer.
@@ -177,11 +170,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.PDF .NET kunt gebru
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Door deze technieken in uw workflow te integreren, zorgt u ervoor dat uw PDF's niet alleen voldoen aan de toegankelijkheidsnormen, maar ook een betere gebruikerservaring bieden voor iedereen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

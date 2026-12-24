@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stil Tablosu Elemanı
 
 ## giriiş
@@ -198,11 +192,3 @@ Evet, tek tek satırları veya hücreleri, bunların özelliklerini ayarlayarak 
 
 ### Etiketli içerik kullanmanın faydası nedir?
 Etiketli içerik, belge erişilebilirliğini iyileştirir ve PDF/UA gibi standartlara uyumluluğun sağlanmasına yardımcı olur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí licencí Aspose.PDF a Aspose.Words pro tvorbu PDF v Javě
 
 ## Zavedení
@@ -181,11 +176,3 @@ Využijte tyto nástroje k vylepšení svých Java aplikací ještě dnes!
 - **Fórum podpory:** [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Tato příručka si klade za cíl vám poskytnout dovednosti potřebné k efektivnímu používání Aspose.PDF a Aspose.Words ve vašich projektech v Javě a zlepšit tak možnosti zpracování dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

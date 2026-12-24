@@ -7,14 +7,7 @@ weight: 15
 url: /java/pdf-bookmarks/retrieve-bookmarks-pdf-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Retrieve Bookmarks from PDF Documents
-
 
 ## Introduction
 
@@ -121,11 +114,3 @@ Yes, Aspose.PDF for Java may require a valid license for certain use cases. Refe
 ### Where can I access further documentation and support?
 
 You can find comprehensive documentation and support for Aspose.PDF for Java at [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

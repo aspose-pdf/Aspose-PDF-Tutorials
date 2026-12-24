@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här tar du bort bilder länkade till anteckningar i PDF-filer med Aspose.PDF för Java
 
 ## Introduktion
@@ -183,11 +178,3 @@ För att fortsätta utforska Aspose.PDFs möjligheter, överväg att utforska an
 - [Dokumentation](https://reference.aspose.com/pdf/java/)
 - [Ladda ner biblioteket](https://releases.aspose.com/pdf/java/)
 - [Köplicens](https://www.aspose.com/purchase-pdf.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εικόνα και αριθμός σελίδας στην ενότητα κεφαλίδας/υποσέλιδου εντός γραμμής
 
 ## Εισαγωγή
@@ -166,11 +160,3 @@ pdf1.Save(dataDir + "ImageAndPageNumberInHeaderFooter_UsingInlineParagraph_out.p
 
 ### Χρειάζομαι άδεια χρήσης για να χρησιμοποιήσω το Aspose.PDF για .NET;
 Ναι, το Aspose.PDF απαιτεί άδεια χρήσης για χρήση παραγωγής, αλλά μπορείτε να ξεκινήσετε με ένα [δωρεάν δοκιμή εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

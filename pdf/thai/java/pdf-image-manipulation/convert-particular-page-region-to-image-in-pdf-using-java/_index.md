@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงพื้นที่หน้าเฉพาะเป็นรูปภาพใน PDF โดยใช้ Java
-
 
 ## บทนำการแปลงพื้นที่หน้าเฉพาะเป็นรูปภาพใน PDF โดยใช้ Java
 
@@ -97,11 +90,3 @@ Aspose.PDF สำหรับ Java มีคุณสมบัติมากม
 ### มีข้อกำหนดการออกใบอนุญาตสำหรับการใช้ Aspose.PDF สำหรับ Java หรือไม่
 
 ใช่ Aspose.PDF สำหรับ Java เป็นไลบรารีเชิงพาณิชย์ และคุณจะต้องมีใบอนุญาตที่ถูกต้องจึงจะใช้ในแอปพลิเคชันการผลิตได้ คุณสามารถขอรับใบอนุญาตได้จากเว็บไซต์ Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

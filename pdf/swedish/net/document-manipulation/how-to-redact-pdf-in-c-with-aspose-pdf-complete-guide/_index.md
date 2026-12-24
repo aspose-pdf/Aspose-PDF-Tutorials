@@ -24,10 +24,6 @@ title: Hur man maskerar PDF i C# med Aspose PDF – Komplett guide
 url: /sv/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så redigerar du PDF i C# med Aspose PDF – Komplett guide
 
 Har du någonsin undrat **hur man redigerar PDF**‑filer utan att svettas? Kanske har du fått ett avtal som döljer en konfidentiell logotyp, eller en rapport som fortfarande visar en platshållarbild du behöver radera. I sådana stunder vill du ha ett pålitligt, programmerbart sätt att ta bort det innehållet—utan manuell Acrobat‑trolleri.
@@ -243,8 +239,3 @@ Om du är redo att gå vidare, överväg att utforska:
 - **Embedding a watermark** efter redigering för att signalera “sanitized”.
 
 Ge det ett försök, justera logiken för bildnamn för dina egna filer,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Különböző fejlécek hozzáadása PDF-hez az Aspose.PDF for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -168,12 +161,3 @@ Most már megtanultad, hogyan adhatsz hozzá különböző fejléceket PDF-ekhez
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezt az útmutatót követve felkészült leszel arra, hogy különböző fejléceket adj hozzá PDF dokumentumaidhoz az Aspose.PDF for .NET használatával. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

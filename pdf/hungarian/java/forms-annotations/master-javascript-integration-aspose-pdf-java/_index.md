@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaScript integráció elsajátítása PDF-ekben Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -174,11 +169,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/afterPrintingAndSaving.pdf");
 
 ## Következtetés
 Ebben az oktatóanyagban megtanultad, hogyan valósíthatsz meg dinamikus funkciókat a PDF-dokumentumaidban az Aspose.PDF for Java használatával. A JavaScript-műveletek különböző dokumentumszinteken történő hozzáadásától kezdve az űrlapmezők formázással és érvényesítéssel történő fejlesztéséig ezek a képességek jelentősen javíthatják a PDF-ek interaktivitását és funkcionalitását. Az Aspose.PDF lehetőségeinek további felfedezéséhez érdemes kísérletezni további funkciókkal, például digitális aláírásokkal vagy titkosítással.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

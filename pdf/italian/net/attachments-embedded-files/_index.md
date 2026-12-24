@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial sugli allegati PDF e sui file incorporati per Aspose.PDF .NET
 
 Padroneggia la funzionalità degli allegati PDF con i nostri tutorial dettagliati su Aspose.PDF per sviluppatori .NET. Queste guide passo passo illustrano come aggiungere, estrarre e gestire gli allegati, incorporare risorse come font e immagini, utilizzare contenuti collegati e creare documenti composti a livello di codice. Ogni tutorial fornisce esempi pratici di codice C# che mostrano come implementare documenti PDF avanzati con contenuti incorporati provenienti da diverse fonti, arricchindoli con materiali e risorse supplementari.
@@ -57,11 +51,3 @@ Scopri come estrarre e gestire senza problemi le informazioni dei file incorpora
 - [Scarica Aspose.PDF per Net](https://releases.aspose.com/pdf/net/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

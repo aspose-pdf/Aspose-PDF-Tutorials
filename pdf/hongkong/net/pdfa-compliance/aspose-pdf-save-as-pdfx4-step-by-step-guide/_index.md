@@ -50,10 +50,6 @@ title: Aspose.pdf 另存為 PDF/X‑4：逐步指南
 url: /zh-hant/net/pdfa-compliance/aspose-pdf-save-as-pdfx4-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.pdf 另存為 pdfx4：逐步指南
 
 如果您需要 **aspose.pdf save as pdfx4**，本教學示範可直接複製貼上到 .NET 專案的完整程式碼。將 PDF 轉換為 PDF/X‑4 在印刷機或前置印前工作流程需要符合標準的檔案時相當常見，而 Aspose.Pdf 讓此轉換變得非常簡單。  
@@ -222,8 +218,3 @@ Conversion completed successfully.
 
 - [pdfx4 轉換教學 – 設定 PDF 標準並使用 Aspose 轉換 PDF](/pdf/english/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
 - [Aspose PDF 轉換（C#）：載入、轉換為 PDF/X-4、儲存](/pdf/english/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

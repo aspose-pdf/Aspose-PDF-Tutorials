@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un rectángulo con color alfa
 
 ## Introducción
@@ -139,11 +133,3 @@ Aspose.PDF para .NET ofrece una prueba gratuita. Para acceder a todo el contenid
 ### ¿Cómo puedo obtener ayuda si tengo problemas?
 
 Para obtener ayuda, puede visitar el sitio [Foro de Aspose](https://forum.aspose.com/c/pdf/10) Donde podrás hacer preguntas y encontrar respuestas a problemas comunes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

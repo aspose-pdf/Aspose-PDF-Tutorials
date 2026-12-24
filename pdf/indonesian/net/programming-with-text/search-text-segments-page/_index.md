@@ -7,12 +7,6 @@
 "weight": 470
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cari Halaman Segmen Teks Dalam File PDF
 
 ## Perkenalan
@@ -42,7 +36,6 @@ using System;
 ```
 
 Jika semua hal penting sudah tersedia, mari langsung ke panduan langkah demi langkah.
-
 
 ## Langkah 1: Muat Dokumen PDF
 
@@ -161,11 +154,3 @@ Ya, setelah Anda menemukan `TextFragment`, Anda dapat mengubah properti teksnya.
 
 ### Apakah metode ini berlaku untuk PDF yang dienkripsi?
 Ya, selama Anda membuka kunci PDF menggunakan kata sandi yang benar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

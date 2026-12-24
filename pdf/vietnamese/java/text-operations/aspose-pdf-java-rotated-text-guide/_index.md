@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn Java Aspose.PDF: Làm chủ văn bản xoay trong PDF để thiết kế tài liệu nâng cao
 
 **Cải thiện thiết kế tài liệu của bạn bằng cách tạo và định dạng các đoạn văn bản xoay trong PDF bằng Aspose.PDF cho Java. Hướng dẫn đầy đủ này sẽ hướng dẫn bạn thực hiện quy trình, từ thiết lập đến triển khai.**
@@ -160,11 +155,3 @@ A5: Đảm bảo đường dẫn tệp là chính xác và các tài nguyên nh�
 - **Dùng thử miễn phí:** [Bản dùng thử miễn phí Aspose.PDF](https://releases.aspose.com/pdf/java/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOM और PDF का उपयोग करके HTML जोड़ें ओवरराइट करें
 
 ## परिचय
@@ -157,11 +151,3 @@ doc.Save(dataDir);
 
 ### मैं Aspose.PDF के लिए समर्थन कहां पा सकता हूं?
 आप Aspose सहायता फ़ोरम पर जा सकते हैं [यहाँ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

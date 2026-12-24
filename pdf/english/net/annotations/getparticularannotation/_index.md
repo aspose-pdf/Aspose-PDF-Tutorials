@@ -7,12 +7,6 @@ weight: 80
 url: /net/annotations/getparticularannotation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Particular Annotation In PDF File
 
 ## Introduction
@@ -126,11 +120,3 @@ Adding annotations is also straightforward with Aspose.PDF. You can use methods 
 
 ### Can I edit the properties of an annotation after retrieving it?  
 Absolutely! Once you have the annotation, you can modify its properties like `Title`, `Subject`, and `Contents` before saving the document again.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

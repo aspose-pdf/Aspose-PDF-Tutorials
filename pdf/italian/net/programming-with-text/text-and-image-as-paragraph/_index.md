@@ -7,12 +7,6 @@
 "weight": 530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Testo e immagine come paragrafo nel file PDF
 
 ## Introduzione
@@ -172,11 +166,3 @@ Sì, Aspose.PDF consente di aggiungere collegamenti ipertestuali all'interno di 
 
 ### Posso personalizzare il carattere e lo stile del testo?  
 Assolutamente! Puoi personalizzare facilmente font, colori e altre proprietà di stile dei frammenti di testo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

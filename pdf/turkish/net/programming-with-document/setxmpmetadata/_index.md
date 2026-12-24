@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMPMetadata'yı PDF Dosyasına Ayarla
 
 ## giriiş
@@ -109,7 +103,6 @@ Bu satır, konsolda meta verilerin başarıyla eklendiğini ve dosyanın belirti
 
 Ve işte karşınızda! Sadece birkaç basit adımda, .NET için Aspose.PDF kullanarak bir PDF dosyasında XMP meta verilerinin nasıl ayarlanacağını öğrendik. PDF dosyalarınıza ek bilgi eklemenin harika bir yoludur, ister oluşturma tarihi, ister özel bir özellik veya belgeniz için önemli olan başka herhangi bir meta veri olsun.
 
-
 ## SSS
 
 ### PDF dosyasındaki XMP meta verisi nedir?  
@@ -126,11 +119,3 @@ Dosya yolu yanlışsa, program dosyanın bulunamadığını belirten bir hata ve
 
 ### Şifrelenmiş bir PDF'in meta verilerini değiştirebilir miyim?  
 PDF şifrelenmişse, meta verileri değiştirmeden önce şifresini çözmeniz gerekir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

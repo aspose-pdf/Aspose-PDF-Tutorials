@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 的 AES-256 加密来加密 PDF 文档
 
 ## 介绍
@@ -33,7 +28,6 @@
 
 - **Java版Aspose.PDF**：使用 25.3 或更高版本。
   
-
 ### 环境设置要求
 
 - 在您的系统上安装 Java 开发工具包 (JDK)
@@ -100,11 +94,3 @@ import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

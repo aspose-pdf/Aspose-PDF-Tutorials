@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 创建嵌套书签：综合指南
 
 ## 介绍
@@ -196,11 +189,3 @@ using (PdfContentEditor editor = new PdfContentEditor())
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 如有其他问题或需要帮助，欢迎随时访问支持论坛。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

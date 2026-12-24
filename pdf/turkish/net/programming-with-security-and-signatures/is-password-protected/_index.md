@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şifre Korumalı mı
 
 ## giriiş
@@ -124,11 +118,3 @@ Aspose.PDF for .NET için bir lisansı şuradan satın alabilirsiniz: [Burada](h
 
 ### Geçici lisansa ihtiyacım olursa ne olur?
 Aspose, talep edebileceğiniz geçici bir lisans sunuyor [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

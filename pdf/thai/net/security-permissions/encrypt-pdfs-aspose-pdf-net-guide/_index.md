@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เข้ารหัสไฟล์ PDF โดยใช้ Aspose.PDF .NET: คู่มือครอบคลุมเกี่ยวกับความปลอดภัยและการอนุญาต
 
 ## การแนะนำ
@@ -185,11 +178,3 @@ class Program {
 - **สนับสนุน**:เข้าร่วมการสนทนาได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถรักษาความปลอดภัยไฟล์ PDF ของคุณโดยใช้ Aspose.PDF สำหรับ .NET ได้อย่างดีเยี่ยม ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

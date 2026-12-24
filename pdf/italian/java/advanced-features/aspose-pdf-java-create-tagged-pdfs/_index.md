@@ -70,10 +70,6 @@ url: /it/java/advanced-features/aspose-pdf-java-create-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come etichettare PDF usando una licenza temporanea Aspose.PDF in Java
 
 ## Introduzione
@@ -295,10 +291,3 @@ A: Assolutamente – visita [Forum di supporto di Aspose](https://forum.aspose.c
 - [Creare e gestire PDF etichettati usando Aspose.PDF per Java: migliorare l'accessibilità nei tuoi documenti](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Creare PDF accessibili con immagini usando Aspose.PDF per Java: Guida completa alla creazione di PDF etichettati](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Creare tabelle etichettate accessibili nei PDF usando Aspose.PDF per Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

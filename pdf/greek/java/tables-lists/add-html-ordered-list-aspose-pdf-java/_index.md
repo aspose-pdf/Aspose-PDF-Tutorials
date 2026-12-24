@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε μια λίστα με ταξινόμηση HTML σε ένα PDF με το Aspose.PDF για Java
 ## Εισαγωγή
 Η δημιουργία δυναμικών και οπτικά ελκυστικών εγγράφων PDF είναι απαραίτητη στο σημερινό ψηφιακό τοπίο. Αυτό το σεμινάριο θα σας καθοδηγήσει στη διαδικασία προσθήκης μιας ταξινομημένης λίστας HTML σε ένα νέο έγγραφο PDF χρησιμοποιώντας το Aspose.PDF για Java, βελτιώνοντας τη ροή εργασίας τεκμηρίωσης.
@@ -111,11 +106,3 @@ doc.save(outputDir + "/AddHTMLOrderedListIntoDocuments_out.pdf");
 - **Αγορά**: [Αγοράστε Άδεια Χρήσης Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose δωρεάν.](https://releases.aspose.com/pdf/java/)
 - **Προσωρινή Άδεια**: [Αίτηση για προσωρινή άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

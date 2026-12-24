@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีนำเข้าข้อมูล XFDF ลงใน PDF โดยใช้ Aspose.PDF .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -225,12 +218,3 @@ A5: เยี่ยมชมเว็บไซต์อย่างเป็น�
 - **ดาวน์โหลด Aspose.PDF**: รับเวอร์ชันล่าสุดได้จาก [เผยแพร่ PDF ของ Aspose](https://releases.aspose.com/pdf/net/)
 - **ซื้อใบอนุญาต**: ชำระเงินให้เสร็จสิ้นได้ที่ [สั่งซื้อสินค้า Aspose](https://purchase.aspose.com/buy)
 - **ฟอรั่มชุมชน**:เข้าร่วมการสนทนาได้ที่ [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

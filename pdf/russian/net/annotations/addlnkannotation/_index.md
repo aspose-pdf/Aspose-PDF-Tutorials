@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить аннотацию lnk
 
 ## Введение
@@ -160,11 +154,3 @@ Aspose.PDF — это библиотека для создания, обрабо
 
 ### Что делать, если мне нужна поддержка?
 Если у вас возникнут какие-либо проблемы, вы можете обратиться за помощью по адресу [форум поддержки](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

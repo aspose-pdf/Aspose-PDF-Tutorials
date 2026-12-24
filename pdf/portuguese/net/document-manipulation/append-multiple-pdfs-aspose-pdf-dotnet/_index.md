@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como mesclar vários PDFs de forma eficiente usando o Aspose.PDF para .NET
 
 ## Introdução
@@ -172,11 +165,3 @@ Pronto para assumir o controle das suas tarefas de mesclagem de PDFs? Experiment
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Com esses recursos à sua disposição, você estará bem equipado para enfrentar qualquer desafio de mesclagem de PDFs usando o Aspose.PDF para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

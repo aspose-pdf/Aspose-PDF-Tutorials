@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zobrazení rozšířených záložek v PDF souborech
-
 
 ## Zavedení
 
@@ -90,11 +83,3 @@ Ano, Aspose.PDF pro Javu nabízí možnosti přizpůsobení vzhledu a chování 
 ### Existuje zkušební verze Aspose.PDF pro Javu?
 
 Ano, před rozhodnutím o koupi si můžete vyzkoušet bezplatnou zkušební verzi Aspose.PDF pro Javu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Aliran yang Tidak Digunakan Dalam File PDF
 
 ## Perkenalan
@@ -27,7 +21,6 @@ Sebelum menyelami panduan langkah demi langkah, mari kita bahas prasyarat pentin
 2. .NET Framework: Pastikan Anda telah menginstal .NET Framework. Aspose.PDF for .NET berfungsi dengan lancar dengan berbagai versi .NET.
 3. Pemahaman Dasar tentang C#: Anda harus memiliki pemahaman dasar tentang C# dan pemrograman berorientasi objek untuk mengikuti potongan kode dan penjelasannya.
 4. Lisensi Sementara (Opsional): Untuk fungsionalitas lanjutan tanpa batasan, Anda dapat meminta lisensi sementara (Opsional): [lisensi sementara](https://purchase.aspose.com/temporary-license/).
-
 
 ## Paket Impor
 
@@ -116,11 +109,3 @@ Aspose.PDF untuk .NET menawarkan uji coba gratis dengan fungsionalitas terbatas.
 
 ### Bagaimana cara mendapatkan lisensi sementara?
 Anda dapat dengan mudah meminta [lisensi sementara](https://purchase.aspose.com/temporary-license/) untuk menguji kemampuan penuh Aspose.PDF untuk .NET sebelum melakukan pembelian.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

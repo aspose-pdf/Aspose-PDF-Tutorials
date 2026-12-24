@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szyfrowanie plików PDF za pomocą Aspose.PDF .NET: kompleksowy przewodnik po zabezpieczeniach i uprawnieniach
 
 ## Wstęp
@@ -185,11 +178,3 @@ Gotowy na kolejny krok? Spróbuj wdrożyć te funkcje w swoich projektach już d
 - **Wsparcie**:Dołącz do dyskusji na temat [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony do zabezpieczania plików PDF za pomocą Aspose.PDF dla .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

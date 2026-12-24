@@ -55,23 +55,11 @@ og_description: Gyors bemutató a PDF 10. oldalánál történő felosztásához
 og_image_alt: Útmutató, amely bemutatja, hogyan lehet egy PDF-et a tizedik oldal után felosztani az Aspose.Pdf for .NET használatával
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF felosztása a tizedik oldal után az Aspose.Pdf for .NET használatával
 Egy PDF felosztása különálló dokumentumokra egyszerűsítheti a terjesztést és a feldolgozást. Ez a bemutató végigvezet a Aspose.Pdf for .NET használatával, hogy a PDF-et közvetlenül a tizedik oldal után feloszd, két különálló fájlt létrehozva. Kövesd a lépésről‑lépésre kódot, hogy néhány C# sorral kinyerd az első tíz oldalt és a maradék oldalakat.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/split-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -109,12 +97,3 @@ A: Igen, az Aspose.Pdf megőrzi az összes oldal‑szintű objektumot (könyvjel
 
 **Q: Hogyan kell elnevezni a felosztás által létrehozott két rész kimeneti fájljait?**  
 A: A `Split` meghívása után két `PdfDocument` objektumot kapsz; a elsőn meg kell hívnod a `Save(\"FirstPart.pdf\")` metódust, a másodikon pedig a `Save(\"SecondPart.pdf\")` metódust, saját magadnak megadva a különböző fájlneveket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

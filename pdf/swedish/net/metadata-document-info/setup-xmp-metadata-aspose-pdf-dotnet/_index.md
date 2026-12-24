@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här konfigurerar du XMP-metadata i en PDF med Aspose.PDF för .NET
 
 ## Introduktion
@@ -185,11 +178,3 @@ A: Överväg att använda asynkrona operationer och se till att korrekta metoder
 - **Stöd**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Genom att implementera stegen och tipsen som ges kan du effektivt hantera PDF-metadata med Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

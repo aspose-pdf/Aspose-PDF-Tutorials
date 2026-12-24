@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة الجداول من ملف PDF الحالي باستخدام Java
-
 
 ## مقدمة
 
@@ -97,11 +90,3 @@ pdfDocument.save("path/to/modified/document.pdf");
 ### أين يمكنني الوصول إلى المزيد من الموارد والوثائق الخاصة بـ Aspose.PDF لـ Java؟
 
 يمكنك العثور على وثائق وموارد شاملة لـ Aspose.PDF لـ Java على [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

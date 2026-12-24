@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # मास्टर पीडीएफ हेरफेर: जावा के लिए Aspose.PDF का उपयोग करके मेटाडेटा निकालें और एन्क्रिप्शन को मान्य करें
 
 ## परिचय
@@ -185,11 +180,3 @@ Aspose.PDF के साथ काम करते समय, निम्नल
 - **मुफ्त परीक्षण:** निःशुल्क परीक्षण के साथ सुविधाओं को आज़माएं [निःशुल्क परीक्षण पृष्ठ](https://releases.aspose.com/pdf/java/)
 
 इन समाधानों को तलाशने और अपनी परियोजनाओं में लागू करने के लिए सशक्त महसूस करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

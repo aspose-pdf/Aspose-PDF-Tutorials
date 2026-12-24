@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengimpor Data Formulir PDF Menggunakan C# dan Aspose.PDF untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -156,11 +149,3 @@ Untuk mengeksplorasi lebih jauh kemungkinan-kemungkinan tersebut, pertimbangkan 
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda dengan Aspose.PDF untuk .NET, dan ubah cara Anda menangani formulir PDF di aplikasi Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

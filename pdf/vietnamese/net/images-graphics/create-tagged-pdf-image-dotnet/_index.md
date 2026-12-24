@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo PDF có gắn thẻ với hình ảnh trong .NET bằng Aspose.PDF
 
 ## Giới thiệu
@@ -154,12 +147,3 @@ Khám phá các tính năng bổ sung của Aspose.PDF, chẳng hạn như xử 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể tự tin tạo các tài liệu PDF có thể truy cập được, phục vụ cho tất cả người dùng, do đó đảm bảo tính bao hàm và tuân thủ các tiêu chuẩn về khả năng truy cập. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

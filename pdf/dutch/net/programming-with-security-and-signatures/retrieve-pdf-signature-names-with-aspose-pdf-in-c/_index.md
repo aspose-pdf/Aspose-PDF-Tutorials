@@ -52,10 +52,6 @@ title: PDF-handtekeningnamen ophalen met Aspose.PDF in C#
 url: /nl/net/programming-with-security-and-signatures/retrieve-pdf-signature-names-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF‑handtekeningnamen ophalen met Aspose.PDF in C#
 
 Heb je ooit **PDF-handtekeningnamen** moeten ophalen maar wist je niet welke API‑aanroep je moest gebruiken? Je bent niet de enige—veel ontwikkelaars lopen tegen dit obstakel aan bij het werken met ondertekende PDF‑bestanden. Het goede nieuws? Met Aspose.PDF voor .NET kun je een PDF‑document in C# laden en elke handtekeningveldnaam ophalen in slechts een paar regels code.
@@ -250,8 +246,3 @@ Voel je vrij om te experimenteren, de console‑output aan te passen, of de logi
 - [Digitale handtekeninginformatie uit PDF’s extraheren met Aspose.PDF](/pdf/english/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Digitale handtekeninginformatie uit PDF’s extraheren Aspose Pdf](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Digitale handtekeninginformatie uit PDF’s extraheren Aspose Pdf](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

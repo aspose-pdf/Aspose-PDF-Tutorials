@@ -31,10 +31,6 @@ title: Πώς να επεξεργαστείτε PDF με ετικέτες με �
 url: /el/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Επεξεργαστείτε Tagged PDF με το Aspose.Pdf – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί **πώς να επεξεργαστείτε αρχεία tagged PDF** χωρίς να διαταράξετε τη δομή; Ίσως χρειάζεστε να εισάγετε μια κρυφή σημείωση, να προσαρμόσετε ετικέτες προσβασιμότητας, ή απλώς να μετατοπίσετε ένα κομμάτι κειμένου για συμμόρφωση. Ό,τι και αν είναι, βρίσκεστε στο σωστό μέρος. Σε αυτό το tutorial θα περάσουμε από ένα πρακτικό παράδειγμα χρησιμοποιώντας **Aspose.Pdf**, δείχνοντάς σας τα βασικά της *επεξεργασίας tagged PDF* διατηρώντας την λογική ροή του εγγράφου αμετάβλητη.
@@ -218,8 +214,3 @@ class TaggedPdfEditor
 - [How to Create Tagged PDFs with Images in .NET Using Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET: An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

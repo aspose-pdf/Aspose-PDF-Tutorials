@@ -23,10 +23,6 @@ title: como compactar PDF com Aspose.Pdf – guia rápido
 url: /pt/net/performance-optimization/how-to-compress-pdf-with-aspose-pdf-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como compactar pdf com Aspose.Pdf – guia rápido
 
 Já se perguntou **como compactar pdf** sem transformá‑los em uma bagunça borrada? Você não está sozinho. A maioria dos desenvolvedores encontra um obstáculo quando precisam **reduzir o tamanho do arquivo pdf** para anexos de e‑mail, uploads na web ou limites de armazenamento, mas temem perder a qualidade da imagem.  
@@ -197,8 +193,3 @@ Cobremos **como compactar pdf** usando o otimizador interno do Aspose.Pdf, demon
 Pronto para o próximo desafio? Experimente encadear este otimizador com um script em lote para processar uma pasta inteira, ou brinque com o opcional `OptimizationOptions` para espremer aqueles últimos kilobytes. Os mesmos princípios se aplicam seja você quem desenvolve uma ferramenta desktop, uma API web ou um job batch no servidor.
 
 Tem mais dúvidas sobre manipulação de PDF, particularidades do Aspose.Pdf ou I/O de arquivos .NET? Deixe um comentário abaixo e vamos continuar a conversa. Boa compactação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

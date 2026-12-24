@@ -21,10 +21,6 @@ title: PDF署名の検証とベーツ番号付与 – 完全C#ガイド
 url: /ja/net/digital-signatures/verify-pdf-signature-and-add-bates-numbering-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF署名の検証とベーツ番号付与 – 完全なC#ガイド
 
 契約書を送る前に **verify PDF signature** が必要だったことはありませんか？どの API 呼び出しを使えばいいか分からずに悩んだことがある開発者は多いです。このチュートリアルでは、Aspose.Pdf を使って **verify PDF signature** を行う方法を詳しく解説し、さらに **how to add bates numbering** を示して、ファイルを監査対応に保つ方法をご紹介します。
@@ -214,8 +210,3 @@ Aspose.Pdf を使って **how to verify PDF signature** の方法が分かり、
 次のステップとして、信頼できるルートストアに対する **how to verify signature** の検証や、対角線スタンプやセクションごとのプレフィックスなど、カスタム **add bates numbering** スタイルを試すことが考えられます。これらのトピックは、今回習得した基礎の上に構築され、ドキュメント処理パイプラインをさらに強固にします。
 
 コーディングを楽しんでください。そして、正しいコードさえあれば署名のチェックやページ番号付与は簡単です！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

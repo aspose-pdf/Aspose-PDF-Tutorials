@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG-object toevoegen aan PDF-bestand
 
 ## Invoering
@@ -198,11 +192,3 @@ Zorg ervoor dat uw SVG-bestand de juiste opmaak heeft. Raadpleeg de Aspose-docum
 
 ### Is Aspose.PDF compatibel met alle versies van .NET?
 Aspose.PDF ondersteunt verschillende .NET-frameworks. Raadpleeg de documentatie voor specifieke compatibiliteitsinformatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lettertypen uit PDF's verwijderen met Aspose.PDF voor .NET
 
 ## Invoering
@@ -172,12 +165,3 @@ Absoluut! Aspose.PDF integreert naadloos met diverse .NET-omgevingen en -framewo
 - **Steun**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Door deze tutorial te volgen, kunt u uw PDF-bestanden effectief optimaliseren met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

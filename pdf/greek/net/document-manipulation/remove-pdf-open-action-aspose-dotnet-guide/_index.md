@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να καταργήσετε ενέργειες ανοίγματος PDF χρησιμοποιώντας το Aspose.PDF για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -168,12 +161,3 @@ using (var document = new Document("input.pdf"))
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να χειρίζεστε με σιγουριά PDF για να καλύψετε τις συγκεκριμένες ανάγκες σας χρησιμοποιώντας το Aspose.PDF για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

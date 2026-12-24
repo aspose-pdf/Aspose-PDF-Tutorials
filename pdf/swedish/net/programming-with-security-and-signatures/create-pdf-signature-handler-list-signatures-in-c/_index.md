@@ -21,10 +21,6 @@ title: Skapa PDF‑signaturhanterare – Lista signaturer i C#
 url: /sv/net/programming-with-security-and-signatures/create-pdf-signature-handler-list-signatures-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF‑signaturhanterare – Lista signaturer i C#
 
 Har du någonsin behövt **create pdf signature handler** för ett signerat dokument men varit osäker på var du ska börja? Du är inte ensam. I många företagsarbetsflöden—tänk fakturagodkännande eller juridiska kontrakt—är det ett dagligt krav att kunna hämta varje digital signatur från en PDF. Den goda nyheten? Med Aspose.Pdf kan du snabbt skapa en hanterare, räkna upp varje signaturnamn och till och med verifiera undertecknaren, allt på några få rader.
@@ -219,8 +215,3 @@ Nästa steg kan du utforska:
 Prova dem, så har du snart ett fullständigt PDF‑signeringsverktyg till hands. Har du frågor eller stöter på ett märkligt PDF‑kantfall? Lämna en kommentar nedan—lycklig kodning!
 
 ![Flödesdiagram för Skapa PDF‑signaturhanterare](https://example.com/placeholder.png "Skapa PDF‑signaturhanterare")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Wilayah Halaman ke DOM
 
 ## Perkenalan
@@ -149,11 +143,3 @@ Anda dapat menemukan tutorial dan contoh lengkap di [dokumentasi](https://refere
 
 ### Bagaimana saya bisa mendapatkan dukungan jika saya mengalami masalah?  
 Anda dapat mengakses dukungan melalui [Forum Aspose](https://forum.aspose.com/c/pdf/10), tempat Anda dapat mengajukan pertanyaan dan berbagi wawasan dengan pengguna lain.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

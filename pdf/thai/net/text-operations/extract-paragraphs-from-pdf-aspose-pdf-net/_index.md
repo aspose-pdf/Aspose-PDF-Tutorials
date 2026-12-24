@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแยกย่อหน้าจาก PDF โดยใช้ Aspose.PDF .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -173,11 +166,3 @@ A5: ตัวอย่างที่ให้มาเน้นที่ข้�
 - **เอกสารประกอบ**- [เอกสาร Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **ดาวน์โหลด**- [ข่าวล่าสุด](https://releases.aspose.com/pdf/net/)
 - **ซื้อ**- [ซื้อใบอนุญาต](https://purchase.aspose.com/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

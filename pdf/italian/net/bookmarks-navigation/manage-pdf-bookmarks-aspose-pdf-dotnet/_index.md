@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestisci i segnalibri PDF con Aspose.PDF per .NET
 
 ## Introduzione
@@ -151,11 +144,3 @@ Pronti ad approfondire la gestione dei PDF? Provate a implementare queste soluzi
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguendo questa guida, puoi integrare efficacemente la gestione dei segnalibri PDF nelle tue applicazioni .NET utilizzando Aspose.PDF. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

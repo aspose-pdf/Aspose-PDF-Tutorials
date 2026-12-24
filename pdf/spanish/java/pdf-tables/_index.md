@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tablas PDF
-
 
 En el mundo de los documentos PDF, las tablas son esenciales para presentar datos eficazmente. Con Aspose.PDF para Java, dominar el arte de trabajar con tablas PDF nunca ha sido tan fácil. Nuestros completos tutoriales te guiarán en el proceso de creación, formato y mejora de tablas en tus archivos PDF, aprovechando al máximo el potencial de Java. Tanto si eres un desarrollador que busca mejorar sus habilidades de generación de documentos como si simplemente quieres crear tablas PDF bien estructuradas, estos tutoriales te proporcionarán los conocimientos y las herramientas necesarios para alcanzar tus objetivos.
 
@@ -37,11 +30,3 @@ Aprenda a ocultar los bordes de celdas distribuidas en PDF usando Java con el tu
 Aprenda a manipular tablas PDF con Java con Aspose.PDF para Java. Esta guía paso a paso explica la extracción, modificación y otros aspectos de las tablas para una gestión eficaz de PDF.
 ### [Eliminar tablas de un PDF existente mediante Java](./remove-tables-from-existing-pdf-using-java/)
 Aprenda a eliminar fácilmente tablas de archivos PDF con Java con Aspose.PDF para Java. Guía paso a paso para una eliminación eficiente de tablas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

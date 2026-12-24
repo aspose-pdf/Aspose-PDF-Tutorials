@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplatir les formulaires dans un document PDF
 
 ## Introduction
@@ -122,11 +116,3 @@ Vous pouvez trouver une documentation complète sur Aspose.PDF pour .NET [ici](h
 
 ### Que faire si je rencontre des problèmes ?
 Si vous rencontrez des problèmes, n'hésitez pas à contacter l'assistance sur le [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

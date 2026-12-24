@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een koppeling naar een ander PDF-document maken met Java
-
 
 ## Inleiding tot het maken van een koppeling naar een ander PDF-document met behulp van Java
 
@@ -106,11 +99,3 @@ Je kunt de `GoToAction` klasse in Aspose.PDF voor Java om links naar specifieke 
 ### Kan ik het uiterlijk van de link verder aanpassen?
 
 Absoluut! Aspose.PDF voor Java biedt uitgebreide opties voor het aanpassen van de weergave van links, inclusief kleur, stijl en meer. Raadpleeg de documentatie voor geavanceerde aanpassingstechnieken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 활용한 PDF 헤더 사용자 정의 마스터링
 
 ## 소개
@@ -191,11 +186,3 @@ PDF의 사용자 정의 헤더는 다양한 산업에 적용될 수 있습니다
 - **무료 체험**: Aspose.PDF의 무료 평가판을 웹사이트에서 이용해 보세요.
 - **임시 면허**: 개발 중에 모든 기능을 잠금 해제할 수 있는 임시 라이선스를 얻습니다.
 - **지원하다**: 문의사항은 다음 웹사이트를 방문하세요. [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/) 지역사회의 지원과 도움을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

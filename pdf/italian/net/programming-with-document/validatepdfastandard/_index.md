@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convalida file PDF Uno standard
 
 ## Introduzione
@@ -96,11 +90,3 @@ Sì, puoi scaricare una versione di prova gratuita da [Sito web di Aspose](https
 
 ### Dove posso ottenere supporto per Aspose.PDF?
 Puoi trovare supporto e porre domande su [Forum di Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # حذف جميع الإشارات المرجعية من ملفات PDF بكفاءة باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -144,12 +137,3 @@ pdfDocument.Save(outputDir + "/DeleteAllBookmarks_out.pdf");
 - **منتدى الدعم:** [دعم مجتمع Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك لإتقان Aspose.PDF لـ .NET وقم بتبسيط عمليات إدارة المستندات الخاصة بك اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

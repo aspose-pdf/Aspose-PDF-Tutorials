@@ -7,12 +7,6 @@
 "weight": 440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechercher une expression régulière dans un fichier PDF
 
 ## Introduction
@@ -154,11 +148,3 @@ Oui, Aspose.PDF vous permet de surligner ou même de remplacer le texte une fois
 
 ### Comment gérer les erreurs si le modèle n'est pas trouvé ?
 Si aucune correspondance n'est trouvée, le `TextFragmentCollection` sera vide. Vous pouvez gérer ce scénario avec une simple vérification avant de parcourir les résultats.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

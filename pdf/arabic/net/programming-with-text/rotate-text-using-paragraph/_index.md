@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تدوير النص باستخدام الفقرة في ملف PDF
 
 ## مقدمة
@@ -180,11 +174,3 @@ Aspose.PDF for .NET هي مكتبة قوية تسمح للمطورين بإنش�
 
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.PDF؟
 يمكنك شراء ترخيص مؤقت من [موقع Aspose](https://purchase.aspose.com/temporary-license/) لتجربة الميزات الكاملة للمكتبة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

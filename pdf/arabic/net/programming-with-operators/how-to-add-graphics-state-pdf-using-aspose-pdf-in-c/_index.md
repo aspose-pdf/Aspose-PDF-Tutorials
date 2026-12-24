@@ -34,10 +34,6 @@ title: كيفية إضافة حالة الرسومات PDF باستخدام Aspo
 url: /ar/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة حالة رسومية PDF باستخدام Aspose.PDF في C#
 
 إذا كنت بحاجة إلى **add graphics state pdf** للتحكم في الشفافية أو وضع الدمج، يوضح لك هذا الدليل الطريقة بالضبط. باستخدام Aspose.PDF يمكنك تعديل قاموس موارد الصفحة وإدخال حالة رسومية مخصصة في بضع أسطر من الشيفرة فقط.
@@ -195,7 +191,6 @@ pdfDocument.Save(outputPath);
 
 ---
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -203,8 +198,3 @@ pdfDocument.Save(outputPath);
 - [How to Add Stamp to PDF with Aspose.Pdf – Step‑by‑Step Guide](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
 - [How to Add Images to PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
 - [How to Remove Graphics from PDFs Using Aspose.PDF .NET&#58; A Complete Guide](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как извлечь закладки из PDF-файла с помощью Aspose.PDF .NET: Руководство разработчика
 
 ## Введение
@@ -174,11 +167,3 @@ namespace AsposePdfBookmarkExtractor
 - **Форум поддержки**: [Задавайте вопросы или сообщайте о проблемах](https://forum.aspose.com/c/pdf/10)
 
 Начните свой путь к освоению извлечения закладок из PDF-файлов уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

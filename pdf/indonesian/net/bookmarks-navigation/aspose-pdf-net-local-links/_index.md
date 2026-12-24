@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tambahkan Tautan Lokal dalam PDF dengan Aspose.PDF untuk .NET: Panduan Pengembang
 
 ## Perkenalan
@@ -185,12 +178,3 @@ Periksa izin file, pastikan jalurnya benar, dan verifikasi dokumen Anda tidak te
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan meningkatkan keterampilan Anda dengan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

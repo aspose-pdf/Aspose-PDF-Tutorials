@@ -24,10 +24,6 @@ title: Cómo verificar la instalación de un paquete NuGet con PowerShell
 url: /es/net/getting-started/how-to-verify-installation-of-a-nuget-package-with-powershel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo verificar la instalación de un paquete NuGet con PowerShell
 
 Verificar la instalación de un paquete NuGet en PowerShell es una tarea común para los administradores de Windows. Si alguna vez te has preguntado si el paquete realmente se instaló en tu sistema, esta guía te muestra exactamente cómo verificar la instalación, sin conjeturas.  
@@ -185,8 +181,3 @@ Ahora sabes **cómo verificar la instalación** de cualquier paquete NuGet usand
 ¿Qué sigue? Prueba cambiar `Aspose.PDF` por otra biblioteca, experimenta con `-Scope CurrentUser`, o escribe un script para una instalación masiva de varios paquetes en una nueva estación de trabajo. Y si encuentras peculiaridades, recuerda los consejos de solución de problemas anteriores, especialmente las verificaciones del proveedor y de la política de ejecución.
 
 ¡Feliz scripting, y que tus instalaciones siempre sean verificables!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

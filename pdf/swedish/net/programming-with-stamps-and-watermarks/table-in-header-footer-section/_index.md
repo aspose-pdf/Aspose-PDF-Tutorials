@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabell i sidhuvuds- och sidfotssektionen
 
 ## Introduktion
@@ -257,11 +251,3 @@ Du kan söka stöd via [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
 
 ### Kan jag skapa tabeller i andra avsnitt av PDF-filen?
 Absolut! Du kan även skapa tabeller i sidfot och brödtext; följ bara liknande steg.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

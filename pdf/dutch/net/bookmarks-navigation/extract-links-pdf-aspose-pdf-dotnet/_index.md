@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hyperlinks uit een PDF extraheren met Aspose.PDF voor .NET
 
 ## Invoering
@@ -198,11 +191,3 @@ A5: Er bestaat geen inherente limiet. Houd echter rekening met prestatie-impact 
 - **Ondersteuningsforum**: [Aspose PDF-ondersteuning](https://forum.aspose.com/c/pdf/10)
 
 Ga aan de slag met het leren gebruiken van Aspose.PDF voor .NET en profiteer optimaal van de mogelijkheden ervan voor het beheren en extraheren van inhoud uit PDF's!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

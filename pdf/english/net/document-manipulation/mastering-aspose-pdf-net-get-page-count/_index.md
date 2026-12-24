@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Count Pages in a PDF Using Aspose.PDF for .NET
 
 ## Introduction
@@ -184,11 +177,3 @@ In this tutorial, you've learned how to count pages in a PDF document using Aspo
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 With this comprehensive guide, you're now well-equipped to handle PDF page counting tasks with ease using Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

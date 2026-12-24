@@ -34,10 +34,6 @@ title: C#'de Doğrulayıcı Nasıl Kullanılır – İmza Geçerliliğini Kontro
 url: /tr/net/programming-with-security-and-signatures/how-to-use-validator-in-c-complete-guide-to-checking-signatu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Validator Nasıl Kullanılır – Dijital İmza Geçerliliğini Kontrol Etme Rehberi
 
 Bir Word belgesinin dijital imzasının hâlâ güvenilir olup olmadığını **validator nasıl kullanılır** diye merak ettiniz mi? Tek başınıza değilsiniz. Uyum‑ağırlıklı projelerde bozuk ya da sahte bir imza, tüm iş akışını durdurabilir. İyi haber? Birkaç satır C# kodu ile bir DOCX dosyasını yükleyebilir, bir `SignatureValidator`’ı bir CA sunucusuna yönlendirebilir ve imzanın geçip geçmediğini anında öğrenebilirsiniz.  
@@ -253,16 +249,9 @@ Bu konular, ikincil anahtar kelimelerimizi doğal olarak içerir; böylece SEO g
 
 *İyi kodlamalar! Bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da Twitter’da bana ulaşın. İmzaların güvenilir kalmasını birlikte sağlayalım.*
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

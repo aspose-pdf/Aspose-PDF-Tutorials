@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как изменить поля формы PDF с помощью Aspose.PDF для .NET: полное руководство
 
 ## Введение
@@ -188,11 +181,3 @@ A4: Да, просмотрите несколько PDF-файлов и прим
 - **Поддерживать**: https://forum.aspose.com/c/pdf/10
 
 Теперь, когда вы обладаете знаниями о том, как изменять поля форм PDF с помощью Aspose.PDF для .NET, начните экспериментировать и посмотрите, как это может оптимизировать ваши задачи по обработке документов!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

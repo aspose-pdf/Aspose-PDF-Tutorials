@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αλλάξετε τα μεγέθη σελίδων PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -178,12 +171,3 @@ Console.WriteLine($"New Page Size: {size}");
 
 **5. Πώς μπορώ να χειριστώ προβλήματα αδειοδότησης κατά τη χρήση του Aspose.PDF;**
 - Ακολουθήστε τα βήματα για να αποκτήσετε μια προσωρινή ή πλήρη άδεια από [Άσποζε](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # องค์ประกอบโครงสร้างลิงก์
 
 ## การแนะนำ
@@ -208,11 +202,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ### สามารถสร้างลิงก์เอกสารภายในได้หรือไม่  
 แน่นอน! คุณสามารถลิงก์ไปยังส่วนที่เจาะจงภายในเอกสารเดียวกันได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

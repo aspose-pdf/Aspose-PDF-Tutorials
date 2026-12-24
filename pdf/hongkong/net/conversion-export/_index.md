@@ -5,19 +5,11 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF .NET 進行 PDF 轉換和匯出教學課程
 
 我們的轉換和匯出教學提供了使用 .NET 中的 Aspose.PDF 將 PDF 文件轉換為各種格式或從各種格式轉換的全面指導。這些逐步指南涵蓋將 PDF 轉換為 Word、HTML、圖像、SVG、XPS 和其他格式，以及如何從這些文件類型建立 PDF。每個教學課程都包含各種轉換場景的實用 C# 程式碼範例，可協助您建立強大的文件處理管道，以在轉換作業期間保持格式保真度和內容完整性。
 
 ## 可用教程
-
-
 
 ### [進階 PDF 到 Excel 轉換：掌握 Aspose.PDF for .NET 技術](./aspose-pdf-net-convert-pdfs-to-excel/)
 學習使用 Aspose.PDF for .NET 將 PDF 轉換為 Excel 的高級技術，簡化資料擷取並優化生產力。
@@ -234,8 +226,6 @@ Aspose.PDF Net 程式碼教學
 
 了解如何使用 Aspose.PDF for .NET 將 PDF 儲存為 HTML，提供完整的 C# 程式碼範例與步驟說明。
 
-
-
 了解如何使用 Aspose.PDF for .NET 及 C# 將 PDF 轉換並儲存為高品質的 HTML 文件，包含完整程式碼範例與設定說明。
 ### [保存 PDF（不含圖像） – 使用 Aspose 將 PDF 轉換為 HTML](./save-pdf-without-images-convert-pdf-to-html-with-aspose/)
 了解如何使用 Aspose.PDF for .NET 將 PDF 轉換為 HTML，並排除所有圖像，以減少檔案大小並提升載入速度。
@@ -271,7 +261,6 @@ Aspose.PDF Net 程式碼教學
 了解如何使用 Aspose.PDF for .NET 在 C# 中將 PDF 轉換為 HTML 時跳過圖像匯出，以提升效能。
 了解如何使用 Aspose.PDF 將 PDF 檔案保存為 HTML 格式，提供完整步驟與程式碼範例。
 
-
 ## 其他資源
 
 - [Aspose.PDF 用於網頁文檔](https://docs.aspose.com/pdf/net/)
@@ -283,11 +272,3 @@ Aspose.PDF Net 程式碼教學
 掌握使用 Aspose.PDF for .NET 進行 PDF 到 HTML 的轉換。透過可自訂的選項增強文件的可存取性和參與度。
 ### [如何在 C# 中將 PDF 匯出為 HTML – 完整 Aspose 指南](./how-to-export-pdf-to-html-in-c-complete-aspose-guide/)
 了解如何使用 Aspose.PDF for .NET 於 C# 中將 PDF 匯出為 HTML，提供完整步驟與程式碼範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

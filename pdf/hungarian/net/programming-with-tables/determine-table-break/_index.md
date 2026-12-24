@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázattörés meghatározása PDF fájlban
 
 ## Bevezetés
@@ -200,11 +194,3 @@ Ha túllépi a rendelkezésre álló helyet, a táblázat nem fog elférni az ol
 
 ### Hol tudom megvásárolni az Aspose.PDF könyvtárat?
 A könyvtárat megvásárolhatja a [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

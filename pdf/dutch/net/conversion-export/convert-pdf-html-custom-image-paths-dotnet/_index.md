@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF's converteren naar HTML met aangepaste afbeeldingspaden in .NET
 
 ## Transformeer uw PDF's naar interactieve HTML met Aspose.PDF voor .NET
@@ -184,11 +177,3 @@ Bij het werken met Aspose.PDF:
 
 ## Conclusie
 In deze tutorial heb je geleerd hoe je PDF's naar HTML kunt converteren in .NET met Aspose.PDF, terwijl je de paden naar afbeeldingen aanpast. Deze mogelijkheid verbetert de integratie van PDF-inhoud in webapplicaties door efficiënt resourcebeheer en een goede presentatiekwaliteit te garanderen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

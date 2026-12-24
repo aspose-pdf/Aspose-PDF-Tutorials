@@ -19,10 +19,6 @@ title: تحقق من توقيعات PDF في C# – كيفية قراءة ملف
 url: /ar/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فحص توقيعات PDF في C# – كيفية قراءة ملفات PDF الموقعة
 
 هل تساءلت يومًا كيف **تفحص توقيعات PDF** دون أن تشعر بالإحباط؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى التحقق مما إذا كان PDF يحتوي على توقيعات رقمية، وإذا كان كذلك، ما أسماء تلك التوقيعات. الخبر السار؟ ببضع أسطر من C# ومكتبة **Aspose.Pdf** يمكنك **قراءة PDF موقّع** بسهولة.
@@ -221,8 +217,3 @@ bool isValid = signature.Validate();
 لا تتردد في التجربة—ربما تضيف تسجيلًا، أو تغلف المنطق في فئة خدمة قابلة لإعادة الاستخدام. الإمكانيات بقدر عدد ملفات PDF التي ستتعامل معها.
 
 إذا كان لديك أسئلة، واجهت مشكلة، أو تريد مشاركة تحسيناتك على هذا المقتطف، اترك تعليقًا أدناه. برمجة سعيدة، واستمتع بالطمأنينة التي تأتي مع معرفة ما هي التوقيعات الموجودة داخل ملفات PDF الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

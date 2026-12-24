@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận Số Trang Đánh Dấu Trong Tệp PDF
 
 ## Giới thiệu
@@ -121,11 +115,3 @@ Bạn có thể mua giấy phép từ [trang mua hàng](https://purchase.aspose.
 
 ### Tôi phải làm gì nếu gặp vấn đề?
 Nếu bạn gặp bất kỳ vấn đề nào, bạn có thể tìm kiếm sự trợ giúp trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

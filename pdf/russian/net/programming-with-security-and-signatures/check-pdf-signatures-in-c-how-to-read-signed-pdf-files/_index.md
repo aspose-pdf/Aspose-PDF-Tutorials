@@ -20,10 +20,6 @@ title: Проверка подписей PDF в C# – Как читать по
 url: /ru/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверка подписей PDF в C# – Как читать подписанные PDF‑файлы
 
 Вы когда‑нибудь задумывались, как **проверить подписи PDF** без лишних усилий? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно проверить, содержит ли PDF цифровые подписи и, если да, как они называются. Хорошая новость? С несколькими строками C# и библиотекой **Aspose.Pdf** вы можете **читать подписанные PDF** документы мгновенно.
@@ -222,8 +218,3 @@ bool isValid = signature.Validate();
 Экспериментируйте — добавьте логирование или оберните логику в переиспользуемый сервисный класс. Возможности так же широки, как и PDF‑файлы, с которыми вы столкнётесь.
 
 Если у вас есть вопросы, возникли трудности или хотите поделиться тем, как вы расширили этот фрагмент, оставьте комментарий ниже. Приятного кодинга и спокойствия, зная точно, какие подписи находятся внутри ваших PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

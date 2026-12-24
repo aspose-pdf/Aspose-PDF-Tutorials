@@ -67,10 +67,6 @@ title: C# ile Aspose.Pdf kullanarak PDF opaklığını nasıl değiştirirsiniz 
 url: /tr/net/programming-with-operators/how-to-change-pdf-opacity-in-c-with-aspose-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.Pdf kullanarak PDF saydamlığını nasıl değiştirebilirsiniz – adım adım rehber
 
 Belirli öğeler için **PDF saydamlığını nasıl değiştireceğinizi** öğrenmek istiyorsanız, bu öğretici eksiksiz, çalıştırılabilir bir çözüm gösterir. ExtGState sözlüğünü nasıl düzenleyeceğinizi, hem çizgi (stroke) hem de dolgu (fill) saydamlığını nasıl ayarlayacağınızı ve bir karıştırma modunu (blend mode) nasıl seçeceğinizi göreceksiniz—tüm bunlar birkaç net C# kod satırıyla.
@@ -246,8 +242,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 
 - [Aspose.PDF ile PDF Saydamlığını Değiştirme – Tam C# Rehberi](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [C# ile Aspose.Pdf kullanarak PDF şeffaflığını nasıl değiştirebilirsiniz](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

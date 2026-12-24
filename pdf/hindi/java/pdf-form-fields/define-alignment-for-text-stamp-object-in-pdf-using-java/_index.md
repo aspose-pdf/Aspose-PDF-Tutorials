@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में टेक्स्ट स्टैम्प ऑब्जेक्ट के लिए संरेखण परिभाषित करें
-
 
 ## परिचय
 
@@ -117,11 +110,3 @@ Java के लिए Aspose.PDF स्थापित करने के ल�
 ### क्या कोई उन्नत संरेखण विकल्प उपलब्ध हैं?
 
 हां, Aspose.PDF for Java उन्नत संरेखण विकल्प प्रदान करता है, जिसमें क्षैतिज और लंबवत दोनों तरह से टेक्स्ट स्टैम्प को केन्द्रित करना, विशिष्ट किनारों पर संरेखित करना, और बहुत कुछ शामिल है। विस्तृत उदाहरणों के लिए दस्तावेज़ देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

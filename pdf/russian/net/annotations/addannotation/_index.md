@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить аннотацию PDF
 
 ## Введение
@@ -134,11 +128,3 @@ Console.WriteLine("\nAnnotation added successfully.\nFile saved at " + dataDir);
 
 ### Нужна ли мне лицензия для использования Aspose.PDF для .NET?
 Да, чтобы разблокировать все функции и избежать ограничений, вам понадобится [лицензия](https://purchase.aspose.com/buy). Вы также можете получить [временная лицензия](https://purchase.aspose.com/temporary-license/) для оценки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

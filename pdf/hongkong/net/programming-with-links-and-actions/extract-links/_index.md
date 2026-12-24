@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提取PDF文件中的鏈接
 
 ## 介紹
@@ -151,11 +145,3 @@ Aspose.PDF 是一款商業產品，但您可以下載免費試用版 [這裡](ht
 
 ### 如何取得 Aspose.PDF 的臨時授權？
 如果您需要臨時許可證，您可以透過此申請 [關聯](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

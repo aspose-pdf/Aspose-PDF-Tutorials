@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のリンクテキストの色を更新する
 
 ## 導入
@@ -139,11 +133,3 @@ Aspose.PDFは有料版と無料版の両方を提供しています。大規模�
 
 ### 何か問題が発生した場合、変更を元に戻すことができますか?  
 変更したドキュメントは新しいファイルとして保存し、元のファイルはそのまま残しておくことをお勧めします。こうすることで、必要に応じていつでも元のファイルに戻すことができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle Anhänge in PDF-Dokumenten auflisten
-
 
 ## Einführung zum Auflisten aller Anhänge in PDF-Dokumenten
 
@@ -102,11 +95,3 @@ Aspose.PDF für Java kann PDFs verschiedener Größen verarbeiten, die Leistung 
 ### Wo finde ich weitere Ressourcen und Dokumentation für Aspose.PDF für Java?
 
 Umfassende Dokumentation und Ressourcen zu Aspose.PDF für Java finden Sie unter [Hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

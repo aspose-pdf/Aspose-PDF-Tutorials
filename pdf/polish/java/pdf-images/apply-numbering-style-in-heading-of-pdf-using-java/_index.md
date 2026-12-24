@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj styl numeracji w nagłówku pliku PDF za pomocą Java
-
 
 ## Wprowadzenie do Aspose.PDF dla Java
 
@@ -123,11 +116,3 @@ Tak, Aspose.PDF for Java umożliwia eksportowanie dokumentów PDF z numerowanymi
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji dla Aspose.PDF dla Java?
 
 Pełną dokumentację, przykłady kodu i odniesienia do interfejsu API dla Aspose.PDF dla języka Java można znaleźć w witrynie dokumentacji pod adresem [Tutaj](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

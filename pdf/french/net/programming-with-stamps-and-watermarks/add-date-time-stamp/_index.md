@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un horodatage dans un fichier PDF
 
 ## Introduction
@@ -192,11 +186,3 @@ Vous pouvez utiliser n’importe quel IDE C# ou éditeur de texte, mais pour ex�
 
 ### Où puis-je trouver plus d'exemples d'utilisation d'Aspose.PDF ?
 Vous pouvez explorer plus d'exemples et de tutoriels dans le [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

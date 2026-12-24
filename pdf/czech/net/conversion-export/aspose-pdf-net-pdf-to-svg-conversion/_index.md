@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod PDF do SVG pomocí Aspose.PDF pro .NET: Komplexní tutoriál
 
 ## Zavedení
@@ -155,12 +148,3 @@ Dále prozkoumejte další funkce Aspose.PDF nebo zkuste převést různé typy 
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Nyní, když máte všechny zdroje a znalosti, začněte s jistotou převádět své PDF soubory do SVG!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

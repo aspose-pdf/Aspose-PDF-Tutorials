@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Caixa de texto
 
 ## Introdução
@@ -178,11 +172,3 @@ Você pode adicionar caixas de texto, caixas de seleção, botões de opção, m
 
 ### Como posso obter uma licença temporária para o Aspose.PDF?
 Você pode solicitar uma licença temporária em [este link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

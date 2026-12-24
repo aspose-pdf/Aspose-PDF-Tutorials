@@ -46,10 +46,6 @@ title: Создание многостраничной формы в C# с Aspos
 url: /ru/net/programming-with-forms/create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание многостраничной формы в C# с Aspose.Pdf – Полное руководство
 
 Вы когда‑нибудь задумывались, как **создать многостраничную форму** в C# без борьбы с низкоуровневыми спецификациями PDF? Вы не одиноки. Независимо от того, создаёте ли вы портал для подачи заявок на работу или мастер заполнения налоговой декларации, многостраничная PDF‑форма может сделать сбор данных гладким и профессиональным.
@@ -225,8 +221,3 @@ When you open `output.pdf` in Adobe Acrobat Reader:
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Как добавить и извлечь поля формы PDF с помощью Aspose.PDF для .NET: полное руководство](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

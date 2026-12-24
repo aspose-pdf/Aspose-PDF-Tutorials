@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggambar Garis
 
 ## Perkenalan
@@ -155,11 +149,3 @@ Ya, Anda dapat menambahkan teks dengan membuat `TextFragment` objek dan menempat
 
 ### Bagaimana jika saya ingin menambahkan baris ke PDF yang sudah ada alih-alih membuat yang baru?
 Anda dapat memuat PDF yang ada menggunakan `Document` lalu gunakan metode serupa untuk menambahkan baris ke halaman yang ada.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar imagen en una celda de tabla
 
 ## Introducción
@@ -212,11 +206,3 @@ Aspose.PDF ofrece una prueba gratuita que te permite explorar sus funciones. Si 
 
 ### ¿Dónde puedo encontrar ayuda sobre Aspose.PDF?  
 Puedes visitar el [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10) Para ayuda de la comunidad y resolución de problemas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

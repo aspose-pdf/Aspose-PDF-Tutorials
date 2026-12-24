@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képminőség szabályozása képbélyegző hozzáadásakor PDF-ben Java használatával
-
 
 ## Bevezetés a képminőség szabályozásába képbélyegző hozzáadásakor PDF-ben Java használatával
 
@@ -102,11 +95,3 @@ Ezt a képbélyegzési folyamatot integrálhatja Java-alkalmazásába az ebben a
 ### Hol találok további dokumentációt az Aspose.PDF for Java-ról?
 
 A Java dokumentációját az Aspose.PDF fájlban találod. [itt](https://reference.aspose.com/pdf/java/) részletes információkat a funkcióiról és használatáról.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

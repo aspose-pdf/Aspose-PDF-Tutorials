@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengatur Lisensi Aspose.PDF melalui Sumber Daya Tertanam di .NET
 
 ## Perkenalan
@@ -183,12 +176,3 @@ Anda kini telah menguasai pengaturan lisensi sumber daya tertanam untuk Aspose.P
 - **Uji Coba Gratis**: [Uji Coba Gratis Aspose](https://releases.aspose.com/pdf/net/)
 - **Lisensi Sementara**: [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

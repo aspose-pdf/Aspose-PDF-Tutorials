@@ -51,23 +51,11 @@ og_description: 使用 Aspose.PDF for .NET 创建带高亮的 diff PDF，以查�
 og_image_alt: 指南展示了如何使用 Aspose.PDF for .NET 比较两个 PDF 并生成突出更改的 diff PDF。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF for .NET 比较 PDF 并生成带高亮的 Diff 文档
 本教程演示了如何使用 Aspose.Pdf.Comparison 对两个 PDF 文件进行比较，并生成一个清晰突出差异的 diff PDF。您将学习如何加载原始和修改后的文档、运行比较以及保存生成的 diff 文件。逐步代码展示了生成可视化比较报告的完整过程。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -105,12 +93,3 @@ A: `TextPdfComparer.CompareFlatDocuments(sourceDoc, targetDoc, compareOpts, outp
 
 **Q: 我需要手动释放 `Document` 对象吗？**  
 A: `using` 语句会在块结束时自动调用 `Dispose` 释放 `sourceDoc` 和 `targetDoc`，因此不需要额外的释放代码。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

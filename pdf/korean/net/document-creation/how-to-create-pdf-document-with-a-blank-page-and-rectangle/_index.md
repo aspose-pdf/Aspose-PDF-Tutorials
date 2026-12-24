@@ -51,10 +51,6 @@ title: 빈 페이지와 사각형이 포함된 PDF 문서 만드는 방법
 url: /ko/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빈 페이지와 사각형이 있는 PDF 문서 만들기
 
 프로그래밍 방식으로 **PDF 문서 만들기**가 필요하다면, 이 가이드는 C#에서 완전한 솔루션을 보여줍니다. 빈 페이지를 추가하고, 해당 페이지에 사각형을 그린 다음, 최종적으로 PDF 파일을 저장하는 방법을 배울 수 있습니다. 예제는 .NET 6+ 및 .NET Framework 4.5+와 호환되는 Aspose.PDF 라이브러리를 사용합니다.
@@ -239,9 +235,3 @@ class Program
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접하게 관련된 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

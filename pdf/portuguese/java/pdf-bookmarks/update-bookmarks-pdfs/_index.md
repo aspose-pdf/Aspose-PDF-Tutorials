@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atualizar favoritos em PDFs
-
 
 ## Introdução
 
@@ -116,11 +109,3 @@ Embora o Aspose.PDF para Java seja uma biblioteca versátil, é essencial revisa
 ### Onde posso encontrar mais recursos e documentação para Aspose.PDF para Java?
 
 Você pode encontrar documentação abrangente, tutoriais e recursos adicionais para Aspose.PDF para Java no site da Aspose: [aqui](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

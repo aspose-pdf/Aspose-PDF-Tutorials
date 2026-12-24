@@ -24,10 +24,6 @@ title: C#와 Aspose PDF를 사용하여 PDF를 PDF/X‑4로 변환하는 방법
 url: /ko/net/document-conversion/how-to-convert-pdf-to-pdf-x-4-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose PDF를 사용하여 PDF를 PDF/X‑4로 변환하는 방법
 
 PDF 파일을 더 엄격한 PDF/X‑4 표준으로 변환하는 방법을 고민해 본 적 있나요? 혼자만 그런 것이 아닙니다. 특히 다양한 상위 시스템에서 온 원본 PDF를 다룰 때, PDF/X‑4 준수를 보장하는 신뢰할 수 있는 프로그래밍 방식이 필요해 벽에 부딪히는 개발자들이 많습니다.
@@ -204,8 +200,3 @@ A: 주석은 PDF/X‑4에서 “허용”되는 요소이므로 변환 시 유�
 ![Aspose PDF를 사용한 PDF 변환 워크플로우 다이어그램](https://example.com/convert-pdf-workflow.png "PDF 변환 워크플로우 다이어그램")
 
 *이미지 대체 텍스트: "로드, 변환 및 저장 단계를 보여주는 PDF 변환 워크플로우 다이어그램"*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

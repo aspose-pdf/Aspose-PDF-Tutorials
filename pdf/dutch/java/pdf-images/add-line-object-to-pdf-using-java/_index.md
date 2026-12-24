@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijnobject toevoegen aan PDF met behulp van Java
-
 
 ## Inleiding tot het toevoegen van een lijnobject aan een PDF met behulp van Java
 
@@ -128,11 +121,3 @@ Ja, u kunt gebogen lijnen toevoegen aan een PDF-document. Aspose.PDF voor Java b
 ### Waar kan ik meer informatie vinden over Aspose.PDF voor Java?
 
 Uitgebreide documentatie en voorbeelden voor Aspose.PDF voor Java vindt u op de documentatiepagina [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

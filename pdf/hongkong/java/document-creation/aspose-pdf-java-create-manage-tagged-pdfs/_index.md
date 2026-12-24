@@ -87,10 +87,6 @@ url: /zh-hant/java/document-creation/aspose-pdf-java-create-manage-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通使用 Aspose.PDF for Java 建立 PDF 及標記
 
 ## 簡介
@@ -306,11 +302,3 @@ A: 使用 `document.compress()` 或 `document.optimizeResources()` 以移除未�
 - [使用 Aspose.PDF for Java 建立與管理已標記 PDF：提升文件可存取性](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 以影像建立無障礙 PDF：完整的已標記 PDF 建立指南](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 在 PDF 中建立目錄（TOC）：開發者指南](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

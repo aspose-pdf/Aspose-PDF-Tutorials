@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Átlátszó szöveg hozzáadása PDF fájlhoz
 
 ## Bevezetés
@@ -163,11 +157,3 @@ Egyszerűen módosítsa az RGB értékeket a `FromArgb` módszer bármilyen kív
 
 ### Hozzáadhatok több átlátszó szövegrészletet?  
 Természetesen! Többet is létrehozhatsz és hozzáadhatsz `TextFragment` különböző átlátszósági szintű és szöveges tartalmú példányok.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

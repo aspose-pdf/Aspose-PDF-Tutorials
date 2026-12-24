@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 打印特定 PDF 页面：分步指南
 
 ## 介绍
@@ -190,12 +183,3 @@ A5：访问 [Aspose 论坛](https://forum.aspose.com/c/pdf/10) 获得社区和�
 - **购买：** [购买许可证](https://purchase.aspose.com/buy)
 - **免费试用：** [从免费试用开始](https://releases.aspose.com/pdf/net/)
 - **临时执照：** [在此请求](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

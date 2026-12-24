@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak osadzić obraz w komórce tabeli za pomocą Aspose.PDF dla .NET: praktyczny przewodnik
 
 ## Wstęp
@@ -199,11 +192,3 @@ A5: Oczywiście! Dostosuj style obramowania i grubość za pomocą `BorderInfo` 
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę z doskonaleniem obsługi plików PDF dzięki Aspose.PDF i przenieś swoje aplikacje na wyższy poziom!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

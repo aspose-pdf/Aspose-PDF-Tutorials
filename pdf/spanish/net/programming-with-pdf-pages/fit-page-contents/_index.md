@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajustar el contenido de la página en un archivo PDF
 
 ## Introducción
@@ -135,11 +129,3 @@ Puede crear, editar, convertir y proteger documentos PDF, entre muchas otras fun
 
 ### ¿Cómo solicito soporte para Aspose.PDF?
 Puedes acceder al foro de soporte [aquí](https://forum.aspose.com/c/pdf/10) para ayudar con cualquier consulta.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

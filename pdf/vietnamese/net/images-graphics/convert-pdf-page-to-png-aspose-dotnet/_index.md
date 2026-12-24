@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi trang PDF sang hình ảnh PNG bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -171,12 +164,3 @@ Sẵn sàng bắt đầu chưa? Triển khai giải pháp này vào ứng dụng
 - **Hỗ trợ cộng đồng:** [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách tận dụng Aspose.PDF cho .NET, bạn có thể chuyển đổi hiệu quả các trang PDF sang hình ảnh PNG và tích hợp chức năng này vào ứng dụng của mình. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

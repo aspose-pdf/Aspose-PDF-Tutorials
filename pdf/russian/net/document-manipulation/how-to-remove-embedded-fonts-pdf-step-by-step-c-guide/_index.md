@@ -47,10 +47,6 @@ title: Как удалить встроенные шрифты из PDF – по
 url: /ru/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как удалить встроенные шрифты PDF – Полный учебник C#
 
 Когда‑нибудь задавались вопросом **how to remove embedded fonts PDF** файлов, которые бесконечно растут в размере? Вы не одиноки. Во многих проектах — будь то генераторы автоматических отчётов или конвейеры пакетной обработки — скрытые потоки шрифтов могут добавить мегабайты без надобности. Хорошая новость? С помощью нескольких строк C# и Aspose.Pdf вы можете чисто удалить эти шрифты, и результатом будет более лёгкий, более переносимый документ.
@@ -234,8 +230,3 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.pdf"))
 - [Unembed Fonts in PDFs Using Aspose.PDF for .NET&#58; Reduce File Size and Improve Performance](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [How to Embed and Subset Fonts in PDFs Using Aspose.PDF for .NET - A Comprehensive Guide](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [How to Remove All Attachments from a PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-wachtwoorden wijzigen met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -187,11 +180,3 @@ We moedigen u aan om deze oplossingen in uw projecten te implementeren. Ontdek m
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Met deze uitgebreide handleiding bent u nu klaar om PDF-wachtwoordwijzigingen door te voeren met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,11 +73,6 @@ url: /zh-hant/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 刪除 PDF 書籤
 
 ## 簡介
@@ -259,17 +254,8 @@ A: 請前往官方 [Aspose 文件](https://reference.aspose.com/pdf/java/) 取�
 **測試環境**: Aspose.PDF for Java 25.3  
 **作者**: Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.PDF 取得 PDF 書籤 Java – 完整指南](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [如何使用 Aspose.PDF for Java 建立 PDF 書籤與管理導覽](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [如何使用 Aspose.PDF for Java API 更新 PDF 書籤：逐步指南](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

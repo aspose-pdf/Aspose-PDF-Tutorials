@@ -36,10 +36,6 @@ title: C# में खाली PDF डिक्शनरी बनाएं �
 url: /hi/net/programming-with-operators/create-empty-pdf-dictionary-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Empty PDF Dictionary बनाएं – Complete Aspose.Pdf Guide
 
 क्या आपने कभी सोचा है कि **खाली PDF डिक्शनरी** एंट्रीज़ कैसे बनाएं जब आप PDF की ग्राफ़िक्स स्टेट को ट्यून कर रहे हों? आप अकेले नहीं हैं—कई डेवलपर्स को प्रोग्रामेटिकली opacity या blend modes को एडजस्ट करने की कोशिश करते समय यही समस्या आती है। इस ट्यूटोरियल में हम Aspose.Pdf for C# का उपयोग करके एक ठोस समाधान दिखाएंगे, जिसमें हम मौजूदा PDF के *ExtGState* डिक्शनरी में एक नया ग्राफ़िक्स स्टेट इन्जेक्ट करेंगे।
@@ -254,8 +250,3 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
 
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

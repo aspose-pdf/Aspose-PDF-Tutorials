@@ -24,18 +24,6 @@ title: Lưu PDF dưới dạng PNG và Chuyển đổi sang PDF/X‑1a với Asp
 url: /vi/net/conversion-export/save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/
 ---
 
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu PDF dưới dạng PNG và Chuyển đổi sang PDF/X‑1a với Aspose PDF
 
 Bạn đã bao giờ tự hỏi cách **lưu PDF dưới dạng PNG** mà không phải đau đầu không? Bạn không phải là người duy nhất—các nhà phát triển luôn tìm kiếm một cách nhanh chóng để raster hoá một trang trong khi vẫn giữ nguyên PDF gốc. Trong hướng dẫn này, chúng ta sẽ thực hiện đúng như vậy, đồng thời sẽ chỉ cho bạn cách **xuất PDF sang HTML**, thêm một **đóng dấu watermark PDF**, và thậm chí **chuyển đổi PDFX‑1a** cho một pipeline **ASP.NET PDF conversion** mạnh mẽ.
@@ -250,8 +238,3 @@ Khi tích hợp đoạn code này vào một controller ASP.NET Core, hãy nhớ
 
 1. **Stream kết quả** thay vì ghi ra đĩa—sử dụng `MemoryStream` và trả về `FileResult`.
 2. **Dispose** các đối tượng `Document` và các thiết bị bằng `using
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

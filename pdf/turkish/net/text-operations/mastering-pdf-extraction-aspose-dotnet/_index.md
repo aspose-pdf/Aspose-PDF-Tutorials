@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET ile PDF Çıkarmada Ustalaşma
 
 ## giriiş
@@ -238,11 +231,3 @@ Artık Aspose.PDF for .NET kullanarak PDF'lerden metin ve resim çıkarma konusu
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET ile PDF'leri verimli bir şekilde işleme yolculuğunuza başlayın ve veri işleme yeteneklerinizi bir üst seviyeye taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

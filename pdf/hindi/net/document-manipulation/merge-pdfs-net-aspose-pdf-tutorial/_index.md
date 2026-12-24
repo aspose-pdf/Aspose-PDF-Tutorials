@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # फ़ाइल एरे के साथ Aspose.PDF का उपयोग करके .NET में PDF को कैसे मर्ज करें
 
 ## परिचय
@@ -161,11 +154,3 @@ A5: फ़ाइल पथ, अनुमतियाँ जांचें, औ�
 - **सहयता मंच:** [Aspose समर्थन समुदाय](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड के साथ, आप .NET के लिए Aspose.PDF का उपयोग करके PDF को मर्ज करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

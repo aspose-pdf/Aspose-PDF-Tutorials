@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET के लिए पीडीएफ बुकमार्क्स और नेविगेशन ट्यूटोरियल
 
 हमारे बुकमार्क और नेविगेशन ट्यूटोरियल आपको दिखाते हैं कि .NET में Aspose.PDF का उपयोग करके PDF दस्तावेज़ की उपयोगिता को कैसे बढ़ाया जाए। ये चरण-दर-चरण मार्गदर्शिकाएँ बुकमार्क पदानुक्रम बनाने और प्रबंधित करने, आंतरिक और बाहरी हाइपरलिंक्स को लागू करने, सामग्री संरचनाओं की तालिका बनाने और प्रोग्रामेटिक रूप से दस्तावेज़ नेविगेशन को अनुकूलित करने को कवर करती हैं। प्रत्येक ट्यूटोरियल में सामान्य नेविगेशन परिदृश्यों के लिए व्यावहारिक C# कोड उदाहरण शामिल हैं, जो आपको सहज नेविगेशन सिस्टम के साथ उपयोगकर्ता के अनुकूल PDF दस्तावेज़ बनाने में मदद करते हैं जो पढ़ने के अनुभव को बेहतर बनाते हैं।
@@ -141,11 +135,3 @@ Aspose.PDF .NET का उपयोग करके सुलभ टैग क�
 - [नेट के लिए Aspose.PDF डाउनलोड करें](https://releases.aspose.com/pdf/net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

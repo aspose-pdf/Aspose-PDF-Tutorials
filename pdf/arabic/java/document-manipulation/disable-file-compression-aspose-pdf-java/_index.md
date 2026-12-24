@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تعطيل ضغط الملفات في ملفات PDF باستخدام Aspose.PDF لـ Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -136,11 +131,3 @@ pdfDocument.save(outputDir + "outputNoCompression.pdf");
 - **نسخة تجريبية مجانية:** [احصل على نسختك التجريبية المجانية](https://releases.aspose.com/pdf/java/)
 - **رخصة مؤقتة:** [تقدم هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

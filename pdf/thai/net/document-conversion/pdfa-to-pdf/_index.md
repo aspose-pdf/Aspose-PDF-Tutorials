@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFA ถึง PDF
 
 ## การแนะนำ
@@ -106,11 +100,3 @@ PDF/A คือเวอร์ชัน PDF ที่ได้มาตรฐา
 
 ### ฉันจะได้รับใบอนุญาตชั่วคราวได้อย่างไร?
 คุณสามารถสมัครขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

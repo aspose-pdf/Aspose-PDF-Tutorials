@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOM Kullanarak HTML Ekleme
 
 ## giriiş
@@ -145,11 +139,3 @@ Kesinlikle! Oluşturma ve ekleme sürecini tekrarlayabilirsiniz `HtmlFragment` n
 
 ### Hangi tür HTML etiketleri destekleniyor?
 Çoğu standart HTML etiketi gibi `<p>`, `<b>`, `<i>`, `<table>`ve diğerleri desteklenir, bu da onu çeşitli içerik türleri için esnek hale getirir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

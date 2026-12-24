@@ -24,10 +24,6 @@ title: C# में ऑप्टिमाइज़्ड PDF सहेजें 
 url: /hi/net/performance-optimization/save-optimized-pdf-in-c-reduce-size-clean-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ऑप्टिमाइज़्ड PDF सहेजें – पूर्ण C# ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **save optimized PDF** को सेटिंग्स को घंटों तक समायोजित किए बिना कैसे सहेजा जाए? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब जेनरेट किया गया PDF कई मेगाबाइट तक बढ़ जाता है, या जब बचे हुए रिसोर्सेज फ़ाइल को फुला देते हैं। अच्छी खबर? कुछ ही लाइनों के साथ आप PDF पेज को साफ़ कर सकते हैं, फ़ाइल को छोटा कर सकते हैं, और एक लीन, प्रोडक्शन‑रेडी डॉक्यूमेंट प्राप्त कर सकते हैं।
@@ -214,8 +210,3 @@ class PdfOptimizer
 **अगले कदम** में आप पूरे फ़ोल्डर की बैच‑प्रोसेसिंग, ASP.NET API में ऑप्टिमाइज़र को इंटीग्रेट करना, या कॉम्प्रेशन के बाद पासवर्ड प्रोटेक्शन आज़मा सकते हैं। ये सभी विषय हमने चर्चा किए गए कॉन्सेप्ट्स को स्वाभाविक रूप से विस्तारित करते हैं—तो प्रयोग करें और अपने अनुभव साझा करें।
 
 कोई सवाल या ऐसा जटिल PDF जो छोटा नहीं हो रहा? नीचे कमेंट करें, और हम साथ में ट्रबलशूट करेंगे। हैप्पी कोडिंग, और उन लीनर PDFs का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

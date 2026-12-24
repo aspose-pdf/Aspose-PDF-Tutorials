@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Förbättra PDF-formulär med JavaScript med hjälp av Aspose.PDF för .NET
 ## Introduktion
 Vill du lägga till interaktivitet i dina PDF-formulär med funktioner som inmatningsvalidering eller anpassad formatering? Många utvecklare stöter på utmaningar när de implementerar dynamiska beteenden i PDF-formulärfält. Den här guiden hjälper dig att ställa in JavaScript-åtgärder på PDF-formulärfält med hjälp av det kraftfulla Aspose.PDF för .NET-biblioteket, vilket gör dina dokument mer interaktiva och användarvänliga.
@@ -153,11 +146,3 @@ Försök att implementera dessa tekniker i dina projekt för att se hur de kan f
 - **Gratis provperiod**: [Aspose.PDF Gratis provperiod](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**: [Skaffa tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Forum Support](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

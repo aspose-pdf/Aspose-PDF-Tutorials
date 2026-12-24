@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst in koptekst van PDF-bestand
 
 ## Invoering
@@ -150,11 +144,3 @@ U kunt specifieke pagina's targeten door voorwaarden te gebruiken in uw lus voor
 
 ### Waar kan ik meer voorbeelden en tutorials vinden?
 De [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) heeft talloze voorbeelden en tutorials die je helpen om er dieper op in te gaan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

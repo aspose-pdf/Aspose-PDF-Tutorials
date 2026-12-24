@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف تعليق معين في ملف PDF
 
 ## مقدمة
@@ -101,12 +95,3 @@ Aspose.PDF for .NET هي مكتبة قوية تسمح للمطورين بإنش�
 
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.PDF؟
 يمكنك التقدم بطلب للحصول على ترخيص مؤقت من خلال [صفحة شراء Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

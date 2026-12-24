@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σελιδοδείκτη σε αρχείο PDF
 
 ## Εισαγωγή
@@ -140,11 +134,3 @@ Console.WriteLine("\nBookmark added successfully.\nFile saved at " + dataDir);
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.PDF;
 Για υποστήριξη, μπορείτε να επισκεφθείτε την [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

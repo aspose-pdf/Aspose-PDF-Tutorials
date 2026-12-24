@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Girar texto usando fragmento de texto em arquivo PDF
 
 ## Introdução
@@ -175,11 +169,3 @@ Não, você pode adicionar quantos fragmentos de texto precisar. Apenas certifiq
 
 ### Posso modificar fragmentos de texto depois de anexá-los?
 Sim, depois que um fragmento de texto é adicionado, você ainda pode atualizar suas propriedades ou removê-lo da página.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

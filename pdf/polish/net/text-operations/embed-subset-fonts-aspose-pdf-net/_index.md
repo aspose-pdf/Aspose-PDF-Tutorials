@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak osadzać i tworzyć podzbiory czcionek w plikach PDF za pomocą Aspose.PDF dla platformy .NET
 
 ## Wstęp
@@ -178,12 +171,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie zarządzać czcionka
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Gotowy na transformację swoich umiejętności zarządzania PDF? Zacznij wdrażać te techniki już dziś!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML do PDF
 
 ## Zavedení
@@ -141,11 +135,3 @@ Ano, Aspose.PDF podporuje převod různých formátů, jako je HTML, obrázky a 
 
 ### Jak zpracuji velké XML soubory?
 Pro velké soubory XML můžete použít efektivní funkce správy paměti Aspose.PDF a zpracovávat XML v segmentech, abyste se vyhnuli problémům s výkonem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

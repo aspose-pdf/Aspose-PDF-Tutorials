@@ -23,16 +23,11 @@ title: How to Redact PDF in C# with Aspose PDF – Complete Guide
 url: /net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Redact PDF in C# with Aspose PDF – Complete Guide
 
 Ever wondered **how to redact PDF** files without breaking a sweat? Perhaps you’ve been handed a contract that hides a confidential logo, or a report that still shows a placeholder image you need to erase. In those moments you’ll want a reliable, programmatic way to strip that content out—no manual Acrobat wizardry required.  
 
 In this tutorial we’ll walk through a concise, end‑to‑end solution that **loads PDF document C#**, reaches the **access first PDF page**, and then **remove image from PDF** using the powerful **use Aspose PDF** library. By the end you’ll have a fully redacted PDF ready for distribution, and you’ll understand why each line of code matters.
-
 
 ---
 
@@ -245,8 +240,3 @@ If you’re ready to take things further, consider exploring:
 - **Embedding a watermark** after redaction to signal “sanitized”.
 
 Give it a spin, tweak the image name logic for your own files,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

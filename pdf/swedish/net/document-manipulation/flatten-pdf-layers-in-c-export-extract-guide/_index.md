@@ -51,10 +51,6 @@ title: Platta ut PDF-lager i C# – Export- och extraheringsguide
 url: /sv/net/document-manipulation/flatten-pdf-layers-in-c-export-extract-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Platta till PDF‑lager i C# – Export‑ och extraheringsguide
 
 Har du någonsin behövt **platta till PDF‑lager** men inte vetat var du ska börja? Du är inte ensam. Oavsett om du rensar upp en flerskikts‑designfil eller förbereder en PDF för arkivering, sparar det mycket huvudvärk senare att lära sig **hur man plattar till lager**.
@@ -246,8 +242,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Lägg till lager i PDF‑fil](/pdf/english/net/programming-with-document/addlayers/)
 - [Lägg till färgade linjelager i PDF‑filer med Aspose.PDF för .NET: En omfattande guide](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
 - [Hur man skapar PDF‑lager med Aspose.PDF för Java – Steg‑för‑steg‑guide](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

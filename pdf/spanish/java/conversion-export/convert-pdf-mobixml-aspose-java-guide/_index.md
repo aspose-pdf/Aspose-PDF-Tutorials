@@ -11,11 +11,6 @@ url: /es/java/conversion-export/convert-pdf-mobixml-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir PDF a MobiXML usando Aspose.PDF para Java: Guía paso a paso
 
 ## Introducción
@@ -166,14 +161,6 @@ R: Java 11 y posteriores suelen ofrecer una mejor recolección de basura y manej
 - [Free Trial Access](https://releases.aspose.com/pdf/java/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Community Support](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

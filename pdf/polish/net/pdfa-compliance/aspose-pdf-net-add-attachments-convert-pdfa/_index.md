@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak używać Aspose.PDF .NET do dodawania załączników i konwertowania plików PDF do formatu PDF/A
 
 ## Wstęp
@@ -182,11 +175,3 @@ Więcej informacji znajdziesz w następujących źródłach:
 - [Fora wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, powinieneś być dobrze wyposażony do obsługi załączników PDF i konwersji przy użyciu biblioteki Aspose.PDF dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

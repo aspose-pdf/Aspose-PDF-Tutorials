@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF를 사용하여 .NET에서 PDF 텍스트 추출 마스터하기
 
 **.NET용 Aspose.PDF의 강력한 기능 활용: PDF 문서에서 텍스트를 효율적으로 추출하고 검색**
@@ -163,12 +156,3 @@ A: 네, 라이브러리에는 텍스트와 함께 이미지를 추출하는 기�
 - **무료 체험**: [Aspose 무료 체험판](https://releases.aspose.com/pdf/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

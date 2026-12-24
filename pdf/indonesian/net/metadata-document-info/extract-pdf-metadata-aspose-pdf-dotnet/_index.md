@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekstrak Metadata PDF dengan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -155,12 +148,3 @@ Siap untuk menerapkan pengetahuan ini? Cobalah menerapkan teknik ini dalam proye
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Dengan sumber daya ini, Anda akan diperlengkapi dengan baik untuk menguasai manipulasi PDF menggunakan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Création de tableaux PDF balisés avec Aspose.PDF pour .NET : guide complet
 
 ## Introduction
@@ -202,11 +195,3 @@ tableElement.Summary = "This table provides an overview of data across four colu
 
 ## Conclusion
 En suivant ce guide, vous avez appris à créer des tableaux PDF balisés avec Aspose.PDF pour .NET. Ces techniques garantissent l'accessibilité et la structure efficace de vos documents. Poursuivez votre exploration des fonctionnalités d'Aspose.PDF pour améliorer vos capacités de traitement de documents.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

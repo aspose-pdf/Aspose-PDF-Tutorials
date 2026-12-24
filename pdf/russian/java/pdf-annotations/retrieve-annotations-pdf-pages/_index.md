@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение аннотаций из страниц PDF
-
 
 ## Введение
 
@@ -90,11 +83,3 @@ Aspose.PDF для Java поддерживает извлечение разли�
 ### Можно ли автоматизировать процесс извлечения аннотаций с помощью Aspose.PDF для Java?
 
 Да, вы можете автоматизировать процесс извлечения аннотаций с помощью Aspose.PDF для Java. Вы можете создавать скрипты или приложения, которые программно извлекают аннотации из документов PDF, что делает его ценным инструментом для рабочих процессов обработки документов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

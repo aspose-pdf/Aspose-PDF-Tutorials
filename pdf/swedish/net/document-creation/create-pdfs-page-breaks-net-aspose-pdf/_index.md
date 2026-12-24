@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa strukturerade PDF-filer med automatiska sidbrytningar i .NET med hjälp av Aspose.PDF
 
 ## Introduktion
@@ -195,11 +188,3 @@ Redo att implementera den här lösningen? Fördjupa dig genom att konsultera [A
 - [Gratis provperiod](https://releases.aspose.com/pdf/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

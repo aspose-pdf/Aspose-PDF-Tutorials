@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # गायब फ़ॉन्ट बदलें
 
 ## परिचय
@@ -117,11 +111,3 @@ PDF दस्तावेज़ों में गुम फ़ॉन्ट क
 
 ### मैं Aspose.PDF के लिए समर्थन कहां पा सकता हूं?
 आप Aspose फ़ोरम में सहायता पा सकते हैं और प्रश्न पूछ सकते हैं [यहाँ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

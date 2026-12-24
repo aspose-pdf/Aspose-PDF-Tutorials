@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java ガイド: PDF 内の回転テキストをマスターしてドキュメント デザインを強化
 
 **Aspose.PDF for Java を使って、PDF 内の回転テキストフラグメントを作成し、スタイルを設定することで、ドキュメントデザインを強化します。この完全ガイドでは、セットアップから実装までのプロセスを順を追って説明します。**
@@ -160,11 +155,3 @@ A5: ファイル パスが正しいこと、およびストリームなどのリ
 - **無料トライアル:** [Aspose.PDF 無料トライアル](https://releases.aspose.com/pdf/java/)
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

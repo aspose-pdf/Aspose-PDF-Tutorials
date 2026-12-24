@@ -7,14 +7,7 @@ weight: 10
 url: /java/pdf-images/add-line-object-to-pdf-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Line Object to PDF using Java
-
 
 ## Introduction to Add Line Object to PDF using Java
 
@@ -128,11 +121,3 @@ Yes, you can add curved lines to a PDF document. Aspose.PDF for Java provides th
 ### Where can I find more information about Aspose.PDF for Java?
 
 You can find comprehensive documentation and examples for Aspose.PDF for Java on the documentation page [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

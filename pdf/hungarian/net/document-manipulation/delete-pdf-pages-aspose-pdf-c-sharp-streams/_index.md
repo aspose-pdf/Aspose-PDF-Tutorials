@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF oldalak törlése Aspose.PDF és C# streamek használatával: Teljes útmutató
 Az Aspose.PDF for .NET elsajátítása lehetővé teszi a PDF-fájlok hatékony kezelését és manipulálását. Ez az útmutató bemutatja, hogyan törölhet bizonyos oldalakat C#-ban található streamek segítségével. Akár a fájlméret csökkentésére, akár a dokumentumok egyszerűsítésére törekszik, ez az útmutató segít Önnek.
 
@@ -156,11 +149,3 @@ Az Aspose.PDF funkcióinak további felfedezéséhez vagy további segítségér
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje magabiztosan a PDF-szerkesztési folyamatát az Aspose.PDF for .NET robusztus funkcióinak használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

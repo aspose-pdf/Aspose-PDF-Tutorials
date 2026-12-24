@@ -23,10 +23,6 @@ title: Créer un PDF balisé en C# – Ajouter un titre et du texte accessible
 url: /fr/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessible-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF balisé en C# – Ajouter un titre et du texte accessible
 
 Vous avez déjà eu besoin de **créer des PDF balisés** mais vous ne saviez pas par où commencer ? Dans ce tutoriel, nous passerons en revue les étapes exactes pour ajouter un titre à un PDF, définir du texte accessible, et même ajouter une nouvelle page à un PDF — le tout en utilisant Aspose.Pdf pour .NET.  
@@ -191,8 +187,3 @@ Tous ces éléments s’appuient sur la base que vous avez maintenant pour **cr�
 ### TL;DR
 
 Vous savez maintenant comment **créer des PDF balisés** avec Aspose.Pdf, **ajouter un titre à un PDF**, **définir du texte accessible**, et **ajouter une page à un PDF** lorsque nécessaire. L’exemple complet et exécutable ci‑dessus est prêt à être intégré dans n’importe quel projet .NET. Expérimentez avec différents niveaux de titres, polices et balises supplémentaires — votre prochain PDF accessible n’est qu’à quelques lignes. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

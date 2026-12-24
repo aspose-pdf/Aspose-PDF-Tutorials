@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat obrázky ze souboru PDF
 
 ## Zavedení
@@ -135,11 +129,3 @@ Ano, pokud zadáte správné heslo, Aspose.PDF pro .NET dokáže otevírat šifr
 
 ### Jak mohu nainstalovat Aspose.PDF pro .NET?
 Můžete si ho stáhnout z [Aspose.PDF pro stránku .NET](https://releases.aspose.com/pdf/net/) nebo jej nainstalujte pomocí NuGetu ve Visual Studiu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

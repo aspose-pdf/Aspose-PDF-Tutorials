@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak PDF'lere Type 1 Fontlarını Yerleştirme
 
 ## giriiş
@@ -175,12 +168,3 @@ PDF işleme becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bugü
 - **Destek**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET'te ustalaşma yolculuğunuza bugün başlayın ve belge işleme ihtiyaçlarınızın tam kontrolünü elinize alın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

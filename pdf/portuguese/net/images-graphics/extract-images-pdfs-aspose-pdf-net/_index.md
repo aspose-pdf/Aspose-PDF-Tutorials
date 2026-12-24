@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrair imagens de fluxos PDF usando Aspose.PDF para .NET
 
 ## Introdução
@@ -180,11 +173,3 @@ R: Sim, você pode manipular imagens usando bibliotecas .NET, como System.Drawin
 - **Fórum de suporte:** [Suporte para Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Sinta-se à vontade para explorar estes recursos para obter informações mais detalhadas e assistência. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

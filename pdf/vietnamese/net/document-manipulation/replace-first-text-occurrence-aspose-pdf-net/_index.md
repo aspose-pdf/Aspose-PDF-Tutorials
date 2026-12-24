@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thay thế lần xuất hiện đầu tiên của văn bản trong PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -172,12 +165,3 @@ A: Xem lại tiêu chí tìm kiếm, đảm bảo bạn đang sử dụng đúng
 - **Diễn đàn hỗ trợ**: [Đặt câu hỏi ở đây](https://forum.aspose.com/c/pdf/10)
 
 Bắt đầu hành trình xử lý PDF của bạn với Aspose.PDF cho .NET và hợp lý hóa quá trình xử lý tài liệu trong ứng dụng của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

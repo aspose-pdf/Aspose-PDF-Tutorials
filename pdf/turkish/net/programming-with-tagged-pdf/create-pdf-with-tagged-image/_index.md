@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Etiketli Resimle PDF Oluştur
 
 ## giriiş
@@ -156,11 +150,3 @@ Evet! Ücretsiz denemeye erişebilirsiniz [Burada](https://releases.aspose.com/)
 
 ### Aspose.PDF için nasıl destek alabilirim?
 Destek almak için şu adresi ziyaret edebilirsiniz: [Aspose Forumları](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

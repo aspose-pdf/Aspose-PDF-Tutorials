@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekstrak Paragraf dari PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -173,11 +166,3 @@ A5: Contoh yang diberikan berfokus pada teks. Untuk ekstraksi gambar, lihat doku
 - **Dokumentasi**: [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **Unduh**: [Rilis Terbaru](https://releases.aspose.com/pdf/net/)
 - **Pembelian**: [Beli Lisensi](https://purchase.aspose.com/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

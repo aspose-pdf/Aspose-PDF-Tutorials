@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie mit Java gedrehten Text in PDF ein
-
 
 ## Einführung
 
@@ -122,11 +115,3 @@ Verbessern Sie Ihre PDF-Dokumente, indem Sie dank der Funktionen von Aspose.PDF 
 
 ### 5. Gibt es andere Bibliotheken für die Arbeit mit PDFs in Java?
    Ja, es stehen verschiedene Bibliotheken für die PDF-Bearbeitung in Java zur Verfügung, z. B. iText und PDFBox. Jede Bibliothek verfügt über einzigartige Funktionen und Möglichkeiten. Wählen Sie daher die Bibliothek aus, die am besten zu Ihrem Projekt passt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

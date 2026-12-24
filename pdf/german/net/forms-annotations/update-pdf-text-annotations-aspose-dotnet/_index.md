@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So aktualisieren Sie Freitextanmerkungen in PDFs mit Aspose.PDF für .NET
 
 ## Einführung
@@ -179,12 +172,3 @@ Sind Sie bereit, dieses Wissen in die Praxis umzusetzen? Versuchen Sie noch heut
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/pdf/net/)
 
 Für weitere Unterstützung besuchen Sie bitte die [Aspose Support Forum](https://forum.aspose.com/c/pdf/10). Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

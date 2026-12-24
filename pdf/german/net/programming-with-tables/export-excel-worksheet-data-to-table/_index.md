@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsblattdaten in Tabelle exportieren
 
 ## Einführung
@@ -201,11 +195,3 @@ Ja, Aspose.Cells ist für die effiziente Verarbeitung großer Excel-Dateien konz
 
 ### Wie kann ich dem PDF weitere Seiten hinzufügen?
 Sie können `pdfDocument.Pages.Add()` um so viele Seiten hinzuzufügen, wie Sie benötigen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

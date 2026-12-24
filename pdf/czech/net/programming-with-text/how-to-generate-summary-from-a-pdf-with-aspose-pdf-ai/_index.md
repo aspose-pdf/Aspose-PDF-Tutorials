@@ -49,10 +49,6 @@ title: Jak vygenerovat souhrn z PDF pomocí Aspose.Pdf.AI
 url: /cs/net/programming-with-text/how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat souhrn z PDF pomocí Aspose.Pdf.AI
 
 Generování souhrnu z PDF je častá potřeba, když musíte vyextrahovat podstatu rozsáhlých zpráv, smluv nebo výzkumných prací. Tento průvodce vám ukáže **jak generovat souhrn** pomocí souhrnného copilotu Aspose.Pdf.AI, který přemění libovolné PDF na stručný textový nebo PDF dokument. Také se naučíte **jak sumarizovat pdf** soubory, **převést pdf na souhrn** a **vytvořit summary copilot** objekty, které za vás udělají těžkou práci.
@@ -240,8 +236,3 @@ Neváhejte upravit teplotu, velikost chunku nebo výstupní formát podle vašic
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, abyste si osvojili další funkce API a prozkoumali alternativní implementační přístupy ve svých projektech.
 
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

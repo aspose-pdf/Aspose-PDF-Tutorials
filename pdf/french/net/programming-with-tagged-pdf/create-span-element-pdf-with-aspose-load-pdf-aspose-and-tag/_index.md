@@ -53,10 +53,6 @@ title: Créer un élément Span PDF avec Aspose – Charger le PDF Aspose et le 
 url: /fr/net/programming-with-tagged-pdf/create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un élément Span PDF avec Aspose – Charger le PDF Aspose et baliser le contenu
 
 Vous vous êtes déjà demandé comment **créer un élément span pdf** de façon programmatique avec Aspose.Pdf ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent baliser des parties d'un document existant pour l'accessibilité ou un traitement personnalisé, et la traditionnelle « chercher dans la documentation » peut vite devenir fastidieuse.
@@ -241,14 +237,8 @@ Vous avez une variante à tester ? Partagez‑la dans les commentaires, et bon
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos projets.
 
 - [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
 - [Create and Manage Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility and SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Create & Validate Tagged PDFs for Accessibility with Aspose.PDF for .NET](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение автоматизации форм XFA с помощью Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -176,11 +169,3 @@ A: Да, он поддерживает несколько версий; пров
 - **Поддерживать:** Посетите [Форум Aspose](https://forum.aspose.com/c/pdf/10) за помощь.
 
 Следуя этому руководству, вы получите прочную основу для эффективного использования Aspose.PDF для заполнения полей XFA. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

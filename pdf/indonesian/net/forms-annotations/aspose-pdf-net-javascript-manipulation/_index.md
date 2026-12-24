@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meningkatkan PDF dengan JavaScript Menggunakan Aspose.PDF .NET
 
 ## Perkenalan
@@ -172,11 +165,3 @@ Panduan ini telah memandu Anda melalui berbagai kemampuan hebat Aspose.PDF untuk
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan kustomisasi PDF Anda dengan Aspose.PDF untuk .NET hari ini dan buka kemungkinan baru dalam manajemen dokumen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

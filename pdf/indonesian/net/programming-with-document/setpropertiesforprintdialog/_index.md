@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tetapkan Properti untuk Dialog Cetak
 
 ## Perkenalan
@@ -128,11 +122,3 @@ Pencetakan dupleks mengacu pada pencetakan pada kedua sisi halaman, yang dapat m
 
 ### Di mana saya dapat menemukan dukungan untuk Aspose.PDF?
 Anda dapat mengakses dukungan melalui [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

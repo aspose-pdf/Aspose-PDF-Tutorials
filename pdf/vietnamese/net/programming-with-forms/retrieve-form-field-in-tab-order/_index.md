@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy lại trường biểu mẫu theo thứ tự tab
 
 ## Giới thiệu
@@ -148,11 +142,3 @@ Nếu bạn không thiết lập thứ tự tab một cách rõ ràng, các trư
 
 ### Có thể thêm trường biểu mẫu mới theo chương trình được không?  
 Có, Aspose.PDF cho phép bạn tạo và thêm các trường biểu mẫu mới theo chương trình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 从 PDF 中提取高亮文本
 
 ## 介绍
@@ -203,11 +196,3 @@ doc.Save(outputDir + "/ModifiedSample.pdf");
 - **支持**： [Aspose 社区论坛](https://forum.aspose.com/c/pdf/10)
 
 立即开始实现这些功能并利用 Aspose.PDF for .NET 充分利用 PDF 操作的全部功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

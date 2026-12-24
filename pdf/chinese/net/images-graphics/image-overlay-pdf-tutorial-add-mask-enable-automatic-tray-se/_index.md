@@ -75,10 +75,6 @@ title: 图像叠加 PDF 教程 – 添加遮罩并启用自动托盘选择
 url: /zh/net/images-graphics/image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 图像叠加 PDF 教程 – 添加遮罩并启用自动托盘选择
 
 是否曾想过如何在不花费数小时摆弄低层 PDF 流的情况下创建 **image overlay pdf**？你并不是唯一有此困惑的人。无论是为商业印刷准备可打印文件，还是仅仅需要在徽标后隐藏水印，干净的图像叠加方式都是必备技能。  
@@ -273,8 +269,3 @@ A: 可以，将 `pdfDocument.PickTrayByPdfSize = false;`，然后在对应页面
 - [如何使用 Aspose.PDF for .NET 为 PDF 添加图像水印：完整指南](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [如何使用 Aspose.PDF for .NET 为 PDF 添加图像页眉：分步指南](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [如何使用 Aspose.PDF .NET 在 C# 中为 PDF 添加图像页脚](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

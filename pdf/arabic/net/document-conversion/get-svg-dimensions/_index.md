@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على أبعاد SVG
 
 ## مقدمة
@@ -121,11 +115,3 @@ Aspose.PDF for .NET هي مكتبة تسمح للمطورين بإنشاء وت�
 
 ### كيف أحصل على ترخيص مؤقت لـ Aspose.PDF؟
 يمكنك طلب [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) من موقع Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

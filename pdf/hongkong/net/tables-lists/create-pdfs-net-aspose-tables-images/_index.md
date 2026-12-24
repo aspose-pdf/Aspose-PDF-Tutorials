@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose 在 .NET 中建立 PDF：輕鬆新增表格和圖像
 
 在當今數位時代，高效管理文件工作流程對於各個行業都至關重要。無論是產生報告、發票還是演示文稿，創建帶有表格和圖像等嵌入內容的專業外觀 PDF 通常都是必不可少的。本教學將指導您使用 Aspose.PDF for .NET 輕鬆建立動態 PDF。
@@ -206,11 +199,3 @@ Aspose.PDF for .NET 可用於各種實際場景：
 
 ## 結論
 一旦了解了基礎知識，使用 Aspose.PDF for .NET 建立包含表格和圖像的 PDF 就非常簡單了。透過遵循本指南，您可以有效率地產生符合您需求的專業文件。探索 Aspose.PDF 的更多功能以增強您的文件處理能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

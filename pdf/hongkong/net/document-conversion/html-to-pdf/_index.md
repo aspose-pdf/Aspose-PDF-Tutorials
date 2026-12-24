@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 轉 PDF
 
 ## 介紹
@@ -127,11 +121,3 @@ Aspose.PDF 是一個 .NET 程式庫，可讓開發人員以程式設計方式建
 
 ### 哪裡可以買到 Aspose.PDF？
 您可以購買 Aspose.PDF 的許可證 [這裡](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -77,23 +77,11 @@ og_description: Aprenda a crear un PDF, establecer su idioma y título, y luego 
 og_image_alt: Guía que muestra cómo agregar un encabezado, establecer el idioma y el título en un PDF usando Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar Encabezado, Idioma y Título a un PDF usando Aspose.PDF
 Este tutorial le guía paso a paso para crear un nuevo documento PDF con Aspose.PDF for .NET, asignar un idioma predeterminado y un título al documento, e insertar un encabezado de nivel 1. Verá cómo trabajar con las clases Document, ITaggedContent, StructureElement y HeaderElement para producir un PDF correctamente etiquetado, adecuado para herramientas de accesibilidad.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -134,12 +122,3 @@ A: `SetTitle` escribe la cadena proporcionada en el campo de título de los meta
 
 **Q: ¿Qué ocurre si omito `rootElement.AppendChild(header)`?**  
 A: El elemento de encabezado no se añadirá al árbol de estructura lógica, por lo que no aparecerá en la salida del PDF ni será reconocido como encabezado por las herramientas de accesibilidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

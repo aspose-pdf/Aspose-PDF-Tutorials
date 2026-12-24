@@ -69,11 +69,6 @@ url: /cs/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést PDF na HTML v Javě pomocí Aspose.PDF: Vyloučit konkrétní písma
 
 ## Úvod
@@ -276,17 +271,8 @@ A: Navštivte portál dokumentace Aspose nebo kontaktujte přímo podporu Aspose
 **Testováno s:** Aspose.PDF for Java 25.3  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak převést PDF na HTML s vloženými zdroji pomocí Aspose.PDF pro Javu](/pdf/java/conversion-export/convert-pdf-to-html-embedded-resources-aspose-java/)
 - [Převod PDF na vícestránkové HTML pomocí Aspose.PDF pro Javu: Kompletní průvodce](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [Převod PDF na JPEG pomocí Aspose.PDF pro Javu: Průvodce krok za krokem](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-manipulatie onder de knie krijgen: metagegevens extraheren en encryptie valideren met Aspose.PDF voor Java
 
 ## Invoering
@@ -185,11 +180,3 @@ Je beheerst nu het extraheren van metadata en het valideren van encryptie met As
 - **Gratis proefperiode:** Probeer functies uit met een gratis proefversie die beschikbaar is op de [Gratis proefpagina](https://releases.aspose.com/pdf/java/)
 
 Voel je vrij om deze oplossingen te verkennen en te implementeren in je projecten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

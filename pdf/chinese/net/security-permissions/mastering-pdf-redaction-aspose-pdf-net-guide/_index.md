@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 掌握 PDF 编辑：安全文档处理的综合指南
 
 在数字时代，安全处理敏感信息至关重要，尤其是在处理包含机密数据的 PDF 文档时。如果您曾经面临在不改变 PDF 结构或格式的情况下对 PDF 中的特定区域进行编辑的挑战，那么本指南将非常适合您。利用 Aspose.PDF .NET，您可以高效地实现编辑功能，确保您的文档安全合规。
@@ -185,11 +178,3 @@ editor.Save(outputDir);
 - [免费试用](https://releases.aspose.com/pdf/net/)
 - [临时许可证信息](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

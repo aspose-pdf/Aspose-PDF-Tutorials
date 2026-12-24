@@ -45,10 +45,6 @@ title: Gabungkan Lapisan PDF di C# – Cara Menggabungkan Lapisan PDF
 url: /id/net/document-manipulation/merge-pdf-layers-in-c-how-to-combine-pdf-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggabungkan Lapisan PDF di C# – Cara Menggabungkan Lapisan PDF
 
 Pernah membutuhkan untuk **merge pdf layers** tetapi tidak yakin harus mulai dari mana? Anda bukan satu-satunya—banyak pengembang mengalami kendala ini ketika mencoba merapikan PDF berlapis‑ganda untuk pencetakan atau pengarsipan. Kabar baiknya? Dengan beberapa baris C# dan Aspose.PDF Anda dapat menggabungkan lapisan menjadi lapisan gabungan baru dalam hitungan detik, bahkan **access first pdf page** untuk memverifikasi hasilnya.
@@ -233,8 +229,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Merge PDFs in .NET Using Aspose.PDF: A Comprehensive Guide](/pdf/english/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/)
 - [How to Merge Multiple PDFs Efficiently Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/append-multiple-pdfs-aspose-pdf-dotnet/)
 - [How to Merge PDF Files Using Aspose.PDF for .NET: Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PostScript fájlok konvertálása PDF fájlokká
-
 
 mai digitális korban elengedhetetlen a különféle fájlformátumok konvertálásának képessége. A PostScript, egy oldalleíró nyelv, széles körben használatos a nyomtatási és grafikai iparban. Azonban, ha dokumentumok megosztásáról vagy archiválásáról van szó, a PDF a választott formátum. Ebben a lépésről lépésre bemutatjuk, hogyan lehet PostScript fájlokat PDF-be konvertálni az Aspose.PDF for Java segítségével. 
 
@@ -92,11 +85,3 @@ Az Aspose.PDF for Java segítségével egyszerűen konvertálhat PostScript fáj
 Most, hogy megtanulta, hogyan kell végrehajtani ezt az átalakítást, egyszerűsítheti dokumentumkezelési folyamatait, és biztosíthatja, hogy tartalma szélesebb közönség számára is elérhető legyen.
 
 További információkért és az Aspose.PDF Java dokumentáció eléréséhez látogasson el a következő oldalra: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

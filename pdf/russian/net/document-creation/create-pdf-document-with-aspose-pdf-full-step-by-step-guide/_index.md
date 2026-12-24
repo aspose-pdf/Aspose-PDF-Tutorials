@@ -44,10 +44,6 @@ title: Создание PDF‑документа с помощью Aspose.Pdf �
 url: /ru/net/document-creation/create-pdf-document-with-aspose-pdf-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF-документа с Aspose.Pdf – Полное пошаговое руководство
 
 Вы когда‑нибудь задумывались, как **create pdf document** программно, не возясь с низкоуровневыми потоками байтов? Вы не одиноки. Будь то автоматизация счетов, генерация отчетов или просто быстрый способ добавить форму на страницу, освоение этого процесса сэкономит вам часы.
@@ -226,8 +222,3 @@ class Program
 
 - [Как добавить и настроить номера страниц в PDF с помощью Aspose.PDF for .NET \| Руководство по работе с документами](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Как конвертировать размер страницы PDF в A4 с помощью Aspose.PDF .NET \| Руководство по работе с документами](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

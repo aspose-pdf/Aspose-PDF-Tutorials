@@ -25,10 +25,6 @@ title: C# में PDF हस्ताक्षरों को सत्या
 url: /hi/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Verify PDF Signatures in C# – Full Guide
 
 क्या आपने कभी **PDF सिग्नेचर को कैसे वेरिफाई करें** के बारे में सोचा है, बिना सिरदर्द के? आप अकेले नहीं हैं—कई डेवलपर्स को यह पता लगाने में दिक्कत होती है कि PDF की डिजिटल सील अभी भी भरोसेमंद है या नहीं। अच्छी खबर यह है कि कुछ ही C# लाइनों और सही लाइब्रेरी के साथ आप **PDF सिग्नेचर वैलिडेट** कर सकते हैं, **डिजिटल सिग्नेचर PDF** फ़ाइलों को **वेरिफाई** कर सकते हैं, और ऑडिट उद्देश्यों के लिए **PDF सिग्नेचर पढ़** सकते हैं।  
@@ -222,8 +218,3 @@ Console.WriteLine($"Certificate Valid: {info.IsCertificateValid}");
 इसे आज़माएँ, लॉगिंग को अपनी ऑडिट जरूरतों के अनुसार कस्टमाइज़ करें, और फिर **PDF सिग्नेचर टाइमस्टैम्प वैलिडेट** या REST एंडपॉइंट के माध्यम से चेक एक्सपोज़ करने जैसे संबंधित कार्यों की ओर बढ़ें। हमेशा अपनी लाइब्रेरीज़ को अप‑टू‑डेट रखें, और हैप्पी कोडिंग!
 
 ![Diagram showing the verification flow](/images/verify-pdf.png){alt="how to verify pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提取PDF文件中的文字頁面
 
 ## 介紹
@@ -140,11 +134,3 @@ Console.WriteLine("\nText extracted successfully from Pages of PDF Document.\nFi
 
 ### 在哪裡可以找到 Aspose.PDF 的技術支援？
 您可以尋求幫助和支持 [這裡](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

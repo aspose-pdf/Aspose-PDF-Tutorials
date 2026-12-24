@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'lere Sayfa Damgaları Nasıl Eklenir
 
 Günümüzün dijital ortamında, PDF belgelerini programatik olarak değiştirmek işletmeler ve geliştiriciler için olmazsa olmazdır. Filigran, logo veya damga eklemek, belgeler arasında tutarlılığı garanti eder. Bu eğitim, PDF düzenleme için sağlam bir kütüphane olan Aspose.PDF for .NET kullanarak sayfa damgaları ekleme konusunda size rehberlik eder.
@@ -154,11 +147,3 @@ PDF'leri birleştirme veya metin çıkarma gibi Aspose.PDF for .NET'in ek özell
 - **Ücretsiz Deneme**: [Aspose Ücretsiz Denemeler](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans**: [Geçici Lisans Başvurusu Yapın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

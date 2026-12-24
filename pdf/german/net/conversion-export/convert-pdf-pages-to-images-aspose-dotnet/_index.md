@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren von PDF-Seiten in Bilder in .NET mit Aspose.PDF
 
 **Titel:** PDF-Konvertierung in Bilder mit Aspose.PDF .NET meistern: Standardschriftarten mühelos festlegen
@@ -177,11 +170,3 @@ Um die Funktionen von Aspose.PDF noch weiter zu erkunden, können Sie tiefer in 
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Versuchen Sie, diese Schritte noch heute umzusetzen und bringen Sie Ihre Fähigkeiten zur Dokumentverarbeitung mit Aspose.PDF für .NET auf die nächste Stufe!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

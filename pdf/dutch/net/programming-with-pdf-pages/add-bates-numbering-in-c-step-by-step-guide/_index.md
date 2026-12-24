@@ -23,10 +23,6 @@ title: Bates-nummering toevoegen in C# – Stapsgewijze handleiding
 url: /nl/net/programming-with-pdf-pages/add-bates-numbering-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates‑nummering toevoegen in C# – Stapsgewijze handleiding
 
 Heb je je ooit afgevraagd hoe je **bates‑nummering** aan een Word‑document kunt toevoegen zonder je haar uit te trekken? Je bent niet de enige. In veel juridische of compliance‑projecten moet elke pagina een unieke identifier hebben, en dit handmatig doen is een nachtmerrie.  
@@ -184,8 +180,3 @@ Je weet nu **hoe je bates‑nummering toevoegt** aan een Word‑bestand met C#. 
 Klaar voor de volgende uitdaging? Probeer dit te combineren met een batch‑processor die door een map met bestanden loopt, of verken **aangepaste paginanummers** in de kop‑ of voettekst voor een meer gepolijste uitstraling. Hoe dan ook, je hebt nu een solide basis voor elke legal‑tech of compliance‑automatiseringstaak.
 
 Heb je vragen of een cool use‑case? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

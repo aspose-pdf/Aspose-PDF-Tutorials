@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la rédaction PDF avec Aspose.PDF .NET : un guide complet pour une gestion sécurisée des documents
 
 À l'ère du numérique, la gestion sécurisée des informations sensibles est primordiale, notamment pour les documents PDF contenant des données confidentielles. Si vous avez déjà dû biffer des zones spécifiques d'un PDF sans en modifier la structure ou le format, ce guide est fait pour vous. Grâce à Aspose.PDF .NET, vous pouvez implémenter efficacement des fonctionnalités de biffure qui garantissent la sécurité et la conformité de vos documents.
@@ -185,11 +178,3 @@ Les prochaines étapes pourraient inclure l’automatisation des processus de r�
 - [Accès d'essai gratuit](https://releases.aspose.com/pdf/net/)
 - [Informations sur les licences temporaires](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF 바닥글에 이미지 스탬프를 추가하는 방법
 
 ## 소개
@@ -170,12 +163,3 @@ pdfDocument.Save(outputPath);
 - **지원 포럼:** [Aspose PDF 커뮤니티 지원](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET을 사용하여 PDF 문서를 향상시키는 여정을 시작하고 오늘부터 강력한 기능을 활용해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

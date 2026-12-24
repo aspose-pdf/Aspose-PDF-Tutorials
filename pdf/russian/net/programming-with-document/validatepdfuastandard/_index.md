@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверить стандарт PDF UA
 
 ## Введение
@@ -103,7 +97,6 @@ else
 
 Проверка доступности PDF-файлов имеет решающее значение в современной цифровой среде. Обеспечивая соответствие PDF-файлов стандарту PDF/UA, вы делаете свой контент доступным для всех, включая людей с ограниченными возможностями. При использовании Aspose.PDF для .NET этот процесс становится простым и эффективным, позволяя вам быстро проверять свои документы.
 
-
 ## Часто задаваемые вопросы
 
 ### Что такое PDF/UA и почему это важно?  
@@ -120,11 +113,3 @@ PDF/UA означает Universal Accessibility и является станда
 
 ### Каков формат вывода результатов проверки?  
 Результаты проверки сохраняются в XML-файле, который содержит подробную информацию о любых проблемах соответствия стандарту PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

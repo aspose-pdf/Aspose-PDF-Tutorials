@@ -24,10 +24,6 @@ title: Δημιουργία εγγράφου PDF C# – Οδηγός προσθ�
 url: /el/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF Εγγράφου C# – Οδηγός Προσθήκης Αρίθμησης Bates
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε PDF έγγραφο C#** που ήδη περιέχει ένα μοναδικό αναγνωριστικό σε κάθε σελίδα; Αυτό είναι ένα κοινό πρόβλημα όταν χρειάζεται να παρακολουθείτε νομικά αρχεία, καταθέσεις σε δικαστήριο ή οποιοδήποτε σύνολο PDF που πρέπει να είναι αναζητήσιμο με αριθμό. Τα καλά νέα; Με το Aspose.PDF μπορείτε να προσθέσετε αριθμούς Bates με λίγες μόνο γραμμές κώδικα — χωρίς χειροκίνητη επεξεργασία.
@@ -207,8 +203,3 @@ var pdfDocument = new Document("protected.pdf", new LoadOptions { Password = "my
 Χρησιμοποιήστε αυτή τη βάση και πειραματιστείτε: δοκιμάστε διαφορετικά προθέματα για διαφορετικά τμήματα, συνδέστε την αρίθμηση σε πολλαπλά αρχεία ή ενσωματώστε QR codes δίπλα στους αριθμούς Bates για επιπλέον ιχνηλασιμότητα. Οι δυνατότητες είναι απεριόριστες μόλις έχετε το βασικό workflow.
 
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, μοιραστείτε τον, αφήστε ένα σχόλιο ή εξερευνήστε τα άλλα μας guides για επεξεργασία PDF με C#. Καλό κώδικα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

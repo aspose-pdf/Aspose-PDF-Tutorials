@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tablolar ve Sayfalama ile PDF Oluşturun
  
 Aspose.PDF for .NET, geliştiricilerin PDF belgelerini programatik olarak oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanıyan güçlü bir kütüphanedir. Bu örnekte, bir PDF dosyasının nasıl oluşturulacağını, kırmızı kenarlıklı bir tablonun nasıl ekleneceğini, 200 satırla nasıl doldurulacağını ve her 10 satırdan sonra otomatik sayfa sonlarının nasıl ekleneceğini gösteriyoruz. Bu yaklaşım, büyük veri kümeleri için yapılandırılmış içerik biçimlendirmesini ve sorunsuz sayfalandırmayı garanti eder.  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/insert-page-break/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Kurulum Talimatları  
 Aspose.PDF for .NET'i kullanmaya başlamak için şu adımları izleyin:  
@@ -52,11 +40,3 @@ Aspose.PDF for .NET'i kullanmaya başlamak için şu adımları izleyin:
 ## Ayrıntılı bilgi için
 dokümantasyon, ziyaret [.NET için Aspose.PDF Belgeleri](https://docs.aspose.com/pdf/net/).  
 API Referansını şu adresten inceleyin: [Aspose.PDF for .NET API Referansı](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,20 +5,12 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Formulir dan Anotasi PDF untuk Aspose.PDF .NET
 
 Kuasai fitur-fitur interaktif PDF dengan tutorial formulir dan anotasi Aspose.PDF yang komprehensif untuk para pengembang .NET. Panduan praktis ini menunjukkan kepada Anda cara membuat dan mengisi formulir PDF, menerapkan fungsionalitas AcroForms dan XFA, menambahkan dan mengelola anotasi, komentar, dan elemen markup. Setiap tutorial menyediakan contoh kode C# terperinci untuk membuat dokumen PDF interaktif yang mendukung masukan pengguna, kolaborasi, dan presentasi konten yang dinamis.
 
 ## Tutorial yang Tersedia
 
-
-{{< tutorial-card link="./exclude-annotations/" title="Perbandingan PDF Berdampingan dengan Mengecualikan Anotasi menggunakan Aspose.Pdf untuk .NET" imgSrc="./exclude-annotations/images/thumb.png" >}}
 ### [Menambahkan Kolom Formulir ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](./add-pdf-form-fields-aspose-pdf-dotnet/)
 Pelajari cara menambahkan teks, kotak centang, kotak kombo, kotak daftar, dan bidang multi-baris ke PDF menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup penyiapan, contoh kode, dan kiat integrasi.
 
@@ -36,7 +28,6 @@ Tutorial kode untuk Aspose.PDF Net
 
 ### [Menambahkan TextFields ke Formulir PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](./add-textfields-pdf-aspose-dotnet-guide/)
 Pelajari cara menambahkan bidang teks secara dinamis ke formulir PDF yang ada menggunakan Aspose.PDF untuk .NET, meningkatkan manajemen dokumen Anda dengan mudah dan tepat.
-
 
 ### [Mengotomatiskan Pengisian Formulir PDF dengan Data XML Menggunakan Aspose.PDF untuk .NET](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Pelajari cara mengotomatiskan pengisian formulir PDF menggunakan Aspose.PDF dan data XML. Ikuti panduan ini untuk penerapan yang efisien, kiat performa, dan aplikasi di dunia nyata.
@@ -233,7 +224,6 @@ Pelajari cara memuat, mengakses, dan memanipulasi anotasi PDF secara efisien men
 ### [Kuasai Manipulasi Bidang PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap untuk Pengembang](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Pelajari cara mengotomatiskan pembacaan, penambahan, modifikasi, dan penghapusan kolom dalam PDF menggunakan Aspose.PDF for .NET. Sempurna bagi pengembang yang ingin menyederhanakan alur kerja dokumen.
 
-
 ### [Kuasai Manipulasi Formulir PDF dalam .NET dengan Teks Arab Menggunakan Aspose.PDF](./aspose-pdf-net-arabic-text-manipulation/)
 Pelajari cara memuat dan memodifikasi formulir PDF yang berisi teks Arab secara efisien menggunakan Aspose.PDF untuk .NET. Sederhanakan penanganan dokumen multibahasa Anda dengan mudah.
 
@@ -276,7 +266,6 @@ Pelajari cara mengatur dan mengambil batasan karakter di kolom PDF dengan Aspose
 ### [Memperbarui Anotasi PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap](./update-pdf-annotations-aspose-pdf-dotnet/)
 Pelajari cara memperbarui anotasi PDF secara terprogram menggunakan Aspose.PDF untuk .NET. Panduan ini mencakup kiat penyiapan, penerapan, dan performa.
 
-
 ## Sumber Daya Tambahan
 
 - [Dokumentasi Aspose.PDF untuk Net](https://docs.aspose.com/pdf/net/)
@@ -284,11 +273,3 @@ Pelajari cara memperbarui anotasi PDF secara terprogram menggunakan Aspose.PDF u
 - [Unduh Aspose.PDF untuk Net](https://releases.aspose.com/pdf/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Chuyển đổi docx sang png trong C# – Hướng dẫn đầy đủ
 url: /vi/net/conversion-export/convert-docx-to-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi docx sang png trong C# – Hướng dẫn đầy đủ
 
 Bạn cần **convert docx to png** trực tiếp từ ứng dụng .NET của mình? Việc chuyển đổi DOCX sang PNG thực tế rất đơn giản khi sử dụng Aspose.Words, và bạn sẽ có ngay một hình ảnh sẵn sàng sử dụng của bất kỳ trang Word nào trong vài giây.  
@@ -231,17 +227,10 @@ Hãy thử, điều chỉnh DPI, và xem kết quả sạch sẽ như thế nào
 
 ---
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh cùng các giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Convert Pdf Page To Png Aspose Dotnet](/pdf/german/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
 - [Convert Pdf Page To Png Aspose Dotnet](/pdf/french/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
 - [Convert Pdf Page To Png Aspose Dotnet](/pdf/spanish/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

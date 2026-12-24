@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u getagde PDF's met afbeeldingen in .NET kunt maken met Aspose.PDF
 
 ## Invoering
@@ -154,12 +147,3 @@ Ontdek de extra functies van Aspose.PDF, zoals het bewerken van bestaande docume
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, kunt u vol vertrouwen toegankelijke PDF-documenten maken die geschikt zijn voor alle gebruikers, en zo inclusiviteit en naleving van toegankelijkheidsnormen garanderen. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

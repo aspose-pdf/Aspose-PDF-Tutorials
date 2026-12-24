@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 裁剪 PDF 页面并将其转换为图像
 
 ## 介绍
@@ -175,11 +168,3 @@ ms.Close();
 - **支持论坛：** [Aspose 社区论坛](https://forum.aspose.com/c/pdf/10)
 
 通过遵循本指南，您可以有效地利用 Aspose.PDF 来增强您的文档处理任务。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

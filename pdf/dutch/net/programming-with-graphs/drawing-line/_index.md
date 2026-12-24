@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijn tekenen
 
 ## Invoering
@@ -155,11 +149,3 @@ Ja, u kunt tekst toevoegen door: `TextFragment` objecten en het plaatsen ervan i
 
 ### Wat als ik regels wil toevoegen aan een bestaand PDF-bestand in plaats van een nieuw PDF-bestand te maken?
 U kunt een bestaande PDF laden met behulp van `Document` en gebruik vervolgens vergelijkbare methoden om regels aan de bestaande pagina's toe te voegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,23 +57,11 @@ og_description: دليل خطوة بخطوة لإنشاء PDF، وإضافة ص�
 og_image_alt: دليل يوضح كيفية إنشاء PDF، وإضافة ثلاث صفحات، والتحويل إلى PDF/X‑3 وحفظه باستخدام Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF/X‑3 بثلاث صفحات باستخدام Aspose.Pdf
 في هذا البرنامج التعليمي ستتعلم كيفية إنشاء مستند PDF جديد باستخدام Aspose.Pdf for .NET، وإدراج ثلاث صفحات فارغة، وتحويل الملف إلى توافق PDF/X‑3 مع التقاط أي أخطاء تحويل، وأخيرًا كتابة النتيجة إلى القرص. هذه الطريقة مفيدة عندما تحتاج إلى إنتاج ملفات PDF/X‑3 بمعايير الصناعة من الصفر.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-creation/create-pdf-x-3-document" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -111,12 +99,3 @@ A: نعم، طريقة `pdfDoc.Convert` تنشئ أو تستبدل الملف ا
 
 **Q: ماذا يحدث إذا تعذر جعل المستند متوافقًا مع PDF/X‑3 حتى بعد حذف الكائنات المسببة للمشكلات؟**  
 A: إذا استمر الفشل في التحويل، فإن Aspose.Pdf يطرح استثناءً؛ وستظل كتلة `using` تقوم بتفريغ `Document`، ولن يتم حفظ أي إخراج جزئي لأن `pdfDoc.Save` يُستدعى فقط بعد نجاح التحويل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

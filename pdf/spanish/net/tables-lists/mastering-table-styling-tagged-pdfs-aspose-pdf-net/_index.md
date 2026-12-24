@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo dominar el estilo de tablas en archivos PDF etiquetados con Aspose.PDF para .NET: una guía completa
 ## Introducción
 Crear documentos PDF visualmente atractivos y accesibles es esencial, especialmente al trabajar con datos complejos como tablas. Crear tablas con estilos que sean estéticamente atractivas y cumplan con los estándares de accesibilidad puede ser un desafío. Este tutorial le guía en la creación de celdas de tabla con estilos en archivos PDF etiquetados con Aspose.PDF para .NET, una potente herramienta diseñada para simplificar y optimizar esta tarea.
@@ -189,11 +182,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ## Conclusión
 Esta guía ofrece un enfoque integral para aplicar estilos a tablas en archivos PDF etiquetados con Aspose.PDF para .NET. Siguiendo estos pasos, podrá mejorar la estética y la accesibilidad de sus documentos PDF, garantizando así el cumplimiento de estándares del sector como PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

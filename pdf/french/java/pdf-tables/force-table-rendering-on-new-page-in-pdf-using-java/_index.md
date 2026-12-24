@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Forcer le rendu du tableau sur une nouvelle page dans un PDF à l'aide de Java
-
 
 ## Introduction au rendu forcé d'un tableau sur une nouvelle page PDF à l'aide de Java
 
@@ -132,11 +125,3 @@ Oui, Aspose.PDF pour Java convient à la génération de PDF à grande échelle 
 ### Puis-je forcer des sauts de page à des endroits spécifiques du document PDF ?
 
 Oui, vous pouvez forcer des sauts de page à des endroits spécifiques du document PDF en manipulant le `IsInNewPage` propriété telle que démontrée dans cet article.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

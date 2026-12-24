@@ -5,12 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET 高级 PDF 功能教程
 
 通过我们面向 .NET 开发人员的 Aspose.PDF 教程，探索高级 PDF 功能。这些详细的指南涵盖了如何实现 PDF 图层和可选内容组、创建 PDF 文件包和文件包、通过标签和结构增强可访问性，以及如何利用专业的 PDF 功能。每个教程都提供了用于实现复杂 PDF 功能的 C# 代码示例，帮助您构建充分利用 PDF 规范高级功能的文档解决方案。
@@ -89,11 +83,3 @@
 - [下载 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

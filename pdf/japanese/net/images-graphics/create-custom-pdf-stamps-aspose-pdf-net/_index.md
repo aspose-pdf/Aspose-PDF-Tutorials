@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET で Aspose.PDF を使用してカスタム PDF スタンプを作成する: 開発者ガイド
 
 ## 導入
@@ -225,11 +218,3 @@ Aspose.PDF に慣れてきたら、フォーム入力、デジタル署名、コ
 - **サポートフォーラム**： [Aspose コミュニティ サポート](https://forum.aspose.com/c/pdf/10)
 
 このガイドに従うことで、Aspose.PDF for .NET をプロジェクトで使い始める準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

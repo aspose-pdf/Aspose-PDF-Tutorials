@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用した PDF ページの効率的な結合: N-Up メソッド ガイド
 
 ## 導入
@@ -148,11 +141,3 @@ Console.WriteLine("Output will be saved to: " + outputDirectory);
 - **購入**Aspose製品のライセンスを取得するには、 [購入ページ](https://purchase。aspose.com/buy).
 - **無料トライアル**Aspose.PDF の機能を無料トライアルでお試しください [リリースページ](https://releases。aspose.com/pdf/net/).
 - **サポート**ヘルプの取得や質問の共有 [Asposeフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

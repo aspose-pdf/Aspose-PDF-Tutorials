@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere un timbro di testo al PDF utilizzando Aspose.PDF per Java
 
 ## Introduzione
@@ -182,11 +177,3 @@ Per esplorare ulteriormente le funzionalità di Aspose.PDF, visitare i seguenti 
 - **Scaricamento:** [Ottieni Aspose.PDF per Java](https://releases.aspose.com/pdf/java/)
 - **Acquistare:** [Acquista una licenza](https://purchase.aspose.com/buy)
 - **Prova gratuita:** [Inizia con una prova gratuita](https://releases.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Swf फ़ाइल को PDF एनोटेशन के रूप में जोड़ें
 
 ## परिचय
@@ -126,11 +120,3 @@ SWF फ़ाइल का आकार PDF दस्तावेज़ के �
 
 ### क्या मैं PDF में मौजूदा SWF एनोटेशन को हटा या प्रतिस्थापित कर सकता हूँ?
 हां, आप एनोटेशन को हटा या बदल सकते हैं `Annotations` किसी पृष्ठ का संग्रह करना तथा उपयुक्त विधियों का उपयोग करना।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

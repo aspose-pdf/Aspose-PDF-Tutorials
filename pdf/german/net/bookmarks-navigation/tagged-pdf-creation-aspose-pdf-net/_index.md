@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie getaggte PDFs mit Aspose.PDF für .NET: Verbessern Sie die Zugänglichkeit
 
 ## Einführung
@@ -177,11 +170,3 @@ A5: Verwenden Sie geeignete Tags, stellen Sie alternativen Text für Bilder bere
 - **Kostenlose Testversion**: [Kostenlose Testversion starten](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

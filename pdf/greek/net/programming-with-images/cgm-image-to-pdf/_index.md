@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εικόνα CGM σε PDF
 
 ## Εισαγωγή
@@ -134,11 +128,3 @@ Console.WriteLine("\nCGM file converted to pdf successfully.\nFile saved at " + 
 
 ### Υπάρχει διαθέσιμη δοκιμαστική έκδοση για το Aspose.PDF;  
 Ναι, μπορείτε να χρησιμοποιήσετε τη δωρεάν δοκιμαστική έκδοση για να δοκιμάσετε όλες τις δυνατότητες του Aspose.PDF για .NET. Κατεβάστε το. [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

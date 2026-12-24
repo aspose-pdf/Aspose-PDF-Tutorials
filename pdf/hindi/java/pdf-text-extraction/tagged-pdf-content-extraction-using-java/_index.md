@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके टैग की गई पीडीएफ सामग्री निकालना
-
 
 टैग किए गए PDF को इस तरह से संरचित किया जाता है कि वे विकलांग व्यक्तियों के लिए सुलभ हों और स्वचालित सामग्री निष्कर्षण में भी सहायता करते हैं। इस चरण-दर-चरण मार्गदर्शिका में, हम जावा और Aspose.PDF for Java लाइब्रेरी का उपयोग करके टैग किए गए PDF से सामग्री निकालने का तरीका जानेंगे। हम प्रक्रिया को स्पष्ट और सुलभ बनाने के लिए स्रोत कोड उदाहरण प्रदान करेंगे।
 
@@ -93,7 +86,6 @@ public class TaggedPDFExtractor {
 
 Java और Aspose.PDF for Java का उपयोग करके टैग किए गए PDF से सामग्री निकालना विभिन्न अनुप्रयोगों के लिए आवश्यक है, जिसमें एक्सेसिबिलिटी अनुपालन और डेटा विश्लेषण शामिल है। इस चरण-दर-चरण मार्गदर्शिका का पालन करके और प्रदान किए गए स्रोत कोड का उपयोग करके, आप आसानी से अपने Java अनुप्रयोगों में टैग किए गए PDF सामग्री निष्कर्षण को शामिल कर सकते हैं।
 
-
 ## पूछे जाने वाले प्रश्न
 
 ### टैग की गई पीडीएफ क्या है?
@@ -110,11 +102,3 @@ Java और Aspose.PDF for Java का उपयोग करके टैग �
 
 ### मैं Java के लिए Aspose.PDF के बारे में अधिक जानकारी कहां पा सकता हूं?
    API दस्तावेज़न का संदर्भ लें [https://reference.aspose.com/pdf/जावा/](https://reference.aspose.com/pdf/java/) विस्तृत जानकारी और उदाहरण के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

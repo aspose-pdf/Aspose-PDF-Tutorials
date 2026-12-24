@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF में पॉलीलाइन एनोटेशन कैसे बनाएं और कॉन्फ़िगर करें
 
 पॉलीलाइन एनोटेशन को प्रोग्रामेटिक रूप से बनाना और कॉन्फ़िगर करना PDF दस्तावेज़ों की कार्यक्षमता को महत्वपूर्ण रूप से बढ़ा सकता है। यह ट्यूटोरियल आपको .NET के लिए Aspose.PDF का उपयोग करने में मार्गदर्शन करेगा, जो एक शक्तिशाली लाइब्रेरी है जो डेवलपर्स को PDF फ़ाइलों को सहजता से हेरफेर करने में सक्षम बनाती है।
@@ -172,12 +165,3 @@ A5: Aspose.PDF क्लाउड सेवाओं और दस्ताव�
 - **सहायता:** [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF का लाभ उठाकर, आप अपने दस्तावेज़ प्रसंस्करण कार्यों को सरल बना सकते हैं और अधिक गतिशील, जानकारीपूर्ण PDF बना सकते हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

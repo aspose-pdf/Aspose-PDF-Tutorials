@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strukturelementegenskaper i PDF med Java
-
 
 ## Introduktion till PDF-strukturelement
 
@@ -119,11 +112,3 @@ Ja, du kan optimera din PDF-bearbetningskod genom att använda effektiva datastr
 ### Är Aspose.PDF lämplig för kommersiella projekt?
 
 Ja, Aspose.PDF är ett kraftfullt bibliotek som passar både personliga och kommersiella projekt och erbjuder omfattande funktioner för PDF-manipulation i Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

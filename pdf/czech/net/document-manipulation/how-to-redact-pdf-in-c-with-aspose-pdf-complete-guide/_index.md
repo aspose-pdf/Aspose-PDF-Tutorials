@@ -23,10 +23,6 @@ title: Jak cenzurovat PDF v C# s Aspose PDF – Kompletní průvodce
 url: /cs/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak redigovat PDF v C# pomocí Aspose PDF – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak redigovat PDF** soubory bez zbytečného úsilí? Možná jste dostali smlouvu, která skrývá důvěrné logo, nebo zprávu, která stále zobrazuje zástupný obrázek, který musíte odstranit. V takových chvílích budete chtít spolehlivý programový způsob, jak tento obsah vymazat – bez ručního kouzlení v Acrobat.
@@ -242,8 +238,3 @@ Pokud jste připraveni posunout věci dál, zvažte prozkoumání:
 - **Vložení vodoznaku** po redigování pro označení „očistěno“.
 
 Vyzkoušejte to, upravte logiku názvů obrázků pro své soubory,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

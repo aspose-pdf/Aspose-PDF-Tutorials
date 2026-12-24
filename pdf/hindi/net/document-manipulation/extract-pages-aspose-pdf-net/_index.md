@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET में Aspose.PDF के साथ पृष्ठ निकालना
 
 ## परिचय
@@ -154,12 +147,3 @@ Aspose.PDF का उपयोग करके .NET में PDF के सा�
 - **सहयता मंच**: [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/pdf/10)
 
 आज ही .NET के लिए Aspose.PDF के साथ दस्तावेज़ वर्कफ़्लो को सुव्यवस्थित करने की अपनी यात्रा शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

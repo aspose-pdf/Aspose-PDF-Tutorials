@@ -40,12 +40,6 @@ url: /id/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF Java – Tambahkan Anotasi dengan Aspose.PDF
 
 Jika Anda ingin **menambahkan anotasi ke file PDF** secara programatis, Anda berada di tempat yang tepat. Dalam panduan ini kami akan menjelaskan mengapa Aspose.PDF untuk Java adalah pilihan utama untuk manipulasi PDF, menunjukkan cara memulai dengan cepat, dan mengarahkan Anda ke tutorial mendalam yang mencakup segala hal mulai dari membuat PDF hingga menerapkan tanda tangan digital.
@@ -222,17 +216,8 @@ Learn to implement layers, portfolios, accessibility features, and advanced PDF 
 ### [Optimasi Kinerja](./performance-optimization/)
 Step-by-step tutorials for optimizing memory usage, improving processing speed, and handling large PDF files with Aspose.PDF for Java.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Menambahkan Anotasi Teks Gratis ke PDF Menggunakan Aspose.PDF untuk Java: Panduan Komprehensif](/pdf/java/forms-annotations/aspose-pdf-java-free-text-annotations/)
 - [Cara Menambahkan Anotasi Tautan dan Teks Gratis di PDF Menggunakan Aspose.PDF untuk Java](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
 - [Tutorial Manipulasi Dokumen PDF untuk Aspose.PDF Java](/pdf/java/document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

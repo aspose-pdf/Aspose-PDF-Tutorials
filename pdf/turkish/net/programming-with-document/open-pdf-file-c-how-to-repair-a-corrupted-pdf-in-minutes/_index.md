@@ -23,10 +23,6 @@ title: PDF Dosyasını Aç C# – Bozuk PDF'yi Dakikalar İçinde Nasıl Onarıl
 url: /tr/net/programming-with-document/open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasını C# ile Açma – Bozuk PDF'i Onarma
 
 Hiç **open PDF file C#** komutunu kullanarak bir PDF dosyasını açmanız gerektiğinde, belgenin bozuk olduğunu fark ettiniz mi? Bu sinir bozucu bir an—uygulamanız bir istisna fırlatıyor, kullanıcılar bozuk bir indirme ile karşılaşıyor ve dosyanın kurtarılıp kurtarılamayacağını merak ediyorsunuz. İyi haber? Çoğu PDF bozulması bellekte düzeltilebilir ve birkaç satır C# kodu ile bozuk bir dosyayı tekrar temiz, görüntülenebilir bir PDF'e dönüştürebilirsiniz.
@@ -211,8 +207,3 @@ C: Evet. `IFormFile` kabul eden bir uç nokta oluşturun, onarım mantığını 
 Sonraki adımlar? Bu kod parçacığını yeni yüklemeleri izleyen bir arka plan servisine entegre etmeyi deneyin veya binlerce PDF'i gece boyunca toplu işleyebilecek şekilde genişletin. Ayrıca, hasarlı görüntü akışlarından metin kurtarmak için OCR eklemeyi veya yerel kütüphaneleri yenemeyen uç durum dosyaları için bir bulut PDF onarım API'si kullanmayı keşfedebilirsiniz.
 
 Kodlamaktan keyif alın ve PDF'leriniz her zaman sağlıklı kalsın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

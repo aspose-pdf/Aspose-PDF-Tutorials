@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้างและจัดรูปแบบตารางในเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -212,11 +207,3 @@ A: คุณสามารถปรับแต่งเส้นขอบ, ก
 
 **คำถามที่ 5: ฉันจะจัดการชุดข้อมูลขนาดใหญ่เมื่อสร้างตารางใน PDF ด้วย Aspose.PDF สำหรับ Java ได้อย่างไร**
 ก: ปรับปรุงประสิทธิภาพการทำงานโดยการแบ่งหน้าข้อมูลหากจำเป็น และใช้ประโยชน์จากเทคนิคการจัดการหน่วยความจำที่มีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

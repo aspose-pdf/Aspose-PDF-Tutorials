@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-samenvoeging onder de knie krijgen met Aspose.PDF voor .NET: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -186,12 +179,3 @@ Ontdek deze bronnen voor meer informatie over Aspose.PDF:
 - **Gratis proefperiode**: [Probeer Aspose PDF gratis](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose-ondersteuning](https://www.aspose.com/community/forums/aspose.pdf-product-family/29.aspx)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

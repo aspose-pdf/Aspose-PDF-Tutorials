@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Űrlapmezők hozzáadása PDF-ekhez az Aspose.PDF for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -200,11 +193,3 @@ Ez az útmutató átfogó megközelítést kínál különféle űrlapmezők hoz
 
 **4. kérdés: Hozzáadhatok űrlapmezőket programozottan a meglévő tartalom módosítása nélkül?**
 - Igen, hozzáadhat űrlapmezőket a meglévő tartalom módosítása nélkül.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

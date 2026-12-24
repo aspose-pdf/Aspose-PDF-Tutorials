@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε προσαρμοσμένους πίνακες σε PDF χρησιμοποιώντας το Aspose.PDF .NET
 ## Εισαγωγή
 Η δημιουργία εγγράφων PDF επαγγελματικής εμφάνισης μέσω προγραμματισμού είναι απαραίτητη στον σημερινό ψηφιακό κόσμο. Είτε δημιουργείτε αναφορές, τιμολόγια είτε οποιοδήποτε έγγραφο που απαιτεί δομημένη παρουσίαση δεδομένων, η κατοχή των κατάλληλων εργαλείων κάνει τη διαφορά. **Aspose.PDF για .NET** απλοποιεί τη δημιουργία και τον χειρισμό PDF με ευκολία.
@@ -136,11 +129,3 @@ Install-Package Aspose.PDF
 - **Αγορά:** [Αγοράστε το Aspose.PDF](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή:** [Έναρξη δωρεάν δοκιμής](https://releases.aspose.com/pdf/net/)
 - **Προσωρινή Άδεια:** [Λήψη Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

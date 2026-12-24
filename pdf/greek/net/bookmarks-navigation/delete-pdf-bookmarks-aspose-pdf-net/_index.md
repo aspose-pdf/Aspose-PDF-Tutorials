@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Διαγραφή σελιδοδεικτών PDF χρησιμοποιώντας το Aspose.PDF για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -187,12 +180,3 @@ namespace YourNamespace
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε το ταξίδι σας στη διαχείριση PDF με το Aspose.PDF για .NET και βελτιστοποιήστε τις ροές εργασίας των εγγράφων σας όπως ποτέ άλλοτε!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

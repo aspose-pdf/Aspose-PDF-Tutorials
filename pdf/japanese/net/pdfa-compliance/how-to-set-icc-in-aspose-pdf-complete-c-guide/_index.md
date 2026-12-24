@@ -64,10 +64,6 @@ title: Aspose PDFでICCを設定する方法 – 完全なC#ガイド
 url: /ja/net/pdfa-compliance/how-to-set-icc-in-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose PDFでICCを設定する方法 – 完全なC#ガイド
 
 Aspose PDFでPDFを変換するときに **how to set icc** を設定する方法を疑問に思ったことはありませんか？ あなただけではありません。印刷対応のカラースタンダードに準拠したPDF/X‑1Aファイルが必要なとき、多くの開発者が壁にぶつかりますが、欠落しているICCプロファイルが一般的な原因です。  
@@ -266,8 +262,3 @@ Happy coding, and may your PDFs always print perfectly!
 - [ASP.NET で埋め込みリソースを使用して Aspose.PDF ライセンスを設定する方法](/pdf/english/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
 - [Aspose.PDF for .NET を使用した PDF 変換進捗の追跡方法：ステップバイステップガイド](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
 - [Aspose.PDF を使用して PDF に XMP メタデータを設定する方法](/pdf/english/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

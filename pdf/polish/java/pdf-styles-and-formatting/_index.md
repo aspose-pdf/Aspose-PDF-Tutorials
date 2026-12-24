@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Style i formatowanie PDF
-
 
 Style i formatowanie PDF to podstawowe aspekty tworzenia atrakcyjnych wizualnie i profesjonalnie wyglądających dokumentów PDF. W tej serii samouczków zagłębimy się w te tematy, wykorzystując moc Aspose.PDF dla Javy. Niezależnie od tego, czy jesteś programistą, który chce poprawić swoje umiejętności manipulowania plikami PDF, czy projektantem, który chce dopracować estetykę dokumentu, te samouczki są Twoją bramą do opanowania stylów i formatowania PDF za pomocą Javy.
 
@@ -45,11 +38,3 @@ Naucz się stylizować tabele w dokumentach PDF za pomocą Java z Aspose.PDF. Tw
 Dowiedz się, jak stylizować wiersze tabeli PDF w Javie za pomocą Aspose.PDF dla Javy. Dostosuj kolory, dodaj obramowania i wiele więcej w tym kompleksowym przewodniku.
 ### [Styl struktury tekstu w PDF przy użyciu Java](./style-text-structure-in-pdf-using-java/)
 Dowiedz się, jak stylizować struktury tekstowe w plikach PDF za pomocą Javy, korzystając z naszego przewodnika krok po kroku. Dostosuj czcionki, kolory, hiperłącza i inne elementy, aby uzyskać profesjonalnie wyglądające dokumenty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

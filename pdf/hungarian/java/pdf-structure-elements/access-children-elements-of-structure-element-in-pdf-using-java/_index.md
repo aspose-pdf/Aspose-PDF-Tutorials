@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A PDF-ben található Szerkezeti Elem Gyermekelemeinek Hozzáférése Java használatával
-
 
 ## Bevezetés a PDF-ben található Szerkezeti Elem Gyermekelemeinek Hozzáférésébe Java használatával
 
@@ -125,11 +118,3 @@ A PDF dokumentumok feldolgozása Java nyelven automatizálható olyan könyvtár
 ### Hol találok további példákat és forrásokat az Aspose.PDF for Java használatához?
 
 További példákért, dokumentációért és az Aspose.PDF Java-ban való használatáról szóló forrásokért látogassa meg a következőt: [Aspose.PDF Java dokumentációhoz](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

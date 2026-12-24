@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và định dạng bảng PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -188,11 +183,3 @@ Các bước tiếp theo có thể bao gồm thử nghiệm với các thành ph
    - Hãy cân nhắc việc tối ưu hóa cấu trúc dữ liệu và giảm thiểu các hoạt động trong vòng lặp.
 3. **Có hỗ trợ PDF đa ngôn ngữ không?**
    - Có, Aspose.PDF hỗ trợ nhiều ngôn ngữ; hãy đảm bảo mã hóa văn bản được thiết lập chính xác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Kullanılmayan Yazı Tiplerini Kaldır
 
 ## giriiş
@@ -151,11 +145,3 @@ Hangi yazı tiplerinin kaldırıldığı ve metin parçalarının nasıl değiş
 
 ### Kullanılmayan fontları kaldırmanın alternatif bir yöntemi var mı?
 Bu amaç için Aspose.PDF for .NET oldukça verimlidir, ancak diğer kütüphaneler veya araçlar da benzer işlevler sunabilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

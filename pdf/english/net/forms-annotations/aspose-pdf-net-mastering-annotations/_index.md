@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering PDF Annotation Manipulation with Aspose.PDF .NET
 
 ## Introduction
@@ -218,12 +211,3 @@ In this guide, we've covered how to use Aspose.PDF for .NET to load PDF document
 For further exploration of Aspose.PDF features, refer to the official [Aspose.PDF documentation](https://docs.aspose.com/pdf/net/).
 
 **Keywords:** Mastering PDF annotations with Aspose.PDF .NET, manipulate PDF annotations, load and access PDFs in .NET
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

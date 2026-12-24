@@ -6,12 +6,6 @@ url: /net/programming-with-Graphs/
 description: Find tutorials on programming with graphics in Aspose.PDF for .NET. Learn how to create and customize graphics in your PDF documents.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programming with Graphs
 
 Programming with Graphs tutorials will guide you through the different steps to create and manipulate graphics in your PDF files. You will learn how to draw lines, rectangles, custom shapes, as well as how to configure colors and fill patterns. Additionally, the tutorials will show you how to control the Z order of objects, customize the length of dashes, and use transparent colors. With this knowledge, you will be able to create visually appealing and interactive presentations in your PDF documents using Aspose.PDF for .NET.
@@ -29,11 +23,3 @@ Programming tutorials with graphics from Aspose.PDF for .NET are designed for de
 | [Create Rectangle With Alpha Color](./create-rectangle-with-alpha-color/) | Learn how to create transparent rectangles in a PDF using Aspose.PDF for .NET with this step-by-step tutorial. Enhance your PDFs with alpha colors effortlessly. |  
 | [Dash Length](./dash-length/) | Learn how to customize line dash patterns in PDFs using Aspose.PDF for .NET with our step-by-step guide. Perfect for adding style to your documents. |  
 | [Drawing Line](./drawing-line/) | Learn how to draw lines in a PDF document using Aspose.PDF for .NET. This step-by-step guide covers setting up your document, adding lines, and saving the file. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

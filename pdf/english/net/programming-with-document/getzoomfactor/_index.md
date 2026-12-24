@@ -7,12 +7,6 @@ weight: 210
 url: /net/programming-with-document/getzoomfactor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Zoom Factor In PDF File
 
 ## Introduction
@@ -119,11 +113,3 @@ You can get support by visiting the [Aspose support forum](https://forum.aspose.
 
 ### Can I use Aspose.PDF in web applications?
 Absolutely! Aspose.PDF can be used in both desktop and web applications, making it versatile for various development needs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

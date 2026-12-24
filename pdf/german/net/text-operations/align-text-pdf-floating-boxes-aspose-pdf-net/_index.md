@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master-Textausrichtung in schwebenden PDF-Boxen mit Aspose.PDF für .NET
 
 ## Einführung
@@ -199,12 +192,3 @@ Um die Angebote von Aspose.PDF genauer zu erkunden, sollten Sie in die [Dokument
 - **Unterstützung:** Weitere Informationen finden Sie im [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um die Textausrichtung in schwebenden Boxen mit Aspose.PDF für .NET zu implementieren. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

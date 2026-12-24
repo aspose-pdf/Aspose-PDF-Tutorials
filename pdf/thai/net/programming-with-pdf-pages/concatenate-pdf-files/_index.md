@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชื่อมโยงไฟล์ PDF
 
 ## การแนะนำ
@@ -117,7 +111,6 @@ System.Console.WriteLine("\nPDFs are concatenated successfully.\nFile saved at "
 
 ขอแสดงความยินดี! คุณเพิ่งเรียนรู้วิธีการต่อไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET! ไลบรารีอันทรงพลังนี้ทำให้การทำงานต่างๆ เช่น การผสานเอกสารเป็นเรื่องง่ายและมีประสิทธิภาพ ไม่ว่าคุณจะกำลังปรับปรุงเวิร์กโฟลว์ของคุณหรือเตรียมเอกสารสำหรับการแชร์ การรู้วิธีจัดการ PDF ด้วยโปรแกรมจะมีประโยชน์อย่างแน่นอน
 
-
 ## คำถามที่พบบ่อย
 
 ### Aspose.PDF สำหรับ .NET คืออะไร?  
@@ -134,11 +127,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ช
 
 ### ฉันสามารถรับใบอนุญาตชั่วคราวสำหรับ Aspose.PDF ได้หรือไม่?  
 ใช่ Aspose เสนอใบอนุญาตชั่วคราวที่คุณสามารถร้องขอได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

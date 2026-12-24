@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 浮动框中添加图像印章作为背景
-
 
 ## 图像印章简介
 
@@ -114,11 +107,3 @@ Aspose.PDF for Java 为图像图章和 PDF 文档提供了许多自定义选项�
 ### 在哪里可以找到更多 Aspose.PDF for Java 的示例和文档？
 
 您可以在 Aspose.PDF for Java 文档页面上找到全面的文档和示例： [这里](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

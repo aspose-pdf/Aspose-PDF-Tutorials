@@ -7,12 +7,6 @@ weight: 330
 url: /net/programming-with-text/replace-first-occurrence/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Replace First Occurrence
 
 ## Introduction
@@ -154,11 +148,3 @@ Absolutely! You can manipulate many properties of a `TextFragment`, including po
 
 ### Where can I find more examples of using Aspose.PDF?
 Check the [Aspose Tutorial page](https://releases.aspose.com/pdf/net/) for extensive examples and code snippets.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

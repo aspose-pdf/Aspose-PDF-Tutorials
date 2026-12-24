@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 줄 간격 지정
 
 ## 소개
@@ -154,11 +148,3 @@ PDF 편집에 대해 더 깊이 알고 싶다면 Aspose.PDF에서 다양한 기�
 
 ### 여러 문단의 줄 간격을 어떻게 설정합니까?  
 신청하실 수 있습니다 `TextFormattingOptions` 각자에게 `TextFragment` 또는 `TextParagraph` 여러 줄이나 문단의 간격을 제어합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

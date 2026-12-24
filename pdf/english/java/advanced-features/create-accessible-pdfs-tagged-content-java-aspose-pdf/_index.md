@@ -56,11 +56,6 @@ schemas:
       with PDF/UA and should be readable by most major screen readers.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Tag PDF: Create Accessible PDFs in Java Using Aspose.PDF
 
 Creating **accessible PDF** documents is essential for ensuring that all users, including those who rely on assistive technologies, can read and interact with your content. In this tutorial you’ll learn **how to tag PDF** files with logical structure, generate styled tables, set the document language, and add alternative text so screen readers interpret the PDF correctly.
@@ -287,17 +282,8 @@ You now have a complete, step‑by‑step guide to **how to tag PDF** documents 
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Create Accessible PDFs with Images Using Aspose.PDF for Java: A Complete Guide to Tagged PDF Creation](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Create Accessible Tagged Tables in PDFs Using Aspose.PDF for Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [Create and Manage Tagged PDFs Using Aspose.PDF for Java: Enhance Accessibility in Your Documents](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

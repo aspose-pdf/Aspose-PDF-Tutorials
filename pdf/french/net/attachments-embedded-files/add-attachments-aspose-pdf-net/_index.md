@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des pièces jointes à des PDF avec Aspose.PDF .NET : Guide complet pour les développeurs
 
 ## Introduction
@@ -160,12 +153,3 @@ A : Diffusez des données en continu au lieu de charger des fichiers entiers en
 - **Forum d'assistance et de communauté**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Nous espérons que ce guide vous a été utile. Découvrez Aspose.PDF .NET, améliorez vos capacités de traitement PDF et optimisez vos flux de travail documentaires dès aujourd'hui !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

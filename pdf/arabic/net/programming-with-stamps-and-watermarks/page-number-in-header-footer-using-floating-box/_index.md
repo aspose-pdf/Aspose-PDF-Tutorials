@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # رقم الصفحة في رأس وتذييل الصفحة باستخدام المربع العائم
 
 ## مقدمة
@@ -153,11 +147,3 @@ pdf.Save(dataDir + "PageNumberinHeaderFooterUsingFloatingBox_out.pdf");
 
 ### ماذا لو كنت بحاجة إلى دعم للميزات الإضافية؟  
 لأي أسئلة إضافية أو دعم، يمكنك زيارة [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

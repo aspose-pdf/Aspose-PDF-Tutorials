@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Eliminare i segnalibri PDF utilizzando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -187,12 +180,3 @@ Pronti a mettere in pratica queste conoscenze? Provate a implementarle in un pro
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Intraprendi il tuo viaggio nella gestione dei PDF con Aspose.PDF per .NET e semplifica i flussi di lavoro dei tuoi documenti come mai prima d'ora!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

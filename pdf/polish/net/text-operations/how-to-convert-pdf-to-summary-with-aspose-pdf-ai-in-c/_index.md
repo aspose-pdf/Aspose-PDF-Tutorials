@@ -36,10 +36,6 @@ title: Jak przekonwertować PDF na streszczenie przy użyciu Aspose.Pdf.AI w C#
 url: /pl/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować PDF na podsumowanie przy użyciu Aspose.Pdf.AI w C#
 
 Jeśli potrzebujesz szybko **convert PDF to summary**, ten przewodnik pokazuje kompletną, działającą wersję rozwiązania. Zobaczysz, jak **summarize large PDF** dokumenty, **save summary as PDF**, oraz **create summary copilot** przy użyciu Aspose.Pdf.AI SDK dla .NET.
@@ -196,8 +192,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak przekonwertować pliki MHT na PDF przy użyciu Aspose.PDF dla .NET - Przewodnik krok po kroku](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
 - [Jak przekonwertować pliki CGM na PDF przy użyciu Aspose.PDF dla .NET](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
 - [Jak przekonwertować pliki CGM na PDF przy użyciu Aspose.PDF dla .NET: Poradnik dewelopera](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

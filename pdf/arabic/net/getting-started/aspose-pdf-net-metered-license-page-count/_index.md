@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.PDF .NET: تطبيق ترخيص مُقاس واسترجاع عدد صفحات PDF
 
 ## مقدمة
@@ -179,11 +172,3 @@ Console.WriteLine(doc.Pages.Count);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 يهدف هذا البرنامج التعليمي إلى توفير دليل شامل للمطورين الراغبين في الاستفادة من إمكانيات Aspose.PDF في تطبيقات .NET الخاصة بهم. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

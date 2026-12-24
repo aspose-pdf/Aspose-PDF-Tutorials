@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हेडर में छवि
 
 ## परिचय
@@ -153,11 +147,3 @@ Console.WriteLine("\nImage in header added successfully.\nFile saved at " + data
 
 ### मैं हेडर में छवि के साथ पाठ कैसे सम्मिलित करूँ?
 आप इसका उपयोग कर सकते हैं `TextStamp` कक्षा के साथ संयोजन में `ImageStamp` हेडर में पाठ और चित्र दोनों सम्मिलित करने के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل SVG إلى PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -165,12 +158,3 @@ doc.Save(dataDir + "SVGToPDF_out.pdf");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 باستخدام Aspose.PDF لـ .NET، يمكنك تحويل مستندات عالية الجودة واستكشاف مجموعة واسعة من الميزات المصممة خصيصًا لاحتياجات مشروعك. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

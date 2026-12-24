@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dar estilo a la estructura del texto en PDF usando Java
-
 
 ## Introducción
 
@@ -211,11 +204,3 @@ Puede proteger sus documentos PDF con marcas de agua añadiendo un fragmento de 
 ### ¿Dónde puedo encontrar más información y documentación sobre Aspose.PDF para Java?
 
 Puede encontrar documentación completa de Aspose.PDF para Java en [aquí](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

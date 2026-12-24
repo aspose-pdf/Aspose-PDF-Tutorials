@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 대화형 PDF 만들기: 향상된 참여를 위한 호버 동작 구현
 
 ## 소개
@@ -199,11 +192,3 @@ document.Save(@"YOUR_DOCUMENT_DIRECTORY\TextBlock_HideShow_MouseOverOut_out.pdf"
 
 3. **PDF에 대화형 기능을 추가할 때 흔히 발생하는 문제는 무엇입니까?**
    - 일반적인 문제로는 요소의 잘못된 위치 지정이나 잘못 구성된 속성으로 인해 동작이 트리거되지 않는 경우가 있습니다. 모든 좌표와 설정이 문서 레이아웃과 일치하는지 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

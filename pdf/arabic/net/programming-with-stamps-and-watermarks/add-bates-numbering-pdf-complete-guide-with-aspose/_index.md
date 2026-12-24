@@ -52,10 +52,6 @@ title: إضافة ترقيم بيتس إلى PDF – دليل شامل مع Aspo
 url: /ar/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ترقيم بايتس PDF – دليل البرمجة الكامل
 
 هل احتجت يومًا إلى **add bates numbering pdf** لكنك لم تكن متأكدًا من أين تبدأ؟ إذا تساءلت يومًا *how to add bates* إلى مستند قانوني، فأنت في المكان الصحيح. في هذا الدرس سنستعرض مثالًا عمليًا من البداية إلى النهاية لا يضيف أرقام بايتس فحسب، بل يوضح لك أيضًا كيفية **add page numbers pdf**، **add sequential numbers pdf**، وحتى يوفر لك **bates number pdf example** جاهزًا للتنفيذ.
@@ -242,8 +238,3 @@ bates.Separator = "-";
 - [كيفية إضافة وتخصيص أرقام الصفحات في ملفات PDF باستخدام Aspose.PDF لـ .NET | دليل معالجة المستندات](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [كيفية إضافة طوابع أرقام الصفحات في ملفات PDF باستخدام Aspose.PDF لـ .NET | العلامات المائية والخلفيات](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: إضافة أرقام الصفحات إلى ملفات PDF باستخدام FloatingBox](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Hyperlink Dalam File PDF
 
 ## Perkenalan
@@ -159,11 +153,3 @@ Anda dapat memperoleh lisensi sementara dengan mengunjungi [tautan ini](https://
 
 ### Di mana saya dapat menemukan lebih banyak tutorial Aspose.PDF?  
 Anda dapat menemukan lebih banyak tutorial di [dokumentasi](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

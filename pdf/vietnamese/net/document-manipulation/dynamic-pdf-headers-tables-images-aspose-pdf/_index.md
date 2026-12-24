@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tiêu đề PDF động với bảng và hình ảnh bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -160,11 +153,3 @@ Bây giờ bạn đã biết cách cải thiện tài liệu PDF của mình b�
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Hãy bắt đầu hành trình tạo ra các tệp PDF sống động, hấp dẫn về mặt hình ảnh ngay hôm nay với Aspose.PDF cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

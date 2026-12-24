@@ -29,10 +29,6 @@ title: Tworzenie dokumentu PDF w C# – Pełny przewodnik z tagowanym tekstem i 
 url: /pl/net/programming-with-tagged-pdf/create-pdf-document-c-full-guide-with-tagged-text-and-positi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument PDF C# – Pełny przewodnik z tekstem oznaczonym i pozycjonowaniem
 
 Kiedyś zastanawiałeś się, jak **create PDF document C#**, który nie tylko dobrze wygląda, ale także zawiera odpowiednią strukturę dla dostępności? Nie jesteś sam. Wielu programistów napotyka trudności, gdy muszą dodać pustą stronę pdf, osadzić oznaczoną treść i precyzyjnie pozycjonować tekst — wszystko w jednym kroku.
@@ -183,8 +179,3 @@ Miłego kodowania!
 
 - [Utwórz dokument PDF z Aspose.PDF – Dodaj stronę, kształt i zapisz](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Utwórz oznaczone PDF-y z Aspose.PDF dla .NET&#58; Kompletny przewodnik po zwiększaniu dostępności i struktury dokumentu](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -72,23 +72,11 @@ og_description: अपने PDF को AES‑256 एन्क्रिप्श
 og_image_alt: स्क्रीनशॉट जिसमें Aspose.PDF for .NET कोड दिखाया गया है जो PDF को एन्क्रिप्ट करता है और प्रिंटिंग को निष्क्रिय करता है।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET का उपयोग करके No‑Print अनुमति के साथ PDF एन्क्रिप्ट करें
 यह ट्यूटोरियल दर्शाता है कि Aspose.PDF for .NET के साथ मौजूदा PDF को कैसे खोलें, कोई अनुमति न देते हुए AES‑256 एन्क्रिप्शन लागू करें—जिससे प्रिंटिंग प्रभावी रूप से निष्क्रिय हो जाती है—सुरक्षित दस्तावेज़ को सहेजें, और व्यूअर पासवर्ड से खोलकर सुरक्षा की पुष्टि करें। एन्क्रिप्शन के बाद आपका PDF प्रिंट न हो सके, यह सुनिश्चित करने के लिए चरण‑दर‑चरण कोड का पालन करें।
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-no-print" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -129,12 +117,3 @@ A: व्यूअर पासवर्ड (`new Document(securedFile, viewerPw
 
 **Q: यदि `original.pdf` मौजूद नहीं है तो कौन सी त्रुटि फेंकी जाती है, और इसे कैसे संभालना चाहिए?**  
 A: कोड `File.Exists(sourceFile)` की जाँच करता है और लौटने से पहले `Console.Error` पर त्रुटि लिखता है, जिससे `Document` कंस्ट्रक्टर द्वारा `FileNotFoundException` फेंके जाने से बचा जाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

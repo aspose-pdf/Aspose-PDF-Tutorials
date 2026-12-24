@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 PDF 中删除附件
-
 
 ## PDF 附件删除简介
 
@@ -94,11 +87,3 @@ Aspose.PDF for Java 是一个商业库，但它提供了免费试用版，您可
 ### 如何获取有关 Aspose.PDF for Java 的更多帮助？
 
 您可以访问 Aspose.PDF for Java 文档 [这里](https://reference.aspose.com/pdf/java/) 了解详细信息和示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

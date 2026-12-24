@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ vùng trang trong tệp PDF
 
 ## Giới thiệu
@@ -131,11 +125,3 @@ Có, bạn có thể sử dụng `TextFragmentAbsorber` để trích xuất văn
 
 ### Làm thế nào để trích xuất văn bản từ tệp PDF được mã hóa?
 Trước tiên, bạn cần giải mã tệp PDF bằng cách cung cấp mật khẩu chính xác, sau đó tiến hành trích xuất văn bản.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

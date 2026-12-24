@@ -56,11 +56,6 @@ schemas:
       saving.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Extract Embedded Files from PDFs Using Aspose.PDF for Java: A Comprehensive Guide
 
 ## Introduction
@@ -192,8 +187,6 @@ A: Filter `FileSpecification` objects by their MIME type (`image/*`) before savi
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String fileName = fileSpecification.getName();
 String description = fileSpecification.getDescription();
@@ -205,10 +198,3 @@ String mimeType = fileSpecification.getMIMEType();
 - [How to Create PDF Embedded Attachments with Aspose.PDF for Java - A Developer’s Guide](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [How to Extract Embedded Files from a PDF Portfolio Using Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [Master Aspose.PDF Java: Access and Manage Embedded Files in PDFs](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

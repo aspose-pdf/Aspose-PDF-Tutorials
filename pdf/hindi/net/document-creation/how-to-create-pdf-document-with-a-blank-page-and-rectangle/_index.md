@@ -51,10 +51,6 @@ title: खाली पृष्ठ और आयत के साथ PDF दस
 url: /hi/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ब्लैंक पेज और आयत के साथ PDF दस्तावेज़ कैसे बनाएं
 
 यदि आपको प्रोग्रामेटिक रूप से **PDF दस्तावेज़ बनाना** है, तो यह गाइड C# में एक पूर्ण समाधान दिखाता है। आप सीखेंगे कि कैसे एक ब्लैंक पेज जोड़ें, उस पेज पर एक आयत बनाएं, और अंत में PDF फ़ाइल को सहेजें। यह उदाहरण Aspose.PDF लाइब्रेरी का उपयोग करता है, जो .NET 6+ और .NET Framework 4.5+ के साथ काम करती है।
@@ -239,9 +235,3 @@ class Program
 ## आगे आप क्या सीखें
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को खोजने में मदद करती हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

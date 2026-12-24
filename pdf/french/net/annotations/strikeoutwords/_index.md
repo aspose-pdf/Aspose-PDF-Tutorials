@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barrer les mots
 
 ## Introduction
@@ -178,11 +172,3 @@ Vous pouvez ajuster l'épaisseur de la ligne barrée en modifiant le `Border` pr
 ### Existe-t-il un moyen d’annuler le barré après avoir enregistré le document ?
 
 Une fois le document enregistré, le texte barré est permanent. Si vous souhaitez conserver le texte original sans le texte barré, pensez à sauvegarder le document original avant d'appliquer les modifications.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

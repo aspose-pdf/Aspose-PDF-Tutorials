@@ -25,10 +25,6 @@ title: Salva PDF come HTML con C# – Guida completa passo passo
 url: /it/net/conversion-export/save-pdf-as-html-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva PDF come HTML con C# – Guida Completa Passo‑per‑Passo
 
 Ti è mai capitato di dover **salvare PDF come HTML** ma non eri sicuro di come mantenere intatto il layout modificando al contempo il documento sorgente? Non sei l'unico: gli sviluppatori spesso si trovano a gestire correzioni di paginazione, pagine vuote e firme digitali prima della conversione. In questo tutorial percorreremo un flusso di lavoro unico e coerente che fa esattamente questo, e inseriremo anche come **insert page into PDF**, **add blank PDF page**, e **create PKCS7 detached signature** lungo il percorso.
@@ -251,8 +247,3 @@ Prova queste opzioni e avrai una pipeline PDF‑to‑HTML robusta, SEO‑friendl
 ![Diagramma che mostra il PDF caricato, le pagine inserite, la firma applicata e l'output HTML](/images/save-pdf-as-html-workflow.png "flusso di lavoro salva pdf come html")
 
 *Testo alternativo immagine:* **Diagramma che mostra il PDF caricato, le pagine inserite, la firma applicata e l'output HTML**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

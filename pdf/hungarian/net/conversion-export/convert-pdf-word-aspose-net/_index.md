@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF konvertálása Word-be az Aspose.PDF .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -188,12 +181,3 @@ További információkért érdemes lehet mélyebben is megismerkedni az Aspose.
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/pdf/net/)
 
 Kezdje el magabiztosan a PDF-manipuláció útját az Aspose.PDF for .NET hatékony funkcióinak kihasználásával!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

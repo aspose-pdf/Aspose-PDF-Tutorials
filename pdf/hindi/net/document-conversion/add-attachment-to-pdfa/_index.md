@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFA में अनुलग्नक जोड़ें
 
 ## परिचय
@@ -131,11 +125,3 @@ PDF/A, PDF का एक ऐसा संस्करण है जिसे स
 
 ### क्या किसी पीडीएफ दस्तावेज़ से अनुलग्नक हटाना संभव है?  
 हां, आप Aspose.PDF का उपयोग करके PDF दस्तावेज़ से अनुलग्नक हटा सकते हैं `EmbeddedFiles` संग्रह और विशिष्ट को हटाने `FileSpecification`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

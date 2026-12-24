@@ -7,12 +7,6 @@ weight: 110
 url: /net/programming-with-images/delete-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete Images From PDF File
 
 ## Introduction
@@ -117,11 +111,3 @@ You can visually inspect the PDF by opening it in a PDF viewer. Alternatively, y
 
 ### Is it possible to undo the image deletion?
 No, once an image is deleted and the PDF is saved, you cannot undo the action. It’s always recommended to keep a backup of the original PDF file.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

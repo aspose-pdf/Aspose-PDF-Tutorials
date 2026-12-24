@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF do PPT
 
 ## Zavedení
@@ -115,11 +109,3 @@ Ano, můžete si to přizpůsobit `PptxSaveOptions` upravit různá nastavení v
 
 ### Kde najdu další dokumentaci?
 Komplexní dokumentaci pro .NET naleznete na Aspose.PDF. [zde](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

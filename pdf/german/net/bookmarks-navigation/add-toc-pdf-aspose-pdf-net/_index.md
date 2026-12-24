@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-Manipulation meistern: So fügen Sie mit Aspose.PDF .NET ein Inhaltsverzeichnis hinzu
 
 ## Einführung
@@ -169,12 +162,3 @@ Bereit, es auszuprobieren? Weitere Informationen finden Sie in den folgenden Res
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Beginnen Sie noch heute mit der Implementierung dieser Lösungen und bringen Sie Ihr Dokumentenmanagement auf die nächste Stufe!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

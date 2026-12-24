@@ -7,12 +7,6 @@
 "weight": 440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suche nach regulären Ausdrücken in PDF-Dateien
 
 ## Einführung
@@ -154,11 +148,3 @@ Ja, mit Aspose.PDF können Sie den Text hervorheben oder sogar ersetzen, sobald 
 
 ### Wie gehe ich mit Fehlern um, wenn das Muster nicht gefunden wird?
 Wenn keine Übereinstimmungen gefunden werden, `TextFragmentCollection` ist leer. Sie können dieses Szenario mit einer einfachen Überprüfung bewältigen, bevor Sie die Ergebnisse durchlaufen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

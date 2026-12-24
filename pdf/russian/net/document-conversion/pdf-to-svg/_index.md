@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF в SVG
 
 ## Введение
@@ -125,11 +119,3 @@ Aspose.PDF для .NET — это библиотека, которая позв�
 
 ### Могу ли я использовать Aspose.PDF в коммерческих целях?
 Да, вы можете приобрести лицензию для коммерческого использования у [Страница покупки Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

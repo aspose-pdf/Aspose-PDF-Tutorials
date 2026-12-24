@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina's naar afbeeldingen
 
 ## Invoering
@@ -164,11 +158,3 @@ Ja, u kunt een gratis proefperiode krijgen van [hier](https://releases.aspose.co
 
 ### Waar kan ik ondersteuning vinden voor Aspose.PDF?
 U kunt de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor hulp bij problemen of vragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

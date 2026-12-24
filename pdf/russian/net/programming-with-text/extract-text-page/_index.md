@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечь текстовую страницу из файла PDF
 
 ## Введение
@@ -140,11 +134,3 @@ Console.WriteLine("\nText extracted successfully from Pages of PDF Document.\nFi
 
 ### Где я могу найти техническую поддержку по Aspose.PDF?
 Вы можете обратиться за помощью и поддержкой [здесь](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

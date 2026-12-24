@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CGM naar PDF-bestanden
 
 ## Invoering
@@ -109,11 +103,3 @@ U kunt de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor h
 
 ### Hoe koop ik een licentie voor Aspose.PDF?
 U kunt een licentie kopen bij de [Aspose-aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

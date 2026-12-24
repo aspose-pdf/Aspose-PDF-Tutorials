@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XFA फ़ील्ड भरें
 
 ## परिचय
@@ -131,11 +125,3 @@ XFA (XML फॉर्म आर्किटेक्चर) फ़ील्ड �
 
 ### क्या मैं फ़ील्ड मानों को गतिशील रूप से अनुकूलित कर सकता हूँ?
 हां, आप उपयोगकर्ता इनपुट, डेटाबेस रिकॉर्ड या अन्य गतिशील स्रोतों के आधार पर प्रोग्रामेटिक रूप से फ़ील्ड मान सेट कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Výukový program: Extrakce obrazových razítek z PDF souborů pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -180,11 +173,3 @@ Chcete-li dále prozkoumat možnosti Aspose.PDF, zvažte ponoření se do jeho r
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Zvládnutím těchto technik můžete vylepšit své schopnosti zpracování PDF a zefektivnit pracovní postupy s dokumenty pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

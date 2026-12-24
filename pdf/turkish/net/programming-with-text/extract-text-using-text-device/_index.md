@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metin Aygıtını Kullanarak Metni Çıkarın
 
 ## giriiş
@@ -149,11 +143,3 @@ Aspose.PDF iki mod sunar: Raw ve Pure. Raw modu orijinal düzeni korumaya çalı
 
 ### Aspose.PDF for .NET, .NET Core ile uyumlu mudur?
 Evet, Aspose.PDF for .NET, .NET Core ve .NET Framework ile tam uyumludur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

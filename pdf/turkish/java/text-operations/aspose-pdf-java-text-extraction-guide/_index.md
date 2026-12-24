@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java Kullanarak PDF'lerden Ana Metin Çıkarımı: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -218,11 +213,3 @@ Becerilerinizi daha da geliştirmek için Aspose.PDF'nin ek özelliklerini keşf
 - **Destek Forumu**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Bu eğitimin size projelerinizde Aspose.PDF for Java'yı kullanmaya başlamanız için gereken araçları ve bilgiyi sağladığını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

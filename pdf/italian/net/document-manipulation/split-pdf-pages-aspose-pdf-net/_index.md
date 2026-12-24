@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come dividere le pagine PDF usando Aspose.PDF per .NET
 
 ## Introduzione
@@ -195,11 +188,3 @@ R5: Nonostante la potenza dello strumento, è opportuno tenere presente il model
 - **Forum di supporto:** [Supporto PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ora che hai le conoscenze e gli strumenti necessari, perché non provi a implementare questa soluzione nei tuoi progetti? Scopri di più su Aspose.PDF per .NET per sfruttarne appieno il potenziale!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

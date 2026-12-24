@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία στοιχείου πίνακα
 
 ## Εισαγωγή
@@ -192,11 +186,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ### Πώς μπορώ να ελέγξω τη συμμόρφωση με PDF/UA στο Aspose.PDF;
 Μπορείτε να χρησιμοποιήσετε το `Validate` μέθοδος για να ελέγξετε εάν το έγγραφο συμμορφώνεται με τα πρότυπα PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 删除 PDF 打开操作：完整指南
 
 ## 介绍
@@ -168,12 +161,3 @@ using (var document = new Document("input.pdf"))
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/pdf/10)
 
 按照本指南，您可以自信地使用 Aspose.PDF for .NET 操作 PDF，满足您的特定需求。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

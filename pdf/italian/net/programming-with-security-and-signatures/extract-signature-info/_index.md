@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai informazioni sulla firma
 
 ## Introduzione
@@ -148,11 +142,3 @@ Sì, Aspose.PDF consente di accedere e manipolare vari tipi di campi modulo in u
 
 ### Come posso visualizzare i dettagli del certificato estratto?
 Una volta che il certificato è stato salvato come `.cer` file, è possibile aprirlo utilizzando qualsiasi visualizzatore di certificati o importarlo in un archivio certificati di sistema per un'ulteriore analisi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

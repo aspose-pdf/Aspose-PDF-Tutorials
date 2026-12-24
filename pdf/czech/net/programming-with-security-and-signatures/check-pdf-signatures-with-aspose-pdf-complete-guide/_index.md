@@ -28,10 +28,6 @@ title: Kontrola PDF podpisů pomocí Aspose.Pdf – Kompletní průvodce
 url: /cs/net/programming-with-security-and-signatures/check-pdf-signatures-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrola PDF podpisů pomocí Aspose.Pdf – Kompletní průvodce
 
 Už jste někdy potřebovali **check PDF signatures**, ale nebyli jste si jisti, kde začít? Nejste v tom sami — mnoho vývojářů narazí na problém, když poprvé zkouší ověřit digitální podpis v PDF souboru. Dobrá zpráva? S Aspose.Pdf pro .NET můžete **verify pdf signature** integritu pomocí několika řádků kódu. V tomto tutoriálu projdeme kompletní, spustitelný příklad, který nejen **check pdf signatures**, ale také ukazuje, jak **validate digital signature pdf** dokumenty a jak zacházet s kompromitovanými případy.
@@ -247,8 +243,3 @@ Pokud vás zajímají další úkoly související s PDF — jako je extrakc
 
 - [verify pdf signature v C# – Kompletní průvodce validací digitálního PDF podpisu](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Mistrovství Aspose.PDF .NET: Jak ověřit digitální podpisy v PDF souborech](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

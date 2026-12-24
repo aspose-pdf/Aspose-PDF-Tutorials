@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # भरा हुआ आयत बनाएँ
 
 ## परिचय
@@ -179,11 +173,3 @@ Console.WriteLine("\nFilled rectangle object created successfully.\nFile saved a
 
 ### मैं Aspose.PDF के साथ किस प्रकार की आकृतियाँ बना सकता हूँ?
 आप Aspose.PDF लाइब्रेरी का उपयोग करके आयत, वृत्त, रेखाएँ आदि सहित विभिन्न आकृतियाँ बना सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

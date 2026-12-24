@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k podřízeným prvkům struktury Element v PDF pomocí Javy
-
 
 ## Úvod do přístupu k podřízeným prvkům struktury Element v PDF pomocí Javy
 
@@ -125,11 +118,3 @@ Zpracování dokumentů PDF v Javě můžete automatizovat pomocí knihoven, jak
 ### Kde najdu další příklady a zdroje pro práci s Aspose.PDF pro Javu?
 
 Další příklady, dokumentaci a zdroje o používání souboru Aspose.PDF pro Javu naleznete na [Aspose.PDF pro dokumentaci k Javě](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

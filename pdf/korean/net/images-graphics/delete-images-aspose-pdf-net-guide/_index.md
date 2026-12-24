@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF에서 이미지를 삭제하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -191,11 +184,3 @@ A5: 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/pdf/10) 다른 �
 - **무료 체험**: 무료 체험판을 통해 기능을 평가해보세요. [Aspose 무료 체험판](https://releases.aspose.com/pdf/net/) 
 
 Aspose.PDF for .NET의 강력한 기능을 활용하여 오늘 귀하의 문서 처리 역량을 강화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: PDF-handtekeninghandler maken – Handtekeningen weergeven in C#
 url: /nl/net/programming-with-security-and-signatures/create-pdf-signature-handler-list-signatures-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF‑handtekeninghandler maken – Handtekeningen weergeven in C#
 
 Heb je ooit een **create pdf signature handler** moeten maken voor een ondertekend document, maar wist je niet waar te beginnen? Je bent niet de enige. In veel bedrijfsprocessen—denk aan factuurgoedkeuring of juridische contracten—is het dagelijks nodig om elke digitale handtekening uit een PDF te halen. Het goede nieuws? Met Aspose.Pdf kun je een handler opzetten, elke handtekeningnaam opsommen en zelfs de ondertekenaar verifiëren, alles in een handvol regels.
@@ -220,8 +216,3 @@ Vervolgens kun je verkennen:
 Probeer het uit, en je hebt al snel een volledige PDF‑handtekening‑toolkit binnen handbereik. Vragen of een vreemd PDF‑randgeval? Laat een reactie achter—happy coding!  
 
 ![Create PDF Signature Handler stroomdiagram](https://example.com/placeholder.png "Create PDF Signature Handler")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

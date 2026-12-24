@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Count Watermarks in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -183,12 +176,3 @@ A5: Visit the [Aspose Documentation](https://reference.aspose.com/pdf/net/) for 
 - **Support Forums:** https://forum.aspose.com/c/pdf/10
 
 Implement this solution in your projects today and streamline your document management process like never before!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

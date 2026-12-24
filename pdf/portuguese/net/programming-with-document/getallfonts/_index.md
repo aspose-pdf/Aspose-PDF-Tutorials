@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenha todas as fontes em arquivo PDF
 
 ## Introdução
@@ -118,11 +112,3 @@ Com certeza! O Aspose.PDF permite extrair texto, imagens e metadados, entre outr
 
 ### Como obtenho suporte para o Aspose.PDF?
 Você pode obter suporte visitando o [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

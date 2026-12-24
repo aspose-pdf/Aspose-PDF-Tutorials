@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # उन्नत सुरक्षा के लिए Aspose.PDF का उपयोग करके .NET में PDF विशेषाधिकार कैसे लागू करें
 
 ## परिचय
@@ -174,11 +167,3 @@ Aspose.PDF द्वारा दी जाने वाली अन्य स�
 - **मुफ्त परीक्षण**: निःशुल्क परीक्षण के साथ आरंभ करें [एस्पोज का रिलीज़ पेज](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस**: के माध्यम से अनुरोध करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: चर्चा में शामिल हों या प्रश्न पूछें [Aspose फ़ोरम](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

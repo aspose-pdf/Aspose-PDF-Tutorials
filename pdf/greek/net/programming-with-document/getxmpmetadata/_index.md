@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη μεταδεδομένων XMP
 
 ## Εισαγωγή
@@ -155,11 +149,3 @@ else
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.PDF για .NET για να χειριστώ μαζική εξαγωγή μεταδεδομένων PDF;
 Ναι, το Aspose.PDF για .NET υποστηρίζει μαζική επεξεργασία, επιτρέποντάς σας να χειρίζεστε πολλά PDF σε έναν βρόχο και να εξάγετε μεταδεδομένα από κάθε αρχείο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

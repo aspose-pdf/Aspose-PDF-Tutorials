@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acercar el contenido de la página en un archivo PDF
 
 ## Introducción
@@ -166,11 +160,3 @@ Una licencia temporal te permite probar Aspose.PDF con todas sus funciones por t
 
 ### ¿Dónde puedo obtener soporte para los productos Aspose?
 Se puede encontrar soporte a través del foro de Aspose [aquí](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเขียนโปรแกรมด้วยแบบฟอร์ม
 
 บทช่วยสอน "การเขียนโปรแกรมด้วยแบบฟอร์ม" ของ Aspose.PDF สำหรับ .NET เป็นแหล่งข้อมูลสำคัญสำหรับนักพัฒนาที่ต้องการสร้างและจัดการแบบฟอร์ม PDF แบบโต้ตอบ บทช่วยสอนเหล่านี้ให้คำแนะนำโดยละเอียดเกี่ยวกับฟังก์ชันการทำงานในการสร้าง แก้ไข และกรอกแบบฟอร์ม PDF โดยใช้ไลบรารี Aspose.PDF สำหรับ .NET คุณจะได้เรียนรู้วิธีสร้างฟิลด์แบบฟอร์ม เพิ่มปุ่ม ดำเนินการตรวจสอบและคำนวณ และดึงข้อมูลจากแบบฟอร์มที่กรอกเสร็จแล้ว ด้วยบทช่วยสอนเหล่านี้ คุณจะสามารถพัฒนาแอปพลิเคชันที่มีประสิทธิภาพสำหรับจัดการแบบฟอร์ม PDF ในโครงการ .NET ของคุณได้
@@ -57,10 +51,3 @@
 
 | [สร้างเอกสาร PDF พร้อมหลายวิดเจ็ต TextBox – คู่มือทีละขั้นตอน](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | เรียนรู้วิธีสร้าง PDF ที่มีหลาย TextBox widget ด้วย Aspose.PDF สำหรับ .NET ผ่านคู่มือทีละขั้นตอนนี้ |  
 | [สร้างแบบฟอร์มหลายหน้าใน C# ด้วย Aspose.Pdf – คู่มือทีละขั้นตอน](./create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/) | เรียนรู้วิธีสร้างแบบฟอร์มหลายหน้าด้วย C# และ Aspose.Pdf ผ่านขั้นตอนละเอียดเพื่อการพัฒนา PDF โต้ตอบ |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

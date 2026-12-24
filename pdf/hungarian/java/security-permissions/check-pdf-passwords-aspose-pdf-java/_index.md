@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF jelszavak ellenőrzése és kezelése az Aspose.PDF for Java használatával
 
 Üzleti folyamatai során biztonságos PDF dokumentumokkal foglalkozik, vagy automatizálnia kell a hozzáférés-ellenőrzéseket? Ez az átfogó útmutató bemutatja, hogyan használhatja az Aspose.PDF for Java fájlt annak megállapítására, hogy egy PDF jelszóval védett-e, hogyan kérheti le a biztonsági adatokat, és hogyan azonosíthatja a helyes jelszót egy tömbből.
@@ -174,11 +169,3 @@ Következő lépésként fontolja meg ezen funkciók integrálását nagyobb ren
 - [Ingyenes próbaverzió](https://releases.aspose.com/pdf/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

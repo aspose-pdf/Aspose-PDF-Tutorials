@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie PDFs mit Aspose.PDF Java ein Ablaufdatum hinzu
 
 ## Einführung
@@ -130,11 +125,3 @@ Um Ihre Fähigkeiten weiter zu verbessern, können Sie zusätzliche Aspose.PDF-F
 - **Kostenlose Testversion**: Testen Sie die Funktionen mit einer kostenlosen Testversion [Hier](https://releases.aspose.com/pdf/java/).
 - **Temporäre Lizenz**: Beantragen Sie eine vorübergehende Verlängerung des Zugriffs auf alle Funktionen unter [Lizenzierungsseite von Aspose](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**Weitere Informationen finden Sie im [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

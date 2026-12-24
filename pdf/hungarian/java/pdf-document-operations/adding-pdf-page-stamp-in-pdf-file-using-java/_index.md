@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF oldalbélyegző hozzáadása a PDF fájlhoz Java használatával
-
 
 ## Bevezetés a PDF oldalbélyegző hozzáadásához a PDF fájlhoz Java használatával
 
@@ -128,11 +121,3 @@ Az Aspose.PDF for Java egy kereskedelmi forgalomban kapható könyvtár, de ingy
 ### Hol találok további dokumentációt és példákat?
 
 Átfogó dokumentációt és példákat az Aspose.PDF for Java dokumentációs oldalán talál: [itt](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

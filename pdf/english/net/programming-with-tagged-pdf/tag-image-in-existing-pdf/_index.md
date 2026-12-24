@@ -7,12 +7,6 @@ weight: 210
 url: /net/programming-with-tagged-pdf/tag-image-in-existing-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tag Image In Existing PDF
 
 ## Introduction
@@ -165,11 +159,3 @@ Yes, Aspose.PDF allows you to manipulate tables, spans, and other structured ele
 
 ### Where can I download Aspose.PDF for .NET?
 You can download the latest version of Aspose.PDF for .NET [here](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ιστοσελίδα σε PDF
 
 ## Εισαγωγή
@@ -170,11 +164,3 @@ catch (Exception ex)
 
 ### Πώς μπορώ να αποκτήσω προσωρινή άδεια οδήγησης;
 Μπορείτε να υποβάλετε αίτηση για προσωρινή άδεια στο [Ιστότοπος Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

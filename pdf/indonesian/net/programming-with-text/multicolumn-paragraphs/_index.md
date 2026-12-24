@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paragraf Multikolom Dalam File PDF
 
 ## Perkenalan
@@ -174,11 +168,3 @@ Anda dapat menemukan dokumentasinya [Di Sini](https://reference.aspose.com/pdf/n
 
 ### Apakah ada versi uji coba yang tersedia untuk Aspose?  
 Ya, Anda dapat mengunduh versi uji coba gratis [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 200
 url: /net/programming-with-text/extract-text-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text Page In PDF File
 
 ## Introduction
@@ -140,11 +134,3 @@ Absolutely! You can try out their features with a free trial available [here](ht
 
 ### Where can I find technical support for Aspose.PDF?
 You can seek help and support [here](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

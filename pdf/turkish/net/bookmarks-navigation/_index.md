@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET için PDF Yer İşaretleri ve Gezinme Eğitimleri
 
 Yer imlerimiz ve gezinme eğitimlerimiz, .NET'te Aspose.PDF kullanarak PDF belge kullanılabilirliğini nasıl artıracağınızı gösterir. Bu adım adım kılavuzlar, yer imi hiyerarşileri oluşturmayı ve yönetmeyi, dahili ve harici köprüler uygulamayı, içerik tablosu yapıları oluşturmayı ve belge gezinmesini programatik olarak optimize etmeyi kapsar. Her eğitim, okuma deneyimini iyileştiren sezgisel gezinme sistemleriyle kullanıcı dostu PDF belgeleri oluşturmanıza yardımcı olan yaygın gezinme senaryoları için pratik C# kod örnekleri içerir.
@@ -141,11 +135,3 @@ Aspose.PDF for .NET kullanarak PDF bağlantılarını dinamik olarak nasıl gün
 - [Aspose.PDF'yi Net için indirin](https://releases.aspose.com/pdf/net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

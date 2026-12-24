@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar campo de formulario en orden de tabulación
 
 ## Introducción
@@ -148,11 +142,3 @@ Si no establece el orden de tabulación explícitamente, los campos seguirán el
 
 ### ¿Es posible agregar nuevos campos de formulario mediante programación?  
 Sí, Aspose.PDF le permite crear y agregar nuevos campos de formulario mediante programación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

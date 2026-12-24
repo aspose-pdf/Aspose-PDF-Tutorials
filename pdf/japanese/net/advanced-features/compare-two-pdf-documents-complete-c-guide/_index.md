@@ -43,10 +43,6 @@ title: PDFドキュメントを2つ比較 – 完全C#ガイド
 url: /ja/net/advanced-features/compare-two-pdf-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFドキュメント2つの比較 – 完全なC#ガイド
 
 手動でページをめくらずに **PDFドキュメントを比較** できる方法を考えたことはありませんか？ あなただけではありません。契約書の監査、デザイン改訂のチェック、あるいは単に2つのレポートが一致しているか確認する場合でも、信頼できるサイドバイサイドのPDF比較は何時間もの作業を削減できます。
@@ -259,8 +255,3 @@ class PdfDiffDemo
 - [Aspose.PDF for .NET を使用したマルチレイヤ PDF の作成方法：包括的ガイド](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
 - [Aspose.PDF for .NET を使用した複数 PDF ファイルの結合方法：ステップバイステップガイド](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
 - [Aspose.PDF for .NET を使用した PDF パスワード変更方法：簡単にドキュメントを保護](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

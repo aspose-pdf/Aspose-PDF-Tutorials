@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # タグ付きテキストを含むPDFを作成
 
 ## 導入
@@ -181,11 +175,3 @@ Aspose.PDF for .NET を使えば、タグ付き PDF の作成は簡単です。�
 
 ### Aspose.PDF のサポートはどこで受けられますか?  
 訪問することができます [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10) ご質問や問題が発生した場合は、お問い合わせください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

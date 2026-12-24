@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thêm Hình Chữ Nhật & Cấu Hình Trang Với Aspose.PDF .NET
 
 ## Làm chủ thao tác PDF: Hướng dẫn từng bước
@@ -208,12 +201,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy triển khai các kỹ thuật nà
 - [Tài liệu Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [Tài liệu tham khảo Aspose.PDF cho API .NET](https://apireference.aspose.com/pdf/net) 
 - [Thông tin cấp phép Aspose.PDF](https://purchase.aspose.com/buy-pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

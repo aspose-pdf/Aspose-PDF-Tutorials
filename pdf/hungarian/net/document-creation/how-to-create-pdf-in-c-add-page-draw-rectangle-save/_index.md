@@ -24,10 +24,6 @@ title: PDF létrehozása C#-ban – Oldal hozzáadása, téglalap rajzolása és
 url: /hu/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre PDF-et C#‑ban – Teljes programozási útmutató
 
 Gondolkodtál már azon, **hogyan hozzunk létre PDF** fájlokat közvetlenül a C# kódodból anélkül, hogy külső eszközökkel kellene bajlódni? Nem vagy egyedül. Sok projektben – gondolj csak a számlákra, jelentésekre vagy egyszerű bizonyítványokra – szükséged lesz arra, hogy helyben generálj PDF-et, új oldalt adj hozzá, alakzatokat rajzolj, és végül **PDF-et fájlba ments**.  
@@ -244,8 +240,3 @@ Ezek mind a már látott `Document` és `Page` koncepciókra épülnek, így ott
 Próbáld ki, módosítsd a téglalap méreteit, adj hozzá szöveget, és nézd, ahogy a PDF életre kel. Ha problémákba ütközöl, az Aspose fórumok és dokumentáció nagyszerű társak, de a legtöbb mindennapi esetet a bemutatott minták kezelik.
 
 Boldog kódolást, és legyenek a PDF‑jeid mindig pontosan úgy megjelenítve, ahogy elképzelted!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

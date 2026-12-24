@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将目录添加到 PDF 文件
 
 ## 介绍
@@ -161,11 +155,3 @@ Console.WriteLine("\nTOC added successfully to an existing PDF.\nFile saved at "
 
 ### Aspose.PDF 是否支持多级目录？  
 是的，Aspose.PDF 支持包含子部分的复杂文档的多级目录。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

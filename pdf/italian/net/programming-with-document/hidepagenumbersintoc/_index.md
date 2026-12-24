@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nascondi i numeri di pagina nel sommario
 
 ## Introduzione
@@ -43,7 +37,6 @@ Ora che l'ambiente è pronto e i pacchetti sono stati importati, analizziamo ogn
 ## Passaggio 1: inizializza il tuo documento PDF
 
 La prima cosa che dobbiamo fare è creare un nuovo documento PDF e aggiungere una pagina per l'indice (TOC).
-
 
 ```csharp
 // Percorso verso la directory dei documenti.
@@ -157,11 +150,3 @@ Sì, puoi collegare ogni voce del sommario a una sezione specifica del documento
 
 ### Ho bisogno di una licenza per Aspose.PDF?
 Sì, è necessaria una licenza valida per l'uso in produzione. È possibile ottenere una licenza temporanea. [Qui](https://purchase.aspose.com/temporary-license/) per testarne le funzionalità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

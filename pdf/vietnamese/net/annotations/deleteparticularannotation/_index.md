@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa chú thích cụ thể trong tệp PDF
 
 ## Giới thiệu
@@ -101,12 +95,3 @@ Bạn có thể ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose
 
 ### Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.PDF?
 Bạn có thể nộp đơn xin giấy phép tạm thời thông qua [Trang mua hàng Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

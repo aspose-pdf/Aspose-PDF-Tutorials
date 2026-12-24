@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình chữ nhật đã tô
 
 ## Giới thiệu
@@ -179,11 +173,3 @@ Bạn có thể mua Aspose.PDF bằng cách truy cập trang mua hàng [đây](h
 
 ### Tôi có thể tạo những loại hình dạng nào bằng Aspose.PDF?
 Bạn có thể tạo nhiều hình dạng khác nhau, bao gồm hình chữ nhật, hình tròn, đường thẳng, v.v. bằng thư viện Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

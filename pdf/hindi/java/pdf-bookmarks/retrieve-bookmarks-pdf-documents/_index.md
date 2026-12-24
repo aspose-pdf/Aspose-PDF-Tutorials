@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ों से बुकमार्क पुनर्प्राप्त करें
-
 
 ## परिचय
 
@@ -121,11 +114,3 @@ Aspose.PDF for Java का उपयोग करके PDF दस्ताव�
 ### मैं आगे के दस्तावेज़ और सहायता कहां से प्राप्त कर सकता हूं?
 
 आप Java के लिए Aspose.PDF के लिए व्यापक दस्तावेज़ीकरण और समर्थन यहां पा सकते हैं [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

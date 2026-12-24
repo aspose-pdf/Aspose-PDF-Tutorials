@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm danh sách có thứ tự HTML vào tài liệu trong Java
-
 
 Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn quy trình thêm danh sách có thứ tự HTML vào tài liệu bằng Aspose.PDF cho Java. Aspose.PDF cho Java là một thư viện mạnh mẽ cho phép bạn tạo, thao tác và chuyển đổi tài liệu PDF trong các ứng dụng Java. 
 
@@ -92,11 +85,3 @@ Aspose.PDF for Java là một thư viện thương mại và bạn có thể c�
 ### Aspose.PDF cho Java còn cung cấp tính năng nào khác không?
 
 Có, Aspose.PDF for Java cung cấp nhiều tính năng để làm việc với tài liệu PDF, bao gồm trích xuất văn bản, chuyển đổi PDF, v.v. Bạn có thể khám phá tài liệu tại [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) để biết thông tin chi tiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

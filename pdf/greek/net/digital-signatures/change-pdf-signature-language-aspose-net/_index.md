@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αλλάξετε τη γλώσσα υπογραφής PDF με το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -186,11 +179,3 @@ A5: Το Aspose.PDF υποστηρίζει μια σειρά εκδόσεων .N
 - **Απόδειξη με έγγραφα**: [Επίσημη Τεκμηρίωση](https://reference.aspose.com/pdf/net/)
 - **Λήψη**: [Τελευταίες κυκλοφορίες](https://releases.aspose.com/pdf/net/)
 - **Αγορά**: [Αγοράστε μια άδεια χρήσης](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

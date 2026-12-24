@@ -26,10 +26,6 @@ title: Hogyan konvertáljunk PDF-et PDF/X‑4-re C#-ban az Aspose PDF segítség
 url: /hu/net/document-conversion/how-to-convert-pdf-to-pdf-x-4-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF konvertálása PDF/X‑4-re C#-ban az Aspose PDF segítségével
 
 Gondolkodtál már azon, **hogyan konvertálj PDF** fájlokat egy szigorúbb PDF/X‑4 szabványra anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Sok fejlesztő akad el, amikor megbízható, programozott módra van szüksége a PDF/X‑4 megfelelőség biztosításához – különösen, ha a forrás PDF-ek különféle upstream rendszerekből származnak.
@@ -204,8 +200,3 @@ Készen állsz a következő kihívásra? Próbáld meg összekapcsolni ezt a ko
 Boldog kódolást, és legyenek a PDF-jeid mindig megfelelők!
 
 ![Diagram a PDF konvertálási munkafolyamatról Aspose PDF használatával C#-ban](https://example.com/convert-pdf-workflow.png "PDF konvertálási munkafolyamat diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

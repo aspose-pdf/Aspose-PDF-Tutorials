@@ -48,10 +48,6 @@ title: إضافة ترقيم بيتس لملف PDF باستخدام Aspose – �
 url: /ar/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ترقيم بايتس إلى PDF باستخدام Aspose – دليل خطوة بخطوة
 
 إضافة ترقيم بايتس إلى PDF باستخدام Aspose.Pdf أمر بسيط بمجرد أن تفهم الخطوات الأساسية. إذا كنت بحاجة أيضًا إلى إضافة صفحة فارغة إلى PDF أو إنشاء PDF برمجيًا، يغطي هذا الدليل كل ما تحتاجه.
@@ -265,8 +261,3 @@ Document pdfDocument = new Document("input.pdf");
 - [كيفية إضافة وتخصيص أرقام الصفحات في ملفات PDF باستخدام Aspose.PDF لـ .NET | دليل معالجة المستندات](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [كيفية إضافة صفحة فارغة في نهاية ملف PDF باستخدام Aspose.PDF لـ .NET | دليل خطوة بخطوة](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [إنشاء مستند PDF باستخدام Aspose.PDF – إضافة صفحة، شكل وحفظ](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

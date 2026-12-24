@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Holen Sie sich Hyperlink-Ziele in PDF-Datei
 
 ## Einführung
@@ -161,11 +155,3 @@ Grundlegende Programmierkenntnisse in C# oder einer anderen .NET-Sprache helfen 
 
 ### Wo finde ich zusätzlichen Support und Dokumentation?
 Sie können die [Dokumentation](https://reference.aspose.com/pdf/net/) oder die [Support-Forum](https://forum.aspose.com/c/pdf/10) um Hilfe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

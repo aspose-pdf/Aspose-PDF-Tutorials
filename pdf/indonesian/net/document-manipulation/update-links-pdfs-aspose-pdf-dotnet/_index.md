@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memperbarui Tautan dalam File PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -135,12 +128,3 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan fitur la
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Kami harap tutorial ini membantu Anda mengelola dan memperbarui tautan dalam dokumen PDF secara efisien menggunakan Aspose.PDF for .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

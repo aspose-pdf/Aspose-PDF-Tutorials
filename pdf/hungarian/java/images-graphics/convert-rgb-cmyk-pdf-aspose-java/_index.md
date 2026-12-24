@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # RGB színek konvertálása CMYK színekké PDF dokumentumban az Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -206,11 +201,3 @@ A: Ellenőrizze, hogy minden színbeállítás a kívánt módon konvertálódot
 
 **K: Vannak korlátai ennek az átalakítási folyamatnak?**
 V: A színmodellek közötti különbségek miatt előfordulhat, hogy a színábrázolás egyes árnyalatai nem őrződnek meg tökéletesen. A legjobb eredmény elérése érdekében tesztelje a saját dokumentumaival.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo hình chữ nhật trong suốt trong PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -187,12 +180,3 @@ Có bản dùng thử miễn phí. Để có quyền truy cập đầy đủ, h�
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách thành thạo các kỹ thuật này, bạn đang trên đường tạo ra các tài liệu PDF sống động và phong phú về mặt hình ảnh. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

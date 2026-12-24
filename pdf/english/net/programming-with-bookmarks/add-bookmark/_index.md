@@ -7,12 +7,6 @@ weight: 10
 url: /net/programming-with-bookmarks/add-bookmark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Bookmark In PDF File
 
 ## Introduction
@@ -140,11 +134,3 @@ You can find comprehensive documentation on Aspose.PDF for .NET [here](https://r
 
 ### How do I get support for Aspose.PDF?
 For support, you can visit the [Aspose support forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

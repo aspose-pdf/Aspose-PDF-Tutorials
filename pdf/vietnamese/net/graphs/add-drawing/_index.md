@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF với Biểu đồ trong suốt bằng Aspose.PDF  
 
 Aspose.PDF cho .NET giúp bạn dễ dàng tạo và thao tác các tài liệu PDF theo chương trình. Trong ví dụ này, chúng tôi sẽ trình bày cách tạo tài liệu PDF và thêm biểu đồ chứa hình chữ nhật có màu tô trong suốt. Bạn sẽ học cách thiết lập màu, thêm trang và vẽ hình dạng với khả năng kiểm soát chính xác độ trong suốt. Hướng dẫn này cung cấp hướng dẫn từng bước, bao gồm các đoạn mã và giải thích để giúp bạn tích hợp Aspose.PDF vào các ứng dụng .NET của mình.    
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/graphs/add-drawing" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt:  
 
 Để sử dụng Aspose.PDF cho .NET, hãy làm theo các bước sau:  
@@ -48,11 +37,3 @@ using Aspose.Pdf.Drawing;
 ## Liên kết hữu ích 
 Tài liệu: [Aspose.PDF cho Tài liệu .NET](https://docs.aspose.com/pdf/net/)  
 Tài liệu tham khảo API: [Tài liệu tham khảo Aspose.PDF cho API .NET](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

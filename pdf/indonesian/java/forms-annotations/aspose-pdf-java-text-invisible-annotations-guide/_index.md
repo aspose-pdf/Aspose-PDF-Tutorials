@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tambahkan Teks & Anotasi Tak Terlihat dalam PDF Menggunakan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -170,11 +165,3 @@ A: Ya, Aspose.PDF mendukung berbagai jenis konten interaktif dalam anotasi di lu
 - **Forum Dukungan:** [Forum Dukungan Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Dengan panduan ini, Anda kini siap untuk menyempurnakan aplikasi Java Anda dengan kemampuan anotasi PDF tingkat lanjut menggunakan Aspose.PDF. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

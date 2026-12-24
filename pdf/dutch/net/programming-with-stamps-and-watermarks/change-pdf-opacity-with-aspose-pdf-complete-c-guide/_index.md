@@ -22,10 +22,6 @@ title: PDF-opaciteit wijzigen met Aspose.PDF – Complete C#-gids
 url: /nl/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-opaciteit wijzigen – Een praktische C#-tutorial
 
 Heb je ooit **PDF-opaciteit moeten wijzigen** maar wist je niet welke API‑aanroep je moet gebruiken? Je bent niet de enige; de PDF‑specificatie verbergt grafische‑state‑aanpassingen achter een handvol woordenboeken die de meeste ontwikkelaars nooit aanraken.  
@@ -214,8 +210,3 @@ We hebben alles behandeld wat je nodig hebt om **PDF-opaciteit te wijzigen** met
 Vervolgens wil je misschien meer geavanceerde graphics‑state‑aanpassingen verkennen, zoals **lijnopaciteit instellen**, **lijnbreedte aanpassen**, of zelfs **soft‑mask‑afbeeldingen toepassen**. Al deze zijn slechts een paar woordenboek‑vermeldingen verwijderd, dankzij de flexibiliteit van de PDF‑specificatie en de .NET‑API van Aspose.
 
 Heb je een ander gebruiksscenario—misschien moet je **PDF‑bronnen bewerken** voor een watermerk of een kleurverandering? Het patroon blijft hetzelfde: zoek of maak het relevante woordenboek, voeg je sleutel/waarde‑paren toe, en sla op. Veel plezier met coderen, en geniet van de nieuw verworven controle over de PDF‑weergave!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

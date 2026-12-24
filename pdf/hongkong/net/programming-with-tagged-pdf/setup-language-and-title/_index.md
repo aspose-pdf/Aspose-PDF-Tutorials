@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定語言和標題
 
 ## 介紹
@@ -164,7 +158,6 @@ document.Save(dataDir + "SetupLanguageAndTitle.pdf");
 
 使用 Aspose.PDF for .NET 建立標籤的 PDF 不僅僅涉及編碼；它是為了讓所有讀者都能輕鬆存取和使用您的文件。您已經了解如何設定標題、語言，甚至為 PDF 添加多個多語言段落。有了這些技能，您就可以順利製作包容性的數位內容。 
 
-
 ## 常見問題解答
 
 ### 什麼是標籤的 PDF？
@@ -181,11 +174,3 @@ Aspose.PDF for .NET 提供了各種類別和方法，可讓您輕鬆建立和操
 
 ### 在哪裡可以找到有關 Aspose.PDF 的更多資訊？
 您可以找到有關 Aspose.PDF 的全面文件和支持 [這裡](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

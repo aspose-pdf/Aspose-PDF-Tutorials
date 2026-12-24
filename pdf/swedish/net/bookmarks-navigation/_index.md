@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-bokmärken och navigeringshandledningar för Aspose.PDF .NET
 
 Våra bokmärkes- och navigeringshandledningar visar hur du förbättrar användbarheten för PDF-dokument med Aspose.PDF i .NET. Dessa steg-för-steg-guider täcker hur du skapar och hanterar bokmärkeshierarkier, implementerar interna och externa hyperlänkar, bygger innehållsförteckningsstrukturer och optimerar dokumentnavigering programmatiskt. Varje handledning innehåller praktiska C#-kodexempel för vanliga navigeringsscenarier, vilket hjälper dig att skapa användarvänliga PDF-dokument med intuitiva navigationssystem som förbättrar läsupplevelsen.
@@ -141,11 +135,3 @@ Lär dig hur du dynamiskt uppdaterar PDF-länkar med Aspose.PDF för .NET. Den h
 - [Ladda ner Aspose.PDF för nätet](https://releases.aspose.com/pdf/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

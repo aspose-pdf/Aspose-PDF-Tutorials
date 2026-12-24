@@ -22,10 +22,6 @@ title: Add bates numbering pdf with Aspose – Complete Guide
 url: /net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add bates numbering pdf with Aspose – Complete Guide
 
 Ever needed to **add bates numbering pdf** files but weren't sure where to start? You're not the only one—legal teams, auditors, and anyone handling large document bundles hit this wall regularly. The good news? With Aspose.Pdf for .NET you can do it in just a handful of lines, and you’ll even learn how to **add new page pdf** objects, **apply bates number**, and **update bates numbering** later on.
@@ -225,8 +221,3 @@ You now have a clear, end‑to‑end recipe to **add bates numbering pdf** using
 - Explore Aspose’s PDF/A compliance features if you need archivable documents.
 
 Give it a try, tweak the alignment, experiment with different stamp texts, and let the library do the heavy lifting. If you hit any snags, the Aspose community forums are a great place to ask—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

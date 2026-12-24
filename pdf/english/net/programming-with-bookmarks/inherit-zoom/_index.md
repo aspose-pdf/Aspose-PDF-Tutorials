@@ -7,12 +7,6 @@ weight: 90
 url: /net/programming-with-bookmarks/inherit-zoom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inherit Zoom In PDF File
 
 ## Introduction
@@ -139,11 +133,3 @@ You can buy a license for Aspose.PDF for .NET [here](https://purchase.aspose.com
 
 ### What if I need support?
 If you need help, you can visit the Aspose support forum [here](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

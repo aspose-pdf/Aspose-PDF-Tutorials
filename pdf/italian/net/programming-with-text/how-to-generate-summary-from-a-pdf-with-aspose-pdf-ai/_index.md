@@ -50,10 +50,6 @@ title: Come generare un riepilogo da un PDF con Aspose.Pdf.AI
 url: /it/net/programming-with-text/how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come generare un riepilogo da un PDF con Aspose.Pdf.AI
 
 Generare un riepilogo da un PDF è una necessità comune quando devi estrarre l'essenza di lunghi rapporti, contratti o articoli di ricerca. Questa guida ti mostra **come generare un riepilogo** usando il summary copilot di Aspose.Pdf.AI, trasformando qualsiasi PDF in un documento di testo semplice o PDF conciso. Imparerai anche **come riassumere pdf**, **convertire pdf in riepilogo**, e **creare oggetti summary copilot** che gestiscono il lavoro pesante per te.
@@ -241,8 +237,3 @@ Sentiti libero di modificare temperatura, dimensione del chunk o formato di outp
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

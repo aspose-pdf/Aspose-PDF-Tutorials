@@ -65,23 +65,11 @@ og_description: Dowiedz się, jak odwrócić wszystkie strony PDF do góry nogam
 og_image_alt: Poradnik pokazujący, jak obrócić każdą stronę PDF o 180 stopni przy użyciu Aspose.Pdf dla .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obróć każdą stronę PDF o 180° przy użyciu Aspose.Pdf dla .NET
 Ten tutorial pokazuje, jak obrócić każdą stronę istniejącego dokumentu PDF o 180 stopni przy użyciu klasy Aspose.Pdf Document. Stosując obrót całej strony, możesz szybko skorygować skany do góry nogami lub zmienić orientację dokumentów bez ich ponownego tworzenia. Przykład jest napisany w C# i działa na platformie .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -119,12 +107,3 @@ A: Kolekcja `Pages` w Aspose.Pdf jest indeksowana od 1, ale iterator `foreach` u
 
 **Q: Czy oryginalny PDF zostanie nadpisany, jeśli użyję tej samej nazwy pliku dla `destinationFile`?**  
 A: Wywołanie `pdfDoc.Save(destinationFile)` nadpisze istniejący plik o tej nazwie, więc użyj innej nazwy pliku lub wykonaj kopię zapasową oryginału, jeśli musisz go zachować.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

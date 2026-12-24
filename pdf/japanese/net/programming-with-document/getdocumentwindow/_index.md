@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントウィンドウを取得
 
 # 導入
 
 PDFファイルを扱っていて、開いた時の表示をより細かく制御したいと思いませんか？メニューバーを非表示にしたり、ウィンドウを最初のページに合わせてサイズ変更したりと、Aspose.PDF for .NETには、ビューアでPDFファイルを開いた時の動作をカスタマイズするために必要なツールがすべて揃っています。このチュートリアルでは、Aspose.PDF for .NETでドキュメントウィンドウの設定を取得および操作する方法を詳しく説明します。
-
 
 # 前提条件
 
@@ -184,11 +177,3 @@ Console.WriteLine("PageMode : {0}", pdfDocument.PageMode);
 
 ### ドキュメントウィンドウを開いたときに中央に配置できますか?
 はい、設定することでこれを制御できます `CenterWindow` 財産。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: 如何使用 Aspose.Pdf 搜索 PDF – 完整 C# 指南
 url: /zh/net/text-operations/how-to-search-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Pdf 搜索 PDF – 完整 C# 指南
 
 是否曾想过 **如何搜索 PDF** 文件中的特定词汇，而不必将整个文档加载到内存中？你并不孤单。在许多实际项目中——比如自动化发票处理或合规审计——你需要一种快速、可靠的方式在 PDF 中定位文本。
@@ -264,8 +260,3 @@ Aspose.Pdf 默认读取逻辑文本顺序，忽略隐藏或不可见的层。如
 - [如何使用 Aspose.PDF for .NET 从 PDF 中提取特定区域的文本](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
 - [如何使用 Aspose.PDF for .NET 从 PDF 中提取高亮文本](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
 - [如何使用 Aspose.PDF for .NET 提取 PDF 元数据（C# 教程）](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

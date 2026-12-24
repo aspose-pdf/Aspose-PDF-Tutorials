@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 圖片展示位置
 
 ## 介紹
@@ -128,11 +122,3 @@ Aspose.PDF 支援各種格式，包括 PNG、JPEG、BMP 等。
 
 ### Aspose.PDF for .NET 是否適用於所有 .NET 框架？  
 是的，它支援.NET Framework、.NET Core 和 .NET 5 及以上版本。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

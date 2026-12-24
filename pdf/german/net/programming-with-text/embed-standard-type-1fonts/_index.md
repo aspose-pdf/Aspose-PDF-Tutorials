@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Standard-Type-1-Schriftarten in PDF-Datei einbetten
 
 ## Einführung
@@ -133,11 +127,3 @@ Ja! Aspose.PDF unterstützt das Einbetten verschiedener Schriftarten neben Stand
 
 ###5. Wo finde ich Unterstützung, wenn ich auf Probleme stoße?
 Support für Aspose-Produkte finden Sie auf deren [Support-Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

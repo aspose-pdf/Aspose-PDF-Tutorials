@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.PDF .NET einen Bildstempel zur Fußzeile einer PDF-Datei hinzu
 
 ## Einführung
@@ -170,12 +163,3 @@ Wir empfehlen Ihnen, diese Lösung in Ihren Projekten zu implementieren und mehr
 - **Support-Forum:** [Aspose PDF Community-Support](https://forum.aspose.com/c/pdf/10)
 
 Begeben Sie sich noch heute auf die Reise, Ihre PDF-Dokumente mit Aspose.PDF für .NET zu verbessern, und nutzen Sie die leistungsstarken Funktionen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

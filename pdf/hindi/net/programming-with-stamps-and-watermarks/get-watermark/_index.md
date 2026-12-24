@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल से वॉटरमार्क प्राप्त करें
 
 ## परिचय
@@ -121,11 +115,3 @@ Console.WriteLine(artifact.Subtype + " " + artifact.Text + " " + artifact.Rectan
 
 ### क्या Aspose.PDF .NET कोर के साथ संगत है?
 हां, Aspose.PDF .NET फ्रेमवर्क और .NET कोर दोनों के साथ संगत है, जो इसे विभिन्न परियोजना प्रकारों के लिए बहुमुखी बनाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

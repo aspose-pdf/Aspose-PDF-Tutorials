@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adhatunk hozzá linkeket és szabad szöveges megjegyzéseket PDF-hez az Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -200,11 +195,3 @@ Ha készen áll arra, hogy saját maga próbálja meg megvalósítani ezeket a m
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF Java referenciaként](https://reference.aspose.com/pdf/java/)
 - **Letöltés:** [Legújabb kiadások](https://releases.aspose.com/PDF/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

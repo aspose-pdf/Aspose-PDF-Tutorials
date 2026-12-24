@@ -35,10 +35,6 @@ title: Aggiungi la numerazione Bates a PDF usando Aspose.PDF in C#
 url: /it/net/programming-with-text/add-bates-numbering-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere la numerazione Bates a PDF usando Aspose.PDF in C#
 
 Se hai bisogno di **aggiungere la numerazione Bates** a un file PDF, questa guida ti mostra una soluzione completa, pronta all'uso. Vedrai come **caricare un documento PDF**, configurare le opzioni di numerazione Bates e scrivere il file numerato su disco, tutto con Aspose.PDF per .NET.
@@ -215,8 +211,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Crea documento PDF C# – Aggiungi numerazione Bates](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
 - [Aggiungi numerazione Bates PDF – Guida passo‑a‑passo per numerare le pagine PDF](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

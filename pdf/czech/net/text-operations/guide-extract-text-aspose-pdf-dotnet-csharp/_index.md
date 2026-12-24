@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí extrakce textu z PDF: Kompletní průvodce používáním Aspose.PDF pro .NET v C#
 
 ## Zavedení
@@ -155,12 +148,3 @@ Doporučujeme vám implementovat toto řešení do vašich projektů. V případ
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/pdf/net/) 
 
 Vydejte se na cestu k efektivní správě PDF dokumentů s Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

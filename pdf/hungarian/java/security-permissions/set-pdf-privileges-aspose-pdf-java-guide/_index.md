@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-jogosultságok beállítása Aspose.PDF használatával Java: Biztonságos útmutató a dokumentumkezeléshez
 
 ## Bevezetés
@@ -152,11 +147,3 @@ Az útmutató követésével megtanulta, hogyan állíthat be PDF dokumentumok j
 - **Ingyenes próbaverzió:** [Próbáld ki az Aspose PDF-et Java-hoz](https://releases.aspose.com/pdf/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose támogató közösség](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

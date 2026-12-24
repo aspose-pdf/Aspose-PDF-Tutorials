@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir des fichiers texte au format PDF avec Aspose.PDF pour .NET : guide étape par étape
 
 ## Introduction
@@ -182,11 +175,3 @@ Et ensuite ? Essayez d'implémenter cette solution dans un scénario réel et e
 - **Essai gratuit**: Commencez par un essai gratuit sur [Essais gratuits d'Aspose](https://releases.aspose.com/pdf/net/).
 - **Licence temporaire**: Obtenez une licence temporaire pour une évaluation complète des fonctionnalités sur [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/).
 - **Soutien**: Pour obtenir de l'aide, consultez le [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

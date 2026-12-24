@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.PDF .NET: stosowanie licencji licznikowej i pobieranie liczby stron PDF
 
 ## Wstęp
@@ -179,11 +172,3 @@ Gotowy do wdrożenia tych rozwiązań? Zacznij eksperymentować i zobacz, jak mo
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ten samouczek ma na celu zapewnienie kompleksowego przewodnika dla deweloperów, którzy chcą wykorzystać możliwości Aspose.PDF w swoich aplikacjach .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

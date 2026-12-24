@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET を使用して PDF に透明な図形を描画する方法
 
 ## 導入
@@ -226,11 +219,3 @@ document.Save(outputFilePath);
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 これらのリソースを活用することで、Aspose.PDF for .NET への理解を深め、活用の幅を広げることができます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузить лицензию из потокового объекта
 
 ## Введение
@@ -128,11 +122,3 @@ Console.WriteLine("License set successfully.");
 
 ### Как проверить, была ли лицензия успешно применена?  
 Обычно вы можете определить, была ли лицензия применена успешно, посмотрев на отсутствие водяных знаков в выходных документах. Кроме того, `SetLicense` метод не выдает исключение в случае успеха.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

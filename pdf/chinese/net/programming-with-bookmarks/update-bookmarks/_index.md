@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更新 PDF 文件中的书签
 
 ## 介绍
@@ -127,11 +121,3 @@ Console.WriteLine("\nBookmarks updated successfully.\nFile saved at " + dataDir)
 
 ### 我需要许可证才能使用 Aspose.PDF for .NET 吗？  
 是的，您需要获得生产使用许可证。但是，您可以获得 [临时执照](https://purchase.aspose.com/temporary-license/) 用于开发目的或使用 [免费试用](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

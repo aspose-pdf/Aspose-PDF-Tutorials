@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου σε αρχείο PDF
 
 ## Εισαγωγή
@@ -147,11 +141,3 @@ tw.Close();
 
 ### Σε ποιες μορφές μπορώ να αποθηκεύσω το εξαγόμενο κείμενο;
 Μπορείτε να αποθηκεύσετε το κείμενο σε διάφορες μορφές, όπως π. `.txt`, `.docx`ή ακόμα και απευθείας σε μια βάση δεδομένων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

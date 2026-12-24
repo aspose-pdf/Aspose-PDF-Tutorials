@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kurulum Dili ve Başlığı
 
 ## giriiş
@@ -164,7 +158,6 @@ Ve işte böyle, eseriniz tamamlanmış ve saklanmış oluyor! Bunu mektubunuzu 
 
 Aspose.PDF for .NET ile etiketli PDF'ler oluşturmak yalnızca kodlamayla ilgili değildir; belgelerinizi tüm okuyucular için erişilebilir ve kullanıcı dostu hale getirmekle ilgilidir. PDF'nize başlıklar, diller ve hatta birkaç çok dilli paragraf eklemeyi öğrendiniz. Bu becerilerle, kapsayıcı dijital içerik üretme yolunda iyi bir mesafe kat ettiniz. 
 
-
 ## SSS
 
 ### Etiketli PDF nedir?
@@ -181,11 +174,3 @@ Evet! Aspose.PDF birden fazla dili destekler ve aynı PDF belgesine çeşitli di
 
 ### Aspose.PDF hakkında daha fazla bilgiyi nerede bulabilirim?
 Aspose.PDF için kapsamlı dokümantasyon ve destek bulabilirsiniz [Burada](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

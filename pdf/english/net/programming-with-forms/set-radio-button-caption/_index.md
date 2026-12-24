@@ -7,12 +7,6 @@ weight: 280
 url: /net/programming-with-forms/set-radio-button-caption/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Radio Button Caption
 
 ## Introduction
@@ -156,11 +150,3 @@ Aspose.PDF supports various versions of .NET. Ensure you check compatibility wit
 
 ### Can I manipulate other form fields similarly?
 Yes, similar techniques can be applied to other types of form fields in PDF documents.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

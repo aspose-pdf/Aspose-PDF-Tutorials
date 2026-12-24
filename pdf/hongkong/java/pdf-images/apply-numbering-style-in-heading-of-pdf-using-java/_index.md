@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 標題中套用編號樣式
-
 
 ## Aspose.PDF for Java簡介
 
@@ -123,11 +116,3 @@ Aspose.PDF for Java 提供免費試用版，您可以使用它來評估其功能
 ### 在哪裡可以找到更多 Aspose.PDF for Java 的範例和文件？
 
 您可以在文件網站上找到 Aspose.PDF for Java 的全面文件、程式碼範例和 API 參考： [這裡](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

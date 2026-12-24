@@ -67,10 +67,6 @@ schemas:
       or use Aspose’s styling APIs to apply fonts, colors, and spacing before rendering.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add HTML Content to a PDF Using Aspose.PDF for Java
 
 ## Introduction
@@ -296,17 +292,8 @@ A: Basic inline CSS is supported; for advanced layouts, preprocess the HTML or u
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
-
-
 ## Related Tutorials
 
 - [PDF Conversion and Export Tutorials with Aspose.PDF Java](/pdf/java/conversion-export/)
 - [Master HTML to PDF Conversion Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/java/conversion-export/html-to-pdf-aspose-java-tutorial/)
 - [How to Set Up Aspose.PDF License Using a Stream in Java: A Comprehensive Guide](/pdf/java/getting-started/aspose-pdf-license-setup-java-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här hämtar du PDF-sidegenskaper med Aspose.PDF för .NET (steg-för-steg-guide)
 
 ## Introduktion
@@ -207,12 +200,3 @@ Redo att implementera det du har lärt dig? Fördjupa dig genom att utforska [As
 - **Supportforum**: [Ställ frågor på forumet](https://forum.aspose.com/c/pdf/10)
 
 Med dessa verktyg och kunskaper är du väl rustad för att hantera PDF-sidegenskaper effektivt med Aspose.PDF för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

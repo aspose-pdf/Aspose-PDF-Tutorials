@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo và cấu hình bảng PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -146,11 +139,3 @@ Sẵn sàng nâng cao kỹ năng xử lý PDF của bạn lên một tầm cao m
 - **Tải xuống Aspose.PDF**: https://releases.aspose.com/pdf/net/
 - **Mua giấy phép**: https://purchase.aspose.com/buy
 - **Dùng thử miễn phí và Giấy phép tạm thời**: https://releases.aspose.com/pdf/net/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

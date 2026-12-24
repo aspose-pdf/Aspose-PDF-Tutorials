@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Tabel di Dokumen PDF yang Ada menggunakan Java
-
 
 ## Pengantar untuk Menambahkan Tabel dalam Dokumen PDF yang Ada menggunakan Java
 
@@ -144,11 +137,3 @@ Anda dapat menyesuaikan batas sel dengan menyesuaikan `BorderInfo` properti. Lih
 ### Bisakah saya mengekstrak data dari tabel yang ada dalam dokumen PDF?
 
 Ya, Anda dapat mengekstrak data dari tabel yang ada dalam dokumen PDF menggunakan Aspose.PDF untuk Java. Lihat dokumentasi untuk metode dan contoh ekstraksi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

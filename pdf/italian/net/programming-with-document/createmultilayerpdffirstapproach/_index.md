@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare prima un file PDF multistrato
 
 ## Introduzione
@@ -160,11 +154,3 @@ Assolutamente! Il `Left` E `Top` le proprietà possono essere ottimizzate per un
 
 ### C'è un modo per visualizzare l'anteprima del PDF prima di salvarlo?  
 Aspose.PDF di per sé non offre una funzione di anteprima, ma è possibile aprire il file salvato in qualsiasi visualizzatore PDF per controllarne l'output.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

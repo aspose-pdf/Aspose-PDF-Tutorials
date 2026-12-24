@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # SEO 効果の高いガイドを作成する: Aspose.PDF .NET を使用して PDF ドキュメントに HTML の順序付きリストを追加する
 
 ## 導入
@@ -219,11 +212,3 @@ Aspose.PDF for .NET を使用して、HTML の順序付きリストを PDF ド�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 このガイドに従うことで、PDFドキュメントにHTMLの順序付きリストを自信を持って追加し、Aspose.PDF for .NETの豊富な機能を活用できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

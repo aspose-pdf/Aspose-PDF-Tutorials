@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Löschen bestimmter Anmerkungen in PDF-Dateien
-
 
 ## Einführung zum Löschen bestimmter Anmerkungen in PDF-Dateien
 
@@ -97,11 +90,3 @@ Ja, Aspose.PDF für Java erfordert eine gültige Lizenz für die kommerzielle Nu
 ### Wo finde ich weitere Dokumentation und Ressourcen für Aspose.PDF für Java?
 
 Sie können auf umfassende Dokumentation und Ressourcen für Aspose.PDF für Java zugreifen unter [Hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

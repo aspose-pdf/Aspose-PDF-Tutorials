@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une pièce jointe au PDFA
 
 ## Introduction
@@ -131,11 +125,3 @@ Vous pouvez vérifier la conformité d'un PDF aux normes PDF/A à l'aide de dive
 
 ### Est-il possible de supprimer une pièce jointe d'un document PDF ?  
 Oui, vous pouvez supprimer une pièce jointe d'un document PDF à l'aide d'Aspose.PDF en accédant au `EmbeddedFiles` collecte et élimination des éléments spécifiques `FileSpecification`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất nội dung PDF được gắn thẻ bằng Java
-
 
 Các tệp PDF được gắn thẻ được cấu trúc theo cách giúp người khuyết tật có thể truy cập và cũng hỗ trợ trích xuất nội dung tự động. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách trích xuất nội dung từ các tệp PDF được gắn thẻ bằng Java và thư viện Aspose.PDF cho Java. Chúng tôi sẽ cung cấp các ví dụ về mã nguồn để làm cho quy trình rõ ràng và dễ truy cập.
 
@@ -93,7 +86,6 @@ Biên dịch dự án Java của bạn và chạy nó. Nội dung được gắn
 
 Trích xuất nội dung từ các tệp PDF được gắn thẻ bằng Java và Aspose.PDF cho Java là điều cần thiết cho nhiều ứng dụng khác nhau, bao gồm tuân thủ khả năng truy cập và phân tích dữ liệu. Bằng cách làm theo hướng dẫn từng bước này và sử dụng mã nguồn được cung cấp, bạn có thể dễ dàng kết hợp trích xuất nội dung PDF được gắn thẻ vào các ứng dụng Java của mình.
 
-
 ## Câu hỏi thường gặp
 
 ### PDF có gắn thẻ là gì?
@@ -110,11 +102,3 @@ Trích xuất nội dung từ các tệp PDF được gắn thẻ bằng Java v�
 
 ### Tôi có thể tìm thêm thông tin về Aspose.PDF cho Java ở đâu?
    Tham khảo tài liệu API tại [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) để biết thông tin chi tiết và ví dụ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

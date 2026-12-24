@@ -7,14 +7,7 @@ weight: 10
 url: /java/pdf-document-operations/add-image-stamp-as-background-in-floating-box-of-pdf-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Image Stamp as Background in Floating Box of PDF using Java
-
 
 ## Introduction to Image Stamps
 
@@ -114,11 +107,3 @@ Certainly! You can add text stamps alongside image stamps to provide additional 
 ### Where can I find more examples and documentation for Aspose.PDF for Java?
 
 You can find comprehensive documentation and examples on the Aspose.PDF for Java documentation page: [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

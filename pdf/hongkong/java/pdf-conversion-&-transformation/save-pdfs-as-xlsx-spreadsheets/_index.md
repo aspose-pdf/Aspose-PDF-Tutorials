@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PDF 儲存為 XLSX 電子表格
-
 
 Aspose.PDF for Java 是一個強大的 API，可讓開發人員在 Java 應用程式中處理 PDF 文件。在本逐步指南中，我們將探討如何使用 Aspose.PDF for Java 將 PDF 轉換為 XLSX 試算表。當您需要從 PDF 文件中提取表格資料以便在 Excel 中進一步分析或操作時，這種轉換非常有用。我們將介紹整個過程，從設定 Java 環境到編寫程式碼以及將 PDF 資料儲存到 XLSX 檔案中。
 
@@ -91,11 +84,3 @@ Aspose.PDF for Java 是一個商業庫，使用需要許可證。您可以從 As
 ### PDF 到 XLSX 的轉換有什麼限制嗎？
 
 轉換精度可能因 PDF 文件的複雜性和結構而異。檢查轉換後的文件並進行必要的調整至關重要。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Buat kamus PDF kosong di C# dengan Aspose.Pdf
 url: /id/net/programming-with-operators/create-empty-pdf-dictionary-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat kamus PDF kosong di C# dengan Aspose.Pdf
 
 Jika Anda perlu **create empty PDF dictionary** objek saat bekerja dengan file PDF, panduan ini menunjukkan secara tepat cara melakukannya di C# menggunakan pustaka Aspose.Pdf. Baik Anda sedang membangun state grafis khusus, menambahkan sumber daya baru, atau menyiapkan templat untuk penggunaan nanti, langkah‑langkah di bawah ini memberi Anda solusi lengkap yang dapat dijalankan.
@@ -264,8 +260,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Membuat Garis Putus-Putus di PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Cara Menghapus Grafik dari PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [Cara Membuat PDF Multi‑Lapisan Menggunakan Aspose.PDF untuk .NET&#58; Panduan Komprehensif](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

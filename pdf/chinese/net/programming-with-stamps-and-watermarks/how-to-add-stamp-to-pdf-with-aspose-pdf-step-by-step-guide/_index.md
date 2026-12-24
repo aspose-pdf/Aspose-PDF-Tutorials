@@ -21,10 +21,6 @@ title: 如何使用 Aspose.Pdf 向 PDF 添加水印 – 步骤指南
 url: /zh/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Pdf 向 PDF 添加印章 – 步骤指南
 
 **如何添加印章** 到 PDF 是一种常见需求，当你想要品牌化、认证或仅仅对文档做标注时。是否曾想过在不与底层图形搏斗的情况下，最简单的方式将印章 PDF 放置？在本教程中，我们将一步步演示一个完整、可直接运行的解决方案，不仅展示 **how to add stamp**，还解释每行代码的 *为什么*。
@@ -207,8 +203,3 @@ pdfDocument.Pages[1].AddStamp(imageStamp);
 准备好下一步了吗？尝试在循环中为每页加印章，尝试不同字体，或将图像与文本印章结合，创建专业外观的印章。没有限制，使用 Aspose.Pdf，您拥有可靠的底层引擎。
 
 如果遇到任何问题，请留言或查阅 Aspose.Pdf 文档以获取更深入的自定义选项。祝您印章愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

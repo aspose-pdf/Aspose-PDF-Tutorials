@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des calques au fichier PDF
 
 ## Introduction
@@ -157,11 +151,3 @@ Oui, vous pouvez accéder à une version d'essai gratuite [ici](https://releases
 
 ### Où puis-je trouver de l'aide pour Aspose.PDF ?
 Vous pouvez demander de l'aide dans le forum d'assistance Aspose [ici](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

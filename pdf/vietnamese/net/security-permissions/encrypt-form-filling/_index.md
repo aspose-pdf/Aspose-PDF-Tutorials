@@ -74,23 +74,11 @@ og_description: Bảo vệ PDF của bạn để người dùng chỉ có thể 
 og_image_alt: Ảnh chụp màn hình hiển thị các bước để mã hóa PDF và giới hạn nó chỉ cho phép điền biểu mẫu bằng Aspose.Pdf cho .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã hóa PDF chỉ cho phép điền biểu mẫu bằng AES‑256 sử dụng Aspose.Pdf cho .NET
 Hướng dẫn này chỉ ra cách bảo vệ một PDF hiện có sao cho người dùng chỉ có thể điền các biểu mẫu của nó. Nó hướng dẫn mở tài liệu bằng Aspose.Pdf cho .NET, giới hạn quyền chỉ cho phép điền biểu mẫu, áp dụng mã hóa AES‑256, thiết lập mật khẩu xem và mật khẩu chủ, và cuối cùng lưu tệp đã được bảo mật.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -128,12 +116,3 @@ A: Mật khẩu xem (`readPass`) cần thiết để mở PDF và áp dụng cá
 
 **Q: Nếu tôi bỏ qua đối số `permissionSet` hoặc truyền `Permissions.None`, PDF sẽ có những quyền nào sau khi được mã hóa?**  
 A: Truyền `Permissions.None` (hoặc bỏ qua đối số) sẽ tạo ra một PDF không có hạn chế đặc biệt, nghĩa là mật khẩu xem vẫn bảo vệ tệp nhưng người dùng có thể thực hiện mọi hành động tiêu chuẩn như in và sao chép.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

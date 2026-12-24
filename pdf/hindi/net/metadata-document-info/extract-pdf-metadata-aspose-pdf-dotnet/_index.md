@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF मेटाडेटा कैसे निकालें
 
 ## परिचय
@@ -155,12 +148,3 @@ namespace PdfInfoExtractor
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 इन संसाधनों के साथ, आप .NET के लिए Aspose.PDF का उपयोग करके PDF हेरफेर में महारत हासिल करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

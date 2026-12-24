@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tooltips toevoegen aan PDF-formulierveld met Java
-
 
 ## Inleiding tot het toevoegen van tooltips aan een PDF-formulierveld met Java
 
@@ -101,11 +94,3 @@ Tooltips zijn een standaard PDF-functie en worden ondersteund door de meeste mod
 ### Kan ik tooltips toevoegen aan niet-formulierelementen in een PDF?
 
 Nee, tooltips worden doorgaans gekoppeld aan formuliervelden in PDF-documenten. Als u tooltips wilt toevoegen aan niet-formulierelementen, moet u mogelijk andere PDF-bewerkingstechnieken overwegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

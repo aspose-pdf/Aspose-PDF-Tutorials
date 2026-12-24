@@ -33,10 +33,6 @@ title: Jak vytvořit prázdný grafický stav v PDF pomocí C#
 url: /cs/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit prázdný grafický stav v PDF pomocí C#
 
 Pokud potřebujete **vytvořit prázdný grafický stav** v PDF, tento návod vám přesně ukáže, jak to provést pomocí C# a Aspose.Pdf. Uvidíte kompletní, spustitelný příklad, který přidá nový záznam do slovníku ExtGState stránky, aniž by ovlivnil existující obsah.
@@ -239,8 +235,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit čárkované čáry v PDF pomocí Aspose.PDF pro .NET: krok za krokem](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Jak odstranit grafiku z PDF pomocí Aspose.PDF .NET: kompletní průvodce](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [Vytvořit a vyplnit obdélníky v PDF pomocí Aspose.PDF pro .NET: krok za krokem](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

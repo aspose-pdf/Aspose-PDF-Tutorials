@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มแสตมป์ข้อความลงใน PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -208,11 +201,3 @@ fileStamp.Close();
 - **ฟอรั่มสนับสนุน**- [ฟอรั่มชุมชน Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 การฝึกฝนเทคนิคเหล่านี้จะช่วยให้คุณปรับปรุงเวิร์กโฟลว์เอกสารและส่งมอบ PDF ที่มีเครื่องหมายระดับมืออาชีพซึ่งเหมาะกับความต้องการเฉพาะเจาะจงได้ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

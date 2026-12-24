@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strecklängd
 
 ## Introduktion
@@ -150,11 +144,3 @@ Du kan få tillgång till support via [Aspose-forumet](https://forum.aspose.com/
 
 ### Var kan jag köpa en licens för Aspose.PDF för .NET?
 Du kan köpa en licens [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

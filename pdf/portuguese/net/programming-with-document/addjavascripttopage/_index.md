@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Java Script ao arquivo PDF
 
 ## Introdução
@@ -135,11 +129,3 @@ A maioria das ações JavaScript funciona em visualizadores de PDF compatíveis 
 
 ### Posso acionar ações JavaScript com base na entrada do usuário no PDF?
 Sim, você pode vincular JavaScript aos campos de formulário para acionar ações com base na entrada do usuário.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

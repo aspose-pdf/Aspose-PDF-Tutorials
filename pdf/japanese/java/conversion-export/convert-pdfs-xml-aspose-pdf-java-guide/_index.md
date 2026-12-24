@@ -37,11 +37,6 @@ url: /ja/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # pdf to xml aspose: Aspose PDF Java を使用して PDF を XML に変換
 
 ## はじめに
@@ -205,11 +200,3 @@ A: 完全なライブラリリファレンスと追加のコードサンプル�
 - [Aspose.PDF for Java を使用した PDF ブックマークの XML エクスポート: 包括的ガイド](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [Aspose.PDF for Java を使用した PDF からテキストセグメント抽出: ステップバイステップガイド](/pdf/java/text-operations/aspose-pdf-java-extract-text-segments-guide/)
 - [Aspose.PDF for Java のメーター制ライセンス実装: ステップバイステップガイド](/pdf/java/getting-started/implement-metered-license-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

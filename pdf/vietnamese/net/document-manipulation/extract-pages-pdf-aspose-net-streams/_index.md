@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách trích xuất các trang từ PDF bằng Streams trong .NET với Aspose.PDF
 
 ## Giới thiệu
@@ -157,12 +150,3 @@ Khám phá các tính năng khác của Aspose.PDF như hợp nhất PDF hoặc 
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Chúng tôi hy vọng bạn thấy hướng dẫn này hữu ích. Nếu bạn có bất kỳ câu hỏi nào hoặc cần hỗ trợ thêm, đừng ngần ngại liên hệ qua diễn đàn hỗ trợ. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

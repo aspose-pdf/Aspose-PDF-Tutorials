@@ -35,10 +35,6 @@ title: 'Utwórz akapit PDF aspose: dodaj grafikę i wstaw stronę'
 url: /pl/net/document-creation/create-paragraph-pdf-aspose-add-graphics-and-insert-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie akapitu PDF aspose: dodawanie grafiki i wstawianie strony
 
 Jeśli potrzebujesz **create paragraph PDF aspose** podczas pracy z istniejącymi plikami PDF, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Zobaczysz, jak dodać graphics pdf, dodać paragraph to pdf page oraz uzyskać dostęp do konkretnej strony pdf w zaledwie kilku linijkach C#.
@@ -171,17 +167,10 @@ Teraz wiesz, jak **create paragraph PDF aspose**, jak **add graphics pdf**, jak 
 
 Śmiało eksperymentuj z różnymi indeksami stron, kształtami graficznymi i opcjami stylizacji. Gdy opanujesz te elementy budulcowe, będziesz mógł automatyzować generowanie faktur, tworzenie raportów lub dowolny niestandardowy przepływ pracy z PDF‑ami z pełnym przekonaniem.
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Create PDF in C# – Add Page, Draw Rectangle & Save](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

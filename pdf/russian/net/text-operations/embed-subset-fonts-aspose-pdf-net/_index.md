@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как встраивать и подмножествовать шрифты в PDF-файлы с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -178,12 +171,3 @@ doc.Save(outputPath + "/Output_Embedded_Fonts_Subset.pdf");
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Готовы ли вы преобразовать свои навыки управления PDF? Начните внедрять эти методы уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

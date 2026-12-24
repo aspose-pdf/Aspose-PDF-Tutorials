@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกเส้นขอบออกจากไฟล์ PDF
 
 ## การแนะนำ
@@ -42,7 +36,6 @@ using Aspose.Pdf.Annotations;
 ```
 
 ตอนนี้เราได้ครอบคลุมพื้นฐานแล้ว มาดูคำแนะนำทีละขั้นตอนกันซึ่งเราจะแบ่งแต่ละส่วนของโค้ดออกเป็นรายละเอียดเพื่ออธิบาย
-
 
 ## ขั้นตอนที่ 1: การโหลดเอกสาร PDF
 
@@ -77,7 +70,6 @@ System.Drawing.Color strokeColor = System.Drawing.Color.FromArgb(0, 0, 0);
 - เมทริกซ์จะกำหนดว่ากราฟิกจะถูกแปลงอย่างไร เราจำเป็นต้องมีเมทริกซ์การผกผัน เนื่องจาก PDF และ .NET มีระบบพิกัดที่แตกต่างกัน
 
 ## ขั้นตอนที่ 3: การประมวลผลเนื้อหา PDF
-
 
 ไฟล์ PDF เป็นชุดคำสั่งการวาดภาพ และเราจำเป็นต้องประมวลผลคำสั่งแต่ละคำสั่งเหล่านี้เพื่อระบุและแยกข้อมูลเส้นขอบ
 
@@ -172,11 +164,3 @@ bitmap.Save(dataDir, ImageFormat.Png);
 
 ### ฉันสามารถบันทึกผลลัพธ์เป็นรูปแบบอื่นนอกเหนือจาก PNG ได้หรือไม่  
 ใช่ เพียงแค่เปลี่ยน `ImageFormat.Png` เป็นรูปแบบอื่นที่รองรับ เช่น `ImageFormat-Jpeg`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

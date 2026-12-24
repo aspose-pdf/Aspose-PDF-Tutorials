@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt đường viền trong PDF thành bảng
 
 ## Giới thiệu
@@ -184,11 +178,3 @@ Có! Bạn có thể tạo và thêm bao nhiêu bảng tùy thích trên cùng m
 
 ### Có cách nào để áp dụng kiểu cho các ô trong bảng không?  
 Chắc chắn rồi! Bạn có thể thiết lập nhiều thuộc tính khác nhau như màu nền, kiểu chữ và căn chỉnh trên `Cell` sự vật.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

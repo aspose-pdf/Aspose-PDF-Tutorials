@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # शैली तालिका तत्व
 
 ## परिचय
@@ -198,11 +192,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ### टैग की गई सामग्री का उपयोग करने का क्या लाभ है?
 टैग की गई सामग्री दस्तावेज़ की पहुंच में सुधार करती है और PDF/UA जैसे मानकों के अनुपालन को सुनिश्चित करने में मदद करती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

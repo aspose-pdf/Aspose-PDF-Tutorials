@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar PDFs marcados usando Aspose.PDF para .NET: um guia completo
 
 ## Introdução
@@ -194,12 +187,3 @@ Pronto para começar a criar PDFs mais acessíveis? Implemente a solução hoje 
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Comece a criar documentos PDF mais acessíveis e estruturados com o Aspose.PDF hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

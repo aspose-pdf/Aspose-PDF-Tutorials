@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Page Number Stamps in PDFs Using Aspose.PDF for .NET
 
 In today’s digital age, effective document management is crucial for businesses. Adding page numbers to PDFs enhances both readability and organization. This guide will show you how to seamlessly add a page number stamp to your PDF documents using Aspose.PDF for .NET.
@@ -166,11 +159,3 @@ To further explore the capabilities of Aspose.PDF, consider its extensive docume
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 By following this guide, you should be well-equipped to implement and customize page number stamps in your PDF documents using Aspose.PDF for .NET. Explore further to unlock more powerful document processing features with Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

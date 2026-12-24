@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stylizace textové struktury v PDF pomocí Javy
-
 
 ## Zavedení
 
@@ -211,11 +204,3 @@ Dokumenty PDF můžete chránit vodoznaky přidáním fragmentu textu vodoznaku 
 ### Kde najdu více informací a dokumentaci k Aspose.PDF pro Javu?
 
 Komplexní dokumentaci k souboru Aspose.PDF pro Javu naleznete na adrese [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

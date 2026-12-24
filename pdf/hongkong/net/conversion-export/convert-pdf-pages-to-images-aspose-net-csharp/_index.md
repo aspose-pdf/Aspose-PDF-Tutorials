@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 將 PDF 頁面轉換為圖片
 
 ## 介紹
@@ -192,11 +185,3 @@ using (FileStream imageStream = new FileStream("image1.jpg", FileMode.Create))
 - **支援論壇**： [Aspose PDF 支持](https://forum.aspose.com/c/pdf/10)
 
 透過遵循本教學課程，您可以使用 Aspose.PDF for .NET 將 PDF 到圖像的轉換整合到您的應用程式中。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

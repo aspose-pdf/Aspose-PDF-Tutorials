@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET elsajátítása akadálymentes PDF-ekhez: PDF/UA-1 dokumentumok validálása és feldolgozása
 
 ## Bevezetés
@@ -185,11 +178,3 @@ További információkért és támogatásért vegye figyelembe ezeket a forrás
 - **Támogatási fórum:** [Aspose PDF közösségi támogatás](https://forum.aspose.com/c/pdf/10)
 
 Lépjen be az akadálymentes és hatékony PDF-kezelés útjára az Aspose.PDF for .NET segítségével, biztosítva a befogadó digitális élmények megteremtését.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

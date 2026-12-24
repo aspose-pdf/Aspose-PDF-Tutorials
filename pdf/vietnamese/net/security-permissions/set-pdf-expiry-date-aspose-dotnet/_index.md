@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách đặt ngày hết hạn cho tệp PDF bằng Aspose.PDF cho .NET (Hướng dẫn C#)
 
 ## Giới thiệu
@@ -196,12 +189,3 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu triển khai giải pháp 
 - **Diễn đàn hỗ trợ:** [Diễn đàn hỗ trợ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

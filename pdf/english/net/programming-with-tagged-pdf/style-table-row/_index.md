@@ -7,12 +7,6 @@ weight: 180
 url: /net/programming-with-tagged-pdf/style-table-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Style Table Row
 
 ## Introduction
@@ -196,11 +190,3 @@ Absolutely! You can fetch data from a database or any other source and dynamical
 
 ### Is Aspose.PDF for .NET free to use?  
 Aspose.PDF for .NET is a licensed product, but you can try it out with a [free trial](https://releases.aspose.com/) or get a [temporary license](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 定义 PDF 中文本标记对象的对齐方式
-
 
 ## 介绍
 
@@ -117,11 +110,3 @@ textStamp.setHorizontalAlignment(HorizontalAlignment.Center);
 ### 是否有可用的高级对齐选项？
 
 是的，Aspose.PDF for Java 提供高级对齐选项，包括水平和垂直居中文本标记、对齐到特定边缘等等。 请参阅文档以获取详细示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

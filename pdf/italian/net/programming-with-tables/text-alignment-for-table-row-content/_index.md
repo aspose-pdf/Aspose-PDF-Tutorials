@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Allineamento del testo per il contenuto delle righe della tabella
 
 ## Introduzione
@@ -144,11 +138,3 @@ Sì, Aspose.PDF può essere integrato senza problemi nelle applicazioni web eseg
 
 ### Dove posso ottenere supporto per Aspose.PDF?
 Per qualsiasi domanda o problema, puoi contattare il supporto della community Aspose [Qui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

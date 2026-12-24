@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggia la modifica dei moduli PDF con Aspose.PDF per Java
 
 ## Introduzione
@@ -171,11 +166,3 @@ Ora hai imparato a caricare, modificare e salvare moduli PDF con Aspose.PDF per 
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Inizia subito a migliorare le tue applicazioni Java con Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

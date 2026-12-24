@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan ellenőrizhető, hogy egy PDF jelszóval védett-e az Aspose.PDF for .NET használatával?
 
 ## Bevezetés
@@ -169,11 +162,3 @@ Javasoljuk, hogy próbálja meg megvalósítani az itt tárgyalt megoldást, és
 - **Ingyenes próbaverzió**: Kezdje el a próbaidőszakot itt: [Aspose ingyenes letöltések](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**Jelentkezzen rá a következőn keresztül: [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Csatlakozz a közösségi beszélgetésekhez a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

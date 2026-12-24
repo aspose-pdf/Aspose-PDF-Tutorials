@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan lehet PDF-fájlokban üres oldalakat összefűzni és beszúrni .NET és Aspose.PDF használatával?
 
 ## Bevezetés
@@ -177,11 +170,3 @@ Javasoljuk, hogy alkalmazza ezt a megoldást a projektjeiben, és nézze meg, ho
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ez az oktatóanyag felvértezi Önt azzal a tudással, amellyel hatékonyan megvalósíthatja a PDF-összefűzést és az üres oldalak beszúrását az Aspose.PDF for .NET használatával. Fedezzen fel további funkciókat, szabja testre munkafolyamatait, és növelje dokumentumfeldolgozási képességeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

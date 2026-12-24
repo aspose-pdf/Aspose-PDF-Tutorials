@@ -23,10 +23,6 @@ title: تحقق من صحة توقيع PDF في C# – دليل كامل
 url: /ar/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من توقيع PDF في C# – دليل شامل
 
 هل احتجت يومًا إلى **التحقق من توقيع PDF** لكن لم تعرف من أين تبدأ؟ لست وحدك. في العديد من التطبيقات المؤسسية نحتاج إلى إثبات أن ملف PDF يأتي فعلاً من مصدر موثوق، وأبسط طريقة هي استدعاء سلطة شهادة (CA) من C#.
@@ -254,8 +250,3 @@ class Program
 لا تتردد في التجربة—بدّل عنوان CA الوهمي بوجهتك الحقيقية، جرّب ملفات PDF ذات تواقيع متعددة، أو اجمع هذه المنطق مع واجهة ويب API تتحقق من التحميلات مباشرة. السماء هي الحد، والآن لديك أساس صلب يمكن الاستشهاد به لبناء حلولك.
 
 برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

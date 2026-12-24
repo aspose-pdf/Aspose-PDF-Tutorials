@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrazione di contenuti PDF taggati tramite Java
-
 
 I PDF taggati sono strutturati in modo da renderli accessibili alle persone con disabilità e facilitare l'estrazione automatica dei contenuti. In questa guida passo passo, esploreremo come estrarre contenuti da PDF taggati utilizzando Java e la libreria Aspose.PDF per Java. Forniremo esempi di codice sorgente per rendere il processo chiaro e accessibile.
 
@@ -93,7 +86,6 @@ Compila il tuo progetto Java ed eseguilo. Il contenuto taggato estratto dal PDF 
 
 L'estrazione di contenuti da PDF taggati utilizzando Java e Aspose.PDF per Java è essenziale per diverse applicazioni, tra cui la conformità ai requisiti di accessibilità e l'analisi dei dati. Seguendo questa guida passo passo e utilizzando il codice sorgente fornito, è possibile integrare facilmente l'estrazione di contenuti PDF taggati nelle applicazioni Java.
 
-
 ## Domande frequenti
 
 ### Che cosa è un PDF taggato?
@@ -110,11 +102,3 @@ L'estrazione di contenuti da PDF taggati utilizzando Java e Aspose.PDF per Java 
 
 ### Dove posso trovare maggiori informazioni su Aspose.PDF per Java?
    Fare riferimento alla documentazione API all'indirizzo [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) per informazioni dettagliate ed esempi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

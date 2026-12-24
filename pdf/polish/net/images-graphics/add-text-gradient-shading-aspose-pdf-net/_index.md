@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dodawanie tekstu z cieniowaniem gradientowym w Aspose.PDF dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -156,11 +149,3 @@ A: Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10) w celu uz
 - **Licencja tymczasowa**:Złóż wniosek o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/)
 
 Rozpocznij już dziś przygodę ze sztuką manipulowania plikami PDF w środowisku .NET i odkryj nieograniczone możliwości dzięki Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

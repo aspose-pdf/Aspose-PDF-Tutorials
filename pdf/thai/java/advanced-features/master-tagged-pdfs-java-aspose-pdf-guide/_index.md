@@ -76,10 +76,6 @@ url: /th/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง PDF ที่เข้าถึงได้ใน Java ด้วยคู่มือการแท็ก Aspose.PDF
 
 ## บทนำ
@@ -305,10 +301,3 @@ implementation 'com.aspose:aspose-pdf:25.3'
 - [สร้างและจัดการ PDF ที่มีแท็กด้วย Aspose.PDF for Java: เพิ่มการเข้าถึงในเอกสารของคุณ](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [สร้าง PDF ที่เข้าถึงได้พร้อมรูปภาพด้วย Aspose.PDF for Java: คู่มือครบวงจรสำหรับการสร้าง PDF ที่มีแท็ก](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [สร้างตารางที่มีแท็กที่เข้าถึงได้ใน PDF ด้วย Aspose.PDF for Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java'yı Kullanarak Etkileşimli PDF Formlarını Kolayca Oluşturun
 
 ## giriiş
@@ -267,11 +262,3 @@ doc.save(outputDir + "/RadioButtonTableSample.pdf");
 - Seçenekler düzgün görüntülenmiyorsa tablo ve hücre koordinatlarını iki kez kontrol edin.
 
 Bu kılavuz, Aspose.PDF for Java kullanarak etkileşimli PDF formları oluşturmak için gereken araçları sağlar. Belgelerinizi belirli gereksinimlere göre uyarlamak için farklı alan türleri ve yapılandırmaları deneyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αριθμός σελίδας σε κεφαλίδα/υποσέλιδο χρησιμοποιώντας αιωρούμενο πλαίσιο
 
 ## Εισαγωγή
@@ -153,11 +147,3 @@ pdf.Save(dataDir + "PageNumberinHeaderFooterUsingFloatingBox_out.pdf");
 
 ### Τι γίνεται αν χρειαστώ υποστήριξη για πρόσθετες λειτουργίες;  
 Για οποιεσδήποτε επιπλέον ερωτήσεις ή υποστήριξη, μπορείτε να επισκεφθείτε την [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

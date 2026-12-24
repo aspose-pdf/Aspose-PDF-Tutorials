@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do elementów dziecięcych elementu struktury w formacie PDF za pomocą języka Java
-
 
 ## Wprowadzenie do Access Children Elementy struktury Element w PDF przy użyciu Java
 
@@ -125,11 +118,3 @@ Możesz zautomatyzować przetwarzanie dokumentów PDF w Javie, używając biblio
 ### Gdzie mogę znaleźć więcej przykładów i materiałów dotyczących pracy z plikiem Aspose.PDF dla języka Java?
 
 Aby uzyskać dodatkowe przykłady, dokumentację i zasoby dotyczące korzystania z Aspose.PDF dla języka Java, odwiedź witrynę [Aspose.PDF dla dokumentacji Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter du texte transparent dans un fichier PDF
 
 ## Introduction
@@ -163,11 +157,3 @@ Modifiez simplement les valeurs RVB dans le `FromArgb` méthode pour définir la
 
 ### Puis-je ajouter plusieurs fragments de texte transparents ?  
 Absolument ! Vous pouvez créer et ajouter plusieurs `TextFragment` instances avec différents niveaux de transparence et contenu textuel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

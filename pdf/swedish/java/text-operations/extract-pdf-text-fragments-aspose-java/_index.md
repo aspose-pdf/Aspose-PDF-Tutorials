@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar PDF-textfragment med Aspose.PDF för Java: En omfattande guide
 
 ## Introduktion
@@ -219,11 +214,3 @@ Genom att följa den här guiden har du nu kunskaperna att extrahera och skriva 
    - En gratis provperiod är tillgänglig, men för full funktionalitet kan du överväga att köpa en licens eller skaffa en tillfällig.
 5. **Var kan jag hitta ytterligare resurser och support för Aspose.PDF?**
    - Besök den officiella [Aspose-dokumentation](https://docs.aspose.com/pdf/java/) och communityforum för mer information och hjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

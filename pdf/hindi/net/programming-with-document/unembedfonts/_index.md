@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉन्ट्स को अनएम्बेड करें और पीडीएफ फाइलों को अनुकूलित करें
 
 ## परिचय
@@ -136,11 +130,3 @@ Console.WriteLine("Original file size: {0}. Reduced file size: {1}", fi1.Length,
 
 ### मैं .NET के लिए Aspose.PDF कहां से खरीद सकता हूं?
 आप यहां से लाइसेंस खरीद सकते हैं [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

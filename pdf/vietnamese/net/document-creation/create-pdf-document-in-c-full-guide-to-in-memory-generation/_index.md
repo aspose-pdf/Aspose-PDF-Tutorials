@@ -22,10 +22,6 @@ title: Tạo tài liệu PDF trong C# – Hướng dẫn đầy đủ về tạo
 url: /vi/net/document-creation/create-pdf-document-in-c-full-guide-to-in-memory-generation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu PDF trong C# – Hướng dẫn đầy đủ về tạo trong bộ nhớ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create pdf document** hoàn toàn trong bộ nhớ mà không chạm tới hệ thống tệp? Bạn không phải là người duy nhất—các nhà phát triển xây dựng dịch vụ web, worker nền, hoặc hàm server‑less thường xuyên đặt câu hỏi này. Tin tốt là với Aspose.Pdf bạn có thể tạo một PDF, thêm một trang PDF trống, chỉnh sửa từ điển tài nguyên của nó, và giữ toàn bộ trong RAM cho đến khi bạn quyết định làm gì với nó.
@@ -249,8 +245,3 @@ Tiếp theo, bạn có thể khám phá:
 Hãy thoải mái thử nghiệm, phá vỡ và sau đó sửa lại—đó là cách nhanh nhất để nắm vững việc thao tác PDF. Nếu gặp khó khăn, tài liệu Aspose.Pdf là người bạn đồng hành tuyệt vời, nhưng mẫu được mô tả ở đây sẽ bao phủ 90 % các tình huống thường ngày.
 
 Chúc lập trình vui vẻ, và tận hưởng tự do của **create pdf in memory** mà không bao giờ chạm tới hệ thống tệp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

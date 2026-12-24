@@ -6,31 +6,11 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ पेजों के साथ प्रोग्रामिंग
 
 .NET के लिए Aspose.PDF के लिए "PDF पेजों के साथ प्रोग्रामिंग" दस्तावेज़ आपको PDF फ़ाइल में पेजों के हेरफेर और प्रबंधन में महारत हासिल करने में मदद करने के लिए चरण-दर-श... (content truncated for brevity)
 
 ## ट्यूटोरियल
-
-{{< tutorial-card link="./rotate-pdf-page/" title="Aspose.PDF for .NET के साथ एकल PDF पृष्ठ को 180 डिग्री घुमाएँ" imgSrc="./rotate-pdf-page/images/thumb.png" >}}
-
-{{< tutorial-card link="./split-pdf/" title="Aspose.Pdf for .NET का उपयोग करके पृष्ठ दस के बाद PDF विभाजित करें" imgSrc="./split-pdf/images/thumb.png" >}}
-
-{{< tutorial-card link="./rotate-pages/" title="Aspose.Pdf for .NET का उपयोग करके प्रत्येक PDF पृष्ठ को 180° घुमाएँ" imgSrc="./rotate-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-pages/" title="Aspose.Pdf for .NET के साथ PDF पृष्ठों की पृष्ठ‑दर‑पृष्ठ तुलना करें" imgSrc="./compare-pdf-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdfs/" title="Aspose.PDF for .NET का उपयोग करके विभिन्न पृष्ठ आकारों वाले PDF की तुलना करें" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-bates-numbering-pdf-with-aspose-step-by-step-guide/" title="Aspose के साथ Bates नंबरिंग PDF जोड़ें – चरण‑दर‑चरण गाइड" >}}
-
-{{< tutorial-card link="./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/" title="Aspose.PDF का उपयोग करके C# में PDF पेज संसाधनों को संपादित कैसे करें" imgSrc="./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/images/thumb.png" >}}
 
 | शीर्षक | विवरण |
 | --- | --- | 
@@ -58,12 +38,3 @@
 | [C# में Bates नंबरिंग जोड़ें – पूर्ण चरण‑दर‑चरण गाइड](./add-bates-numbering-in-c-step-by-step-guide/) | .NET के लिए Aspose.PDF का उपयोग करके C# में PDF फ़ाइलों में Bates नंबरिंग जोड़ने की विस्तृत चरण‑दर‑चरण मार्गदर्शिका। |
 | [Aspose.Pdf के साथ PDF पृष्ठ को डुप्लिकेट करें – पूर्ण गाइड](./duplicate-pdf-page-with-aspose-pdf-complete-guide/) | Aspose.PDF का उपयोग करके .NET में PDF पृष्ठ को डुप्लिकेट करने की पूरी चरण‑दर‑चरण गाइड। |
 | [Aspose के साथ Bates नंबरिंग PDF जोड़ें – चरण‑दर‑चरण गाइड](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Aspose के साथ PDF में Bates नंबरिंग जोड़ने की चरण‑दर‑चरण गाइड। |
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

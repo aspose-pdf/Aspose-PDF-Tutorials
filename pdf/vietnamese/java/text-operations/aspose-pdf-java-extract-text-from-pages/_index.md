@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất văn bản từ các trang PDF riêng lẻ bằng Aspose.PDF Java
 
 ## Giới thiệu
@@ -175,11 +170,3 @@ Bây giờ bạn đã biết cách trích xuất văn bản từ các trang riê
 - **Dùng thử miễn phí**: [Dùng thử Aspose PDF miễn phí](https://releases.aspose.com/pdf/java/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

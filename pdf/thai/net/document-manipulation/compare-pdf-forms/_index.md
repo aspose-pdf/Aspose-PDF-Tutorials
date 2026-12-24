@@ -64,23 +64,11 @@ og_description: รับรายงาน JSON ที่ชัดเจนแ�
 og_image_alt: คู่มือที่แสดงวิธีเปรียบเทียบฟอร์ม PDF และสร้างรายงาน JSON ของความแตกต่างและการเปรียบต่างแบบเคียงข้างกันโดยใช้ Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปรียบเทียบฟอร์ม PDF และสร้าง JSON & การเปรียบต่างแบบภาพโดยใช้ Aspose.Pdf
 บทแนะนำนี้แสดงวิธีเปรียบเทียบเอกสาร PDF สองไฟล์ที่มีฟิลด์ฟอร์มด้วย Aspose.Pdf for .NET โดยประเมินค่าของแต่ละฟิลด์โดยอัตโนมัติ, สร้างรายงาน JSON รายละเอียดของความแตกต่างใด ๆ, และสร้าง PDF แสดงความแตกต่างแบบเคียงข้างกันเพื่อให้คุณเห็นการเปลี่ยนแปลงได้อย่างรวดเร็ว
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdf-forms" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -118,12 +106,3 @@ A: ตรวจสอบให้แน่ใจว่าไฟล์โหล�
 
 **Q: PDF แสดงความแตกต่างแบบเคียงข้างกันจะคงฟิลด์ฟอร์มต้นฉบับไว้หรือไม่?**  
 A: การเปรียบต่างเชิงภาพที่สร้างโดย `SideBySidePdfComparer.Compare` เป็นเอกสารใหม่ที่แสดงความแตกต่างแบบเคียงข้างกันและไม่คงฟิลด์ฟอร์มแบบโต้ตอบจาก PDF ต้นฉบับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

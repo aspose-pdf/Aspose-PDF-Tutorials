@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ongebruikte streams uit een PDF-bestand verwijderen
 
 ## Invoering
@@ -27,7 +21,6 @@ Voordat we met de stapsgewijze handleiding beginnen, bespreken we eerst de essen
 2. .NET Framework: Zorg ervoor dat u het .NET Framework hebt geïnstalleerd. Aspose.PDF voor .NET werkt naadloos met verschillende versies van .NET.
 3. Basiskennis van C#: u moet een basiskennis van C# en objectgeoriënteerd programmeren hebben om de codefragmenten en uitleg te kunnen volgen.
 4. Tijdelijke licentie (optioneel): Voor geavanceerde functionaliteiten zonder beperkingen kunt u een tijdelijke licentie aanvragen. [tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
-
 
 ## Pakketten importeren
 
@@ -116,11 +109,3 @@ Aspose.PDF voor .NET biedt een gratis proefversie met beperkte functionaliteit. 
 
 ### Hoe krijg ik een tijdelijk rijbewijs?
 U kunt eenvoudig een aanvraag indienen [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) om de volledige mogelijkheden van Aspose.PDF voor .NET te testen voordat u tot aankoop overgaat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

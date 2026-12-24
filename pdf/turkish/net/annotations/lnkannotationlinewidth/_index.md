@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lnk Açıklama Satır Genişliği
 
 ## giriiş
@@ -156,11 +150,3 @@ Kesinlikle! İşlemi tekrarlayarak tek bir sayfaya istediğiniz kadar mürekkep 
 
 ### PDF'den mürekkep açıklamasını nasıl kaldırabilirim?  
 Bir açıklamayı kullanarak kaldırabilirsiniz `doc.Pages[1].Annotations.Delete(a1)` yöntem, nerede `a1` sizin açıklama nesnenizdir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

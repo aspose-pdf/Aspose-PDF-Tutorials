@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET でアクセシビリティを考慮したタグ付き PDF を作成および検証する
 
 アクセシブルなPDFドキュメントの作成は、スクリーンリーダーとの互換性を確保し、PDF/UAなどのアクセシビリティ標準に準拠するために不可欠です。このガイドでは、Aspose.PDF for .NETを使用してタグ付きPDFを作成し、その準拠を検証することで、ドキュメントのアクセシビリティを向上させる方法について説明します。
@@ -180,11 +173,3 @@ Aspose.PDF の高度な機能を調べたり、これらの機能を大規模な
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET で、アクセス可能な PDF を活用して、誰もが理解できるコンテンツを作りましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

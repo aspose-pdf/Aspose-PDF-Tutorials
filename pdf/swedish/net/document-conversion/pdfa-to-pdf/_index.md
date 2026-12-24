@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFA till PDF
 
 ## Introduktion
@@ -106,11 +100,3 @@ Du kan söka stöd från Aspose-communityn [här](https://forum.aspose.com/c/pdf
 
 ### Hur får jag en tillfällig licens?
 Du kan ansöka om ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективное объединение страниц PDF с помощью Aspose.PDF для .NET: руководство по методу N-Up
 
 ## Введение
@@ -148,11 +141,3 @@ Console.WriteLine("Output will be saved to: " + outputDirectory);
 - **Покупка**: Приобретите лицензии на продукты Aspose через [Страница покупки](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия**: Попробуйте функции Aspose.PDF с бесплатной пробной версией от [Страница релизов](https://releases.aspose.com/pdf/net/).
 - **Поддерживать**: Получите помощь и поделитесь вопросами на [Форум Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

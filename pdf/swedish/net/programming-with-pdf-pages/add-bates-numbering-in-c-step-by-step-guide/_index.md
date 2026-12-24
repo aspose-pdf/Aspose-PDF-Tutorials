@@ -23,10 +23,6 @@ title: Lägg till Bates-nummerering i C# – Steg‑för‑steg‑guide
 url: /sv/net/programming-with-pdf-pages/add-bates-numbering-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till Bates-nummerering i C# – Steg‑för‑steg‑guide
 
 Har du någonsin undrat hur man **lägger till bates-nummerering** i ett Word‑dokument utan att dra i håret? Du är inte ensam. I många juridiska eller efterlevnadsprojekt krävs en unik identifierare på varje sida, och att göra det för hand är en mardröm.  
@@ -184,8 +180,3 @@ Du vet nu **hur man lägger till bates-nummerering** i en Word‑fil med C#. Han
 Redo för nästa utmaning? Prova att kombinera detta med en batch‑processor som loopar igenom en mapp med filer, eller utforska **lägga till anpassade sidnummer** i sidhuvudet/sidfoten för ett mer polerat utseende. Oavsett har du en solid grund för alla juridiska‑teknik‑ eller efterlevnadsautomatiseringsuppgifter.
 
 Har du frågor eller ett coolt användningsfall? Lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ पृष्ठों से एनोटेशन पुनर्प्राप्त करें
-
 
 ## परिचय
 
@@ -90,11 +83,3 @@ Java के लिए Aspose.PDF स्थापित करने के ल�
 ### क्या मैं Java के लिए Aspose.PDF का उपयोग करके एनोटेशन पुनर्प्राप्ति प्रक्रिया को स्वचालित कर सकता हूं?
 
 हां, आप जावा के लिए Aspose.PDF का उपयोग करके एनोटेशन पुनर्प्राप्ति प्रक्रिया को स्वचालित कर सकते हैं। आप स्क्रिप्ट या एप्लिकेशन बना सकते हैं जो प्रोग्रामेटिक रूप से PDF दस्तावेज़ों से एनोटेशन पुनर्प्राप्त करते हैं, जिससे यह दस्तावेज़ प्रसंस्करण वर्कफ़्लो के लिए एक मूल्यवान उपकरण बन जाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

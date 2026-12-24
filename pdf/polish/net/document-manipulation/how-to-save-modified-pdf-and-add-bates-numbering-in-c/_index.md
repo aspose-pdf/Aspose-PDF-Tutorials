@@ -36,10 +36,6 @@ title: Jak zapisać zmodyfikowany PDF i dodać numerację Batesa w C#
 url: /pl/net/document-manipulation/how-to-save-modified-pdf-and-add-bates-numbering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać zmodyfikowany PDF i dodać numerację Bates w C#
 
 Jeśli potrzebujesz **zapisać zmodyfikowany PDF** po zastosowaniu numeracji Bates w stylu prawniczym, rozwiązanie jest tutaj. Ten samouczek przeprowadzi Cię przez ładowanie dokumentu PDF w C#, dodawanie numerów Bates, wstawianie własnego kształtu oraz ostateczne **zapisanie zmodyfikowanego PDF** przy użyciu Aspose.PDF. Niezależnie od tego, czy przygotowujesz akta sprawy, czy automatyzujesz przepływy dokumentów, otrzymasz kompletny, gotowy do uruchomienia przykład.
@@ -247,8 +243,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Jak dodać kształt do PDF przy użyciu Aspose.PDF w C# – przewodnik krok po kroku](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Utwórz dokument PDF przy użyciu Aspose.PDF – dodaj stronę, kształt i zapisz](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

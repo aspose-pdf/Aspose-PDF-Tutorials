@@ -29,10 +29,6 @@ title: Aspose.PdfでPDFを情報隠蔽する方法 – 完全ステップバイ�
 url: /ja/net/security-permissions/how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PdfでPDFを編集（赤字）する方法 – 完全ステップバイステップガイド
 
 **PDFを編集（赤字）** する方法を、手間なく知りたくありませんか？契約書から個人情報を削除したり、機密テーブルを共有前に消したりする必要は、開発者にとって日常的な課題です。
@@ -239,8 +235,3 @@ Aspose.Pdf を使って **how to redact PDF** ファイルを実装し、各ス�
 - [How to Remove PDF Annotations Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
 - [How to Remove Specific Metadata from PDFs Using Aspose.PDF for Java&#58; A Comprehensive Guide](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
 - [How to Remove All Attachments from a PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

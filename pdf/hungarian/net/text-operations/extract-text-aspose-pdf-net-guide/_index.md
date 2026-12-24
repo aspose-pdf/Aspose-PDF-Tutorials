@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szöveg kinyerése PDF-ekből az Aspose.PDF for .NET használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -187,11 +180,3 @@ A5: Az Aspose.PDF támogatja az Unicode-ot, és pontosan képes kinyerni a szöv
 - **Támogatás**: Segítségért forduljon a közösséghez a következőn keresztül: [Aspose Fórum](https://forum.aspose.com/c/pdf/10).
 
 Reméljük, hogy ez az útmutató segít hatékonyan kezelni a PDF szöveg kinyerését .NET projektjeiből az Aspose.PDF használatával!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

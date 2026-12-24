@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo fusionar archivos PDF en .NET con Aspose.PDF y matrices de archivos
 
 ## Introducción
@@ -161,11 +154,3 @@ A5: Verifique las rutas de archivos, los permisos y asegúrese de que todos los 
 - **Foro de soporte:** [Comunidad de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Con esta guía, estarás bien preparado para fusionar archivos PDF con Aspose.PDF para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

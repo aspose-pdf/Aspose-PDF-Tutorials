@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo añadir imágenes a archivos PDF con Aspose.PDF para .NET: guía paso a paso
 
 ## Introducción
@@ -225,13 +218,3 @@ Verifique los valores de coordenadas y asegúrese de que se alineen con las dime
 - **Licencia de compra**: [Compra de Aspose](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: [Prueba gratuita de Aspose PDF](https://releases.aspose.com/pdf/net/)
 - **Licencia temporal**: [Aspose Compra Licencia Temporal](https://purchase.aspose.com/temporary-license)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

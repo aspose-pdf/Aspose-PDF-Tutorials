@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat podřízené záložky v souboru PDF
 
 ## Zavedení
@@ -132,11 +126,3 @@ Můžete si koupit licenci pro Aspose.PDF [zde](https://purchase.aspose.com/buy)
 
 ### Co když budu potřebovat podporu?
 Pokud máte jakékoli dotazy nebo potřebujete pomoc, můžete navštívit fórum podpory Aspose. [zde](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

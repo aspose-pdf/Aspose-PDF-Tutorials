@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggia la manipolazione del testo PDF con Aspose.PDF per .NET: ruota e personalizza il testo nei PDF
 
 ## Introduzione
@@ -201,12 +194,3 @@ A: Ricontrolla il tuo `Position` coordinate e assicurarsi che rientrino nei limi
 
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.PDF per .NET](https://www.aspose.com/docs/display/pdfnet/Home)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

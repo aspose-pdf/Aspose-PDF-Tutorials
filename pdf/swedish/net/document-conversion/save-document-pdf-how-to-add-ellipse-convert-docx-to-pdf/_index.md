@@ -23,10 +23,6 @@ title: Spara dokument PDF – Hur man lägger till ellips & konverterar DOCX til
 url: /sv/net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara dokument PDF – Hur man lägger till en ellips och konverterar DOCX till PDF
 
 Har du någonsin behövt **save document pdf** efter att ha justerat en Word‑fil, men var osäker på hur du lägger till en form på den slutgiltiga PDF‑filen? Du är inte ensam. I många projekt – fakturor, kontrakt eller design‑mock‑ups – måste du **convert docx to pdf** *och* rita en grafik på den resulterande filen.  
@@ -196,8 +192,3 @@ Vi började med problemet: **save document pdf** efter att ha lagt till en anpas
 Känn dig fri att justera koordinaterna, byta ellipsen mot en annan form, eller kedja flera sidor tillsammans. Himlen är gränsen när du kombinerar **convert docx to pdf** med programmatisk ritning.
 
 Har du frågor? Lämna en kommentar, eller kolla in bibliotekets officiella dokument för djupare anpassning. Lycka till med kodandet, och njut av dina nystylade PDF‑filer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

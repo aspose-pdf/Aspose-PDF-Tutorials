@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 将目录添加到现有 PDF
-
 
 ## 介绍
 在本分步指南中，我们将学习如何使用 Aspose.PDF for Java 库在 Java 中向现有 PDF 文件添加目录。目录是 PDF 文档中一项实用的功能，可帮助读者快速浏览文档。
@@ -106,11 +99,3 @@ pdfDocument.save("output.pdf");
 您可以在以下网站找到 Aspose.PDF for Java 的全面教程和文档： [https://reference.aspose.com/pdf/java/](https://reference。aspose.com/pdf/java/).
 
 在本文中，我们探讨了如何使用 Aspose.PDF for Java 库向现有 PDF 文档添加目录。此功能可以显著提升 PDF 文档的可用性，使读者能够轻松导航至特定章节或章节。此外，我们还介绍了如何自定义目录的外观以及如何生成页码。Aspose.PDF for Java 提供了丰富的 PDF 操作功能，使其成为在 Java 应用程序中处理 PDF 的强大工具。如果您需要进一步的帮助或想探索 Aspose.PDF for Java 的更多功能，请务必查看其文档和教程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

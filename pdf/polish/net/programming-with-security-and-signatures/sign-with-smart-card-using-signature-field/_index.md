@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podpisz kartą inteligentną, korzystając z pola podpisu
 
 ## Wstęp
@@ -197,11 +191,3 @@ Możesz użyć `PdfFileSignature` klasa w Aspose.PDF w celu weryfikacji podpisó
 
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.PDF?
 Możesz sprawdzić [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) po więcej szczegółów i przykładów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

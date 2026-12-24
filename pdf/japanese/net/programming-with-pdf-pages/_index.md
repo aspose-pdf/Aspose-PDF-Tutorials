@@ -6,12 +6,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFページを使ったプログラミング
 
 Aspose.PDF for .NET の「PDF ページを使ったプログラミング」ドキュメントでは、PDF ファイル内のページの操作と管理を習得するためのステップバイステップのチュートリアルを提供しています。ページの追加、削除、抽出、並べ替えの方法に加え、サイズ、向き、余白などのページプロパティの設定方法も学習できます。これらのチュートリアルでは、実践的な例を通して、.NET アプリケーションで PDF ページを効果的に操作するための知識が得られます。
@@ -20,20 +14,6 @@ Aspose.PDF for .NET の「PDF ページを使ったプログラミング」ド�
 
 ## チュートリアル
 タイトル | 説明 |
-
-{{< tutorial-card link="./rotate-pdf-page/" title="Aspose.PDF for .NET を使用して単一の PDF ページを180度回転させる" imgSrc="./rotate-pdf-page/images/thumb.png" >}}
-
-{{< tutorial-card link="./split-pdf/" title="Aspose.Pdf for .NET を使用した 10 ページ目以降の PDF 分割" imgSrc="./split-pdf/images/thumb.png" >}}
-
-{{< tutorial-card link="./rotate-pages/" title="Aspose.Pdf for .NET を使用してすべての PDF ページを 180° 回転させる" imgSrc="./rotate-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-pages/" title="Aspose.Pdf for .NET を使用して PDF ページをページ単位で比較する" imgSrc="./compare-pdf-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdfs/" title="Aspose.PDF for .NET を使用して、ページサイズが異なるPDFを比較する" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./add-bates-numbering-pdf-with-aspose-step-by-step-guide/" title="Aspose.PDF を使用したベーツ番号付け PDF の追加 – 完全ステップバイステップガイド" imgSrc="./add-bates-numbering-pdf-with-aspose-step-by-step-guide/images/thumb.png" >}}
-
-{{< tutorial-card link="./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/" title="Aspose.PDF を使用して C# で PDF ページリソースを編集する方法" imgSrc="./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/images/thumb.png" >}}
 
 | --- | --- | 
 | [方向転換](./change-orientation/) Aspose.PDF for .NET を使って PDF のページの向きを変更する手順をステップバイステップで説明します。簡単に理解でき、プロジェクトに実装できます。 |  
@@ -60,11 +40,3 @@ Aspose.PDF for .NET の「PDF ページを使ったプログラミング」ド�
 | [Aspose を使用したベーツ番号付け PDF の追加 – 完全ガイド](./add-bates-numbering-pdf-with-aspose-complete-guide/) Aspose.PDF for .NET を使用して、PDF にベーツ番号を付与する方法をステップバイステップで解説します。 |
 | [C# でベーツ番号を追加 – 完全ステップバイステップガイド](./add-bates-numbering-in-c-step-by-step-guide/) Aspose.PDF for .NET を使用して、C# で PDF 文書にベーツ番号を付与する手順をステップバイステップで解説します。 |
 | [Aspose を使ったベーツ番号付け PDF の追加 – 完全ステップバイステップガイド](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) Aspose.PDF for .NET を使用して、PDF にベーツ番号を追加する方法をステップバイステップで解説します。 |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF'yi Kullanarak PDF'lerden Görüntüleri Çıkarma ve Listeleme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -167,11 +162,3 @@ A5: Aspose.PDF, popüler Java çerçeveleriyle sorunsuz bir şekilde çalışmak
 - **Destek**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF ile yolculuğunuza bugün başlayın ve Java'da PDF işleme görevlerinizin kontrolünü elinize alın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

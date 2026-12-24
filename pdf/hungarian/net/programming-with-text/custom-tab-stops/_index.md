@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni tabulátorhelyek PDF fájlban
 
 ## Bevezetés
@@ -169,11 +163,3 @@ Nem, annyi tabulátorpozíciót adhatsz hozzá, amennyire a tervezési igényeid
 
 ### Testreszabhatom a tabulátorpozíciókat?  
 Igen, meghatározhatja az egyes tabulátorhelyek pontos képpontpozícióját az elrendezésnek megfelelően.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

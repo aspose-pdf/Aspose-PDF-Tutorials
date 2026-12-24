@@ -25,10 +25,6 @@ title: PDF'ye Bates Numaralandırması Ekle – PDF Sayfalarını Numaralandırm
 url: /tr/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates Numaralandırma PDF Ekle – Tam C# Öğreticisi
 
 Hiç **add bates numbering pdf** dosyalarını eklemeniz gerekti, ama nereden başlayacağınızı bilmiyor muydunuz? Tek başınıza değilsiniz—hukuk ekipleri, denetçiler ve arşivciler aynı sorunla mücadele ediyor. İyi haber? Birkaç C# satırı ve Aspose.Pdf kütüphanesiyle **number pdf pages** otomatik olarak yapabilir ve **add sequential pdf numbers** için özel önekler, sonekler ve konumlandırma esnekliğine sahip olabilirsiniz.
@@ -237,8 +233,3 @@ Bir sonraki adıma hazır mısınız? Bu yaklaşımı şu senaryolarla birleşti
 Deney yapmaktan, bulgularınızı paylaşmaktan ya da yorumlarda sorular sormaktan çekinmeyin. İyi kodlamalar, ve PDF’leriniz her zaman mükemmel şekilde indekslenmiş olsun! 
 
 ![Alt köşede Bates numaraları bulunan bir PDF sayfasının ekran görüntüsü](https://example.com/images/bates-numbered.png "add bates numbering pdf örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

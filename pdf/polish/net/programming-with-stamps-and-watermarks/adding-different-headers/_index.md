@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie różnych nagłówków w pliku PDF
 
 ## Wstęp
@@ -149,11 +143,3 @@ Możesz użyć `VerticalAlignment.Center` w tym celu należy zadbać o idealne d
 
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.PDF?  
 Możesz sprawdzić [dokumentacja](https://reference.aspose.com/pdf/net/) aby uzyskać szczegółowe wskazówki i przykłady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

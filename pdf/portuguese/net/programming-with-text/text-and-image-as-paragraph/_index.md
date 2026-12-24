@@ -7,12 +7,6 @@
 "weight": 530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texto e imagem como parágrafo em arquivo PDF
 
 ## Introdução
@@ -172,11 +166,3 @@ Sim, o Aspose.PDF permite adicionar hiperlinks em fragmentos de texto. Verifique
 
 ### Posso personalizar a fonte e o estilo do texto?  
 Com certeza! Você pode personalizar facilmente fontes, cores e outras propriedades de estilo dos fragmentos de texto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

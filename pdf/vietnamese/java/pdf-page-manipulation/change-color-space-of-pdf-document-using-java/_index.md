@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi không gian màu của tài liệu PDF bằng Java
-
 
 ## Giới thiệu về Thay đổi Không gian Màu của Tài liệu PDF bằng Java
 
@@ -122,11 +115,3 @@ Cần có kỹ năng lập trình Java cơ bản để sử dụng Aspose.PDF ch
 ### Tôi có thể chuyển đổi nhiều tài liệu PDF cùng lúc không?
 
 Có, bạn có thể tự động xử lý hàng loạt nhiều tài liệu PDF bằng Aspose.PDF cho Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

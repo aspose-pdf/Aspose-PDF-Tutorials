@@ -146,13 +146,6 @@ url: /cs/java/advanced-features/java-pdf-tagging-aspose-pdf-enhancement/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # Implementace značkování PDF v Javě pomocí Aspose.PDF: zlepšení přístupnosti
 
 ## Úvod
@@ -366,10 +359,3 @@ Podle tohoto průvodce nyní víte **jak označit PDF v Javě** a můžete posky
 - [Vytvoření a správa značkovaných PDF pomocí Aspose.PDF for Java: Zlepšení přístupnosti ve vašich dokumentech](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Vytvoření přístupného PDF s označeným obsahem v Javě pomocí Aspose.PDF](/pdf/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspose-pdf/)
 - [Jak zkontrolovat přístupnost PDF pomocí Aspose.PDF Java pro shodu PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

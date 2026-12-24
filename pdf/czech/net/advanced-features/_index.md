@@ -5,12 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Návody k pokročilým funkcím PDF pro Aspose.PDF .NET
 
 Prozkoumejte pokročilé možnosti PDF s našimi komplexními tutoriály Aspose.PDF pro vývojáře .NET. Tyto podrobné průvodce pokrývají implementaci vrstev PDF a volitelných skupin obsahu, vytváření portfolií a balíčků PDF, vylepšení přístupnosti pomocí tagů a struktury a využití specializovaných funkcí PDF. Každý tutoriál poskytuje funkční příklady kódu C# pro sofistikované funkce PDF a pomáhá vám vytvářet řešení pro práci s dokumenty, která plně využívají pokročilé možnosti specifikace PDF.
@@ -69,12 +63,10 @@ Naučte se, jak porovnat PDF soubory v C# a generovat rozdíly PDF pomocí Aspos
 ### [Úprava průhlednosti PDF v C# – krok za krokem](./edit-pdf-transparency-in-c-step-by-step-guide/)
 Naučte se, jak pomocí Aspose.PDF pro .NET upravit průhlednost objektů v PDF pomocí C# krok za krokem.
 
-
 Naučte se, jak porovnat PDF soubory a vizuálně zobrazit rozdíly pomocí Aspose.Pdf v C#.
 
 ### [Porovnejte dva PDF dokumenty – Kompletní průvodce C#](./compare-two-pdf-documents-complete-c-guide/)
 Naučte se porovnat dva PDF dokumenty v C# a zobrazit rozdíly pomocí Aspose.PDF.
-
 
 ### [Vytvořte souhrnný PDF pomocí Aspose.Pdf.AI – krok za krokem](./create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
 
@@ -85,11 +77,3 @@ Naučte se porovnat dva PDF dokumenty v C# a zobrazit rozdíly pomocí Aspose.PD
 - [Stáhnout Aspose.PDF pro Net](https://releases.aspose.com/pdf/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

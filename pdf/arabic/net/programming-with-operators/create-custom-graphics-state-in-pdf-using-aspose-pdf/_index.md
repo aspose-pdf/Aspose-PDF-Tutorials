@@ -34,10 +34,6 @@ title: إنشاء حالة رسومية مخصصة في PDF باستخدام Asp
 url: /ar/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء حالة رسومات مخصصة في PDF باستخدام Aspose.Pdf
 
 إذا كنت بحاجة إلى **إنشاء حالة رسومات مخصصة** في PDF، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.Pdf لـ .NET. في نهاية البرنامج التعليمي ستكون قادرًا على **تحرير موارد PDF**، وإدخال قاموس حالة رسومات جديد، و**إضافة محتوى شفافية PDF** دون مغادرة مشروع C# الخاص بك.
@@ -238,15 +234,9 @@ class Program
             extGStateDict.Add(graphicsStateName, newGraphics
 ```
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [كيفية إنشاء جداول مخصصة في PDFs باستخدام Aspose.PDF .NET](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [إنشاء طوابع PDF مخصصة Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

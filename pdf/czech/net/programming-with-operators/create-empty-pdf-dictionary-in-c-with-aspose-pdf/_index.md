@@ -46,10 +46,6 @@ title: Vytvořte prázdný PDF slovník v C# pomocí Aspose.Pdf
 url: /cs/net/programming-with-operators/create-empty-pdf-dictionary-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prázdného PDF slovníku v C# pomocí Aspose.Pdf
 
 Pokud potřebujete **vytvořit prázdný PDF slovník** objektů při práci s PDF soubory, tento průvodce vám přesně ukáže, jak to provést v C# pomocí knihovny Aspose.Pdf. Ať už vytváříte vlastní grafický stav, přidáváte nový zdroj nebo připravujete šablonu pro pozdější použití, níže uvedené kroky vám poskytnou kompletní, spustitelné řešení.
@@ -267,8 +263,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit čárkované čáry v PDF pomocí Aspose.PDF pro .NET: krok za krokem](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Jak odstranit grafiku z PDF pomocí Aspose.PDF .NET: kompletní průvodce](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [Jak vytvořit vícevrstvé PDF pomocí Aspose.PDF pro .NET: komplexní průvodce](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 表のセルに画像を追加する
 
 ## 導入
@@ -212,11 +206,3 @@ Aspose.PDFは、機能をお試しいただける無料トライアルを提供�
 
 ### Aspose.PDF に関するサポートはどこで受けられますか?  
 訪問することができます [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10) コミュニティのヘルプとトラブルシューティングのため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Deaktivieren der Dateikomprimierung in PDF-Dateien
 
 ## Einführung
@@ -130,11 +124,3 @@ Eine umfassende Dokumentation finden Sie auf der [Aspose-Website](https://refere
 
 ### Wie erhalte ich Support für Aspose.PDF?
 Sie erhalten Unterstützung durch den Besuch der [Aspose-Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

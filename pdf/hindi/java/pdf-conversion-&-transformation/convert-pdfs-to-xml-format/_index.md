@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF को XML प्रारूप में बदलें
-
 
 ## जावा के लिए Aspose.PDF का उपयोग करके PDF को XML प्रारूप में परिवर्तित करने का परिचय
 
@@ -117,11 +110,3 @@ Java के लिए Aspose.PDF को इंस्टॉल करना ब�
 ### मैं Java के लिए Aspose.PDF पर अधिक संसाधन कहां पा सकता हूं?
 
 जावा दस्तावेज़ के लिए Aspose.PDF पर जाएँ [यहाँ](https://reference.aspose.com/pdf/java/) व्यापक संसाधनों, ट्यूटोरियल्स और एपीआई संदर्भों के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

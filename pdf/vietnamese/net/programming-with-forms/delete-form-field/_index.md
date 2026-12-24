@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa trường biểu mẫu trong tài liệu PDF
 
 ## Giới thiệu
@@ -103,11 +97,3 @@ Bạn có thể liệt kê tất cả các trường biểu mẫu trong tài li�
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.PDF ở đâu?
 Bạn có thể nhận được sự hỗ trợ từ diễn đàn cộng đồng Aspose [đây](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फॉर्म फ़ील्ड ले जाएँ
 
 ## परिचय
@@ -122,11 +116,3 @@ Console.WriteLine("\nForm field moved successfully to a new location.\nFile save
 
 ### क्या मैं एक साथ कई फॉर्म फ़ील्ड स्थानांतरित कर सकता हूँ?
 हां, प्रत्येक फॉर्म फ़ील्ड तक पहुंचकर और उसके प्रारूप को संशोधित करके `Rect` प्रॉपर्टी का उपयोग करके, आप एक साथ कई फ़ील्ड को स्थानांतरित कर सकते हैं.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

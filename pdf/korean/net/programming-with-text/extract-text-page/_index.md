@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 텍스트 페이지 추출
 
 ## 소개
@@ -140,11 +134,3 @@ Aspose.PDF의 기능을 더 자세히 알아보고 싶다면 다음을 확인하
 
 ### Aspose.PDF에 대한 기술 지원은 어디에서 받을 수 있나요?
 도움과 지원을 구할 수 있습니다 [여기](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

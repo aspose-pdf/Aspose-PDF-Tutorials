@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Java Aspose.PDF: Membuka, Memuat PDF & Mengakses Metadata XMP Secara Efektif
 ## Perkenalan
 Apakah Anda kesulitan mengelola file PDF secara efisien? Baik itu mengekstrak informasi atau memodifikasi metadata, menangani PDF dapat menjadi tugas yang merepotkan tanpa alat yang tepat. Gunakan Aspose.PDF untuk Java—pustaka tangguh yang menyederhanakan tugas manipulasi PDF dengan fitur-fiturnya yang canggih. Dalam tutorial ini, kita akan membahas cara membuka dan memuat dokumen PDF, serta mengakses metadata XMP menggunakan Aspose.PDF di Java.
@@ -136,11 +131,3 @@ Dalam tutorial ini, kami telah membahas cara membuka dan memuat PDF menggunakan 
 - [Unduh Uji Coba Gratis](https://releases.aspose.com/pdf/java/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF ファイルに番号スタイルを適用する
 
 ## 導入
@@ -177,11 +171,3 @@ Console.WriteLine("\nNumber style applied successfully in headings.\nFile saved 
 
 ### Aspose.PDF の一時ライセンスを取得するにはどうすればよいですか?  
 臨時免許証は以下から取得できます。 [ここ](https://purchase.aspose.com/temporary-license/) Aspose.PDF を制限なしでテストします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

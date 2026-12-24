@@ -33,10 +33,6 @@ title: 如何在 C# 中儲存已修改的 PDF 並加入 Bates 編號
 url: /zh-hant/net/document-manipulation/how-to-save-modified-pdf-and-add-bates-numbering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中儲存已修改的 PDF 並加入 Bates 編號
 
 如果您需要在套用法律式 Bates 編號後 **儲存已修改的 PDF** 檔案，解決方案就在此。本教學將帶您一步步在 C# 中載入 PDF 文件、加入 Bates 編號、插入自訂圖形，最後使用 Aspose.PDF **儲存已修改的 PDF**。無論您是要準備案件檔案或是自動化文件工作流程，都能獲得完整且可執行的範例。
@@ -244,8 +240,3 @@ namespace PdfProcessingDemo
 
 - [如何在 C# 中使用 Aspose.PDF 為 PDF 加入圖形 – 步驟說明](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [使用 Aspose.PDF 建立 PDF 文件 – 新增頁面、圖形與儲存](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

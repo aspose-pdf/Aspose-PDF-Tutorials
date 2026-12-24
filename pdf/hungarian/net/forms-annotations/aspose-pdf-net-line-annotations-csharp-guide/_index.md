@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vonaljegyzetek elsajátítása Aspose.PDF .NET segítségével: Átfogó C# útmutató
 
 Nehezen megy a soros megjegyzések tulajdonságainak kinyerése és kezelése PDF-ekből C# használatával? Merülj el ebben az átfogó útmutatóban, amely bemutatja az Aspose.PDF for .NET erejének kihasználását. Ez az oktatóanyag végigvezet a soros megjegyzések hatékony olvasásán, tulajdonságaik, például a méretarány, a mértékegység-címke, a konverziós tényező és a törtelválasztó kihasználásán. Fedezd fel, hogyan állíthatod be a környezetedet, hogyan implementálhatsz funkciókat, hogyan ismerkedhetsz meg a gyakorlati alkalmazásokkal és hogyan optimalizálhatod a teljesítményt.
@@ -160,11 +153,3 @@ Az Aspose.PDF számos funkciót támogat, beleértve a dokumentumok konvertálá
 - **Ingyenes próbaverzió**: [Kezdje ingyenes próbaverzióval](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Csatlakozz az Aspose fórumhoz](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

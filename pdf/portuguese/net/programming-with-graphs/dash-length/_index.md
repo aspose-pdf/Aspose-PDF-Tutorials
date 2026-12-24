@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comprimento do traço
 
 ## Introdução
@@ -150,11 +144,3 @@ Você pode acessar o suporte através do [Fórum Aspose](https://forum.aspose.co
 
 ### Onde posso comprar uma licença para Aspose.PDF para .NET?
 Você pode comprar uma licença [aqui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

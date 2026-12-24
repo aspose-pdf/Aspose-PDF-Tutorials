@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte tvorbu a manipulaci s PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -223,11 +216,3 @@ Aspose.PDF pro .NET nabízí nespočet možností v různých odvětvích:
 1. **Finanční výkaznictví**Generujte podrobné finanční zprávy pomocí vnořených tabulek a opakujících se sloupců v PDF souborech.
 2. **Automatizované generování faktur**Vytvářejte složité faktury s dynamickými datovými záznamy a rozvržením tabulek.
 3. **Dynamické vytváření sestav**Navrhujte a generujte vlastní sestavy, které vyžadují programově spravovaný obsah v dokumentech PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

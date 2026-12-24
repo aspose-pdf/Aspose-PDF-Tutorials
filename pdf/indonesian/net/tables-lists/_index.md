@@ -5,20 +5,12 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Tabel dan Daftar PDF untuk Aspose.PDF .NET
 
 Pelajari cara membuat dokumen PDF terstruktur dengan baik dengan tutorial Aspose.PDF .NET kami untuk tabel dan daftar. Panduan terperinci ini menunjukkan cara membuat dan memformat tabel, menerapkan daftar dan konten berpoin, mengekstrak data tabular, dan mengelola gaya tabel secara terprogram. Setiap tutorial menyertakan contoh kode C# yang berfungsi yang menunjukkan cara membuat dokumen PDF profesional dengan format yang konsisten dan konten terstruktur yang meningkatkan keterbacaan dan penyajian data.
 
 ## Tutorial yang Tersedia
 
-
-{{< tutorial-card link="./style-table-cells/" title="Sesuaikan Latar Belakang, Border, dan Padding Sel Tabel dalam PDF dengan Aspose.Pdf untuk .NET" imgSrc="./style-table-cells/images/thumb.png" >}}
 ### [Tambahkan Daftar HTML yang Diurutkan ke PDF dengan Aspose.PDF .NET](./add-html-ordered-list-pdf-aspose-net/)
 Tutorial kode untuk Aspose.PDF Net
 
@@ -98,11 +90,3 @@ Tutorial kode untuk Aspose.PDF Net
 - [Unduh Aspose.PDF untuk Net](https://releases.aspose.com/pdf/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

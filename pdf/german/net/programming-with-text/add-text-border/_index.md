@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textrahmen in PDF-Datei hinzufügen
 
 ## Einführung
@@ -161,11 +155,3 @@ Absolut! Sie erhalten Unterstützung, indem Sie die [Aspose-Supportforum](https:
 
 ### Was ist, wenn ich eine vorläufige Lizenz benötige?
 Aspose bietet eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) Option für Entwickler, die die Bibliothek für eine begrenzte Zeit testen müssen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

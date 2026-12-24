@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Halaman Tertentu Dalam File PDF
 
 ## Perkenalan
@@ -60,7 +54,6 @@ Selanjutnya, kita akan membuka berkas PDF tersebut sehingga kita dapat memanipul
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 Kami menggunakan `Document` kelas dari Aspose.PDF untuk membuka file PDF. Pastikan untuk mengganti `"DeleteParticularPage.pdf"` dengan nama berkas PDF Anda yang sebenarnya. Kode ini membaca PDF dan mempersiapkannya untuk diedit.
 
 ## Langkah 3: Hapus Halaman Tertentu
@@ -71,7 +64,6 @@ Sekarang, bagian yang Anda tunggu-tunggu – menghapus halaman! Anda akan menent
 // Hapus halaman tertentu
 pdfDocument.Pages.Delete(2);
 ```
-
 
 Pada baris ini, `Delete` metode dipanggil pada `Pages` koleksi dari `pdfDocument`Kami menghapus halaman kedua dengan melewati `2` sebagai argumen. Anda dapat mengubahnya ke nomor halaman pilihan Anda. Dan begitu saja, halaman tersebut hilang!
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 Di sini, kami menyimpan PDF yang dimodifikasi dengan nama baru: `"DeleteParticularPage_out.pdf"`Dengan cara ini, Anda tidak akan menimpa PDF asli. Tentu saja, Anda bebas memilih nama atau jalur yang berbeda jika Anda suka.
 
 ## Langkah 5: Konfirmasikan Keberhasilan
@@ -95,7 +86,6 @@ Terakhir, kami akan menambahkan pesan singkat untuk memberi tahu kami bahwa semu
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 Baris ini mencetak pesan konfirmasi ke konsol. Pesan ini memberi tahu Anda bahwa halaman berhasil dihapus dan memberikan lokasi file PDF yang disimpan. Anggap saja ini sebagai tepukan kecil di punggung!
 
@@ -121,11 +111,3 @@ Anda dapat menggunakan uji coba gratis atau mengajukan permohonan [lisensi semen
 
 ### Bisakah saya mengembalikan halaman yang dihapus?
 Setelah halaman dihapus dan file disimpan, Anda tidak dapat memulihkannya. Pastikan Anda memiliki cadangan dokumen asli jika diperlukan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

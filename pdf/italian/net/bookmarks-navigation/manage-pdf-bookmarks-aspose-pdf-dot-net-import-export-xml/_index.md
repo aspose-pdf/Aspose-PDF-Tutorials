@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggia la gestione dei segnalibri PDF con Aspose.PDF .NET: importa ed esporta segnalibri XML
 
 Nel mondo della gestione dei documenti digitali, organizzare e accedere ai contenuti in modo efficiente è fondamentale per la produttività. Che siate sviluppatori che automatizzano sistemi o professionisti che necessitano di un rapido accesso alle sezioni dei documenti, la gestione dei segnalibri nei file PDF può migliorare significativamente l'efficienza. Questa guida completa vi guiderà nell'importazione e nell'esportazione dei segnalibri utilizzando Aspose.PDF per .NET, consentendo una gestione semplificata dei segnalibri con XML.
@@ -183,11 +176,3 @@ Pronti a migliorare i vostri documenti digitali? Provate a implementare queste s
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Con questa guida, ora sarai in grado di gestire i segnalibri PDF come un professionista. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

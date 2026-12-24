@@ -48,10 +48,6 @@ title: How to create empty PDF dictionary and edit PDF resources with Aspose.PDF
 url: /net/programming-with-document/how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create empty PDF dictionary and edit PDF resources with Aspose.PDF in C#
 
 If you need to **create empty PDF dictionary** and then **edit PDF resources** in a C# application, this guide shows you the exact steps. You’ll see a complete, runnable example that adds a custom graphics state to the first page of an existing PDF.
@@ -267,16 +263,9 @@ You now know how to **create empty PDF dictionary** objects and **edit PDF resou
 
 *Ready to explore more? Try adding a custom **ExtGState** to a content stream, or manipulate the **Font** dictionary to embed new fonts. Both follow the same pattern of creating an empty dictionary and editing PDF resources.*
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create custom graphics state in PDF using Aspose.Pdf](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [How to create empty graphics state in a PDF with C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

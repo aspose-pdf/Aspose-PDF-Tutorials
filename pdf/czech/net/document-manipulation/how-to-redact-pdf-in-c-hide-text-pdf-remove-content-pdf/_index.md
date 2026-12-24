@@ -24,10 +24,6 @@ title: Jak redigovat PDF v C# – Skrýt text v PDF a odstranit obsah PDF
 url: /cs/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak redigovat PDF v C# – Skrýt text PDF a odstranit obsah PDF
 
 Už jste se někdy zamysleli nad tím, **jak redigovat pdf** bez trávení hodin hraním si s nástroji třetích stran? Nejste v tom sami. V mnoha projektech s vysokými požadavky na soulad musíte skrýt text pdf, odstranit důvěrná data a přitom zachovat zbytek dokumentu nedotčený.  
@@ -221,8 +217,3 @@ Vyzkoušejte to na svých souborech, experimentujte s více obdélníky a možn�
 --- 
 
 ![příklad redigování pdf](redaction-example.png){: .align-center alt="příklad redigování pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

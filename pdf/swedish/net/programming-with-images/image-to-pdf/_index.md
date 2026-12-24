@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild till PDF
 
 ## Introduktion
@@ -181,11 +175,3 @@ Ja, du kan konfigurera inställningar, som upplösning och komprimering, för at
 
 ### Var kan jag få ytterligare stöd?
 Om du har några specifika frågor är du välkommen att besöka deras supportforum [här](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

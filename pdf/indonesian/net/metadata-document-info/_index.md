@@ -5,12 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Metadata PDF dan Informasi Dokumen untuk Aspose.PDF .NET
 
 Tutorial metadata dan informasi dokumen kami menunjukkan kepada Anda cara mengelola properti dokumen PDF menggunakan Aspose.PDF di .NET. Panduan praktis ini membahas cara mengakses dan memodifikasi metadata dokumen standar, membuat bidang metadata khusus, menerapkan metadata XMP, dan bekerja dengan kamus informasi dokumen. Setiap tutorial menyertakan contoh kode C# terperinci untuk memanipulasi metadata sesuai dengan standar PDF, membantu Anda membangun aplikasi yang mempertahankan atribusi dan klasifikasi dokumen yang tepat.
@@ -66,11 +60,3 @@ Pelajari cara mengatur metadata seperti penulis, judul, dan kata kunci dalam PDF
 - [Unduh Aspose.PDF untuk Net](https://releases.aspose.com/pdf/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

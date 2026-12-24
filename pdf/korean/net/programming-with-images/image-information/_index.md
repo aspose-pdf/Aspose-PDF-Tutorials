@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 이미지 정보
 
 ## 소개
@@ -150,7 +144,6 @@ else if (opDo != null)
 
 축하합니다! Aspose.PDF for .NET을 사용하여 PDF 파일에서 이미지 정보를 추출하는 방법에 대한 실제 예제를 만들었습니다. 이 기능은 보고, 데이터 추출 또는 사용자 지정 PDF 뷰어 등 다양한 애플리케이션에서 PDF 문서를 분석하거나 처리해야 하는 개발자에게 매우 유용할 수 있습니다. 
 
-
 ## 자주 묻는 질문
 
 ### Aspose.PDF 라이브러리란 무엇인가요?
@@ -167,11 +160,3 @@ Aspose.PDF 라이브러리는 .NET 애플리케이션에서 PDF 파일을 만들
 
 ### Aspose에 대한 지원은 어떻게 받을 수 있나요?
 지원 포럼에 접속할 수 있습니다 [여기](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

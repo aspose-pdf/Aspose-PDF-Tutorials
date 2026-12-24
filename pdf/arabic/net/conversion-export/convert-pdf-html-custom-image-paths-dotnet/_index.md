@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل ملفات PDF إلى HTML باستخدام مسارات الصور المخصصة في .NET
 
 ## تحويل ملفات PDF إلى HTML تفاعلية باستخدام Aspose.PDF لـ .NET
@@ -184,11 +177,3 @@ namespace PdfToHtmlConversion
 
 ## خاتمة
 في هذا البرنامج التعليمي، تعلمت كيفية تحويل ملفات PDF إلى HTML في .NET باستخدام Aspose.PDF مع تخصيص مسارات الصور. تُحسّن هذه الميزة دمج محتوى PDF في تطبيقات الويب من خلال ضمان إدارة فعالة للموارد وجودة العرض.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как преобразовать размер страницы PDF в формат A4 с помощью Aspose.PDF .NET
 
 ## Введение
@@ -141,11 +134,3 @@ pdfDocument.Save(updatedFilePath);
 - [Бесплатный пробный доступ](https://releases.aspose.com/pdf/net/)
 - [Приобретение временной лицензии](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

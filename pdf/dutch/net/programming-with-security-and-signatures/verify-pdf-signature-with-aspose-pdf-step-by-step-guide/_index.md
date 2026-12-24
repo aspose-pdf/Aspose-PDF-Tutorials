@@ -22,10 +22,6 @@ title: PDF-handtekening verifiëren met Aspose.Pdf – Stapsgewijze handleiding
 url: /nl/net/programming-with-security-and-signatures/verify-pdf-signature-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF‑handtekening verifiëren – Complete programmeertutorial
 
 Heb je ooit **een PDF‑handtekening moeten verifiëren** maar wist je niet welke API‑aanroep je precies vertelt of de handtekening nog betrouwbaar is? Je bent niet de enige. In veel bedrijfsprocessen is een ondertekende PDF de laatste stap, en een gebroken handtekening kan het hele proces stilleggen.  
@@ -256,8 +252,3 @@ We hebben zojuist **PDF‑handtekeningintegriteit geverifieerd** met Aspose.Pdf 
 Met deze kennis kun je handtekeningverificatie inbouwen in geautomatiseerde document‑workflows, compliance‑pijplijnen, of elke C#‑applicatie die PDF‑bestanden moet vertrouwen. Als volgende stap kun je **hoe je handtekening‑timestamps valideert**, integreren met een PKI‑service, of Aspose vervangen door een open‑source alternatief als licenties een zorg zijn.
 
 Heb je vragen over randgevallen, of wil je zien hoe je **digitale pdf‑handtekening valideert** in een web‑API? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

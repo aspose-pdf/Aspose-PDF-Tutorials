@@ -61,10 +61,6 @@ title: วิธีเพิ่มแท็กการเข้าถึงใ�
 url: /th/net/programming-with-tagged-pdf/how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มแท็กการเข้าถึงให้กับ PDF ด้วย Aspose.PDF
 
 หากคุณต้องการ **เพิ่มแท็กการเข้าถึงให้กับไฟล์ PDF** คำแนะนำนี้จะแสดงวิธีแก้ไขแบบครบวงจรด้วย Aspose.PDF for .NET ไม่ว่าคุณจะกำลังเตรียมเอกสารทางกฎหมาย, e‑book หรือรายงานที่ต้องเป็นไปตามมาตรฐาน PDF/UA คุณจะได้เรียนรู้วิธีสร้าง PDF ที่มีแท็กซึ่งเครื่องอ่านหน้าจอสามารถตีความได้
@@ -259,8 +255,3 @@ namespace PdfTagger
 - [สร้าง PDF ที่มีแท็กด้วย Aspose.PDF for .NET: คู่มือครบถ้วนเพื่อเพิ่มการเข้าถึงและโครงสร้างเอกสาร](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [สร้างและจัดการ PDF ที่มีแท็กด้วย Aspose.PDF for .NET: เพิ่มการเข้าถึงและ SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: การเพิ่มการเข้าถึง PDF ผ่านการแท็ก](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

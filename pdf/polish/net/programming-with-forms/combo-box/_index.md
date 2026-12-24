@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pole kombi
 
 ## Wstęp
@@ -131,11 +125,3 @@ Tak, zamiast tworzyć nowy dokument, możesz załadować istniejący plik PDF i 
 
 ### Czy potrzebuję licencji, aby używać Aspose.PDF na platformie .NET?
 Chociaż Aspose.PDF dla .NET oferuje bezpłatną wersję próbną, do pełnej funkcjonalności potrzebna będzie ważna licencja. Możesz uzyskać [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) aby przetestować wszystkie funkcje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

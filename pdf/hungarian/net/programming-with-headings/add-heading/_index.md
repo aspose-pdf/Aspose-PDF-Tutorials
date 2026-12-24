@@ -74,23 +74,11 @@ og_description: Tanulja meg, hogyan hozhat létre PDF-et, állíthatja be a nyel
 og_image_alt: Útmutató, amely bemutatja, hogyan adjon hozzá fejlécet, állítson be nyelvet és címet egy PDF-ben az Aspose.PDF for .NET használatával
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fejléc, nyelv és cím hozzáadása PDF-hez az Aspose.PDF for .NET használatával
 Ez a bemutató végigvezeti Önt egy új PDF dokumentum létrehozásán az Aspose.PDF for .NET segítségével, alapértelmezett nyelv és dokumentumcím hozzárendelésén, valamint egy szint‑1 fejléc beszúrásán. Megmutatja, hogyan kell a Document, ITaggedContent, StructureElement és HeaderElement osztályokkal dolgozni, hogy megfelelően címkézett PDF-et állítsunk elő, amely alkalmas a hozzáférhetőségi eszközök számára.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -131,12 +119,3 @@ A: `SetTitle` a megadott karakterláncot a PDF dokumentum metaadat címmezőjéb
 
 **Q: Mi történik, ha kihagyom a `rootElement.AppendChild(header)` hívást?**  
 A: A fejléc elem nem kerül hozzáadásra a logikai struktúrafához, ezért nem jelenik meg a PDF kimenetben, és a hozzáférhetőségi eszközök sem ismerik fel fejlécnek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

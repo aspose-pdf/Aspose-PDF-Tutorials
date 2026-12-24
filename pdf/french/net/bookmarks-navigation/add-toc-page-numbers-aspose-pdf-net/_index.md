@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter une table des matières avec des numéros de page dans un PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -167,12 +160,3 @@ Oui, Aspose.PDF pour .NET fonctionne bien dans les environnements Web comme ASP.
 - **Forum d'assistance**: [Rejoignez la communauté Aspose](https://forum.aspose.com/c/pdf/10)
 
 Nous espérons que ce guide vous aura aidé à améliorer vos capacités de gestion de documents PDF. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

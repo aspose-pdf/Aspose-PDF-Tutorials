@@ -75,11 +75,6 @@ url: /hi/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java का उपयोग करके PDF में बुकमार्क कैसे हटाएँ
 
 ## परिचय
@@ -246,15 +241,7 @@ A: विस्तृत API रेफ़रेंस और अतिरिक�
 **परीक्षित संस्करण:** Aspose.PDF for Java 25.3  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 - [Aspose.PDF के साथ PDF बुकमार्क जावा पुनः प्राप्त करें – पूर्ण गाइड](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Aspose.PDF for Java का उपयोग करके PDF बुकमार्क बनाना और नेविगेशन प्रबंधित करना](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Aspose.PDF for Java API का उपयोग करके PDF बुकमार्क अपडेट करना: स्टेप‑बाय‑स्टेप गाइड](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

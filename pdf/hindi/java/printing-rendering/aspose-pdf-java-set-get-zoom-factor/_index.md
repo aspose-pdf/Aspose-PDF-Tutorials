@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java: उन्नत दस्तावेज़ प्रस्तुति के लिए PDF ज़ूम स्तर कैसे सेट करें और प्राप्त करें
 
 ## परिचय
@@ -185,11 +180,3 @@ A4: आप निःशुल्क परीक्षण के साथ श�
 - **Aspose.PDF डाउनलोड करें**: नवीनतम संस्करण प्राप्त करें [एस्पोज रिलीज](https://releases.aspose.com/pdf/java/).
 - **खरीदें और निःशुल्क परीक्षण करें**: परीक्षण के साथ शुरू करें या लाइसेंस खरीदें [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy).
 - **सहायता**: चर्चा में शामिल हों और सहायता प्राप्त करें [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

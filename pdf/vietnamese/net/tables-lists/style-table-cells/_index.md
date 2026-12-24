@@ -80,23 +80,11 @@ og_description: Định dạng nhanh các ô bảng trong PDF với màu sắc, 
 og_image_alt: Hướng dẫn cách tạo kiểu màu nền, viền và khoảng đệm của các ô bảng trong PDF bằng Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh nền, viền và khoảng đệm của ô bảng trong PDF bằng Aspose.Pdf
 Trong hướng dẫn này, bạn sẽ thấy cách tạo tài liệu PDF, thêm bảng hai cột, và kiểm soát chính xác giao diện của mỗi ô. Bằng cách đặt màu nền, xác định viền và điều chỉnh khoảng đệm, bạn có thể làm cho dữ liệu bảng nổi bật và trông chuyên nghiệp. Ví dụ sử dụng các lớp Aspose.Pdf Document và Table để minh họa mỗi tùy chọn tạo kiểu.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -134,12 +122,3 @@ A: Có, tạo một `BorderInfo` với `BorderSide` cụ thể (ví dụ, `new B
 
 **Q: Làm thế nào để thêm hàng thứ ba vào bảng sau đoạn mã đã hiển thị?**  
 A: Khởi tạo một `Row` mới bằng `Row newRow = dataTable.Rows.Add();` và sau đó thêm các ô vào `newRow.Cells` giống như các hàng trước.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

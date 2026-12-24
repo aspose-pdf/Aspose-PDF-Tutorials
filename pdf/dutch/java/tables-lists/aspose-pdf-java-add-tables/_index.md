@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java onder de knie krijgen: tabellen toevoegen en aanpassen in PDF-documenten
 
 ## Invoering
@@ -195,11 +190,3 @@ A: Gebruik API's om gegevens rechtstreeks vanuit databases of spreadsheets naar 
 
 **V: Is er een manier om de tabelgeneratie in batchprocessen te automatiseren?**
 A: Ja, u kunt deze taken scripten en automatiseren met behulp van Aspose.PDF Java-bibliotheken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

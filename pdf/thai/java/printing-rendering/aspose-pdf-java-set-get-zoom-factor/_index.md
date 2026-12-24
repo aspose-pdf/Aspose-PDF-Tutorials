@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java: วิธีตั้งค่าและรับระดับการซูม PDF เพื่อการนำเสนอเอกสารขั้นสูง
 
 ## การแนะนำ
@@ -185,11 +180,3 @@ A4: คุณสามารถเริ่มต้นด้วยการท�
 - **ดาวน์โหลด Aspose.PDF**: รับเวอร์ชันล่าสุดได้จาก [การเปิดตัว Aspose](https://releases-aspose.com/pdf/java/).
 - **สั่งซื้อและทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้หรือซื้อใบอนุญาตผ่าน [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).
 - **สนับสนุน**:เข้าร่วมการสนทนาและรับความช่วยเหลือได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

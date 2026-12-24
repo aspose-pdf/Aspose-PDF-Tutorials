@@ -23,10 +23,6 @@ title: Comment rendre un PDF en C# – Guide complet du PNG, du HTML et du filig
 url: /fr/net/printing-rendering/how-to-render-pdf-in-c-complete-guide-to-png-html-stamping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment rendre un PDF en C# – Guide complet pour PNG, HTML & le tamponnage
 
 Vous vous êtes déjà demandé **comment rendre un PDF** dans une application .NET sans perdre le moindre glyphe ? Peut‑être avez‑vous essayé un `PdfRenderer` rapide pour découvrir des caractères manquants, ou vous avez besoin d’un PNG net pour une vignette mais le rendu apparaît criblé. D’après mon expérience, la bonne combinaison d’options de rendu et de gestion des polices fait la différence entre un aperçu cassé et une image pixel‑perfect.  
@@ -270,8 +266,3 @@ R : Légèrement, car Aspose parcourt chaque flux de police. Le compromis vaut
 R : Absolument. Il suffit d’itérer sur `sourcePdf.Pages` et d’appeler `pngDevice.Process(page, $"page{page.Number}.png")`. N’oubliez pas de libérer chaque `Document` si vous les ouvrez séparément.
 
 **Q : Que faire si
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

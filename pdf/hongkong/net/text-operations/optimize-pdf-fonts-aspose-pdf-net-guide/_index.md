@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 綜合教學：使用 Aspose.PDF .NET 優化 PDF 字體
 ## 介紹
 管理 PDF 中的字體對於減少文件大小和提高效率至關重要。本指南重點介紹如何使用 Aspose.PDF .NET 刪除不必要的字體，並以 Arial Bold 等專業字體取代它們。
@@ -139,11 +132,3 @@ doc.Save(outputDir);
 - [免費試用](https://releases.aspose.com/pdf/net/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

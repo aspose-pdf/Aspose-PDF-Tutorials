@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan jelöljünk ki egy rádiógombot PDF-ben az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -133,11 +126,3 @@ V5: Bár nincsenek szigorú korlátok, a teljesítmény csökkenhet nagyon nagy 
 - **Ingyenes próbaverzió**: Próbálja ki az elérhető ingyenes próbaverzióval [itt](https://releases.aspose.com/pdf/net/).
 - **Ideiglenes engedély**Fejlesztési célú kérés a következő címen: [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/).
 - **Támogatási fórum**: Csatlakozz a beszélgetésekhez, vagy kérj segítséget a [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

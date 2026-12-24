@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie wyszukiwania tekstu w plikach PDF za pomocą wyrażeń regularnych przy użyciu Aspose.PDF .NET
 
 **Wstęp**
@@ -185,11 +178,3 @@ Następne kroki mogą obejmować eksplorację bardziej zaawansowanych funkcji As
 - **Wsparcie:** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ten kompleksowy przewodnik powinien wyposażyć Cię w wiedzę, jak zintegrować wyszukiwania tekstowe oparte na wyrażeniach regularnych w zadaniach przetwarzania PDF przy użyciu Aspose.PDF dla .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

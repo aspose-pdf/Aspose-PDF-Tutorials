@@ -74,11 +74,6 @@ url: /ko/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java를 사용하여 PDF 양식 데이터를 FDF로 내보내기
 
 ## 소개
@@ -238,12 +233,3 @@ A: 예 — Aspose.PDF는 체크된 상태와 체크되지 않은 상태를 모�
 - [Aspose.PDF를 사용한 Java PDF 양식 필드 수정: 종합 가이드](/pdf/java/forms-annotations/aspose-pdf-java-modify-form-fields/)
 - [Aspose.PDF for Java를 사용한 PDF 양식 필드에 사용자 정의 글꼴 설정 방법](/pdf/java/forms-annotations/aspose-pdf-java-custom-font-pdf-forms/)
 - [Aspose PDF Java 튜토리얼: PDF에 포함된 파일 접근 및 관리](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

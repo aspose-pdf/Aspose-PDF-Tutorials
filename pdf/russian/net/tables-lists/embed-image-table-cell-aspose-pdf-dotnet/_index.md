@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как встроить изображение в ячейку таблицы с помощью Aspose.PDF для .NET: практическое руководство
 
 ## Введение
@@ -199,11 +192,3 @@ A5: Конечно! Настройте стили и толщину границ
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/pdf/10)
 
 Начните свое путешествие по пути освоения работы с PDF-файлами с помощью Aspose.PDF и выведите свои приложения на новый уровень!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

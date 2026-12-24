@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить метаданные XMP
 
 ## Введение
@@ -155,11 +149,3 @@ else
 
 ### Можно ли использовать Aspose.PDF для .NET для пакетного извлечения метаданных PDF-файлов?
 Да, Aspose.PDF для .NET поддерживает пакетную обработку, что позволяет обрабатывать несколько PDF-файлов в цикле и извлекать метаданные из каждого файла.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

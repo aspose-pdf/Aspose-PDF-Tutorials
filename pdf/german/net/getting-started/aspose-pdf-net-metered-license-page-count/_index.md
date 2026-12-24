@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET beherrschen: Anwenden einer gemessenen Lizenz und Abrufen der PDF-Seitenanzahl
 
 ## Einführung
@@ -179,11 +172,3 @@ Sind Sie bereit für die Implementierung dieser Lösungen? Experimentieren Sie n
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Dieses Tutorial bietet Entwicklern, die die Funktionen von Aspose.PDF in ihren .NET-Anwendungen nutzen möchten, eine umfassende Anleitung. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

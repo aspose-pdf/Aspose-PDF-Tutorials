@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod PostScriptu do PDF souborů
-
 
 dnešní digitální době je schopnost převádět různé formáty souborů nezbytná. PostScript, jazyk pro popis stránek, se široce používá v tiskařském a grafickém průmyslu. Pokud jde však o sdílení nebo archivaci dokumentů, PDF je formát, který je nejvhodnější. V tomto podrobném návodu vás provedeme procesem převodu souborů PostScript do PDF pomocí Aspose.PDF pro Javu. 
 
@@ -92,11 +85,3 @@ Převod souborů PostScript do PDF je s Aspose.PDF pro Javu jednoduchý. Dodržo
 Nyní, když jste se naučili, jak tuto konverzi provést, můžete zefektivnit procesy správy dokumentů a zajistit, aby byl váš obsah přístupný širšímu publiku.
 
 Pro více informací a přístup k dokumentaci k souboru Aspose.PDF pro Javu navštivte [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

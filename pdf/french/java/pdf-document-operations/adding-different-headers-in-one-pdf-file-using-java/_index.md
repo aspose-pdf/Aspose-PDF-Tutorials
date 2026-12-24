@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajout de différents en-têtes dans un fichier PDF à l'aide de Java
-
 
 ## Introduction à l'ajout de différents en-têtes dans un fichier PDF à l'aide de Java
 
@@ -118,11 +111,3 @@ Oui, Aspose.PDF pour Java nécessite une licence valide pour être utilisé en p
 ### Où puis-je trouver plus d'exemples et de documentation pour Aspose.PDF pour Java ?
 
 Vous pouvez explorer la documentation complète et les exemples sur [Références de l'API Aspose.PDF pour Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

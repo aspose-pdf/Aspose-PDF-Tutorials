@@ -5,24 +5,12 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF biztonsági és jogosultsági oktatóanyagok az Aspose.PDF .NET fájlhoz
 
 Biztonsági és jogosultságokkal foglalkozó oktatóanyagaink bemutatják, hogyan védheti a PDF dokumentumokat az Aspose.PDF for .NET segítségével. Ezek a lépésről lépésre szóló útmutatók megtanítják, hogyan valósíthat meg jelszóvédelmet, alkalmazhat digitális aláírásokat, konfigurálhatja a dokumentumengedélyeket, kitakarhatja a bizalmas tartalmat, és programozottan szabályozhatja a PDF-fájlokhoz való hozzáférést. Minden oktatóanyag teljes C# kódpéldákat tartalmaz a gyakori biztonsági forgatókönyvekhez, segítve olyan alkalmazások létrehozásában, amelyek megőrzik a dokumentumok titkosságát és integritását.
 
 ## Elérhető oktatóanyagok
 
-
-{{< tutorial-card link="./encrypt-pdf-form-filling/" title="PDF titkosítása, hogy csak űrlapkitöltés legyen engedélyezve az Aspose.Pdf for .NET használatával" imgSrc="./encrypt-pdf-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-form-filling/" title="PDF titkosítása kizárólag űrlapkitöltéshez AES‑256‑al az Aspose.Pdf for .NET használatával" imgSrc="./encrypt-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-pdf-no-print/" title="PDF titkosítása nyomtatás tiltásával az Aspose.PDF for .NET használatával" imgSrc="./encrypt-pdf-no-print/images/thumb.png" >}}
 ### [PDF jelszavak módosítása az Aspose.PDF for .NET segítségével](./change-pdf-password-aspose-pdf-net-guide/)
 Kód oktatóanyag az Aspose.PDF Nethez
 
@@ -59,7 +47,6 @@ Ismerje meg, hogyan állíthatja be és kezelheti a PDF-engedélyeket az Aspose.
 ### [Lejárati dátum beállítása PDF fájlokban az Aspose.PDF for .NET használatával (C# oktatóanyag)](./set-pdf-expiry-date-aspose-dotnet/)
 Tanuld meg, hogyan állíthatsz be lejárati dátumot egy PDF-ben az Aspose.PDF for .NET segítségével C#-ban. Ez az oktatóanyag részletes kódpéldákkal ismerteti a telepítést, a konfigurációt és a megvalósítást.
 
-
 ### [PDF aláírás és ellenőrzés mesterfokon .NET-ben az Aspose.PDF használatával: Átfogó útmutató](./master-pdf-signing-verification-net-aspose-pdf/)
 Ismerje meg, hogyan valósíthat meg biztonságos digitális aláírásokat és ellenőrzéseket PDF-ekhez .NET-ben az Aspose.PDF segítségével. Sajátítsa el a dokumentum-munkafolyamatok aláírását, ellenőrzését és optimalizálását.
 
@@ -75,7 +62,6 @@ Ismerje meg, hogyan oldhatja fel és dekódolhatja vissza a védett PDF-fájloka
 ### [PDF jelszavak ellenőrzése az Aspose.PDF .NET segítségével: Lépésről lépésre útmutató a biztonsághoz és az engedélyekhez](./verify-pdf-passwords-aspose-dot-net-guide/)
 Tanulja meg, hogyan ellenőrizheti PDF-jelszavait az Aspose.PDF for .NET segítségével C#-ban. Ez az átfogó útmutató leegyszerűsíti a dokumentumok biztonságát és a hozzáférés-vezérlést.
 
-
 ## További források
 
 - [Aspose.PDF a hálózati dokumentációhoz](https://docs.aspose.com/pdf/net/)
@@ -83,11 +69,3 @@ Tanulja meg, hogyan ellenőrizheti PDF-jelszavait az Aspose.PDF for .NET segíts
 - [Aspose.PDF letöltése netre](https://releases.aspose.com/pdf/net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

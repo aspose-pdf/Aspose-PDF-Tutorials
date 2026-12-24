@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle Anmerkungen von der Seite löschen
 
 ## Einführung
@@ -113,11 +107,3 @@ Sie können die Bibliothek zwar ohne Lizenz verwenden, aber durch die Anwendung 
 
 ### Kann ich bestimmte Arten von Anmerkungen selektiv entfernen?
 Ja, Aspose.PDF ermöglicht Ihnen, bei Bedarf bestimmte Anmerkungstypen zu filtern und zu entfernen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

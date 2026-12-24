@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo extraer información de páginas PDF y renderizar imágenes usando Aspose.PDF para .NET
 
 ## Introducción
@@ -243,12 +236,3 @@ R: Sí, puede especificar el rango de páginas al cargar el documento e iterar a
 
 **P: ¿Qué formatos de imagen admite Aspose.PDF para .NET?**
 R: Se admiten formatos comunes como PNG, JPEG, BMP y TIFF. Consulta la documentación oficial para obtener una lista completa.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

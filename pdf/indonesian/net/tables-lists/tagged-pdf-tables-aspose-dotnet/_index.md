@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat Tabel PDF Berlabel dengan Aspose.PDF untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -202,11 +195,3 @@ tableElement.Summary = "This table provides an overview of data across four colu
 
 ## Kesimpulan
 Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat tabel PDF yang diberi tag menggunakan Aspose.PDF untuk .NET. Teknik ini memastikan dokumen Anda dapat diakses dan terstruktur secara efektif. Terus jelajahi fitur-fitur Aspose.PDF untuk meningkatkan kemampuan pemrosesan dokumen Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

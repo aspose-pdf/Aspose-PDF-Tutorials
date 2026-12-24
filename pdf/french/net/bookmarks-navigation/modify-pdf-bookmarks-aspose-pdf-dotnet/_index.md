@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment modifier les signets PDF avec Aspose.PDF pour .NET : Guide du développeur
 
 ## Introduction
@@ -188,11 +181,3 @@ Prêt à passer à l'étape suivante ? Mettez en œuvre ces solutions dans vos 
 - **Forum d'assistance :** [Rejoignez la communauté](https://forum.aspose.com/c/pdf/10)
 
 Grâce à ces outils et connaissances, vous êtes parfaitement équipé pour gérer vos PDF plus efficacement. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

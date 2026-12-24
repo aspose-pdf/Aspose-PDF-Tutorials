@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment détecter les couleurs des pages PDF avec Aspose.PDF pour .NET : guide complet
 
 ## Introduction
@@ -175,11 +168,3 @@ Dans ce tutoriel, vous avez appris à déterminer la couleur de page des PDF ave
 - **Essai gratuit**: [Essai gratuit d'Aspose PDF](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

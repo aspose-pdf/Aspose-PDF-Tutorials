@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Onzichtbare annotatie in PDF-bestand
 
 ## Invoering
@@ -124,11 +118,3 @@ Herhaal het annotatieproces voor elke annotatie die u wilt toevoegen. Elke annot
 
 ### Wat als mijn PDF-document meerdere pagina's heeft?  
 U kunt het paginanummer opgeven bij het maken van de annotatie door de `doc.Pages[1]` naar de gewenste pagina-index.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

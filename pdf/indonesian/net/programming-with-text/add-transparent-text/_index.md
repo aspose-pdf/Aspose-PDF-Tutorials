@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Teks Transparan Dalam File PDF
 
 ## Perkenalan
@@ -163,11 +157,3 @@ Cukup ubah nilai RGB di `FromArgb` metode untuk mengatur warna yang Anda suka.
 
 ### Bisakah saya menambahkan beberapa fragmen teks transparan?  
 Tentu saja! Anda dapat membuat dan menambahkan beberapa `TextFragment` contoh dengan tingkat transparansi dan konten teks yang berbeda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -80,23 +80,11 @@ og_description: Lernen Sie, ein PDF zu erstellen, dessen Sprache und Titel festz
 og_image_alt: Leitfaden, der zeigt, wie man mit Aspose.PDF for .NET einer PDF‑Datei eine Überschrift, Sprache und Titel hinzufügt
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Überschrift, Sprache und Titel zu einem PDF hinzufügen mit Aspose.PDF
 Dieses Tutorial führt Sie Schritt für Schritt durch das Erstellen eines neuen PDF‑Dokuments mit Aspose.PDF for .NET, das Zuweisen einer Standardsprache und eines Dokumenttitels sowie das Einfügen einer Überschrift der Ebene 1. Sie sehen, wie Sie mit den Klassen Document, ITaggedContent, StructureElement und HeaderElement arbeiten, um ein korrekt getaggtes PDF zu erzeugen, das für Hilfsmittel zur Barrierefreiheit geeignet ist.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -137,12 +125,3 @@ A: `SetTitle` schreibt die übergebene Zeichenkette in das Titel‑Metadatenfeld
 
 **Q: Was passiert, wenn ich `rootElement.AppendChild(header)` weglasse?**  
 A: Das Überschrift‑Element wird nicht zum logischen Strukturbaum hinzugefügt, sodass es nicht im PDF‑Ausgabe erscheint und von Hilfsmitteln zur Barrierefreiheit nicht als Überschrift erkannt wird.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

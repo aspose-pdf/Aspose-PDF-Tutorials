@@ -49,10 +49,6 @@ title: Maak handtekeningopties in C# – volledige gids voor digitale onderteken
 url: /nl/net/programming-with-security-and-signatures/create-signature-options-in-c-full-guide-to-digital-signing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak handtekeningopties in C# – volledige gids voor digitale ondertekening
 
 Maak handtekeningopties in C# om een digitale‑handtekening‑workflow te configureren. Deze tutorial laat zien hoe je een digitale handtekening toepast, een aangepaste hash‑functie implementeert en een document ondertekent met de `SignatureOptions`‑klasse. Als je ooit een PDF, XML of een willekeurige binaire payload vanuit een .NET‑applicatie moest ondertekenen, bieden de onderstaande stappen een kant‑en‑klaar werkende oplossing.
@@ -305,8 +301,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe PDF-handtekeningtaal wijzigen met Aspose.PDF voor .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

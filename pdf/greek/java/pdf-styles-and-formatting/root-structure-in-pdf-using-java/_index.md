@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δομή ρίζας σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή
 
@@ -102,11 +95,3 @@ pdfDocument.save("output.pdf");
 ### Μπορώ να μετατρέψω ένα έγγραφο PDF σε άλλες μορφές όπως Word ή Excel με το Aspose.PDF για Java;
 
 Ναι, το Aspose.PDF για Java υποστηρίζει τη μετατροπή εγγράφων PDF σε διάφορες μορφές, συμπεριλαμβανομένων των Word και Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 从 PDF 中提取图像信息
 
 ## 介绍
@@ -163,13 +156,3 @@ Aspose.PDF 支持提取元数据和尺寸，无论嵌入的图像格式如何（
 
 ## 资源
 - **文档**：可以在以下位置找到综合指南和 API 参考 [Aspose.PDF for .NET 文档](https://docs.aspose.com/pdf/net/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

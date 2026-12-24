@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hyperlinks toevoegen in PDF's met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -179,11 +172,3 @@ A: Hoewel het programma krachtig is, moet u rekening houden met licentiekosten v
 - **Ondersteuningsforum**: [Aspose PDF-ondersteuning](https://forum.aspose.com/c/pdf/10)
 
 Verken deze bronnen om uw begrip te verdiepen en het volledige potentieel van Aspose.PDF voor .NET te benutten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

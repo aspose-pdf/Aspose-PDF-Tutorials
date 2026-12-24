@@ -21,10 +21,6 @@ title: Transparantie toevoegen aan PDF met Aspose PDF in C# – Stapsgewijze han
 url: /nl/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transparantie toevoegen aan PDF met Aspose PDF in C# – Complete Tutorial
 
 Heb je je ooit afgevraagd **hoe je transparantie aan PDF**‑bestanden kunt toevoegen zonder te worstelen met low‑level PDF‑syntaxis? Je bent niet de enige. Veel ontwikkelaars hebben een snelle manier nodig om vormen of tekst half‑transparant te maken — denk aan watermerken, overlay‑graphics of subtiele UI‑hints binnen een document.  
@@ -241,8 +237,3 @@ Het openen van `ExtGStateAdded.pdf` toont een blauwe rechthoek op (100, 500) m
 
 ### Werkt dit met oudere PDF‑viewers?
 De meeste moderne viewers (Adobe Reader, Foxit, Chrome) ondersteunen de basis `ca`/`CA`‑opacity‑sleutels. Zeer oude readers kunnen ze negeren en de vorm volledig ondoorzichtig renderen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Lägg till Bates‑nummerering i PDF med C# – Komplett steg‑för‑st
 url: /sv/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till Bates‑numrering i PDF med C# – Komplett steg‑för‑steg‑guide
 
 Har du någonsin behövt **lägga till Bates‑numrering** i en PDF men inte vetat var du ska börja i C#? Du är inte ensam. I många juridiska, medicinska eller arkiveringsarbetsflöden är det ett måste att stämpla varje sida med en unik identifierare, och att göra det programatiskt sparar oändligt mycket manuellt arbete.
@@ -206,8 +202,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Lägg till sidnummer i PDF med C# – Full steg‑för‑steg‑guide](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [Hur du lägger till och anpassar sidnummer i PDF‑er med Aspose.PDF för .NET | Dokumentmanipuleringsguide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Lägg till bilder & sidnummer i PDF‑er med Aspose.PDF för .NET: En komplett guide](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में फ्लोटिंग बॉक्स सामग्री के लिए पाठ संरेखण
 
 ## परिचय
@@ -140,11 +134,3 @@ Aspose.PDF निःशुल्क परीक्षण प्रदान क
 
 ### मैं Aspose.PDF के बारे में अधिक जानकारी कहां पा सकता हूं?  
 विस्तृत दस्तावेज यहां पाया जा सकता है [यहाँ](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

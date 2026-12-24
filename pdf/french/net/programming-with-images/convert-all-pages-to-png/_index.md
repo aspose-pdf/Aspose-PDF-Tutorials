@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir toutes les pages en PNG
 
 ## Introduction
@@ -153,11 +147,3 @@ Vous pouvez choisir n'importe quelle résolution, mais gardez à l'esprit que de
 
 ### Où puis-je trouver plus de documents et de ressources pour utiliser Aspose.PDF ?
 Vous pouvez accéder à une documentation complète et au support communautaire [ici](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

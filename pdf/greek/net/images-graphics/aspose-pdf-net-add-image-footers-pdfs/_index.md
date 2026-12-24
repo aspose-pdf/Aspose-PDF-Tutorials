@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε υποσέλιδα εικόνας σε PDF χρησιμοποιώντας το Aspose.PDF .NET σε C#
 
 ## Εισαγωγή
@@ -171,12 +164,3 @@ fileStamp.Close();
 - **Φόρουμ Υποστήριξης**: [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Ελπίζουμε να βρήκατε αυτό το σεμινάριο χρήσιμο. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

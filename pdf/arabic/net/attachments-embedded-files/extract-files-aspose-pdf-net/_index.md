@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # استخراج الملفات من محفظة PDF باستخدام Aspose.PDF لـ .NET
 ## مقدمة
 هل تواجه صعوبة في استخراج الملفات المضمنة في ملفات PDF؟ سواءً كانت فواتير أو صورًا أو مستندات مخزنة داخل ملفات PDF، فقد تكون إدارتها مُرهقةً دون الأدوات المناسبة. سيُرشدك هذا الدليل الشامل إلى كيفية استخراج هذه الملفات بكفاءة باستخدام Aspose.PDF for .NET، وهي مكتبة فعّالة تُبسّط العمل مع ملفات PDF بلغة C#. باستخدام إمكانيات Aspose.PDF، ستُبسّط سير عملك وتوفر وقتًا ثمينًا.
@@ -149,12 +142,3 @@ foreach (FileSpecification fileSpecification in embeddedFiles)
 - **منتدى الدعم:** [دعم Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 مع هذا الدليل، أنت جاهز تمامًا لاستخدام Aspose.PDF لـ .NET وتبسيط مهام معالجة مستنداتك. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

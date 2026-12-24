@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak eksportować zakładki PDF do XML za pomocą Aspose.PDF .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -175,11 +168,3 @@ Następne kroki obejmują eksperymentowanie z różnymi metodami dostępnymi w A
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, powinieneś być teraz wyposażony w możliwość efektywnego eksportowania zakładek PDF do XML przy użyciu Aspose.PDF dla .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

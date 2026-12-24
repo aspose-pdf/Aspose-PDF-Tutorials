@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamische XFA naar Acro-formulier
 
 ## Invoering
@@ -115,11 +109,3 @@ U kunt uitgebreide documentatie vinden [hier](https://reference.aspose.com/pdf/n
 
 ### Wat als ik problemen tegenkom?
 U kunt ondersteuning zoeken bij de Aspose-community [hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

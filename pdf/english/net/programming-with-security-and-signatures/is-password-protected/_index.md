@@ -7,12 +7,6 @@ weight: 90
 url: /net/programming-with-security-and-signatures/is-password-protected/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Is Password Protected
 
 ## Introduction
@@ -124,11 +118,3 @@ You can purchase a license for Aspose.PDF for .NET from [here](https://purchase.
 
 ### What if I need a temporary license?
 Aspose offers a temporary license that you can request [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

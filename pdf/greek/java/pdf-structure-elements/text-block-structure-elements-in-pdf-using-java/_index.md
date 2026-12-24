@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στοιχεία Δομής Μπλοκ Κειμένου σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στα στοιχεία δομής μπλοκ κειμένου σε PDF χρησιμοποιώντας Java
 
@@ -94,11 +87,3 @@ for (com.aspose.pdf.Page page : pdfDocument.getPages()) {
 ### Πού μπορώ να βρω περισσότερους πόρους και τεκμηρίωση για το Aspose.PDF για Java;
 
 Μπορείτε να αποκτήσετε πρόσβαση σε ολοκληρωμένη τεκμηρίωση και πόρους για το Aspose.PDF για Java στη διεύθυνση [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

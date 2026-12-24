@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown para PDF
 
 ## Introdução
@@ -94,12 +88,3 @@ Sim, você pode obter suporte da comunidade Aspose [aqui](https://forum.aspose.c
 
 ### Como obtenho uma licença temporária para o Aspose.PDF?
 Você pode solicitar uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

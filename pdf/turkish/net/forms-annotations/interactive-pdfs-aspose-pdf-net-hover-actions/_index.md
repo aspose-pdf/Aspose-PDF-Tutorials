@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET ile Etkileşimli PDF'ler Oluşturma: Gelişmiş Etkileşim için Hover Eylemlerini Uygulama
 
 ## giriiş
@@ -199,11 +192,3 @@ Daha derinlere dalmaya hazır mısınız? Bu fikirleri projelerinize uygulayın 
 
 3. **PDF'lere etkileşim eklerken karşılaşılan yaygın sorunlar nelerdir?**
    - Yaygın sorunlar arasında öğelerin yanlış konumlandırılması veya yanlış yapılandırılmış özellikler nedeniyle tetiklenmeyen eylemler yer alır. Tüm koordinatların ve ayarların belge düzeninize göre doğrulandığından emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

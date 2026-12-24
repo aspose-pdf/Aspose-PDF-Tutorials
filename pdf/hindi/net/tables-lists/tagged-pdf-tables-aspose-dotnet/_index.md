@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ टैग की गई PDF तालिकाएँ बनाना: एक व्यापक मार्गदर्शिका
 
 ## परिचय
@@ -202,11 +195,3 @@ tableElement.Summary = "This table provides an overview of data across four colu
 
 ## निष्कर्ष
 इस गाइड का पालन करके, आपने सीखा है कि .NET के लिए Aspose.PDF का उपयोग करके टैग की गई PDF तालिकाएँ कैसे बनाई जाती हैं। ये तकनीकें सुनिश्चित करती हैं कि आपके दस्तावेज़ सुलभ और प्रभावी ढंग से संरचित हों। अपनी दस्तावेज़ प्रसंस्करण क्षमताओं को बढ़ाने के लिए Aspose.PDF सुविधाओं का अन्वेषण करना जारी रखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

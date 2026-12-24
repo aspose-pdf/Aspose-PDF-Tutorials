@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Firma digitale nel file PDF
 
 ## Introduzione
@@ -177,11 +171,3 @@ Sì! Puoi scaricare una versione di prova gratuita da [Pagina delle release di A
 
 ### Come posso ottenere supporto se riscontro problemi?
 Per supporto, puoi visitare il [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

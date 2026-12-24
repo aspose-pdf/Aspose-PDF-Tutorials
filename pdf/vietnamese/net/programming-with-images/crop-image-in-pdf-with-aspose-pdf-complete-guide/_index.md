@@ -41,10 +41,6 @@ title: Cắt ảnh trong PDF bằng Aspose.PDF – Hướng dẫn toàn diện
 url: /vi/net/programming-with-images/crop-image-in-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cắt ảnh trong PDF bằng Aspose.PDF – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **crop image in PDF** mà không cần mở một trình chỉnh sửa đồ họa không? Bạn không phải là người duy nhất. Trong nhiều báo cáo, hoá đơn, hoặc sách điện tử, bạn chỉ cần một phần của hình ảnh—có thể là góc logo hoặc một đoạn biểu đồ—và bạn muốn nó trực tiếp trong PDF.  
@@ -255,8 +251,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách đặt kích thước ảnh trong PDF bằng Aspose.PDF cho .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
 - [Cách thêm Image Stamp vào PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Cách trích xuất thông tin ảnh từ PDF bằng Aspose.PDF cho .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

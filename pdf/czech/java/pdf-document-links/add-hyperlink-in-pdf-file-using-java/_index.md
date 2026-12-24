@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání hypertextového odkazu do PDF souboru pomocí Javy
-
 
 ## Úvod do přidání hypertextového odkazu do PDF souboru pomocí Javy
 
@@ -107,11 +100,3 @@ Ano, existují i další knihovny jako iText a PDFBox, které lze také použít
 ### Jak mohu přizpůsobit vzhled hypertextových odkazů v PDF?
 
 Můžete nastavit různé vlastnosti hypertextových odkazů, jako je barva, styl ohraničení a zvýraznění, a přizpůsobit tak jejich vzhled.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

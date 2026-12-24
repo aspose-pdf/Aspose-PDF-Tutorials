@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir la alineación en un archivo PDF
 
 ## Introducción
@@ -183,11 +177,3 @@ Para comenzar, descargue la biblioteca desde [sitio](https://releases.aspose.com
 
 ### ¿Dónde puedo encontrar soporte para Aspose.PDF?  
 Puede encontrar ayuda y apoyo en [Foro de Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

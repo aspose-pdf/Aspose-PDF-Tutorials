@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć zaokrąglone rogi w tabelach przy użyciu Aspose.PDF dla .NET: kompleksowy przewodnik dla programistów
 
 ## Wstęp
@@ -169,11 +162,3 @@ Jeśli chcesz dalej zgłębiać możliwości Aspose.PDF, rozważ dokładniejsze 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Zacznij wdrażać te techniki, aby usprawnić przepływy pracy przetwarzania dokumentów dzięki Aspose.PDF dla .NET już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

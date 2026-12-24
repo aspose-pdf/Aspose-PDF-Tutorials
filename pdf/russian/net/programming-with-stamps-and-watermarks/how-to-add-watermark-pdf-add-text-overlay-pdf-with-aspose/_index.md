@@ -44,10 +44,6 @@ title: Как добавить водяной знак в PDF – добавит
 url: /ru/net/programming-with-stamps-and-watermarks/how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить водяной знак в PDF – наложить текстовый оверлей в PDF с помощью Aspose
 
 Когда‑то задумывались **как добавить водяной знак в PDF** без поиска тяжёлого редактора? Вы не одиноки. Во многих проектах — например, при автоматической генерации отчётов или пакетной обработке счетов — тонкий водяной знак или пользовательский текстовый оверлей могут стать разницей между профессиональным результатом и беспорядочным набором страниц.
@@ -285,8 +281,3 @@ var customStamp = new TextStamp("Confidential – For Internal Use Only")
 - [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [How to Add a Rotating Image Watermark to PDFs Using Aspose.PDF for .NET](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET: Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

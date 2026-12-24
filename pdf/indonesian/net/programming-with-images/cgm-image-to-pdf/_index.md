@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gambar CGM ke PDF
 
 ## Perkenalan
@@ -134,11 +128,3 @@ Anda dapat menjelajahi dokumentasi lengkapnya [Di Sini](https://reference.aspose
 
 ### Apakah ada versi uji coba yang tersedia untuk Aspose.PDF?  
 Ya, Anda dapat menggunakan versi uji coba gratis untuk menguji semua fitur Aspose.PDF untuk .NET. Unduh [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

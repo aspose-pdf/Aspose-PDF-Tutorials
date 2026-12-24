@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل XML إلى PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -211,11 +204,3 @@ namespace XMLToPDFConversion
 - **شراء:** يزور [صفحة شراء Aspose](https://purchase.aspose.com/buy) لمزيد من المعلومات.
 - **نسخة تجريبية مجانية:** ابدأ بفترة تجريبية مجانية في [تجارب مجانية لـ Aspose](https://downloads.aspose.com/pdf/net/).
 - **رخصة مؤقتة:** طلب ترخيص مؤقت من [تراخيص Aspose المؤقتة](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

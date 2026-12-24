@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать тегированные PDF-файлы с изображениями в .NET с помощью Aspose.PDF
 
 ## Введение
@@ -154,12 +147,3 @@ document.Save(outputDir + "PDFwithTaggedImage.pdf");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы сможете уверенно создавать доступные PDF-документы, которые подойдут всем пользователям, тем самым обеспечивая инклюзивность и соответствие стандартам доступности. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

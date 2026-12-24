@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में बुकमार्क शीर्षक और शैलियाँ कैसे अपडेट करें
 ## परिचय
 बुकमार्क को कस्टमाइज़ करके अपने PDF दस्तावेज़ों की दृश्य अपील को बढ़ाएँ। .NET के लिए Aspose.PDF के साथ, बुकमार्क शीर्षकों को अपडेट करना और इटैलिक्स और बोल्ड जैसी शैलियों को लागू करना सहज है। यह ट्यूटोरियल आपको PDF बुकमार्क को कुशलतापूर्वक अपडेट करने के लिए Aspose.PDF का उपयोग करने के बारे में मार्गदर्शन करता है।
@@ -141,11 +134,3 @@ A5: फ़ाइल संचालन के दौरान होने व�
 - **मुफ्त परीक्षण:** [Aspose.PDF निःशुल्क परीक्षण](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [Aspose PDF फोरम में शामिल हों](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

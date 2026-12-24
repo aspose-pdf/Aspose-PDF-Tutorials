@@ -22,10 +22,6 @@ title: วิธีเพิ่มประสิทธิภาพ PDF ด้�
 url: /th/net/performance-optimization/how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการเพิ่มประสิทธิภาพ PDF ใน C# – เพิ่มหน้าว่าง, ส่งออกเป็น HTML, ลงลายเซ็น
 
 เคยสงสัย **how to optimize PDF** ไฟล์ในโครงการ .NET โดยไม่ลดคุณภาพหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องลดขนาด PDF ที่หนัก, แทรกหน้าว่างเพิ่ม, หรือใส่ลายเซ็นดิจิทัลบนสุด—พร้อมยังต้องสามารถให้บริการเวอร์ชัน HTML ให้กับเบราว์เซอร์ได้  
@@ -199,8 +195,3 @@ class Program
         var signature = new PdfFileSignature(pdfDocument);
         var pkcs7 = new PKCS7Detached("YOUR_DIRECTORY/mycert.pfx", "pwd", DigestHashAlgorithm.Sha3_256
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

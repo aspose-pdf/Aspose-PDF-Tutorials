@@ -7,12 +7,6 @@ weight: 260
 url: /net/programming-with-document/removeunusedobjects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Unused Objects In PDF File
 
 ## Introduction
@@ -120,11 +114,3 @@ Once you’ve saved the optimized PDF, you can’t revert the changes unless you
 
 ### Is a license required to use Aspose.PDF for .NET?
 Yes, Aspose.PDF for .NET requires a license to unlock all features. You can obtain a [temporary license](https://purchase.aspose.com/temporary-license/) or purchase a full license [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

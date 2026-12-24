@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter des signatures numériques dans .NET avec Aspose.PDF : guide étape par étape
 
 ## Introduction
@@ -175,12 +168,3 @@ A5 : Définissez ces champs sur des chaînes vides dans le `Sign` méthode comm
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ce guide vous a permis de comprendre en détail comment implémenter les signatures numériques avec Aspose.PDF pour .NET. Grâce à ces compétences, vous êtes désormais équipé pour améliorer la sécurité de vos documents et l'automatisation de vos flux de travail. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wiederverwendung von Seiteninhalten zulassen
 
 ## Einführung
@@ -117,11 +111,3 @@ Durch die Optimierung von PDF-Dateien wird deren Größe reduziert, sodass sie l
 
 ### Wo finde ich Unterstützung für Aspose.PDF?
 Sie finden Unterstützung und können Fragen stellen auf der [Aspose-Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

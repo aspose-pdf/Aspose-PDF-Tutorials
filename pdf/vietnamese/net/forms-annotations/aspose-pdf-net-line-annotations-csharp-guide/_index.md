@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ chú thích dòng với Aspose.PDF .NET: Hướng dẫn toàn diện về C#
 
 Bạn đang gặp khó khăn khi trích xuất và quản lý các thuộc tính chú thích dòng từ PDF bằng C#? Hãy khám phá hướng dẫn toàn diện này về cách tận dụng sức mạnh của Aspose.PDF cho .NET. Hướng dẫn này sẽ hướng dẫn bạn cách đọc chú thích dòng hiệu quả, khai thác các thuộc tính của chúng như tỷ lệ tỷ lệ, nhãn đơn vị, hệ số chuyển đổi và dấu phân cách phân số. Khám phá cách thiết lập môi trường của bạn, triển khai các tính năng, khám phá các ứng dụng thực tế và tối ưu hóa hiệu suất.
@@ -160,11 +153,3 @@ Aspose.PDF hỗ trợ nhiều tính năng bao gồm chuyển đổi tài liệu,
 - **Dùng thử miễn phí**: [Bắt đầu với bản dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Tham gia Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の特定の注釈を取得する
 
 ## 導入
@@ -126,11 +120,3 @@ Aspose.PDFでは注釈の追加も簡単です。以下のようなメソッド�
 
 ### 注釈を取得した後にそのプロパティを編集できますか?  
 もちろんです！注釈を作成したら、次のようにプロパティを変更できます。 `Title`、 `Subject`、 そして `Contents` ドキュメントを再度保存する前に。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

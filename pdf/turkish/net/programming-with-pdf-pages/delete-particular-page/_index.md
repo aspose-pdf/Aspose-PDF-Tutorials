@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Belirli Sayfayı Sil
 
 ## giriiş
@@ -60,7 +54,6 @@ Sonra, PDF dosyasını açacağız, böylece üzerinde değişiklik yapabiliriz.
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 Biz kullanıyoruz `Document` PDF dosyasını açmak için Aspose.PDF'den sınıf. Değiştirdiğinizden emin olun `"DeleteParticularPage.pdf"` gerçek PDF dosyanızın adıyla. Bu kod PDF'yi okur ve düzenlemeye hazırlar.
 
 ## Adım 3: Belirli Bir Sayfayı Silin
@@ -71,7 +64,6 @@ Biz kullanıyoruz `Document` PDF dosyasını açmak için Aspose.PDF'den sınıf
 // Belirli bir sayfayı sil
 pdfDocument.Pages.Delete(2);
 ```
-
 
 Bu satırda, `Delete` yöntem çağrılır `Pages` koleksiyonu `pdfDocument`. İkinci sayfayı geçerek siliyoruz `2` argüman olarak. Bunu istediğiniz sayfa numarasına değiştirebilirsiniz. Ve işte böyle, sayfa gitti!
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 Burada, değiştirilmiş PDF'yi yeni bir adla kaydediyoruz: `"DeleteParticularPage_out.pdf"`. Bu şekilde orijinal PDF'in üzerine yazmazsınız. Elbette, isterseniz farklı bir ad veya yol seçmekten çekinmeyin.
 
 ## Adım 5: Başarıyı Onaylayın
@@ -95,7 +86,6 @@ Son olarak, her şeyin beklendiği gibi çalıştığını bize bildiren küçü
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 Bu satır konsola bir onay mesajı yazdırır. Sayfanın başarıyla silindiğini söyler ve kaydedilen PDF dosyasının konumunu verir. Bunu sırtınıza güzel bir şaplak olarak düşünün!
 
@@ -121,11 +111,3 @@ Hayır, belgede sayfalar mevcut olduğu sürece bir sınır yoktur. İhtiyacın�
 
 ### Silinen bir sayfayı geri yükleyebilir miyim?
 Bir sayfa silindiğinde ve dosya kaydedildiğinde, onu geri yükleyemezsiniz. Gerekirse orijinal belgenizin yedeğine sahip olduğunuzdan emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

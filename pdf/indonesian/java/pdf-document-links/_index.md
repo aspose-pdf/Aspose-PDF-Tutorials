@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tautan Dokumen PDF
-
 
 Dalam dunia dokumen PDF, tautan sangat penting untuk navigasi dan interaktivitas. Dengan Aspose.PDF untuk Java, menguasai tautan dokumen PDF tidak pernah semudah ini. Tutorial kami akan memandu Anda melalui proses pembuatan hyperlink, bookmark, dan elemen interaktif dalam PDF Anda, semuanya menggunakan Java. Baik Anda pengembang berpengalaman atau pendatang baru, tutorial ini akan memberdayakan Anda untuk menyempurnakan dokumen PDF Anda dengan tautan yang dapat diklik dan memberikan pengalaman pengguna yang menarik.
 
@@ -37,11 +30,3 @@ Manfaatkan potensi tautan dokumen PDF di Java dengan tutorial Aspose.PDF untuk J
 Pelajari cara menambahkan hyperlink ke berkas PDF menggunakan Java dengan petunjuk langkah demi langkah dan kode sumber. Sempurnakan dokumen PDF Anda dengan interaktivitas.
 ### [Membuat Tautan ke Dokumen PDF Lain menggunakan Java](./create-a-link-to-another-pdf-document-using-java/)
 Pelajari cara membuat tautan dokumen PDF di Java dengan mudah menggunakan Aspose.PDF untuk Java. Panduan langkah demi langkah untuk interaktivitas PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

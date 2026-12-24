@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sammanfoga PDF-filer
 
 ## Introduktion
@@ -117,7 +111,6 @@ Feedback är viktigt i alla applikationer. Detta meddelande bekräftar att samma
 
 Grattis! Du har precis lärt dig hur man sammanfogar PDF-filer med Aspose.PDF för .NET! Det här kraftfulla biblioteket gör uppgifter som att sammanfoga dokument enkla och effektiva. Oavsett om du effektiviserar ditt arbetsflöde eller förbereder dokument för delning, kommer det utan tvekan vara praktiskt att veta hur man manipulerar PDF-filer programmatiskt.
 
-
 ## Vanliga frågor
 
 ### Vad är Aspose.PDF för .NET?  
@@ -134,11 +127,3 @@ Absolut! Du kan få stöd från [Aspose-forumet](https://forum.aspose.com/c/pdf/
 
 ### Kan jag få en tillfällig licens för Aspose.PDF?  
 Ja, Aspose erbjuder en tillfällig licens som du kan begära. [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

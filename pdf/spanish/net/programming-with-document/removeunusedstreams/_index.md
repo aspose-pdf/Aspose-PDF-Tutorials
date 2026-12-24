@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar secuencias no utilizadas en un archivo PDF
 
 ## Introducción
@@ -27,7 +21,6 @@ Antes de sumergirnos en la guía paso a paso, repasemos los requisitos previos e
 2. .NET Framework: Asegúrese de tener instalado .NET Framework. Aspose.PDF para .NET funciona a la perfección con varias versiones de .NET.
 3. Comprensión básica de C#: debe tener una comprensión básica de C# y programación orientada a objetos para seguir los fragmentos de código y las explicaciones.
 4. Licencia Temporal (Opcional): Para funcionalidades avanzadas sin limitaciones, puedes solicitar una [licencia temporal](https://purchase.aspose.com/temporary-license/).
-
 
 ## Importar paquetes
 
@@ -116,11 +109,3 @@ Aspose.PDF para .NET ofrece una prueba gratuita con funcionalidad limitada. Para
 
 ### ¿Cómo obtengo una licencia temporal?
 Puede solicitar fácilmente una [licencia temporal](https://purchase.aspose.com/temporary-license/) para probar todas las capacidades de Aspose.PDF para .NET antes de realizar una compra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

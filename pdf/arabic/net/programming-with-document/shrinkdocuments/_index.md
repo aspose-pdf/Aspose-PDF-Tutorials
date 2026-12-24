@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقليص حجم مستندات PDF
 
 ## مقدمة
@@ -29,7 +23,6 @@
 4. نموذج ملف PDF: ستحتاج أيضًا إلى نموذج ملف PDF للعمل عليه. في هذا البرنامج التعليمي، سنستخدم ملف "ShrinkDocument.pdf".
 
 بمجرد حصولك على كل هذه العناصر، ستكون جاهزًا لبدء الترميز!
-
 
 ## استيراد الحزم
 
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 ال `"YOUR DOCUMENT DIRECTORY"` هو مجرد عنصر نائب. استبدله بالمسار الفعلي الذي يُخزَّن فيه مستند PDF.
 
 بتحديد مسار الملف، ستضمن معرفة البرنامج بمكان وجود المستند الذي تريد تصغيره. بدون ذلك، لن يعرف البرنامج أي ملف يجب تحسينه.
-
 
 ## الخطوة 2: افتح مستند PDF
 
@@ -124,11 +116,3 @@ pdfDocument.Save(dataDir);
 
 ### هل هناك طريقة لتقليص حجم ملفات PDF بشكل أكبر إذا كانت هذه الطريقة لا تقلل الحجم بدرجة كافية؟
 نعم، يمكنك تقليل حجم الملف بشكل أكبر عن طريق ضغط الصور، أو تقليل الدقة، أو إزالة البيانات الوصفية غير الضرورية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

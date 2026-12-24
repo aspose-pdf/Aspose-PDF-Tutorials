@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握PDF中的影像整合：使用Aspose.PDF for Java的逐步指南
 
 ## 介紹
@@ -212,11 +207,3 @@ page.getResources().getImages().add(originalImage);
 
 4. **使用 Aspose.PDF 時如何處理異常？**
    - 使用 try-catch 區塊來管理檔案操作期間可能出現的 IOException 或其他異常。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

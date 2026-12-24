@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rychlé zmenšování obrázků v PDF pomocí Aspose.PDF .NET: Komplexní průvodce
 ## Zavedení
 Potýkáte se s nafouklými PDF soubory, které se načítají věčně nebo zabírají příliš mnoho úložného prostoru? Tato příručka představuje sílu Aspose.PDF pro .NET, knihovny navržené pro zefektivnění správy PDF pomocí efektivního zmenšování velikosti obrázků. Díky rychlým kompresním technikám výrazně zmenšíte velikost souborů a zároveň zachováte vysokou kvalitu obrázků.
@@ -120,11 +113,3 @@ Dále prozkoumejte pokročilejší funkce knihovny Aspose.PDF, které dále roz�
 - **Nákup**Zakupte si licenci pro plný přístup [zde](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze**Začněte s dočasnou licencí [zde](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Zapojte se do diskusí a získejte pomoc [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

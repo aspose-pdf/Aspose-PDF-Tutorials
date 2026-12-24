@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Вставка страниц в PDF с помощью Aspose.PDF для .NET: полное руководство по бесперебойной работе с документами
 
 ## Введение
@@ -161,12 +154,3 @@ pdfEditor.Insert(sourcePdf, 1, insertPdf, 2, 5, outputPdf);
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Начните внедрять эту мощную функцию обработки PDF-файлов уже сегодня и выведите управление документами на новый уровень!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: 如何在 C# 中获取 Word 文档的签名
 url: /zh/net/digital-signatures/how-to-get-signatures-from-a-word-document-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中获取 Word 文档的签名
 
 如果您需要**how to get signatures**从 Microsoft Word 文件中获取签名，本教程将向您展示完整代码并解释每一步的重要性。您还将学习如何**read digital signatures**，这些签名可能是使用 Microsoft Office 或第三方签名工具添加的。
@@ -238,8 +234,3 @@ class SignatureReader
 
 - [打开已签名 PDF – 如何读取其数字签名](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 - [如何在 C# 中提取 PDF 的签名 – 步骤指南](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

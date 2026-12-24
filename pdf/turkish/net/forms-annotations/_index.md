@@ -5,20 +5,12 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET için PDF Formları ve Açıklamalar Eğitimleri
 
 .NET geliştiricileri için kapsamlı Aspose.PDF formları ve açıklama eğitimlerimizle PDF etkileşimli özelliklerinde ustalaşın. Bu pratik kılavuzlar, PDF formları oluşturmayı ve doldurmayı, AcroForms ve XFA işlevselliğini uygulamayı, açıklamaları, yorumları ve işaretleme öğelerini eklemeyi ve yönetmeyi gösterir. Her eğitim, kullanıcı girdisini, işbirliğini ve dinamik içerik sunumunu destekleyen etkileşimli PDF belgeleri oluşturmak için ayrıntılı C# kod örnekleri sağlar.
 
 ## Mevcut Eğitimler
 
-
-{{< tutorial-card link="./exclude-annotations/" title="Aspose.Pdf for .NET ile Açıklamaları Hariç Tutan Yan Yana PDF Karşılaştırması" imgSrc="./exclude-annotations/images/thumb.png" >}}
 ### [.NET için Aspose.PDF Kullanarak PDF'lere Form Alanları Ekleme: Kapsamlı Bir Kılavuz](./add-pdf-form-fields-aspose-pdf-dotnet/)
 Aspose.PDF for .NET kullanarak PDF'lere metin, onay kutusu, birleşik kutu, liste kutusu ve çok satırlı alanların nasıl ekleneceğini öğrenin. Bu kılavuz kurulum, kod örnekleri ve entegrasyon ipuçlarını kapsar.
 
@@ -36,7 +28,6 @@ Aspose.PDF Net için bir kod öğreticisi
 
 ### [.NET için Aspose.PDF Kullanarak PDF Formlarına TextField Ekleme: Kapsamlı Bir Kılavuz](./add-textfields-pdf-aspose-dotnet-guide/)
 Aspose.PDF for .NET'i kullanarak mevcut PDF formlarına dinamik olarak metin alanlarının nasıl ekleneceğini öğrenin, belge yönetiminizi kolay ve hassas bir şekilde geliştirin.
-
 
 ### [Aspose.PDF for .NET Kullanarak XML Verileriyle PDF Form Doldurmayı Otomatikleştirin](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Aspose.PDF ve XML verilerini kullanarak PDF formlarını doldurmayı otomatikleştirmeyi öğrenin. Verimli uygulama, performans ipuçları ve gerçek dünya uygulamaları için bu kılavuzu izleyin.
@@ -233,7 +224,6 @@ Aspose.PDF for .NET kullanarak PDF açıklamalarını nasıl verimli bir şekild
 ### [.NET için Aspose.PDF ile PDF Alan Manipülasyonunda Ustalaşın: Geliştiricinin Kapsamlı Rehberi](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Aspose.PDF for .NET kullanarak PDF'lerdeki alanları okumayı, eklemeyi, değiştirmeyi ve silmeyi otomatikleştirmeyi öğrenin. Belge iş akışlarını kolaylaştırmak isteyen geliştiriciler için mükemmeldir.
 
-
 ### [Aspose.PDF Kullanarak Arapça Metinle .NET'te PDF Form Manipülasyonunda Ustalaşın](./aspose-pdf-net-arabic-text-manipulation/)
 Aspose.PDF for .NET kullanarak Arapça metin içeren PDF formlarını nasıl verimli bir şekilde yükleyeceğinizi ve değiştireceğinizi öğrenin. Çok dilli belge işlemenizi zahmetsizce kolaylaştırın.
 
@@ -276,7 +266,6 @@ Aspose.PDF for .NET ile PDF alanlarında karakter sınırlarının nasıl ayarla
 ### [.NET için Aspose.PDF ile PDF Açıklamalarını Güncelleyin: Kapsamlı Bir Kılavuz](./update-pdf-annotations-aspose-pdf-dotnet/)
 .NET için Aspose.PDF kullanarak PDF açıklamalarını programlı olarak nasıl güncelleyeceğinizi öğrenin. Bu kılavuz kurulum, uygulama ve performans ipuçlarını kapsar.
 
-
 ## Ek Kaynaklar
 
 - [Net Belgeleme için Aspose.PDF](https://docs.aspose.com/pdf/net/)
@@ -284,11 +273,3 @@ Aspose.PDF for .NET ile PDF alanlarında karakter sınırlarının nasıl ayarla
 - [Aspose.PDF'yi Net için indirin](https://releases.aspose.com/pdf/net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

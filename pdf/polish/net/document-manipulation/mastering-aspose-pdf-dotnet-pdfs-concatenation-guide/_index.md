@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie łączenia plików PDF .NET za pomocą Aspose.PDF: Twój kompleksowy przewodnik
 
 ## Wstęp
@@ -164,11 +157,3 @@ Gotowy, aby wykorzystać te umiejętności w praktyce? Zacznij eksperymentować 
 - [Bezpłatna wersja próbna](https://releases.aspose.com/pdf/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

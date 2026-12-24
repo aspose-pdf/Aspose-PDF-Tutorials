@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF ページを分割する方法
 
 ## 導入
@@ -166,12 +159,3 @@ Aspose.PDF を使用してページ分割を行う際に最適なパフォーマ
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 このガイドが皆様にとって有益で役立つものになれば幸いです。楽しいコーディングを！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

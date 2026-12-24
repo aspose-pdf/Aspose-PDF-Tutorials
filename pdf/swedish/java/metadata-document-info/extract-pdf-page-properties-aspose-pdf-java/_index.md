@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahera PDF-sidegenskaper med Aspose.PDF för Java
 
 ## Introduktion
@@ -170,11 +165,3 @@ Optimera genom att hantera minne effektivt, använda inbyggda metoder på lämpl
 - **Supportforum:** [Aspose PDF-stöd](https://forum.aspose.com/c/pdf/10)
 
 Börja implementera den här lösningen i dina Java-projekt och utnyttja Aspose.PDFs fulla potential för förbättrad dokumenthantering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

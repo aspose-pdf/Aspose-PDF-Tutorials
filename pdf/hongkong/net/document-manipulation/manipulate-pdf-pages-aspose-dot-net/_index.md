@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 實現高效率的 PDF 頁面操作
 
 ## 介紹
@@ -190,11 +183,3 @@ pageEditor.Save(outputDir);
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 立即開始使用 Aspose.PDF 有效率地處理 PDF，釋放文件處理任務的新潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,11 +38,6 @@ url: /hi/java/advanced-features/create-tagged-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF Java को टैग कैसे करें Aspose.PDF के साथ – एक्सेसिबिलिटी और SEO
 
 ## परिचय
@@ -268,17 +263,8 @@ document.save(outputPath);
 **परीक्षित संस्करण:** Aspose.PDF for Java 25.3  
 **लेखक:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.PDF for Java का उपयोग करके टैग किए हुए PDFs बनाएं और प्रबंधित करें: अपने दस्तावेज़ों में एक्सेसिबिलिटी बढ़ाएँ](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Aspose.PDF for Java का उपयोग करके PDFs में एक्सेसिबल टैग्ड टेबल बनाएं](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [PDF/UA-1 अनुपालन के लिए Aspose.PDF Java से PDF एक्सेसिबिलिटी कैसे जांचें](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

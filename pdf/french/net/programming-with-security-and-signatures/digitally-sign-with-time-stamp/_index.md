@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Signature numérique avec horodatage dans un fichier PDF
 
 ## Introduction
@@ -149,11 +143,3 @@ Vous recevrez une exception si le mot de passe est incorrect, assurez-vous donc 
 
 ### Puis-je rendre la signature invisible ?  
 Oui, tu peux passer `false` au `Sign` paramètre de visibilité de la méthode pour rendre la signature invisible.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como excluir campos de formulário PDF usando Aspose.PDF no .NET: guia passo a passo
 
 ## Introdução
@@ -195,11 +188,3 @@ Para mais informações, confira estes recursos:
 - **Apoiar**: [Fórum da Comunidade Aspose](https://forum.aspose.com/c/pdf/10)
 
 Sinta-se à vontade para explorar e aproveitar o Aspose.PDF para .NET para aprimorar seus recursos de gerenciamento de PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

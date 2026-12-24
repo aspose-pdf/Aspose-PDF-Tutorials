@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-szerkesztés elsajátítása: Tartalomjegyzék hozzáadása az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -169,12 +162,3 @@ Készen állsz kipróbálni? További információkért tekintsd meg az alábbi 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el bevezetni ezeket a megoldásokat még ma, és emelje dokumentumkezelését a következő szintre!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

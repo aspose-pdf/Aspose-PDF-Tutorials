@@ -26,10 +26,6 @@ title: 使用 C# 建立 PDF 文件 – 完整指南：標記文字與定位
 url: /zh-hant/net/programming-with-tagged-pdf/create-pdf-document-c-full-guide-with-tagged-text-and-positi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 PDF 文件（C#） – 完整指南：標籤文字與定位
 
 有沒有想過如何 **create PDF document C#**，不僅外觀漂亮，還具備適合無障礙使用的正確結構？你並不孤單。許多開發者在需要加入空白頁 pdf、嵌入標籤內容，以及精確定位文字時，常會卡住。
@@ -178,8 +174,3 @@ Span 準備好後，我們將它接到標籤內容樹的根節點。此步驟實
 
 - [使用 Aspose.PDF 建立 PDF 文件 – 新增頁面、圖形與儲存](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [使用 Aspose.PDF for .NET 建立標籤 PDF：提升無障礙與文件結構的完整指南](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

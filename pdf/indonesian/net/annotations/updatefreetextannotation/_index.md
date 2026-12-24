@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perbarui Anotasi PDF Teks Gratis
 
 ## Perkenalan
@@ -123,11 +117,3 @@ Anda dapat membeli Aspose.PDF dengan mengunjungi [halaman pembelian](https://pur
 
 ### Apa yang harus saya lakukan jika saya menemui masalah?
 Jika Anda menghadapi masalah apa pun, Anda dapat mencari bantuan dari forum dukungan Aspose [Di Sini](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

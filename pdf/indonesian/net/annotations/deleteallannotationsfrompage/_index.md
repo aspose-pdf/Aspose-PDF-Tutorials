@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Semua Anotasi Dari Halaman
 
 ## Perkenalan
@@ -113,11 +107,3 @@ Meskipun Anda dapat menggunakan perpustakaan tanpa lisensi, menerapkan [lisensi 
 
 ### Dapatkah saya menghapus jenis anotasi tertentu secara selektif?
 Ya, Aspose.PDF memungkinkan Anda untuk memfilter dan menghapus jenis anotasi tertentu jika diperlukan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

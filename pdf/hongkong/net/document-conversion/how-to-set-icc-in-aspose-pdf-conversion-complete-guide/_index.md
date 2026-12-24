@@ -21,11 +21,6 @@ title: 如何在 Aspose PDF 轉換中設定 ICC – 完整指南
 url: /zh-hant/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose PDF 轉換中設定 ICC – 完整指南
 
 有沒有想過 **如何在使用 Aspose 轉換 PDF 時設定 ICC**？也許你在匯出手冊後遇到顏色偏移的噩夢，或是客戶要求 PDF/X‑1a 符合印刷規範。好消息是，只要知道正確的選項，解決方法其實相當簡單。
@@ -198,8 +193,3 @@ class Program
 想挑戰下一步嗎？試著換用其他印刷標準的 ICC 檔案，或使用 `PdfFormat.PDF_A_2U` 產生檔案保存用 PDF。模式相同——只要調整 `PdfFormat` 並提供相對應的檔案即可。
 
 如有任何問題，歡迎在下方留言，或參考 Aspose.PDF 官方文件深入了解色彩管理。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programování s přílohami
 
 Výukové programy Aspose.PDF pro .NET o programování s přílohami poskytují podrobné pokyny pro práci s přílohami v dokumentech PDF. Naučte se, jak přidávat, extrahovat a mazat přílohy a také spravovat jejich vlastnosti.
@@ -27,11 +21,3 @@ Tyto návody vás provedou různými kroky pro manipulaci s přílohami v dokume
 | [Získejte všechny přílohy v souboru PDF](./get-all-the-attachments/) | V tomto podrobném návodu se naučte, jak extrahovat všechny přílohy ze souboru PDF pomocí Aspose.PDF pro .NET. |  
 | [Získat informace o příloze](./get-attachment-info/) | V tomto komplexním tutoriálu se naučte, jak načíst informace o přílohách z PDF souborů pomocí Aspose.PDF pro .NET. |  
 | [Získat individuální přílohu v souboru PDF](./get-individual-attachment/) | V tomto podrobném návodu se naučte, jak extrahovat jednotlivé přílohy ze souborů PDF pomocí Aspose.PDF pro .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

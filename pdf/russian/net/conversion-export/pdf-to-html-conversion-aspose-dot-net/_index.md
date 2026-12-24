@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение преобразования PDF в HTML с внедрением ресурсов с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -184,11 +177,3 @@ A5: Профилируйте свое приложение, эффективно
 - **Форум поддержки**: [Сообщество поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы на пути к освоению преобразования PDF в HTML со встроенными ресурсами с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

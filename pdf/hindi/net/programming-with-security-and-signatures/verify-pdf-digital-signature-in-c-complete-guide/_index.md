@@ -26,10 +26,6 @@ title: C# में PDF डिजिटल सिग्नेचर को स�
 url: /hi/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF डिजिटल सिग्नेचर सत्यापित करें – पूर्ण गाइड
 
 क्या आपको कभी **PDF डिजिटल सिग्नेचर सत्यापित** करने की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं। कई डेवलपर्स को यह पता लगाने में दिक्कत होती है कि क्या साइन किया गया PDF अभी भी भरोसेमंद है, विशेषकर जब दस्तावेज़ कई सिस्टमों में घूमता है।  
@@ -273,8 +269,3 @@ Log.Information("Signature {Name} status: {Status}", sigName, compromised ? "Com
 ---
 
 ![Verify PDF digital signature diagram](verify-pdf-signature.png "Verify PDF digital signature")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

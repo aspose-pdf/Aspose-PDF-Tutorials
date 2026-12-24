@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicatielink maken in PDF-bestand
 
 ## Invoering
@@ -159,11 +153,3 @@ Absoluut! Voor vragen over ondersteuning kunt u terecht op de [Aspose PDF-onders
 
 ### Hoe krijg ik een tijdelijke licentie voor Aspose?  
 U kunt een tijdelijke vergunning verkrijgen bij [deze pagina](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

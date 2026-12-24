@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Gambar di Sel Tabel
 
 ## Perkenalan
@@ -212,11 +206,3 @@ Aspose.PDF menawarkan uji coba gratis yang memungkinkan Anda menjelajahi fitur-f
 
 ### Di mana saya dapat menemukan dukungan mengenai Aspose.PDF?  
 Anda dapat mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan dan pemecahan masalah komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

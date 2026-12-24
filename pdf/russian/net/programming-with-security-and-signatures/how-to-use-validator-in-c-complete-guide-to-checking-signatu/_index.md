@@ -34,10 +34,6 @@ title: Как использовать валидатор в C# – Полное
 url: /ru/net/programming-with-security-and-signatures/how-to-use-validator-in-c-complete-guide-to-checking-signatu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать validator в C# – Полное руководство по проверке действительности подписи
 
 Ever wondered **как использовать validator** to make sure a Word document’s digital signature is still trustworthy? You’re not the only one. In many compliance‑heavy projects, a broken or forged signature can bring the whole workflow to a halt. The good news? With a few lines of C# you can load a DOCX, point a `SignatureValidator` at a CA server, and instantly know whether the signature passes.  
@@ -259,8 +255,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Как извлечь информацию о подписи PDF с помощью Aspose.PDF .NET: пошаговое руководство](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

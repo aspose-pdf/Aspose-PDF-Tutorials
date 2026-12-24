@@ -30,10 +30,6 @@ title: Como editar PDF marcado com Aspose.Pdf – Guia completo
 url: /pt/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Editar PDF Marcado com Aspose.Pdf – Guia Completo
 
 Já se perguntou **como editar arquivos PDF marcados** sem quebrar a estrutura? Talvez você precise inserir uma nota oculta, ajustar tags de acessibilidade ou simplesmente reposicionar um trecho de texto para conformidade. Seja qual for o caso, você está no lugar certo. Neste tutorial vamos percorrer um exemplo prático usando **Aspose.Pdf**, mostrando o essencial da *edição de PDF marcado* enquanto mantemos o fluxo lógico do documento intacto.
@@ -217,8 +213,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Create Tagged PDFs with Images in .NET Using Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET: An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

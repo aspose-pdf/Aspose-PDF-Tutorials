@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Batas Teks Dalam File PDF
 
 ## Perkenalan
@@ -161,11 +155,3 @@ Tentu saja! Anda bisa mendapatkan dukungan dengan mengunjungi [Forum dukungan As
 
 ### Bagaimana jika saya memerlukan lisensi sementara?
 Aspose menyediakan [lisensi sementara](https://purchase.aspose.com/temporary-license/) pilihan bagi pengembang yang perlu mengevaluasi pustaka untuk waktu terbatas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

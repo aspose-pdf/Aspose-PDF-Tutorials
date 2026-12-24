@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Putar Halaman PDF & Ambil Dimensi Menggunakan Aspose.PDF untuk .NET
 
 ### Perkenalan
@@ -159,12 +152,3 @@ Dalam tutorial ini, Anda telah mempelajari cara memanfaatkan Aspose.PDF for .NET
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Jangan ragu untuk menjelajahi sumber daya ini untuk informasi lebih rinci dan dukungan saat Anda bekerja dengan Aspose.PDF dalam proyek Anda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF में छवियों को संपीड़ित करके PDF को अनुकूलित करें
  
 दस्तावेज़ की गुणवत्ता बनाए रखते हुए फ़ाइल आकार को कम करने के लिए PDF फ़ाइलों को अनुकूलित करना आवश्यक है। .NET के लिए Aspose.PDF के साथ, आप अंतर्निहित अनुकूलन विकल्पों का उपयोग करके PDF में छवियों को कुशलतापूर्वक संपीड़ित कर सकते हैं। यह मार्गदर्शिका एक सरल C# उदाहरण प्रदर्शित करती है जहाँ एक PDF फ़ाइल लोड की जाती है, छवि संपीड़न सक्षम किया जाता है, गुणवत्ता सेटिंग्स समायोजित की जाती हैं, और अनुकूलित दस्तावेज़ सहेजा जाता है। इन चरणों का पालन करके, आप यह सुनिश्चित कर सकते हैं कि आपकी PDF स्पष्टता से समझौता किए बिना हल्की और साझा करने में आसान बनी रहे।  
  
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/images/shrink-image" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## स्थापना निर्देश:  
 .NET के लिए Aspose.PDF का उपयोग करने के लिए, इन चरणों का पालन करें:  
@@ -54,11 +42,3 @@
 एपीआई संदर्भ: [.NET API के लिए Aspose.PDF](https://reference.aspose.com/pdf/net/)  
 मुफ्त परीक्षण: [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/)  
 सहयता मंच: [Aspose समर्थन](https://forum.aspose.com/c/pdf/10) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

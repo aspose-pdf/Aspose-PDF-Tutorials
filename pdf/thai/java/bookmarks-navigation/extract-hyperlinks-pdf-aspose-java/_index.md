@@ -58,11 +58,6 @@ url: /th/java/bookmarks-navigation/extract-hyperlinks-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทแนะนำ Aspose PDF Java – ดึงลิงก์ PDF จากหน้า
 
 ## บทนำ
@@ -235,12 +230,3 @@ A: หลังสกัด ใช้ `HttpURLConnection` หรือไคล�
 - [เพิ่มลิงก์ใน PDF ด้วย Aspose.PDF for Java – คู่มือสั้น](/pdf/java/bookmarks-navigation/link-pdfs-aspose-pdf-java/)
 - [วิธีสร้าง PDF Bookmarks และจัดการการนำทางด้วย Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [สกัดภาพจากไฟล์ PDF ด้วย Aspose.PDF for Java: คู่มือขั้นตอนต่อขั้นตอน](/pdf/java/images-graphics/extract-images-pdf-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

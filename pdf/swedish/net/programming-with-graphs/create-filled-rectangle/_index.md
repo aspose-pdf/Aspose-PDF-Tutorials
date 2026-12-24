@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa fylld rektangel
 
 ## Introduktion
@@ -179,11 +173,3 @@ Du kan köpa Aspose.PDF genom att besöka köpsidan [här](https://purchase.aspo
 
 ### Vilka typer av former kan jag skapa med Aspose.PDF?
 Du kan skapa olika former, inklusive rektanglar, cirklar, linjer och mer, med hjälp av Aspose.PDF-biblioteket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

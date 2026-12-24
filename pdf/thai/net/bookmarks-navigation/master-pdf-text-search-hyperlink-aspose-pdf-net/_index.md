@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การค้นหาข้อความ PDF และการเชื่อมโยงไฮเปอร์ลิงก์ด้วย Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -180,11 +173,3 @@ editor.Close();
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 ก้าวไปสู่ขั้นตอนถัดไปในการจัดการ PDF ของคุณวันนี้ด้วยการนำฟีเจอร์อันทรงพลังเหล่านี้ไปใช้งานกับ Aspose.PDF สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

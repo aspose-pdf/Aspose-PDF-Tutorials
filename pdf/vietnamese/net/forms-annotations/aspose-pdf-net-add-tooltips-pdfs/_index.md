@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm chú giải công cụ vào văn bản PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -186,11 +179,3 @@ Hãy thử áp dụng những kỹ thuật này vào dự án của bạn và xe
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu tích hợp những tính năng này vào ứng dụng PDF của bạn và nâng cao trải nghiệm người dùng với Aspose.PDF cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

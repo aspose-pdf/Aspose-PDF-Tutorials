@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo incrustar fuentes en archivos PDF con Aspose.PDF para Java: una guía completa
 
 ## Introducción
@@ -178,11 +173,3 @@ En este tutorial, explicamos cómo incrustar fuentes en archivos PDF con Aspose.
 - **Apoyo**: [Foro de PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Con estos recursos, estarás bien preparado para afrontar cualquier desafío y explorar las amplias capacidades de Aspose.PDF para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

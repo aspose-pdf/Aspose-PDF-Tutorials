@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF oldal TIFF-be
 
 ## Bevezetés
@@ -142,11 +136,3 @@ Igen, az oldaltartomány és a TIFF-beállítások módosításával többoldala
 
 ### Hogyan hagyhatom ki az üres oldalakat a konvertálás során?
 Állítsa be a `SkipBlankPages` ingatlan a `TiffSettings` hogy `true` az üres oldalak automatikus kihagyásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding extraheren
 
 ## Invoering
@@ -142,11 +136,3 @@ U kunt geëxtraheerde afbeeldingen in verschillende formaten opslaan, waaronder 
 
 ### Waar kan ik meer bronnen voor Aspose.PDF vinden?  
 Je kunt de [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) voor meer informatie en voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

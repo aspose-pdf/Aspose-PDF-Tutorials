@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 设置 PDF 中图像的 DPI 或 PPI
-
 
 ## 使用 Java 设置 PDF 中图像的 DPI 或 PPI 的简介
 
@@ -91,11 +84,3 @@ Aspose.PDF for Java 提供如下方法 `setImageResolution` 和 `setResolution` 
 ### PDF 图像的推荐 DPI/PPI 值有哪些？
 
 建议的 DPI/PPI 值取决于 PDF 的预期用途。对于网页显示，72 DPI 通常就足够了。对于高质量打印，建议使用 300 DPI 或更高。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-jegyzetek eltávolítása az Aspose.PDF for .NET használatával: Teljes útmutató
 
 ## Bevezetés
@@ -153,12 +146,3 @@ A4: A dokumentumot darabokban dolgozza fel, vagy használja az Aspose.PDF stream
 - **Támogatási fórum**: [Kérdések feltevése](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével fejlesztheti dokumentumkezelési folyamatát, és a lehető legjobban kihasználhatja az Aspose.PDF for .NET erejét. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

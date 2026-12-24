@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 페이지 나누기 삽입
 
 ## 소개
@@ -160,11 +154,3 @@ PDF에서 페이지 나누기를 하면 눈에 띄는 선이 생기지 않습니
 
 ### PDF 레이아웃을 동적으로 관리할 수 있나요?  
 네, Aspose.PDF는 페이지 나누기, 여백 등을 처리하는 것을 포함하여 레이아웃을 동적으로 관리하기 위한 다양한 도구를 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

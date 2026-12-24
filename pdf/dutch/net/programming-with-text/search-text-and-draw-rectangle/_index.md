@@ -7,12 +7,6 @@
 "weight": 460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoek tekst en teken rechthoek
 
 ## Invoering
@@ -60,7 +54,6 @@ using Aspose.Pdf.Facades;
 ```
 
 Hierdoor hebt u eenvoudiger toegang tot klassen en methoden in de Aspose.PDF-bibliotheek voor uw taken.
-
 
 Nu u alles hebt ingesteld, kunnen we het proces van het zoeken naar tekst in een PDF en het tekenen van een rechthoek eromheen opsplitsen in beheersbare stappen.
 
@@ -200,11 +193,3 @@ kunt het Aspose-ondersteuningsforum bezoeken voor hulp bij elk probleem of elke 
 
 ### Waar kan ik Aspose.PDF voor .NET downloaden?
 U kunt de bibliotheek downloaden van de Aspose-website, [hier](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

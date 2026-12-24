@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa PDF-filer med tabeller och radioknappar med Aspose.PDF .NET
 ## Steg-för-steg-guide
 ### Introduktion
@@ -150,11 +143,3 @@ A: Kontrollera att filsökvägarna är korrekta och kontrollera om det finns beh
 - **Tillfällig licens**: [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10)
 Börja implementera dessa funktioner i dina projekt idag och lås upp den fulla potentialen av PDF-manipulation med Aspose.PDF för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

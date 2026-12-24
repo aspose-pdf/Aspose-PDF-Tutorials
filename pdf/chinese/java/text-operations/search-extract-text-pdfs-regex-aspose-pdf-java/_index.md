@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 的正则表达式搜索和提取文本
 
 ## 介绍
@@ -174,11 +169,3 @@ Aspose.PDF 虽然功能强大，但一些复杂的布局或非标准字体可能
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/pdf/10)
 
 立即尝试使用 Aspose.PDF for Java 并简化您的 PDF 处理任务！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

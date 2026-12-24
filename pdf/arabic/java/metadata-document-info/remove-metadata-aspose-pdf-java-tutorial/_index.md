@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إزالة بيانات تعريفية محددة من ملف PDF باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -132,11 +127,3 @@ doc.save(outputDir + "/output.pdf");
 - **نسخة تجريبية مجانية:** ابدأ بالتجربة المجانية المتاحة في [صفحة الإصدار](https://releases.aspose.com/pdf/java/).
 - **رخصة مؤقتة:** اطلب واحدًا للاختبار الموسع عبر [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
 - **منتدى الدعم:** لأي استفسارات، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

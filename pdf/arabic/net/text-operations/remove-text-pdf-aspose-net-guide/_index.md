@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دليل شامل لإزالة كل النص من ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -178,11 +171,3 @@ A3: استخدم معالجة الدفعات واستفد من ميزات إدا
 - **شراء ترخيص:** تأمين الترخيص الخاص بك [هنا](https://purchase.aspose.com/buy)
 - **النسخة التجريبية المجانية والتراخيص المؤقتة:** متوفر في [تجارب مجانية لـ Aspose](https://releases.aspose.com/pdf/net/) و [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** هل تحتاج إلى مساعدة؟ تواصل معنا عبر [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.PDF para .NET: Como preencher e encadernar formulários PDF com eficiência
 
 ## Introdução
@@ -190,11 +183,3 @@ Com o Aspose.PDF para .NET, preencher e encadernar formulários PDF é muito fá
 - **Fórum de Suporte**: [Suporte para Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Embarque em sua jornada com o Aspose.PDF para .NET e transforme a maneira como você lida com PDFs em seus aplicativos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

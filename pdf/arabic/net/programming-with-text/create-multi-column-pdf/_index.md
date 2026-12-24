@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF متعدد الأعمدة
 
 ## مقدمة
@@ -186,11 +180,3 @@ Console.WriteLine("\nMulti-column PDF file created successfully.\nFile saved at 
 
 ### كيف يمكنني إضافة المزيد من الصفحات بنفس تخطيط العمود؟
 يمكنك إضافة صفحات إضافية باستخدام `doc.Pages.Add()` وكرر عملية إضافة الأعمدة والمحتوى لكل صفحة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw podpis przycisku radiowego
 
 ## Wstęp
@@ -156,11 +150,3 @@ Aspose.PDF obsługuje różne wersje .NET. Upewnij się, że sprawdziłeś zgodn
 
 ### Czy mogę w podobny sposób manipulować innymi polami formularza?
 Tak, podobne techniki można stosować do innych typów pól formularzy w dokumentach PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

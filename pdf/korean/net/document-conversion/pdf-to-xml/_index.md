@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에서 XML로
 
 ## 소개
@@ -88,11 +82,3 @@ doc.Save(dataDir + "PDFToXML_out.xml", SaveFormat.MobiXml);
 
 ### Aspose.PDF에 대한 지원은 어떻게 받을 수 있나요?
 Aspose 포럼을 방문하면 지원을 받을 수 있습니다. [여기](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

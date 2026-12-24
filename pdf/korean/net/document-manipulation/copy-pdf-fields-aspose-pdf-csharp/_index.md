@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 튜토리얼: C# .NET에서 Aspose.PDF를 사용하여 PDF 필드 복사
 
 ## 소개
@@ -118,11 +111,3 @@ formEditor.Save(dataDir + "CopyInnerField_out.pdf");
 - [무료 체험판 다운로드](https://releases.aspose.com/pdf/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

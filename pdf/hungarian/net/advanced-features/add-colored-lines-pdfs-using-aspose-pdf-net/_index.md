@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Színes vonalrétegek hozzáadása PDF-ekhez az Aspose.PDF for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -197,11 +190,3 @@ Most már megtanultad, hogyan adhatsz hozzá piros, zöld és kék vonalrétegek
 - "PDF dokumentumok javítása"
 - "Sorok hozzáadása PDF-hez"
 - "PDF vizualizációs technikák"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

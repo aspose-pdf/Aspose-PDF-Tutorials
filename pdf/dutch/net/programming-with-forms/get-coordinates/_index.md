@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-formulierveldcoördinaten ophalen
 
 ## Invoering
@@ -153,11 +147,3 @@ Aspose.PDF is compatibel met .NET Framework- en .NET Core-applicaties. Raadpleeg
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.PDF?
 In de Aspose kun je terecht voor ondersteuning en het stellen van vragen [ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

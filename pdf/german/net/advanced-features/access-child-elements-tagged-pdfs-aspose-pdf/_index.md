@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zugriff auf und Ändern von untergeordneten Elementen in getaggten PDFs mit Aspose.PDF für .NET
 
 ## Einführung
@@ -178,12 +171,3 @@ A: Ja, Sie können über die Aspose-Foren auf Support zugreifen oder sich an den
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Wenn Sie dieser Anleitung folgen, sind Sie auf dem besten Weg, getaggte PDFs mit Aspose.PDF für .NET effektiv zu verwalten und zu verbessern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobit obsah stránky souboru PDF
 
 ## Zavedení
@@ -135,11 +129,3 @@ Můžete vytvářet, upravovat, převádět a zabezpečovat dokumenty PDF a mnoh
 
 ### Jak mohu požádat o podporu pro Aspose.PDF?
 Můžete se připojit k fóru podpory [zde](https://forum.aspose.com/c/pdf/10) pro pomoc s jakýmikoli dotazy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

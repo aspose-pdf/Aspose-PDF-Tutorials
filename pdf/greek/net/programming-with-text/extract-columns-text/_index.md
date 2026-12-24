@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου στηλών σε αρχείο PDF
 
 ## Εισαγωγή
@@ -139,11 +133,3 @@ Console.WriteLine("\nColumns text extracted successfully from Pages of PDF Docum
 
 ### Πώς μπορώ να χειριστώ μεγάλα αρχεία PDF με χιλιάδες σελίδες;  
 Για μεγάλα PDF, επεξεργαστείτε το έγγραφο σε τμήματα εξάγοντας κείμενο από μερικές σελίδες κάθε φορά, για να αποφύγετε την υψηλή χρήση μνήμης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

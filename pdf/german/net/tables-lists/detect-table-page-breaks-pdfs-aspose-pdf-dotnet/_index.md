@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erkennen Sie Tabellenseitenumbrüche in PDFs mit Aspose.PDF .NET
 
 ## Einführung
@@ -228,11 +221,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie Tabellenseitenumbrüche mit Aspose
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit diesen Fähigkeiten sind Sie nun bereit, komplexe PDF-Generierungsaufgaben mit Aspose.PDF für .NET zu bewältigen. Viel Spaß beim Erstellen nahtloser und professioneller Dokumente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일 연결
 
 ## 소개
@@ -117,7 +111,6 @@ System.Console.WriteLine("\nPDFs are concatenated successfully.\nFile saved at "
 
 축하합니다! Aspose.PDF for .NET을 사용하여 PDF 파일을 연결하는 방법을 방금 배우셨습니다! 이 강력한 라이브러리는 문서 병합과 같은 작업을 간편하고 효율적으로 만들어 줍니다. 워크플로우를 간소화하거나 공유할 문서를 준비할 때, 프로그래밍 방식으로 PDF를 조작하는 방법을 아는 것은 분명 도움이 될 것입니다.
 
-
 ## 자주 묻는 질문
 
 ### .NET용 Aspose.PDF란 무엇인가요?  
@@ -134,11 +127,3 @@ Aspose.PDF는 다음에서 구매하실 수 있습니다. [구매 페이지](htt
 
 ### Aspose.PDF에 대한 임시 라이선스를 받을 수 있나요?  
 예, Aspose에서는 귀하가 요청할 수 있는 임시 라이센스를 제공합니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

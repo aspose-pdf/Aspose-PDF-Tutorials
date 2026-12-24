@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elemen Struktur Inline dalam PDF menggunakan Java
-
 
 ## Pengenalan Elemen Struktur Inline dalam PDF menggunakan Java
 
@@ -220,11 +213,3 @@ PDF yang dapat diakses bermanfaat bagi pengguna penyandang disabilitas dengan me
 ### Bagaimana cara membuat hyperlink dalam PDF?
 
 Untuk membuat hyperlink dalam PDF, gunakan Aspose.PDF untuk Java untuk membuat `LinkAnnotation` dan kaitkan dengan teks atau elemen yang diinginkan. Tentukan URL atau tindakan target untuk hyperlink.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

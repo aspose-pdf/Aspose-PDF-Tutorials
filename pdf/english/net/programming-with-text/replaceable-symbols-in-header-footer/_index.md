@@ -7,12 +7,6 @@ weight: 320
 url: /net/programming-with-text/replaceable-symbols-in-header-footer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Replaceable Symbols In Header Footer
 
 ## Introduction
@@ -213,11 +207,3 @@ Yes, Aspose.PDF allows you to specify different headers and footers for odd and 
 
 ### How do I adjust header and footer positions?  
 You can adjust the margins and alignment properties to control the position of your headers and footers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

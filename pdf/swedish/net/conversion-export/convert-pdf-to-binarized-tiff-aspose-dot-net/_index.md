@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man konverterar PDF till binäriserad TIFF med Aspose.PDF .NET
 
 ## Introduktion
@@ -206,12 +199,3 @@ Genom att följa den här handledningen har du lärt dig hur du konverterar en P
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Försök att implementera den här lösningen i dina projekt för att effektivisera dokumenthantering och analys. Om du stöter på några problem är du välkommen att kontakta oss via Asposes supportforum.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

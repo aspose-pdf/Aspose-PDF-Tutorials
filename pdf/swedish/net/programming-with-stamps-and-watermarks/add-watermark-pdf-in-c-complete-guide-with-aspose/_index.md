@@ -23,10 +23,6 @@ title: Lägg till vattenstämpel i PDF med C# – Komplett guide med Aspose
 url: /sv/net/programming-with-stamps-and-watermarks/add-watermark-pdf-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till vattenstämpel PDF i C# – Komplett guide med Aspose
 
 Har du någonsin behövt **add watermark PDF** till en rapport, ett kontrakt eller en faktura men varit osäker på var du ska börja? Du är inte ensam. I många projekt dyker kravet upp precis efter att en PDF har genererats, och det snabbaste sättet att uppfylla det i C# är med Aspose.Pdf:s `TextStamp`.  
@@ -276,8 +272,3 @@ Vi har just visat dig hur du **add watermark PDF** med C# och Aspose.Pdf, från 
 Redo för nästa utmaning? Prova att kombinera denna teknik med **add text stamp pdf** på dynamiskt genererade fakturor, eller utforska **load pdf document c#** för att slå ihop flera PDF‑filer innan stämpling. Möjligheterna är oändliga, och med grunderna som täcks här kommer du känna dig säker på att tackla alla PDF‑relaterade uppgifter i .NET.
 
 Har du frågor, eller har du upptäckt ett smart genväg? Lämna en kommentar nedan – jag älskar att höra hur utvecklare tar dessa kodsnuttar vidare. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

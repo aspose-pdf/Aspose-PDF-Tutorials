@@ -7,12 +7,6 @@
 "weight": 550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام نص لاتكس في ملف PDF
 
 ## مقدمة
@@ -175,11 +169,3 @@ LaTeX هو نظام تنضيد يُستخدم عادةً في صيغ الريا�
 
 ### هل يمكنني تعديل نصوص LaTeX بمجرد إضافتها إلى ملف PDF؟
 بمجرد إضافة نص LaTeX وحفظه في ملف PDF، ستحتاج إلى تعديل الكود المصدر وإعادة إنشاء المستند لإجراء التغييرات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

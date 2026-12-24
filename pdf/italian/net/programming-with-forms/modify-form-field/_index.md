@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifica campo modulo nel documento PDF
 
 ## Introduzione
@@ -128,11 +122,3 @@ Assolutamente sì! Aspose.PDF supporta vari campi modulo, tra cui caselle di con
 
 ### Come posso ottenere supporto per Aspose.PDF?
 Se hai bisogno di aiuto, puoi visitare il forum di supporto di Aspose [Qui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

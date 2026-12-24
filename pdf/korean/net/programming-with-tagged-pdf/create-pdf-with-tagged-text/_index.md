@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 태그가 지정된 텍스트로 PDF 만들기
 
 ## 소개
@@ -181,11 +175,3 @@ Aspose.PDF for .NET을 사용하면 태그가 지정된 PDF를 만드는 것이 
 
 ### Aspose.PDF에 대한 지원은 어디에서 찾을 수 있나요?  
 방문할 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10) 문의사항이나 문제가 있을 경우 연락주세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,11 +75,6 @@ url: /it/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come eliminare i segnalibri in PDF usando Aspose.PDF per Java
 
 ## Introduzione
@@ -261,17 +256,8 @@ R: Visita la documentazione ufficiale [Aspose documentation](https://reference.a
 **Testato con:** Aspose.PDF for Java 25.3  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Recupera i segnalibri PDF Java con Aspose.PDF – Guida completa](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Come creare segnalibri PDF e gestire la navigazione usando Aspose.PDF per Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Come aggiornare i segnalibri PDF usando l'API Aspose.PDF per Java: Guida passo‑passo](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -20,10 +20,6 @@ title: Salvar Cada Camada PDF com Aspose.Pdf – Guia Passo a Passo
 url: /pt/net/advanced-features/save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Cada Camada de PDF – Tutorial Completo em C#
 
 Já precisou **salvar cada camada de PDF** de um documento multilayer, mas não sabia por onde começar? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando um PDF contém camadas de design (pense em desenhos CAD ou plantas arquitetônicas) e precisam exportar cada uma como um arquivo separado. Neste guia, vamos percorrer uma solução prática que permite **salvar cada camada de PDF** com apenas algumas linhas de código C#, além de mostrar como **dividir PDF por camadas** e responder à pergunta comum **como extrair camadas de PDF**.
@@ -278,8 +274,3 @@ Entender **como extrair camadas de PDF** permite construir pipelines que geram a
 Cobrimos tudo o que você precisa para **salvar cada camada de PDF** com Aspose.Pdf, demonstramos uma forma limpa de **dividir PDF por camadas** e respondemos à pergunta frequente **como extrair camadas de PDF** em um ambiente C# real. O código completo está pronto para copiar‑colar, e as explicações fornecem o “porquê” de cada linha — permitindo que você adapte a solução a documentos com várias páginas, convenções de nomenclatura personalizadas ou até mesmo a integre em um pipeline maior de processamento de documentos.
 
 Pronto para o próximo passo? Experimente combinar essa extração de camadas com os recursos de extração de texto do **Aspose.Pdf** para gerar relatórios específicos por camada automaticamente, ou explore a API do **Aspose.Pdf** para mesclar os PDFs recém‑criados de volta em um único arquivo. As possibilidades são infinitas, e agora você
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

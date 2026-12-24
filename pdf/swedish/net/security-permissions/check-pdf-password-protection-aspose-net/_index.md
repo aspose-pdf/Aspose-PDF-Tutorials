@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man kontrollerar om en PDF är lösenordsskyddad med Aspose.PDF för .NET
 
 ## Introduktion
@@ -169,11 +162,3 @@ Vi uppmuntrar dig att prova att implementera lösningen som diskuteras här och 
 - **Gratis provperiod**Börja din provperiod kl. [Aspose Gratis Nedladdningar](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**Ansök om det via [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Delta i diskussionerna i gemenskapen om [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

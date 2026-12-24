@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFからMobiXMLを生成する
-
 
 ## 導入
 
@@ -80,11 +73,3 @@ MobiXMLは他の電子書籍形式と比べて一定の制限があります。�
 ### Aspose.PDF for Java に関する詳細なドキュメントやリソースはどこで入手できますか?
 
 Aspose.PDF for Javaの包括的なドキュメントとリソースは以下から参照できます。 [Aspose.PDF for Java API リファレンス](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

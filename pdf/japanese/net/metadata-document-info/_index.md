@@ -5,12 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET の PDF メタデータとドキュメント情報のチュートリアル
 
 メタデータとドキュメント情報のチュートリアルでは、.NETでAspose.PDFを使用してPDFドキュメントのプロパティを管理する方法を説明します。これらの実践的なガイドでは、標準ドキュメントメタデータへのアクセスと変更、カスタムメタデータフィールドの作成、XMPメタデータの実装、ドキュメント情報辞書の操作について順を追って説明します。各チュートリアルには、PDF標準に準拠したメタデータ操作のための詳細なC#コード例が含まれており、適切なドキュメントの属性と分類を維持するアプリケーションの構築に役立ちます。
@@ -66,11 +60,3 @@ Aspose.PDF for .NET を使用して、PDF に作成者、タイトル、キー�
 - [Aspose.PDF for Net をダウンロード](https://releases.aspose.com/pdf/net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

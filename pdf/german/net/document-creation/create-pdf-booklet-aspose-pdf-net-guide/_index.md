@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie eine PDF-Broschüre mit Aspose.PDF .NET mithilfe von Streams: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -170,11 +163,3 @@ Bereit, Ihre eigenen PDF-Broschüren zu erstellen? Tauchen Sie ein in die folgen
 - **Unterstützung**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Begeben Sie sich noch heute auf die Reise zur Beherrschung von Aspose.PDF für .NET und verbessern Sie Ihre Dokumentenverwaltungslösungen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

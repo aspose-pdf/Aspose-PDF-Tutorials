@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 刪除 PDF 註解：完整指南
 
 ## 介紹
@@ -153,12 +146,3 @@ A5：雖然直接預覽不是此功能的一部分，但您可以以程式設計
 - **支援論壇**： [提出問題](https://forum.aspose.com/c/pdf/10)
 
 透過遵循本指南，您可以增強文件管理流程並充分利用 Aspose.PDF for .NET 的強大功能。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -80,23 +80,11 @@ og_description: Beveilig je PDF zodat gebruikers alleen formulieren kunnen invul
 og_image_alt: Schermafbeelding die de stappen toont om een PDF te versleutelen en te beperken tot formulierinvulling met Aspose.Pdf voor .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF versleutelen voor alleen formulierinvulling met AES‑256 met behulp van Aspose.Pdf voor .NET
 Deze tutorial laat zien hoe je een bestaande PDF beschermt zodat gebruikers alleen de formulieren kunnen invullen. Het doorloopt het openen van het document met Aspose.Pdf voor .NET, het beperken van permissies tot formulierinvulling, het toepassen van AES‑256‑versleuteling, het instellen van viewer- en eigenaarwachtwoorden, en tenslotte het opslaan van het beveiligde bestand.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -134,12 +122,3 @@ A: Het viewer‑wachtwoord (`readPass`) is vereist om de PDF te openen en de opg
 
 **Q: Als ik het argument `permissionSet` weglaat of `Permissions.None` doorgeef, welke permissies heeft de PDF dan na versleuteling?**  
 A: Het doorgeven van `Permissions.None` (of het weglaten van het argument) resulteert in een PDF zonder speciale beperkingen, wat betekent dat het viewer‑wachtwoord het bestand nog steeds beschermt, maar gebruikers alle standaardacties kunnen uitvoeren, zoals afdrukken en kopiëren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.PDF에서 파일 압축을 비활성화하는 방법: 단계별 가이드
 
 ## 소개
@@ -183,11 +176,3 @@ Aspose.PDF는 성능을 위해 최적화되어 있지만, 매우 큰 파일을 �
 - **무료 체험**: [Aspose PDF 무료 체험판](https://releases.aspose.com/pdf/net/)
 - **임시 면허 요청**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose PDF 지원 커뮤니티](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

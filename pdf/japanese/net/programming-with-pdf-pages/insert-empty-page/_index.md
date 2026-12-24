@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルに空白ページを挿入する
 
 ## 導入
@@ -127,7 +121,6 @@ System.Console.WriteLine("\nEmpty page inserted successfully.\nFile saved at " +
 
 これで完了です！Aspose.PDF for .NET を使って、PDF ドキュメントに空白ページを追加できました。ドキュメントの自動化、区切り線の追加、あるいは PDF を即座に変更するなど、Aspose.PDF はシンプルかつ効率的な方法を提供します。
 
-
 ## よくある質問
 
 ### 一度に複数のページを挿入できますか?
@@ -144,11 +137,3 @@ System.Console.WriteLine("\nEmpty page inserted successfully.\nFile saved at " +
 
 ### 制限なくコードをテストするにはどうすればよいですか?
 リクエストできます [一時ライセンス](https://purchase.aspose.com/temporary-license/) テスト目的での Aspose.PDF の完全機能バージョン。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

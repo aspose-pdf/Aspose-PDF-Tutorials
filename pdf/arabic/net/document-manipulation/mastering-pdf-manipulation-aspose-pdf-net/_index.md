@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان معالجة عدد صفحات PDF باستخدام Aspose.PDF لـ .NET
 
 في عالمنا الرقمي اليوم، تُعدّ إدارة المستندات بكفاءة أمرًا بالغ الأهمية. إذا كنت تعمل على ملفات PDF، سواءً كنت تُؤتمت عملية عدّ الصفحات أو تعديلها، فستجد حلاً فعّالاً في Aspose.PDF لـ .NET. سيساعدك هذا الدليل على استرجاع عدد الصفحات في مستندات PDF والاستعداد لتعديلها بسلاسة.
@@ -153,11 +146,3 @@ pdfDocument.Save(outputDir);
 - **نسخة تجريبية مجانية**: [ابدأ تجربة مجانية](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

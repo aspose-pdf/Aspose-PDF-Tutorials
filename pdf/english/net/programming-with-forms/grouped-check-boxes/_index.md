@@ -7,12 +7,6 @@ weight: 170
 url: /net/programming-with-forms/grouped-check-boxes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grouped Check Boxes In PDF Document
 
 ## Introduction
@@ -166,11 +160,3 @@ Yes, you can modify the properties like border style, width, and color after the
 
 ### Is it possible to use images as radio buttons?
 Yes, Aspose.PDF allows you to use custom images as radio buttons by setting the `Appearance` property of each radio button option.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

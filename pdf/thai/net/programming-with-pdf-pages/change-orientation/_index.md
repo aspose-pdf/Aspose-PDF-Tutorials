@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปลี่ยนแปลงทิศทาง
 
 ## การแนะนำ
@@ -143,11 +137,3 @@ System.Console.WriteLine("\nPage orientation changed successfully.\nFile saved a
 
 ### ฉันสามารถเลิกทำการเปลี่ยนแปลงหลังจากบันทึกแล้วได้หรือไม่  
 เมื่อคุณบันทึกเอกสารแล้ว การเปลี่ยนแปลงจะมีผลถาวร โปรดทำสำเนาเอกสารไว้หรือเก็บสำเนาไฟล์ต้นฉบับไว้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

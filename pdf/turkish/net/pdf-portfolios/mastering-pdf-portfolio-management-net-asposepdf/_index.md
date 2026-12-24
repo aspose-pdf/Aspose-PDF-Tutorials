@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF ile .NET'te PDF Portföy Yönetiminde Ustalaşma
 
 ## giriiş
@@ -178,11 +171,3 @@ Bu bilgiyi pratiğe dökmeye hazır mısınız? Hemen bugün deneyin!
 - **Ücretsiz Deneme:** Ücretsiz deneme sürümüyle özellikleri deneyin [Aspose'un Ücretsiz Yayın Sayfası](https://releases.aspose.com/pdf/net/).
 - **Geçici Lisans:** Değerlendirme lisansı edinin [Aspose Geçici Lisanslar](https://purchase.aspose.com/temporary-license/).
 - **Destek:** Sorularınız ve destek için şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

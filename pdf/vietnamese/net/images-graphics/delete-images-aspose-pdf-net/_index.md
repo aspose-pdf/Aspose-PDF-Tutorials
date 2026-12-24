@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa hình ảnh khỏi tệp PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -163,12 +156,3 @@ Các bước tiếp theo bao gồm khám phá các khả năng chỉnh sửa tà
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Với hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để quản lý hình ảnh trong PDF bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

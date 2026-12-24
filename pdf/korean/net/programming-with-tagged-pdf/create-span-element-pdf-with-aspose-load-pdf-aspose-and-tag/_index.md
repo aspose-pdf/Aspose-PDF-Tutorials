@@ -51,10 +51,6 @@ title: Aspose를 사용하여 Span 요소 PDF 만들기 – PDF 로드 및 태�
 url: /ko/net/programming-with-tagged-pdf/create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용한 Span Element PDF 만들기 – PDF 로드 및 태그 콘텐츠
 
 Aspose.Pdf를 사용하면서 **create span element pdf** 를 프로그래밍 방식으로 만들고 싶었던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 기존 문서의 일부를 접근성이나 맞춤 처리용으로 태그해야 할 때 벽에 부딪히곤 합니다. 흔히 “문서 검색”을 하며 빠져드는 과정은 고된 일일 수 있습니다.
@@ -239,14 +235,8 @@ namespace AsposeSpanDemo
 
 ## 다음에 배울 내용은?
 
-
 아래 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여, 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 완전한 코드 예제와 단계별 설명을 제공합니다.
 
 - [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
 - [Create and Manage Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility and SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Create & Validate Tagged PDFs for Accessibility with Aspose.PDF for .NET](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XMP-metagegevens instellen in een PDF met Aspose.PDF voor .NET
 
 ## Invoering
@@ -185,11 +178,3 @@ A: Overweeg het gebruik van asynchrone bewerkingen en zorg ervoor dat u de juist
 - **Steun**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Door de gegeven stappen en tips te volgen, kunt u PDF-metadata effectief beheren met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

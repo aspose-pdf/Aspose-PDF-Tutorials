@@ -23,10 +23,6 @@ title: C#'ta JPG'den PDF Oluşturma – Kırpma ve Yeni Sayfalarla Tam Kılavuz
 url: /tr/net/document-conversion/create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPG'den PDF Oluşturma C#'ta – Kırpma ve Yeni Sayfalarla Tam Kılavuz
 
 Hiç **create PDF from JPG** yapmanız gerekti ama sadece istediğiniz kısmı nasıl tutacağınızdan emin olamadınız mı? Yalnız değilsiniz. Birçok uygulamada—faturalar, makbuzlar veya fotoğraf‑kitapları düşünün—geliştiriciler bir resmi PDF'e dönüştürürken istenmeyen kenarları atmak zorunda kalıyor.  
@@ -257,8 +253,3 @@ Deneyin: kırpma mantığını değiştirin, A4 sayfalarıyla oynayın ya da bir
 - `pdfDocument.Pages.AddRange(otherDoc.Pages);` kullanarak **birden fazla PDF'i birleştirin**.  
 
 Bu konular, yeni edindiğiniz temeller üzerine inşa edilecek, böylece keşfetmeye hazır bir konumda olacaksınız.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

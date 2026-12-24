@@ -24,10 +24,6 @@ title: PDF-document laden C# – Complete gids voor het lezen en opsommen van ha
 url: /nl/net/programming-with-security-and-signatures/load-pdf-document-c-complete-guide-to-reading-and-listing-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-document laden C# – Hoe digitale handtekeningen te lezen en weer te geven
 
 Heb je ooit een **PDF-document moeten laden C#** alleen om te zien wie het heeft ondertekend? Misschien voer je een audit uit op contracten of bouw je een workflow die niet‑ondertekende bestanden blokkeert. Hoe dan ook, het probleem is hetzelfde: je hebt een PDF, je wilt **PDF‑handtekeningen lezen**, en je wilt geen half‑afgewerkte parser schrijven.
@@ -259,8 +255,3 @@ Probeer het, pas het output‑formaat aan, of koppel de code aan een grotere doc
 ![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
 
 *Afbeeldings‑alt‑tekst: load pdf document c# console output die een lijst met handtekeningnamen weergeeft*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

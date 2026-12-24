@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF İşlemede Ustalaşma: Aspose.PDF .NET Kullanarak Belirli PDF Sayfa Bölgelerini Ayıklayın ve Görüntülere Dönüştürün
 
 ## giriiş
@@ -204,11 +197,3 @@ PDF işleme becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Aspos
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 PDF işleme yeteneklerinizi geliştirmek ve belge işleme iş akışlarınızı kolaylaştırmak için Aspose.PDF .NET'in gücünden yararlanın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

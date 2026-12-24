@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την εξαγωγή κειμένου σε PDF χρησιμοποιώντας το Aspose.PDF Java
 
 Στη σημερινή ψηφιακή εποχή, η αποτελεσματική διαχείριση αρχείων PDF είναι ζωτικής σημασίας τόσο για τις επιχειρήσεις όσο και για τα άτομα. Είτε είστε προγραμματιστής που θέλει να αυτοματοποιήσει την επεξεργασία εγγράφων είτε χρειάζεται να εξαγάγετε συγκεκριμένες πληροφορίες από PDF, η χρήση των κατάλληλων εργαλείων μπορεί να κάνει τη διαφορά. Αυτό το σεμινάριο εστιάζει στην αξιοποίηση του Aspose.PDF για Java για την αναζήτηση και εξαγωγή κειμένου από έγγραφα PDF—μια εργασία που είναι απαραίτητη σε πολλές ροές εργασίας.
@@ -145,11 +140,3 @@ for (TextFragment textFragment : (Iterable<TextFragment>) textFragmentCollection
 - **Απόδειξη με έγγραφα:** Εξερευνήστε τον ολοκληρωμένο οδηγό στο [Τεκμηρίωση Aspose](https://reference.aspose.com/pdf/java/).
 - **Λήψη:** Ξεκινήστε με το Aspose.PDF από [εδώ](https://releases.aspose.com/pdf/java/).
 - **Αγορά:** Σκεφτείτε να αγοράσετε μια άδεια χρήσης για αδιάλειπτη πρόσβαση στο [Αγορά Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

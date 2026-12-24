@@ -21,10 +21,6 @@ title: Simpan Setiap Lapisan PDF dengan Aspose.Pdf – Panduan Langkah demi Lang
 url: /id/net/advanced-features/save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Setiap Lapisan PDF – Tutorial Lengkap C#
 
 Pernahkah Anda perlu **save each PDF layer** dari dokumen multi‑layer tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Banyak pengembang menemui kendala ketika PDF berisi lapisan desain (pikirkan gambar CAD atau rencana arsitektur) dan mereka perlu mengekspor masing‑masing sebagai file terpisah. Dalam panduan ini kami akan menjelaskan solusi praktis yang memungkinkan Anda **save each PDF layer** dengan hanya beberapa baris kode C#, sekaligus menunjukkan cara **split PDF by layers** dan menjawab pertanyaan umum **how to extract PDF layers**.
@@ -279,8 +275,3 @@ Memahami **how to extract PDF layers** memungkinkan Anda membangun pipeline yang
 Kami telah membahas semua yang Anda butuhkan untuk **save each PDF layer** dengan Aspose.Pdf, menunjukkan cara bersih untuk **split PDF by layers**, dan menjawab pertanyaan umum **how to extract PDF layers** dalam lingkungan C# dunia nyata. Contoh kode lengkap siap untuk disalin‑tempel, dan penjelasannya memberi Anda “mengapa” di balik setiap baris—sehingga Anda dapat menyesuaikan solusi untuk dokumen multi‑halaman, konvensi penamaan khusus, atau bahkan mengintegrasikannya ke dalam pipeline pemrosesan dokumen yang lebih besar.
 
 Siap untuk langkah selanjutnya? Cobalah menggabungkan ekstraksi lapisan ini dengan fitur ekstraksi teks Aspose.Pdf untuk secara otomatis menghasilkan laporan khusus lapisan, atau jelajahi API **Aspose.Pdf** untuk menggabungkan PDF yang baru dibuat kembali menjadi satu arsip. Kemungkinannya tak terbatas, dan sekarang Anda
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

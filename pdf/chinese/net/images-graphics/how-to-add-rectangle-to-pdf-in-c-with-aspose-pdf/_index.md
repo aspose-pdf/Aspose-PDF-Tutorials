@@ -30,10 +30,6 @@ title: 如何在 C# 中使用 Aspose.Pdf 向 PDF 添加矩形
 url: /zh/net/images-graphics/how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.Pdf 向 PDF 添加矩形
 
 如果您需要在 C# 应用程序中**向 PDF 添加矩形**，本指南将展示具体步骤。您将加载 PDF 文档，访问第一页，创建矩形形状，并将更改写回磁盘。该解决方案适用于 Aspose.Pdf .NET 2024‑R2，且无需任何外部工具。
@@ -208,9 +204,3 @@ class AddRectangleExample
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本教程演示的技术之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方式。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

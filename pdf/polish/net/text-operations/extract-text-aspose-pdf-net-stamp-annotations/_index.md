@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wyodrębnij tekst z adnotacji stempli za pomocą Aspose.PDF .NET: kompleksowy przewodnik dla programistów C#
 
 ## Wstęp
@@ -153,11 +146,3 @@ Poznaj więcej funkcji Aspose.PDF, takich jak znakowanie wodne lub wypełnianie 
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

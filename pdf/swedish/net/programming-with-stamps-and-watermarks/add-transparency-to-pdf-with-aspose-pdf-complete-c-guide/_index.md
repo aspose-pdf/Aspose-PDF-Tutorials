@@ -72,10 +72,6 @@ title: Lägg till transparens i PDF med Aspose.PDF – Komplett C#‑guide
 url: /sv/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till transparens i PDF med Aspose.PDF – Komplett C#-guide
 
 Har du någonsin undrat hur man **lägger till transparens i PDF**‑filer utan en tung grafikredigerare? Du är inte ensam. Många utvecklare behöver justera PDF‑filer i farten—tänk vattenstämplar, överlagrade grafik eller subtil skuggning—och det enklaste sättet är att redigera de underliggande PDF‑resurserna direkt.
@@ -258,8 +254,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man lägger till en textstämpel i PDF med Aspose.PDF .NET: Omfattande guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Hur man lägger till sidstämplar i PDF‑filer med Aspose.PDF för .NET: En komplett guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Hur man lägger till ett linjeobjekt i PDF med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

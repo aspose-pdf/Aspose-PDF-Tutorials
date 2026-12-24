@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF に破線を作成する方法: ステップバイステップガイド
 
 ## 導入
@@ -170,11 +163,3 @@ PDF を扱う場合、パフォーマンスは非常に重要です。
 - **サポートフォーラム:** [Aspose PDF サポート](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET をご利用いただく際には、より詳しい情報やサポートが必要な場合は、これらのリソースをご活用ください。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

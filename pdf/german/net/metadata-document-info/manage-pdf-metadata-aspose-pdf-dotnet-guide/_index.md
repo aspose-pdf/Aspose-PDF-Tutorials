@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verwalten von PDF-Metadaten mit Aspose.PDF für .NET: Ein umfassendes Entwicklerhandbuch
 
 ## Einführung
@@ -170,11 +163,3 @@ Sie haben erfolgreich gelernt, wie Sie PDF-Metadaten mit Aspose.PDF für .NET ve
 - **Unterstützung**: Zugriff auf Community-Support auf der [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10).
 
 Machen Sie den nächsten Schritt zur Beherrschung von Aspose.PDF für .NET und verbessern Sie noch heute Ihre Dokumentenverwaltungsfunktionen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

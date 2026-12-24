@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Herdar arquivo PDF com zoom
 
 ## Introdução
@@ -139,11 +133,3 @@ Você pode comprar uma licença para Aspose.PDF para .NET [aqui](https://purchas
 
 ### E se eu precisar de suporte?
 Se precisar de ajuda, você pode visitar o fórum de suporte do Aspose [aqui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

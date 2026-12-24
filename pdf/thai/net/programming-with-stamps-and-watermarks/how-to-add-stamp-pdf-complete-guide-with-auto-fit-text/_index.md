@@ -47,10 +47,6 @@ title: วิธีเพิ่มสแตมป์ใน PDF – คู่ม�
 url: /th/net/programming-with-stamps-and-watermarks/how-to-add-stamp-pdf-complete-guide-with-auto-fit-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มสแตมป์ PDF – คู่มือฉบับสมบูรณ์กับ Auto‑Fit Text
 
 วิธีเพิ่มสแตมป์ PDF เป็นคำถามที่พบบ่อยเมื่อคุณต้องการใส่คำอธิบายลงในเอกสารโดยไม่ต้องเปิดโปรแกรมแก้ไขแบบ GUI คุณเคยลองวางป้ายข้อความยาวลงบนหน้า PDF แล้วเห็นว่ามันล้นออกมานอกขอบหรือไม่? ในบทแนะนำนี้เราจะแก้ปัญหานั้นโดยใช้ **Aspose.PDF for .NET** และแสดงวิธี **adjust font size to fit** อย่างอัตโนมัติ.
@@ -198,8 +194,3 @@ document.Pages[1].AddStamp(imgStamp);
 - [วิธีเพิ่ม Text Stamp ไปยัง PDF ด้วย Aspose.PDF for .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
 - [วิธีเพิ่มและจัดตำแหน่ง Text Stamps ใน PDF ด้วย Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [วิธีเพิ่ม Image Stamp ไปยัง PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

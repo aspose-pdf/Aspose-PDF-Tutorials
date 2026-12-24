@@ -40,11 +40,6 @@ url: /el/java/bookmarks-navigation/master-aspose-pdf-java-open-save-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Άνοιγμα PDF Java και Δημιουργία Σελιδοδεικτών με Aspose.PDF for Java
 
 Σε αυτό το σεμινάριο θα ανακαλύψετε πώς να **ανοίξετε PDF Java** αρχεία, **αποθηκεύσετε PDF Java** έγγραφα και **δημιουργήσετε PDF με σελιδοδείκτες** χρησιμοποιώντας το Aspose.PDF for Java. Είτε δημιουργείτε σύστημα διαχείρισης περιεχομένου, γεννήτρια ηλεκτρονικών βιβλίων ή μια πύλη νομικών εγγράφων, αυτά τα βήματα σας δίνουν πλήρη έλεγχο πάνω στην πλοήγηση και την έξοδο των PDF.
@@ -226,17 +221,8 @@ A: Επισκεφθείτε την [Τεκμηρίωση Aspose](https://referen
 **Tested With:** Aspose.PDF 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Σεμινάρια
 
 - [Πώς να Δημιουργήσετε Σελιδοδείκτες PDF και να Διαχειριστείτε την Πλοήγηση Χρησιμοποιώντας το Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Πώς να Διαγράψετε Σελιδοδείκτες σε PDF με το Aspose.PDF for Java](/pdf/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/)
 - [Σεμινάριο Aspose PDF Java: Πώς να Ελέγξετε τις Ενέργειες Άνοιγμα PDF – Προχωρημένος Οδηγός](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

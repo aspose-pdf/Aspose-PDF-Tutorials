@@ -29,10 +29,6 @@ title: Aspose.Pdf로 태그된 PDF 편집 방법 – 완전 가이드
 url: /ko/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf로 태그된 PDF 편집하기 – 완전 가이드
 
 태그된 PDF 파일을 구조를 깨뜨리지 않고 **편집하는 방법**이 궁금하신가요? 숨겨진 메모를 삽입하거나 접근성 태그를 조정하거나, 규정 준수를 위해 텍스트 위치만 바꾸고 싶을 수도 있습니다. 어떤 경우든, 여기서 정답을 찾으실 수 있습니다. 이번 튜토리얼에서는 **Aspose.Pdf**를 사용한 실용적인 예제를 통해 *태그된 PDF 편집*의 핵심을 보여드리면서 문서의 논리적 흐름을 유지하는 방법을 설명합니다.
@@ -209,17 +205,10 @@ class TaggedPdfEditor
 
 행복한 코딩 되시고, 여러분의 PDF가 언제나 아름답고 접근 가능하길 바랍니다!
 
-
 ## 다음에 배울 내용은 무엇인가요?
-
 
 아래 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Aspose.PDF for .NET을 사용해 이미지가 포함된 태그된 PDF 만들기](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
 - [Aspose.PDF for .NET: 고급 가이드 – 태그된 PDF 만들기](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [Aspose.PDF for .NET: 접근성 강화 태그된 PDF 만들기](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

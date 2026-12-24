@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Styl wiersza tabeli
 
 ## Wstęp
@@ -196,11 +190,3 @@ Oczywiście! Możesz pobrać dane z bazy danych lub dowolnego innego źródła i
 
 ### Czy korzystanie z Aspose.PDF dla platformy .NET jest bezpłatne?  
 Aspose.PDF dla .NET jest produktem licencjonowanym, ale możesz go wypróbować za pomocą [bezpłatny okres próbny](https://releases.aspose.com/) lub zdobądź [licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

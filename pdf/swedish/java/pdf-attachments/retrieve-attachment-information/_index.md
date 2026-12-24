@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta bilagsinformation
-
 
 ## Introduktion
 
@@ -89,11 +82,3 @@ Aspose.PDF för Java stöder en mängd olika bilageformat, inklusive PDF, bilder
 ### Hur kan jag lägga till nya bilagor i en PDF?
 
 Du kan lägga till bilagor till ett PDF-dokument med hjälp av `AttachmentCollection.add()` metod. Ange bara den bilagda filens namn, beskrivning och innehåll, så läggs den till i dokumentet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

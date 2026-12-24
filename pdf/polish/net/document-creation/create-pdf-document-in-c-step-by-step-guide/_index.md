@@ -24,10 +24,6 @@ title: Tworzenie dokumentu PDF w C# – Przewodnik krok po kroku
 url: /pl/net/document-creation/create-pdf-document-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie dokumentu PDF w C# – Przewodnik krok po kroku
 
 Czy kiedykolwiek potrzebowałeś **utworzyć dokument pdf** w C#, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam — programiści ciągle pytają, jak generować PDF‑y w locie dla faktur, raportów czy interaktywnych formularzy. W tym samouczku przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przykład, który pokaże, jak dodać strony do pdf, połączyć pola pomiędzy tymi stronami i w końcu **zapisz pdf c#** na dysku.
@@ -244,8 +240,3 @@ namespace PdfDemo
 
             // Step 6: Save the PDF document
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

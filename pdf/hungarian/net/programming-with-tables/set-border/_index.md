@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF szegélyének beállítása táblázathoz
 
 ## Bevezetés
@@ -184,11 +178,3 @@ Igen! Annyi táblázatot hozhatsz létre és adhatsz hozzá ugyanazon az oldalon
 
 ### Van mód stílusok alkalmazására a táblázat celláira?  
 Természetesen! Különböző tulajdonságokat állíthat be, például a háttérszínt, a szövegstílust és az igazítást. `Cell` objektum.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

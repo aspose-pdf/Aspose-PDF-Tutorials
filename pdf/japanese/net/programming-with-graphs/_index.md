@@ -6,12 +6,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グラフを使ったプログラミング
 
 グラフを使ったプログラミングチュートリアルでは、PDFファイルでグラフィックを作成および操作するための様々な手順を解説します。線、四角形、カスタムシェイプの描画方法に加え、色や塗りつぶしパターンの設定方法も学習します。さらに、オブジェクトのZオーダーの制御、破線の長さのカスタマイズ、透明色の使用方法についても解説します。これらの知識があれば、Aspose.PDF for .NETを使用して、視覚的に魅力的でインタラクティブなプレゼンテーションをPDFドキュメントに作成できるようになります。
@@ -29,11 +23,3 @@ Aspose.PDF for .NET のグラフィックを使ったプログラミングチュ
 | [アルファカラーで長方形を作成する](./create-rectangle-with-alpha-color/) Aspose.PDF for .NET を使ってPDFに透明な四角形を作成する方法を、ステップバイステップのチュートリアルで学びましょう。アルファカラーを使ってPDFを簡単に美しく仕上げることができます。 |  
 | [ダッシュの長さ](./dash-length/) Aspose.PDF for .NET を使用してPDF内の破線パターンをカスタマイズする方法を、ステップバイステップガイドでご紹介します。ドキュメントにスタイルを追加するのに最適です。 |  
 | [線を引く](./drawing-line/) Aspose.PDF for .NET を使用して PDF ドキュメントに線を描く方法を学びましょう。このステップバイステップガイドでは、ドキュメントの設定、線の追加、ファイルの保存方法について解説します。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

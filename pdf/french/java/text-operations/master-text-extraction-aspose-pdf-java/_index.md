@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser l'extraction de texte dans les fichiers PDF avec Aspose.PDF Java
 
 À l'ère du numérique, gérer efficacement les fichiers PDF est crucial pour les entreprises comme pour les particuliers. Que vous soyez développeur et que vous cherchiez à automatiser le traitement de documents ou à extraire des informations spécifiques de PDF, utiliser les bons outils peut faire toute la différence. Ce tutoriel se concentre sur l'utilisation d'Aspose.PDF pour Java pour rechercher et extraire du texte de documents PDF, une tâche essentielle dans de nombreux workflows.
@@ -145,11 +140,3 @@ A : Vérifiez [Forum d'Aspose](https://forum.aspose.com/c/pdf/10) et une documen
 - **Documentation:** Explorez le guide complet sur [Documentation Aspose](https://reference.aspose.com/pdf/java/).
 - **Télécharger:** Commencez avec Aspose.PDF à partir de [ici](https://releases.aspose.com/pdf/java/).
 - **Achat:** Envisagez d'acheter une licence pour un accès ininterrompu à [Achat Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

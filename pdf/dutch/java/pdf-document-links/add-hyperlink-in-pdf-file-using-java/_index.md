@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hyperlink toevoegen aan PDF-bestand met Java
-
 
 ## Inleiding tot het toevoegen van een hyperlink in een PDF-bestand met behulp van Java
 
@@ -107,11 +100,3 @@ Ja, er zijn andere bibliotheken, zoals iText en PDFBox, die ook gebruikt kunnen 
 ### Hoe kan ik de weergave van hyperlinks in een PDF aanpassen?
 
 U kunt verschillende eigenschappen van hyperlinks instellen, zoals kleur, randstijl en markering, om hun weergave te personaliseren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تضمين صورة في خلية جدول باستخدام Aspose.PDF لـ .NET: دليل عملي
 
 ## مقدمة
@@ -199,11 +192,3 @@ A1: يدعم Aspose.PDF .NET Framework، و.NET Core، وXamarin.
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك لإتقان التعامل مع ملفات PDF باستخدام Aspose.PDF وانتقل بتطبيقاتك إلى المستوى التالي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

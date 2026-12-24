@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PDF 匯出到 Excel 工作簿
-
 
 ## 使用 Aspose.PDF for Java 將 PDF 匯出到 Excel 工作簿
 
@@ -113,11 +106,3 @@ Aspose.PDF for Java 主要處理 PDF 文件，但它也提供將 PDF 轉換為�
 ### 在哪裡可以找到更多文件和資源？
 
 您可以在其網站上找到 Aspose.PDF for Java 的全面文件和其他資源： [這裡](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

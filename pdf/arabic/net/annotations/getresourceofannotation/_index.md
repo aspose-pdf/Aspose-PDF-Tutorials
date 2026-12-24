@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على مصدر التعليقات التوضيحية
 
 ## مقدمة
@@ -195,11 +189,3 @@ Aspose.PDF for .NET هي مكتبة مصممة لتطبيقات .NET، مما ي
 
 ### هل يمكنني شراء Aspose.PDF مباشرة؟
 بالتأكيد! يمكنك شراء المنتج من خلال [صفحة الشراء](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

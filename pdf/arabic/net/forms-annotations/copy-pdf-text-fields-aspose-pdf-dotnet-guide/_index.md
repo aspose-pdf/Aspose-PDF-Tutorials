@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية نسخ حقول نص PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -167,11 +160,3 @@ using (var formEditor = new FormEditor())
 - **نسخة تجريبية مجانية**:اختبر ميزات Aspose.PDF من خلال تجربة مجانية على [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/pdf/net/).
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت لاستكشاف الإمكانيات الكاملة.
 - **يدعم**:انضم إلى المناقشة على [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10) للحصول على المساعدة والنصائح.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

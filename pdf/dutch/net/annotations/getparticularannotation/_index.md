@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specifieke annotatie in PDF-bestand verkrijgen
 
 ## Invoering
@@ -126,11 +120,3 @@ Het toevoegen van annotaties is ook eenvoudig met Aspose.PDF. U kunt methoden ge
 
 ### Kan ik de eigenschappen van een annotatie bewerken nadat ik deze heb opgehaald?  
 Absoluut! Zodra je de annotatie hebt, kun je de eigenschappen ervan aanpassen, zoals: `Title`, `Subject`, En `Contents` voordat u het document opnieuw opslaat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

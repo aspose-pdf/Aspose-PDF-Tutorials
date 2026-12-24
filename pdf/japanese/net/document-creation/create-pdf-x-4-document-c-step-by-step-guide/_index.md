@@ -36,10 +36,6 @@ title: C#でPDF/X‑4文書を作成する – ステップバイステップガ
 url: /ja/net/document-creation/create-pdf-x-4-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF/X‑4 ドキュメントを C# で作成 – ステップバイステップガイド
 
 C# で **PDF/X‑4 ドキュメントを作成** する必要がある場合、このチュートリアルでその手順を正確に示します。通常の PDF を PDFX4 に変換し、カスタム グラフィックス ステートを追加し、AI 駆動の要約を生成する方法を、すべて Aspose.Pdf for .NET を使用して学べます。
@@ -279,8 +275,3 @@ class Program
 
 - [Aspose.PDF for .NET でタグ付き PDF を作成 – アクセシビリティと文書構造を強化する完全ガイド](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Aspose.PDF .NET を使用して PDF ページサイズを A4 に変換する方法 | ドキュメント操作ガイド](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

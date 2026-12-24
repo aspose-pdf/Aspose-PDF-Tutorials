@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása táblázatokkal és oldalszámozással
  
 Az Aspose.PDF for .NET egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok programozott létrehozását, kezelését és konvertálását. Ebben a példában bemutatjuk, hogyan lehet PDF fájlt létrehozni, piros szegéllyel ellátott táblázatot hozzáadni, 200 sorral feltölteni, és 10 soronként automatikus oldaltöréseket beszúrni. Ez a megközelítés strukturált tartalomformázást és zökkenőmentes oldaltördelést biztosít nagy adathalmazok esetén.  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/insert-page-break/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Telepítési utasítások  
 Az Aspose.PDF for .NET használatának megkezdéséhez kövesse az alábbi lépéseket:  
@@ -52,11 +40,3 @@ Az Aspose.PDF for .NET használatának megkezdéséhez kövesse az alábbi lép�
 ## Részletes információkért
 dokumentáció, látogassa meg [Aspose.PDF .NET dokumentációhoz](https://docs.aspose.com/pdf/net/).  
 Tekintse meg az API-referenciát itt: [Aspose.PDF .NET API referenciafájlhoz](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

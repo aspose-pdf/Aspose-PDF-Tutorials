@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověřování PDF souborů – standard
 
 ## Zavedení
@@ -96,11 +90,3 @@ Ano, můžete si stáhnout bezplatnou zkušební verzi z [Webové stránky Aspos
 
 ### Kde mohu získat podporu pro Aspose.PDF?
 Podporu a dotazy můžete najít na [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

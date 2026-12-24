@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में सभी टेक्स्ट बदलें
 
 ## परिचय
@@ -170,11 +164,3 @@ Aspose समुदाय मंच मदद के लिए एक बढ़�
 
 ### क्या परीक्षण के बाद Aspose.PDF का उपयोग करने के लिए कोई लागत है?
 हां, Aspose.PDF एक सशुल्क उत्पाद है। आप खरीद विकल्प देख सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

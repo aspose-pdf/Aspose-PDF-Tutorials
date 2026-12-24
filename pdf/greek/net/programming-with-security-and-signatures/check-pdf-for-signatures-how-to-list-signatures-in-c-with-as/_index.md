@@ -23,10 +23,6 @@ title: Έλεγχος PDF για Υπογραφές – Πώς να Καταγρ
 url: /el/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος PDF για Υπογραφές – Πλήρης Οδηγός C#
 
 Ποτέ χρειάστηκε να **ελέγξετε ένα PDF για υπογραφές** αλλά δεν ήσασταν σίγουροι ποια κλήση API θα τις αποκαλύψει; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν ένα συμβόλαιο ή μια αναφορά φτάνει με άγνωστη ψηφιακή υπογραφή και πρέπει να επαληθεύσουν την παρουσία της προγραμματιστικά.  
@@ -276,8 +272,3 @@ class Program
 - Συνδυασμός αυτής της λογικής με απόδοση PDF για επισήμανση των υπογεγραμμένων πεδίων σε UI.
 
 Δοκιμάστε το, προσαρμόστε τον κώδικα στην δική σας περίπτωση, και αφήστε τις υπογραφές να μιλήσουν από μόνες τους. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

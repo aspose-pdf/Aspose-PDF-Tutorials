@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء وإدارة التعليقات التوضيحية غير المرئية في ملفات PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -178,11 +171,3 @@ doc.Save(dataDir);
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 بفضل هذا الدليل، ستتمكن من دمج التعليقات التوضيحية غير المرئية في مهام معالجة ملفات PDF باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Záložky PDF
-
 
 V oblasti manipulace s PDF dokumenty jsou záložky neocenitelnou funkcí pro vylepšení navigace a uživatelského prostředí. S Aspose.PDF pro Javu vás naše tutoriály provedou uměním vytváření interaktivních záložek PDF, díky nimž budou vaše dokumenty nejen informativní, ale i snadno přístupné. V těchto tutoriálech získáte praktické zkušenosti s vytvářením záložek, definováním jejich hierarchie a jejich propojováním s konkrétním obsahem ve vašich PDF souborech.
 
@@ -40,11 +33,3 @@ Naučte se, jak zobrazit rozbalené záložky v PDF pomocí nástroje Aspose.PDF
 Naučte se v tomto komplexním průvodci, jak efektivně načítat záložky PDF pomocí Aspose.PDF pro Javu.
 ### [Aktualizace záložek v PDF souborech](./update-bookmarks-pdfs/)
 Naučte se, jak efektivně aktualizovat záložky PDF pomocí Aspose.PDF pro Javu. Náš podrobný návod vám proces zjednoduší.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

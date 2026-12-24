@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimiser les champs PDF avec les façades Aspose.PDF dans .NET : guide étape par étape
 
 ## Introduction
@@ -202,11 +195,3 @@ Aspose propose une [forum d'assistance](https://forum.aspose.com/c/pdf/10) où v
 - **Licence d'achat :** Achetez une licence pour accéder à toutes les fonctionnalités [ici](https://purchase.aspose.com/buy)
 - **Essai gratuit :** Commencez par un essai gratuit pour tester les fonctionnalités [ici](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire :** Obtenir une licence d'essai prolongée [ici](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

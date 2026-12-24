@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc thay thế văn bản PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -228,11 +223,3 @@ Tính năng thay thế văn bản của Aspose.PDF có thể được áp dụng
 ## Phần kết luận
 
 Làm chủ việc thay thế văn bản bằng Aspose.PDF for Java giúp bạn tự động cập nhật tài liệu, đảm bảo độ chính xác và tiết kiệm thời gian. Cho dù làm việc trên hóa đơn, báo cáo hay nội dung đa ngôn ngữ, hướng dẫn này cung cấp các công cụ cần thiết để nâng cao quy trình quản lý PDF của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

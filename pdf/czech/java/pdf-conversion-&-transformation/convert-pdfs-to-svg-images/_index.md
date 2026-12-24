@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod PDF souborů do obrázků SVG
-
 
 ## Úvod do převodu PDF do obrázků SVG pomocí Aspose.PDF pro Javu
 
@@ -129,11 +122,3 @@ Výstup SVG si můžete přizpůsobit konfigurací `SvgSaveOptions`Seznam dostup
 ### Je Aspose.PDF pro Javu vhodný pro dávkové zpracování PDF?
 
 Ano, Aspose.PDF pro Javu je vhodný pro dávkové zpracování PDF, což ho činí efektivním pro práci s více dokumenty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

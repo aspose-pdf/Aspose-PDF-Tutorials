@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη επιπέδων σε αρχείο PDF
 
 ## Εισαγωγή
@@ -157,11 +151,3 @@ Console.WriteLine("\nLayers added successfully to PDF file.\nFile saved at " + d
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.PDF;
 Μπορείτε να ζητήσετε βοήθεια στο φόρουμ υποστήριξης του Aspose [εδώ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

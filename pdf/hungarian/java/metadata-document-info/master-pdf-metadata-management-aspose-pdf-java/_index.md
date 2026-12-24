@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF metaadat-kezelés elsajátítása Aspose.PDF for Java segítségével
 
 ## Bevezetés
@@ -194,11 +189,3 @@ Készen állsz kipróbálni? Implementáld a megoldást a projektjeidbe, és né
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el útját a dokumentumkezelés egyszerűsítése felé még ma az Aspose.PDF for Java segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod PDF do PDF/A pomocí Aspose.PDF .NET: Podrobný návod pro dodržování předpisů
 
 ## Zavedení
@@ -201,11 +194,3 @@ Připraveni to vyzkoušet? Zamiřte na [Dokumentace Aspose](https://reference.as
 
 **5. Kde najdu více informací o práci s různými standardy PDF/A?**
    - Navštivte [Dokumentace Aspose.PDF](https://reference.aspose.com/pdf/net/) pro komplexní průvodce různými normami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

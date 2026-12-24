@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Załaduj licencję z pliku
 
 ## Wstęp
@@ -111,11 +105,3 @@ Upewnij się, że ścieżka do pliku licencji jest poprawna i że plik jest dost
 
 ### Czy można zastosować licencję licznikową?  
 Tak, Aspose.PDF obsługuje licencjonowanie licznikowe, co pozwala płacić tylko za zasoby, które zużywasz. Można to skonfigurować podobnie, inicjując `Metered` zajęcia i ustawienie kluczy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

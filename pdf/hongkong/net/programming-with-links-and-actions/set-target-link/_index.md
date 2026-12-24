@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中設定目標鏈接
 
 ## 介紹
@@ -164,11 +158,3 @@ Aspose.PDF for .NET 是一個庫，允許開發人員以程式設計方式操作
 
 ### 在哪裡可以找到更多 Aspose.PDF 的範例或支援？
 您可以在 [Aspose PDF 文件頁面](https://reference.aspose.com/pdf/net/) 和 [支援論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में पृष्ठों की गणना कैसे करें
 
 ## परिचय
@@ -179,11 +172,3 @@ namespace Aspose.Pdf.Examples.CSharp.AsposePDF.Pages
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 इस व्यापक गाइड के साथ, अब आप .NET के लिए Aspose.PDF का उपयोग करके आसानी से PDF पृष्ठ गणना कार्यों को संभालने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

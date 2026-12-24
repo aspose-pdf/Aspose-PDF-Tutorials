@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la bordure du PDF sur un tableau
 
 ## Introduction
@@ -184,11 +178,3 @@ Oui ! Vous pouvez créer et ajouter autant de tables que nécessaire sur la mê
 
 ### Existe-t-il un moyen d’appliquer des styles aux cellules du tableau ?  
 Bien sûr ! Vous pouvez définir diverses propriétés, telles que la couleur d'arrière-plan, le style de texte et l'alignement. `Cell` objet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

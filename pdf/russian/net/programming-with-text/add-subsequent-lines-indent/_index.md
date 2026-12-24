@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить отступ последующих строк в файле PDF
 
 ## Введение
@@ -150,11 +144,3 @@ document.Save(dataDir + "SubsequentIndent_out.pdf", Aspose.Pdf.SaveFormat.Pdf);
 
 ### Могу ли я комбинировать это с другими вариантами форматирования текста?  
 Да! Вы можете объединить `SubsequentLinesIndent` свойство с другими параметрами форматирования текста, такими как размер шрифта, цвет и выравнивание, чтобы еще больше настроить текст.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

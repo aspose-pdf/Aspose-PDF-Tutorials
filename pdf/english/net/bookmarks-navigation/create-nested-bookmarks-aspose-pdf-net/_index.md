@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create Nested Bookmarks Using Aspose.PDF for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -206,11 +199,3 @@ To further explore Aspose.PDF’s capabilities, consider diving into their [docu
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Feel free to reach out on the support forum for more questions or assistance. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

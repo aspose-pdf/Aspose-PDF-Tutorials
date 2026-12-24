@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen uit PDF-bronnen verwijderen met Java
-
 
 In deze stapsgewijze handleiding leiden we je door het proces van het verwijderen van afbeeldingen uit een PDF-document met behulp van de Aspose.PDF voor Java-bibliotheek. Aspose.PDF is een krachtige Java API waarmee je PDF-bestanden programmatisch kunt bewerken. Of je nu inhoud aan een PDF wilt toevoegen, wijzigen of verwijderen, Aspose.PDF biedt de tools die je nodig hebt.
 
@@ -128,11 +121,3 @@ Ja, u kunt specifieke afbeeldingen uit een PDF verwijderen met Aspose.PDF voor J
 ### Is Aspose.PDF voor Java geschikt voor andere PDF-manipulatietaken?
 
 Ja, Aspose.PDF voor Java is een veelzijdige bibliotheek die diverse PDF-bewerkingstaken aankan, waaronder het toevoegen van tekst, afbeeldingen, annotaties en meer. Het is een uitgebreide oplossing voor het werken met PDF-bestanden in Java-applicaties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

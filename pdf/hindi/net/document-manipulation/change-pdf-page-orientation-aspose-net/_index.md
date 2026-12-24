@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET में Aspose.PDF का उपयोग करके PDF पृष्ठ की दिशा बदलें: एक संपूर्ण मार्गदर्शिका
 
 ## परिचय
@@ -156,11 +149,3 @@ Aspose.PDF का उपयोग करके .NET में PDF हेरफ�
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/pdf/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulasi Gambar PDF
-
 
 Dalam ranah manipulasi dokumen PDF, gambar memegang peranan penting. Dengan Aspose.PDF untuk Java, Anda dapat membuka berbagai kemungkinan untuk manipulasi gambar PDF. Dalam rangkaian tutorial kami, kami akan memandu Anda melalui seluk-beluk manipulasi gambar dalam file PDF menggunakan Java. Apakah Anda ingin mengekstrak, mengedit, mengganti, atau mengoptimalkan gambar, tutorial ini akan membekali Anda dengan pengetahuan dan pengalaman langsung untuk mencapai tujuan Anda secara efisien.
 
@@ -49,11 +42,3 @@ Pelajari cara mengidentifikasi gambar berwarna atau hitam putih di dalam PDF men
 Pelajari cara mengganti gambar dalam file PDF dengan Java menggunakan Aspose.PDF untuk Java. Panduan langkah demi langkah dengan contoh kode untuk penggantian gambar yang lancar.
 ### [Mengatur DPI atau PPI Gambar dalam PDF menggunakan Java](./setting-dpi-or-ppi-of-images-in-pdf-using-java/)
 Optimalkan kualitas gambar PDF dengan panduan langkah demi langkah kami tentang pengaturan DPI/PPI dalam PDF menggunakan Java. Pelajari cara menyempurnakan dokumen Anda untuk tampilan cetak dan digital.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

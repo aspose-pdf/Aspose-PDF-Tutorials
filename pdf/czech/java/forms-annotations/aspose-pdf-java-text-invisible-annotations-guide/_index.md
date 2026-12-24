@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přidání textu a neviditelných anotací do PDF pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -170,11 +165,3 @@ A: Ano, Aspose.PDF podporuje různé interaktivní typy obsahu v anotacích nad 
 - **Fórum podpory:** [Fórum podpory PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 S touto příručkou jste nyní vybaveni k vylepšení svých Java aplikací o pokročilé funkce anotace PDF pomocí Aspose.PDF. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να διαχωρίσετε σελίδες PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -195,11 +188,3 @@ A5: Παρόλο που είναι ισχυρό, να έχετε υπόψη σα
 - **Φόρουμ υποστήριξης:** [Υποστήριξη PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Τώρα που είστε εξοπλισμένοι με τις γνώσεις και τα εργαλεία, γιατί να μην δοκιμάσετε να εφαρμόσετε αυτήν τη λύση στα έργα σας; Εξερευνήστε περισσότερα για το Aspose.PDF για .NET για να αξιοποιήσετε πλήρως τις δυνατότητές του!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

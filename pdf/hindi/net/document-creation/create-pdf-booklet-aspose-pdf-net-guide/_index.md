@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # स्ट्रीम्स का उपयोग करके Aspose.PDF .NET के साथ एक पीडीएफ बुकलेट बनाएं: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -170,11 +163,3 @@ pdfEditor.MakeBooklet(inputStream, outputStream);
 - **सहायता**: [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF में महारत हासिल करने के लिए अपनी यात्रा शुरू करें और आज ही अपने दस्तावेज़ प्रबंधन समाधान को बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A helyes jelszó meghatározása a PDF fájlban
 
 ## Bevezetés
@@ -145,11 +139,3 @@ Egy PDF feloldása csak akkor legális, ha jogosult vagy a tartalomhoz hozzáfé
 
 ### Hol kaphatok támogatást az Aspose.PDF-hez?
 Kérdésekért és támogatásért látogassa meg a következőt: [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

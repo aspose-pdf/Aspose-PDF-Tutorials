@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Конвертируйте PDF в изображения PNG с помощью Aspose.PDF .NET с улучшенными подсказками шрифтов
 
 ## Введение
@@ -157,11 +150,3 @@ A4: Да, пройдитесь по каталогу, содержащему н�
 - **Бесплатная пробная версия**: Проверьте возможности с помощью пробной загрузки с сайта [Бесплатная пробная версия Aspose PDF](https://releases.aspose.com/pdf/net/).
 - **Временная лицензия**: Получите временную лицензию через [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Обратитесь за помощью в [Форум Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

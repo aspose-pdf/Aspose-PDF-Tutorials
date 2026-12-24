@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paradas de tabulação personalizadas em arquivo PDF
 
 ## Introdução
@@ -169,11 +163,3 @@ Não, você pode adicionar quantas paradas de tabulação forem necessárias par
 
 ### Posso personalizar a posição das paradas de tabulação?  
 Sim, você pode definir a posição exata do pixel para cada parada de tabulação para se adequar ao seu layout.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

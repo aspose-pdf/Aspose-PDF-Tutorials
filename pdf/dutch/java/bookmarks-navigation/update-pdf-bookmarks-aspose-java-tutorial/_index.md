@@ -70,10 +70,6 @@ url: /nl/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF-bladwijzerpagina in te stellen met Aspose.PDF voor Java: stapsgewijze handleiding
 
 ## Inleiding
@@ -278,11 +274,3 @@ Klaar om het uit te proberen? Download de bibliotheek via de onderstaande links 
 - [Hoe PDF-bladwijzers te maken en navigatie te beheren met Aspose.PDF voor Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [PDF-bladwijzers ophalen Java met Aspose.PDF – Volledige gids](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [PDF-bladwijzers exporteren naar XML met Aspose.PDF voor Java: Een uitgebreide gids](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 80
 url: /net/programming-with-links-and-actions/remove-open-action/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Open Action
 
 ## Introduction
@@ -132,11 +126,3 @@ Open the saved PDF file, and check if any previously set actions occur. If not, 
 
 ### Where can I find support if I face an issue?
 Visit the Aspose forum for support on PDF-related issues [here](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhaltsverzeichnis zu einer vorhandenen PDF-Datei in Java hinzufügen
-
 
 ## Einführung
 In dieser Schritt-für-Schritt-Anleitung erfahren Sie, wie Sie mithilfe der Bibliothek Aspose.PDF für Java ein Inhaltsverzeichnis zu einem vorhandenen PDF in Java hinzufügen. Das Inhaltsverzeichnis ist eine hilfreiche Funktion in PDF-Dokumenten, die es Lesern ermöglicht, schnell durch das Dokument zu navigieren.
@@ -106,11 +99,3 @@ Ja, Sie können eine Testversion von Aspose.PDF für Java herunterladen von [Asp
 Umfassende Tutorials und Dokumentationen zu Aspose.PDF für Java finden Sie auf der Website unter [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
 
 In diesem Artikel haben wir gezeigt, wie Sie mithilfe der Bibliothek Aspose.PDF für Java ein Inhaltsverzeichnis zu einem bestehenden PDF-Dokument hinzufügen. Diese Funktion verbessert die Benutzerfreundlichkeit Ihrer PDF-Dokumente erheblich und ermöglicht es Lesern, einfach zu bestimmten Abschnitten oder Kapiteln zu navigieren. Darüber hinaus haben wir erläutert, wie Sie das Erscheinungsbild des Inhaltsverzeichnisses anpassen und Seitenzahlen generieren können. Aspose.PDF für Java bietet umfassende Möglichkeiten zur PDF-Bearbeitung und ist damit ein leistungsstarkes Tool für die Arbeit mit PDFs in Java-Anwendungen. Wenn Sie weitere Unterstützung benötigen oder weitere Funktionen von Aspose.PDF für Java kennenlernen möchten, lesen Sie unbedingt die Dokumentation und die Tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF fájlokban található meghatározott jegyzetek törlése
-
 
 ## Bevezetés a PDF fájlokban található egyes jegyzetek törléséhez
 
@@ -97,11 +90,3 @@ Igen, az Aspose.PDF for Java kereskedelmi célú felhasználásához érvényes 
 ### Hol találok további dokumentációt és forrásokat az Aspose.PDF for Java-hoz?
 
 Az Aspose.PDF for Java átfogó dokumentációját és forrásait itt érheti el: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

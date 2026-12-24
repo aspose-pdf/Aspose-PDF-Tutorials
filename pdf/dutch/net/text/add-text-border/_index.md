@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestileerde tekst met randen maken in PDF-documenten
 
 Aspose.PDF voor .NET is een krachtige API voor PDF-verwerking waarmee ontwikkelaars PDF-documenten kunnen maken, bewerken, manipuleren en converteren zonder dat ze Adobe Acrobat nodig hebben. Dit voorbeeld laat zien hoe u een PDF-document kunt maken met een tekstfragment met een specifieke stijl en een rand, wat vooral handig is om belangrijke inhoud in uw documenten te markeren.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/add-text-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Installatie-instructies
 
@@ -43,11 +31,3 @@ Aspose.PDF voor .NET is een krachtige API voor PDF-verwerking waarmee ontwikkela
 
 - [Aspose.PDF voor .NET-documentatie](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF voor .NET API-referentie](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

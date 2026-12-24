@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie dostępnych, oznaczonych tabel w plikach PDF przy użyciu Aspose.PDF dla języka Java
 
 Tworzenie dostępnych dokumentów jest kluczowe dla zapewnienia, że wszyscy użytkownicy, niezależnie od umiejętności, mogą skutecznie wchodzić w interakcję z treścią. Ten samouczek przeprowadzi Cię przez proces tworzenia i konfigurowania tabel w oznaczonych plikach PDF przy użyciu potężnej biblioteki Aspose.PDF for Java. Wykonując te kroki, dowiesz się, jak zwiększyć dostępność dokumentów, wykorzystując jednocześnie solidne funkcje Aspose.PDF.
@@ -233,11 +228,3 @@ document.save("AccessibleTaggedTable.pdf");
 ## Wniosek
 
 Dzięki temu samouczkowi nauczyłeś się, jak tworzyć dostępne tabele z tagami w plikach PDF przy użyciu Aspose.PDF dla Java. Ten proces nie tylko zwiększa użyteczność dokumentów, ale także zapewnia zgodność ze standardami dostępności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

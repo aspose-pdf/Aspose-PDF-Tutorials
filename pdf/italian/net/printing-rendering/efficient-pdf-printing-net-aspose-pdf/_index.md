@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la stampa PDF .NET con Aspose.PDF: impostazioni predefinite e personalizzate della stampante
 
 ## Introduzione
@@ -191,12 +184,3 @@ Si consiglia di valutare ulteriori opportunità di integrazione con altri sistem
 - **Supporto**: [Forum della comunità Aspose](https://forum.aspose.com/c/pdf/10)
 
 Sfruttando le potenti funzionalità di Aspose.PDF, puoi potenziare le tue applicazioni .NET con potenti funzionalità di stampa PDF personalizzate in base alle tue esigenze. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

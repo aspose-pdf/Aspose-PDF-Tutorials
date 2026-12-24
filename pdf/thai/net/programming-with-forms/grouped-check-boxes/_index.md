@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กล่องกาเครื่องหมายแบบกลุ่มในเอกสาร PDF
 
 ## การแนะนำ
@@ -166,11 +160,3 @@ Console.WriteLine("Grouped checkboxes added successfully. File saved at " + data
 
 ### สามารถใช้รูปภาพเป็นปุ่มตัวเลือกได้หรือไม่?
 ใช่ Aspose.PDF อนุญาตให้คุณใช้รูปภาพที่กำหนดเองเป็นปุ่มตัวเลือกโดยการตั้งค่า `Appearance` คุณสมบัติของตัวเลือกปุ่มตัวเลือกแต่ละตัว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

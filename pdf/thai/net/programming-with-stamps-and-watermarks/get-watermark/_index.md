@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับลายน้ำจากไฟล์ PDF
 
 ## การแนะนำ
@@ -121,11 +115,3 @@ Console.WriteLine(artifact.Subtype + " " + artifact.Text + " " + artifact.Rectan
 
 ### Aspose.PDF เข้ากันได้กับ .NET Core หรือไม่
 ใช่ Aspose.PDF เข้ากันได้กับทั้ง .NET Framework และ .NET Core จึงทำให้มีความยืดหยุ่นสำหรับโปรเจ็กต์ประเภทต่างๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

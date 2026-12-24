@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 从 PDF 页面中删除特定图像
 
 ## 介绍
@@ -169,11 +164,3 @@ A5：使用 `decrypt` 在进行任何修改之前，请使用您的密码进行�
 - **支持**： [Aspose 社区论坛](https://forum.aspose.com/c/pdf/10)
 
 现在您已经掌握了这些知识，请继续尝试在您的项目中实现它！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

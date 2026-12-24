@@ -24,10 +24,6 @@ title: come comprimere PDF con Aspose.Pdf – guida rapida
 url: /it/net/performance-optimization/how-to-compress-pdf-with-aspose-pdf-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come comprimere pdf con Aspose.Pdf – guida rapida
 
 Ti sei mai chiesto **come comprimere pdf** senza trasformarli in un caos sfocato? Non sei solo. La maggior parte degli sviluppatori si imbatte in un ostacolo quando deve **ridurre le dimensioni del file pdf** per allegati email, upload web o limiti di archiviazione, temendo però di perdere la qualità delle immagini.  
@@ -198,8 +194,3 @@ Abbiamo coperto **come comprimere pdf** usando l’ottimizzatore integrato di As
 Pronto per la prossima sfida? Prova a concatenare questo ottimizzatore con uno script batch per elaborare un’intera cartella, o sperimenta le `OptimizationOptions` opzionali per spremere gli ultimi kilobyte. Gli stessi principi valgono sia che tu stia lavorando su uno strumento desktop, un’API web o un job batch lato server.
 
 Hai altre domande sulla gestione dei PDF, le particolarità di Aspose.Pdf o I/O file in .NET? Lascia un commento qui sotto e continuiamo la conversazione. Buona compressione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

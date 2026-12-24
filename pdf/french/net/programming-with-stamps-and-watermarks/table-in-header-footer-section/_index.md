@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tableau dans la section En-tête/Pied de page
 
 ## Introduction
@@ -257,11 +251,3 @@ Vous pouvez demander de l'aide via le [Forum Aspose](https://forum.aspose.com/c/
 
 ### Puis-je créer des tableaux dans d’autres sections du PDF ?
 Absolument ! Vous pouvez également créer des tableaux dans les sections de pied de page et de corps de texte ; suivez simplement les mêmes étapes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

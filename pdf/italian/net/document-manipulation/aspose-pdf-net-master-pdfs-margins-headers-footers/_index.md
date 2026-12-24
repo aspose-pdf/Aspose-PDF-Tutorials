@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET: imposta i margini del PDF e personalizza intestazioni/piè di pagina
 
 ## Introduzione
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### Conclusione
 Questa guida illustra dettagliatamente l'impostazione dei margini di pagina, l'aggiunta di intestazioni/piè di pagina e la personalizzazione delle tabelle nei PDF utilizzando Aspose.PDF per .NET. Seguendo questi passaggi, è possibile migliorare il layout dei documenti e la presentazione del contenuto dei PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

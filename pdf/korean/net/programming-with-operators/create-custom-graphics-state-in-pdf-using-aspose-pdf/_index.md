@@ -34,10 +34,6 @@ title: Aspose.Pdf를 사용하여 PDF에서 사용자 정의 그래픽 상태 �
 url: /ko/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf를 사용하여 PDF에서 사용자 정의 그래픽 상태 만들기
 
 PDF에서 **create custom graphics state**를 만들어야 한다면, 이 가이드는 Aspose.Pdf for .NET을 사용하여 정확히 어떻게 하는지 보여줍니다. 튜토리얼이 끝날 때쯤이면 **edit PDF resources**를 수행하고, 새로운 graphics‑state 사전을 삽입하며, **add transparency PDF** 콘텐츠를 C# 프로젝트를 떠나지 않고 추가할 수 있게 됩니다.
@@ -238,15 +234,9 @@ class Program
             extGStateDict.Add(graphicsStateName, newGraphics
 ```
 
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방법을 탐색하는 데 도움을 줍니다.
 
 - [Aspose.PDF .NET을 사용하여 PDF에 사용자 정의 테이블 만들기](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Aspose Pdf Net으로 사용자 정의 PDF 스탬프 만들기](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

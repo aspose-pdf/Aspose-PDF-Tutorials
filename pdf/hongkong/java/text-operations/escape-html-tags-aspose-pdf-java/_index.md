@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 轉義 HTML 標籤和特殊字符
 
 ## 介紹
@@ -149,11 +144,3 @@ doc.save(outputDir + "escapeHTMLTagsAndSpecialCharacters.pdf");
 - **購買或免費試用**：透過以下方式了解有關獲取許可證的更多信息 [Aspose 購買](https://purchase.aspose.com/buy) 並開始於 [免費試用](https://releases。aspose.com/pdf/java/).
 
 如果您有任何疑問，請聯繫 [Aspose 支援論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kibontott könyvjelzők megtekintése PDF-ekben
-
 
 ## Bevezetés
 
@@ -90,11 +83,3 @@ Igen, az Aspose.PDF for Java lehetőséget biztosít a könyvjelzők megjelenés
 ### Van az Aspose.PDF próbaverziója Java-hoz?
 
 Igen, kipróbálhatja az Aspose.PDF for Java ingyenes próbaverzióját, mielőtt vásárlási döntést hozna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

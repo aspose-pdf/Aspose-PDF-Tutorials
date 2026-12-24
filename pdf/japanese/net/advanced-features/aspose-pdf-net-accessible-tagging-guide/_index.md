@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET による PDF アクセシビリティの強化
 
 デジタル環境において、アクセシブルなドキュメントの作成は不可欠です。公式レポートや教育資料など、PDFのアクセシビリティを確保するのは、適切なツールがなければ複雑になりがちです。このガイドでは、Aspose.PDF .NETを使用してPDFドキュメントに効果的にタグを付け、アクセシビリティを確保する方法について説明します。これらの手順に従うことで、ドキュメントのタイトルや言語の設定、論理構造の作成など、さまざまな方法を習得できます。
@@ -177,11 +170,3 @@ document.Save(outputDirectory + "CustomTag.pdf");
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 これらの手法をワークフローに統合することで、PDF がアクセシビリティ標準に準拠するだけでなく、すべてのユーザーにとってより優れたユーザー エクスペリエンスを提供できるようになります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

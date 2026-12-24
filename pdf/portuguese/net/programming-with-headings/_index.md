@@ -6,12 +6,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programação com Cabeçalhos
 
 Os tutoriais do Aspose.PDF para .NET levam você passo a passo a dominar a programação com títulos em seus documentos PDF. Aprenda a adicionar, estilizar e manipular títulos para melhorar a estrutura dos seus arquivos PDF.
@@ -20,16 +14,6 @@ Explore os recursos do Aspose.PDF para .NET com tutoriais dedicados. Aprenda a t
 
 ## Tutoriais
 
-{{< tutorial-card link="./add-heading/" title="Adicionar Cabeçalho, Idioma e Título a um PDF usando Aspose.PDF for .NET" imgSrc="./add-heading/images/thumb.png" >}}
-
 | Título | Descrição |
 | --- | --- | 
 | [Aplicar estilo numérico em arquivo PDF](./apply-number-style/) | Aprenda a aplicar diferentes estilos numéricos (algarismos romanos, alfabéticos) a títulos em um PDF usando o Aspose.PDF para .NET com este guia passo a passo. |   
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

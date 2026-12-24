@@ -32,10 +32,6 @@ title: Zapisz podpisany PDF z niestandardowym podpisem cyfrowym w C#
 url: /pl/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz podpisany PDF z niestandardowym podpisem cyfrowym w C#
 
 Jeśli potrzebujesz **save signed PDF** plików programowo, ten przewodnik pokaże Ci kompletne rozwiązanie. Dowiesz się, jak dodać cyfrowy podpis PDF przy użyciu Aspose.PDF, wstrzyknąć własną logikę klucza prywatnego i zapisać końcowy dokument na dysku.
@@ -209,8 +205,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Verify Signature in PDF using C# – Complete Aspose Guide](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Validate Digital Signature PDF in C# – Complete Aspose-Pdf Guide](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

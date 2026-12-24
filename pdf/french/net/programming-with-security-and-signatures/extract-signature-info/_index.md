@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire les informations de signature
 
 ## Introduction
@@ -148,11 +142,3 @@ Oui, Aspose.PDF vous permet d'accéder et de manipuler différents types de cham
 
 ### Comment puis-je visualiser les détails du certificat extrait ?
 Une fois le certificat enregistré en tant que `.cer` fichier, vous pouvez l'ouvrir à l'aide de n'importe quel visualiseur de certificats ou l'importer dans un magasin de certificats système pour une inspection plus approfondie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

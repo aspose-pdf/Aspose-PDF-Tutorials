@@ -33,10 +33,6 @@ title: Ajouter l'état graphique PDF avec Aspose.Pdf en C#
 url: /fr/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un état graphique PDF avec Aspose.Pdf en C#
 
 Si vous devez **ajouter un état graphique PDF** à un document, ce tutoriel vous montre exactement comment le faire avec Aspose.Pdf pour .NET. À la fin du guide, vous saurez également comment **modifier la transparence d'un PDF**, ce qui vous permet de définir des valeurs d'opacité personnalisées pour toute opération de dessin.
@@ -236,15 +232,9 @@ class Program
             newGraphicsState.Add("BM", new CosPdf
 ```
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Add Transparency to PDF with Aspose PDF in C# – Step‑by‑Step Guide](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověřit PDF AB Standard
 
 ## Zavedení
@@ -20,7 +14,6 @@
 dnešním rychle se měnícím digitálním světě hrají standardy PDF klíčovou roli v zajištění dlouhověkosti, dostupnosti a spolehlivosti digitálních dokumentů. Pokud s PDF soubory pracujete pravidelně, pravděpodobně jste se setkali se standardem PDF/A, který je určen pro archivaci elektronických dokumentů způsobem, který dlouhodobě zachovává jejich obsah a vzhled. Jak ale ověříte, zda PDF tento standard splňuje?
 
 S Aspose.PDF pro .NET je ověření shody PDF s PDF/A jednodušší, než si myslíte. Pojďme se ponořit do toho, jak můžete ověřit shodu PDF s normou PDF/A v několika řádcích kódu. 
-
 
 ## Předpoklady
 
@@ -106,11 +99,3 @@ Ano, k odemknutí plného potenciálu souboru Aspose.PDF budete potřebovat lice
 
 ### Co když můj PDF soubor neprojde ověřením PDF/A?
 Pokud váš PDF soubor neprojde ověřením, soubor s výsledky XML poskytne podrobnosti o konkrétních problémech. Dokument pak můžete odpovídajícím způsobem upravit pomocí výkonných editačních funkcí Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

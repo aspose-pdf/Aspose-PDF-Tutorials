@@ -22,10 +22,6 @@ title: Créer un PDF balisé en C# – Guide complet d'Aspose PDF
 url: /fr/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF balisé en C# – Guide complet Aspose PDF
 
 Vous avez déjà eu besoin de **créer un PDF balisé** mais vous ne saviez pas par où commencer ? Dans de nombreux scénarios de conformité—pensez à PDF/UA ou Section 508—vous devrez **comment baliser un PDF** afin que les lecteurs d’écran puissent naviguer dans le contenu.  
@@ -196,8 +192,3 @@ Vous savez maintenant comment **créer des PDF balisés** avec Aspose.PDF, **com
 Prochaines étapes ? Essayez de remplacer le span par une balise `/P` (paragraphe), expérimentez avec du texte multilingue, ou générez une table des matières qui respecte également la hiérarchie des balises. Plus vous jouez avec l’API **create tagged pdf**, plus vos documents deviennent accessibles—sans coût supplémentaire, juste quelques lignes de code en plus.
 
 Bon codage, et n’hésitez pas à laisser un commentaire si vous rencontrez des problèmes !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

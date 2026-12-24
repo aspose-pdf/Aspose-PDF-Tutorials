@@ -25,10 +25,6 @@ title: Buat Dokumen PDF – Tambahkan Halaman Kosong, Gambar Persegi Panjang & S
 url: /id/net/document-creation/create-pdf-document-add-blank-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen PDF – Tambahkan Halaman Kosong, Gambar Persegi Panjang & Simpan
 
 Pernah perlu **membuat dokumen PDF** dalam C# dan tidak yakin harus mulai dari mana? Anda bukan satu-satunya—banyak pengembang mengalami hal yang sama saat pertama kali mengotomatiskan pembuatan laporan. Kabar baiknya, dengan Aspose.PDF Anda dapat membuat PDF, menambahkan halaman kosong, menggambar bentuk persegi panjang PDF, dan akhirnya menyimpan file PDF hanya dalam beberapa baris kode.
@@ -211,8 +207,3 @@ Kami baru saja menunjukkan cara **membuat dokumen PDF**, **menambahkan halaman k
 Dari sini Anda dapat mengeksplorasi penambahan teks, gambar, atau bahkan tabel ke halaman yang sama—setiap langkah mengikuti pola “buat → tambahkan → verifikasi → gambar → simpan.” Bereksperimenlah dengan warna berbeda, lebar garis, atau orientasi halaman untuk membuat PDF benar‑benar milik Anda.
 
 Jika Anda mengalami kendala, periksa kembali bahwa paket NuGet Aspose.PDF cocok dengan kerangka target Anda, dan pastikan folder output ada sebelum memanggil `Save`. Selamat membangun PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

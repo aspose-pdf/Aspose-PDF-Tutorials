@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の特定の注釈を削除する
 
 ## 導入
@@ -101,12 +95,3 @@ Aspose.PDF for .NET は、開発者がプログラムによって PDF ドキュ�
 
 ### Aspose.PDF の一時ライセンスを取得するにはどうすればよいですか?
 一時ライセンスの申請は、 [Aspose 購入ページ](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

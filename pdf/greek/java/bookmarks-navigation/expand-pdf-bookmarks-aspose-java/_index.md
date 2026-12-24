@@ -46,11 +46,6 @@ url: /el/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να επεκτείνετε τους σελιδοδείκτες σε PDF χρησιμοποιώντας το Aspose.PDF για Java
 
 Αν έχετε ανοίξει ποτέ ένα τεράστιο PDF και έπρεπε να κάνετε κλικ χειροκίνητα στο πλαίσιο περιγράμματος, ξέρετε πόσο εκνευριστικό μπορεί να είναι. Σε αυτό το **Aspose PDF Java tutorial** θα σας δείξουμε **πώς να επεκτείνετε αυτόματα τους σελιδοδείκτες** ώστε οι αναγνώστες να βλέπουν ολόκληρο τον πίνακα περιεχομένων τη στιγμή που ανοίγει το αρχείο. Θα μάθετε πώς να φορτώσετε ένα PDF, να ρυθμίσετε τη λειτουργία προβολής, να επεκτείνετε κάθε στοιχείο περιγράμματος και να αποθηκεύσετε το αποτέλεσμα — όλα με λίγες γραμμές κώδικα Java.
@@ -202,12 +197,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/Bookmarks_Expanded.pdf");
 - [Πώς να δημιουργήσετε σελιδοδείκτες PDF και να διαχειριστείτε την πλοήγηση χρησιμοποιώντας το Aspose.PDF για Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Πώς να ενημερώσετε σελιδοδείκτες PDF χρησιμοποιώντας το Aspose.PDF για Java: Οδηγός βήμα‑βήμα](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Ανάκτηση σελιδοδεικτών PDF Java με Aspose.PDF – Πλήρης Οδηγός](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

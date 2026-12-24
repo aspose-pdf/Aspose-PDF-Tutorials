@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tekenafstand in PDF's beheersen met Aspose.PDF voor .NET
 
 ## Invoering
@@ -221,11 +214,3 @@ Aspose.PDF biedt uitgebreide functies en gebruiksgemak, waardoor het een populai
 
 **4. Heeft het gebruik van Aspose.PDF voor grote documenten invloed op de prestaties?**
 Hoewel Aspose.PDF is geoptimaliseerd voor prestaties, zijn er bij het verwerken van zeer grote documenten mogelijk extra overwegingen nodig, zoals geheugenbeheer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwijder alle tekst uit PDF
 
 ## Invoering
@@ -136,11 +130,3 @@ Ja, u kunt afbeeldingen in een PDF op dezelfde manier bewerken als tekst. Hiervo
 
 ### Hoe krijg ik een tijdelijke licentie voor Aspose.PDF?
 U kunt een tijdelijke licentie verkrijgen via de website van Aspose door deze link te volgen: [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

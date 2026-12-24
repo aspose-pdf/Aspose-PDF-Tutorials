@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET ile PDF Dönüştürme İlerlemesini Nasıl Takip Edebilirsiniz: Adım Adım Kılavuz
 
 ## giriiş
@@ -173,11 +166,3 @@ A: Şunlardan emin olun: `CustomProgressHandler` doğru bir şekilde ayarlanmı�
 - **Destek**Sorularınız ve yardım için şu adresi ziyaret edin: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Artık ihtiyaç duyduğunuz tüm bilgilere sahip olduğunuza göre, belge işleme yeteneklerinizi geliştirmek için Aspose.PDF'nin ilerleme takibini projelerinize entegre edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

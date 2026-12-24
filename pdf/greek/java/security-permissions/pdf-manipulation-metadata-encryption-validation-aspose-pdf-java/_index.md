@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κύριος χειρισμός PDF: Εξαγωγή μεταδεδομένων και επικύρωση κρυπτογράφησης χρησιμοποιώντας το Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -185,11 +180,3 @@ if (isEncrypted) {
 - **Δωρεάν δοκιμή:** Δοκιμάστε τις λειτουργίες με μια δωρεάν δοκιμαστική περίοδο που είναι διαθέσιμη στο [Σελίδα Δωρεάν Δοκιμών](https://releases.aspose.com/pdf/java/)
 
 Νιώστε την δύναμη να εξερευνήσετε και να εφαρμόσετε αυτές τις λύσεις στα έργα σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

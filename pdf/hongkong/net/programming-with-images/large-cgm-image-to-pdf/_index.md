@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 大型 CGM 影像轉為 PDF
 
 ## 介紹
@@ -122,11 +116,3 @@ CGM（電腦圖形元檔案）是一種用於儲存向量圖形的檔案格式�
 
 ### Aspose.PDF 有臨時許可證嗎？
 是的，您可以獲得 [臨時執照](https://purchase.aspose.com/temporary-license/) 評估完整的功能集。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

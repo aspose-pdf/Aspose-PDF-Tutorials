@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スタンプ注釈からテキストを抽出する
 
 ## 導入
@@ -128,11 +122,3 @@ Aspose.PDF for .NET は、テキスト操作、フォーム フィールドの�
 
 ### Aspose.PDF for .NET は無料ですか?  
 Aspose.PDF for .NETは無料トライアルを提供していますが、すべての機能にアクセスするにはライセンスを購入する必要があります。また、 [一時ライセンス](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abbildung Strukturelemente
 
 ## Einführung
@@ -141,11 +135,3 @@ Ja, Aspose.PDF ist eine kostenpflichtige Bibliothek, aber Sie können eine [vorl
 
 ### Ist es möglich, das Abbildungselement nach dem Erstellen des PDFs zu ändern?
 Sobald die PDF-Datei gespeichert ist, können Sie sie nicht direkt ändern, aber Sie können das Dokument erneut öffnen, Änderungen vornehmen und es mit Aspose.PDF erneut speichern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить элемент структуры в элемент в PDF с помощью Java
-
 
 ## Введение в добавление структурного элемента в элемент в PDF с помощью Java
 
@@ -125,11 +118,3 @@ Aspose.PDF для Java — это коммерческая библиотека 
 ### Где я могу найти дополнительную документацию по Aspose.PDF для Java?
 
 Документацию по Aspose.PDF для Java можно получить по адресу [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Återge utbytbara symboler i PDF-fil
 
 ## Introduktion
@@ -185,11 +179,3 @@ Aspose.PDF stöder främst .NET-språk, inklusive C#, VB.NET och ASP.NET.
 
 ### Var kan jag hitta mer dokumentation om Aspose.PDF?
 Du kan hitta detaljerad dokumentation på [Aspose webbplats](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

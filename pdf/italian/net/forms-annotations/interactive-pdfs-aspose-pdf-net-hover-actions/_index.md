@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creazione di PDF interattivi con Aspose.PDF .NET: implementazione di azioni di passaggio del mouse per un coinvolgimento migliorato
 
 ## Introduzione
@@ -199,11 +192,3 @@ Pronti ad approfondire? Implementate queste idee nei vostri progetti e scoprite 
 
 3. **Quali sono alcuni problemi comuni quando si aggiunge interattività ai PDF?**
    - Problemi comuni includono il posizionamento errato degli elementi o la mancata attivazione delle azioni a causa di proprietà non configurate correttamente. Assicurati che tutte le coordinate e le impostazioni siano verificate in base al layout del documento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

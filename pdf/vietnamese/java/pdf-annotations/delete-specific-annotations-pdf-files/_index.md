@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa chú thích cụ thể trong tệp PDF
-
 
 ## Giới thiệu về Xóa chú thích cụ thể trong tệp PDF
 
@@ -97,11 +90,3 @@ Có, Aspose.PDF cho Java yêu cầu giấy phép hợp lệ để sử dụng th
 ### Tôi có thể tìm thêm tài liệu và tài nguyên về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể truy cập tài liệu và tài nguyên toàn diện cho Aspose.PDF cho Java tại [đây](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

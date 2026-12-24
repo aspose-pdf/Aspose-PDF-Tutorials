@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-tulajdonságok elérése és módosítása az Aspose.PDF for Java segítségével
 
 ## Bevezetés
@@ -260,11 +255,3 @@ A PDF-tulajdonságok megértése és kezelése rendkívül hasznos lehet külön
 Ez az útmutató végigvezette Önt a PDF-tulajdonságok elérésének és módosításának folyamatán az Aspose.PDF for Java használatával. Ezen képességek kihasználásával javíthatja alkalmazásai PDF-fájlokkal való interakcióját, személyre szabottabb felhasználói élményt nyújtva.
 
 További információkért érdemes lehet áttanulmányozni az Aspose.PDF kiterjedt dokumentációját, és további funkciókat felfedezni, amelyek hasznosak lehetnek projektjeid számára.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

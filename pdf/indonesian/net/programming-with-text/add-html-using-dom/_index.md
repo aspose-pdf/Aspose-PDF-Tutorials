@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan HTML Menggunakan DOM
 
 ## Perkenalan
@@ -145,11 +139,3 @@ Tentu saja! Anda dapat mengulangi proses pembuatan dan penambahan `HtmlFragment`
 
 ### Jenis tag HTML apa yang didukung?
 Sebagian besar tag HTML standar seperti `<p>`Bahasa Indonesia: `<b>`Bahasa Indonesia: `<i>`Bahasa Indonesia: `<table>`, dan lainnya didukung, membuatnya fleksibel untuk berbagai jenis konten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

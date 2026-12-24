@@ -52,10 +52,6 @@ title: Как проверять подписи PDF с использовани�
 url: /ru/net/programming-with-security-and-signatures/how-to-validate-pdf-signatures-with-a-certificate-authority/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как проверить подписи PDF с помощью удостоверяющего центра в C#
 
 Если вам нужно **как проверить pdf** файлы, содержащие цифровые подписи, этот учебник предоставляет готовое решение, готовое к запуску. Независимо от того, создаёте ли вы сервис документооборота или проверку соответствия, вы узнаете, как проверить подпись PDF, валидировать подпись PDF с помощью доверенного CA и обработать результат в чистой программе на C#.
@@ -255,8 +251,3 @@ bool ValidateWithCache(Signature signature, string caUrl)
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [How to Verify PDF Signature in C# – Complete Guide](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

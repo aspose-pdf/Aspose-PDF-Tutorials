@@ -75,10 +75,6 @@ url: /vi/java/advanced-features/accessible-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách gắn thẻ PDF trong Java với Aspose.PDF – hướng dẫn đầy đủ
 
 Trong hướng dẫn toàn diện này, bạn sẽ học **cách gắn thẻ PDF** bằng cách sử dụng Aspose.PDF cho Java, tạo ra các tệp hoàn toàn có khả năng truy cập đáp ứng các yêu cầu về khả năng truy cập PDF của WCAG. Chúng tôi sẽ hướng dẫn cách đặt tiêu đề PDF, xác định ngôn ngữ tài liệu, và xây dựng một **PDF có thẻ** với cấu trúc tiêu đề (H1‑H6) và đoạn văn phù hợp để trình đọc màn hình có thể điều hướng các tệp của bạn một cách dễ dàng. Khi kết thúc, bạn cũng sẽ biết cách **thêm alt text pdf** cho hình ảnh và **thêm paragraph pdf java** để tạo nội dung phong phú, có khả năng truy cập.
@@ -311,10 +307,3 @@ A: Hoàn toàn. API tương thích ngược với JDK 8 và hoạt động li�
 - [Tạo PDF có thẻ có khả năng truy cập với Aspose.PDF cho Java: Hướng dẫn từng bước](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [Tạo PDF có khả năng truy cập với hình ảnh bằng Aspose.PDF cho Java: Hướng dẫn đầy đủ về tạo PDF có thẻ](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Tạo và Quản lý PDF có thẻ bằng Aspose.PDF cho Java: Nâng cao khả năng truy cập trong tài liệu của bạn](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

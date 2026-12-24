@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 제목: Aspose.PDF .NET을 사용하여 PDF 소책자를 만드는 방법: 페이지 배열 마스터하기
 
 ## 소개
@@ -185,11 +178,3 @@ Aspose.PDF의 기능을 더욱 자세히 알아보려면 고급 기능을 살펴
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 즐거운 코딩 되세요! 이 가이드가 PDF 책자 제작 과정을 간소화하는 데 도움이 되기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přizpůsobení stránek PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -195,11 +188,3 @@ Doporučujeme vám vyzkoušet implementaci těchto řešení ve vašich projekte
 - [Bezplatná zkušební verze](https://releases.aspose.com/pdf/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

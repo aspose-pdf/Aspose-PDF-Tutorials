@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में फाइल जानकारी सेट करें
 
 ## परिचय
@@ -135,11 +129,3 @@ Aspose.PDF का पूरा दस्तावेज़ यहां पा�
 
 ### यदि मुझे सहायता की आवश्यकता हो तो क्या होगा?
 यदि आपके कोई प्रश्न हों या आपको सहायता की आवश्यकता हो, तो आप यहां जा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üstbilgi Altbilgi Bölümünde Resim ve Sayfa Numarası Satır İçi
 
 ## giriiş
@@ -166,11 +160,3 @@ Evet, kullanabilirsiniz `TextState` Metnin yazı tipini, boyutunu ve stilini de�
 
 ### Aspose.PDF for .NET'i kullanmak için lisansa ihtiyacım var mı?
 Evet, Aspose.PDF'nin üretim amaçlı kullanımı için bir lisansa ihtiyacı vardır, ancak bir lisansla başlayabilirsiniz. [ücretsiz deneme burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar camadas a um arquivo PDF usando Java
 
 Neste guia passo a passo, exploraremos como adicionar camadas a um arquivo PDF usando Java com a biblioteca Aspose.PDF para Java. Camadas, também conhecidas como grupos de conteúdo opcionais (OCGs), permitem organizar o conteúdo em um documento PDF e controlar sua visibilidade. Isso pode ser particularmente útil quando você deseja criar PDFs interativos ou fornecer diferentes visualizações do mesmo documento.
@@ -116,13 +110,4 @@ Você pode aplicar diferentes propriedades a camadas individuais acessando suas 
 ### Onde posso encontrar mais documentação e exemplos do Aspose.PDF para Java?
 Você pode encontrar documentação abrangente e exemplos de código para Aspose.PDF para Java no site da Aspose: [Aspose.PDF para documentação Java](https://reference.aspose.com/pdf/java/).
 
-
 Neste guia completo, abordamos o processo de adição de camadas a um arquivo PDF usando Java com o Aspose.PDF para Java. Você aprendeu a configurar seu ambiente de desenvolvimento, integrar a biblioteca, criar um documento PDF, adicionar camadas, organizá-las e salvar o PDF modificado. Esperamos que este tutorial tenha sido informativo e útil para suas necessidades de manipulação de PDF. Se tiver mais dúvidas, consulte as Perguntas Frequentes ou visite a documentação do Aspose.PDF para Java para obter mais detalhes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

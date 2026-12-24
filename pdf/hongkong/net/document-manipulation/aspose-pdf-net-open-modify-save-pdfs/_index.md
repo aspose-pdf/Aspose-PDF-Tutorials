@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.PDF for .NET：輕鬆開啟、修改、儲存 PDF
 
 ## 介紹
@@ -222,11 +215,3 @@ formEditor.Dispose();
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 本教學為使用 Aspose.PDF 和 .NET 提供了基礎。探索其他功能和能力，進一步增強應用程式的 PDF 處理功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

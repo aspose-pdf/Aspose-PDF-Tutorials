@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn toàn diện: Tối ưu hóa kích thước tệp PDF bằng Aspose.PDF .NET để chia sẻ nhanh hơn và lưu trữ hiệu quả hơn
 
 ## Giới thiệu
@@ -174,11 +167,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách tối ưu h�
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

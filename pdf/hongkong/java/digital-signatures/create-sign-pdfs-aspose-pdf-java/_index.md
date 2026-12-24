@@ -67,11 +67,6 @@ url: /zh-hant/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 建立並數位簽署 PDF
 
 ## 簡介
@@ -280,11 +275,3 @@ public class PDFManager {
 - [如何使用 Aspose.PDF Java 設定 PDF 權限：文件管理安全指南](/pdf/java/security-permissions/set-pdf-privileges-aspose-pdf-java-guide/)
 - [如何使用 Aspose.PDF for Java 為 PDF 加入頁碼：完整指南](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
 - [Aspose.PDF Java：為 PDF 加入圖片印章 – 文件操作指南](/pdf/java/document-manipulation/aspose-pdf-java-add-image-stamp-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

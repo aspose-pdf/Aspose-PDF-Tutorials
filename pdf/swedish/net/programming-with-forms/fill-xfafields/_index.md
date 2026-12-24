@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fyll i XFA-f채lt
 
 ## Introduktion
@@ -131,11 +125,3 @@ Du kan enkelt loopa igenom flera PDF-filer i din kod och anv채nda samma logik f�
 
 ### Kan jag anpassa f채ltv채rdena dynamiskt?
 Ja, du kan ange f채ltv채rden programmatiskt baserat p책 anv채ndarinmatning, databasposter eller andra dynamiska k채llor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

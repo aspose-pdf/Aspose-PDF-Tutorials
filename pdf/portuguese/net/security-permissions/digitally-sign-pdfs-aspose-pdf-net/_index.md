@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como assinar digitalmente PDFs com carimbos de data/hora usando Aspose.PDF .NET
 
 ## Introdução
@@ -169,11 +162,3 @@ Certifique-se de que a URL do seu servidor de registro de data e hora esteja cor
 - **Teste grátis**: [Teste gratuito do Aspose](https://releases.aspose.com/pdf/net/)
 - **Licença Temporária**: [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/pdf/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

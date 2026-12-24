@@ -7,12 +7,6 @@ weight: 110
 url: /net/programming-with-tables/insert-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert Page Break In PDF File
 
 ## Introduction
@@ -160,11 +154,3 @@ Absolutely! You can insert page breaks by adding new pages directly or using the
 
 ### Is it possible to manage PDF layouts dynamically?  
 Yes, Aspose.PDF provides various tools to dynamically manage the layout, including handling page breaks, margins, and more.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

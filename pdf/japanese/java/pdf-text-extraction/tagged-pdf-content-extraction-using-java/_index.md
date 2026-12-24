@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用したタグ付きPDFコンテンツの抽出
-
 
 タグ付きPDFは、障がいのある方にもアクセスしやすいように構造化されており、コンテンツの自動抽出も容易です。このステップバイステップガイドでは、JavaとAspose.PDF for Javaライブラリを使用して、タグ付きPDFからコンテンツを抽出する方法を説明します。ソースコード例も提供し、プロセスを分かりやすく、アクセスしやすいものにします。
 
@@ -93,7 +86,6 @@ Javaプロジェクトをコンパイルして実行します。PDFから抽出�
 
 JavaとAspose.PDF for Javaを使用してタグ付きPDFからコンテンツを抽出することは、アクセシビリティコンプライアンスやデータ分析など、様々なアプリケーションに不可欠です。このステップバイステップガイドに従い、提供されているソースコードを利用することで、タグ付きPDFコンテンツ抽出機能をJavaアプリケーションに簡単に組み込むことができます。
 
-
 ## よくある質問
 
 ### タグ付き PDF とは何ですか?
@@ -110,11 +102,3 @@ JavaとAspose.PDF for Javaを使用してタグ付きPDFからコンテンツを
 
 ### Aspose.PDF for Java の詳細情報はどこで入手できますか?
    APIドキュメントを参照してください。 [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) 詳細な情報と例については、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

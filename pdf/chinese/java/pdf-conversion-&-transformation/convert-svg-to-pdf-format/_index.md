@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 SVG 转换为 PDF 格式
-
 
 ## 介绍
 
@@ -125,11 +118,3 @@ Aspose.PDF for Java 是一个商业库，您可能需要针对某些使用场景
 ### 在哪里可以找到更多文档和示例？
 
 您可以在 Aspose 网站上找到 Aspose.PDF for Java 的全面文档和示例，网址为 [这里](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj kolejne wcięcia linii w pliku PDF
 
 ## Wstęp
@@ -150,11 +144,3 @@ Nie ma sztywnego limitu, ale ze względu na czytelność zaleca się, aby wcięc
 
 ### Czy mogę połączyć tę opcję z innymi opcjami formatowania tekstu?  
 Tak! Możesz połączyć `SubsequentLinesIndent` właściwość z innymi opcjami formatowania tekstu, takimi jak rozmiar czcionki, kolor i wyrównanie, aby jeszcze bardziej dostosować tekst.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

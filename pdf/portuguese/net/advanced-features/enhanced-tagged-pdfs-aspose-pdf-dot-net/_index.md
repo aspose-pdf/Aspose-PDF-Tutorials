@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crie PDFs com tags acessíveis usando Aspose.PDF para .NET: aprimore títulos, texto alternativo e layout
 
 ## Introdução
@@ -202,11 +195,3 @@ Tente implementar essas melhorias em vários tipos de documentos e explore recur
 - [Documentação](https://reference.aspose.com/pdf/net/)
 - [Download](https://releases.aspose.com/pdf/net/)
 - [Licença de compra](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

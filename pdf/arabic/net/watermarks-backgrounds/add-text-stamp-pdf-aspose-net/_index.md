@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة ختم نصي إلى ملف PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -208,11 +201,3 @@ fileStamp.Close();
 - **منتدى الدعم**: [منتدى مجتمع Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 بإتقان هذه التقنيات، يمكنك تحسين سير عمل مستنداتك وتقديم ملفات PDF مُعلّمة باحترافية، مُصمّمة خصيصًا لتلبية احتياجاتك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

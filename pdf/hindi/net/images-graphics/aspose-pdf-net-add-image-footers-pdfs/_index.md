@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# में Aspose.PDF .NET का उपयोग करके PDF में इमेज फ़ुटर कैसे जोड़ें
 
 ## परिचय
@@ -171,12 +164,3 @@ fileStamp.Close();
 - **सहयता मंच**: [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 हमें उम्मीद है कि आपको यह ट्यूटोरियल उपयोगी लगा होगा। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

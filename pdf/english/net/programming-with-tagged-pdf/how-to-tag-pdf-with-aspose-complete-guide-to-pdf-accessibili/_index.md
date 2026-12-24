@@ -23,10 +23,6 @@ title: How to Tag PDF with Aspose – Complete Guide to PDF Accessibility Tags
 url: /net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Tag PDF with Aspose – Complete Guide to PDF Accessibility Tags
 
 Ever wondered **how to tag PDF** so screen readers can read it like a book? You're not alone—many developers hit a wall when they need to make PDFs accessible but don't know which API calls actually create the logical structure. In this tutorial we’ll walk through a practical, end‑to‑end example that shows you exactly how to tag PDF files with Aspose, set element order, and add a heading PDF element. By the end you’ll have a fully‑tagged document ready for compliance checks.
@@ -258,8 +254,3 @@ Got more questions? Feel free to leave a comment or check out Aspose’s officia
 ![how to tag pdf example](/images/how-to-tag-pdf.png "Screenshot showing a tagged PDF outline – how to tag pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

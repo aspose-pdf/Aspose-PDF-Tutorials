@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till en bildstämpel i sidhuvudet på ett PDF-dokument med hjälp av Aspose.PDF för .NET
 
 ## Introduktion
@@ -176,11 +169,3 @@ Du har lärt dig hur du lägger till anpassade bildstämplar i dina PDF-rubriker
 - [Gratis provperiod](https://releases.aspose.com/pdf/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

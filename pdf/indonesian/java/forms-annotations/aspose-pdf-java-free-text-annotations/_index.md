@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Anotasi Teks Gratis ke PDF Menggunakan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -202,11 +197,3 @@ Cobalah menerapkan teknik ini dalam proyek Anda untuk menyederhanakan tugas mana
 
 **Q4**Bagaimana cara menangani berkas PDF berukuran besar secara efisien?
 **Ukuran A4**: Mengoptimalkan penggunaan memori dengan memproses dokumen dalam potongan-potongan dan melepaskan sumber daya dengan segera.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

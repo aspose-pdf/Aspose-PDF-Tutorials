@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seitenzahlenstempel in der PDF-Datei
 
 ## Einführung
@@ -162,11 +156,3 @@ Der Code des Handbuchs berechnet automatisch die Gesamtzahl der Seiten, sodass d
 
 ### Kann ich Aspose.PDF in anderen Programmiersprachen verwenden?  
 Während sich dieser Leitfaden auf .NET konzentriert, verfügt Aspose über Bibliotheken für Java, Python und mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

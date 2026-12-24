@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odstranit akce otevření PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce
 
 ## Zavedení
@@ -168,12 +161,3 @@ iTextSharp nebo PDFsharp lze zvážit, ale mohou postrádat některé pokročil�
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu můžete s jistotou manipulovat s PDF soubory tak, aby vyhovovaly vašim specifickým potřebám, pomocí Aspose.PDF pro .NET. Přeji vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

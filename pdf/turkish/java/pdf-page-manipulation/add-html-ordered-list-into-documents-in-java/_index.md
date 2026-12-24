@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Belgelere HTML Sıralı Liste Ekleme
-
 
 Bu eğitimde, Aspose.PDF for Java kullanarak belgelere HTML sıralı liste ekleme sürecinde size rehberlik edeceğiz. Aspose.PDF for Java, Java uygulamalarında PDF belgeleri oluşturmanıza, düzenlemenize ve dönüştürmenize olanak tanıyan güçlü bir kütüphanedir. 
 
@@ -92,11 +85,3 @@ Java için Aspose.PDF ticari bir kütüphanedir ve belirli kullanım senaryolar�
 ### Aspose.PDF'in Java için sunduğu başka özellikler var mı?
 
 Evet, Java için Aspose.PDF, metin çıkarma, PDF dönüştürme ve daha fazlası dahil olmak üzere PDF belgeleriyle çalışmak için geniş bir özellik yelpazesi sunar. Belgeleri şu adreste inceleyebilirsiniz: [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) Detaylı bilgi için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان التعامل مع التعليقات التوضيحية في ملفات PDF باستخدام Aspose.PDF Java: دليل شامل
 
 ## مقدمة
@@ -181,11 +176,3 @@ public class PDFHandler {
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك نحو إتقان التعامل مع ملفات PDF باستخدام Aspose.PDF في Java واكتشف الإمكانات الكاملة لحلول إدارة المستندات الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

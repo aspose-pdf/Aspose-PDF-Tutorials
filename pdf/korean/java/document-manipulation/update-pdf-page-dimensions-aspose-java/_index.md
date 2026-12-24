@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 PDF 페이지 크기를 업데이트하는 방법
 
 ## 소개
@@ -180,11 +175,3 @@ PDF 페이지 크기를 업데이트하는 것은 다양한 시나리오에서 �
 - **지원 포럼:** [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드는 Java에서 Aspose.PDF를 사용하는 데 필요한 기본 사항을 제공합니다. 더 자세히 알아보려면 관련 자료를 참고하여 역량을 강화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

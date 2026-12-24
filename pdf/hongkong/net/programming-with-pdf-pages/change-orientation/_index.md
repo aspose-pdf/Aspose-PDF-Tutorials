@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 改變方向
 
 ## 介紹
@@ -143,11 +137,3 @@ System.Console.WriteLine("\nPage orientation changed successfully.\nFile saved a
 
 ### 儲存後我可以撤銷更改嗎？  
 一旦儲存文檔，更改將是永久性的。請務必複製或保留原始檔案的備份。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text und Bild als Absatz in einer PDF-Datei
 
 ## Einführung
@@ -172,11 +166,3 @@ Ja, Aspose.PDF ermöglicht das Einfügen von Hyperlinks in Textfragmente. Überp
 
 ### Kann ich die Schriftart und den Stil des Textes anpassen?  
 Absolut! Sie können Schriftarten, Farben und andere Stileigenschaften der Textfragmente ganz einfach anpassen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

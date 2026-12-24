@@ -42,10 +42,6 @@ title: Aspose.PDF ile PDF'de Görüntüyü Kırpma – Tam Kılavuz
 url: /tr/net/programming-with-images/crop-image-in-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF ile PDF'de Görüntüyü Kırpma – Tam Kılavuz
 
 Grafik editörü açmadan **PDF'de görüntüyü kırpmayı** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok rapor, fatura veya e‑kitapta sadece bir resim dilimi gerekir—belki logo köşesi ya da bir grafik parçası—ve bunu doğrudan PDF içinde istiyorsunuz.  
@@ -256,8 +252,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.PDF for .NET Kullanarak PDF'de Görüntü Boyutunu Ayarlama](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
 - [Aspose.PDF for .NET Kullanarak PDF'ye Görüntü Damgası Ekleme: Kapsamlı Kılavuz](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Aspose.PDF for .NET Kullanarak PDF'lerden Görüntü Bilgilerini Çıkarma](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

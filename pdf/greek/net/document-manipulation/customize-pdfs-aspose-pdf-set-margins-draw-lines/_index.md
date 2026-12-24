@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσαρμόσετε PDF με το Aspose.PDF για .NET: Ορισμός περιθωρίων σελίδας και σχεδίαση γραμμών
 
 ## Εισαγωγή
@@ -175,11 +168,3 @@ pdfDocument.Save(outputFile);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε τη δημιουργία και την προσαρμογή PDF με το Aspose.PDF για .NET και επωφεληθείτε από τις ισχυρές δυνατότητές του σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reemplazar la primera ocurrencia
 
 ## Introducción
@@ -154,11 +148,3 @@ Guarde siempre el documento original por separado antes de realizar cambios. As�
 
 ### ¿Dónde puedo encontrar más ejemplos del uso de Aspose.PDF?
 Comprueba el [Página del tutorial de Aspose](https://releases.aspose.com/pdf/net/) para obtener ejemplos detallados y fragmentos de código.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

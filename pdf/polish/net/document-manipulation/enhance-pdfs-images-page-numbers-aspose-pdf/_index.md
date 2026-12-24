@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dodawanie obrazów i numerów stron do plików PDF za pomocą Aspose.PDF dla .NET: kompletny przewodnik
 
 W dzisiejszym cyfrowym świecie tworzenie profesjonalnie wyglądających dokumentów PDF jest niezbędne, niezależnie od tego, czy tworzysz raporty, newslettery czy jakikolwiek dokument biznesowy. Dodawanie spersonalizowanych akcentów, takich jak obrazy i numery stron, może znacznie poprawić prezentację dokumentów. Ten przewodnik przeprowadzi Cię przez bezproblemową integrację tych funkcji z plikami PDF przy użyciu Aspose.PDF dla .NET.
@@ -174,11 +167,3 @@ Więcej szczegółowych informacji i dodatkowych funkcjonalności znajdziesz:
 - [Bezpłatna wersja próbna](https://releases.aspose.com/pdf/net/)
 - [Uzyskanie licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

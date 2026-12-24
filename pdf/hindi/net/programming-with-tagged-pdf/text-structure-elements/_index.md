@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में पाठ संरचना तत्व
 
 ## परिचय
@@ -165,11 +159,3 @@ document.Save(dataDir + "TextStructureElement.pdf");
 
 ### क्या मैं Aspose के साथ अन्य प्रोग्रामिंग भाषाओं में PDF बना सकता हूँ?  
 हां, Aspose जावा, पायथन और अन्य सहित विभिन्न प्रोग्रामिंग भाषाओं के लिए लाइब्रेरी प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

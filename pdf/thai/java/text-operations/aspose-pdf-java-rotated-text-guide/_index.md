@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คู่มือ Java ของ Aspose.PDF: จัดการข้อความที่หมุนใน PDF เพื่อการออกแบบเอกสารที่ดีขึ้น
 
 **ปรับปรุงการออกแบบเอกสารของคุณโดยการสร้างและกำหนดรูปแบบข้อความแบบหมุนใน PDF โดยใช้ Aspose.PDF สำหรับ Java คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณตลอดขั้นตอนตั้งแต่การตั้งค่าจนถึงการใช้งาน**
@@ -160,11 +155,3 @@ A5: ตรวจสอบให้แน่ใจว่าเส้นทาง�
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose.PDF ฟรี](https://releases.aspose.com/pdf/java/)
 - **ใบอนุญาตชั่วคราว:** [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

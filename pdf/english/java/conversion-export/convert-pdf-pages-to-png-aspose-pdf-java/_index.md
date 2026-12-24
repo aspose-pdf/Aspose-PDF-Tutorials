@@ -60,11 +60,6 @@ schemas:
       the file extension accordingly.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # pdf to png java – Convert PDF Pages to PNG Images Using Aspose.PDF for Java
 
 ## Introduction
@@ -252,17 +247,8 @@ A: Absolutely. Replace `PngDevice` with `BmpDevice` or `TiffDevice` and adjust t
 **Tested With:** Aspose.PDF 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Crop PDF Pages and Convert to Images Using Aspose.PDF for Java](/pdf/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/)
 - [Convert PDF to JPEG using Aspose.PDF for Java – Step-by-Step Guide](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)
 - [Convert PDF to HTML in Java with Embedded PNG Images using Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء مستندات PDF جذابة بصريًا مع تمييز الحدود باستخدام Aspose.PDF .NET
 ## مقدمة
 في عالمنا الرقمي اليوم، يُعدّ إنشاء مستندات منظمة وجذابة بصريًا أمرًا أساسيًا للتواصل الفعال. سواء كنت تُعدّ تقارير أو فواتير أو عروضًا تقديمية، فإنّ ضمان تميز محتواك أمرٌ أساسي. باستخدام مكتبة Aspose.PDF .NET، يمكنك استخراج الفقرات من ملفات PDF بسلاسة وتمييزها بحدود مخصصة، مما يجعل مستنداتك أكثر جاذبية واحترافية. سيرشدك هذا البرنامج التعليمي إلى كيفية تطبيق هذه الميزة باستخدام لغة C#.
@@ -153,11 +146,3 @@ A4: تأكد من صحة مسارات الملفات لديك وتحقق من و
 - ارسم حدودًا حول النص
 - تخصيص مظهر PDF
 - معالجة فعالة لملفات PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

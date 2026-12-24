@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Оптимизируйте порядок вкладок в PDF-формах с помощью Aspose.PDF .NET
 
 ## Введение
@@ -196,11 +189,3 @@ foreach (Field field in fields)
 
 4. **Можно ли использовать Aspose.PDF бесплатно?**
    Хотя доступна бесплатная пробная версия, для полной функциональности требуется приобрести лицензию или получить временную лицензию у [Сайт Aspose](https://purchase.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

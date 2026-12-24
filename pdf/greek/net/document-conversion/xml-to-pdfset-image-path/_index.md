@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός διαδρομής εικόνας από XML σε PDF
 
 ## Εισαγωγή
@@ -140,11 +134,3 @@ catch (Exception ex)
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.PDF με άλλες γλώσσες προγραμματισμού;
 Το Aspose.PDF είναι διαθέσιμο για πολλές πλατφόρμες, συμπεριλαμβανομένης της Java, αλλά η έκδοση .NET έχει σχεδιαστεί ειδικά για C# και VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

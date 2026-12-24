@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flytta formulärfält
 
 ## Introduktion
@@ -122,11 +116,3 @@ Ja, Aspose.PDF kräver en licens för produktionsanvändning, men du kan få en 
 
 ### Kan jag flytta flera formulärfält samtidigt?
 Ja, genom att komma åt varje formulärfält och ändra dess `Rect` egenskap kan du flytta flera fält samtidigt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

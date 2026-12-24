@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-bijlagen extraheren met Aspose.PDF voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -189,11 +182,3 @@ Aspose.PDF ondersteunt verschillende integraties, waaronder cloudservices zoals 
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, bent u goed toegerust om PDF-bijlagen efficiënt te verwerken met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

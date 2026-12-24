@@ -44,11 +44,6 @@ url: /zh/java/digital-signatures/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 进行 PDF 数字签名
 
 在本指南中，您将学习如何使用 Aspose.PDF for Java 以编程方式 **如何签署 pdf** 文件。无论是需要保护合同、发票还是任何机密文档，数字签名都能保证真实性和完整性。下面的教程将带您完成创建签名、定制外观、验证签名、添加时间戳以及验证已签名 PDF 的全过程——全部配有清晰的 Java 代码示例。
@@ -137,11 +132,3 @@ A: 能，库可以嵌入撤销信息和时间戳，以创建符合 LTV 要求的
 - [使用 Aspose.PDF for Java 创建和签署 PDF：Java 中数字签名的完整指南](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [如何使用 Aspose.PDF for Java 实现自定义 PDF 数字签名](/pdf/java/digital-signatures/custom-pdf-digital-signatures-aspose-java/)
 - [使用 Aspose.PDF 在 Java 中抑制 PDF 签名位置](/pdf/java/digital-signatures/suppress-signature-location-pdf-java-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

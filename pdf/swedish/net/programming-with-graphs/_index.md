@@ -6,12 +6,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmering med grafer
 
 Handledningar i programmering med grafer guidar dig genom de olika stegen för att skapa och manipulera grafik i dina PDF-filer. Du lär dig hur du ritar linjer, rektanglar, anpassade former, samt hur du konfigurerar färger och fyllningsmönster. Dessutom visar handledningarna hur du styr Z-ordningen på objekt, anpassar längden på streck och använder transparenta färger. Med denna kunskap kommer du att kunna skapa visuellt tilltalande och interaktiva presentationer i dina PDF-dokument med Aspose.PDF för .NET.
@@ -29,11 +23,3 @@ Programmeringshandledningar med grafik från Aspose.PDF för .NET är utformade 
 | [Skapa rektangel med alfafärg](./create-rectangle-with-alpha-color/) | Lär dig hur du skapar transparenta rektanglar i en PDF med Aspose.PDF för .NET med den här steg-för-steg-handledningen. Förbättra dina PDF-filer med alfafärger utan ansträngning. |  
 | [Strecklängd](./dash-length/) Lär dig hur du anpassar streckmönster i PDF-filer med Aspose.PDF för .NET med vår steg-för-steg-guide. Perfekt för att ge dina dokument stil. |  
 | [Ritningslinje](./drawing-line/) | Lär dig hur du ritar linjer i ett PDF-dokument med Aspose.PDF för .NET. Den här steg-för-steg-guiden beskriver hur du konfigurerar dokumentet, lägger till linjer och sparar filen. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

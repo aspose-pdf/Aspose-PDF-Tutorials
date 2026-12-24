@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatyczne dopasowanie do okna
 
 ## Wstęp
@@ -166,11 +160,3 @@ Możesz dodatkowo dostosować style tabeli i komórek, używając właściwości
 
 ### Czy można wyeksportować tę tabelę do innych formatów niż PDF?  
 Oczywiście! Aspose.PDF obsługuje eksportowanie do różnych formatów, takich jak HTML, DOCX i inne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

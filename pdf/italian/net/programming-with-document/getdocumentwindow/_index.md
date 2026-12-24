@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni finestra documento
 
 # Introduzione
 
 Stai lavorando con file PDF e desideri avere maggiore controllo sul loro aspetto all'apertura? Che si tratti di nascondere la barra dei menu o di ridimensionare la finestra per adattarla alla prima pagina, Aspose.PDF per .NET ti offre tutti gli strumenti necessari per personalizzare il comportamento di un PDF all'apertura in un visualizzatore. In questo tutorial, spiegheremo come recuperare e modificare le impostazioni della finestra del documento in Aspose.PDF per .NET.
-
 
 # Prerequisiti
 
@@ -184,11 +177,3 @@ Assolutamente, puoi nascondere le barre di scorrimento impostando `HideWindowUI`
 
 ### Posso centrare la finestra del documento quando viene aperta?
 Sì, puoi controllarlo impostando `CenterWindow` proprietà.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

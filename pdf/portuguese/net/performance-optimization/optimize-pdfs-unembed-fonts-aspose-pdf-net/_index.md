@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como remover fontes incorporadas em PDFs usando Aspose.PDF para .NET
 
 ## Introdução
@@ -172,12 +165,3 @@ Com certeza! O Aspose.PDF integra-se perfeitamente com diversos ambientes e fram
 - **Apoiar**: [Fórum da Comunidade Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este tutorial, você pode otimizar seus arquivos PDF com eficiência usando o Aspose.PDF para .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

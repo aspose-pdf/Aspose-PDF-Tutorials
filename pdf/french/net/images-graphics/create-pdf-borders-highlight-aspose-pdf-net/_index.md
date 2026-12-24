@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créez des documents PDF visuellement attrayants avec des bordures surlignées à l'aide d'Aspose.PDF .NET
 ## Introduction
 Dans le monde numérique actuel, créer des documents structurés et visuellement attrayants est essentiel pour une communication efficace. Que vous prépariez des rapports, des factures ou des présentations, il est essentiel que votre contenu se démarque. Grâce à la bibliothèque .NET Aspose.PDF, vous pouvez facilement extraire des paragraphes de vos PDF et les mettre en valeur avec des bordures personnalisées, rendant ainsi vos documents plus attrayants et professionnels. Ce tutoriel vous guidera dans la mise en œuvre de cette fonctionnalité en C#.
@@ -153,11 +146,3 @@ A5 : Absolument. Vous pouvez exporter le PDF modifié ou l'intégrer dans des a
 - Dessiner des bordures autour du texte
 - Personnaliser l'apparence du PDF
 - Manipulation efficace des PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

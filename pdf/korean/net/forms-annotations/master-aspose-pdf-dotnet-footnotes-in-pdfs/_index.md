@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF에 각주 추가 및 사용자 지정을 위한 Aspose.PDF .NET 마스터링
 
 역동적이고 유익한 PDF 문서를 만들려면 각주를 통해 제공할 수 있는 추가적인 맥락이나 참조가 필요한 경우가 많습니다. 출처를 인용하거나, 설명을 제공하거나, 보충 데이터를 추가하는 등 각주는 상세한 문서 작성에 필수적인 요소입니다. 이 튜토리얼에서는 각주를 사용하는 과정을 안내합니다. **.NET용 Aspose.PDF** PDF에 각주를 쉽게 추가하고 사용자 정의할 수 있습니다.
@@ -232,11 +225,3 @@ Aspose.PDF를 사용하여 하이퍼링크 추가나 PDF 암호화와 같은 추
 ### 추가 자료
 - [Aspose.PDF 문서](https://docs.aspose.com/pdf/net/)
 - [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/pdf/9) 지원과 토론을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

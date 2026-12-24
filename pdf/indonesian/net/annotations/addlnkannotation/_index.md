@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Anotasi lnk
 
 ## Perkenalan
@@ -160,11 +154,3 @@ Anda dapat memeriksa [dokumentasi](https://reference.aspose.com/pdf/net/) untuk 
 
 ### Apa yang harus saya lakukan jika saya butuh dukungan?
 Jika Anda mengalami masalah, Anda dapat mencari bantuan di [forum dukungan](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

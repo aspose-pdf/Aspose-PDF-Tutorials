@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraer segmentos de texto de archivos PDF con Aspose.PDF para Java: guía paso a paso
 
 ## Introducción
@@ -201,11 +196,3 @@ Ya ha aprendido a buscar y extraer segmentos de texto de archivos PDF con la pot
 
 5. **¿Cómo puedo mejorar el rendimiento de mi aplicación de procesamiento de PDF?**  
    Optimice el uso de la memoria, procese en lotes y considere operaciones asincrónicas si corresponde.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

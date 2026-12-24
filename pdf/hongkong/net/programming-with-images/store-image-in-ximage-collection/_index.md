@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將影像儲存在 XImage 集合中
 
 ## 介紹
@@ -169,11 +163,3 @@ Aspose 提供免費試用和多種購買選擇。你可以找到它們 [這裡](
 
 ### 有沒有辦法對新增到 PDF 的影像套用壓縮？
 是的，當向 PDF 新增圖像時，您可以指定圖像過濾器類型以使用 Flate 等壓縮方法。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

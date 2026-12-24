@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πλήρες σεμινάριο: Βελτιστοποίηση γραμματοσειρών PDF με το Aspose.PDF .NET
 ## Εισαγωγή
 Η διαχείριση γραμματοσειρών σε PDF είναι ζωτικής σημασίας για τη μείωση του μεγέθους των αρχείων και τη βελτίωση της αποδοτικότητας. Αυτός ο οδηγός εστιάζει στη χρήση του Aspose.PDF .NET για την αφαίρεση περιττών γραμματοσειρών, αντικαθιστώντας τες με μια επαγγελματική γραμματοσειρά όπως η Arial Bold.
@@ -139,11 +132,3 @@ doc.Save(outputDir);
 - [Δωρεάν δοκιμή](https://releases.aspose.com/pdf/net/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

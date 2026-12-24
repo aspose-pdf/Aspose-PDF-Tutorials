@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # استخراج الصفحات باستخدام Aspose.PDF في .NET
 
 ## مقدمة
@@ -154,12 +147,3 @@ pdfEditor.Extract("path/to/your/input.pdf", pagesToExtract, "path/to/output/extr
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك لتبسيط سير عمل المستندات باستخدام Aspose.PDF لـ .NET اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,12 +23,6 @@ title: C#에서 PDF/A 만들기 – 단계별 Aspose 가이드
 url: /ko/net/pdfa-compliance/how-to-create-pdf-a-in-c-step-by-step-aspose-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF/A 생성 방법 – 완전한 Aspose 튜토리얼
 
 머리카락을 뽑지 않고도 **PDF/A를 만드는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 보관용 PDF/A‑4 파일이 필요하지만 일반 PDF만 가지고 있을 때 벽에 부딪히곤 합니다. 좋은 소식은? Aspose.Pdf를 사용하면 그 평범한 PDF를 몇 줄의 코드만으로 표준을 준수하는 PDF/A로 변환할 수 있다는 것입니다.
@@ -256,8 +250,3 @@ using (var outputStream = new System.IO.MemoryStream())
 ### Happy Coding!  
 
 이제 Aspose.Pdf를 사용해 **PDF/A 문서를 생성**하는 확실하고 프로덕션 수준의 방법을 갖추었습니다. 경로를 조정하거나 변환기 버전을 교체하거나 더 큰 문서 생성 파이프라인에 연결해 보세요. 질문이 있거나 이상한 상황을 만나면 아래에 댓글을 남겨 주세요—함께 이야기를 이어갑시다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

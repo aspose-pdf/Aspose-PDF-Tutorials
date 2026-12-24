@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 修改 PDF 表单字段：完整指南
 
 ## 介绍
@@ -188,11 +181,3 @@ A5： [官方文档](https://reference.aspose.com/pdf/net/) 提供全面的指�
 - **支持**：https://forum.aspose.com/c/pdf/10
 
 现在您已经掌握了使用 Aspose.PDF for .NET 修改 PDF 表单字段的知识，请开始尝试并了解它如何简化您的文档处理任务！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

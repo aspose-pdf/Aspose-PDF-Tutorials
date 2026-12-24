@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة قائمة HTML مرتبة إلى ملف PDF باستخدام Aspose.PDF لـ Java
 ## مقدمة
 يُعد إنشاء مستندات PDF ديناميكية وجذابة بصريًا أمرًا بالغ الأهمية في عالمنا الرقمي اليوم. سيرشدك هذا البرنامج التعليمي خلال عملية إضافة قائمة HTML مرتبة إلى مستند PDF جديد باستخدام Aspose.PDF لـ Java، مما يُحسّن سير عمل التوثيق لديك.
@@ -111,11 +106,3 @@ doc.save(outputDir + "/AddHTMLOrderedListIntoDocuments_out.pdf");
 - **شراء**: [شراء ترخيص Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [جرب Aspose مجانًا](https://releases.aspose.com/pdf/java/)
 - **رخصة مؤقتة**: [التقدم بطلب للحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

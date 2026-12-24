@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So ersetzen Sie das erste Vorkommen von Text in einer PDF-Datei mit Aspose.PDF für .NET
 
 ## Einführung
@@ -172,12 +165,3 @@ A: Überprüfen Sie die Suchkriterien, stellen Sie sicher, dass Sie die richtige
 - **Support-Forum**: [Stellen Sie hier Fragen](https://forum.aspose.com/c/pdf/10)
 
 Begeben Sie sich mit Aspose.PDF für .NET auf Ihre Reise zur PDF-Bearbeitung und optimieren Sie die Dokumentverarbeitung in Ihren Anwendungen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

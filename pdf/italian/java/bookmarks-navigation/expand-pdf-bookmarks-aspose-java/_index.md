@@ -45,11 +45,6 @@ url: /it/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come espandere i segnalibri in PDF usando Aspose.PDF per Java
 
 Se hai mai aperto un PDF enorme e dovuto cliccare manualmente sul riquadro dell’indice, sai quanto possa essere frustrante. In questo **tutorial Aspose PDF Java** ti mostreremo **come espandere i segnalibri** automaticamente così i lettori vedranno l’intero sommario nel momento in cui il file si apre. Imparerai a caricare un PDF, configurare la modalità pagina del visualizzatore, espandere ogni voce dell’indice e salvare il risultato—tutto con poche righe di codice Java.
@@ -201,12 +196,3 @@ R5: Assolutamente. Acquista una licenza dalla [pagina di acquisto di Aspose](htt
 - [Come creare segnalibri PDF e gestire la navigazione usando Aspose.PDF per Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Come aggiornare i segnalibri PDF usando Aspose.PDF per Java: Guida passo passo](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Recuperare i segnalibri PDF Java con Aspose.PDF – Guida completa](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

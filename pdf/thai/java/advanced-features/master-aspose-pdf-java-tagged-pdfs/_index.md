@@ -44,10 +44,6 @@ url: /th/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง PDF ที่มีแท็กด้วย Aspise.PDF สำหรับ Java
 
 ในบทเรียนนี้คุณจะได้เรียนรู้ **วิธีสร้างไฟล์ PDF ที่มีแท็ก** ด้วย Aspose.PDF for Java การทำแท็กจะเพิ่มโครงสร้างเชิงตรรกะที่เครื่องอ่านหน้าจอสามารถตีความได้ ทำให้คุณสามารถปฏิบัติตามมาตรฐาน PDF/UA ตั้งค่าภาษา PDF และฝังส่วนหัวและย่อหน้าเพื่อให้เอกสารเข้าถึงได้อย่างเต็มที่ มาดูขั้นตอนกันทีละขั้นตอน
@@ -213,10 +209,3 @@ A: เยี่ยมชม [เอกสารประกอบของ Aspos
 - [สร้างและจัดการ PDF ที่มีแท็กโดยใช้ Aspose.PDF สำหรับ Java: ปรับปรุงการเข้าถึงในเอกสารของคุณ](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [สร้าง PDF ที่เข้าถึงได้ด้วยรูปภาพโดยใช้ Aspose.PDF สำหรับ Java: คู่มือเต็มสำหรับการสร้าง PDF ที่มีแท็ก](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [สร้างตารางที่มีแท็กที่เข้าถึงได้ใน PDF โดยใช้ Aspose.PDF สำหรับ Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

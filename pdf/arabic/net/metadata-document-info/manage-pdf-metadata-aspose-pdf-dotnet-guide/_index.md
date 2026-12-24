@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إدارة بيانات تعريف PDF باستخدام Aspose.PDF لـ .NET: دليل شامل للمطورين
 
 ## مقدمة
@@ -170,11 +163,3 @@ Console.WriteLine("File information setup successfully.\nFile saved at " + outpu
 - **يدعم**:الوصول إلى دعم المجتمع على [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10).
 
 اتخذ الخطوة التالية في إتقان Aspose.PDF لـ .NET وقم بتعزيز قدرات إدارة المستندات الخاصة بك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo bố cục PDF N-up bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -162,11 +155,3 @@ Tạo bố cục N-up bằng Aspose.PDF cho .NET là một quy trình đơn gi�
 - **Ủng hộ**: Nhận trợ giúp từ cộng đồng trên diễn đàn Aspose [đây](https://forum.aspose.com/c/pdf/10). 
 
 Hãy bắt đầu triển khai bố cục PDF N-up của bạn ngay hôm nay và hợp lý hóa quy trình quản lý tài liệu với Aspose.PDF cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

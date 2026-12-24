@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak en beheer gelabelde PDF's met Aspose.PDF voor Java: verbeter de toegankelijkheid van uw documenten
 
 ## Invoering
@@ -195,11 +190,3 @@ Het maken van getagde PDF's met Aspose.PDF voor Java is een krachtige manier om 
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

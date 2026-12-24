@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Expandir marcadores en un archivo PDF
 
 ## Introducción
@@ -131,11 +125,3 @@ Puede encontrar documentación completa en Aspose.PDF para .NET [aquí](https://
 
 ### ¿Cómo compro una licencia para Aspose.PDF?
 Puedes comprar una licencia para Aspose.PDF [aquí](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

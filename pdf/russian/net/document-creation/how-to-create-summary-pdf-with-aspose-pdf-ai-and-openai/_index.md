@@ -35,10 +35,6 @@ title: Как создать PDF‑резюме с Aspose.Pdf.AI и OpenAI
 url: /ru/net/document-creation/how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать PDF‑резюме с Aspose.Pdf.AI и OpenAI
 
 Если вам нужно **автоматически создавать PDF‑резюме** файлов, Aspose.Pdf.AI делает это простым. В этом руководстве вы узнаете, как установить ключ OpenAI API, настроить суммирование и сгенерировать PDF‑резюме на C#. К концу вы будете знать **как суммировать PDF** документы, **как создавать файлы‑резюме** и как **безопасно задать ключ OpenAI API**.
@@ -247,16 +243,9 @@ class Program
 
 **Ожидаемый вывод**
 
-
-
 ## Что изучать дальше?
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Как создать клиент OpenAI и сгенерировать PDF‑резюме на C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Создать PDF‑резюме с Aspose.Pdf.AI API на C# – пошаговое руководство](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل الترخيص من كائن التدفق
 
 ## مقدمة
@@ -128,11 +122,3 @@ Console.WriteLine("License set successfully.");
 
 ### كيف يمكنني التأكد من أن الترخيص تم تطبيقه بنجاح؟  
 يمكنك عادةً التأكد من نجاح تطبيق الترخيص من خلال البحث عن عدم وجود علامات مائية في مستنداتك الناتجة. بالإضافة إلى ذلك، `SetLicense` لا تطرح الطريقة استثناءً إذا نجحت.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

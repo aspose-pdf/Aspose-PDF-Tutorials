@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Цифровая регистрация в PDF-файле
 
 ## Введение
@@ -177,11 +171,3 @@ catch (Exception ex)
 
 ### Как я могу получить поддержку, если у меня возникнут проблемы?
 Для получения поддержки вы можете посетить [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-boekjes maken met Aspose.PDF voor .NET: een uitgebreide tutorial
 
 ## Invoering
@@ -154,11 +147,3 @@ Deze tutorial leert u hoe u een PdfFileEditor-object kunt maken en configureren 
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/) 
 
 Met deze uitgebreide handleiding bent u klaar om de kracht van Aspose.PDF voor .NET in uw applicaties te benutten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

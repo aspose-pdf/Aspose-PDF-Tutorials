@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la creazione di PDF accessibili con Aspose.PDF .NET: creazione di PDF taggati con tabelle stilizzate
 
 ## Introduzione
@@ -156,11 +149,3 @@ Ora hai imparato a creare documenti PDF accessibili con tag con Aspose.PDF .NET.
 
 ## Consigli per le parole chiave:
 ["PDF con tag accessibile", "Aspose.PDF .NET", "Tabelle con stili in PDF", "Conformità PDF/UA", "Creazione di PDF strutturati"]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

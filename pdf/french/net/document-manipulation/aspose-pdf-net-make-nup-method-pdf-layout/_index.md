@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la méthode MakeNUp d'Aspose.PDF .NET pour des mises en page PDF efficaces
 
 ## Introduction
@@ -151,11 +144,3 @@ Prenez ces connaissances et commencez à transformer vos flux de travail PDF dè
 - **Achat:** Obtenez une licence pour accéder à toutes les fonctionnalités sur [Site d'achat d'Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit :** Commencez par un essai gratuit pour évaluer les fonctionnalités en visitant le [page de téléchargement](https://releases.aspose.com/pdf/net/).
 - **Licence temporaire :** Obtenez un permis temporaire par ce biais [lien](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zakładki PDF
-
 
 W dziedzinie manipulacji dokumentami PDF zakładki są nieocenioną funkcją poprawiającą nawigację i doświadczenie użytkownika. Dzięki Aspose.PDF for Java nasze samouczki poprowadzą Cię przez sztukę tworzenia interaktywnych zakładek PDF, które sprawią, że Twoje dokumenty będą nie tylko informacyjne, ale również wysoce dostępne. W tych samouczkach zdobędziesz praktyczne doświadczenie w tworzeniu zakładek, definiowaniu ich hierarchii i łączeniu ich z określoną zawartością w Twoich plikach PDF.
 
@@ -40,11 +33,3 @@ Dowiedz się, jak wyświetlać rozszerzone zakładki w plikach PDF za pomocą As
 Dowiedz się, jak efektywnie pobierać zakładki PDF za pomocą Aspose.PDF dla Java, korzystając z tego kompleksowego przewodnika.
 ### [Aktualizuj zakładki w plikach PDF](./update-bookmarks-pdfs/)
 Dowiedz się, jak skutecznie aktualizować zakładki PDF za pomocą Aspose.PDF dla Java. Nasz przewodnik krok po kroku upraszcza ten proces.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

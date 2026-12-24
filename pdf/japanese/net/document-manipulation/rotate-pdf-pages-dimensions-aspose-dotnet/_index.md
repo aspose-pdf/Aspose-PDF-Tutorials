@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF ページを回転し、寸法を取得する
 
 ### 導入
@@ -159,12 +152,3 @@ PDF を操作するときは、パフォーマンスを最適化するために�
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 プロジェクトで Aspose.PDF を使用する際には、詳細な情報やサポートを得るためにこれらのリソースを自由に参照してください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

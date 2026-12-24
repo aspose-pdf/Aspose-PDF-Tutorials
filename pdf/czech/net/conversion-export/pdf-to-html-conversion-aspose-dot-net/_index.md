@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí převodu PDF do HTML s vkládáním zdrojů pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -184,11 +177,3 @@ A5: Profilujte svou aplikaci, efektivně spravujte paměť a zvažte zmenšení 
 - **Fórum podpory**: [Komunita podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu jste na dobré cestě k zvládnutí konverzí PDF do HTML s vloženými zdroji pomocí Aspose.PDF pro .NET. Hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

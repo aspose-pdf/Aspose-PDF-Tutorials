@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man undviker HTML-taggar och specialtecken med Aspose.PDF för Java
 
 ## Introduktion
@@ -149,11 +144,3 @@ För att förbättra dina kunskaper med Aspose.PDF för Java, utforska ytterliga
 - **Köp eller gratis provperiod**Läs mer om att skaffa en licens via [Aspose-köp](https://purchase.aspose.com/buy) och börja med en [Gratis provperiod](https://releases.aspose.com/pdf/java/).
 
 Om du har några frågor, kontakta dem via [Aspose Supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

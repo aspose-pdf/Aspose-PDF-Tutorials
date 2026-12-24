@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง PDF เป็น HTML ด้วยการแทนที่แบบอักษร
-
 
 ในคู่มือทีละขั้นตอนนี้ เราจะมาดูวิธีการแปลงเอกสาร PDF เป็น HTML ด้วยการแทนที่แบบอักษรโดยใช้ Aspose.PDF สำหรับ Java การแทนที่แบบอักษรเป็นคุณสมบัติที่สำคัญเมื่อต้องจัดการกับเอกสาร PDF ที่ใช้แบบอักษรที่ไม่มีให้ใช้ใน HTML เมื่อสิ้นสุดบทช่วยสอนนี้ คุณจะสามารถแปลงเอกสารได้อย่างราบรื่นในขณะที่รักษาความสมบูรณ์ของเอกสารไว้
 
@@ -120,11 +113,3 @@ Aspose.PDF สำหรับ Java จะตรวจจับฟอนต์ใ
 ### Aspose.PDF สำหรับ Java เหมาะสำหรับการแปลง PDF เป็น HTML ขนาดใหญ่หรือไม่
 
 ใช่ Aspose.PDF สำหรับ Java เหมาะอย่างยิ่งสำหรับการแปลง PDF เป็น HTML ทั้งขนาดเล็กและขนาดใหญ่ ประสิทธิภาพอันแข็งแกร่งและตัวเลือกการปรับแต่งทำให้เป็นตัวเลือกที่เชื่อถือได้สำหรับโครงการต่างๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

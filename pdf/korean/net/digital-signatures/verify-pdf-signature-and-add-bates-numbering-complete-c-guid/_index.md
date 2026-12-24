@@ -23,10 +23,6 @@ title: PDF 서명 검증 및 베이츠 번호 매기기 – 완전 C# 가이드
 url: /ko/net/digital-signatures/verify-pdf-signature-and-add-bates-numbering-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 서명 검증 및 베이츠 번호 추가 – 완전한 C# 가이드
 
 계약서를 전송하기 전에 **PDF 서명을 검증**해야 하는데 어떤 API 호출을 사용해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 법적 구속력이 있는 PDF를 다룰 때 이 문제에 부딪힙니다. 이번 튜토리얼에서는 Aspose.Pdf를 사용해 **PDF 서명 검증**을 정확히 수행하는 방법을 단계별로 안내하고, **베이츠 번호를 추가**하는 방법도 보여드립니다.  
@@ -216,8 +212,3 @@ A: `pdfWithBates.AddBatesNumbering(batesOptions, new[] { 1, 3, 5 })`와 같이 �
 다음 단계로는 **신뢰할 수 있는 루트 스토어와 비교해 서명 검증**하거나, 대각선 스탬프·섹션별 접두사와 같은 **맞춤형 베이츠 번호 스타일**을 실험해볼 수 있습니다. 두 주제 모두 지금까지 다진 기반 위에 쌓아 올릴 수 있어 문서 처리 파이프라인을 더욱 견고하게 만들 것입니다.
 
 코딩을 즐기세요, 그리고 올바른 코드를 갖추면 서명 검증과 페이지 번호 매김은 식은 죽 먹기입니다! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

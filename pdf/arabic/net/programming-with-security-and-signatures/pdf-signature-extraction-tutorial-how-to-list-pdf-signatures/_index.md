@@ -24,10 +24,6 @@ title: دليل استخراج توقيع PDF – كيفية سرد توقيعا
 url: /ar/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل استخراج توقيع PDF – سرد توقيعات PDF باستخدام Aspose.PDF
 
 هل احتجت يومًا إلى **دليل استخراج توقيع PDF** لأن عميلًا أرسل لك عقدًا موقّعًا ولم تكن متأكدًا من الحقول المستخدمة؟ لست وحدك. في كثير من المشاريع أول شيء يسأل عنه المطورون هو: “كيف يمكنني سرد توقيعات PDF والتحقق منها دون فتح الملف؟”
@@ -221,8 +217,3 @@ class Program
 لا تتردد في التجربة—استبدل إخراج وحدة التحكم بحمولة JSON إذا كنت تبني خدمة ويب، أو دمج الكود في Azure Function للمعالجة عند الطلب. الإمكانيات مفتوحة بقدر ما تسمح به مواصفات PDF نفسها.
 
 هل لديك المزيد من الأسئلة حول التوقيعات الرقمية، معالجة PDF، أو ميزات Aspose الأخرى؟ اترك تعليقًا أدناه أو اطلع على دليلنا التالي حول **التحقق من توقيعات PDF في .NET**. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

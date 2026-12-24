@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как извлечь файлы из защищенных паролем ZIP-архивов в Aspose.PDF для .NET
 
 ## Введение
@@ -189,11 +182,3 @@ using (MemoryStream ms = new MemoryStream())
 - **Бесплатная пробная версия**: [Начните бесплатную пробную версию](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум сообщества Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách Thêm và Căn chỉnh Dấu Văn bản trong PDF Sử dụng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -189,11 +182,3 @@ Xử lý các tập tin theo trình tự và sử dụng `using` các câu lện
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Với hướng dẫn này, bạn sẽ được trang bị đầy đủ để bắt đầu thêm và căn chỉnh dấu văn bản trong tài liệu PDF của mình bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

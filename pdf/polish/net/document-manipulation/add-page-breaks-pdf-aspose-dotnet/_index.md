@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać podziały stron do dokumentów PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -200,12 +193,3 @@ Jeśli chcesz dowiedzieć się więcej, rozważ dokładniejsze zapoznanie się z
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dzięki temu kompleksowemu przewodnikowi możesz udoskonalić swoje możliwości obsługi plików PDF, korzystając z Aspose.PDF dla .NET. Udanego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη Πόρων Σχολιασμού
 
 ## Εισαγωγή
@@ -195,11 +189,3 @@ Console.WriteLine(action.RenditionOperation);
 
 ### Μπορώ να αγοράσω απευθείας το Aspose.PDF;
 Απολύτως! Μπορείτε να αγοράσετε το προϊόν μέσω του [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java를 사용하여 PDF의 주석에 연결된 이미지를 제거하는 방법
 
 ## 소개
@@ -183,11 +178,3 @@ Aspose.PDF의 기능을 계속 살펴보려면 주석 생성이나 고급 문서
 - [선적 서류 비치](https://reference.aspose.com/pdf/java/)
 - [라이브러리 다운로드](https://releases.aspose.com/pdf/java/)
 - [라이센스 구매](https://www.aspose.com/purchase-pdf.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

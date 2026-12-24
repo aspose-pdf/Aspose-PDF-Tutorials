@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Radioknapp med alternativ
 
 ## Introduktion
@@ -208,11 +202,3 @@ Ja, du kan utforska funktionerna i Aspose.PDF genom att ladda ner en [gratis pro
 
 ### Var kan jag få support för Aspose.PDF?
 För stöd kan du besöka [Aspose supportforum](https://forum.aspose.com/c/pdf/10) för hjälp från experter och samhällsmedlemmar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

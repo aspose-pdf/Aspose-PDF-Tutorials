@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des pièces jointes à des fichiers PDF avec Aspose.PDF pour .NET en C#
 
 Dans le monde numérique, une gestion documentaire efficace est essentielle, tant pour un usage personnel que professionnel. Les développeurs rencontrent souvent des difficultés pour ajouter des pièces jointes à des fichiers PDF sans recourir à des logiciels tiers comme Adobe Acrobat. Ce tutoriel montre comment ajouter des pièces jointes à un fichier PDF par programmation à l'aide de la bibliothèque Aspose.PDF pour .NET en C#, simplifiant ainsi votre processus de gestion documentaire.
@@ -160,12 +153,3 @@ Les prochaines étapes incluent l’expérimentation d’autres manipulations de
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Ce guide constitue un point de départ complet pour quiconque souhaite améliorer ses capacités de gestion PDF avec Aspose.PDF dans .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

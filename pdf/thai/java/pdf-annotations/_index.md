@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คำอธิบาย PDF
-
 
 คำอธิบายประกอบ PDF ช่วยให้เอกสารแบบคงที่มีชีวิตชีวาขึ้น ทำให้เอกสารมีความคล่องตัวและโต้ตอบได้ ในชุดบทช่วยสอนที่ครอบคลุมซึ่งขับเคลื่อนโดย Aspose.PDF สำหรับ Java คุณจะค้นพบศิลปะในการเพิ่มคำอธิบายประกอบลงในไฟล์ PDF ของคุณ ไม่ว่าจะเป็นการเน้นจุดสำคัญ การเพิ่มความคิดเห็น หรือการฝังองค์ประกอบมัลติมีเดีย บทช่วยสอนเหล่านี้จะช่วยให้คุณมีทักษะในการดึงดูดผู้ชมผ่าน PDF ที่ได้รับการเสริมแต่ง
 
@@ -41,11 +34,3 @@
 ค้นพบพลังของการแก้ไขเนื้อหาที่ละเอียดอ่อนใน PDF ด้วย Aspose.PDF สำหรับ Java
 ### [ขีดฆ่าข้อความโดยใช้คำอธิบายประกอบ](./strike-through-text-using-annotations/)
 เรียนรู้วิธีเพิ่มคำอธิบายข้อความแบบขีดฆ่าลงในเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ Java ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราเพื่อการจัดการเอกสารอย่างแม่นยำ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

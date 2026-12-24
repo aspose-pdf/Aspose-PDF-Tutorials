@@ -66,10 +66,6 @@ title: Jak změnit průhlednost PDF v C# s Aspose.Pdf – krok za krokem
 url: /cs/net/programming-with-operators/how-to-change-pdf-opacity-in-c-with-aspose-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak změnit neprůhlednost PDF v C# pomocí Aspose.Pdf – krok za krokem průvodce
 
 Pokud potřebujete **jak změnit neprůhlednost PDF** pro konkrétní prvky, tento tutoriál ukazuje kompletní, spustitelné řešení. Uvidíte, jak upravit slovník ExtGState, nastavit neprůhlednost tahů i výplní a vybrat režim míchání – vše pomocí několika jasných řádků kódu v C#.
@@ -247,8 +243,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Změna neprůhlednosti PDF pomocí Aspose.PDF – Kompletní C# průvodce](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [Jak změnit průhlednost PDF v C# pomocí Aspose.Pdf](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

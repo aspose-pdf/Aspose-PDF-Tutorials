@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά βίντεο για πίνακες και λίστες σε μορφή PDF για το Aspose.PDF σε Java
 
 Μάθετε πώς να δημιουργείτε καλά δομημένα έγγραφα PDF με τα εκπαιδευτικά μας σεμινάρια Aspose.PDF Java για πίνακες και λίστες. Αυτοί οι λεπτομερείς οδηγοί δείχνουν πώς να δημιουργείτε και να μορφοποιείτε πίνακες, να εφαρμόζετε λίστες και περιεχόμενο με κουκκίδες, να εξάγετε δεδομένα σε πίνακες και να διαχειρίζεστε στυλ πινάκων μέσω προγραμματισμού. Κάθε εκπαιδευτικό σεμινάριο περιλαμβάνει λειτουργικά παραδείγματα κώδικα Java που δείχνουν πώς να δημιουργείτε επαγγελματικά έγγραφα PDF με συνεπή μορφοποίηση και δομημένο περιεχόμενο που βελτιώνει την αναγνωσιμότητα και την παρουσίαση των δεδομένων.
@@ -53,11 +48,3 @@
 - [Λήψη Aspose.PDF για Java](https://releases.aspose.com/pdf/java/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

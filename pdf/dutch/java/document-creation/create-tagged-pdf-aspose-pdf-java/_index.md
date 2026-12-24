@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak toegankelijke, gelabelde PDF's met Aspose.PDF voor Java: stapsgewijze handleiding
 
 Het creëren van toegankelijke PDF-documenten is essentieel om ervoor te zorgen dat iedereen, inclusief gebruikers met een beperking, effectief toegang heeft tot uw content. Deze tutorial begeleidt u bij het maken van een getagd PDF-document met Aspose.PDF voor Java. Door deze stappen te volgen, leert u hoe u de toegankelijkheid kunt verbeteren en de structuur van uw PDF-bestanden kunt verbeteren.
@@ -179,11 +174,3 @@ Ontdek verder door complexere elementen zoals lijsten of tabellen in uw getagde 
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met het maken van toegankelijke PDF's en vergroot het bereik van uw documenten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

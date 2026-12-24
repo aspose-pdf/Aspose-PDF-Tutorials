@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitales Signieren mit Zeitstempel in PDF-Dateien
 
 ## Einführung
@@ -149,11 +143,3 @@ Wenn das Passwort falsch ist, erhalten Sie eine Ausnahme. Stellen Sie daher sich
 
 ### Kann ich die Signatur unsichtbar machen?  
 Ja, du kannst vorbeikommen `false` zum `Sign` Verwenden Sie den Sichtbarkeitsparameter der Methode, um die Signatur unsichtbar zu machen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

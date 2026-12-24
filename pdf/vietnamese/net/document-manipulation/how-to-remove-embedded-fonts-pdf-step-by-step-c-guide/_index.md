@@ -46,10 +46,6 @@ title: Cách Xóa Phông chữ Nhúng trong PDF – Hướng dẫn C# Từng Bư
 url: /vi/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xóa Phông chữ Nhúng trong PDF – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ tự hỏi **how to remove embedded fonts PDF** khiến các tệp PDF ngày một to lên? Bạn không phải là người duy nhất. Trong nhiều dự án—như các trình tạo báo cáo tự động hoặc các pipeline xử lý hàng loạt—những luồng phông chữ ẩn này có thể thêm hàng megabyte mà không có lý do chính đáng. Tin tốt là gì? Chỉ với vài dòng C# và Aspose.Pdf, bạn có thể loại bỏ những phông chữ đó một cách sạch sẽ, và kết quả là tài liệu gọn nhẹ, dễ di chuyển hơn.
@@ -233,8 +229,3 @@ Got a different use‑case? Perhaps you need to keep certain fonts while removin
 - [Unembed Fonts in PDFs Using Aspose.PDF for .NET&#58; Reduce File Size and Improve Performance](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [How to Embed and Subset Fonts in PDFs Using Aspose.PDF for .NET - A Comprehensive Guide](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [How to Remove All Attachments from a PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

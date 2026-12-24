@@ -33,10 +33,6 @@ title: How to create empty graphics state in a PDF with C#
 url: /net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create empty graphics state in a PDF with C#
 
 If you need to **create empty graphics state** in a PDF, this guide shows you exactly how to do it with C# and Aspose.Pdf. You’ll see a complete, runnable example that adds a new entry to the page’s ExtGState dictionary without affecting existing content.
@@ -234,17 +230,10 @@ From here you can:
 
 Happy PDF hacking, and feel free to explore other **Aspose PDF graphics state** scenarios such as dynamic opacity changes or custom blend modes!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [How to Remove Graphics from PDFs Using Aspose.PDF .NET&#58; A Complete Guide](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

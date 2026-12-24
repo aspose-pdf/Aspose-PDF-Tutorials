@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اتجاه الصفحة حسب أبعاد الصورة
 
 ## مقدمة
@@ -149,11 +143,3 @@ Aspose.PDF for .NET هي مكتبة تسمح للمطورين بإنشاء مس�
 
 ### ما هي أنواع الملفات التي يمكنني تحويلها إلى PDF باستخدام Aspose؟
 يدعم Aspose.PDF مجموعة واسعة من تنسيقات الملفات، بما في ذلك الصور، ومستندات Word، وجداول بيانات Excel، والمزيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

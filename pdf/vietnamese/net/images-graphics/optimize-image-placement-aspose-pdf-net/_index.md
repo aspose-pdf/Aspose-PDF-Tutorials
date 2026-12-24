@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tối ưu hóa vị trí hình ảnh với Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -185,12 +178,3 @@ Khám phá thêm bằng cách tích hợp các chức năng của Aspose.PDF và
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bắt đầu hành trình tối ưu hóa vị trí hình ảnh trong PDF một cách tự tin bằng cách sử dụng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

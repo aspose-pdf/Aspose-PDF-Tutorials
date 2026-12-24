@@ -24,10 +24,6 @@ title: Sprawdź podpisy w pliku PDF – Jak wyświetlić listę podpisów w C# p
 url: /pl/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sprawdź PDF pod kątem podpisów – Kompletny przewodnik C#
 
 Czy kiedykolwiek potrzebowałeś **sprawdzić PDF pod kątem podpisów**, ale nie byłeś pewien, które wywołanie API faktycznie je ujawni? Nie jesteś sam. Wielu programistów napotyka problem, gdy umowa lub raport przychodzi z nieznanym podpisem cyfrowym i muszą zweryfikować jego obecność programowo.  
@@ -271,8 +267,3 @@ Kolejne kroki mogą obejmować:
 - Połączenie tej logiki z renderowaniem PDF, aby podświetlić podpisane pola w interfejsie użytkownika.  
 
 Spróbuj, dostosuj kod do własnych scenariuszy i pozwól, aby podpisy mówiły same za siebie. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

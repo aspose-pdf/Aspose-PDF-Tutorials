@@ -5,20 +5,12 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výukové programy pro PDF formuláře a anotace v Aspose.PDF .NET
 
 Zvládněte interaktivní funkce PDF s našimi komplexními tutoriály o formulářích a anotacích Aspose.PDF pro vývojáře .NET. Tyto praktické průvodce vám ukážou, jak vytvářet a vyplňovat formuláře PDF, implementovat funkce AcroForms a XFA, přidávat a spravovat anotace, komentáře a prvky značek. Každý tutoriál poskytuje podrobné příklady kódu C# pro vytváření interaktivních dokumentů PDF, které podporují vstup uživatelů, spolupráci a dynamickou prezentaci obsahu.
 
 ## Dostupné tutoriály
 
-
-{{< tutorial-card link="./exclude-annotations/" title="Porovnání PDF vedle sebe s vyloučením anotací pomocí Aspose.Pdf pro .NET" imgSrc="./exclude-annotations/images/thumb.png" >}}
 ### [Přidání polí formuláře do PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce](./add-pdf-form-fields-aspose-pdf-dotnet/)
 Naučte se, jak do PDF souborů přidat text, zaškrtávací políčka, pole se seznamem, pole se seznamem a víceřádková pole pomocí Aspose.PDF pro .NET. Tato příručka zahrnuje nastavení, příklady kódu a tipy pro integraci.
 
@@ -36,7 +28,6 @@ Výukový program pro kódování Aspose.PDF Net
 
 ### [Přidání textových polí do PDF formulářů pomocí Aspose.PDF pro .NET: Komplexní průvodce](./add-textfields-pdf-aspose-dotnet-guide/)
 Naučte se, jak dynamicky přidávat textová pole do existujících PDF formulářů pomocí Aspose.PDF pro .NET a jak snadno a přesně vylepšit správu dokumentů.
-
 
 ### [Automatizujte vyplňování PDF formulářů pomocí XML dat pomocí Aspose.PDF pro .NET](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Naučte se, jak automatizovat vyplňování PDF formulářů pomocí Aspose.PDF a XML dat. Řiďte se touto příručkou pro efektivní implementaci, tipy pro zvýšení výkonu a aplikace v reálném světě.
@@ -233,7 +224,6 @@ Naučte se, jak efektivně načítat, přistupovat a manipulovat s anotacemi PDF
 ### [Manipulace s hlavními PDF poli pomocí Aspose.PDF pro .NET: Komplexní průvodce pro vývojáře](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Naučte se automatizovat čtení, přidávání, úpravy a mazání polí v PDF pomocí Aspose.PDF pro .NET. Ideální pro vývojáře, kteří chtějí zefektivnit pracovní postupy s dokumenty.
 
-
 ### [Manipulace s hlavním PDF formuláři v .NET s arabským textem pomocí Aspose.PDF](./aspose-pdf-net-arabic-text-manipulation/)
 Naučte se, jak efektivně načítat a upravovat PDF formuláře obsahující arabský text pomocí Aspose.PDF pro .NET. Zjednodušte si práci s vícejazyčnými dokumenty bez námahy.
 
@@ -275,7 +265,6 @@ Naučte se, jak nastavit a načíst limity znaků v polích PDF pomocí Aspose.P
 
 ### [Aktualizace anotací PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce](./update-pdf-annotations-aspose-pdf-dotnet/)
 
-
 ## Další zdroje
 
 - [Aspose.PDF pro síťovou dokumentaci](https://docs.aspose.com/pdf/net/)
@@ -283,11 +272,3 @@ Naučte se, jak nastavit a načíst limity znaků v polích PDF pomocí Aspose.P
 - [Stáhnout Aspose.PDF pro Net](https://releases.aspose.com/pdf/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

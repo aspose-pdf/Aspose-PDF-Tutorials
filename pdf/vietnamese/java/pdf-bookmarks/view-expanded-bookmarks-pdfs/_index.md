@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xem các dấu trang mở rộng trong PDF
-
 
 ## Giới thiệu
 
@@ -90,11 +83,3 @@ Có, Aspose.PDF for Java cung cấp các tùy chọn để tùy chỉnh giao di�
 ### Có phiên bản dùng thử của Aspose.PDF cho Java không?
 
 Có, bạn có thể dùng thử phiên bản đánh giá miễn phí của Aspose.PDF cho Java trước khi quyết định mua.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

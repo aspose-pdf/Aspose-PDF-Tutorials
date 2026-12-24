@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak XFDF Açıklamalarını PDF'lere Nasıl Aktarabilirsiniz
 
 ## giriiş
@@ -178,11 +171,3 @@ Yeni becerilerinizi eyleme geçirmeye hazır mısınız? Çözümü uygulamaya �
 - **Ücretsiz Deneme**: Ücretsiz deneme sürümüyle özellikleri deneyin [İndirme Sayfası](https://releases.aspose.com/pdf/net/).
 - **Geçici Lisans**Uzun süreli testler için geçici bir lisans edinin [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Herhangi bir soru veya sorun için şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Добавление слоев цветных линий в PDF-файлы с помощью Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -197,11 +190,3 @@ doc.Save(dataDir);
 - «Улучшение PDF-документов»
 - «Добавить строки в PDF»
 - «Методы визуализации PDF»
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # صورة CGM كبيرة الحجم إلى PDF
 
 ## مقدمة
@@ -122,11 +116,3 @@ CGM (ملف تعريف رسوميات الكمبيوتر) هو تنسيق ملف
 
 ### هل هناك ترخيص مؤقت لـ Aspose.PDF؟
 نعم يمكنك الحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) لتقييم مجموعة الميزات الكاملة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

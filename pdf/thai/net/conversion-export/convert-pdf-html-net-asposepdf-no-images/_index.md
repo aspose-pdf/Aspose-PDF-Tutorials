@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลง PDF เป็น HTML ใน .NET โดยไม่ต้องบันทึกภาพโดยใช้ Aspose.PDF
 
 ## การแนะนำ
@@ -159,11 +152,3 @@ A: ใช่แล้ว ได้รับการออกแบบมาส�
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองได้ที่ [releases.aspose.com/pdf/net/](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวได้ที่ [ซื้อ.aspose.com/ใบอนุญาตชั่วคราว/](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**:เข้าร่วมชุมชนและถามคำถามได้ที่ [ฟอรั่ม.aspose.com/c/pdf/10](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

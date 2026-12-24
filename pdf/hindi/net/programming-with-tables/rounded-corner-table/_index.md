@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ में गोल कोने वाली तालिका
 
 ## परिचय
@@ -172,11 +166,3 @@ pdfDocument.Save(dataDir + "RoundedCornerTable.pdf");
 
 ### यदि मुझे सहायता की आवश्यकता हो तो क्या होगा?
 सहायता के लिए, आप Aspose सहायता फ़ोरम पर जा सकते हैं [Aspose समर्थन](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

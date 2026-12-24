@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF ComboBox Alanı Nasıl Oluşturulur: Kapsamlı Bir Geliştirici Kılavuzu
 
 ## giriiş
@@ -167,11 +160,3 @@ Becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Aspose.PDF belgel
 - **Ücretsiz Deneme**: Aspose.PDF'nin yeteneklerini test etmek için ücretsiz denemeye başlayın
 - **Geçici Lisans**: Sınırlamalar olmaksızın genişletilmiş erişim elde edin
 - **Destek**: Topluluk forumunda yardım alın ve sorunları tartışın
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Műveletek eltávolítása PDF-ekből az Aspose.PDF for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -178,11 +171,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan távolíthatjuk el hatékon
 - **Ingyenes próbaverzió**Kezdje el a funkciók tesztelését egy ingyenes próbaverzióval [itt](https://releases.aspose.com/pdf/net/).
 - **Ideiglenes engedély**Korlátozások nélküli teljes hozzáféréshez ideiglenes licencet kell kérnie. [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Ha segítségre van szüksége, látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

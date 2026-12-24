@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Menata Tabel PDF dengan Aspose.PDF untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -214,11 +209,3 @@ A4: Gunakan metode seperti `setColSpan()` Dan `setBackgroundColor()` untuk membe
 **Q5: Dapatkah saya menambahkan gambar ke tabel PDF saya?**
 
 A5: Ya, Anda dapat menyisipkan gambar ke dalam sel tabel menggunakan API Aspose.PDF. Lihat dokumentasinya untuk petunjuk terperinci tentang cara menambahkan gambar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

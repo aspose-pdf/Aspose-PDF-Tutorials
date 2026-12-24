@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rellenar texto de trazo en archivo PDF
 
 ## Introducción
@@ -198,11 +192,3 @@ Puedes acceder a la documentación completa [aquí](https://reference.aspose.com
 
 ### ¿Hay soporte disponible si tengo problemas?
 ¡Por supuesto! Puedes obtener ayuda en el foro de Aspose. [aquí](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

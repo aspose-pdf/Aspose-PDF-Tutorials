@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμοσμένοι στηλοθέτες σε αρχείο PDF
 
 ## Εισαγωγή
@@ -169,11 +163,3 @@ Console.WriteLine("\nCustom tab stops setup successfully.\nFile saved at " + dat
 
 ### Μπορώ να προσαρμόσω τη θέση των στηλοθετών;  
 Ναι, μπορείτε να ορίσετε την ακριβή θέση των pixel για κάθε στηλοθέτη ώστε να ταιριάζει στη διάταξή σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

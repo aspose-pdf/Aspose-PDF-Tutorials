@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF mezők fejlesztése Aspose.PDF Facades segítségével .NET-ben: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -202,11 +195,3 @@ Az Aspose egy [támogatási fórum](https://forum.aspose.com/c/pdf/10) ahol kér
 - **Licenc vásárlása:** Vásároljon licencet a teljes funkcióhozzáféréshez [itt](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** Kezdje ingyenes próbaverzióval a funkciók teszteléséhez [itt](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély:** Szerezzen be egy kiterjesztett próbalicencet [itt](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

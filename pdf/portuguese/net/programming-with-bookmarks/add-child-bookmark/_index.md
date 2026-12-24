@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar marcador filho em arquivo PDF
 
 ## Introdução
@@ -158,12 +152,3 @@ Você pode encontrar documentação abrangente em Aspose.PDF para .NET [aqui](ht
 
 ### E se eu tiver problemas?
 Se você tiver algum problema, pode procurar ajuda no [Fórum de suporte Aspose](https://forum.aspose.com/c/pdf/10).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

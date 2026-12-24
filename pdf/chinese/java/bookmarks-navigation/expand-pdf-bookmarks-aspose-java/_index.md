@@ -43,11 +43,6 @@ url: /zh/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 展开 PDF 书签
 
 如果你曾打开过一个巨大的 PDF 并且需要手动点击大纲窗格，你就会知道这有多令人沮丧。在本 **Aspose PDF Java 教程** 中，我们将向你展示如何自动 **展开书签**，使读者在文件打开的瞬间即可看到完整的目录。你将学习如何加载 PDF、配置查看器的页面模式、展开每个大纲条目并保存结果——只需几行 Java 代码。
@@ -196,12 +191,3 @@ A5：当然。请从 [Aspose 购买页面](https://purchase.aspose.com/buy) 获�
 - [如何使用 Aspose.PDF for Java 创建 PDF 书签并管理导航](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [如何使用 Aspose.PDF for Java 更新 PDF 书签：分步指南](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [使用 Aspose.PDF 检索 PDF 书签（Java）— 完整指南](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

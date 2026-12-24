@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Tautan dan Anotasi Teks Bebas ke PDF Menggunakan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -200,11 +195,3 @@ Jika Anda siap mencoba menerapkan solusi ini sendiri, pastikan untuk memeriksa s
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose.PDF untuk Java](https://reference.aspose.com/pdf/java/)
 - **Unduh:** [Rilis Terbaru](https://releases.aspose.com/PDF/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

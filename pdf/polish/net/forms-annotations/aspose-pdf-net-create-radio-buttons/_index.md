@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie interaktywnych przycisków radiowych PDF przy użyciu Aspose.PDF dla .NET
 ## Formularze i adnotacje
 ### Jak tworzyć i konfigurować przyciski radiowe w plikach PDF za pomocą Aspose.PDF dla .NET
@@ -200,11 +193,3 @@ W tym samouczku nauczyłeś się, jak ładować, konfigurować i zapisywać doku
    - Tak, Aspose.PDF pozwala na szczegółową personalizację obramowań, rozmiarów i układów.
 4. **Czy liczba pól przycisków radiowych, które mogę dodać, jest ograniczona?**
    - Mimo że istnieją ograniczenia praktyczne wynikające z rozmiaru i złożoności dokumentu, Aspose.PDF obsługuje rozbudowane konfiguracje formularzy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

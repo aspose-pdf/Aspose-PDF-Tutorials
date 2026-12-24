@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การเว้นวรรคระหว่างอักขระในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -221,11 +214,3 @@ Aspose.PDF มีคุณสมบัติที่ครอบคลุมแ
 
 **4. มีผลกระทบต่อประสิทธิภาพการทำงานหรือไม่เมื่อใช้ Aspose.PDF สำหรับเอกสารขนาดใหญ่**
 แม้ว่า Aspose.PDF จะได้รับการปรับปรุงประสิทธิภาพการทำงานแล้ว แต่การจัดการเอกสารขนาดใหญ่ก็อาจต้องพิจารณาเพิ่มเติม เช่น การจัดการหน่วยความจำ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

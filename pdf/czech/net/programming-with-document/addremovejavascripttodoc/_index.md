@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat a odstranit Javascript z PDF dokumentu
 
 ## Zavedení
@@ -148,11 +142,3 @@ Ano, můžete načíst existující PDF, přistupovat k jeho JavaScriptu, upravi
 
 ### Ovlivní odstranění JavaScriptu zbytek obsahu PDF?
 Ne, odstranění JavaScriptu ovlivní pouze skript. Obsah PDF zůstává nezměněn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

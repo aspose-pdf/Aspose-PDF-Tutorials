@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να βελτιστοποιήσετε αρχεία PDF χρησιμοποιώντας το Aspose.PDF για Java: Ένας οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -185,11 +180,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/compressingPDFWithImages_out.pdf");
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας και να μεγιστοποιήσετε τις δυνατότητες του Aspose.PDF στα έργα σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

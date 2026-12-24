@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание Hello World PDF с помощью Aspose.PDF для .NET: краткое руководство по началу работы
 
 ## Введение
@@ -188,11 +181,3 @@ Console.WriteLine("\nFile saved at " + dataDir);
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы сделали значительный шаг к освоению манипуляций PDF в приложениях .NET с Aspose.PDF. Продолжайте экспериментировать и исследовать, чтобы раскрыть весь потенциал своих проектов!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

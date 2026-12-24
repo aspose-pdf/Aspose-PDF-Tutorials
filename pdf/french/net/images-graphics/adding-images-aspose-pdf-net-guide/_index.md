@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des images à un PDF avec Aspose.PDF pour .NET : guide étape par étape
 
 ## Introduction
@@ -180,11 +173,3 @@ Prêt à l'essayer ? Implémentez cette solution dans votre prochain projet et 
 - [Offre d'essai gratuite](https://releases.aspose.com/pdf/net/)
 - [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

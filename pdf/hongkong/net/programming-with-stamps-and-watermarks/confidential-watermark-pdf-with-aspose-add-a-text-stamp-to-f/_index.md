@@ -21,10 +21,6 @@ title: 使用 Aspose 為 PDF 加上機密水印：在第一頁加入文字印章
 url: /zh-hant/net/programming-with-stamps-and-watermarks/confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 機密水印 PDF – 如何在第一頁添加文字印章
 
 曾經需要一個 **confidential watermark PDF**，卻不確定該如何只在第一頁貼上標籤嗎？你並不孤單——許多開發者都在掙扎於「如何在不破壞版面配置的情況下加入機密標籤？」  
@@ -244,8 +240,3 @@ class Program
 * 將程式碼整合至 ASP.NET Core API，讓使用者即時上傳 PDF 並取得加水印的版本。
 
 試試看、微調尺寸，讓 **add text stamp pdf** 技術成為你文件安全工具箱中的必備利器。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

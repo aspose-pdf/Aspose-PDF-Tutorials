@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép hozzáadása egy táblázatcellához
 
 ## Bevezetés
@@ -212,11 +206,3 @@ Az Aspose.PDF ingyenes próbaverziót kínál, amely lehetővé teszi a funkció
 
 ### Hol találok támogatást az Aspose.PDF-fel kapcsolatban?  
 Meglátogathatod a [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10) közösségi segítségért és hibaelhárításért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

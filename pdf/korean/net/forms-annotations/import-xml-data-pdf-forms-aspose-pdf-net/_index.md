@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 XML 데이터로 PDF 양식 채우기 자동화
 
 ## 소개
@@ -159,11 +152,3 @@ XML 데이터를 PDF 양식으로 가져오는 것이 매우 유용한 몇 가�
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET을 사용하면 XML 데이터를 PDF 양식으로 가져오는 작업이 간단하며 생산성을 크게 향상시킬 수 있습니다. 지금 바로 사용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

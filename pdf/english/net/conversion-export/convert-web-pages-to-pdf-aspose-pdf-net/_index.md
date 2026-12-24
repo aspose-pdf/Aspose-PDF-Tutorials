@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Convert Web Pages to PDF Using Aspose.PDF .NET: A Comprehensive Guide
 
 ## Introduction
@@ -182,11 +175,3 @@ A5: Aspose.PDF focuses on static content. Interactive elements are typically not
 - **Support**: [Aspose Forums](https://forum.aspose.com/c/pdf/10)
 
 Now that you're equipped with this knowledge, why not give it a try? Experiment with converting web pages to PDFs and discover the myriad ways you can leverage this powerful feature in your projects.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

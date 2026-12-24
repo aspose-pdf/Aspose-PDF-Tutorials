@@ -24,10 +24,6 @@ title: Aláírt PDF megnyitása – Hogyan olvassuk el a digitális aláírásai
 url: /hu/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aláírt PDF megnyitása – Teljes útmutató a digitális aláírások olvasásához
 
 Valaha szükséged volt **aláírt PDF** fájlok megnyitására, és arra, hogy megtudd, valóban van-e benne aláírás? Nem vagy egyedül. Sok vállalati munkafolyamatban – gondolj szerződésekre, számlákra vagy megfelelőségi jelentésekre – az, hogy egy PDF digitális aláírást tartalmaz-e, ugyanolyan fontos, mint az adatok. Szerencsére néhány C# sorral és az Aspose.Pdf könyvtárral **PDF aláírások ellenőrzése**, **PDF aláírások olvasása**, és **PDF aláírások lekérése** is elvégezheted anélkül, hogy elhagynád a kódot.
@@ -211,8 +207,3 @@ Most már beágyazhatod ezt a logikát bármely C# háttérrendszerbe – legyen
 Nyugodtan kísérletezz, igazítsd a kódot a saját munkafolyamatodhoz, és oszd meg a felmerülő nehézségeket. Boldog kódolást, és legyenek a PDF‑jeid mindig biztonságosan aláírva!  
 
 ![open signed pdf example](open-signed-pdf.png "open signed pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

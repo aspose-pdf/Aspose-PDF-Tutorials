@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή PDF σε ηλεκτρονικά βιβλία EPUB
-
 
 ## Εισαγωγή στη μετατροπή PDF σε ηλεκτρονικά βιβλία EPUB
 
@@ -111,11 +104,3 @@ pdfDocument.save("output.epub", saveOptions);
 ### Είναι διαθέσιμη τεχνική υποστήριξη για το Aspose.PDF για Java;
 
 Ναι, η Aspose παρέχει εξαιρετική τεχνική υποστήριξη. Μπορείτε να επικοινωνήσετε με την ομάδα υποστήριξής τους εάν αντιμετωπίσετε οποιοδήποτε πρόβλημα ή έχετε ερωτήσεις σχετικά με τη βιβλιοθήκη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

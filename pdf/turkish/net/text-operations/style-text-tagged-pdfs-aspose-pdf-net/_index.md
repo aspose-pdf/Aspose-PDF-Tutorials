@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF ile Etiketli PDF'lerdeki Metni Şekillendirme
 
 ## giriiş
@@ -163,11 +156,3 @@ Bugün tartışılan çözümü projelerinizde denemenizi ve belge oluşturma s�
 - **Satın almak**: Lisans satın al [Aspose Satın Alma Portalı](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Aspose Ücretsiz Denemeler](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans**: Geçici bir lisans alın [Aspose Geçici Lisanslar](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

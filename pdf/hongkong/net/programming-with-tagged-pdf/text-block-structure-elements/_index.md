@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文字區塊結構元素
 
 ## 介紹
@@ -162,11 +156,3 @@ document.Save(dataDir + "TextBlockStructureElements.pdf");
 
 ### 如何進一步提高我的 PDF 的可近性？
 您可以透過添加更詳細的標記、圖像的替代文字以及使用語義結構元素來增強可訪問性，從而為輔助技術提供更豐富的體驗。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

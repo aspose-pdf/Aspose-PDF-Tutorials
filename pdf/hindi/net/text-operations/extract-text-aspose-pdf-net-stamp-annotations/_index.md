@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF का उपयोग करके स्टैम्प एनोटेशन से टेक्स्ट निकालें .NET: C# डेवलपर्स के लिए एक व्यापक गाइड
 
 ## परिचय
@@ -153,11 +146,3 @@ Aspose.PDF की और भी विशेषताएं देखें, ज
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak Bir PDF Tablo Hücresine SVG Görüntüsü Nasıl Gömülür
 
 ## giriiş
@@ -171,12 +164,3 @@ PDF'yi Aspose.PDF kullanarak yükleyin, gerektiğinde resim ekleyerek veya deği
 - **Destek:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Bu kapsamlı rehber, Aspose.PDF for .NET kullanarak PDF'lerinizi geliştirmek için gereken bilgi ve araçlarla sizi güçlendirmeyi amaçlamaktadır. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

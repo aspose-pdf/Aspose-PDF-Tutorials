@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm trường biểu mẫu vào tài liệu PDF bằng Java
-
 
 ## Giới thiệu
 
@@ -217,11 +210,3 @@ Chắc chắn rồi! Aspose.PDF for Java cho phép bạn thêm bảo vệ bằng
 ### Tôi có thể tạo biểu mẫu PDF động dựa trên thông tin người dùng nhập vào không?
 
 Có, bạn có thể tạo biểu mẫu PDF động dựa trên đầu vào của người dùng bằng Aspose.PDF cho Java. Tùy thuộc vào đầu vào của người dùng hoặc logic ứng dụng, bạn có thể tạo tài liệu PDF với nhiều trường biểu mẫu và bố cục khác nhau. Tính linh hoạt này giúp bạn có thể tạo biểu mẫu tùy chỉnh theo nhu cầu hoặc tình huống cụ thể của người dùng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

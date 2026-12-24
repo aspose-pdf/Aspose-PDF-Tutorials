@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेक्स्ट को पीडीएफ फाइल में बदलें
-
 
 ## टेक्स्ट को पीडीएफ फाइल में बदलने का परिचय
 
@@ -112,11 +105,3 @@ Java के लिए Aspose.PDF विभिन्न फ़ाइल स्व
 ### Java के लिए Aspose.PDF का उपयोग करते समय मैं त्रुटियों को कैसे संभालूँ?
 
 आप अपने जावा एप्लिकेशन में त्रुटि प्रबंधन को लागू कर सकते हैं ताकि PDF प्रोसेसिंग के दौरान होने वाले किसी भी अपवाद को संभाला जा सके। सर्वोत्तम प्रथाओं के लिए दस्तावेज़ देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

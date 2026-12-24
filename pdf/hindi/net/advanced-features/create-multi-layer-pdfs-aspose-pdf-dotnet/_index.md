@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके मल्टी-लेयर PDF कैसे बनाएं
 
 ## परिचय
@@ -170,11 +163,3 @@ pdf.Save("path\to\your\CreateMultiLayerPdf_out.pdf");
 - **मुफ्त परीक्षण**: परीक्षण के साथ सुविधाओं का परीक्षण करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस**: से अस्थायी लाइसेंस प्राप्त करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: दौरा करना [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10) सहायता के लिए
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Barrierefreie PDF-Erstellung mit Aspose.PDF .NET meistern: Erstellen getaggter PDFs mit formatierten Tabellen
 
 ## Einführung
@@ -156,11 +149,3 @@ Sie beherrschen nun die Erstellung barrierefreier, getaggter PDF-Dokumente mit A
 
 ## Keyword-Empfehlungen:
 ["Barrierefreies getaggtes PDF", "Aspose.PDF .NET", "Formatierte Tabellen in PDF", "PDF/UA-Konformität", "Strukturierte PDF-Erstellung"]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

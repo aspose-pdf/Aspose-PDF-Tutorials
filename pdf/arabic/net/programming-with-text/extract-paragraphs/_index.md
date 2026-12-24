@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج الفقرات في ملف PDF
 
 ## مقدمة
@@ -149,11 +143,3 @@ foreach (PageMarkup markup in absorber.PageMarkups)
 
 ### هل هناك نسخة تجريبية مجانية متاحة لـ Aspose.PDF؟
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من موقع Aspose [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

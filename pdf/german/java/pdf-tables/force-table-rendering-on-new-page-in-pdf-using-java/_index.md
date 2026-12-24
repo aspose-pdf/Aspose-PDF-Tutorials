@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erzwingen Sie die Tabellendarstellung auf einer neuen Seite in PDF mit Java
-
 
 ## Einführung in das Erzwingen der Tabellendarstellung auf einer neuen Seite in PDF mit Java
 
@@ -132,11 +125,3 @@ Ja, Aspose.PDF für Java eignet sich für die PDF-Generierung im großen Maßsta
 ### Kann ich an bestimmten Stellen im PDF-Dokument Seitenumbrüche erzwingen?
 
 Ja, Sie können Seitenumbrüche an bestimmten Stellen im PDF-Dokument erzwingen, indem Sie die `IsInNewPage` Eigenschaft, wie in diesem Artikel gezeigt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

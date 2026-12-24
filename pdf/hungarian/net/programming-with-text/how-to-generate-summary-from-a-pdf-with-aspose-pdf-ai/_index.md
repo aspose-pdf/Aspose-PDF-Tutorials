@@ -52,10 +52,6 @@ title: Hogyan generáljunk összefoglalót egy PDF‑ből az Aspose.Pdf.AI segí
 url: /hu/net/programming-with-text/how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk összefoglalót PDF-ből az Aspose.Pdf.AI segítségével
 
 A PDF-ből történő összefoglaló generálása gyakori igény, amikor hosszú jelentések, szerződések vagy kutatási anyagok lényegét kell kinyerni. Ez az útmutató bemutatja, hogyan **generáljunk összefoglalót** az Aspose.Pdf.AI összefoglaló copilotjával, bármely PDF-et átalakítva egy tömör egyszerű szöveges vagy PDF dokumentummá. Emellett megtanulja, hogyan **összefoglaljon pdf** fájlokat, **convert pdf to summary**, és **create summary copilot** objektumokat hozhat létre, amelyek elvégzik a nehéz munkát.
@@ -241,8 +237,3 @@ Nyugodtan módosítsa a hőmérsékletet, a darabméretet vagy a kimeneti formá
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
 - [Hogyan konvertáljunk PDF-et összefoglalóvá Aspose.Pdf.AI-val C#-ban](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

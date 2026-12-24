@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj uporządkowaną listę HTML do dokumentów
 
 ## Wstęp
@@ -139,11 +133,3 @@ Nie, po zainstalowaniu biblioteka działa w trybie offline.
 
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.PDF?
 Możesz szukać wsparcia i komunikować się z innymi użytkownikami na [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

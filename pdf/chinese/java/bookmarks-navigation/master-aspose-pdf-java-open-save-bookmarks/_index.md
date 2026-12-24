@@ -39,11 +39,6 @@ url: /zh/java/bookmarks-navigation/master-aspose-pdf-java-open-save-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 打开 PDF Java 并使用 Aspose.PDF for Java 创建书签
 
 在本教程中，您将了解如何使用 Aspose.PDF for Java **打开 PDF Java** 文件、**保存 PDF Java** 文档以及**生成带书签的 PDF**。无论您是构建内容管理系统、电子书生成器还是法律文档门户，这些步骤都能让您全面控制 PDF 的导航和输出。
@@ -234,17 +229,8 @@ A: 访问 [Aspose 文档](https://reference.aspose.com/pdf/java/) 或 [支持论
 **测试版本：** Aspose.PDF 25.3 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何使用 Aspose.PDF for Java 创建 PDF 书签并管理导航](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [如何使用 Aspose.PDF for Java 删除 PDF 中的书签](/pdf/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/)
 - [Aspose PDF Java 教程：如何控制 PDF 打开行为 – 高级指南](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

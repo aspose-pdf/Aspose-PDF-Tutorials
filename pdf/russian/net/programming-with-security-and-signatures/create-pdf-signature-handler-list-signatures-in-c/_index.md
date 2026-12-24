@@ -22,10 +22,6 @@ title: Создать обработчик подписи PDF – список 
 url: /ru/net/programming-with-security-and-signatures/create-pdf-signature-handler-list-signatures-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание обработчика подписей PDF – Список подписей в C#
 
 Когда‑нибудь вам нужно было **create pdf signature handler** для подписанного документа, но вы не знали, с чего начать? Вы не одиноки. Во многих корпоративных процессах — например, утверждение счетов или юридические контракты — возможность извлечь каждую цифровую подпись из PDF является ежедневным требованием. Хорошая новость? С Aspose.Pdf вы можете быстро создать обработчик, перечислить все имена подписей и даже проверить подписанта, всё это в нескольких строках.
@@ -220,8 +216,3 @@ class Program
 Попробуйте, и вскоре у вас будет полноценный набор инструментов для работы с подписями PDF. Есть вопросы или столкнулись с необычным случаем PDF? Оставьте комментарий ниже — happy coding!
 
 ![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

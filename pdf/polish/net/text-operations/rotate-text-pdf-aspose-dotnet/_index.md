@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie obrotu tekstu w plikach PDF za pomocą Aspose.PDF dla platformy .NET
 
 ## Wstęp
@@ -202,11 +195,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak tworzyć i manip
 - **Bezpłatna wersja próbna:** [Pobierz bezpłatną wersję próbną](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa:** [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Wsparcie Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

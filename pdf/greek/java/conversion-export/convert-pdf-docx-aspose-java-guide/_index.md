@@ -63,11 +63,6 @@ url: /el/java/conversion-export/convert-pdf-docx-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # pdf to docx java: Μετατροπή PDF σε DOC/DOCX χρησιμοποιώντας το Aspose.PDF for Java
 
 ## Εισαγωγή
@@ -309,17 +304,8 @@ A: Αν και το Aspose.PDF δεν περιλαμβάνει OCR, μπορεί
 **Δοκιμή με:** Aspose.PDF for Java 25.3  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Μετατροπή PDF σε PPTX χρησιμοποιώντας το Aspose.PDF for Java - Πλήρης Οδηγός](/pdf/java/conversion-export/aspose-pdf-java-convert-pdfs-to-pptx/)
 - [Πώς να Μετατρέψετε PDF σε Excel χρησιμοποιώντας το Aspose.PDF for Java | Βήμα-Βήμα Οδηγός](/pdf/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
 - [Μετατροπή PDF σε PNG χρησιμοποιώντας το Aspose.PDF for Java – Αναλυτικός Οδηγός](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

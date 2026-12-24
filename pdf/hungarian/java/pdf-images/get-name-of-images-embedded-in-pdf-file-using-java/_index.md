@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF fájlba ágyazott képek nevének lekérése Java használatával
 
 ## Bevezetés
@@ -106,11 +100,3 @@ Ha bármilyen problémába ütközik, vagy kérdése van az Aspose.PDF for Java 
 ### Ingyenesen használható az Aspose.PDF Java-hoz?
 
 Az Aspose.PDF for Java egy kereskedelmi forgalomban kapható könyvtár, ingyenes próbaverzióval. A próbaidőszak alatt felfedezheti a funkcióit, és fontolóra veheti egy licenc megvásárlását a további használathoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

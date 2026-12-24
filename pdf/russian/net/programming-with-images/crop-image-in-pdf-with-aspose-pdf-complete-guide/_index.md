@@ -43,10 +43,6 @@ title: Обрезка изображения в PDF с помощью Aspose.PDF
 url: /ru/net/programming-with-images/crop-image-in-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обрезка изображения в PDF с помощью Aspose.PDF – Полное руководство
 
 Вы когда‑нибудь задумывались, как **обрезать изображение в PDF** без использования графического редактора? Вы не одиноки. Во многих отчетах, счетах‑фактурах или электронных книгах вам нужен лишь кусок изображения — возможно, угол логотипа или фрагмент диаграммы — и вы хотите разместить его непосредственно в PDF.  
@@ -259,8 +255,3 @@ namespace CropImageInPdfDemo
 - [Как задать размер изображения в PDF с помощью Aspose.PDF для .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
 - [Как добавить штамп‑изображение в PDF с помощью Aspose.PDF для .NET: Полное руководство](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Как извлечь информацию об изображениях из PDF с помощью Aspose.PDF для .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter campos da região em arquivo PDF
 
 ## Introdução
@@ -169,11 +163,3 @@ O Aspose.PDF tem como alvo principal aplicativos .NET, mas pode ser usado com qu
 
 ### Onde posso encontrar documentação e suporte?
 Você pode encontrar documentação detalhada [aqui](https://reference.aspose.com/pdf/net/) e junte-se à comunidade para obter suporte [aqui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

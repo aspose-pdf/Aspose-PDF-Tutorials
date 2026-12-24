@@ -25,10 +25,6 @@ title: Как читать документ Word и извлекать опре�
 url: /ru/net/programming-with-document/how-to-read-word-document-and-extract-specific-page-from-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать документ Word и извлекать конкретную страницу из Word – Полный учебник C#  
 
 Когда‑нибудь задумывались **как читать документ Word** программно и вытягивать только нужную часть? Возможно, вы создаёте систему управления делами, которой необходимо получить номер Бейтса со страницы 2 юридического брифа. В таком случае вам понадобится **извлекать конкретную страницу из Word** без загрузки всего файла в память каждый раз.  
@@ -211,8 +207,3 @@ namespace WordPageExtractor
 
 * **Pro tip:** Если вы обрабатываете множество документов пакетно, переиспользуйте один экземпляр лицензии `Annotation`, чтобы избежать повторных проверок лицензии.  
 * **Watch out for:** Word‑файлы, содержащие скрытые разделы (например, сноски
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

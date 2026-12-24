@@ -51,11 +51,6 @@ url: /de/java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wie man PDF-Lesezeichen in Java mit Aspose.PDF hinzufügt
 
 Das programmatische Hinzufügen von PDF-Lesezeichen ermöglicht es, ein statisches Dokument in eine interaktive, leicht zu navigierende Ressource zu verwandeln. In diesem Leitfaden lernen Sie **wie man PDF-Lesezeichen** mit Aspose.PDF für Java hinzufügt, ein Inhaltsverzeichnis (TOC) erstellt, Viewer‑Einstellungen bearbeitet und die aktualisierte Datei speichert – alles ohne manuelle Bearbeitung oder Drittanbieter‑Tools.
@@ -181,11 +176,3 @@ A: Eine einzelne Lizenz deckt alle Anwendungen auf derselben Maschine ab, prüfe
 - [Wie man PDF-Lesezeichen mit Aspose.PDF für Java API aktualisiert: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Ein Inhaltsverzeichnis (TOC) in PDFs mit Aspose.PDF für Java erstellen: Ein Entwicklerhandbuch](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [PDF-Lesezeichen in Java mit Aspose.PDF abrufen – Vollständiger Leitfaden](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

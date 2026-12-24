@@ -35,10 +35,6 @@ title: Tambahkan penomoran Bates ke PDF menggunakan Aspose.PDF di C#
 url: /id/net/programming-with-text/add-bates-numbering-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan penomoran bates ke PDF menggunakan Aspose.PDF di C#
 
 Jika Anda perlu **menambahkan penomoran bates** ke file PDF, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan melihat cara **memuat dokumen PDF**, mengonfigurasi opsi penomoran Bates, dan menulis file yang telah diberi nomor kembali ke disk—semua dengan Aspose.PDF untuk .NET.
@@ -215,8 +211,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Buat Dokumen PDF C# – Tambahkan Penomoran Bates](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
 - [Tambahkan Penomoran Bates PDF – Panduan Langkah‑per‑Langkah untuk Menomori Halaman PDF](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

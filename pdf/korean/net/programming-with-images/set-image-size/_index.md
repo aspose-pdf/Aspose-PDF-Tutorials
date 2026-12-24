@@ -7,18 +7,11 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 이미지 크기 설정
 
 ## 소개
 
 PDF 작업은 많은 애플리케이션에서 공통적으로 요구되는 기능이며, PDF 파일 내 요소를 조작하는 기능은 매우 중요할 수 있습니다. 보고서 생성기를 구축하든 PDF에 동적 콘텐츠를 추가하든, 문서 내 이미지 크기를 제어하는 것은 필수적인 기능입니다. 이 튜토리얼에서는 Aspose.PDF for .NET을 사용하여 PDF 파일의 이미지 크기를 설정하는 방법을 안내합니다. 이 강력한 라이브러리는 PDF 콘텐츠에 대한 광범위한 제어 기능을 제공하며, 단계별로 자세히 설명하여 얼마나 쉬운지 보여드리겠습니다. 튜토리얼을 마치면 이미지 크기를 자신 있게 조정하고 이 기능이 PDF 워크플로우를 어떻게 향상시킬 수 있는지 이해하게 될 것입니다.
-
 
 ## 필수 조건
 
@@ -166,11 +159,3 @@ Aspose.PDF는 주로 포인트 단위로 작동하지만 인치나 밀리미터�
 
 ### 페이지의 특정 위치에 이미지를 배치하려면 어떻게 해야 하나요?  
 설정할 수 있습니다 `Image.LowerLeftX` 그리고 `Image.LowerLeftY` 페이지에 이미지를 배치하기 위한 속성입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

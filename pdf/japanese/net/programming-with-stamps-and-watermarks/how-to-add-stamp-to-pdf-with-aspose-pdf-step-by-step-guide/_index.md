@@ -21,10 +21,6 @@ title: Aspose.PdfでPDFにスタンプを追加する方法 – ステップバ�
 url: /ja/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf を使用して PDF にスタンプを追加する方法 – ステップバイステップガイド
 
 **スタンプを追加する方法** to a PDF is a common need when you want to brand, certify, or simply annotate a document. Ever wondered the easiest way to place a stamp PDF without wrestling with low‑level graphics? In this tutorial we’ll walk through a complete, ready‑to‑run solution that not only shows **スタンプを追加する方法** but also explains *why* each line matters.
@@ -207,8 +203,3 @@ pdfDocument.Pages[1].AddStamp(imageStamp);
 次のステップに進む準備はできましたか？ループで全ページにスタンプを付けてみたり、異なるフォントを試したり、画像とテキストスタンプを組み合わせてプロフェッショナルな印章を作成したりしてください。可能性は無限で、Aspose.Pdf が信頼できるエンジンとして裏で支えてくれます。
 
 問題が発生した場合はコメントを残すか、Aspose.Pdf のドキュメントで詳細なカスタマイズオプションを確認してください。スタンプ作業を楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

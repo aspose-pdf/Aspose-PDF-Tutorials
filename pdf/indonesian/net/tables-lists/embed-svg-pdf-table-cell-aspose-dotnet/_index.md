@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memasukkan Gambar SVG ke dalam Sel Tabel PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -171,12 +164,3 @@ Muat PDF menggunakan Aspose.PDF, modifikasi sesuai kebutuhan dengan menambahkan 
 - **Mendukung:** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Panduan komprehensif ini bertujuan untuk memberdayakan Anda dengan pengetahuan dan alat yang dibutuhkan untuk menyempurnakan PDF Anda menggunakan Aspose.PDF for .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

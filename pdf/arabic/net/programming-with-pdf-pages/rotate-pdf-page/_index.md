@@ -45,23 +45,11 @@ og_description: قم بسرعة بقلب الصفحة الثالثة من ملف
 og_image_alt: دليل يوضح الشفرة التي تدور الصفحة الثالثة من ملف PDF بزاوية 180 درجة باستخدام Aspose.PDF for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تدوير صفحة PDF واحدة بزاوية 180 درجة باستخدام Aspose.PDF
 في هذا البرنامج التعليمي ستتعلم كيفية تدوير الصفحة الثالثة من مستند PDF بزاوية 180 درجة باستخدام Aspose.PDF for .NET. يوضح المثال خطوات تحميل ملف PDF، اختيار الصفحة 3، تطبيق التدوير، وحفظ الملف المحدث. يتيح لك هذا الأسلوب قلب صفحة محددة دون تغيير اتجاه الصفحات المتبقية.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pdf-page" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -99,12 +87,3 @@ A: يُطبق التدوير فقط على كائن `PdfDocument` الموجود
 
 **Q: ماذا يحدث للتعليقات التوضيحية أو حقول النموذج بعد تدوير الصفحة؟**  
 A: يقوم SDK تلقائيًا بإعادة حساب مواضع التعليقات التوضيحية وحقول النموذج بحيث تظل محاذية بشكل صحيح مع الاتجاه الجديد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

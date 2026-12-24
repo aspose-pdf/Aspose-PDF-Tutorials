@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar hipervínculo en un archivo PDF
 
 ## Introducción
@@ -159,11 +153,3 @@ Puede obtener una licencia temporal visitando [este enlace](https://purchase.asp
 
 ### ¿Dónde puedo encontrar más tutoriales de Aspose.PDF?  
 Puedes encontrar más tutoriales en el [documentación](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

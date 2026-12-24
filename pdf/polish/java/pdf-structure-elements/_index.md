@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elementy struktury PDF
-
 
 ## Poznaj podstawy struktury PDF
 
@@ -44,11 +37,3 @@ Dowiedz się, jak tworzyć oznaczone pliki PDF w Javie za pomocą Aspose.PDF dla
 Opanuj elementy struktury bloków tekstowych PDF w języku Java — przewodnik krok po kroku dotyczący korzystania z Aspose.PDF w języku Java.
 ### [Elementy struktury tekstu w PDF przy użyciu Java](./text-structure-elements-in-pdf-using-java/)
 Dowiedz się, jak manipulować strukturami tekstu PDF w Javie, używając Aspose.PDF dla Javy. Poznaj przewodniki krok po kroku z kodem źródłowym, aby wydajnie obsługiwać tekst PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

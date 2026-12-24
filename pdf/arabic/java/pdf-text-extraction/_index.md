@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج نص PDF
-
 
 في سلسلتنا الشاملة من الدروس التعليمية، نتعمق في عالم استخراج نصوص PDF باستخدام Aspose.PDF لجافا. سواء كنت مطورًا محترفًا أو جديدًا في التعامل مع ملفات PDF، ستزودك هذه الدروس بالمعرفة والرمز المصدري اللازمين لاستخراج النصوص بكفاءة من مستندات PDF. مع مكتبة جافا القوية Aspose.PDF، ستكتشف أساليب وتقنيات وممارسات متنوعة لاستخراج النصوص، مما يضمن لك استرجاع المحتوى النصي من ملفات PDF بسهولة.
 
@@ -29,11 +22,3 @@
 ## دروس استخراج نصوص PDF
 ### [استخراج محتوى PDF المُعَلَّم باستخدام Java](./tagged-pdf-content-extraction-using-java/)
 استغلّ إمكانات استخراج محتوى PDF المُعلّم في جافا باستخدام Aspose.PDF لجافا. يُقدّم هذا الدليل المُفصّل أمثلةً على شيفرة المصدر للوصول بسلاسة إلى محتوى PDF المُنظّم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

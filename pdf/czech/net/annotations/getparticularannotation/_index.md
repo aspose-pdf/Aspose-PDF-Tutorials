@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte konkrétní anotaci v souboru PDF
 
 ## Zavedení
@@ -126,11 +120,3 @@ Přidávání anotací je s Aspose.PDF také jednoduché. Můžete použít meto
 
 ### Mohu upravit vlastnosti anotace po jejím načtení?  
 Rozhodně! Jakmile máte anotaci, můžete upravit její vlastnosti, například `Title`, `Subject`a `Contents` před opětovným uložením dokumentu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

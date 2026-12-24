@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 將網頁轉換為 PDF：綜合指南
 
 ## 介紹
@@ -177,11 +170,3 @@ A5：Aspose.PDF 專注於靜態內容。轉換過程中通常不會保留交互�
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
 
 既然您已經掌握了這些知識，為什麼不嘗試呢？嘗試將網頁轉換為 PDF，並探索在專案中利用這項強大功能的無數種方法。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

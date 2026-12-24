@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用して既存のPDF内の表を操作する
-
 
 ## Javaを使用して既存のPDF内の表を操作する方法の紹介
 
@@ -140,11 +133,3 @@ Aspose.PDF for Javaをインストールするには、ウェブサイトから�
 ### Aspose.PDF for Java は PDF テーブルを他の形式にエクスポートすることをサポートしていますか?
 
 はい、Aspose.PDF for Java は PDF テーブルを Excel や CSV などの他の形式にエクスポートできます。テーブルデータをこれらの形式に変換して、さらに分析や処理を行うことが可能です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

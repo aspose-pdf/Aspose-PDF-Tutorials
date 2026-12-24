@@ -22,10 +22,6 @@ title: Vytvořit PDF dokument v C# – Přidat prázdnou stránku, značky a roz
 url: /cs/net/document-creation/create-pdf-document-in-c-add-blank-page-tags-and-span/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF dokumentu v C# – Přidání prázdné stránky, značek a span
 
 Už jste někdy potřebovali **create pdf document** v C#, ale nebyli jste si jisti, kde začít? Nejste jediní – mnoho vývojářů narazí na stejnou překážku, když poprvé zkusí programově generovat PDF. Dobrou zprávou je, že s Aspose.Pdf můžete během několika řádků vytvořit PDF, **add blank page**, přidat několik značek a dokonce **how to create span** elementy pro detailní přístupnost.
@@ -206,8 +202,3 @@ Každé z těchto témat staví na základu, který jsme právě vytvořili, tak
 ---
 
 *Šťastné kódování! Pokud narazíte na problémy, zanechte komentář níže a pomohu vám s řešením.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET ile PDF Erişilebilirliğini Geliştirme
 
 Dijital ortamda, erişilebilir belgeler oluşturmak esastır. Resmi raporlar veya eğitim materyalleri üzerinde çalışıyor olun, PDF'lerinizin erişilebilir olduğundan emin olmak uygun araçlar olmadan karmaşık olabilir. Bu kılavuz, PDF belgelerini erişilebilirlik için etkili bir şekilde etiketlemek için Aspose.PDF .NET'in nasıl kullanılacağını açıklar. Bu adımları izleyerek, belge başlıklarını ve dillerini ayarlamayı, mantıksal yapılar oluşturmayı ve daha fazlasını öğreneceksiniz.
@@ -177,11 +170,3 @@ Bu kılavuzu takip ederek, etkili etiketleme yoluyla PDF belgelerinizin erişile
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu teknikleri iş akışınıza entegre ederek, PDF'lerinizin yalnızca erişilebilirlik standartlarıyla uyumlu olmasını değil, aynı zamanda herkes için daha iyi bir kullanıcı deneyimi sunmasını da sağlarsınız.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

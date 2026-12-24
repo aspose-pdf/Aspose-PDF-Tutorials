@@ -27,10 +27,6 @@ title: 如何使用 Aspose.Pdf 修復 PDF 檔案 – 完整指南
 url: /zh-hant/net/document-manipulation/how-to-fix-pdf-files-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Pdf 修復 PDF 檔案 – 完整指南
 
 當 PDF 檔案無法開啟時，修復它們往往令人頭疼，尤其是當文件關乎關鍵任務時。幸好，使用 Aspose.Pdf for .NET，您可以開啟損壞的 PDF、修復損壞的 PDF，並輕鬆取得乾淨的副本。在本教學中，我們將逐步說明 **如何修復 PDF**，從載入損壞的檔案到儲存任何 PDF 閱讀器都能接受的修復版本。
@@ -200,8 +196,6 @@ IsPdfValid(outputPath);
 
 以下是結合所有最佳實踐的完整程式碼。將它複製貼上至新建的主控台專案並執行——您將在主控台看到成功或失敗的訊息。
 
-
-
 ## 接下來該學什麼？
 
 以下教學與本指南所示技術密切相關，能進一步深化您的應用。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索其他實作方式。
@@ -209,8 +203,3 @@ IsPdfValid(outputPath);
 - [如何修復 PDF 檔案 – 完整 C# 指南與 Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
 - [如何使用 Aspose.PDF for .NET 合併 PDF 檔案：串流串接與邏輯結構保留](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
 - [如何使用 Aspose.PDF for .NET 附加 PDF 檔案：完整指南](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

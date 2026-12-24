@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحكم في ترتيب Z للمستطيل في PDF باستخدام Java
-
 
 ## مقدمة
 
@@ -111,11 +104,3 @@ pdfDocument.save("output.pdf");
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق الخاصة بـ Aspose.PDF لـ Java؟
 
 يمكنك استكشاف الوثائق التفصيلية والمزيد من أمثلة التعليمات البرمجية على [توثيق Aspose.PDF لـ Java](https://reference.aspose.com/pdf/java/) صفحة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

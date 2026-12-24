@@ -22,10 +22,6 @@ title: Přidat Batesovo číslování v C# – Průvodce krok za krokem
 url: /cs/net/programming-with-pdf-pages/add-bates-numbering-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání Batesova číslování v C# – krok za krokem průvodce
 
 Už jste se někdy zamysleli, jak **přidat Batesovo číslování** do dokumentu Word, aniž byste si trhali vlasy? Nejste v tom sami. V mnoha právních nebo compliance projektech potřebuje každá stránka jedinečný identifikátor a provádět to ručně je noční můra.  
@@ -183,8 +179,3 @@ Nyní víte **jak přidat Batesovo číslování** do souboru Word pomocí C#. T
 Jste připraveni na další výzvu? Zkuste to zkombinovat s dávkovým procesorem, který prochází složku souborů, nebo prozkoumejte **přidání vlastních čísel stránek** v záhlaví/patičce pro elegantnější vzhled. V každém případě máte pevný základ pro jakýkoli právní‑technologický nebo compliance automatizační úkol.
 
 Máte otázky nebo zajímavý případ použití? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

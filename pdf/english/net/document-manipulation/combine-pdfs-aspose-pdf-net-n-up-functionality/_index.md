@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master the Art of Combining PDFs with Aspose.PDF for .NET
 
 ## Introduction
@@ -180,12 +173,3 @@ Ready to try it out? Dive into our resources and start implementing these soluti
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 We hope this tutorial helps you master the art of combining PDFs using Aspose.PDF for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

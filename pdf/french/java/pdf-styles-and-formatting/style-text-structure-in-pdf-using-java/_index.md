@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Structure du texte de style dans un PDF à l'aide de Java
-
 
 ## Introduction
 
@@ -211,11 +204,3 @@ Vous pouvez protéger vos documents PDF avec des filigranes en y ajoutant un fra
 ### Où puis-je trouver plus d'informations et de documentation sur Aspose.PDF pour Java ?
 
 Vous pouvez trouver une documentation complète pour Aspose.PDF pour Java à l'adresse [ici](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF مع نص مُعَلَّم في Java
-
 
 ## مقدمة لإنشاء ملف PDF مع نص مُعَلَّم في Java
 
@@ -95,11 +88,3 @@ Aspose.PDF لجافا هي مكتبة تجارية، ولكنها توفر نس�
 ### أين يمكنني العثور على المزيد من الموارد والوثائق الخاصة بـ Aspose.PDF لـ Java؟
 
 يمكنك العثور على وثائق ومراجع شاملة لـ Aspose.PDF لـ Java على موقع Aspose [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

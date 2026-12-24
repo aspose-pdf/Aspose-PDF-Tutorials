@@ -24,10 +24,6 @@ title: Hogyan rajzoljunk téglalapot PDF-ben C#‑val – Lépésről lépésre 
 url: /hu/net/images-graphics/how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rajzoljunk téglalapot PDF-ben C#‑val – Lépésről‑lépésre útmutató
 
 Gondolkodtál már **hogyan lehet téglalapot rajzolni** egy PDF‑ben anélkül, hogy alacsony szintű PDF szintaxissal kellene bajlódni? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy határoló keretet, kiemelési területet vagy egyszerű díszítő elemet szeretne megjeleníteni egy generált dokumentumban. A jó hír? Az Aspose.Pdf for .NET‑tel ez a folyamat gyerekjáték.
@@ -224,8 +220,3 @@ Alább egy gyors képernyőfotó a generált PDF‑ről (a téglalap világossz�
 A következő lépésben felfedezheted a **alak PDF‑re rajzolását** téglalapokon túl – gondolj körökre, vonalláncokra vagy akár egyedi SVG‑útvonalakra. Vagy merülj el a szöveg renderelésben, képek beillesztésében és PDF‑űrlapok kezelésében, hogy teljes körű jelentéseket építs. Az Aspose.Pdf gazdag API‑t kínál, és a most bemutatott alapokkal készen állsz a kísérletezésre.
 
 Boldog kódolást, és legyenek a PDF‑eid mindig úgy, ahogy elképzelted!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

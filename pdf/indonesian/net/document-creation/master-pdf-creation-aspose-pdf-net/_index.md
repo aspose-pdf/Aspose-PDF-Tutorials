@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kuasai Pembuatan dan Manipulasi PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -223,11 +216,3 @@ Aspose.PDF untuk .NET menawarkan banyak kemungkinan di berbagai industri:
 1. **Pelaporan Keuangan**: Hasilkan laporan keuangan terperinci menggunakan tabel bersarang dan kolom berulang dalam PDF.
 2. **Pembuatan Faktur Otomatis**: Buat faktur kompleks dengan entri data dinamis dan tata letak tabel.
 3. **Pembuatan Laporan Dinamis**: Merancang dan membuat laporan khusus yang memerlukan konten yang dikelola secara terprogram dalam dokumen PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

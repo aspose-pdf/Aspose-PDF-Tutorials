@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حقول نموذج PDF
-
 
 نماذج PDF أداة أساسية لجمع البيانات ومعالجتها. مع Aspose.PDF لجافا، يمكنك بسهولة إنشاء حقول النماذج وتخصيصها ومعالجتها في مستندات PDF. في هذه السلسلة من الدروس التعليمية، سنرشدك إلى تفاصيل إدارة حقول نماذج PDF باستخدام جافا. بدءًا من حقول النماذج الأساسية، مثل مربعات النصوص والأزرار، وصولًا إلى العناصر الأكثر تقدمًا، مثل التوقيعات الرقمية، تغطي دروسنا التعليمية كل شيء.
 
@@ -51,11 +44,3 @@
 تعرّف على كيفية محاذاة عناصر ختم النص بدقة في ملفات PDF باستخدام جافا مع Aspose.PDF لجافا. حسّن مظهر المستند ووضوح قراءته.
 ### [استخراج النص من ختم التوضيح في PDF باستخدام Java](./extract-text-from-stamp-annotation-in-pdf-using-java/)
 تعرّف على كيفية استخراج النص من تعليقات الطوابع في PDF باستخدام جافا من خلال هذا الدليل الشامل. استخدم Aspose.PDF لجافا لمعالجة مستندات PDF بكفاءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία προσβάσιμων PDF με ετικέτες με το Aspose.PDF για .NET: Κατανόηση κεφαλίδων και μπλοκ κειμένου
 ## Εισαγωγή
 Η δημιουργία προσβάσιμων εγγράφων είναι ζωτικής σημασίας στον σημερινό ψηφιακό κόσμο. Είτε αναπτύσσετε εκπαιδευτικό υλικό, επίσημες αναφορές είτε οποιοδήποτε έγγραφο που πρέπει να είναι καθολικά προσβάσιμο, τα PDF με ετικέτες παίζουν ζωτικό ρόλο. Αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση του Aspose.PDF για .NET για να δημιουργήσετε εύκολα αυτά τα προσβάσιμα έγγραφα PDF, εστιάζοντας στον ορισμό τίτλων και γλωσσών, στην προσθήκη κεφαλίδων διαφόρων επιπέδων και στη δημιουργία στοιχείων παραγράφων.
@@ -182,11 +175,3 @@ document.Save(outputPath);
 - [Δωρεάν δοκιμαστική πρόσβαση](https://releases.aspose.com/pdf/net/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

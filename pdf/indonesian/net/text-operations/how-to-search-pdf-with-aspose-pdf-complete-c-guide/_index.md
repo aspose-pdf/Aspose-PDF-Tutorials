@@ -48,10 +48,6 @@ title: Cara Mencari PDF dengan Aspose.Pdf – Panduan Lengkap C#
 url: /id/net/text-operations/how-to-search-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mencari PDF dengan Aspose.Pdf – Panduan Lengkap C#
 
 Pernah bertanya-tanya **bagaimana cara mencari PDF** untuk istilah tertentu tanpa harus memuat seluruh dokumen ke memori? Anda tidak sendirian. Dalam banyak proyek dunia nyata—seperti pemrosesan faktur otomatis atau audit kepatuhan—Anda memerlukan cara yang cepat dan andal untuk menemukan teks di dalam PDF.  
@@ -268,8 +264,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengekstrak Teks dari Wilayah Spesifik dalam PDF Menggunakan Aspose.PDF untuk .NET](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
 - [Cara Mengekstrak Teks yang Disorot dari PDF Menggunakan Aspose.PDF untuk .NET](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
 - [Cara Mengekstrak Metadata PDF Menggunakan Aspose.PDF untuk .NET (Tutorial C#)](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

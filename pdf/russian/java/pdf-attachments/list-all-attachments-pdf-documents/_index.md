@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Список всех вложений в PDF-документах
-
 
 ## Введение в список всех вложений в PDF-документах
 
@@ -102,11 +95,3 @@ Aspose.PDF для Java может обрабатывать PDF-файлы раз
 ### Где я могу найти дополнительные ресурсы и документацию по Aspose.PDF для Java?
 
 Подробную документацию и ресурсы по Aspose.PDF для Java можно найти на сайте [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

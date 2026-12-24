@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anexos em PDF
-
 
 Anexos em PDF são um recurso valioso para aprimorar o conteúdo e a interatividade dos seus documentos PDF. Em nossa série de tutoriais, com tecnologia Aspose.PDF para Java, guiaremos você pelo processo de gerenciamento de anexos em PDF com facilidade. Seja para adicionar arquivos, imagens ou outros dados aos seus PDFs ou extrair anexos de documentos existentes, estes tutoriais o capacitarão com as habilidades necessárias para fazer isso com eficiência.
 
@@ -35,11 +28,3 @@ Aprenda a remover anexos de PDFs em Java com Aspose.PDF. Guia passo a passo e c�
 Aprenda a recuperar anexos de PDF em Java usando o Aspose.PDF. Guia passo a passo com exemplos de código para gerenciar anexos de documentos PDF.
 ### [Listar todos os anexos em documentos PDF](./list-all-attachments-pdf-documents/)
 Descubra como listar anexos em PDFs usando o Aspose.PDF para Java. Guia passo a passo para extrair anexos de PDF com facilidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

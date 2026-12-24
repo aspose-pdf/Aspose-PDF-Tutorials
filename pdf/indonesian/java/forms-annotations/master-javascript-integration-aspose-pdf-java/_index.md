@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Integrasi JavaScript dalam PDF Menggunakan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -174,11 +169,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/afterPrintingAndSaving.pdf");
 
 ## Kesimpulan
 Dalam tutorial ini, Anda telah mempelajari cara mengimplementasikan fitur dinamis dalam dokumen PDF Anda menggunakan Aspose.PDF untuk Java. Dari menambahkan tindakan JavaScript di berbagai tingkat dokumen hingga menyempurnakan kolom formulir dengan pemformatan dan validasi, kemampuan ini dapat meningkatkan interaktivitas dan fungsionalitas PDF Anda secara signifikan. Untuk lebih mengeksplorasi potensi Aspose.PDF, pertimbangkan untuk bereksperimen dengan fungsionalitas tambahan seperti tanda tangan digital atau enkripsi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

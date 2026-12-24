@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiently Combine PDF Pages Using Aspose.PDF for .NET: N-Up Method Guide
 
 ## Introduction
@@ -153,11 +146,3 @@ Ready to put what you've learned into practice? Experiment with different N-Up c
 - **Purchase**: Acquire licenses for Aspose products via [Purchase Page](https://purchase.aspose.com/buy).
 - **Free Trial**: Try out Aspose.PDF features with a free trial from the [Releases Page](https://releases.aspose.com/pdf/net/).
 - **Support**: Get help and share queries on the [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

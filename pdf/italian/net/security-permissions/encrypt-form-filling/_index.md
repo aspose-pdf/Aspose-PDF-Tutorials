@@ -82,23 +82,11 @@ og_description: Proteggi il tuo PDF in modo che gli utenti possano solo compilar
 og_image_alt: Screenshot che mostra i passaggi per crittografare un PDF e limitarlo alla compilazione di moduli usando Aspose.Pdf per .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crittografa PDF solo per la compilazione di moduli con AES‑256 usando Aspose.Pdf per .NET
 Questo tutorial mostra come proteggere un PDF esistente in modo che gli utenti possano solo compilare i suoi moduli. Illustra l'apertura del documento con Aspose.Pdf per .NET, la limitazione delle autorizzazioni alla compilazione di moduli, l'applicazione della crittografia AES‑256, l'impostazione delle password di visualizzazione e di proprietà, e infine il salvataggio del file protetto.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -136,12 +124,3 @@ A: La password di visualizzazione (`readPass`) è necessaria per aprire il PDF e
 
 **Q: Se ometto l'argomento `permissionSet` o passo `Permissions.None`, quali autorizzazioni avrà il PDF dopo la crittografia?**  
 A: Passare `Permissions.None` (o omettere l'argomento) produce un PDF senza restrizioni speciali, il che significa che la password di visualizzazione protegge comunque il file, ma gli utenti possono eseguire tutte le azioni standard come stampare e copiare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

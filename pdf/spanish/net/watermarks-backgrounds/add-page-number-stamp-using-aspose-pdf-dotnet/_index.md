@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo añadir números de página en archivos PDF con Aspose.PDF para .NET
 
 En la era digital actual, la gestión eficaz de documentos es crucial para las empresas. Añadir números de página a los PDF mejora la legibilidad y la organización. Esta guía le mostrará cómo añadir fácilmente un sello de número de página a sus documentos PDF con Aspose.PDF para .NET.
@@ -161,11 +154,3 @@ Para explorar más a fondo las capacidades de Aspose.PDF, considere su extensa d
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
 
 Siguiendo esta guía, estará bien preparado para implementar y personalizar los sellos de numeración de página en sus documentos PDF con Aspose.PDF para .NET. ¡Explore más para descubrir funciones de procesamiento de documentos más potentes con Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

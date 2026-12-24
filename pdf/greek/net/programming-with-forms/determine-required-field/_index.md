@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσδιορισμός απαιτούμενου πεδίου σε μορφή PDF
 
 ## Εισαγωγή
@@ -111,11 +105,3 @@ foreach (Field field in pdf.Form.Fields)
 
 ### Μπορώ να προσδιορίσω εάν απαιτείται κάποιο πεδίο χωρίς να φορτώσω ολόκληρο το PDF;
 Όχι, πρέπει να φορτώσετε το PDF στη μνήμη για να αποκτήσετε πρόσβαση και να αναλύσετε τα πεδία του χρησιμοποιώντας το Aspose.PDF για .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

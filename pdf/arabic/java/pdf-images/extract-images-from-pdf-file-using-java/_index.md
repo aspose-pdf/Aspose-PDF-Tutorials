@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج الصور من ملف PDF باستخدام Java
-
 
 في هذا الدليل التفصيلي، سنستكشف كيفية استخراج الصور من ملفات PDF باستخدام جافا ومكتبة Aspose.PDF لجافا. يُعد استخراج الصور من ملفات PDF أمرًا بالغ الأهمية في تطبيقات متنوعة، بدءًا من تحليل المحتوى ووصولًا إلى معالجة الصور. بنهاية هذا البرنامج التعليمي، ستتمكن من استخراج الصور بكفاءة من ملفات PDF باستخدام جافا.
 
@@ -88,11 +81,3 @@ for (Page page : pdfDocument.getPages()) {
 ### أين يمكنني العثور على المزيد من الموارد والوثائق؟
 
 يمكنك العثور على وثائق ودروس تعليمية وأمثلة موسعة لـ Aspose.PDF لـ Java على الموقع الإلكتروني: [توثيق Aspose.PDF لـ Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

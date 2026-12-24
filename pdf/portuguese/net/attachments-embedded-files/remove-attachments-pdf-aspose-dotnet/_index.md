@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como remover todos os anexos de um PDF usando Aspose.PDF .NET
 
 ## Introdução
@@ -147,11 +140,3 @@ Experimente implementar esta solução hoje mesmo e sinta os benefícios em prim
 - **Teste grátis**: Teste os recursos com uma avaliação gratuita em [Teste gratuito do Aspose](https://releases.aspose.com/pdf/net/).
 - **Licença Temporária**: Obtenha acesso temporário via [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Procure ajuda e compartilhe feedback sobre o [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

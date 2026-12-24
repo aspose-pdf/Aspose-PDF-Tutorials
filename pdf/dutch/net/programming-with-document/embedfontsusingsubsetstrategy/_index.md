@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypen insluiten in PDF-bestand met subsetstrategie
 
 ## Invoering
@@ -123,11 +117,3 @@ kunt de volledige documentatie voor Aspose.PDF voor .NET raadplegen [hier](https
 
 ### Wat als ik problemen tegenkom?
 Als u problemen ondervindt, kunt u hulp zoeken op het Aspose-ondersteuningsforum [hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

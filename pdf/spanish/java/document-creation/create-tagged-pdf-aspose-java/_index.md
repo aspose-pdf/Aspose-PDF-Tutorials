@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creación de archivos PDF etiquetados accesibles en Java con Aspose.PDF
 
 ## Introducción
@@ -188,11 +183,3 @@ Los próximos pasos incluyen experimentar con funciones más avanzadas de Aspose
 ## Recursos
 - **Documentación**:Explora guías detalladas en [Documentación en PDF de Aspose](https://reference.aspose.com/pdf/java/)
 - **Descargar**:Acceda a las últimas versiones a través de [Lanzamientos de Aspose](https://releases.aspos)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس تعليمية حول العلامات المائية والخلفيات في ملفات PDF لبرنامج Aspose.PDF .NET
 
 أتقن تصميم وحماية مستنداتك مع دروسنا التعليمية حول العلامات المائية والخلفيات في Aspose.PDF لمطوري .NET. توضح هذه الأدلة العملية كيفية إضافة علامات مائية للنصوص والصور، وإنشاء خلفيات مخصصة، وتطبيق عناصر تزيين الصفحات، والتحكم في الشفافية والموضع. يتضمن كل درس أمثلة عملية لأكواد C# توضح كيفية تحسين مستندات PDF الخاصة بك بعلامات مائية وخلفيات احترافية للإشارة إلى حالة المستند، أو ملكيته، أو سريته، مع الحفاظ على قابلية القراءة.
@@ -54,11 +48,3 @@
 - [تنزيل Aspose.PDF للشبكة](https://releases.aspose.com/pdf/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

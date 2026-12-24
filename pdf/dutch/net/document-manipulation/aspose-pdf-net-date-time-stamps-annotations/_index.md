@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Datum- en tijdstempels toevoegen aan PDF's met Aspose.PDF voor .NET
 
 ## Invoering
@@ -182,11 +175,3 @@ Voor optimale prestaties bij gebruik van Aspose.PDF voor .NET:
 Door Aspose.PDF voor .NET te integreren, kunt u datumstempels en annotatiefuncties toevoegen aan PDF-documenten, wat de functionaliteit verbetert. Deze tools verbeteren de gegevensintegriteit en stroomlijnen het documentbeheer.
 
 Experimenteer met verschillende configuraties en ontdek de extra functies die Aspose.PDF biedt om aan uw specifieke behoeften te voldoen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

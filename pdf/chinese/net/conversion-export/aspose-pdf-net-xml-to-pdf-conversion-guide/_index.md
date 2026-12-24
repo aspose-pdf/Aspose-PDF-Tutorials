@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.PDF .NET：将 XML 转换为 PDF 文档
 
 ## 介绍
@@ -190,11 +183,3 @@ doc.Save(dataDir + outFile);
    - 是的，您可以加载现有的 PDF 并使用此处演示的类似方法应用更改。
 3. **Aspose.PDF 有哪些许可选项？**
    - 您可以获得免费试用版来测试功能或购买许可证以供生产使用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

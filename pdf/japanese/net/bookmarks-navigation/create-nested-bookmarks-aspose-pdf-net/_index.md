@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用してネストされたブックマークを作成する方法: 包括的なガイド
 
 ## 導入
@@ -196,11 +189,3 @@ Aspose.PDFの機能をさらに詳しく知りたい場合は、 [ドキュメ�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 ご質問やサポートが必要な場合は、お気軽にサポートフォーラムまでお問い合わせください。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

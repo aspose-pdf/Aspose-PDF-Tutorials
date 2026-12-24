@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ořezávání bílých míst kolem stránek PDF pomocí Aspose.PDF pro Javu
 ## Zavedení
 Nadměrné množství bílého prostoru v dokumentech PDF může vést k neefektivnímu využití prostoru, zejména při jejich tisku nebo digitálním zobrazení. **Aspose.PDF pro Javu**, můžete tyto nepotřebné okraje snadno oříznout, abyste zlepšili profesionalitu a kompaktnost svých dokumentů.
@@ -114,11 +109,3 @@ Ořezávání bílých míst kolem stránek v dokumentech PDF pomocí knihovny A
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí a prozkoumejte funkce na [Bezplatné zkušební verze Aspose](https://releases.aspose.com/pdf/java/)
 - **Dočasná licence**Požádejte o dočasnou licenci prostřednictvím [Dočasné licence Aspose](https://purchase.aspose.com/temporary-license/)
 - **Podpora**Získejte pomoc od komunity Aspose s jejich [Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

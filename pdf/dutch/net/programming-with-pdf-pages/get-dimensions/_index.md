@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-pagina-afmetingen ophalen
 
 ## Invoering
@@ -104,7 +98,6 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 De pagina-afmetingen worden nu aangepast aan de nieuwe stand. Het is alsof je een foto op je telefoon draait: de breedte wordt ineens de hoogte, en andersom.
 
-
 ## Conclusie
 
 Gefeliciteerd! Je hebt succesvol geleerd hoe je de afmetingen van een PDF-pagina kunt ophalen en wijzigen met Aspose.PDF voor .NET. Je zou nu een PDF moeten kunnen laden, de pagina-afmetingen moeten kunnen controleren en de pagina zelfs kunnen roteren indien nodig.
@@ -127,11 +120,3 @@ Pagina-afmetingen veranderen alleen de grootte van het canvas, niet de inhoud. H
 
 ### Waar kan ik meer informatie vinden over Aspose.PDF voor .NET?
 U kunt de [documentatie hier](https://reference.aspose.com/pdf/net/) voor meer gedetailleerde informatie en geavanceerde use cases.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

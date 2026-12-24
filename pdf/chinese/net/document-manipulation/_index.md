@@ -5,23 +5,11 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET PDF文档操作教程
 
 使用我们详细的 Aspose.PDF .NET 教程掌握 PDF 文档操作。这些分步指南演示了如何操作文档结构、修改现有 PDF、拆分和合并文档、添加和删除页面以及以编程方式组织 PDF 内容。每个教程都包含 C# 代码示例、实现说明和最佳实践，帮助您构建使用简洁易维护代码高效操作 PDF 文档的应用程序。
 
 ## 可用教程
-
-{{< tutorial-card link="./compare-pdfs/" title="使用 Aspose.PDF for .NET 比较 PDF 并生成带高亮的 Diff 文档" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-forms/" title="使用 Aspose.Pdf for .NET 比较 PDF 表单并生成 JSON 与可视化差异。" imgSrc="./compare-pdf-forms/images/thumb.png" >}}
-
-{{< tutorial-card link="./exclude-areas/" title="使用 Aspose.Pdf for .NET 在忽略特定区域的情况下比较 PDF" imgSrc="./exclude-areas/images/thumb.png" >}}
 
 ### [使用 Aspose.PDF for .NET 为 PDF 添加日期和时间戳](./aspose-pdf-net-date-time-stamps-annotations/)
 了解如何使用 Aspose.PDF for .NET 高效地将日期、时间戳或注释添加到 PDF 文档中。通过这些简单易懂的步骤，增强文档管理。
@@ -43,7 +31,6 @@ Aspose.PDF Net 代码教程
 
 ### [使用 Aspose.PDF .NET 添加矩形和配置 PDF 页面：综合指南](./aspose-pdf-net-add-rectangles-configure-pages/)
 掌握使用 Aspose.PDF for .NET 在 PDF 中添加矩形和配置页面的方法。遵循本指南，高效学习文档操作技巧。
-
 
 ### [Aspose.PDF .NET：设置 PDF 页边距和自定义页眉/页脚](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
 使用 Aspose.PDF for .NET 掌握在 PDF 中设置页边距和自定义页眉/页脚的技巧。遵循本详细指南，增强文档布局的一致性。
@@ -276,7 +263,6 @@ Aspose.PDF Net 代码教程
 ### [掌握使用 Aspose.PDF for .NET 进行 PDF 连接：综合指南](./mastering-pdf-concatenation-aspose-net-guide/)
 学习如何使用 Aspose.PDF for .NET 无缝连接多个 PDF 文件。本指南涵盖设置、连接以及损坏文件的处理。
 
-
 ### [掌握 PDF 操作：Aspose.PDF .NET 综合指南](./aspose-pdf-net-manipulation-guide/)
 学习如何使用 Aspose.PDF for .NET 高效地操作 PDF。从设置到高级功能，本指南涵盖了文档自动化所需的一切。
 
@@ -325,7 +311,6 @@ Aspose.PDF Net 代码教程
 ### [使用 Aspose.PDF 从 PDF 中删除字体 – 分步指南](./remove-font-from-pdf-with-aspose-step-by-step-guide/)
 了解如何使用 Aspose.PDF for .NET 从 PDF 文档中删除嵌入的字体，以减小文件大小并优化文档。
 
-
 ### [如何使用 Aspose.PDF 比较 PDF – 分步指南](./how-to-compare-pdfs-with-aspose-step-by-step-guide/)
 了解如何使用 Aspose.PDF for .NET 对 PDF 文档进行比较，检测差异并生成报告的完整步骤。
 
@@ -360,11 +345,3 @@ Aspose.PDF Net 代码教程
 - [下载 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

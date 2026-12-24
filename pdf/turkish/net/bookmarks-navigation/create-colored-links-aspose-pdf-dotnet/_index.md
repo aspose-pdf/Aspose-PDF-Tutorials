@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'lerde Renkli Bağlantılar Oluşturma Nasıl Uygulanır
 
 ## giriiş
@@ -180,11 +173,3 @@ Aspose.PDF'in diğer özelliklerini keşfedin veya başka neler başarabileceği
 - **Destek Forumu:** [Aspose PDF Topluluk Desteği](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu takip ederek PDF'lerinizi etkileşimli ve görsel olarak çekici bağlantılarla zenginleştirebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

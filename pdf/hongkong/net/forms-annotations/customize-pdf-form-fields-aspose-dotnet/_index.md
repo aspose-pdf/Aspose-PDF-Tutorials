@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 自訂 PDF 表單欄位：逐步指南
 
 ## 介紹
@@ -168,11 +161,3 @@ Aspose.PDF for .NET 可用於各種場景：
 - **臨時執照**： [在此請求](https://purchase.aspose.com/temporary-license/)
 
 探索這些資源以加深您的理解並擴展您使用 Aspose.PDF for .NET 的能力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

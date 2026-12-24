@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java용 PDF 보안 및 권한 튜토리얼
 
 보안 및 권한 튜토리얼은 Aspose.PDF for Java를 사용하여 PDF 문서를 보호하는 방법을 보여줍니다. 이 단계별 가이드는 암호 보호 구현, 디지털 서명 적용, 문서 권한 구성, 민감한 콘텐츠 삭제, PDF 파일에 대한 프로그래밍 방식 액세스 제어 방법을 알려줍니다. 각 튜토리얼에는 일반적인 보안 시나리오에 대한 완전한 Java 코드 예제가 포함되어 있어 문서의 기밀성과 무결성을 유지하는 애플리케이션을 구축하는 데 도움이 됩니다.
@@ -44,11 +39,3 @@ Aspose.PDF Java에 대한 코드 튜토리얼
 - [Java용 Aspose.PDF 다운로드](https://releases.aspose.com/pdf/java/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

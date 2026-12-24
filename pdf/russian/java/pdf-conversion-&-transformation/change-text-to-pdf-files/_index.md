@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменить текст в PDF-файлах
-
 
 ## Введение в изменение текста в файлах PDF
 
@@ -112,11 +105,3 @@ Aspose.PDF для Java поддерживает преобразование р�
 ### Как обрабатывать ошибки при использовании Aspose.PDF для Java?
 
 Вы можете реализовать обработку ошибок в своем приложении Java, чтобы обрабатывать любые исключения, которые могут возникнуть во время обработки PDF. Ознакомьтесь с документацией для получения рекомендаций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering XMP Metadata Manipulation with Aspose.PDF for .NET: Your Comprehensive Guide
 
 ## Introduction
@@ -183,12 +176,3 @@ By now, you should have a solid understanding of how to manipulate XMP metadata 
 - **Support**: Access support and community forums at [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 With this comprehensive guide, you're now equipped to efficiently manage XMP metadata in PDF files using Aspose.PDF for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

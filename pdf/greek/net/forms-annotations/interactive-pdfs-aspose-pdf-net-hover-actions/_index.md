@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία διαδραστικών PDF με το Aspose.PDF .NET: Υλοποίηση ενεργειών κατάδειξης για βελτιωμένη αλληλεπίδραση
 
 ## Εισαγωγή
@@ -199,11 +192,3 @@ document.Save(@"YOUR_DOCUMENT_DIRECTORY\TextBlock_HideShow_MouseOverOut_out.pdf"
 
 3. **Ποια είναι μερικά συνηθισμένα προβλήματα κατά την προσθήκη διαδραστικότητας σε PDF;**
    - Συνηθισμένα προβλήματα περιλαμβάνουν εσφαλμένη τοποθέτηση στοιχείων ή ενέργειες που δεν ενεργοποιούνται λόγω λανθασμένων ρυθμίσεων ιδιοτήτων. Βεβαιωθείτε ότι όλες οι συντεταγμένες και οι ρυθμίσεις έχουν επαληθευτεί σε σχέση με τη διάταξη του εγγράφου σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

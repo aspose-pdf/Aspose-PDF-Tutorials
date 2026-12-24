@@ -23,10 +23,6 @@ title: สร้างเอกสาร PDF ด้วย Aspose.PDF – คู�
 url: /th/net/document-creation/create-pdf-document-with-aspose-pdf-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร PDF ด้วย Aspose.PDF – คู่มือเต็ม C#
 
 เคยต้อง **สร้าง pdf document** ตั้งแต่ต้นในโปรเจกต์ .NET แล้วไม่รู้จะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้อยู่คนเดียว; นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องทำตามความต้องการแรกว่า “สร้าง PDF ที่สามารถกรอกข้อมูลได้โดยมี textbox เดียวกันบนสามหน้า”. ข่าวดีคือ? ด้วย Aspose.PDF คุณสามารถสร้าง PDF ที่ดูเป็นมืออาชีพได้ในไม่กี่บรรทัดโค้ด
@@ -228,8 +224,3 @@ namespace AsposePdfDemo
 - **การชนชื่อฟิลด์:** ฟิลด์สองตัวไม่สามารถใช้ชื่อเต็มเดียวกันได้. หากเจอข้อผิดพลาดเกี่ยวกับชื่อซ้ำ, ตรวจสอบสตริงที่ส่งให้ `Form.Add` อีกครั้ง  
 - **License vs. Evaluation:** เวอร์ชันประเมินผลจะใส่ลายน้ำบนทุกหน้า. ใช้ไลเซนส์ที่ถูกต้องเพื่อเอาลายน้ำออกในสภาพการผลิต  
 - **ประสิทธิภาพ:** การเพิ่มหลายร้อยหน้าในลูปไม่มีปัญหา, แต่หากต้องสร้าง PDF ขนาดมหาศาล (หลายพันหน้า) ควรพิจารณาใช้  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

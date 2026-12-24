@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta la didascalia del pulsante di scelta
 
 ## Introduzione
@@ -156,11 +150,3 @@ Aspose.PDF supporta diverse versioni di .NET. Assicurati di verificare la compat
 
 ### Posso manipolare altri campi del modulo in modo simile?
 Sì, tecniche simili possono essere applicate ad altri tipi di campi modulo nei documenti PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

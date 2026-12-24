@@ -22,10 +22,6 @@ title: Criar Manipulador de Assinatura PDF – Listar Assinaturas em C#
 url: /pt/net/programming-with-security-and-signatures/create-pdf-signature-handler-list-signatures-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Manipulador de Assinatura PDF – Listar Assinaturas em C#
 
 Já precisou de **create pdf signature handler** para um documento assinado, mas não sabia por onde começar? Você não está sozinho. Em muitos fluxos de trabalho corporativos — pense em aprovação de faturas ou contratos legais — ser capaz de extrair todas as assinaturas digitais de um PDF é uma necessidade diária. A boa notícia? Com Aspose.Pdf você pode criar um manipulador, enumerar cada nome de assinatura e até verificar o assinante, tudo em poucas linhas.
@@ -220,8 +216,3 @@ Em seguida, você pode explorar:
 Experimente isso, e em breve você terá um conjunto completo de ferramentas de assinatura PDF ao seu alcance. Tem dúvidas ou encontrou um caso estranho de PDF? Deixe um comentário abaixo — feliz codificação!  
 
 ![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

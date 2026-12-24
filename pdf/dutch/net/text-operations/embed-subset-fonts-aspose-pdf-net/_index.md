@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lettertypen in PDF's insluiten en subsets maken met Aspose.PDF voor .NET
 
 ## Invoering
@@ -178,12 +171,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u lettertypen in uw PDF's ef
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Klaar om je PDF-beheervaardigheden te verbeteren? Begin vandaag nog met de implementatie van deze technieken!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

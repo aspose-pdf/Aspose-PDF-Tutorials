@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الصورة ورقم الصفحة في قسم الرأس والتذييل المضمن
 
 ## مقدمة
@@ -166,11 +160,3 @@ pdf1.Save(dataDir + "ImageAndPageNumberInHeaderFooter_UsingInlineParagraph_out.p
 
 ### هل أحتاج إلى ترخيص لاستخدام Aspose.PDF لـ .NET؟
 نعم، يتطلب Aspose.PDF ترخيصًا للاستخدام الإنتاجي، ولكن يمكنك البدء بـ [تجربة مجانية هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

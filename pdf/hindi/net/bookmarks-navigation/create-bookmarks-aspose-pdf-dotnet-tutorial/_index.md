@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में बुकमार्क कैसे बनाएं: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -180,11 +173,3 @@ A5: अपने फ़ाइल पथ की जाँच करें, सु
 - **खरीद विकल्प:** [Aspose लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस:** [.NET के लिए Aspose PDF आज़माएँ](https://releases.aspose.com/pdf/net/), [अस्थायी लाइसेंस जानकारी](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

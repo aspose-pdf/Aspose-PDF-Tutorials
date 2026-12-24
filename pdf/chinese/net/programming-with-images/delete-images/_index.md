@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 PDF 文件中删除图像
 
 ## 介绍
@@ -117,11 +111,3 @@ Console.WriteLine("\nImages deleted successfully.\nFile saved at " + dataDir);
 
 ### 图像删除后可以撤消吗？
 不可以。一旦删除图片并保存 PDF，您将无法撤消此操作。我们始终建议保留原始 PDF 文件的备份。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

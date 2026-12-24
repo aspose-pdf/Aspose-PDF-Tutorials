@@ -25,12 +25,6 @@ title: Cómo configurar ICC en la conversión de PDF con Aspose – Guía comple
 url: /es/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer ICC en la conversión de PDF con Aspose – Guía completa
 
 ¿Alguna vez te has preguntado **cómo establecer ICC** al convertir PDFs con Aspose? Tal vez hayas encontrado una pesadilla de cambio de color después de exportar un folleto, o un cliente exija cumplimiento PDF/X‑1a para impresión. La buena noticia es que la solución es bastante sencilla una vez que conoces las opciones correctas.
@@ -204,8 +198,3 @@ Acabamos de cubrir **cómo establecer ICC** en una canalización de conversión 
 ¿Listo para el siguiente paso? Prueba cambiar el perfil ICC por un estándar de prensa diferente, o experimenta con `PdfFormat.PDF_A_2U` para PDFs de archivo. El mismo patrón se aplica: solo ajusta el `PdfFormat` y proporciona el perfil adecuado.
 
 Si encuentras algún problema, deja un comentario abajo o consulta la documentación de Aspose.PDF para profundizar en la gestión del color. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

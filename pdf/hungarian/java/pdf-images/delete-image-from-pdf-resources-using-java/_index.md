@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép törlése PDF-forrásokból Java használatával
-
 
 Ebben a lépésről lépésre bemutató útmutatóban végigvezetjük Önt a képek PDF-dokumentumból való törlésének folyamatán az Aspose.PDF for Java könyvtár használatával. Az Aspose.PDF egy hatékony Java API, amely lehetővé teszi a PDF-fájlok programozott kezelését. Akár tartalmat kell hozzáadnia, módosítania vagy eltávolítania egy PDF-ből, az Aspose.PDF biztosítja a szükséges eszközöket.
 
@@ -128,11 +121,3 @@ Igen, törölhet adott képeket egy PDF-ből az Aspose.PDF for Java segítségé
 ### Alkalmas-e az Aspose.PDF for Java más PDF-manipulációs feladatokhoz?
 
 Igen, az Aspose.PDF for Java egy sokoldalú könyvtár, amely különféle PDF-manipulációs feladatokat képes kezelni, beleértve szöveg, képek, jegyzetek és egyebek hozzáadását. Ez egy átfogó megoldás a PDF-fájlok Java-alkalmazásokban történő kezelésére.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

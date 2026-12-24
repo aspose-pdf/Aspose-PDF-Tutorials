@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 PDF 檔案中的段落旋轉文字
 
 ## 介紹
@@ -180,11 +174,3 @@ Aspose.PDF for .NET 是一個功能強大的程式庫，可讓開發人員直接
 
 ### 如何取得 Aspose.PDF 的臨時授權？
 您可以從 [Aspose的網站](https://purchase.aspose.com/temporary-license/) 嘗試該庫的全部功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 180
 url: /net/programming-with-text/extract-text-all/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text All In PDF File
 
 ## Introduction
@@ -147,11 +141,3 @@ You can find support and community discussions on the [Aspose forum](https://for
 
 ### What formats can I save the extracted text to?
 You can save the text to various formats such as `.txt`, `.docx`, or even directly into a database.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

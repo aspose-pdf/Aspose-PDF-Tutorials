@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java용 PDF 테이블 및 목록 튜토리얼
 
 Aspose.PDF Java 튜토리얼을 통해 표와 목록을 위한 체계적인 PDF 문서를 만드는 방법을 알아보세요. 이 상세한 가이드는 표를 만들고 서식을 지정하고, 목록과 글머리 기호 콘텐츠를 구현하고, 표 데이터를 추출하고, 표 스타일을 프로그래밍 방식으로 관리하는 방법을 보여줍니다. 각 튜토리얼에는 일관된 서식과 데이터 가독성과 표현력을 향상시키는 체계적인 콘텐츠를 갖춘 전문적인 PDF 문서를 만드는 방법을 보여주는 Java 코드 예제가 포함되어 있습니다.
@@ -53,11 +48,3 @@ Aspose.PDF Java를 사용하여 PDF 문서에 표를 원활하게 추가하고 �
 - [Java용 Aspose.PDF 다운로드](https://releases.aspose.com/pdf/java/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание пользовательских штампов PDF с помощью Aspose.PDF в .NET: руководство разработчика
 
 ## Введение
@@ -225,11 +218,3 @@ Aspose.PDF для .NET открывает несколько возможнос�
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы будете хорошо подготовлены к использованию Aspose.PDF для .NET в своих проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

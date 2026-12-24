@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.PDF का उपयोग करके HTML टैग और विशेष वर्णों से कैसे बचें
 
 ## परिचय
@@ -149,11 +144,3 @@ Java के लिए Aspose.PDF के साथ अपने कौशल क�
 - **खरीद या निःशुल्क परीक्षण**लाइसेंस प्राप्त करने के बारे में अधिक जानें [Aspose खरीद](https://purchase.aspose.com/buy) और एक से शुरू करें [मुफ्त परीक्षण](https://releases.aspose.com/pdf/java/).
 
 यदि आपके कोई प्रश्न हों, तो कृपया हमसे संपर्क करें [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come espandere tutti i segnalibri nei PDF utilizzando Aspose.PDF per .NET
 
 Gestire efficacemente i documenti è fondamentale nel panorama digitale odierno, soprattutto quando si ha a che fare con file PDF contenenti più segnalibri. Questo tutorial vi guiderà nell'utilizzo di Aspose.PDF per .NET per espandere tutti i segnalibri senza sforzo, risparmiando tempo e semplificando il flusso di lavoro.
@@ -150,11 +143,3 @@ Seguendo questa guida, puoi utilizzare efficacemente Aspose.PDF per .NET per esp
 - [Versione di prova gratuita](https://releases.aspose.com/pdf/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

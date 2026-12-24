@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF를 사용하여 .NET에서 PDF 분할에 대한 포괄적인 가이드
 
 디지털 시대에 효율적인 문서 관리는 기업과 개인 모두에게 매우 중요합니다. 방대한 보고서든 세분화된 데이터든, PDF 파일을 더 작은 섹션으로 분할하는 방법을 배우면 생산성을 크게 향상시킬 수 있습니다. 이 가이드에서는 Aspose.PDF .NET을 사용하여 파일 스트림을 처리하고 PDF 페이지를 분할하는 방법을 안내합니다.
@@ -148,11 +141,3 @@ using (FileStream inputStream = new FileStream(inputDataPath, FileMode.Open))
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 오늘 Aspose.PDF for .NET으로 PDF 조작 전문가가 되는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

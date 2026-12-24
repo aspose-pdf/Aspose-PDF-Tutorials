@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να σχεδιάσετε διαφανή σχήματα σε PDF χρησιμοποιώντας το Aspose.PDF .NET
 
 ## Εισαγωγή
@@ -226,11 +219,3 @@ document.Save(outputFilePath);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Εξερευνώντας αυτούς τους πόρους, μπορείτε να εμβαθύνετε την κατανόησή σας και να επεκτείνετε τις δυνατότητές σας με το Aspose.PDF για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,11 +67,6 @@ url: /tr/java/attachments-embedded-files/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF Gömülü Dosyaları Aspose.PDF for Java ile Nasıl Çıkarılır
 
 Bu kapsamlı öğreticide, Aspose.PDF for Java kullanarak bir PDF belgesine gömülmüş **pdf çıkarma** dosyalarını öğreneceksiniz. İster ek raporlar, özel yazı tipleri ya da başka bir kaynak çekmeniz gerekse, her adımı net ve konuşma tarzı açıklamalarla göstereceğiz, böylece çıkarma işlemini otomatikleştirebilir, yeni dosyalar gömebilir ve PDF eklerini java‑tarzı ekleyebilirsiniz.
@@ -172,12 +167,3 @@ PDF portföyleri, birden fazla PDF ve diğer dosya türlerini tutabilen kapsayı
 - [Aspose.PDF for Java ile PDF Gömülü Ekler Oluşturma - Geliştirici Kılavuzu](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Aspose PDF Java Öğreticisi: PDF'lerde Gömülü Dosyalara Erişim ve Yönetim](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [Aspose.PDF Java ile PDF Portföyünden gömülü dosyaları pdf çıkarma](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

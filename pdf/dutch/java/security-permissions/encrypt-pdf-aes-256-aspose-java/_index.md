@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Versleutel een PDF-document met AES-256-versleuteling met Aspose.PDF voor Java
 
 ## Invoering
@@ -33,7 +28,6 @@ Voordat u verdergaat, moet u ervoor zorgen dat u de volgende instellingen hebt:
 
 - **Aspose.PDF voor Java**: Gebruik versie 25.3 of later.
   
-
 ### Vereisten voor omgevingsinstellingen
 
 - Installeer de Java Development Kit (JDK) op uw systeem
@@ -100,11 +94,3 @@ import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

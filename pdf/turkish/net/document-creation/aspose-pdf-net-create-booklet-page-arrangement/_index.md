@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Başlık: Aspose.PDF .NET Kullanarak PDF Kitapçığı Nasıl Oluşturulur: Sayfa Düzenlemesinde Ustalaşma
 
 ## giriiş
@@ -185,11 +178,3 @@ Aspose.PDF'nin yeteneklerini daha fazla keşfetmek için daha gelişmiş özelli
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Keyifli kodlamalar ve umarız bu kılavuz PDF kitapçık oluşturma sürecinizi kolaylaştırmanıza yardımcı olur!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 指南：使用 Aspose.PDF .NET 设置 XMP 元数据
 
 ## 介绍
@@ -159,11 +152,3 @@ pdfDocument.Save(dataDir);
 - [免费试用和临时许可证](https://releases.aspose.com/pdf/net/)
 
 探索这些资源，加深您的理解，并在您的项目中充分发挥 Aspose.PDF 的潜力。如需更多支持，请访问 [Aspose PDF 论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

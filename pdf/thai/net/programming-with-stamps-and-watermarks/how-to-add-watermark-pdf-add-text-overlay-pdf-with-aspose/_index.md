@@ -43,10 +43,6 @@ title: วิธีเพิ่มลายน้ำ PDF – เพิ่มข�
 url: /th/net/programming-with-stamps-and-watermarks/how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มลายน้ำ PDF – เพิ่มข้อความซ้อนทับ PDF ด้วย Aspose
 
 เคยสงสัยไหมว่า **วิธีเพิ่มลายน้ำ PDF** โดยไม่ต้องค้นหาโปรแกรมแก้ไขที่หนักหน่วง? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่นการสร้างรายงานอัตโนมัติหรือการประมวลผลใบแจ้งหนี้เป็นชุด—ลายน้ำที่ละเอียดอ่อนหรือข้อความซ้อนทับที่กำหนดเองสามารถทำให้ผลลัพธ์ดูเป็นมืออาชีพแทนที่จะเป็นการรวมหน้าที่รกๆ
@@ -286,8 +282,3 @@ var customStamp = new TextStamp("Confidential – For Internal Use Only")
 - [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [How to Add a Rotating Image Watermark to PDFs Using Aspose.PDF for .NET](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET: Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

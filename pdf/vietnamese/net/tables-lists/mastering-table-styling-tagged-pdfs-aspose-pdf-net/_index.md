@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ kiểu bảng trong tệp PDF được gắn thẻ với Aspose.PDF cho .NET: Hướng dẫn toàn diện
 ## Giới thiệu
 Tạo các tài liệu PDF hấp dẫn và dễ truy cập là điều cần thiết, đặc biệt là khi xử lý dữ liệu phức tạp như bảng. Việc tạo các bảng có kiểu dáng vừa đẹp mắt vừa tuân thủ các tiêu chuẩn về khả năng truy cập có thể là một thách thức. Hướng dẫn này hướng dẫn bạn cách tạo các ô bảng có kiểu dáng trong các tệp PDF được gắn thẻ bằng Aspose.PDF cho .NET—một công cụ mạnh mẽ được thiết kế để thực hiện nhiệm vụ này một cách đơn giản và hiệu quả.
@@ -189,11 +182,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ## Phần kết luận
 Hướng dẫn này cung cấp một phương pháp tiếp cận toàn diện để tạo kiểu cho các bảng trong các tệp PDF được gắn thẻ bằng Aspose.PDF cho .NET. Bằng cách làm theo các bước này, bạn có thể nâng cao tính thẩm mỹ và khả năng truy cập của các tài liệu PDF, đảm bảo tuân thủ các tiêu chuẩn công nghiệp như PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

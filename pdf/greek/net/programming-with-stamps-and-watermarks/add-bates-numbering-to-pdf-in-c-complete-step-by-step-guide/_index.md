@@ -31,10 +31,6 @@ title: Προσθήκη αρίθμησης Bates σε PDF με C# – Πλήρη
 url: /el/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Bates Numbering σε PDF με C# – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε ποτέ χρειαστεί να **προσθέσετε bates numbering** σε ένα PDF αλλά δεν ήξερες από πού να ξεκινήσεις με C#; Δεν είστε μόνοι. Σε πολλές νομικές, ιατρικές ή αρχειακές ροές εργασίας, η σήμανση κάθε σελίδας με ένα μοναδικό αναγνωριστικό είναι απαραίτητη, και η αυτόματη υλοποίηση εξοικονομεί ατελείωτη χειροκίνητη εργασία.
@@ -204,8 +200,3 @@ class Program
 - [Προσθήκη αριθμών σελίδας PDF με C# – Πλήρης Οδηγός Βήμα‑βήμα](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [Πώς να Προσθέσετε και να Προσαρμόσετε Αριθμούς Σελίδας σε PDF χρησιμοποιώντας Aspose.PDF για .NET | Οδηγός Διαχείρισης Εγγράφων](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Προσθήκη Εικόνων & Αριθμών Σελίδας σε PDF χρησιμοποιώντας Aspose.PDF για .NET: Πλήρης Οδηγός](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

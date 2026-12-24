@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání textu do záhlaví nebo zápatí PDF souboru pomocí Javy
-
 
 ## Úvod do přidávání textu do záhlaví nebo zápatí PDF souboru pomocí Javy
 
@@ -94,11 +87,3 @@ Rozhodně! Aspose.PDF pro Javu umožňuje přidávat dynamický obsah, jako jsou
 ### Kde najdu více informací a příkladů pro Aspose.PDF pro Javu?
 
 Dokumentaci k souboru Aspose.PDF pro Javu si můžete prohlédnout na adrese [zde](https://reference.aspose.com/pdf/java/) pro podrobné informace a ukázky kódu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

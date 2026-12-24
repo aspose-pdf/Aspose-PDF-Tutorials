@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Panduan untuk Menghapus Hyperlink dari PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -202,11 +195,3 @@ A5: Periksa kembali bahwa anotasi diidentifikasi dan dihapus dengan benar sebelu
 - **Uji Coba Gratis:** [Memulai](https://releases.aspose.com/pdf/net/)
 - **Lisensi Sementara:** [Dapatkan Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Ajukan Pertanyaan](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Δημιουργία εγγράφου PDF C# – Προσθήκη αρί�
 url: /el/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου PDF C# – Προσθήκη Αρίθμησης Bates
 
 Έχετε χρειαστεί ποτέ να **create PDF document C#** και στη συνέχεια να επισημάνετε κάθε σελίδα με ένα μοναδικό αναγνωριστικό για νομικούς ή αρχειοθετητικούς σκοπούς; Δεν είστε οι μόνοι—γραφεία δικηγόρων, δικαστήρια και ακόμη και μεγάλες εταιρείες ρωτούν συνεχώς: «Πώς μπορώ να προσθέσω αριθμούς Bates στα PDF μου αυτόματα;» Το καλό νέο είναι ότι με λίγες γραμμές κώδικα μπορείτε να δημιουργήσετε ένα PDF, να διασκορπίσετε αριθμούς Bates σε κάθε σελίδα και να αποθηκεύσετε το αποτέλεσμα χωρίς ποτέ να ανοίξετε έναν επεξεργαστή.
@@ -187,8 +183,3 @@ class Program
 Καλή προγραμματιστική, και ας είναι τα PDF σας πάντα τέλεια αριθμημένα! 
 
 ![Screenshot of a PDF viewer showing create pdf document c# with Bates numbers applied](image-placeholder.png "create pdf document c# with Bates numbers")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

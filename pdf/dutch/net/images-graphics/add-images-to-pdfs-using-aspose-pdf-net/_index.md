@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeeldingen toevoegen aan PDF's met Aspose.PDF voor .NET
 
 ## Invoering
@@ -171,11 +164,3 @@ Klaar om deze oplossing te implementeren? Duik in de [Aspose.PDF-documentatie](h
 - [Gratis proefversie downloaden](https://releases.aspose.com/pdf/net/)
 - [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforums](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

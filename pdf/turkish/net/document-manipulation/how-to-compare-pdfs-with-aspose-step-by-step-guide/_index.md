@@ -24,10 +24,6 @@ title: Aspose ile PDF'leri karşılaştırma – adım adım rehber
 url: /tr/net/document-manipulation/how-to-compare-pdfs-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'leri Aspose ile nasıl karşılaştırılır – Tam C# Kılavuzu
 
 Hiç **pdf'leri nasıl karşılaştıracağınızı** manuel olarak sayfa çevirmeden merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede—hukuki belge incelemesi, QA testleri veya sözleşmeler için sürüm kontrolü—güvenilir bir görsel fark bulucuya ihtiyaç duyarsınız; en ufak değişikliği bile tespit eder. İyi haber? Aspose.Pdf’in `GraphicalPdfComparer`ı bu işi halleder ve sadece birkaç satır kodla **pdf farkını kaydedebilirsiniz**.
@@ -185,8 +181,3 @@ Tarama yapılmış PDF’ler ya da büyük dosyalar gibi kenar durumlarıyla kar
 ---
 
 *Bu çözümü üretime geçirmek için hazır mısınız? En yeni Aspose.Pdf NuGet paketini alın, kodu projenize ekleyin ve PDF karşılaştırmanızı bugün otomatikleştirmeye başlayın.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

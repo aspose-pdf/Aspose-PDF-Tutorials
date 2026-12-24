@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen verschiedener Kopfzeilen in einer PDF-Datei mit Java
-
 
 ## Einführung in das Hinzufügen verschiedener Kopfzeilen in einer PDF-Datei mit Java
 
@@ -118,11 +111,3 @@ Ja, Aspose.PDF für Java erfordert eine gültige Lizenz für die Nutzung in eine
 ### Wo finde ich weitere Beispiele und Dokumentation für Aspose.PDF für Java?
 
 Sie können die umfassende Dokumentation und Beispiele unter folgender Adresse einsehen: [Aspose.PDF für Java-API-Referenzen](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

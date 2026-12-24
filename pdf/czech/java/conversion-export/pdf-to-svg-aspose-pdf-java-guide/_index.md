@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Průvodce převodem PDF do SVG pomocí Aspose.PDF pro Javu
 
 V dnešní digitální době je efektivní převod dokumentů do různých formátů klíčový pro vývojáře a firmy. Tento tutoriál vás provede transformací PDF souborů do škálovatelné vektorové grafiky (SVG) pomocí... **Aspose.PDF pro Javu**, čímž se zvyšuje výkon i škálovatelnost vašich aplikací.
@@ -133,11 +128,3 @@ Prozkoumejte další funkce, které Aspose.PDF nabízí, jako je extrakce textu 
 - **Bezplatná zkušební verze:** [Začněte s bezplatnou zkušební verzí](https://releases.aspose.com/pdf/java/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Podpora PDF Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

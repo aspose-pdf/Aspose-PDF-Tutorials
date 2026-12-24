@@ -30,10 +30,6 @@ title: C# と Aspose.Pdf を使用して PDF に矩形を追加する方法
 url: /ja/net/images-graphics/how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.Pdf で PDF に長方形を追加する方法
 
 C# アプリケーションで **PDF に長方形を追加** したい場合、このガイドでは正確な手順を示します。PDF ドキュメントを読み込み、最初のページにアクセスし、長方形シェイプを作成して、変更をディスクに書き戻します。ソリューションは Aspose.Pdf .NET 2024‑R2 で動作し、外部ツールは不要です。
@@ -208,9 +204,3 @@ C# で **PDF に長方形を追加** する方法を、PDF を読み込むとこ
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

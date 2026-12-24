@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF مع صورة مُعلَّمة في Java
-
 
 ## مقدمة لإنشاء ملف PDF مع صورة مُعلَّمة في Java باستخدام Aspose.PDF لـ Java
 
@@ -103,11 +96,3 @@ Aspose.PDF لجافا هي مكتبة تجارية، وتأتي بنسخة تج�
 ### أين يمكنني العثور على مزيد من الوثائق الخاصة بـ Aspose.PDF لـ Java؟
 
 يمكنك العثور على وثائق شاملة لـ Aspose.PDF لـ Java على [موقع توثيق Aspose](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

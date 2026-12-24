@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendu des symboles remplaçables dans un fichier PDF
 
 ## Introduction
@@ -185,11 +179,3 @@ Aspose.PDF prend principalement en charge les langages .NET, notamment C#, VB.NE
 
 ### Où puis-je trouver plus de documentation sur Aspose.PDF ?
 Vous trouverez une documentation détaillée sur le [Site Web d'Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

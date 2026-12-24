@@ -54,10 +54,6 @@ title: C#でAspose.Pdf.AIを使用して要約PDFを作成する方法
 url: /ja/net/programming-with-text/how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Aspose.Pdf.AI を使用して要約 PDF を作成する方法
 
 自動で **create summary PDF** ファイルを作成する必要がある場合、このチュートリアルで正確な手順を示します。Aspose.Pdf.AI を使用すると、**summarize PDF** ドキュメントを行い、プレーンテキストの要約を取得し、最も重要な情報だけを含む新しい PDF を生成できます。
@@ -277,8 +273,3 @@ class Program
 
 - [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [How to Create a PDF Portfolio Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

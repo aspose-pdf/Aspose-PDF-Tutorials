@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java के साथ PDF एनोटेशन हैंडलिंग में महारत हासिल करना: एक व्यापक गाइड
 
 ## परिचय
@@ -181,11 +176,3 @@ public class PDFHandler {
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 जावा में Aspose.PDF के साथ पीडीएफ हेरफेर में महारत हासिल करने के लिए अपनी यात्रा शुरू करें और अपने दस्तावेज़ प्रबंधन समाधान की पूरी क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

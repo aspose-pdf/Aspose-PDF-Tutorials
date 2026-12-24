@@ -67,10 +67,6 @@ title: Πώς να συνοψίσετε PDF με το Aspose.Pdf.AI – πλήρ
 url: /el/net/text-operations/how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να συνοψίσετε PDF με Aspose.Pdf.AI – πλήρης οδηγός
 
 Αν χρειάζεστε **πώς να συνοψίσετε PDF** σε μια εφαρμογή .NET, αυτό το tutorial σας δείχνει μια έτοιμη προς εκτέλεση λύση. Θα δείτε πώς να μετατρέψετε ένα PDF σε σύνοψη, να δημιουργήσετε αρχεία σύνοψης PDF και να εξάγετε σύνοψη από PDF χρησιμοποιώντας το Aspose.Pdf.AI και την υπηρεσία OpenAI.
@@ -267,8 +263,3 @@ var options = OpenAISummaryCopilotOptions.Create()
 - [Πώς να εξάγετε ιδιότητες σελίδας PDF χρησιμοποιώντας Aspose.PDF .NET: Οδηγός βήμα προς βήμα](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
 - [Πώς να εξάγετε εικόνες από PDFs χρησιμοποιώντας Aspose.PDF for .NET: Οδηγός βήμα προς βήμα](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
 - [Πώς να εξάγετε υπερσυνδέσμους από PDFs χρησιμοποιώντας Aspose.PDF for .NET: Οδηγός βήμα προς βήμα](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

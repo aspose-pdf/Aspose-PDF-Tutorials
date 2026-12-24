@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как заменить первое вхождение текста в PDF-файле с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -172,12 +165,3 @@ A: Проверьте критерии поиска, убедитесь, что 
 - **Форум поддержки**: [Задавайте вопросы здесь](https://forum.aspose.com/c/pdf/10)
 
 Отправьтесь в путешествие по миру манипуляций с PDF-файлами с помощью Aspose.PDF для .NET и оптимизируйте обработку документов в своих приложениях!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

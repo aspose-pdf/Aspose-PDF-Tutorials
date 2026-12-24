@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF में महारत हासिल करना: PDF फॉर्म को कुशलतापूर्वक कैसे भरें और बाँधें
 
 ## परिचय
@@ -190,11 +183,3 @@ pdfForm.Save(dataDir + "/BoundForm_out.pdf");
 - **सहयता मंच**: [Aspose PDF समर्थन](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF के साथ अपनी यात्रा शुरू करें, और अपने अनुप्रयोगों में PDF को संभालने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

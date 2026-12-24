@@ -43,23 +43,11 @@ og_description: 只需數分鐘，即可透過 AES‑256 加密同時加入使�
 og_image_alt: 指南說明如何在 Aspose.PDF for .NET 中使用 AES‑256 以使用者與擁有者密碼加密 PDF
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF for .NET 以使用者與擁有者密碼加密 PDF
 本教學逐步說明如何使用 Aspose.PDF 載入既有 PDF、套用權限限制，並透過使用 AES‑256 演算法以使用者（客戶）密碼與擁有者（管理員）密碼加密文件，最後儲存受保護的檔案。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-security-and-signatures/encrypt-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -97,12 +85,3 @@ A: 使用者密碼（`clientPwd`）是開啟 PDF 所必需的，並會依照設�
 
 **Q: 如果我將客戶密碼與管理員密碼設定為相同的字串，會發生什麼情況？**  
 A: PDF 仍會被加密，但使用者與擁有者的權限區別將不復存在；任何知道此單一密碼的人皆可取得完整存取權，實質上使權限設定失去意義。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot kinderelementen van structuurelementen in PDF met behulp van Java
-
 
 ## Inleiding tot toegang tot kinderelementen van structuurelementen in PDF met behulp van Java
 
@@ -125,11 +118,3 @@ U kunt de verwerking van PDF-documenten in Java automatiseren met behulp van bib
 ### Waar kan ik meer voorbeelden en bronnen vinden voor het werken met Aspose.PDF voor Java?
 
 Voor aanvullende voorbeelden, documentatie en bronnen over het gebruik van Aspose.PDF voor Java, bezoek de [Aspose.PDF voor Java-documentatie](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

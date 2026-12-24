@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF テキストにツールヒントを追加する方法
 
 ## 導入
@@ -186,11 +179,3 @@ PDF を最適化すると、スムーズなユーザー インタラクション
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 これらの機能を PDF アプリケーションに統合し、Aspose.PDF for .NET を使用してユーザー エクスペリエンスを強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

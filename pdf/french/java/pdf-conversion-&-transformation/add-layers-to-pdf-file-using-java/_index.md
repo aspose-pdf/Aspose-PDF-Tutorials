@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des calques à un fichier PDF à l'aide de Java
 
 Dans ce guide étape par étape, nous allons découvrir comment ajouter des calques à un fichier PDF en Java grâce à la bibliothèque Aspose.PDF pour Java. Les calques, également appelés groupes de contenu optionnels (GCO), permettent d'organiser le contenu d'un document PDF et d'en contrôler la visibilité. Cela peut s'avérer particulièrement utile pour créer des PDF interactifs ou proposer différentes vues d'un même document.
@@ -116,13 +110,4 @@ Vous pouvez appliquer différentes propriétés à chaque calque en accédant à
 ### Où puis-je trouver plus de documentation et d'exemples pour Aspose.PDF pour Java ?
 Vous pouvez trouver une documentation complète et des exemples de code pour Aspose.PDF pour Java sur le site Web d'Aspose : [Documentation Aspose.PDF pour Java](https://reference.aspose.com/pdf/java/).
 
-
 Dans ce guide complet, nous avons abordé le processus d'ajout de calques à un fichier PDF en Java avec Aspose.PDF pour Java. Vous avez appris à configurer votre environnement de développement, à intégrer la bibliothèque, à créer un document PDF, à ajouter des calques, à les organiser et à enregistrer le PDF modifié. Nous espérons que ce tutoriel vous aura été utile pour la manipulation de vos PDF. Pour toute question, veuillez consulter la FAQ ou la documentation d'Aspose.PDF pour Java pour plus de détails.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

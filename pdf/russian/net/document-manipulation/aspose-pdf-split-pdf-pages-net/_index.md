@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Разделение страниц PDF на отдельные файлы с помощью Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -144,11 +137,3 @@ foreach (Page pdfPage in pdfDocument.Pages)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Благодаря этим ресурсам вы будете полностью готовы к дальнейшему изучению и внедрению надежных функций Aspose.PDF в свои проекты.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo trường PDF ComboBox bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện dành cho nhà phát triển
 
 ## Giới thiệu
@@ -167,11 +160,3 @@ Sẵn sàng nâng cao kỹ năng của bạn lên một tầm cao mới? Hãy t�
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí để kiểm tra khả năng của Aspose.PDF
 - **Giấy phép tạm thời**: Có được quyền truy cập mở rộng mà không có giới hạn
 - **Ủng hộ**: Nhận trợ giúp và thảo luận các vấn đề trong diễn đàn cộng đồng
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

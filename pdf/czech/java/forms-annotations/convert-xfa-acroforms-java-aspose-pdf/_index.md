@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod XFA do AcroForms v Javě pomocí Aspose.PDF
 ## Zavedení
 Máte potíže s PDF formuláři používajícími architekturu XML Forms Architecture (XFA), které neodpovídají vašim potřebám? Jejich převod do univerzálně kompatibilnějších AcroFormů může zefektivnit vaše pracovní postupy. Tato komplexní příručka vám ukáže, jak převést formulář XFA na standardní AcroForm v Javě pomocí Aspose.PDF.
@@ -111,11 +106,3 @@ Dodržováním tohoto návodu jste se naučili, jak převádět formuláře XFA 
 - **Nákup**: [Koupit licenci Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence**: [Začněte s Aspose](https://releases.aspose.com/pdf/java/), [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora PDF Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

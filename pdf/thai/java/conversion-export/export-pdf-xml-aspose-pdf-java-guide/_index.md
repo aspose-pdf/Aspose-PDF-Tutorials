@@ -72,11 +72,6 @@ url: /th/java/conversion-export/export-pdf-xml-aspose-pdf-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ส่งออก PDF เป็น XML ด้วย Aspose.PDF for Java: คู่มือฉบับสมบูรณ์
 
 ## บทนำ
@@ -285,11 +280,3 @@ A: รุ่นทดลองจำกัดจำนวนหน้า (โด
 - [วิธีแปลง PDF เป็น XML ด้วย Aspose.PDF for Java: คู่มือขั้นตอน](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [ส่งออกบุ๊กมาร์ค PDF เป็น XML ด้วย Aspose.PDF for Java: คู่มือครบถ้วน](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [บทแนะนำการแปลงและส่งออก PDF ด้วย Aspose.PDF Java](/pdf/java/conversion-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

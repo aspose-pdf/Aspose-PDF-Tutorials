@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat záhlaví obrázku do PDF pomocí Aspose.PDF pro .NET: Komplexní podrobný návod
 ## Zavedení
 Branding a formátování PDF dokumentů může být náročné, zejména pokud potřebujete na každou stránku přidat obrázkové záhlaví, jako jsou loga společností nebo názvy. Tato příručka vás provede používáním Aspose.PDF pro .NET k efektivnímu přidání obrázkového záhlaví do vašich PDF souborů.
@@ -122,11 +115,3 @@ A5: K dispozici je bezplatná zkušební verze. Zvažte zakoupení licence pro k
 - **Bezplatná zkušební verze:** [Vyzkoušejte Aspose.PDF zdarma](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fóra Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Diviser des pages PDF à partir d'une page spécifique à l'aide de flux .NET avec Aspose.PDF
 
 ## Introduction
@@ -155,12 +148,3 @@ En suivant ce guide, vous avez appris à fractionner des fichiers PDF à partir 
 - **Essai gratuit**: Commencez par un essai gratuit pour tester toutes les fonctionnalités : [Télécharger la version d'essai gratuite](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**: Demander un permis temporaire [ici](https://purchase.aspose.com/temporary-license/)
 - **Soutien**Besoin d'aide ? Consultez le forum d'assistance Aspose à l'adresse [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

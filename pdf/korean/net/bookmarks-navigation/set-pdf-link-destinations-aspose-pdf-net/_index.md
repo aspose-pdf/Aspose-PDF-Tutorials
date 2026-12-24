@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 링크 대상을 설정하는 방법
 
 ## 소개
@@ -179,11 +172,3 @@ PDF 링크 대상을 설정하는 실제 응용 프로그램은 다음과 같습
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET에 대한 이해와 역량을 키우는 데 도움이 되는 다음 자료를 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić tekst z określonego obszaru w plikach PDF za pomocą Aspose.PDF dla .NET
 
 Wyodrębnianie tekstu z wyznaczonych obszarów w plikach PDF może być skomplikowane, ale jest kluczowe dla zadań takich jak wyodrębnianie danych i analiza treści. Ten samouczek przeprowadzi Cię przez używanie Aspose.PDF dla .NET do wyodrębniania tekstu z określonych obszarów na stronie.
@@ -149,12 +142,3 @@ Aby uzyskać dalsze informacje i zasoby, zobacz:
 - [Bezpłatna wersja próbna](https://releases.aspose.com/pdf/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro vodoznaky a pozadí v PDF pro Aspose.PDF v Javě
 
 Zvládněte branding a ochranu dokumentů s našimi tutoriály o vodoznakech a pozadích Aspose.PDF pro vývojáře v Javě. Tyto praktické průvodce ukazují, jak přidávat textové a obrazové vodoznaky, implementovat vlastní pozadí, aplikovat prvky dekorace stránek a ovládat průhlednost a umístění. Každý tutoriál obsahuje funkční příklady kódu Java, které ukazují, jak vylepšit vaše dokumenty PDF profesionálně vypadajícími vodoznaky a pozadími, které označují stav dokumentu, vlastnictví nebo důvěrnost a zároveň zachovávají čitelnost.
@@ -29,11 +24,3 @@ Naučte se, jak snadno přidat razítka stránek do dokumentů PDF pomocí Aspos
 - [Stáhnout Aspose.PDF pro Javu](https://releases.aspose.com/pdf/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

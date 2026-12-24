@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des sauts de page aux documents PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -200,12 +193,3 @@ Pour une exploration plus approfondie, envisagez d'approfondir la gamme complèt
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 Grâce à ce guide complet, vous êtes prêt à améliorer vos capacités de traitement PDF avec Aspose.PDF pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

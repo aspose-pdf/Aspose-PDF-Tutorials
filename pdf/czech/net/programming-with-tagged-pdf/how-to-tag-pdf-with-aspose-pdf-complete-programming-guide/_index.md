@@ -59,10 +59,6 @@ title: Jak označovat PDF pomocí Aspose.Pdf – Kompletní programovací průvo
 url: /cs/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak označit PDF pomocí Aspose.Pdf – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli **jak označit PDF**, aby jej čtečky obrazovky mohly číst jako nativní dokument? Nejste v tom sami. Přístupnost už není jen pěkný doplněk; je nezbytností pro moderní aplikace a nejrychlejší cesta k tomu je **programově přidat značky do PDF**. V tomto tutoriálu projdeme přesné kroky k **vytvoření přístupných PDF** souborů a **uložení přístupného PDF** výstupu pomocí výkonné knihovny Aspose.Pdf pro .NET.
@@ -261,8 +257,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Tag PDF with Aspose.PDF for Java - Accessible PDFs](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
 - [How to Tag PDF in Java using Aspose.PDF: A Complete Guide for Accessibility and Structuring](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
 - [How to Create Accessible PDFs with Images Using Aspose.PDF for Java](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

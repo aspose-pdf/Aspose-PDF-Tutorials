@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zřetězit a vložit prázdné stránky do PDF pomocí .NET a Aspose.PDF
 
 ## Zavedení
@@ -177,11 +170,3 @@ Doporučujeme vám implementovat toto řešení do vašich projektů a zjistit, 
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Tento tutoriál by vám měl poskytnout znalosti pro efektivní implementaci zřetězení PDF a vkládání prázdných stránek pomocí Aspose.PDF pro .NET. Prozkoumejte další funkce, přizpůsobte si pracovní postupy a vylepšete své možnosti zpracování dokumentů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar filer från lösenordsskyddade ZIP-arkiv i Aspose.PDF för .NET
 
 ## Introduktion
@@ -189,11 +182,3 @@ Utforska ytterligare funktioner i Aspose.PDF genom att fördjupa dig i dess omfa
 - **Gratis provperiod**: [Starta din gratis provperiod](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

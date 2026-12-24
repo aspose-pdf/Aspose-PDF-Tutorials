@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat datum a časové razítko do souboru PDF
 
 ## Zavedení
@@ -192,11 +186,3 @@ Můžete použít libovolné C# IDE nebo textový editor, ale pro spuštění a 
 
 ### Kde najdu další příklady použití Aspose.PDF?
 Další příklady a návody si můžete prohlédnout v [Dokumentace Aspose.PDF](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

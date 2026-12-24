@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल से छवियाँ निकालें
 
 ## परिचय
@@ -135,11 +129,3 @@ pdfDocument.Save(dataDir);
 
 ### मैं .NET के लिए Aspose.PDF कैसे स्थापित कर सकता हूँ?
 आप इसे यहाँ से डाउनलोड कर सकते हैं [.NET के लिए Aspose.PDF पृष्ठ](https://releases.aspose.com/pdf/net/) या इसे विजुअल स्टूडियो में NuGet का उपयोग करके स्थापित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

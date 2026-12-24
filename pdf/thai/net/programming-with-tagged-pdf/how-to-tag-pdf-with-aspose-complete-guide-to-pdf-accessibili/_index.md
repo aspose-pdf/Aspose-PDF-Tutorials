@@ -23,10 +23,6 @@ title: วิธีทำแท็ก PDF ด้วย Aspose – คู่ม�
 url: /th/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการทำ Tag PDF ด้วย Aspose – คู่มือฉบับสมบูรณ์สำหรับ PDF Accessibility Tags
 
 เคยสงสัย **วิธีทำ Tag PDF** เพื่อให้โปรแกรมอ่านหน้าจออ่านได้เหมือนหนังสือหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องทำให้ PDF เข้าถึงได้แต่ไม่รู้ว่า API ใดสร้างโครงสร้างเชิงตรรกะจริง ๆ ในบทเรียนนี้เราจะเดินผ่านตัวอย่างเชิงปฏิบัติแบบครบวงจรที่แสดงให้คุณเห็นอย่างชัดเจนว่า如何ใช้ Aspose ทำ Tag PDF, ตั้งค่าลำดับขององค์ประกอบ, และเพิ่มองค์ประกอบหัวข้อ PDF. เมื่อจบคุณจะมีเอกสารที่ทำ Tag ครบถ้วนพร้อมตรวจสอบความสอดคล้องแล้ว
@@ -245,8 +241,3 @@ namespace AsposeTagPdfDemo
 ![วิธีทำ tag pdf ตัวอย่าง](/images/how-to-tag-pdf.png "ภาพหน้าจอแสดงโครงร่าง PDF ที่ทำ Tag – วิธีทำ tag pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

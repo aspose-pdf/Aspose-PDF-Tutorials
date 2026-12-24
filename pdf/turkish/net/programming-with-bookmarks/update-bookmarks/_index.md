@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Yer İşaretlerini Güncelle
 
 ## giriiş
@@ -127,11 +121,3 @@ Yeni yer imleri eklemek için yeni bir örnek oluşturabilirsiniz `OutlineItemCo
 
 ### Aspose.PDF for .NET'i kullanmak için lisansa ihtiyacım var mı?  
 Evet, üretim kullanımı için bir lisansa ihtiyacınız olacak. Ancak, bir lisans alabilirsiniz. [geçici lisans](https://purchase.aspose.com/temporary-license/) geliştirme amaçlı veya kullanım amaçlı [ücretsiz deneme](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 控制 PDF 文件中矩形的 Z 轴顺序
 
 ## 介绍
@@ -147,11 +141,3 @@ Z 顺序是指视觉元素的堆叠顺序。Z 顺序较高的元素显示在 Z �
 
 ### 我可以获得 Aspose.PDF 的临时许可证吗？
 当然！你可以申请临时驾照 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

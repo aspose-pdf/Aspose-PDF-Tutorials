@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat veškerý text v souboru PDF
 
 ## Zavedení
@@ -147,11 +141,3 @@ Podporu a diskuze v komunitě najdete na [Fórum Aspose](https://forum.aspose.co
 
 ### Do jakých formátů mohu uložit extrahovaný text?
 Text můžete ukládat do různých formátů, jako např. `.txt`, `.docx`, nebo dokonce přímo do databáze.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

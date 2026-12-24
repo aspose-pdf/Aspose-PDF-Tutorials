@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak usunąć określone adnotacje w pliku PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -149,11 +142,3 @@ Gotowy na głębsze zanurzenie? Wdróż te techniki w swoim kolejnym projekcie j
 - **Zakup**:Kup licencję na [Strona zakupu Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna i licencja tymczasowa**: Wypróbuj Aspose.PDF za pomocą wersji próbnych lub poproś o licencje tymczasowe.
 - **Wsparcie**:Dołącz do społeczności i uzyskaj pomoc w [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

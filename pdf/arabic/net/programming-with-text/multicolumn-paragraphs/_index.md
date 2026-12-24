@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فقرات متعددة الأعمدة في ملف PDF
 
 ## مقدمة
@@ -174,11 +168,3 @@ Aspose.PDF هي مكتبة قوية تسمح للمطورين بالعمل مع 
 
 ### هل هناك نسخة تجريبية متاحة لـ Aspose؟  
 نعم، يمكنك تنزيل نسخة تجريبية مجانية [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,23 +60,11 @@ og_description: احمِ ملف PDF الخاص بك باستخدام AES‑256 �
 og_image_alt: لقطة شاشة تُظهر كود Aspose.Pdf for .NET الذي يشفر ملف PDF ويقيده بملء النماذج فقط
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشفير PDF للسماح بملء النماذج فقط باستخدام Aspose.Pdf
 في هذا البرنامج التعليمي ستتعلم كيفية فتح ملف PDF موجود باستخدام Aspose.Pdf for .NET، وتطبيق تشفير AES‑256، وتعيين كلمات مرور المشاهد والمالك، وتقييد أذونات المستند بحيث يمكن للمستلمين فقط ملء حقول النماذج. هذا الأسلوب مفيد عندما تحتاج إلى حماية المحتوى مع السماح للمستخدمين بملء النماذج التفاعلية. يوضح الكود كل خطوة ويحفظ ملف PDF المؤمّن جاهزًا للتوزيع.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -114,12 +102,3 @@ A: نعم. المعامل الأول هو كلمة مرور المستخدم (ا
 
 **Q: ماذا يحدث إذا كان ملف PDF المصدر محميًا بالفعل بكلمة مرور؟**  
 A: ستطلق Aspose.Pdf استثناءً عند محاولة فتح ملف مشفر بالفعل؛ يجب أولاً فتحه باستخدام كلمة المرور الحالية، وإزالة أو تعديل الحماية، ثم تطبيق إعدادات التشفير الجديدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

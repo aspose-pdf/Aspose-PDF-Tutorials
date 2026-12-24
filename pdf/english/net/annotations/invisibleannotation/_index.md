@@ -7,12 +7,6 @@ weight: 100
 url: /net/annotations/invisibleannotation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Invisible Annotation In PDF File
 
 ## Introduction
@@ -124,11 +118,3 @@ Simply repeat the annotation creation process for each annotation you want to ad
 
 ### What if my PDF document has multiple pages?  
 You can specify the page number when creating the annotation by changing the `doc.Pages[1]` to the desired page index.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

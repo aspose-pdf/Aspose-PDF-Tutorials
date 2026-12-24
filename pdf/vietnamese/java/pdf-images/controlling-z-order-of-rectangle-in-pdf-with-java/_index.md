@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm soát thứ tự Z của hình chữ nhật trong PDF bằng Java
-
 
 ## Giới thiệu
 
@@ -111,11 +104,3 @@ Có, Aspose.PDF for Java rất linh hoạt và có thể được sử dụng ch
 ### Tôi có thể tìm thêm ví dụ và tài liệu về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể khám phá tài liệu chi tiết và nhiều ví dụ mã hơn trên [Tài liệu Aspose.PDF cho Java](https://reference.aspose.com/pdf/java/) trang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

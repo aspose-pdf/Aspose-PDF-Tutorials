@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir PDF RGB a escala de grises con Aspose.PDF para Java: guía paso a paso
 
 ## Introducción
@@ -154,11 +149,3 @@ Para obtener más información y herramientas relacionadas con Aspose.PDF:
 - **Apoyo**: [Foros de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Siguiendo esta guía, podrás convertir eficazmente tus archivos PDF de RGB a escala de grises con Aspose.PDF para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

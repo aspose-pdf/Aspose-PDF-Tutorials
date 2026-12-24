@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Извлечение текста из аннотаций штампов в PDF-файлах с помощью Aspose.PDF Java
 
 ## Введение
@@ -169,11 +164,3 @@ doc.close(); // Освободите ресурсы после завершен�
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Удачного программирования и исследования мира обработки PDF-файлов с помощью Aspose.PDF для Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除 PDF 文件中的所有文本
 
 ## 介紹
@@ -148,11 +142,3 @@ Aspose.PDF 主要用於 .NET，但也有適用於 Java、Python 等的版本。
 
 ### 我可以在哪裡購買 Aspose.PDF？
 你可以買 [這裡](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

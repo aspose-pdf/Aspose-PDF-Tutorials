@@ -24,11 +24,6 @@ title: Optimalizált PDF mentése C#-ban – Méret csökkentése és oldalak ti
 url: /hu/net/performance-optimization/save-optimized-pdf-in-c-reduce-size-clean-pages/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimalizált PDF mentése – Teljes C# oktató
 
 Gondolkodtál már azon, hogyan **menthetsz el optimalizált PDF‑et** anélkül, hogy órákat töltenél a beállítások finomhangolásával? Nem vagy egyedül. Sok fejlesztő szembesül azzal, hogy egy generált PDF több megabájtra nő, vagy hogy a felesleges erőforrások miatt a fájl felduzzad. A jó hír? Néhány sor kóddal megtisztíthatod a PDF‑oldalt, összenyomhatod a fájlt, és egy karcsú, termelés‑kész dokumentumot kapsz.
@@ -215,8 +210,3 @@ Ezeket a lépéseket követve folyamatosan **optimalizálod a PDF méretét**, *
 **Következő lépések**, amiket érdemes felfedezni: mappák kötegelt feldolgozása, az optimalizáló integrálása egy ASP.NET API‑ba, vagy a jelszóvédelem kipróbálása a tömörítés után. Mindegyik téma természetesen kibővíti a most bemutatott koncepciókat – szóval nyugodtan kísérletezz, és oszd meg a tapasztalataidat.
 
 Van kérdésed, vagy egy makacs PDF, ami nem akar zsugorodni? Írj egy kommentet alul, és együtt megoldjuk. Boldog kódolást, és élvezd a karcsúbb PDF‑eket!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

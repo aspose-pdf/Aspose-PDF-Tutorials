@@ -7,14 +7,7 @@ weight: 11
 url: /java/pdf-annotations/remove-annotations-pdf-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Annotations from PDF Pages
-
 
 ## Introduction to Aspose.PDF for Java
 
@@ -36,7 +29,6 @@ Document pdfDocument = new Document("example.pdf");
 ```
 
 Replace `"example.pdf"` with the path to your PDF file.
-
 
 ## Identifying and Accessing Annotations
 
@@ -95,11 +87,3 @@ Yes, Aspose.PDF for Java supports working with encrypted PDFs and provides encry
 ### Where can I find more examples and documentation for Aspose.PDF for Java?
 
 You can explore detailed documentation and examples on the Aspose.PDF for Java documentation page: [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

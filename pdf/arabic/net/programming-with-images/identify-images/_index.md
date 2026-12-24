@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد الصور في ملف PDF
 
 ## مقدمة
@@ -155,11 +149,3 @@ Console.WriteLine("Total RGB Images: " + rgd);
 
 ### هل يمكنني استخدام Aspose.PDF لاستخراج الصور وتحويلها إلى تنسيق آخر؟  
 نعم، يمكنك استخراج الصور وحفظها بتنسيقات مختلفة مثل PNG وJPEG وما إلى ذلك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

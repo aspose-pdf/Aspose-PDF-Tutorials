@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra skapande av tillgängliga PDF-filer med Aspose.PDF .NET: Skapa taggade PDF-filer med formaterade tabeller
 
 ## Introduktion
@@ -156,11 +149,3 @@ Du har nu bemästrat hur man skapar tillgängliga taggade PDF-dokument med Aspos
 
 ## Nyckelordsrekommendationer:
 ["Tillgänglig taggad PDF", "Aspose.PDF .NET", "Formulerade tabeller i PDF", "PDF/UA-efterlevnad", "Skapande av strukturerad PDF"]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

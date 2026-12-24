@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memutar Teks Menggunakan Fragmen Teks Dalam File PDF
 
 ## Perkenalan
@@ -175,11 +169,3 @@ Tidak, Anda dapat menambahkan fragmen teks sebanyak yang diperlukan. Pastikan sa
 
 ### Bisakah saya memodifikasi fragmen teks setelah menambahkannya?
 Ya, setelah fragmen teks ditambahkan, Anda masih dapat memperbarui propertinya atau menghapusnya dari halaman.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

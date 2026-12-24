@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Sayfa Boyutlarını Alın
 
 ## giriiş
@@ -104,7 +98,6 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 Şimdi, sayfa boyutları yeni yönelime göre güncellenecek. Telefonunuzda bir fotoğrafı döndürmek gibi - aniden genişlik yükseklik olur ve tam tersi.
 
-
 ## Çözüm
 
 Tebrikler! Aspose.PDF for .NET kullanarak bir PDF sayfasının boyutlarını nasıl alacağınızı ve değiştireceğinizi başarıyla öğrendiniz. Artık bir PDF yükleyebilmeli, sayfa boyutlarını kontrol edebilmeli ve gerekirse sayfayı döndürebilmelisiniz.
@@ -127,11 +120,3 @@ Sayfa boyutları yalnızca tuvalin boyutunu değiştirir, içeriği değiştirme
 
 ### Aspose.PDF for .NET hakkında daha fazla bilgiyi nerede bulabilirim?
 Ziyaret edebilirsiniz [belgeler burada](https://reference.aspose.com/pdf/net/) Daha detaylı bilgi ve gelişmiş kullanım örnekleri için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć pliki PDF z wciętym tekstem w .NET przy użyciu Aspose.PDF
 
 ## Wstęp
@@ -179,11 +172,3 @@ Teraz wiesz, jak tworzyć pliki PDF z wciętymi liniami tekstu za pomocą Aspose
 - **Wsparcie:** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Teraz możesz z łatwością tworzyć pliki PDF z wciętym tekstem. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

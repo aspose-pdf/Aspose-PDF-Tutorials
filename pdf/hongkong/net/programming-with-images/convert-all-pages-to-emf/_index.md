@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將所有頁面轉換為 EMF
 
 ## 介紹
@@ -158,11 +152,3 @@ EMF（增強型圖元檔案）是一種基於向量的圖像格式，可以縮�
 
 ### 我可以將受密碼保護的 PDF 轉換為 EMF 嗎？
 是的，但是您需要在載入文件時先提供密碼來解鎖 PDF。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

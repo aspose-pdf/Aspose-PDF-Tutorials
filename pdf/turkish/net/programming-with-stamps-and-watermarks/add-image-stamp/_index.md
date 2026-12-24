@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasına Resim Damgası Ekle
 
 ## giriiş
@@ -141,11 +135,3 @@ Ayarlayabilirsiniz `Rotate` mülkiyeti `ImageStamp` nesneyi istenilen açıda d�
 
 ### Aspose.PDF hakkında daha fazla dokümanı nerede bulabilirim?  
 Tam API referansını ve belgelerini inceleyebilirsiniz [Burada](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Gambar dari File PDF menggunakan Java
-
 
 Dalam panduan langkah demi langkah ini, kita akan menjelajahi cara menghapus gambar dari berkas PDF menggunakan bahasa pemrograman Java dengan bantuan Aspose.PDF untuk Java. Aspose.PDF adalah pustaka canggih yang memungkinkan pengembang untuk bekerja dengan berkas PDF secara terprogram, menjadikannya pilihan ideal untuk tugas ini.
 
@@ -162,11 +155,3 @@ Tentu saja! Anda dapat mengotomatiskan proses penghapusan gambar menggunakan Jav
 ### Apakah ada batasan dalam menghapus gambar dengan Aspose.PDF untuk Java?
 
 Meskipun Aspose.PDF untuk Java merupakan alat yang hebat untuk bekerja dengan PDF, penting untuk menyadari keterbatasan yang mungkin ada. Beberapa file PDF yang rumit dengan gambar yang dienkripsi atau dikompresi dapat menimbulkan tantangan untuk penghapusan gambar. Pastikan untuk memeriksa dokumentasi dan berkonsultasi dengan dukungan Aspose untuk kasus tertentu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

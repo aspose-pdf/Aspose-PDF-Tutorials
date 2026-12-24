@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mã hóa & Giải mã PDF bằng Aspose.PDF cho .NET: Bảo mật tài liệu của bạn một cách đơn giản
 
 ## Giới thiệu
@@ -169,11 +162,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách mã hóa và 
 - [Dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - [Yêu cầu cấp phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

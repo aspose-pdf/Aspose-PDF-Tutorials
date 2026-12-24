@@ -48,23 +48,11 @@ og_description: Αναστρέψτε γρήγορα τη τρίτη σελίδα
 og_image_alt: Οδηγός που δείχνει κώδικα που περιστρέφει τη τρίτη σελίδα ενός PDF κατά 180 μοίρες χρησιμοποιώντας το Aspose.PDF for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περιστροφή μιας μόνο σελίδας PDF κατά 180 μοίρες με το Aspose.PDF
 Σε αυτό το σεμινάριο θα μάθετε πώς να περιστρέψετε τη τρίτη σελίδα ενός εγγράφου PDF κατά 180 μοίρες χρησιμοποιώντας το Aspose.PDF for .NET. Το παράδειγμα περιγράφει τη φόρτωση ενός PDF, την επιλογή της σελίδας 3, την εφαρμογή της περιστροφής και την αποθήκευση του ενημερωμένου αρχείου. Αυτή η προσέγγιση σας επιτρέπει να αναστρέψετε μια συγκεκριμένη σελίδα χωρίς να αλλάξετε τον προσανατολισμό των υπόλοιπων σελίδων.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pdf-page" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -102,12 +90,3 @@ A: Η περιστροφή εφαρμόζεται μόνο στο ενσωματ
 
 **Q: Τι συμβαίνει με τις σημειώσεις ή τα πεδία φόρμας μετά την περιστροφή της σελίδας;**  
 A: Το SDK επαναϋπολογίζει αυτόματα τις θέσεις των σημειώσεων και των πεδίων φόρμας ώστε να παραμένουν σωστά ευθυγραμμισμένα με τη νέα προσανατολισμό.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

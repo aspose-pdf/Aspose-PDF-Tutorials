@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere intestazioni diverse nel file PDF
 
 ## Introduzione
@@ -149,11 +143,3 @@ Puoi usare `VerticalAlignment.Center` per questo motivo, assicurandosi che sia p
 
 ### Dove posso trovare maggiori informazioni su Aspose.PDF?  
 Puoi controllare il [documentazione](https://reference.aspose.com/pdf/net/) per guide dettagliate ed esempi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

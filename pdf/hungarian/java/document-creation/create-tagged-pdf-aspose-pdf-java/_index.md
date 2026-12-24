@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Akadálymentesített címkézett PDF-ek létrehozása az Aspose.PDF for Java segítségével: lépésről lépésre útmutató
 
 A hozzáférhető PDF dokumentumok létrehozása elengedhetetlen annak biztosításához, hogy mindenki, beleértve a fogyatékkal élő felhasználókat is, hatékonyan hozzáférhessen a tartalmakhoz. Ez az oktatóanyag végigvezeti Önt egy címkézett PDF dokumentum létrehozásának folyamatán az Aspose.PDF for Java használatával. A következő lépéseket követve megtudhatja, hogyan javíthatja az akadálymentesítést és a PDF fájlok szerkezetét.
@@ -179,11 +174,3 @@ Fedezzen fel további lehetőségeket összetettebb elemek, például listák va
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdjen el akadálymentes PDF-eket készíteni még ma, és növelje dokumentumai elérhetőségét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

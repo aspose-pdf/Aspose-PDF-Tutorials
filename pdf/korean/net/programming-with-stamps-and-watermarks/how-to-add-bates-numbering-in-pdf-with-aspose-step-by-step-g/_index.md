@@ -44,10 +44,6 @@ title: Aspose로 PDF에 베이츠 번호 매기기 추가하는 방법 – 단�
 url: /ko/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용하여 PDF에 Bates 번호 추가하기 – 단계별 가이드
 
 Ever wondered **how to add bates numbering** to a legal document without spending hours in a GUI? You're not the only one. In many law firms, government agencies, and even large enterprises, stamping every page with a unique identifier is a daily chore—yet a single line of C# can make it a piece of cake.
@@ -273,8 +269,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.PDF for .NET를 사용하여 PDF에 페이지 스탬프 추가하기: 완전 가이드](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Aspose.PDF for .NET를 사용하여 PDF에 페이지 번호 스탬프 추가하기 | 워터마크 및 배경](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [Aspose.PDF for .NET를 사용하여 PDF에 페이지 번호 추가 및 사용자 정의하기 | 문서 조작 가이드](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

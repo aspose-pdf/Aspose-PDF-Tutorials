@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar una cadena HTML usando DOM en Java
-
 
 # Introducción
 En este tutorial, exploraremos cómo agregar cadenas HTML a documentos PDF usando la biblioteca Aspose.PDF para Java. Aspose.PDF es una potente herramienta para trabajar con archivos PDF en aplicaciones Java. Agregar contenido HTML a un PDF puede ser útil cuando se desea incluir texto dinámico o formateado. Le guiaremos a través del proceso con ejemplos de código, así que comencemos.
@@ -89,11 +82,3 @@ Si tiene alguna pregunta o necesita más ayuda, no dude en consultar el [Documen
 
 ### ¿Puedo agregar imágenes junto con el contenido HTML en el PDF?
    Sí, puedes incluir imágenes dentro del contenido HTML y Aspose.PDF las mostrará en el documento PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

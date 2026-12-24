@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här ställer du in egenskaper för dubbelsidig utskrift i PDF-filer med Aspose.PDF för .NET
 
 ## Introduktion
@@ -174,11 +167,3 @@ För mer detaljerade exempel och avancerade funktioner, besök [Aspose.PDF-dokum
 - **Stöd:** [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din resa mot att bemästra PDF-manipulationer med Aspose.PDF för .NET och förbättra dina dokumenthanteringsfunktioner idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

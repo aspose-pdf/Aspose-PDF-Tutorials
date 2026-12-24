@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riempi i campi XFA
 
 ## Introduzione
@@ -131,11 +125,3 @@ Assolutamente! Aspose.PDF per .NET può gestire sia i campi XFA che AcroForm.
 
 ### Posso personalizzare dinamicamente i valori dei campi?
 Sì, è possibile impostare i valori dei campi a livello di programmazione in base all'input dell'utente, ai record del database o ad altre fonti dinamiche.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

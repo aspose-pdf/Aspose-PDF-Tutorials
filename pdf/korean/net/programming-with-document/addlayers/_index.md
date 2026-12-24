@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 레이어 추가
 
 ## 소개
@@ -157,11 +151,3 @@ Console.WriteLine("\nLayers added successfully to PDF file.\nFile saved at " + d
 
 ### Aspose.PDF에 대한 지원은 어디에서 찾을 수 있나요?
 Aspose 지원 포럼에서 도움을 요청할 수 있습니다. [여기](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

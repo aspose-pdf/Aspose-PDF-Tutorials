@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή κειμένου από σχολιασμούς σφραγίδας σε PDF χρησιμοποιώντας το Aspose.PDF Java
 
 ## Εισαγωγή
@@ -169,11 +164,3 @@ doc.close(); // Απελευθέρωση πόρων μετά την ολοκλή
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Καλή κωδικοποίηση και εξερευνήστε τον κόσμο της επεξεργασίας PDF με το Aspose.PDF για Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

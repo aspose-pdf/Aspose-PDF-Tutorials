@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργήστε διαδραστικά κουμπιά επιλογής PDF χρησιμοποιώντας το Aspose.PDF για .NET
 ## Φόρμες & Σχολιασμοί
 ### Πώς να δημιουργήσετε και να ρυθμίσετε τα κουμπιά επιλογής σε PDF χρησιμοποιώντας το Aspose.PDF για .NET
@@ -200,11 +193,3 @@ public class FeatureSavePDFDocument
    - Ναι, το Aspose.PDF επιτρέπει λεπτομερείς επιλογές προσαρμογής για περιγράμματα, μεγέθη και διατάξεις.
 4. **Υπάρχει όριο στον αριθμό των πεδίων κουμπιών επιλογής που μπορώ να προσθέσω;**
    - Ενώ υπάρχουν πρακτικοί περιορισμοί με βάση το μέγεθος και την πολυπλοκότητα του εγγράφου, το Aspose.PDF υποστηρίζει εκτεταμένες διαμορφώσεις φόρμας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

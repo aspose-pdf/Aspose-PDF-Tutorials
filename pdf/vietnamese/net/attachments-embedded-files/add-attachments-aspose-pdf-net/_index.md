@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách Thêm Tệp Đính Kèm Vào PDF Sử Dụng Aspose.PDF .NET: Hướng Dẫn Hoàn Chỉnh Cho Nhà Phát Triển
 
 ## Giới thiệu
@@ -160,12 +153,3 @@ A: Truyền dữ liệu trực tuyến thay vì tải toàn bộ tệp vào bộ
 - **Diễn đàn hỗ trợ và cộng đồng**: [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Khám phá Aspose.PDF .NET, nâng cao khả năng xử lý PDF và hợp lý hóa quy trình làm việc tài liệu của bạn ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan mérjük a karakterlánc szélességét az Aspose.PDF for .NET fájlban: Útmutató a betűtípusok és a TextState használatához
 
 ## Bevezetés
@@ -199,11 +192,3 @@ V5: Az Aspose.PDF számos .NET verziót támogat, beleértve a régebbi és az �
 - **Támogatás**: [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Induljon el utazására még ma az Aspose.PDF for .NET segítségével, és forradalmasítsa a PDF-ekben lévő szövegek kezelését.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

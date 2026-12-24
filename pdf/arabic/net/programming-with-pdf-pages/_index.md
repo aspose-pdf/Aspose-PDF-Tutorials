@@ -6,12 +6,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البرمجة باستخدام صفحات PDF
 
 يوفر توثيق "البرمجة باستخدام صفحات PDF" لبرنامج Aspose.PDF لـ .NET دروسًا تعليمية خطوة بخطوة لمساعدتك على إتقان التعامل مع صفحات ملف PDF وإدارتها. ستتعلم كيفية إضافة الصفحات وحذفها واستخراجها وإعادة ترتيبها، بالإضافة إلى كيفية ضبط خصائص الصفحة مثل الحجم والاتجاه والهوامش. سترشدك هذه الدروس التعليمية من خلال أمثلة عملية، وستزودك بالمعرفة اللازمة للعمل بفعالية مع صفحات PDF في تطبيقات .NET.
@@ -19,18 +13,6 @@
 تتضمن الدروس التعليمية تعليمات خطوة بخطوة، وأمثلة برمجية مفصلة، وشروحات واضحة لتسهيل الفهم. سواءً كنت مبتدئًا أو مطورًا خبيرًا، ستساعدك هذه الموارد على إتقان ميزات معالجة صفحات PDF التي يوفرها Aspose.PDF لـ .NET، مما يفتح آفاقًا جديدة لمشاريع تطوير تطبيقاتك.
 
 ## دروس تعليمية
-
-{{< tutorial-card link="./rotate-pdf-page/" title="تدوير صفحة PDF واحدة بزاوية 180 درجة باستخدام Aspose.PDF for .NET" imgSrc="./rotate-pdf-page/images/thumb.png" >}}
-
-{{< tutorial-card link="./split-pdf/" title="تقسيم PDF بعد الصفحة العاشرة باستخدام Aspose.Pdf for .NET" imgSrc="./split-pdf/images/thumb.png" >}}
-
-{{< tutorial-card link="./rotate-pages/" title="تدوير كل صفحة PDF بمقدار 180° باستخدام Aspose.Pdf for .NET" imgSrc="./rotate-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-pages/" title="قارن صفحات PDF صفحة بصفحة باستخدام Aspose.Pdf for .NET" imgSrc="./compare-pdf-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdfs/" title="قارن ملفات PDF ذات أحجام صفحات مختلفة باستخدام Aspose.PDF for .NET" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/" title="كيفية تعديل موارد صفحة PDF باستخدام Aspose.PDF في C#" imgSrc="./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/images/thumb.png" >}}
 
 | العنوان | الوصف |
 | --- | --- | 
@@ -58,12 +40,3 @@
 | [إضافة ترقيم Bates في C# – دليل خطوة بخطوة](./add-bates-numbering-in-c-step-by-step-guide/) دليل خطوة بخطوة لإضافة ترقيم Bates إلى ملفات PDF باستخدام C# و Aspose.PDF لـ .NET. |
 | [تكرار صفحة PDF باستخدام Aspose.Pdf – دليل كامل](./duplicate-pdf-page-with-aspose-pdf-complete-guide/) | دليل خطوة بخطوة لتكرار صفحة في ملف PDF باستخدام Aspose.PDF لـ .NET. |  
 | [إضافة ترقيم Bates إلى PDF باستخدام Aspose – دليل خطوة بخطوة](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | دليل خطوة بخطوة لإضافة ترقيم Bates إلى ملفات PDF باستخدام Aspose.PDF لـ .NET. |  
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

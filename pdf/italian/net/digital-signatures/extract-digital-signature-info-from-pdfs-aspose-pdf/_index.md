@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come estrarre le informazioni sulla firma digitale dai PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -238,11 +231,3 @@ Per maggiori informazioni e supporto:
 - [Forum di supporto della comunità](https://forum.aspose.com/c/pdf/10)
 
 Seguendo questa guida, sarai ora in grado di estrarre e verificare con sicurezza le firme digitali nei documenti PDF utilizzando Aspose.PDF per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

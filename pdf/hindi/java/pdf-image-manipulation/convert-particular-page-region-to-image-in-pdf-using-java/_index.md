@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके किसी विशेष पृष्ठ क्षेत्र को पीडीएफ में छवि में बदलें
-
 
 ## जावा का उपयोग करके किसी विशेष पृष्ठ क्षेत्र को पीडीएफ में छवि में परिवर्तित करने का परिचय
 
@@ -97,11 +90,3 @@ Aspose.PDF for Java में PDF निर्माण, हेरफेर, ट
 ### क्या Java के लिए Aspose.PDF का उपयोग करने के लिए कोई लाइसेंसिंग आवश्यकताएं हैं?
 
 हां, Aspose.PDF for Java एक व्यावसायिक लाइब्रेरी है, और आपको इसे उत्पादन अनुप्रयोगों में उपयोग करने के लिए एक वैध लाइसेंस की आवश्यकता होगी। आप Aspose वेबसाइट से लाइसेंस प्राप्त कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

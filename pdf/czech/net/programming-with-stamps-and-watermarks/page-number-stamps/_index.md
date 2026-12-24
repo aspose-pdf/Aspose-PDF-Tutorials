@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Razítka s čísly stránek v souboru PDF
 
 ## Zavedení
@@ -162,11 +156,3 @@ Kód průvodce automaticky vypočítá celkový počet stránek, což usnadňuje
 
 ### Mohu použít Aspose.PDF v jiných programovacích jazycích?  
 Ačkoli se tato příručka zaměřuje na .NET, Aspose nabízí knihovny pro Javu, Python a další.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

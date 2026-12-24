@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvoření N-up stránek v .NET pomocí Aspose.PDF
 
 ## Zavedení
@@ -183,11 +176,3 @@ Jste připraveni tyto znalosti uvést do praxe? Ponořte se hlouběji prozkoumá
 - Bezplatná zkušební verze: [Začít](https://releases.aspose.com/pdf/net/)
 - Dočasná licence: [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - Podpora: [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

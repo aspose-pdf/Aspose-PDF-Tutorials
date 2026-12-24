@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握PDF中的图像集成：使用Aspose.PDF for Java的分步指南
 
 ## 介绍
@@ -212,11 +207,3 @@ page.getResources().getImages().add(originalImage);
 
 4. **使用 Aspose.PDF 时如何处理异常？**
    - 使用 try-catch 块来管理文件操作期间可能出现的 IOException 或其他异常。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить ссылки и свободные текстовые аннотации в PDF-файл с помощью Aspose.PDF для Java
 
 ## Введение
@@ -200,11 +195,3 @@ document.save(outputDir);
 ## Ресурсы
 - **Документация:** [Справочник по Aspose.PDF для Java](https://reference.aspose.com/pdf/java/)
 - **Скачать:** [Последние релизы](https://releases.aspose.com/PDF/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

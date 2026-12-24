@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn sử dụng Java Aspose.PDF: Mở, tải PDF và truy cập siêu dữ liệu XMP hiệu quả
 ## Giới thiệu
 Bạn có đang gặp khó khăn trong việc quản lý các tệp PDF hiệu quả không? Cho dù là trích xuất thông tin hay sửa đổi siêu dữ liệu, việc xử lý PDF có thể là một nhiệm vụ cồng kềnh nếu không có đúng công cụ. Hãy thử Aspose.PDF cho Java—một thư viện mạnh mẽ giúp đơn giản hóa các tác vụ thao tác PDF bằng các tính năng mạnh mẽ của nó. Trong hướng dẫn này, chúng ta sẽ khám phá cách mở và tải tài liệu PDF, cũng như truy cập siêu dữ liệu XMP bằng Aspose.PDF trong Java.
@@ -136,11 +131,3 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách mở và t�
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/pdf/java/)
 - [Yêu cầu cấp phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

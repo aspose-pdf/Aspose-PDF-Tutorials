@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξαγωγή σελίδων με Aspose.PDF σε .NET
 
 ## Εισαγωγή
@@ -154,12 +147,3 @@ pdfEditor.Extract("path/to/your/input.pdf", pagesToExtract, "path/to/output/extr
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε το ταξίδι σας για να βελτιστοποιήσετε τις ροές εργασίας εγγράφων με το Aspose.PDF για .NET σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

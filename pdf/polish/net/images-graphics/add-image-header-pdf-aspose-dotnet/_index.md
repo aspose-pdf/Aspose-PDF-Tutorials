@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać nagłówek obrazu do plików PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik krok po kroku
 ## Wstęp
 Branding i formatowanie dokumentów PDF może być trudne, szczególnie gdy trzeba dodać nagłówki obrazów, takie jak logo firmy lub tytuły na każdej stronie. Ten przewodnik przeprowadzi Cię przez korzystanie z Aspose.PDF dla .NET, aby skutecznie dodawać nagłówki obrazów do plików PDF.
@@ -122,11 +115,3 @@ A5: Dostępna jest bezpłatna wersja próbna. Rozważ zakup licencji do użytku 
 - **Bezpłatna wersja próbna:** [Wypróbuj Aspose.PDF za darmo](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Fora Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

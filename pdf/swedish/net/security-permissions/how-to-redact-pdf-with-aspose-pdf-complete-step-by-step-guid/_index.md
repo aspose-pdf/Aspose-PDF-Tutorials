@@ -29,10 +29,6 @@ title: Hur du maskerar PDF med Aspose.Pdf – Komplett steg‑för‑steg‑guid
 url: /sv/net/security-permissions/how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man maskerar PDF med Aspose.Pdf – Komplett steg‑för‑steg‑guide
 
 Har du någonsin undrat **hur man maskerar PDF**‑filer utan att svettas? Oavsett om du rensar personliga ID‑nummer från ett kontrakt eller tar bort konfidentiella tabeller innan du delar dem, är behovet av att ta bort känslig PDF‑data en daglig verklighet för många utvecklare.  
@@ -237,8 +233,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Remove PDF Annotations Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
 - [How to Remove Specific Metadata from PDFs Using Aspose.PDF for Java&#58; A Comprehensive Guide](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
 - [How to Remove All Attachments from a PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

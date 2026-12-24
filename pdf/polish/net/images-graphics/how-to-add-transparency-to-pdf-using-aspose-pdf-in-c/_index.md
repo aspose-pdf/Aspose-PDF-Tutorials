@@ -34,10 +34,6 @@ title: Jak dodać przezroczystość do PDF przy użyciu Aspose.PDF w C#
 url: /pl/net/images-graphics/how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać przezroczystość do PDF przy użyciu Aspose.PDF w C#
 
 Jeśli potrzebujesz **dodać przezroczystość do PDF** programowo, ten przewodnik pokazuje jasne, kompleksowe rozwiązanie z Aspose.PDF dla .NET. Nauczysz się **edytować zasoby PDF**, tworzyć niestandardowy stan graficzny oraz **zapisać zmodyfikowany PDF** bez opuszczania projektu C#.
@@ -206,7 +202,6 @@ class AddTransparencyExample
         string outputPath
 ```
 
-
 ## Co powinieneś się nauczyć dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -214,8 +209,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Dodaj przezroczystość do PDF przy użyciu Aspose.PDF – Kompletny przewodnik C#](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [Jak dodać pieczątki stron w PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Jak dodać obrazy do PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất thông tin chữ ký
 
 ## Giới thiệu
@@ -148,11 +142,3 @@ Có, Aspose.PDF cho phép bạn truy cập và thao tác nhiều loại trườn
 
 ### Tôi có thể xem thông tin chi tiết của chứng chỉ đã trích xuất như thế nào?
 Sau khi chứng chỉ được lưu dưới dạng `.cer` tệp, bạn có thể mở tệp đó bằng bất kỳ trình xem chứng chỉ nào hoặc nhập tệp đó vào kho chứng chỉ hệ thống để kiểm tra thêm.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

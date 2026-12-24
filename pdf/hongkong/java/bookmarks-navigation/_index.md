@@ -47,11 +47,6 @@ url: /zh-hant/java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 中使用 Aspose.PDF 添加 PDF 書籤
 
 以程式方式添加 PDF 書籤可將靜態文件轉換為互動且易於瀏覽的資源。在本指南中，您將學習**如何使用 Aspose.PDF for Java 添加 PDF 書籤**、建立目錄（TOC）、編輯檢視器偏好設定，並儲存更新的檔案——全部不需手動編輯或第三方工具。
@@ -175,12 +170,3 @@ A: 單一授權可覆蓋同一台機器上的所有應用程式，但請檢視�
 - [如何使用 Aspose.PDF for Java API 更新 PDF 書籤：步驟指南](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [使用 Aspose.PDF for Java 在 PDF 中建立目錄（TOC）：開發者指南](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [使用 Aspose.PDF 取得 PDF 書籤（Java）——完整指南](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

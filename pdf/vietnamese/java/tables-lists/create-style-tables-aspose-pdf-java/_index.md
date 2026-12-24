@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và định dạng bảng PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -214,11 +209,3 @@ A4: Sử dụng các phương pháp như `setColSpan()` Và `setBackgroundColor(
 **Câu hỏi 5: Tôi có thể thêm hình ảnh vào bảng PDF của mình không?**
 
 A5: Có, bạn có thể chèn hình ảnh vào ô bảng bằng API của Aspose.PDF. Tham khảo tài liệu của họ để biết hướng dẫn chi tiết về cách thêm hình ảnh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

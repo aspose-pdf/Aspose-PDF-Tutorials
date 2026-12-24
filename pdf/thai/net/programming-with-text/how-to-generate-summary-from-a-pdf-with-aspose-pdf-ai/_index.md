@@ -49,10 +49,6 @@ title: วิธีสร้างสรุปจากไฟล์ PDF ด้�
 url: /th/net/programming-with-text/how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างสรุปจาก PDF ด้วย Aspose.Pdf.AI
 
 การสร้างสรุปจาก PDF เป็นความต้องการทั่วไปเมื่อคุณต้องสกัดสาระสำคัญของรายงานยาว, สัญญา, หรือเอกสารวิจัย คู่มือนี้จะแสดงให้คุณเห็น **วิธีสร้างสรุป** ด้วย summary copilot ของ Aspose.Pdf.AI, เปลี่ยน PDF ใด ๆ ให้เป็นข้อความธรรมดาหรือเอกสาร PDF ที่กระชับ คุณจะได้เรียนรู้ **วิธีสรุป pdf** , **แปลง pdf เป็นสรุป**, และ **สร้าง summary copilot** ที่ทำงานหนักให้คุณด้วย
@@ -238,8 +234,3 @@ class Program
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
 
 - [วิธีแปลง PDF เป็นสรุปด้วย Aspose.Pdf.AI ใน C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

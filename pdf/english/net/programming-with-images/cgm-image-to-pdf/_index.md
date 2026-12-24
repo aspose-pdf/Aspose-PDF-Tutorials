@@ -7,12 +7,6 @@ weight: 40
 url: /net/programming-with-images/cgm-image-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CGM Image to PDF
 
 ## Introduction
@@ -134,11 +128,3 @@ You can explore the complete documentation [here](https://reference.aspose.com/p
 
 ### Is there a trial version available for Aspose.PDF?  
 Yes, you can use the free trial version to test out all the features of Aspose.PDF for .NET. Download it [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

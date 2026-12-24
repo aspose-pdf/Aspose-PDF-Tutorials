@@ -38,12 +38,6 @@ url: /zh-hant/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 PDF Java – 使用 Aspose.PDF 添加註釋
 
 如果您希望以程式方式 **向 PDF 添加註釋**，您來對地方了。在本指南中，我們將說明為何 Aspose.PDF for Java 是 PDF 操作的首選，示範如何快速入門，並指引您深入的教學，涵蓋從建立 PDF 到套用數位簽章的所有內容。
@@ -251,16 +245,8 @@ A: 可以。先套用浮水印，然後簽署文件；簽章會覆蓋最終內�
 ### [效能最佳化](./performance-optimization/)
 一步步教學，說明使用 Aspose.PDF for Java 最佳化記憶體使用、提升處理速度與處理大型 PDF 檔案。
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.PDF for Java 為 PDF 添加自由文字註釋：完整指南](/pdf/java/forms-annotations/aspose-pdf-java-free-text-annotations/)
 - [如何使用 Aspose.PDF for Java 為 PDF 添加連結與自由文字註釋](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
 - [Aspose.PDF Java PDF 文件操作教學](/pdf/java/document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

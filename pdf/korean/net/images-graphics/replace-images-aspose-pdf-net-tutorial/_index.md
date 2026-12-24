@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 문서의 이미지를 바꾸는 방법: 완전한 가이드
 
 ## 소개
@@ -148,12 +141,3 @@ A5: 일반적인 문제로는 잘못된 파일 경로나 인덱스 값, 문서�
 - **지원하다**: [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 통해 이제 전문가처럼 PDF의 이미지를 교체할 수 있게 되었습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

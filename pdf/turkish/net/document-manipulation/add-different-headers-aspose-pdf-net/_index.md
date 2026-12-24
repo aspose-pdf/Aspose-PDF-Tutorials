@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'ye Farklı Başlıklar Nasıl Eklenir: Adım Adım Kılavuz
 
 ## giriiş
@@ -168,12 +161,3 @@ Artık Aspose.PDF for .NET kullanarak PDF'lere farklı başlıklar eklemeyi öğ
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu takip ederek, Aspose.PDF for .NET kullanarak PDF belgelerinize farklı başlıklar eklemek için iyi bir donanıma sahip olmalısınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

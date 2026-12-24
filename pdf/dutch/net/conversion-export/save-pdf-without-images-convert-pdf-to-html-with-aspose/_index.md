@@ -41,10 +41,6 @@ title: PDF opslaan zonder afbeeldingen – PDF naar HTML converteren met Aspose
 url: /nl/net/conversion-export/save-pdf-without-images-convert-pdf-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF opslaan zonder afbeeldingen – PDF converteren naar HTML met Aspose
 
 Heb je je ooit afgevraagd hoe je **PDF zonder afbeeldingen kunt opslaan** wanneer je een HTML‑versie nodig hebt voor een lichte webpagina? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de ingesloten afbeeldingen van een PDF de output opschroeven, vooral voor mobile‑first sites.  
@@ -244,8 +240,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [PDF naar HTML-conversie met Aspose.PDF .NET: afbeeldingen opslaan als externe PNG's](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
 - [PDF naar HTML converteren in .NET met aangepaste afbeeldingspaden met Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
 - [Uitgebreide gids: PDF naar HTML converteren met Aspose.PDF .NET met aangepaste strategieën](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

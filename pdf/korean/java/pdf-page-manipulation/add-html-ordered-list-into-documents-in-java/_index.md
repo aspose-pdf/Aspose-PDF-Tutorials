@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML 정렬된 목록을 문서에 추가
-
 
 이 튜토리얼에서는 Aspose.PDF for Java를 사용하여 HTML 순서 목록을 문서에 추가하는 과정을 안내합니다. Aspose.PDF for Java는 Java 애플리케이션에서 PDF 문서를 생성, 조작 및 변환할 수 있는 강력한 라이브러리입니다. 
 
@@ -92,11 +85,3 @@ Aspose.PDF for Java는 상용 라이브러리이므로 특정 사용 시나리�
 ### Aspose.PDF는 Java용으로 다른 기능을 제공합니까?
 
 네, Aspose.PDF for Java는 텍스트 추출, PDF 변환 등 PDF 문서 작업을 위한 다양한 기능을 제공합니다. 자세한 내용은 다음 링크에서 확인하실 수 있습니다. [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) 자세한 내용은.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

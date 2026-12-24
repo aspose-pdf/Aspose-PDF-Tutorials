@@ -7,12 +7,6 @@ weight: 20
 url: /net/programming-with-bookmarks/add-child-bookmark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Child Bookmark In PDF File
 
 ## Introduction
@@ -158,12 +152,3 @@ You can find comprehensive documentation on Aspose.PDF for .NET [here](https://r
 
 ### What if I encounter issues?
 If you run into any problems, you can seek help on the [Aspose support forum](https://forum.aspose.com/c/pdf/10).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

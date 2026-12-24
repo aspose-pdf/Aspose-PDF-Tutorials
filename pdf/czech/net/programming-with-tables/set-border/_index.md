@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavit ohraničení v PDF k tabulce
 
 ## Zavedení
@@ -184,11 +178,3 @@ Ano! Na stejné stránce můžete vytvořit a přidat libovolný počet tabulek 
 
 ### Existuje způsob, jak aplikovat styly na buňky tabulky?  
 Jistě! Můžete nastavit různé vlastnosti, jako je barva pozadí, styl textu a zarovnání. `Cell` objekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -80,10 +80,6 @@ title: Учебник по наложению изображений в PDF –
 url: /ru/net/images-graphics/image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководство по наложению изображения в PDF – добавить маску и включить автоматический выбор лотка
 
 Когда‑нибудь задумывались, как создать **image overlay pdf** без того, чтобы тратить часы на работу с низкоуровневыми PDF‑потоками? Вы не одиноки. Будь то подготовка файлов к печати для коммерческого типографского пресса или простая необходимость скрыть водяной знак за логотипом, умение чисто накладывать изображение — обязательный навык.  
@@ -278,8 +274,3 @@ class Program
 - [Как добавить штамп‑изображение в PDF с помощью Aspose.PDF для .NET: полное руководство](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Как добавить заголовок‑изображение в PDF с помощью Aspose.PDF для .NET: пошаговое руководство](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [Как добавить нижние колонтитулы‑изображения в PDF с помощью Aspose.PDF .NET на C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

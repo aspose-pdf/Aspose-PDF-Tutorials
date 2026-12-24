@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में पारदर्शी आयत कैसे बनाएं
 
 ## परिचय
@@ -187,12 +180,3 @@ Aspose.PDF के साथ काम करते समय, इन सुझ�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
 
 इन तकनीकों में महारत हासिल करके, आप गतिशील और विज़ुअली समृद्ध PDF दस्तावेज़ बनाने की राह पर हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

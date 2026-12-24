@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF 在 Java 中将 XFA 转换为 AcroForms
 ## 介绍
 还在为使用 XML 表单架构 (XFA) 的 PDF 表单无法满足您的需求而苦恼吗？将它们转换为更通用的 AcroForm 表单可以简化您的工作流程。本指南将向您展示如何使用 Aspose.PDF 在 Java 中将 XFA 表单转换为标准 AcroForm。
@@ -111,11 +106,3 @@ document.save(outputDir + "/Standard_AcroForm.pdf");
 - **购买**： [购买 Aspose 许可证](https://purchase.aspose.com/buy)
 - **免费试用和临时许可证**： [开始使用 Aspose](https://releases.aspose.com/pdf/java/)， [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose PDF 支持](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

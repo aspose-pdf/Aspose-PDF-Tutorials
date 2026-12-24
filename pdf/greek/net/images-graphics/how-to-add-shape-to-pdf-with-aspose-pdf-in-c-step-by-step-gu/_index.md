@@ -45,10 +45,6 @@ title: Πώς να προσθέσετε σχήμα σε PDF με το Aspose.PDF
 url: /el/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Σχήμα σε PDF με Aspose.PDF σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να προσθέσετε σχήμα σε PDF** χωρίς να παλεύετε με χαμηλού επιπέδου ροές byte; Σε πολλές πραγματικές εφαρμογές χρειάζεται να επισημάνετε μια περιοχή, να υπογραμμίσετε μια ρήτρα ή απλώς να σχεδιάσετε ένα πλαίσιο γύρω από ένα πεδίο υπογραφής. Τα καλά νέα είναι ότι το Aspose.PDF το κάνει αυτό παιχνιδάκι. Σε αυτόν τον οδηγό θα φορτώσουμε ένα έγγραφο PDF σε C#, θα σχεδιάσουμε ένα ορθογώνιο και θα αποθηκεύσουμε το αποτέλεσμα — τίποτα παραπάνω, τίποτα λιγότερο.
@@ -263,8 +259,3 @@ Document pdfDoc = new Document(inputPath, new LoadOptions { Password = "mySecret
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [How to Add Hyperlinks in PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

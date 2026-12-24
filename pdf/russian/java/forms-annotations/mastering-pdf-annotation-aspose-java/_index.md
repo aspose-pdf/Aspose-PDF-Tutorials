@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки аннотаций PDF с помощью Aspose.PDF Java: подробное руководство
 
 ## Введение
@@ -181,11 +176,3 @@ public class PDFHandler {
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Начните свой путь к освоению работы с PDF-файлами с помощью Aspose.PDF на Java и раскройте весь потенциал ваших решений по управлению документами!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

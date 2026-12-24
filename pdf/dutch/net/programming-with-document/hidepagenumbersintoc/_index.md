@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paginanummers verbergen in inhoudsopgave
 
 ## Invoering
@@ -43,7 +37,6 @@ Nu je omgeving klaar is en de pakketten geïmporteerd zijn, gaan we elke stap va
 ## Stap 1: Initialiseer uw PDF-document
 
 Het eerste dat we moeten doen, is een nieuw PDF-document maken en een pagina voor de inhoudsopgave (TOC) toevoegen.
-
 
 ```csharp
 // Het pad naar de documentenmap.
@@ -157,11 +150,3 @@ Ja, u kunt elk TOC-item koppelen aan een specifieke sectie in het document met b
 
 ### Heb ik een licentie nodig voor Aspose.PDF?
 Ja, voor productiegebruik is een geldige licentie vereist. U kunt een tijdelijke licentie krijgen. [hier](https://purchase.aspose.com/temporary-license/) om de functies te testen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

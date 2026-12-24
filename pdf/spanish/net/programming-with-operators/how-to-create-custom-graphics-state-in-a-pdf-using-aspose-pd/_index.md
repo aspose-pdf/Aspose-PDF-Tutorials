@@ -38,10 +38,6 @@ title: Cómo crear un estado gráfico personalizado en un PDF usando Aspose.Pdf
 url: /es/net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un estado gráfico personalizado en un PDF usando Aspose.Pdf
 
 Si necesitas **crear un estado gráfico personalizado** en un PDF, este tutorial muestra el proceso completo con Aspose.Pdf para .NET. Verás cómo editar el diccionario de recursos de la página, definir parámetros de transparencia y modo de fusión, y escribir el archivo actualizado en disco.
@@ -207,8 +203,3 @@ Siéntete libre de adaptar el código para documentos de varias páginas, difere
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to create empty graphics state in a PDF with C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

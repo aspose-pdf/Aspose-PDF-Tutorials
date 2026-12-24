@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ilustrasi Elemen Struktur dalam PDF menggunakan Java
-
 
 # Ilustrasi Elemen Struktur dalam PDF menggunakan Java
 
@@ -124,11 +117,3 @@ Jika Anda memiliki pertanyaan atau memerlukan bantuan lebih lanjut, jangan ragu 
    Lihat dokumentasi API Aspose.PDF untuk Java guna memperoleh banyak contoh dan sumber daya.
    
 Sekarang Anda siap membuat dokumen PDF yang menarik dan informatif dengan Java dan Aspose.PDF. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u een Aspose.PDF-licentie instelt met behulp van een stream in Java
 
 ## Invoering
@@ -185,11 +180,3 @@ In deze tutorial heb je geleerd hoe je een Aspose.PDF-licentie instelt met behul
 - **Ondersteuningsforum:** [Aspose Community Support](https://forum.aspose.com/c/pdf/10)
 
 Deze tutorial is bedoeld om je een solide basis te geven voor het werken met Aspose.PDF voor Java, zodat je projecten efficiënt en onderhoudbaar zijn. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

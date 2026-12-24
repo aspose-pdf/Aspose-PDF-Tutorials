@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение извлечения текста из PDF-файлов: полное руководство с использованием Aspose.PDF для .NET на языке C#
 
 ## Введение
@@ -155,12 +148,3 @@ File.WriteAllText(dataDir + "/output_out.txt", text);
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/pdf/net/) 
 
 Отправьтесь в путешествие по эффективному управлению PDF-документами с Aspose.PDF для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

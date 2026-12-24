@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So verketten Sie PDF-Dateien in Java mit Aspose.PDF
 ## Eine umfassende Schritt-für-Schritt-Anleitung
 
@@ -157,11 +152,3 @@ A5: Verwenden Sie Try-Catch-Blöcke, um Ausnahmen wie `IOException` und sorgen S
 - **Kostenlose Testversion**: [Kostenlose Aspose PDF-Version](https://releases.aspose.com/pdf/java/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

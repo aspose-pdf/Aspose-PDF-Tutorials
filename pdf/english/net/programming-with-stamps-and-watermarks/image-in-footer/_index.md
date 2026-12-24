@@ -7,12 +7,6 @@ weight: 130
 url: /net/programming-with-stamps-and-watermarks/image-in-footer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Image In Footer
 
 ## Introduction
@@ -140,11 +134,3 @@ You can seek help on the [Aspose Support forum](https://forum.aspose.com/c/pdf/1
 
 ### Can I automate this process for multiple PDFs?
 Yes! You can loop through multiple files and apply the same process to each.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.PDF .NET: التحقق من حالة مهمة الطباعة واستخدام انتحال الشخصية للطباعة الآمنة
 
 في بيئة اليوم الرقمية سريعة التطور، غالبًا ما تواجه الشركات تحديات في إدارة مهام الطباعة برمجيًا ضمن تطبيقات المؤسسات. يوضح هذا الدليل الشامل كيفية الاستفادة من Aspose.PDF .NET للتحقق من حالة مهمة الطباعة وتنفيذها في سياقات مستخدمين مختلفة باستخدام خاصية انتحال الهوية. تُعد هذه الميزات أساسية لتعزيز الأمان والمرونة.
@@ -178,12 +171,3 @@ using (new Impersonator("OwnerUserName", "SomeDomain", "OwnerUserNamePassword"))
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 استكشف هذه الموارد للتعمق أكثر في إمكانيات Aspose.PDF وتحسين سير عمل معالجة مستنداتك. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

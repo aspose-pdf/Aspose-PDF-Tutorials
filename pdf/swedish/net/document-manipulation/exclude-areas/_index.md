@@ -74,23 +74,11 @@ og_description: Se hur du hoppar över valda områden i en sida‑vid‑sida‑P
 og_image_alt: Guide som visar sida‑vid‑sida‑PDF‑jämförelse med exkluderade rektangulära regioner med Aspose.Pdf för .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jämför PDF‑filer medan du ignorerar specifika områden med Aspose.Pdf för .NET
 Denna handledning visar hur du jämför två PDF‑dokument sida‑vid‑sida med Aspose.Pdf för .NET samtidigt som du utesluter angivna rektangulära områden från analysen. Genom att definiera uteslutna områden i varje fil markerar den genererade diff‑PDF‑filen endast de förändringar som är viktiga, vilket gör det enklare att fokusera på relevanta skillnader.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/exclude-areas" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -131,12 +119,3 @@ A: Aspose.Pdf ignorerar tyst rektanglar som ligger helt utanför sidan; de har i
 
 **Q: Hur kan jag exkludera samma region på varje sida i en PDF?**  
 A: `ExcludeAreas`‑arrayerna gäller per sida, så du måste lägga till samma `Rectangle` i varje sidas samling (t.ex. loopa igenom `pdf.Pages` och tilldela arrayen) innan du anropar `SideBySidePdfComparer.Compare`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

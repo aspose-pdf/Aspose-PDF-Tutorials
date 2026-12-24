@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak převést velké CGM snímky do PDF pomocí Aspose.PDF .NET
 
 ### Zavedení
@@ -143,11 +136,3 @@ Dále zvažte prozkoumání dalších funkcí Aspose.PDF nebo jeho integraci s j
 - **Podpora**Zapojte se do diskusí nebo se zeptejte na fóru podpory Aspose [zde](https://forum.aspose.com/c/pdf/10).
 
 Dodržováním tohoto komplexního průvodce jste nyní vybaveni k převodu velkých CGM snímků do PDF pomocí Aspose.PDF .NET, což vám vylepší možnosti zpracování dokumentů. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

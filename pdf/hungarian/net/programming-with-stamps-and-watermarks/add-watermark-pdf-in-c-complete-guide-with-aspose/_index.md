@@ -23,10 +23,6 @@ title: Vízjel hozzáadása PDF-hez C#-ban – Teljes útmutató az Aspose-szal
 url: /hu/net/programming-with-stamps-and-watermarks/add-watermark-pdf-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vízjel PDF hozzáadása C#‑ben – Teljes útmutató Aspose‑szal
 
 Valaha szükséged volt már **watermark PDF** hozzáadására egy jelentéshez, szerződéshez vagy számlához, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok projektben a követelmény közvetlenül a PDF generálása után merül fel, és a leggyorsabb megoldás C#‑ben az Aspose.Pdf `TextStamp` használata.  
@@ -276,8 +272,3 @@ Most bemutattuk, hogyan **add watermark PDF** használva a C#‑t és az Aspose.
 Készen állsz a következő kihívásra? Próbáld meg kombinálni ezt a technikát **add text stamp pdf**‑vel dinamikusan generált számlákon, vagy fedezd fel a **load pdf document c#**‑t több PDF egyesítéséhez a pecsételés előtt. A lehetőségek végtelenek, és a itt lefedett alapokkal magabiztosan tudsz majd bármilyen PDF‑hez kapcsolódó feladatot megoldani .NET‑ben.
 
 Van kérdésed, vagy találtál egy okos rövidítést? Írj egy megjegyzést alább – szeretem hallani, hogyan fejlesztik tovább a fejlesztők ezeket a kódrészleteket. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の画像を検索して取得する
 
 ## 導入
@@ -127,11 +121,3 @@ Aspose.PDF for .NET は有料ライブラリですが、1 か月間の無料試�
 
 ### 抽出した画像をディスクに保存できますか?  
 はい、画像をディスクに保存するには、 `XImage` コード内のオブジェクト。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

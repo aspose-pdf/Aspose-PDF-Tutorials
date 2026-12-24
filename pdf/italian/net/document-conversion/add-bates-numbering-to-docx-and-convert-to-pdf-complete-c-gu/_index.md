@@ -24,13 +24,6 @@ title: Aggiungi la numerazione Bates a DOCX e converti in PDF – Guida completa
 url: /it/net/document-conversion/add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere la numerazione Bates a DOCX e Convertire in PDF – Guida Completa C#
 
 Hai mai avuto bisogno di **add bates numbering** in un memorandum legale ma non sapevi come automatizzarlo? Non sei l'unico. In molti studi il processo manuale di timbrare ogni pagina è un vero spreco di tempo, e il rischio di un numero mancante può essere costoso.  
@@ -232,8 +225,3 @@ Ognuno di questi argomenti si basa sugli stessi concetti fondamentali—caricare
 Abbiamo illustrato una soluzione completa, end‑to‑end, per **add bates numbering** a un file DOCX, **convert docx to pdf**, e **save document as pdf** con numeri di pagina personalizzati e sequenziali. Il codice è breve, le dipendenze sono minime, e l'approccio è sufficientemente flessibile sia per piccoli progetti di studi legali sia per pipeline aziendali su larga scala.
 
 Provalo, modifica il prefisso, sperimenta con i formati dei numeri, e avrai uno strumento robusto nella tua cassetta degli attrezzi da sviluppatore. Se incontri problemi o hai idee per ulteriori automazioni, lascia un commento qui sotto—buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

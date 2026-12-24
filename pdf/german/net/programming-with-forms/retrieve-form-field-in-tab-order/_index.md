@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formularfeld in Tabulatorreihenfolge abrufen
 
 ## Einführung
@@ -148,11 +142,3 @@ Wenn Sie die Tabulatorreihenfolge nicht explizit festlegen, folgen die Felder de
 
 ### Ist es möglich, programmgesteuert neue Formularfelder hinzuzufügen?  
 Ja, mit Aspose.PDF können Sie programmgesteuert neue Formularfelder erstellen und hinzufügen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Wie man ein getaggtes PDF mit Aspose.Pdf bearbeitet – Vollständige Anl
 url: /de/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man getaggte PDFs mit Aspose.Pdf bearbeitet – Komplettanleitung
 
 Haben Sie sich schon einmal gefragt, **wie man getaggte PDFs** bearbeitet, ohne die Struktur zu zerstören? Vielleicht müssen Sie eine versteckte Notiz einfügen, Zugänglichkeits‑Tags anpassen oder einfach ein Textstück für die Konformität neu positionieren. Wie auch immer, Sie sind hier genau richtig. In diesem Tutorial führen wir Sie anhand eines praktischen Beispiels mit **Aspose.Pdf** durch die Grundlagen der *Bearbeitung getaggter PDFs*, wobei der logische Fluss des Dokuments erhalten bleibt.
@@ -217,8 +213,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man getaggte PDFs mit Bildern in .NET mithilfe von Aspose.PDF erstellt](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
 - [Wie man getaggte PDFs mit Aspose.PDF für .NET erstellt: Ein fortgeschrittener Leitfaden](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [Wie man getaggte PDFs mit Aspose.PDF für .NET erstellt: Barrierefreiheit verbessern](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

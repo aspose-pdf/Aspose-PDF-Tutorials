@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Determinare i campi obbligatori nel modulo PDF
 
 ## Introduzione
@@ -111,11 +105,3 @@ Il codice verrà semplicemente eseguito senza stampare nulla poiché non ci sono
 
 ### Posso stabilire se un campo è obbligatorio senza caricare l'intero PDF?
 No, è necessario caricare il PDF nella memoria per accedere ai suoi campi e analizzarli utilizzando Aspose.PDF per .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

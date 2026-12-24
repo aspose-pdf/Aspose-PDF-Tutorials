@@ -20,10 +20,6 @@ title: PDF 서명 핸들러 만들기 – C#에서 서명 목록 보기
 url: /ko/net/programming-with-security-and-signatures/create-pdf-signature-handler-list-signatures-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 서명 핸들러 만들기 – C#에서 서명 목록 가져오기
 
 서명된 문서에 대해 **create pdf signature handler**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 기업 워크플로우—예를 들어 청구서 승인이나 법률 계약—에서 PDF에서 모든 디지털 서명을 추출하는 것은 일상적인 요구 사항입니다. 좋은 소식은? Aspose.Pdf를 사용하면 핸들러를 손쉽게 만들고, 모든 서명 이름을 열거하며, 서명자를 검증까지 몇 줄의 코드로 구현할 수 있습니다.
@@ -218,8 +214,3 @@ class Program
 시도해 보시고, 질문이 있거나 특이한 PDF 엣지 케이스에 부딪히면 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!  
 
 ![PDF 서명 핸들러 흐름도](https://example.com/placeholder.png "PDF 서명 핸들러 흐름도")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

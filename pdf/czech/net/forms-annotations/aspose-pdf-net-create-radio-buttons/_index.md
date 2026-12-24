@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvořte interaktivní přepínače PDF pomocí Aspose.PDF pro .NET
 ## Formuláře a anotace
 ### Jak vytvořit a konfigurovat přepínače v PDF pomocí Aspose.PDF pro .NET
@@ -200,11 +193,3 @@ V tomto tutoriálu jste se naučili, jak načítat, konfigurovat a ukládat doku
    - Ano, Aspose.PDF umožňuje podrobné možnosti přizpůsobení okrajů, velikostí a rozvržení.
 4. **Existuje omezení počtu polí přepínačů, která mohu přidat?**
    - Přestože existují praktická omezení daná velikostí a složitostí dokumentu, Aspose.PDF podporuje rozsáhlé konfigurace formulářů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

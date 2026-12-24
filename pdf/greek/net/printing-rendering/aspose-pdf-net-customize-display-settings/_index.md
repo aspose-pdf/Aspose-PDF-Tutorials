@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Προσαρμόστε τις ρυθμίσεις εμφάνισης PDF με το Aspose.PDF για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -180,11 +173,3 @@ document.pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/SetDocumentWindow_out.pdf");
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Μη διστάσετε να πειραματιστείτε με αυτές τις ρυθμίσεις και να εξερευνήσετε πώς μπορούν να βελτιώσουν τα PDF σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

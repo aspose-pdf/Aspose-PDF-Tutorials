@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 서명 필드를 사용하여 스마트 카드로 서명
 
 ## 소개
@@ -197,11 +191,3 @@ Aspose.PDF는 무료 평가판을 제공하며 다운로드할 수 있습니다.
 
 ### Aspose.PDF에 대한 추가 문서는 어디에서 찾을 수 있나요?
 확인할 수 있습니다 [Aspose.PDF 문서](https://reference.aspose.com/pdf/net/) 자세한 내용과 예를 보려면 클릭하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

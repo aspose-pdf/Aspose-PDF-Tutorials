@@ -35,10 +35,6 @@ title: 'Skapa PDF‑paragraf aspose: lägg till grafik och infoga sida'
 url: /sv/net/document-creation/create-paragraph-pdf-aspose-add-graphics-and-insert-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa paragraf PDF aspose: lägg till grafik och infoga sida
 
 Om du behöver **create paragraph PDF aspose** medan du arbetar med befintliga PDF-filer, visar den här guiden exakt hur. Du kommer att se hur du lägger till grafik pdf, lägger till ett stycke i pdf-sidan och får åtkomst till en specifik pdf-sida med bara några rader C#.
@@ -178,8 +174,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa PDF-dokument med Aspose.PDF – Lägg till sida, form & spara](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Hur man skapar PDF i C# – Lägg till sida, rita rektangel & spara](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [Hur man lägger till en tom sida i slutet av en PDF med Aspose.PDF för .NET | Steg‑för‑steg‑guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

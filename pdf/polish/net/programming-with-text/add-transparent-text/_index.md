@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj przezroczysty tekst do pliku PDF
 
 ## Wstęp
@@ -163,11 +157,3 @@ Wystarczy zmodyfikować wartości RGB w `FromArgb` metodę ustawiania dowolnego 
 
 ### Czy mogę dodać wiele przezroczystych fragmentów tekstu?  
 Oczywiście! Możesz tworzyć i dodawać wiele `TextFragment` instancje o różnych poziomach przezroczystości i zawartości tekstowej.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

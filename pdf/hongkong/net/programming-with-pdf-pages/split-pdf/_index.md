@@ -40,23 +40,11 @@ og_description: 使用 Aspose.Pdf for .NET 在第 10 頁分割 PDF 的快速教�
 og_image_alt: 說明如何使用 Aspose.Pdf for .NET 在第十頁之後分割 PDF 的指南
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Pdf for .NET 在第十頁之後分割 PDF
 將 PDF 分割成多個獨立文件可簡化分發與處理。本教學將指導您使用 Aspose.Pdf for .NET 在第十頁之後分割 PDF，產生兩個不同的檔案。依循逐步程式碼，只需幾行 C# 即可抽取前十頁與其餘頁面。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/split-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -94,12 +82,3 @@ A: 是的，Aspose.Pdf 會在分割後的文件中保留所有頁面層級的物
 
 **Q: 我該如何命名分割產生的兩個輸出檔案？**  
 A: 呼叫 `Split` 後，會取得兩個 `PdfDocument` 物件；您必須分別對第一個呼叫 `Save(\"FirstPart.pdf\")`，對第二個呼叫 `Save(\"SecondPart.pdf\")`，自行提供不同的檔名。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

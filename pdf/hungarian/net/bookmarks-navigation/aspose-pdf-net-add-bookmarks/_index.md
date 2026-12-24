@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Könyvjelzők létrehozása és kezelése PDF-ekben az Aspose.PDF .NET segítségével
 
 ## Bevezetés
@@ -187,11 +180,3 @@ Készen állsz arra, hogy könyvjelzőket adj hozzá saját PDF-jeidhez? Merülj
 - **Támogatás**: [Közösségi fórum](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével egy hatékony módszert fedezhetsz fel PDF-dokumentumaid könyvjelzőkkel való kiegészítésére az Aspose.PDF for .NET segítségével. Fedezz fel többet, és integrálj további funkciókat szükség szerint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีติดตามความคืบหน้าการแปลง PDF ด้วย Aspose.PDF สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -173,11 +166,3 @@ A: แน่นอน เริ่มต้นด้วยการทดลอ�
 - **สนับสนุน**สำหรับคำถามและความช่วยเหลือ โปรดไปที่ [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 ตอนนี้คุณมีข้อมูลที่จำเป็นทั้งหมดแล้ว ให้รวมการติดตามความคืบหน้าของ Aspose.PDF เข้ากับโครงการของคุณเพื่อปรับปรุงความสามารถในการประมวลผลเอกสารของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

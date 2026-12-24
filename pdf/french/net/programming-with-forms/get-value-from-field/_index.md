@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir la valeur du champ dans un document PDF
 
 ## Introduction
@@ -111,11 +105,3 @@ Oui, Aspose.PDF pour .NET nécessite une licence pour une utilisation en product
 
 ### Aspose.PDF est-il compatible avec .NET Core ?  
 Absolument ! Aspose.PDF pour .NET est entièrement compatible avec .NET Framework et .NET Core.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa dấu trang trong PDF bằng Aspose.PDF .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -188,11 +181,3 @@ A: Hãy cân nhắc mã hóa tệp PDF hoặc thiết lập quyền bằng các 
 - **Ủng hộ:** [Diễn đàn cộng đồng Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Với hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để quản lý dấu trang trong tài liệu PDF của mình một cách hiệu quả bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

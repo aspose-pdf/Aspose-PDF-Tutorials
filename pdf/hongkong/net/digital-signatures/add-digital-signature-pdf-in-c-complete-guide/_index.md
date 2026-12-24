@@ -21,10 +21,6 @@ title: 在 C# 中為 PDF 加入數位簽名 – 完整指南
 url: /zh-hant/net/digital-signatures/add-digital-signature-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中加入數位簽章 PDF – 完整指南
 
 曾經需要在 .NET 專案中 **add digital signature PDF** 但不知從何開始嗎？你並非唯一遇到這個問題的人——許多開發者在首次嘗試使用憑證簽署 PDF 時都會卡住。好消息是，只要備妥正確的元件，這其實相當簡單，你就能在幾行程式碼內 **sign PDF with certificate**。
@@ -201,8 +197,3 @@ Aspose.PDF 會以串流方式讀取文件，保持記憶體使用量適中。若
 準備好進一步了嗎？試著在 Web API 中簽署 PDF，讓使用者上傳文件後即時取得已簽署的副本，或探索時間戳記服務，將可信時間來源嵌入簽章。這兩個主題自然延伸了 **sign PDF with certificate** 與 **create PKCS7 detached signature** 的概念。
 
 有任何問題或卡關嗎？留下評論，我們一起解決，祝程式開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

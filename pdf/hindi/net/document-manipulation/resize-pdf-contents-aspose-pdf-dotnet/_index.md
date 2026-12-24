@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF पृष्ठ सामग्री का आकार कैसे बदलें
 
 .NET के लिए Aspose.PDF का उपयोग करके PDF पृष्ठ की सामग्री का आकार बदलने के बारे में इस व्यापक गाइड में आपका स्वागत है। चाहे आप अपने दस्तावेज़ वर्कफ़्लो को सुव्यवस्थित करना चाहते हों या बस अपने PDF को अधिक पेशेवर बनाना चाहते हों, सामग्री मार्जिन को समायोजित करने का तरीका समझना महत्वपूर्ण है। इस ट्यूटोरियल में, हम इस प्रक्रिया को चरण-दर-चरण बताएंगे, जिससे यह सुनिश्चित होगा कि आपको इन परिवर्तनों को लागू करने में स्पष्टता और आत्मविश्वास दोनों प्राप्त हो।
@@ -182,11 +175,3 @@ doc.Save(outputDir + "/ResizePageContents_out.pdf");
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF के साथ PDF सामग्री का आकार बदलने पर इस गाइड का पालन करने के लिए धन्यवाद। यदि आपके पास कोई प्रश्न है या आपको और सहायता की आवश्यकता है, तो सहायता फ़ोरम के माध्यम से बेझिझक संपर्क करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

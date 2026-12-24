@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 从 PDF 文件中提取图像
-
 
 在本分步指南中，我们将探索如何使用 Java 和 Aspose.PDF for Java 库从 PDF 文件中提取图像。从 PDF 中提取图像在各种应用中都具有重要意义，从内容分析到图像处理，不一而足。学完本教程后，您将能够使用 Java 高效地从 PDF 中提取图像。
 
@@ -88,11 +81,3 @@ Aspose.PDF for Java 支持多种 PDF 格式，并兼容多种 PDF 版本。您�
 ### 在哪里可以找到更多资源和文档？
 
 您可以在网站上找到有关 Aspose.PDF for Java 的大量文档、教程和示例： [Aspose.PDF for Java 文档](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

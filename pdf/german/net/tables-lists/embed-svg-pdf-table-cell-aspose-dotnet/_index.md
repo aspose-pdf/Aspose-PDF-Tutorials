@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So betten Sie mit Aspose.PDF für .NET ein SVG-Bild in eine PDF-Tabellenzelle ein
 
 ## Einführung
@@ -171,12 +164,3 @@ Laden Sie die PDF-Datei mit Aspose.PDF, ändern Sie sie nach Bedarf, indem Sie B
 - **Unterstützung:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Dieser umfassende Leitfaden vermittelt Ihnen das Wissen und die Tools, die Sie zur Verbesserung Ihrer PDFs mit Aspose.PDF für .NET benötigen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

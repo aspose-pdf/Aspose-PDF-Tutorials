@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak změnit velikost obsahu stránky PDF pomocí Aspose.PDF pro .NET
 
 Vítejte v tomto komplexním průvodci změnou velikosti obsahu stránky PDF pomocí Aspose.PDF pro .NET. Ať už chcete zefektivnit pracovní postupy s dokumenty nebo jednoduše vylepšit vzhled svých PDF, klíčové je pochopení toho, jak upravit okraje obsahu. V tomto tutoriálu si celý proces krok za krokem projdeme a zajistíme vám tak jasnou a jistou implementaci těchto změn.
@@ -182,11 +175,3 @@ Další kroky by mohly zahrnovat prozkoumání dalších funkcí Aspose.PDF nebo
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Děkujeme, že jste se řídili tímto návodem na změnu velikosti obsahu PDF pomocí Aspose.PDF pro .NET. Pokud máte jakékoli dotazy nebo potřebujete další pomoc, neváhejte se obrátit na fórum podpory. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

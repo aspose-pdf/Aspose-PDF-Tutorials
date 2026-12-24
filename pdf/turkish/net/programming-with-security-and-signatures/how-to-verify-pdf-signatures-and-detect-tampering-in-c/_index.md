@@ -35,10 +35,6 @@ title: C#'ta PDF imzalarını nasıl doğrular ve müdahaleyi nasıl tespit eder
 url: /tr/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-and-detect-tampering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF imzalarını doğrulama ve müdahaleyi tespit etme
 
 Programlı olarak **how to verify pdf** dosyalarını doğrulamanız gerekiyorsa, bu kılavuz Aspose.Pdf kütüphanesini kullanarak bir PDF imzasını doğrulamanın ve PDF'deki değişiklikleri kontrol etmenin güvenilir bir yolunu gösterir. Öğreticinin sonunda bir belgenin imzalandıktan sonra değiştirilip değiştirilmediğini tespit edebileceksiniz.
@@ -222,8 +218,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 
 - [Aspose.PDF .NET Kullanarak PDF İmza Bilgilerini Çıkarma: Adım Adım Kılavuz](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [PDF'de İmzaları Kontrol Et – Aspose.PDF ile C#'ta İmzaları Listeleme](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -148,13 +148,6 @@ url: /el/java/advanced-features/java-pdf-tagging-aspose-pdf-enhancement/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # Υλοποίηση ετικετοποίησης PDF σε Java με Aspose.PDF: βελτιώστε την προσβασιμότητα
 
 ## Εισαγωγή
@@ -370,10 +363,3 @@ document.save(outputDir + "/TextBlockStructureElements.pdf");
 - [Δημιουργία και Διαχείριση Ετικετοποιημένων PDF χρησιμοποιώντας Aspose.PDF for Java: Βελτιώστε την προσβασιμότητα στα έγγραφά σας](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Δημιουργία Προσβάσιμου PDF με Ετικετοποιημένο Περιεχόμενο σε Java χρησιμοποιώντας Aspose.PDF](/pdf/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspose-pdf/)
 - [Πώς να ελέγξετε την προσβασιμότητα PDF με Aspose.PDF Java για συμμόρφωση PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

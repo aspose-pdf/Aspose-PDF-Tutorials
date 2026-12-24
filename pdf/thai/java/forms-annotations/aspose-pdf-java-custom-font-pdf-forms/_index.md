@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าแบบอักษรที่กำหนดเองในฟิลด์ฟอร์ม PDF โดยใช้ Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -163,11 +158,3 @@ pdfDocument.save(outputDir);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 ด้วยคู่มือนี้ คุณจะสามารถปรับแต่ง PDF ด้วยแบบอักษรที่กำหนดเอง และปรับปรุงประสบการณ์การใช้งานของผู้ใช้ในแอปพลิเคชันของคุณได้อย่างดีเยี่ยม ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

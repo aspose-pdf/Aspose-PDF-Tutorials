@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除 PDF 檔案中未使用的串流
 
 ## 介紹
@@ -27,7 +21,6 @@
 2. .NET Framework：確保您已安裝.NET框架。 Aspose.PDF for .NET 可與各種版本的 .NET 無縫合作。
 3. 對 C# 的基本了解：您應該對 C# 和物件導向程式設計有基本的了解，才能理解程式碼片段和解釋。
 4. 臨時許可證（可選）：對於不受限制的高級功能，您可以申請 [臨時執照](https://purchase。aspose.com/temporary-license/).
-
 
 ## 導入包
 
@@ -116,11 +109,3 @@ Aspose.PDF for .NET 提供功能有限的免費試用版。如需完全存取權
 
 ### 如何取得臨時駕照？
 您可以輕鬆請求 [臨時執照](https://purchase.aspose.com/temporary-license/) 在購買之前測試 Aspose.PDF for .NET 的全部功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

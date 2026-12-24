@@ -44,10 +44,6 @@ url: /ar/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء PDF معلم باستخدام Aspise.PDF للـ Java
 
 في هذا البرنامج التعليمي ستتعلم **كيفية إنشاء PDF معلم** باستخدام Aspose.PDF للـ Java. يضيف الوسم بنية منطقية يمكن لقارئات الشاشة تفسيرها، مما يتيح لك تحقيق توافق PDF/UA، تعيين لغة PDF، وإدراج رؤوس وفقرات للحصول على مستند كامل الوصول. لنستعرض العملية خطوة بخطوة.
@@ -213,10 +209,3 @@ document.save(outputDir + "/TaggedPdfWithParagraphs.pdf");
 - [إنشاء وإدارة PDF معلمة باستخدام Aspose.PDF للـ Java: تحسين إمكانية الوصول في مستنداتك](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [إنشاء PDF قابلة للوصول مع الصور باستخدام Aspose.PDF للـ Java: دليل كامل لإنشاء PDF معلمة](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [إنشاء جداول معلمة قابلة للوصول في PDF باستخدام Aspose.PDF للـ Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

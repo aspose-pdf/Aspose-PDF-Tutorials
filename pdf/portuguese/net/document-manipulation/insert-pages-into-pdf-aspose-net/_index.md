@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como inserir páginas em um PDF usando Aspose.PDF para .NET: um guia passo a passo
 
 ## Introdução
@@ -159,11 +152,3 @@ Pronto para experimentar? Implemente esta solução no seu projeto hoje mesmo e 
 - **Teste grátis**: Teste os recursos sem custo algum usando o [link de teste gratuito](https://releases.aspose.com/pdf/net/).
 - **Licença Temporária**: Acesse testes estendidos com uma licença temporária da [aqui](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Participe de discussões ou faça perguntas no [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

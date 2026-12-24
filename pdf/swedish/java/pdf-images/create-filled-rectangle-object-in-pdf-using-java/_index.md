@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ett fyllt rektangelobjekt i PDF med Java
-
 
 ## Introduktion till att skapa ett fyllt rektangelobjekt i PDF med Java
 
@@ -113,11 +106,3 @@ Aspose.PDF för Java är ett kommersiellt bibliotek, och du kan behöva köpa en
 ### Var kan jag hitta fler exempel med Aspose.PDF för Java?
 
 Du hittar fler exempel och detaljerad dokumentation om hur man använder Aspose.PDF för Java på Asposes webbplats på [här](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

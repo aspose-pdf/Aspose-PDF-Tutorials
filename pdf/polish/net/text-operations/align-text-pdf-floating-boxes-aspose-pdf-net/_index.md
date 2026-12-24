@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Główne wyrównanie tekstu w pływających polach PDF z Aspose.PDF dla .NET
 
 ## Wstęp
@@ -199,12 +192,3 @@ Aby lepiej poznać ofertę Aspose.PDF, rozważ zapoznanie się z jej treścią [
 - **Wsparcie:** Aby uzyskać pomoc, odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dzięki temu przewodnikowi będziesz w pełni przygotowany do implementacji wyrównania tekstu w ruchomych polach za pomocą Aspose.PDF dla .NET. Udanego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

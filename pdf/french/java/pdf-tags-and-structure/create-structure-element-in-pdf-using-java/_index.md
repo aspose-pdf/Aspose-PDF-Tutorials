@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un élément de structure dans un PDF à l'aide de Java
 
 Dans ce tutoriel, nous découvrirons comment créer un élément de structure dans un PDF en Java avec la bibliothèque Aspose.PDF. Les éléments de structure sont essentiels pour rendre les documents PDF accessibles et structurer logiquement le contenu.
@@ -93,11 +87,3 @@ Vous pouvez utiliser des styles et des attributs CSS pour personnaliser l’appa
 ### Les éléments de structure sont-ils obligatoires pour tous les PDF ?
 
 Bien que les éléments de structure soient essentiels à l’accessibilité, leur utilisation dépend des exigences spécifiques de vos documents PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

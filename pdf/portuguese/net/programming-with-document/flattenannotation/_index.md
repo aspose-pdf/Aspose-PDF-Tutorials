@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Achatar anotação em arquivo PDF
 
 ## Introdução
@@ -125,11 +119,3 @@ Você pode obter um teste gratuito visitando [aqui](https://releases.aspose.com/
 
 ### Posso reverter anotações simplificadas para interativas?
 Não, quando as anotações são simplificadas, elas se tornam parte do conteúdo estático e não podem ser revertidas para seu formato interativo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ruta de la imagen de XML a PDF
 
 ## Introducción
@@ -140,11 +134,3 @@ Para archivos XML grandes, considere dividirlos en secciones más pequeñas o us
 
 ### ¿Puedo utilizar Aspose.PDF con otros lenguajes de programación?
 Aspose.PDF está disponible para múltiples plataformas, incluido Java, pero la versión .NET está diseñada específicamente para C# y VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

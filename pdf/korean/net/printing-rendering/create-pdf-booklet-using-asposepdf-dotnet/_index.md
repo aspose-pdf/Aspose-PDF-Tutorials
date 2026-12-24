@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF 소책자를 만드는 방법
 
 ## 소개
@@ -152,12 +145,3 @@ Aspose.PDF .NET을 사용하여 PDF 소책자를 만드는 것은 문서의 사�
 - **지원하다**: 토론에 참여하고 도움을 받으세요 [Aspose 포럼](https://forum.aspose.com/c/pdf/10). 
 
 이 가이드가 Aspose.PDF .NET을 사용하여 전문적인 소책자 서식을 적용하여 PDF 문서를 더욱 풍부하게 만드는 데 도움이 되기를 바랍니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

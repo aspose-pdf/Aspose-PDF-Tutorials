@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bijlagen toevoegen aan PDF-bestanden met Aspose.PDF voor .NET
 
 ## Invoering
@@ -167,11 +160,3 @@ A: Gebruik de `RemoveAttachments` methode om bestanden los te koppelen die eerde
 - **Steun**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Verken deze bronnen om uw begrip te verdiepen en het volledige potentieel van Aspose.PDF voor .NET in uw toepassingen te benutten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optymalizacja obrazów PDF za pomocą Aspose.PDF
 
 Ten przykład pokazuje, jak zoptymalizować dokument PDF, kompresując i zmieniając rozmiar obrazów w nim za pomocą Aspose.PDF dla .NET. Postępując zgodnie z podanym kodem, możesz skutecznie zmniejszyć rozmiar pliku dokumentów PDF, zachowując jednocześnie akceptowalną jakość obrazu. Jest to szczególnie przydatne w celu zwiększenia wydajności i zmniejszenia kosztów przechowywania.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/images/resize-image/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Instrukcje instalacji
 1. Pobierz Aspose.PDF dla .NET: Odwiedź [Strona pobierania Aspose.PDF dla .NET](https://docs.aspose.com/pdf/net/) aby pobrać najnowszą wersję.
@@ -32,11 +20,3 @@ Ten przykład pokazuje, jak zoptymalizować dokument PDF, kompresując i zmienia
 
 ## Aby uzyskać bardziej szczegółowe informacje
 dokumentację, odwiedź [Aspose.PDF dla .NET API Reference](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

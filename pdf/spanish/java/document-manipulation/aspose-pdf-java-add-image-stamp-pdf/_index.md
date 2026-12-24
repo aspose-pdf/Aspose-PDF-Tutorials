@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la manipulación de PDF: Añadiendo un sello de imagen con Aspose.PDF Java
 
 ## Introducción
@@ -195,11 +190,3 @@ Ya domina la adición de un sello de imagen a archivos PDF con Aspose.PDF para J
 - [Prueba gratuita y licencia temporal](https://releases.aspose.com/pdf/java/)
 
 Explora estos recursos para profundizar tu comprensión y aprovechar al máximo el potencial de Aspose.PDF. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

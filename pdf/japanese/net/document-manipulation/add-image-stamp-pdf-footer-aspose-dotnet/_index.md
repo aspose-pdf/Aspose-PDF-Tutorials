@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET を使用して PDF のフッターに画像スタンプを追加する方法
 
 ## 導入
@@ -170,12 +163,3 @@ pdfDocument.Save(outputPath);
 - **サポートフォーラム:** [Aspose PDF コミュニティ サポート](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET を使用して PDF ドキュメントを強化する旅に乗り出し、その強力な機能を今すぐ活用しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

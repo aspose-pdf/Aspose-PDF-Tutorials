@@ -20,10 +20,6 @@ title: Aspose.Pdf로 PDF 서명 검증 – 단계별 가이드
 url: /ko/net/programming-with-security-and-signatures/verify-pdf-signature-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 서명 검증 – 완전 프로그래밍 튜토리얼
 
 PDF 서명을 **검증**해야 할 때, 어떤 API 호출이 서명이 여전히 신뢰할 수 있는지 알려주는지 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 기업 워크플로우에서 서명된 PDF는 최종 단계이며, 서명이 손상되면 전체 프로세스가 중단될 수 있습니다.  
@@ -255,8 +251,3 @@ PDF가 변조된 경우 `Signature1: Compromised` 라는 문구가 출력되며 
 이 지식을 바탕으로 자동화된 문서 워크플로우, 규정 준수 파이프라인, 또는 PDF 신뢰성을 필요로 하는 모든 C# 애플리케이션에 서명 검증을 손쉽게 삽입할 수 있습니다. 다음 단계로 **서명 타임스탬프 검증**을 탐색하거나, PKI 서비스와 연동하거나, 라이선스 문제가 있다면 오픈소스 대안으로 교체하는 방안을 고려해 보세요.
 
 엣지 케이스에 대한 질문이 있거나 웹 API에서 **digital pdf signature**을 **검증**하는 방법을 보고 싶다면 아래 댓글을 남겨 주세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

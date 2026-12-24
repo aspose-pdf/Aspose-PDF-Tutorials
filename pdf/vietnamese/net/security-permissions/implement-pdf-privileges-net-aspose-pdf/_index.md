@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai đặc quyền PDF trong .NET bằng Aspose.PDF để tăng cường bảo mật
 
 ## Giới thiệu
@@ -174,11 +167,3 @@ Hãy thoải mái khám phá thêm các tính năng được cung cấp bởi As
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí trên [Trang phát hành của Aspose](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: Yêu cầu thông qua [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: Tham gia thảo luận hoặc đặt câu hỏi tại [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

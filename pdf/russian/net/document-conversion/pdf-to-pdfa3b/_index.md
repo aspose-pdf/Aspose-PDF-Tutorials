@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF в PDFA3b
 
 ## Введение
@@ -116,11 +110,3 @@ Aspose.PDF предлагает бесплатную пробную версию
 
 ### Как получить поддержку по Aspose.PDF?
 Если у вас возникнут какие-либо проблемы или вопросы, вы можете обратиться за поддержкой сообщества по адресу [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial sulla manipolazione di documenti PDF per Aspose.PDF .NET
 
 Padroneggia la manipolazione dei documenti PDF con i nostri tutorial dettagliati su Aspose.PDF .NET. Queste guide passo passo illustrano come lavorare con la struttura dei documenti, modificare PDF esistenti, dividere e unire documenti, aggiungere e rimuovere pagine e organizzare il contenuto dei PDF a livello di codice. Ogni tutorial include esempi di codice C# funzionante, note di implementazione e best practice per aiutarti a creare applicazioni che manipolano in modo efficiente i documenti PDF con codice pulito e manutenibile.
 
 ## Tutorial disponibili
-
-{{< tutorial-card link="./compare-pdfs/" title="Confronta PDF e genera un documento diff evidenziato utilizzando Aspose.PDF per .NET" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-forms/" title="Confronta i moduli PDF e genera JSON e diff visivo usando Aspose.Pdf per .NET" imgSrc="./compare-pdf-forms/images/thumb.png" >}}
-
-{{< tutorial-card link="./exclude-areas/" title="Confronta PDF ignorando aree specifiche usando Aspose.Pdf per .NET" imgSrc="./exclude-areas/images/thumb.png" >}}
 
 ### [Aggiungere data e ora ai PDF utilizzando Aspose.PDF per .NET](./aspose-pdf-net-date-time-stamps-annotations/)
 Scopri come aggiungere in modo efficiente data e ora o annotazioni ai tuoi documenti PDF utilizzando Aspose.PDF per .NET. Migliora la gestione dei documenti con questi semplici passaggi.
@@ -43,7 +31,6 @@ Scopri come aggiungere interruzioni di pagina nei documenti PDF utilizzando Aspo
 
 ### [Aggiungi rettangoli e configura pagine PDF con Aspose.PDF .NET: una guida completa](./aspose-pdf-net-add-rectangles-configure-pages/)
 Impara ad aggiungere rettangoli e a configurare le pagine nei PDF utilizzando Aspose.PDF per .NET. Segui questa guida per apprendere tecniche di manipolazione dei documenti in modo efficace.
-
 
 ### [Aspose.PDF .NET: imposta i margini del PDF e personalizza intestazioni/piè di pagina](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
 Padroneggia l'arte di impostare i margini di pagina e personalizzare intestazioni e piè di pagina nei tuoi PDF con Aspose.PDF per .NET. Segui questa guida dettagliata per migliorare la coerenza del layout dei documenti.
@@ -270,7 +257,6 @@ Scopri come creare intestazioni PDF dinamiche con tabelle e immagini utilizzando
 ### [Padroneggiare la concatenazione PDF con Aspose.PDF per .NET: una guida completa](./mastering-pdf-concatenation-aspose-net-guide/)
 Scopri come concatenare senza problemi più file PDF utilizzando Aspose.PDF per .NET. Questa guida illustra la configurazione, la concatenazione e la gestione dei file danneggiati.
 
-
 ### [Padroneggiare la manipolazione dei PDF: una guida completa all'utilizzo di Aspose.PDF per .NET](./aspose-pdf-net-manipulation-guide/)
 Scopri come gestire in modo efficiente i PDF con Aspose.PDF per .NET. Dalla configurazione alle funzionalità avanzate, questa guida copre tutto ciò che serve per l'automazione dei documenti.
 
@@ -316,7 +302,6 @@ Scopri come dividere PDF multipagina e creare nuovi file PDF utilizzando Aspose.
 ### [Guida definitiva alla manipolazione di PDF con Aspose.PDF .NET: carica, salva e sostituisci il testo in modo efficiente](./master-pdf-manipulation-aspose-pdf-net/)
 Scopri come padroneggiare la manipolazione dei PDF utilizzando Aspose.PDF per .NET. Questa guida illustra come caricare, salvare e sostituire il testo nei PDF, ideale per gli sviluppatori che cercano efficienza.
 
-
 ### [Come confrontare PDF con Aspose – guida passo‑passo](./how-to-compare-pdfs-with-aspose-step-by-step-guide/)
 Scopri come confrontare PDF in modo efficiente utilizzando Aspose con questa guida passo‑passo.
 
@@ -339,7 +324,6 @@ Scopri come unire più livelli di un PDF in C# utilizzando Aspose.PDF per .NET p
 ### [Come riparare i file PDF con Aspose.Pdf – Guida completa](./how-to-fix-pdf-files-with-aspose-pdf-complete-guide/)
 Scopri come riparare file PDF danneggiati o corrotti utilizzando Aspose.Pdf con questa guida passo passo.
 
-
 ### [Come salvare PDF modificati e aggiungere la numerazione Bates in C#](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 
 ## Risorse aggiuntive
@@ -349,11 +333,3 @@ Scopri come riparare file PDF danneggiati o corrotti utilizzando Aspose.Pdf con 
 - [Scarica Aspose.PDF per Net](https://releases.aspose.com/pdf/net/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

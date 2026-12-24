@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Znaczniki HTML wewnątrz tabeli w pliku PDF
 
 ## Wstęp
@@ -159,11 +153,3 @@ Jeśli zawartość wykracza poza komórkę, tabela automatycznie się dostosuje,
 
 ### Czy mogę dodać więcej niż jedną tabelę do dokumentu PDF?  
 Tak, możesz dodać wiele tabel do dokumentu PDF. W tym celu wystarczy powtórzyć kroki dodawania tabel, każdą na nowej stronie lub w nowej sekcji dokumentu PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

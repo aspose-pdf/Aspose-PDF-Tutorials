@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 替換 PDF 檔案中的文字頁
 
 ## 介紹
@@ -145,11 +139,3 @@ pdfDocument.Save(dataDir + "ReplaceTextPage_out.pdf");
 
 ### Aspose.PDF 庫是否支援替換受密碼保護的 PDF 中的文字？
 是的，但是在執行文字替換之前，您需要提供密碼來解鎖 PDF。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

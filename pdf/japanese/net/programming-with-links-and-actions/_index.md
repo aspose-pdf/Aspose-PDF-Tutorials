@@ -6,12 +6,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # リンクとアクションを使ったプログラミング
 
 Aspose.PDF for .NET の「リンクとアクションを使ったプログラミング」チュートリアルページは、PDF ドキュメント内のリンクとアクションの作成と管理を習得したい開発者にとって貴重なリソースです。これらの詳細なチュートリアルでは、コード例とステップバイステップの説明が提供されており、PDF ドキュメントにハイパーリンクやフォームアクションなどを追加するのに役立ちます。初心者の方でも経験豊富な方でも、これらのチュートリアルは Aspose.PDF for .NET のリンクとアクション機能を効果的に活用する方法を案内し、インタラクティブでダイナミックな PDF ドキュメントの作成を可能にします。
@@ -30,11 +24,3 @@ Aspose.PDF for .NET の「リンクとアクションを使ったプログラミ
 | [閲覧時にページを指定](./specify-page-when-viewing/) Aspose.PDF for .NET を使用してPDFで表示するページを指定する方法を学びましょう。このシンプルなガイドでユーザーナビゲーションを強化しましょう。 |  
 | [PDFファイル内のリンクを更新する](./update-links/) Aspose.PDF for .NET を使用して、PDF ファイル内のリンクテキストの色を更新する方法を学びましょう。このステップバイステップガイドでは、わかりやすい例を用いて、細部まで丁寧に解説します。 |  
 | [PDFファイル内のリンクテキストの色を更新する](./update-link-text-color/) Aspose.PDF for .NET の包括的なステップバイステップガイドを使えば、PDF ファイル内のリンクを簡単に更新できます。PDF 編集が簡単になります。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να διαμορφώσετε πίνακες PDF χρησιμοποιώντας το Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -188,11 +183,3 @@ document.save(outputDir + "/StyleTableElement.pdf");
    - Εξετάστε το ενδεχόμενο βελτιστοποίησης των δομών δεδομένων σας και ελαχιστοποίησης των λειτουργιών εντός βρόχων.
 3. **Υπάρχει υποστήριξη για PDF σε πολλές γλώσσες;**
    - Ναι, το Aspose.PDF υποστηρίζει πολλές γλώσσες. Βεβαιωθείτε ότι η κωδικοποίηση κειμένου έχει οριστεί σωστά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

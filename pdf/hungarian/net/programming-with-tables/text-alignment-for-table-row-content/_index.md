@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg igazítása a táblázat sor tartalmához
 
 ## Bevezetés
@@ -144,11 +138,3 @@ Igen, az Aspose.PDF zökkenőmentesen integrálható a .NET keretrendszereken fu
 
 ### Hol kaphatok támogatást az Aspose.PDF-hez?
 Bármilyen kérdés vagy probléma esetén forduljon az Aspose közösségi támogatási csapatához. [itt](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Több táblázat eltávolítása a PDF dokumentumból
 
 ## Bevezetés
@@ -136,11 +130,3 @@ Igen, használhatja az Aspose.PDF-et korlátozott funkcionalitással, vagy igén
 
 ### Hogyan telepíthetem az Aspose.PDF for .NET fájlt?
 Az Aspose.PDF fájlt telepítheted a Visual Studio NuGet programján keresztül, vagy letöltheted innen: [Aspose kiadási oldal](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

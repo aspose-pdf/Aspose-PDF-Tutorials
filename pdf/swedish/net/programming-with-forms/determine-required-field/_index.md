@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestäm obligatoriska fält i PDF-formulär
 
 ## Introduktion
@@ -111,11 +105,3 @@ Koden kommer helt enkelt att köras utan att skriva ut något eftersom det inte 
 
 ### Kan jag avgöra om ett fält är obligatoriskt utan att ladda hela PDF-filen?
 Nej, du måste ladda PDF-filen i minnet för att komma åt och analysera dess fält med Aspose.PDF för .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

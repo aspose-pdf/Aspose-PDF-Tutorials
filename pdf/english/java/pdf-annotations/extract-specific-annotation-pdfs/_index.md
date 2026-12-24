@@ -7,14 +7,7 @@ weight: 14
 url: /java/pdf-annotations/extract-specific-annotation-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Specific Annotation from PDFs
-
 
 ## Introduction
 
@@ -120,11 +113,3 @@ Yes, Aspose.PDF for Java is designed to handle both small and large PDF document
 ### Can I customize the output format when extracting annotations?
 
 Yes, you can customize the output format when extracting annotations based on your requirements. Aspose.PDF for Java offers flexibility in processing and formatting extracted annotation data.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

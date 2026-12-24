@@ -23,10 +23,6 @@ title: Sammlung iterieren in C# – Einfache Anleitung zum Durchlaufen von Eleme
 url: /de/net/programming-with-operators/iterate-collection-c-simple-guide-to-loop-over-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterate Collection C# – Wie man mit einer Foreach‑Schleife über Elemente iteriert
 
 Haben Sie schon einmal **iterate collection C#** benötigt, waren sich aber nicht sicher, welche Konstruktion den saubersten Code liefert? Sie sind nicht allein. In vielen Projekten schreiben wir umständliche `for`‑Schleifen, nur um ein paar Strings auszugeben – das kostet Zeit und Lesbarkeit. Die gute Nachricht? Eine einzige `foreach`‑Schleife kann jeden Namen aus einem Objekt holen und **display string list** in Sekundenschnelle anzeigen.
@@ -221,8 +217,3 @@ Von hier aus können Sie weitergehen zu:
 - `IAsyncEnumerable<T>` für asynchrone Streams nutzen
 
 Probieren Sie das aus, und Sie werden sehen, wie vielseitig das `foreach`‑Konstrukt wirklich ist. Fragen zu Sonderfällen oder Performance? Hinterlassen Sie einen Kommentar unten, und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

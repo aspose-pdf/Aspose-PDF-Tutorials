@@ -75,11 +75,6 @@ url: /cs/java/conversion-export/save-document-as-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uložení PDF dokumentu Java pomocí Aspose.PDF pro Java
 
 ## Úvod
@@ -230,17 +225,8 @@ Jste připraveni začít ukládat své dokumenty jako PDF? Implementujte toto ř
 **Testováno s:** Aspose.PDF 25.3 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvořte profesionální PDF pomocí Aspose.PDF pro Java: Kompletní průvodce](/pdf/java/document-creation/create-professional-pdfs-aspose-pdf-java/)
 - [Převod PDF na JPEG v Javě pomocí Aspose.PDF: Kompletní průvodce](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-guide/)
 - [Jak přidat čísla stránek do PDF pomocí Aspose.PDF pro Java: Kompletní průvodce](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

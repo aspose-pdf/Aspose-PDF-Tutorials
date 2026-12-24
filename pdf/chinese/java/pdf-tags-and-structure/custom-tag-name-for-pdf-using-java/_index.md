@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 的 PDF 自定义标签名称
-
 
 在本分步指南中，我们将引导您使用 Aspose.PDF for Java 为 PDF 文档设置自定义标签名称。自定义标签名称有助于提升 PDF 文档的可访问性，使其更方便残障人士使用。
 
@@ -111,11 +104,3 @@ pdfDocument.save("CustomTagNames.pdf");
 
 ### 5. 选择自定义标签名称有什么最佳实践吗？
 选择准确描述内容的标签名称并遵循可访问性指南以确保一致性和清晰度。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

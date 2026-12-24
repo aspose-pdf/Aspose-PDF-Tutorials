@@ -43,10 +43,6 @@ title: 使用 Aspose.Pdf 复制 PDF 页面 – 完整指南
 url: /zh/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Pdf 复制 PDF 页面 – 完整指南
 
 是否曾需要在文档中**duplicate pdf page**（复制 PDF 页面），但不确定使用哪个 API 调用才能实现？你并不孤单——开发者经常询问如何复制、移动或添加页面而不破坏现有的分页。在本教程中，我们将通过一个动手示例，展示如何复制页面、insert page into pdf（在 PDF 中插入页面）、add blank page pdf（添加空白页面 PDF）、reorder pdf pages（重新排序 PDF 页面），以及最终**save modified pdf**（保存修改后的 PDF）回磁盘。
@@ -226,8 +222,3 @@ PDF manipulation completed. Check YOUR_DIRECTORY/updated.pdf
 - [使用 Aspose.PDF .NET 在 PDF 中插入空白页&#58; 全面指南](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
 - [如何使用 Aspose.PDF for .NET 在 PDF 末尾添加空白页 | 步骤指南](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [使用 Aspose.PDF for .NET 在 PDF 中添加分页符&#58; 完整指南](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange standardnamn för teckensnitt
 
 ## Introduktion
@@ -141,11 +135,3 @@ Ja, högre upplösningar kommer att resultera i större bildfiler och kan öka r
 
 ### Kan jag rendera PDF-filen till andra bildformat än PNG?
 Ja, Aspose.PDF stöder rendering till olika bildformat som JPEG, BMP och TIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

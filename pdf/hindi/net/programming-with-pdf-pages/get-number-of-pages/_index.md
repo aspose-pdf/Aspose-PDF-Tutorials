@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में पृष्ठों की संख्या प्राप्त करें
 
 ## परिचय
@@ -114,11 +108,3 @@ Aspose एक व्यापक सहायता मंच प्रदान
 
 ### क्या मैं अस्थायी लाइसेंस के लिए आवेदन कर सकता हूँ?
 बिल्कुल! आप Aspose.PDF की सभी सुविधाओं को आजमाने के लिए एक अस्थायी लाइसेंस का अनुरोध कर सकते हैं। [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

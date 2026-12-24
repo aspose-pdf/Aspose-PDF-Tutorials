@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodawanie tekstu do pliku PDF za pomocą Aspose.PDF dla Java: przewodnik krok po kroku
 
 ## Wstęp
@@ -184,11 +179,3 @@ A: Tak, podczas rozmowy telefonicznej należy podać numer żądanej strony `add
 - **Pobierać:** [Wydania PDF Aspose](https://releases.aspose.com/pdf/java/)
 - **Zakup:** [Kup licencję Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna:** [Wypróbuj bezpłatną licencję](https://www.aspose.com/purchase/free-trial.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

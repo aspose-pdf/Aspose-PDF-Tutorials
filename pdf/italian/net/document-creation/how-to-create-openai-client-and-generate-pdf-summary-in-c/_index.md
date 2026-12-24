@@ -38,10 +38,6 @@ title: Come creare un client OpenAI e generare un riepilogo PDF in C#
 url: /it/net/document-creation/how-to-create-openai-client-and-generate-pdf-summary-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un client OpenAI e generare un riepilogo PDF in C#
 
 Se hai bisogno di **creare un client OpenAI** per attività di elaborazione dei documenti, questa guida ti mostra una soluzione completa, end‑to‑end. Vedrai come convertire un file PDF in un riepilogo conciso, recuperare il riepilogo sia come testo semplice sia come nuovo PDF, e infine salvare quel riepilogo PDF su disco.
@@ -202,8 +198,3 @@ Le seguenti guide coprono argomenti strettamente correlati che si basano sulle t
 
 - [Come inizializzare il client OpenAI API in C# con Aspose.Pdf.AI e riassumere PDF con AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [Come convertire PDF in riepilogo con Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

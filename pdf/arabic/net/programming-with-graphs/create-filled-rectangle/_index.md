@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستطيل مملوء
 
 ## مقدمة
@@ -179,11 +173,3 @@ Aspose.PDF for .NET هي مكتبة تسمح للمطورين بإنشاء مس�
 
 ### ما هي أنواع الأشكال التي يمكنني إنشاؤها باستخدام Aspose.PDF؟
 يمكنك إنشاء أشكال مختلفة، بما في ذلك المستطيلات والدوائر والخطوط والمزيد، باستخدام مكتبة Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

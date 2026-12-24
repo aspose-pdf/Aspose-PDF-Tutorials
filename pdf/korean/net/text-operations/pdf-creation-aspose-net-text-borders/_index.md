@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 텍스트 테두리가 있는 PDF 만들기: 종합 가이드
 
 소프트웨어 개발에 있어 전문적이고 맞춤형 PDF 문서를 만드는 것은 필수적입니다. 이 튜토리얼은 PDF 문서를 처음부터 만드는 방법을 안내합니다. **.NET용 Aspose.PDF**PDF 페이지에 테두리가 있는 텍스트를 추가하는 데 중점을 둡니다.
@@ -178,11 +171,3 @@ PDF, 특히 대용량 문서를 작업할 때는 다음 팁을 고려하세요.
 - **무료 체험:** [Aspose.PDF를 사용해 보세요](https://releases.aspose.com/pdf/net/)
 - **임시 면허:** [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 커뮤니티](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

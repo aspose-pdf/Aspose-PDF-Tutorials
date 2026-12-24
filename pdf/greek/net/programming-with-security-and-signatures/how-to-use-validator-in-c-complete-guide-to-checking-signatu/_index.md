@@ -35,10 +35,6 @@ title: Πώς να χρησιμοποιήσετε τον Validator σε C# – �
 url: /el/net/programming-with-security-and-signatures/how-to-use-validator-in-c-complete-guide-to-checking-signatu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε τον Επικυρωτή σε C# – Πλήρης Οδηγός για Έλεγχο Εγκυρότητας Υπογραφής
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε τον επικυρωτή** για να βεβαιωθείτε ότι η ψηφιακή υπογραφή ενός εγγράφου Word είναι ακόμη αξιόπιστη; Δεν είστε οι μόνοι. Σε πολλά έργα με αυστηρές απαιτήσεις συμμόρφωσης, μια σπασμένη ή πλαστή υπογραφή μπορεί να σταματήσει ολόκληρη τη ροή εργασίας. Τα καλά νέα; Με λίγες γραμμές C# μπορείτε να φορτώσετε ένα DOCX, να κατευθύνετε έναν `SignatureValidator` σε έναν διακομιστή CA και άμεσα να γνωρίζετε αν η υπογραφή περνάει.
@@ -260,8 +256,3 @@ Press any key to exit...
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

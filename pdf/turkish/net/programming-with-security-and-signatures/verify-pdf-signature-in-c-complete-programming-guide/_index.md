@@ -24,10 +24,6 @@ title: C#'ta PDF İmzasını Doğrulama – Tam Programlama Rehberi
 url: /tr/net/programming-with-security-and-signatures/verify-pdf-signature-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile PDF İmzasını Doğrulama – Tam Programlama Kılavuzu
 
 PDF imzasını anında **doğrulamanız** gerektiğinde? Birçok kurumsal iş akışında bozuk veya süresi dolmuş bir dijital mühür işleme engel olabilir, bu yüzden bir PDF'nin özgünlüğünü programlı olarak kontrol etmeyi bilmek çok önemlidir. Bu öğreticide, Aspose.Pdf ile C#’ta PDF imzasını nasıl doğrulayacağınızı adım adım gösterecek ve aynı zamanda **PDF dijital imzasını doğrulama** ve **PDF imzasını kontrol etme** işlemlerini IDE’nizden çıkmadan nasıl yapacağınızı göstereceğiz.
@@ -218,8 +214,3 @@ Artık Aspose.Pdf kullanarak C#’ta **PDF imzasını doğrulama**, **PDF dijita
 Bir sonraki adıma hazır mısınız? Bu doğrulama mantığını, bozulmuş imzalı PDF’leri reddeden bir web API’sine entegre edin ya da denetim günlükleri için imzalayan detaylarını çıkarmayı keşfedin. Her iki senaryo da az önce öğrendiğiniz temel kavramlar üzerine kuruludur.
 
 İyi kodlamalar, PDF’leriniz güvenli bir şekilde imzalı kalsın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

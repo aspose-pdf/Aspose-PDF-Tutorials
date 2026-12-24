@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างและจัดการคำอธิบายประกอบที่มองไม่เห็นใน PDF โดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -178,11 +171,3 @@ doc.Save(dataDir);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 ด้วยคู่มือนี้ คุณจะพร้อมที่จะรวมคำอธิบายประกอบที่มองไม่เห็นลงในงานประมวลผล PDF ของคุณโดยใช้ Aspose.PDF สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

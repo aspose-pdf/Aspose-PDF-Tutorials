@@ -7,14 +7,7 @@ weight: 13
 url: /java/pdf-tables/manipulate-tables-in-existing-pdf-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulate Tables in Existing PDF using Java
-
 
 ## Introduction to Manipulate Tables in Existing PDF using Java
 
@@ -140,11 +133,3 @@ Yes, Aspose.PDF for Java allows you to create complex tables with merged cells. 
 ### Does Aspose.PDF for Java support exporting PDF tables to other formats?
 
 Yes, Aspose.PDF for Java supports exporting PDF tables to other formats such as Excel and CSV. You can convert table data to these formats for further analysis or processing.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

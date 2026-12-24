@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přidání položek seznamu do PDF formulářů pomocí Aspose.PDF .NET: Kompletní průvodce
 ## Zavedení
 V digitálním věku je vylepšení PDF formulářů přidáním možností dynamického seznamu nezbytné pro automatizaci pracovních postupů s dokumenty, aktualizaci formulářů průzkumů nebo zvýšení interaktivity. Tato příručka vás naučí, jak přidat položky seznamu do existujícího PDF formuláře pomocí Aspose.PDF pro .NET.
@@ -138,11 +131,3 @@ Jste připraveni to vyzkoušet? Implementujte tato řešení ve svém dalším p
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 Prozkoumejte tyto zdroje, abyste si prohloubili znalosti a rozšířili své schopnosti s Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

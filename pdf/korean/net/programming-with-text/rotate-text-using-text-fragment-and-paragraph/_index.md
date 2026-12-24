@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 텍스트 조각과 단락을 사용하여 텍스트 회전
 
 ## 소개
@@ -191,11 +185,3 @@ pdfDocument.Save(dataDir + "TextFragmentTests_Rotated3_out.pdf");
 ### Aspose.PDF에 대한 지원은 어디에서 찾을 수 있나요?
 
 지원이나 문의사항이 있으시면 다음 사이트를 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

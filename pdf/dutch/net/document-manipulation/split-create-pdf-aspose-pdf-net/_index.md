@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-bestanden splitsen en maken met Aspose.PDF .NET
 
 ## Invoering
@@ -213,12 +206,3 @@ In deze handleiding hebt u geleerd hoe u Aspose.PDF voor .NET kunt gebruiken om 
 
 ## Bronnen
 - **Documentatie:** [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

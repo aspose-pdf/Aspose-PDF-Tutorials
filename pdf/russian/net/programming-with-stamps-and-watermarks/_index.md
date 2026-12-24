@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программирование с использованием штампов и водяных знаков
-
 
 Учебники Aspose.PDF "Программирование с помощью штампов и водяных знаков" для .NET проведут вас по шагам для добавления штампов и водяных знаков в ваши PDF-документы. Вы узнаете, как настраивать штампы, применять текстовые и графические водяные знаки, а также управлять их положением и внешним видом. Эти учебники помогут вам добавить уровень безопасности и идентификации в ваши PDF-файлы простым и эффективным способом.
 
@@ -58,10 +51,3 @@
 | [Как добавить водяной знак в PDF – добавить текстовое наложение в PDF с Aspose](./how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/) Узнайте, как добавить текстовый водяной знак в PDF с помощью Aspose.PDF для .NET в этом пошаговом руководстве. |  
 | [Добавить прозрачность в PDF с Aspose.PDF – Полное руководство на C#](./add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/) | Узнайте, как применить прозрачность к элементам PDF с помощью Aspose.PDF для .NET в полном руководстве на C#. |  
 | [Как добавить нумерацию Бейтса в PDF с Aspose – пошаговое руководство](./how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/) | Узнайте, как добавить нумерацию Бейтса в PDF-файлы с помощью Aspose.PDF для .NET, следуя пошаговым инструкциям и примерам кода. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

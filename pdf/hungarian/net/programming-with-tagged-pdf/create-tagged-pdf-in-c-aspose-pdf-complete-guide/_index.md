@@ -24,10 +24,6 @@ title: C#‑ban címkézett PDF létrehozása – Aspose PDF teljes útmutató
 url: /hu/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#‑ban címkézett PDF létrehozása – Aspose PDF teljes útmutató
 
 Valaha szükséged volt **create tagged PDF** fájlok létrehozására, de nem tudtad, hol kezdjed? Sok megfelelőségi helyzetben – gondolj a PDF/UA‑ra vagy a Section 508‑ra – **how to tag PDF**‑et kell alkalmaznod, hogy a képernyőolvasók navigálni tudjanak a tartalomban.  
@@ -198,8 +194,3 @@ Most már tudod, hogyan **create tagged PDF** fájlokat készíthetsz az Aspose.
 Következő lépések? Próbáld meg a span‑t `/P` (bekezdés) címkével helyettesíteni, kísérletezz többnyelvű szöveggel, vagy generálj egy tartalomjegyzéket, amely szintén tiszteletben tartja a címkefát. Minél többet játszol a **create tagged pdf** API‑val, annál hozzáférhetőbbé válnak a dokumentumaid – nincs extra költség, csak néhány sor kód.
 
 Boldog kódolást, és nyugodtan hagyj megjegyzést, ha elakadsz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoeken en tekst ophalen
 
 ## Invoering
@@ -145,11 +139,3 @@ Aspose.PDF ondersteunt geen OCR. Voor gescande PDF's heb je een OCR-tool nodig o
 
 ### Hoe ga ik om met versleutelde PDF's?  
 Als uw PDF met een wachtwoord is beveiligd, kunt u deze ontgrendelen met Aspose.PDF. Voer hiervoor het wachtwoord in bij het laden van het document.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

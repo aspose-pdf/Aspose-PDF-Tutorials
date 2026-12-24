@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carregar licença do arquivo
 
 ## Introdução
@@ -111,11 +105,3 @@ Certifique-se de que o caminho para o arquivo de licença esteja correto e que o
 
 ### É possível solicitar uma licença medida?  
 Sim, o Aspose.PDF suporta licenciamento medido, o que permite que você pague apenas pelos recursos que consome. Isso pode ser configurado de forma semelhante, inicializando o `Metered` classe e definindo as chaves.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

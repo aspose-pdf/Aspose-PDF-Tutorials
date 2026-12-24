@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesa de canto arredondado em documento PDF
 
 ## Introdução
@@ -172,11 +166,3 @@ Você pode comprá-lo diretamente no [Página de compra Aspose](https://purchase
 
 ### E se eu precisar de suporte?
 Para obter assistência, você pode visitar os fóruns de suporte do Aspose em [Suporte Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak en pas PDF-tabellen aan met Aspose.PDF voor Java
 
 In de huidige digitale omgeving is het effectief structureren van documenten cruciaal voor bedrijven en ontwikkelaars. Of u nu rapporten genereert of de documentcreatie automatiseert, tabellen kunnen de leesbaarheid en professionaliteit van uw PDF's aanzienlijk verbeteren. Deze tutorial begeleidt u bij het gebruik van Aspose.PDF voor Java om moeiteloos tabellen in PDF-documenten te maken en aan te passen.
@@ -206,11 +201,3 @@ Probeer het eens! Verbeter uw PDF's vandaag nog met aangepaste tabellen met Aspo
 - [Documentatie](https://reference.aspose.com/pdf/java/)
 - [Aspose PDF voor Java GitHub Repository](https://github.com/aspose-pdf/Aspose.Pdf-for-Java)
 - [Maven Central Repository - Aspose.PDF voor Java](https://search.maven.org/artifact/com.aspose/aspose-pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

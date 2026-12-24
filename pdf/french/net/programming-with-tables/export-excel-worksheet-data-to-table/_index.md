@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter les données d'une feuille de calcul Excel vers un tableau
 
 ## Introduction
@@ -201,11 +195,3 @@ Oui, Aspose.Cells est conçu pour gérer efficacement les fichiers Excel volumin
 
 ### Comment puis-je ajouter plus de pages au PDF ?
 Vous pouvez utiliser `pdfDocument.Pages.Add()` pour ajouter autant de pages que vous le souhaitez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

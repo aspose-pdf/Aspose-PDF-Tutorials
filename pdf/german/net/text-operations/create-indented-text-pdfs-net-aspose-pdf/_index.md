@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie PDFs mit eingerücktem Text in .NET mit Aspose.PDF
 
 ## Einführung
@@ -179,11 +172,3 @@ Sie haben nun gelernt, wie Sie mit Aspose.PDF für .NET PDFs mit eingerückten T
 - **Unterstützung:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Jetzt können Sie problemlos PDF-Dateien mit eingerücktem Text erstellen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

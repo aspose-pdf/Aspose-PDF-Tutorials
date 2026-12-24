@@ -22,10 +22,6 @@ title: Modifica l'opacità dei PDF con Aspose.PDF – Guida completa in C#
 url: /it/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifica l'opacità PDF – Un tutorial pratico in C#
 
 Hai mai avuto bisogno di **cambiare l'opacità PDF** ma non eri sicuro di quale chiamata API utilizzare? Non sei solo; la specifica PDF nasconde le regolazioni dello stato grafico dietro una manciata di dizionari che la maggior parte degli sviluppatori non tocca mai.  
@@ -202,8 +198,3 @@ Abbiamo coperto tutto ciò di cui hai bisogno per **cambiare l'opacità PDF** co
 Successivamente, potresti voler esplorare regolazioni più avanzate dello stato grafico come **impostare l'opacità del tratto**, **regolare lo spessore della linea**, o persino **applicare immagini soft‑mask**. Tutto ciò è a pochi ingressi di dizionario di distanza, grazie alla flessibilità della specifica PDF e all'API .NET di Aspose.
 
 Hai un caso d'uso diverso—magari devi **modificare le risorse PDF** per una filigrana o un cambio di colore? Il modello rimane lo stesso: individua o crea il dizionario pertinente, aggiungi le tue coppie chiave/valore e salva. Buona programmazione e goditi il nuovo controllo sull'aspetto dei PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

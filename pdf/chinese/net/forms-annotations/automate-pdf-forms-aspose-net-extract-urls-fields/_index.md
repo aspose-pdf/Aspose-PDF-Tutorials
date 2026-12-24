@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 自动化 PDF 表单：综合指南
 
 ## 介绍
@@ -157,12 +150,3 @@ using Aspose.Pdf.Forms;
 - **支持：** [Aspose PDF 论坛](https://forum.aspose.com/c/pdf/10)
 
 我们希望本指南能帮助您全面了解如何使用 Aspose.PDF for .NET 来增强您的 PDF 处理能力。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

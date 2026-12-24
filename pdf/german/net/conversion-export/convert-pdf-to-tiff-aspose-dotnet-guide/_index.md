@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Umfassende Anleitung: Konvertieren Sie PDF in TIFF mit Aspose.PDF .NET
 
 ## Einführung
@@ -171,12 +164,3 @@ A: Die Testversion kann den Ausgabedateien Wasserzeichen hinzufügen und die Nut
 - **Unterstützung**: [Aspose-Foren](https://forum.aspose.com/c/pdf/10)
 
 Bei Fragen oder zum Teilen Ihrer Erfahrungen mit der Implementierung dieser Lösung können Sie sich gerne an die Foren wenden. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

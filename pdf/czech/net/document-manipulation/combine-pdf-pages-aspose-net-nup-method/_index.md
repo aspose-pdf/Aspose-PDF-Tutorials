@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní kombinování stránek PDF pomocí Aspose.PDF pro .NET: Průvodce metodou N-Up
 
 ## Zavedení
@@ -148,11 +141,3 @@ Jste připraveni uvést do praxe to, co jste se naučili? Experimentujte s různ
 - **Nákup**Získejte licence pro produkty Aspose prostřednictvím [Stránka nákupu](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze**Vyzkoušejte funkce Aspose.PDF s bezplatnou zkušební verzí od [Stránka s vydáními](https://releases.aspose.com/pdf/net/).
 - **Podpora**Získejte pomoc a sdílejte dotazy na [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

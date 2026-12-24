@@ -5,23 +5,11 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебники по работе с PDF-документами для Aspose.PDF .NET
 
 Освойте манипуляции с PDF-документами с помощью наших подробных учебных пособий Aspose.PDF .NET. Эти пошаговые руководства показывают, как работать со структурой документа, изменять существующие PDF-файлы, разделять и объединять документы, добавлять и удалять страницы и организовывать содержимое PDF программным способом. Каждое учебное пособие включает рабочие примеры кода C#, заметки по реализации и передовые методы, которые помогут вам создавать приложения, эффективно манипулирующие PDF-документами с помощью чистого, поддерживаемого кода.
 
 ## Доступные обучающие материалы
-
-{{< tutorial-card link="./compare-pdfs/" title="Сравнение PDF‑файлов и создание выделенного diff‑документа с помощью Aspose.PDF for .NET" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-forms/" title="Сравнение PDF‑форм и генерация JSON и визуального diff с использованием Aspose.Pdf for .NET" imgSrc="./compare-pdf-forms/images/thumb.png" >}}
-
-{{< tutorial-card link="./exclude-areas/" title="Сравнение PDF, игнорируя определённые области, с использованием Aspose.Pdf for .NET" imgSrc="./exclude-areas/images/thumb.png" >}}
 
 ### [Добавление отметок даты и времени в PDF-файлы с помощью Aspose.PDF для .NET](./aspose-pdf-net-date-time-stamps-annotations/)
 Узнайте, как эффективно добавлять отметки даты и времени или аннотации в ваши PDF-документы с помощью Aspose.PDF для .NET. Улучшите управление документами с помощью этих простых шагов.
@@ -43,7 +31,6 @@
 
 ### [Добавление прямоугольников и настройка страниц PDF с помощью Aspose.PDF .NET: подробное руководство](./aspose-pdf-net-add-rectangles-configure-pages/)
 Мастер добавления прямоугольников и настройки страниц в PDF-файлах с помощью Aspose.PDF для .NET. Следуйте этому руководству, чтобы эффективно изучить методы обработки документов.
-
 
 ### [Aspose.PDF .NET: установка полей PDF-файла и настройка верхних и нижних колонтитулов](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
 Освойте искусство установки полей страниц и настройки верхних и нижних колонтитулов в ваших PDF-файлах с помощью Aspose.PDF для .NET. Следуйте этому подробному руководству, чтобы улучшить согласованность макета документа.
@@ -152,7 +139,6 @@
 
 ### [Как объединить и вставить пустые страницы в PDF-файлы с помощью .NET и Aspose.PDF](./master-net-pdf-manipulation-concatenate-insert-blank-pages-asposepdf/)
 Узнайте, как объединять PDF-документы и вставлять пустые страницы с помощью Aspose.PDF с C#. Оптимизируйте рабочие процессы управления документами без усилий.
-
 
 ### [Как преобразовать размер страницы PDF в формат A4 с помощью Aspose.PDF .NET | Руководство по работе с документами](./update-pdf-page-dimensions-aspose-net/)
 Узнайте, как обновить размеры страницы PDF до A4 с помощью Aspose.PDF для .NET. Следуйте этому пошаговому руководству, чтобы эффективно стандартизировать свои документы.
@@ -271,7 +257,6 @@
 ### [Освоение конкатенации PDF с помощью Aspose.PDF для .NET: подробное руководство](./mastering-pdf-concatenation-aspose-net-guide/)
 Узнайте, как легко объединить несколько файлов PDF с помощью Aspose.PDF для .NET. Это руководство охватывает настройку, объединение и обработку поврежденных файлов.
 
-
 ### [Освоение работы с PDF-файлами с подробным руководством по использованию Aspose.PDF для .NET](./aspose-pdf-net-manipulation-guide/)
 Узнайте, как эффективно манипулировать PDF-файлами с помощью Aspose.PDF для .NET. От настройки до расширенных функций, это руководство охватывает все, что вам нужно для автоматизации документов.
 
@@ -316,7 +301,6 @@
 
 ### [Полное руководство по работе с PDF-файлами с помощью Aspose.PDF .NET: эффективная загрузка, сохранение и замена текста](./master-pdf-manipulation-aspose-pdf-net/)
 
-
 ### [Как сравнить PDF-файлы с Aspose – пошаговое руководство](./how-to-compare-pdfs-with-aspose-step-by-step-guide/)
 Узнайте, как сравнивать PDF-документы с помощью Aspose.PDF для .NET, следуя пошаговым инструкциям.
 
@@ -345,7 +329,6 @@
 ### [Как исправить PDF-файлы с помощью Aspose.PDF – Полное руководство](./how-to-fix-pdf-files-with-aspose-pdf-complete-guide/)
 Узнайте, как исправлять повреждённые PDF-файлы с помощью Aspose.PDF, следуя пошаговым инструкциям полного руководства.
 
-
 ### [Как сохранить изменённый PDF и добавить нумерацию Бейтса в C#](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 
 ## Дополнительные ресурсы
@@ -355,11 +338,3 @@
 - [Загрузить Aspose.PDF для Net](https://releases.aspose.com/pdf/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

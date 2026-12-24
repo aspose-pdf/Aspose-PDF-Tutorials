@@ -36,10 +36,6 @@ title: Hoe een gewijzigde PDF op te slaan en Bates‑nummering toe te voegen in 
 url: /nl/net/document-manipulation/how-to-save-modified-pdf-and-add-bates-numbering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een aangepast PDF op te slaan en Bates-nummering toe te voegen in C#
 
 Als je **aangepaste PDF**-bestanden moet opslaan na het toepassen van juridische Bates-nummering, is de oplossing hier te vinden. Deze tutorial leidt je door het laden van een PDF‑document in C#, het toevoegen van Bates‑nummers, het invoegen van een aangepaste vorm, en uiteindelijk **het opslaan van de aangepaste PDF** met Aspose.PDF. Of je nu dossiers voorbereidt of documentworkflows automatiseert, je krijgt een volledig, uitvoerbaar voorbeeld.
@@ -247,8 +243,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [How to Add Shape to PDF with Aspose.PDF in C# – Step‑by‑Step Guide](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

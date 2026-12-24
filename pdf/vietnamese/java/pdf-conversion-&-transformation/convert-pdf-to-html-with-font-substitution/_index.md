@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PDF sang HTML bằng Font Substitution
-
 
 Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách chuyển đổi tài liệu PDF sang HTML bằng cách thay thế phông chữ bằng Aspose.PDF cho Java. Thay thế phông chữ là một tính năng quan trọng khi xử lý các tài liệu PDF sử dụng phông chữ không có sẵn trong HTML. Đến cuối hướng dẫn này, bạn sẽ có thể thực hiện chuyển đổi liền mạch trong khi vẫn duy trì tính toàn vẹn của tài liệu.
 
@@ -120,11 +113,3 @@ Mặc dù thay thế phông chữ là một tính năng có giá trị, nhưng n
 ### Aspose.PDF cho Java có phù hợp để chuyển đổi PDF sang HTML quy mô lớn không?
 
 Có, Aspose.PDF for Java rất phù hợp cho cả chuyển đổi PDF sang HTML quy mô nhỏ và lớn. Hiệu suất mạnh mẽ và các tùy chọn tùy chỉnh của nó khiến nó trở thành lựa chọn đáng tin cậy cho nhiều dự án khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

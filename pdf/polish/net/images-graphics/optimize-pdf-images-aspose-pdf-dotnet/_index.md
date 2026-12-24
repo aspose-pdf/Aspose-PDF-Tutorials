@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak optymalizować obrazy PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -176,11 +169,3 @@ W celu dalszych eksploracji:
 - **Bezpłatna wersja próbna:** [Wypróbuj Aspose.PDF za darmo](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Wsparcie społeczności Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,23 +68,11 @@ og_description: Amankan PDF Anda dengan AES‑256 dan biarkan pengguna mengisi f
 og_image_alt: Tangkapan layar yang menampilkan kode Aspose.Pdf for .NET yang mengenkripsi PDF dan membatasinya hanya untuk pengisian formulir
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enkripsi PDF untuk Hanya Mengizinkan Pengisian Formulir Menggunakan Aspose.Pdf
 Pada tutorial ini Anda akan belajar cara membuka PDF yang sudah ada dengan Aspose.Pdf for .NET, menerapkan enkripsi AES‑256, mengatur kata sandi viewer dan owner, serta membatasi izin dokumen sehingga penerima hanya dapat mengisi bidang formulir. Pendekatan ini berguna ketika Anda perlu melindungi konten namun tetap memperbolehkan pengguna mengisi formulir interaktif. Kode tersebut menjelaskan setiap langkah dan menyimpan PDF yang aman siap untuk didistribusikan.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -122,12 +110,3 @@ A: Ya. Argumen pertama adalah kata sandi pengguna (viewer) yang memberikan hak t
 
 **Q: Apa yang terjadi jika PDF sumber sudah dilindungi kata sandi?**  
 A: Aspose.Pdf akan melempar exception saat mencoba membuka file yang sudah dienkripsi; Anda harus terlebih dahulu membukanya dengan kata sandi yang ada, menghapus atau memodifikasi perlindungan, dan kemudian menerapkan pengaturan enkripsi baru.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

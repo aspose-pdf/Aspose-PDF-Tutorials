@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 取代 PDF 中的字型：綜合指南
 
 ## 介紹
@@ -216,11 +209,3 @@ pdfDocument.Save(outputPath);
 - **支援**： [Aspose PDF 論壇](https://forum.aspose.com/c/pdf/10)
 
 探索這些資源以加深您的理解並增強您對 Aspose.PDF for .NET 的實作！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

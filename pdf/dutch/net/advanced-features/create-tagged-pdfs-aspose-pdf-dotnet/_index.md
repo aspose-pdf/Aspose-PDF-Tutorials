@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u getagde PDF's maakt met Aspose.PDF voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -177,11 +170,3 @@ Klaar om het uit te proberen? Pas vandaag nog toe wat je hebt geleerd en begin m
 - **Aankoop**: Koop een licentie voor volledige toegang op [Aspose Aankoopsite](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: Begin met een gratis proefperiode bij [deze link](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan bij [hier](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmiana przestrzeni kolorów dokumentu PDF za pomocą Java
-
 
 ## Wprowadzenie do zmiany przestrzeni kolorów dokumentu PDF za pomocą języka Java
 
@@ -122,11 +115,3 @@ Podstawowe umiejętności programowania w Javie są wymagane do efektywnego korz
 ### Czy mogę przekonwertować wiele dokumentów PDF jednocześnie?
 
 Tak, można zautomatyzować przetwarzanie wsadowe wielu dokumentów PDF przy użyciu Aspose.PDF dla Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

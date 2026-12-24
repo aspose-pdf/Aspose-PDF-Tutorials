@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Quản lý Siêu dữ liệu PDF với Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -194,11 +189,3 @@ Sẵn sàng dùng thử chưa? Triển khai giải pháp vào các dự án củ
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình đơn giản hóa việc quản lý tài liệu với Aspose.PDF cho Java ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

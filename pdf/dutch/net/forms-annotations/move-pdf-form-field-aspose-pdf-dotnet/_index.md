@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-formuliervelden verplaatsen met Aspose.PDF voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -159,12 +152,3 @@ Om je vaardigheden verder uit te breiden, kun je het volledige scala aan functie
 - **Ondersteuningsforum**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, bent u goed toegerust om uw applicaties te verbeteren met dynamische PDF-manipulatie met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

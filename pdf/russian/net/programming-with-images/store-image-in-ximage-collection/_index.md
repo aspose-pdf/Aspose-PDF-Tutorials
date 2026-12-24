@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить изображение в коллекции XImage
 
 ## Введение
@@ -169,11 +163,3 @@ Aspose предлагает бесплатную пробную версию и 
 
 ### Есть ли способ применить сжатие к изображениям, добавляемым в PDF-файл?
 Да, при добавлении изображений в PDF-файл вы можете указать тип фильтра изображений, чтобы использовать методы сжатия, такие как Flate.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

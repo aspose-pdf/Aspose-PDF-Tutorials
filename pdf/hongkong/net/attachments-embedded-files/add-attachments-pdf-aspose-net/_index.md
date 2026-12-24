@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 C# 中使用 Aspose.PDF for .NET 將附件新增至 PDF 文件
 
 在數位世界中，高效的文件管理對於個人和專業用途都至關重要。開發人員在為 PDF 文件添加附件時經常會面臨挑戰，因為不依賴 Adobe Acrobat 等第三方軟體。本教學課程示範如何使用 C# 中的 Aspose.PDF for .NET 程式庫以程式設計方式為 PDF 檔案新增附件，從而簡化您的文件管理流程。
@@ -160,12 +153,3 @@ contentEditor.Save(dataDir + "AddAttachment-Stream_out.pdf");
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 對於任何希望使用 .NET 中的 Aspose.PDF 來增強其 PDF 管理功能的人來說，本指南都應作為一個全面的起點。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

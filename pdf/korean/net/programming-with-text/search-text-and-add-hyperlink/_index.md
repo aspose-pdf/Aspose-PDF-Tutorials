@@ -7,12 +7,6 @@
 "weight": 450
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 텍스트 검색 및 하이퍼링크 추가
 
 ## 소개
@@ -172,11 +166,3 @@ Console.WriteLine("\nText replaced and hyperlink added successfully based on a r
 
 ### Aspose.PDF에 대한 임시 라이선스를 어떻게 얻을 수 있나요?  
 임시면허를 신청할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

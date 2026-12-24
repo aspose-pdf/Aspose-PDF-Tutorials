@@ -52,10 +52,6 @@ title: تحقق من توقيع PDF في C# – دليل Aspose.Pdf الكامل
 url: /ar/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحقق من توقيع PDF في C# – دليل Aspose.Pdf الكامل
 
 إذا كنت بحاجة إلى **تحقق من توقيع PDF** في تطبيق .NET، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. ستتعلم **التحقق من التوقيع الرقمي لـ PDF** باستخدام Aspose.Pdf، اختيار خوارزمية التجزئة الصحيحة، و**فحص صلاحية توقيع PDF** لتوقيع واحد أو متعدد.
@@ -253,9 +249,3 @@ class Program
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

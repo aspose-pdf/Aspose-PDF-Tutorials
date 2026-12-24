@@ -33,10 +33,6 @@ title: Jak inicializovat klienta OpenAI a shrnout PDF pomocí AI
 url: /cs/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak inicializovat OpenAI klienta a shrnout PDF pomocí AI
 
 Pokud potřebujete **initialize OpenAI client** v .NET projektu a **summarize PDF with AI**, tento průvodce vám poskytne kompletní, spustitelné řešení. Naučíte se, jak nastavit klienta, vytvořit summary copilot, extrahovat stručné shrnutí z PDF a nakonec **convert summary to PDF** — vše s jasným kódem a vysvětleními.
@@ -207,8 +203,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extract & Convert PDF Regions to Images with Aspose.PDF](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

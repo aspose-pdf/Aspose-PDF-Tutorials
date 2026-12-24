@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 表とページ番号付きのPDFを作成する
  
 Aspose.PDF for .NETは、開発者がプログラムでPDFドキュメントを作成、操作、変換できる強力なライブラリです。この例では、PDFファイルを生成し、赤い枠線の表を追加し、200行のデータを入力し、10行ごとに自動改ページを挿入する方法を示します。このアプローチにより、大規模なデータセットにおいて、構造化されたコンテンツの書式設定とシームレスなページ付けが実現します。  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/insert-page-break/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## インストール手順  
 Aspose.PDF for .NET を使い始めるには、次の手順に従います。  
@@ -52,11 +40,3 @@ Aspose.PDF for .NET を使い始めるには、次の手順に従います。
 ## 詳細は
 ドキュメントについては、 [Aspose.PDF for .NET ドキュメント](https://docs。aspose.com/pdf/net/).  
 APIリファレンスについては、 [Aspose.PDF for .NET API リファレンス](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

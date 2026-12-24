@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF مع صورة مميزة
 
 ## مقدمة
@@ -156,11 +150,3 @@ document.Save(dataDir + "PDFwithTaggedImage.pdf");
 
 ### كيف يمكنني الحصول على الدعم لـ Aspose.PDF؟
 يمكنك الحصول على الدعم من خلال زيارة [منتديات أسبوزي](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

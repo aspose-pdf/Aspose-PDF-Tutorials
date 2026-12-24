@@ -22,10 +22,6 @@ title: Create PDF Document in C# – Add Page to PDF & Draw Rectangle
 url: /net/document-creation/create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF Document in C# – Add Page to PDF & Draw Rectangle
 
 Ever needed to **create pdf document** in C# but weren't sure where to start? You're not alone—most developers hit that wall when they first tackle programmatic PDF generation. The good news is that with Aspose.Pdf you can spin up a PDF, add a page to pdf, drop a rectangle onto it, and then save pdf to file in just a handful of lines.
@@ -213,8 +209,3 @@ If you’re curious about more advanced styling—like gradients, rotations, or 
 We’ve covered everything you need to **create pdf document** in C# using Aspose.Pdf: initializing the document, **add page to pdf**, drawing a rectangle with **how to add rectangle**, and finally **save pdf to file**. The complete example runs out‑of‑the‑box, and the tips above should keep you from the most common headaches.
 
 Give it
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

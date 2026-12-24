@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 掌握 XFA 表單自動化：綜合指南
 
 ## 介紹
@@ -176,11 +169,3 @@ A：是的，支援多個版本；檢查其相容性 [文件頁面](https://refe
 - **支持：** 訪問 [Aspose 論壇](https://forum.aspose.com/c/pdf/10) 尋求幫助。
 
 透過遵循本指南，您將擁有使用 Aspose.PDF 有效填入 XFA 欄位的堅實基礎。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

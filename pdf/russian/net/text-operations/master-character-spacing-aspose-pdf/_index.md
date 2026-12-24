@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение интервала между символами в PDF-файлах с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -221,11 +214,3 @@ Aspose.PDF предлагает комплексные функции и про�
 
 **4. Влияет ли использование Aspose.PDF на производительность при работе с большими документами?**
 Хотя Aspose.PDF оптимизирован для производительности, обработка очень больших документов может потребовать дополнительных мер, таких как управление памятью.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

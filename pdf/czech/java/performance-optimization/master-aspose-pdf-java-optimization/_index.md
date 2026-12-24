@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rychlá optimalizace PDF souborů s Aspose.PDF pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -151,11 +146,3 @@ Navštivte [Fórum komunity Aspose](https://forum.aspose.com/c/pdf/10) za pomoc 
 - **Licence k zakoupení:** Pro kompletní funkce navštivte [stránka nákupu](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence:** Vyzkoušejte si Aspose.PDF zdarma nebo si vyžádejte dočasnou licenci na [zde](https://releases.aspose.com/pdf/java/) a [zde](https://purchase.aspose.com/temporary-license/), v uvedeném pořadí.
 - **Podpora:** Zapojte se do komunity na [Fórum Aspose](https://forum.aspose.com/c/pdf/10) pro jakékoli dotazy nebo pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

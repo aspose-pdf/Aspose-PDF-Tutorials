@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ملفات PDF إلى تنسيق XPS
-
 
 ## مقدمة لتحويل ملفات PDF إلى تنسيق XPS
 
@@ -112,11 +105,3 @@ pdfDocument.save("customized-output.xps", saveOptions);
 ### هل هناك أي قيود على تحويل PDF إلى XPS؟
 
 قد تختلف القيود بناءً على ترخيصك ومدى تعقيد ملف PDF. راجع تفاصيل الوثائق والترخيص للحصول على معلومات محددة حول القيود.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

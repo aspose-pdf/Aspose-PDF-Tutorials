@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm các tiêu đề khác nhau vào một tệp PDF bằng Java
-
 
 ## Giới thiệu về cách thêm nhiều tiêu đề khác nhau vào một tệp PDF bằng Java
 
@@ -118,11 +111,3 @@ Có, Aspose.PDF cho Java yêu cầu giấy phép hợp lệ để sử dụng tr
 ### Tôi có thể tìm thêm ví dụ và tài liệu về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể khám phá tài liệu và ví dụ toàn diện tại [Tài liệu tham khảo API Aspose.PDF cho Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

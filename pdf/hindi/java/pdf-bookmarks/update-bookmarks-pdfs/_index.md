@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF में बुकमार्क अपडेट करें
-
 
 ## परिचय
 
@@ -116,11 +109,3 @@ pdfDocument.save("updated_example.pdf");
 ### मैं Java के लिए Aspose.PDF के लिए अधिक संसाधन और दस्तावेज़ कहां पा सकता हूं?
 
 आप Aspose वेबसाइट पर Java के लिए Aspose.PDF के लिए व्यापक दस्तावेज़, ट्यूटोरियल और अतिरिक्त संसाधन पा सकते हैं: [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

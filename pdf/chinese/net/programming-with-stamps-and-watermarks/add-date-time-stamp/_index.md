@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中添加日期时间戳
 
 ## 介绍
@@ -192,11 +186,3 @@ Aspose.PDF 提供免费试用，但要获得完整功能，您需要购买许可
 
 ### 在哪里可以找到更多使用 Aspose.PDF 的示例？
 您可以在 [Aspose.PDF文档](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

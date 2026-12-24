@@ -92,10 +92,6 @@ url: /nl/java/advanced-features/aspose-pdf-java-layer-rendering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF opslaan als HTML en PDF‑lagen renderen met Aspose.PDF Java
 ## Geavanceerde functies
 
@@ -291,10 +287,3 @@ Begin vandaag nog met het verkennen van de mogelijkheden van Aspose.PDF Java en 
 - [Hoe pdf‑lagen te maken met Aspose.PDF voor Java – Stapsgewijze gids](/pdf/java/advanced-features/create-pdf-layers-aspose-java/)
 - [PDF converteren naar meerpagina‑HTML met Aspose.PDF voor Java: Een volledige gids](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [pdf naar html java – PDF converteren naar HTML met ingesloten resources met Aspose.PDF voor Java](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

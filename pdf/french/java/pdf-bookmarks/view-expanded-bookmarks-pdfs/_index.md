@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afficher les signets développés dans les fichiers PDF
-
 
 ## Introduction
 
@@ -90,11 +83,3 @@ Oui, Aspose.PDF pour Java fournit des options pour personnaliser l'apparence et 
 ### Existe-t-il une version d'essai d'Aspose.PDF pour Java ?
 
 Oui, vous pouvez essayer une version d’évaluation gratuite d’Aspose.PDF pour Java avant de prendre une décision d’achat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

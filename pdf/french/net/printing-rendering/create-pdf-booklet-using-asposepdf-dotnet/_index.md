@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer un livret PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -152,12 +145,3 @@ N'hésitez pas à essayer de mettre en œuvre ce que vous avez appris dans un pr
 - **Soutien**:Rejoignez les discussions et obtenez de l'aide sur [Forum Aspose](https://forum.aspose.com/c/pdf/10). 
 
 Nous espérons que ce guide vous permettra d'améliorer vos documents PDF grâce à une mise en forme professionnelle de vos livrets grâce à Aspose.PDF .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

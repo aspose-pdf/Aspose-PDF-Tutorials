@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Entschlüsseln Sie PDF-Dateien mit dem Besitzerkennwort mit Aspose.PDF für Java: Eine vollständige Anleitung
 
 ## Einführung
@@ -180,11 +175,3 @@ Entdecken Sie zusätzliche Funktionen der Aspose.PDF-Bibliothek oder erwägen Si
 - [Kostenlose Testversion](https://releases.aspose.com/pdf/java/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

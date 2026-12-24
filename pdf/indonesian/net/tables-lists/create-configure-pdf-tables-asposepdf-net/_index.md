@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat dan Mengonfigurasi Tabel PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -146,11 +139,3 @@ Siap untuk meningkatkan keterampilan penanganan PDF Anda ke tingkat berikutnya? 
 - **Unduh Aspose.PDF**: https://releases.aspose.com/pdf/net/
 - **Beli Lisensi**: https://purchase.aspose.com/beli
 - **Uji Coba Gratis dan Lisensi Sementara**: https://releases.aspose.com/pdf/net/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

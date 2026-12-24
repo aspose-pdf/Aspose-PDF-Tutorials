@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Extract Highlighted Text from PDFs Using Aspose.PDF for .NET
 
 ## Introduction
@@ -206,11 +199,3 @@ A: Use NuGet to install the package, then add necessary using directives in your
 - **Support**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Start implementing these features today and harness the full power of PDF manipulation with Aspose.PDF for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

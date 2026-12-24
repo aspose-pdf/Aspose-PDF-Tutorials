@@ -5,23 +5,12 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczki tworzenia dokumentów PDF za pomocą Aspose.PDF dla .NET
 
 Nasze samouczki tworzenia dokumentów zapewniają kompleksowe wskazówki dotyczące generowania plików PDF programowo w .NET. Postępuj zgodnie z tymi przewodnikami krok po kroku, aby dowiedzieć się, jak tworzyć dokumenty PDF od podstaw, używać szablonów, konwertować z innych formatów i implementować właściwości na poziomie dokumentu. Te praktyczne samouczki obejmują kompletne przykłady kodu dla różnych scenariuszy tworzenia dokumentów, pomagając Ci budować solidne możliwości generowania plików PDF w aplikacjach .NET.
 
 ## Dostępne samouczki
 
-
-
-{{< tutorial-card link="./create-pdf-x-3-document/" title="Utwórz dokument PDF/X‑3 z trzema stronami przy użyciu Aspose.Pdf for .NET" imgSrc="./create-pdf-x-3-document/images/thumb.png" >}}
-{{< tutorial-card link="./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/" title="Jak utworzyć dokument PDF/X‑1 przy użyciu Aspose.PDF dla .NET" imgSrc="./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/images/thumb.png" >}}
-{{< tutorial-card link="./how-to-create-openai-client-and-generate-pdf-summary-in-c/" title="Jak utworzyć klienta OpenAI i wygenerować podsumowanie PDF w C#" imgSrc="./how-to-create-openai-client-and-generate-pdf-summary-in-c/images/thumb.png" >}}
 ### [Tworzenie broszur PDF przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](./aspose-pdf-net-create-booklets-tutorial/)
 Dowiedz się, jak tworzyć profesjonalne broszury PDF za pomocą Aspose.PDF dla .NET. Ten samouczek obejmuje konfigurację, implementację i praktyczne zastosowania.
 ### [Tworzenie plików PDF z XML i XSLT przy użyciu Aspose.PDF .NET: przewodnik krok po kroku](./aspose-pdf-net-xml-xslt-to-pdfs-guide/)
@@ -85,7 +74,6 @@ Dowiedz się, jak dodać numerację Bates do dokumentu PDF w C# przy użyciu Asp
 ### [Utwórz dokument PDF – dodaj pustą stronę, narysuj prostokąt i zapisz](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 Dowiedz się, jak w Aspose.PDF dla .NET utworzyć dokument PDF, dodać pustą stronę, narysować prostokąt i zapisać plik.
 
-
 ### [Utwórz dokument PDF przy użyciu Aspose.PDF – Pełny przewodnik C#](./create-pdf-document-with-aspose-pdf-full-c-guide/)
 Kompletny przewodnik C# pokazujący, jak tworzyć dokumenty PDF, dodawać elementy i zapisywać je przy użyciu Aspose.PDF.
 
@@ -100,7 +88,6 @@ Dowiedz się, jak konwertować obrazy HEIC na pliki PDF w C# przy użyciu Aspose
 
 ### [Utwórz dokument PDF przy użyciu Aspose.PDF – pełny przewodnik krok po kroku](./create-pdf-document-with-aspose-pdf-full-step-by-step-guide/)
 Dowiedz się, jak kompleksowo tworzyć dokument PDF przy użyciu Aspose.PDF w .NET, od konfiguracji po zapis.
-
 
 ### [Tworzenie dokumentu PDF/X‑4 w C# – przewodnik krok po kroku](./create-pdf-x-4-document-c-step-by-step-guide/)
 Dowiedz się, jak stworzyć dokument PDF/X‑4 w C# przy użyciu Aspose.PDF, krok po kroku.
@@ -123,11 +110,3 @@ Dowiedz się, jak wygenerować podsumowujący plik PDF przy użyciu Aspose.Pdf.A
 - [Pobierz Aspose.PDF dla Net](https://releases.aspose.com/pdf/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

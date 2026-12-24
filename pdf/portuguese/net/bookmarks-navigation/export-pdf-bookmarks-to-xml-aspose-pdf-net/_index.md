@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como exportar marcadores de PDF para XML usando Aspose.PDF .NET: um guia passo a passo
 
 ## Introdução
@@ -175,11 +168,3 @@ Os próximos passos incluem experimentar diferentes métodos disponíveis no Asp
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este guia, você agora estará preparado para exportar favoritos em PDF para XML com eficiência usando o Aspose.PDF para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

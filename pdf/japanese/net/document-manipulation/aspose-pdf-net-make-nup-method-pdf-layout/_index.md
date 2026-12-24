@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET の MakeNUp メソッドをマスターして効率的な PDF レイアウトを実現する
 
 ## 導入
@@ -151,11 +144,3 @@ pdfEditor.Dispose();
 - **購入：** 全機能アクセスのライセンスを取得するには、 [Asposeの購入サイト](https://purchase。aspose.com/buy).
 - **無料トライアル:** まずは無料トライアルで機能を評価し、 [ダウンロードページ](https://releases。aspose.com/pdf/net/).
 - **一時ライセンス:** 一時ライセンスを取得するには、 [リンク](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

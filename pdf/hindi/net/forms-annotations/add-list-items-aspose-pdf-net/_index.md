@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF फ़ॉर्म में सूची आइटम जोड़ें: एक संपूर्ण गाइड
 ## परिचय
 डिजिटल युग में, गतिशील सूची विकल्प जोड़कर PDF फ़ॉर्म को बेहतर बनाना दस्तावेज़ वर्कफ़्लो को स्वचालित करने, सर्वेक्षण फ़ॉर्म को अपडेट करने या अन्तरक्रियाशीलता बढ़ाने के लिए आवश्यक है। यह मार्गदर्शिका आपको Aspose.PDF for .NET का उपयोग करके किसी मौजूदा PDF फ़ॉर्म में सूची आइटम जोड़ने का तरीका सिखाती है।
@@ -138,11 +131,3 @@ Aspose.PDF का उपयोग करके .NET में PDF के सा�
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 .NET के लिए Aspose.PDF के साथ अपनी समझ को गहरा करने और अपनी क्षमताओं का विस्तार करने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

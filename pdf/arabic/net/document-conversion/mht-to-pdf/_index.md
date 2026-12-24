@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHT إلى PDF
 
 ## مقدمة
@@ -114,11 +108,3 @@ document.Save(dataDir + "MHTToPDF_out.pdf");
 
 ### هل يمكنني استخدام Aspose.PDF لتنسيقات الملفات الأخرى؟
 بالتأكيد! يدعم Aspose.PDF تنسيقات متعددة، بما في ذلك HTML وDOCX وغيرها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

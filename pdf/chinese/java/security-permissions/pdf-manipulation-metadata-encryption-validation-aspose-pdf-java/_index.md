@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 PDF 操作：使用 Aspose.PDF for Java 提取元数据并验证加密
 
 ## 介绍
@@ -185,11 +180,3 @@ if (isEncrypted) {
 - **免费试用：** 试用免费试用版功能 [免费试用页面](https://releases.aspose.com/pdf/java/)
 
 欢迎在您的项目中探索和实施这些解决方案。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

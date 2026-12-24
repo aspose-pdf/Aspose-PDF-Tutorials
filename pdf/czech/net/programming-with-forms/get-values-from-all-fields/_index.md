@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání hodnot ze všech polí v dokumentu PDF
 
 ## Zavedení
@@ -108,11 +102,3 @@ Licenci pro Aspose.PDF si můžete zakoupit na stránce nákupu. [zde](https://p
 
 ### Co když budu potřebovat podporu?
 Pokud máte jakékoli dotazy nebo potřebujete pomoc, můžete navštívit fórum podpory Aspose. [zde](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 从 PDF 中删除页面
 
 ## 介绍
@@ -148,11 +143,3 @@ pdfDocument1.save(outputDir + "/Updated_document.pdf");
 - **临时执照**： [申请临时执照](https://purchase.aspose.com/temporary-license/)
 
 使用 Aspose.PDF 深入研究 PDF 操作并立即增强您的应用程序！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

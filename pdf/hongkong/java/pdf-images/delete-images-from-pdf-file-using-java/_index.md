@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 從 PDF 檔案中刪除圖像
-
 
 在本逐步指南中，我們將探討如何在 Aspose.PDF for Java 的幫助下使用 Java 程式語言從 PDF 檔案中刪除影像。 Aspose.PDF 是一個功能強大的程式庫，可讓開發人員以程式設計方式處理 PDF 文件，使其成為此任務的理想選擇。
 
@@ -162,11 +155,3 @@ pdfDocument.save("modified.pdf");
 ### 使用 Aspose.PDF for Java 刪除影像有什麼限制嗎？
 
 雖然 Aspose.PDF for Java 是處理 PDF 的強大工具，但必須注意其潛在的限制。一些包含加密或壓縮影像的複雜 PDF 檔案可能會對影像刪除造成挑戰。請務必檢查文件並諮詢 Aspose 支援以了解具體情況。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

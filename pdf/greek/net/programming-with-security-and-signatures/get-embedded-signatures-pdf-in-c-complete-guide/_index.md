@@ -57,10 +57,6 @@ title: Λήψη ενσωματωμένων υπογραφών PDF σε C# – Π
 url: /el/net/programming-with-security-and-signatures/get-embedded-signatures-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη Ενσωματωμένων Υπογραφών PDF σε C# – Πλήρης Οδηγός
 
 Έχετε ποτέ αναρωτηθεί πώς να **get embedded signatures PDF** χωρίς να σκάβετε μέσα σε ασαφή τεκμηρίωση; Δεν είστε μόνοι. Είτε δημιουργείτε έναν ελεγκτή συμμόρφωσης είτε απλώς χρειάζεστε να ελέγξετε υπογεγραμμένα συμβόλαια, η εξαγωγή αυτών των κρυφών πεδίων υπογραφής είναι ένα κοινό πρόβλημα.
@@ -319,8 +315,3 @@ class SignatureExtractor
 
 - [Πώς να Επαληθεύσετε τις Υπογραφές PDF Χρησιμοποιώντας το Aspose.PDF για .NET: Ένας Πλήρης Οδηγός](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [Πώς να Αφαιρέσετε τις Ψηφιακές Υπογραφές PDF Χρησιμοποιώντας το Aspose.PDF .NET | Πλήρης Οδηγός](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

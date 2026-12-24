@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자유 텍스트 주석 서식 설정
 
 ## 소개
@@ -155,11 +149,3 @@ Aspose 포럼을 방문하면 지원을 받을 수 있습니다. [여기](https:
 
 ### .NET용 Aspose.PDF는 어디서 구매할 수 있나요?
 Aspose.PDF에 대한 라이센스를 구매할 수 있습니다. [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

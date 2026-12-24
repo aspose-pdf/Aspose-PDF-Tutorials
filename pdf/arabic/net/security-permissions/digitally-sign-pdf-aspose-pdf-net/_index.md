@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية التوقيع رقميًا على مستند PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -188,11 +181,3 @@ using (PdfFileSignature signature = new PdfFileSignature(document))
    - نعم، يمكنك المرور عبر ملفات PDF متعددة، وتطبيق عملية التوقيع بشكل متكرر باستخدام تقنيات المعالجة الدفعية.
 3. **كيف أتعامل مع أنواع مختلفة من أذونات الوصول أثناء التحقق من التوقيع؟**
    - يستخدم `DocMDPAccessPermissions` لتحديد وفحص مستويات الأذونات المختلفة عند التحقق من المستندات الموقعة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

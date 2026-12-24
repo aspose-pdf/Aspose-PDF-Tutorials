@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtrisez la création de PDF balisés avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -189,11 +182,3 @@ Pour optimiser les performances lorsque vous travaillez avec Aspose.PDF :
 - **Optimiser la taille des images**:Utilisez des images de taille appropriée pour réduire les temps de chargement et la taille des fichiers.
 ## Conclusion
 Créer des PDF balisés avec Aspose.PDF pour .NET est simple avec un accompagnement adapté. En définissant les propriétés du document, en ajoutant des liens et en intégrant des images, vous pouvez créer des documents accessibles et optimisés pour le référencement. Explorez les fonctionnalités d'Aspose.PDF en consultant sa documentation complète.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

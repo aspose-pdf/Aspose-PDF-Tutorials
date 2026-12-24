@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند
 
 ## مقدمة
@@ -188,11 +182,3 @@ Aspose.PDF for .NET هي مكتبة تسمح للمطورين بإنشاء مل�
 
 ### كيف يمكنني شراء Aspose.PDF؟
 يمكنك شراء المكتبة مباشرة من [صفحة الشراء](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

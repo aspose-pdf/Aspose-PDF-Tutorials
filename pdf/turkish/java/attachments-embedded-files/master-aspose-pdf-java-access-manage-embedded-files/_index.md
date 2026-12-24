@@ -71,11 +71,6 @@ url: /tr/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-em
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose PDF for Java ile ekleri nasıl çıkarılır
 
 ## Giriş
@@ -263,12 +258,3 @@ C: [Aspose'un destek forumunu](https://forum.aspose.com/c/pdf/10) ziyaret edin v
 - [Aspose.PDF for Java ile PDF Gömülü Ekler Nasıl Oluşturulur - Geliştirici Rehberi](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Aspose.PDF for Java Kullanarak PDF Eklerini Verimli Şekilde Nasıl Kaldırılır](/pdf/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/)
 - [Aspose.PDF Java ile PDF Portföyünden Gömülü Dosyaları Çıkarma](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

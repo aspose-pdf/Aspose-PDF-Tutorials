@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ से पीएनजी फ़ॉन्ट संकेत
 
 ## परिचय
@@ -134,11 +128,3 @@ Aspose.PDF विभिन्न प्रारूपों को संभा
 
 ### मुझे Aspose.PDF के लिए समर्थन कहां मिल सकता है?
 आप समर्थन और सामुदायिक चर्चा पा सकते हैं [यहाँ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

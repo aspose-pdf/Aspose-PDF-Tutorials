@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF szöveges keresések elsajátítása reguláris kifejezésekkel az Aspose.PDF .NET használatával
 
 **Bevezetés**
@@ -185,11 +178,3 @@ A következő lépések magukban foglalhatják az Aspose.PDF fejlettebb funkció
 - **Támogatás:** [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ez az átfogó útmutató felvértezi Önt azzal a tudással, amellyel a reguláris kifejezéseken alapuló szövegkereséseket integrálhatja PDF-feldolgozási feladataiba az Aspose.PDF for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

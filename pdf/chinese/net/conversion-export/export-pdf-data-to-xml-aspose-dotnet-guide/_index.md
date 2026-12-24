@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 将 PDF 表单数据导出为 XML
 ## 介绍
 您是否正在考虑将 PDF 表单数据转换为 XML 格式？无论您的目标是自动化工作流程、将数据集成到数据库，还是增强数据可访问性，将 PDF 数据导出为 XML 都是一项关键任务。本指南将向您展示如何使用 Aspose.PDF for .NET 实现此目标——这是一个专为无缝 PDF 操作而定制的强大库。
@@ -162,11 +155,3 @@ form.Dispose();
 - **免费试用**： [试用 Aspose](https://releases.aspose.com/pdf/net/)
 - **临时执照**： [在此请求](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

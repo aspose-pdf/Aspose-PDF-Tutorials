@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET ile PDF Sayfasını Kırpın ve Görüntüye Dönüştürün
 
 ## giriiş
@@ -175,11 +168,3 @@ Daha fazla araştırma ve destek için:
 - **Destek Forumu:** [Aspose Topluluk Forumları](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu izleyerek, Aspose.PDF'yi belge işleme görevlerinizi geliştirmek için etkili bir şekilde kullanabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

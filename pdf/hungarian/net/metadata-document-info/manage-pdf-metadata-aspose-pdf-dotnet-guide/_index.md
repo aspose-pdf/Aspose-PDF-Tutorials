@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF metaadatok kezelése az Aspose.PDF for .NET segítségével: Átfogó fejlesztői útmutató
 
 ## Bevezetés
@@ -170,11 +163,3 @@ Sikeresen megtanultad, hogyan kezelheted a PDF metaadatokat az Aspose.PDF for .N
 - **Támogatás**: Hozzáférés a közösségi támogatáshoz a következő helyen: [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10).
 
 Tegye meg a következő lépést az Aspose.PDF for .NET elsajátításában, és fejlessze dokumentumkezelési képességeit még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

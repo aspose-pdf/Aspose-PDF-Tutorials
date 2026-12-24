@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างเส้นประในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -170,11 +163,3 @@ doc.Save(dataDir + "DashLength_out.pdf");
 - **ฟอรั่มการสนับสนุน:** [รองรับ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 โปรดอย่าลังเลที่จะสำรวจแหล่งข้อมูลเหล่านี้เพื่อดูข้อมูลโดยละเอียดเพิ่มเติมและการสนับสนุนในขณะที่คุณทำงานกับ Aspose.PDF สำหรับ .NET ต่อไป ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

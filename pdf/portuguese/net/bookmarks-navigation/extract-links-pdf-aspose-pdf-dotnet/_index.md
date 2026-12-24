@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como extrair hiperlinks de um PDF usando Aspose.PDF para .NET
 
 ## Introdução
@@ -198,11 +191,3 @@ R5: Não há limite inerente. No entanto, considere os impactos no desempenho co
 - **Fórum de Suporte**: [Suporte para Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Embarque em sua jornada para dominar o Aspose.PDF para .NET e aproveite ao máximo seus recursos de gerenciamento e extração de conteúdo de PDFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

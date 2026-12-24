@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการ PDF ของ Java: โหลดและแยกฟิลด์โดยใช้ Aspose.PDF สำหรับ Java
 ## การแนะนำ
 จัดการเอกสาร PDF ในแอปพลิเคชัน Java ของคุณได้อย่างง่ายดายด้วยการแยกข้อมูลเฉพาะ การประมวลผลแบบฟอร์มอัตโนมัติ หรือการเข้าถึงเนื้อหาในลักษณะที่มีโครงสร้าง คู่มือนี้จะแสดงให้คุณเห็นถึงวิธีการใช้ประโยชน์จากความสามารถของ Aspose.PDF สำหรับ Java เพื่อให้ทำงานเหล่านี้ได้อย่างราบรื่น
@@ -131,11 +126,3 @@ Field[] fields = form.getFieldsInRect(rectangle);
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 การใช้ประโยชน์จาก Aspose.PDF ช่วยให้คุณสามารถจัดการ PDF ในแอปพลิเคชัน Java ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

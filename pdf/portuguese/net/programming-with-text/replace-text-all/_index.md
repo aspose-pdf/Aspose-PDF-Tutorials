@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Substituir texto todo em arquivo PDF
 
 ## Introdução
@@ -170,11 +164,3 @@ fórum da comunidade Aspose é um ótimo lugar para obter ajuda. Você pode visi
 
 ### Há algum custo para usar o Aspose.PDF após o teste?
 Sim, o Aspose.PDF é um produto pago. Você pode visualizar as opções de compra [aqui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

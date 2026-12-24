@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Berechtigungen in PDF-Datei festlegen
 
 ## Einführung
@@ -137,11 +131,3 @@ Aspose.PDF unterstützt verschiedene Algorithmen, darunter AES-128, AES-256 und 
 
 ### Gibt es eine Testversion von Aspose.PDF?  
 Ja, Sie können eine kostenlose Testversion erhalten von der [Kostenlose Testversion von Aspose PDF](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

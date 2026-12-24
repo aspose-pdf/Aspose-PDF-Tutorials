@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorials zu PDF-Anhängen und eingebetteten Dateien für Aspose.PDF .NET
 
 Meistern Sie die Funktionalität von PDF-Anhängen mit unseren ausführlichen Aspose.PDF-Tutorials für .NET-Entwickler. Diese Schritt-für-Schritt-Anleitungen zeigen Ihnen, wie Sie Dateianhänge hinzufügen, extrahieren und verwalten, Ressourcen wie Schriftarten und Bilder einbetten, mit verknüpften Inhalten arbeiten und zusammengesetzte Dokumente programmgesteuert erstellen. Jedes Tutorial enthält praktische C#-Codebeispiele, die zeigen, wie Sie umfangreiche PDF-Dokumente mit eingebetteten Inhalten aus verschiedenen Quellen implementieren und Ihre Dokumente mit ergänzenden Materialien und Ressourcen erweitern.
@@ -57,11 +51,3 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET mühelos eingebettete Dateiinform
 - [Laden Sie Aspose.PDF für Net herunter](https://releases.aspose.com/pdf/net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

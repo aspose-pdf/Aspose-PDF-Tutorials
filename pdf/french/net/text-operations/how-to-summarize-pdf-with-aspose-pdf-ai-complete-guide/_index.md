@@ -67,10 +67,6 @@ title: Comment résumer un PDF avec Aspose.Pdf.AI – guide complet
 url: /fr/net/text-operations/how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment résumer un PDF avec Aspose.Pdf.AI – guide complet
 
 Si vous avez besoin de **comment résumer un PDF** dans une application .NET, ce tutoriel vous montre une solution prête à l'emploi. Vous verrez comment convertir un PDF en résumé, générer des fichiers de résumé PDF et extraire le résumé d'un PDF en utilisant Aspose.Pdf.AI et le service OpenAI.
@@ -271,8 +267,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment extraire les propriétés de page PDF en utilisant Aspose.PDF .NET : guide étape par étape](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
 - [Comment extraire des images de PDF en utilisant Aspose.PDF pour .NET : guide étape par étape](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
 - [Comment extraire les hyperliens de PDF en utilisant Aspose.PDF pour .NET : guide étape par étape](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

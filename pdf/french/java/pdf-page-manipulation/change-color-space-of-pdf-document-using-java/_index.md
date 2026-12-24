@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier l'espace colorimétrique d'un document PDF à l'aide de Java
-
 
 ## Introduction à la modification de l'espace colorimétrique d'un document PDF à l'aide de Java
 
@@ -122,11 +115,3 @@ Des compétences de base en programmation Java sont requises pour utiliser effic
 ### Puis-je convertir plusieurs documents PDF en un seul lot ?
 
 Oui, vous pouvez automatiser le traitement par lots de plusieurs documents PDF à l’aide d’Aspose.PDF pour Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

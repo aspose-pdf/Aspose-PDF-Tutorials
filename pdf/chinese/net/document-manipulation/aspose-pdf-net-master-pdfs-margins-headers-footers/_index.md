@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET：设置 PDF 页边距和自定义页眉/页脚
 
 ## 介绍
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### 结论
 本指南详细介绍了如何使用 Aspose.PDF for .NET 在 PDF 中设置页边距、添加页眉/页脚以及自定义表格。按照这些步骤，您可以增强文档布局并提升 PDF 内容的呈现效果。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

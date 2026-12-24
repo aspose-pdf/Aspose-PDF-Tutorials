@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm tem và cấu hình thuộc tính tài liệu trong PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -182,11 +175,3 @@ Các bước tiếp theo có thể bao gồm khám phá các khả năng xử l�
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí tại [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/pdf/net/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời để đánh giá từ [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**Cần trợ giúp? Truy cập diễn đàn hỗ trợ Aspose tại [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Üres PDF szótár létrehozása C#‑ban – Teljes Aspose.Pdf útmutat�
 url: /hu/net/programming-with-operators/create-empty-pdf-dictionary-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres PDF szótár létrehozása C#‑ban – Teljes Aspose.Pdf útmutató
 
 Gondolkodtál már azon, hogyan **hozz létre üres PDF szótár** bejegyzéseket, amikor egy PDF grafikai állapotát módosítod? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor programozottan szeretne átlátszóságot vagy keverési módokat beállítani. Ebben a bemutatóban egy konkrét megoldáson keresztül vezetünk végig az Aspose.Pdf for C# használatával, bemutatva, hogyan lehet egy új grafikai állapotot beilleszteni egy meglévő PDF *ExtGState* szótárába.
@@ -251,13 +247,7 @@ Innen tovább:
 
 ## Mit tanulj meg legközelebb?
 
-
 Az alábbi oktatóanyagok szorosan kapcsolódnak a jelen útmutatóban bemutatott technikákhoz, és további API‑funkciók elsajátítását, valamint alternatív megvalósítási megközelítéseket mutatnak be a saját projektjeidben.
 
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

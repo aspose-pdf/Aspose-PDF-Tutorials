@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Sayfa Sayısını Al
 
 ## giriiş
@@ -119,11 +113,3 @@ Evet, Aspose.PDF büyük PDF'lerin performansına yardımcı olabilecek resim ve
 
 ### Aspose.PDF for .NET'i kullanmak için lisansa ihtiyacım var mı?  
 Bunu bir deneyebilirsin [ücretsiz deneme](https://releases.aspose.com/), ancak tam işlevsellik için bir lisansa ihtiyacınız olacak. Ayrıca bir lisans da alabilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) Değerlendirme amaçlı.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

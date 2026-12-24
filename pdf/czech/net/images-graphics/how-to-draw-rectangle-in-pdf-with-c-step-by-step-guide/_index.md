@@ -24,10 +24,6 @@ title: Jak nakreslit obdélník v PDF pomocí C# – krok za krokem
 url: /cs/net/images-graphics/how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nakreslit obdélník v PDF pomocí C# – krok za krokem
 
 Už jste se někdy zamýšleli **jak nakreslit obdélník** v PDF, aniž byste se museli potýkat s nízkoúrovňovou PDF syntaxí? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují vizualizovat ohraničovací rámeček, zvýrazněnou oblast nebo jednoduchý dekorativní prvek v generovaném dokumentu. Dobrá zpráva? S Aspose.Pdf pro .NET je to hračka.
@@ -224,8 +220,3 @@ Probrali jsme **jak nakreslit obdélník** v PDF pomocí Aspose.Pdf pro C#. Vytv
 Dále můžete zkoumat **kreslení tvarů v pdf** nad rámec obdélníků – například kruhy, polyliny nebo vlastní SVG cesty. Nebo se ponořit do renderování textu, vkládání obrázků a manipulace s PDF formuláři, abyste vytvořili plnohodnotné zprávy. Knihovna Aspose.Pdf nabízí bohaté API a s těmito základy jste připraveni experimentovat.
 
 Šťastné programování a ať vaše PDF vždy vypadají přesně tak, jak si představujete!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

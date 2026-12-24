@@ -7,12 +7,6 @@
 "weight": 480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dot Net Regex로 텍스트 검색
 
 ## 소개
@@ -160,11 +154,3 @@ Aspose.PDF는 개발자가 PDF 문서를 프로그래밍 방식으로 만들고 
 
 ### Aspose.PDF의 평가판이 있나요?
 네, 무료 평가판을 다운로드할 수 있습니다. [Aspose 릴리스 페이지](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

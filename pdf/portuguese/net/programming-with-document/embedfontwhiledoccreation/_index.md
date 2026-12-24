@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incorporar fonte durante a criação de documento PDF
 
 ## Introdução
@@ -158,11 +152,3 @@ Sim, você pode baixar uma versão de teste gratuita no [Site Aspose](https://re
 
 ### Onde posso encontrar suporte para o Aspose.PDF?
 Você pode encontrar suporte e fazer perguntas no [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

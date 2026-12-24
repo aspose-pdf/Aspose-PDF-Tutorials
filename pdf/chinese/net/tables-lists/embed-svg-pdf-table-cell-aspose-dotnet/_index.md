@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 将 SVG 图像嵌入 PDF 表格单元格
 
 ## 介绍
@@ -171,12 +164,3 @@ Aspose.PDF for .NET 专门针对 .NET 环境而设计，但 Java 和其他语言
 - **支持：** [Aspose PDF 论坛](https://forum.aspose.com/c/pdf/10)
 
 本指南旨在为您提供使用 Aspose.PDF for .NET 增强 PDF 功能所需的知识和工具。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

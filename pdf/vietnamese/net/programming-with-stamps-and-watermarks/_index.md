@@ -6,12 +6,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lập trình với tem và hình mờ
 
 Hướng dẫn "Lập trình với tem và hình mờ" của Aspose.PDF dành cho .NET hướng dẫn bạn từng bước để thêm tem và hình mờ vào tài liệu PDF của bạn. Bạn sẽ học cách tùy chỉnh tem, áp dụng hình mờ văn bản và đồ họa, cũng như quản lý vị trí và giao diện của chúng. Các hướng dẫn này sẽ giúp bạn thêm một lớp bảo mật và nhận dạng vào tệp PDF của mình theo cách dễ dàng và hiệu quả.
@@ -53,11 +47,3 @@ Hướng dẫn "Lập trình với tem và hình mờ" của Aspose.PDF dành ch
 | [Thêm độ trong suốt vào PDF với Aspose.PDF – Hướng dẫn C# đầy đủ](./add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/) | Hướng dẫn chi tiết cách áp dụng độ trong suốt cho tài liệu PDF bằng Aspose.PDF cho .NET với ví dụ C#. |
 | [Thay đổi độ trong suốt PDF với Aspose.PDF – Hướng dẫn C# đầy đủ](./change-pdf-opacity-with-aspose-pdf-complete-c-guide/) | Tìm hiểu cách thay đổi độ trong suốt của tài liệu PDF bằng Aspose.PDF cho .NET trong hướng dẫn chi tiết này. |
 | [Hình mờ bảo mật PDF với Aspose: Thêm Dấu Văn Bản vào Trang Đầu](./confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/) Tìm hiểu cách thêm dấu văn bản bảo mật vào trang đầu của PDF bằng Aspose.PDF cho .NET trong hướng dẫn chi tiết này. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

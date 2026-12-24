@@ -36,10 +36,6 @@ title: Erstellen eines benutzerdefinierten Grafikzustands in PDF mit Aspose.Pdf
 url: /de/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines benutzerdefinierten Grafikzustands in PDF mit Aspose.Pdf
 
 Wenn Sie einen **create custom graphics state** in einem PDF **erstellen** müssen, zeigt Ihnen dieser Leitfaden genau, wie Sie dies mit Aspose.Pdf für .NET tun. Am Ende des Tutorials können Sie **edit PDF resources**, ein neues graphics‑state‑Dictionary einfügen und **add transparency PDF**‑Inhalte hinzufügen, ohne Ihr C#‑Projekt zu verlassen.
@@ -198,16 +194,9 @@ Wenn Sie `output_with_custom_gs.pdf` in einem PDF‑Betrachter öffnen, sollten 
 
 ## Vollständiges funktionierendes Beispiel
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man benutzerdefinierte Tabellen in PDFs mit Aspose.PDF .NET erstellt](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Benutzerdefinierte PDF‑Stempel mit Aspose Pdf Net erstellen](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

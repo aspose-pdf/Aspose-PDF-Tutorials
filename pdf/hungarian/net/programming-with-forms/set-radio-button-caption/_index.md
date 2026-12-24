@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rádiógomb feliratának beállítása
 
 ## Bevezetés
@@ -156,11 +150,3 @@ Az Aspose.PDF a .NET számos verzióját támogatja. Ellenőrizze a kompatibilit
 
 ### Hasonlóképpen tudok más űrlapmezőket is kezelni?
 Igen, hasonló technikák alkalmazhatók más típusú űrlapmezőkre is PDF dokumentumokban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

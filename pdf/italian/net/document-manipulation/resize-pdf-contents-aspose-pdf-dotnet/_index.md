@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come ridimensionare il contenuto di una pagina PDF con Aspose.PDF per .NET
 
 Benvenuti a questa guida completa sul ridimensionamento del contenuto di una pagina PDF utilizzando Aspose.PDF per .NET. Che vogliate semplificare i flussi di lavoro dei vostri documenti o semplicemente rendere i vostri PDF più professionali, capire come regolare i margini del contenuto è fondamentale. In questo tutorial, vi guideremo passo dopo passo nel processo, assicurandovi di acquisire chiarezza e sicurezza nell'implementazione di queste modifiche.
@@ -182,11 +175,3 @@ I passaggi successivi potrebbero includere l'esplorazione di altre funzionalità
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Grazie per aver seguito questa guida sul ridimensionamento dei contenuti PDF con Aspose.PDF per .NET. Per qualsiasi domanda o ulteriore assistenza, non esitate a contattarci tramite il forum di supporto. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เนื้อหา PDF ที่ถูกแท็ก
 
 ## การแนะนำ
@@ -136,11 +130,3 @@ Aspose.PDF นำเสนอชุดคุณลักษณะที่แข
 
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.PDF ได้อย่างไร?
 สำหรับคำถามหรือปัญหาด้านการสนับสนุนใด ๆ ให้ไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasından Filigran Al
 
 ## giriiş
@@ -121,11 +115,3 @@ Kesinlikle! Döngü sayfadaki tüm eserler arasında yineleme yapar, bu nedenle 
 
 ### Aspose.PDF .NET Core ile uyumlu mu?
 Evet, Aspose.PDF hem .NET Framework hem de .NET Core ile uyumludur ve bu da onu çeşitli proje türleri için çok yönlü hale getirir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

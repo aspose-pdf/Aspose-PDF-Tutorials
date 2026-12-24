@@ -53,10 +53,6 @@ title: Comment valider les signatures PDF avec une autorité de certification en
 url: /fr/net/programming-with-security-and-signatures/how-to-validate-pdf-signatures-with-a-certificate-authority/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment valider les signatures PDF avec une autorité de certification en C#
 
 Si vous devez **how to validate pdf** des fichiers contenant des signatures numériques, ce tutoriel vous fournit une solution complète, prête à l’emploi. Que vous construisiez un service de flux de travail documentaire ou un vérificateur de conformité, vous apprendrez à vérifier la signature PDF, à valider la signature PDF contre une CA de confiance et à gérer le résultat dans un programme C# propre.
@@ -254,8 +250,3 @@ N’hésitez pas à expérimenter avec différentes CA, des magasins de confianc
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Comment vérifier la signature PDF en C# – Guide complet](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

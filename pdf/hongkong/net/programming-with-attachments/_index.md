@@ -6,12 +6,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用附件進行編程
 
 Aspose.PDF for .NET 教學中有關使用附件進行程式設計的內容提供了處理 PDF 文件中附件的逐步說明。了解如何新增、提取和刪除附件以及管理其屬性。
@@ -27,11 +21,3 @@ Aspose.PDF for .NET 教學中有關使用附件進行程式設計的內容提供
 | [取得 PDF 文件中的所有附件](./get-all-the-attachments/) |在本逐步教學中了解如何使用 Aspose.PDF for .NET 從 PDF 文件中提取所有附件。 |  
 | [取得附件資訊](./get-attachment-info/) |在本綜合教學中了解如何使用 Aspose.PDF for .NET 從 PDF 檔案中擷取附件資訊。 |  
 | [取得 PDF 文件中的單一附件](./get-individual-attachment/) |在本逐步教學中了解如何使用 Aspose.PDF for .NET 從 PDF 檔案中提取單一附件。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

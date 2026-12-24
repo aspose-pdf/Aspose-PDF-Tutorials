@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu trúc các thành phần thuộc tính trong tệp PDF
 
 ## Giới thiệu
@@ -172,11 +166,3 @@ Vâng! Bạn có thể hỏi câu hỏi của bạn trên [Diễn đàn hỗ tr�
 
 ### Tôi có thể tìm hiểu thêm về cách sử dụng Aspose.PDF như thế nào?
 Kiểm tra các [tài liệu](https://reference.aspose.com/pdf/net/) để được hướng dẫn chi tiết và các tính năng bổ sung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

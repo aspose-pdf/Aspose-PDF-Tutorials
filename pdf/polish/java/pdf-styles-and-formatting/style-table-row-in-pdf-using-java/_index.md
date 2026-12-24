@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Styl wiersza tabeli w PDF przy użyciu Java
-
 
 ## Wprowadzenie do Aspose.PDF dla Java
 
@@ -134,11 +127,3 @@ Chociaż Aspose.PDF for Java oferuje rozbudowane opcje dostosowywania wierszy ta
 ### Gdzie mogę znaleźć więcej materiałów na temat Aspose.PDF dla Java?
 
 Aby uzyskać pełną dokumentację i dodatkowe zasoby, odwiedź stronę [Tutaj](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

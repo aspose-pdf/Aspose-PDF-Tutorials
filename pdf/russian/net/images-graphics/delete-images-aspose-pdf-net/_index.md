@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как удалить изображения из PDF-файлов с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -163,12 +156,3 @@ foreach (var img in pdfDocument.Pages[1].Resources.Images)
 - **Форум поддержки:** [Поддержка Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 С этим всеобъемлющим руководством вы будете хорошо подготовлены к управлению изображениями в PDF-файлах с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraire les propriétés d'une page PDF avec Aspose.PDF pour Java
 
 ## Introduction
@@ -170,11 +165,3 @@ Optimisez en gérant efficacement la mémoire, en utilisant les méthodes intég
 - **Forum d'assistance :** [Prise en charge d'Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Commencez à implémenter cette solution dans vos projets Java et exploitez tout le potentiel d'Aspose.PDF pour une gestion améliorée des documents !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

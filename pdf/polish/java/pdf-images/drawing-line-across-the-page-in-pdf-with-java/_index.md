@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rysowanie linii na stronie w formacie PDF za pomocą języka Java
-
 
 ## Wprowadzenie do rysowania linii na stronie w formacie PDF za pomocą języka Java
 
@@ -137,11 +130,3 @@ Aby dodać tekst nad linią, możesz użyć `TextFragment` klasa dostarczona prz
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji dla Aspose.PDF dla Java?
 
 Pełną dokumentację i więcej przykładów można znaleźć na stronie dokumentacji Aspose.PDF dla języka Java: [Tutaj](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

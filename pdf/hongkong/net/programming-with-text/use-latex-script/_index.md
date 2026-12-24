@@ -7,12 +7,6 @@
 "weight": 550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 檔案中使用 Latex 腳本
 
 ## 介紹
@@ -175,11 +169,3 @@ Aspose.PDF for .NET 可以處理各種 LaTeX 表達式，從簡單的方程式�
 
 ### 將 LaTeX 腳本新增到 PDF 後，我可以編輯它們嗎？
 一旦在 PDF 中新增並儲存了 LaTeX 腳本，您就需要修改原始程式碼並重新產生文件以進行變更。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

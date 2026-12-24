@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment convertir un PDF en PostScript en C# avec Aspose.PDF : guide complet
 
 ## Introduction
@@ -177,11 +170,3 @@ N'hésitez pas à approfondir la documentation et à explorer davantage de fonct
 - **Essai gratuit**: [Obtenez un essai gratuit](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**: [Obtenir une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Forum communautaire Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

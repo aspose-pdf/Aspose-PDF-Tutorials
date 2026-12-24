@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ส่งออกข้อมูลแบบฟอร์ม PDF ไปยัง XML โดยใช้ Aspose.PDF สำหรับ .NET
 ## การแนะนำ
 คุณกำลังมองหาวิธีแปลงข้อมูลแบบฟอร์ม PDF เป็นรูปแบบ XML หรือไม่ ไม่ว่าเป้าหมายของคุณจะเป็นการทำให้เวิร์กโฟลว์เป็นแบบอัตโนมัติ รวมข้อมูลลงในฐานข้อมูล หรือปรับปรุงการเข้าถึงข้อมูล การส่งออกข้อมูล PDF ไปยัง XML อาจเป็นงานที่สำคัญ คู่มือฉบับสมบูรณ์นี้จะแสดงให้คุณเห็นว่าจะบรรลุเป้าหมายนี้ได้อย่างไรโดยใช้ Aspose.PDF สำหรับ .NET ซึ่งเป็นไลบรารีที่มีประสิทธิภาพซึ่งปรับแต่งมาเพื่อการจัดการ PDF ได้อย่างราบรื่น
@@ -162,11 +155,3 @@ form.Dispose();
 - **ทดลองใช้งานฟรี**- [ลองใช้ Aspose](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

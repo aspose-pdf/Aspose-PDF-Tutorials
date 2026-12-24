@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF stílusok és formázás
-
 
 A PDF-stílusok és -formázás elengedhetetlenek a vizuálisan vonzó és professzionális megjelenésű PDF-dokumentumok létrehozásához. Ebben az oktatóanyag-sorozatban mélyrehatóan elmerülünk ezekben a témákban, kihasználva az Aspose.PDF for Java erejét. Akár fejlesztő vagy, aki fejleszteni szeretné PDF-manipulációs készségeit, akár tervező, aki a dokumentumok esztétikáját szeretné finomhangolni, ezek az oktatóanyagok segítenek elsajátítani a PDF-stílusok és -formázás használatát Java nyelven.
 
@@ -45,11 +38,3 @@ Tanulja meg a PDF dokumentumokban található táblázatok formázását Java ha
 Tanuld meg, hogyan formázhatod a PDF táblázatok sorait Java nyelven az Aspose.PDF for Java segítségével. Testreszabhatod a színeket, hozzáadhatsz szegélyeket és sok mást ebben az átfogó útmutatóban.
 ### [Szövegszerkezet formázása PDF-ben Java használatával](./style-text-structure-in-pdf-using-java/)
 Tanulja meg, hogyan formázhatja a PDF-ek szövegszerkezetét Java használatával lépésről lépésre haladó útmutatónkkal. Testreszabhatja a betűtípusokat, színeket, hiperhivatkozásokat és egyebeket a professzionális megjelenésű dokumentumok érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

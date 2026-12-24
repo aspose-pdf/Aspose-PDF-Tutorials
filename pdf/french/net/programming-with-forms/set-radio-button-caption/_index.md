@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la légende du bouton radio
 
 ## Introduction
@@ -156,11 +150,3 @@ Aspose.PDF prend en charge différentes versions de .NET. Assurez-vous de vérif
 
 ### Puis-je manipuler d’autres champs de formulaire de la même manière ?
 Oui, des techniques similaires peuvent être appliquées à d’autres types de champs de formulaire dans les documents PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

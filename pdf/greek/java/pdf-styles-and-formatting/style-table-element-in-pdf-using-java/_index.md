@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στοιχείο πίνακα στυλ σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή
 
@@ -147,11 +140,3 @@ pdfDocument.save("styled_table_example.pdf");
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.PDF για Java;
 
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση και αναφορές API για το Aspose.PDF για Java στη διεύθυνση [Aspose.PDF για τεκμηρίωση Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

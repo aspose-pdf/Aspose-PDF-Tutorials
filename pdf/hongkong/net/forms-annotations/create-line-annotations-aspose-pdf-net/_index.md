@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 建立行註解：綜合指南
 
 ## 介紹
@@ -204,11 +197,3 @@ doc.Save(dataDir);
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/pdf/10)
 
 遵循本綜合指南，您應該能夠在專案中使用 Aspose.PDF for .NET 實作行註解。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

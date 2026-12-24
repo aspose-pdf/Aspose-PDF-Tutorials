@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取文档窗口
 
 # 介绍
 
 您是否正在使用 PDF 文件，并希望更好地控制其打开时的显示方式？无论是隐藏菜单栏还是调整窗口大小以适应首页，Aspose.Pdf for .NET 都能为您提供所需的所有工具，帮助您自定义 PDF 在阅读器中打开时的行为。在本教程中，我们将详细介绍如何在 Aspose.Pdf for .NET 中检索和操作文档窗口设置。
-
 
 # 先决条件
 
@@ -184,11 +177,3 @@ Console.WriteLine("PageMode : {0}", pdfDocument.PageMode);
 
 ### 打开文档窗口时可以将其置于中心吗？
 是的，您可以通过设置来控制 `CenterWindow` 财产。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

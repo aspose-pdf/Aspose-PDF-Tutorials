@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personnaliser les numéros de page lors de l'ajout de la table des matières
 
 ## Introduction
@@ -144,11 +138,3 @@ Oui, vous pouvez demander une licence temporaire pour Aspose.PDF [ici](https://p
 
 ### Où puis-je acheter Aspose.PDF pour .NET ?
 Vous pouvez acheter Aspose.PDF pour .NET [ici](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

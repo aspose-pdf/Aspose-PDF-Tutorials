@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML címkék a PDF fájl táblázatában
 
 ## Bevezetés
@@ -159,11 +153,3 @@ Ha a tartalom túlcsordul a cellán, a táblázat automatikusan igazodik, de tes
 
 ### Hozzáadhatok egynél több táblázatot egy PDF dokumentumhoz?  
 Igen, több táblázatot is hozzáadhat egy PDF dokumentumhoz a táblázatok hozzáadásának lépéseinek megismétlésével, mindegyiket a PDF új oldalán vagy szakaszában.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

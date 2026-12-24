@@ -47,10 +47,6 @@ title: Cara Menghapus Font Tersemat pada PDF – Panduan Langkah-demi-Langkah C#
 url: /id/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menghapus Font Tertanam PDF – Tutorial Lengkap C#
 
 Pernah bertanya-tanya **how to remove embedded fonts PDF** file yang terus membengkak ukurannya? Anda bukan satu-satunya. Dalam banyak proyek—bayangkan generator laporan otomatis atau pipeline pemrosesan batch—stream font tersembunyi itu dapat menambah megabyte tanpa alasan yang jelas. Kabar baiknya? Dengan beberapa baris C# dan Aspose.Pdf Anda dapat menghapus font tersebut dengan bersih, dan hasilnya adalah dokumen yang lebih ringan dan lebih mudah dipindahkan.
@@ -231,8 +227,3 @@ Punya kasus penggunaan lain? Mungkin Anda perlu mempertahankan font tertentu sam
 - [Melepaskan Font dari PDF Menggunakan Aspose.PDF untuk .NET: Mengurangi Ukuran File dan Meningkatkan Kinerja](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [Cara Menyematkan dan Membuat Subset Font dalam PDF Menggunakan Aspose.PDF untuk .NET - Panduan Komprehensif](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [Cara Menghapus Semua Lampiran dari PDF Menggunakan Aspose.PDF .NET: Panduan Komprehensif](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

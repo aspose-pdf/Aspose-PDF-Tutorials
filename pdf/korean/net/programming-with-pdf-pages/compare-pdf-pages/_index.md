@@ -48,23 +48,11 @@ og_description: 빠른 페이지별 차이점 비교를 통해 두 PDF 사이에
 og_image_alt: Aspose.Pdf for .NET을 사용하여 PDF 페이지를 나란히 비교하고 차이점 보고서를 생성하는 방법을 안내합니다.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET을 사용하여 PDF 페이지를 페이지별로 비교합니다.
 이 튜토리얼에서는 Aspose.Pdf의 TextPdfComparer를 사용해 두 PDF 문서를 페이지별로 비교하는 방법을 보여줍니다. 각 페이지의 차이점을 감지하고 변경 사항을 강조한 차이점 보고서 PDF를 생성하는 방법을 배울 수 있습니다. 예제에서는 소스 PDF를 로드하고, 비교를 실행하며, 결과 보고서를 저장하는 과정을 단계별로 안내합니다.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdf-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -102,12 +90,3 @@ A: 샘플은 현재 작업 디렉터리를 기준으로 파일 존재 여부를 
 
 **Q: 이 코드로 암호로 보호된 PDF를 비교할 수 있나요?**  
 A: 예, 가능하지만 비교기를 호출하기 전에 비밀번호가 포함된 LoadOptions 객체를 사용해 각 Document를 로드해야 합니다(예: `new Document(path, new LoadOptions { Password = \"pwd\" })`).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

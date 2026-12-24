@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak modyfikować zakładki PDF za pomocą Aspose.PDF dla .NET: Podręcznik programisty
 
 ## Wstęp
@@ -188,11 +181,3 @@ Gotowy na kolejny krok? Wdróż te rozwiązania w swoich projektach i zobacz ró
 - **Forum wsparcia:** [Dołącz do społeczności](https://forum.aspose.com/c/pdf/10)
 
 Dzięki tym narzędziom i wiedzy jesteś dobrze wyposażony, aby skuteczniej zarządzać swoimi plikami PDF. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

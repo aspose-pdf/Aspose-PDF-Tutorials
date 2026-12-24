@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seitenbereich in DOM konvertieren
 
 ## Einführung
@@ -149,11 +143,3 @@ Ausführliche Tutorials und Beispiele finden Sie im [Dokumentation](https://refe
 
 ### Wie erhalte ich Unterstützung, wenn Probleme auftreten?  
 Sie erhalten Support über die [Aspose-Forum](https://forum.aspose.com/c/pdf/10), wo Sie Fragen stellen und Erkenntnisse mit anderen Benutzern austauschen können.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

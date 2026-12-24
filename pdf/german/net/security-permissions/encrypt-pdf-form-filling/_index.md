@@ -81,23 +81,11 @@ og_description: Sichern Sie Ihr PDF mit AES‑256 und ermöglichen Sie Benutzern
 og_image_alt: Screenshot, der Aspose.Pdf für .NET‑Code zeigt, der ein PDF verschlüsselt und ausschließlich auf das Ausfüllen von Formularen beschränkt
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF verschlüsseln, um nur das Ausfüllen von Formularen zu erlauben, mit Aspose.Pdf für .NET
 In diesem Tutorial lernen Sie, wie Sie ein bestehendes PDF mit Aspose.Pdf für .NET öffnen, AES‑256‑Verschlüsselung anwenden, Viewer‑ und Owner‑Passwörter festlegen und die Berechtigungen des Dokuments so einschränken, dass Empfänger nur Formularfelder ausfüllen können. Dieser Ansatz ist nützlich, wenn Sie den Inhalt schützen möchten, gleichzeitig aber Benutzern das Ausfüllen interaktiver Formulare erlauben. Der Code führt Sie durch jeden Schritt und speichert das gesicherte PDF bereit für die Verteilung.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -135,12 +123,3 @@ A: Ja. Das erste Argument ist das Benutzer‑ (Viewer‑)Passwort, das die einge
 
 **Q: Was passiert, wenn das Quell‑PDF bereits passwortgeschützt ist?**  
 A: Aspose.Pdf wirft eine Ausnahme, wenn versucht wird, eine bereits verschlüsselte Datei zu öffnen; Sie müssen sie zunächst mit dem vorhandenen Passwort öffnen, den Schutz entfernen oder ändern und anschließend die neuen Verschlüsselungseinstellungen anwenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

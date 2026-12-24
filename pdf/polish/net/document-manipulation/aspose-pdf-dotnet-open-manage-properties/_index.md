@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie zarządzania plikami PDF: otwieranie i zarządzanie właściwościami dokumentów za pomocą Aspose.PDF dla platformy .NET
 
 ## Wstęp
@@ -166,11 +159,3 @@ W celu dalszej eksploracji, rozważ integrację tych funkcji z innymi systemami 
 - **Bezpłatna wersja próbna**:Wypróbuj Aspose.PDF z [bezpłatny okres próbny](https://releases.aspose.com/pdf/net/).
 - **Licencja tymczasowa**:Poproś o tymczasową licencję od [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Dołącz do społeczności i poszukaj pomocy na [Forum Aspose]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

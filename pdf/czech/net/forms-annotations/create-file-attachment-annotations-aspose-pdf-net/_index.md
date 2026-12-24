@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat anotace příloh souborů do PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -160,12 +153,3 @@ Chcete-li pokračovat v prozkoumávání, zvažte integraci tohoto řešení s j
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu s Aspose.PDF pro .NET a odemkněte potenciál dynamické manipulace s PDF!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

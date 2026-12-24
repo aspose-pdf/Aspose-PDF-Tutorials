@@ -5,12 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس تحويل وتصدير ملفات PDF باستخدام Aspose.PDF .NET
 
 توفر دروسنا التعليمية للتحويل والتصدير إرشادات شاملة لتحويل مستندات PDF من وإلى تنسيقات مختلفة باستخدام Aspose.PDF في .NET. تغطي هذه الأدلة خطوة بخطوة تحويل ملفات PDF إلى Word وHTML والصور وSVG وXPS وغيرها من التنسيقات، بالإضافة إلى إنشاء ملفات PDF من هذه الأنواع. يتضمن كل درس أمثلة عملية على أكواد C# لمختلف سيناريوهات التحويل، مما يساعدك على بناء أنظمة معالجة مستندات قوية تحافظ على دقة التنسيق وسلامة المحتوى أثناء عمليات التحويل.
@@ -66,7 +60,6 @@
 تعرف على كيفية تحويل مستندات PDF إلى تنسيق HTML باستخدام Aspose.PDF لـ .NET، بما في ذلك تخصيص عناوين URL للصور وتنفيذ استراتيجية مخصصة لتوفير الموارد.
 
 ### [تحويل PDF إلى PNG باستخدام Aspose.PDF .NET: تحسين تلميحات الخطوط لعرض نص واضح](./convert-pdf-png-aspose-net-font-hinting/)
-
 
 ### [حفظ PDF كـ PNG وتحويله إلى PDF/X‑1a باستخدام Aspose PDF](./save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/)
 دليل شامل يوضح كيفية تحويل ملفات PDF إلى صور PNG باستخدام C# و Aspose.PDF خطوة بخطوة.
@@ -219,7 +212,6 @@
 ### [تحويل PDF إلى HTML باستخدام Aspose.PDF .NET: دليل شامل](./aspose-pdf-net-pdf-to-html-conversion/)
 أتقن تحويل PDF إلى HTML باستخدام Aspose.PDF .NET. حسّن إمكانية الوصول إلى المستندات وتفاعلها مع المستخدمين من خلال خيارات قابلة للتخصيص.
 
-
 ### [حفظ PDF كـ HTML باستخدام C# – دليل شامل خطوة بخطوة](./save-pdf-as-html-with-c-complete-step-by-step-guide/)
 دليل شامل يوضح كيفية تخطي تصدير الصور عند تحويل PDF إلى HTML باستخدام C#.
 
@@ -250,8 +242,6 @@
 
 تعلم كيفية حفظ PDF كملف HTML ثم تحويله إلى صيغة PDF/X‑4 باستخدام Aspose.PDF في C#.
 
-
-
 ## موارد إضافية
 
 - [توثيق Aspose.PDF للشبكة](https://docs.aspose.com/pdf/net/)
@@ -259,11 +249,3 @@
 - [تنزيل Aspose.PDF للشبكة](https://releases.aspose.com/pdf/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

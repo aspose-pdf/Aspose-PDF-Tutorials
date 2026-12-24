@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Java Script
 
 ## Perkenalan
@@ -147,11 +141,3 @@ Anda dapat mengakses dukungan melalui mereka [forum](https://forum.aspose.com/c/
 
 ### Apakah ada cara untuk menguji Aspose.PDF tanpa membeli?  
 Ya! Aspose menyediakan [uji coba gratis](https://releases.aspose.com/) untuk menguji fitur perpustakaan sebelum melakukan pembelian.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

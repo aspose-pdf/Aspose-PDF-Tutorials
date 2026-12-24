@@ -24,10 +24,6 @@ title: Cara Memverifikasi Instalasi Paket NuGet dengan PowerShell
 url: /id/net/getting-started/how-to-verify-installation-of-a-nuget-package-with-powershel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memverifikasi Instalasi Paket NuGet dengan PowerShell
 
 Memverifikasi instalasi paket NuGet di PowerShell adalah tugas umum bagi admin Windows. Jika Anda pernah bertanya-tanya apakah paket tersebut benar‑benar terpasang di sistem Anda, panduan ini menunjukkan secara tepat cara memverifikasi instalasi—tanpa tebakan.  
@@ -185,8 +181,3 @@ Anda kini tahu **cara memverifikasi instalasi** paket NuGet apa pun menggunakan 
 Apa selanjutnya? Cobalah mengganti `Aspose.PDF` dengan pustaka lain, bereksperimen dengan `-Scope CurrentUser`, atau menulis skrip instalasi massal beberapa paket untuk workstation baru. Dan jika Anda menemui keanehan, ingatlah tips pemecahan masalah di atas—terutama pemeriksaan provider dan execution‑policy.
 
 Selamat menulis skrip, semoga instalasi Anda selalu dapat diverifikasi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

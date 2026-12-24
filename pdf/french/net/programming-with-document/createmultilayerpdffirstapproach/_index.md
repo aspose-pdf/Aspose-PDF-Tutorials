@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un fichier PDF multicouche en premier
 
 ## Introduction
@@ -160,11 +154,3 @@ Vous pouvez utiliser des formats d’image courants tels que PNG, JPEG, BMP et G
 
 ### Existe-t-il un moyen de prévisualiser le PDF avant de l'enregistrer ?  
 Aspose.PDF lui-même ne fournit pas de fonction d'aperçu, mais vous pouvez ouvrir le fichier enregistré dans n'importe quelle visionneuse PDF pour vérifier la sortie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

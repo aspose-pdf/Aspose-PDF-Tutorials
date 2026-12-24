@@ -67,11 +67,6 @@ url: /vi/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kiểm soát hành vi mở PDF với Aspose PDF Java – Hướng dẫn nâng cao
 
 Kiểm soát cách một PDF hoạt động khi mở—được gọi là **PDF open behavior**—có thể cải thiện đáng kể trải nghiệm người dùng cuối. Trong **aspose pdf java tutorial** này, bạn sẽ học cách tải một PDF, loại bỏ hành động mở mặc định, và lưu kết quả bằng **Aspose.PDF for Java**. Cho dù bạn đang xây dựng một trình xem tùy chỉnh, một pipeline báo cáo tự động, hay một nền tảng e‑learning, việc nắm vững hành vi mở PDF sẽ cho bạn khả năng kiểm soát chính xác cách trình bày tài liệu.
@@ -236,17 +231,8 @@ A: Apache PDFBox và iText có thể thao tác open actions, nhưng chúng có t
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Aspose.PDF Java Tutorial: Mở, Tải PDF & Truy cập Metadata XMP hiệu quả](/pdf/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/)
 - [Tạo mục lục (TOC) trong PDF bằng Aspose.PDF for Java: Hướng dẫn cho nhà phát triển](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Cách mã hoá PDF bằng AES-256 với Aspose.PDF for Java: Hướng dẫn từng bước](/pdf/java/security-permissions/encrypt-pdf-aes-256-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

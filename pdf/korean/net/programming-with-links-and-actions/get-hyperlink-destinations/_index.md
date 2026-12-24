@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 하이퍼링크 대상 가져오기
 
 ## 소개
@@ -161,11 +155,3 @@ C#이나 다른 .NET 언어의 기본 프로그래밍 기술이 있으면 예제
 
 ### 추가 지원과 문서는 어디에서 찾을 수 있나요?
 탐색할 수 있습니다 [선적 서류 비치](https://reference.aspose.com/pdf/net/) 또는 [지원 포럼](https://forum.aspose.com/c/pdf/10) 도움을 요청하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

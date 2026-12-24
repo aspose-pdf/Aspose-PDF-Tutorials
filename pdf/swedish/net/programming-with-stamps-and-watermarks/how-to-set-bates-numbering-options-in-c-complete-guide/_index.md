@@ -53,10 +53,6 @@ title: Hur man ställer in Bates-nummereringsalternativ i C# – komplett guide
 url: /sv/net/programming-with-stamps-and-watermarks/how-to-set-bates-numbering-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in Bates‑numreringsalternativ i C# – komplett guide
 
 Om du behöver **how to set bates numbering options** i C#, så guidar den här guiden dig genom de exakta stegen. Du kommer att lära dig hur du konfigurerar startnumret, lägger till ett prefix och tillämpar numreringen medan du konverterar ett Word‑dokument till PDF med hjälp av GroupDocs API.
@@ -247,8 +243,3 @@ Följande handledningar täcker nära besläktade ämnen som bygger på tekniker
 - [Add Bates Numbering PDF in C# – Complete Guide](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [How to Add a Text Stamp Footer in PDFs Using Aspose.PDF for .NET&#58; A Step‑By‑Step Guide](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 如何在 C# 中優化 PDF – 快速減少檔案大小
 url: /zh-hant/net/performance-optimization/how-to-optimize-pdf-in-c-reduce-file-size-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中優化 PDF – 快速減少檔案大小
 
 有沒有想過 **how to optimize pdf** 檔案會不斷膨脹？你並不孤單——開發者常常與遠大於實際需求的 PDF 作戰，尤其是當圖片與字型以完整解析度嵌入時。好消息是，只要幾行 C# 程式碼，就能縮小大型 PDF 檔案、減少頻寬使用，並保持儲存空間整潔。
@@ -148,8 +144,3 @@ Console.WriteLine($"PDF archived to {zipPath}");
 
 接下來的步驟？試著處理整個 PDF 資料夾、實驗不同的 `OptimizationOptions`，或將最佳化器與 OCR 結合，使掃描 PDF 可搜尋——同時保持檔案精簡。  
 對於邊緣案例或函式庫特定設定有疑問嗎？在下方留下評論，祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

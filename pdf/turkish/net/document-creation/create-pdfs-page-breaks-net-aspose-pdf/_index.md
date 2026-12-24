@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF Kullanarak .NET'te Otomatik Sayfa Sonları Olan Yapılandırılmış PDF'ler Oluşturun
 
 ## giriiş
@@ -195,11 +188,3 @@ Bu çözümü uygulamaya hazır mısınız? Danışmanlık yaparak daha derinlem
 - [Ücretsiz Deneme Erişimi](https://releases.aspose.com/pdf/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

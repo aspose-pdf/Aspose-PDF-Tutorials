@@ -23,10 +23,6 @@ title: Cách Đọc Chữ Ký trong PDF bằng C# – Hướng Dẫn Từng Bư�
 url: /vi/net/digital-signatures/how-to-read-signatures-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đọc Chữ Ký trong PDF bằng C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách đọc chữ ký** đã được nhúng sẵn trong một tệp PDF chưa? Có thể bạn đang xây dựng một bảng điều khiển tuân thủ, hoặc bạn chỉ cần kiểm tra các hợp đồng đã ký trước khi chúng được lưu vào cơ sở dữ liệu. Tin tốt là với một vài dòng C# và thư viện Aspose.Pdf, bạn có thể lấy tên chữ ký trực tiếp từ tệp—không cần kiểm tra thủ công.
@@ -226,8 +222,3 @@ Chúng ta đã đề cập **cách đọc chữ ký** từ một PDF bằng C#. 
 Sẵn sàng cho bước tiếp theo? Hãy thử kết hợp điều này với `DigitalSignatureUtil` của Aspose để trích xuất chứng chỉ người ký, hoặc đưa danh sách chữ ký vào bảng điều khiển tuân thủ để đánh dấu các hợp đồng chưa ký. Các khả năng là vô hạn—chỉ cần nhớ **tải tài liệu PDF C#**, **liệt kê chữ ký PDF**, và **lấy chữ ký số PDF** mỗi khi bạn cần một cuộc kiểm tra nhanh.
 
 Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn được ký một cách an toàn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

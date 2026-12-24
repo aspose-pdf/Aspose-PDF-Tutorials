@@ -48,10 +48,6 @@ url: /zh/java/advanced-features/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 PDF 图层 Java – 高级 Aspose.PDF 功能
 
 如果您正在寻找 **在 Java 中创建 PDF 图层**，那么您来对地方了。此中心汇集了最全面的 Aspose.PDF for Java 教程，带您深入了解高级 PDF 技术——从可选内容组（图层）到 PDF/UA 可访问性验证、文档集等。无论您是构建交互式文档、可访问的 PDF，还是丰富媒体包，这些指南都提供可直接运行的 Java 代码和清晰的分步说明。Aspose.PDF 支持 **50+ 输入和输出格式**，因此您几乎可以处理任何文档类型，同时保持应用程序轻量化。
@@ -126,17 +122,8 @@ A: 当然可以。您可以为每个图层的内容添加标签，使屏幕阅�
 **测试环境:** Aspose.PDF for Java 24.11  
 **作者:** Aspose
 
-
-
 ## 相关教程
 
 - [使用 Aspose.PDF Java 将 PDF 转换为 HTML 并渲染图层](/pdf/java/advanced-features/aspose-pdf-java-layer-rendering-guide/)
 - [Aspose PDF Java 教程：如何控制 PDF 打开操作 – 高级指南](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [如何使用 Aspose.PDF Java 检查 PDF 可访问性以符合 PDF/UA-1 标准](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

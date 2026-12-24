@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 將 HTML 內容新增至 PDF：完整指南
 
 ## 介紹
@@ -205,11 +198,3 @@ doc.Save(dataDir);
 - **支援**與社區互動 [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
 
 踏上建立動態 PDF 的旅程，開啟文件管理和簡報的新可能性。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

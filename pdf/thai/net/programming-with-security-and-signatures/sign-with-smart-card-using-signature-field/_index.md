@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลงนามด้วยสมาร์ทการ์ดโดยใช้ช่องลายเซ็น
 
 ## การแนะนำ
@@ -197,11 +191,3 @@ Aspose.PDF เสนอรุ่นทดลองใช้งานฟรีซ
 
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.PDF ได้จากที่ใด
 คุณสามารถตรวจสอบได้ [เอกสาร Aspose.PDF](https://reference.aspose.com/pdf/net/) สำหรับรายละเอียดและตัวอย่างเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menghapus Gambar dari File PDF dengan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -163,12 +156,3 @@ Langkah selanjutnya termasuk mengeksplorasi kemampuan pengeditan dokumen yang le
 - **Forum Dukungan:** [Dukungan Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Dengan panduan lengkap ini, Anda akan diperlengkapi dengan baik untuk mengelola gambar dalam PDF menggunakan Aspose.PDF for .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

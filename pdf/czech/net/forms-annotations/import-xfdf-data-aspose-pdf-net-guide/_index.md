@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak importovat data XFDF do PDF pomocí Aspose.PDF .NET: Komplexní průvodce
 
 ## Zavedení
@@ -225,12 +218,3 @@ A5: Navštivte úředníka [Dokumentace k Aspose.PDF .NET](https://reference.asp
 - **Stáhnout Aspose.PDF**Získejte nejnovější verzi z [PDF verze Aspose](https://releases.aspose.com/pdf/net/)
 - **Zakoupit licenci**Dokončete nákup na [Zakoupit produkty Aspose](https://purchase.aspose.com/buy)
 - **Fórum komunity**Zapojte se do diskusí na [Fórum Aspose PDF](https://forum.aspose.com/c/pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

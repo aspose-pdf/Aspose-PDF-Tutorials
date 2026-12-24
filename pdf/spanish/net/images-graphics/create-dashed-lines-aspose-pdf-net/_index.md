@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear líneas discontinuas en archivos PDF con Aspose.PDF para .NET: guía paso a paso
 
 ## Introducción
@@ -170,11 +163,3 @@ En este tutorial, aprendiste a crear líneas discontinuas en archivos PDF con As
 - **Foro de soporte:** [Soporte para PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Explora estos recursos para obtener información más detallada y soporte mientras trabajas con Aspose.PDF para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

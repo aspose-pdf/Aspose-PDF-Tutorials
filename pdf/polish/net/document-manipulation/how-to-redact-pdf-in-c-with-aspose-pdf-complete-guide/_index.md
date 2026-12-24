@@ -24,10 +24,6 @@ title: Jak redagować PDF w C# przy użyciu Aspose PDF – kompletny przewodnik
 url: /pl/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak redagować PDF w C# przy użyciu Aspose PDF – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak redagować PDF** bez żadnego wysiłku? Być może otrzymałeś umowę, w której ukryto poufne logo, lub raport, w którym nadal widnieje obraz zastępczy, który musisz usunąć. W takich momentach potrzebujesz niezawodnego, programowego sposobu na usunięcie tej treści — bez ręcznej magii Acrobata.  
@@ -227,8 +223,3 @@ Jeśli jesteś gotowy na dalsze kroki, rozważ eksplorację:
 - **Dodawania znaku wodnego** po redakcji, aby wskazać „oczyszczony”.  
 
 Wypróbuj to, dostosuj logikę nazwy obrazu do własnych plików,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

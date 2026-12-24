@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 텍스트 조각을 사용하여 텍스트 회전
 
 ## 소개
@@ -175,11 +169,3 @@ PDF에서 텍스트를 회전하면 문서에 전문적인 느낌을 더하여 �
 
 ### 텍스트 조각을 추가한 후에 수정할 수 있나요?
 네, 텍스트 조각을 추가한 후에도 해당 속성을 업데이트하거나 페이지에서 제거할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

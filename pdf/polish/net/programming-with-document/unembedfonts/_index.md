@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń osadzone czcionki i zoptymalizuj pliki PDF
 
 ## Wstęp
@@ -136,11 +130,3 @@ Możesz usuwać osadzone czcionki, kompresować obrazy, usuwać nieużywane obie
 
 ### Gdzie mogę kupić Aspose.PDF dla .NET?
 Możesz zakupić licencję od [Strona zakupu Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

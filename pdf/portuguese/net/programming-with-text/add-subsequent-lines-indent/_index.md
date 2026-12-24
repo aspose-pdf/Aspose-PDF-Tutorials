@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar recuo de linhas subsequentes em arquivo PDF
 
 ## Introdução
@@ -150,11 +144,3 @@ Não há um limite rígido, mas para fins de legibilidade, é recomendável mant
 
 ### Posso combinar isso com outras opções de formatação de texto?  
 Sim! Você pode combinar o `SubsequentLinesIndent` propriedade com outras opções de formatação de texto, como tamanho da fonte, cor e alinhamento para personalizar ainda mais seu texto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

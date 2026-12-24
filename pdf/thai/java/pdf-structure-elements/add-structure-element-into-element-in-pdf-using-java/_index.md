@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มองค์ประกอบโครงสร้างลงในองค์ประกอบใน PDF โดยใช้ Java
-
 
 ## บทนำการเพิ่มองค์ประกอบโครงสร้างลงในองค์ประกอบใน PDF โดยใช้ Java
 
@@ -125,11 +118,3 @@ Aspose.PDF สำหรับ Java เป็นไลบรารีเชิง
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.PDF สำหรับ Java ได้ที่ไหน
 
 คุณสามารถเข้าถึงเอกสารสำหรับ Aspose.PDF สำหรับ Java ได้ที่ [ที่นี่](https://reference-aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

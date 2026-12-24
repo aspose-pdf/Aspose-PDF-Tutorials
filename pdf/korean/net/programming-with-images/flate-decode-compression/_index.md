@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 플랫 디코드 압축
 
 ## 소개
@@ -116,11 +110,3 @@ Aspose 지원 포럼에서 도움을 요청할 수 있습니다. [여기](https:
 
 ### Aspose에서는 어떤 유형의 문서를 작업할 수 있나요?  
 Aspose.PDF는 텍스트, 이미지, 보다 복잡한 레이아웃을 포함한 다양한 유형의 PDF 문서를 처리할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrograman dengan Formulir
 
 Tutorial "Pemrograman dengan Formulir" Aspose.PDF untuk .NET merupakan sumber daya penting bagi pengembang yang ingin membuat dan memanipulasi formulir PDF interaktif. Tutorial ini menyediakan pengenalan terperinci tentang fungsionalitas pembuatan, pengeditan, dan pengisian formulir PDF menggunakan pustaka Aspose.PDF untuk .NET. Anda akan mempelajari cara membuat kolom formulir, menambahkan tombol, melakukan validasi dan perhitungan, serta mengekstrak data dari formulir yang telah diisi. Dengan tutorial ini, Anda akan dapat mengembangkan aplikasi canggih untuk memanipulasi formulir PDF di proyek .NET Anda.
@@ -55,10 +49,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Impor FDF ke PDF dengan C# – Panduan Lengkap Langkah demi Langkah](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) | Pelajari cara mengimpor file FDF ke PDF menggunakan C# dengan panduan langkah demi langkah lengkap. Bahasa Indonesia:  
 | [Cara Membuat PDF dengan Aspose – Tambahkan Bidang ke Koleksi](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Pelajari cara menambahkan bidang ke koleksi dalam PDF menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah ini. |
 | [Buat Dokumen PDF dengan Beberapa Widget Kotak Teks – Panduan Langkah‑demi‑Langkah](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | Pelajari cara membuat dokumen PDF dengan beberapa widget kotak teks menggunakan Aspose.PDF untuk .NET dalam panduan langkah demi langkah ini. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

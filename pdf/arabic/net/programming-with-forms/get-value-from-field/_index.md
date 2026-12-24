@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على القيمة من الحقل في مستند PDF
 
 ## مقدمة
@@ -111,11 +105,3 @@ Console.WriteLine("Value : {0} ", textBoxField.Value);
 
 ### هل Aspose.PDF متوافق مع .NET Core؟  
 بالتأكيد! Aspose.PDF لـ .NET متوافق تمامًا مع .NET Framework و.NET Core.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

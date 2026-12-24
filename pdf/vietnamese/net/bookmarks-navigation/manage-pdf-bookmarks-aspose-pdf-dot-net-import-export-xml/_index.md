@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Quản lý dấu trang PDF chuyên nghiệp với Aspose.PDF .NET: Nhập và xuất dấu trang XML
 
 Trong thế giới quản lý tài liệu kỹ thuật số, việc tổ chức và truy cập nội dung hiệu quả là chìa khóa để nâng cao năng suất. Cho dù bạn là nhà phát triển tự động hóa hệ thống hay chuyên gia cần truy cập nhanh vào các phần trong tài liệu, việc quản lý dấu trang trong tệp PDF có thể nâng cao hiệu quả đáng kể. Hướng dẫn toàn diện này sẽ hướng dẫn bạn nhập và xuất dấu trang bằng Aspose.PDF cho .NET, cho phép quản lý dấu trang liền mạch với XML.
@@ -183,11 +176,3 @@ Sẵn sàng cải thiện tài liệu kỹ thuật số của bạn? Hãy thử 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Với hướng dẫn này, giờ đây bạn đã có thể xử lý dấu trang PDF như một chuyên gia. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

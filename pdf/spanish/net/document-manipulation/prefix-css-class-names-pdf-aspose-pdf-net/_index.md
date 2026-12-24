@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo prefijar nombres de clases CSS en archivos PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -173,11 +166,3 @@ En este tutorial, aprendiste a implementar la prefijación de nombres de clase C
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
 
 Explore estos recursos para profundizar su comprensión y ampliar las capacidades de Aspose.PDF para .NET en sus proyectos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

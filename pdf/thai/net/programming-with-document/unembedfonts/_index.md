@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ยกเลิกการฝังฟอนต์และเพิ่มประสิทธิภาพไฟล์ PDF
 
 ## การแนะนำ
@@ -136,11 +130,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีอันท
 
 ### ฉันสามารถซื้อ Aspose.PDF สำหรับ .NET ได้จากที่ไหน
 คุณสามารถซื้อใบอนุญาตได้จาก [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

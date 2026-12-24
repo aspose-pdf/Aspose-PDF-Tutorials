@@ -58,11 +58,6 @@ url: /id/java/attachments-embedded-files/extract-embedded-files-pdf-aspose-java-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak File Tertanam dari PDF Menggunakan Aspose.PDF untuk Java: Panduan Komprehensif
 
 ## Pendahuluan
@@ -194,8 +189,6 @@ J: Filter objek `FileSpecification` berdasarkan tipe MIME mereka (`image/*`) seb
 **Diuji Dengan:** Aspose.PDF for Java 25.3  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String fileName = fileSpecification.getName();
 String description = fileSpecification.getDescription();
@@ -207,10 +200,3 @@ String mimeType = fileSpecification.getMIMEType();
 - [Cara Membuat Lampiran PDF Tertanam dengan Aspose.PDF untuk Java - Panduan Pengembang](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Cara Mengekstrak File Tertanam dari PDF Portfolio Menggunakan Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [Menguasai Aspose.PDF Java: Akses dan Kelola File Tertanam dalam PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

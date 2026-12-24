@@ -7,14 +7,7 @@ weight: 11
 url: /java/pdf-bookmarks/add-child-bookmarks-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Child Bookmarks to PDFs
-
 
 ## Introduction to Add Child Bookmarks to PDFs
 
@@ -199,11 +192,3 @@ Besides "GoTo" actions, you can add actions like "URI" actions to open web links
 ### Is Aspose.PDF for Java suitable for commercial projects?
 
 Yes, Aspose.PDF for Java is suitable for both personal and commercial projects, and it offers a wide range of features for PDF manipulation and generation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Attachments to PDFs Using Aspose.PDF .NET: A Complete Guide for Developers
 
 ## Introduction
@@ -165,12 +158,3 @@ A: Stream data instead of loading entire files into memory when dealing with lar
 - **Support and Community Forum**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 We hope this guide has been helpful. Dive into Aspose.PDF .NET, enhance your PDF handling capabilities, and streamline your document workflows today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

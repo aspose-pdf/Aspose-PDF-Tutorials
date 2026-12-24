@@ -61,23 +61,11 @@ og_description: 使用 Aspose.Pdf for .NET 快速为 PDF 中的表格单元格�
 og_image_alt: 指南：展示如何使用 Aspose.Pdf for .NET 为 PDF 表格单元格的背景颜色、边框和内边距设置样式
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Pdf for .NET 定制 PDF 中表格单元格的背景、边框和内边距
 在本教程中，您将了解如何生成 PDF 文档、添加两列表格，并精确控制每个单元格的外观。通过设置背景颜色、定义边框和调整内边距，您可以使表格数据突出且更具专业感。示例使用 Aspose.Pdf 的 Document 和 Table 类演示每种样式选项。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -115,12 +103,3 @@ A: 可以，创建一个带有特定 `BorderSide` 的 `BorderInfo`（例如 `new
 
 **Q: 在上述代码之后，如何向表格添加第三行？**  
 A: 实例化一个新的 `Row`，使用 `Row newRow = dataTable.Rows.Add();`，然后像之前的行一样向 `newRow.Cells` 添加单元格。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

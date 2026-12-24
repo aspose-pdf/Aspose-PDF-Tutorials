@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF 在 Java 中調整 PDF 內容大小：逐步指南
 
 ## 介紹
@@ -209,11 +204,3 @@ A5：定期檢查 Maven 或 Gradle 儲存庫並相應地更新依賴項配置。
 - **購買：** [購買 Aspose 產品](https://purchase.aspose.com/buy)
 - **免費試用：** [試試 Aspose PDF](https://releases.aspose.com/pdf/java/)
 - **臨時執照：** [申請臨時許可證](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สัญลักษณ์ที่แทนที่ได้ในส่วนหัวส่วนท้าย
 
 ## การแนะนำ
@@ -213,11 +207,3 @@ Console.WriteLine("Symbols replaced successfully in header and footer. File save
 
 ### ฉันจะปรับตำแหน่งส่วนหัวและส่วนท้ายได้อย่างไร  
 คุณสามารถปรับระยะขอบและคุณสมบัติการจัดตำแหน่งเพื่อควบคุมตำแหน่งส่วนหัวและส่วนท้ายได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

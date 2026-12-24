@@ -7,12 +7,6 @@ weight: 170
 url: /net/programming-with-stamps-and-watermarks/table-in-header-footer-section/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Table In Header Footer Section
 
 ## Introduction
@@ -257,11 +251,3 @@ You can reach out for support through the [Aspose forum](https://forum.aspose.co
 
 ### Can I create tables in other sections of the PDF?
 Absolutely! You can create tables in footers and body sections as well; just follow similar steps.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

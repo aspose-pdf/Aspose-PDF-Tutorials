@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 페이지 영역에서 텍스트 추출
 
 ## 소개
@@ -131,11 +125,3 @@ PDF 문서 내 특정 영역에서 텍스트를 추출하는 기능은 특히 �
 
 ### 암호화된 PDF에서 텍스트를 추출하려면 어떻게 해야 하나요?
 먼저 올바른 비밀번호를 입력하여 PDF를 해독한 다음, 텍스트 추출을 진행해야 합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

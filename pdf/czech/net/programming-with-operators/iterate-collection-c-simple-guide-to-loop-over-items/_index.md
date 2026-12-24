@@ -22,10 +22,6 @@ title: Iterovat kolekci v C# – Jednoduchý průvodce procházením položek
 url: /cs/net/programming-with-operators/iterate-collection-c-simple-guide-to-loop-over-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterovat kolekci C# – Jak procházet položky pomocí smyčky foreach
 
 Už jste někdy potřebovali **iterate collection C#**, ale nebyli jste si jisti, který konstruktor vám poskytne nejčistší kód? Nejste v tom sami. V mnoha projektech končíme psaním podrobných `for` smyček jen kvůli vytištění několika řetězců—ztrácíme čas a čitelnost. Dobrá zpráva? Jedna `foreach` smyčka může vytáhnout každé jméno z objektu a **display string list** během několika sekund.
@@ -204,8 +200,3 @@ Odtud můžete zkoumat:
 - Použití `IAsyncEnumerable<T>` pro asynchronní proudy
 
 Vyzkoušejte je a uvidíte, jak všestranný je konstruktor `foreach`. Máte otázky ohledně okrajových případů nebo výkonu? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

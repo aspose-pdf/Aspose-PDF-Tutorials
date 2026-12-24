@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-beeldmanipulatie
-
 
 Afbeeldingen zijn van groot belang bij het bewerken van PDF-documenten. Met Aspose.PDF voor Java ontsluit u een wereld aan mogelijkheden voor PDF-afbeeldingsbewerking. In onze reeks tutorials leiden we u door de fijne kneepjes van het bewerken van afbeeldingen in PDF-bestanden met behulp van Java. Of u nu afbeeldingen wilt extraheren, bewerken, vervangen of optimaliseren, deze tutorials geven u de kennis en praktische ervaring om uw doelen efficiënt te bereiken.
 
@@ -49,11 +42,3 @@ Leer hoe u gekleurde of zwart-witafbeeldingen in PDF's kunt identificeren met As
 Leer hoe u afbeeldingen in PDF-bestanden kunt vervangen met Java met Aspose.PDF voor Java. Stapsgewijze handleiding met codevoorbeelden voor naadloze afbeeldingsvervanging.
 ### [DPI of PPI van afbeeldingen in PDF instellen met Java](./setting-dpi-or-ppi-of-images-in-pdf-using-java/)
 Optimaliseer de beeldkwaliteit van PDF's met onze stapsgewijze handleiding voor het instellen van DPI/PPI in PDF's met behulp van Java. Leer hoe u uw documenten kunt verbeteren voor print en digitale weergave.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

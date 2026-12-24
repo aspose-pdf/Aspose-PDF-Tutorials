@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-Manipulation meistern: Einfügen einer leeren Seite mit Aspose.PDF .NET
 
 ## Einführung
@@ -169,11 +162,3 @@ Bereit es auszuprobieren? Besuchen Sie die [Aspose-Dokumentation](https://refere
 - [Kostenloser Testzugang](https://releases.aspose.com/pdf/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

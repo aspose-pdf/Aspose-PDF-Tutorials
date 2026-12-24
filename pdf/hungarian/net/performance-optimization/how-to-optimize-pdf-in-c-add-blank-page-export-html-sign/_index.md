@@ -25,10 +25,6 @@ title: 'Hogyan optimalizáljuk a PDF-et C#-ban: üres oldal hozzáadása, HTML e
 url: /hu/net/performance-optimization/how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan optimalizáljuk a PDF-et C#‑ban – Üres oldal hozzáadása, HTML exportálása, Aláírás
 
 Valaha is elgondolkodtál **hogyan optimalizáljuk a PDF** fájlokat egy .NET projektben anélkül, hogy a minőség rovására menne? Nem vagy egyedül. Sok fejlesztő akad el, amikor le kell zsugorítani a nehéz PDF-eket, egy extra oldalt kell beilleszteni, vagy egy digitális aláírást kell rátenni – miközben még mindig képesnek kell lennie HTML verziót kiszolgálni a böngészőknek.  
@@ -204,8 +200,3 @@ class Program
         var signature = new PdfFileSignature(pdfDocument);
         var pkcs7 = new PKCS7Detached("YOUR_DIRECTORY/mycert.pfx", "pwd", DigestHashAlgorithm.Sha3_256
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

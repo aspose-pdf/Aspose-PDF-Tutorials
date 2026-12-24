@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการลบหน้าออกจาก PDF โดยใช้ Aspose.PDF .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -145,11 +138,3 @@ using Aspose.Pdf;
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยเวอร์ชันทดลองใช้เพื่อวัตถุประสงค์ในการทดสอบจาก [ลิงค์นี้](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว**:สมัครขอขยายเวลาใช้งานฟรี [ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**:เข้าร่วมการสนทนาของเรา [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10) เพื่อรับความช่วยเหลือและแบ่งปันความรู้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

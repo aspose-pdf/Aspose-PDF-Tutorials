@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में संरचना तत्व गुण
-
 
 ## पीडीएफ संरचना तत्वों का परिचय
 
@@ -119,11 +112,3 @@ pdfDocument.save("accessible-document.pdf", SaveFormat.Pdf_A_1A);
 ### क्या Aspose.PDF व्यावसायिक परियोजनाओं के लिए उपयुक्त है?
 
 हां, Aspose.PDF एक शक्तिशाली लाइब्रेरी है जो व्यक्तिगत और व्यावसायिक दोनों परियोजनाओं के लिए उपयुक्त है, जो जावा में पीडीएफ हेरफेर के लिए व्यापक सुविधाएं प्रदान करती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

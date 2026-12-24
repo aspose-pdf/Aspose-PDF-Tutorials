@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanuj manipulację tekstem PDF za pomocą Aspose.PDF dla .NET: Obróć i dostosuj tekst w plikach PDF
 
 ## Wstęp
@@ -201,12 +194,3 @@ A: Sprawdź dokładnie swoje `Position` współrzędne i upewnij się, że miesz
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF dla dokumentacji .NET](https://www.aspose.com/docs/display/pdfnet/Home)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

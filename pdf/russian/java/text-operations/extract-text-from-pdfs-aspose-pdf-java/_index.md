@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Извлечение текста из PDF-файлов с помощью Aspose.PDF для Java: руководство разработчика
 
 В сегодняшнюю цифровую эпоху извлечение текста из PDF-документов является важнейшей задачей для разработчиков, желающих автоматизировать обработку данных или анализ контента. Это руководство проведет вас через то, как добиться этого с помощью Aspose.PDF для Java, предоставляя надежное решение с минимальными хлопотами.
@@ -158,11 +153,3 @@ A5. Да, такие библиотеки, как Apache PDFBox и iText, явл
 - **Скачать**: [Выпуски Aspose.PDF](https://releases.aspose.com/pdf/)
 - **Лицензия**: [Приобрести лицензию](https://purchase.aspose.com/buy)
 - **Форум сообщества**: [Присоединяйтесь к обсуждению](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

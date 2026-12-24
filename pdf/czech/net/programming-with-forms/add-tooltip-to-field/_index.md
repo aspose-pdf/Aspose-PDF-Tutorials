@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat k poli popisek
 
 ## Zavedení
@@ -119,11 +113,3 @@ Ne, každé pole formuláře může mít pouze jeden popisek. Pokud potřebujete
 
 ### Zvětšuje přidání popisků velikost souboru PDF?  
 Přidání popisků má minimální vliv na velikost souboru, takže byste si neměli všimnout žádného významného rozdílu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

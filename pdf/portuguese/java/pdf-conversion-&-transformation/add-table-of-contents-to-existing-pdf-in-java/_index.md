@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar índice a um PDF existente em Java
-
 
 ## Introdução
 Neste guia passo a passo, aprenderemos como adicionar um sumário a um PDF existente em Java usando a biblioteca Aspose.PDF para Java. O sumário é um recurso útil em documentos PDF que permite aos leitores navegar pelo documento rapidamente.
@@ -106,11 +99,3 @@ Sim, você pode baixar uma versão de teste do Aspose.PDF para Java em [Aspose.C
 Você pode encontrar tutoriais e documentação abrangentes para Aspose.PDF para Java no site em [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
 
 Neste artigo, exploramos como adicionar um sumário a um documento PDF existente usando a biblioteca Aspose.PDF para Java. Esse recurso pode melhorar significativamente a usabilidade dos seus documentos PDF, permitindo que os leitores naveguem facilmente por seções ou capítulos específicos. Além disso, abordamos como personalizar a aparência do sumário e gerar números de página. O Aspose.PDF para Java oferece uma ampla gama de recursos de manipulação de PDF, tornando-o uma ferramenta poderosa para trabalhar com PDFs em aplicativos Java. Se precisar de mais ajuda ou quiser explorar mais recursos do Aspose.PDF para Java, consulte a documentação e os tutoriais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

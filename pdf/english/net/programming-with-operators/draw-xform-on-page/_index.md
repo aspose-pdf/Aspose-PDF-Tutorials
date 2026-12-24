@@ -7,12 +7,6 @@ weight: 10
 url: /net/programming-with-operators/draw-xform-on-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Draw XForm On Page
 
 ## Introduction
@@ -199,11 +193,3 @@ While Aspose.PDF offers a free trial, it requires a license for continued use be
 
 ### Where can I find more detailed documentation?
 You can find the complete Aspose.PDF documentation [here](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

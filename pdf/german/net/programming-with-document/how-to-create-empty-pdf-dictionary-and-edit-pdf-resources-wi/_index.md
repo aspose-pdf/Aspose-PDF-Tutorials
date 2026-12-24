@@ -50,10 +50,6 @@ title: Wie man ein leeres PDF‑Wörterbuch erstellt und PDF‑Ressourcen mit As
 url: /de/net/programming-with-document/how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein leeres PDF‑Wörterbuch erstellt und PDF‑Ressourcen mit Aspose.PDF in C# bearbeitet
 
 Wenn Sie **create empty PDF dictionary** und dann **edit PDF resources** in einer C#‑Anwendung benötigen, zeigt Ihnen dieser Leitfaden die genauen Schritte. Sie sehen ein vollständiges, ausführbares Beispiel, das einen benutzerdefinierten graphics state zur ersten Seite einer bestehenden PDF hinzufügt.
@@ -278,8 +274,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Benutzerdefinierten graphics state in PDF mit Aspose.Pdf erstellen](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [Wie man einen leeren graphics state in einer PDF mit C# erstellt](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

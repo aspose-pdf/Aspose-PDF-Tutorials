@@ -7,12 +7,6 @@
 "weight": 430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Metin Sayfasını Ara ve Al
 
 ## giriiş
@@ -141,11 +135,3 @@ Evet, Aspose.PDF metne ek olarak görselleri de çıkarmanıza olanak tanır. [b
 
 ### Daha fazla yardıma veya desteğe ihtiyacım olursa ne olur?  
 Her zaman yardım alabilirsiniz [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

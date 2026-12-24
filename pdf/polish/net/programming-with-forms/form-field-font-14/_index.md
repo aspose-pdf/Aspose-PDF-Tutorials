@@ -7,18 +7,11 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Czcionka pola formularza 14
 
 ## Wstęp
 
 Podczas pracy z dokumentami PDF często wchodzi się w interakcję z polami formularzy, takimi jak pola tekstowe, listy rozwijane lub pola wyboru. Ale co się dzieje, gdy trzeba zmienić wygląd tych pól formularza? Na przykład, co zrobić, gdy chcesz zaktualizować czcionkę pola tekstowego w formularzu PDF, aby poprawić czytelność lub nadać mu profesjonalny wygląd? Aspose.PDF dla .NET sprawia, że to zadanie staje się proste. 
-
 
 ## Wymagania wstępne
 
@@ -124,11 +117,3 @@ Tak, możesz zastosować style czcionki, takie jak pogrubienie lub kursywa, odpo
 
 ### Jak sprawdzić aktualną czcionkę pola formularza przed wprowadzeniem zmian?
 Aktualne ustawienia czcionek można pobrać, uzyskując dostęp do `DefaultAppearance` Właściwość pola formularza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

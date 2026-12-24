@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit specifická metadata z PDF pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -132,11 +127,3 @@ V tomto tutoriálu jste se naučili, jak odstranit specifická metadata ze soubo
 - **Bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí dostupnou na [stránka s vydáním](https://releases.aspose.com/pdf/java/).
 - **Dočasná licence:** Požádejte o prodloužené testování prostřednictvím [stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/).
 - **Fórum podpory:** V případě jakýchkoli dotazů navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

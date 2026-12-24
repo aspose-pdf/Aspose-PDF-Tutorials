@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java용 PDF 워터마크 및 배경 튜토리얼
 
 Java 개발자를 위한 Aspose.PDF 워터마크 및 배경 튜토리얼을 통해 문서 브랜딩 및 보호의 마스터가 되어 보세요. 이 실용적인 가이드는 텍스트 및 이미지 워터마크 추가, 사용자 지정 배경 구현, 페이지 장식 요소 적용, 투명도 및 위치 제어 방법을 보여줍니다. 각 튜토리얼에는 전문적인 워터마크와 배경을 사용하여 PDF 문서를 더욱 돋보이게 하고 가독성을 유지하면서 문서 상태, 소유권 또는 기밀성을 표시하는 방법을 보여주는 Java 코드 예제가 포함되어 있습니다.
@@ -29,11 +24,3 @@ Aspose.PDF for Java를 사용하여 PDF 문서에 페이지 스탬프를 쉽게 
 - [Java용 Aspose.PDF 다운로드](https://releases.aspose.com/pdf/java/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

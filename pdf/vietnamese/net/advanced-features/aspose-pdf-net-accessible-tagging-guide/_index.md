@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tăng cường khả năng truy cập PDF với Aspose.PDF .NET
 
 Trong bối cảnh kỹ thuật số, việc tạo ra các tài liệu có thể truy cập được là điều cần thiết. Cho dù bạn đang làm việc trên các báo cáo chính thức hay tài liệu giáo dục, việc đảm bảo các tệp PDF của bạn có thể truy cập được có thể phức tạp nếu không có các công cụ phù hợp. Hướng dẫn này giải thích cách sử dụng Aspose.PDF .NET để gắn thẻ tài liệu PDF hiệu quả cho khả năng truy cập. Bằng cách làm theo các bước này, bạn sẽ học cách đặt tiêu đề và ngôn ngữ tài liệu, tạo cấu trúc logic, v.v.
@@ -177,11 +170,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng A
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách tích hợp các kỹ thuật này vào quy trình làm việc của bạn, bạn đảm bảo rằng tệp PDF của mình không chỉ tuân thủ các tiêu chuẩn về khả năng truy cập mà còn mang lại trải nghiệm người dùng tốt hơn cho mọi người.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

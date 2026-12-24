@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sortörés meghatározása PDF fájlban
 
 ## Bevezetés
@@ -108,11 +102,3 @@ Igen, támogatást találhatsz a következőn keresztül: [Aspose PDF Fórum](ht
 
 ### Kipróbálhatom az Aspose.PDF-et vásárlás előtt?
 Természetesen! Kérhet egy [ingyenes próba](https://releases.aspose.com/) könyvtár funkcióinak tesztelésére.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 转换为 BMP
 
 ## 介绍
@@ -47,7 +41,6 @@ using System;
 
 我们要做的第一件事是定义 PDF 文档的路径。这样，剩下的过程就会变得非常顺利。我们将使用一个简单的变量来存储文件所在的目录。
 
-
 ```csharp
 // 文档目录的路径。
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -59,7 +52,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 现在我们已经定义了文件路径，让我们使用 Aspose.PDF 将 PDF 文档加载到内存中 `Document` 对象。该对象允许我们操作 PDF 并将其转换为图像格式。
 
-
 ```csharp
 // 打开文档
 Document pdfDocument = new Document(dataDir + "AddImage.pdf");
@@ -70,7 +62,6 @@ Document pdfDocument = new Document(dataDir + "AddImage.pdf");
 ## 步骤 3：循环遍历 PDF 页面
 
 PDF 可以有多页，对吧？所以，我们需要循环遍历每一页，并将它们分别转换为 BMP 图像。这样，我们就能为每一页获得单独的图像。
-
 
 ```csharp
 for (int pageCount = 1; pageCount <= pdfDocument.Pages.Count; pageCount++)
@@ -85,7 +76,6 @@ for (int pageCount = 1; pageCount <= pdfDocument.Pages.Count; pageCount++)
 
 接下来，对于每个页面，我们需要创建一个 `FileStream` 它将处理输出的 BMP 文件。每个图像将根据页码动态命名。
 
-
 ```csharp
 using (FileStream imageStream = new FileStream("image" + pageCount + "_out" + ".bmp", FileMode.Create))
 {
@@ -99,7 +89,6 @@ using (FileStream imageStream = new FileStream("image" + pageCount + "_out" + ".
 
 在将 PDF 转换为 BMP 之前，我们需要定义输出图像的分辨率。我们将其设置为 300 DPI（每英寸点数），以便在图像质量和文件大小之间取得良好的平衡。
 
-
 ```csharp
 // 创建分辨率对象
 Resolution resolution = new Resolution(300);
@@ -110,7 +99,6 @@ Resolution resolution = new Resolution(300);
 ## 步骤6：创建BMP设备
 
 现在到了神奇的部分！我们创建了一个 `BmpDevice` 以分辨率为参数的对象。该设备负责将 PDF 页面转换为 BMP 图像。
-
 
 ```csharp
 // 创建具有指定属性的 BMP 设备
@@ -123,7 +111,6 @@ BmpDevice bmpDevice = new BmpDevice(resolution);
 
 一切设置完成后，就可以将 PDF 页面转换为 BMP 图像并将其保存到 `FileStream`。所有操作都在此步骤发生！
 
-
 ```csharp
 // 转换特定页面并将图像保存到流中
 bmpDevice.Process(pdfDocument.Pages[pageCount], imageStream);
@@ -134,7 +121,6 @@ bmpDevice.Process(pdfDocument.Pages[pageCount], imageStream);
 ## 步骤 8：关闭流
 
 保存 BMP 图像后，必须关闭 `FileStream` 确保所有数据都写入文件并且资源得到正确释放。
-
 
 ```csharp
 // 关闭流
@@ -163,11 +149,3 @@ imageStream.Close();
 
 ### 我该如何处理加密的 PDF？
 只要您在加载文档时提供正确的密码，Aspose.PDF 就可以打开加密的 PDF。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

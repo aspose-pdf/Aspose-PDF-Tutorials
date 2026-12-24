@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị các ký hiệu có thể thay thế trong tệp PDF
 
 ## Giới thiệu
@@ -185,11 +179,3 @@ Aspose.PDF chủ yếu hỗ trợ các ngôn ngữ .NET, bao gồm C#, VB.NET v�
 
 ### Tôi có thể tìm thêm tài liệu về Aspose.PDF ở đâu?
 Bạn có thể tìm thấy tài liệu chi tiết về [Trang web Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

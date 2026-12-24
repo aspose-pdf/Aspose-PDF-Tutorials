@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare un opuscolo PDF utilizzando Aspose.PDF per .NET: una guida passo passo
 
 ## Introduzione
@@ -174,12 +167,3 @@ R: Sebbene Aspose.PDF sia robusto, i documenti di grandi dimensioni potrebbero r
 - **Supporto:** [Forum di Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ora, vai avanti e implementa queste tecniche nei tuoi progetti .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ruota le pagine PDF e recupera le dimensioni utilizzando Aspose.PDF per .NET
 
 ### Introduzione
@@ -159,12 +152,3 @@ In questo tutorial, hai imparato come sfruttare Aspose.PDF per .NET per ruotare 
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Sentiti libero di esplorare queste risorse per informazioni più dettagliate e supporto mentre lavori con Aspose.PDF nei tuoi progetti.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDF内のセルの境界線を非表示にする
-
 
 ## Javaを使用してPDF内のセル境界を非表示にする方法の紹介
 
@@ -118,11 +111,3 @@ Aspose.PDF for Java は商用ライブラリですが、評価目的で無料の
 ### 特定のセルの境界線を選択的に非表示にすることはできますか?
 
 もちろんです！表の構造とデザインに基づいて、境界線を非表示にするロジックを選択的に適用できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

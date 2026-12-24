@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểu Bảng Ô
 
 ## Giới thiệu
@@ -190,11 +184,3 @@ Chắc chắn rồi! Bạn có thể chỉ định các phông chữ khác nhau 
 
 ### Làm thế nào để tải xuống Aspose.PDF cho .NET?  
 Bạn có thể tải nó xuống từ [trang phát hành](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

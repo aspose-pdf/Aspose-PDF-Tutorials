@@ -28,10 +28,6 @@ title: Controleer PDF‑handtekeningen met Aspose.Pdf – Complete gids
 url: /nl/net/programming-with-security-and-signatures/check-pdf-signatures-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-handtekeningen controleren met Aspose.Pdf – Complete gids
 
 Heb je ooit **PDF-handtekeningen moeten controleren** maar wist je niet waar je moest beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen een muur aan wanneer ze voor het eerst een digitale handtekening in een PDF‑bestand willen valideren. Het goede nieuws? Met Aspose.Pdf voor .NET kun je **pdf‑handtekening verifiëren** in slechts een handvol regels code. In deze tutorial lopen we een volledig, uitvoerbaar voorbeeld door dat niet alleen **pdf‑handtekeningen controleert**, maar ook laat zien hoe je **digitale handtekening pdf** documenten kunt **valideren** en hoe je omgaat met gecompromitteerde gevallen.
@@ -249,8 +245,3 @@ Happy coding, en moge je PDF’s tamper‑free blijven!
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Mastering Aspose.PDF .NET: How to Verify Digital Signatures in PDF Files](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

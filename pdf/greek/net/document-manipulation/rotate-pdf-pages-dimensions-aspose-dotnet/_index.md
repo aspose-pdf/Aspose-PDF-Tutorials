@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Περιστροφή σελίδων PDF και ανάκτηση διαστάσεων χρησιμοποιώντας το Aspose.PDF για .NET
 
 ### Εισαγωγή
@@ -159,12 +152,3 @@ var doc = new Document();
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Μη διστάσετε να εξερευνήσετε αυτούς τους πόρους για πιο λεπτομερείς πληροφορίες και υποστήριξη καθώς εργάζεστε με το Aspose.PDF στα έργα σας.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

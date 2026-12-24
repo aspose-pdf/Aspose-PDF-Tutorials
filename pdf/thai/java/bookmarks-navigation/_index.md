@@ -49,11 +49,6 @@ url: /th/java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเพิ่มบุ๊กมาร์ก PDF ใน Java ด้วย Aspose.PDF
 
 การเพิ่มบุ๊กมาร์ก PDF ด้วยโปรแกรมทำให้คุณเปลี่ยนเอกสารแบบคงที่ให้เป็นทรัพยากรแบบโต้ตอบและง่ายต่อการนำทาง ในคู่มือนี้คุณจะได้เรียนรู้ **วิธีเพิ่มบุ๊กมาร์ก PDF** ด้วย Aspose.PDF สำหรับ Java, สร้างสารบัญ (TOC), แก้ไขการตั้งค่าผู้ชม, และบันทึกไฟล์ที่อัปเดต—ทั้งหมดโดยไม่ต้องแก้ไขด้วยมือหรือใช้เครื่องมือของบุคคลที่สาม.
@@ -152,11 +147,3 @@ A: ใบอนุญาตเดียวครอบคลุมทุกแ�
 - [วิธีอัปเดตบุ๊กมาร์ก PDF ด้วย Aspose.PDF for Java API: คู่มือขั้นตอนต่อขั้นตอน](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [สร้างสารบัญ (TOC) ใน PDF ด้วย Aspose.PDF for Java: คู่มือสำหรับนักพัฒนา](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [ดึงบุ๊กมาร์ก PDF ด้วย Java และ Aspose.PDF – คู่มือเต็ม](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

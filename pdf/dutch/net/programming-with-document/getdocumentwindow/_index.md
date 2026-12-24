@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentvenster ophalen
 
 # Invoering
 
 Werk je met PDF's en wil je meer controle over hoe ze eruitzien wanneer ze worden geopend? Of het nu gaat om het verbergen van de menubalk of het aanpassen van de grootte van het venster zodat het op de eerste pagina past, Aspose.PDF voor .NET biedt je alle tools die je nodig hebt om aan te passen hoe een PDF zich gedraagt wanneer deze in een viewer wordt geopend. In deze tutorial leggen we uit hoe je documentvensterinstellingen in Aspose.PDF voor .NET kunt ophalen en bewerken.
-
 
 # Vereisten
 
@@ -184,11 +177,3 @@ Absoluut, u kunt schuifbalken verbergen door de `HideWindowUI` eigendom van `tru
 
 ### Kan ik het documentvenster centreren wanneer ik het open?
 Ja, u kunt dit regelen door de `CenterWindow` eigendom.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

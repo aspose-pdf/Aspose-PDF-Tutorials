@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yuvarlak Köşe Masası PDF Belgesinde
 
 ## giriiş
@@ -172,11 +166,3 @@ Bunu doğrudan şu adresten satın alabilirsiniz: [Aspose satın alma sayfası](
 
 ### Desteğe ihtiyacım olursa ne olur?
 Yardım için Aspose destek forumlarını ziyaret edebilirsiniz: [Aspose Desteği](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

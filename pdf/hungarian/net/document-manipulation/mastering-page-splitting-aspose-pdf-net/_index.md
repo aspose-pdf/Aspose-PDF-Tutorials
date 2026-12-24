@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oldalfelosztás elsajátítása PDF-ekben az Aspose.PDF .NET segítségével
 
 ## Bevezetés
@@ -184,11 +177,3 @@ A: Ellenőrizze a fájlelérési utakat, az engedélyeket, és győződjön meg 
 - **Támogatás**: Csatlakozz a közösséghez és tegyél fel kérdéseket - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Az Aspose.PDF for .NET használatával robusztus eszközkészlettel rendelkezel a PDF-ek hatékony kezeléséhez. Vesd bele magad, és kezdd el átalakítani dokumentum-munkafolyamataidat még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

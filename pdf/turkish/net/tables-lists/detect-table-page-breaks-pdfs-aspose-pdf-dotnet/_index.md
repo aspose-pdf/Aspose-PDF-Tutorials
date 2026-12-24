@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak PDF'lerde Tablo Sayfa Sonlarını Nasıl Algılarsınız
 
 ## giriiş
@@ -228,11 +221,3 @@ Bu öğreticiyi takip ederek, .NET için Aspose.PDF kullanarak tablo sayfa sonla
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Kendinizi bu becerilerle donattığınızda, artık Aspose.PDF for .NET kullanarak karmaşık PDF oluşturma görevlerini üstlenmeye hazırsınız. Kusursuz ve profesyonel belgeler oluşturmanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

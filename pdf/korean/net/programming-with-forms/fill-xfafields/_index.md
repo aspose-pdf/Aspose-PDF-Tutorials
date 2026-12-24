@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XFAFields 채우기
 
 ## 소개
@@ -131,11 +125,3 @@ XFA(XML Forms Architecture) 필드를 사용하면 PDF 파일 내에서 동적 �
 
 ### 필드 값을 동적으로 사용자 지정할 수 있나요?
 네, 사용자 입력, 데이터베이스 레코드 또는 기타 동적 소스를 기반으로 프로그래밍 방식으로 필드 값을 설정할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

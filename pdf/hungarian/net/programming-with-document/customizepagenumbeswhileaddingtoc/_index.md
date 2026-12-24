@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalszámok testreszabása tartalomjegyzék hozzáadásakor
 
 ## Bevezetés
@@ -144,11 +138,3 @@ Igen, kérhet ideiglenes licencet az Aspose.PDF fájlhoz. [itt](https://purchase
 
 ### Hol tudom megvásárolni az Aspose.PDF .NET-hez készült fájlt?
 Megvásárolhatja az Aspose.PDF fájlt .NET-hez [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

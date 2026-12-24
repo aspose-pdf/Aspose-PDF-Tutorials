@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF 在 C# 中將 HTML 轉換為 PDF：完整指南
 ## 介紹
 歡迎！您是否希望使用 C# 將 Web 內容無縫轉換為具有專業外觀的 PDF 文件？你在正確的地方。本教學將指導您使用憑證發出 HTTP 請求、將 HTML 轉換為 PDF，並利用強大的 Aspose.PDF .NET 程式庫來實現這一點。無論您是尋求自動產生報告還是將網路資料整合到應用程式中的開發人員，本指南都適合您。
@@ -158,11 +151,3 @@ doc.Save("YOUR_OUTPUT_DIRECTORY/ProvideCredentialsDuringHTMLToPDF_out.pdf");
    - 使用 Aspose.PDF 的廣泛 API 進行自訂，以調整樣式、字體、佈局等。
 5. **我可以將此方法用於其他程式語言嗎？**
    - 是的，Aspose.PDF 適用於 Java、C++ 等。跨平台的概念是相似的。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

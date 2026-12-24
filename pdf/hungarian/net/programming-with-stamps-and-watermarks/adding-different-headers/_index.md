@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Különböző fejlécek hozzáadása PDF fájlban
 
 ## Bevezetés
@@ -149,11 +143,3 @@ Használhatod `VerticalAlignment.Center` ezért ügyeljen arra, hogy tökéletes
 
 ### Hol találok további információkat az Aspose.PDF-ről?  
 Megnézheted a [dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatókért és példákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

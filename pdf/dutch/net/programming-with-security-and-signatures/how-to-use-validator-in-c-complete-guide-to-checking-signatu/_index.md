@@ -35,10 +35,6 @@ title: Hoe je Validator in C# gebruikt – Complete gids voor het controleren va
 url: /nl/net/programming-with-security-and-signatures/how-to-use-validator-in-c-complete-guide-to-checking-signatu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe je Validator in C# gebruikt – Complete gids voor het controleren van handtekeninggeldigheid
 
 Heb je je ooit afgevraagd **hoe je validator** kunt gebruiken om er zeker van te zijn dat de digitale handtekening van een Word‑document nog steeds betrouwbaar is? Je bent niet de enige. In veel compliance‑intensieve projecten kan een gebroken of vervalste handtekening de hele workflow stilleggen. Het goede nieuws? Met een paar regels C# kun je een DOCX laden, een `SignatureValidator` wijzen naar een CA‑server, en direct weten of de handtekening slaagt.  
@@ -260,8 +256,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

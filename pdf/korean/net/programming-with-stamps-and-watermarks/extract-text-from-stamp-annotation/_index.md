@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스탬프 주석에서 텍스트 추출
 
 ## 소개
@@ -128,11 +122,3 @@ PDF 문서의 주석, 특히 스탬프 주석 작업은 애플리케이션에 �
 
 ### Aspose.PDF for .NET은 무료인가요?  
 Aspose.PDF for .NET은 무료 평가판을 제공하지만, 전체 기능을 사용하려면 라이선스를 구매해야 합니다. [임시 면허](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

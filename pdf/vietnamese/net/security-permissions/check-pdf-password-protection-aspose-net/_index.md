@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách kiểm tra xem PDF có được bảo vệ bằng mật khẩu hay không bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -169,11 +162,3 @@ Chúng tôi khuyến khích bạn thử triển khai giải pháp được thả
 - **Dùng thử miễn phí**: Bắt đầu dùng thử tại [Tải xuống miễn phí Aspose](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: Nộp đơn xin thông qua [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**:Tham gia thảo luận cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

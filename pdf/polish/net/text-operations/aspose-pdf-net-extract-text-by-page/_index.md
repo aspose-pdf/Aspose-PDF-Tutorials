@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wyodrębnij tekst z każdej strony za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -171,11 +164,3 @@ Gotowy pójść dalej? Wdróż te techniki w swoim kolejnym projekcie i zobacz r
 - **Licencja tymczasowa**:Uzyskaj więcej czasu na ocenę dzięki [Licencje tymczasowe Aspose](https://purchase.aspose.com/temporary-license/)
 
 Wykorzystaj potencjał Aspose.PDF dla .NET w swoim kolejnym projekcie i już dziś odblokuj wydajne wyodrębnianie tekstu z plików PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

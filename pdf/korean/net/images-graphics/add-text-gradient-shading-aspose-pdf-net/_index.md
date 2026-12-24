@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.PDF에 그라디언트 음영을 적용한 텍스트 추가: 단계별 가이드
 
 ## 소개
@@ -156,11 +149,3 @@ A: 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10) 지
 - **임시 면허**: 임시면허 신청 [여기](https://purchase.aspose.com/temporary-license/)
 
 지금 당장 .NET에서 PDF 조작을 완벽하게 익히는 여정을 시작하고 Aspose.PDF로 무한한 가능성을 열어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

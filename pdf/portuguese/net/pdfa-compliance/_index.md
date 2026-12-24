@@ -5,12 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriais de conformidade com PDF/A para Aspose.PDF .NET
 
 Aprenda a criar documentos PDF com qualidade de arquivamento com nossos tutoriais abrangentes do Aspose.PDF para conformidade com PDF/A em .NET. Estes guias detalhados demonstram como criar documentos compatíveis com PDF/A-1b, PDF/A-2b e PDF/A-3b, validar PDFs existentes em relação aos padrões de conformidade, converter PDFs padrão para o formato de arquivamento e solucionar problemas comuns de conformidade. Cada tutorial fornece exemplos práticos de código C# para cenários de documentos de arquivamento, ajudando você a criar aplicativos que produzem documentos de preservação de longo prazo que atendem aos padrões internacionais.
@@ -23,7 +17,6 @@ Um tutorial de código para Aspose.PDF Net
 ### [Converter PDF em PDF/A usando Aspose.PDF .NET: um guia passo a passo para conformidade](./convert-pdf-to-pdfa-aspose-dotnet-guide/)
 Aprenda a converter PDFs comuns em documentos compatíveis com PDF/A-1b com o Aspose.PDF .NET. Garanta a qualidade e a conformidade do arquivamento com este guia detalhado e passo a passo.
 
-
 ### [Converta PDF para PDF/A-3B com Aspose.PDF para .NET](./convert-pdf-to-pdfa-3b-aspose-net/)
 Um tutorial de código para Aspose.PDF Net
 
@@ -35,7 +28,6 @@ Aprenda a converter documentos PDF padrão para o robusto formato PDF/X-4 usando
 
 ### [Aspose.PDF .NET: salvar como PDF/X-4 – guia passo a passo](./aspose-pdf-save-as-pdfx4-step-by-step-guide/)
 Aprenda a salvar documentos como PDF/X-4 usando Aspose.PDF .NET com este guia passo a passo.
-
 
 ### [Como validar PDF/A-1a com Aspose.PDF para .NET: um guia completo](./validate-pdf-a-1a-aspose-pdf-dotnet/)
 Aprenda a validar a conformidade com PDF/A-1a usando o Aspose.PDF para .NET. Este guia oferece instruções passo a passo, exemplos de código e dicas de integração.
@@ -57,11 +49,3 @@ Aprenda a configurar perfis ICC em documentos PDF usando Aspose.PDF para .NET co
 - [Baixe Aspose.PDF para a rede](https://releases.aspose.com/pdf/net/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

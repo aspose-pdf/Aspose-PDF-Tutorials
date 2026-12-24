@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst licenci ze souboru
 
 ## Zavedení
@@ -111,11 +105,3 @@ Ujistěte se, že cesta k licenčnímu souboru je správná a že je soubor př�
 
 ### Je možné požádat o licenci na měření spotřeby?  
 Ano, Aspose.PDF podporuje měřené licencování, které vám umožňuje platit pouze za spotřebované zdroje. Toto lze nastavit podobně inicializací... `Metered` třída a nastavení klíčů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

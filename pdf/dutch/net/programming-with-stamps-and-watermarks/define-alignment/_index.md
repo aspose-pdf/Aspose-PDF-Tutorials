@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uitlijning in PDF-bestand definiëren
 
 ## Invoering
@@ -183,11 +177,3 @@ Absoluut! Je kunt een gratis proefversie van Aspose.PDF downloaden via [hier](ht
 
 ### Waar kan ik ondersteuning vinden voor Aspose.PDF?  
 U kunt hulp en ondersteuning vinden op de [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,11 +73,6 @@ url: /it/java/advanced-features/create-pdf-layers-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare livelli pdf con Aspose.PDF per Java
 
 **Crea un titolo SEO‑ricco:** Impara a creare e personalizzare PDF con livelli usando Aspose.PDF Java
@@ -314,12 +309,3 @@ R: Sì, puoi impostare i flag di conformità sul `Document` prima del salvataggi
 - [Create PDF Layers Java – Advanced Aspose.PDF Features](/pdf/java/advanced-features/)
 - [Aspose PDF Java Tutorial: How to Control PDF Open Actions – Advanced Guide](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Create Accessible PDF in Java with Aspose.PDF – Full Guide](/pdf/java/advanced-features/accessible-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

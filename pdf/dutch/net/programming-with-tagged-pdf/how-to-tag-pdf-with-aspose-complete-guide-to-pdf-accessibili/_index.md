@@ -25,10 +25,6 @@ title: Hoe PDF taggen met Aspose – Complete gids voor PDF-toegankelijkheidstag
 url: /nl/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF taggen met Aspose – Complete gids voor PDF-toegankelijkheidstags
 
 Heb je je ooit afgevraagd **hoe je PDF moet taggen** zodat schermlezers het kunnen lezen als een boek? Je bent niet de enige—veel ontwikkelaars lopen tegen een muur aan wanneer ze PDF's toegankelijk moeten maken, maar niet weten welke API‑aanroepen daadwerkelijk de logische structuur creëren. In deze tutorial lopen we een praktisch, end‑to‑end voorbeeld door dat je precies laat zien hoe je PDF‑bestanden tagt met Aspose, de volgorde van elementen instelt en een kop‑PDF‑element toevoegt. Aan het einde heb je een volledig getagde document klaar voor compliance‑controles.
@@ -247,8 +243,3 @@ Heb je meer vragen? Laat gerust een reactie achter of bekijk de officiële docum
 ![how to tag pdf example](/images/how-to-tag-pdf.png "Screenshot showing a tagged PDF outline – how to tag pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

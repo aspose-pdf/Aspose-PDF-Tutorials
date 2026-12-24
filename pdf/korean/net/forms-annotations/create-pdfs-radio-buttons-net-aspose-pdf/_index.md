@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF를 사용하여 .NET에서 라디오 버튼이 있는 PDF를 만드는 방법
 
 ## 소개
@@ -227,11 +220,3 @@ Aspose.PDF for .NET을 사용하여 라디오 버튼이 있는 대화형 PDF를 
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 따라 하면 .NET에서 Aspose.PDF를 사용하여 PDF에 대화형 라디오 버튼을 통합하는 데 필요한 모든 기능을 갖추게 됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

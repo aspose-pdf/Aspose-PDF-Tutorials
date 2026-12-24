@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 掌握 XFA 表单自动化：综合指南
 
 ## 介绍
@@ -176,11 +169,3 @@ doc.Save(outputPath);
 - **支持：** 访问 [Aspose 论坛](https://forum.aspose.com/c/pdf/10) 寻求帮助。
 
 通过遵循本指南，您将拥有使用 Aspose.PDF 高效填充 XFA 字段的坚实基础。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

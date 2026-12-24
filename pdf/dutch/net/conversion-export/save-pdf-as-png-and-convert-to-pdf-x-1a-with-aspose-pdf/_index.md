@@ -24,10 +24,6 @@ title: PDF opslaan als PNG en converteren naar PDF/X‑1a met Aspose PDF
 url: /nl/net/conversion-export/save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF opslaan als PNG en converteren naar PDF/X‑1a met Aspose PDF
 
 Heb je je ooit afgevraagd hoe je **PDF opslaan als PNG** kunt doen zonder je haar uit te trekken? Je bent niet de enige—ontwikkelaars vragen voortdurend om een snelle manier om een pagina te rasteren terwijl de originele PDF intact blijft. In deze gids lopen we precies dat stap voor stap door, en we laten je ook zien hoe je **PDF exporteert naar HTML**, een **watermark stamp PDF** toevoegt, en zelfs **PDFX‑1a converteert** voor een robuuste **ASP.NET PDF conversion** pipeline.
@@ -242,8 +238,3 @@ Wanneer je deze code integreert in een ASP.NET Core‑controller, onthoud dan:
 
 1. **Stream het resultaat** in plaats van naar schijf te schrijven—gebruik `MemoryStream` en retourneer `FileResult`.
 2. **Dispose** `Document` en apparaat‑objecten met `using
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

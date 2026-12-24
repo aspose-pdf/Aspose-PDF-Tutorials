@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép PDF-be
 
 ## Bevezetés
@@ -181,11 +175,3 @@ Igen, a felbontás és a tömörítés beállításainak konfigurálásával sza
 
 ### Hol kaphatok további támogatást?
 Ha bármilyen konkrét kérdésed van, nyugodtan nézd meg a támogatói fórumukat. [itt](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

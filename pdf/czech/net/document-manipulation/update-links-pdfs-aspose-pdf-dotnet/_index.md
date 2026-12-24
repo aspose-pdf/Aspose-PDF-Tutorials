@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak aktualizovat odkazy v PDF souborech pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -135,12 +128,3 @@ Pro další zkoumání zvažte experimentování s dalšími funkcemi, které As
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Doufáme, že vám tento tutoriál pomůže efektivně spravovat a aktualizovat odkazy ve vašich PDF dokumentech pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s PDF: Přidání obrazového razítka pomocí Aspose.PDF v Javě
 
 ## Zavedení
@@ -195,11 +190,3 @@ Jste připraveni to vyzkoušet? Použijte tyto techniky na své projekty a posu�
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/pdf/java/)
 
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a využili plný potenciál souboru Aspose.PDF. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

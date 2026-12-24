@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.PDF का उपयोग करके PDF में एनोटेशन से जुड़ी छवियों को कैसे हटाएं
 
 ## परिचय
@@ -183,11 +178,3 @@ Aspose.PDF की क्षमताओं का अन्वेषण जा�
 - [प्रलेखन](https://reference.aspose.com/pdf/java/)
 - [लाइब्रेरी डाउनलोड करें](https://releases.aspose.com/pdf/java/)
 - [खरीद लाइसेंस](https://www.aspose.com/purchase-pdf.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 驗證 PDF 文件
 
 ## 介紹
@@ -142,11 +136,3 @@ PDF/UA 代表 PDF 通用可訪問性，該標準確保殘障人士可以存取 P
 
 ### 我可以獲得 Aspose.PDF 的試用版嗎？  
 是的！您可以從 [Aspose 發佈頁面](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

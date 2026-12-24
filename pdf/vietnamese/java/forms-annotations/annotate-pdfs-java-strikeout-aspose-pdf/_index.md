@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chú thích PDF trong Java bằng chú thích gạch ngang sử dụng Aspose.PDF
 
 Mở khóa toàn bộ tiềm năng của thao tác PDF bằng Aspose.PDF cho Java bằng cách học cách chú thích và lưu tệp PDF bằng chú thích gạch bỏ. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách khởi tạo tài liệu, tìm kiếm các đoạn văn bản, tạo chú thích và lưu tài liệu có chú thích của bạn.
@@ -193,11 +188,3 @@ Bạn có thể thêm nó thông qua Maven hoặc Gradle dependency như đượ
 
 **2. Tôi có thể chú thích tệp PDF bằng cách khác ngoài việc gạch bỏ bằng Aspose.PDF cho Java không?**
 Có, bạn có thể tạo nhiều chú thích khác nhau như tô sáng, gạch chân, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí manipulace s PDF: Přidávání anotací SWF pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -234,11 +227,3 @@ Jste připraveni posunout své dovednosti v oblasti PDF na další úroveň? Za�
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Začněte integrovat dynamický multimediální obsah do svých PDF souborů ještě dnes s Aspose.PDF pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

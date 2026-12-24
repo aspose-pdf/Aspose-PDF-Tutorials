@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst w nagłówku pliku PDF
 
 ## Wstęp
@@ -150,11 +144,3 @@ Możesz kierować zapytania do konkretnych stron, stosując warunki w pętli na 
 
 ### Gdzie mogę znaleźć więcej przykładów i poradników?
 Ten [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) zawiera mnóstwo przykładów i samouczków, które pomogą Ci zagłębić się w temat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

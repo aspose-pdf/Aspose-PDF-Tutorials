@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convalida PDF UA Standard
 
 ## Introduzione
@@ -103,7 +97,6 @@ Verrà visualizzato un messaggio sulla console che informa se il PDF è conforme
 
 La convalida dei PDF per l'accessibilità è fondamentale nell'attuale contesto digitale. Assicurando che i PDF siano conformi allo standard PDF/UA, i contenuti sono accessibili a tutti, comprese le persone con disabilità. Utilizzando Aspose.PDF per .NET, il processo è semplice ed efficiente, consentendo di verificare rapidamente i documenti.
 
-
 ## Domande frequenti
 
 ### Che cosa è PDF/UA e perché è importante?  
@@ -120,11 +113,3 @@ Puoi fare riferimento al [documentazione](https://reference.aspose.com/pdf/net/)
 
 ### Qual è il formato di output dei risultati della convalida?  
 I risultati della convalida vengono salvati in un file XML, che fornisce informazioni dettagliate su eventuali problemi di conformità con lo standard PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

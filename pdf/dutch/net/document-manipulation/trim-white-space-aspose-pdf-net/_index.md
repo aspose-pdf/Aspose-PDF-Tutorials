@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Witruimte uit PDF's verwijderen met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -197,11 +190,3 @@ A: Aspose biedt een proefversie aan die alle functies bevat, maar met enkele bep
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Probeer de oplossing vandaag nog uit en ervaar gestroomlijnde PDF-verwerking met Aspose.PDF voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

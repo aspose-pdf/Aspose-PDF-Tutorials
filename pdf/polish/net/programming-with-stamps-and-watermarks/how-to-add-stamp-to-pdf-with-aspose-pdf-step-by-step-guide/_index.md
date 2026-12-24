@@ -25,10 +25,6 @@ title: Jak dodać pieczęć do PDF za pomocą Aspose.Pdf – przewodnik krok po 
 url: /pl/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać pieczęć do PDF przy użyciu Aspose.Pdf – przewodnik krok po kroku
 
 **How to add stamp** do PDF to powszechna potrzeba, gdy chcesz oznakować, poświadczyć lub po prostu dodać adnotację do dokumentu. Zastanawiałeś się kiedyś, jaki jest najprostszy sposób umieszczenia pieczęci PDF bez walki z niskopoziomową grafiką? W tym tutorialu przeprowadzimy Cię przez kompletną, gotową do uruchomienia rozwiązanie, które nie tylko pokazuje **how to add stamp**, ale także wyjaśnia *dlaczego* każda linia ma znaczenie.
@@ -213,8 +209,3 @@ Teraz wiesz, **how to add stamp** do PDF przy użyciu Aspose.Pdf, jak **place st
 Gotowy na kolejny krok? Spróbuj pieczętować każdą stronę w pętli, eksperymentuj z różnymi czcionkami lub połącz obrazy i tekst, aby stworzyć profesjonalną pieczęć. Nie ma granic, a z Aspose.Pdf masz niezawodny silnik pod maską.
 
 Jeśli napotkasz jakiekolwiek problemy, zostaw komentarz lub sprawdź dokumentację Aspose.Pdf w celu głębszej personalizacji. Szczęśliwego pieczętowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

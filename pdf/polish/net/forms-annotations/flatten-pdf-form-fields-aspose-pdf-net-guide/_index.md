@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak spłaszczyć pola formularza PDF za pomocą Aspose.PDF dla .NET: Podręcznik programisty
 
 ## Wstęp
@@ -152,11 +145,3 @@ Oczywiście. Może współpracować z bazami danych i aplikacjami korporacyjnymi
 - **Wsparcie:** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Zapoznaj się z tymi zasobami, aby pogłębić swoją wiedzę i usprawnić implementację Aspose.PDF dla platformy .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

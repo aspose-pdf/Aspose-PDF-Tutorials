@@ -33,10 +33,6 @@ title: 'إنشاء فقرة PDF باستخدام Aspose: إضافة رسومات
 url: /ar/net/document-creation/create-paragraph-pdf-aspose-add-graphics-and-insert-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء فقرة PDF باستخدام Aspose: إضافة رسومات وإدراج صفحة
 
 إذا كنت بحاجة إلى **إنشاء فقرة PDF باستخدام Aspose** أثناء العمل مع ملفات PDF موجودة، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. سترى كيفية إضافة رسومات إلى PDF، إضافة فقرة إلى صفحة PDF، والوصول إلى صفحة PDF محددة في بضع أسطر فقط من C#.
@@ -176,8 +172,3 @@ class Program
 - [إنشاء مستند PDF باستخدام Aspose.PDF – إضافة صفحة، شكل وحفظ](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [كيفية إنشاء PDF في C# – إضافة صفحة، رسم مستطيل وحفظ](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [كيفية إضافة صفحة فارغة في نهاية PDF باستخدام Aspose.PDF for .NET | دليل خطوة بخطوة](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

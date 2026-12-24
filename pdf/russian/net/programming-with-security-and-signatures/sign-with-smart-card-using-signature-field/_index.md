@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Подпишите с помощью смарт-карты, используя поле подписи
 
 ## Введение
@@ -197,11 +191,3 @@ Aspose.PDF предлагает бесплатную пробную версию
 
 ### Где я могу найти дополнительную документацию по Aspose.PDF?
 Вы можете проверить [Документация Aspose.PDF](https://reference.aspose.com/pdf/net/) для получения более подробной информации и примеров.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

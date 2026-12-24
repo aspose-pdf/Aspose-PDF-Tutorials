@@ -35,10 +35,6 @@ title: Aspose.PDFでカスタム ExtGState PDF を追加する – ステップ�
 url: /ja/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF を使用したカスタム ExtGState PDF の追加 – ステップバイステップガイド
 
 不透明度やブレンドモードを制御するために **カスタム ExtGState PDF を追加** したい場合、このチュートリアルでその手順を正確に示します。Aspose.PDF for .NET を使用して **PDF の透明度を設定する方法** を示す、完全に実行可能なサンプルを見ることができます。
@@ -291,8 +287,3 @@ class Program
 
 - [Aspose.PDF for Java を使用して PDF にページスタンプを追加する方法（2023 ガイド）](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [Aspose.PDF for Java を使用して PDF にテキストスタンプを追加する包括的ガイド](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

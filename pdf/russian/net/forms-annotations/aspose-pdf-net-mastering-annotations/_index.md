@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение манипуляций с аннотациями PDF с помощью Aspose.PDF .NET
 
 ## Введение
@@ -213,12 +206,3 @@ namespace PDFAnnotationPropertiesExample {
 Для дальнейшего изучения возможностей Aspose.PDF обратитесь к официальному [Документация Aspose.PDF](https://docs.aspose.com/pdf/net/).
 
 **Ключевые слова:** Освоение аннотаций PDF с помощью Aspose.PDF .NET, управление аннотациями PDF, загрузка и доступ к PDF-файлам в .NET
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

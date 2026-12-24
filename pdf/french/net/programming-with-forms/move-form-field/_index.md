@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Déplacer le champ du formulaire
 
 ## Introduction
@@ -122,11 +116,3 @@ Oui, Aspose.PDF nécessite une licence pour une utilisation en production, mais 
 
 ### Puis-je déplacer plusieurs champs de formulaire à la fois ?
 Oui, en accédant à chaque champ du formulaire et en modifiant son `Rect` propriété, vous pouvez déplacer plusieurs champs simultanément.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

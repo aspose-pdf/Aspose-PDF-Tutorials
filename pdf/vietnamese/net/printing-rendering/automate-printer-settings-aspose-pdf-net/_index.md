@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động hóa cài đặt máy in với Aspose.PDF .NET để in PDF nâng cao
 
 Bạn có thấy mệt mỏi khi phải tự tay điều chỉnh cài đặt máy in mỗi khi in PDF không? Hướng dẫn toàn diện này sẽ chỉ cho bạn cách tự động hóa quy trình in ấn của bạn bằng thư viện Aspose.PDF mạnh mẽ cho .NET. Tìm hiểu cách cấu hình tự động thay đổi kích thước, tự động xoay trang, chỉ định máy in và tối ưu hóa việc hiển thị phông chữ một cách dễ dàng.
@@ -153,11 +146,3 @@ Sẵn sàng kiểm soát quy trình in ấn của bạn? Hãy tìm hiểu sâu h
 - Dùng thử miễn phí: [Thử nghiệm Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - Giấy phép tạm thời: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - Ủng hộ: [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak aktualizovat anotace odkazů na PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -156,12 +149,3 @@ A: Mezi běžné problémy patří nesprávné indexování stránek/anotací a 
 - **Fórum podpory**: [Ptejte se](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto komplexního průvodce byste měli být dobře vybaveni pro práci s anotacemi odkazů v PDF pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

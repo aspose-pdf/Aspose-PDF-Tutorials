@@ -7,12 +7,6 @@ weight: 50
 url: /net/programming-with-links-and-actions/extract-links/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Links In PDF File
 
 ## Introduction
@@ -151,11 +145,3 @@ You can get community support through their [support forum](https://forum.aspose
 
 ### How can I get a temporary license for Aspose.PDF?
 If you need a temporary license, you can request one through this [link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

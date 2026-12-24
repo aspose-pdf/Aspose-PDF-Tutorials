@@ -7,23 +7,11 @@ keywords: [Aspose.PDF for .NET, PDF creation, text styling, border effects, text
 url: /net/text/add-text-border/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creating Styled Text with Borders in PDF Documents
 
 Aspose.PDF for .NET is a powerful PDF processing API that allows developers to create, edit, manipulate, and convert PDF documents without requiring Adobe Acrobat. This example demonstrates how to create a PDF document with a text fragment that has specific styling and a border, which is particularly useful for highlighting important content in your documents.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/add-text-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Installation Instructions
 
@@ -45,11 +33,3 @@ Aspose.PDF for .NET is a powerful PDF processing API that allows developers to c
 
 - [Aspose.PDF for .NET Documentation](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF for .NET API Reference](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

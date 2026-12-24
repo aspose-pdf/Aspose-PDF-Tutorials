@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าลิงก์เป้าหมายในไฟล์ PDF
 
 ## การแนะนำ
@@ -164,11 +158,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ช
 
 ### ฉันสามารถหาตัวอย่างเพิ่มเติมหรือการสนับสนุน Aspose.PDF ได้จากที่ไหน
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมและการสนับสนุนจากชุมชนได้ที่ [หน้าเอกสาร PDF ของ Aspose](https://reference.aspose.com/pdf/net/) และ [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come personalizzare i campi dei moduli PDF con Aspose.PDF per .NET: una guida passo passo
 
 ## Introduzione
@@ -168,11 +161,3 @@ Prova a implementare queste tecniche nel tuo prossimo progetto e scopri come pos
 - **Licenza temporanea**: [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 
 Esplora queste risorse per approfondire la tua conoscenza ed espandere le tue capacità con Aspose.PDF per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

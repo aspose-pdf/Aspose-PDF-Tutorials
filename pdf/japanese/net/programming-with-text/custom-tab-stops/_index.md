@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のカスタムタブストップ
 
 ## 導入
@@ -169,11 +163,3 @@ Console.WriteLine("\nCustom tab stops setup successfully.\nFile saved at " + dat
 
 ### タブストップの位置をカスタマイズできますか?  
 はい、レイアウトに合わせて各タブ ストップの正確なピクセル位置を定義できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

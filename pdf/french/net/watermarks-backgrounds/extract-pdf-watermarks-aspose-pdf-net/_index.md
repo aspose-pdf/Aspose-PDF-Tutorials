@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment extraire les filigranes des fichiers PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -155,11 +148,3 @@ Explorez d'autres fonctionnalités d'Aspose.PDF en expérimentant d'autres fonct
 - **Essai gratuit**: [Essayez Aspose.PDF gratuitement](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

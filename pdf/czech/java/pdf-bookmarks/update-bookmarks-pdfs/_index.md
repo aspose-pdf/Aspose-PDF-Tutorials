@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizace záložek v PDF souborech
-
 
 ## Zavedení
 
@@ -116,11 +109,3 @@ Přestože je Aspose.PDF pro Javu všestranná knihovna, je nezbytné si prostud
 ### Kde najdu další zdroje a dokumentaci k Aspose.PDF pro Javu?
 
 Komplexní dokumentaci, návody a další zdroje pro Aspose.PDF pro Javu naleznete na webových stránkách Aspose: [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

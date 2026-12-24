@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение управления PDF-файлами: открытие и управление свойствами документа с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -166,11 +159,3 @@ license.SetLicense("Aspose.PDF.lic");
 - **Бесплатная пробная версия**: Попробуйте Aspose.PDF с [бесплатная пробная версия](https://releases.aspose.com/pdf/net/).
 - **Временная лицензия**: Запросите временную лицензию у [Страница временной лицензии Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к сообществу и ищите помощь на [форуме Aspose]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

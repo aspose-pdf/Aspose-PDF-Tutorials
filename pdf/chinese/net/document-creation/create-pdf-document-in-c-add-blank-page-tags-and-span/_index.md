@@ -20,11 +20,6 @@ title: 在 C# 中创建 PDF 文档 – 添加空白页、标签和跨度
 url: /zh/net/document-creation/create-pdf-document-in-c-add-blank-page-tags-and-span/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建 PDF 文档 – 添加空白页、标签和 Span
 
 是否曾经需要在 C# 中 **create pdf document**，却不知从何入手？你并不孤单——许多开发者在首次尝试以编程方式生成 PDF 时都会遇到同样的难题。好消息是，使用 Aspose.Pdf 只需几行代码即可生成 PDF，**add blank page**，添加标签，甚至 **how to create span** 元素以实现细粒度的可访问性。
@@ -205,8 +200,3 @@ namespace PdfDemo
 ---
 
 *祝编码愉快！如果遇到任何问题，欢迎在下方留言，我会帮助你排查。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Personalizzazione delle note a piè di pagina e delle note di chiusura dei PDF in Java utilizzando Aspose.PDF per Java
 
 ## Introduzione
@@ -184,11 +179,3 @@ A5: Sì, gestisci sempre le risorse in modo efficiente chiudendo i documenti dop
 - **Prova gratuita**: [Prova Aspose PDF gratuitamente](https://releases.aspose.com/pdf/java/)
 - **Licenza temporanea**: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum della comunità Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

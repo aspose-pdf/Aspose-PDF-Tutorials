@@ -147,13 +147,6 @@ url: /hi/java/advanced-features/java-pdf-tagging-aspose-pdf-enhancement/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # Aspose.PDF के साथ जावा PDF टैगिंग को लागू करना: पहुँच में सुधार
 
 ## परिचय
@@ -365,10 +358,3 @@ A: बिल्कुल। टैगिंग के बाद `document.conver
 - [Aspose.PDF for Java का उपयोग करके टैग्ड PDFs बनाएं और प्रबंधित करें: अपने दस्तावेज़ों में पहुँच बढ़ाएँ](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Aspose.PDF का उपयोग करके जावा में टैग्ड कंटेंट के साथ एक्सेसिबल PDF बनाएं](/pdf/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspose-pdf/)
 - [PDF/UA-1 अनुपालन के लिए Aspose.PDF जावा के साथ PDF पहुँच जांचें कैसे](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

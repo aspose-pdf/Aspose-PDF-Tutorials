@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF oldalbélyegző hozzáadása PDF fájlhoz
 
 ## Bevezetés
@@ -158,11 +152,3 @@ Igen, annyit hozhatsz létre `PdfPageStamp` objektumokat igény szerint, és alk
 
 ### Hol találok további mintákat vagy dokumentációt?  
 Megnézheted a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) további részletekért és példákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

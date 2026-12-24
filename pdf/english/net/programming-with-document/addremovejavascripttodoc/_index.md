@@ -7,12 +7,6 @@ weight: 30
 url: /net/programming-with-document/addremovejavascripttodoc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Remove Javascript To PDF Document
 
 ## Introduction
@@ -148,11 +142,3 @@ Yes, you can load an existing PDF, access its JavaScript, modify the code, and s
 
 ### Does removing JavaScript affect the rest of the PDF content?
 No, removing JavaScript only affects the script. The content of the PDF remains unchanged.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalobjektum hozzáadása PDF fájlban
 
 ## Bevezetés
@@ -174,11 +168,3 @@ Vásárolhatsz egy licencet az Aspose.PDF-hez [itt](https://purchase.aspose.com/
 
 ### Mit tegyek, ha problémákba ütközöm?
 Ha bármilyen problémába ütközik, segítséget kérhet az Aspose támogatási fórumán. [itt](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

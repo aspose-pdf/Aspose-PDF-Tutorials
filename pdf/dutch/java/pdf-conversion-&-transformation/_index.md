@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-conversie en -transformatie
-
 
 ## Inleiding tot Aspose.PDF voor Java
 
@@ -75,11 +68,3 @@ Leer hoe u de interactiviteit van PDF's kunt verbeteren met JavaScript met Aspos
 Leer hoe je lagen toevoegt aan een PDF-bestand met behulp van Java met Aspose.PDF voor Java. Deze stapsgewijze handleiding bevat broncode en legt uit hoe je PDF's eenvoudig kunt bewerken.
 ### [Inhoudsopgave toevoegen aan een bestaande PDF in Java](./add-table-of-contents-to-existing-pdf-in-java/)
 Leer hoe je een inhoudsopgave aan een PDF toevoegt in Java met Aspose.PDF voor Java. Verbeter de documentnavigatie met deze stapsgewijze handleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

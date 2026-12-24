@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォームフィールドを移動
 
 ## 導入
@@ -122,11 +116,3 @@ Aspose.PDF for .NETを使用してPDF内のフォームフィールドを移動�
 
 ### 複数のフォームフィールドを一度に移動できますか?
 はい、各フォームフィールドにアクセスして変更することで `Rect` プロパティを使用すると、複数のフィールドを同時に移動できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

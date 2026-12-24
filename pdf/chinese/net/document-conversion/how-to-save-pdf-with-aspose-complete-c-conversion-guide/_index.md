@@ -20,10 +20,6 @@ title: 如何使用 Aspose 保存 PDF – 完整的 C# 转换指南
 url: /zh/net/document-conversion/how-to-save-pdf-with-aspose-complete-c-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 保存 PDF – 完整的 C# 转换指南
 
 是否曾经想过在代码中转换后**如何保存 PDF**？也许你正在构建计费引擎、文档归档，或只是需要一种可靠的方式在 IDE 外输出 PDF/X‑4 文件。好消息是 Aspose.Pdf 让这变得轻而易举。在本教程中，我们将逐步演示如何将 **convert PDF** 转换为 PDF/X‑4 标准，然后 **save PDF** 到磁盘，全部使用简洁的 C# 代码片段。结束时，你不仅会了解 *如何*，还会明白每行代码的 *原因*，并拥有一个可复用的模式来处理任何“convert PDF programmatically”的场景。
@@ -184,8 +180,3 @@ namespace AsposePdfConversionDemo
 准备好下一步了吗？尝试将 `PdfFormat.PDF_X_4` 替换为 `PdfFormat.PDF_A_2B`，观察输出的变化，或将代码片段集成到 ASP.NET Core 控制器中，提供 “convert PDF programmatically” 的 Web 服务。可能性无限，而核心理念——**how to save PDF** 的可靠实现——始终不变。
 
 祝编码愉快，愿你的 PDF 始终如你所期望的那样完美呈现！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

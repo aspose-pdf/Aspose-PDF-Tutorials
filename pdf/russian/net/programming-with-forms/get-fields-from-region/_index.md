@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить поля из региона в файле PDF
 
 ## Введение
@@ -169,11 +163,3 @@ Aspose.PDF в первую очередь ориентирован на прил
 
 ### Где я могу найти документацию и поддержку?
 Подробную документацию вы можете найти [здесь](https://reference.aspose.com/pdf/net/) и присоединяйтесь к сообществу для поддержки [здесь](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

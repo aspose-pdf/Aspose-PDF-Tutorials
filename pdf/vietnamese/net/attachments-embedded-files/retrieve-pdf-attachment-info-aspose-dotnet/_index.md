@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách lấy thông tin đính kèm PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -161,11 +154,3 @@ Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Với hướng dẫn này, giờ đây bạn đã có thể xử lý tệp đính kèm PDF hiệu quả bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

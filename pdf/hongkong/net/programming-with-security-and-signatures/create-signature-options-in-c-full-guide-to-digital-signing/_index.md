@@ -45,10 +45,6 @@ title: 在 C# 中建立簽名選項 – 完整的數位簽署指南
 url: /zh-hant/net/programming-with-security-and-signatures/create-signature-options-in-c-full-guide-to-digital-signing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立簽章選項 – 數位簽署完整指南
 
 在 C# 中建立簽章選項以配置數位簽章工作流程。本教學說明如何套用數位簽章、實作自訂雜湊函式，並使用 `SignatureOptions` 類別簽署文件。若您曾需要從 .NET 應用程式簽署 PDF、XML 或任何二進位資料，以下步驟提供即用的解決方案。
@@ -299,8 +295,3 @@ Signature verified successfully.
 - [How to Change PDF Signature Language with Aspose.PDF for .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

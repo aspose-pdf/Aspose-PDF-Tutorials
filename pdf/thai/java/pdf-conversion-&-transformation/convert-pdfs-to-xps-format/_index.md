@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงไฟล์ PDF เป็นรูปแบบ XPS
-
 
 ## บทนำสู่การแปลงไฟล์ PDF เป็นรูปแบบ XPS
 
@@ -112,11 +105,3 @@ pdfDocument.save("customized-output.xps", saveOptions);
 ### มีข้อจำกัดใด ๆ ในการแปลง PDF เป็น XPS หรือไม่
 
 ข้อจำกัดอาจแตกต่างกันไปขึ้นอยู่กับใบอนุญาตของคุณและความซับซ้อนของเอกสาร PDF ตรวจสอบเอกสารประกอบและรายละเอียดใบอนุญาตเพื่อดูข้อมูลเฉพาะเกี่ยวกับข้อจำกัด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

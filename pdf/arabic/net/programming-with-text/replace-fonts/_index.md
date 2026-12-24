@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال الخطوط في ملف PDF
 
 ## مقدمة
@@ -144,11 +138,3 @@ catch (Exception ex)
 
 ### كيف يمكنني الحصول على المساعدة إذا واجهت مشاكل؟
 يمكنك التحقق من [منتدى الدعم](https://forum.aspose.com/c/pdf/10) للحصول على المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wykrywać podziały stron tabeli w plikach PDF za pomocą Aspose.PDF .NET
 
 ## Wstęp
@@ -228,11 +221,3 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak wykrywać podział
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Dzięki wyposażeniu się w te umiejętności jesteś teraz gotowy do podjęcia złożonych zadań generowania PDF przy użyciu Aspose.PDF dla .NET. Ciesz się tworzeniem płynnych i profesjonalnych dokumentów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

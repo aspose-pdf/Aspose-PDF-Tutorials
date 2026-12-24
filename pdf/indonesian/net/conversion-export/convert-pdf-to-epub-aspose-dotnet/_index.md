@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengonversi PDF ke EPUB dengan Aspose.PDF untuk .NET: Panduan Pengembang
 
 ## Perkenalan
@@ -151,11 +144,3 @@ Siap untuk mencobanya? Terapkan solusinya hari ini!
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Selamat mengonversi! Jika Anda memiliki pertanyaan lebih lanjut, silakan menjelajahi sumber daya dan bergabung dalam diskusi komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

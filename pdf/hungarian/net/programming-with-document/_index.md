@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentummal programozás
 
 Az anyag oktatóanyagokat tartalmaz az Aspose.PDF for .NET könyvtár dokumentummal való programozási funkciójáról. Ez egy részletes útmutató, amely elmagyarázza, hogyan lehet programozottan PDF dokumentumokat létrehozni és manipulálni az Aspose.PDF for .NET könyvtár segítségével. Az oktatóanyagok széles témakört ölelnek fel, beleértve szöveg, képek, táblázatok és grafikonok hozzáadását PDF dokumentumokhoz, könyvjelzők, hivatkozások és megjegyzések használatát, biztonsági és digitális aláírások hozzáadását a dokumentumokhoz, valamint a PDF dokumentumok méretének és minőségének optimalizálását. Az oktatóanyagok felbecsülhetetlen értékű forrást jelentenek azoknak a fejlesztőknek, akik programozottan szeretnének PDF dokumentumokkal dolgozni az Aspose.PDF for .NET könyvtár segítségével.
@@ -63,11 +57,3 @@ Az anyag oktatóanyagokat tartalmaz az Aspose.PDF for .NET könyvtár dokumentum
 | [Hogyan olvassunk Word dokumentumot és nyerjünk ki egy adott oldalt Word-ből – C# útmutató](./how-to-read-word-document-and-extract-specific-page-from-wor/) | Ismerje meg, hogyan olvashat Word dokumentumot és nyerhet ki belőle egy adott oldalt C#-ban az Aspose.Words for .NET használatával. |  
 | [Üres PDF szótár létrehozása Aspose.PDF segítségével C#-ban](./how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/) | Ismerje meg, hogyan hozhat létre üres PDF szótárat az Aspose.PDF for .NET C#-os példájával. |  
 | [Üres PDF szótár létrehozása és PDF erőforrások szerkesztése C#-ban](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) | Ismerje meg, hogyan hozhat létre üres PDF szótárat és szerkesztheti a PDF erőforrásokat C#-ban az Aspose.PDF segítségével. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

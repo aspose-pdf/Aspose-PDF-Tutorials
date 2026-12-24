@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFのスタンプ注釈からテキストを抽出する
-
 
 ## Javaを使用してPDFのスタンプ注釈からテキストを抽出する方法の紹介
 
@@ -115,11 +108,3 @@ Aspose.PDF for Java は、様々なサイズの PDF ドキュメントを処理�
 ### Aspose.PDF for Java の追加リソースやドキュメントにアクセスするにはどうすればよいでしょうか?
 
 包括的なドキュメントと追加のリソースについては、Aspose.PDF for Javaのドキュメントを参照してください。 [ここ](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ノート構造要素を作成する
 
 ## 導入
@@ -162,11 +156,3 @@ PDF/UA 準拠により、世界標準に準拠し、障害のある人が PDF �
 
 ### Aspose.PDF のサポートはどこで受けられますか?
 サポートについては、 [Asposeフォーラム](https://forum.aspose.com/c/pdf/10) 質問したり、経験を共有したりできる場所です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

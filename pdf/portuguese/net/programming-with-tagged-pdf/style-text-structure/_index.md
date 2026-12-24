@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrutura de texto de estilo em arquivo PDF
 
 ## Introdução
@@ -151,11 +145,3 @@ Com certeza! A biblioteca oferece métodos intuitivos para estilizar texto, torn
 
 ### Existe uma licença temporária disponível?
 Sim, você pode solicitar uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

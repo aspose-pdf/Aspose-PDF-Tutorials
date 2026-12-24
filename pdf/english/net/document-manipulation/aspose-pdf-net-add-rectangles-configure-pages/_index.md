@@ -12,13 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Add Rectangles & Configure Pages with Aspose.PDF .NET
 
 ## Mastering PDF Manipulation: A Step-by-Step Guide
@@ -214,12 +207,3 @@ Ready to dive deeper? Implement these techniques in your next project or explore
 - [Aspose.PDF Documentation](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF for .NET API Reference](https://apireference.aspose.com/pdf/net) 
 - [Aspose.PDF Licensing Information](https://purchase.aspose.com/buy-pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

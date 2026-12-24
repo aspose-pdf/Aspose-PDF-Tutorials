@@ -7,12 +7,6 @@
 "weight": 470
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のテキストセグメントページを検索
 
 ## 導入
@@ -42,7 +36,6 @@ using System;
 ```
 
 基本的な準備が整ったので、ステップバイステップのガイドに進みましょう。
-
 
 ## ステップ1: PDFドキュメントを読み込む
 
@@ -161,11 +154,3 @@ Foreground Color : System.Drawing.Color [Black]
 
 ### この方法は暗号化された PDF に適用できますか?
 はい、正しいパスワードを使用して PDF のロックを解除すれば可能です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

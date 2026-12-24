@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gelabelde PDF-inhoud
 
 ## Invoering
@@ -136,11 +130,3 @@ Ja! U kunt beginnen met een gratis proefversie door naar de website te gaan. [Gr
 
 ### Hoe kan ik ondersteuning krijgen voor Aspose.PDF?
 Voor ondersteuningsvragen of problemen kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

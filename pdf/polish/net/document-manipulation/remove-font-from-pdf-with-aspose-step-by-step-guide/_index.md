@@ -22,10 +22,6 @@ title: Usuwanie czcionki z PDF za pomocą Aspose – Przewodnik krok po kroku
 url: /pl/net/document-manipulation/remove-font-from-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie czcionki z PDF – Kompletny samouczek C#
 
 Kiedykolwiek potrzebowałeś **remove font from PDF** plików, ponieważ zwiększają rozmiar dokumentu lub po prostu nie masz odpowiedniej licencji? Nie jesteś jedyny. W wielu przedsiębiorstwowych pipeline'ach ładunek PDF rośnie niepotrzebnie, gdy czcionki pozostają osadzone, a ich usunięcie może odciąć kilka megabajtów od ostatecznego pliku.  
@@ -250,8 +246,3 @@ W takich przypadkach rozważ **compressing** czcionki zamiast je usuwać, lub u�
 Właśnie przeszliśmy przez zwięzły, gotowy do produkcji sposób na **remove font from PDF** przy użyciu Aspose.Pdf dla .NET. Ładując dokument, uzyskując dostęp do zasobów strony, używając `DictionaryEditor` i na końcu zapisując wynik, możesz w kilka sekund usunąć niechciane dane czcionek. Ten sam wzorzec pozwala **edit PDF resources**, **delete PDF fonts**, a nawet **remove embedded fonts** w całej kolekcji dokumentów.
 
 Wypróbuj to na przykładowym pliku, dostosuj pętlę, aby objąć wszystkie strony, i zobacz natychmiastowe zmniejszenie rozmiaru bez utraty czytelnego tekstu. Masz pytania o przypadki brzegowe lub potrzebujesz pomocy z podmianą czcionek? Dodaj komentarz poniżej — miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Generate a summary PDF with Aspose.Pdf.AI API in C# – step‑by‑step 
 url: /net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create summary PDF with Aspose.Pdf.AI – step‑by‑step guide
 
 If you need to **create summary PDF** from an existing document, Aspose.Pdf.AI makes it straightforward. This tutorial shows you how to **summarize PDF with AI**, retrieve the plain‑text summary, and save the result as a new PDF file.
@@ -272,8 +268,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [How to create OpenAI client and generate a PDF summary in C#](/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

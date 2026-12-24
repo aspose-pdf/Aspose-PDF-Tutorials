@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε σχέδιο με διαφανές χρώμα σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή
 
@@ -111,11 +104,3 @@ public class AddDrawingToPDF {
 ### Πού μπορώ να βρω περισσότερες πληροφορίες και τεκμηρίωση για το Aspose.PDF για Java;
 
 Μπορείτε να ανατρέξετε στο Aspose.PDF για την τεκμηρίωση Java στη διεύθυνση [εδώ](https://reference.aspose.com/pdf/java/) για αναλυτικές πληροφορίες σχετικά με τη χρήση του API, συμπεριλαμβανομένων λεπτομερών παραδειγμάτων κώδικα και οδηγών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

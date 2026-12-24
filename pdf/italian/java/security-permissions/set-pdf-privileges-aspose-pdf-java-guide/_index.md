@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare i privilegi PDF utilizzando Aspose.PDF Java: una guida sicura per la gestione dei documenti
 
 ## Introduzione
@@ -152,11 +147,3 @@ Seguendo questa guida, hai imparato come impostare i privilegi per i documenti P
 - **Prova gratuita:** [Prova Aspose PDF per Java](https://releases.aspose.com/pdf/java/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Comunità di supporto Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczki dotyczące znaków wodnych i tła w formacie PDF dla Aspose.PDF .NET
 
 Opanuj branding i ochronę dokumentów dzięki naszym samouczkom dotyczącym znaków wodnych i tła Aspose.PDF dla programistów .NET. Te praktyczne przewodniki pokazują, jak dodawać znaki wodne tekstowe i graficzne, wdrażać niestandardowe tła, stosować elementy dekoracji strony oraz kontrolować przezroczystość i pozycjonowanie. Każdy samouczek zawiera działające przykłady kodu C#, które pokazują, jak wzbogacić dokumenty PDF o profesjonalnie wyglądające znaki wodne i tła, aby wskazać status dokumentu, własność lub poufność, zachowując jednocześnie czytelność.
@@ -54,11 +48,3 @@ Dowiedz się, jak łatwo wyodrębnić znaki wodne z plików PDF za pomocą Aspos
 - [Pobierz Aspose.PDF dla Net](https://releases.aspose.com/pdf/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

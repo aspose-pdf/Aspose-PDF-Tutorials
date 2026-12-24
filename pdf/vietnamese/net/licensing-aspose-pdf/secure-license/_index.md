@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Giấy phép bảo mật trong tệp PDF
 
 ## Giới thiệu
@@ -68,7 +62,6 @@ using (Stream zip = new SecureLicense().GetType().Assembly.GetManifestResourceSt
 }
 ```
 
-
 - Luồng zip: Dòng này khởi tạo một luồng để đọc tệp giấy phép được nhúng trong tập lệnh.
 - ZipFile zf: Ở đây, chúng ta tạo một phiên bản mới của `ZipFile` để đọc nội dung của tệp zip.
 - MemoryStream ms: Luồng bộ nhớ này sẽ lưu trữ tệp giấy phép đã giải nén.
@@ -121,11 +114,3 @@ Tài liệu có thể được tìm thấy tại [Tài liệu PDF Aspose](https:
 
 ### Tôi phải làm gì nếu gặp vấn đề với giấy phép của mình?
 Nếu bạn gặp bất kỳ vấn đề nào, bạn có thể tìm kiếm sự trợ giúp từ [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

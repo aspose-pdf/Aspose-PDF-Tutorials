@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τροποποίηση πεδίου φόρμας σε έγγραφο PDF
 
 ## Εισαγωγή
@@ -128,11 +122,3 @@ Console.WriteLine("\nForm field modified successfully.\nFile saved at " + dataDi
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.PDF;
 Αν χρειάζεστε βοήθεια, μπορείτε να επισκεφθείτε το φόρουμ υποστήριξης του Aspose. [εδώ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

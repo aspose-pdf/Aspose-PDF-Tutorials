@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Åtkomst till och modifiering av underordnade element i taggade PDF-filer med Aspose.PDF för .NET
 
 ## Introduktion
@@ -178,12 +171,3 @@ A: Ja, du kan få support via Aspose-forumen eller kontakta deras kundtjänst f�
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden är du på god väg att effektivt hantera och förbättra taggade PDF-filer med Aspose.PDF för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

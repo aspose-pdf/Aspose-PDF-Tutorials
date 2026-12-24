@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF 在 .NET 中使用流从 PDF 中提取页面
 
 ## 介绍
@@ -157,12 +150,3 @@ pdfEditor.Extract(inputStream, pagesToExtract, outputStream);
 - **支持论坛**： [Aspose PDF 支持](https://forum.aspose.com/c/pdf/10)
 
 希望本教程对您有所帮助。如果您有任何疑问或需要进一步帮助，请随时通过支持论坛联系我们。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

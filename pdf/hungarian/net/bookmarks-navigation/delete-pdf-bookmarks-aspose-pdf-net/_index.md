@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF könyvjelzők törlése az Aspose.PDF for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -187,12 +180,3 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatban is alkalmazd? Próbáld k
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el PDF-kezelési útját az Aspose.PDF for .NET segítségével, és egyszerűsítse dokumentum-munkafolyamatait úgy, mint még soha!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

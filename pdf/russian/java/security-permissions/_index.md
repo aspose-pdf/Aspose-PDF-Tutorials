@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-руководства по безопасности и разрешениям для Aspose.PDF Java
 
 Наши руководства по безопасности и разрешениям показывают, как защитить документы PDF с помощью Aspose.PDF для Java. Эти пошаговые руководства научат вас, как реализовать защиту паролем, применять цифровые подписи, настраивать разрешения документов, редактировать конфиденциальный контент и программно управлять доступом к вашим файлам PDF. Каждое руководство включает полные примеры кода Java для распространенных сценариев безопасности, помогая вам создавать приложения, которые поддерживают конфиденциальность и целостность документов.
@@ -44,11 +39,3 @@
 - [Загрузить Aspose.PDF для Java](https://releases.aspose.com/pdf/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

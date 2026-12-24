@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvářejte vícejazyčné tagované PDF soubory s Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -212,11 +205,3 @@ Chcete-li si dále vylepšit dovednosti, prozkoumejte další funkce, jako jsou 
 - **Fórum podpory**: [Podpora komunity Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Začněte implementovat tyto funkce ještě dnes a vylepšete své pracovní postupy s dokumenty s Aspose.PDF pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

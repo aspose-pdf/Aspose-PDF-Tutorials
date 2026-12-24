@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Προσθήκη πεδίων φόρμας σε PDF χρησιμοποιώντας το Aspose.PDF για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -200,11 +193,3 @@ using Aspose.Pdf.Facades;
 
 **Ε4: Μπορώ να προσθέσω πεδία φόρμας μέσω προγραμματισμού χωρίς να τροποποιήσω το υπάρχον περιεχόμενο;**
 - Ναι, μπορείτε να προσθέσετε πεδία φόρμας χωρίς να τροποποιήσετε το υπάρχον περιεχόμενο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Επαλήθευση ψηφιακής υπογραφής PDF σε C# – 
 url: /el/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-validate-pdf-signature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επαλήθευση ψηφιακής υπογραφής PDF σε C# – επικύρωση υπογραφής PDF
 
 Αν χρειάζεστε να **επαληθεύσετε ψηφιακή υπογραφή PDF** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει πώς να **επικυρώσετε υπογραφή PDF** προγραμματιστικά με το Aspose.PDF. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που φορτώνει ένα υπογεγραμμένο PDF, εξετάζει κάθε υπογραφή και αναφέρει εάν κάποια υπογραφή έχει τροποποιηθεί.
@@ -231,8 +227,3 @@ Signature ID: 1, Compromised: False
 
 - [Επαλήθευση υπογραφής PDF σε C# – Πλήρης Οδηγός για την Επικύρωση Ψηφιακής Υπογραφής PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Επαλήθευση Ψηφιακής Υπογραφής](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

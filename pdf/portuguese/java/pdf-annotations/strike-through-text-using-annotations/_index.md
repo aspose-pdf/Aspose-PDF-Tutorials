@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riscar texto usando anotações
-
 
 ## Introdução ao texto tachado usando anotações
 
@@ -103,11 +96,3 @@ Sim, o Aspose.PDF para Java suporta vários tipos de anotações, incluindo text
 ### Onde posso encontrar mais recursos e documentação para Aspose.PDF para Java?
 
 Para documentação abrangente e mais recursos, visite a página de documentação do Aspose.PDF para Java: [aqui](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

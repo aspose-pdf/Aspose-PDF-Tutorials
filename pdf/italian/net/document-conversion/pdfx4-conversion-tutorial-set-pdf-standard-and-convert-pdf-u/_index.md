@@ -36,10 +36,6 @@ title: Tutorial di conversione pdfx4 – imposta lo standard PDF e converti PDF 
 url: /it/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial di conversione pdfx4 – impostare lo standard PDF e convertire PDF con Aspose
 
 Se hai bisogno di un **pdfx4 conversion tutorial**, questa guida ti accompagna passo passo nel processo completo di impostazione dello standard PDF a PDF/X‑4 e della conversione di un PDF usando Aspose. Che tu stia preparando file pronti per la stampa o garantendo la conformità di archiviazione a lungo termine, imparerai un flusso di lavoro affidabile per **aspose pdf format conversion** che funziona con .NET 6 e versioni successive.
@@ -220,8 +216,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Converti PDF/A in PDF standard usando Aspose.PDF .NET : Guida completa](/pdf/english/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
 - [Come impostare una data di scadenza sui PDF usando Aspose.PDF per .NET (Tutorial C#)](/pdf/english/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
 - [Guida completa: Converti PDF in TIFF usando Aspose.PDF .NET per una conversione documenti senza interruzioni](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

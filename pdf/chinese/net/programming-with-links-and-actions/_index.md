@@ -6,12 +6,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用链接和动作进行编程
 
 Aspose.PDF for .NET 上的“使用链接和操作进行编程”教程页面为希望掌握如何在 PDF 文档中创建和管理链接和操作的开发人员提供了宝贵的资源。这些深入的教程提供了代码示例和分步讲解，帮助您向 PDF 文档添加超链接、表单操作等。无论您是初学者还是经验丰富的用户，这些教程都将指导您有效地使用 Aspose.PDF for .NET 的链接和操作功能，从而帮助您创建交互式动态 PDF 文档。
@@ -30,11 +24,3 @@ Aspose.PDF for .NET 上的“使用链接和操作进行编程”教程页面为
 | [查看时指定页面](./specify-page-when-viewing/) 了解如何使用 Aspose.PDF for .NET 指定 PDF 中要查看的页面。本指南简单易懂，助您提升导航体验。|  
 | [更新 PDF 文件中的链接](./update-links/) 了解如何使用 Aspose.PDF for .NET 更新 PDF 文件中的链接文本颜色。本指南将通过简单易懂的示例，逐步讲解每个细节。|  
 | [更新 PDF 文件中的链接文本颜色](./update-link-text-color/) 使用 Aspose.PDF for .NET，按照这份全面的分步指南轻松更新 PDF 文件中的链接。简化您的 PDF 编辑。|  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

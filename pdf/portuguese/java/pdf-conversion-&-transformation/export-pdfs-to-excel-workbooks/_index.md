@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar PDFs para pastas de trabalho do Excel
-
 
 ## Exporte PDFs para pastas de trabalho do Excel usando Aspose.PDF para Java
 
@@ -113,11 +106,3 @@ O Aspose.PDF para Java lida principalmente com arquivos PDF, mas também oferece
 ### Onde posso encontrar mais documentação e recursos?
 
 Você pode encontrar documentação abrangente e recursos adicionais para Aspose.PDF para Java em seu site em [aqui](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

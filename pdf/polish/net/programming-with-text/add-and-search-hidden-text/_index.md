@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj i wyszukaj ukryty tekst w pliku PDF
 
 ## Wstęp
@@ -167,11 +161,3 @@ Możesz uzyskać dostęp do dokumentacji [Tutaj](https://reference.aspose.com/pd
 
 ### Jak mogę uzyskać pomoc, jeśli napotkam problemy?  
 Aby uzyskać pomoc, możesz odwiedzić fora Aspose [Tutaj](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

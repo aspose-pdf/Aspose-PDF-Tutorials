@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neviditelná anotace v souboru PDF
 
 ## Zavedení
@@ -124,11 +118,3 @@ Jednoduše opakujte proces vytváření anotací pro každou anotaci, kterou chc
 
 ### Co když má můj PDF dokument více stránek?  
 Číslo stránky můžete při vytváření anotace zadat změnou `doc.Pages[1]` na požadovaný index stránky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

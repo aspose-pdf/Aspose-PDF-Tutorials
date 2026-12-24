@@ -66,10 +66,6 @@ title: C# में Aspose.Pdf के साथ PDF की अपारदर्
 url: /hi/net/programming-with-operators/how-to-change-pdf-opacity-in-c-with-aspose-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.Pdf के साथ PDF अपारदर्शिता कैसे बदलें – चरण‑दर‑चरण गाइड
 
 यदि आपको विशिष्ट तत्वों के लिए **PDF अपारदर्शिता कैसे बदलें** की आवश्यकता है, तो यह ट्यूटोरियल एक पूर्ण, चलाने योग्य समाधान दिखाता है। आप देखेंगे कि ExtGState डिक्शनरी को कैसे संपादित करें, स्ट्रोक और फ़िल अपारदर्शिता दोनों सेट करें, और ब्लेंड मोड चुनें—सभी कुछ स्पष्ट C# कोड लाइनों के साथ।
@@ -245,8 +241,3 @@ var fillOpacity = ((CosPdfNumber)gs["ca"]).Value; // Should be 0.5
 
 - [Aspose.PDF के साथ PDF अपारदर्शिता बदलें – पूर्ण C# गाइड](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [C# में Aspose.Pdf का उपयोग करके PDF पारदर्शिता कैसे बदलें](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

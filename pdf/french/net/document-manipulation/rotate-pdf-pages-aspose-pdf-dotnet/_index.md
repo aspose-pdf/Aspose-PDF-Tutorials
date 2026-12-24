@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Faire pivoter des pages PDF avec Aspose.PDF dans .NET : Guide du développeur
 
 ## Introduction
@@ -215,11 +208,3 @@ Oui, Aspose propose une API Cloud qui peut être intégrée aux applications hé
 - [Version d'essai gratuite](https://releases.aspose.com/pdf/net/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Documentation de l'API Cloud](https://products.aspose.cloud/pdf/family/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

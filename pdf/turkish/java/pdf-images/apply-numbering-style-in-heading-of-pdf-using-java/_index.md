@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF Başlığına Numaralandırma Stili Uygula
-
 
 ## Java için Aspose.PDF'ye Giriş
 
@@ -123,11 +116,3 @@ Evet, Java için Aspose.PDF, numaralandırılmış başlıklara sahip PDF belgel
 ### Java için Aspose.PDF için daha fazla örnek ve dokümanı nerede bulabilirim?
 
 Java için Aspose.PDF için kapsamlı belgeleri, kod örneklerini ve API referanslarını şu adresteki belgeler web sitesinde bulabilirsiniz: [Burada](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

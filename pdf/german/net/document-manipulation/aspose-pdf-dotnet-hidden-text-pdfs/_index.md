@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie versteckten und durchsuchbaren Text in PDFs mit Aspose.PDF für .NET
 
 ## Einführung
@@ -188,11 +181,3 @@ Für weitere Informationen und Unterstützung:
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Begeben Sie sich mit Aspose.PDF für .NET auf Ihre Reise und schöpfen Sie das volle Potenzial der PDF-Bearbeitung in Ihren Anwendungen aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

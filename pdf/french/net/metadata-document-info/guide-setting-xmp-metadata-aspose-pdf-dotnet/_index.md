@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guide : Définition des métadonnées XMP avec Aspose.PDF .NET
 
 ## Introduction
@@ -159,11 +152,3 @@ Explorez la documentation complète ou expérimentez d'autres fonctionnalités t
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/pdf/net/)
 
 Explorez ces ressources pour approfondir votre compréhension et exploiter pleinement le potentiel d'Aspose.PDF dans vos projets. Pour obtenir de l'aide, consultez le [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إخفاء أرقام الصفحات في جدول المحتويات
 
 ## مقدمة
@@ -43,7 +37,6 @@ using Aspose.Pdf.Text;
 ## الخطوة 1: تهيئة مستند PDF الخاص بك
 
 أول شيء يتعين علينا القيام به هو إنشاء مستند PDF جديد وإضافة صفحة لجدول المحتويات (TOC).
-
 
 ```csharp
 // المسار إلى دليل المستندات.
@@ -157,11 +150,3 @@ doc.Save(outFile);
 
 ### هل أحتاج إلى ترخيص لـ Aspose.PDF؟
 نعم، يلزم ترخيص ساري المفعول للاستخدام الإنتاجي. يمكنك الحصول على ترخيص مؤقت. [هنا](https://purchase.aspose.com/temporary-license/) لاختبار الميزات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

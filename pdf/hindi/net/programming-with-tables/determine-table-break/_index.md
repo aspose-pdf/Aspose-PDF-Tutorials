@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में तालिका विराम का निर्धारण करें
 
 ## परिचय
@@ -200,11 +194,3 @@ Console.WriteLine($"\nTable break determined successfully.\nFile saved at {dataD
 
 ### मैं Aspose.PDF लाइब्रेरी कहां से खरीद सकता हूं?
 आप लाइब्रेरी को यहां से खरीद सकते हैं [खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自動適應視窗
 
 ## 介紹
@@ -166,11 +160,3 @@ doc.Save(dataDir);
 
 ### 是否可以將此表匯出為 PDF 以外的格式？  
 絕對地！ Aspose.PDF 支援匯出為各種格式，如 HTML、DOCX 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

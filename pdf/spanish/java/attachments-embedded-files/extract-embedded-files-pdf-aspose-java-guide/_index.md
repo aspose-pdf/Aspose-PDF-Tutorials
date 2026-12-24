@@ -58,11 +58,6 @@ url: /es/java/attachments-embedded-files/extract-embedded-files-pdf-aspose-java-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo extraer archivos incrustados de PDFs usando Aspose.PDF para Java: Guía completa
 
 ## Introducción
@@ -194,8 +189,6 @@ R: Filtre los objetos `FileSpecification` por su tipo MIME (`image/*`) antes de 
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String fileName = fileSpecification.getName();
 String description = fileSpecification.getDescription();
@@ -207,10 +200,3 @@ String mimeType = fileSpecification.getMIMEType();
 - [Cómo crear adjuntos PDF incrustados con Aspose.PDF para Java - Guía del desarrollador](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Cómo extraer archivos incrustados de una cartera PDF usando Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [Domine Aspose.PDF Java: Acceda y administre archivos incrustados en PDFs](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

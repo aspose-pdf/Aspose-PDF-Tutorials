@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแยกไฮเปอร์ลิงก์จาก PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -198,11 +191,3 @@ A5: ไม่มีข้อจำกัดโดยธรรมชาติ อ
 - **ฟอรั่มสนับสนุน**- [รองรับ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญ Aspose.PDF สำหรับ .NET และใช้ประโยชน์จากความสามารถในการจัดการและแยกเนื้อหาจาก PDF ให้ได้มากที่สุด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

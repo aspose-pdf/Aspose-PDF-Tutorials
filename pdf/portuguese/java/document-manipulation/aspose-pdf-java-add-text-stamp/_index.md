@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar um carimbo de texto a um PDF usando Aspose.PDF para Java
 
 ## Introdução
@@ -182,11 +177,3 @@ Para explorar mais os recursos do Aspose.PDF, visite os seguintes links:
 - **Download:** [Obtenha Aspose.PDF para Java](https://releases.aspose.com/pdf/java/)
 - **Comprar:** [Compre uma licença](https://purchase.aspose.com/buy)
 - **Teste gratuito:** [Comece com um teste gratuito](https://releases.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: C#에서 Word 문서의 서명을 가져오는 방법
 url: /ko/net/digital-signatures/how-to-get-signatures-from-a-word-document-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Word 문서의 서명을 가져오는 방법
 
 Microsoft Word 파일에서 **서명을 가져오는 방법**이 필요하다면, 이 튜토리얼에서는 정확한 코드를 보여주고 각 단계가 왜 중요한지 설명합니다. 또한 Microsoft Office 또는 타사 서명 도구로 적용된 **디지털 서명 읽기** 방법도 배울 수 있습니다.
@@ -233,16 +229,9 @@ class SignatureReader
 
 샘플을 자유롭게 실험하고, 워크플로에 맞게 조정한 뒤 커뮤니티와 결과를 공유하세요. 즐거운 코딩 되세요!
 
-
 ## 다음에 배워야 할 내용
-
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Open Signed PDF – How to Read Its Digital Signatures](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 - [How to Extract Signatures from a PDF in C# – Step‑by‑Step Guide](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

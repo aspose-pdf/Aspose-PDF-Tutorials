@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع ملفات PDF باستخدام Aspose.PDF .NET: دليل التحميل والبحث والتعليق التوضيحي
 ## مقدمة
 هل تواجه صعوبة في إدارة ملفات PDF بفعالية؟ سواءً كنت بحاجة إلى تحميل الملفات، أو البحث عن نص محدد، أو إضافة تعليقات توضيحية مثل الشطب، يوفر Aspose.PDF لـ .NET حلولاً فعّالة. يغطي هذا الدليل ثلاث وظائف أساسية: تحميل مستند PDF، والبحث عن نص داخله، وإضافة تعليقات توضيحية للشطب. تتيح هذه الإمكانيات معالجة المستندات بكفاءة.
@@ -160,11 +153,3 @@ document.Save(outputDir);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 ابدأ في الاستفادة من الإمكانات الكاملة لـ Aspose.PDF .NET في تطبيقاتك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

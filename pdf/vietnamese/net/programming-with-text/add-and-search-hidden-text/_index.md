@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm và tìm kiếm văn bản ẩn trong tệp PDF
 
 ## Giới thiệu
@@ -167,11 +161,3 @@ Bạn có thể truy cập tài liệu [đây](https://reference.aspose.com/pdf/
 
 ### Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?  
 Để được hỗ trợ, bạn có thể truy cập diễn đàn Aspose [đây](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

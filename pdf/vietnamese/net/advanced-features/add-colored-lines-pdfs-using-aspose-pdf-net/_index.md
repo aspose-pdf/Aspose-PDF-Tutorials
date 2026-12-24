@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thêm các lớp đường màu vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -197,11 +190,3 @@ Bây giờ bạn đã biết cách thêm các lớp đường màu đỏ, xanh l
 - "Nâng cao tài liệu PDF"
 - "Thêm dòng vào PDF"
 - "Kỹ thuật trực quan hóa PDF"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

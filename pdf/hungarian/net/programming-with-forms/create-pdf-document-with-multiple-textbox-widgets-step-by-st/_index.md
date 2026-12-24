@@ -24,12 +24,6 @@ title: PDF-dokumentum létrehozása több szövegmező widgettel – Lépésről
 url: /hu/net/programming-with-forms/create-pdf-document-with-multiple-textbox-widgets-step-by-st/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum létrehozása több TextBox widgettel – Teljes útmutató
 
 Valaha is szükséged volt **create pdf document**-ra, amely egy űrlapot tartalmaz több, mint egy textbox widgettel? Nem vagy egyedül – a fejlesztők gyakran kérdezik: *„hogyan adhatok hozzá textbox pdf mezőket, amelyek két helyen jelennek meg?”* A jó hír, hogy az Aspose.Pdf ezt gyerekjátékká teszi. Ebben az útmutatóban végigvezetünk a PDF létrehozásán, egy üres oldal pdf hozzáadásán, egy űrlapmező felépítésén, és végül bemutatjuk, **how to add textbox pdf** widgeteket programozottan.
@@ -211,8 +205,3 @@ Ezek mind ugyanarra az alapra épülnek, amelyet már bemutattunk, így jól fel
 ---
 
 *Boldog kódolást! Ha bármilyen akadályba ütközöl, hagyj megjegyzést alább, vagy böngészd át az Aspose.Pdf dokumentációt a mélyebb ismeretekért. Ne feledd, a PDF generálás elsajátításának legjobb módja a kísérletezés – módosítsd a koordinátákat, adj hozzá több widgetet, és nézd, ahogy az űrlap életre kel.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

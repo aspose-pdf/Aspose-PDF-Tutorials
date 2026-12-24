@@ -52,10 +52,6 @@ title: Vizualizált PDF-diff C#-ban – Teljes útmutató két PDF összehasonl�
 url: /hu/net/document-manipulation/visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vizualizált PDF diff C#‑ban – Teljes útmutató két PDF összehasonlításához
 
 Gondolkodtál már azon, hogyan lehet **vizuális pdf diffet** generálni anélkül, hogy manuálisan megnyitnád minden fájlt? Nem vagy egyedül – a fejlesztőknek folyamatosan szükségük van egy megbízható módszerre a layout‑változások, szövegszerkesztések vagy grafikai frissítések észlelésére a PDF‑verziók között.  
@@ -250,8 +246,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [Hogyan emeljünk ki szöveget PDF‑ekben az Aspose.PDF .NET használatával: Átfogó útmutató](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
 - [PDF‑ek titkosítása és dekódolása Aspose.PDF for .NET segítségével: Könnyű dokumentumvédelem](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

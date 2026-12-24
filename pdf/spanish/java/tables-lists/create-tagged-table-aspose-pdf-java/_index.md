@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cree tablas etiquetadas accesibles en archivos PDF con Aspose.PDF para Java
 
 Crear documentos accesibles es crucial para garantizar que todos los usuarios, independientemente de sus capacidades, puedan interactuar eficazmente con su contenido. Este tutorial le guiará en la creación y configuración de tablas dentro de archivos PDF etiquetados utilizando la potente biblioteca Aspose.PDF para Java. Siguiendo estos pasos, aprenderá a mejorar la accesibilidad de los documentos y a aprovechar las potentes funciones de Aspose.PDF.
@@ -233,11 +228,3 @@ document.save("AccessibleTaggedTable.pdf");
 ## Conclusión
 
 Siguiendo este tutorial, ha aprendido a crear tablas etiquetadas accesibles en archivos PDF con Aspose.PDF para Java. Este proceso no solo mejora la usabilidad de sus documentos, sino que también garantiza el cumplimiento de los estándares de accesibilidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

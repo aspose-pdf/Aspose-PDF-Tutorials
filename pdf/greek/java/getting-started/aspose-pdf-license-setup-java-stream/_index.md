@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ρυθμίσετε την άδεια χρήσης Aspose.PDF χρησιμοποιώντας μια ροή σε Java
 
 ## Εισαγωγή
@@ -185,11 +180,3 @@ try {
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/pdf/10)
 
 Αυτό το σεμινάριο στοχεύει να σας παρέχει μια σταθερή βάση για την εργασία με το Aspose.PDF για Java, διασφαλίζοντας ότι τα έργα σας είναι αποτελεσματικά και συντηρήσιμα. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

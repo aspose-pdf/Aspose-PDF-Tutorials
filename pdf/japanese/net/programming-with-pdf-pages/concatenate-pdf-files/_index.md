@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルを連結する
 
 ## 導入
@@ -117,7 +111,6 @@ System.Console.WriteLine("\nPDFs are concatenated successfully.\nFile saved at "
 
 おめでとうございます！Aspose.PDF for .NETを使ってPDFファイルを結合する方法を習得しました！この強力なライブラリを使えば、ドキュメントの結合などの作業が簡単かつ効率的になります。ワークフローを効率化したり、ドキュメントを共有用に準備したりする場合でも、プログラムでPDFを操作する方法を知っておくと間違いなく役立ちます。
 
-
 ## よくある質問
 
 ### Aspose.PDF for .NET とは何ですか?  
@@ -134,11 +127,3 @@ Aspose.PDFを購入するには、 [購入ページ](https://purchase。aspose.c
 
 ### Aspose.PDF の一時ライセンスを取得できますか?  
 はい、Asposeはリクエストできる一時ライセンスを提供しています。 [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

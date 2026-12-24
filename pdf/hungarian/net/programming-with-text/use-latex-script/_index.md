@@ -7,12 +7,6 @@
 "weight": 550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Latex szkript használata PDF fájlban
 
 ## Bevezetés
@@ -175,11 +169,3 @@ Igen, a teljes használathoz aktív licencre lesz szükséged. Azonban ingyenese
 
 ### Szerkeszthetem a LaTeX szkripteket, miután hozzáadtam őket a PDF-hez?
 Miután hozzáadott és mentett egy LaTeX szkriptet a PDF-be, módosítania kell a forráskódot, és újra kell generálnia a dokumentumot a módosítások végrehajtásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

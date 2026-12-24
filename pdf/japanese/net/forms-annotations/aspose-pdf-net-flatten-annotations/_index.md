@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用した PDF 注釈のフラット化: 包括的なガイド
 ## 導入
 注釈で溢れかえるPDFファイルの整理は、多くのプロフェッショナルにとって共通の課題です。この包括的なチュートリアルでは、Aspose.PDF for .NETを使用してPDFドキュメント内のすべての注釈をシームレスにフラット化し、ファイルをクリーンでプロフェッショナルな状態に整え、最終配布に適した状態にする方法を説明します。
@@ -117,11 +110,3 @@ Next steps include experimenting with other features offered by Aspose.PDF, such
 - [Free Trial Download](https://releases.aspose.com/pdf/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

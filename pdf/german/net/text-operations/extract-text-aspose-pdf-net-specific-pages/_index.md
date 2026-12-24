@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So extrahieren Sie Text aus bestimmten Seiten in PDFs mit Aspose.PDF .NET
 
 ## Einführung
@@ -190,11 +183,3 @@ Bereit zum Ausprobieren? Implementieren Sie diese Lösung noch heute und optimie
 - **Kostenlose Testversion**: [Kostenlose Aspose-Testversionen](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

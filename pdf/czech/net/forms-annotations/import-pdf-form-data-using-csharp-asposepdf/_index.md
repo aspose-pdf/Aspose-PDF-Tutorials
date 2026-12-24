@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak importovat data z PDF formulářů pomocí C# a Aspose.PDF pro .NET: Kompletní průvodce
 
 ## Zavedení
@@ -156,11 +149,3 @@ Chcete-li dále prozkoumat možnosti, zvažte experimentování s různými typy
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu s Aspose.PDF pro .NET a transformujte způsob, jakým ve svých aplikacích pracujete s PDF formuláři ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

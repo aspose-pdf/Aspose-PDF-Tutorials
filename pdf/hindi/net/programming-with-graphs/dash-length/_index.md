@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डैश लंबाई
 
 ## परिचय
@@ -150,11 +144,3 @@ PDF दस्तावेज़ों में लाइन शैलियो�
 
 ### मैं .NET के लिए Aspose.PDF का लाइसेंस कहां से खरीद सकता हूं?
 आप लाइसेंस खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

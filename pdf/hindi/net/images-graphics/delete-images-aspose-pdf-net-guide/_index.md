@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF से छवियाँ कैसे हटाएँ: एक व्यापक गाइड
 
 ## परिचय
@@ -191,11 +184,3 @@ A5: शामिल हों [एस्पोज फोरम](https://forum.as
 - **मुफ्त परीक्षण**: सुविधाओं का मूल्यांकन करने के लिए निःशुल्क परीक्षण से शुरुआत करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/pdf/net/) 
 
 .NET के लिए Aspose.PDF की शक्ति को अपनाएं और आज ही अपने दस्तावेज़ प्रसंस्करण क्षमताओं को बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

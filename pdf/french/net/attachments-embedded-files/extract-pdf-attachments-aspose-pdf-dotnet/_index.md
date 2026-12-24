@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment extraire des pièces jointes PDF avec Aspose.PDF pour .NET : guide étape par étape
 
 ## Introduction
@@ -189,11 +182,3 @@ Aspose.PDF prend en charge diverses intégrations, notamment des services cloud 
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/pdf/10)
 
 En suivant ce guide, vous serez bien équipé pour gérer efficacement les pièces jointes PDF avec Aspose.PDF pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

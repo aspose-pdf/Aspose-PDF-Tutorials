@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML से PDFसेट छवि पथ
 
 ## परिचय
@@ -140,11 +134,3 @@ catch (Exception ex)
 
 ### क्या मैं Aspose.PDF को अन्य प्रोग्रामिंग भाषाओं के साथ उपयोग कर सकता हूँ?
 Aspose.PDF जावा सहित कई प्लेटफार्मों के लिए उपलब्ध है, लेकिन .NET संस्करण विशेष रूप से C# और VB.NET के लिए डिज़ाइन किया गया है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

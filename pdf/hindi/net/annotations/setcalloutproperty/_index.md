@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में कॉलआउट प्रॉपर्टी सेट करें
 
 ## परिचय
@@ -160,11 +154,3 @@ The `Save()` विधि दस्तावेज़ को "SetCalloutProperty
 ### क्या रिच टेक्स्ट सामग्री HTML तक सीमित है?
 
 The `RichText` प्रॉपर्टी HTML के एक उपसमूह का समर्थन करती है, जिससे आप स्टाइलयुक्त टेक्स्ट और मूल स्वरूपण शामिल कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

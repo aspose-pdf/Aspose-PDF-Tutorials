@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में सही पासवर्ड निर्धारित करें
 
 ## परिचय
@@ -145,11 +139,3 @@ for (int passwordcount = 0; passwordcount < passwords.Length; passwordcount++)
 
 ### मुझे Aspose.PDF के लिए समर्थन कहां मिल सकता है?
 प्रश्नों और सहायता के लिए, आप यहां जा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

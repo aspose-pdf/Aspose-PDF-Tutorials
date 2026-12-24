@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Substituir Primeira Ocorrência
 
 ## Introdução
@@ -154,11 +148,3 @@ Com certeza! Você pode manipular muitas propriedades de um `TextFragment`, incl
 
 ### Onde posso encontrar mais exemplos de uso do Aspose.PDF?
 Verifique o [Página do tutorial do Aspose](https://releases.aspose.com/pdf/net/) para exemplos abrangentes e trechos de código.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

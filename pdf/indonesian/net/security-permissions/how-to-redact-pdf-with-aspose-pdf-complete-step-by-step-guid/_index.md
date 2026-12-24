@@ -31,10 +31,6 @@ title: Cara Menyensor PDF dengan Aspose.Pdf – Panduan Lengkap Langkah demi Lan
 url: /id/net/security-permissions/how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyunting PDF dengan Aspose.Pdf – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya-tanya **bagaimana cara menyunting PDF** tanpa susah payah? Baik Anda menghapus ID pribadi dari kontrak atau menghilangkan tabel rahasia sebelum dibagikan, kebutuhan untuk menghapus data sensitif PDF adalah kenyataan harian bagi banyak pengembang.  
@@ -235,8 +231,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Menghapus Anotasi PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
 - [Cara Menghapus Metadata Spesifik dari PDF Menggunakan Aspose.PDF untuk Java: Panduan Komprehensif](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
 - [Cara Menghapus Semua Lampiran dari PDF Menggunakan Aspose.PDF .NET: Panduan Komprehensif](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

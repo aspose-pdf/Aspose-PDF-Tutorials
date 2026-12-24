@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menentukan Penyelarasan untuk Objek Cap Teks dalam PDF menggunakan Java
-
 
 ## Perkenalan
 
@@ -117,11 +110,3 @@ Anda dapat mengubah font dan warna stempel teks dengan mengonfigurasi properti s
 ### Apakah ada opsi penyelarasan tingkat lanjut yang tersedia?
 
 Ya, Aspose.PDF untuk Java menawarkan opsi penyelarasan tingkat lanjut, termasuk memusatkan stempel teks secara horizontal dan vertikal, menyelaraskan ke tepi tertentu, dan banyak lagi. Jelajahi dokumentasi untuk contoh terperinci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

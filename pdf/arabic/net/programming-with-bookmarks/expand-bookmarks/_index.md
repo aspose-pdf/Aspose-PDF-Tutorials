@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # توسيع الإشارات المرجعية في ملف PDF
 
 ## مقدمة
@@ -131,11 +125,3 @@ Aspose.PDF for .NET هي مكتبة قوية تسمح للمطورين بإنش�
 
 ### كيف يمكنني شراء ترخيص لـ Aspose.PDF؟
 يمكنك شراء ترخيص لـ Aspose.PDF [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

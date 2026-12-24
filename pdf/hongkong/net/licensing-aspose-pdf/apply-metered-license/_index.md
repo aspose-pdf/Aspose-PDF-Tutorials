@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 檔案中配置計量許可證密鑰
 
 ## 介紹
@@ -117,12 +111,3 @@ Console.WriteLine(doc.Pages.Count);
 
 ### 我可以在 Aspose.PDF 中切換不同的授權類型嗎？  
 是的，Aspose.PDF 允許您透過在應用程式中配置適當的許可證密鑰來在不同的許可證類型（如常規和計量）之間切換。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

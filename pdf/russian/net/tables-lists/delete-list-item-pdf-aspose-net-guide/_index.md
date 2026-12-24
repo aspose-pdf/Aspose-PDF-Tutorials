@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как удалить элементы списка из PDF-файлов с помощью Aspose.PDF для .NET: пошаговое руководство
 
 ## Введение
@@ -172,12 +165,3 @@ A5: Убедитесь, что путь к лицензии указан пра�
 - **Поддерживать**: [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Начните свой путь к освоению Aspose.PDF для .NET, изучив эти ресурсы и расширив свои возможности по обработке документов!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

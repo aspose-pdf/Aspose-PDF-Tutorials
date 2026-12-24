@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การแยกบุ๊คมาร์ก PDF ด้วย Aspose.PDF สำหรับ .NET
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมเกี่ยวกับการแยกบุ๊กมาร์กจากเอกสาร PDF โดยใช้ไลบรารี Aspose.PDF ใน C# บทช่วยสอนนี้เหมาะอย่างยิ่งสำหรับนักพัฒนาที่ต้องการปรับปรุงความสามารถในการจัดการเอกสารของแอปพลิเคชันหรือผู้ที่สนใจในการจัดการเอกสารอย่างมีประสิทธิภาพ
@@ -161,12 +154,3 @@ namespace Aspose.Pdf.Examples.CSharp.AsposePDFFacades.Bookmarks
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและปรับปรุงการใช้งาน Aspose.PDF สำหรับ .NET ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

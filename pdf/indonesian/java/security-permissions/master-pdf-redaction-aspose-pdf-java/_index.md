@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Redaksi PDF dengan Aspose.PDF di Java
 
 ## Perkenalan
@@ -183,11 +178,3 @@ Siap untuk memulai? Pelajari lebih banyak sumber daya dan cobalah terapkan apa y
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/pdf/java/)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda tentang penyuntingan PDF dan kemampuan hebat Aspose.PDF untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

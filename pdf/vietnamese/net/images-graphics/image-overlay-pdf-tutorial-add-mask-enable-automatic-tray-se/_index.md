@@ -77,10 +77,6 @@ title: Hướng dẫn chồng lớp ảnh PDF – thêm mặt nạ & bật chọ
 url: /vi/net/images-graphics/image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn overlay ảnh pdf – thêm mặt nạ & bật chọn khay tự động
 
 Bạn đã bao giờ tự hỏi làm sao tạo một **image overlay pdf** mà không phải tốn hàng giờ chỉnh sửa các luồng PDF cấp thấp? Bạn không phải là người duy nhất. Dù bạn đang chuẩn bị file sẵn in cho nhà in thương mại hay chỉ cần ẩn một watermark phía sau logo, việc overlay ảnh một cách sạch sẽ là kỹ năng không thể thiếu.  
@@ -275,8 +271,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Thêm Ấn Ảnh vào PDF bằng Aspose.PDF for .NET: Hướng Dẫn Toàn Diện](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Cách Thêm Header Ảnh vào PDF bằng Aspose.PDF for .NET: Hướng Dẫn Từng Bước](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [Cách Thêm Footer Ảnh vào PDF bằng Aspose.PDF .NET trong C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

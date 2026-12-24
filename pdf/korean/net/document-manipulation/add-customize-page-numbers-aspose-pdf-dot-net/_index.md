@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 문서에 페이지 번호를 추가하고 사용자 지정하는 방법
 
 ## 소개
@@ -194,11 +187,3 @@ testDocument.Close();
 - **지원하다:** [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10)
 
 이러한 기술을 워크플로에 통합하면 전문적이면서도 탐색하기 쉬운 PDF 문서를 만들 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: AsposeでPDFを作成する方法 – コレクションにフィール�
 url: /ja/net/programming-with-forms/how-to-create-pdf-with-aspose-add-field-to-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AsposeでPDFを作成する方法 – コレクションにフィールドを追加
 
 プログラムで **PDFを作成する** 方法や、複数ページに表示されるフォームフィールドが必要だと思ったことはありませんか？ あなただけではありません。多くの業務アプリケーションでは、請求書、契約書、レポートなどを生成し、ユーザーが複数ページに同じ情報を入力できるようにする必要があります。良いニュースは、Aspose.PDF がそれを簡単にしてくれることです。
@@ -212,8 +208,3 @@ Aspose.PDF は多数の出力形式（PDF/A、PDF/E、ストリーム、バイ�
 ## 最終的な考え
 
 これで、Aspose を使用した **PDF の作成方法**、**フィールドをコレクションに追加**、**ウィジェットの追加**、そして **PDF の保存** の包括的な例が手に入りました。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwersja plików PDF RGB do skali szarości za pomocą Aspose.PDF dla języka Java: przewodnik krok po kroku
 
 ## Wstęp
@@ -154,11 +149,3 @@ Więcej informacji i narzędzi związanych z Aspose.PDF:
 - **Wsparcie**: [Fora Aspose](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, możesz skutecznie konwertować pliki PDF z RGB na skalę szarości, używając Aspose.PDF dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

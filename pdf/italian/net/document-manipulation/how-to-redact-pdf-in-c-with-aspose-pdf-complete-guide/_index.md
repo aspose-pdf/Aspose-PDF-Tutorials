@@ -24,10 +24,6 @@ title: Come censurare PDF in C# con Aspose PDF – Guida completa
 url: /it/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come redigere PDF in C# con Aspose PDF – Guida completa
 
 Ti sei mai chiesto **come redigere PDF** senza sforzo? Forse ti è stato consegnato un contratto che nasconde un logo riservato, o un report che mostra ancora un’immagine segnaposto da cancellare. In quei momenti avrai bisogno di un metodo affidabile e programmatico per rimuovere quel contenuto—senza ricorrere a trucchi manuali di Acrobat.  
@@ -243,8 +239,3 @@ Se vuoi andare oltre, considera di esplorare:
 - **Aggiunta di una filigrana** dopo la redazione per indicare “sanitizzato”.
 
 Provalo, adatta la logica del nome immagine ai tuoi file,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

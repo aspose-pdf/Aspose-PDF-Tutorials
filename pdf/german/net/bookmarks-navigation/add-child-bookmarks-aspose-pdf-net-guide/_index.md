@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.PDF für .NET ein untergeordnetes Lesezeichen in PDFs hinzu
 
 ## Einführung
@@ -153,11 +146,3 @@ Bereit, Ihre PDFs zu verbessern? Versuchen Sie, diese Änderungen in Ihrem näch
 - [Kostenloser Testzugang](https://releases.aspose.com/pdf/net/)
 - [Informationen zur temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Foren](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

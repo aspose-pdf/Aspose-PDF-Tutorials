@@ -23,13 +23,6 @@ title: AsposeでPDFにタグ付けする方法 – PDFアクセシビリティ�
 url: /ja/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AsposeでPDFにタグ付けする方法 – PDFアクセシビリティタグ完全ガイド
 
 PDFを**タグ付け**して、スクリーンリーダーが本のように読み上げられるようにしたいと思ったことはありませんか？ あなたは一人ではありません。多くの開発者が PDF をアクセシブルにする必要に直面しますが、どの API 呼び出しが論理構造を実際に作成するのか分からず壁にぶつかります。このチュートリアルでは、Aspose を使って PDF ファイルにタグ付けし、要素の順序を設定し、見出し PDF 要素を追加する方法を実践的にエンドツーエンドで示します。最後まで読むと、コンプライアンスチェックに対応した完全にタグ付けされたドキュメントが手に入ります。
@@ -248,8 +241,3 @@ Aspose を使った **how to tag pdf** の方法、**pdf accessibility tags** �
 ![PDFにタグ付けした例](/images/how-to-tag-pdf.png "タグ付けされた PDF のアウトラインを示すスクリーンショット – how to tag pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

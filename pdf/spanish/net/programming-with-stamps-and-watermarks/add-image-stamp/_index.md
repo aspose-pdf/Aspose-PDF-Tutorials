@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar sello de imagen en archivo PDF
 
 ## Introducción
@@ -141,11 +135,3 @@ Puedes configurar el `Rotate` propiedad de la `ImageStamp` objeto para rotar la 
 
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.PDF?  
 Puede explorar la referencia y documentación completa de la API [aquí](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

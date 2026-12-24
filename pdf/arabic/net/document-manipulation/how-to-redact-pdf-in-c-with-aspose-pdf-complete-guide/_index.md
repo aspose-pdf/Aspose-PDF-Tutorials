@@ -23,10 +23,6 @@ title: كيفية تعديل PDF في C# باستخدام Aspose PDF – دلي�
 url: /ar/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمويه PDF في C# باستخدام Aspose PDF – دليل كامل
 
 هل تساءلت يومًا **كيفية تمويه PDF** دون عناء؟ ربما تم تسليمك عقدًا يخفي شعارًا سريًا، أو تقريرًا لا يزال يظهر صورة بديلة تحتاج إلى إزالتها. في تلك اللحظات، ستحتاج إلى طريقة موثوقة برمجية لإزالة هذا المحتوى—دون الحاجة إلى سحر Acrobat اليدوي.  
@@ -226,8 +222,3 @@ foreach (Page page in pdfDocument.Pages)
 - **Embedding a watermark** بعد التمويه للإشارة إلى “مُنقّى”.
 
 جرّبه، عدّل منطق اسم الصورة لملفاتك الخاصة،
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

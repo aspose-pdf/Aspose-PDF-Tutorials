@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aggiungere campi modulo ai PDF utilizzando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -200,11 +193,3 @@ Questa guida ha fornito un approccio completo all'aggiunta di vari campi modulo 
 
 **D4: Posso aggiungere campi modulo in modo programmatico senza modificare il contenuto esistente?**
 - Sì, puoi aggiungere campi modulo senza alterare il contenuto esistente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

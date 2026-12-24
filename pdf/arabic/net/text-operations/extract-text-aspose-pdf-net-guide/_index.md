@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # استخراج النص من ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل كامل
 
 ## مقدمة
@@ -187,11 +180,3 @@ A5: يدعم Aspose.PDF Unicode ويمكنه استخراج النص من الم
 - **يدعم**:التواصل مع المجتمع للحصول على المساعدة عبر [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10).
 
 نأمل أن يساعدك هذا الدليل على إدارة استخراج نصوص PDF بفعالية في مشاريع .NET الخاصة بك باستخدام Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

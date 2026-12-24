@@ -67,10 +67,6 @@ url: /zh-hant/java/advanced-features/aspose-pdf-java-create-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用臨時 Aspose.PDF 授權標記 PDF
 
 ## 介紹
@@ -287,10 +283,3 @@ document.save(outputDir + "/StructureElementsTree.pdf");
 - [使用 Aspose.PDF for Java 建立與管理標記 PDF：提升文件的無障礙性](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 以圖像建立可存取的 PDF：標記 PDF 建立完整指南](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 在 PDF 中建立可存取的標記表格](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst w stopce pliku PDF
 
 ## Wstęp
 
 Czy chcesz dodać niestandardowy tekst w stopce pliku PDF za pomocą Aspose.PDF dla .NET? Jesteś we właściwym miejscu! Niezależnie od tego, czy chcesz dodać numery stron, daty czy jakikolwiek inny niestandardowy tekst, ten samouczek przeprowadzi Cię przez cały proces. Dzięki Aspose.PDF, solidnej bibliotece do manipulacji plikami PDF, dodawanie stopki jest niezwykle łatwe. W tym artykule omówimy krok po kroku proces dodawania tekstu do stopki każdej strony w pliku PDF. Jest to szybkie, proste i idealne dla tych, którzy chcą zautomatyzować dostosowania PDF w swoich aplikacjach .NET.
-
 
 ## Wymagania wstępne
 
@@ -143,11 +136,3 @@ Oczywiście! Możesz określić numery stron, na których chcesz umieścić stop
 
 ### Jak usunąć istniejącą stopkę z pliku PDF?  
 Możesz usunąć istniejące znaczki za pomocą `Page.DeleteStampById` metodą lub za pomocą `RemoveStamp` aby usunąć wszystkie znaczki.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # องค์ประกอบโครงสร้างแบบอินไลน์
 
 ## การแนะนำ
@@ -187,11 +181,3 @@ PDF ที่มีแท็ก คือ PDF ที่รวมข้อมู�
 
 ### ฉันสามารถซื้อใบอนุญาต Aspose.PDF สำหรับ .NET ได้อย่างไร
 คุณสามารถซื้อใบอนุญาตโดยตรงจาก [หน้าการซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

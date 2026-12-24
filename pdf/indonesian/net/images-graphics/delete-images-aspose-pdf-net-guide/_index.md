@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menghapus Gambar dari PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -191,11 +184,3 @@ A5: Bergabunglah dengan [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk 
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis untuk mengevaluasi fitur di [Uji Coba Gratis Aspose](https://releases.aspose.com/pdf/net/) 
 
 Manfaatkan kekuatan Aspose.PDF untuk .NET dan tingkatkan kemampuan pemrosesan dokumen Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

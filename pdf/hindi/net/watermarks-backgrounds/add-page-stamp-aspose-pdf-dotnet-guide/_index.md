@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में पेज स्टैम्प कैसे जोड़ें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -153,11 +146,3 @@ Aspose.PDF का उपयोग करते समय सुचारू प�
 - **मुफ्त परीक्षण**: प्रयोग करना शुरू करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/pdf/net/) 
 
 हमें उम्मीद है कि यह गाइड आपके एप्लीकेशन में पेज स्टैम्पिंग को सहजता से एकीकृत करने में आपकी मदद करेगी। अगर आपको यह मददगार लगा, तो इसे दूसरों के साथ साझा करने पर विचार करें, जिन्हें इससे लाभ हो सकता है!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

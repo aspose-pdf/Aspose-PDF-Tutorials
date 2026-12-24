@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover todo o texto do PDF
 
 ## Introdução
@@ -136,11 +130,3 @@ Sim, você pode manipular imagens em um PDF de forma semelhante ao texto, usando
 
 ### Como obtenho uma licença temporária para o Aspose.PDF?
 Você pode adquirir uma licença temporária no site da Aspose seguindo este link: [Licença Temporária](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

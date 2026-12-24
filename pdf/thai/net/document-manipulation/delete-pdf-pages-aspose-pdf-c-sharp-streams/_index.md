@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การลบหน้า PDF โดยใช้ Aspose.PDF และ C# Streams: คำแนะนำฉบับสมบูรณ์
 การใช้ Aspose.PDF สำหรับ .NET จะช่วยให้คุณจัดการและแก้ไขไฟล์ PDF ได้อย่างมีประสิทธิภาพ คู่มือนี้จะแสดงวิธีการลบหน้าเฉพาะโดยใช้สตรีมใน C# ไม่ว่าคุณจะต้องการลดขนาดไฟล์หรือปรับปรุงเอกสาร บทช่วยสอนนี้จะช่วยคุณได้
 
@@ -156,11 +149,3 @@ cpdfEditor.Delete(inputStream, pagesToDelete, outputStream);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางสู่การจัดการ PDF ของคุณอย่างมั่นใจด้วยการใช้ฟีเจอร์อันแข็งแกร่งของ Aspose.PDF สำหรับ .NET สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

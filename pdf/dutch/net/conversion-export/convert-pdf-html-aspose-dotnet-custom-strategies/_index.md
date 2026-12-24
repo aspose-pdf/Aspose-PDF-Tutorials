@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Uitgebreide handleiding: PDF naar HTML converteren met Aspose.PDF .NET met aangepaste strategieën
 
 ## Invoering
@@ -229,11 +222,3 @@ Klaar om verder te gaan? Probeer deze oplossing eens in uw projecten!
    - Raadpleeg de Aspose.PDF-documentatie voor tips voor probleemoplossing en communityforums voor ondersteuning.
 5. **Is er een manier om een voorbeeld van de geconverteerde HTML te bekijken voordat ik deze opsla?**
    - Hoewel er geen directe voorvertoning beschikbaar is, kunt u tussentijdse resultaten opslaan en deze in een webbrowser bekijken ter validatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

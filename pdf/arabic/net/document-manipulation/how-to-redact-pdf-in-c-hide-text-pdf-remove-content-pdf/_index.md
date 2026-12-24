@@ -24,10 +24,6 @@ title: كيفية تنقيح PDF في C# – إخفاء النص في PDF وإز
 url: /ar/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمويه PDF في C# – إخفاء نص PDF وإزالة محتوى PDF
 
 هل تساءلت يومًا **how to redact pdf** دون قضاء ساعات في العبث بأدوات الطرف الثالث؟ لست وحدك. في العديد من المشاريع التي تتطلب امتثالًا عاليًا تحتاج إلى hide text pdf، وإزالة البيانات السرية، مع الحفاظ على باقي المستند كما هو.  
@@ -221,8 +217,3 @@ class Program
 --- 
 
 ![how to redact pdf example](redaction-example.png){: .align-center alt="مثال على كيفية تمويه pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

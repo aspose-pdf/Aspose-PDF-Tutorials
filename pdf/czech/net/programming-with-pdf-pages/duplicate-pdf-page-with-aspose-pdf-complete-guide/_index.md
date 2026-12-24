@@ -46,10 +46,6 @@ title: Duplikovat stránku PDF pomocí Aspose.Pdf – Kompletní průvodce
 url: /cs/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Duplikovat stránku PDF pomocí Aspose.Pdf – Kompletní průvodce
 
 Už jste někdy potřebovali **duplikovat stránku PDF** v dokumentu, ale nebyli jste si jisti, která volání API to provede? Nejste sami – vývojáři se neustále ptají, jak kopírovat, přesouvat nebo přidávat stránky, aniž by narušili existující číslování. V tomto tutoriálu vás provedeme praktickým příkladem, který ukazuje, jak duplikovat stránku, vložit stránku do PDF, přidat prázdnou stránku PDF, přeskupit stránky PDF a nakonec **uložit upravený PDF** zpět na disk.
@@ -247,8 +243,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Insert an Empty Page in PDF using Aspose.PDF .NET: A Comprehensive Guide](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Add Page Breaks in PDF Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

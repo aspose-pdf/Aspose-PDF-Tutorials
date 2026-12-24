@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 在 PDF 中嵌入 Type 1 字体
 
 ## 介绍
@@ -175,12 +168,3 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/EmbeddedFonts-updated_out.pdf");
 - **支持**： [Aspose PDF 论坛](https://forum.aspose.com/c/pdf/10)
 
 立即踏上掌握 Aspose.PDF for .NET 的旅程，全面掌控您的文档处理需求！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 XFDF 데이터를 PDF로 가져오는 방법: 포괄적인 가이드
 
 ## 소개
@@ -225,12 +218,3 @@ A5: 공식 방문 [Aspose.PDF .NET 문서](https://reference.aspose.com/pdf/net/
 - **Aspose.PDF 다운로드**: 최신 버전을 받으세요 [Aspose PDF 릴리스](https://releases.aspose.com/pdf/net/)
 - **라이센스 구매**: 구매를 완료하세요 [Aspose 제품 구매](https://purchase.aspose.com/buy)
 - **커뮤니티 포럼**토론에 참여하세요 [Aspose PDF 포럼](https://forum.aspose.com/c/pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

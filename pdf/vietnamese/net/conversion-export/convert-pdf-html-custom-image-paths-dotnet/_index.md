@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi PDF sang HTML bằng Đường dẫn hình ảnh tùy chỉnh trong .NET
 
 ## Chuyển đổi PDF của bạn thành HTML tương tác bằng Aspose.PDF cho .NET
@@ -184,11 +177,3 @@ Khi làm việc với Aspose.PDF:
 
 ## Phần kết luận
 Trong hướng dẫn này, bạn đã học cách chuyển đổi PDF sang HTML trong .NET bằng Aspose.PDF trong khi tùy chỉnh đường dẫn hình ảnh. Khả năng này tăng cường tích hợp nội dung PDF vào các ứng dụng web bằng cách đảm bảo quản lý tài nguyên hiệu quả và chất lượng trình bày.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

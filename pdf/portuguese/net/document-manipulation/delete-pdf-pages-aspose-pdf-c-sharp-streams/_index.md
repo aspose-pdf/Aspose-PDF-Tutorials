@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excluir páginas PDF usando Aspose.PDF e fluxos C#: um guia completo
 Dominar o Aspose.PDF para .NET permite gerenciar e manipular arquivos PDF com eficiência. Este guia mostrará como excluir páginas específicas usando fluxos em C#. Se você deseja reduzir o tamanho dos arquivos ou otimizar documentos, este tutorial tem tudo o que você precisa.
 
@@ -156,11 +149,3 @@ Para continuar explorando os recursos do Aspose.PDF ou buscar mais assistência:
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Embarque na sua jornada de manipulação de PDF com confiança, utilizando os recursos robustos do Aspose.PDF para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

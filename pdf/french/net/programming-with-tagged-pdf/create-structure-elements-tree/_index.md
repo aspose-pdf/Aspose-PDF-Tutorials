@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une arborescence d'éléments de structure
 
 ## Introduction
@@ -208,11 +202,3 @@ Pour obtenir de l'aide, visitez le [Forum Aspose](https://forum.aspose.com/c/pdf
 
 ### Comment puis-je demander un permis temporaire ?
 Vous pouvez demander un permis temporaire [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

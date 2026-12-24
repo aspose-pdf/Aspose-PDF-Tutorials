@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Longitud del guión
 
 ## Introducción
@@ -150,11 +144,3 @@ Puede acceder al soporte a través de [Foro de Aspose](https://forum.aspose.com/
 
 ### ¿Dónde puedo comprar una licencia de Aspose.PDF para .NET?
 Puedes comprar una licencia [aquí](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

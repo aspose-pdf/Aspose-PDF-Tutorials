@@ -22,10 +22,6 @@ title: Modifier l'opacité d’un PDF avec Aspose.PDF – Guide complet C#
 url: /fr/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier l'opacité d'un PDF – Un tutoriel pratique en C#
 
 Vous avez déjà eu besoin de **modifier l'opacité d'un PDF** mais vous ne saviez pas quelle appel d'API utiliser ? Vous n'êtes pas seul ; la spécification PDF cache les ajustements d'état graphique derrière une poignée de dictionnaires que la plupart des développeurs ne touchent jamais.  
@@ -202,8 +198,3 @@ Nous avons couvert tout ce dont vous avez besoin pour **modifier l'opacité d'un
 Ensuite, vous voudrez peut‑être explorer des ajustements d'état graphique plus avancés comme **définir l'opacité du trait**, **ajuster la largeur du trait**, ou même **appliquer des images à masque doux**. Tout cela n'est qu'à quelques entrées de dictionnaire, grâce à la flexibilité de la spécification PDF et de l'API .NET d'Aspose.
 
 Vous avez un autre cas d'utilisation — peut‑être devez‑vous **modifier les ressources PDF** pour un filigrane ou un changement de couleur ? Le schéma reste le même : localiser ou créer le dictionnaire pertinent, ajouter vos paires clé/valeur, et enregistrer. Bon codage, et profitez du contrôle nouvellement acquis sur l'apparence des PDF !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

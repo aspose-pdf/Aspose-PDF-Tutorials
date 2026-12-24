@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Grafik Nesnelerini Kaldır
 
 ## giriiş
@@ -159,11 +153,3 @@ Evet, Aspose.PDF, PDF'den resim çıkarma, yeniden boyutlandırma ve silme gibi 
 ### Aspose.PDF desteğine nasıl ulaşabilirim?
 
 Teknik destek için şu adresi ziyaret edin: [Aspose.PDF Destek Forumu](https://forum.aspose.com/c/pdf/10) Takımdan yardım almak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

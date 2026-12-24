@@ -52,10 +52,6 @@ title: Jak zweryfikować podpisy PDF przy użyciu urzędu certyfikacji w C#
 url: /pl/net/programming-with-security-and-signatures/how-to-validate-pdf-signatures-with-a-certificate-authority/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zweryfikować podpisy PDF przy użyciu Urzędu Certyfikacji w C#
 
 Jeśli potrzebujesz **how to validate pdf** plików zawierających podpisy cyfrowe, ten samouczek dostarcza kompletną, gotową do uruchomienia rozwiązanie. Niezależnie od tego, czy tworzysz usługę przepływu dokumentów, czy sprawdzacz zgodności, nauczysz się, jak zweryfikować podpis PDF, zweryfikować podpis PDF względem zaufanego CA i obsłużyć wynik w czystym programie C#.
@@ -255,8 +251,3 @@ W tym przewodniku omówiliśmy **how to validate pdf** pliki zawierające podpis
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia implementacyjne w własnych projektach.
 
 - [How to Verify PDF Signature in C# – Complete Guide](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,21 +5,12 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Pembuatan Dokumen PDF dengan Aspose.PDF untuk .NET
 
 Tutorial pembuatan dokumen kami menyediakan panduan lengkap untuk membuat file PDF secara terprogram dalam .NET. Ikuti panduan langkah demi langkah ini untuk mempelajari cara membuat dokumen PDF dari awal, menggunakan templat, mengonversi dari format lain, dan menerapkan properti tingkat dokumen. Tutorial praktis ini mencakup contoh kode lengkap untuk berbagai skenario pembuatan dokumen, yang membantu Anda membangun kemampuan pembuatan PDF yang tangguh dalam aplikasi .NET Anda.
 
 ## Tutorial yang Tersedia
 
-
-
-{{< tutorial-card link="./create-pdf-x-3-document/" title="Buat Dokumen PDF/X‑3 dengan Tiga Halaman Menggunakan Aspose.Pdf untuk .NET" imgSrc="./create-pdf-x-3-document/images/thumb.png" >}}
 ### [Cara Membuat Dokumen PDF/X‑1 dengan Aspose.PDF untuk .NET](./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/)
 
 ### [Membuat Buklet PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](./aspose-pdf-net-create-booklets-tutorial/)
@@ -103,7 +94,6 @@ Pelajari cara mengonversi file HEIC menjadi gambar PDF menggunakan Aspose.PDF un
 ### [Buat Dokumen PDF dengan Aspose.Pdf – Panduan Lengkap Langkah demi Langkah](./create-pdf-document-with-aspose-pdf-full-step-by-step-guide/)
 Pelajari cara membuat dokumen PDF secara lengkap dengan Aspose.PDF melalui panduan langkah demi langkah yang detail.
 
-
 ### [Buat Dokumen PDF/X‑4 C# – Panduan Langkah demi Langkah](./create-pdf-x-4-document-c-step-by-step-guide/)
 ### [Cara Membuat Dokumen PDF dengan Halaman Kosong dan Persegi Panjang](./how-to-create-pdf-document-with-a-blank-page-and-rectangle/)
 Pelajari cara membuat dokumen PDF dengan menambahkan halaman kosong dan menggambar persegi panjang menggunakan Aspose.PDF untuk .NET.
@@ -127,11 +117,3 @@ Pelajari cara mengatur klien OpenAI dan menghasilkan ringkasan PDF secara otomat
 - [Unduh Aspose.PDF untuk Net](https://releases.aspose.com/pdf/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

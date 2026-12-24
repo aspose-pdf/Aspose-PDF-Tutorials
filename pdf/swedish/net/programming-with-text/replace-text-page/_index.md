@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ersätt textsida i PDF-fil
 
 ## Introduktion
@@ -145,11 +139,3 @@ För att ta bort text, ersätt den helt enkelt med en tom sträng (`""`).
 
 ### Har Aspose.PDF-biblioteket stöd för att ersätta text i lösenordsskyddade PDF-filer?
 Ja, men du måste låsa upp PDF-filen genom att ange lösenordet innan du utför textersättning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

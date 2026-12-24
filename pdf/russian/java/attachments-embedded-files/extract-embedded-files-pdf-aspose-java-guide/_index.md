@@ -58,11 +58,6 @@ url: /ru/java/attachments-embedded-files/extract-embedded-files-pdf-aspose-java-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь вложенные файлы из PDF с помощью Aspose.PDF for Java: Полное руководство
 
 ## Введение
@@ -194,8 +189,6 @@ try (java.io.InputStream input = fileSpecification.getContents();
 **Тестировано с:** Aspose.PDF for Java 25.3  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String fileName = fileSpecification.getName();
 String description = fileSpecification.getDescription();
@@ -207,10 +200,3 @@ String mimeType = fileSpecification.getMIMEType();
 - [Как создать вложения PDF с помощью Aspose.PDF for Java — Руководство разработчика](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Как извлечь вложенные файлы из PDF‑портфолио с помощью Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [Мастер Aspose.PDF Java: доступ и управление вложенными файлами в PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

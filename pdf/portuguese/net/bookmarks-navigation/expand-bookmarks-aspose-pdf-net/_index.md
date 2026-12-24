@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como expandir todos os favoritos em PDFs usando Aspose.PDF para .NET
 
 Gerenciar documentos com eficiência é crucial no cenário digital atual, especialmente ao lidar com arquivos PDF que contêm vários marcadores. Este tutorial guiará você pelo uso do Aspose.PDF para .NET para expandir todos os marcadores sem esforço, economizando tempo e otimizando seu fluxo de trabalho.
@@ -150,11 +143,3 @@ Seguindo este guia, você poderá usar o Aspose.PDF para .NET com eficiência pa
 - [Versão de teste gratuita](https://releases.aspose.com/pdf/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

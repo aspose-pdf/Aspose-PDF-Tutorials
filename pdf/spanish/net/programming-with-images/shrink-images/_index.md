@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reducir imágenes en archivos PDF
 
 ## Introducción
@@ -161,11 +155,3 @@ Aspose.PDF ofrece una versión de prueba gratuita, pero el uso continuo requiere
 
 ### ¿Dónde puedo encontrar más ayuda o documentación?  
 Puede encontrar amplios recursos en [Página de documentación en PDF de Aspose](https://reference.aspose.com/pdf/net/) y hacer preguntas sobre el [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

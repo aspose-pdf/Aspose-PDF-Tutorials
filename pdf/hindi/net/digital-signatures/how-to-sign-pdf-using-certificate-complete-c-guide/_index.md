@@ -40,10 +40,6 @@ title: सर्टिफिकेट का उपयोग करके PDF �
 url: /hi/net/digital-signatures/how-to-sign-pdf-using-certificate-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Sign PDF Using Certificate – Complete C# Guide
 
 क्या आप कभी **how to sign pdf using certificate** के बारे में सोचते रहे हैं, बिना अजीब कमांड‑लाइन टूल्स के झंझट के? आप अकेले नहीं हैं। कई डेवलपर्स को PDF में भरोसेमंद डिजिटल सिग्नेचर एम्बेड करना होता है—जैसे कॉन्ट्रैक्ट, इनवॉइस, या कंप्लायंस रिपोर्ट—और वे इसे एक साफ़, प्रोग्रामेटिक तरीके से करना चाहते हैं।  
@@ -262,17 +258,10 @@ Console.WriteLine(isValid ? "Signature is valid." : "Signature failed validation
 
 ![how to sign pdf using certificate](/images/how-to-sign-pdf-using-certificate.png "how to sign pdf using certificate")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Digitally Sign PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
 - [How to Digitally Sign PDFs with Timestamps using Aspose.PDF .NET | Security & Permissions Guide](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
 - [Digitally Sign a PDF with Custom Appearance Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

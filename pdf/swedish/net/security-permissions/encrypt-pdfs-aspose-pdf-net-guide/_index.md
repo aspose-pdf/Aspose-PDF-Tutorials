@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kryptera PDF-filer med Aspose.PDF .NET: En omfattande guide till säkerhet och behörigheter
 
 ## Introduktion
@@ -185,11 +178,3 @@ Redo att ta nästa steg? Försök att implementera dessa funktioner i dina proje
 - **Stöd**Delta i diskussionen på [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden är du väl rustad för att säkra dina PDF-filer med Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

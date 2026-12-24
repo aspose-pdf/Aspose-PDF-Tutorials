@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.PDF .NET：在 PDF 表格和单元格中无缝集成 LaTeX
 ## 介绍
 创建专业且动态的 PDF 文档至关重要，尤其是在涉及数学表达式和科学公式等复杂内容时。本教程将指导您如何使用强大的 Aspose.PDF for .NET 库将 LaTeX 无缝集成到您的 PDF 中。按照本指南操作，您将能够通过在表格和单元格中添加 LaTeX 文本来增强 PDF 文档，使其更具信息量和视觉吸引力。
@@ -148,11 +141,3 @@ Aspose.PDF 将 LaTeX 集成到 PDF 中的能力有几个实际应用：
    - 嵌入之前优化内容并仔细管理资源。
 4. **可以集成哪些类型的 LaTeX 内容？**
    - 任何 LaTeX 格式的文本，包括数学表达式和科学符号。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

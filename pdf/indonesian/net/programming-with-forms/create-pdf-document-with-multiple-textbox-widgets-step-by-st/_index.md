@@ -24,10 +24,6 @@ title: Buat Dokumen PDF dengan Beberapa Widget TextBox – Panduan Langkah demi 
 url: /id/net/programming-with-forms/create-pdf-document-with-multiple-textbox-widgets-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen PDF dengan Beberapa Widget TextBox – Tutorial Lengkap
 
 Pernahkah Anda perlu **create pdf document** yang berisi formulir dengan lebih dari satu widget textbox? Anda tidak sendirian—para pengembang sering bertanya, *“bagaimana cara menambahkan bidang textbox pdf yang muncul di dua tempat?”* Kabar baiknya, Aspose.Pdf membuatnya sangat mudah. Dalam panduan ini kami akan menjelaskan cara membuat PDF, menambahkan halaman kosong pdf, membangun bidang formulir, dan akhirnya menunjukkan **how to add textbox pdf** widget secara programatis.
@@ -209,8 +205,3 @@ Setiap hal ini dibangun di atas fondasi yang sama yang telah kami bahas, sehingg
 ---
 
 *Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah atau jelajahi dokumentasi Aspose.Pdf untuk pendalaman lebih lanjut. Ingat, cara terbaik menguasai pembuatan PDF adalah dengan bereksperimen—jadi ubah koordinat, tambahkan lebih banyak widget, dan saksikan formulir Anda menjadi hidup.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

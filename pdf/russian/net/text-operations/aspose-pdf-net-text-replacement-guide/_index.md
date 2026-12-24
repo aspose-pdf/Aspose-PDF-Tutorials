@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение замены текста в PDF-файлах с помощью Aspose.PDF .NET: руководство разработчика
 
 ## Введение
@@ -171,11 +164,3 @@ A5: Посетите форумы Aspose по адресу [Поддержка A
 - **Бесплатная пробная версия и временная лицензия**: Начните с бесплатной пробной версии или подайте заявку на временную лицензию [здесь](https://releases.aspose.com/pdf/net/) или [здесь](https://purchase.aspose.com/temporary-license/)
 
 Надеемся, это руководство оказалось для вас полезным. Приятного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lisensi Aman Dalam File PDF
 
 ## Perkenalan
@@ -68,7 +62,6 @@ using (Stream zip = new SecureLicense().GetType().Assembly.GetManifestResourceSt
 }
 ```
 
-
 - Stream zip: Baris ini menginisialisasi aliran untuk membaca berkas lisensi yang tertanam dalam rakitan.
 - ZipFile zf: Di sini, kita membuat instance baru `ZipFile` untuk membaca isi berkas zip.
 - MemoryStream ms: Aliran memori ini akan menampung berkas lisensi yang diekstrak.
@@ -121,11 +114,3 @@ Dokumentasinya dapat ditemukan di [Dokumentasi PDF Aspose](https://reference.asp
 
 ### Apa yang harus saya lakukan jika saya menemui masalah dengan lisensi saya?
 Jika Anda menghadapi masalah, Anda dapat mencari bantuan dari [Forum dukungan Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

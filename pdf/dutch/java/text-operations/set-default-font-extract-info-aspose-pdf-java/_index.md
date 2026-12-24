@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Standaardlettertype instellen en PDF-info extraheren met Aspose.PDF Java
 
 ## Invoering
@@ -89,11 +84,3 @@ Sla ten slotte uw document op met de bijgewerkte instellingen:
 ```java
 doc.save("YOUR_OUTPUT_DIRECTORY/output_out.pdf\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

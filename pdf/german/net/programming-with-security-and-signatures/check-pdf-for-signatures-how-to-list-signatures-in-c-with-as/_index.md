@@ -23,10 +23,6 @@ title: PDF auf Signaturen prüfen – Wie man Signaturen in C# mit Aspose.PDF au
 url: /de/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF auf Signaturen prüfen – Vollständiger C# Leitfaden
 
 Haben Sie jemals **PDF auf Signaturen prüfen** müssen, waren sich aber nicht sicher, welcher API‑Aufruf sie tatsächlich sichtbar macht? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn ein Vertrag oder Bericht mit einer unbekannten digitalen Signatur eintrifft und sie deren Vorhandensein programmgesteuert verifizieren müssen.  
@@ -276,8 +272,3 @@ Mögliche nächste Schritte:
 - Kombination dieser Logik mit PDF‑Rendering, um signierte Felder in einer UI hervorzuheben.
 
 Probieren Sie es aus, passen Sie den Code an Ihr Szenario an und lassen Sie die Signaturen für sich sprechen. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

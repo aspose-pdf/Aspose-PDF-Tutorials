@@ -7,12 +7,6 @@
 "weight": 440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoek reguliere expressie in PDF-bestand
 
 ## Invoering
@@ -154,11 +148,3 @@ Ja, met Aspose.PDF kunt u de tekst markeren of zelfs vervangen nadat deze met be
 
 ### Hoe ga ik om met fouten als het patroon niet wordt gevonden?
 Als er geen overeenkomsten worden gevonden, `TextFragmentCollection` zal leeg zijn. U kunt dit scenario afhandelen met een eenvoudige controle voordat u de resultaten doorloopt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

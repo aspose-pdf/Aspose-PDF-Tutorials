@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определите выравнивание для объекта текстового штампа в PDF с помощью Java
-
 
 ## Введение
 
@@ -117,11 +110,3 @@ textStamp.setHorizontalAlignment(HorizontalAlignment.Center);
 ### Доступны ли какие-либо расширенные возможности выравнивания?
 
 Да, Aspose.PDF для Java предлагает расширенные параметры выравнивания, включая центрирование текстовых штампов по горизонтали и вертикали, выравнивание по определенным краям и т. д. Изучите документацию для получения подробных примеров.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

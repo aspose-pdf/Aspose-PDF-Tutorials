@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخراج فقرات من ملف PDF باستخدام Aspose.PDF .NET: دليل شامل
 
 ## مقدمة
@@ -173,11 +166,3 @@ A4: تحقق من بنية المستند باستخدام أدوات Aspose.PDF
 - **التوثيق**: [توثيق Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **تحميل**: [أحدث الإصدارات](https://releases.aspose.com/pdf/net/)
 - **شراء**: [شراء ترخيص](https://purchase.aspose.com/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

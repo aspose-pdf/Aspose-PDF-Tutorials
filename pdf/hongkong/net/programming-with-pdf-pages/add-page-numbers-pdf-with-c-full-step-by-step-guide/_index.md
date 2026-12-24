@@ -21,10 +21,6 @@ title: 使用 C# 為 PDF 添加頁碼 – 完整逐步指南
 url: /zh-hant/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 為 PDF 加入頁碼 – 完整程式教學
 
 有沒有曾經需要 **為 PDF 加入頁碼** 卻不知從何下手？你並非唯一遇到這個問題的人——開發者常常詢問如何在 PDF 的每一頁上蓋上編號、頁腳，甚至是 Bates 風格的識別碼。
@@ -217,8 +213,3 @@ using (var pdfDocument = new Document(sourcePdfPath))
 接下來，你可以探索更進階的情境——例如從資料庫取得頁腳文字、依段落套用不同字型，或產生一份列出所有 Bates 編號的索引 PDF。所有這些延伸功能皆建立在本教學的核心概念上，讓你在需求成長時能輕鬆擴充解決方案。
 
 試著動手改寫、調整樣式，並在留言區分享你的使用心得。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

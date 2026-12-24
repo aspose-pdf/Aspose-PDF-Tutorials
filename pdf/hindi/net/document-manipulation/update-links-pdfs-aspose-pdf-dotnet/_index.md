@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों में लिंक कैसे अपडेट करें
 
 ## परिचय
@@ -135,12 +128,3 @@ Console.WriteLine("\nLinks updated successfully.\nFile saved at " + dataDir);
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 हमें उम्मीद है कि यह ट्यूटोरियल आपको .NET के लिए Aspose.PDF का उपयोग करके अपने PDF दस्तावेज़ों में लिंक को कुशलतापूर्वक प्रबंधित और अपडेट करने में सक्षम बनाता है। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

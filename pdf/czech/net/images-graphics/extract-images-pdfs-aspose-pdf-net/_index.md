@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrakce obrázků z PDF streamů pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -180,11 +173,3 @@ A: Ano, s obrázky můžete před uložením manipulovat pomocí knihoven .NET, 
 - **Fórum podpory:** [Podpora PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Neváhejte si prohlédnout tyto zdroje, kde najdete podrobnější informace a pomoc. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

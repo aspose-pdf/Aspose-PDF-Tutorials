@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manipulação de PDF facilitada: Guia Aspose.PDF .NET
 
 Na era digital, o processamento de arquivos PDF é essencial em diversos setores, desde publicações acadêmicas até documentação jurídica. Com o Aspose.PDF para .NET, você pode carregar, salvar e ajustar as configurações de exibição dos seus documentos sem esforço. Este tutorial o guiará pelo carregamento e salvamento de PDFs, extração de dimensões de páginas e configuração de zoom de página usando o Aspose.PDF para .NET.
@@ -163,12 +156,3 @@ Pronto para dar o próximo passo? Explore a extensa documentação do Aspose.PDF
 - **Fórum de Suporte**: [Suporte à Comunidade Aspose](https://forum.aspose.com/c/pdf/10)
 
 Embarque em sua jornada com o Aspose.PDF para .NET e transforme a maneira como você lida com PDFs em seus aplicativos!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

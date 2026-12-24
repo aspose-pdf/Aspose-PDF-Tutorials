@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 從 PDF 中的特定區域提取文本
 
 從 PDF 文件中的指定區域提取文字可能很複雜，但對於資料提取和內容分析等任務至關重要。本教學將指導您使用 Aspose.PDF for .NET 從頁面的特定區域提取文字。
@@ -149,12 +142,3 @@ using (TextWriter tw = new StreamWriter("path/to/extracted-text.txt"))
 - [免費試用](https://releases.aspose.com/pdf/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

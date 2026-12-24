@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come decifrare i PDF usando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -156,12 +149,3 @@ Per migliorare ulteriormente le tue competenze, valuta la possibilità di esplor
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Ci auguriamo che questo tutorial ti sia stato utile. Per qualsiasi domanda o ulteriore assistenza, non esitare a contattarci tramite il forum di supporto! Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

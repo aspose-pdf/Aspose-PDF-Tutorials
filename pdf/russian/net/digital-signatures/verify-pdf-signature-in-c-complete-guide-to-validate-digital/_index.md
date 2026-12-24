@@ -23,10 +23,6 @@ title: Проверка подписи PDF в C# – Полное руково�
 url: /ru/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # проверка подписи PDF в C# – Полное руководство по проверке цифровой подписи PDF
 
 Need to **verify pdf signature** in your .NET application? Verifying a PDF signature ensures the document hasn’t been tampered with and that the signer’s identity remains trustworthy. Whether you’re building an invoice‑approval workflow or a legal‑document portal, you’ll want to **validate digital signature pdf** files before they reach the end user.  
@@ -206,8 +202,3 @@ for (int i = 1; i <= totalSignatures; i++)
 Далее рассмотрите возможность интеграции этой логики в Web API, чтобы ваш фронтенд мог отображать статус проверки в реальном времени, или изучите проверку отзыва сертификатов для дополнительного уровня безопасности. Та же схема работает для пакетной обработки — просто пройдитесь по папке с PDF‑файлами и запишите каждый результат.
 
 Есть вопросы по работе с цепочками сертификатов или программному подписанию PDF? Оставьте комментарий или ознакомьтесь с нашим связанным руководством по **how to verify pdf signature in a web service**. Счастливого кодинга и держите ваши PDF‑файлы в безопасности!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

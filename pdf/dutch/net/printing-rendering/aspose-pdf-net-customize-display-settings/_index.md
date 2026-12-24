@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-weergave-instellingen aanpassen met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -180,11 +173,3 @@ A: Ja, beheer bronnen altijd zorgvuldig om geheugenlekken te voorkomen door obje
 - **Steun**: [Aspose Forums](https://forum.aspose.com/c/pdf/10)
 
 Experimenteer gerust met deze instellingen en ontdek hoe u uw PDF's kunt verbeteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

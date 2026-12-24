@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation du nombre de pages PDF avec Aspose.PDF pour .NET
 
 Dans le paysage numérique actuel, gérer efficacement les documents est essentiel. Si vous travaillez avec des PDF, que ce soit pour automatiser le comptage ou la modification des pages, vous trouverez une solution performante avec Aspose.PDF pour .NET. Ce guide vous aidera à récupérer et à préparer facilement la modification du nombre de pages dans vos documents PDF.
@@ -153,11 +146,3 @@ Explorez les fonctionnalités supplémentaires d'Aspose.PDF en plongeant dans la
 - **Essai gratuit**: [Commencez un essai gratuit](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

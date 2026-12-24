@@ -49,10 +49,6 @@ title: Πώς να αφαιρέσετε τις ενσωματωμένες γρα
 url: /el/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αφαιρέσετε Ενσωματωμένες Γραμματοσειρές PDF – Πλήρης Οδηγός C# 
 
 Αναρωτηθήκατε ποτέ **πώς να αφαιρέσετε ενσωματωμένες γραμματοσειρές PDF** αρχεία που μεγαλώνουν ασταμάτητα; Δεν είστε οι μόνοι. Σε πολλά έργα—π.χ. αυτόματοι δημιουργοί αναφορών ή pipelines επεξεργασίας παρτίδας—αυτά τα κρυφά streams γραμματοσειρών μπορούν να προσθέσουν megabytes χωρίς λόγο. Τα καλά νέα; Με μερικές γραμμές C# και Aspose.Pdf μπορείτε να αφαιρέσετε αυτές τις γραμματοσειρές καθαρά, και το αποτέλεσμα είναι ένα πιο ελαφρύ, πιο φορητό έγγραφο.
@@ -236,8 +232,3 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.pdf"))
 - [Αφαίρεση Γραμματοσειρών από PDFs Χρησιμοποιώντας Aspose.PDF για .NET: Μείωση Μεγέθους Αρχείου και Βελτίωση Απόδοσης](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [Πώς να Ενσωματώσετε και να Υποσύνολο Γραμματοσειρών σε PDFs Χρησιμοποιώντας Aspose.PDF για .NET - Ένας Πλήρης Οδηγός](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [Πώς να Αφαιρέσετε Όλα τα Συνημμένα από ένα PDF Χρησιμοποιώντας Aspose.PDF .NET: Ένας Πλήρης Οδηγός](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

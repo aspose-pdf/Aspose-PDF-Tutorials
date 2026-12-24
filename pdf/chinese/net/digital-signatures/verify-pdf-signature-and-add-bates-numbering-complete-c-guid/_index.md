@@ -21,10 +21,6 @@ title: 验证 PDF 签名并添加 Bates 编号 – 完整 C# 指南
 url: /zh/net/digital-signatures/verify-pdf-signature-and-add-bates-numbering-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 验证 PDF 签名并添加 Bates 编号 – 完整 C# 指南
 
 是否曾在发送合同前需要 **验证 PDF 签名**，却不确定该调用哪个 API？你并不孤单——许多开发者在处理具有法律效力的 PDF 时都会遇到这个难题。在本教程中，我们将一步步演示如何使用 Aspose.Pdf **验证 PDF 签名**，随后展示 **如何添加 Bates 编号**，让你的文件随时准备审计。
@@ -214,8 +210,3 @@ Bates numbering added. File saved to: YOUR_DIRECTORY\BatesNumbered.pdf
 接下来，你可以进一步探索 **如何对签名进行根证书验证**，或尝试自定义 **添加 Bates 编号** 的样式，如对角水印或分段前缀。这些主题都建立在你刚刚掌握的基础之上，能够让文档处理流水线更加强大。
 
 祝编码愉快，记住——只要有合适的代码，检查签名和给页面编号都是小菜一碟！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -76,23 +76,11 @@ og_description: Οδηγός βήμα‑βήμα για τη δημιουργί�
 og_image_alt: Οδηγός που δείχνει πώς να δημιουργήσετε ένα PDF, να προσθέσετε τρεις σελίδες, να το μετατρέψετε σε PDF/X‑3 και να το αποθηκεύσετε χρησιμοποιώντας το Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου PDF/X‑3 με τρεις σελίδες χρησιμοποιώντας το Aspose.Pdf
 Σε αυτό το σεμινάριο θα μάθετε πώς να δημιουργήσετε ένα νέο PDF έγγραφο με το Aspose.Pdf for .NET, να εισάγετε τρεις κενές σελίδες, να μετατρέψετε το αρχείο σε συμμόρφωση PDF/X‑3 καταγράφοντας τυχόν σφάλματα μετατροπής, και τελικά να γράψετε το αποτέλεσμα στο δίσκο. Αυτή η προσέγγιση είναι χρήσιμη όταν χρειάζεται να παράγετε αρχεία PDF/X‑3 σύμφωνα με τα βιομηχανικά πρότυπα από το μηδέν.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-creation/create-pdf-x-3-document" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -130,12 +118,3 @@ A: Ναι, η μέθοδος `pdfDoc.Convert` δημιουργεί ή αντικ
 
 **Q: Τι συμβαίνει αν το έγγραφο δεν μπορεί να γίνει συμμορφωμένο με PDF/X‑3 ακόμη και μετά τη διαγραφή των προβληματικών αντικειμένων;**  
 A: Αν η μετατροπή εξακολουθεί να αποτυγχάνει, το Aspose.Pdf ρίχνει μια εξαίρεση· το `using` block θα εξακολουθήσει να αποδεσμεύει το `Document`, και οποιαδήποτε μερική έξοδος δεν θα αποθηκευτεί επειδή η `pdfDoc.Save` καλείται μόνο μετά από επιτυχή μετατροπή.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να μετρήσετε σελίδες σε ένα PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -179,11 +172,3 @@ namespace Aspose.Pdf.Examples.CSharp.AsposePDF.Pages
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε πλέον πλήρως εξοπλισμένοι για να χειρίζεστε εργασίες καταμέτρησης σελίδων PDF με ευκολία χρησιμοποιώντας το Aspose.PDF για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

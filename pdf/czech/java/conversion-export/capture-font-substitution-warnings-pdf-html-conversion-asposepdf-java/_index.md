@@ -75,10 +75,6 @@ url: /cs/java/conversion-export/capture-font-substitution-warnings-pdf-html-conv
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod PDF na HTML: zachycení varování o substituci fontů pomocí Aspose.PDF pro Java
 
 ## Úvod
@@ -227,11 +223,3 @@ Aspose.PDF podporuje více než 50 vstupních a výstupních formátů – včet
 - [Převod PDF na HTML s substitucí fontů pomocí Aspose.PDF pro Java](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
 - [pdf to html java – Převod PDF na HTML s vloženými zdroji pomocí Aspose.PDF pro Java](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 - [Převod PDF na vícestránkové HTML pomocí Aspose.PDF pro Java: Kompletní průvodce](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

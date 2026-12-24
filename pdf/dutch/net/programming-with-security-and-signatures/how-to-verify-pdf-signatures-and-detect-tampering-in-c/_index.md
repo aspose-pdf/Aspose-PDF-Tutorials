@@ -35,10 +35,6 @@ title: Hoe PDF-handtekeningen te verifiëren en manipulatie te detecteren in C#
 url: /nl/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-and-detect-tampering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF-handtekeningen te verifiëren en manipulatie te detecteren in C#
 
 Als je programmatically **how to verify pdf** bestanden moet verifiëren, laat deze gids je een betrouwbare manier zien om een PDF-handtekening te valideren en een PDF op wijzigingen te controleren met behulp van de Aspose.Pdf-bibliotheek. Aan het einde van de tutorial kun je detecteren of een document is gewijzigd nadat het is ondertekend.
@@ -222,8 +218,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe PDF-handtekeninginformatie te extraheren met Aspose.PDF .NET: Een stapsgewijze gids](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [PDF controleren op handtekeningen – Hoe handtekeningen te lijsten in C# met Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

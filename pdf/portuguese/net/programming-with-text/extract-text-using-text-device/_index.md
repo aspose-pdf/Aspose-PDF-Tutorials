@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair texto usando dispositivo de texto
 
 ## Introdução
@@ -149,11 +143,3 @@ O Aspose.PDF oferece dois modos: Raw e Pure. O modo Raw tenta manter o layout or
 
 ### O Aspose.PDF para .NET é compatível com o .NET Core?
 Sim, o Aspose.PDF para .NET é totalmente compatível com .NET Core e .NET Framework.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

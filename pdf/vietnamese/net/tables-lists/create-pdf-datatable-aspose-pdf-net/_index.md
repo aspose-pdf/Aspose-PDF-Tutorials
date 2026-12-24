@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo tài liệu PDF có bảng từ DataTable bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -193,12 +186,3 @@ Bây giờ bạn đã thấy cách khai thác sức mạnh của Aspose.PDF cho 
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Tải xuống Aspose.PDF](https://products.aspose.com/pdf/net)
 - [Gói NuGet cho Aspose.PDF](https://www.nuget.org/packages/Aspose.Pdf/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 160
 url: /net/programming-with-text/extract-paragraphs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Paragraphs In PDF File
 
 ## Introduction
@@ -149,11 +143,3 @@ You can seek help on the Aspose Support Forum [here](https://forum.aspose.com/c/
 
 ### Is there a free trial available for Aspose.PDF?
 Yes, you can download a free trial version from the Aspose website [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ärv zoom in PDF-fil
 
 ## Introduktion
@@ -139,11 +133,3 @@ Du kan köpa en licens för Aspose.PDF för .NET [här](https://purchase.aspose.
 
 ### Vad händer om jag behöver stöd?
 Om du behöver hjälp kan du besöka Asposes supportforum [här](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

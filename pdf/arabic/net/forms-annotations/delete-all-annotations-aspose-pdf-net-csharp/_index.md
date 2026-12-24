@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية حذف جميع التعليقات التوضيحية في ملفات PDF باستخدام Aspose.PDF لـ .NET في C#
 
 ## مقدمة
@@ -187,11 +180,3 @@ license.SetLicense("path_to_your_license_file.lic");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 من خلال اتباع هذا الدليل، يمكنك إدارة وتبسيط عمليات التعليق التوضيحي على ملفات PDF بكفاءة باستخدام Aspose.PDF لـ .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

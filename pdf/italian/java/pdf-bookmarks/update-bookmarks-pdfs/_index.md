@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiorna i segnalibri nei PDF
-
 
 ## Introduzione
 
@@ -116,11 +109,3 @@ Sebbene Aspose.PDF per Java sia una libreria versatile, è fondamentale consulta
 ### Dove posso trovare ulteriori risorse e documentazione per Aspose.PDF per Java?
 
 È possibile trovare documentazione completa, tutorial e risorse aggiuntive per Aspose.PDF per Java sul sito web di Aspose: [Qui](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

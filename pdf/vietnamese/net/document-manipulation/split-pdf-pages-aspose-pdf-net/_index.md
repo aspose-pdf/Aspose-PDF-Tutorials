@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chia trang PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -195,11 +188,3 @@ A5: Mặc dù mạnh mẽ, nhưng hãy lưu ý đến mô hình cấp phép và 
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Bây giờ bạn đã được trang bị kiến thức và công cụ, tại sao không thử triển khai giải pháp này vào các dự án của mình? Khám phá thêm về Aspose.PDF cho .NET để khai thác hết tiềm năng của nó!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

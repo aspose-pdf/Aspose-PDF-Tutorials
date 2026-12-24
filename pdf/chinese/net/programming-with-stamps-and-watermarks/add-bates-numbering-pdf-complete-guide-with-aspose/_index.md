@@ -50,10 +50,6 @@ title: 为 PDF 添加贝茨编号 – Aspose 完整指南
 url: /zh/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 添加 Bates 编号 PDF – 完整编程指南
 
 是否曾需要 **add bates numbering pdf** 却不知从何入手？如果你曾想过 *how to add bates* 到法律文档，那么你来对地方了。在本教程中，我们将通过一个动手的端到端示例，展示如何添加 Bates 编号，同时教你如何 **add page numbers pdf**、**add sequential numbers pdf**，并提供一个可直接运行的 **bates number pdf example**。
@@ -240,8 +236,3 @@ bates.Separator = "-";
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [How to Add Page Number Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: Add Page Numbers to PDFs Using FloatingBox](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

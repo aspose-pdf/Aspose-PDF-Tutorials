@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF文書内の表を削除する
 
 ## 導入
@@ -140,11 +134,3 @@ pdfDocument.Save(dataDir + "Table_out.pdf");
 
 ### Aspose.PDF for .NET を使用するには有料ライセンスが必要ですか?  
 Aspose.PDFは無料トライアルを提供していますが、フル機能を使用するには、 [ライセンス](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

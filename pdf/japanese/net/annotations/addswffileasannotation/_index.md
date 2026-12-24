@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SWF ファイルを PDF 注釈として追加
 
 ## 導入
@@ -126,11 +120,3 @@ SWFファイルのサイズはPDFドキュメント全体のサイズに影響�
 
 ### PDF 内の既存の SWF 注釈を削除または置き換えることはできますか?
 はい、注釈を削除したり置き換えたりするには、 `Annotations` ページの収集と適切な方法の使用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

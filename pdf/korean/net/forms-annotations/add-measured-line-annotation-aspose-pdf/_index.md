@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF에 측정선 주석을 추가하는 방법
 
 ## 소개
@@ -195,11 +188,3 @@ Aspose.PDF .NET이 제공하는 텍스트 주석이나 양식 필드와 같은 �
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 튜토리얼이 PDF에 측정된 선 주석을 추가하는 데 도움이 되었기를 바랍니다. Aspose.PDF .NET의 다양한 기능을 시험해 보고 문서의 잠재력을 더욱 높여 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

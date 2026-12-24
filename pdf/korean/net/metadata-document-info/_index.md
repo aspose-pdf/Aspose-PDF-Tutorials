@@ -5,12 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET용 PDF 메타데이터 및 문서 정보 튜토리얼
 
 메타데이터 및 문서 정보 튜토리얼은 .NET에서 Aspose.PDF를 사용하여 PDF 문서 속성을 관리하는 방법을 보여줍니다. 이 실용적인 가이드는 표준 문서 메타데이터 접근 및 수정, 사용자 지정 메타데이터 필드 생성, XMP 메타데이터 구현, 문서 정보 사전 사용 방법을 단계별로 안내합니다. 각 튜토리얼에는 PDF 표준을 준수하는 메타데이터 조작을 위한 자세한 C# 코드 예제가 포함되어 있어, 적절한 문서 속성 및 분류를 유지하는 애플리케이션을 구축하는 데 도움이 됩니다.
@@ -66,11 +60,3 @@ Aspose.PDF for .NET을 사용하여 PDF에 작성자, 제목, 키워드와 같�
 - [Net용 Aspose.PDF 다운로드](https://releases.aspose.com/pdf/net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF fájlok konvertálása PDF/X-4 formátumra az Aspose.PDF for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -181,11 +174,3 @@ A következő lépések magukban foglalhatják az Aspose.PDF egyéb funkcióinak
 - **Támogatás:** [Aspose Közösségi Fórum](https://forum.aspose.com/c/pdf/10)
 
 Reméljük, hogy ez az útmutató segít abban, hogy hatékonyan használd az Aspose.PDF for .NET fájlt a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

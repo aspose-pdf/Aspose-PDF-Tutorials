@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rozdělení a vytváření PDF souborů pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -213,12 +206,3 @@ V této příručce jste se naučili, jak využít Aspose.PDF pro .NET k rozděl
 
 ## Zdroje
 - **Dokumentace:** [Dokumentace k Aspose.PDF .NET](https://reference.aspose.com/pdf/net)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

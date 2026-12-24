@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak extrahovat pole formuláře PDF z určité oblasti pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -166,12 +159,3 @@ A5: Alternativy zahrnují iTextSharp a Pdfium. Aspose.PDF však nabízí komplex
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu s Aspose.PDF a zefektivnite své úkoly zpracování PDF ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

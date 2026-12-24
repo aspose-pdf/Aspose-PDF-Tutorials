@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF űrlapok és jegyzetek oktatóanyagok Aspose.PDF Java-hoz
 
 Sajátítsa el a PDF interaktív funkcióit átfogó Aspose.PDF űrlap- és megjegyzéskészítő oktatóanyagainkkal Java-fejlesztőknek. Ezek a gyakorlati útmutatók bemutatják, hogyan hozhat létre és tölthet ki PDF űrlapokat, hogyan valósíthat meg AcroForms és XFA funkciókat, hogyan adhat hozzá és kezelhet megjegyzéseket, megjegyzéseket és jelölőelemeket. Minden oktatóanyag részletes Java kódpéldákat tartalmaz interaktív PDF dokumentumok létrehozásához, amelyek támogatják a felhasználói bevitelt, az együttműködést és a dinamikus tartalommegjelenítést.
@@ -83,11 +78,3 @@ Ismerje meg, hogyan módosíthatja hatékonyan a PDF űrlapmezőket az Aspose.PD
 - [Aspose.PDF letöltése Java-hoz](https://releases.aspose.com/pdf/java/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

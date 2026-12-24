@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie getaggte PDFs mit Aspose.PDF .NET: Verbessern Sie Zugänglichkeit und Navigation
 
 In der heutigen digitalen Landschaft ist die Gewährleistung der Dokumentenzugänglichkeit unerlässlich. Ob Entwickler oder Content Manager: Das Erstellen getaggter PDFs ist entscheidend, um Dokumente für Bildschirmleseprogramme navigierbar und lesbar zu machen und so die Inklusion zu fördern. Dieses Tutorial führt Sie durch die Verwendung von Aspose.PDF .NET zur effizienten Erstellung und Konfiguration getaggter PDF-Inhalte.
@@ -173,11 +166,3 @@ A: Nutzen Sie effiziente Speicherverwaltungsverfahren und halten Sie die Dokumen
 - **Support und Foren:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Viel Spaß beim Programmieren und denken Sie daran, die Barrierefreiheit bei Ihren digitalen Projekten in den Vordergrund zu stellen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

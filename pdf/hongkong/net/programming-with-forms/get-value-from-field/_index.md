@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得 PDF 文件中欄位的值
 
 ## 介紹
@@ -111,11 +105,3 @@ Console.WriteLine("Value : {0} ", textBoxField.Value);
 
 ### Aspose.PDF 與 .NET Core 相容嗎？  
 絕對地！ Aspose.PDF for .NET 與 .NET Framework 和 .NET Core 完全相容。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

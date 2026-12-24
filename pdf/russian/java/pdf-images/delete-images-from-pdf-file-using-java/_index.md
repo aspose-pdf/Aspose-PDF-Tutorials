@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удаление изображений из PDF-файла с помощью Java
-
 
 В этом пошаговом руководстве мы рассмотрим, как удалить изображения из файла PDF с помощью языка программирования Java с помощью Aspose.PDF для Java. Aspose.PDF — это мощная библиотека, которая позволяет разработчикам работать с файлами PDF программно, что делает ее идеальным выбором для этой задачи.
 
@@ -162,11 +155,3 @@ pdfDocument.save("modified.pdf");
 ### Существуют ли какие-либо ограничения по удалению изображений с помощью Aspose.PDF для Java?
 
 Хотя Aspose.PDF для Java — мощный инструмент для работы с PDF-файлами, важно знать о возможных ограничениях. Некоторые сложные файлы PDF с зашифрованными или сжатыми изображениями могут создавать проблемы при удалении изображений. Обязательно изучите документацию и обратитесь в службу поддержки Aspose для решения конкретных случаев.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

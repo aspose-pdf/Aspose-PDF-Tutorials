@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 掌握影像位置最佳化
 
 ## 介紹
@@ -185,12 +178,3 @@ using (MemoryStream imageStream = new MemoryStream())
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 使用 Aspose.PDF for .NET 自信地開始優化 PDF 中的影像位置的旅程。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

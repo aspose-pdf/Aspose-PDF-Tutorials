@@ -7,14 +7,7 @@ weight: 16
 url: /java/pdf-annotations/strike-through-text-using-annotations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strike Through Text using Annotations
-
 
 ## Introduction to Strike Through Text using Annotations
 
@@ -103,11 +96,3 @@ Yes, Aspose.PDF for Java supports various types of annotations, including text, 
 ### Where can I find more resources and documentation for Aspose.PDF for Java?
 
 For comprehensive documentation and further resources, visit the Aspose.PDF for Java documentation page: [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

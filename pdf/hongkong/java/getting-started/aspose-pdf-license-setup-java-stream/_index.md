@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Java 中的串流設定 Aspose.PDF 許可證
 
 ## 介紹
@@ -185,11 +180,3 @@ Aspose.PDF for Java 功能多樣，可整合到眾多應用程式中：
 - **支援論壇：** [Aspose 社區支持](https://forum.aspose.com/c/pdf/10)
 
 本教學課程旨在為您提供使用 Aspose.PDF for Java 的堅實基礎，確保您的專案高效且可維護。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

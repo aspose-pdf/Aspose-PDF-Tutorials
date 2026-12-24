@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les en-têtes PDF dynamiques avec tableaux et images à l'aide d'Aspose.PDF .NET
 
 ## Introduction
@@ -160,11 +153,3 @@ Pour une exploration plus approfondie, vous pouvez expérimenter différents él
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 
 Lancez-vous dès aujourd'hui dans votre aventure pour créer des PDF dynamiques et visuellement attrayants avec Aspose.PDF pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

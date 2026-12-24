@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidávání komentářů do dokumentů PDF
-
 
 ## Úvod do přidávání komentářů do dokumentů PDF
 
@@ -91,11 +84,3 @@ Počet komentářů, které můžete přidat do dokumentu PDF, závisí na různ
 ### Jak mohu programově extrahovat komentáře z PDF?
 
 Komentáře z PDF dokumentu můžete extrahovat pomocí Aspose.PDF pro Javu iterací anotací dokumentu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

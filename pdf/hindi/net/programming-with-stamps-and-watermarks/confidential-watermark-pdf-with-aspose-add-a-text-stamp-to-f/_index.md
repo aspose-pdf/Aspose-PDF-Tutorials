@@ -23,10 +23,6 @@ title: 'Aspose के साथ गोपनीय वॉटरमार्क P
 url: /hi/net/programming-with-stamps-and-watermarks/confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # गोपनीय वॉटरमार्क PDF – पहले पृष्ठ पर टेक्स्ट स्टैम्प कैसे जोड़ें
 
 क्या आपको कभी **confidential watermark PDF** की ज़रूरत पड़ी, लेकिन सिर्फ पहले पृष्ठ पर लेबल कैसे लगाएँ, यह नहीं पता था? आप अकेले नहीं हैं—कई डेवलपर्स इस सवाल से जूझते हैं “लेआउट बिगड़े बिना गोपनीय लेबल कैसे जोड़ूँ?”  
@@ -248,8 +244,3 @@ class Program
 * कोड को ASP.NET Core API में इंटीग्रेट करें ताकि उपयोगकर्ता PDFs अपलोड कर सकें और तुरंत वॉटरमार्क्ड संस्करण प्राप्त कर सकें।
 
 इसे आज़माएँ, आयामों को समायोजित करें, और **add text stamp pdf** तकनीक को अपने दस्तावेज़‑सुरक्षा टूलबॉक्स में एक मुख्य उपकरण बनाएं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

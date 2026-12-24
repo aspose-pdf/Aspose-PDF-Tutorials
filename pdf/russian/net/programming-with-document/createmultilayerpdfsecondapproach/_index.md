@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание многослойного PDF-файла. Второй подход
 
 ## Введение
@@ -153,11 +147,3 @@ Aspose.PDF поддерживает различные форматы изобр
 
 ### Как переместить элементы в разные места в PDF-файле?  
 Вы можете настроить `Left` и `Top` свойства `FloatingBox` для изменения положения любого элемента.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

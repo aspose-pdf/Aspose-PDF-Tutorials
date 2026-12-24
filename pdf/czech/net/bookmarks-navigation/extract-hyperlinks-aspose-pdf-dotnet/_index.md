@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak extrahovat hypertextové odkazy z PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -149,11 +142,3 @@ A: Ověřte, zda je váš dokument správně načten, a zkontrolujte platnost ce
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Doufáme, že vám tento tutoriál pomohl. Přejeme vám příjemné programování a objevte další možnosti, které vám Aspose.PDF může nabídnout!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

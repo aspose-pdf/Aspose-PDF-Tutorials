@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 閲覧時にページを指定
 
 ## 導入
@@ -174,11 +168,3 @@ Aspose.PDF for .NET は、開発者が .NET アプリケーション内で PDF �
 
 ### Aspose.PDF for .NET の無料試用版はありますか?
 はい！Aspose.PDFの無料トライアルをダウンロードできます。 [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

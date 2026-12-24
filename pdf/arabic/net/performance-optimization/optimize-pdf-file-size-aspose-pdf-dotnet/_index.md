@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دليل شامل: تحسين حجم ملف PDF باستخدام Aspose.PDF .NET لتحسين سرعة المشاركة وكفاءة التخزين
 
 ## مقدمة
@@ -174,11 +167,3 @@ optimizationOptions.ImageCompressionOptions.ImageQuality = 10;      // ضبط ا
 - **نسخة تجريبية مجانية**: [ابدأ باستخدام النسخة التجريبية المجانية من Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

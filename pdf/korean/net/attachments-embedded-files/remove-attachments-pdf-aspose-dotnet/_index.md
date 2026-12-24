@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF에서 모든 첨부 파일을 제거하는 방법
 
 ## 소개
@@ -147,11 +140,3 @@ Aspose.PDF for .NET을 사용하여 PDF에서 첨부 파일을 효과적으로 �
 - **무료 체험**: 무료 체험판을 통해 기능을 테스트하세요 [Aspose 무료 체험판](https://releases.aspose.com/pdf/net/).
 - **임시 면허**: 임시 접근 권한을 얻으세요 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 도움을 요청하고 피드백을 공유하세요. [Aspose 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

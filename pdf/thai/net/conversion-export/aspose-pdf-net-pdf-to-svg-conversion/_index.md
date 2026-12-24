@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลง PDF เป็น SVG ด้วย Aspose.PDF สำหรับ .NET: บทช่วยสอนที่ครอบคลุม
 
 ## การแนะนำ
@@ -155,12 +148,3 @@ doc.Save("YOUR_OUTPUT_DIRECTORY/PDFToSVG_out.svg", saveOptions);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 ตอนนี้คุณมีทรัพยากรและความรู้ทั้งหมดแล้ว เริ่มแปลง PDF เป็น SVG ด้วยความมั่นใจ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

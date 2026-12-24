@@ -49,10 +49,6 @@ url: /es/java/advanced-features/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear capas PDF java – características avanzadas de Aspose.PDF
 
 Si buscas **crear capas PDF en Java**, has llegado al lugar correcto. Este hub reúne los tutoriales más completos de Aspose.PDF para Java que te guían a través de técnicas sofisticadas de PDF—desde grupos de contenido opcional (capas) hasta validación de accesibilidad PDF/UA, portafolios y más. Ya sea que estés creando documentos interactivos, PDFs accesibles o paquetes de medios enriquecidos, estas guías te ofrecen código Java listo para ejecutar y explicaciones claras paso a paso. Aspose.PDF admite **más de 50 formatos de entrada y salida**, por lo que puedes trabajar con prácticamente cualquier tipo de documento mientras mantienes tu aplicación ligera.
@@ -152,17 +148,8 @@ R: Absolutamente. Puedes etiquetar el contenido de cada capa, permitiendo que lo
 **Probado con:** Aspose.PDF for Java 24.11  
 **Autor:** Aspose
 
-
-
 ## Tutoriales relacionados
 
 - [Convertir PDF a HTML y renderizar capas con Aspose.PDF Java](/pdf/java/advanced-features/aspose-pdf-java-layer-rendering-guide/)
 - [Tutorial de Aspose PDF Java: Cómo controlar acciones de apertura de PDF – Guía avanzada](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Cómo comprobar la accesibilidad PDF con Aspose.PDF Java para cumplimiento PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση πίνακα σε έγγραφο PDF
 
 ## Εισαγωγή
@@ -140,11 +134,3 @@ pdfDocument.Save(dataDir + "Table_out.pdf");
 
 ### Χρειάζομαι άδεια χρήσης επί πληρωμή για να χρησιμοποιήσω το Aspose.PDF για .NET;  
 Το Aspose.PDF προσφέρει μια δωρεάν δοκιμαστική έκδοση, αλλά για πλήρη λειτουργικότητα, θα χρειαστεί να αγοράσετε ένα [άδεια](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

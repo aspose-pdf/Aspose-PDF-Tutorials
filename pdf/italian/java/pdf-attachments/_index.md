@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Allegati PDF
-
 
 Gli allegati PDF sono una funzionalità preziosa per migliorare il contenuto e l'interattività dei tuoi documenti PDF. Nella nostra serie di tutorial, basati su Aspose.PDF per Java, ti guideremo attraverso il processo di gestione degli allegati PDF con semplicità. Che tu voglia aggiungere file, immagini o altri dati ai tuoi PDF o estrarre allegati da documenti esistenti, questi tutorial ti forniranno le competenze per farlo in modo efficiente.
 
@@ -35,11 +28,3 @@ Scopri come rimuovere gli allegati dai PDF in Java con Aspose.PDF. Guida passo p
 Scopri come recuperare allegati PDF in Java utilizzando Aspose.PDF. Guida passo passo con esempi di codice per la gestione degli allegati dei documenti PDF.
 ### [Elenca tutti gli allegati nei documenti PDF](./list-all-attachments-pdf-documents/)
 Scopri come elencare gli allegati nei PDF utilizzando Aspose.PDF per Java. Guida passo passo per estrarre facilmente gli allegati PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

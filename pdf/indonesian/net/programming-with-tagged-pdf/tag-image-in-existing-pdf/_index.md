@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tag Gambar Dalam PDF yang Ada
 
 ## Perkenalan
@@ -165,11 +159,3 @@ Ya, Aspose.PDF memungkinkan Anda memanipulasi tabel, rentang, dan elemen terstru
 
 ### Di mana saya dapat mengunduh Aspose.PDF untuk .NET?
 Anda dapat mengunduh versi terbaru Aspose.PDF untuk .NET [Di Sini](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

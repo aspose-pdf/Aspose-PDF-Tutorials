@@ -52,10 +52,6 @@ url: /it/java/document-creation/create-professional-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare una dimensione di pagina PDF personalizzata con Aspose.PDF per Java
 
 ## Introduzione
@@ -310,11 +306,3 @@ Per ulteriori domande o indicazioni dettagliate, consulta il [forum di supporto]
 - [Padroneggiare la creazione e personalizzazione di PDF con Aspose.PDF per Java: creare PDF personalizzati senza sforzo](/pdf/java/document-creation/aspose-pdf-java-create-custom-pdfs/)
 - [Come aggiungere numeri di pagina ai PDF usando Aspose.PDF per Java: guida completa](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
 - [Guida completa: creare e stilizzare PDF con Aspose.PDF per Java](/pdf/java/document-creation/create-style-pdfs-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

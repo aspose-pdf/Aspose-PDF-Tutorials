@@ -50,10 +50,6 @@ title: C#에서 OpenAI 클라이언트를 생성하고 PDF 요약을 생성하�
 url: /ko/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OpenAI 클라이언트를 생성하고 PDF 요약을 만들기
 
 .NET 애플리케이션에서 **OpenAI 클라이언트를 생성**해야 할 경우, 이 튜토리얼에서는 정확히 어떻게 수행하는지와 PDF를 간결한 AI‑생성 요약으로 변환하는 방법을 보여줍니다. **PDF를 요약으로 변환**, 텍스트를 추출, 그리고 **요약을 새로운 PDF 파일로 저장**하는 과정을 Aspose.Pdf.AI와 함께 확인할 수 있습니다.
@@ -257,14 +253,8 @@ class PdfSummarizer
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [How to Create PDF in C# – Add Page, Draw Rectangle & Save](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [Learn How to Generate PDF Documents with Aspose.PDF for .NET](/pdf/english/net/document-creation/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET – Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

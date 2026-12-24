@@ -21,13 +21,6 @@ title: PDF画像を最適化 – C#でPDFファイルサイズを削減
 url: /ja/net/performance-optimization/optimize-pdf-images-reduce-pdf-file-size-with-c/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF画像の最適化 – C#でPDFファイルサイズを削減  
 
 PDF画像を**最適化**したいのに、ドキュメントがまだ重いと感じたことはありませんか？PDF画像の最適化により、期待通りのビジュアル品質を保ちつつ、ファイルから数メガバイト削減できます。このチュートリアルでは、**PDFファイルサイズを削減**し、**最適化されたPDFを保存**するシンプルな方法を紹介し、開発者がよく抱く「**PDF画像を圧縮する方法**」という疑問にも答えます。
@@ -211,8 +204,3 @@ class OptimizePdfImagesDemo
 ぜひ試してみて、オプションを調整し、品質を損なうことなく PDF が縮小する様子をご確認ください。コーディングを楽しんで！  
 
 ![Screenshot showing before‑and‑after file sizes when optimize pdf images](/images/optimize-pdf-images-example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

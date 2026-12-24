@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF का उपयोग करके स्ट्राइक-आउट एनोटेशन के साथ जावा में PDF को एनोटेट कैसे करें
 
 स्ट्राइक-आउट एनोटेशन के साथ PDF फ़ाइलों को एनोटेट और सहेजना सीखकर, Aspose.PDF for Java का उपयोग करके PDF हेरफेर की पूरी क्षमता को अनलॉक करें। यह व्यापक मार्गदर्शिका आपको दस्तावेज़ को आरंभ करने, टेक्स्ट अंशों की खोज करने, एनोटेशन बनाने और अपने एनोटेटेड दस्तावेज़ को सहेजने के बारे में बताएगी।
@@ -193,11 +188,3 @@ Aspose.PDF for Java का उपयोग विभिन्न परिदृ
 
 **2. क्या मैं Java के लिए Aspose.PDF का उपयोग करके स्ट्राइक-आउट के अलावा PDF पर अन्य तरीके से टिप्पणी कर सकता हूँ?**
 हां, आप विभिन्न एनोटेशन जैसे हाइलाइट्स, अंडरलाइन्स आदि बना सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

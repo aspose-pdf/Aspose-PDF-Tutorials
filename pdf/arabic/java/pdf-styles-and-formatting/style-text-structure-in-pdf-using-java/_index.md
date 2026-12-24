@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصميم بنية النص في PDF باستخدام Java
-
 
 ## مقدمة
 
@@ -211,11 +204,3 @@ textFragment.getTextState().setFont(FontRepository.findFont("Arial"));
 ### أين يمكنني العثور على مزيد من المعلومات والوثائق الخاصة بـ Aspose.PDF لـ Java؟
 
 يمكنك العثور على وثائق شاملة لـ Aspose.PDF لـ Java على [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การแปลง PDF เป็น HTML ด้วยการจัดการฟอนต์ด้วย Aspose.PDF สำหรับ .NET
 ## การแนะนำ
 การแปลงเอกสาร PDF เป็น HTML โดยยังคงรักษาการแสดงผลแบบอักษรให้ถูกต้องถือเป็นความท้าทายทั่วไปที่นักพัฒนาต้องเผชิญ บทช่วยสอนนี้ให้คำแนะนำที่ครอบคลุมเกี่ยวกับการใช้ Aspose.PDF สำหรับ .NET เพื่อจัดการแบบอักษรอย่างมีประสิทธิภาพในระหว่างการแปลง เพื่อให้แน่ใจว่ารูปแบบมีความสอดคล้องและอ่านง่ายในผลลัพธ์ HTML ของคุณ
@@ -173,11 +166,3 @@ private static string CustomResourcesProcessing(SaveOptions.ResourceSavingInfo r
 - **ฟอรั่มสนับสนุน**- [ถามคำถามในฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
 
 ก้าวต่อไปในการแปลงเอกสารของคุณด้วยการใช้กลยุทธ์เหล่านี้และสำรวจฟีเจอร์เพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

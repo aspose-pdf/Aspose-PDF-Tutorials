@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zamieniać tabele w plikach PDF za pomocą Aspose.PDF .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -207,11 +200,3 @@ W kolejnym kroku rozważ eksplorację bardziej zaawansowanych funkcji Aspose.PDF
 
 4. **Co zrobić, jeśli mój dokument jest za duży, aby móc go wydajnie przetworzyć?**
    - Rozważ podzielenie dokumentu lub zoptymalizowanie kodu poprzez przetwarzanie tylko niezbędnych stron.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

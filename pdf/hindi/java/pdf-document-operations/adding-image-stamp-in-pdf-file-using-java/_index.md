@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ फाइल में इमेज स्टैम्प जोड़ना
-
 
 ## जावा का उपयोग करके पीडीएफ फाइल में इमेज स्टैम्प जोड़ने का परिचय
 
@@ -97,11 +90,3 @@ Aspose.PDF for Java स्टैम्पिंग के लिए PNG, JPEG, G
 ### मैं Java के लिए Aspose.PDF के अधिक उदाहरण और दस्तावेज़ कहां पा सकता हूं?
 
 आप Aspose.PDF for Java वेबसाइट पर विस्तृत दस्तावेज और उदाहरण पा सकते हैं [यहाँ](https://reference.aspose.com/pdf/java/.)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

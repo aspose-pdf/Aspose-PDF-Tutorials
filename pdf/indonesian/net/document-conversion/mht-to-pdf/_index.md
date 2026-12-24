@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHT Ke PDF
 
 ## Perkenalan
@@ -114,11 +108,3 @@ Periksa forum dukungan Aspose untuk mendapatkan bantuan. Anda dapat menemukannya
 
 ### Dapatkah saya menggunakan Aspose.PDF untuk format file lain?
 Tentu saja! Aspose.PDF mendukung berbagai format, termasuk HTML, DOCX, dan banyak lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

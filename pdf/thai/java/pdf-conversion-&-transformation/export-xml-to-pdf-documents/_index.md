@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก XML ไปยังเอกสาร PDF
-
 
 ## ส่งออก XML ไปยังเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ Java
 
@@ -87,11 +80,3 @@ doc.save("output.pdf");
 ### ฉันสามารถแปลงไฟล์ XML ที่มีโครงสร้างซับซ้อนเป็น PDF ได้หรือไม่
 
 แน่นอน! Aspose.PDF สำหรับ Java สามารถจัดการไฟล์ XML ที่มีโครงสร้างที่ซับซ้อนได้ คุณสามารถแมปองค์ประกอบ XML กับองค์ประกอบ PDF และสร้างเค้าโครง PDF ที่กำหนดเองได้สูง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

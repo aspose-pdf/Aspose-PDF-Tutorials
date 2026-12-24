@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till en innehållsförteckning med sidnummer i PDF-filer med Aspose.PDF .NET
 
 ## Introduktion
@@ -167,12 +160,3 @@ Ja, Aspose.PDF för .NET fungerar bra i webbmiljöer som ASP.NET, vilket gör at
 - **Supportforum**: [Gå med i Aspose-gemenskapen](https://forum.aspose.com/c/pdf/10)
 
 Vi hoppas att den här guiden har varit till hjälp för att förbättra dina PDF-dokumenthanteringsfunktioner. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

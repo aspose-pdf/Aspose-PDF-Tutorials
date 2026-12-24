@@ -71,11 +71,6 @@ url: /th/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-em
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการดึงไฟล์แนบด้วย Aspose PDF for Java
 
 ## บทนำ
@@ -267,12 +262,3 @@ Validate file integrity by comparing the stored checksum against a freshly compu
 - [วิธีสร้างไฟล์แนบ PDF ที่ฝังด้วย Aspose.PDF for Java - คู่มือสำหรับนักพัฒนา](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [วิธีลบไฟล์แนบ PDF อย่างมีประสิทธิภาพโดยใช้ Aspose.PDF for Java](/pdf/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/)
 - [ดึงไฟล์ที่ฝังอยู่จาก PDF Portfolio ด้วย Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

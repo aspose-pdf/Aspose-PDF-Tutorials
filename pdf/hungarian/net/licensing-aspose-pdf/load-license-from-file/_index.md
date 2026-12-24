@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licenc betöltése fájlból
 
 ## Bevezetés
@@ -111,11 +105,3 @@ Győződjön meg arról, hogy a licencfájl elérési útja helyes, és hogy az 
 
 ### Lehetséges forgalmi engedéllyel rendelkező személynek forgalmi engedélyt adni?  
 Igen, az Aspose.PDF támogatja a mért licencelést, ami lehetővé teszi, hogy csak a felhasznált erőforrásokért fizessen. Ez hasonlóképpen beállítható a `Metered` osztály és a kulcsok beállítása.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

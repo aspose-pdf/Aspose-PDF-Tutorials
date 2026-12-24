@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF의 텍스트 블록 구조 요소
-
 
 ## Java를 사용한 PDF의 텍스트 블록 구조 요소 소개
 
@@ -94,11 +87,3 @@ Aspose.PDF for Java를 사용하면 글꼴 크기, 스타일, 색상 등의 텍�
 ### Java용 Aspose.PDF에 대한 추가 리소스와 문서는 어디에서 찾을 수 있나요?
 
 Java용 Aspose.PDF에 대한 포괄적인 문서 및 리소스에 액세스할 수 있습니다. [여기](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

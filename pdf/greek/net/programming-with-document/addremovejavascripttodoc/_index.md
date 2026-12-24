@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη και αφαίρεση Javascript σε έγγραφο PDF
 
 ## Εισαγωγή
@@ -148,11 +142,3 @@ Console.WriteLine("Javascript added/removed successfully.");
 
 ### Η κατάργηση της JavaScript επηρεάζει το υπόλοιπο περιεχόμενο του PDF;
 Όχι, η κατάργηση της JavaScript επηρεάζει μόνο το σενάριο. Το περιεχόμενο του PDF παραμένει αμετάβλητο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

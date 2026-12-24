@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat obsah s čísly stránek do PDF souborů pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -167,12 +160,3 @@ Ano, Aspose.PDF pro .NET funguje dobře ve webových prostředích, jako je ASP.
 - **Fórum podpory**: [Připojte se ke komunitě Aspose](https://forum.aspose.com/c/pdf/10)
 
 Doufáme, že vám tento průvodce pomohl vylepšit vaše možnosti správy PDF dokumentů. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Přidejte Batesovo číslování do DOCX a převod do PDF – kompletní 
 url: /cs/net/document-conversion/add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání Batesova číslování do DOCX a převod do PDF – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **add bates numbering** do právního podání, ale nebyli jste si jisti, jak to automatizovat? Nejste v tom sami. V mnoha firmách je ruční proces razítkování každé stránky skutečnou ztrátou času a riziko vynechaného čísla může být nákladné.  
@@ -229,8 +225,3 @@ Každé z těchto témat staví na stejných základních konceptech – načten
 Prošli jsme kompletním, end‑to‑end řešením pro **add bates numbering** do souboru DOCX, **convert docx to pdf** a **save document as pdf** s vlastním, sekvenčním číslováním stránek. Kód je stručný, závislosti jsou minimální a přístup je dostatečně flexibilní jak pro malé projekty právních firem, tak pro rozsáhlé podnikové pipeline.
 
 Vyzkoušejte to, upravte předponu, experimentujte s formáty čísel a budete mít robustní nástroj ve své vývojářské sadě. Pokud narazíte na problémy nebo máte nápady na další automatizaci, zanechte komentář níže – šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

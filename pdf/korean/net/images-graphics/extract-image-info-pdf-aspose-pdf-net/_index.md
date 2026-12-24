@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에서 이미지 정보를 추출하는 방법
 
 ## 소개
@@ -163,13 +156,3 @@ Aspose.PDF는 내장된 이미지 형식(JPEG, PNG 등)에 관계없이 메타�
 
 ## 자원
 - **선적 서류 비치**: 포괄적인 가이드와 API 참조는 다음에서 찾을 수 있습니다. [.NET 설명서용 Aspose.PDF](https://docs.aspose.com/pdf/net/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

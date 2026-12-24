@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF のスタイルと書式設定
-
 
 PDFのスタイルと書式設定は、見た目に美しくプロフェッショナルなPDFドキュメントを作成する上で不可欠な要素です。このチュートリアルシリーズでは、Aspose.PDF for Javaのパワーを活用しながら、これらのトピックを深く掘り下げていきます。PDF操作スキルの向上を目指す開発者の方にも、ドキュメントの美観を微調整したいデザイナーの方にも、これらのチュートリアルはJavaでPDFのスタイルと書式設定をマスターするための入門編となるでしょう。
 
@@ -45,11 +38,3 @@ Aspose.PDF で Java を使用して PDF ドキュメント内の表のスタイ�
 Aspose.PDF for Javaを使用して、JavaでPDFの表の行にスタイルを設定する方法を学びましょう。この包括的なガイドでは、色のカスタマイズ、境界線の追加など、様々な機能をご利用いただけます。
 ### [Java を使用して PDF のテキスト構造にスタイルを設定する](./style-text-structure-in-pdf-using-java/)
 Javaを使ってPDFのテキスト構造にスタイルを設定する方法を、ステップバイステップガイドで学びましょう。フォント、色、ハイパーリンクなどをカスタマイズして、プロフェッショナルなドキュメントを作成できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

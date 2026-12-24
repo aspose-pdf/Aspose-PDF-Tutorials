@@ -6,12 +6,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lập trình với bảng
 
 Hướng dẫn lập trình với bảng hướng dẫn bạn các khái niệm và kỹ thuật thiết yếu để làm việc với bảng trong Aspose.PDF. Các hướng dẫn này sẽ giúp bạn hiểu cách tạo và tùy chỉnh bảng, thêm ô, đặt kiểu và định dạng dữ liệu. Bạn cũng sẽ học cách hợp nhất và tách ô, thêm tiêu đề cột và hàng và áp dụng phép tính vào dữ liệu bảng. Các ví dụ mã rõ ràng và giải thích từng bước sẽ giúp bạn nhanh chóng nắm vững thao tác bảng trong Aspose.PDF cho .NET.
@@ -42,11 +36,3 @@ Cho dù bạn là người mới bắt đầu hay là một nhà phát triển c
 | [Bảng góc bo tròn trong tài liệu PDF](./rounded-corner-table/) | Tìm hiểu cách tạo bảng góc bo tròn đẹp mắt trong tài liệu PDF của bạn bằng Aspose.PDF cho .NET với hướng dẫn từng bước này. |  
 | [Đặt đường viền trong PDF thành bảng](./set-border/) | Tìm hiểu cách thiết lập đường viền trong bảng PDF bằng Aspose.PDF cho .NET với hướng dẫn từng bước của chúng tôi. Cải thiện giao diện tài liệu của bạn một cách dễ dàng. |  
 | [Căn chỉnh văn bản cho nội dung hàng bảng](./text-alignment-for-table-row-content/) Tìm hiểu cách căn chỉnh văn bản trong các hàng bảng bằng Aspose.PDF cho .NET. Hướng dẫn từng bước với các ví dụ mã để tạo tài liệu PDF chuyên nghiệp. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

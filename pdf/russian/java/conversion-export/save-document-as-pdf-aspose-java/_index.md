@@ -75,11 +75,6 @@ url: /ru/java/conversion-export/save-document-as-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Сохранение PDF-документа Java с помощью Aspose.PDF for Java
 
 ## Введение
@@ -231,17 +226,8 @@ A: Добавьте зависимость Maven или Gradle, указанну
 **Тестировано с:** Aspose.PDF 25.3 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создание профессиональных PDF с помощью Aspose.PDF for Java: Полное руководство](/pdf/java/document-creation/create-professional-pdfs-aspose-pdf-java/)
 - [Конвертация PDF в JPEG на Java с помощью Aspose.PDF: Полное руководство](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-guide/)
 - [Как добавить номера страниц в PDF с помощью Aspose.PDF for Java: Полное руководство](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

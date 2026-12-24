@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-Header-Anpassung mit Aspose.PDF für Java meistern
 
 ## Einführung
@@ -191,11 +186,3 @@ Sie beherrschen nun das Hinzufügen von Kopfzeilen zu Ihren PDF-Dokumenten mit A
 - **Kostenlose Testversion**: Probieren Sie Aspose.PDF mit einer kostenlosen Testversion aus, die auf der Website verfügbar ist.
 - **Temporäre Lizenz**: Erwerben Sie eine temporäre Lizenz, um während der Entwicklung alle Funktionen freizuschalten.
 - **Unterstützung**: Bei Fragen besuchen Sie die [Aspose PDF Forum](https://forum.aspose.com/c/pdf/) für die Unterstützung und Hilfe der Gemeinschaft.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,23 +75,11 @@ og_description: Посмотрите, как пропускать выбранн
 og_image_alt: Руководство, показывающее сравнение PDF бок о бок с исключёнными прямоугольными областями с использованием Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сравнение PDF, игнорируя определённые области, с использованием Aspose.Pdf
 Этот учебник демонстрирует, как сравнивать два PDF‑документа бок о бок с помощью Aspose.Pdf for .NET, исключая из анализа заданные прямоугольные области. Определяя области исключения в каждом файле, создаваемый PDF‑diff выделяет только значимые изменения, упрощая фокусировку на релевантных различиях.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/exclude-areas" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -132,12 +120,3 @@ A: Aspose.Pdf тихо игнорирует прямоугольники, пол
 
 **Q: Как исключить одну и ту же область на каждой странице PDF?**  
 A: Массивы `ExcludeAreas` применяются к каждой странице, поэтому необходимо добавить одинаковый `Rectangle` в коллекцию каждой страницы (например, пройтись в цикле по `pdf.Pages` и присвоить массив) перед вызовом `SideBySidePdfComparer.Compare`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

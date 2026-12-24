@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать прямоугольник с альфа-цветом
 
 ## Введение
@@ -139,11 +133,3 @@ Aspose.PDF для .NET предлагает бесплатную пробную 
 ### Как я могу получить поддержку, если у меня возникнут проблемы?
 
 Для получения поддержки вы можете посетить [Форум Aspose](https://forum.aspose.com/c/pdf/10) где вы можете задать вопросы и найти ответы на распространенные вопросы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

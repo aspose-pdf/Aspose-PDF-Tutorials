@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как настроить PDF-файлы с помощью Aspose.PDF для .NET: установка полей страниц и рисование линий
 
 ## Введение
@@ -175,11 +168,3 @@ pdfDocument.Save(outputFile);
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Начните свой путь к мастерству создания и настройки PDF-файлов с помощью Aspose.PDF для .NET и воспользуйтесь его мощными функциями уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

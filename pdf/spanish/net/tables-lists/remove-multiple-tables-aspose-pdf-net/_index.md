@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Elimine eficientemente varias tablas de archivos PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -177,11 +170,3 @@ En este tutorial, aprendiste a eliminar varias tablas de archivos PDF de forma e
 - **Prueba gratuita**:Comience con la prueba gratuita disponible en [Lanzamientos de Aspose](https://releases.aspose.com/pdf/net/).
 - **Licencia temporal**:Obtenerlo de [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Únase a las discusiones o busque ayuda en el [Foro de Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

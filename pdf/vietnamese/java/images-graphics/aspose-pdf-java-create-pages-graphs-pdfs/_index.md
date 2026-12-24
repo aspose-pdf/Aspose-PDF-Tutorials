@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo PDF với Aspose.PDF Java: Thêm trang và biểu đồ dễ dàng
 
 Tạo tài liệu PDF động là điều cần thiết trong các ứng dụng phần mềm, từ việc tạo báo cáo đến thiết kế biểu mẫu tương tác. Với Aspose.PDF for Java, các nhà phát triển có thể xây dựng và tùy chỉnh các tệp PDF một cách hiệu quả theo chương trình. Hướng dẫn này sẽ hướng dẫn bạn cách tạo các trang và đối tượng biểu đồ trong tài liệu PDF bằng các khả năng mạnh mẽ của Aspose.PDF Java.
@@ -179,11 +174,3 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này vào
 - [Truy cập dùng thử miễn phí](https://releases.aspose.com/pdf/java/)
 - [Yêu cầu cấp phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

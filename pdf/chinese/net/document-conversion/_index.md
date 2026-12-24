@@ -6,12 +6,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文档转换
 
 在 Aspose.PDF .NET 文档转换教程中，您将学习如何将不同类型的文档（例如 Word、Excel、HTML、图像等）转换为 PDF 文件。您还将学习如何使用高级转换选项（例如布局、字体、图像、表格等）转换现有文档。本教程还将指导您将 PDF 文档转换为其他格式，例如 Word、Excel、HTML、图像等。 
@@ -19,7 +13,6 @@
 您将学习如何指定转换设置、提取文本和图像、保留原始文档结构和格式以及执行批量转换。本教程提供详细的代码示例和分步讲解，帮助您掌握 Aspose.PDF for .NET 的文档转换功能。无论您是需要转换文档用于存档、电子分发还是其他用途，这些教程都能为您提供使用强大的 Aspose.PDF for .NET 库高效执行所有文档转换任务的知识。
 
 ## 教程
-
 
 标题 | 描述 |
 | --- | --- | 
@@ -62,7 +55,6 @@
 | [PDF 转 PNG 教程 – 在 C# 中将 PDF 页面转换为 PNG](./pdf-to-png-tutorial-convert-pdf-pages-to-png-in-c/) | 在本分步教程中学习如何使用 Aspose.PDF for .NET 将 PDF 页面转换为 PNG 图像。|  
 | [如何使用 Aspose 将 PDF 转换为 PDF/X‑1A 并使用 ICC](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | 通过本分步指南了解如何使用 Aspose.PDF for .NET 将 PDF 转换为符合 PDF/X‑1A 标准并嵌入 ICC 配置文件。|  
 
-
 | [向 DOCX 添加 Bates 编号并转换为 PDF – 完整 C# 指南](./add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/) | 通过本完整的 C# 指南学习如何在 DOCX 文档中添加 Bates 编号并将其转换为 PDF。|  
 | [保存文档 PDF – 如何添加椭圆并将 DOCX 转换为 PDF](./save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/) | 通过本分步指南了解如何在 PDF 中添加椭圆形状并将 DOCX 文档转换为 PDF。|  
 | [在 C# 中将 docx 转换为 pdf – 完整分步指南](./convert-docx-to-pdf-in-c-complete-step-by-step-guide/) | 通过本完整的分步指南学习如何使用 Aspose.PDF for .NET 将 DOCX 文档转换为 PDF，包括代码示例和常见问题解答，帮助开发者高效实现转换。|  
@@ -82,11 +74,3 @@
 | [使用 Aspose.PDF 将 PDF 转换为 PDF/X-4 – 完整 C# 指南](./convert-pdf-to-pdf-x-4-with-aspose-pdf-complete-c-guide/) 通过本分步教程，学习在 C# 中使用 Aspose.PDF 将 PDF 转换为 PDF/X-4，涵盖关键设置和示例代码。|  
 | [在 C# 中将 PDF 转换为 PDF/X‑1A – 完整分步指南](./convert-pdf-to-pdf-x-1a-in-c-complete-step-by-step-guide/) 通过本分步教程学习如何使用 Aspose.PDF for .NET 将 PDF 转换为 PDF/X‑1A，涵盖关键设置和示例代码。|  
 | [pdfx4 转换教程 – 设置 PDF 标准并使用 Aspose 转换 PDF](./pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/) | 了解如何使用 Aspose.PDF for .NET 设置 PDF/X‑4 标准并转换 PDF。|  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

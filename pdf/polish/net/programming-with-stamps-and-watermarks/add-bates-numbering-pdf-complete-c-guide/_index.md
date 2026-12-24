@@ -24,10 +24,6 @@ title: Dodaj numerację Bates do PDF – Kompletny przewodnik C#
 url: /pl/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie numeracji Bates w PDF – Kompletny przewodnik C#
 
 Czy kiedykolwiek musiałeś **add bates numbering pdf** w partii dokumentów prawnych, ale nie wiedziałeś, od czego zacząć? Nie jesteś pierwszy – wielu programistów napotyka ten problem przy tworzeniu narzędzi do zarządzania sprawami. Dobra wiadomość? Dzięki Aspose.Pdf możesz **add bates**, **add sequential page numbers** i nawet **add custom footer pdf** w kilku linijkach kodu.  
@@ -226,8 +222,3 @@ class Program
 Eksperymentuj – może odkryjesz lepszy sposób na przetwarzanie tysięcy plików jednocześnie. Jeśli napotkasz problemy, zostaw komentarz lub zajrzyj do oficjalnej dokumentacji Aspose (są naprawdę przejrzyste). Szczęśliwego kodowania!  
 
 ![przykład dodawania numeracji bates pdf](https://example.com/bates-numbering-screenshot.png "Zrzut ekranu pokazujący add bates numbering pdf w przeglądarce PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

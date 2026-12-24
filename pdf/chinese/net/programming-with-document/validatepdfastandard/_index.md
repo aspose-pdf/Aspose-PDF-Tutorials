@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 验证 PDF 文件标准
 
 ## 介绍
@@ -96,11 +90,3 @@ PDF/A 是 PDF 的 ISO 标准化版本，专为电子文档的数字保存而设�
 
 ### 我可以在哪里获得 Aspose.PDF 的支持？
 您可以在 [Aspose 论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

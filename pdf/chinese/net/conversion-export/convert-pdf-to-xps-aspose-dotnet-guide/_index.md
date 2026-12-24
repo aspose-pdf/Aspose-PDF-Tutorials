@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 将 PDF 转换为 XPS：开发人员指南
 
 ## 介绍
@@ -143,11 +136,3 @@ A5：访问 [Aspose.PDF .NET参考](https://reference.aspose.com/pdf/net/) 以�
 - **免费试用**：从免费试用开始 [Aspose 的发布页面](https://releases.aspose.com/pdf/net/)
 - **临时执照**：在此请求： [Aspose临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**：参与讨论并获得帮助 [Aspose 论坛](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

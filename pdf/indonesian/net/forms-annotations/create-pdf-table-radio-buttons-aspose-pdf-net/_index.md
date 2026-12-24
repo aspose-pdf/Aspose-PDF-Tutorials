@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat PDF dengan Tabel & Tombol Radio Menggunakan Aspose.PDF .NET
 ## Panduan Langkah demi Langkah
 ### Perkenalan
@@ -150,11 +143,3 @@ A: Pastikan jalur berkas sudah benar dan periksa masalah izin di direktori kelua
 - **Lisensi Sementara**: [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 Mulailah menerapkan fitur-fitur ini ke dalam proyek Anda hari ini dan buka potensi penuh manipulasi PDF dengan Aspose.PDF untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

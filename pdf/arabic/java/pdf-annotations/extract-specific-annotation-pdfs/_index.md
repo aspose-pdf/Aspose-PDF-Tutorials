@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج التعليقات التوضيحية المحددة من ملفات PDF
-
 
 ## مقدمة
 
@@ -120,11 +113,3 @@ for (Annotation annotation : page.getAnnotations()) {
 ### هل يمكنني تخصيص تنسيق الإخراج عند استخراج التعليقات التوضيحية؟
 
 نعم، يمكنك تخصيص تنسيق الإخراج عند استخراج التعليقات التوضيحية وفقًا لاحتياجاتك. يوفر Aspose.PDF لـ Java مرونة في معالجة وتنسيق بيانات التعليقات التوضيحية المستخرجة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF를 사용하여 Java에서 PDF 콘텐츠 크기를 조정하는 방법: 단계별 가이드
 
 ## 소개
@@ -209,11 +204,3 @@ A5: Maven이나 Gradle 저장소를 정기적으로 확인하고 종속성 구�
 - **구입:** [Aspose 제품 구매](https://purchase.aspose.com/buy)
 - **무료 체험:** [Aspose PDF를 사용해 보세요](https://releases.aspose.com/pdf/java/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

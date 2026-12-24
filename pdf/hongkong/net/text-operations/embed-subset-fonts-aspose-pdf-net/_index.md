@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 中嵌入和子集字體
 
 ## 介紹
@@ -178,12 +171,3 @@ doc.Save(outputPath + "/Output_Embedded_Fonts_Subset.pdf");
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 準備好轉變您的 PDF 管理技能了嗎？今天就開始實施這些技術吧！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

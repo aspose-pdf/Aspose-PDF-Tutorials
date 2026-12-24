@@ -44,11 +44,6 @@ url: /ja/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用して PDF のブックマークを展開する方法
 
 ## クイック回答
@@ -191,12 +186,3 @@ A5: はい。商用利用には [Aspose Purchase page](https://purchase.aspose.c
 - [Aspose.PDF for Java を使用して PDF ブックマークを作成しナビゲーションを管理する方法](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Aspose.PDF for Java を使用して PDF ブックマークを更新する方法：ステップバイステップガイド](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Aspose.PDF を使用した PDF ブックマークの取得（Java） – 完全ガイド](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

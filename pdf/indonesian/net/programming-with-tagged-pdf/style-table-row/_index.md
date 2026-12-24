@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baris Tabel Gaya
 
 ## Perkenalan
@@ -196,11 +190,3 @@ Tentu saja! Anda dapat mengambil data dari database atau sumber lain dan menyesu
 
 ### Apakah Aspose.PDF untuk .NET gratis untuk digunakan?  
 Aspose.PDF untuk .NET adalah produk berlisensi, tetapi Anda dapat mencobanya dengan [uji coba gratis](https://releases.aspose.com/) atau dapatkan [lisensi sementara](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

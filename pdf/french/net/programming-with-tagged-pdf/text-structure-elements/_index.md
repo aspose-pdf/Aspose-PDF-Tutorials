@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Éléments de structure de texte dans un fichier PDF
 
 ## Introduction
@@ -165,11 +159,3 @@ L’utilisation de contenu balisé améliore efficacement l’accessibilité des
 
 ### Puis-je créer des PDF dans d’autres langages de programmation avec Aspose ?  
 Oui, Aspose propose des bibliothèques pour divers langages de programmation, notamment Java, Python, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

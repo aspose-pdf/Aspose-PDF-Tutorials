@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 从 PDF 中提取段落：综合指南
 
 ## 介绍
@@ -173,11 +166,3 @@ A5：提供的示例主要针对文本。对于图像提取，请参阅 Aspose.P
 - **文档**： [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)
 - **下载**： [最新发布](https://releases.aspose.com/pdf/net/)
 - **购买**： [购买许可证](https://purchase.aspose.com/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

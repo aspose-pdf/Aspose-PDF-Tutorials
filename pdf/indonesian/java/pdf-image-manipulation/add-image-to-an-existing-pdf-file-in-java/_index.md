@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Gambar ke File PDF yang Ada di Java
-
 
 ## Pengantar untuk Menambahkan Gambar ke File PDF yang Ada di Java
 
@@ -130,11 +123,3 @@ Anda dapat mengatur opasitas gambar menggunakan `setOpacity` metode untuk mengen
 ### Bisakah saya memutar gambar yang ditambahkan?
 
 Ya, Anda bisa menggunakan `setRotate` metode untuk memutar gambar sesuai kebutuhan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

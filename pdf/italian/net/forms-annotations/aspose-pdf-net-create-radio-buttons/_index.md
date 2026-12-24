@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crea pulsanti di scelta PDF interattivi utilizzando Aspose.PDF per .NET
 ## Moduli e annotazioni
 ### Come creare e configurare pulsanti di scelta nei PDF utilizzando Aspose.PDF per .NET
@@ -200,11 +193,3 @@ In questo tutorial, hai imparato come caricare, configurare e salvare documenti 
    - Sì, Aspose.PDF consente opzioni di personalizzazione dettagliate per bordi, dimensioni e layout.
 4. **C'è un limite al numero di campi pulsante di scelta che posso aggiungere?**
    - Sebbene esistano limitazioni pratiche basate sulle dimensioni e sulla complessità del documento, Aspose.PDF supporta configurazioni di moduli estese.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

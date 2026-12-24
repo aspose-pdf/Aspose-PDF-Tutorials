@@ -39,10 +39,6 @@ title: Benutzerdefinierten ExtGState‑PDF mit Aspose.PDF hinzufügen – Schrit
 url: /de/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefinierten ExtGState‑PDF mit Aspose.PDF hinzufügen – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **benutzerdefinierten ExtGState‑PDF hinzufügen** müssen, um Deckkraft und Mischmodi zu steuern, zeigt Ihnen dieses Tutorial genau, wie das geht. Sie sehen ein vollständiges, ausführbares Beispiel, das **wie man Transparenz‑PDF einstellt** mit Aspose.PDF für .NET demonstriert.
@@ -289,16 +285,9 @@ Als Nächstes könnten Sie folgendes erkunden:
 
 Fühlen Sie sich frei, mit den Werten zu experimentieren, den Grafik‑Zustand umzubenennen oder
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man einen Seitenstempel zu PDFs mit Aspose.PDF für Java hinzufügt (2023 Leitfaden)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [Wie man einen Textstempel zu PDF mit Aspose.PDF für Java hinzufügt: Ein umfassender Leitfaden](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

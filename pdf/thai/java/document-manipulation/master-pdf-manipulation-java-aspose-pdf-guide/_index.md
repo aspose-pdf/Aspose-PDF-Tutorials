@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการ PDF ใน Java โดยใช้ Aspose.PDF: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -197,11 +192,3 @@ while (objConverter.hasNextImage()) {
 - **ตัวเลือกการซื้อ:** เรียนรู้เพิ่มเติมเกี่ยวกับการออกใบอนุญาตและการจัดซื้อ [ที่นี่](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีได้ที่ [ดาวน์โหลด Aspose ฟรี](https://releases-aspose.com/pdf/java/).
 - **ใบอนุญาตชั่วคราว:** รับสิทธิ์เข้าถึงเต็มรูปแบบด้วยใบอนุญาตชั่วคราวผ่าน [ลิงค์นี้](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

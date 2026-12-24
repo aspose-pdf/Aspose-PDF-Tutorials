@@ -21,10 +21,6 @@ title: PDF सिग्नेचर हैंडलर बनाएं – C# �
 url: /hi/net/programming-with-security-and-signatures/create-pdf-signature-handler-list-signatures-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF सिग्नेचर हैंडलर बनाएं – C# में सिग्नेचर सूचीबद्ध करें
 
 क्या आपको कभी **create pdf signature handler** की ज़रूरत पड़ी है लेकिन शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई एंटरप्राइज़ वर्कफ़्लो—जैसे इनवॉइस अनुमोदन या कानूनी अनुबंध—में PDF से हर डिजिटल सिग्नेचर निकालना रोज़मर्रा की आवश्यकता है। अच्छी खबर? Aspose.Pdf के साथ आप एक हैंडलर बना सकते हैं, सभी सिग्नेचर नामों की सूची बना सकते हैं, और यहाँ तक कि साइनर को भी वेरिफ़ाई कर सकते हैं, वह भी कुछ ही लाइनों में।
@@ -219,8 +215,3 @@ class Program
 इनको ट्राय करें, और जल्द ही आपके पास एक फुल‑फ़ीचर PDF साइनिंग टूलकिट हाथ में होगा। कोई सवाल या अजीब PDF एज केस मिला? नीचे कमेंट करें—हैप्पी कोडिंग!  
 
 ![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

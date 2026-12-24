@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างองค์ประกอบโครงสร้างบันทึกย่อใน PDF โดยใช้ Java
-
 
 ## บทนำสู่การสร้างองค์ประกอบโครงสร้างบันทึกใน PDF โดยใช้ Java
 
@@ -111,11 +104,3 @@ Aspose.PDF สำหรับ Java เป็นไลบรารีเชิง
 ### ฉันสามารถแนบไฟล์ไปกับบันทึกได้ไหม?
 
 ใช่ คุณสามารถแนบไฟล์ไปกับบันทึกเพื่อให้มีทรัพยากรหรือข้อมูลอ้างอิงเพิ่มเติมได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

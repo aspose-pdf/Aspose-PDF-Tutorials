@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 PDF 페이지 주변의 공백 제거하기
 ## 소개
 PDF 문서의 과도한 여백은 특히 인쇄하거나 디지털로 표시할 때 공간을 비효율적으로 사용할 수 있도록 합니다. **Java용 Aspose.PDF**불필요한 여백을 쉽게 잘라내어 문서의 전문성과 간결성을 향상시킬 수 있습니다.
@@ -114,11 +109,3 @@ Aspose.PDF for Java를 사용하여 PDF 문서의 페이지 주변 공백을 제
 - **무료 체험**: 무료 체험판을 통해 기능을 탐색해보세요. [Aspose 무료 체험판](https://releases.aspose.com/pdf/java/)
 - **임시 면허**: 임시면허 신청은 다음을 통해 신청하세요. [임시 라이센스를 Aspose합니다](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: Aspose 커뮤니티에서 도움을 받으세요. [법정](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

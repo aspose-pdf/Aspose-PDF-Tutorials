@@ -6,12 +6,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvjelzőkkel programozás
 
 Az Aspose.PDF for .NET könyvjelzőkkel való programozásról szóló oktatóanyagai végigvezetnek a PDF dokumentumokban található könyvjelzők kezelésének lépésein. Ismerje meg, hogyan hozhat létre, szerkeszthet és törölhet könyvjelzőket a PDF fájlok egyszerűbb navigálása és rendszerezése érdekében.
@@ -32,11 +26,3 @@ Ezenkívül ezek az oktatóanyagok bemutatják, hogyan szabhatja testre a könyv
 | [Nagyítási PDF fájl öröklése](./inherit-zoom/) | Tanulja meg, hogyan örökölheti a nagyítást PDF fájlokban az Aspose.PDF for .NET használatával ezzel a lépésről lépésre szóló útmutatóval. Fokozza PDF-megtekintési élményét. |  
 | [Könyvjelzők frissítése PDF fájlban](./update-bookmarks/) | Tanulja meg, hogyan frissítheti a könyvjelzőket egy PDF fájlban az Aspose.PDF for .NET használatával ebből az útmutatóból. Tökéletes azoknak a fejlesztőknek, akik hatékonyan szeretnék módosítani a PDF könyvjelzőket. |  
 | [Gyermekkönyvjelzők frissítése PDF fájlban](./update-child-bookmarks/) Tanulja meg, hogyan frissítheti a PDF fájlokban található gyermekkönyvjelzőket az Aspose.PDF for .NET használatával ezzel a lépésről lépésre szóló útmutatóval. Javítsa PDF-navigációját. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

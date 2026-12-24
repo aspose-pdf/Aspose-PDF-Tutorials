@@ -34,10 +34,6 @@ title: Как добавить прозрачность в PDF с помощью
 url: /ru/net/images-graphics/how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить прозрачность в PDF с помощью Aspose.PDF на C#
 
 Если вам нужно **добавить прозрачность в PDF** файлы программно, это руководство покажет вам понятное решение от начала до конца с Aspose.PDF для .NET. Вы узнаете, как **редактировать ресурсы PDF**, создать пользовательское графическое состояние и **сохранить изменённый PDF** без выхода из вашего проекта C#.
@@ -191,8 +187,6 @@ PDF‑страницы хранят графические объекты (шр�
 
 ## Полный, исполняемый пример
 
-
-
 ## Что вам следует изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -200,8 +194,3 @@ PDF‑страницы хранят графические объекты (шр�
 - [Добавить прозрачность в PDF с Aspose.PDF – Полное руководство на C#](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [Как добавить штампы на страницы в PDF с помощью Aspose.PDF для .NET: Полное руководство](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Как добавить изображения в PDF с помощью Aspose.PDF для .NET: Полное руководство](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle pagina's naar TIFF
 
 ## Invoering
@@ -163,11 +157,3 @@ Ja, na de proefversie moet u een licentie voor commercieel gebruik aanschaffen. 
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.PDF?
 kunt ondersteuning krijgen door het Aspose-forum te bezoeken [hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

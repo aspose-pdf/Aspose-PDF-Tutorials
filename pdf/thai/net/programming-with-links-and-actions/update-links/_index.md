@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัปเดตลิงก์ในไฟล์ PDF
 
 ## การแนะนำ
@@ -167,11 +161,3 @@ Aspose.PDF รองรับ .NET Framework เวอร์ชันต่า�
 
 ### ฉันจะได้รับใบอนุญาตชั่วคราวเพื่อการทดสอบได้อย่างไร?
 คุณสามารถขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

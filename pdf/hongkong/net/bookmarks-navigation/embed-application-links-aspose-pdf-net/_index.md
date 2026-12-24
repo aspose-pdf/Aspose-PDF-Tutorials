@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 中嵌入應用程式鏈接
 
 ## 介紹
@@ -157,11 +150,3 @@ contentEditor.Save(dataDir + "/CreateApplicationLink_out.pdf");
 - **文件**：探索指南和 API 參考 [Aspose.PDF文檔](https://reference。aspose.com/pdf/net/).
 - **下載**：從以下位置取得 Aspose.PDF [Aspose 版本](https://releases。aspose.com/pdf/net/).
 - **購買和免費試用**：透過免費試用或購買存取全部功能 [Aspose 購買](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

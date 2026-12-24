@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách Thêm Tệp PDF Sử Dụng Aspose.PDF cho .NET: Hướng Dẫn Toàn Diện
 
 ## Giới thiệu
@@ -146,11 +139,3 @@ Sẵn sàng thử triển khai giải pháp này trong các dự án của bạn
 - **Dùng thử miễn phí:** [Bắt đầu](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời:** [Nộp đơn tại đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

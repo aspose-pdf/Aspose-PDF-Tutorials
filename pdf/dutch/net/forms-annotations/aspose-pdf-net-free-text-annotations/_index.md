@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-annotaties onder de knie krijgen met Aspose.PDF .NET: vrije tekst toevoegen aan uw documenten
 
 ## Invoering
@@ -184,11 +177,3 @@ Ontdek de verdere functies van Aspose.PDF, zoals het toevoegen van verschillende
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, bent u goed op weg om PDF-documenten te verbeteren met vrije tekstannotaties met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

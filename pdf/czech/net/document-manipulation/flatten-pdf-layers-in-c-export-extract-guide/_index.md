@@ -51,10 +51,6 @@ title: Zploštění vrstev PDF v C# – Průvodce exportem a extrakcí
 url: /cs/net/document-manipulation/flatten-pdf-layers-in-c-export-extract-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zploštění vrstev PDF v C# – Průvodce exportem a extrakcí
 
 Už jste někdy potřebovali **zploštit vrstvy PDF**, ale nevedeli jste, kde začít? Nejste v tom sami. Ať už čistíte vícevrstvý designový soubor nebo připravujete PDF pro archivaci, naučit se **jak zploštit vrstvy** vám později ušetří spoustu starostí.
@@ -244,8 +240,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Přidat vrstvy do PDF souboru](/pdf/english/net/programming-with-document/addlayers/)
 - [Přidat barevné čárové vrstvy do PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
 - [Jak vytvořit vrstvy PDF pomocí Aspose.PDF pro Java – krok za krokem](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

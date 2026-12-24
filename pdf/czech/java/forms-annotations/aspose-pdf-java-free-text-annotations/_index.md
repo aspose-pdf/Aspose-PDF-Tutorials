@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat volné textové anotace do PDF souborů pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -202,11 +197,3 @@ Zkuste implementovat tyto techniky ve svých projektech pro zefektivnění úkol
 
 **4. čtvrtletí**Jak efektivně zpracovat velké soubory PDF?
 **A4**Optimalizujte využití paměti zpracováním dokumentů po částech a okamžitým uvolněním zdrojů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

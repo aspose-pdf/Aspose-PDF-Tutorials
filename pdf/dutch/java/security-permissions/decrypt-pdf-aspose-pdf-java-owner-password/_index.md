@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-bestanden decoderen met behulp van het eigenaarswachtwoord met Aspose.PDF voor Java: een complete handleiding
 
 ## Invoering
@@ -180,11 +175,3 @@ Ontdek de extra functies van de Aspose.PDF-bibliotheek of overweeg om deze oplos
 - [Gratis proefperiode](https://releases.aspose.com/pdf/java/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zweryfikuj PDF AB Standard
 
 ## Wstęp
@@ -20,7 +14,6 @@
 dzisiejszym szybko zmieniającym się cyfrowym świecie standardy zgodności PDF odgrywają kluczową rolę w zapewnianiu trwałości, dostępności i niezawodności dokumentów cyfrowych. Jeśli regularnie pracujesz z plikami PDF, prawdopodobnie natknąłeś się na standard PDF/A, który został zaprojektowany do archiwizowania dokumentów elektronicznych w sposób, który zachowuje ich zawartość i wygląd na dłuższą metę. Ale jak sprawdzić, czy plik PDF spełnia ten standard?
 
 Używając Aspose.PDF dla .NET, walidacja pliku PDF pod kątem zgodności z PDF/A jest łatwiejsza, niż mogłoby się wydawać. Zanurzmy się w tym, jak można walidować plik PDF pod kątem zgodności ze standardem PDF/A w zaledwie kilku linijkach kodu. 
-
 
 ## Wymagania wstępne
 
@@ -106,11 +99,3 @@ Tak, potrzebujesz licencji, aby odblokować pełen potencjał Aspose.PDF. Możes
 
 ### Co się stanie, jeśli mój plik PDF nie przejdzie weryfikacji PDF/A?
 Jeśli Twój plik PDF nie przejdzie walidacji, plik wyników XML dostarczy szczegółów na temat konkretnych problemów. Następnie możesz zmodyfikować dokument odpowiednio, korzystając z potężnych funkcji edycyjnych Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

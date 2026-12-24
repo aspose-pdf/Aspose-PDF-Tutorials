@@ -24,10 +24,6 @@ title: Hoe PDF-handtekening te verifiëren in C# – Complete gids
 url: /nl/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF-handtekening te verifiëren in C# – Complete gids
 
 Heb je je ooit afgevraagd **hoe je een pdf-handtekening kunt verifiëren** in een .NET‑project zonder je haar uit te trekken? Je bent niet de enige. In veel gereguleerde sectoren is een ondertekende PDF het laatste woord, dus bevestigen dat de handtekening nog steeds betrouwbaar is, is meer dan een nice‑to‑have—het is een must.  
@@ -243,8 +239,3 @@ Klaar voor de volgende stap? Probeer deze controle te integreren in een ASP.NET 
 Voel je vrij om te experimenteren, logging toe te voegen, of zelfs een UI rond de console‑output te bouwen. De basisprincipes zitten nu in je gereedschapskist, en de mogelijkheden zijn onbeperkt.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

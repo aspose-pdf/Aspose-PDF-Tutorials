@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java: PDF のズームレベルを設定および取得してドキュメントのプレゼンテーションを強化する方法
 
 ## 導入
@@ -185,11 +180,3 @@ A4: 無料トライアルから始めることができますが、商用アプ�
 - **Aspose.PDF をダウンロード**最新バージョンを入手する [Aspose リリース](https://releases。aspose.com/pdf/java/).
 - **購入と無料トライアル**トライアルから始めるか、ライセンスを購入してください [Aspose 購入ページ](https://purchase。aspose.com/buy).
 - **サポート**ディスカッションに参加して助けを得る [Asposeフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

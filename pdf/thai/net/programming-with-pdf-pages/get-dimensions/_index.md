@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับขนาดหน้า PDF
 
 ## การแนะนำ
@@ -104,7 +98,6 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 ตอนนี้ขนาดหน้ากระดาษจะได้รับการอัปเดตตามทิศทางใหม่ เหมือนกับการหมุนรูปภาพบนโทรศัพท์ของคุณ ทันใดนั้นความกว้างก็จะกลายเป็นความสูง และในทางกลับกัน
 
-
 ## บทสรุป
 
 ขอแสดงความยินดี! คุณได้เรียนรู้วิธีการดึงข้อมูลและปรับเปลี่ยนขนาดของหน้า PDF โดยใช้ Aspose.PDF สำหรับ .NET สำเร็จแล้ว ตอนนี้คุณควรสามารถโหลด PDF ตรวจสอบขนาดของหน้า และแม้แต่หมุนหน้าได้หากจำเป็น
@@ -127,11 +120,3 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.PDF สำหรับ .NET ได้จากที่ใด
 คุณสามารถเยี่ยมชม [เอกสารประกอบอยู่ที่นี่](https://reference.aspose.com/pdf/net/) สำหรับข้อมูลโดยละเอียดเพิ่มเติมและกรณีการใช้งานขั้นสูง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # アルファカラーで長方形を作成する
 
 ## 導入
@@ -139,11 +133,3 @@ Aspose.PDF for .NETは無料トライアルを提供しています。フルア�
 ### 問題が発生した場合、どうすればサポートを受けることができますか?
 
 サポートについては、 [Asposeフォーラム](https://forum.aspose.com/c/pdf/10) よくある質問について質問したり、回答を見つけることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

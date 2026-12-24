@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat kezelése PDF fájlban
 
 ## Bevezetés
@@ -150,11 +144,3 @@ Az Aspose.PDF nem ingyenes, de kipróbálhatod egy [ideiglenes engedély](https:
 
 ### Hogyan telepíthetem az Aspose.PDF for .NET fájlt?  
 Az Aspose.PDF fájlt könnyedén telepítheti a Visual Studio NuGet csomagkezelőjével, vagy letöltheti innen: [Aspose PDF letöltési oldal](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

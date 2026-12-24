@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte hodnotu z pole v dokumentu PDF
 
 ## Zavedení
@@ -111,11 +105,3 @@ Ano, Aspose.PDF pro .NET vyžaduje licenci pro produkční použití. Můžete z
 
 ### Je Aspose.PDF kompatibilní s .NET Core?  
 Rozhodně! Aspose.PDF pro .NET je plně kompatibilní s .NET Framework i .NET Core.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

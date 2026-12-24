@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 中设置表格单元格的样式
-
 
 ## 介绍
 
@@ -106,11 +99,3 @@ pdfDocument.save("StyledTable.pdf");
 ### 在哪里可以找到更多 Aspose.PDF for Java 教程和资源？
 
 如需全面的教程和文档，请访问 Aspose.PDF for Java 文档 [这里](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

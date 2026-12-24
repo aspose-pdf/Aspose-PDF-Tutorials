@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creare un opuscolo PDF con Aspose.PDF .NET utilizzando Streams: una guida passo passo
 
 ## Introduzione
@@ -170,11 +163,3 @@ Pronti a iniziare a creare i vostri opuscoli PDF? Esplorate le risorse qui sotto
 - **Supporto**: [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10)
 
 Intraprendi subito il tuo percorso per padroneggiare Aspose.PDF per .NET e potenzia le tue soluzioni di gestione dei documenti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

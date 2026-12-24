@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعليقات PDF
-
 
 تُضفي تعليقات PDF الحيوية على المستندات الثابتة، مما يجعلها ديناميكية وتفاعلية. في سلسلتنا الشاملة من الدروس التعليمية، المدعومة بـ Aspose.PDF لجافا، ستكتشف فن إضافة التعليقات التوضيحية إلى ملفات PDF. سواءً كان ذلك بتسليط الضوء على النقاط الرئيسية، أو إضافة تعليقات، أو تضمين عناصر الوسائط المتعددة، ستزودك هذه الدروس التعليمية بالمهارات اللازمة لجذب جمهورك من خلال ملفات PDF مُثرية.
 
@@ -41,11 +34,3 @@
 اكتشف قوة تحرير المحتوى الحساس في ملفات PDF باستخدام Aspose.PDF لـ Java.
 ### [شطب النص باستخدام التعليقات التوضيحية](./strike-through-text-using-annotations/)
 تعرّف على كيفية إضافة تعليقات نصية مشطوبة إلى مستندات PDF باستخدام Aspose.PDF لجافا. اتبع دليلنا خطوة بخطوة لمعالجة المستندات بدقة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

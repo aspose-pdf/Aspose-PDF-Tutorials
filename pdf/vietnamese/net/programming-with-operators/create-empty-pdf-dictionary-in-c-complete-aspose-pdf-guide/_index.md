@@ -36,10 +36,6 @@ title: Tạo Từ điển PDF Trống trong C# – Hướng dẫn đầy đủ A
 url: /vi/net/programming-with-operators/create-empty-pdf-dictionary-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Dictionary PDF Trống trong C# – Hướng Dẫn Toàn Diện Aspose.Pdf
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo các mục dictionary PDF trống** khi điều chỉnh trạng thái đồ họa của PDF? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi cố gắng thay đổi độ trong suốt hoặc chế độ hòa trộn một cách lập trình. Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp cụ thể bằng cách sử dụng Aspose.Pdf cho C#, cho thấy cách chèn một trạng thái đồ họa mới vào dictionary *ExtGState* của một PDF hiện có.
@@ -254,8 +250,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

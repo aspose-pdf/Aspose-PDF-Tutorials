@@ -7,12 +7,6 @@
 "weight": 440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البحث عن تعبير عادي في ملف PDF
 
 ## مقدمة
@@ -154,11 +148,3 @@ foreach (TextFragment textFragment in textFragmentCollection)
 
 ### كيف أتعامل مع الأخطاء إذا لم يتم العثور على النمط؟
 إذا لم يتم العثور على أي تطابقات، `TextFragmentCollection` سيكون فارغًا. يمكنك التعامل مع هذا السيناريو بفحص بسيط قبل تكرار النتائج.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

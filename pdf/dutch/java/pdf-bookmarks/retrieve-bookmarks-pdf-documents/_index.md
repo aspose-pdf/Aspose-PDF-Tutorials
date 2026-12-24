@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bladwijzers ophalen uit PDF-documenten
-
 
 ## Invoering
 
@@ -121,11 +114,3 @@ Ja, Aspose.PDF voor Java vereist mogelijk een geldige licentie voor bepaalde use
 ### Waar kan ik meer documentatie en ondersteuning krijgen?
 
 Uitgebreide documentatie en ondersteuning voor Aspose.PDF voor Java vindt u op [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

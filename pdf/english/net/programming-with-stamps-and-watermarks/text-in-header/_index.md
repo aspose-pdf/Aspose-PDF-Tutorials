@@ -7,12 +7,6 @@ weight: 190
 url: /net/programming-with-stamps-and-watermarks/text-in-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text In Header Of PDF File
 
 ## Introduction
@@ -150,11 +144,3 @@ You can target specific pages by using conditions in your loop over the pages.
 
 ### Where can I find more examples and tutorials?
 The [Aspose.PDF documentation](https://reference.aspose.com/pdf/net/) has plenty of examples and tutorials to help you dive deeper!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

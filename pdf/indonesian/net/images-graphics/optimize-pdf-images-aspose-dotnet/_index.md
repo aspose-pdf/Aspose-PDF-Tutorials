@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengoptimalkan Gambar PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -186,11 +179,3 @@ Gunakan teknik pengukuran waktu seperti yang ditunjukkan dalam tutorial ini untu
 - **Uji Coba Gratis**: [Uji Coba Gratis Aspose PDF](https://releases.aspose.com/pdf/net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Dukungan Aspose](https://forum.aspose.com/c/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มรูปภาพลงในเซลล์ตาราง
 
 ## การแนะนำ
@@ -212,11 +206,3 @@ Aspose.PDF นำเสนอรุ่นทดลองใช้งานฟร
 
 ### ฉันสามารถหาการสนับสนุนเกี่ยวกับ Aspose.PDF ได้จากที่ไหน  
 คุณสามารถเยี่ยมชม [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10) เพื่อขอความช่วยเหลือและการแก้ไขปัญหาจากชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

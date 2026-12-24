@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -188,11 +181,3 @@ A5: Stick to standard PDF features and test your documents in various viewers li
 ## Resources
 - **Documentation:** [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)
 - **Download Library:** [Releases Aspose.PDF for .NET](https://releases.aspose.com/pdf/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

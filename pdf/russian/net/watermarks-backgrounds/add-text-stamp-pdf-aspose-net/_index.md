@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить текстовый штамп в PDF-файл с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -208,11 +201,3 @@ fileStamp.Close();
 - **Форум поддержки**: [Форум сообщества Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Освоив эти методы, вы сможете улучшить свои рабочие процессы с документами и предоставлять профессионально размеченные PDF-файлы, соответствующие конкретным потребностям. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменить ориентацию
 
 ## Введение
@@ -143,11 +137,3 @@ The `MediaBox` определяет размер и форму страницы 
 
 ### Можно ли отменить изменения после сохранения?  
 После сохранения документа изменения становятся постоянными. Обязательно работайте с копией или сохраняйте резервную копию исходного файла.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

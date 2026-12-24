@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提取 PDF 檔案中的段落
 
 ## 介紹
@@ -149,11 +143,3 @@ Aspose.PDF相容於多個版本，包括.NET Framework和.NET Core。
 
 ### Aspose.PDF 有免費試用版嗎？
 是的，您可以從 Aspose 網站下載免費試用版 [這裡](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

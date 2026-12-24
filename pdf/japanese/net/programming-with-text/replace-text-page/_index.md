@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のテキストページを置換
 
 ## 導入
@@ -145,11 +139,3 @@ pdfDocument.Save(dataDir + "ReplaceTextPage_out.pdf");
 
 ### Aspose.PDF ライブラリは、パスワードで保護された PDF 内のテキストの置換をサポートしていますか?
 はい。ただし、テキスト置換を実行する前に、パスワードを入力して PDF のロックを解除する必要があります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

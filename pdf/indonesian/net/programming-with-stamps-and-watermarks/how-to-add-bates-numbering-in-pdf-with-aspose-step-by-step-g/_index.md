@@ -47,10 +47,6 @@ title: Cara Menambahkan Penomoran Bates pada PDF dengan Aspose – Panduan Langk
 url: /id/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Penomoran Bates dalam PDF dengan Aspose – Panduan Langkah‑per‑Langkah
 
 Pernah bertanya-tanya **how to add bates numbering** ke dokumen hukum tanpa menghabiskan berjam‑jam di GUI? Anda tidak sendirian. Di banyak firma hukum, lembaga pemerintah, dan bahkan perusahaan besar, menempelkan setiap halaman dengan identifier unik adalah tugas harian—namun satu baris kode C# dapat membuatnya menjadi sangat mudah.
@@ -268,8 +264,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Add Page Stamps in PDFs Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [How to Add Page Number Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

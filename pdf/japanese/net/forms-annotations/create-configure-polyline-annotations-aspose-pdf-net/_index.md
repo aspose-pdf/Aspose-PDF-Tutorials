@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET を使用して PDF にポリライン注釈を作成および構成する方法
 
 プログラムでポリライン注釈を作成および設定することで、PDFドキュメントの機能を大幅に強化できます。このチュートリアルでは、開発者がPDFファイルをシームレスに操作できるようにする強力なライブラリ、Aspose.PDF for .NETの使い方を説明します。
@@ -172,12 +165,3 @@ A5: Aspose.PDFは、クラウドサービスやドキュメント管理システ
 - **サポート：** [Aspose PDF フォーラム](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET を活用することで、ドキュメント処理タスクを効率化し、よりダイナミックで情報豊富な PDF を作成できます。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

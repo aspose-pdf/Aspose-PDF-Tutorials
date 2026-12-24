@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 追蹤 PDF 轉換進度：逐步指南
 
 ## 介紹
@@ -173,11 +166,3 @@ class Program
 - **支援**：如有疑問或需要協助，請訪問 [Aspose PDF 論壇](https://forum.aspose.com/c/pdf/10)
 
 現在您已經掌握了所需的所有信息，請將 Aspose.PDF 的進度追蹤整合到您的專案中，以增強您的文件處理能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření odkazu na jiný PDF dokument pomocí Javy
-
 
 ## Úvod do vytváření odkazu na jiný PDF dokument pomocí Javy
 
@@ -106,11 +99,3 @@ Můžete použít `GoToAction` třída v Aspose.PDF pro Javu pro vytváření od
 ### Mohu si vzhled odkazu dále přizpůsobit?
 
 Rozhodně! Aspose.PDF pro Javu nabízí rozsáhlé možnosti pro úpravu vzhledu odkazů, včetně barvy, stylu a dalších. Pokročilé techniky úprav naleznete v dokumentaci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

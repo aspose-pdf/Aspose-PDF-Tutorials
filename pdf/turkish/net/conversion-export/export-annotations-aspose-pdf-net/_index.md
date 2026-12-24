@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak PDF Açıklamaları Nasıl Dışa Aktarılır
 
 **Aspose.PDF .NET ile PDF Açıklamalarını Verimli Şekilde Dışa Aktarın**
@@ -163,12 +156,3 @@ Emin olmak `SetLicense` İşlemlerden önce çağrılır ve lisans dosyanızın 
 - **Lisans Satın Al**: [Şimdi al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Ücretsiz Deneme Sürümünüzü Alın](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

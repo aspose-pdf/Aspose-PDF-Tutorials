@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Casillas de verificación agrupadas en un documento PDF
 
 ## Introducción
@@ -166,11 +160,3 @@ Sí, puede modificar propiedades como el estilo del borde, el ancho y el color d
 
 ### ¿Es posible utilizar imágenes como botones de opción?
 Sí, Aspose.PDF le permite usar imágenes personalizadas como botones de opción configurando el `Appearance` propiedad de cada opción del botón de opción.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

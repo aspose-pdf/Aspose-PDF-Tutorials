@@ -38,10 +38,6 @@ title: pdfx4 konverziós útmutató – PDF szabvány beállítása és PDF konv
 url: /hu/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdfx4 konverziós útmutató – PDF szabvány beállítása és PDF konvertálása az Aspose segítségével
 
 Ha szükséged van egy **pdfx4 conversion tutorial**-ra, ez az útmutató végigvezet a PDF szabvány PDF/X‑4-re állításának és egy PDF konvertálásának teljes folyamatán az Aspose használatával. Akár nyomtatásra kész fájlokat készítesz, akár a hosszú távú archiválási megfelelőséget biztosítod, egy megbízható **aspose pdf format conversion** munkafolyamatot tanulhatsz, amely .NET 6 és újabb verziókkal működik.
@@ -222,8 +218,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [PDF/A konvertálása szabványos PDF-re az Aspose.PDF .NET segítségével: Átfogó útmutató](/pdf/english/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
 - [Hogyan állíts be lejárati dátumot a PDF-eken az Aspose.PDF for .NET (C#) útmutatóval](/pdf/english/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
 - [Átfogó útmutató: PDF konvertálása TIFF-re az Aspose.PDF .NET segítségével a zökkenőmentes dokumentumkonverzióért](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

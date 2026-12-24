@@ -24,10 +24,6 @@ title: Επικύρωση ψηφιακής υπογραφής PDF σε C# – Π
 url: /el/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επικύρωση Ψηφιακής Υπογραφής PDF – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να επικυρώσετε ψηφιακή υπογραφή PDF** αρχεία που λαμβάνονται από συνεργάτη ή πελάτη; Ίσως έχετε λάβει ένα υπογεγραμμένο συμβόλαιο και χρειάζεται να είστε σίγουροι ότι η υπογραφή δεν έχει παραποιηθεί. Τα καλά νέα είναι ότι δεν χρειάζεται να γράψετε κρυπτογραφικό κώδικα από το μηδέν—το Aspose.PDF κάνει τη δουλειά παιχνιδάκι. Σε αυτό το tutorial θα δείτε ακριβώς **πώς να επαληθεύσετε την υπογραφή PDF** χρησιμοποιώντας λίγες γραμμές C# και γιατί κάθε βήμα έχει σημασία.
@@ -217,8 +213,3 @@ class Program
 - Συνδυασμός αυτού του ελέγχου με OCR (Aspose.OCR) για εξαγωγή του υπογεγραμμένου κειμένου για αρχεία ελέγχου.  
 
 Δοκιμάστε το, προσαρμόστε τη διαδρομή ώστε να δείχνει στα δικά σας υπογεγραμμένα PDF, και αφήστε τον κώδικα να κάνει το σκληρό έργο. Αν αντιμετωπίσετε προβλήματα, αφήστε ένα σχόλιο—καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

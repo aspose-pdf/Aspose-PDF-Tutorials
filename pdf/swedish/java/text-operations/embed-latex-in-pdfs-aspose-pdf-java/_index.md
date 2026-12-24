@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man bäddar in LaTeX i PDF-filer med Aspose.PDF för Java: En omfattande utvecklarguide
 
 ## Introduktion
@@ -196,11 +191,3 @@ Redo att ta nästa steg? Försök att implementera dessa tekniker i ett verkligt
 - **Gratis provperiod:** Börja med en gratis provperiod på [Aspose Gratis Testperioder](https://releases.aspose.com/pdf/java/)
 - **Tillfällig licens:** Ansök om en tillfällig licens [här](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** Få hjälp från samhället i [Aspose-forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

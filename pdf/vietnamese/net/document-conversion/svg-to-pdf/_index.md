@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG sang PDF
 
 ## Giới thiệu
@@ -105,11 +99,3 @@ Aspose.PDF cung cấp bản dùng thử miễn phí, nhưng để có đầy đ�
 
 ### Tôi có thể tìm hỗ trợ cho Aspose.PDF ở đâu?
 Bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose trên [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

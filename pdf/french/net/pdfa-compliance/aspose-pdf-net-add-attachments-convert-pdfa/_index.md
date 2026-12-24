@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment utiliser Aspose.PDF .NET pour ajouter des pièces jointes et convertir des PDF en PDF/A
 
 ## Introduction
@@ -182,11 +175,3 @@ Pour plus d'informations, reportez-vous à ces ressources :
 - [Forums de soutien](https://forum.aspose.com/c/pdf/10)
 
 En suivant ce guide, vous serez bien équipé pour gérer les pièces jointes et les conversions PDF avec la bibliothèque Aspose.PDF pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

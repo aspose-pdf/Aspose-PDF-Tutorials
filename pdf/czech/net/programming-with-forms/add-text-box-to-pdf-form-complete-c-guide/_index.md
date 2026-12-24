@@ -64,10 +64,6 @@ title: Přidání textového pole do PDF formuláře – kompletní průvodce C#
 url: /cs/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání textového pole do PDF formuláře – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **přidat textové pole do PDF formuláře**, ale nebyli jste si jisti, které API volání použít? Nejste v tom sami. Ať už vytváříte sběrník zpětné vazby, portál pro podepisování smluv nebo jednoduché pole pro komentář, vyplnitelné textové pole je ideální řešení. V tomto průvodci vás provedeme přesné kroky k **vytvoření vyplnitelného PDF textového pole** a také odpovíme na častý dotaz **jak přidat pole pro komentář do PDF** pomocí Aspose.PDF pro .NET.
@@ -265,8 +261,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak přidat TextBox pole do PDF pomocí Aspose.PDF pro .NET: krok za krokem](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [Jak přidat a extrahovat PDF formulářová pole pomocí Aspose.PDF pro .NET: komplexní průvodce](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [Jak přidat tooltipy do PDF textu pomocí Aspose.PDF pro .NET (Formuláře a anotace)](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

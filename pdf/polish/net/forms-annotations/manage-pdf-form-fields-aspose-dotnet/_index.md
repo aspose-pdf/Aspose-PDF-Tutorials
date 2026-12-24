@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodawać i wyodrębniać pola formularzy PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -184,11 +177,3 @@ Sprawdź, czy plik PDF jest poprawnie sformatowany i czy ustawiono wszystkie nie
 - **Wsparcie:** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę ze sztuką edycji plików PDF dzięki Aspose.PDF dla platformy .NET i odkryj potencjał automatycznego przetwarzania dokumentów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 'Hướng dẫn đánh số Bates: Thêm số Bates vào PDF bằng C#'
 url: /vi/net/programming-with-stamps-and-watermarks/bates-numbering-tutorial-add-bates-numbers-to-pdfs-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn đánh số Bates – Thêm số Bates vào PDF trong C#
 
 Bạn đã bao giờ tự hỏi cách thêm số trang vào PDF đồng thời nhúng một số Bates kiểu pháp lý chưa? Bạn không phải là người duy nhất. Trong **bates numbering tutorial** này, chúng ta sẽ đi qua mọi thứ bạn cần biết để dán nhãn mỗi trang của PDF bằng một tiền tố tùy chỉnh, số 0 ở đầu và vị trí chính xác — sử dụng Aspose.Pdf cho .NET.
@@ -199,8 +195,3 @@ Tất cả các chủ đề này dựa trên cùng các khái niệm bạn vừa
 ---
 
 *Chúc lập trình vui vẻ! Nếu gặp khó khăn hoặc có ý tưởng tùy chỉnh thêm, hãy để lại bình luận bên dưới. Thế giới thao tác PDF rộng lớn, nhưng với một **bates numbering tutorial** vững chắc trong tay, bạn đã đi trước một bước dài.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

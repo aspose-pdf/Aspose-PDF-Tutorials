@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smazání obrázku z PDF zdrojů pomocí Javy
-
 
 V tomto podrobném návodu vás provedeme procesem mazání obrázků z PDF dokumentu pomocí knihovny Aspose.PDF pro Javu. Aspose.PDF je výkonné Java API, které umožňuje programově manipulovat s PDF soubory. Ať už potřebujete přidat, upravit nebo odebrat obsah z PDF, Aspose.PDF vám poskytne nástroje, které potřebujete.
 
@@ -128,11 +121,3 @@ Ano, pomocí nástroje Aspose.PDF pro Javu můžete z PDF odstranit konkrétní 
 ### Je Aspose.PDF pro Javu vhodný i pro jiné úlohy manipulace s PDF?
 
 Ano, Aspose.PDF pro Javu je všestranná knihovna, která zvládá různé úlohy manipulace s PDF, včetně přidávání textu, obrázků, anotací a dalších. Je to komplexní řešení pro práci s PDF soubory v Java aplikacích.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

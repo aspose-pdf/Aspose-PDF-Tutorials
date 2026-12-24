@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrakce textu z PDF souborů pomocí Aspose.PDF pro .NET: Kompletní průvodce
 
 ## Zavedení
@@ -187,11 +180,3 @@ A5: Aspose.PDF podporuje Unicode a dokáže přesně extrahovat text z dokument�
 - **Podpora**Zapojte se do komunity a požádejte o pomoc prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
 
 Doufáme, že vám tento průvodce pomůže efektivně spravovat extrakci textu z PDF ve vašich .NET projektech pomocí Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

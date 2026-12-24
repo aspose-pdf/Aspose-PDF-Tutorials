@@ -34,10 +34,6 @@ title: Jak zainicjować klienta OpenAI i podsumować PDF za pomocą AI
 url: /pl/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zainicjalizować klienta OpenAI i podsumować PDF przy użyciu AI
 
 Jeśli potrzebujesz **zainicjalizować klienta OpenAI** w projekcie .NET i **podsumować PDF przy użyciu AI**, ten przewodnik dostarcza kompletną, gotową do uruchomienia rozwiązanie. Nauczysz się, jak skonfigurować klienta, utworzyć copilot podsumowania, wyodrębnić zwięzłe podsumowanie z PDF oraz ostatecznie **przekształcić podsumowanie do PDF** — wszystko z przejrzystym kodem i wyjaśnieniami.
@@ -208,8 +204,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Extract & Convert PDF Regions to Images with Aspose.PDF](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

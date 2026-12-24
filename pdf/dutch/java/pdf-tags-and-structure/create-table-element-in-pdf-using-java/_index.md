@@ -7,15 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een tabelelement in PDF met behulp van Java
-
-
 
 Tabellen vormen een fundamenteel onderdeel van PDF-documenten en stellen u in staat gegevens op een gestructureerde en georganiseerde manier te presenteren. In deze uitgebreide handleiding leiden we u door het proces van het maken en aanpassen van tabellen in PDF-documenten met behulp van Java en de krachtige Aspose.PDF voor Java-bibliotheek. Aan het einde van deze tutorial hebt u een diepgaand begrip van hoe u tabellen kunt maken die voldoen aan uw specifieke behoeften.
 
@@ -126,11 +118,3 @@ Door deze stappen te volgen, kunt u tabellen maken die voldoen aan uw specifieke
 
 ### Waar kan ik geavanceerde opties voor tabelaanpassing vinden?
    Ontdek de [Aspose.PDF voor Java-documentatie](https://reference.aspose.com/pdf/java/) voor een uitgebreide lijst met functies en aanpassingsopties voor PDF-tabellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplacer le texte par une expression régulière dans un fichier PDF
 
 ## Introduction
@@ -147,11 +141,3 @@ Vous pouvez modifier l'expression régulière pour qu'elle soit insensible à la
 
 ### Puis-je remplacer des images dans un fichier PDF ?
 Oui, Aspose.PDF pour .NET prend également en charge le remplacement et la manipulation d’images dans les documents PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

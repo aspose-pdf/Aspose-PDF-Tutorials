@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างพอร์ตโฟลิโอ PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -168,12 +161,3 @@ doc.Save("YOUR_OUTPUT_DIRECTORY/CreatePDFPortfolio_out.pdf");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 คู่มือที่ครอบคลุมนี้ควรช่วยให้คุณมีทักษะที่จำเป็นในการสร้างและจัดการพอร์ตโฟลิโอ PDF อย่างมีประสิทธิภาพโดยใช้ Aspose.PDF สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

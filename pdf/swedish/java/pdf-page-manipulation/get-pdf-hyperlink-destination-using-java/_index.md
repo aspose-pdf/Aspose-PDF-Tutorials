@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta PDF-hyperlänkdestination med Java
-
 
 ## Introduktion
 
@@ -93,11 +86,3 @@ Du kan ändra eller ta bort hyperlänkar genom att öppna länkanteckningarna oc
 ### Var kan jag hitta mer dokumentation om Aspose.PDF för Java?
 
 Du hittar detaljerad dokumentation för Aspose.PDF för Java på [här](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creazione di PDF taggati accessibili in Java utilizzando Aspose.PDF
 
 ## Introduzione
@@ -188,11 +183,3 @@ prossimi passi includono la sperimentazione di funzionalità più avanzate di As
 ## Risorse
 - **Documentazione**: Esplora le guide dettagliate su [Documentazione PDF di Aspose](https://reference.aspose.com/pdf/java/)
 - **Scaricamento**: Accedi alle ultime versioni tramite [Rilasci di Aspose](https://releases.aspos)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

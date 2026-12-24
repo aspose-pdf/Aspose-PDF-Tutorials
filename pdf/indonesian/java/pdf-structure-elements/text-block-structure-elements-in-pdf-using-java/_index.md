@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elemen Struktur Blok Teks dalam PDF menggunakan Java
-
 
 ## Pengenalan Elemen Struktur Blok Teks dalam PDF menggunakan Java
 
@@ -94,11 +87,3 @@ Anda dapat memformat teks dalam blok teks menggunakan Aspose.PDF untuk Java deng
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dokumentasi untuk Aspose.PDF untuk Java?
 
 Anda dapat mengakses dokumentasi dan sumber daya yang komprehensif untuk Aspose.PDF untuk Java di [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

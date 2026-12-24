@@ -56,11 +56,6 @@ url: /vi/java/conversion-export/aspose-pdf-java-load-save-dicom-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi DICOM sang PDF bằng Aspose.PDF Java: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -262,11 +257,3 @@ imageStream.close();
 - [Tạo PDF chuyên nghiệp bằng Aspose.PDF cho Java: Hướng dẫn đầy đủ](/pdf/java/document-creation/create-professional-pdfs-aspose-pdf-java/)
 - [Chuyển đổi PDF sang JPEG trong Java bằng Aspose.PDF: Hướng dẫn đầy đủ](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-guide/)
 - [Aspose.PDF Java: Thêm dấu ảnh vào PDF – Hướng dẫn thao tác tài liệu](/pdf/java/document-manipulation/aspose-pdf-java-add-image-stamp-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

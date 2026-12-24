@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में क्षेत्र से फ़ील्ड प्राप्त करें
 
 ## परिचय
@@ -169,11 +163,3 @@ Aspose.PDF मुख्य रूप से .NET अनुप्रयोगो�
 
 ### मुझे दस्तावेज़ और सहायता कहां मिल सकती है?
 आप विस्तृत दस्तावेज पा सकते हैं [यहाँ](https://reference.aspose.com/pdf/net/) और समर्थन के लिए समुदाय में शामिल हों [यहाँ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

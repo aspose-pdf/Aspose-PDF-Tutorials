@@ -5,12 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Návody na shodu s PDF/A pro Aspose.PDF .NET
 
 Naučte se vytvářet dokumenty PDF v archivní kvalitě s našimi komplexními tutoriály Aspose.PDF pro shodu s PDF/A v .NET. Tyto podrobné průvodce ukazují, jak vytvářet dokumenty kompatibilní s PDF/A-1b, PDF/A-2b a PDF/A-3b, ověřit stávající PDF soubory podle standardů shody, převést standardní PDF soubory do archivního formátu a řešit běžné problémy s dodržováním předpisů. Každý tutoriál poskytuje funkční příklady kódu C# pro scénáře archivních dokumentů, které vám pomohou vytvářet aplikace, které produkují dokumenty pro dlouhodobé uchování splňující mezinárodní standardy.
@@ -34,13 +28,11 @@ Naučte se, jak převádět standardní PDF dokumenty do robustního formátu PD
 ### [Aspose.PDF: uložení jako PDF/X‑4 – krok‑za‑krokem průvodce](./aspose-pdf-save-as-pdfx4-step-by-step-guide/)
 Naučte se, jak pomocí Aspose.PDF v .NET uložit dokument jako PDF/X‑4 pomocí podrobného návodu krok za krokem.
 
-
 ### [Jak ověřit PDF/A-1a pomocí Aspose.PDF pro .NET: Komplexní průvodce](./validate-pdf-a-1a-aspose-pdf-dotnet/)
 Naučte se, jak ověřit shodu s PDF/A-1a pomocí Aspose.PDF pro .NET. Tato příručka nabízí podrobné pokyny, příklady kódu a tipy pro integraci.
 
 ### [Validace PDF/A pomocí Aspose.PDF pro .NET v C#](./master-pdfa-validation-aspose-pdf-net/)
 Naučte se, jak ověřovat PDF dokumenty podle standardů PDF/A pomocí Aspose.PDF .NET. Zajistěte shodu s předpisy a zvyšte spolehlivost dokumentů s naším podrobným návodem.
-
 
 ### [Jak vytvořit PDF/A v C# – krok za krokem průvodce Aspose](./how-to-create-pdf-a-in-c-step-by-step-aspose-guide/)
 Naučte se, jak pomocí Aspose.PDF pro .NET vytvořit PDF/A dokumenty v C# krok za krokem.
@@ -56,11 +48,3 @@ Naučte se, jak nastavit ICC profily v Aspose PDF pomocí kompletního průvod
 - [Stáhnout Aspose.PDF pro Net](https://releases.aspose.com/pdf/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF से सूची आइटम कैसे हटाएँ: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -172,12 +165,3 @@ A5: सुनिश्चित करें कि आपका लाइसे
 - **सहायता**: [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 इन संसाधनों की खोज करके और अपने दस्तावेज़ प्रबंधन क्षमताओं को बढ़ाकर .NET के लिए Aspose.PDF में महारत हासिल करने की अपनी यात्रा शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

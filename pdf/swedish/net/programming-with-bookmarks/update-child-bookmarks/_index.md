@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera underordnade bokmärken i PDF-filen
 
 ## Introduktion
@@ -133,11 +127,3 @@ Ja, Aspose tillhandahåller en tillfällig licens som du kan få [här](https://
 
 ### Var kan jag köpa Aspose.PDF för .NET?
 Du kan köpa Aspose.PDF för .NET från deras webbplats [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新增 Swf 檔案作為 PDF 註釋
 
 ## 介紹
@@ -126,11 +120,3 @@ SWF 檔案的大小會影響 PDF 文件的整體大小，但 Aspose.PDF 並沒�
 
 ### 我可以刪除或替換 PDF 中現有的 SWF 註釋嗎？
 是的，您可以透過訪問 `Annotations` 收集頁面並使用適當的方法。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

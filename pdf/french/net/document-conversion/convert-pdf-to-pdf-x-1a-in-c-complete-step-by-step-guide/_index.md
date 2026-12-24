@@ -48,10 +48,6 @@ title: Convertir un PDF en PDF/X‑1A en C# – Guide complet étape par étape
 url: /fr/net/document-conversion/convert-pdf-to-pdf-x-1a-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir un PDF en PDF/X‑1A en C# – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **convertir un PDF en PDF/X‑1A** sans savoir quel appel d’API ferait le travail ? Vous n’êtes pas seul. Dans de nombreux flux de travail prêts à l’impression, la norme PDF/X‑1A est une exigence non négociable, et passer d’un PDF ordinaire à ce format peut ressembler à chercher une aiguille dans une botte de foin—surtout si vous cherchez encore comment **charger un document PDF en C#**.
@@ -286,8 +282,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Convert PDF Page Size to A4 Using Aspose.PDF .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 - [How to Convert PDF to XPS Using Aspose.PDF for .NET&#58; A Developer's Guide](/pdf/english/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
 - [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step-by-Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

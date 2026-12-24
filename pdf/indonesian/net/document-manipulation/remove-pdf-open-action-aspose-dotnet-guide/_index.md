@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menghapus Tindakan Pembukaan PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -168,12 +161,3 @@ iTextSharp atau PDFsharp dapat dipertimbangkan, tetapi keduanya mungkin kekurang
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan ini, Anda dapat memanipulasi PDF dengan yakin untuk memenuhi kebutuhan spesifik Anda menggunakan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

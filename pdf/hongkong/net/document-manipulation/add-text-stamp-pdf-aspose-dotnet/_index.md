@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 為 PDF 新增文字印章
 
 ## 介紹
@@ -175,12 +168,3 @@ pdfDocument.Save(outputDir);
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 透過本指南，您現在可以使用 Aspose.PDF for .NET 透過文字標記來增強您的 PDF 文件。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

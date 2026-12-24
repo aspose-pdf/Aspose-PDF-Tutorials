@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 將圖像新增至現有 PDF 文件
-
 
 ## Java 中為現有 PDF 檔案新增影像的簡介
 
@@ -130,11 +123,3 @@ pdfDocument.save("output.pdf");
 ### 我可以旋轉添加的圖像嗎？
 
 是的，您可以使用 `setRotate` 方法根據需要旋轉圖像。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

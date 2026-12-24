@@ -22,10 +22,6 @@ title: C# में टैग्ड PDF बनाएं – हेडिंग �
 url: /hi/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessible-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में टैग्ड PDF बनाएं – हेडिंग और एक्सेसिबल टेक्स्ट जोड़ें
 
 क्या आपको कभी **create tagged PDF** फ़ाइलें बनानी पड़ी हैं लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? इस ट्यूटोरियल में हम PDF में हेडिंग जोड़ने, एक्सेसिबल टेक्स्ट सेट करने, और यहां तक कि PDF में नया पेज जोड़ने के सटीक चरणों को दिखाएंगे—सभी Aspose.Pdf for .NET का उपयोग करके।  
@@ -186,8 +182,3 @@ using (MemoryStream ms = new MemoryStream())
 ### TL;DR
 
 अब आप जानते हैं कि Aspose.Pdf का उपयोग करके **create tagged pdf** कैसे बनाएं, **add heading to pdf**, **set accessible text**, और आवश्यकता पड़ने पर **add page to pdf** कैसे जोड़ें। ऊपर दिया गया पूर्ण, चलाने योग्य उदाहरण किसी भी .NET प्रोजेक्ट में डालने के लिए तैयार है। विभिन्न हेडिंग लेवल, फ़ॉन्ट्स, और अतिरिक्त टैग्स के साथ प्रयोग करें—आपका अगला एक्सेसिबल PDF कुछ ही लाइनों दूर है। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

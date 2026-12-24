@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML tagy uvnitř tabulky v PDF souboru
 
 ## Zavedení
@@ -159,11 +153,3 @@ Pokud obsah přeteče buňku, tabulka se automaticky upraví, ale můžete si p�
 
 ### Mohu do dokumentu PDF přidat více než jednu tabulku?  
 Ano, do dokumentu PDF můžete přidat více tabulek pouhým opakováním kroků pro přidání tabulek, každou na nové stránce nebo v nové části PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

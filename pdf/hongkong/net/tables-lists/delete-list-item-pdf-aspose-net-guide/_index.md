@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 從 PDF 中刪除清單項目：逐步指南
 
 ## 介紹
@@ -172,12 +165,3 @@ A5：確保您的許可證路徑正確，並且您已在程式碼中正確初始
 - **支援**： [Aspose PDF 論壇](https://forum.aspose.com/c/pdf/10)
 
 透過探索這些資源並增強您的文件處理能力，踏上掌握 Aspose.PDF for .NET 的旅程！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Isi Teks Goresan Dalam File PDF
 
 ## Perkenalan
@@ -198,11 +192,3 @@ Anda dapat mengakses dokumentasi lengkap [Di Sini](https://reference.aspose.com/
 
 ### Apakah ada dukungan yang tersedia jika saya mengalami masalah?
 Tentu saja! Anda bisa mendapatkan dukungan di forum Aspose [Di Sini](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

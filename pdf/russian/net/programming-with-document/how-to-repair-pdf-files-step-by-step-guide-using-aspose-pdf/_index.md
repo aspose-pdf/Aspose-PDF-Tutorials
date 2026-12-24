@@ -23,10 +23,6 @@ title: Как восстановить PDF‑файлы – пошаговое �
 url: /ru/net/programming-with-document/how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить PDF‑файлы – Полный учебник Aspose.Pdf
 
 Как исправить pdf‑файлы, которые отказываются открываться, — распространённая головная боль для многих разработчиков. Если вы когда‑нибудь пытались открыть документ и получали предупреждение «файл повреждён», вы знаете, как это раздражает. В этом учебнике мы пошагово разберём практический, без лишних усложнений способ исправления сломанных PDF‑файлов с помощью библиотеки **Aspose.Pdf**, а также коснёмся конвертации повреждённого PDF в пригодный формат.
@@ -223,8 +219,3 @@ class PdfRepairDemo
 Возьмите эти знания, поэкспериментируйте с большими партиями и интегрируйте процесс в ваш существующий конвейер обработки документов. Далее вы можете изучить **repair corrupted pdf** для отсканированных изображений или комбинировать это с OCR для извлечения поискового текста. Возможности безграничны — приятного кодинга!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как вставить страницы в PDF с помощью Aspose.PDF для .NET: пошаговое руководство
 
 ## Введение
@@ -159,11 +152,3 @@ count = pdfEditor.Insert(sourcePdf, 1, pagesToInsertPdf, pagesToInsert, outputPd
 - **Бесплатная пробная версия**: Протестируйте функции бесплатно, используя [ссылка на бесплатную пробную версию](https://releases.aspose.com/pdf/net/).
 - **Временная лицензия**: Получите доступ к расширенным пробным версиям с временной лицензией от [здесь](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к обсуждениям или задавайте вопросы в [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

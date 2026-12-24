@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Replace the First Occurrence of Text in a PDF Using Aspose.PDF for .NET
 
 ## Introduction
@@ -177,12 +170,3 @@ A: Review search criteria, ensure you're using the correct version of Aspose.PDF
 - **Support Forum**: [Ask Questions Here](https://forum.aspose.com/c/pdf/10)
 
 Embark on your PDF manipulation journey with Aspose.PDF for .NET and streamline document processing in your applications!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

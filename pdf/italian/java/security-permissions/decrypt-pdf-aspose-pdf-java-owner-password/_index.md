@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Decrittografare file PDF utilizzando la password del proprietario con Aspose.PDF per Java: una guida completa
 
 ## Introduzione
@@ -180,11 +175,3 @@ Esplora le funzionalità aggiuntive della libreria Aspose.PDF o valuta l'integra
 - [Prova gratuita](https://releases.aspose.com/pdf/java/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

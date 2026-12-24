@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सभी फ़ॉन्ट्स को PDF फ़ाइल में प्राप्त करें
 
 ## परिचय
@@ -118,11 +112,3 @@ foreach (Aspose.Pdf.Text.Font font in fonts)
 
 ### मैं Aspose.PDF के लिए समर्थन कैसे प्राप्त करूं?
 आप यहां जाकर सहायता प्राप्त कर सकते हैं [Aspose फ़ोरम](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

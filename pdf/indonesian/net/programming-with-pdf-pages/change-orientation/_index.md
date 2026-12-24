@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Orientasi
 
 ## Perkenalan
@@ -143,11 +137,3 @@ Ya, Anda bisa memulai dengan [uji coba gratis](https://releases.aspose.com/) ata
 
 ### Bisakah saya membatalkan perubahan yang sudah disimpan?  
 Setelah Anda menyimpan dokumen, perubahannya bersifat permanen. Pastikan untuk mengerjakan salinan atau menyimpan cadangan berkas asli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

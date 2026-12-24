@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak převést PDF do binarizovaného TIFF pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -206,12 +199,3 @@ Díky tomuto tutoriálu jste se naučili, jak převést PDF do binárního obraz
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Zkuste implementovat toto řešení ve svých projektech pro zefektivnění zpracování a analýzy dokumentů. Pokud narazíte na jakékoli problémy, neváhejte se obrátit na fóra podpory Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

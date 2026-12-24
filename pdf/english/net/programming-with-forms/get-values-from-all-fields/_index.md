@@ -7,12 +7,6 @@ weight: 150
 url: /net/programming-with-forms/get-values-from-all-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Values From All Fields In PDF Document
 
 ## Introduction
@@ -108,11 +102,3 @@ You can buy a license for Aspose.PDF by visiting the purchase page [here](https:
 
 ### What if I need support?
 If you have any questions or need assistance, you can visit the Aspose support forum [here](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

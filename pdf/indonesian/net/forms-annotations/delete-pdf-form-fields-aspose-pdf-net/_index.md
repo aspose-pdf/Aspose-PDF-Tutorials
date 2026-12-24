@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menghapus Kolom Formulir PDF Menggunakan Aspose.PDF di .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -195,11 +188,3 @@ Untuk informasi lebih lanjut, lihat sumber daya berikut:
 - **Mendukung**: [Forum Komunitas Aspose](https://forum.aspose.com/c/pdf/10)
 
 Jangan ragu untuk menjelajahi dan memanfaatkan Aspose.PDF untuk .NET untuk meningkatkan kemampuan manajemen PDF Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

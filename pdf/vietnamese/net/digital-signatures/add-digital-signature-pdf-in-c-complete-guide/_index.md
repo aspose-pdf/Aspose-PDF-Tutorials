@@ -22,10 +22,6 @@ title: Thêm Chữ ký số vào PDF trong C# – Hướng dẫn toàn diện
 url: /vi/net/digital-signatures/add-digital-signature-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Chữ Ký Số vào PDF trong C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **thêm chữ ký số PDF** vào dự án .NET nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất – nhiều nhà phát triển gặp cùng một rào cản khi lần đầu tiên cố gắng ký một PDF bằng chứng chỉ. Tin tốt? Khi đã có các thành phần cần thiết, việc này khá đơn giản và bạn sẽ có thể **ký PDF bằng chứng chỉ** chỉ trong vài dòng code.
@@ -202,8 +198,3 @@ Bạn vừa học cách **thêm chữ ký số PDF** trong C# bằng chứng ch�
 Sẵn sàng cho bước tiếp theo? Hãy thử ký PDF trong một Web API để người dùng có thể tải lên tài liệu và nhận bản ký ngay lập tức, hoặc khám phá dịch vụ timestamp để nhúng nguồn thời gian đáng tin cậy vào chữ ký. Cả hai chủ đề đều mở rộng các khái niệm **sign PDF with certificate** và **create PKCS7 detached signature** đã đề cập ở đây.
 
 Có câu hỏi hay gặp khó khăn? Để lại bình luận, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

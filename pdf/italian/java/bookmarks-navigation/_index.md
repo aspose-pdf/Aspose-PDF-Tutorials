@@ -51,11 +51,6 @@ url: /it/java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere segnalibri PDF in Java con Aspose.PDF
 
 Aggiungere segnalibri PDF programmaticamente ti consente di trasformare un documento statico in una risorsa interattiva e facile da navigare. In questa guida imparerai **come aggiungere segnalibri PDF** usando Aspose.PDF per Java, creare un indice (TOC), modificare le preferenze del visualizzatore e salvare il file aggiornato—tutto senza modifiche manuali o strumenti di terze parti.
@@ -181,11 +176,3 @@ A: Una singola licenza copre tutte le applicazioni sulla stessa macchina, ma ver
 - [Come aggiornare i segnalibri PDF usando l'API Aspose.PDF per Java: guida passo‑passo](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Crea un indice (TOC) nei PDF usando Aspose.PDF per Java: guida per sviluppatori](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Recupera i segnalibri PDF Java con Aspose.PDF – Guida completa](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

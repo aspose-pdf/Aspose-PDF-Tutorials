@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET ile PDF Meta Verileri Nasıl Çıkarılır
 
 ## giriiş
@@ -155,12 +148,3 @@ Bu bilgiyi eyleme geçirmeye hazır mısınız? Bu teknikleri bugün projelerini
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kaynaklarla, Aspose.PDF for .NET kullanarak PDF düzenleme konusunda ustalaşmak için gereken donanıma sahip olacaksınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

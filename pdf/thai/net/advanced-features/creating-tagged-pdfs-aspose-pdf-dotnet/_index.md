@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างเอกสาร PDF ที่มีแท็กด้วย Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -175,12 +168,3 @@ StructureElement rootElement = taggedContent.RootElement;
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถสร้าง PDF ที่เข้าถึงได้และมีโครงสร้างโดยใช้ Aspose.PDF สำหรับ .NET ได้อย่างพร้อมสรรพ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

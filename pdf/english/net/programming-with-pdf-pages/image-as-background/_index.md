@@ -7,12 +7,6 @@ weight: 110
 url: /net/programming-with-pdf-pages/image-as-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Image As Page Background In PDF File
 
 ## Introduction
@@ -126,11 +120,3 @@ Simply remove the BackgroundArtifact from the page’s Artifacts collection if y
 
 ### Can I add text or other content over the background?
 Yes, the background image stays in the back, allowing you to add text, tables, or other elements over it, just like layers in Photoshop.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oldalak törlése PDF-ből az Aspose.PDF .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -145,11 +138,3 @@ Készen állsz a következő lépésre? Merülj el mélyebben, és fedezd fel a�
 - **Ingyenes próbaverzió**: Kezdje egy próbaverzióval tesztelési célokra a következő címen: [ezt a linket](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**: Ingyenes hosszabbított hozzáférés igénylése [itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Csatlakozz a beszélgetéshez a weboldalunkon [Aspose Fórum](https://forum.aspose.com/c/pdf/10) segítséget kérni és tudást megosztani.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

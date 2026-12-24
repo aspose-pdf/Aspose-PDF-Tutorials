@@ -34,10 +34,6 @@ title: Jak převést PDF na souhrn pomocí Aspose.Pdf.AI v C#
 url: /cs/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést PDF na souhrn pomocí Aspose.Pdf.AI v C#
 
 Pokud potřebujete rychle **převést PDF na souhrn**, tento návod vám ukáže kompletní, spustitelné řešení. Uvidíte, jak **shrnit velké PDF** dokumenty, **uložit souhrn jako PDF**, a **vytvořit summary copilot** pomocí Aspose.Pdf.AI SDK pro .NET.
@@ -192,8 +188,3 @@ Následující návody pokrývají úzce související témata, která staví na
 - [Jak převést soubory MHT na PDF pomocí Aspose.PDF pro .NET – krok za krokem](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
 - [Jak převést soubory CGM na PDF pomocí Aspose.PDF pro .NET](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
 - [Jak převést soubory CGM na PDF pomocí Aspose.PDF pro .NET: Průvodce pro vývojáře](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

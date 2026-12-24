@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimieren Sie die Tabulatorreihenfolge von PDF-Formularen mit Aspose.PDF .NET
 
 ## Einführung
@@ -196,11 +189,3 @@ Sind Sie bereit, Ihre PDF-Verwaltungsfähigkeiten auf die nächste Stufe zu hebe
 
 4. **Ist die Nutzung von Aspose.PDF kostenlos?**
    Obwohl eine kostenlose Testversion verfügbar ist, ist für die volle Funktionalität der Kauf einer Lizenz oder der Erhalt einer temporären Lizenz von [Asposes Website](https://purchase.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

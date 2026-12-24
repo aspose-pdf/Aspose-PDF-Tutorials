@@ -80,10 +80,6 @@ title: Bildüberlagerungs‑PDF‑Tutorial – Maske hinzufügen & automatische 
 url: /de/net/images-graphics/image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildüberlagerungs‑PDF‑Tutorial – Maske hinzufügen & automatische Tablettauswahl aktivieren
 
 Habt ihr euch jemals gefragt, wie man ein **image overlay pdf** erstellt, ohne Stunden damit zu verbringen, an Low‑Level‑PDF‑Streams zu basteln? Ihr seid nicht allein. Egal, ob ihr druckfertige Dateien für eine kommerzielle Druckerei vorbereitet oder einfach ein Wasserzeichen hinter einem Logo verbergen möchtet, eine saubere Methode, ein Bild zu überlagern, ist eine unverzichtbare Fähigkeit.  
@@ -278,8 +274,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man einen Bildstempel zu einem PDF mit Aspose.PDF für .NET hinzufügt: Ein umfassender Leitfaden](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Wie man einen Bildkopf zu PDFs mit Aspose.PDF für .NET hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [Wie man Bildfußzeilen zu PDFs mit Aspose.PDF .NET in C# hinzufügt](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

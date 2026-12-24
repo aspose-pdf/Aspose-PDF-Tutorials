@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách Thêm Hình Ảnh Vào PDF Sử Dụng Aspose.PDF Cho .NET: Hướng Dẫn Từng Bước
 
 ## Giới thiệu
@@ -225,13 +218,3 @@ Kiểm tra giá trị tọa độ và đảm bảo chúng khớp với kích th�
 - **Mua giấy phép**: [Mua Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Dùng thử miễn phí Aspose PDF](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: [Aspose Mua Giấy Phép Tạm Thời](https://purchase.aspose.com/temporary-license)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

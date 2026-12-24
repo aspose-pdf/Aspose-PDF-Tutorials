@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF fájlok egyesítése az Aspose.PDF for .NET használatával: Adatfolyam-összefűzés és logikai szerkezet megőrzése
 
 ## Bevezetés
@@ -190,11 +183,3 @@ Ebben az oktatóanyagban megtanultad, hogyan egyesíthetsz PDF fájlokat bemenet
 
 3. **Mit tegyek, ha hibákat tapasztalok az összefűzés során?**
    - Győződjön meg arról, hogy a bemeneti fájlok nem sérültek, és hogy minden fájlútvonal helyesen van megadva.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

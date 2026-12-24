@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मल्टीलेयर पीडीएफ फाइल बनाने का पहला तरीका
 
 ## परिचय
@@ -160,11 +154,3 @@ pdf.Save(dataDir + "CreateMultiLayerPdf_out.pdf");
 
 ### क्या पीडीएफ को सहेजने से पहले उसका पूर्वावलोकन करने का कोई तरीका है?  
 Aspose.PDF स्वयं पूर्वावलोकन सुविधा प्रदान नहीं करता है, लेकिन आप आउटपुट की जांच करने के लिए किसी भी PDF व्यूअर में सहेजी गई फ़ाइल को खोल सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

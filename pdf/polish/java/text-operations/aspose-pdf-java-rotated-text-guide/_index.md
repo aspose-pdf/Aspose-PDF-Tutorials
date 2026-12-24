@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java Guide: Opanuj obracany tekst w plikach PDF, aby ulepszyć projektowanie dokumentów
 
 **Ulepsz projekt swojego dokumentu, tworząc i stylizując obrócone fragmenty tekstu w plikach PDF za pomocą Aspose.PDF dla Java. Ten kompletny przewodnik przeprowadzi Cię przez proces, od konfiguracji do wdrożenia.**
@@ -160,11 +155,3 @@ A5: Upewnij się, że ścieżki plików są poprawne i zasoby, takie jak strumie
 - **Bezpłatna wersja próbna:** [Aspose.PDF Bezpłatne wersje próbne](https://releases.aspose.com/pdf/java/)
 - **Licencja tymczasowa:** [Uzyskaj licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

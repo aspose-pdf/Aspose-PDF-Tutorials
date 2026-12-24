@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء كتيب PDF باستخدام Aspose.PDF .NET باستخدام Streams: دليل خطوة بخطوة
 
 ## مقدمة
@@ -170,11 +163,3 @@ pdfEditor.MakeBooklet(inputStream, outputStream);
 - **يدعم**: [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك لإتقان Aspose.PDF لـ .NET وقم بتعزيز حلول إدارة المستندات الخاصة بك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

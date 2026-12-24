@@ -37,10 +37,6 @@ title: Hoe PDF-transparantie te wijzigen in C# met Aspose.Pdf
 url: /nl/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF-transparantie te wijzigen in C# met Aspose.Pdf
 
 Als je **PDF-transparantie wilt wijzigen** in een .NET‑project, laat deze gids je precies zien hoe je dat doet met Aspose.Pdf. Je ziet een volledig, uitvoerbaar voorbeeld dat de PDF‑opaciteit aanpast, een blend‑mode instelt en de graphics‑state‑dictionary van de pagina bijwerkt.
@@ -157,15 +153,8 @@ Deze variaties tonen de flexibiliteit van **PDF‑bronnen wijzigen** met Aspose.
 
 Hieronder staat het volledige programma dat je kunt kopiëren‑en‑plakken in een nieuw Console‑App‑project. Het bevat alle benodigde `using`‑directieven, foutafhandeling en commentaar.
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [PDF‑opaciteit wijzigen met Aspose.PDF – Complete C#‑gids](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

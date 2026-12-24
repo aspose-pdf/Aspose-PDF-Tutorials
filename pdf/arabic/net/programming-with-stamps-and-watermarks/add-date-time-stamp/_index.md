@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة طابع التاريخ والوقت في ملف PDF
 
 ## مقدمة
@@ -192,11 +186,3 @@ Console.WriteLine("\nDate time stamp added successfully.\nFile saved at " + data
 
 ### أين يمكنني العثور على المزيد من الأمثلة لاستخدام Aspose.PDF؟
 يمكنك استكشاف المزيد من الأمثلة والبرامج التعليمية في [وثائق Aspose.PDF](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

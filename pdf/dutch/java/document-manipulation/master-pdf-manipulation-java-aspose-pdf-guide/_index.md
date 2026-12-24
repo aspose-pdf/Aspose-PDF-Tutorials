@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-manipulatie in Java onder de knie krijgen met Aspose.PDF: een uitgebreide handleiding
 
 ## Invoering
@@ -197,11 +192,3 @@ Zin om deze vaardigheden in de praktijk te brengen? Probeer de oplossing eens in
 - **Aankoopopties:** Meer informatie over licenties en aankopen [hier](https://purchase.aspose.com/buy).
 - **Gratis proefperiode:** Begin met een gratis proefperiode bij [Aspose gratis downloads](https://releases.aspose.com/pdf/java/).
 - **Tijdelijke licentie:** Krijg volledige toegang met een tijdelijke licentie via [deze link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

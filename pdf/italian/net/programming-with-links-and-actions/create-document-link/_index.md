@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea collegamento al documento
 
 ## Introduzione
@@ -160,11 +154,3 @@ Puoi contattarci su [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10
 
 ### Come posso ottenere una licenza temporanea?
 È possibile acquisire una licenza temporanea tramite [pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像の抽出
 
 ## 導入
@@ -142,11 +136,3 @@ Aspose.PDF for .NET を使えば、手順さえ分かればPDFから画像を抽
 
 ### Aspose.PDF に関するその他のリソースはどこで入手できますか?  
 確認するには [Aspose.PDF ドキュメント](https://reference.aspose.com/pdf/net/) さらに詳しいリソースと例については、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

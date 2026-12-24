@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat přepínače do PDF pomocí Aspose.PDF pro .NET (Průvodce C#)
 
 ## Zavedení
@@ -187,11 +180,3 @@ Jste připraveni udělat další krok? Zkuste to implementovat v reálném proje
 - **Podpora**: [Fórum Aspose - Sekce PDF](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu jste na dobré cestě k zvládnutí implementace přepínačů v PDF s Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

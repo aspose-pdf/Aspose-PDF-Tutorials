@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF文書内のフォームをフラット化
 
 ## 導入
@@ -122,11 +116,3 @@ Aspose.PDF for .NETに関する包括的なドキュメントが見つかりま�
 
 ### 問題が発生した場合はどうすればよいですか?
 何か問題が発生した場合は、お気軽にサポートにお問い合わせください。 [Asposeフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

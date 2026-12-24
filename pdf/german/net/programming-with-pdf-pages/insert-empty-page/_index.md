@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leere Seite in PDF-Datei einfügen
 
 ## Einführung
@@ -127,7 +121,6 @@ Sobald das Skript ausgeführt wird, sollten Sie diese Meldung in der Konsole seh
 
 Und das war’s! Sie haben Ihrem PDF-Dokument mit Aspose.PDF für .NET erfolgreich eine leere Seite hinzugefügt. Ob Sie Dokumente automatisieren, Trennzeichen hinzufügen oder PDFs einfach im Handumdrehen ändern möchten – Aspose.PDF bietet Ihnen eine einfache und effiziente Möglichkeit dazu.
 
-
 ## Häufig gestellte Fragen
 
 ### Kann ich mehrere Seiten gleichzeitig einfügen?
@@ -144,11 +137,3 @@ Ja, Aspose.PDF unterstützt sowohl .NET Framework als auch .NET Core.
 
 ### Wie teste ich den Code ohne Einschränkungen?
 Sie können eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) für eine voll funktionsfähige Version von Aspose.PDF zu Testzwecken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

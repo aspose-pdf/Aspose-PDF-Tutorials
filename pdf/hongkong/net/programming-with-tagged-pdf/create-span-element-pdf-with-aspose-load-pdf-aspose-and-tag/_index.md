@@ -50,10 +50,6 @@ title: 使用 Aspose 建立 Span 元素 PDF – 載入 PDF 並標記內容
 url: /zh-hant/net/programming-with-tagged-pdf/create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 建立 Span 元素 PDF – 載入 PDF aspose 並標記內容
 
 有沒有想過在使用 Aspose.Pdf 時，如何以程式方式 **create span element pdf**？你並非唯一遇到此問題的人。許多開發者在需要為現有文件的某些部分加上標記以提升可存取性或進行自訂處理時，常會卡住，而一般的「搜尋文件」之路往往相當費時。
@@ -243,8 +239,3 @@ namespace AsposeSpanDemo
 - [如何使用 Aspose.PDF for .NET 建立標記 PDF：提升可存取性](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
 - [使用 Aspose.PDF for .NET 建立與管理標記 PDF：提升可存取性與 SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [使用 Aspose.PDF for .NET 建立與驗證可存取性標記 PDF](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

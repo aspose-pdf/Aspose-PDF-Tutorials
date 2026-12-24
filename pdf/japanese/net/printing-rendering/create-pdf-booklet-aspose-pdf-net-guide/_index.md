@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF ブックレットを作成する方法: ステップバイステップガイド
 
 ## 導入
@@ -174,12 +167,3 @@ A: Aspose.PDF は堅牢ですが、非常に大きなドキュメントの場合
 - **サポート：** [Aspose フォーラム](https://forum.aspose.com/c/pdf/10)
 
 さあ、これらのテクニックを.NETプロジェクトに実装してみましょう。コーディングを楽しんでください！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

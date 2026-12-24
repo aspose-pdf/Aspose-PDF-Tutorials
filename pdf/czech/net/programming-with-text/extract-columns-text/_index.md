@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat text sloupců v souboru PDF
 
 ## Zavedení
@@ -139,11 +133,3 @@ Ano, ale budete muset použít technologii OCR (optické rozpoznávání znaků)
 
 ### Jak zpracuji velké PDF soubory s tisíci stránkami?  
 U velkých PDF souborů zpracovávejte dokument po částech extrahováním textu z několika stránek najednou, abyste se vyhnuli vysokému využití paměti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

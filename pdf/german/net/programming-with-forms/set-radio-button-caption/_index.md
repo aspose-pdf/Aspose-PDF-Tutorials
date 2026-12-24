@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beschriftung des Optionsfelds festlegen
 
 ## Einführung
@@ -156,11 +150,3 @@ Aspose.PDF unterstützt verschiedene Versionen von .NET. Stellen Sie sicher, das
 
 ### Kann ich andere Formularfelder auf ähnliche Weise bearbeiten?
 Ja, ähnliche Techniken können auf andere Arten von Formularfeldern in PDF-Dokumenten angewendet werden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

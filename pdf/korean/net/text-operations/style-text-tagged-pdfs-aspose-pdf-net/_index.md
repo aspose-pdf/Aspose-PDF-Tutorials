@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF의 텍스트 스타일 지정
 
 ## 소개
@@ -163,11 +156,3 @@ Aspose.PDF의 기능을 더 자세히 알아보려면 양식 작성, 암호화, 
 - **구입**: 라이센스를 구매하세요 [Aspose 구매 포털](https://purchase.aspose.com/buy)
 - **무료 체험**: 무료 체험판을 통해 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/pdf/net/)
 - **임시 면허**: 임시면허를 취득하다 [임시 라이센스를 Aspose합니다](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

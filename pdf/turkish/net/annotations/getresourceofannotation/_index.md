@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Açıklama Kaynağını Alın
 
 ## giriiş
@@ -195,11 +189,3 @@ Destek için PDF'ye ayrılmış Aspose forumunu ziyaret edin [Burada](https://fo
 
 ### Aspose.PDF'yi doğrudan satın alabilir miyim?
 Kesinlikle! Ürünü şu adresten satın alabilirsiniz: [satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

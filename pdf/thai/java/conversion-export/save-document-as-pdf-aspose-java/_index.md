@@ -73,11 +73,6 @@ url: /th/java/conversion-export/save-document-as-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บันทึกเอกสาร PDF Java ด้วย Aspose.PDF for Java
 
 ## บทนำ
@@ -228,17 +223,8 @@ document.save(outputDir + "/HelloWorld_out.pdf");
 **ทดสอบด้วย:** Aspose.PDF 25.3 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้าง PDF มืออาชีพด้วย Aspose.PDF for Java: คู่มือฉบับสมบูรณ์](/pdf/java/document-creation/create-professional-pdfs-aspose-pdf-java/)
 - [แปลง PDF เป็น JPEG ใน Java ด้วย Aspose.PDF: คู่มือฉบับสมบูรณ์](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-guide/)
 - [วิธีเพิ่มเลขหน้าใน PDF ด้วย Aspose.PDF for Java: คู่มือฉบับสมบูรณ์](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

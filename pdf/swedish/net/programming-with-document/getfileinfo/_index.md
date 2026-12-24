@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta filinformation i PDF-filen
 
 ## Introduktion
@@ -120,11 +114,3 @@ Ja, du kan få en gratis provperiod från [Aspose webbplats](https://releases.as
 
 ### Var kan jag hitta stöd för Aspose.PDF?
 Du kan hitta stöd och ställa frågor på [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

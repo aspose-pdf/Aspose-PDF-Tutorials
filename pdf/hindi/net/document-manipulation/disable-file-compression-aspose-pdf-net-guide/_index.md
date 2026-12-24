@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF में फ़ाइल संपीड़न को अक्षम कैसे करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -183,11 +176,3 @@ Aspose.PDF प्रदर्शन के लिए अनुकूलित �
 - **मुफ्त परीक्षण**: [Aspose PDF निःशुल्क परीक्षण](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस अनुरोध**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose PDF समर्थन समुदाय](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

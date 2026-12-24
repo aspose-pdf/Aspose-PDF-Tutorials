@@ -39,11 +39,6 @@ url: /cs/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # pdf na xml aspose: Převod PDF do XML pomocí Aspose PDF Java
 
 ## Úvod
@@ -208,11 +203,3 @@ A: Podívejte se na [oficiální dokumentaci](https://reference.aspose.com/pdf/j
 - [Export PDF záložek do XML pomocí Aspose.PDF for Java: Komplexní průvodce](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [Extrahování textových segmentů z PDF pomocí Aspose.PDF for Java: Krok za krokem](/pdf/java/text-operations/aspose-pdf-java-extract-text-segments-guide/)
 - [Implementace měřeného licencování v Aspose.PDF for Java: Krok za krokem](/pdf/java/getting-started/implement-metered-license-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

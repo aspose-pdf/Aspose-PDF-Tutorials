@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment extraire les champs d'un formulaire PDF d'une région spécifique à l'aide d'Aspose.PDF .NET
 
 ## Introduction
@@ -166,12 +159,3 @@ A5 : Parmi les alternatives, on trouve iTextSharp et PDFium. Cependant, Aspose.
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Lancez-vous dans votre voyage avec Aspose.PDF et rationalisez vos tâches de traitement PDF dès aujourd'hui !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

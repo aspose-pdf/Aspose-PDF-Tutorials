@@ -7,12 +7,6 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buscar y obtener todo el texto
 
 ## Introducción
@@ -145,11 +139,3 @@ Aspose.PDF no es compatible con OCR. Para archivos PDF escaneados, necesitará u
 
 ### ¿Cómo manejo los archivos PDF cifrados?  
 Si su PDF está protegido con contraseña, puede desbloquearlo usando Aspose.PDF proporcionando la contraseña al cargar el documento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

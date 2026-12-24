@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přistupovat k vlastnostem PDF a upravovat je pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -260,11 +255,3 @@ Pochopení a manipulace s vlastnostmi PDF může být nesmírně užitečná v r
 Tato příručka vás provedl procesem přístupu k vlastnostem PDF a jejich úpravy pomocí nástroje Aspose.PDF pro Javu. Využitím těchto funkcí můžete vylepšit interakci vašich aplikací se soubory PDF a poskytnout tak uživatelům přizpůsobenější zážitek.
 
 Pro další zkoumání zvažte ponoření se do rozsáhlé dokumentace k Aspose.PDF a prozkoumání dalších funkcí, které by mohly být přínosem pro vaše projekty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

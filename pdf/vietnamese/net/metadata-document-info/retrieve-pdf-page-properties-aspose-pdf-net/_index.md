@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách lấy lại thuộc tính trang PDF bằng Aspose.PDF cho .NET (Hướng dẫn từng bước)
 
 ## Giới thiệu
@@ -207,12 +200,3 @@ Sẵn sàng thực hiện những gì bạn đã học? Hãy tìm hiểu sâu h�
 - **Diễn đàn hỗ trợ**: [Đặt câu hỏi trên diễn đàn](https://forum.aspose.com/c/pdf/10)
 
 Với những công cụ và kiến thức này, bạn sẽ được trang bị đầy đủ để quản lý các thuộc tính trang PDF hiệu quả bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

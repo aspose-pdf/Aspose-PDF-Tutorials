@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres oldal beszúrása PDF fájlba
 
 ## Bevezetés
@@ -127,7 +121,6 @@ Miután a szkript lefutott, ezt az üzenetet kell látnia a konzolon.
 
 És ennyi! Sikeresen hozzáadott egy üres oldalt a PDF dokumentumához az Aspose.PDF for .NET segítségével. Akár dokumentumokat automatizál, elválasztókat ad hozzá, vagy egyszerűen csak menet közben módosítja a PDF-eket, az Aspose.PDF egyszerű és hatékony módot kínál erre.
 
-
 ## GYIK
 
 ### Több oldalt is beilleszthetek egyszerre?
@@ -144,11 +137,3 @@ Igen, az Aspose.PDF támogatja mind a .NET Framework, mind a .NET Core rendszert
 
 ### Hogyan tesztelhetem a kódot korlátozások nélkül?
 Kérhet egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) az Aspose.PDF teljes funkcionalitású verziójához tesztelési célokra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

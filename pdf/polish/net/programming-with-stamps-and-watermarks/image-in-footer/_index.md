@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obraz w stopce
 
 ## Wstęp
@@ -140,11 +134,3 @@ Możesz szukać pomocy na [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf
 
 ### Czy mogę zautomatyzować ten proces dla wielu plików PDF?
 Tak! Możesz przejść przez wiele plików i zastosować ten sam proces do każdego z nich.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

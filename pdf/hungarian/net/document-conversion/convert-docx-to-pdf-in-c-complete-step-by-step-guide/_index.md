@@ -24,10 +24,6 @@ title: DOCX konvertálása PDF-re C#‑ban – Teljes lépésről‑lépésre ú
 url: /hu/net/document-conversion/convert-docx-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX konvertálása PDF-re C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **convert docx to pdf** C# alkalmazásban, de nem tudtad, hol kezdj? Nem vagy egyedül – a legtöbb fejlesztő ezzel a problémával szembesül jelentések vagy számlák automatizálásakor. A jó hír, hogy néhány kódsorral betölthetsz egy Word dokumentumot, beállíthatod a PDF/X‑4 kimenetet, és **save document as pdf** anélkül, hogy izzadnál.
@@ -222,8 +218,3 @@ Futtasd a programot (`dotnet run` egy konzolalkalmazás esetén), és lesz egy *
 Következő lépések? Próbáld megcserélni a `PdfFormat.PDF_X_4`‑et `PdfFormat.PDF_A_2b`‑re, ha archiválási szintű PDF‑re van szükséged, vagy fedezd fel a vízjelek, jelszóvédelem vagy egyedi metaadatok hozzáadását. Mindezek a finomhangolások ugyanazon az alapmintán épülnek, amelyet most bemutattunk.
 
 Nyugodtan kísérletezz, hagyj megjegyzést, ha valami nem világos, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

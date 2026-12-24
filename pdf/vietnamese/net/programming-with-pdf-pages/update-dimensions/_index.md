@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cập nhật kích thước trang PDF
 
 ## Giới thiệu
@@ -162,11 +156,3 @@ Bạn có thể tìm thấy tài liệu toàn diện trên Aspose.PDF [đây](ht
 
 ### Có diễn đàn hỗ trợ nào dành cho người dùng Aspose.PDF không?
 Có, Aspose có một diễn đàn hỗ trợ chuyên dụng mà bạn có thể truy cập [đây](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

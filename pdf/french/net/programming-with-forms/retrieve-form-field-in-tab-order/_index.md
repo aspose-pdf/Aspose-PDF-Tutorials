@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Récupérer le champ de formulaire dans l'ordre des tabulations
 
 ## Introduction
@@ -148,11 +142,3 @@ Si vous ne définissez pas explicitement l'ordre des tabulations, les champs sui
 
 ### Est-il possible d'ajouter par programmation de nouveaux champs de formulaire ?  
 Oui, Aspose.PDF vous permet de créer et d'ajouter de nouveaux champs de formulaire par programmation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

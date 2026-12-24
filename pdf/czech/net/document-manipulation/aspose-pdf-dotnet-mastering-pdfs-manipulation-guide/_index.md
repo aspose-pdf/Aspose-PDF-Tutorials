@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manipulace s PDF pomocí Aspose.PDF .NET: Průvodce načítáním, vyhledáváním a anotací
 ## Zavedení
 Máte potíže s efektivní správou PDF souborů? Ať už potřebujete načítat soubory, vyhledávat konkrétní text nebo používat anotace, jako jsou přeškrtnuté texty, Aspose.PDF pro .NET nabízí výkonná řešení. Tato příručka se zabývá třemi základními funkcemi: načítáním PDF dokumentu, vyhledáváním textu v něm a používáním přeškrtnutých anotací. Tyto možnosti umožňují efektivní zpracování dokumentů.
@@ -160,11 +153,3 @@ Zvládnutím funkcí načítání, vyhledávání a anotací v Aspose.PDF .NET m
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Začněte plně využívat potenciál Aspose.PDF .NET ve svých aplikacích ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

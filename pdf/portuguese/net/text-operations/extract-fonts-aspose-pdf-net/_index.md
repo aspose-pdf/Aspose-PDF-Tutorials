@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrair fontes de PDFs usando Aspose.PDF para .NET
 
 Extrair fontes de documentos PDF é crucial para tarefas como analisar a consistência de documentos, preparar arquivos para preservação digital ou explorar a tipografia em seus documentos. Este guia completo orientará você no uso do Aspose.PDF para .NET para extrair todas as fontes de PDFs com eficiência.
@@ -147,11 +140,3 @@ Extrair fontes de PDFs usando o Aspose.PDF para .NET é um recurso poderoso que 
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Este tutorial fornece um guia abrangente para extrair fontes de PDFs usando o Aspose.PDF para .NET, garantindo uma integração suave dessa funcionalidade em seus projetos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

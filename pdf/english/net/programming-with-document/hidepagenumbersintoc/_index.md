@@ -7,12 +7,6 @@ weight: 220
 url: /net/programming-with-document/hidepagenumbersintoc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hide Page Numbers In TOC
 
 ## Introduction
@@ -43,7 +37,6 @@ Now that your environment is ready and packages are imported, let's break down e
 ## Step 1: Initialize Your PDF Document
 
 The first thing we need to do is create a new PDF document and add a page for the Table of Contents (TOC).
-
 
 ```csharp
 // The path to the documents directory.
@@ -157,11 +150,3 @@ Yes, you can link each TOC entry to a specific section in the document using the
 
 ### Do I need a license for Aspose.PDF?
 Yes, a valid license is required for production use. You can get a temporary license [here](https://purchase.aspose.com/temporary-license/) to test the features.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

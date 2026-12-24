@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # องค์ประกอบโครงสร้างอินไลน์ใน PDF โดยใช้ Java
-
 
 ## การแนะนำองค์ประกอบโครงสร้างอินไลน์ใน PDF โดยใช้ Java
 
@@ -220,11 +213,3 @@ PDF ที่สามารถเข้าถึงได้นั้นมี�
 ### ฉันจะสร้างไฮเปอร์ลิงก์ใน PDF ได้อย่างไร?
 
 ในการสร้างไฮเปอร์ลิงก์ใน PDF ให้ใช้ Aspose.PDF สำหรับ Java เพื่อสร้าง `LinkAnnotation` และเชื่อมโยงกับข้อความหรือองค์ประกอบที่ต้องการ ระบุ URL หรือการกระทำเป้าหมายสำหรับไฮเปอร์ลิงก์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

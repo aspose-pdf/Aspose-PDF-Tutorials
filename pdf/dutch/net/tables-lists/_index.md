@@ -5,20 +5,12 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-tabellen en -lijsten tutorials voor Aspose.PDF .NET
 
 Leer hoe u goed gestructureerde PDF-documenten maakt met onze Aspose.PDF .NET-tutorials voor tabellen en lijsten. Deze gedetailleerde handleidingen laten zien hoe u tabellen kunt maken en opmaken, lijsten en opsommingstekens kunt implementeren, tabelgegevens kunt extraheren en tabelstijlen programmatisch kunt beheren. Elke tutorial bevat werkende C#-codevoorbeelden die laten zien hoe u professionele PDF-documenten kunt maken met consistente opmaak en gestructureerde inhoud die de leesbaarheid en presentatie van gegevens verbetert.
 
 ## Beschikbare tutorials
 
-
-{{< tutorial-card link="./style-table-cells/" title="Aangepaste achtergrond, randen en opvulling van tabelcellen in PDF's met Aspose.Pdf for .NET" imgSrc="./style-table-cells/images/thumb.png" >}}
 ### [Voeg een geordende HTML-lijst toe aan een PDF met Aspose.PDF .NET](./add-html-ordered-list-pdf-aspose-net/)
 Een codetutorial voor Aspose.PDF Net
 
@@ -98,11 +90,3 @@ Een codetutorial voor Aspose.PDF Net
 - [Download Aspose.PDF voor Net](https://releases.aspose.com/pdf/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

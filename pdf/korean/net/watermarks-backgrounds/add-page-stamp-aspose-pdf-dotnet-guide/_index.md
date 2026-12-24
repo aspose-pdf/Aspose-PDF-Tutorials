@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 페이지 스탬프를 추가하는 방법: 완전한 가이드
 
 ## 소개
@@ -153,11 +146,3 @@ Aspose.PDF를 사용할 때 원활한 성능을 보장하려면:
 - **무료 체험**: 실험을 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/pdf/net/) 
 
 이 가이드가 페이지 스탬핑을 애플리케이션에 원활하게 통합하는 데 도움이 되기를 바랍니다. 도움이 되셨다면, 도움이 될 만한 다른 사람들과 공유해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

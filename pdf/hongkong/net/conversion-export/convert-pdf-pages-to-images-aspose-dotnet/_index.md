@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF 在 .NET 中將 PDF 頁面轉換為映像
 
 **標題：** 使用 Aspose.PDF .NET 掌握 PDF 到圖像的轉換：輕鬆設定預設字體
@@ -177,11 +170,3 @@ pngDevice.Process(pdfDocument.Pages[1], imageStream);
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 立即嘗試執行這些步驟，並使用 Aspose.PDF for .NET 將您的文件處理技能提升到一個新的水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

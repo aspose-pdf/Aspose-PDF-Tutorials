@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi hình ảnh CGM lớn sang PDF bằng Aspose.PDF .NET
 
 ### Giới thiệu
@@ -143,11 +136,3 @@ Tiếp theo, hãy cân nhắc khám phá các tính năng bổ sung của Aspose
 - **Ủng hộ**: Tham gia thảo luận hoặc đặt câu hỏi trong diễn đàn hỗ trợ Aspose [đây](https://forum.aspose.com/c/pdf/10).
 
 Bằng cách làm theo hướng dẫn toàn diện này, giờ đây bạn đã có thể chuyển đổi hình ảnh CGM lớn thành PDF bằng Aspose.PDF .NET, nâng cao khả năng xử lý tài liệu của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

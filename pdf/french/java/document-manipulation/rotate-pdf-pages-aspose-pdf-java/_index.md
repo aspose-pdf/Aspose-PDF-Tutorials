@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Faire pivoter les pages PDF en mode paysage avec Aspose.PDF pour Java : guide complet
 
 ## Introduction
@@ -158,11 +153,3 @@ R : Oui. Bien qu'un essai gratuit soit disponible, l'accès complet nécessite l
 - **Soutien**: [Forum communautaire Aspose](https://forum.aspose.com/c/pdf/10)
 
 Nous espérons que ce guide vous a été utile pour démarrer avec Aspose.PDF pour Java. Pour toute question, n'hésitez pas à nous contacter via les canaux d'assistance listés ci-dessus. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

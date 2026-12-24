@@ -7,12 +7,6 @@ weight: 210
 url: /net/document-conversion/pdf-to-xml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF To XML
 
 ## Introduction
@@ -88,11 +82,3 @@ You can find comprehensive documentation on Aspose.PDF for .NET [here](https://r
 
 ### How can I get support for Aspose.PDF?
 You can get support by visiting the Aspose forum [here](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

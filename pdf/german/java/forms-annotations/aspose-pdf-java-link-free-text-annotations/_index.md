@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.PDF für Java Links und Freitextanmerkungen zu einer PDF-Datei hinzu
 
 ## Einführung
@@ -200,11 +195,3 @@ Wenn Sie bereit sind, diese Lösungen selbst zu implementieren, sehen Sie sich u
 ## Ressourcen
 - **Dokumentation:** [Aspose.PDF für Java-Referenz](https://reference.aspose.com/pdf/java/)
 - **Herunterladen:** [Neuerscheinungen](https://releases.aspose.com/PDF/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

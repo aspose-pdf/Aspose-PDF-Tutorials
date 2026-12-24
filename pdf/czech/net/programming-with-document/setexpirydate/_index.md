@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavit datum platnosti v souboru PDF
 
 ## Zavedení
@@ -142,11 +136,3 @@ Pokud máte jakékoli dotazy nebo potřebujete pomoc, můžete navštívit [Fór
 
 ### Mohu získat dočasnou licenci pro Aspose.PDF?
 Ano, můžete požádat o dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ändrar du PDF-visningsinställningar med Aspose.PDF för Java: En omfattande guide
 
 ## Introduktion
@@ -176,11 +171,3 @@ I den här guiden har vi utforskat hur man ändrar inställningar för PDF-visni
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden är du väl rustad för att ändra PDF-visningsinställningarna med Aspose.PDF för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

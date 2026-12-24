@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 邊距或填充
 
 ## 介紹
@@ -207,11 +201,3 @@ Aspose 社區透過其 [支援論壇](https://forum。aspose.com/c/pdf/10).
 
 ### 有沒有辦法取得臨時執照？
 絕對地！為了測試目的，您可以申請臨時許可證 [這裡](https://purchase。aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

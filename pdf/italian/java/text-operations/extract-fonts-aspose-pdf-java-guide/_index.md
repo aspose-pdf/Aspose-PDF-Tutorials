@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Estrarre i font dai PDF utilizzando Aspose.PDF Java: una guida completa
 
 ## Introduzione
@@ -138,11 +133,3 @@ A5: Sì, Aspose offre funzionalità simili in .NET e C++, tra gli altri.
 - **Prova gratuita:** [Prova gratuita di Aspose.PDF](https://releases.aspose.com/pdf/java/)
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

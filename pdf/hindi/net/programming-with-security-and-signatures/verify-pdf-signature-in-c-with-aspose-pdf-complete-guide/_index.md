@@ -34,10 +34,6 @@ title: Aspose.PDF के साथ C# में PDF हस्ताक्षर 
 url: /hi/net/programming-with-security-and-signatures/verify-pdf-signature-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.PDF के साथ PDF हस्ताक्षर सत्यापित करें – पूर्ण गाइड
 
 यदि आपको .NET एप्लिकेशन में **PDF हस्ताक्षर सत्यापित** करने की आवश्यकता है, तो यह गाइड Aspose.PDF के साथ इसे करने का संक्षिप्त तरीका दिखाता है। आप सीखेंगे कि **डिजिटल सिग्नेचर PDF को वैलिडेट** कैसे करें, **PDF हस्ताक्षर सूचीबद्ध** करें, और कुछ ही कोड लाइनों में समझौता किए गए हस्ताक्षर का पता लगाएँ।
@@ -259,8 +255,3 @@ Signature compromised
 
 - [C# में PDF हस्ताक्षर सत्यापित करें – डिजिटल सिग्नेचर PDF वैलिडेट करने का पूर्ण गाइड](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net डिजिटल हस्ताक्षर सत्यापित करें](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

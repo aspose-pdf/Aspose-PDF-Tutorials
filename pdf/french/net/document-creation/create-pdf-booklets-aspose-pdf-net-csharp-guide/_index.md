@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer des brochures PDF avec Aspose.PDF .NET en C# : guide étape par étape
 
 ## Introduction
@@ -182,11 +175,3 @@ Pour plus de lectures et de ressources :
 - **Forum d'assistance**: [Communauté PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 En suivant ce tutoriel, vous serez désormais équipé pour créer des brochures PDF professionnelles avec Aspose.PDF pour .NET dans vos projets C#. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

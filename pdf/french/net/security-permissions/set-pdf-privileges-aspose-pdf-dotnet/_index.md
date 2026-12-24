@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment définir les autorisations PDF avec Aspose.PDF pour .NET : guide complet
 
 ## Introduction
@@ -199,11 +192,3 @@ Prêt à mettre vos nouvelles compétences en pratique ? Mettez cette solution 
 - **Essai gratuit**: [Essai gratuit d'Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**: [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose pour PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

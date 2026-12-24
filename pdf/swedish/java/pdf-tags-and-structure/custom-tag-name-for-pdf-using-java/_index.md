@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassat taggnamn för PDF med Java
-
 
 I den här steg-för-steg-guiden guidar vi dig genom processen att ställa in anpassade taggnamn för PDF-dokument med hjälp av Java och Aspose.PDF för Java. Anpassade taggnamn hjälper till att förbättra tillgängligheten för dina PDF-dokument, vilket gör dem mer användarvänliga för personer med funktionsnedsättningar.
 
@@ -111,11 +104,3 @@ Du kan använda verktyg för tillgänglighetstestning och skärmläsare för att
 
 ### 5. Finns det några bästa metoder för att välja anpassade taggnamn?
 Välj taggnamn som korrekt beskriver innehållet och följ tillgänglighetsriktlinjerna för konsekvens och tydlighet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

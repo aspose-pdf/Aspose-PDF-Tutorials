@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF के साथ PDF फ़ाइलों को तेज़ी से अनुकूलित करें: एक व्यापक गाइड
 
 ## परिचय
@@ -151,11 +146,3 @@ Aspose.PDF for Java के साथ PDF को ऑप्टिमाइज़ �
 - **क्रय लाइसेंस:** सम्पूर्ण सुविधाओं के लिए, यहां जाएं [खरीद पृष्ठ](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण एवं अस्थायी लाइसेंस:** Aspose.PDF को निःशुल्क आज़माएँ या अस्थायी लाइसेंस के लिए अनुरोध करें [यहाँ](https://releases.aspose.com/pdf/java/) और [यहाँ](https://purchase.aspose.com/temporary-license/), क्रमश।
 - **सहायता:** समुदाय के साथ जुड़ें [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10) किसी भी प्रश्न या सहायता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,20 +5,12 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебники по таблицам и спискам в формате PDF для Aspose.PDF .NET
 
 Узнайте, как создавать хорошо структурированные документы PDF с помощью наших учебных пособий Aspose.PDF .NET для таблиц и списков. Эти подробные руководства показывают, как создавать и форматировать таблицы, внедрять списки и маркированный контент, извлекать табличные данные и программно управлять стилями таблиц. Каждое учебное пособие включает рабочие примеры кода C#, которые показывают, как создавать профессиональные документы PDF с последовательным форматированием и структурированным контентом, что улучшает читаемость и представление данных.
 
 ## Доступные обучающие материалы
 
-
-{{< tutorial-card link="./style-table-cells/" title="Настройте фон, границы и отступы ячеек таблицы в PDF с помощью Aspose.Pdf for .NET" imgSrc="./style-table-cells/images/thumb.png" >}}
 ### [Добавить упорядоченный список HTML в PDF с помощью Aspose.PDF .NET](./add-html-ordered-list-pdf-aspose-net/)
 Учебник по коду для Aspose.PDF Net
 
@@ -98,11 +90,3 @@
 - [Загрузить Aspose.PDF для Net](https://releases.aspose.com/pdf/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

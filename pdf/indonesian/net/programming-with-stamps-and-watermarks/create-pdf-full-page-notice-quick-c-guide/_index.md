@@ -24,10 +24,6 @@ title: Buat Pemberitahuan Halaman Penuh PDF – Panduan Cepat C#
 url: /id/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Pemberitahuan PDF Seluruh Halaman – Panduan Cepat C#
 
 Perlu **membuat pemberitahuan PDF seluruh halaman** dengan cepat? Dalam tutorial ini kami akan memandu Anda menambahkan overlay teks besar ke halaman PDF apa pun menggunakan C#.  
@@ -192,8 +188,3 @@ Anda kini tahu **cara membuat pemberitahuan PDF seluruh halaman** menggunakan C#
 Siap untuk tantangan berikutnya? Cobalah menggabungkan teknik ini dengan data dinamis—ambil teks pemberitahuan dari basis data, terapkan warna berbeda per departemen, atau hasilkan batch PDF berstempel secara paralel. Kemungkinannya tak terbatas, dan pola yang baru saja Anda pelajari akan sangat berguna.
 
 Jika Anda menemukan panduan ini membantu, beri jempol, bagikan kepada rekan tim, atau tinggalkan komentar dengan variasi Anda sendiri. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

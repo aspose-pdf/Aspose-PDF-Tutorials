@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में फ़ाइल का आकार अनुकूलित करें
 
 ## परिचय
@@ -137,11 +131,3 @@ pdfDocument.Save(dataDir);
 
 ### मैं Aspose.PDF के लिए समर्थन कैसे प्राप्त करूं?
 यदि आपको सहायता की आवश्यकता है, तो आप Aspose सहायता फ़ोरम पर जा सकते हैं [यहाँ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

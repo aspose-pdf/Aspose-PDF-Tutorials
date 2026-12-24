@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение манипуляций метаданными XMP с помощью Aspose.PDF для .NET: ваше полное руководство
 
 ## Введение
@@ -178,12 +171,3 @@ xmpMetaData.Close();
 - **Поддерживать**: Получите доступ к поддержке и форумам сообщества по адресу [Форум Aspose](https://forum.aspose.com/c/pdf/10)
 
 Благодаря этому всеобъемлющему руководству вы теперь готовы эффективно управлять метаданными XMP в файлах PDF с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

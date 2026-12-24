@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort tabell i PDF-dokument
 
 ## Introduktion
@@ -140,11 +134,3 @@ Ja, du kan granska innehållet i tabellerna innan du tar bort dem genom att öpp
 
 ### Behöver jag en betald licens för att använda Aspose.PDF för .NET?  
 Aspose.PDF erbjuder en gratis provperiod, men för full funktionalitet måste du köpa en [licens](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

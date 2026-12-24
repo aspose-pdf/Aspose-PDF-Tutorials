@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取 PDF 属性
 
 ## 介绍
@@ -149,11 +143,3 @@ System.Console.WriteLine("Rotate : {0}", pdfPage.Rotate);
 
 ### 有临时执照吗？  
 是的，您可以通过访问申请临时许可证进行评估 [此链接](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

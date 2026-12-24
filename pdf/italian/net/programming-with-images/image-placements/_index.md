@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Posizionamenti delle immagini
 
 ## Introduzione
@@ -128,11 +122,3 @@ Sì, è possibile, ma prima di estrarre le immagini sarà necessario sbloccare i
 
 ### Aspose.PDF per .NET funziona su tutti i framework .NET?  
 Sì, supporta .NET Framework, .NET Core e .NET 5 e versioni successive.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

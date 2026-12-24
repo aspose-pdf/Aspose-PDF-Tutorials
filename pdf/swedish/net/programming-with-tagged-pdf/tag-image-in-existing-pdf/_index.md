@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tagga bild i befintlig PDF
 
 ## Introduktion
@@ -165,11 +159,3 @@ Ja, Aspose.PDF låter dig manipulera tabeller, spann och andra strukturerade ele
 
 ### Var kan jag ladda ner Aspose.PDF för .NET?
 Du kan ladda ner den senaste versionen av Aspose.PDF för .NET [här](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

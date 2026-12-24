@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Standard Type 1 betűtípusok beágyazása PDF fájlba
 
 ## Bevezetés
@@ -133,11 +127,3 @@ Igen! Az Aspose.PDF a Standard Type 1-en kívül különféle betűtípusok beá
 
 ###5. Hol találok támogatást, ha problémákba ütközöm?
 Az Aspose termékekhez támogatást találhat a következő címen: [támogatási fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elemento de tabla de estilos
 
 ## Introducción
@@ -198,11 +192,3 @@ Sí, puedes personalizar filas o celdas individuales ajustando sus `TextState` o
 
 ### ¿Cuál es el beneficio de utilizar contenido etiquetado?
 El contenido etiquetado mejora la accesibilidad de los documentos y ayuda a garantizar el cumplimiento de estándares como PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

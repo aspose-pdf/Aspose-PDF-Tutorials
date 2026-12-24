@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa och fyll rektanglar i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -183,11 +176,3 @@ A5: Håll dig till standardfunktionerna i PDF-filer och testa dina dokument i ol
 ## Resurser
 - **Dokumentation:** [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)
 - **Nedladdningsbibliotek:** [Utgåvor av Aspose.PDF för .NET](https://releases.aspose.com/pdf/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

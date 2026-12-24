@@ -63,10 +63,6 @@ title: Aspose.PDF kullanarak PDF'ye erişilebilirlik etiketleri nasıl eklenir
 url: /tr/net/programming-with-tagged-pdf/how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF kullanarak PDF'ye erişilebilirlik etiketleri ekleme
 
 PDF dosyalarına **erişilebilirlik etiketleri eklemeniz** gerekiyorsa, bu kılavuz Aspose.PDF for .NET ile tam bir çözüm sunar. Hukuki belgeler, e‑kitaplar veya PDF/UA uyumluluğu gerektiren raporlar hazırlıyor olun, ekran okuyucularının yorumlayabileceği etiketli bir PDF oluşturmayı öğreneceksiniz.
@@ -261,8 +257,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.PDF for .NET ile Etiketli PDF'ler Oluşturma: Erişilebilirliği ve Belge Yapısını Geliştirmek İçin Tam Kılavuz](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Aspose.PDF for .NET ile Etiketli PDF'ler Oluşturma ve Yönetme: Erişilebilirliği ve SEO'yu Geliştirin](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: Etiketleme ile PDF Erişilebilirliğini Artırma](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

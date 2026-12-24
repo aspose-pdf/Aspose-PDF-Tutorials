@@ -7,14 +7,7 @@ weight: 13
 url: /java/pdf-structure-elements/create-pdf-with-tagged-image-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF with Tagged Image in Java
-
 
 ## Introduction to Create PDF with Tagged Image in Java using Aspose.PDF for Java
 
@@ -103,11 +96,3 @@ Yes, there are several other libraries for working with PDFs in Java, such as Ap
 ### Where can I find more documentation for Aspose.PDF for Java?
 
 You can find comprehensive documentation for Aspose.PDF for Java on the [Aspose documentation website](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

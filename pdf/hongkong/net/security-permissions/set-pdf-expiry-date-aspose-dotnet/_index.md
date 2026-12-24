@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 設定 PDF 的到期日（C# 教學）
 
 ## 介紹
@@ -196,12 +189,3 @@ Console.WriteLine(\nPDF expiry date setup successfully.\nFile saved at " + dataD
 - **支援論壇：** [Aspose PDF 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 我們希望本教學對您有所幫助。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

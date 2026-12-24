@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Doellink instellen in PDF-bestand
 
 ## Invoering
@@ -164,11 +158,3 @@ U kunt PDF-documenten maken, bewerken en manipuleren, inclusief het toevoegen va
 
 ### Waar kan ik meer voorbeelden of ondersteuning voor Aspose.PDF vinden?
 Uitgebreide documentatie en community-ondersteuning vindt u op de [Aspose PDF-documentatiepagina](https://reference.aspose.com/pdf/net/) en de [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

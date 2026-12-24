@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guide d'importation d'annotations dans les fichiers PDF avec Aspose.PDF .NET et C#
 
 ## Introduction
@@ -156,11 +149,3 @@ Prêt à vous lancer ? Mettez en œuvre ces techniques dans vos projets et cons
 - [Version d'essai gratuite](https://releases.aspose.com/pdf/net/)
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

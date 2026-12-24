@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo actualizar anotaciones de texto libre en archivos PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -179,12 +172,3 @@ Has aprendido a actualizar anotaciones de texto libre y a gestionar archivos PDF
 - [Prueba gratuita y licencia temporal](https://releases.aspose.com/pdf/net/)
 
 Para obtener más ayuda, únase a [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)¡Feliz codificación!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

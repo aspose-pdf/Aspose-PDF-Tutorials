@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # शैली तालिका पंक्ति
 
 ## परिचय
@@ -196,11 +190,3 @@ Console.WriteLine(String.Format("PDF/UA compliance: {0}", isPdfUaCompliance));
 
 ### क्या .NET के लिए Aspose.PDF का उपयोग निःशुल्क है?  
 .NET के लिए Aspose.PDF एक लाइसेंस प्राप्त उत्पाद है, लेकिन आप इसे आज़मा सकते हैं [मुफ्त परीक्षण](https://releases.aspose.com/) या प्राप्त करें [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉन्ट प्रतिस्थापन के लिए चेतावनियाँ प्राप्त करें
 
 ## परिचय
@@ -122,11 +116,3 @@ PDF दस्तावेज़ों में फ़ॉन्ट प्रत�
 
 ### मैं Aspose.PDF के लिए समर्थन कैसे प्राप्त करूं?
 आप यहां जाकर सहायता प्राप्त कर सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

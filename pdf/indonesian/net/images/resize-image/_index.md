@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimalkan Gambar PDF dengan Aspose.PDF
 
 Contoh ini menunjukkan cara mengoptimalkan dokumen PDF dengan mengompresi dan mengubah ukuran gambar di dalamnya menggunakan Aspose.PDF untuk .NET. Dengan mengikuti kode yang diberikan, Anda dapat mengurangi ukuran file dokumen PDF secara efisien sambil mempertahankan kualitas gambar yang dapat diterima. Hal ini sangat berguna untuk meningkatkan kinerja dan mengurangi biaya penyimpanan.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/images/resize-image/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Petunjuk Instalasi
 1. Unduh Aspose.PDF untuk .NET: Kunjungi [Halaman unduhan Aspose.PDF untuk .NET](https://docs.aspose.com/pdf/net/) untuk mendapatkan versi terbaru.
@@ -32,11 +20,3 @@ Contoh ini menunjukkan cara mengoptimalkan dokumen PDF dengan mengompresi dan me
 
 ## Untuk informasi lebih rinci
 dokumentasi, kunjungi [Referensi API Aspose.PDF untuk .NET](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

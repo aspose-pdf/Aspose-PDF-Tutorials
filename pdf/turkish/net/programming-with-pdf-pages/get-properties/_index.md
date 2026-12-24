@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Özelliklerini Alın
 
 ## giriiş
@@ -149,11 +143,3 @@ Sorunlarınızla ilgili sorularınızı sorabileceğiniz destek için Aspose for
 
 ### Geçici lisans var mı?  
 Evet, değerlendirme için geçici bir lisans talebinde bulunmak için şu adresi ziyaret edebilirsiniz: [bu bağlantı](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

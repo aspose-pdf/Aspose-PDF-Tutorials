@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Développer les signets dans un fichier PDF
 
 ## Introduction
@@ -131,11 +125,3 @@ Absolument ! Vous pouvez obtenir du soutien auprès de la communauté Aspose. [
 
 ### Comment acheter une licence pour Aspose.PDF ?
 Vous pouvez acheter une licence pour Aspose.PDF [ici](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

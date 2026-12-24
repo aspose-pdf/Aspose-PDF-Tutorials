@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 텍스트 구조 요소
 
 ## 소개
@@ -165,11 +159,3 @@ document.Save(dataDir + "TextStructureElement.pdf");
 
 ### Aspose를 사용하여 다른 프로그래밍 언어로 PDF를 만들 수 있나요?  
 네, Aspose는 Java, Python 등 다양한 프로그래밍 언어에 대한 라이브러리를 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

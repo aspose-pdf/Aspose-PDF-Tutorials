@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar rodapés de imagem a PDFs usando Aspose.PDF .NET em C#
 
 ## Introdução
@@ -171,12 +164,3 @@ Pronto para começar a aprimorar seus PDFs? Experimente hoje mesmo!
 - **Fórum de Suporte**: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Esperamos que este tutorial tenha sido útil. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

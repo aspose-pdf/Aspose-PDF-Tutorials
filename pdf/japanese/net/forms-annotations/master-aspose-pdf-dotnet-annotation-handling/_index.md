@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET による効率的な PDF 注釈処理
 
 ## 導入
@@ -169,12 +162,3 @@ A5: ファイル パスが正しいことを確認し、ファイルの不足や
 - **サポート**： [Aspose フォーラム サポート](https://forum.aspose.com/c/pdf/10)
 
 この包括的なガイドは、Aspose.PDF for .NET を使い始め、PDF 注釈処理のパワーを最大限に引き出すのに役立ちます。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

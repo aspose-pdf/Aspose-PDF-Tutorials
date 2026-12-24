@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta zoomfaktor i PDF-fil
 
 ## Introduktion
@@ -119,11 +113,3 @@ Du kan få stöd genom att besöka [Aspose supportforum](https://forum.aspose.co
 
 ### Kan jag använda Aspose.PDF i webbapplikationer?
 Absolut! Aspose.PDF kan användas i både skrivbords- och webbapplikationer, vilket gör det mångsidigt för olika utvecklingsbehov.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

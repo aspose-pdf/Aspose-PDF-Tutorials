@@ -71,10 +71,6 @@ url: /cs/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit stránku záložky PDF pomocí Aspose.PDF pro Java: krok za krokem průvodce
 
 ## Úvod
@@ -278,11 +274,3 @@ Jste připraveni to vyzkoušet? Stáhněte knihovnu z odkazů níže a začněte
 - [Jak vytvořit PDF záložky a spravovat navigaci pomocí Aspose.PDF pro Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Načíst PDF záložky v Javě s Aspose.PDF – Kompletní průvodce](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Exportovat PDF záložky do XML pomocí Aspose.PDF pro Java: Komplexní průvodce](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

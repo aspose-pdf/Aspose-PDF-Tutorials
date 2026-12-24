@@ -7,12 +7,6 @@
 "weight": 430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में टेक्स्ट पेज खोजें और प्राप्त करें
 
 ## परिचय
@@ -141,11 +135,3 @@ Aspose.PDF एक वाणिज्यिक उत्पाद है, ले�
 
 ### यदि मुझे अधिक सहायता या समर्थन की आवश्यकता हो तो क्या होगा?  
 आप हमेशा से सहायता प्राप्त कर सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

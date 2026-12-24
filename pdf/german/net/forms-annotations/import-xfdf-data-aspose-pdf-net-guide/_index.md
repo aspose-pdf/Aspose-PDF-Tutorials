@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So importieren Sie XFDF-Daten mit Aspose.PDF .NET in PDFs: Eine umfassende Anleitung
 
 ## Einführung
@@ -225,12 +218,3 @@ A5: Besuchen Sie die offizielle [Aspose.PDF .NET Dokumentation](https://referenc
 - **Laden Sie Aspose.PDF herunter**: Holen Sie sich die neueste Version von [Aspose PDF-Veröffentlichungen](https://releases.aspose.com/pdf/net/)
 - **Lizenz erwerben**: Schließen Sie Ihren Einkauf ab bei [Kaufen Sie Aspose-Produkte](https://purchase.aspose.com/buy)
 - **Community-Forum**Nehmen Sie an Diskussionen teil unter [Aspose PDF Forum](https://forum.aspose.com/c/pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

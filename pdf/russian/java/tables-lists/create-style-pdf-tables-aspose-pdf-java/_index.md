@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и оформлять таблицы PDF с помощью Aspose.PDF для Java
 
 ## Введение
@@ -188,11 +183,3 @@ document.save(outputDir + "/StyleTableElement.pdf");
    - Рассмотрите возможность оптимизации структур данных и минимизации операций внутри циклов.
 3. **Есть ли поддержка многоязычных PDF-файлов?**
    - Да, Aspose.PDF поддерживает несколько языков; убедитесь, что кодировка текста установлена правильно.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

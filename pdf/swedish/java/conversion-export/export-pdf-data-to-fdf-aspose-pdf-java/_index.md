@@ -75,11 +75,6 @@ url: /sv/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exportera PDF-formulärdata till FDF med Aspose.PDF för Java
 
 ## Introduktion
@@ -240,12 +235,3 @@ A: Ja – Aspose.PDF registrerar både markerade och omarkerade tillstånd, vilk
 - [Modifiera PDF-formulärfält i Java med Aspose.PDF: En omfattande guide](/pdf/java/forms-annotations/aspose-pdf-java-modify-form-fields/)
 - [Hur man anger anpassade teckensnitt i PDF‑formulärfält med Aspose.PDF för Java](/pdf/java/forms-annotations/aspose-pdf-java-custom-font-pdf-forms/)
 - [Aspose PDF Java‑handledning: Åtkomst och hantering av inbäddade filer i PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

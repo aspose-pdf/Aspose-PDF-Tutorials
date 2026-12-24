@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizovat odkazy v souboru PDF
 
 ## Zavedení
@@ -167,11 +161,3 @@ Můžete se na ně obrátit s žádostí o podporu [forum](https://forum.aspose.
 
 ### Jak mohu získat dočasnou licenci k testování?
 Můžete požádat o dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

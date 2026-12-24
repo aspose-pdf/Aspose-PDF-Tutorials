@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabulations personnalisées dans un fichier PDF
 
 ## Introduction
@@ -169,11 +163,3 @@ Non, vous pouvez ajouter autant de tabulations que nécessaire pour répondre à
 
 ### Puis-je personnaliser la position des taquets de tabulation ?  
 Oui, vous pouvez définir la position exacte en pixels de chaque taquet de tabulation en fonction de votre mise en page.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,18 +7,11 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Police de champ de formulaire 14
 
 ## Introduction
 
 Lorsque vous travaillez avec des documents PDF, il est courant d'interagir avec des champs de formulaire tels que des zones de texte, des listes déroulantes ou des cases à cocher. Mais que se passe-t-il lorsque vous devez modifier l'apparence de ces champs ? Par exemple, que faire si vous souhaitez mettre à jour la police d'une zone de texte dans un formulaire PDF pour améliorer la lisibilité ou lui donner un aspect professionnel ? Aspose.PDF pour .NET simplifie cette tâche. 
-
 
 ## Prérequis
 
@@ -124,11 +117,3 @@ Oui, vous pouvez appliquer des styles de police tels que gras ou italique en mod
 
 ### Comment vérifier la police actuelle d’un champ de formulaire avant d’apporter des modifications ?
 Vous pouvez récupérer les paramètres de police actuels en accédant à la `DefaultAppearance` propriété du champ de formulaire.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

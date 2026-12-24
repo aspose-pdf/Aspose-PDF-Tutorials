@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 建立可存取的標籤 PDF：逐步指南
 
 建立可存取的 PDF 文件對於確保每個人（包括殘疾用戶）都能有效存取您的內容至關重要。本教學將引導您完成使用 Aspose.PDF for Java 建立標記 PDF 文件的過程。透過遵循這些步驟，您將了解如何增強可訪問性並改善 PDF 文件的結構。
@@ -179,11 +174,3 @@ document.save(outputDir + "AccessibleTaggedPDF.pdf");
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 立即開始建立可存取的 PDF 並增強文件的覆蓋範圍！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

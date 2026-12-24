@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF फ़ॉर्म फ़ील्ड को कैसे स्थानांतरित करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -159,12 +152,3 @@ using Aspose.Pdf;
 - **सहयता मंच**: [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड का पालन करके, आप .NET के लिए Aspose.PDF का उपयोग करके गतिशील PDF हेरफेर के साथ अपने अनुप्रयोगों को बढ़ाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

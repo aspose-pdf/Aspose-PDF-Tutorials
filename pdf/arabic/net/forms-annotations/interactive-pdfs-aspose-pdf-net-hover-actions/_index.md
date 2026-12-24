@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء ملفات PDF تفاعلية باستخدام Aspose.PDF .NET: تطبيق إجراءات التحويم لتعزيز التفاعل
 
 ## مقدمة
@@ -199,11 +192,3 @@ document.Save(@"YOUR_DOCUMENT_DIRECTORY\TextBlock_HideShow_MouseOverOut_out.pdf"
 
 3. **ما هي بعض المشكلات الشائعة عند إضافة التفاعلية إلى ملفات PDF؟**
    - تشمل المشاكل الشائعة عدم تحديد مواقع العناصر بشكل صحيح أو عدم تفعيل الإجراءات بسبب إعدادات خاطئة للخصائص. تأكد من مطابقة جميع الإحداثيات والإعدادات لتخطيط مستندك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

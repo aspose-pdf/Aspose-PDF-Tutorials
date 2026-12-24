@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET を使用した正規表現による PDF テキスト検索の習得
 
 **導入**
@@ -185,11 +178,3 @@ Aspose.PDF for .NET の設定方法、PDF ドキュメントでの正規表現�
 - **サポート：** [Aspose PDF フォーラム](https://forum.aspose.com/c/pdf/10)
 
 この包括的なガイドでは、Aspose.PDF for .NET を使用して PDF 処理タスクに正規表現ベースのテキスト検索を統合するための知識を習得できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

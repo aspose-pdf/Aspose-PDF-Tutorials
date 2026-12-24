@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comprehensive Guide to Removing All Text from PDFs with Aspose.PDF for .NET
 
 ## Introduction
@@ -181,11 +174,3 @@ A5: Visit the [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) for assi
 - **Purchase a License:** Secure your license [here](https://purchase.aspose.com/buy)
 - **Free Trial & Temporary Licenses:** Available at [Aspose Free Trials](https://releases.aspose.com/pdf/net/) and [Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support:** Need help? Reach out via the [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

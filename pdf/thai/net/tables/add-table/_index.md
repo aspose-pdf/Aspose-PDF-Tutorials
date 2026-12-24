@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มตารางลงใน PDF ที่มีอยู่โดยใช้ Aspose.PDF
 
 การเพิ่มตารางลงในเอกสาร PDF ที่มีอยู่ถือเป็นข้อกำหนดทั่วไปในการสร้างรายงาน ใบแจ้งหนี้ หรือการนำเสนอข้อมูลที่มีโครงสร้าง ด้วย Aspose.PDF สำหรับ .NET คุณสามารถสร้างและแทรกตารางลงในเอกสาร PDF ได้อย่างง่ายดายพร้อมทั้งปรับแต่งรูปลักษณ์และโครงสร้างของเอกสาร
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/add-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## การติดตั้ง  
 
 ในการใช้ Aspose.PDF สำหรับ .NET ให้ทำตามขั้นตอนเหล่านี้:  
@@ -41,11 +30,3 @@
 3. อ้างอิงเอกสารประกอบ  
    - [Aspose.PDF สำหรับเอกสาร .NET](https://docs.aspose.com/pdf/net/)  
    - [เอกสารอ้างอิง API Aspose.PDF](https://reference.aspose.com/pdf/net/)  
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw datę wygaśnięcia w pliku PDF
 
 ## Wstęp
@@ -142,11 +136,3 @@ Jeśli masz jakieś pytania lub potrzebujesz pomocy, możesz odwiedzić stronę 
 
 ### Czy mogę otrzymać tymczasową licencję na Aspose.PDF?
 Tak, możesz poprosić o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

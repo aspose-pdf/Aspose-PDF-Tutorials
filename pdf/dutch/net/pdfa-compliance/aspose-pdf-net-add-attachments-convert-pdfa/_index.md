@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe Aspose.PDF .NET te gebruiken om bijlagen toe te voegen en PDF's naar PDF/A te converteren
 
 ## Invoering
@@ -182,11 +175,3 @@ Voor meer informatie kunt u de volgende bronnen raadplegen:
 - [Ondersteuningsforums](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, bent u goed toegerust om PDF-bijlagen en -conversies te verwerken met behulp van de Aspose.PDF voor .NET-bibliotheek. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

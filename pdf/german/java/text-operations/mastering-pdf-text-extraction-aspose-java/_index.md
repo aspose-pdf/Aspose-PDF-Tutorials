@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-Textextraktion mit Aspose.PDF für Java meistern
 
 ## Einführung
@@ -190,11 +185,3 @@ Zu den nächsten Schritten gehört es, tiefer in die umfangreichen Funktionen vo
 - **Kostenlose Testversion:** [Testen Sie Aspose.PDF kostenlos](https://releases.aspose.com/pdf/java/)
 - **Temporäre Lizenz:** [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

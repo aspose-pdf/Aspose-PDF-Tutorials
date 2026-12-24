@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη αντικειμένου γραμμής σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στην Προσθήκη Αντικειμένου Γραμμής σε PDF χρησιμοποιώντας Java
 
@@ -128,11 +121,3 @@ line.setDashArray(new float[] { 3, 2 }); // Δημιουργεί μια διακ
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.PDF για Java;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και παραδείγματα για το Aspose.PDF για Java στη σελίδα τεκμηρίωσης. [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

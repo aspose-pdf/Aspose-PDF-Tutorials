@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการหลีกเลี่ยงแท็ก HTML และอักขระพิเศษโดยใช้ Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -149,11 +144,3 @@ doc.save(outputDir + "escapeHTMLTagsAndSpecialCharacters.pdf");
 - **ซื้อหรือทดลองใช้ฟรี**:เรียนรู้เพิ่มเติมเกี่ยวกับการขอรับใบอนุญาตผ่าน [การซื้อ Aspose](https://purchase.aspose.com/buy) และเริ่มต้นด้วย [ทดลองใช้งานฟรี](https://releases-aspose.com/pdf/java/).
 
 หากคุณมีคำถามใด ๆ โปรดติดต่อเราผ่าน [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

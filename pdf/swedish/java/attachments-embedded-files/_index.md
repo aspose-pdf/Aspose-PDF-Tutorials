@@ -66,11 +66,6 @@ url: /sv/java/attachments-embedded-files/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar inbäddade PDF-filer med Aspose.PDF för Java
 
 I den här omfattande handledningen kommer du att lära dig **hur man extraherar pdf** filer som är inbäddade i ett PDF-dokument med Aspose.PDF för Java. Oavsett om du behöver hämta kompletterande rapporter, anpassade teckensnitt eller någon annan resurs, går vi igenom varje steg med tydliga, konversativa förklaringar så att du kan automatisera extrahering, bädda in nya filer och lägga till PDF-bilagor i java‑stil.
@@ -171,11 +166,3 @@ PDF‑portföljer är behållare som kan innehålla flera PDF‑filer och andra 
 - [Hur man skapar inbäddade PDF‑bilagor med Aspose.PDF för Java - En utvecklarguide](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Aspose PDF Java‑handledning: Åtkomst och hantering av inbäddade filer i PDF‑filer](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [Extrahera inbäddade filer pdf från en PDF‑portfölj med Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

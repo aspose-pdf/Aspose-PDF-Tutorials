@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF szövegrészek kinyerése az Aspose.PDF for Java segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -219,11 +214,3 @@ Az útmutató követésével elsajátíthatja a PDF-fájlokból a szövegrészek
    - Ingyenes próbaverzió érhető el, de a teljes funkcionalitás eléréséhez érdemes megfontolni egy licenc megvásárlását vagy egy ideiglenes licenc beszerzését.
 5. **Hol találok további forrásokat és támogatást az Aspose.PDF-hez?**
    - Látogassa meg a hivatalos [Aspose dokumentáció](https://docs.aspose.com/pdf/java/) és közösségi fórumokon további információkért és segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

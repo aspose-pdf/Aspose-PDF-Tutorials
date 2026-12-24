@@ -80,10 +80,6 @@ title: Samouczek nakładania obrazu w PDF – dodaj maskę i włącz automatyczn
 url: /pl/net/images-graphics/image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # samouczek nakładania obrazu na PDF – dodaj maskę i włącz automatyczny wybór tacy
 
 Zastanawiałeś się kiedyś, jak stworzyć **image overlay pdf** bez spędzania godzin na manipulowaniu niskopoziomowymi strumieniami PDF? Nie jesteś jedyny. Niezależnie od tego, czy przygotowujesz pliki gotowe do druku dla komercyjnego wydawnictwa, czy po prostu musisz ukryć znak wodny za logo, czyste nakładanie obrazu jest niezbędną umiejętnością.  
@@ -278,8 +274,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak dodać pieczątkę obrazu do PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Jak dodać nagłówek obrazu do PDF przy użyciu Aspose.PDF dla .NET: Przewodnik krok po kroku](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [Jak dodać stopki obrazu do PDF przy użyciu Aspose.PDF .NET w C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

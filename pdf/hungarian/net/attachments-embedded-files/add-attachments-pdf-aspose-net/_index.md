@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatunk mellékleteket PDF fájlokhoz az Aspose.PDF for .NET használatával C#-ban
 
 A digitális világban a hatékony dokumentumkezelés elengedhetetlen mind a személyes, mind a professzionális használathoz. A fejlesztők gyakran szembesülnek kihívásokkal, amikor mellékleteket adnak PDF-fájlokhoz anélkül, hogy harmadik féltől származó szoftverekre, például az Adobe Acrobatra támaszkodnának. Ez az oktatóanyag bemutatja, hogyan lehet programozottan mellékleteket hozzáadni egy PDF-fájlhoz az Aspose.PDF for .NET könyvtár használatával C#-ban, egyszerűsítve a dokumentumkezelési folyamatot.
@@ -160,12 +153,3 @@ A következő lépések közé tartozik más dokumentummanipulációkkal való k
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Ez az útmutató átfogó kiindulópontként szolgálhat mindazok számára, akik szeretnék fejleszteni PDF-kezelési képességeiket az Aspose.PDF segítségével .NET-ben. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

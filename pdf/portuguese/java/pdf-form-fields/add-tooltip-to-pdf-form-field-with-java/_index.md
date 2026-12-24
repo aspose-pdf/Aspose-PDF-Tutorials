@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar dica de ferramenta ao campo de formulário PDF com Java
-
 
 ## Introdução à adição de dica de ferramenta ao campo de formulário PDF com Java
 
@@ -101,11 +94,3 @@ As dicas de ferramentas são um recurso padrão do PDF e são suportadas pela ma
 ### Posso adicionar dicas de ferramentas a elementos que não sejam formulários em um PDF?
 
 Não, as dicas de ferramentas geralmente são associadas a campos de formulário em documentos PDF. Se você precisar adicionar dicas de ferramentas a elementos que não sejam de formulário, talvez precise explorar outras técnicas de edição de PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

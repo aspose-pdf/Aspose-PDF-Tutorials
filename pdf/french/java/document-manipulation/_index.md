@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels de manipulation de documents PDF pour Aspose.PDF Java
 
 Maîtrisez la manipulation de documents PDF grâce à nos tutoriels Java Aspose.PDF détaillés. Ces guides pas à pas expliquent comment gérer la structure des documents, modifier des PDF existants, fractionner et fusionner des documents, ajouter et supprimer des pages, et organiser votre contenu PDF par programmation. Chaque tutoriel comprend des exemples de code Java fonctionnels, des notes d'implémentation et des bonnes pratiques pour vous aider à créer des applications manipulant efficacement des documents PDF avec un code propre et maintenable.
@@ -116,11 +111,3 @@ Apprenez à réduire les espaces vides autour de vos pages PDF avec Aspose.PDF p
 - [Télécharger Aspose.PDF pour Java](https://releases.aspose.com/pdf/java/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

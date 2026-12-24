@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用して画像付きのアクセシブルな PDF を作成する
 
 **アクセシビリティ機能を備えたタグ付きPDF作成の完全ガイド**
@@ -122,11 +117,3 @@ Aspose.PDFのその他の機能については、 [包括的なドキュメン�
 - [Aspose コミュニティ サポート フォーラム](https://forum.aspose.com/c/pdf/10)
 
 このガイドに従えば、Aspose.PDF for Java を使って、アクセシビリティが高くプロフェッショナルな PDF ドキュメントを作成できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Jak vytvořit PDF dokument s prázdnou stránkou a obdélníkem
 url: /cs/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit PDF dokument s prázdnou stránkou a obdélníkem
 
 Pokud potřebujete **vytvořit PDF dokument** programově, tento průvodce ukazuje kompletní řešení v C#. Naučíte se, jak přidat prázdnou stránku, nakreslit na ní obdélník a nakonec PDF soubor uložit. Příklad používá knihovnu Aspose.PDF, která funguje s .NET 6+ a .NET Framework 4.5+.
@@ -239,9 +235,3 @@ Dále prozkoumejte související témata, jako je **přidávání textu**, **vkl
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

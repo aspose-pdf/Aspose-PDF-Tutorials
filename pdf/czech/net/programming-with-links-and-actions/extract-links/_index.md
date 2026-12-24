@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat odkazy v PDF souboru
 
 ## Zavedení
@@ -151,11 +145,3 @@ Podporu komunity můžete získat prostřednictvím jejich [fórum podpory](http
 
 ### Jak mohu získat dočasnou licenci pro Aspose.PDF?
 Pokud potřebujete dočasnou licenci, můžete si o ni požádat prostřednictvím této [odkaz](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

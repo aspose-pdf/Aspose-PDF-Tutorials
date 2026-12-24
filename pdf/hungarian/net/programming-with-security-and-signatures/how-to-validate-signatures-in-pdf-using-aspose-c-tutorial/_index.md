@@ -24,10 +24,6 @@ title: Hogyan ellenőrizhetjük a PDF aláírásait az Aspose segítségével �
 url: /hu/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ellenőrizzük az aláírásokat PDF-ben az Aspose – C# útmutatóval
 
 Gondolkodtál már azon, **hogyan ellenőrizheted az aláírásokat** egy frissen kapott PDF-ben? Lehet, hogy a fájl állítja, hogy alá van írva, de biztosra akarsz menni, hogy az aláírás nem lett manipulálva. Ebben az útmutatóban egy teljes, azonnal futtatható példán keresztül vezetünk, amely **ellenőrzi a PDF digitális aláírás** állapotát, **validálja a PDF aláírásokat**, és még megmutatja, hogyan **ellenőrizheted a PDF aláírás C#** kódot az Aspose.PDF segítségével.
@@ -223,8 +219,3 @@ Most, hogy tudod, **hogyan validáljuk az aláírásokat** az Aspose-szal, érde
 
 - **Saját PDF aláírás** – lásd a “Add a Digital Signature to PDF using Aspose” útmutatónkat.  
 - **Checking PDF digital signature** with other libraries (e.g.,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

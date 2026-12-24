@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar botones de opción a archivos PDF con Aspose.PDF para .NET (Guía de C#)
 
 ## Introducción
@@ -187,11 +180,3 @@ En este tutorial, aprendiste a agregar campos de botón de opción a archivos PD
 - **Apoyo**: [Foro Aspose - Sección PDF](https://forum.aspose.com/c/pdf/10)
 
 Siguiendo esta guía, dominarás la implementación de botones de opción en archivos PDF con Aspose.PDF para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

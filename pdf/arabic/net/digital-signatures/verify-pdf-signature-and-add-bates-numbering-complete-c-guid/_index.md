@@ -23,10 +23,6 @@ title: تحقق من توقيع PDF وإضافة ترقيم بايتس – دل�
 url: /ar/net/digital-signatures/verify-pdf-signature-and-add-bates-numbering-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحقق من توقيع PDF وإضافة ترقيم Bates – دليل C# الكامل
 
 هل احتجت يومًا إلى **التحقق من توقيع PDF** قبل إرسال العقد، لكن لم تكن متأكدًا من أي استدعاء API تستخدمه؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عند التعامل مع ملفات PDF القانونية. في هذا الدرس سنستعرض خطوة بخطوة **كيفية التحقق من توقيع PDF** باستخدام Aspose.Pdf ثم نوضح **كيفية إضافة ترقيم Bates** حتى تظل ملفاتك جاهزة للتدقيق.  
@@ -216,8 +212,3 @@ Bates numbering added. File saved to: YOUR_DIRECTORY\BatesNumbered.pdf
 بعد ذلك، قد تستكشف **كيفية التحقق من التوقيع** مقابل مخزن الجذور الموثوق، أو تجرب أنماط **add bates numbering** مخصصة مثل الطوابع المائلة أو البادئات حسب القسم. كلا الموضوعين يبنيان على الأساس الذي أتممته الآن، وسيجعلان خط أنابيب معالجة المستندات أكثر قوة.
 
 برمجة سعيدة، وتذكر—التحقق من التوقيعات وترقيم الصفحات سهل بمجرد وجود الكود المناسب! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

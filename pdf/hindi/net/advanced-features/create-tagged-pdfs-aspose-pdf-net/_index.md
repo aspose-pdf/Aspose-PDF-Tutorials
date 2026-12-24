@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके टैग की गई PDF कैसे बनाएं: एक व्यापक गाइड
 
 ## परिचय
@@ -194,12 +187,3 @@ document.Save(dataDir + "TaggedPdfExample.pdf");
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 आज ही Aspose.PDF के साथ अधिक सुलभ, संरचित PDF दस्तावेज़ बनाना शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

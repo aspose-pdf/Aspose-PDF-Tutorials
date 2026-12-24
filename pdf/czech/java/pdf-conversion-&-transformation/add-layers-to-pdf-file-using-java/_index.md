@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání vrstev do PDF souboru pomocí Javy
 
 V tomto podrobném návodu se podíváme na to, jak přidat vrstvy do PDF souboru pomocí Javy s knihovnou Aspose.PDF pro Javu. Vrstvy, známé také jako volitelné skupiny obsahu (OCG), umožňují organizovat obsah v PDF dokumentu a ovládat jeho viditelnost. To může být obzvláště užitečné, když chcete vytvářet interaktivní PDF soubory nebo poskytovat různé pohledy na stejný dokument.
@@ -116,13 +110,4 @@ Na jednotlivé vrstvy můžete aplikovat různé vlastnosti přístupem k jejich
 ### Kde najdu další dokumentaci a příklady pro Aspose.PDF pro Javu?
 Komplexní dokumentaci a příklady kódu pro Aspose.PDF pro Javu naleznete na webových stránkách Aspose: [Aspose.PDF pro dokumentaci k Javě](https://reference.aspose.com/pdf/java/).
 
-
 tomto komplexním průvodci jsme se zabývali procesem přidávání vrstev do PDF souboru pomocí Javy s Aspose.PDF pro Javu. Naučili jste se, jak nastavit vývojové prostředí, integrovat knihovnu, vytvořit PDF dokument, přidat vrstvy, uspořádat je a uložit upravený PDF. Doufáme, že tento tutoriál byl informativní a užitečný pro vaše potřeby manipulace s PDF. Máte-li další dotazy, podívejte se prosím na Často kladené otázky nebo navštivte dokumentaci k Aspose.PDF pro Javu, kde najdete další podrobnosti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

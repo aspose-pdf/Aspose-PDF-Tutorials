@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트 데이터를 테이블로 내보내기
 
 ## 소개
@@ -201,11 +195,3 @@ pdfDocument.Save(dataDir + "Exceldata_toPdf_table.pdf");
 
 ### PDF에 페이지를 더 추가하려면 어떻게 해야 하나요?
 사용할 수 있습니다 `pdfDocument.Pages.Add()` 필요한 만큼 페이지를 추가할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

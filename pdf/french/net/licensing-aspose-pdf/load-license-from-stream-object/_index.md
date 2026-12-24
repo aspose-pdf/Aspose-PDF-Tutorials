@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger la licence à partir de l'objet Stream
 
 ## Introduction
@@ -128,11 +122,3 @@ Une licence valide est généralement indépendante de la version, mais c'est to
 
 ### Comment puis-je vérifier si la licence a été appliquée avec succès ?  
 Vous pouvez généralement vérifier si la licence a été appliquée correctement en vérifiant l'absence de filigranes dans vos documents de sortie. De plus, `SetLicense` la méthode ne lève pas d'exception en cas de succès.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

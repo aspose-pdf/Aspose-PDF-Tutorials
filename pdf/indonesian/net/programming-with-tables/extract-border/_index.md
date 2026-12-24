@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Border Dalam File PDF
 
 ## Perkenalan
@@ -42,7 +36,6 @@ using Aspose.Pdf.Annotations;
 ```
 
 Sekarang setelah kita membahas dasar-dasarnya, mari beralih ke panduan langkah demi langkah di mana kita akan menguraikan setiap bagian kode untuk menjelaskannya secara terperinci.
-
 
 ## Langkah 1: Memuat Dokumen PDF
 
@@ -77,7 +70,6 @@ Berikut rinciannya:
 - Matriks mendefinisikan bagaimana grafik akan diubah; kita memerlukan matriks inversi karena PDF dan .NET memiliki sistem koordinat yang berbeda.
 
 ## Langkah 3: Memproses Konten PDF
-
 
 Berkas PDF adalah serangkaian perintah gambar, dan kita perlu memproses setiap perintah ini untuk mengidentifikasi dan mengekstrak informasi batas.
 
@@ -172,11 +164,3 @@ Jika PDF Anda tidak memiliki batas yang terlihat, proses ekstraksi grafik mungki
 
 ### Bisakah saya menyimpan output dalam format selain PNG?  
 Ya, cukup ubah `ImageFormat.Png` ke format lain yang didukung seperti `ImageFormat.Jpeg`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

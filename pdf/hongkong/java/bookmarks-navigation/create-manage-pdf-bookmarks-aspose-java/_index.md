@@ -54,11 +54,6 @@ url: /zh-hant/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 建立 PDF 書籤（Java） – 使用 Aspose.PDF 進行導覽
 
 ## 簡介
@@ -231,11 +226,3 @@ A5：透過使用串流 I/O、將檔案分成較小批次處理，並確保使�
 - [如何使用 Aspose.PDF for Java 更新 PDF 書籤：一步步指南](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [使用 Aspose.PDF 取得 PDF 書籤（Java）— 完整指南](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 在 PDF 中建立目錄（TOC）：開發者指南](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 掌握 PDF 浮動框中的文字對齊
 
 ## 介紹
@@ -199,12 +192,3 @@ doc.Save(dataDir + "FloatingBox_alignment_review_out.pdf");
 - **支持：** 如需協助，請訪問 [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
 
 透過本指南，您可以使用 Aspose.PDF for .NET 在浮動框內實現文字對齊。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

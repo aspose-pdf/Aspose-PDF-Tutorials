@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kétoldalas nyomtatási tulajdonságok beállítása PDF-ekben az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -174,11 +167,3 @@ Részletesebb példákért és speciális funkciókért látogassa meg a követk
 - **Támogatás:** [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el a PDF-manipuláció elsajátításának útját az Aspose.PDF for .NET segítségével, és fejlessze dokumentumkezelési képességeit még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إضافة طوابع التاريخ والوقت إلى ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -182,11 +175,3 @@ document.Save(outputDir);
 يتيح لك دمج Aspose.PDF لـ .NET إضافة ميزات ختم التاريخ والتعليق التوضيحي إلى مستندات PDF، مما يُحسّن وظائفها. تُحسّن هذه الأدوات سلامة البيانات وتُبسّط إدارة المستندات.
 
 قم بتجربة تكوينات مختلفة واستكشف الميزات الإضافية التي يوفرها Aspose.PDF لتلبية احتياجاتك المحددة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

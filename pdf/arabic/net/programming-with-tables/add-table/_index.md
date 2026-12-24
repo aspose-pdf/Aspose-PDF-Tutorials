@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة جدول في ملف PDF
 
 ## مقدمة
@@ -144,11 +138,3 @@ doc.Save(dataDir);
 
 ### هل يمكنني إضافة جدول إلى صفحة معينة في ملف PDF؟
 بالتأكيد! بدلاً من `Pages[1]`يمكنك تحديد أي رقم صفحة تريد إدراج الجدول فيها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

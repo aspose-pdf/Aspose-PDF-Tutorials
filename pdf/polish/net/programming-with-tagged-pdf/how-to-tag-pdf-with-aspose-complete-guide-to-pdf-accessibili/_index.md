@@ -25,16 +25,6 @@ title: Jak oznaczyć PDF za pomocą Aspose – Kompletny przewodnik po tagach do
 url: /pl/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak oznaczyć PDF przy użyciu Aspose – Kompletny przewodnik po tagach dostępności PDF
 
 Zastanawiałeś się kiedyś **jak oznaczyć PDF**, aby czytniki ekranu odczytywały go jak książkę? Nie jesteś sam — wielu programistów napotyka problem, gdy muszą uczynić PDF‑y dostępne, nie wiedząc, które wywołania API faktycznie tworzą strukturę logiczną. W tym tutorialu przeprowadzimy praktyczny, kompleksowy przykład, który pokaże dokładnie, jak oznaczyć pliki PDF przy użyciu Aspose, ustawić kolejność elementów i dodać element nagłówka PDF. Po zakończeniu będziesz mieć w pełni otagowany dokument gotowy do kontroli zgodności.
@@ -253,8 +243,3 @@ Masz więcej pytań? Zostaw komentarz lub zajrzyj do oficjalnej dokumentacji Asp
 ![how to tag pdf example](/images/how-to-tag-pdf.png "Screenshot showing a tagged PDF outline – how to tag pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

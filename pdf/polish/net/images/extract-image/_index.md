@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij obrazy z pliku PDF w C# przy użyciu Aspose.PDF
  
 Wyodrębnianie obrazów z dokumentu PDF jest powszechnym wymogiem dla wielu aplikacji, czy to do archiwizacji, przetwarzania, czy udostępniania. [Aspose.PDF dla .NET](https://docs.aspose.com/pdf/net/), możesz łatwo wyodrębnić obrazy z pliku PDF i zapisać je w różnych formatach, takich jak JPEG. Ten samouczek zawiera prosty przewodnik krok po kroku dotyczący wyodrębniania obrazów z pliku PDF przy użyciu języka C#. Dowiesz się, jak otwierać plik PDF, pobierać obrazy, zapisywać je i aktualizować oryginalny dokument PDF. Postępuj zgodnie z przykładowym kodem, aby płynnie zintegrować tę funkcjonalność z aplikacjami .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/images/extract-image/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji:  
 
 Aby użyć Aspose.PDF dla .NET w projekcie C#, wykonaj następujące kroki:  
@@ -46,11 +35,3 @@ Aby użyć Aspose.PDF dla .NET w projekcie C#, wykonaj następujące kroki:
 
 ## Aby uzyskać szczegółowe odniesienia do interfejsu API
 [Dokumentacja Aspose.PDF dla interfejsu API .NET](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

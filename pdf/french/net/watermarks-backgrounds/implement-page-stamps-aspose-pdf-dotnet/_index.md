@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des tampons de page dans les fichiers PDF avec Aspose.PDF pour .NET
 
 Dans le paysage numérique actuel, la modification programmatique des documents PDF est essentielle pour les entreprises et les développeurs. L'ajout de filigranes, de logos ou de tampons garantit la cohérence entre les documents. Ce tutoriel vous guide dans l'ajout de tampons de page à l'aide d'Aspose.PDF pour .NET, une bibliothèque performante pour la manipulation de PDF.
@@ -154,11 +147,3 @@ Découvrez les fonctionnalités supplémentaires d'Aspose.PDF pour .NET, comme l
 - **Essai gratuit**: [Essais gratuits d'Aspose](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**: [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

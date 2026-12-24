@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Akadálymentesített címkézett PDF-ek létrehozása az Aspose.PDF for .NET használatával: Címek, alternatív szöveg és elrendezés javítása
 
 ## Bevezetés
@@ -202,11 +195,3 @@ Próbálja ki ezeket a fejlesztéseket különféle dokumentumtípusokon megval�
 - [Dokumentáció](https://reference.aspose.com/pdf/net/)
 - [Letöltés](https://releases.aspose.com/pdf/net/)
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

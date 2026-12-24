@@ -7,12 +7,6 @@
 "weight": 440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中搜索正则表达式
 
 ## 介绍
@@ -154,11 +148,3 @@ foreach (TextFragment textFragment in textFragmentCollection)
 
 ### 如果找不到模式，我该如何处理错误？
 如果没有找到匹配项， `TextFragmentCollection` 将为空。您可以在循环遍历结果之前进行简单的检查来处理这种情况。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

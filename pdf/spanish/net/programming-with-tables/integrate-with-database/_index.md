@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Integrar con la base de datos en un archivo PDF
 
 ## Introducción
@@ -164,7 +158,6 @@ Para finalizar nuestro proceso, siempre es bueno tener un mensaje de confirmaci�
 Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDir);
 ```
 
-
 ## Conclusión
 
 ¡Y listo! Has aprendido a integrar datos de una base de datos sin problemas en un archivo PDF con Aspose.PDF para .NET. Siguiendo estos pasos, puedes crear documentos dinámicos que no solo son funcionales, sino también visualmente atractivos. Así que, la próxima vez que necesites generar informes o cualquier documento que requiera datos estructurados, recuerda este tutorial.
@@ -185,11 +178,3 @@ Una licencia temporal le permite usar el software con todas las funciones desblo
 
 ### ¿El formato de datos es personalizable en el PDF?
 ¡Sí! Aspose.PDF ofrece varias opciones de personalización para tablas, como el formato de celdas, las fuentes, los colores y más.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

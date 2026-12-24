@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stil Tablo Satırı
 
 ## giriiş
@@ -196,11 +190,3 @@ Kesinlikle! Bir veritabanından veya başka bir kaynaktan veri alabilir ve satı
 
 ### Aspose.PDF for .NET'i kullanmak ücretsiz mi?  
 Aspose.PDF for .NET lisanslı bir üründür, ancak bunu bir [ücretsiz deneme](https://releases.aspose.com/) veya bir tane al [geçici lisans](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

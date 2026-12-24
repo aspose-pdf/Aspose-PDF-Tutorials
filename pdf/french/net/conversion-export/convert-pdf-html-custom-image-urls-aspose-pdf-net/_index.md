@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment convertir un PDF en HTML avec des URL d'images personnalisées avec Aspose.PDF .NET
 
 ## Introduction
@@ -192,11 +185,3 @@ Nous vous encourageons à essayer d'implémenter cette solution dans vos projets
    - Oui, en utilisant le `CustomResourceSavingStrategy`vous pouvez définir une logique personnalisée pour enregistrer et référencer les images dans vos fichiers HTML convertis.
 3. **Est-il possible d'utiliser Aspose.PDF pour .NET avec d'autres langages ou plateformes ?**
    - Bien que ce didacticiel se concentre sur C# et .NET, Aspose.PDF est disponible pour plusieurs langages de programmation et plates-formes tels que Java, Python, PHP, etc., offrant des capacités similaires.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

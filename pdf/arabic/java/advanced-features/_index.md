@@ -49,10 +49,6 @@ url: /ar/java/advanced-features/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء طبقات PDF java – ميزات Aspose.PDF المتقدمة
 
 إذا كنت تبحث عن **create PDF layers in Java**، فقد وجدت المكان المناسب. يجمع هذا المركز أكثر الدروس شمولاً حول Aspose.PDF for Java التي ترشدك عبر تقنيات PDF المتقدمة — من مجموعات المحتوى الاختيارية (الطبقات) إلى التحقق من إمكانية الوصول وفق PDF/UA، والمحافظ، والمزيد. سواءً كنت تبني مستندات تفاعلية، أو ملفات PDF قابلة للوصول، أو حزم وسائط غنية، فإن هذه الأدلة توفر لك شفرة Java جاهزة للتنفيذ وتفسيرات خطوة بخطوة واضحة. يدعم Aspose.PDF **50+ input and output formats**، بحيث يمكنك العمل مع أي نوع تقريباً من المستندات مع الحفاظ على خفة تطبيقك.
@@ -157,10 +153,3 @@ weight: 17
 - [تحويل PDF إلى HTML وتصيير الطبقات باستخدام Aspose.PDF Java](/pdf/java/advanced-features/aspose-pdf-java-layer-rendering-guide/)
 - [دورة Aspose PDF Java: كيفية التحكم في إجراءات فتح PDF – دليل متقدم](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [كيفية فحص إمكانية وصول PDF باستخدام Aspose.PDF Java للامتثال لمعيار PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

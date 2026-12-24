@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất PDF sang sổ làm việc Excel
-
 
 ## Xuất PDF sang sổ làm việc Excel bằng Aspose.PDF cho Java
 
@@ -113,11 +106,3 @@ Aspose.PDF for Java chủ yếu xử lý các tệp PDF, nhưng nó cũng cung c
 ### Tôi có thể tìm thêm tài liệu và nguồn tài nguyên ở đâu?
 
 Bạn có thể tìm thấy tài liệu toàn diện và các nguồn bổ sung cho Aspose.PDF cho Java trên trang web của họ tại [đây](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

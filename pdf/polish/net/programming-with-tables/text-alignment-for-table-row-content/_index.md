@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyrównanie tekstu dla zawartości wiersza tabeli
 
 ## Wstęp
@@ -144,11 +138,3 @@ Tak, Aspose.PDF można bezproblemowo zintegrować z aplikacjami internetowymi dz
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.PDF?
 W przypadku pytań lub problemów możesz skontaktować się z pomocą techniczną społeczności Aspose [Tutaj](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

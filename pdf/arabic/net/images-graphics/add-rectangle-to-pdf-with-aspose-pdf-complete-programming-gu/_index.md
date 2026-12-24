@@ -61,10 +61,6 @@ title: إضافة مستطيل إلى ملف PDF باستخدام Aspose.PDF –
 url: /ar/net/images-graphics/add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مستطيل إلى PDF باستخدام Aspose.PDF – دليل برمجة كامل
 
 هل احتجت يوماً إلى **add rectangle to PDF** لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون هذا التحدي عندما يستخدمون مكتبات PDF لأول مرة. الخبر السار هو أن Aspose.PDF يجعل العملية بأكملها سهلة، ويمكنك أيضًا **validate PDF signature** دون الحاجة إلى أدوات إضافية.
@@ -248,8 +244,3 @@ Console.WriteLine($"Signature OK: {signatureOk}, Border intact: {borderIntact}")
 - [كيفية إضافة كائن خط في PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
 - [كيفية إضافة طوابع صفحات في PDFs باستخدام Aspose.PDF لـ .NET: دليل شامل](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [كيفية إضافة تذييل طابع نصي في PDFs باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

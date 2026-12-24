@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahieren Sie Textsegmente aus PDFs mit Aspose.PDF für Java: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -201,11 +196,3 @@ Versuchen Sie, diese Lösung in einem Ihrer Projekte zu implementieren! Wenn Sie
 
 5. **Wie kann ich die Leistung meiner PDF-Verarbeitungsanwendung verbessern?**  
    Optimieren Sie die Speichernutzung, führen Sie Stapelverarbeitungen durch und berücksichtigen Sie gegebenenfalls asynchrone Vorgänge.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

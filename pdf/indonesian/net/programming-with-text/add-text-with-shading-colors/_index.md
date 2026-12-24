@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Teks Dengan Warna Bayangan Dalam File PDF
 
 ## Perkenalan
@@ -124,7 +118,6 @@ PDF yang dimodifikasi akan disimpan dengan nama `"text_out.pdf"` di direktori ya
 
 Nah, itu dia! Hanya dalam beberapa langkah mudah, Anda telah berhasil menerapkan bayangan pada teks dalam PDF menggunakan Aspose.PDF for .NET. Fitur ini tidak hanya membantu menyorot teks tertentu, tetapi juga menambahkan sentuhan profesional yang halus pada dokumen Anda. Baik Anda membuat laporan yang menarik secara visual atau hanya perlu menonjolkan bagian tertentu dari teks Anda, teknik ini akan mengubah segalanya.
 
-
 ## Pertanyaan yang Sering Diajukan
 
 ### Bisakah saya menerapkan bayangan pada beberapa fragmen teks sekaligus?
@@ -141,11 +134,3 @@ Anda dapat mengubah properti seperti ukuran font, gaya, dan ketebalan melalui ob
 
 ### Bisakah saya menambahkan bayangan pada teks yang baru ditambahkan?
 Ya, Anda dapat menambahkan teks baru ke PDF dan menerapkan bayangan menggunakan metode yang sama yang dibahas dalam panduan ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

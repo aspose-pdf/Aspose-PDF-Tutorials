@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить изображение в существующий PDF-файл на Java
-
 
 ## Введение в добавление изображения в существующий PDF-файл на Java
 
@@ -130,11 +123,3 @@ pdfDocument.save("output.pdf");
 ### Могу ли я повернуть добавленное изображение?
 
 Да, вы можете использовать `setRotate` метод поворота изображения по мере необходимости.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 構造要素を作成する
 
 ## 導入
@@ -202,11 +196,3 @@ Aspose.PDF for .NET は、開発者が .NET プログラミング言語を使用
 
 ### 無料トライアルはありますか？
 もちろんです！無料トライアルをお試しください [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

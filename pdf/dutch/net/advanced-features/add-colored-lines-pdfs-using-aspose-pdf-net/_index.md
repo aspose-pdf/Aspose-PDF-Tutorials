@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gekleurde lijnlagen toevoegen aan PDF's met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -197,11 +190,3 @@ Je hebt nu geleerd hoe je rode, groene en blauwe lijnlagen aan een PDF kunt toev
 - "PDF-documenten verbeteren"
 - "Regels toevoegen aan PDF"
 - "PDF-visualisatietechnieken"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

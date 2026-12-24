@@ -73,11 +73,6 @@ url: /tr/java/advanced-features/create-pdf-layers-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java ile pdf katmanları nasıl oluşturulur
 
 **SEO‑zengin Başlık Oluştur:** Aspose.PDF Java kullanarak Katmanlı PDF'leri Oluşturma ve Özelleştirme Öğrenin
@@ -313,11 +308,3 @@ C: Evet, kaydetmeden önce `Document` üzerinde uyumluluk bayraklarını ayarlay
 - [Java ile PDF Katmanları Oluşturma – Gelişmiş Aspose.PDF Özellikleri](/pdf/java/advanced-features/)
 - [Aspose PDF Java Öğreticisi: PDF Açma Eylemlerini Kontrol Etme – Gelişmiş Rehber](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Java'da Aspose.PDF ile Erişilebilir PDF Oluşturma – Tam Kılavuz](/pdf/java/advanced-features/accessible-pdfs-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

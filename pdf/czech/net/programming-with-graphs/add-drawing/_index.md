@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat výkres do PDF souboru
 
 ## Zavedení
@@ -180,11 +174,3 @@ Dokumentace je k dispozici na [Dokumentační web Aspose](https://reference.aspo
 ### Jak získám podporu pro Aspose.PDF pro .NET?
 
 Pro podporu můžete navštívit [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

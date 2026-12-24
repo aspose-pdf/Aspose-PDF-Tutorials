@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Integrasikan Dengan Basis Data Dalam File PDF
 
 ## Perkenalan
@@ -164,7 +158,6 @@ Untuk menyelesaikan proses kami, selalu menyenangkan untuk menerima pesan konfir
 Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDir);
 ```
 
-
 ## Kesimpulan
 
 Nah, itu dia! Anda telah mempelajari cara mengintegrasikan data dari database dengan lancar ke dalam file PDF menggunakan Aspose.PDF for .NET. Dengan mengikuti langkah-langkah ini, Anda dapat membuat dokumen dinamis yang tidak hanya fungsional tetapi juga menarik secara visual. Jadi, lain kali Anda perlu membuat laporan atau dokumen apa pun yang memerlukan data terstruktur, ingatlah tutorial ini.
@@ -185,11 +178,3 @@ Lisensi sementara memungkinkan Anda menggunakan perangkat lunak dengan semua fit
 
 ### Apakah format data dapat disesuaikan dalam PDF?
 Ya! Aspose.PDF menyediakan berbagai opsi penyesuaian untuk tabel, termasuk pemformatan sel, font, warna, dan banyak lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

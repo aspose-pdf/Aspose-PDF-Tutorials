@@ -21,10 +21,6 @@ title: 開啟已簽署的 PDF – 如何閱讀其數位簽署
 url: /zh-hant/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 開啟已簽署 PDF – 完整教學：讀取數位簽章
 
 有沒有曾經需要**開啟已簽署 PDF**檔案，卻想知道檔案中是否真的有簽章？你並不是唯一遇到這種情況的人。在許多企業工作流程中——例如合約、發票或合規報告——了解 PDF 是否包含數位簽章與裡面的資料同等重要。幸好，只要寫幾行 C# 程式碼並使用 Aspose.Pdf 函式庫，就能**檢查 PDF 是否有簽章**、**讀取 PDF 簽章**，甚至**取得 PDF 簽章**，全部在程式碼內完成。
@@ -208,8 +204,3 @@ foreach (var name in signatureNames)
 歡迎自行實驗、依工作流程調整程式碼，並分享你遇到的任何問題。祝開發順利，願你的 PDF 永遠安全簽署！  
 
 ![開啟已簽署 PDF 範例](open-signed-pdf.png "開啟已簽署 PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

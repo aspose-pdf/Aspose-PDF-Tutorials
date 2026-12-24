@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tekstannotaties toevoegen aan een PDF-document met Aspose.PDF voor .NET
 
 ## Invoering
@@ -175,11 +168,3 @@ A5: Ja, Aspose.PDF is geschikt voor zowel persoonlijke als commerciële projecte
 - **Gratis proefperiode:** Begin met een gratis proefperiode om de functies te testen op [Releases-pagina](https://releases.aspose.com/pdf/net/).
 - **Tijdelijke licentie:** Verkrijg een tijdelijke licentie voor volledige toegang tot de functies op [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 - **Steun:** Neem deel aan discussies of stel vragen in de [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

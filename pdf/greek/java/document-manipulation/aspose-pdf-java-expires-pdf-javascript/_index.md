@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε ημερομηνία λήξης σε PDF χρησιμοποιώντας το Aspose.PDF Java
 
 ## Εισαγωγή
@@ -130,11 +125,3 @@ doc.save(outputDir + "/JavaScript-Added.pdf");
 - **Δωρεάν δοκιμή**: Δοκιμάστε τις λειτουργίες με διαθέσιμη μια δωρεάν δοκιμαστική περίοδο [εδώ](https://releases.aspose.com/pdf/java/).
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για προσωρινή επέκταση της πλήρους πρόσβασης σε λειτουργίες στη διεύθυνση [Σελίδα αδειοδότησης του Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Για βοήθεια, επισκεφθείτε την [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

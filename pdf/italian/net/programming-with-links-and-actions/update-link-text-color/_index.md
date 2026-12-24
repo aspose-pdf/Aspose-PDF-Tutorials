@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiorna il colore del testo del collegamento nel file PDF
 
 ## Introduzione
@@ -139,11 +133,3 @@ Sì, oltre al colore, puoi modificare varie proprietà come la dimensione del ca
 
 ### Come posso annullare le modifiche se qualcosa va storto?  
 È sempre buona norma salvare il documento modificato come nuovo file, lasciando invariato l'originale. In questo modo, è sempre possibile ripristinare l'originale se necessario.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

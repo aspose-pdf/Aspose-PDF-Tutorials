@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie i zarządzanie zakładkami w plikach PDF za pomocą Aspose.PDF .NET
 
 ## Wstęp
@@ -187,11 +180,3 @@ Gotowy spróbować dodać zakładki do własnych plików PDF? Zanurz się i zoba
 - **Wsparcie**: [Forum społeczności](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, odblokowałeś potężny sposób na wzbogacenie dokumentów PDF o zakładki przy użyciu Aspose.PDF dla .NET. Eksploruj dalej i integruj więcej funkcji, jeśli to konieczne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

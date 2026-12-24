@@ -33,10 +33,6 @@ title: Hur man skapar ett tomt grafikstatus i en PDF med C#
 url: /sv/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar ett tomt grafikstillstånd i en PDF med C#
 
 Om du behöver **skapa ett tomt grafikstillstånd** i en PDF visar den här guiden exakt hur du gör det med C# och Aspose.Pdf. Du får ett komplett, körbart exempel som lägger till en ny post i sidans ExtGState‑ordbok utan att påverka befintligt innehåll.
@@ -241,8 +237,3 @@ De följande handledningarna täcker närliggande ämnen som bygger på tekniker
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [How to Remove Graphics from PDFs Using Aspose.PDF .NET&#58; A Complete Guide](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

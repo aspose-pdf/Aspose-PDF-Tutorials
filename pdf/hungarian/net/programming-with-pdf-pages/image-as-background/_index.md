@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép beállítása oldal háttereként PDF fájlban
 
 ## Bevezetés
@@ -126,11 +120,3 @@ Egyszerűen távolítsd el a BackgroundArtifact elemet az oldal Artifacts gyűjt
 
 ### Hozzáadhatok szöveget vagy más tartalmat a háttérhez?
 Igen, a háttérkép hátul marad, így szöveget, táblázatokat vagy más elemeket adhatsz hozzá, akárcsak a Photoshop rétegeinél.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

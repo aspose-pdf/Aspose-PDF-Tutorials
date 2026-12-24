@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Зашифровать PDF-файл
 
 ## Введение
@@ -120,11 +114,3 @@ Aspose.PDF поддерживает различные алгоритмы, вк�
 
 ### Где я могу найти дополнительную помощь или поддержку?
 Если у вас есть вопросы или вам нужна поддержка, посетите сайт [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में किसी मौजूदा पीडीएफ फाइल में छवि जोड़ें
-
 
 ## जावा में किसी मौजूदा पीडीएफ फाइल में छवि जोड़ने का परिचय
 
@@ -130,11 +123,3 @@ pdfDocument.save("output.pdf");
 ### क्या मैं जोड़ी गई छवि को घुमा सकता हूँ?
 
 हां, आप इसका उपयोग कर सकते हैं `setRotate` आवश्यकतानुसार छवि को घुमाने की विधि।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

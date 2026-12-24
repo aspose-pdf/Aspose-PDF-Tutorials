@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ganti Kemunculan Pertama
 
 ## Perkenalan
@@ -154,11 +148,3 @@ Tentu saja! Anda dapat memanipulasi banyak properti `TextFragment`, termasuk pos
 
 ### Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF?
 Periksa [Halaman Tutorial Aspose](https://releases.aspose.com/pdf/net/) untuk contoh dan cuplikan kode yang lengkap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

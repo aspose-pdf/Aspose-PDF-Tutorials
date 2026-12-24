@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ पेज को TIFF में बदलें
 
 ## परिचय
@@ -142,11 +136,3 @@ System.Console.WriteLine("PDF one page converted to TIFF successfully!");
 
 ### मैं रूपांतरण के दौरान रिक्त पृष्ठों को कैसे छोड़ सकता हूँ?
 सेट करें `SkipBlankPages` संपत्ति में `TiffSettings` को `true` रिक्त पृष्ठों को स्वचालित रूप से छोड़ने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

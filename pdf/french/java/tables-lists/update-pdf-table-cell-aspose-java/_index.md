@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment mettre à jour une cellule de tableau dans un fichier PDF avec Aspose.PDF pour Java
 
 ## Introduction
@@ -172,11 +167,3 @@ A5 : Aspose.PDF offre des fonctionnalités robustes, une facilité d'utilisatio
 - **Essai gratuit**: [Commencer](https://releases.aspose.com/pdf/java/)
 - **Licence temporaire**: [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum communautaire](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

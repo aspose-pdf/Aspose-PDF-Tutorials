@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elementi della struttura del testo in PDF utilizzando Java
-
 
 ## Introduzione agli elementi della struttura del testo in PDF utilizzando Java
 
@@ -138,11 +131,3 @@ Assolutamente sì! Aspose.PDF per Java è un potente strumento per generare fatt
 ### Dove posso trovare ulteriore documentazione e risorse per Aspose.PDF per Java?
 
 È possibile trovare documentazione e risorse complete per Aspose.PDF per Java sul sito web: [Qui](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

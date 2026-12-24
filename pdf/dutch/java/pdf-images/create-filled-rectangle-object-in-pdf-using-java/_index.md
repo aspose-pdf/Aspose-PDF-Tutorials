@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een gevuld rechthoekobject in PDF met behulp van Java
-
 
 ## Inleiding tot het maken van een gevuld rechthoekobject in PDF met behulp van Java
 
@@ -113,11 +106,3 @@ Aspose.PDF voor Java is een commerciële bibliotheek. Mogelijk moet u een licent
 ### Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF voor Java?
 
 Meer voorbeelden en gedetailleerde documentatie over het gebruik van Aspose.PDF voor Java vindt u op de Aspose-website: [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

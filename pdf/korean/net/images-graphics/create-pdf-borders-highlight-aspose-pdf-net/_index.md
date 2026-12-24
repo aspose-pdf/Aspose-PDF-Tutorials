@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 테두리 강조 표시가 있는 시각적으로 매력적인 PDF 문서 만들기
 ## 소개
 오늘날의 디지털 세상에서 효과적인 소통을 위해서는 체계적이고 시각적으로 매력적인 문서를 만드는 것이 필수적입니다. 보고서, 송장, 프레젠테이션 등 어떤 콘텐츠를 준비하든 콘텐츠가 돋보이도록 하는 것이 중요합니다. Aspose.PDF .NET 라이브러리를 사용하면 PDF에서 단락을 추출하고 사용자 지정 테두리로 강조 표시하여 문서를 더욱 매력적이고 전문적으로 만들 수 있습니다. 이 튜토리얼에서는 C#을 사용하여 이 기능을 구현하는 방법을 안내합니다.
@@ -153,11 +146,3 @@ A5: 물론입니다. 수정된 PDF를 내보내거나 웹 애플리케이션, �
 - 텍스트 주위에 테두리 그리기
 - PDF 모양 사용자 정의
 - 효율적인 PDF 조작
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

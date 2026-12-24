@@ -52,10 +52,6 @@ title: Получить имена подписей PDF с помощью Aspose
 url: /ru/net/programming-with-security-and-signatures/retrieve-pdf-signature-names-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить имена подписей PDF с помощью Aspose.PDF в C#
 
 Когда‑то вам нужно было **получить имена подписей PDF**, но вы не знали, какой вызов API использовать? Вы не одни — многие разработчики сталкиваются с этой проблемой при работе с подписанными PDF. Хорошая новость? С Aspose.PDF для .NET вы можете загрузить PDF‑документ в C# и извлечь имена всех полей подписи всего в несколько строк кода.
@@ -252,8 +248,3 @@ foreach (var name in signatureNames)
 - [Extract Digital Signature Info from PDFs with Aspose.PDF](/pdf/english/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

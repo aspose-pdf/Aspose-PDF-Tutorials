@@ -49,10 +49,6 @@ title: 空白ページと矩形を含むPDFドキュメントの作成方法
 url: /ja/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 空白ページと矩形を持つ PDF ドキュメントの作成方法
 
 プログラムで **PDF ドキュメントを作成** する必要がある場合、このガイドでは C# による完全なソリューションを示します。空白ページの追加、ページ上への矩形の描画、そして最終的に PDF ファイルを保存する方法を学べます。例では Aspose.PDF ライブラリを使用しており、.NET 6+ および .NET Framework 4.5+ で動作します。
@@ -237,9 +233,3 @@ class Program
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

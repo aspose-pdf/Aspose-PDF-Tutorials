@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrakce písem z PDF pomocí Aspose.PDF v Javě: Komplexní průvodce
 
 ## Zavedení
@@ -138,11 +133,3 @@ A5: Ano, Aspose nabízí podobné funkce mimo jiné v .NET a C++.
 - **Bezplatná zkušební verze:** [Aspose.PDF Bezplatná zkušební verze](https://releases.aspose.com/pdf/java/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

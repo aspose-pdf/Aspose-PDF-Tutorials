@@ -7,12 +7,6 @@ weight: 280
 url: /net/programming-with-text/remove-all-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove All Text In PDF File
 
 ## Introduction
@@ -148,11 +142,3 @@ Yes! You can start with a free trial available [here](https://releases.aspose.co
 
 ### Where can I purchase Aspose.PDF?
 You can buy it [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

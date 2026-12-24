@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή PDF σε μορφή PPTX
-
 
 ## Εισαγωγή στη μετατροπή PDF σε μορφή PPTX
 
@@ -107,11 +100,3 @@ pdfDocument.save("output.pptx", pptxSaveOptions);
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση για το Aspose.PDF για Java;
 
 Μπορείτε να βρείτε εκτενή τεκμηρίωση και παραδείγματα κώδικα στον ιστότοπο Aspose στη διεύθυνση [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

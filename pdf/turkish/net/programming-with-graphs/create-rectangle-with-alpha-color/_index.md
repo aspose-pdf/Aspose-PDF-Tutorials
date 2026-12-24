@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alfa Rengiyle Dikdörtgen Oluştur
 
 ## giriiş
@@ -139,11 +133,3 @@ Aspose.PDF for .NET ücretsiz deneme sunar. Tam erişim için bir lisans satın 
 ### Sorun yaşarsam nasıl destek alabilirim?
 
 Destek için şu adresi ziyaret edebilirsiniz: [Aspose Forum](https://forum.aspose.com/c/pdf/10) Sorularınızı sorabileceğiniz ve sık karşılaşılan sorunlara yanıt bulabileceğiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में विशिष्ट एनोटेशन कैसे हटाएं
 
 ## परिचय
@@ -149,11 +142,3 @@ Aspose.PDF विभिन्न प्लेटफार्मों पर न
 - **खरीदना**: लाइसेंस खरीदें [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: परीक्षण संस्करणों के साथ Aspose.PDF आज़माएँ या अस्थायी लाइसेंस का अनुरोध करें।
 - **सहायता**: समुदाय में शामिल हों और सहायता प्राप्त करें [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

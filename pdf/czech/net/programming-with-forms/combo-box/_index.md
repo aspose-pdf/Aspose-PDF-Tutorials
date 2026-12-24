@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pole se seznamem
 
 ## Zavedení
@@ -131,11 +125,3 @@ Ano, místo vytváření nového dokumentu můžete načíst existující PDF a 
 
 ### Potřebuji licenci k používání Aspose.PDF pro .NET?
 Ačkoliv Aspose.PDF pro .NET nabízí bezplatnou zkušební verzi, pro plnou funkčnost budete potřebovat platnou licenci. Můžete získat [dočasná licence](https://purchase.aspose.com/temporary-license/) vyzkoušet všechny funkce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

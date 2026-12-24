@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera bokmärken i PDF-filer
-
 
 ## Introduktion
 
@@ -116,11 +109,3 @@ Ja, du kan automatisera bokmärkesuppdateringar i batchbehandling med Aspose.PDF
 ### Var kan jag hitta fler resurser och dokumentation för Aspose.PDF för Java?
 
 Du hittar omfattande dokumentation, handledningar och ytterligare resurser för Aspose.PDF för Java på Asposes webbplats: [här](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

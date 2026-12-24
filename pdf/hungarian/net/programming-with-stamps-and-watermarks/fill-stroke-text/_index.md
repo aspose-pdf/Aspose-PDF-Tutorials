@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kitöltési körvonal szövege PDF fájlban
 
 ## Bevezetés
@@ -198,11 +192,3 @@ A teljes dokumentációhoz hozzáférhet [itt](https://reference.aspose.com/pdf/
 
 ### Van elérhető támogatás, ha problémákba ütközöm?
 Természetesen! Támogatást kaphatsz az Aspose fórumon. [itt](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

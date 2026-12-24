@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การสร้าง PDF แบบโต้ตอบด้วย Aspose.PDF .NET: การนำการกระทำแบบโฮเวอร์มาใช้งานเพื่อเพิ่มการมีส่วนร่วม
 
 ## การแนะนำ
@@ -199,11 +192,3 @@ document.Save(@"YOUR_DOCUMENT_DIRECTORY\TextBlock_HideShow_MouseOverOut_out.pdf"
 
 3. **ปัญหาทั่วไปที่พบเมื่อเพิ่มการโต้ตอบลงใน PDF มีอะไรบ้าง**
    - ปัญหาทั่วไป ได้แก่ การวางตำแหน่งองค์ประกอบไม่ถูกต้องหรือการดำเนินการไม่เกิดขึ้นเนื่องจากกำหนดค่าคุณสมบัติไม่ถูกต้อง ตรวจสอบให้แน่ใจว่าพิกัดและการตั้งค่าทั้งหมดได้รับการตรวจสอบกับเค้าโครงเอกสารของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

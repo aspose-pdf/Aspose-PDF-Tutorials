@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Elemen Struktur Ke Dalam Elemen
 
 ## Perkenalan
@@ -199,11 +193,3 @@ Anda dapat menemukan dokumentasi lengkap untuk Aspose.PDF [Di Sini](https://refe
 
 ### Bagaimana cara membeli lisensi untuk Aspose.PDF?
 Anda dapat membeli lisensi langsung dari situs web Aspose [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

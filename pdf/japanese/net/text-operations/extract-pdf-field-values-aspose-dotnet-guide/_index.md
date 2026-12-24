@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET で PDF フィールド値を抽出する: ステップバイステップ ガイド
 
 ## 導入
@@ -178,11 +171,3 @@ Aspose.PDF を使用する場合は、パフォーマンスを最適化するた
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 今すぐ Aspose.PDF for .NET を使って PDF 操作をマスターする旅に出かけましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

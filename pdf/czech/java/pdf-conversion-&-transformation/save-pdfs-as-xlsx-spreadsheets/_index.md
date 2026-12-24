@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukládání PDF souborů jako tabulek XLSX
-
 
 Aspose.PDF pro Javu je výkonné API, které umožňuje vývojářům pracovat s PDF dokumenty v Java aplikacích. V tomto podrobném návodu se podíváme na to, jak pomocí Aspose.PDF pro Javu převést PDF soubory do tabulek XLSX. Tato konverze může být neuvěřitelně užitečná, když potřebujete extrahovat tabulková data ze souborů PDF pro další analýzu nebo manipulaci v Excelu. Projdeme si celým procesem, od nastavení prostředí Java až po napsání kódu a uložení PDF dat do souboru XLSX.
 
@@ -91,11 +84,3 @@ Ano, vzhled a formátování souboru XLSX si můžete přizpůsobit úpravou mo�
 ### Existují nějaká omezení pro převod PDF do XLSX?
 
 Přesnost převodu se může lišit v závislosti na složitosti a struktuře dokumentu PDF. Je nezbytné převedený soubor zkontrolovat a provést potřebné úpravy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

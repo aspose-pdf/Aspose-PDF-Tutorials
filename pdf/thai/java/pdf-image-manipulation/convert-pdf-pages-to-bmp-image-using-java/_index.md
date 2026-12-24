@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงหน้า PDF เป็นภาพ BMP โดยใช้ Java
-
 
 ## บทนำสู่การแปลงหน้า PDF เป็นภาพ BMP โดยใช้ Java
 
@@ -110,11 +103,3 @@ Aspose.PDF สำหรับ Java เป็นไลบรารีที่ม
 ### ฉันสามารถปรับแต่งการตั้งค่าการแปลงภาพ BMP ได้หรือไม่
 
 ใช่ คุณสามารถปรับแต่งการตั้งค่าต่างๆ เช่น ความละเอียดและคุณภาพของภาพ เมื่อแปลงหน้า PDF เป็นภาพ BMP โดยใช้ Aspose.PDF สำหรับ Java ตรวจสอบเอกสารประกอบเพื่อดูรายละเอียดเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

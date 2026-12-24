@@ -41,10 +41,6 @@ title: Importowanie FDF do PDF przy użyciu C# – Kompletny przewodnik krok po 
 url: /pl/net/programming-with-forms/import-fdf-into-pdf-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importowanie FDF do PDF w C# – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak **importować FDF do PDF** bez ręcznego otwierania Acrobat? Nie jesteś sam. W wielu procesach korporacyjnych otrzymujesz plik FDF zawierający wartości wprowadzone przez użytkownika i musisz wstawić te wartości bezpośrednio do wypełnialnego formularza PDF. Dobra wiadomość? Kilka linii C# oraz biblioteka Aspose.PDF for .NET pozwolą Ci zautomatyzować cały proces – bez interfejsu graficznego.
@@ -194,17 +190,10 @@ Miłego kodowania! 🚀
 
 ![Diagram showing the import fdf into pdf workflow: PDF template → FDF data → Aspose.PDF library → Filled PDF output](alt="import fdf into pdf workflow diagram")
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia w własnych projektach.
 
 - [Jak importować dane XFDF do PDF‑ów przy użyciu Aspose.PDF .NET&#58; Kompletny przewodnik](/pdf/english/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
 - [Jak importować dane formularza PDF przy użyciu C# i Aspose.PDF for .NET&#58; Kompletny przewodnik](/pdf/english/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
 - [Eksport danych PDF do FDF przy użyciu Aspose.PDF for Java&#58; Kompletny przewodnik](/pdf/english/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

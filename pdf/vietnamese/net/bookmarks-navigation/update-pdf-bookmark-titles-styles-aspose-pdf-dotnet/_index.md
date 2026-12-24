@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách cập nhật tiêu đề và kiểu dấu trang trong PDF bằng Aspose.PDF cho .NET
 ## Giới thiệu
 Tăng cường sức hấp dẫn trực quan của tài liệu PDF của bạn bằng cách tùy chỉnh dấu trang. Với Aspose.PDF cho .NET, việc cập nhật tiêu đề dấu trang và áp dụng các kiểu như in nghiêng và in đậm là liền mạch. Hướng dẫn này hướng dẫn bạn cách sử dụng Aspose.PDF để cập nhật dấu trang PDF hiệu quả.
@@ -141,11 +134,3 @@ A5: Triển khai các khối try-catch xung quanh logic lưu của bạn để q
 - **Dùng thử miễn phí:** [Bản dùng thử miễn phí Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Tham gia Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

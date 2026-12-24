@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XFAProperties'i edinin
 
 ## giriiş
@@ -133,12 +127,3 @@ Aspose forumunu ziyaret ederek destek alabilirsiniz [Burada](https://forum.aspos
 
 ### Geçici lisans var mı?
 Evet, Aspose.PDF için geçici bir lisans talep edebilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

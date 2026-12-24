@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Struttura della radice
 
 ## Introduzione
@@ -165,11 +159,3 @@ Creare un PDF con tag utilizzando Aspose.PDF per .NET non è così complesso com
 
 5. Aspose.PDF è compatibile con tutte le versioni di .NET?  
    Sì, Aspose.PDF per .NET è compatibile con .NET Core e .NET Framework.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

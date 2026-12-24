@@ -7,12 +7,6 @@ weight: 10
 url: /net/programming-with-tables/add-image-in-a-table-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Image in a Table Cell
 
 ## Introduction
@@ -212,11 +206,3 @@ Aspose.PDF offers a free trial that allows you to explore its features. If you p
 
 ### Where can I find support regarding Aspose.PDF?  
 You can visit the [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) for community help and troubleshooting.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

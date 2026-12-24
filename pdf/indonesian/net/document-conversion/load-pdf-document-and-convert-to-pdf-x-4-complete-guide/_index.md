@@ -58,10 +58,6 @@ title: Muat Dokumen PDF dan Konversi ke PDF/X‑4 – Panduan Lengkap
 url: /id/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memuat Dokumen PDF dan Mengonversi ke PDF/X‑4 – Panduan Lengkap
 
 Pernahkah Anda perlu **memuat dokumen PDF** dalam aplikasi .NET dan tidak yakin bagaimana cara menjadikannya sesuai dengan standar PDF/X‑4? Anda tidak sendirian—banyak pengembang menemui kendala ini saat mencoba memenuhi standar pencetakan. Dalam tutorial ini kami akan menunjukkan **cara mengonversi pdfx4**, memperlihatkan kode untuk **menyimpan pdf yang telah dikonversi** di akhir proses.  
@@ -215,16 +211,9 @@ Apa selanjutnya? Cobalah menambahkan **kompresi gambar** sebelum konversi, berek
 
 Punya pertanyaan lebih lanjut tentang konversi PDF, atau menemukan kasus khusus yang belum dibahas di sini? Tinggalkan komentar di bawah—selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara Mengonversi PDF ke PDF/X-4 Menggunakan Aspose.PDF for .NET: Panduan Langkah‑per‑Langkah](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [Cara Mengonversi Halaman PDF ke Gambar Menggunakan Aspose.PDF for .NET (Panduan Langkah‑per‑Langkah)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

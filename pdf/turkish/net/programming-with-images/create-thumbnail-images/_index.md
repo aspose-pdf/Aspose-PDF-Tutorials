@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Küçük Resim Görüntüleri Oluşturun
 
 ## giriiş
@@ -153,11 +147,3 @@ Evet, çözünürlüğe ve sayfa sayısına bağlı olarak daha büyük dosyalar
 
 ### Daha fazla kaynak ve desteği nerede bulabilirim?  
 Daha fazla kaynak ve topluluk desteğini şu adreste bulabilirsiniz: [Aspose forumları](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

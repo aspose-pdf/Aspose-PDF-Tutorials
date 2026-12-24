@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में विशेष पृष्ठ हटाएं
 
 ## परिचय
@@ -60,7 +54,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 हम इसका प्रयोग कर रहे हैं `Document` पीडीएफ फाइल खोलने के लिए Aspose.PDF से क्लास का उपयोग करें। सुनिश्चित करें कि आपने इसे बदल दिया है `"DeleteParticularPage.pdf"` अपनी वास्तविक PDF फ़ाइल के नाम के साथ। यह कोड PDF को पढ़ता है और उसे संपादन के लिए तैयार करता है।
 
 ## चरण 3: कोई विशेष पेज हटाएं
@@ -71,7 +64,6 @@ Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 // किसी विशेष पृष्ठ को हटाएँ
 pdfDocument.Pages.Delete(2);
 ```
-
 
 इस पंक्ति में, `Delete` विधि को कॉल किया जाता है `Pages` का संग्रह `pdfDocument`हम दूसरा पेज हटा रहे हैं `2` तर्क के रूप में। आप इसे अपनी पसंद के पेज नंबर में बदल सकते हैं। और बस ऐसे ही, पेज चला गया!
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 यहां, हम संशोधित पीडीएफ को एक नए नाम के अंतर्गत सहेज रहे हैं: `"DeleteParticularPage_out.pdf"`इस तरह, आप मूल पीडीएफ को अधिलेखित नहीं करेंगे। बेशक, अगर आप चाहें तो कोई अलग नाम या पथ चुनने के लिए स्वतंत्र महसूस करें।
 
 ## चरण 5: सफलता की पुष्टि करें
@@ -95,7 +86,6 @@ pdfDocument.Save(dataDir);
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 यह लाइन कंसोल पर एक पुष्टिकरण संदेश प्रिंट करती है। यह आपको बताता है कि पेज सफलतापूर्वक हटा दिया गया था और सहेजी गई पीडीएफ फाइल का स्थान बताता है। इसे पीठ पर एक अच्छा सा थपथपाना समझें!
 
@@ -121,11 +111,3 @@ PDF से पेज हटाना एक मुश्किल काम ल�
 
 ### क्या मैं हटाए गए पृष्ठ को पुनः स्थापित कर सकता हूँ?
 एक बार पेज डिलीट हो जाने और फ़ाइल सेव हो जाने के बाद, आप उसे रीस्टोर नहीं कर सकते। सुनिश्चित करें कि ज़रूरत पड़ने पर आपके पास अपने मूल दस्तावेज़ का बैकअप हो।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

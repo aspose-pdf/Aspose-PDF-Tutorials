@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi collegamento ipertestuale nel file PDF
 
 ## Introduzione
@@ -159,11 +153,3 @@ Sì, Aspose.PDF supporta un'ampia gamma di formati di file e funzionalità per l
 
 ### Dove posso trovare altri tutorial su Aspose.PDF?  
 Puoi trovare altri tutorial nel [documentazione](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

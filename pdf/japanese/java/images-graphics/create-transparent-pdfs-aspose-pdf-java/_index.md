@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java で透明な PDF を作成する: 完全ガイド
 
 ## 導入
@@ -205,11 +200,3 @@ Aspose.PDF for Javaを使用して透明な要素を含むPDFを作成し、ド�
 - **無料トライアル**無料トライアルを始めましょう [無料トライアルページ](https://releases。aspose.com/pdf/java/).
 - **一時ライセンス**この製品の全機能をテストするには、一時ライセンスを取得してください [ページ](https://purchase。aspose.com/temporary-license/).
 - **サポートフォーラム**ディスカッションに参加して助けを求める [Aspose サポートフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

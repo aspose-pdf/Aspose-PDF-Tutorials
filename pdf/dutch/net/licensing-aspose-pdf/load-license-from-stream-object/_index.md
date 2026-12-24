@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licentie laden van streamobject
 
 ## Invoering
@@ -128,11 +122,3 @@ Een geldige licentie is normaal gesproken versieonafhankelijk, maar het is altij
 
 ### Hoe kan ik controleren of de licentie succesvol is toegepast?  
 U kunt doorgaans zien of de licentie succesvol is toegepast door te kijken of er geen watermerken in uw uitvoerdocumenten staan. Daarnaast `SetLicense` methode genereert geen uitzondering als deze succesvol is.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

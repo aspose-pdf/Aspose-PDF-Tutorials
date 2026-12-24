@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Σεναρίου Java
 
 ## Εισαγωγή
@@ -147,11 +141,3 @@ Console.WriteLine("\nJavaScript on form field setup successfully.\nFile saved at
 
 ### Υπάρχει τρόπος να δοκιμάσω το Aspose.PDF χωρίς να αγοράσω;  
 Ναι! Η Aspose παρέχει ένα [δωρεάν δοκιμή](https://releases.aspose.com/) για να δοκιμάσετε τις λειτουργίες της βιβλιοθήκης πριν προβείτε σε κάποια αγορά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

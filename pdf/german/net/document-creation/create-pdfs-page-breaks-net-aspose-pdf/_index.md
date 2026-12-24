@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie strukturierte PDFs mit automatischen Seitenumbrüchen in .NET mit Aspose.PDF
 
 ## Einführung
@@ -195,11 +188,3 @@ Bereit für die Implementierung dieser Lösung? Tauchen Sie tiefer ein mit einer
 - [Kostenloser Testzugang](https://releases.aspose.com/pdf/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

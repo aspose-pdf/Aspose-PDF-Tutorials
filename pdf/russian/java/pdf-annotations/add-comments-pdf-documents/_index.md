@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить комментарии к PDF-документам
-
 
 ## Введение в добавление комментариев к PDF-документам
 
@@ -91,11 +84,3 @@ Aspose.PDF для Java позволяет программно управлят�
 ### Как извлечь комментарии из PDF-файла программным способом?
 
 С помощью Aspose.PDF для Java можно извлекать комментарии из PDF-документа, перебирая аннотации документа.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

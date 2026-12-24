@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF के साथ जावा में पीडीएफ इमेज प्रोसेसिंग में महारत हासिल करें
 
 ## परिचय
@@ -190,11 +185,3 @@ Aspose.PDF Java का उपयोग करके PDF छवियों क�
 - **मुफ्त परीक्षण**: https://releases.aspose.com/pdf/java/
 - **अस्थायी लाइसेंस**: https://purchase.aspose.com/temporary-license/
 - **सहयता मंच**: https://forum.aspose.com/c/pdf/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

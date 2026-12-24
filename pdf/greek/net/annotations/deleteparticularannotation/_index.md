@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή συγκεκριμένης σχολίασης σε αρχείο PDF
 
 ## Εισαγωγή
@@ -101,12 +95,3 @@ Console.WriteLine("\nParticular annotation deleted successfully.\nFile saved at 
 
 ### Πώς μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για το Aspose.PDF;
 Μπορείτε να υποβάλετε αίτηση για προσωρινή άδεια μέσω του [Σελίδα αγοράς Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

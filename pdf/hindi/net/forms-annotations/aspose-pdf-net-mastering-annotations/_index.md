@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET के साथ PDF एनोटेशन मैनिपुलेशन में महारत हासिल करें
 
 ## परिचय
@@ -213,12 +206,3 @@ namespace PDFAnnotationPropertiesExample {
 Aspose.PDF सुविधाओं के आगे अन्वेषण के लिए, आधिकारिक देखें [Aspose.PDF दस्तावेज़ीकरण](https://docs.aspose.com/pdf/net/).
 
 **कीवर्ड:** Aspose.PDF .NET के साथ PDF एनोटेशन में महारत हासिल करना, PDF एनोटेशन में हेरफेर करना, .NET में PDF लोड करना और उन तक पहुँचना
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

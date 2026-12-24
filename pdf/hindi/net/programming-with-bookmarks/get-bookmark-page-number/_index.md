@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बुकमार्क पेज नंबर को पीडीएफ फाइल में प्राप्त करें
 
 ## परिचय
@@ -121,11 +115,3 @@ foreach (Aspose.Pdf.Facades.Bookmark bookmark in bookmarks)
 
 ### यदि मुझे कोई समस्या आए तो मुझे क्या करना चाहिए?
 यदि आपको कोई समस्या आती है तो आप सहायता ले सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

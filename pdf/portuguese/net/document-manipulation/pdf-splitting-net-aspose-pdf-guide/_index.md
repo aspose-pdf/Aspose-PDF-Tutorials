@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guia completo para divisão de PDF em .NET usando Aspose.PDF
 
 Na era digital, gerenciar documentos com eficiência é crucial tanto para empresas quanto para pessoas físicas. Seja lidando com relatórios extensos ou dados segmentados, aprender a dividir arquivos PDF em seções menores pode aumentar significativamente a produtividade. Este guia o guiará pelo gerenciamento de fluxos de arquivos e pela divisão de páginas em um PDF usando o Aspose.PDF .NET.
@@ -148,11 +141,3 @@ Pronto para levar suas habilidades de gerenciamento de documentos para o próxim
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
 
 Embarque hoje mesmo em sua jornada para se tornar um especialista em manipulação de PDF com o Aspose.PDF para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

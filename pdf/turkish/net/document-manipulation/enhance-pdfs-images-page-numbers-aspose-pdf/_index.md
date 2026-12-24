@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'lere Resim ve Sayfa Numaraları Ekleyin: Eksiksiz Bir Kılavuz
 
 Günümüzün dijital dünyasında, ister raporlar, ister bültenler veya herhangi bir iş belgesi taslağı hazırlayın, profesyonel görünümlü PDF belgeleri oluşturmak esastır. Görüntüler ve sayfa numaraları gibi kişiselleştirilmiş dokunuşlar eklemek, belgelerinizin sunumunu önemli ölçüde iyileştirebilir. Bu kılavuz, Aspose.PDF for .NET kullanarak bu özellikleri PDF'lerinize sorunsuz bir şekilde entegre etmenizde size yol gösterecektir.
@@ -174,11 +167,3 @@ Daha detaylı bilgi ve ek işlevler için:
 - [Ücretsiz Deneme](https://releases.aspose.com/pdf/net/)
 - [Geçici Lisans Edinimi](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

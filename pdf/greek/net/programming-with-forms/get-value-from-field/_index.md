@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη τιμής από πεδίο σε έγγραφο PDF
 
 ## Εισαγωγή
@@ -111,11 +105,3 @@ Console.WriteLine("Value : {0} ", textBoxField.Value);
 
 ### Είναι το Aspose.PDF συμβατό με το .NET Core;  
 Απολύτως! Το Aspose.PDF για .NET είναι πλήρως συμβατό τόσο με το .NET Framework όσο και με το .NET Core.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

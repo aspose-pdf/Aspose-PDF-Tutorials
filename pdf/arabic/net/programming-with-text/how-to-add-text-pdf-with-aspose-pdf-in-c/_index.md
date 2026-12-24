@@ -56,10 +56,6 @@ title: كيفية إضافة نص إلى ملف PDF باستخدام Aspose.PDF 
 url: /ar/net/programming-with-text/how-to-add-text-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة نص إلى PDF باستخدام Aspose.PDF في C#
 
 إذا كنت بحاجة إلى **كيفية إضافة نص إلى PDF** بطريقة برمجية، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.PDF لـ .NET. ستتعلم كيفية وضع النص في PDF، وإدراج نص في صفحة PDF، والوصول إلى صفحة PDF محددة دون مغادرة بيئة التطوير المتكاملة الخاصة بك.
@@ -199,7 +195,6 @@ namespace PdfTextAdder
 
 ![مثال على كيفية إضافة نص إلى PDF](image.png)
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
@@ -207,8 +202,3 @@ namespace PdfTextAdder
 - [كيفية إضافة ختم نصي إلى PDF باستخدام Aspose.PDF .NET: دليل شامل](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [كيفية تدوير النص في ملفات PDF باستخدام Aspose.PDF for .NET: دليل خطوة بخطوة](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
 - [إضافة، تعديل، واستخراج النص باستخدام Aspose.PDF for .NET](/pdf/english/net/programming-with-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

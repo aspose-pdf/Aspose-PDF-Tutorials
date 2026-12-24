@@ -38,10 +38,6 @@ title: إنشاء مستند PDF/X‑4 باستخدام C# – دليل خطوة
 url: /ar/net/document-creation/create-pdf-x-4-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF/X‑4 باستخدام C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء مستند PDF/X‑4 باستخدام C#**، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سترى كيف تقوم بتحويل ملف PDF عادي إلى PDFX4، وإضافة حالة رسومية مخصصة، وإنشاء ملخص مدفوع بالذكاء الاصطناعي—كل ذلك باستخدام Aspose.Pdf for .NET.
@@ -281,8 +277,3 @@ class Program
 
 - [إنشاء ملفات PDF مُوسومة مع Aspose.PDF for .NET: دليل كامل لتعزيز إمكانية الوصول وبنية المستند](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [كيفية تحويل حجم صفحة PDF إلى A4 باستخدام Aspose.PDF .NET | دليل تعديل المستند](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

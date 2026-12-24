@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Girar páginas de PDF para paisagem com Aspose.PDF para Java: um guia completo
 
 ## Introdução
@@ -158,11 +153,3 @@ R: Sim, embora um teste gratuito esteja disponível, o acesso completo requer a 
 - **Apoiar**: [Fórum da Comunidade Aspose](https://forum.aspose.com/c/pdf/10)
 
 Esperamos que este guia tenha sido útil para você começar a usar o Aspose.PDF para Java. Se tiver alguma dúvida, sinta-se à vontade para entrar em contato pelos canais de suporte listados acima. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

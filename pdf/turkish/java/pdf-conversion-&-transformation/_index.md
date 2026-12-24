@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dönüştürme ve Dönüşüm
-
 
 ## Java için Aspose.PDF'ye Giriş
 
@@ -75,11 +68,3 @@ Java için Aspose.PDF'yi kullanarak JavaScript ile PDF etkileşimini nasıl geli
 Java kullanarak Aspose.PDF for Java ile bir PDF dosyasına katman eklemeyi öğrenin. Bu adım adım kılavuz kaynak kodu içerir ve PDF manipülasyonunu kolaylıkla kapsar.
 ### [Java'da Mevcut Bir PDF'ye İçindekiler Tablosu Ekleme](./add-table-of-contents-to-existing-pdf-in-java/)
 Java'da Aspose.PDF for Java kullanarak bir PDF'ye içerik tablosu eklemeyi öğrenin. Bu adım adım kılavuzla belge gezinmesini geliştirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

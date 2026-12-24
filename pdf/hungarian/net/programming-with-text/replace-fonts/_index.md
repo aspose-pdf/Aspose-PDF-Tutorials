@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok cseréje PDF fájlban
 
 ## Bevezetés
@@ -144,11 +138,3 @@ Igen, de először vissza kell dekódolnia a PDF-et a következővel: `Document.
 
 ### Hogyan kaphatok segítséget, ha problémákba ütközöm?
 Megnézheted a [támogatási fórum](https://forum.aspose.com/c/pdf/10) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

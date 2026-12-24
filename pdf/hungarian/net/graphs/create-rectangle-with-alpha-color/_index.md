@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása téglalapokkal és alfa színekkel az Aspose.PDF-ben
 
 Az Aspose.PDF for .NET egy hatékony könyvtár PDF dokumentumok létrehozásához, kezeléséhez és konvertálásához C#-ban. Ebben a példában megtudhatja, hogyan hozhat létre PDF fájlt, és hogyan rajzolhat téglalapokat alfa színekkel. A következőt használjuk: `Aspose.Pdf.Drawing.Graph` osztály alakzatok hozzáadásához és átlátszósági effektusok alkalmazásához ARGB színek használatával. Ez az oktatóanyag lépésről lépésre bemutatja a módszert mintakóddal, így biztosítva, hogy könnyen megvalósíthassa .NET alkalmazásaiban.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/graphs/create-rectangle-with-alpha-color" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 Az Aspose.PDF for .NET használatához a projektben kövesse az alábbi lépéseket:  
 
@@ -41,11 +30,3 @@ using Aspose.Pdf.Drawing;
 Részletes dokumentációért látogassa meg a következő weboldalt:  
 [Aspose.PDF .NET dokumentációhoz](https://docs.aspose.com/pdf/net/)  
 [Aspose.PDF .NET API referenciafájlhoz](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

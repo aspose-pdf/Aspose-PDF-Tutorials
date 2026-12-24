@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina PDF in TIFF
 
 ## Introduzione
@@ -142,11 +136,3 @@ Sì, modificando l'intervallo di pagine e le impostazioni TIFF, è possibile gen
 
 ### Come posso saltare le pagine vuote durante la conversione?
 Imposta il `SkipBlankPages` proprietà nella `TiffSettings` A `true` per omettere automaticamente le pagine vuote.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

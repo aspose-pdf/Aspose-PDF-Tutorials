@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में पृष्ठ कैसे डालें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -159,11 +152,3 @@ Aspose.PDF का उपयोग करके .NET में PDF के सा�
 - **मुफ्त परीक्षण**: का उपयोग करके बिना किसी लागत के सुविधाओं का परीक्षण करें [निःशुल्क परीक्षण लिंक](https://releases.aspose.com/pdf/net/).
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस के साथ विस्तारित परीक्षणों तक पहुँच प्राप्त करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: चर्चा में शामिल हों या प्रश्न पूछें [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-extractie onder de knie krijgen met Aspose.PDF voor .NET
 
 ## Invoering
@@ -238,11 +231,3 @@ U beheerst nu het extraheren van tekst en afbeeldingen uit PDF's met Aspose.PDF 
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Ga aan de slag met het efficiënt verwerken van PDF's met Aspose.PDF voor .NET en til uw gegevensverwerkingsmogelijkheden naar een hoger niveau!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

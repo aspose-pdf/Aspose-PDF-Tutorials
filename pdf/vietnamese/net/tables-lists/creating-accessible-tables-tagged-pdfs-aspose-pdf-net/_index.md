@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo bảng có thể truy cập trong tệp PDF được gắn thẻ với Aspose.PDF cho .NET
 
 **Giới thiệu**
@@ -223,12 +216,3 @@ Bây giờ bạn đã học cách tạo bảng có kiểu trong các tệp PDF �
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://docs.aspose.com/pdf/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

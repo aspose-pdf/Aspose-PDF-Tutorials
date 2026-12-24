@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การผสานรวมภาพใน PDF: คู่มือทีละขั้นตอนในการใช้ Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -212,11 +207,3 @@ page.getResources().getImages().add(originalImage);
 
 4. **ฉันจะจัดการข้อยกเว้นอย่างไรเมื่อทำงานกับ Aspose.PDF?**
    - ใช้บล็อก try-catch เพื่อจัดการ IOExceptions หรือข้อยกเว้นอื่นๆ ที่อาจเกิดขึ้นระหว่างการดำเนินการไฟล์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

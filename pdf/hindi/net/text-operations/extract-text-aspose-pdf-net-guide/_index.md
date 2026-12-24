@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF से टेक्स्ट निकालें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -187,11 +180,3 @@ A5: Aspose.PDF यूनिकोड का समर्थन करता ह�
 - **सहायता**: मदद के लिए समुदाय से जुड़ें [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10).
 
 हमें उम्मीद है कि यह मार्गदर्शिका आपको Aspose.PDF का उपयोग करके अपने .NET प्रोजेक्ट्स में PDF टेक्स्ट निष्कर्षण को प्रभावी ढंग से प्रबंधित करने में सक्षम बनाएगी!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

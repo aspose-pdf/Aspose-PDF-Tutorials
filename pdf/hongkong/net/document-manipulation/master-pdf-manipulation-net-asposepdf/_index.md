@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF 掌握 .NET 中的 PDF 操作
 ## 介紹
 在當今數位時代，有效管理 PDF 文件對於企業和個人來說都至關重要。無論您需要合併文件、提取特定頁面或建立小冊子，如果沒有合適的工具，這些任務都會很艱鉅。本教學利用 Aspose.PDF for .NET 簡化這些任務，讓您的工作流程無縫且有效率。
@@ -174,11 +167,3 @@ By now, you should have a solid understanding of how to manipulate PDF files usi
 - Experiment with different file manipulation techniques using the Aspose.PDF library.
 - Explore additional resources and documentation provided by Aspose for more complex use cases.
 - Share your experiences or questions in developer forums to learn from others.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

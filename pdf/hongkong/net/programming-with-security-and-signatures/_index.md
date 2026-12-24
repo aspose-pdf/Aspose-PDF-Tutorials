@@ -6,12 +6,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用安全性和簽名進行編程
 
 使用安全性和簽名進行程式教學將引導您了解 PDF 文件的安全性和簽名功能。您將學習如何使用密碼保護您的 PDF 文件、新增數位簽章以及驗證簽章文件的完整性。
@@ -19,8 +13,6 @@
 本教學將為您詳細概述確保 PDF 文件的機密性和真實性的的方法和技術。您將學習如何管理數位憑證、新增安全權限、應用程式安全性原則等。使用這些教程，您將能夠可靠、專業地保護您的 PDF 文件。
 
 ## 教學
-
-{{< tutorial-card link="./encrypt-pdf/" title="使用 Aspose.PDF for .NET 以使用者與擁有者密碼加密 PDF" imgSrc="./encrypt-pdf/images/thumb.png" >}}
 
 |標題 |描述 |
 | --- | --- | 
@@ -85,10 +77,3 @@
 | [如何驗證 PDF – 完整的 C# 數位簽章指南](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) |了解如何使用 Aspose.PDF for .NET 以 C# 完整驗證 PDF 數位簽章，確保文件真實性與完整性。 |
 
 | [驗證 PDF 簽章（C#） – 完整 Aspose.Pdf 指南](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) |了解如何使用 Aspose.PDF for .NET 在 C# 中完整驗證 PDF 簽章的步驟與技巧。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

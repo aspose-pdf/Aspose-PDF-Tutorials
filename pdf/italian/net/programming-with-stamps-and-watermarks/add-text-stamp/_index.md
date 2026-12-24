@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi timbro di testo nel file PDF
 
 ## Introduzione
@@ -165,11 +159,3 @@ Aspose.PDF è principalmente incentrato su .NET, ma sono disponibili versioni pe
 
 ### Dove posso trovare supporto per Aspose.PDF?
 Il supporto per Aspose.PDF è disponibile sul loro [forum di supporto](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

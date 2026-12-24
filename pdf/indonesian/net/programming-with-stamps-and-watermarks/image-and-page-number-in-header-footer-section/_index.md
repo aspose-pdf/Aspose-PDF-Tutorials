@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gambar dan Nomor Halaman di Bagian Header dan Footer
 
 ## Perkenalan
@@ -165,11 +159,3 @@ Ya, Anda dapat dengan mudah menyesuaikan teks dan format footer sesuai kebutuhan
 
 ### Apakah dukungan teknis tersedia?
 Ya, Aspose menyediakan dukungan khusus melalui forum mereka. Anda dapat menghubungi kami untuk meminta bantuan [Di Sini](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

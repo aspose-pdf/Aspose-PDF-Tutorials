@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMP-Metadaten abrufen
 
 ## Einführung
@@ -155,11 +149,3 @@ Sie können sowohl standardmäßige als auch benutzerdefinierte Metadateneigensc
 
 ### Kann ich Aspose.PDF für .NET zur Batch-Extraktion von PDF-Metadaten verwenden?
 Ja, Aspose.PDF für .NET unterstützt die Stapelverarbeitung, sodass Sie mehrere PDFs in einer Schleife verarbeiten und Metadaten aus jeder Datei extrahieren können.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ url: /ja/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resourc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF をすべてのリソースを埋め込んで HTML に変換する (Aspose.PDF for Java 使用)
 
 ## はじめに
@@ -252,10 +248,3 @@ A: 画像を最適化し、CSS/JS を埋め込む前に圧縮するか、より�
 - [PDF の PNG 画像を HTML に埋め込む方法 (Aspose.PDF Java)](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [Aspose.PDF for Java を使用した PDF のマルチページ HTML 変換完全ガイド](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [Aspose.PDF for Java を使用したフォント置換付き PDF から HTML への変換](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

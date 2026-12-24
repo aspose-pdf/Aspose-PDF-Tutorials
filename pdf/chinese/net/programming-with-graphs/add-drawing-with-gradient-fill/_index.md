@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 添加渐变填充绘图
 
 ## 介绍
@@ -139,11 +133,3 @@ Aspose.PDF for .NET 是一个强大的库，允许开发人员以编程方式创
 
 ### 如果我需要使用 Aspose.PDF 的帮助怎么办？
 如果您遇到任何问题，可以向 [Aspose 支持论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

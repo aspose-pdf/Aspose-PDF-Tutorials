@@ -49,10 +49,6 @@ title: C#でPDFレイヤーをフラット化 – エクスポートと抽出ガ
 url: /ja/net/document-manipulation/flatten-pdf-layers-in-c-export-extract-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF レイヤーをフラット化 – エクスポート＆抽出ガイド
 
 PDF レイヤーを **flatten PDF layers** したいと思ったことはありますか？でもどこから始めればいいか分からない…という方は多いです。マルチレイヤーのデザインファイルを整理したり、アーカイブ用に PDF を準備したりする際に、**how to flatten layers** を学んでおくと、後々の頭痛が大幅に減ります。
@@ -242,8 +238,3 @@ If you hit any
 - [PDF ファイルにレイヤーを追加](/pdf/english/net/programming-with-document/addlayers/)
 - [Aspose.PDF for .NET を使用した PDF へのカラフルなラインレイヤー追加: 包括的ガイド](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
 - [Aspose.PDF for Java で PDF レイヤーを作成する方法 – ステップバイステップガイド](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

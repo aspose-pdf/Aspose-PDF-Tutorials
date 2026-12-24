@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perbarui Tautan Dalam File PDF
 
 ## Perkenalan
@@ -167,11 +161,3 @@ Anda dapat menghubungi mereka untuk mendapatkan dukungan [forum](https://forum.a
 
 ### Bagaimana saya bisa mendapatkan lisensi sementara untuk pengujian?
 Anda dapat meminta lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

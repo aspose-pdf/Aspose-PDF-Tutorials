@@ -41,10 +41,6 @@ title: Beskär bild i PDF med Aspose.PDF – Komplett guide
 url: /sv/net/programming-with-images/crop-image-in-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beskär bild i PDF med Aspose.PDF – Komplett guide
 
 Har du någonsin undrat hur du **crop image in PDF** utan att ta fram ett grafikprogram? Du är inte ensam. I många rapporter, fakturor eller e‑böcker behöver du bara en del av en bild—kanske logots hörn eller ett diagramfragment—och du vill ha den direkt i PDF:en.  
@@ -255,8 +251,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man ställer in bildstorlek i en PDF med Aspose.PDF för .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
 - [Hur man lägger till en bildstämpel i en PDF med Aspose.PDF för .NET&#58; En omfattande guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Hur man extraherar bildinformation från PDF:er med Aspose.PDF för .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

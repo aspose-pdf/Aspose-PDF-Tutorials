@@ -59,23 +59,11 @@ og_description: ページサイズを揃えてPDF間の差分をハイライト�
 og_image_alt: Aspose.PDF for .NET を使用してページサイズを同期し、2つのPDFを比較する方法を示すガイド。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET を使用して、ページサイズが異なるPDFを比較する
 このチュートリアルでは、ページサイズが一致しない2つのPDFドキュメントを比較する方法を学びます。まず最初のページのサイズを同期し、次に GraphicalPdfComparer を設定して変更を検出し、最後に差分を視覚的にハイライトしたPDFを生成します。この手法により、ソースファイルのサイズが均一でなくても、コンテンツの差異を正確に見つけることができます。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -113,12 +101,3 @@ A: `PageInfo` をコピーすると MediaBox、CropBox、回転が転送され�
 
 **Q: デフォルトの 200 dpi 解像度を超えて検出精度を上げることはできますか？**  
 A: はい、`GraphicalPdfComparer` の `Resolution` を高く設定（例: `new Resolution(300)`）することで、より細かいピクセル比較が可能になりますが、処理が遅くなりメモリ使用量が増加します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

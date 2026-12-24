@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε έναν πίνακα περιεχομένων με αριθμούς σελίδων σε PDF χρησιμοποιώντας το Aspose.PDF .NET
 
 ## Εισαγωγή
@@ -167,12 +160,3 @@ doc.Save(outFile);
 - **Φόρουμ Υποστήριξης**: [Γίνετε μέλος της κοινότητας Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ελπίζουμε ότι αυτός ο οδηγός σας βοήθησε να βελτιώσετε τις δυνατότητες διαχείρισης εγγράφων PDF. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

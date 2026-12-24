@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 在 PDF 中创建和管理书签
 
 ## 介绍
@@ -187,11 +180,3 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY\\AddBookmark_out.pdf");
 - **支持**： [社区论坛](https://forum.aspose.com/c/pdf/10)
 
 通过遵循本指南，您将掌握一种使用 Aspose.PDF for .NET 通过书签增强 PDF 文档的强大方法。进一步探索并根据需要集成更多功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

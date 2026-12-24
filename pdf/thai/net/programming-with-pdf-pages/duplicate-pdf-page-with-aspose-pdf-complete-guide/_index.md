@@ -44,10 +44,6 @@ title: ทำสำเนาหน้ากระดาษ PDF ด้วย Aspo
 url: /th/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำสำเนาหน้ PDF ด้วย Aspose.Pdf – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **duplicate pdf page** ในเอกสารแต่ไม่แน่ใจว่าจะใช้ API ใด? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามว่าจะแบ่งคัดลอก ย้าย หรือเพิ่มหน้าโดยไม่ทำให้การแบ่งหน้าเดิมเสียหายอย่างไร ในบทแนะนำนี้เราจะพาคุณผ่านตัวอย่างเชิงปฏิบัติที่แสดงวิธีทำสำเนาหน้า, แทรกหน้าเข้า PDF, เพิ่มหน้าว่าง PDF, จัดลำดับหน้า PDF ใหม่, และสุดท้าย **save modified pdf** กลับไปยังดิสก์
@@ -245,8 +241,3 @@ PDF manipulation completed. Check YOUR_DIRECTORY/updated.pdf
 - [Insert an Empty Page in PDF using Aspose.PDF .NET: A Comprehensive Guide](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Add Page Breaks in PDF Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

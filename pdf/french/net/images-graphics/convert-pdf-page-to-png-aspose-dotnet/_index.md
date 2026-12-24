@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment convertir des pages PDF en images PNG avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -171,12 +164,3 @@ Prêt à vous lancer ? Implémentez cette solution dans votre application dès 
 - **Soutien communautaire :** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 En exploitant Aspose.PDF pour .NET, vous pouvez convertir efficacement des pages PDF en images PNG et intégrer cette fonctionnalité à vos applications. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

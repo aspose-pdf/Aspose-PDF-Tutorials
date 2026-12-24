@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hatékony PDF-összefűzés Aspose.PDF Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -157,11 +152,3 @@ Készen áll a mélyebb elmélyülésre? Vezesse be ezt a megoldást projektjeib
 - [Ingyenes próbaverzió](https://releases.aspose.com/pdf/java/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórumok](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

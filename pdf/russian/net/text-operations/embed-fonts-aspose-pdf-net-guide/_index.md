@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как встраивать шрифты в PDF-файлы с помощью Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -177,11 +170,3 @@ doc.Save(outputDir);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Внедрение встраивания шрифтов в ваши PDF-файлы с помощью Aspose.PDF для .NET может значительно повысить надежность документа и качество представления. Погрузитесь в ресурсы выше, чтобы узнать больше об этой мощной библиотеке!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

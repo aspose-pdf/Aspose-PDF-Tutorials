@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF 在 .NET 中使用串流從 PDF 擷取頁面
 
 ## 介紹
@@ -157,12 +150,3 @@ pdfEditor.Extract(inputStream, pagesToExtract, outputStream);
 - **支援論壇**： [Aspose PDF 支持](https://forum.aspose.com/c/pdf/10)
 
 我們希望您發現本教學很有幫助。如果您有任何疑問或需要進一步的協助，請隨時透過支援論壇與我們聯繫。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

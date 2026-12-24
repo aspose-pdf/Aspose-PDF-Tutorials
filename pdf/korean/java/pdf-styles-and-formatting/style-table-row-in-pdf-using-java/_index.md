@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF의 테이블 행 스타일 지정
-
 
 ## Java용 Aspose.PDF 소개
 
@@ -134,11 +127,3 @@ Java용 Aspose.PDF는 테이블 행에 대한 광범위한 사용자 정의 옵�
 ### Java용 Aspose.PDF에 대한 추가 리소스는 어디에서 찾을 수 있나요?
 
 포괄적인 문서 및 추가 리소스를 보려면 방문하세요. [여기](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resmi XImage Koleksiyonunda Sakla
 
 ## giriiş
@@ -169,11 +163,3 @@ Aspose topluluğundan yardım isteyebilirsiniz [Burada](https://forum.aspose.com
 
 ### PDF'e eklenen görsellere sıkıştırma uygulamanın bir yolu var mı?
 Evet, PDF'e resim eklerken Flate gibi sıkıştırma yöntemlerini kullanmak için resim filtresi türünü belirtebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

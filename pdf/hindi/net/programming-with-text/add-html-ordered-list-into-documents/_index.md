@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ों में HTML क्रमबद्ध सूची जोड़ें
 
 ## परिचय
@@ -139,11 +133,3 @@ doc.Save(outFile);
 
 ### मैं Aspose.PDF के लिए समर्थन कहां पा सकता हूं?
 आप सहायता प्राप्त कर सकते हैं और अन्य उपयोगकर्ताओं के साथ बातचीत कर सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

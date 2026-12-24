@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formulierveld ophalen in tabvolgorde
 
 ## Invoering
@@ -148,11 +142,3 @@ Als u de tabvolgorde niet expliciet instelt, volgen de velden de standaardvolgor
 
 ### Is het mogelijk om programmatisch nieuwe formuliervelden toe te voegen?  
 Ja, met Aspose.PDF kunt u programmatisch nieuwe formuliervelden maken en toevoegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

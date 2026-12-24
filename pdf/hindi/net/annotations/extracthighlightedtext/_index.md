@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हाइलाइट किए गए टेक्स्ट को PDF फ़ाइल में निकालें
 
 ## परिचय
@@ -120,11 +114,3 @@ The `GetMarkedTextFragments()` विधि एक संग्रह लौट�
 
 ### क्या Aspose.PDF .NET के अलावा अन्य प्लेटफॉर्म का समर्थन करता है?  
 हां, Aspose.PDF जावा और अन्य प्लेटफार्मों का भी समर्थन करता है, तथा विभिन्न वातावरणों में समान कार्यक्षमता प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

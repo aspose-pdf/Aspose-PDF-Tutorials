@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz informacje o załączniku
-
 
 ## Wstęp
 
@@ -89,11 +82,3 @@ Aspose.PDF for Java obsługuje szeroki zakres formatów załączników, w tym PD
 ### Jak mogę dodać nowe załączniki do pliku PDF?
 
 Za pomocą opcji możesz dodawać załączniki do dokumentu PDF `AttachmentCollection.add()` metoda. Wystarczy podać nazwę, opis i zawartość załącznika, a zostanie on dodany do dokumentu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Skapa tom PDF-ordbok i C# – Komplett guide för Aspose.Pdf
 url: /sv/net/programming-with-operators/create-empty-pdf-dictionary-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tom PDF-ordbok i C# – Komplett Aspose.Pdf-guide
 
 Har du någonsin funderat på hur man **skapar tom PDF-ordbok**-poster när man justerar en PDFs grafikstatus? Du är inte ensam—många utvecklare stöter på detta problem när de försöker justera opacitet eller blandningslägen programmässigt. I den här handledningen går vi igenom en konkret lösning med Aspose.Pdf för C#, och visar exakt hur man injicerar ett nytt grafikstatus i *ExtGState*-ordboken i en befintlig PDF.
@@ -234,8 +230,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 
 - [Hur man skapar streckade linjer i PDF‑filer med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Skapa och fyll rektanglar i PDF‑filer med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

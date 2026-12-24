@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengaturan Bahasa dan Judul
 
 ## Perkenalan
@@ -164,7 +158,6 @@ Dan begitu saja, kreasi Anda selesai dan disimpan! Anggap saja ini seperti menye
 
 Membuat PDF yang diberi tag dengan Aspose.PDF untuk .NET bukan hanya tentang pengodean; ini tentang membuat dokumen Anda mudah diakses dan ramah bagi semua pembaca. Anda telah mempelajari cara mengatur judul, bahasa, dan bahkan menambahkan beberapa paragraf multibahasa ke PDF Anda. Dengan keterampilan ini, Anda berada di jalur yang tepat untuk menghasilkan konten digital yang inklusif. 
 
-
 ## Pertanyaan yang Sering Diajukan
 
 ### Apa itu PDF yang diberi tag?
@@ -181,11 +174,3 @@ Meskipun Anda dapat mencobanya secara gratis, lisensi diperlukan untuk penggunaa
 
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.PDF?
 Anda dapat menemukan dokumentasi dan dukungan lengkap untuk Aspose.PDF [Di Sini](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

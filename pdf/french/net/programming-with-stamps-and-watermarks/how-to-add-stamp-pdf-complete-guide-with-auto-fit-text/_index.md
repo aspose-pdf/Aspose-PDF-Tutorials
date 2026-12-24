@@ -49,10 +49,6 @@ title: Comment ajouter un tampon PDF – Guide complet avec texte auto‑ajusté
 url: /fr/net/programming-with-stamps-and-watermarks/how-to-add-stamp-pdf-complete-guide-with-auto-fit-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter un tampon PDF – Guide complet avec texte auto‑ajusté
 
 Comment ajouter un tampon PDF est une question fréquente chaque fois que vous devez annoter un document sans ouvrir d'éditeur GUI. Vous avez déjà essayé de déposer une longue étiquette sur une page PDF et avez vu qu'elle débordait des bords ? Dans ce tutoriel, nous résoudrons ce problème en utilisant **Aspose.PDF for .NET** et en vous montrant comment **ajuster automatiquement la taille de la police pour qu'elle s'adapte**.
@@ -199,8 +195,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment ajouter un tampon texte aux PDF avec Aspose.PDF pour .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
 - [Comment ajouter et aligner des tampons texte dans les PDF avec Aspose.PDF pour .NET | Filigranes & arrière‑plans](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [Comment ajouter un tampon image à un PDF avec Aspose.PDF pour .NET : guide complet](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

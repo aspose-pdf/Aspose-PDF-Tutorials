@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamiczny formularz XFA do Acro
 
 ## Wstęp
@@ -115,11 +109,3 @@ Można znaleźć kompleksową dokumentację [Tutaj](https://reference.aspose.com
 
 ### Co zrobić, jeśli wystąpią problemy?
 Możesz szukać wsparcia w społeczności Aspose [Tutaj](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

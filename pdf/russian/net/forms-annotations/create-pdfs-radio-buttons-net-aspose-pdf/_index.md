@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать PDF-файлы с радиокнопками в .NET с помощью Aspose.PDF
 
 ## Введение
@@ -227,11 +220,3 @@ Console.WriteLine("\nNew doc with 3 items radio button created successfully.\nFi
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы будете хорошо подготовлены к интеграции интерактивных радиокнопок в ваши PDF-файлы с помощью Aspose.PDF в .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

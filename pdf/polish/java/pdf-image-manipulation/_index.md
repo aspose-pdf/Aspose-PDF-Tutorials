@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulacja obrazami PDF
-
 
 dziedzinie manipulacji dokumentami PDF obrazy mają duże znaczenie. Dzięki Aspose.PDF for Java możesz odblokować świat możliwości manipulacji obrazami PDF. W naszej serii samouczków przeprowadzimy Cię przez zawiłości manipulacji obrazami w plikach PDF przy użyciu Javy. Niezależnie od tego, czy chcesz wyodrębnić, edytować, zamienić czy zoptymalizować obrazy, te samouczki wyposażą Cię w wiedzę i praktyczne doświadczenie, aby skutecznie osiągnąć swoje cele.
 
@@ -49,11 +42,3 @@ Dowiedz się, jak identyfikować kolorowe lub czarno-białe obrazy w plikach PDF
 Dowiedz się, jak zamieniać obrazy w plikach PDF za pomocą Javy, używając Aspose.PDF dla Javy. Przewodnik krok po kroku z przykładami kodu dla bezproblemowej zamiany obrazów.
 ### [Ustawianie DPI lub PPI obrazów w PDF za pomocą Java](./setting-dpi-or-ppi-of-images-in-pdf-using-java/)
 Zoptymalizuj jakość obrazu PDF dzięki naszemu przewodnikowi krok po kroku dotyczącemu ustawiania DPI/PPI w PDF przy użyciu Java. Dowiedz się, jak ulepszyć swoje dokumenty do druku i wyświetlania cyfrowego.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

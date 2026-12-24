@@ -46,10 +46,6 @@ url: /el/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε PDF με ετικέτες με Aspise.PDF για Java
 
 Σε αυτό το tutorial θα μάθετε **πώς να δημιουργήσετε PDF με ετικέτες** χρησιμοποιώντας το Aspose.PDF for Java. Η ετικετοποίηση προσθέτει μια λογική δομή που μπορούν να ερμηνεύσουν οι αναγνώστες οθόνης, επιτρέποντάς σας να συμμορφωθείτε με το πρότυπο PDF/UA, να ορίσετε τη γλώσσα του PDF και να ενσωματώσετε κεφαλίδες και παραγράφους για ένα πλήρως προσβάσιμο έγγραφο. Ας περάσουμε τη διαδικασία βήμα προς βήμα.
@@ -214,10 +210,3 @@ A: Επισκεφθείτε [την επίσημη τεκμηρίωση του A
 - [Δημιουργία και Διαχείριση PDF με Ετικέτες Χρησιμοποιώντας το Aspose.PDF for Java: Βελτιώστε την Προσβασιμότητα στα Έγγραφά σας](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Δημιουργία Προσβάσιμων PDF με Εικόνες Χρησιμοποιώντας το Aspose.PDF for Java: Πλήρης Οδηγός για Δημιουργία PDF με Ετικέτες](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Δημιουργία Προσβάσιμων Πίνακες με Ετικέτες σε PDF Χρησιμοποιώντας το Aspose.PDF for Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

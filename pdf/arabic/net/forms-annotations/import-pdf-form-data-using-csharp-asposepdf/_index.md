@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استيراد بيانات نموذج PDF باستخدام C# وAspose.PDF لـ .NET: دليل كامل
 
 ## مقدمة
@@ -156,11 +149,3 @@ form.Save(dataDir + "ImportDataFromPdf_out.pdf");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك مع Aspose.PDF لـ .NET، وقم بتغيير طريقة تعاملك مع نماذج PDF في تطبيقاتك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET を使用して PDF のブックマークを削除する方法: ステップバイステップガイド
 
 ## 導入
@@ -188,11 +181,3 @@ A: 機密情報を保護するために、PDF を暗号化するか、Aspose.PDF
 - **サポート：** [Aspose PDF コミュニティフォーラム](https://forum.aspose.com/c/pdf/10)
 
 この包括的なガイドを読めば、Aspose.PDF for .NET を使用して PDF ドキュメント内のブックマークを効果的に管理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

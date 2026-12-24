@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Kolom Berulang Dalam Dokumen PDF
 
 ## Perkenalan
@@ -185,11 +179,3 @@ Ya, Aspose.PDF untuk .NET mendukung penambahan berbagai jenis konten, termasuk g
 
 ### Bisakah saya menyesuaikan tata letak tabel lebih lanjut?
 Tentu saja! Aspose.PDF menyediakan fitur-fitur lengkap untuk menyesuaikan gaya tabel, termasuk border, padding, alignment, dan banyak lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

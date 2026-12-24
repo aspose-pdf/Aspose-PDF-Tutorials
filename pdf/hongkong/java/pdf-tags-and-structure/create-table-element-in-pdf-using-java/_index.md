@@ -7,15 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 中建立表格元素
-
-
 
 表格是 PDF 文件的基本組成部分，可讓您以結構化和有組織的方式呈現資料。在本綜合指南中，我們將引導您完成使用 Java 和強大的 Aspose.PDF for Java 程式庫在 PDF 文件中建立和自訂表格的過程。在本教程結束時，您將深入了解如何建立適合您特定需求的表格。
 
@@ -126,11 +118,3 @@ pdfDocument.save("customized_table.pdf");
 
 ### 在哪裡可以找到進階表格自訂選項？
    探索 [Aspose.PDF for Java 文檔](https://reference.aspose.com/pdf/java/) 以獲得 PDF 表格的功能和自訂選項的完整清單。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

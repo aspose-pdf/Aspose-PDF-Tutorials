@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Cap Halaman PDF di File PDF menggunakan Java
-
 
 ## Pengantar Menambahkan Cap Halaman PDF di File PDF menggunakan Java
 
@@ -128,11 +121,3 @@ Aspose.PDF untuk Java adalah pustaka komersial, tetapi Anda dapat mengevaluasiny
 ### Di mana saya dapat menemukan lebih banyak dokumentasi dan contoh?
 
 Anda dapat menemukan dokumentasi dan contoh lengkap di halaman dokumentasi Aspose.PDF untuk Java: [Di Sini](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

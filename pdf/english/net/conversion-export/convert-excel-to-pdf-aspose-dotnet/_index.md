@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convert Excel Worksheets to PDF Tables with Aspose.PDF for .NET
 
 In today's data-driven world, converting Excel worksheets into a more accessible and portable format like PDF is crucial for seamless information sharing across platforms and devices. This comprehensive guide will walk you through exporting Excel worksheet data to a PDF table using Aspose.PDF for .NET—a powerful library that simplifies document creation and manipulation in the .NET environment.
@@ -198,12 +191,3 @@ By following this guide, you've learned how to export Excel worksheet data into 
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 By leveraging these resources and the knowledge from this tutorial, you're well-equipped to integrate Excel-to-PDF conversion into your .NET applications. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

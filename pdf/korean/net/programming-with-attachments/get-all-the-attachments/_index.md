@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 모든 첨부 파일을 PDF 파일로 받기
 
 ## 소개
@@ -160,11 +154,3 @@ Aspose 포럼을 통해 지원을 받을 수 있습니다. [여기](https://foru
 
 ### 문서는 어디서 찾을 수 있나요?
 .NET용 Aspose.PDF에 대한 설명서를 찾을 수 있습니다. [여기](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo añadir un sello de imagen a un documento PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -177,11 +170,3 @@ Siguiendo esta guía, ha aprendido a aprovechar Aspose.PDF para .NET para añadi
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Al utilizar estos recursos, podrá mejorar aún más su comprensión y sus capacidades con Aspose.PDF para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

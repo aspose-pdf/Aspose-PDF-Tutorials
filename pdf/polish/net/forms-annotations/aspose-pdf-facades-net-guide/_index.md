@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ulepszanie pól PDF za pomocą Aspose.PDF Facades w .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -202,11 +195,3 @@ Aspose oferuje [forum wsparcia](https://forum.aspose.com/c/pdf/10) gdzie możesz
 - **Kup licencję:** Kup licencję, aby uzyskać dostęp do pełnego zakresu funkcji [Tutaj](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna:** Zacznij od bezpłatnego okresu próbnego, aby przetestować możliwości [Tutaj](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa:** Uzyskaj rozszerzoną licencję próbną [Tutaj](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

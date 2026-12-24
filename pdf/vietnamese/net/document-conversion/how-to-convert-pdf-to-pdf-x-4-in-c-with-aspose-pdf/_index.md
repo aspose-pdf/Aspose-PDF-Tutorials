@@ -26,10 +26,6 @@ title: Cách chuyển đổi PDF sang PDF/X‑4 trong C# bằng Aspose PDF
 url: /vi/net/document-conversion/how-to-convert-pdf-to-pdf-x-4-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chuyển Đổi PDF sang PDF/X‑4 trong C# với Aspose PDF
 
 Bạn đã bao giờ tự hỏi **cách chuyển đổi PDF** sang tiêu chuẩn PDF/X‑4 chặt chẽ hơn mà không làm rối tung đầu óc chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần một cách đáng tin cậy, lập trình để thực thi tuân thủ PDF/X‑4—đặc biệt khi các PDF nguồn đến từ nhiều hệ thống đầu vào khác nhau.
@@ -206,8 +202,3 @@ Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn tuân th�
 ---
 
 ![Sơ đồ minh họa quy trình chuyển đổi pdf bằng Aspose PDF trong C#](https://example.com/convert-pdf-workflow.png "sơ đồ quy trình chuyển đổi pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,11 +67,6 @@ url: /ar/java/digital-signatures/suppress-signature-location-pdf-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إخفاء موقع التوقيع في PDF باستخدام Java و Aspose.PDF
 
 ## المقدمة
@@ -269,12 +264,3 @@ public class SuppressLocationAndReason {
 - [إنشاء وتوقيع ملفات PDF باستخدام Aspose.PDF for Java: دليل كامل للتوقيعات الرقمية في Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [إتقان التوقيعات الرقمية في PDFs باستخدام Aspose.PDF for Java: دليل شامل](/pdf/java/digital-signatures/master-digital-signatures-pdf-java-guide/)
 - [كيفية إضافة تاريخ انتهاء إلى PDFs باستخدام Aspose.PDF Java لأمان المستندات](/pdf/java/document-manipulation/aspose-pdf-java-expires-pdf-javascript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF űrlapmezők testreszabása az Aspose.PDF for .NET segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -168,11 +161,3 @@ Próbáld ki ezeket a technikákat a következő projektedben, és nézd meg, ho
 - **Ideiglenes engedély**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.PDF for .NET ismereteidet és bővítsd a képességeidet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

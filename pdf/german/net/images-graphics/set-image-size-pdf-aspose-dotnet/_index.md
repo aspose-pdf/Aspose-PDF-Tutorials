@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie die Bildgröße in einem PDF-Dokument mit Aspose.PDF für .NET fest
 
 ## Einführung
@@ -159,11 +152,3 @@ A: Ja, es kann mit Bibliotheken wie OpenXML oder iText für umfassende Dokumente
 - **Kostenlose Testversion**: [Testen Sie Aspose.PDF kostenlos](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose-Foren](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

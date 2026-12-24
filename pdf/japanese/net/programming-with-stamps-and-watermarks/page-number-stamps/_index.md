@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルのページ番号スタンプ
 
 ## 導入
@@ -162,11 +156,3 @@ Aspose.PDFは無料トライアルを提供していますが、より高度な�
 
 ### Aspose.PDF を他のプログラミング言語でも使用できますか?  
 このガイドは .NET に重点を置いていますが、Aspose には Java、Python などのライブラリもあります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

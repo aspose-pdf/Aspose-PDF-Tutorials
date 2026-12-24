@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Tüm Metni Çıkar
 
 ## giriiş
@@ -147,11 +141,3 @@ Destek ve topluluk tartışmalarını şu adreste bulabilirsiniz: [Aspose forumu
 
 ### Çıkarılan metni hangi formatlarda kaydedebilirim?
 Metni çeşitli biçimlerde kaydedebilirsiniz: `.txt`, `.docx`veya doğrudan bir veritabanına aktarılabilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

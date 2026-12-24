@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een PDF-portfolio maken met Aspose.PDF voor .NET
 
 ## Invoering
@@ -168,12 +161,3 @@ Om de mogelijkheden van Aspose.PDF verder te verkennen, kunt u experimenteren me
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Deze uitgebreide gids geeft je de vaardigheden die je nodig hebt om efficiënt PDF-portfolio's te maken en te beheren met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

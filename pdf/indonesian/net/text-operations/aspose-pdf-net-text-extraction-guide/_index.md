@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Ekstraksi Teks PDF dengan Aspose.PDF untuk .NET: Panduan Pengembang
 
 ## Perkenalan
@@ -148,11 +141,3 @@ Kami mendorong Anda untuk menerapkan konsep ini dalam proyek Anda dan mengeksplo
 - [Akses Uji Coba Gratis](https://releases.aspose.com/pdf/net/)
 - [Aplikasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Dukungan dan Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

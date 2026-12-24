@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maak professionele PDF's met tekst en afbeeldingen met Aspose.PDF voor .NET
 
 ## Invoering
@@ -201,11 +194,3 @@ Probeer deze technieken vandaag nog in uw projecten toe te passen en zie het ver
 - "PDF's maken .NET"
 - "Aspose.PDF tekst afbeeldingen"
 - "Documentgeneratie met Aspose"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

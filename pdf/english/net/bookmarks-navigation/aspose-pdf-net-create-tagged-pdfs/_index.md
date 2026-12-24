@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creating Accessible Tagged PDFs with Aspose.PDF for .NET: Mastering Headers and Text Blocks
 ## Introduction
 Creating accessible documents is crucial in today's digital world. Whether you're developing educational materials, official reports, or any document that must be universally accessible, tagged PDFs play a vital role. This tutorial will guide you through using Aspose.PDF for .NET to create these accessible PDF documents with ease, focusing on setting titles and languages, adding headers of various levels, and creating paragraph elements.
@@ -187,11 +180,3 @@ Ready to create your own tagged PDFs? Try implementing the solution today!
 - [Free Trial Access](https://releases.aspose.com/pdf/net/)
 - [Temporary License Request](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

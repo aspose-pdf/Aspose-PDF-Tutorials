@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabloyu PDF Belgesinde Oluştur
 
 ## giriiş
@@ -181,11 +175,3 @@ Evet, deneme sürümünde, oluşturulan belgelerde filigran gibi belirli sınır
 
 ### Aspose.PDF özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?  
 Mevcut kapsamlı belgeleri inceleyebilirsiniz [Burada](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

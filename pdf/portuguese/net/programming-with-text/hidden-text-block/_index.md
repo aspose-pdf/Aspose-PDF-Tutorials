@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bloco de texto oculto em arquivo PDF
 
 ## Introdução
@@ -197,11 +191,3 @@ Com certeza! Você pode obter um teste gratuito no [Página de lançamentos do A
 
 ### E se eu precisar de ajuda com o Aspose.PDF?  
 Sinta-se à vontade para buscar suporte no [Fórum Aspose](https://forum.aspose.com/c/pdf/10) para quaisquer dúvidas ou problemas que você possa encontrar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

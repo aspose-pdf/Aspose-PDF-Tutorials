@@ -38,10 +38,6 @@ title: Cách tạo trạng thái đồ họa tùy chỉnh trong PDF bằng Aspos
 url: /vi/net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo trạng thái đồ họa tùy chỉnh trong PDF bằng Aspose.Pdf
 
 Nếu bạn cần **tạo trạng thái đồ họa tùy chỉnh** trong PDF, hướng dẫn này sẽ trình bày quy trình đầy đủ với Aspose.Pdf cho .NET. Bạn sẽ thấy cách chỉnh sửa từ điển tài nguyên của trang, định nghĩa các tham số trong suốt và chế độ hòa trộn, và ghi tệp đã cập nhật trở lại đĩa.
@@ -207,8 +203,3 @@ Bạn có thể tự do điều chỉnh mã cho tài liệu đa trang, các giá
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách tạo trạng thái đồ họa trống trong PDF bằng C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

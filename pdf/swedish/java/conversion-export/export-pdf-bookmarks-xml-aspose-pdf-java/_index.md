@@ -81,11 +81,6 @@ url: /sv/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exportera PDF‑bokmärken till XML med Aspose.PDF för Java
 
 ## Introduktion
@@ -268,17 +263,8 @@ A: API‑et exporterar nativt till XML; du kan dock transformera den resulterand
 **Tested With:** Aspose.PDF 24.11 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Aspose PDF Java‑handledning – Expandera PDF‑bokmärken med Aspose.PDF](/pdf/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/)
 - [Hämta PDF‑bokmärken Java med Aspose.PDF – Fullständig guide](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Hur man uppdaterar PDF‑bokmärken med Aspose.PDF för Java: En steg‑för‑steg‑guide](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

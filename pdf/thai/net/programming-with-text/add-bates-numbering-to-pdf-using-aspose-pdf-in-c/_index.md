@@ -33,10 +33,6 @@ title: เพิ่มการใส่หมายเลขบาเตสล�
 url: /th/net/programming-with-text/add-bates-numbering-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มหมายเลขบาเตสลงใน PDF ด้วย Aspose.PDF ใน C#
 
 หากคุณต้องการ **เพิ่มหมายเลขบาเตส** ลงในไฟล์ PDF คำแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมใช้งาน คุณจะได้เห็นวิธี **โหลดเอกสาร PDF**, ตั้งค่าตัวเลือกการใส่หมายเลขบาเตส, และบันทึกไฟล์ที่มีหมายเลขกลับไปยังดิสก์—ทั้งหมดด้วย Aspose.PDF สำหรับ .NET
@@ -213,8 +209,3 @@ static void ApplyBatesNumbering(string src, string dst, string prefix, int start
 
 - [สร้างเอกสาร PDF C# – เพิ่มหมายเลขบาเตส](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
 - [เพิ่มหมายเลขบาเตส PDF – คู่มือขั้นตอนต่อขั้นตอนในการใส่หมายเลขหน้า PDF](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

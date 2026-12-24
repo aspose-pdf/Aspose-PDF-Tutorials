@@ -22,10 +22,6 @@ title: إنشاء PDF موقّع في C# – دليل خطوة بخطوة
 url: /ar/net/programming-with-security-and-signatures/create-signed-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF موقع في C# – دليل خطوة بخطوة
 
 هل احتجت يوماً إلى **إنشاء PDF موقع** من تطبيق .NET؟ لست وحدك—فالشركات تطلب باستمرار ملفات PDF مقاومة للعبث للعقود، الفواتير، أو التقارير التنظيمية. الخبر السار هو أنه باستخدام Aspose.Pdf يمكنك القيام بذلك ببضع أسطر فقط، وستحصل على توقيع قانوني يمكن التحقق منه في أي عارض PDF.
@@ -208,8 +204,3 @@ class Program
 جرّبه—وقّع عقدًا تجريبيًا، تحقق منه في Adobe Acrobat، ثم دمج الكود في سير عملك الخاص. إذا واجهت أي صعوبات، اترك تعليقًا أدناه أو راجع الوثائق الرسمية لـ Aspose للحصول على أمثلة إضافية.
 
 برمجة سعيدة، ولتظل ملفات PDF الخاصة بك مقاومة للعبث! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

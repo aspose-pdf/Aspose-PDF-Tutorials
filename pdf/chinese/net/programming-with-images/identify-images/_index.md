@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 识别PDF文件中的图像
 
 ## 介绍
@@ -155,11 +149,3 @@ Console.WriteLine("Total RGB Images: " + rgd);
 
 ### 我可以使用 Aspose.PDF 提取图像并将其转换为其他格式吗？  
 是的，您可以提取图像并将其保存为不同的格式，如 PNG、JPEG 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

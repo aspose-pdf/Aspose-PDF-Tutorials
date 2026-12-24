@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-jogosultságok megvalósítása .NET-ben az Aspose.PDF használatával a fokozott biztonság érdekében
 
 ## Bevezetés
@@ -174,11 +167,3 @@ Fedezze fel az Aspose.PDF további funkcióit a [hivatalos dokumentáció](https
 - **Ingyenes próbaverzió**: Kezdje ingyenes próbaverzióval itt: [Aspose kiadási oldala](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**Kérelem a következőn keresztül: [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: Csatlakozzon a beszélgetésekhez vagy tegyen fel kérdéseket a következő címen: [Aspose Fórumok](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

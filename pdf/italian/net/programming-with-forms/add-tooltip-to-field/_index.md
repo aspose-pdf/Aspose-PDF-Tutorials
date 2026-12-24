@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi suggerimento al campo
 
 ## Introduzione
@@ -119,11 +113,3 @@ No, ogni campo del modulo può avere una sola descrizione comando. Se hai bisogn
 
 ### L'aggiunta di suggerimenti aumenta le dimensioni del file PDF?  
 L'aggiunta di tooltip ha un impatto minimo sulla dimensione del file, quindi non dovresti notare alcuna differenza significativa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: PDF에 베이츠 번호 매기기 – 완전 C# 가이드
 url: /ko/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates 번호 매기기 PDF – 완전 C# 가이드
 
 대용량 문서 세트를 다루는 법무팀, 감사인, 그리고 모든 사용자들이 “레이아웃을 깨뜨리지 않고 Bates 번호를 어떻게 추가하지?” 라고 자주 묻습니다. 좋은 소식은 Aspose.Pdf for .NET을 사용하면 복잡한 수동 편집 없이 간단히 푸터에 번호를 삽입할 수 있다는 것입니다.
@@ -208,8 +204,3 @@ Aspose.Pdf for .NET을 사용해 **add Bates numbering PDF** 파일을 구현하
 다음 단계가 궁금하신가요? 이 기술을 OCR 텍스트 추출과 결합해 검색 가능한 키워드를 Bates 번호와 함께 삽입하거나, `Directory.GetFiles` 를 활용해 전체 폴더를 자동 처리해 보세요. 가능성은 무한하며, 지금 만든 기반을 통해 확장은 매우 간단합니다.
 
 행복한 코딩 되시고, PDF가 언제나 정확히 번호 매겨지길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF's samenvoegen in .NET met behulp van Aspose.PDF met bestandsarrays
 
 ## Invoering
@@ -161,11 +154,3 @@ A5: Controleer de bestandspaden, machtigingen en zorg dat alle invoerbestanden t
 - **Ondersteuningsforum:** [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/pdf/10)
 
 Met deze handleiding bent u goed toegerust om PDF's samen te voegen met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

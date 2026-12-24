@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare un opuscolo PDF utilizzando Aspose.PDF .NET
 
 ## Introduzione
@@ -152,12 +145,3 @@ Sentiti libero di provare a mettere in pratica ciò che hai imparato in un proge
 - **Supporto**: Partecipa alle discussioni e ricevi aiuto su [Forum Aspose](https://forum.aspose.com/c/pdf/10). 
 
 Ci auguriamo che questa guida vi aiuti a migliorare i vostri documenti PDF con una formattazione professionale in formato opuscolo utilizzando Aspose.PDF .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

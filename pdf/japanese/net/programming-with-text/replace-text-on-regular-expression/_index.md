@@ -7,12 +7,6 @@
 "weight": 360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の正規表現でテキストを置換する
 
 ## 導入
@@ -147,11 +141,3 @@ Aspose.PDF for .NET を使って、正規表現に基づいて PDF ファイル�
 
 ### PDF ファイル内の画像を置き換えることはできますか?
 はい、Aspose.PDF for .NET は PDF ドキュメント内での画像の置換と操作もサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

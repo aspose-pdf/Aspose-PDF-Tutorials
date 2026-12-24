@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java के साथ PDF में छवि गुणवत्ता नियंत्रण में महारत हासिल करें
 
 ## परिचय
@@ -174,11 +169,3 @@ Aspose.PDF के साथ काम करते समय, ध्यान �
 - **सहयता मंच**: [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/pdf/10)
 
 पीडीएफ हेरफेर की दुनिया में गोता लगाएँ और आज Aspose.PDF के साथ अपने जावा अनुप्रयोगों को बढ़ाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

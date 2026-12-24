@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να επικυρώσετε PDF με το πρότυπο PDF/UA χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -179,12 +172,3 @@ bool isValidPdfUa = pdfDocument.Validate(
 - **Προσωρινή Άδεια:** Υποβάλετε αίτηση για προσωρινή άδεια μέσω [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/)
 
 Αυτό το σεμινάριο παρέχει όλα όσα χρειάζεστε για να ξεκινήσετε την επικύρωση PDF σύμφωνα με τα πρότυπα προσβασιμότητας χρησιμοποιώντας το Aspose.PDF σε .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF Sayfalarını Döndürün ve Boyutları Alın
 
 ### giriiş
@@ -159,12 +152,3 @@ Bu eğitimde, PDF sayfalarını döndürmek ve boyutları verimli bir şekilde a
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Projelerinizde Aspose.PDF ile çalışırken daha detaylı bilgi ve destek almak için bu kaynakları incelemekten çekinmeyin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

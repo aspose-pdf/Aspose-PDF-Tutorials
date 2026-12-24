@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-руководства по водяным знакам и фону для Aspose.PDF Java
 
 Освойте брендинг и защиту документов с помощью наших учебных пособий по водяным знакам и фону Aspose.PDF для разработчиков Java. Эти практические руководства показывают, как добавлять текстовые и графические водяные знаки, внедрять пользовательские фоны, применять элементы оформления страниц и управлять прозрачностью и позиционированием. Каждое учебное пособие включает рабочие примеры кода Java, которые показывают, как улучшить ваши документы PDF с помощью профессионально выглядящих водяных знаков и фонов для указания статуса документа, владельца или конфиденциальности, сохраняя при этом читабельность.
@@ -29,11 +24,3 @@
 - [Загрузить Aspose.PDF для Java](https://releases.aspose.com/pdf/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

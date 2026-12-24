@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخراج النص من منطقة محددة في ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 قد يكون استخراج النص من مناطق محددة في ملفات PDF معقدًا، ولكنه ضروري لمهام مثل استخراج البيانات وتحليل المحتوى. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.PDF لـ .NET لاستخراج النص من مناطق محددة في الصفحة.
@@ -149,12 +142,3 @@ using (TextWriter tw = new StreamWriter("path/to/extracted-text.txt"))
 - [نسخة تجريبية مجانية](https://releases.aspose.com/pdf/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

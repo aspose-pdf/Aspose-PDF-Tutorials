@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'lerden Görüntüler Nasıl Çıkarılır: Adım Adım Kılavuz
 
 ## giriiş
@@ -170,12 +163,3 @@ Bu çözümleri uygulamaya çalışmanızı ve Aspose.PDF for .NET'in tüm potan
 - [Aspose.PDF'yi satın alın](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/pdf/net/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

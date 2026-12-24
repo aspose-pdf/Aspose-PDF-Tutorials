@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET を使用してテーブルとラジオボタンを含む PDF を作成する
 ## ステップバイステップガイド
 ### 導入
@@ -150,11 +143,3 @@ A: ファイル パスが正しいことを確認し、出力ディレクトリ�
 - **一時ライセンス**： [リクエストはこちら](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose PDF フォーラム](https://forum.aspose.com/c/pdf/10)
 今すぐこれらの機能をプロジェクトに実装し、Aspose.PDF for .NET による PDF 操作の可能性を最大限に引き出しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

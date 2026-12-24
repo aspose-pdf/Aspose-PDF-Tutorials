@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF UA標準の検証
 
 ## 導入
@@ -103,7 +97,6 @@ else
 
 今日のデジタルファースト環境において、PDFのアクセシビリティ検証は極めて重要です。PDFがPDF/UA標準に準拠していることを確認することで、障がいのある方を含むすべてのユーザーがコンテンツにアクセスできるようになります。Aspose.PDF for .NETを使用すれば、このプロセスは簡単かつ効率的になり、ドキュメントを迅速に検証できます。
 
-
 ## よくある質問
 
 ### PDF/UA とは何ですか? なぜ重要ですか?  
@@ -120,11 +113,3 @@ PDF/UAはユニバーサルアクセシビリティ（Universal Accessibility）
 
 ### 検証結果の出力形式は何ですか?  
 検証結果は XML ファイルに保存され、PDF/UA 標準への準拠に関する問題に関する詳細情報が提供されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

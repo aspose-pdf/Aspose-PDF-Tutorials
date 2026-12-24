@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าบุ๊กมาร์กเป็นจุดเริ่มต้นของหน้า PDF
-
 
 ## บทนำสู่การตั้งค่าบุ๊กมาร์กเป็นจุดเริ่มต้นของหน้า PDF
 
@@ -106,11 +99,3 @@ Aspose.PDF สำหรับ Java เข้ากันได้กับ Java 
 ### ฉันสามารถหาบทช่วยสอน Aspose.PDF สำหรับ Java เพิ่มเติมได้ที่ไหน
 
 คุณสามารถค้นหาบทช่วยสอนและเอกสารประกอบ Aspose.PDF สำหรับ Java เพิ่มเติมได้บนเว็บไซต์ Aspose นอกจากนี้ คุณยังสามารถสำรวจเอกสารประกอบ Aspose.PDF เพื่อเรียนรู้เกี่ยวกับความสามารถและการใช้งานโดยละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

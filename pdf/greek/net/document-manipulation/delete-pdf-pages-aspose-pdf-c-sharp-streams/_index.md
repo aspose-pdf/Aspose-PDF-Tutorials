@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Διαγραφή σελίδων PDF χρησιμοποιώντας Aspose.PDF και ροές C#: Ένας πλήρης οδηγός
 Η εκμάθηση του Aspose.PDF για .NET σάς επιτρέπει να διαχειρίζεστε και να χειρίζεστε αποτελεσματικά αρχεία PDF. Αυτός ο οδηγός θα σας δείξει πώς να διαγράφετε συγκεκριμένες σελίδες χρησιμοποιώντας ροές σε C#. Είτε θέλετε να μειώσετε το μέγεθος των αρχείων είτε να βελτιστοποιήσετε τα έγγραφα, αυτό το σεμινάριο σας καλύπτει.
 
@@ -156,11 +149,3 @@ cpdfEditor.Delete(inputStream, pagesToDelete, outputStream);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε το ταξίδι σας με την επεξεργασία PDF με σιγουριά, αξιοποιώντας τις ισχυρές δυνατότητες του Aspose.PDF για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

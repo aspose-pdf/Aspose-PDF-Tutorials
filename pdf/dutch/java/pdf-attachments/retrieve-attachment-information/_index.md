@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bijlage-informatie ophalen
-
 
 ## Invoering
 
@@ -89,11 +82,3 @@ Aspose.PDF voor Java ondersteunt een breed scala aan bijlageformaten, waaronder 
 ### Hoe kan ik nieuwe bijlagen aan een PDF toevoegen?
 
 U kunt bijlagen toevoegen aan een PDF-document met behulp van de `AttachmentCollection.add()` methode. Geef eenvoudig de naam, beschrijving en inhoud van de bijlage op en deze wordt aan het document toegevoegd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

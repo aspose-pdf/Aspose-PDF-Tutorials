@@ -81,10 +81,6 @@ title: Tutorial de superposición de imágenes en PDF – agregar máscara y hab
 url: /es/net/images-graphics/image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial de superposición de imágenes en PDF – agregar máscara y habilitar la selección automática de bandeja
 
 ¿Alguna vez te has preguntado cómo crear un **image overlay pdf** sin pasar horas manipulando flujos PDF de bajo nivel? No eres el único. Ya sea que estés preparando archivos listos para imprimir para una imprenta comercial o simplemente necesites ocultar una marca de agua detrás de un logotipo, una forma limpia de superponer una imagen es una habilidad imprescindible.  
@@ -279,8 +275,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo agregar una marca de imagen a un PDF usando Aspose.PDF para .NET: Guía completa](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Cómo agregar un encabezado de imagen a PDFs usando Aspose.PDF para .NET: Guía paso a paso](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [Cómo agregar pies de página con imágenes a PDFs usando Aspose.PDF .NET en C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

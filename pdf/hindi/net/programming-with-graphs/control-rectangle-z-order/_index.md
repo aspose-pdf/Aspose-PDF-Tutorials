@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में आयत Z क्रम को नियंत्रित करें
 
 ## परिचय
@@ -147,11 +141,3 @@ Z-ऑर्डर दृश्य तत्वों के स्टैक क�
 
 ### क्या मुझे Aspose.PDF के लिए अस्थायी लाइसेंस मिल सकता है?
 बिल्कुल! आप अस्थायी लाइसेंस के लिए आवेदन कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

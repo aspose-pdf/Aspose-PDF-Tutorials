@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Criação de PDF em Java com Aspose: um guia de orientação dinâmica de imagens
 
 ## Introdução
@@ -195,11 +188,3 @@ R: Com certeza, este guia já acomoda orientação dinâmica para cada imagem!
 - **Teste grátis**: [Teste grátis do Aspose PDF](https://releases.aspose.com/pdf/net/)
 - **Licença Temporária**: [Solicitar licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

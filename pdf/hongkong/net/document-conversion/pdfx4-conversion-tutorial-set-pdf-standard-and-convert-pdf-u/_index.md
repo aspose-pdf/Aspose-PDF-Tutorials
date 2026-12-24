@@ -32,10 +32,6 @@ title: pdfx4 轉換教學 – 設定 PDF 標準並使用 Aspose 轉換 PDF
 url: /zh-hant/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdfx4 轉換教學 – 設定 PDF 標準並使用 Aspose 轉換 PDF
 
 如果你需要 **pdfx4 轉換教學**，本指南將一步步說明如何將 PDF 標準設定為 PDF/X‑4，並使用 Aspose 進行轉換。無論是要製作列印就緒檔案，或是確保長期保存合規，你都能學會一套可靠的 **aspose pdf format conversion** 工作流程，適用於 .NET 6 及更新版本。
@@ -218,8 +214,3 @@ Console.WriteLine(isCompliant
 - [Convert PDF/A to Standard PDF Using Aspose.PDF .NET : A Comprehensive Guide](/pdf/english/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
 - [How to Set an Expiry Date on PDFs Using Aspose.PDF for .NET (C# Tutorial)](/pdf/english/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
 - [Comprehensive Guide&#58; Convert PDF to TIFF Using Aspose.PDF .NET for Seamless Document Conversion](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

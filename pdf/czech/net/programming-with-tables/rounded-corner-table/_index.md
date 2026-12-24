@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stůl se zaoblenými rohy v dokumentu PDF
 
 ## Zavedení
@@ -172,11 +166,3 @@ Můžete si ho zakoupit přímo od [Nákupní stránka Aspose](https://purchase.
 
 ### Co když budu potřebovat podporu?
 Pro pomoc můžete navštívit fóra podpory Aspose na adrese [Podpora Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

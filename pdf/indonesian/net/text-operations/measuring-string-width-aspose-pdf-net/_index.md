@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengukur Lebar String di Aspose.PDF untuk .NET: Panduan tentang Penggunaan Font dan TextState
 
 ## Perkenalan
@@ -199,11 +192,3 @@ A5: Aspose.PDF mendukung berbagai versi .NET, termasuk versi lama dan terbaru. S
 - **Mendukung**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda dengan Aspose.PDF untuk .NET hari ini dan revolusikan cara Anda menangani teks dalam PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

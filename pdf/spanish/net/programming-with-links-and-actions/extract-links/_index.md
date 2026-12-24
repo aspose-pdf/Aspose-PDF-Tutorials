@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer enlaces en un archivo PDF
 
 ## Introducción
@@ -151,11 +145,3 @@ Puede obtener apoyo de la comunidad a través de ellos. [foro de soporte](https:
 
 ### ¿Cómo puedo obtener una licencia temporal para Aspose.PDF?
 Si necesita una licencia temporal, puede solicitarla a través de este [enlace](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

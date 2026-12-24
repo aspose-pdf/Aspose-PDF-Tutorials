@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF en XML
 
 ## Introduction
@@ -88,11 +82,3 @@ Vous pouvez trouver une documentation complète sur Aspose.PDF pour .NET [ici](h
 
 ### Comment puis-je obtenir de l'aide pour Aspose.PDF ?
 Vous pouvez obtenir de l'aide en visitant le forum Aspose [ici](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ định trang khi xem
 
 ## Giới thiệu
@@ -174,11 +168,3 @@ Bạn có thể kiểm tra [tài liệu](https://reference.aspose.com/pdf/net/) 
 
 ### Có bản dùng thử miễn phí Aspose.PDF cho .NET không?
 Có! Bạn có thể tải xuống bản dùng thử miễn phí của Aspose.PDF [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.PDF .NET: Chuyển đổi XML sang Tài liệu PDF
 
 ## Giới thiệu
@@ -190,11 +183,3 @@ Trong hướng dẫn này, bạn đã học cách tải và liên kết dữ li�
    - Có, bạn có thể tải tệp PDF hiện có và áp dụng các thay đổi bằng các phương pháp tương tự được trình bày tại đây.
 3. **Có những tùy chọn cấp phép nào cho Aspose.PDF?**
    - Bạn có thể dùng thử miễn phí để kiểm tra các tính năng hoặc mua giấy phép để sử dụng chính thức.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

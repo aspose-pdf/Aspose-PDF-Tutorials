@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντικατάσταση σελίδας κειμένου σε αρχείο PDF
 
 ## Εισαγωγή
@@ -145,11 +139,3 @@ pdfDocument.Save(dataDir + "ReplaceTextPage_out.pdf");
 
 ### Υποστηρίζει η βιβλιοθήκη Aspose.PDF την αντικατάσταση κειμένου σε PDF που προστατεύονται με κωδικό πρόσβασης;
 Ναι, αλλά πρέπει να ξεκλειδώσετε το PDF παρέχοντας τον κωδικό πρόσβασης πριν εκτελέσετε την αντικατάσταση κειμένου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

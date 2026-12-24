@@ -7,12 +7,6 @@ weight: 120
 url: /net/programming-with-text/custom-tab-stops/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Tab Stops In PDF File
 
 ## Introduction
@@ -169,11 +163,3 @@ No, you can add as many tab stops as you need to fit your design requirements.
 
 ### Can I customize the position of the tab stops?  
 Yes, you can define the exact pixel position for each tab stop to suit your layout.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

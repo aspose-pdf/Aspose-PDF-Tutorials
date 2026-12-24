@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βελτιστοποίηση εγγράφου PDF
 
 ## Εισαγωγή
@@ -117,11 +111,3 @@ pdfDocument.Save(dataDir);
 
 ### Μπορώ να επαναφέρω τη βελτιστοποίηση;
 Όχι, μόλις βελτιστοποιηθεί και αποθηκευτεί ένα PDF, οι αλλαγές είναι μόνιμες. Θα πρέπει πάντα να διατηρείτε ένα αντίγραφο ασφαλείας του αρχικού αρχείου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

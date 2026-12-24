@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF에서 북마크를 삭제하는 방법: 단계별 가이드
 
 ## 소개
@@ -188,11 +181,3 @@ A: 무료 체험판이 제공되지만, 계속 사용하려면 라이선스를 �
 - **지원하다:** [Aspose PDF 커뮤니티 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 포괄적인 가이드를 통해 Aspose.PDF for .NET을 사용하여 PDF 문서의 북마크를 효과적으로 관리할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,15 +25,6 @@ title: Hoe handtekeningen uit een PDF te extraheren in C# – Stapsgewijze handl
 url: /nl/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Handtekeningen uit een PDF te Extraheren met C# – Complete Tutorial
 
 Heb je je ooit afgevraagd **hoe je handtekeningen** uit een PDF kunt halen zonder je haar te trekken? Je bent niet de enige. Veel ontwikkelaars moeten ondertekende contracten auditen, authenticiteit verifiëren, of simpelweg de ondertekenaars in een rapport opsommen. Het goede nieuws? Met een paar regels C# en de Aspose.PDF‑bibliotheek kun je PDF‑handtekeningen lezen, een PDF‑document in C#‑stijl laden en elke digitale handtekening die in het bestand is ingebed ophalen.
@@ -256,8 +247,3 @@ Voel je vrij om te experimenteren – vervang de console‑output door een logge
 Happy coding, en moge je PDF’s altijd correct ondertekend zijn! 
 
 ![hoe handtekeningen uit een PDF te extraheren met C#](/images/how-to-extract-signatures-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

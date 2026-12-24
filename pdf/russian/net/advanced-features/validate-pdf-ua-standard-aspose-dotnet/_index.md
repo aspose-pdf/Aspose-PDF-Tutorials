@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как проверить PDF-файлы на соответствие стандарту PDF/UA с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -179,12 +172,3 @@ bool isValidPdfUa = pdfDocument.Validate(
 - **Временная лицензия:** Подайте заявку на временную лицензию через [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/)
 
 В этом руководстве вы найдете все необходимое для начала проверки PDF-файлов на соответствие стандартам доступности с помощью Aspose.PDF в .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMP metaadatok beállítása PDF fájlban
 
 ## Bevezetés
@@ -109,7 +103,6 @@ Ez a sor egy üzenetet nyomtat ki a konzolon, amely tudatja Önnel, hogy a metaa
 
 És íme! Néhány egyszerű lépésben megtanultuk, hogyan állíthatunk be XMP metaadatokat egy PDF fájlban az Aspose.PDF for .NET használatával. Ez egy nagyszerű módja annak, hogy további információkat adjunk a PDF fájljainkhoz, legyen szó akár a létrehozási dátumról, egyéni tulajdonságról vagy bármilyen más, a dokumentum szempontjából fontos metaadatról.
 
-
 ## GYIK
 
 ### Mik az XMP metaadatok egy PDF fájlban?  
@@ -126,11 +119,3 @@ Ha a fájl elérési útja helytelen, a program hibát jelez, miszerint a fájl 
 
 ### Módosíthatom egy titkosított PDF metaadatait?  
 Ha a PDF titkosítva van, akkor először vissza kell dekódolnia a metaadatok módosítása előtt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

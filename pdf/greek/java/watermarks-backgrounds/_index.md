@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά βίντεο για υδατογραφήματα και φόντο σε PDF για το Aspose.PDF σε Java
 
 Κατακτήστε την επωνυμία και την προστασία εγγράφων με τα εκπαιδευτικά μας σεμινάρια για υδατογραφήματα και φόντα Aspose.PDF για προγραμματιστές Java. Αυτοί οι πρακτικοί οδηγοί δείχνουν πώς να προσθέτετε υδατογραφήματα κειμένου και εικόνας, να εφαρμόζετε προσαρμοσμένα φόντα, να εφαρμόζετε στοιχεία διακόσμησης σελίδας και να ελέγχετε τη διαφάνεια και την τοποθέτηση. Κάθε σεμινάριο περιλαμβάνει λειτουργικά παραδείγματα κώδικα Java που δείχνουν πώς να βελτιώσετε τα έγγραφά σας PDF με υδατογραφήματα και φόντα επαγγελματικής εμφάνισης για να υποδεικνύετε την κατάσταση, την ιδιοκτησία ή την εμπιστευτικότητα του εγγράφου, διατηρώντας παράλληλα την αναγνωσιμότητα.
@@ -29,11 +24,3 @@
 - [Λήψη Aspose.PDF για Java](https://releases.aspose.com/pdf/java/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

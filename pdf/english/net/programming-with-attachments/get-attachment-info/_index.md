@@ -7,12 +7,6 @@ weight: 50
 url: /net/programming-with-attachments/get-attachment-info/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Attachment Info
 
 ## Introduction
@@ -127,11 +121,3 @@ You can get support from the Aspose community forum [here](https://forum.aspose.
 
 ### What types of files can I embed in a PDF?
 You can embed various file types, including images, documents, and spreadsheets, as long as they are supported by the PDF format.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

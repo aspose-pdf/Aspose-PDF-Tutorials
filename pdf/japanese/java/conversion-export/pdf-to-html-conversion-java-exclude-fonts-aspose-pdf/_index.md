@@ -68,11 +68,6 @@ url: /ja/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaでAspose.PDFを使用してPDFをHTMLに変換する方法：特定のフォントを除外する
 
 ## はじめに
@@ -284,17 +279,8 @@ A: Aspose のドキュメントポータルを訪れるか、直接 Aspose サ�
 **テスト環境:** Aspose.PDF for Java 25.3  
 **著者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.PDF for Java を使用して埋め込みリソース付きで PDF を HTML に変換する方法](/pdf/java/conversion-export/convert-pdf-to-html-embedded-resources-aspose-java/)
 - [Aspose.PDF for Java を使用して PDF をマルチページ HTML に変換する完全ガイド](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [Aspose.PDF for Java を使用して PDF を JPEG に変換するステップバイステップガイド](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

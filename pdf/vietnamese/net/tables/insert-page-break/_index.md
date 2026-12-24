@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF với Bảng và Phân trang
  
 Aspose.PDF for .NET là một thư viện mạnh mẽ cho phép các nhà phát triển tạo, thao tác và chuyển đổi tài liệu PDF theo chương trình. Trong ví dụ này, chúng tôi trình bày cách tạo tệp PDF, thêm bảng có viền đỏ, điền 200 hàng vào đó và chèn ngắt trang tự động sau mỗi 10 hàng. Phương pháp này đảm bảo định dạng nội dung có cấu trúc và phân trang liền mạch cho các tập dữ liệu lớn.  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/insert-page-break/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Hướng dẫn cài đặt  
 Để bắt đầu sử dụng Aspose.PDF cho .NET, hãy làm theo các bước sau:  
@@ -52,11 +40,3 @@ Aspose.PDF for .NET là một thư viện mạnh mẽ cho phép các nhà phát 
 ## Để biết chi tiết
 tài liệu, thăm quan [Aspose.PDF cho Tài liệu .NET](https://docs.aspose.com/pdf/net/).  
 Kiểm tra Tài liệu tham khảo API tại [Tài liệu tham khảo Aspose.PDF cho API .NET](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,17 +25,6 @@ title: Hogyan állítsuk be az ICC-t az Aspose PDF konvertálás során – Telj
 url: /hu/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be az ICC-t az Aspose PDF konverzióban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan állítsuk be az ICC-t**, amikor Aspose‑szal konvertálod a PDF‑eket? Lehet, hogy színeltolódásos rémálomba ütköztél egy brosúra exportálása után, vagy egy ügyfél PDF/X‑1a megfelelőséget követel a nyomtatáshoz. A jó hír, hogy a megoldás meglehetősen egyszerű, ha ismered a megfelelő beállításokat.
@@ -208,8 +197,3 @@ Most már tudod, **hogyan állítsuk be az ICC‑t** egy Aspose PDF konverziós 
 Készen állsz a következő lépésre? Próbáld ki egy másik nyomtatási szabvány ICC profiljával, vagy kísérletezz a `PdfFormat.PDF_A_2U`‑val archiv PDF‑ekhez. Ugyanaz a minta érvényes – csak módosítsd a `PdfFormat`‑ot, és add meg a megfelelő profilt.
 
 Ha elakadsz, hagyj egy megjegyzést alább, vagy nézd meg az Aspose.PDF dokumentációt a színkezelés mélyebb részleteiért. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

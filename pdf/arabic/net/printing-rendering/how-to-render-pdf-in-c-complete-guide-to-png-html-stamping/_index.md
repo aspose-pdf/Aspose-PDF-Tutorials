@@ -22,10 +22,6 @@ title: كيفية عرض PDF في C# – دليل شامل إلى PNG وHTML و�
 url: /ar/net/printing-rendering/how-to-render-pdf-in-c-complete-guide-to-png-html-stamping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية عرض PDF في C# – دليل شامل إلى PNG، HTML و Stamping
 
 هل تساءلت يومًا **كيف تعرض PDF** في تطبيق .NET دون فقدان أي حرف؟ ربما جرّبت `PdfRenderer` سريعًا فقط لتلاحظ فقدان الأحرف، أو تحتاج إلى صورة PNG واضحة للمعاينة لكن النتيجة تظهر متعرجة. في تجربتي، الجمع الصحيح بين خيارات العرض وإدارة الخطوط هو ما يفرق بين معاينة مكسورة وصورة بكسل‑مثالية.  
@@ -269,8 +265,3 @@ namespace AsposePdfDemo
 ج: بالطبع. ما عليك سوى التكرار على `sourcePdf.Pages` واستدعاء `pngDevice.Process(page, $"page{page.Number}.png")`. تذكّر التخلص من كل كائن `Document` إذا فتحتها بشكل منفصل.
 
 **س: ماذا لو...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

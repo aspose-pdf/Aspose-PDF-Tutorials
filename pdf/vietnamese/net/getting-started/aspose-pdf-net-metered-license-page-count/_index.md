@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.PDF .NET: Áp dụng Giấy phép có giới hạn và Lấy số trang PDF
 
 ## Giới thiệu
@@ -179,11 +172,3 @@ Sẵn sàng triển khai các giải pháp này? Hãy bắt đầu thử nghiệ
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hướng dẫn này nhằm mục đích cung cấp hướng dẫn toàn diện cho các nhà phát triển muốn tận dụng khả năng của Aspose.PDF trong các ứng dụng .NET của họ. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

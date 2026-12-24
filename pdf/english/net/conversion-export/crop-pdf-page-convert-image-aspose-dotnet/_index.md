@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crop a PDF Page and Convert It to an Image with Aspose.PDF for .NET
 
 ## Introduction
@@ -180,11 +173,3 @@ For further exploration and support:
 - **Support Forum:** [Aspose Community Forums](https://forum.aspose.com/c/pdf/10)
 
 By following this guide, you can effectively leverage Aspose.PDF to enhance your document processing tasks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 在 PDF 中建立居中對齊的文字印章
 
 ## 介紹
@@ -189,11 +184,3 @@ pdfDocument.save(outputDir + "/TextStamp_output.pdf");
 - 免費試用： [嘗試 Aspose PDF for Java](https://releases.aspose.com/pdf/java/)
 - 臨時執照： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - 支持： [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

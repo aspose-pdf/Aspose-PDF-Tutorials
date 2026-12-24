@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στυλ Πίνακα Σειρά
 
 ## Εισαγωγή
@@ -196,11 +190,3 @@ Console.WriteLine(String.Format("PDF/UA compliance: {0}", isPdfUaCompliance));
 
 ### Είναι το Aspose.PDF για .NET δωρεάν στη χρήση;  
 Το Aspose.PDF για .NET είναι ένα προϊόν με άδεια χρήσης, αλλά μπορείτε να το δοκιμάσετε με ένα [δωρεάν δοκιμή](https://releases.aspose.com/) ή αποκτήστε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -84,23 +84,11 @@ og_description: Aspose.Pdf for .NET kullanarak PDF'deki tablo hücrelerini özel
 og_image_alt: Aspose.Pdf for .NET kullanarak PDF'deki tablo hücrelerinin arka plan rengini, kenarlığını ve dolgusunu nasıl stilize edeceğinizi gösteren rehber
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET ile PDF'lerde Tablo Hücresi Arka Planı, Kenarlıkları ve Dolguyu Özelleştirin
 Bu öğreticide, bir PDF belgesi oluşturmayı, iki sütunlu bir tablo eklemeyi ve her hücrenin görünümünü hassas bir şekilde kontrol etmeyi göreceksiniz. Arka plan renklerini ayarlayarak, kenarlıkları tanımlayarak ve dolguyu düzenleyerek tablo verilerini öne çıkarabilir ve şık bir görünüm elde edebilirsiniz. Örnek, her stil seçeneğini göstermek için Aspose.Pdf Document ve Table sınıflarını kullanır.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -138,12 +126,3 @@ A: Evet, belirli bir `BorderSide` (ör. `new BorderInfo(BorderSide.Left, 3, Aspo
 
 **Q: Gösterilen koddan sonra tabloya üçüncü bir satır nasıl eklenir?**  
 A: `Row newRow = dataTable.Rows.Add();` ifadesiyle yeni bir `Row` örnekleyin ve ardından `newRow.Cells` koleksiyonuna önceki satırlar gibi hücreler ekleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

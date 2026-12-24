@@ -23,10 +23,6 @@ title: PDF-Dokument in C# erstellen – Seite zum PDF hinzufügen und Rechteck z
 url: /de/net/document-creation/create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Dokument in C# erstellen – Seite zum PDF hinzufügen & Rechteck zeichnen
 
 Haben Sie schon einmal **ein PDF-Dokument** in C# erstellen wollen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – die meisten Entwickler stoßen an diese Hürde, wenn sie das programmatische Erzeugen von PDFs zum ersten Mal angehen. Die gute Nachricht: Mit Aspose.Pdf können Sie ein PDF erzeugen, eine Seite zum PDF hinzufügen, ein Rechteck darauf platzieren und das PDF anschließend in wenigen Zeilen in eine Datei speichern.
@@ -214,8 +210,3 @@ Wenn Sie mehr über fortgeschrittene Stilmittel erfahren möchten – etwa Verl�
 Wir haben alles behandelt, was Sie benötigen, um **ein PDF-Dokument** in C# mit Aspose.Pdf zu **erstellen**, **eine Seite zum PDF** hinzuzufügen, ein **Rechteck zu zeichnen** und schließlich **das PDF in eine Datei** zu speichern. Das vollständige Beispiel läuft sofort, und die obigen Tipps sollten Sie vor den häufigsten Problemen bewahren.
 
 Viel Erfolg!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

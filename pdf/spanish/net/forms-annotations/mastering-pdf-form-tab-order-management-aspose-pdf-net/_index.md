@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimizar el orden de las pestañas de los formularios PDF con Aspose.PDF .NET
 
 ## Introducción
@@ -196,11 +189,3 @@ En este tutorial, exploramos cómo gestionar eficazmente el orden de tabulación
 
 4. **¿Aspose.PDF es de uso gratuito?**
    Si bien hay una versión de prueba gratuita disponible, para obtener la funcionalidad completa es necesario comprar una licencia u obtener una temporal de [El sitio de Aspose](https://purchase.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

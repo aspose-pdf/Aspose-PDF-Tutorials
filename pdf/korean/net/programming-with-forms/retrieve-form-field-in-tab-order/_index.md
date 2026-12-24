@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 탭 순서로 양식 필드 검색
 
 ## 소개
@@ -148,11 +142,3 @@ foreach (Field field in doc1.Form)
 
 ### 프로그래밍 방식으로 새로운 양식 필드를 추가할 수 있나요?  
 네, Aspose.PDF를 사용하면 프로그래밍 방식으로 새로운 양식 필드를 만들고 추가할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

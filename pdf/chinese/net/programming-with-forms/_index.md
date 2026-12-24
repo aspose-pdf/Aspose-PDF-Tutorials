@@ -6,12 +6,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用表单编程
 
 Aspose.PDF for .NET“表单编程”教程是开发人员创建和操作交互式 PDF 表单的必备资源。这些教程详细介绍了使用 Aspose.PDF for .NET 库创建、编辑和填写 PDF 表单的功能。您将学习如何创建表单字段、添加按钮、执行验证和计算，以及从已完成的表单中提取数据。通过这些教程，您将能够在 .NET 项目中开发功能强大的 PDF 表单操作应用程序。
@@ -53,10 +47,3 @@ Aspose.PDF for .NET“表单编程”教程是开发人员创建和操作交互�
 | [文本框](./text-box/) 通过本分步指南，了解如何使用 Aspose.PDF for .NET 轻松地将文本框添加到 PDF。增强用户交互。|  
 | [向 PDF 表单添加文本框 – 完整 C# 指南](./add-text-box-to-pdf-form-complete-c-guide/) 通过本分步指南学习如何使用 Aspose.PDF for .NET 在 PDF 表单中添加文本框，提供完整的 C# 示例。|  
 | [如何使用 Aspose 创建 PDF – 将字段添加到集合](./how-to-create-pdf-with-aspose-add-field-to-collection/) 通过本分步指南学习如何使用 Aspose.PDF for .NET 将字段添加到 PDF 集合，实现动态表单构建。|  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

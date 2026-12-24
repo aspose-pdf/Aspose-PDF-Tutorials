@@ -23,10 +23,6 @@ title: Aspose.PDF के साथ PDF दस्तावेज़ बनाए�
 url: /hi/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF के साथ PDF दस्तावेज़ बनाएं – पेज जोड़ें, आकार बनाएं और सहेजें
 
 क्या आपको C# में **create pdf document** बनाने की ज़रूरत पड़ी है लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते हैं, *“pdf में पेज कैसे जोड़ें और आकार कैसे बनाएं बिना फ़ाइल को बिगाड़े?”* अच्छी खबर यह है कि Aspose.PDF पूरी प्रक्रिया को एक सैर जैसा बना देता है।
@@ -190,8 +186,3 @@ Shape exceeds page boundaries – adjust before saving.
 अगला कदम तैयार है? लाल आयत को लोगो इमेज से बदलें, विभिन्न पेज ओरिएंटेशन के साथ प्रयोग करें, या ऑटोमैटिक टेबल ऑफ़ कंटेंट जेनरेट करें। Aspose.PDF API इतना समृद्ध है कि इनवॉइस, रिपोर्ट और इंटरैक्टिव फॉर्म्स को भी संभाल सकता है—तो आगे बढ़ें और उन PDFs को आपके लिए काम करने दें।
 
 यदि आपको कोई समस्या आती है, तो नीचे कमेंट करें। Happy coding, और आपके PDFs हमेशा मार्जिन के भीतर रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

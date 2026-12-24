@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Элементы встроенной структуры
 
 ## Введение
@@ -187,11 +181,3 @@ document.Save(dataDir + "InlineStructureElements.pdf");
 
 ### Как я могу приобрести лицензию Aspose.PDF для .NET?
 Вы можете купить лицензию напрямую у [страница покупки](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

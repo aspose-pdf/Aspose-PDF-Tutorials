@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek kinyerése PDF-ből C#-ban az Aspose.PDF segítségével
  
 A képek kinyerése egy PDF dokumentumból számos alkalmazás számára gyakori követelmény, legyen szó archiválásról, feldolgozásról vagy megosztásról. [Aspose.PDF .NET-hez](https://docs.aspose.com/pdf/net/), segítségével könnyedén kinyerhet képeket egy PDF-ből, és mentheti azokat különböző formátumokban, például JPEG-ben. Ez az oktatóanyag egy egyszerű, lépésről lépésre bemutatja a képek kinyerését PDF-ből C# használatával. Megtanulod, hogyan nyithatsz meg egy PDF-et, hogyan kérhetsz le képeket, hogyan mentheted el őket, és hogyan frissítheted az eredeti PDF-dokumentumot. Kövesd a példakódot, hogy zökkenőmentesen integrálhasd ezt a funkciót a .NET-alkalmazásaidba.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/images/extract-image/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások:  
 
 Az Aspose.PDF for .NET használatához a C# projektedben, kövesd az alábbi lépéseket:  
@@ -46,11 +35,3 @@ Az Aspose.PDF for .NET használatához a C# projektedben, kövesd az alábbi lé
 
 ## Részletes API-referenciákért
 [Aspose.PDF .NET API dokumentációhoz](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

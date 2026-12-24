@@ -63,11 +63,6 @@ url: /pt/java/conversion-export/convert-pdf-docx-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # pdf to docx java: Converter PDF para DOC/DOCX usando Aspose.PDF para Java
 
 ## Introdução
@@ -309,17 +304,8 @@ Recursos Relacionados: [Aspose.PDF Java Reference](https://reference.aspose.com/
 **Testado com:** Aspose.PDF for Java 25.3  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Converter PDF para PPTX usando Aspose.PDF para Java - Guia Completo](/pdf/java/conversion-export/aspose-pdf-java-convert-pdfs-to-pptx/)
 - [Como Converter PDF para Excel usando Aspose.PDF para Java | Guia Passo a Passo](/pdf/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
 - [Converter PDF para PNG usando Aspose.PDF para Java – Guia Abrangente](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -19,10 +19,6 @@ title: Chỉnh sửa độ trong suốt PDF trong C# – Hướng dẫn từng b
 url: /vi/net/advanced-features/edit-pdf-transparency-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉnh sửa Độ trong suốt PDF – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **chỉnh sửa độ trong suốt PDF** nhưng không chắc bắt đầu từ đâu? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi cố gắng làm một phần của PDF bán trong suốt mà không phải viết lại toàn bộ tệp. Tin tốt? Với Aspose.Pdf bạn có thể điều chỉnh độ mờ và chế độ hòa trộn trực tiếp trong từ điển tài nguyên, sau đó **lưu PDF đã chỉnh sửa** chỉ với vài dòng mã.
@@ -178,8 +174,3 @@ Những chủ đề này mở rộng tự nhiên kỹ thuật cốt lõi và gi�
 ---
 
 *Happy coding! If you hit any snags, feel free to drop a comment below or check the Aspose.Pdf API reference for deeper dives.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

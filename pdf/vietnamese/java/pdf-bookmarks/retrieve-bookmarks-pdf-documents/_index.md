@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy lại dấu trang từ tài liệu PDF
-
 
 ## Giới thiệu
 
@@ -121,11 +114,3 @@ Có, Aspose.PDF cho Java có thể yêu cầu giấy phép hợp lệ cho một 
 ### Tôi có thể truy cập thêm tài liệu và hỗ trợ ở đâu?
 
 Bạn có thể tìm thấy tài liệu và hỗ trợ toàn diện cho Aspose.PDF cho Java tại [đây](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

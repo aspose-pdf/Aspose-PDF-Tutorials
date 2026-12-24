@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter un champ de zone de texte avec Aspose.PDF pour .NET : guide étape par étape
 
 ## Introduction
@@ -168,12 +161,3 @@ Prêt à l'essayer ? Découvrez la documentation d'Aspose.PDF pour découvrir s
 - **Essai gratuit et licence temporaire :** Commencez par des essais gratuits ou demandez une licence temporaire via [Essai gratuit d'Aspose](https://releases.aspose.com/pdf/net/)
 
 Lancez-vous dès aujourd'hui dans la maîtrise de la manipulation PDF avec Aspose.PDF pour .NET !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

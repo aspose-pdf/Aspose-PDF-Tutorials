@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat obsah do PDF souboru
 
 ## Zavedení
@@ -161,11 +155,3 @@ Ano, hypertextové odkazy můžete použít k propojení položek obsahu s exter
 
 ### Podporuje Aspose.PDF víceúrovňový obsah?  
 Ano, Aspose.PDF podporuje víceúrovňové obsahy pro složité dokumenty s podsekcemi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

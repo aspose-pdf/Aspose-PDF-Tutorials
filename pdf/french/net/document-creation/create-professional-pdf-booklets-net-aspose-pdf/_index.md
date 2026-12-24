@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créez des brochures PDF professionnelles avec .NET à l'aide d'Aspose.PDF
 
 Bienvenue dans notre guide complet sur l'utilisation d'Aspose.PDF pour .NET pour créer efficacement des brochures PDF professionnelles. Que vous soyez développeur souhaitant automatiser la création de brochures PDF ou simplement maîtriser les manipulations PDF, ce tutoriel est fait pour vous.
@@ -176,12 +169,3 @@ Vous maîtrisez désormais les bases de la création de livrets PDF avec Aspose.
 - **Soutien**: Pour toute question, visitez le [Forum Aspose](https://forum.aspose.com/c/pdf/10).
 
 Plongez dans vos projets PDF en toute confiance et tirez parti des capacités robustes d'Aspose.PDF pour rationaliser vos flux de travail !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

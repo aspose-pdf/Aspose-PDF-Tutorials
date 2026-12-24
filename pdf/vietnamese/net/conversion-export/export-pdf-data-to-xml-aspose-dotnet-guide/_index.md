@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xuất dữ liệu biểu mẫu PDF sang XML bằng Aspose.PDF cho .NET
 ## Giới thiệu
 Bạn có muốn chuyển đổi dữ liệu biểu mẫu PDF sang định dạng XML không? Cho dù mục tiêu của bạn là tự động hóa quy trình làm việc, tích hợp dữ liệu vào cơ sở dữ liệu hay tăng cường khả năng truy cập dữ liệu, việc xuất dữ liệu PDF sang XML có thể là một nhiệm vụ quan trọng. Hướng dẫn toàn diện này sẽ chỉ cho bạn cách thực hiện điều này bằng cách sử dụng Aspose.PDF cho .NET—một thư viện mạnh mẽ được thiết kế riêng cho thao tác PDF liền mạch.
@@ -162,11 +155,3 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy thử áp dụ
 - **Dùng thử miễn phí**: [Hãy thử Aspose](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

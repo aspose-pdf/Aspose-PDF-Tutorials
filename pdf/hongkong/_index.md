@@ -8,12 +8,6 @@ url: /zh-hant/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF 視覺教學建立 PDF  
 
 Aspose.PDF 視覺教學為您提供一種動手快速 **create PDF with Aspose.PDF** 的方式，無論您是在建立發票、報告或互動表單。這些一步一步的指南結合了清晰的說明、高解析度的螢幕截圖，以及可直接執行的 C# 程式碼片段，讓您專注於解決實際業務問題，而不是與低階 PDF 細節糾纏。  
@@ -34,41 +28,16 @@ Aspose.PDF 視覺教學為您提供一種動手快速 **create PDF with Aspose.P
 
 Aspose.PDF for .NET 視覺教學提供完整、一步一步的指南，協助開發者使用 C# 精通 PDF 處理。無論是建立、編輯、轉換或操作 PDF，這些教學都提供清晰說明與實務程式碼範例。以真實情境為焦點，讓複雜的 PDF 任務變得簡單且高效。  
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [使用 Aspose.PDF for .NET 在 PDF 中建立圖表](./net/graphs/)
 
 了解如何使用 Aspose.PDF for .NET 在 PDF 中建立與自訂圖表。透過 C# 程式碼範例，輕鬆加入折線圖、長條圖與圓餅圖。  
 
-{{< tutorial-card link="./net/graphs/add-drawing/" title="Create a PDF with Transparent Graphs Using Aspose.PDF" imgSrc="./net/graphs/add-drawing/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/graphs/control-rectangle-z-order/" title="Create and Customize PDF with Rectangles in .NET" imgSrc="./net/graphs/control-rectangle-z-order/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/graphs/create-rectangle-with-alpha-color/" title="Create PDF with Rectangles & Alpha Colors in Aspose.PDF" imgSrc="./net/graphs/create-rectangle-with-alpha-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/graphs/drawing-line/" title="Draw Diagonal Lines in PDF Using Aspose.PDF for .NET" imgSrc="./net/graphs/drawing-line/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
 ## 繪製線條 PDF
 繪製直線或對角線是表單、簽名與視覺指引的常見需求。「Draw Diagonal Lines」教學示範了在任意 PDF 頁面加入精確線條物件所需的 API 呼叫方式。  
 
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [使用 Aspose.PDF for .NET 從 PDF 產生圖像](./net/images/)
 
-
 了解如何使用 Aspose.PDF for .NET 從 PDF 檔案產生圖像。以 C# 高品質地將 PDF 頁面轉換為 JPEG、PNG 或 BMP。  
-
-{{< tutorial-card link="./net/images/extract-image/" title="Extract Images from PDF in C# using Aspose.PDF" imgSrc="./net/images/extract-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/images/resize-image/" title="Optimize PDF Images with Aspose.PDF for .NET" imgSrc="./net/images/resize-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/images/set-image-size/" title="Create and Modify a PDF with Images Using Aspose.PDF" imgSrc="./net/images/set-image-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/images/shrink-image/" title="Optimize PDF by Compressing Images in Aspose.PDF" imgSrc="./net/images/shrink-image/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
 
 ## 提取圖像 PDF
 「Extract Images」教學示範如何從既有 PDF 中抽取點陣圖資產，是內容重用或遷移專案的實用技巧。  
@@ -79,48 +48,16 @@ Aspose.PDF for .NET 視覺教學提供完整、一步一步的指南，協助開
 ## 壓縮 PDF 圖像
 在儲存空間受限的環境下，「Shrink Image」教學展示了可大幅減少 PDF 大小且不會產生明顯視覺損失的壓縮設定。  
 
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## [Aspose.PDF for .NET 完整表格教學](./net/tables/)
 
 了解如何使用 Aspose.PDF for .NET 在 PDF 文件中建立、格式化與操作表格，提供一步一步的教學與程式碼範例。  
 
-{{< tutorial-card link="./net/tables/add-table/" title="Add Table to an Existing PDF Using Aspose.PDF for .NET" imgSrc="./net/tables/add-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/tables/insert-page-break/" title="Create a PDF with Tables and Pagination Using Aspose.PDF" imgSrc="./net/tables/insert-page-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/tables/render-table/" title="Create a PDF with Tables using Aspose.PDF for .NET" imgSrc="./net/tables/render-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/tables/set-border/" title="Create PDF with Double-Bordered Table using Aspose.PDF" imgSrc="./net/tables/set-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/tables/text-alignment-for-table-row-content/" title="Create a PDF with Text Alignment for Table Row Content" imgSrc="./net/tables/text-alignment-for-table-row-content/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
 ## 新增表格 PDF
 表格是報告與發票的關鍵元素。本節彙整了所有與表格相關的教學，提供一站式參考，協助您在 PDF 中加入、樣式化與分頁表格。  
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## [Aspose.PDF for .NET 完整文字處理教學](./net/text/)
 
 學習如何在 PDF 文件中使用 Aspose.PDF for .NET 建立、格式化與操作文字，透過一步一步的教學與程式碼範例。  
-
-{{< tutorial-card link="./net/text/add-text/" title="Adding Text to PDF Documents with Aspose.PDF" imgSrc="./net/text/add-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/add-text-border/" title="Creating Styled Text with Borders in PDF Documents using Aspose.PDF" imgSrc="./net/text/add-text-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/add-transparent-text/" title="Creating Transparent Text Effects in PDF with Aspose.PDF" imgSrc="./net/text/add-transparent-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/add-underline-text/" title="Adding Underlined Text in PDF with Aspose.PDF" imgSrc="./net/text/add-underline-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/create-multi-column/" title="Create a Multi-Column PDF Using Aspose.PDF for .NET" imgSrc="./net/text/create-multi-column/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/multicolumn-paragraphs/" title="Multi-Column Paragraphs in PDF using Aspose.PDF" imgSrc="./net/text/multicolumn-paragraphs/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 以下是一些有用資源的連結：
 - [Getting Started](./net/getting-started/)
@@ -152,9 +89,8 @@ Aspose.PDF for .NET 視覺教學提供完整、一步一步的指南，協助開
 
 ## Aspose.PDF Java 處理 API
 
-{{% alert color="primary" %}}
-透過完整的教學精通 Aspose.PDF for Java。輕鬆建立、編輯與最佳化 PDF。立即提升您的 PDF 開發技能！  
-{{% /alert %}}
+> [!NOTE]
+> 透過完整的教學精通 Aspose.PDF for Java。輕鬆建立、編輯與最佳化 PDF。立即提升您的 PDF 開發技能！  
 
 以下是一些有用資源的連結：
 - [Getting Started](./java/getting-started/)	
@@ -212,11 +148,3 @@ Aspose.PDF for .NET 視覺教學提供完整、一步一步的指南，協助開
 **最後更新：** 2026-02-14  
 **測試環境：** Aspose.PDF 24.11 for .NET & Aspose.PDF 24.11 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

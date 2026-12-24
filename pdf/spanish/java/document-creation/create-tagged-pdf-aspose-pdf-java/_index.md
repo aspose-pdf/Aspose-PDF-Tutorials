@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cree archivos PDF etiquetados accesibles con Aspose.PDF para Java: guía paso a paso
 
 Crear documentos PDF accesibles es esencial para garantizar que todos, incluidos los usuarios con discapacidad, puedan acceder a su contenido eficazmente. Este tutorial le guiará en el proceso de creación de un documento PDF etiquetado con Aspose.PDF para Java. Siguiendo estos pasos, aprenderá a mejorar la accesibilidad y la estructura de sus archivos PDF.
@@ -179,11 +174,3 @@ Explore más integrando elementos más complejos, como listas o tablas, en sus d
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
 
 ¡Comience hoy mismo a crear archivos PDF accesibles y mejore el alcance de sus documentos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

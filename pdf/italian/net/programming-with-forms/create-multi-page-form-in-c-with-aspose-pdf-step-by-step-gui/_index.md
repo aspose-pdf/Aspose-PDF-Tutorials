@@ -46,10 +46,6 @@ title: Crea modulo multipagina in C# con Aspose.Pdf – Guida passo‑a‑passo
 url: /it/net/programming-with-forms/create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea modulo multi-pagina in C# con Aspose.Pdf – Guida completa
 
 Ti sei mai chiesto come **creare un modulo multi-pagina** in C# senza lottare con le specifiche PDF a basso livello? Non sei l'unico. Che tu stia costruendo un portale per le candidature di lavoro o una procedura guidata per la dichiarazione dei redditi, un modulo PDF multi‑pagina può rendere la raccolta dei dati fluida e professionale.
@@ -225,8 +221,3 @@ Hai un'idea alternativa da condividere? Lascia un commento qui sotto, e buona pr
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Come aggiungere ed estrarre campi modulo PDF usando Aspose.PDF per .NET: Guida completa](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

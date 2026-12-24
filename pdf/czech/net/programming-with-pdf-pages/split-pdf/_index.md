@@ -52,23 +52,11 @@ og_description: Rychlý tutoriál, jak rozdělit PDF na stránce 10 pomocí Aspo
 og_image_alt: Průvodce ukazující, jak rozdělit PDF po desáté stránce pomocí Aspose.Pdf pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělení PDF po desáté stránce pomocí Aspose.Pdf pro .NET
 Rozdělení PDF do samostatných dokumentů může usnadnit distribuci a zpracování. Tento tutoriál vás provede použitím Aspose.Pdf pro .NET k rozdělení PDF hned po desáté stránce, čímž vzniknou dva odlišné soubory. Postupujte podle krok‑za‑krokem kódu, který pomocí několika řádků C# extrahuje prvních deset stránek a zbývající stránky.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/split-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -106,12 +94,3 @@ A: Ano, Aspose.Pdf zachovává všechny objekty na úrovni stránky (záložky, 
 
 **Q: Jak mám pojmenovat výstupní soubory pro dvě části vytvořené rozdělením?**  
 A: Po zavolání `Split` získáte dva objekty `PdfDocument`; na první musíte zavolat `Save(\"FirstPart.pdf\")` a na druhý `Save(\"SecondPart.pdf\")`, přičemž si sami zadáte odlišné názvy souborů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

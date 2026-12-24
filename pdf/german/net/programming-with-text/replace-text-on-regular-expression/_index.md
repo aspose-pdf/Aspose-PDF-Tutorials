@@ -7,12 +7,6 @@
 "weight": 360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ersetzen Sie Text durch reguläre Ausdrücke in der PDF-Datei
 
 ## Einführung
@@ -147,11 +141,3 @@ Sie können den regulären Ausdruck so ändern, dass er nicht zwischen Groß- un
 
 ### Kann ich Bilder in einer PDF-Datei ersetzen?
 Ja, Aspose.PDF für .NET unterstützt auch den Bildaustausch und die Bildbearbeitung in PDF-Dokumenten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

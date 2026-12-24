@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # علامات PDF وبنيتها
 
 تلعب علامات وهيكلية ملفات PDF دورًا محوريًا في إنشاء مستندات PDF سهلة الوصول ومنظمة بشكل جيد. في هذه السلسلة من الدروس التعليمية، سنستكشف كيفية تسخير قوة Aspose.PDF لجافا للعمل بكفاءة مع علامات وهيكلية ملفات PDF. صُممت هذه الدروس التعليمية لمساعدة المطورين المبتدئين والخبراء على حد سواء على فهم أهمية سهولة الوصول إلى ملفات PDF وكيفية تحقيق ذلك بسلاسة باستخدام جافا.
@@ -42,11 +36,3 @@
 تعرف على كيفية تعيين أسماء العلامات المخصصة لمستندات PDF باستخدام Java مع Aspose.PDF لـ Java.
 ### [عناصر هيكل التوضيح في PDF باستخدام Java](./illustration-structure-elements-in-pdf-using-java/)
 تعرف على كيفية إنشاء الرسوم التوضيحية وعناصر الهيكل في ملفات PDF باستخدام Java مع Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Hogyan készítsünk PDF/X‑1 dokumentumot az Aspose.PDF for .NET segít
 url: /hu/net/document-creation/how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre PDF/X‑1 dokumentumot az Aspose.PDF for .NET segítségével
 
 Ha programozott módon **PDF/X‑1 dokumentumot kell létrehoznod**, ez az útmutató pontosan megmutatja, hogyan teheted meg. Az alábbi lépések követésével képes leszel **PDF-et PDF/X‑1-re konvertálni**, miközben az ICC profilt szabályozod, mindezt csak néhány C# sorral.
@@ -201,8 +197,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan konvertáljunk PDF-eket PDF/X-4-re az Aspose.PDF for .NET segítségével: Lépésről‑lépésre útmutató](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [Hogyan konvertáljunk PDF-et XML-re az Aspose.PDF for .NET segítségével: Lépésről‑lépésre útmutató](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [Hogyan konvertáljunk PDF oldalakat képekké az Aspose.PDF for .NET segítségével (Lépésről‑lépésre útmutató)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

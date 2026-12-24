@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanılarak PDF Sayfa Bilgileri Nasıl Çıkarılır ve Görüntüler Nasıl Oluşturulur
 
 ## giriiş
@@ -243,12 +236,3 @@ C: Evet, belgeyi yüklerken ve içeriğinde gezinirken sayfa aralığını belir
 
 **S: Aspose.PDF for .NET hangi görüntü formatlarını destekliyor?**
 A: PNG, JPEG, BMP ve TIFF gibi yaygın formatlar desteklenir. Tam liste için resmi belgeleri kontrol edin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

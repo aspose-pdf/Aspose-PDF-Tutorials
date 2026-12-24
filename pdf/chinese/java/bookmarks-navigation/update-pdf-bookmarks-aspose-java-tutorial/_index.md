@@ -66,10 +66,6 @@ url: /zh/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PDF for Java 设置 PDF 书签页面：一步一步指南
 
 ## 介绍
@@ -274,11 +270,3 @@ pdfDocument.save(outputDir + "BookmarkUpdated_output.pdf");
 - [如何使用 Aspose.PDF for Java 创建 PDF 书签并管理导航](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [使用 Aspose.PDF 检索 PDF 书签 Java 完整指南](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 将 PDF 书签导出为 XML 的完整指南](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

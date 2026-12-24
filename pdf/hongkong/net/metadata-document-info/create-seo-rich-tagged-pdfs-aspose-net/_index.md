@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 建立 SEO 優化的標籤 PDF：綜合指南
 
 在當今的數位環境中，建立可存取且結構良好的文件至關重要，尤其是在處理 PDF 文件時。本綜合指南將引導您完成使用 Aspose.PDF for .NET 建立標記 PDF 的過程，重點關注可訪問性，以增強文件的 SEO 潛力和跨平台的可用性。
@@ -199,11 +192,3 @@ document.Save("PDFwithTaggedText.pdf");
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 透過這些資源，您可以加深理解並進一步提高使用 Aspose.PDF for .NET 建立可存取 PDF 文件的技能。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

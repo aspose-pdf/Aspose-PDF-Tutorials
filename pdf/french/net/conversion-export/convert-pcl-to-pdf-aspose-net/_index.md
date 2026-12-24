@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment convertir un fichier PCL en PDF avec Aspose.PDF pour .NET : guide complet
 
 ## Introduction
@@ -151,11 +144,3 @@ Dans ce tutoriel, nous avons expliqué comment convertir des fichiers PCL en PDF
 - **Acheter une licence**: Achetez directement via [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit et licences temporaires**:Accédez aux versions d'essai sur [Essais Aspose](https://releases.aspose.com/pdf/net/) ou obtenir des licences temporaires via le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/).
 - **Soutien**: Pour toute question, contactez-nous au [Forums d'assistance Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

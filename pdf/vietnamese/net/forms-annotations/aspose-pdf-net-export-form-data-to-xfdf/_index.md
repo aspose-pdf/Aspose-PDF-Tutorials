@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xuất dữ liệu biểu mẫu PDF sang XFDF bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -168,11 +161,3 @@ Bạn đã thành thạo việc xuất dữ liệu biểu mẫu PDF sang XFDF b�
 - [Gói dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

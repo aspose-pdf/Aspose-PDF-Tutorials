@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'lerde Şeffaf Dikdörtgenler Nasıl Oluşturulur
 
 ## giriiş
@@ -187,12 +180,3 @@ Kaydederken bir hata alacaksınız; yolunuzun doğru olduğundan emin olun veya 
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Bu tekniklerde ustalaşarak dinamik ve görsel açıdan zengin PDF belgeleri oluşturma yolunda iyi bir mesafe kat etmiş olursunuz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

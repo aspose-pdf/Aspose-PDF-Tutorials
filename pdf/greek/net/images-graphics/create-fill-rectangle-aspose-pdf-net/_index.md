@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία & Γέμισμα Ορθογώνιων σε PDF Χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα προς Βήμα
 
 ## Εισαγωγή
@@ -183,11 +176,3 @@ A5: Μείνετε στις τυπικές λειτουργίες PDF και δ�
 ## Πόροι
 - **Απόδειξη με έγγραφα:** [Τεκμηρίωση Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)
 - **Λήψη βιβλιοθήκης:** [Κυκλοφορεί το Aspose.PDF για .NET](https://releases.aspose.com/pdf/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

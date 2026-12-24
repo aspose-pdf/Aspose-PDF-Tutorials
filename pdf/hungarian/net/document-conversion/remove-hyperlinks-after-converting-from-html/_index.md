@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiperhivatkozások eltávolítása HTML-ből konvertálás után
 
 ## Bevezetés
@@ -171,11 +165,3 @@ Igen, az Aspose különféle fájlformátumokat támogat PDF-be konvertáláshoz
 
 ### Hol tudom letölteni az Aspose.PDF fájlt .NET-hez?
 Letöltheted innen: [letöltési link](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

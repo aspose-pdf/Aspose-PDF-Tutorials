@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET を使用して、境界線を強調した視覚的に魅力的な PDF ドキュメントを作成します。
 ## 導入
 今日のデジタル世界において、構造化され視覚的に魅力的なドキュメントを作成することは、効果的なコミュニケーションに不可欠です。レポート、請求書、プレゼンテーションなど、どのような資料を作成する場合でも、コンテンツを際立たせることが重要です。Aspose.PDF .NETライブラリを使えば、PDFから段落をシームレスに抽出し、カスタムボーダーで強調表示することで、ドキュメントをより魅力的でプロフェッショナルなものにすることができます。このチュートリアルでは、C#を使用してこの機能を実装する方法を説明します。
@@ -153,11 +146,3 @@ A5: もちろんです。変更したPDFをエクスポートしたり、Webア�
 - テキストの周囲に境界線を描く
 - PDFの外観をカスタマイズする
 - 効率的なPDF操作
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

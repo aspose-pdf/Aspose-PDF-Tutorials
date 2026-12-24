@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So exportieren Sie PDF-Anmerkungen mit Aspose.PDF .NET
 
 **PDF-Anmerkungen effizient exportieren mit Aspose.PDF .NET**
@@ -163,12 +156,3 @@ Sicherstellen `SetLicense` wird vor Operationen aufgerufen und überprüft den P
 - **Lizenz erwerben**: [Jetzt kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: [Testen Sie kostenlos](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

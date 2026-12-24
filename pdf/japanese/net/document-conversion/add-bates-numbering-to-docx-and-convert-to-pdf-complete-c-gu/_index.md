@@ -20,10 +20,6 @@ title: DOCXにベーツ番号を付けてPDFに変換する – 完全C#ガイ�
 url: /ja/net/document-conversion/add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX にベーツ番号を追加して PDF に変換 – 完全な C# ガイド
 
 法的ブリーフに **ベーツ番号を追加** したいが、どう自動化すればいいか分からないことはありませんか？ あなただけではありません。多くの事務所では、各ページに手動でスタンプを押す作業が時間の大きな浪費となり、番号の抜け漏れは高額なリスクにつながります。
@@ -223,8 +219,3 @@ namespace BatesNumberingDemo
 本稿では、DOCX ファイルに **ベーツ番号を追加**、**docx を pdf に変換**、そして **カスタム連番ページ番号付きで pdf として保存** する、完結したエンドツーエンドのソリューションを解説しました。コードは短く、依存関係も最小限で、規模の小さい法律事務所から大規模エンタープライズ パイプラインまで柔軟に対応できます。
 
 ぜひ試してみて、プレフィックスや番号書式を調整し、開発者ツールボックスに強力なツールを加えてください。実装中に問題が発生したり、さらなる自動化のアイデアがあればコメントで教えてください—ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

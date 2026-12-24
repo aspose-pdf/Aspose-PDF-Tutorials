@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So extrahieren Sie Seiten aus einer PDF-Datei mithilfe von Streams in .NET mit Aspose.PDF
 
 ## Einführung
@@ -157,12 +150,3 @@ Entdecken Sie weitere Funktionen von Aspose.PDF, wie das Zusammenführen von PDF
 - **Support-Forum**: [Aspose PDF-Unterstützung](https://forum.aspose.com/c/pdf/10)
 
 Wir hoffen, dieses Tutorial hat Ihnen geholfen. Bei Fragen oder für weitere Unterstützung steht Ihnen unser Support-Forum gerne zur Verfügung. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

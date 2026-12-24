@@ -21,10 +21,6 @@ title: PDFにベーツ番号を追加 – 完全C#ガイド
 url: /ja/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Bates Numbering PDF – 完全 C# ガイド
 
 法的文書のバッチに **add bates numbering pdf** を追加する必要があったが、どこから始めればよいか分からなかったことはありませんか？ あなたが最初ではありません—ケース管理ツールを構築する際に、多くの開発者が同じ壁にぶつかります。 良いニュースは？ Aspose.Pdf を使えば、数行のコードで **add bates**、**add sequential page numbers**、さらには **add custom footer pdf** 要素を追加できます。  
@@ -221,8 +217,3 @@ class Program
 自由に試してみてください—数千ファイルのバッチ処理により賢い方法が見つかるかもしれません。問題が発生したらコメントを残すか、Aspose の公式ドキュメント（意外と分かりやすいです）を確認してください。ハッピーコーディング！
 
 ![add bates numbering pdf example](https://example.com/bates-numbering-screenshot.png "Screenshot showing add bates numbering pdf in a PDF viewer")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

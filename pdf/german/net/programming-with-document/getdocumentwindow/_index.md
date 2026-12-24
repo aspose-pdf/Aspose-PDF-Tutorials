@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fenster „Dokument abrufen“
 
 # Einführung
 
 Arbeiten Sie mit PDFs und wünschen Sie sich mehr Kontrolle über deren Darstellung beim Öffnen? Ob Sie die Menüleiste ausblenden oder die Fenstergröße an die erste Seite anpassen möchten – Aspose.PDF für .NET bietet Ihnen alle Tools, um das Verhalten einer PDF-Datei beim Öffnen in einem Viewer anzupassen. In diesem Tutorial erklären wir Ihnen, wie Sie Dokumentfenstereinstellungen in Aspose.PDF für .NET abrufen und bearbeiten.
-
 
 # Voraussetzungen
 
@@ -184,11 +177,3 @@ Natürlich können Sie die Bildlaufleisten ausblenden, indem Sie die `HideWindow
 
 ### Kann ich das Dokumentfenster beim Öffnen zentrieren?
 Ja, Sie können dies steuern, indem Sie die `CenterWindow` Eigentum.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

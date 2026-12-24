@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มและค้นหาข้อความที่ซ่อนอยู่ในไฟล์ PDF
 
 ## การแนะนำ
@@ -167,11 +161,3 @@ Aspose.PDF รองรับหลายภาษา รวมถึง C#, Jav
 
 ### ฉันจะได้รับการสนับสนุนได้อย่างไรหากประสบปัญหา?  
 หากต้องการความช่วยเหลือ คุณสามารถเยี่ยมชมฟอรัม Aspose [ที่นี่](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahieren von Seiten mit Aspose.PDF in .NET
 
 ## Einführung
@@ -154,12 +147,3 @@ Zur weiteren Erkundung und Unterstützung:
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/pdf/10)
 
 Begeben Sie sich noch heute auf die Reise zur Optimierung Ihrer Dokumenten-Workflows mit Aspose.PDF für .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

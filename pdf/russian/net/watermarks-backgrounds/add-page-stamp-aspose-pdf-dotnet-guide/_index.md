@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавлять штампы страниц в PDF-файлы с помощью Aspose.PDF для .NET: полное руководство
 
 ## Введение
@@ -153,11 +146,3 @@ license.SetLicense("path_to_your_license_file.lic");
 - **Бесплатная пробная версия**: Начните экспериментировать с [Бесплатные пробные версии Aspose](https://releases.aspose.com/pdf/net/) 
 
 Мы надеемся, что это руководство поможет вам легко интегрировать штамповку страниц в ваши приложения. Если оно оказалось вам полезным, рассмотрите возможность поделиться им с другими, кому оно может быть полезно!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

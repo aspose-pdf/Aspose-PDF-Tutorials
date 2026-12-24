@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF를 사용자 지정하는 방법: 페이지 여백 설정 및 선 그리기
 
 ## 소개
@@ -175,11 +168,3 @@ Aspose.PDF for .NET은 사용자 지정 페이지 여백과 그리기 선을 사
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET을 사용하여 PDF 생성 및 사용자 정의를 마스터하는 여정을 시작하고 오늘부터 강력한 기능을 활용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Come censurare PDF in C# – Nascondi testo PDF e rimuovi contenuto PDF
 url: /it/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come Redigere PDF in C# – Nascondere Testo PDF & Rimuovere Contenuto PDF
 
 Ti sei mai chiesto **come redigere pdf** senza passare ore a armeggiare con strumenti di terze parti? Non sei solo. In molti progetti ad alta conformità devi nascondere testo pdf, rimuovere dati riservati e mantenere intatto il resto del documento.  
@@ -221,8 +217,3 @@ Provalo sui tuoi file, sperimenta con più rettangoli e magari automatizza il pr
 --- 
 
 ![esempio di come redigere pdf](redaction-example.png){: .align-center alt="esempio di come redigere pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

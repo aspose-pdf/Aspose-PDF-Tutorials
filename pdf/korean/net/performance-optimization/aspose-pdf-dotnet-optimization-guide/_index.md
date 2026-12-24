@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF를 사용한 .NET에서의 PDF 최적화에 대한 포괄적인 가이드
 
 ## 소개
@@ -215,12 +208,3 @@ Aspose.PDF를 사용하여 PDF 작업의 효율성을 극대화하려면:
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 따라 하면 Aspose.PDF for .NET을 사용하여 PDF를 효율적으로 최적화할 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF mit markiertem Bild erstellen
 
 ## Einführung
@@ -156,11 +150,3 @@ Ja! Sie können auf eine kostenlose Testversion zugreifen [Hier](https://release
 
 ### Wie erhalte ich Support für Aspose.PDF?
 Sie erhalten Unterstützung durch den Besuch der [Aspose-Foren](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

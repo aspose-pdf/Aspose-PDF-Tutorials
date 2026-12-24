@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác định ngắt bảng trong tệp PDF
 
 ## Giới thiệu
@@ -200,11 +194,3 @@ Nếu vượt quá không gian cho phép, bảng của bạn sẽ không vừa t
 
 ### Tôi có thể mua thư viện Aspose.PDF ở đâu?
 Bạn có thể mua thư viện từ [trang mua hàng](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

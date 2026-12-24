@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment intégrer des polices personnalisées dans des fichiers PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -173,11 +166,3 @@ Testez toujours vos PDF sur plusieurs visionneuses pour garantir un affichage co
 - **Forum d'assistance :** [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 Commencez dès aujourd'hui à intégrer des polices dans vos PDF et prenez le contrôle de la présentation de votre document !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

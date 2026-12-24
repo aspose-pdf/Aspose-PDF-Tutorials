@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat & Mengisi Persegi Panjang dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -183,11 +176,3 @@ A5: Tetap gunakan fitur PDF standar dan uji dokumen Anda di berbagai penampil se
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)
 - **Unduh Perpustakaan:** [Merilis Aspose.PDF untuk .NET](https://releases.aspose.com/pdf/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

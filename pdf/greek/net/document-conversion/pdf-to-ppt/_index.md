@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF σε PPT
 
 ## Εισαγωγή
@@ -115,11 +109,3 @@ doc.Save(dataDir + "PDFToPPT_out.pptx", pptx_save);
 
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση;
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση στο Aspose.PDF για .NET [εδώ](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan lehet kinyerni hiperhivatkozásokat PDF-ekből az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -149,11 +142,3 @@ A: Ellenőrizze, hogy a dokumentum megfelelően be van-e töltve, és ellenőriz
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Reméljük, hogy ez az oktatóanyag hasznos volt. Jó kódolást, és fedezd fel, hogy mit tehet érted az Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

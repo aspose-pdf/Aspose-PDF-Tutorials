@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar un sello de número de página en un PDF usando Java
-
 
 ## Introducción a cómo añadir un número de página en un PDF con Java
 
@@ -111,11 +104,3 @@ Sí, Aspose.PDF para Java permite una amplia personalización del sello de núme
 ### ¿Aspose.PDF para Java es compatible con diferentes versiones de PDF?
 
 ¡Por supuesto! Aspose.PDF para Java admite varias versiones de PDF, lo que garantiza la compatibilidad con una amplia gama de documentos, independientemente de su versión.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Properti Gambar dari PDF Menggunakan Aspose.PDF untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -166,11 +161,3 @@ Anda telah mempelajari cara menyiapkan lingkungan Anda dengan Aspose.PDF untuk J
 - [Uji Coba Gratis](https://releases.aspose.com/pdf/java/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 擷取 PDF 附件：逐步指南
 
 ## 介紹
@@ -189,11 +182,3 @@ Aspose.PDF 支援各種集成，包括 AWS Lambda 或 Azure Functions 等雲端�
 - **支援論壇**： [Aspose 社區支持](https://forum.aspose.com/c/pdf/10)
 
 遵循本指南，您應該能夠有效地使用 Aspose.PDF for .NET 處理 PDF 附件。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

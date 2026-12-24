@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése szöveges eszközzel
 
 ## Bevezetés
@@ -149,11 +143,3 @@ Az Aspose.PDF két módot kínál: Nyers és Tiszta. A Nyers mód megpróbálja 
 
 ### Az Aspose.PDF for .NET kompatibilis a .NET Core-ral?
 Igen, az Aspose.PDF for .NET teljes mértékben kompatibilis a .NET Core-ral és a .NET Frameworkkel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

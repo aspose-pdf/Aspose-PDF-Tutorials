@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用註釋進行編程
 
 全面的教學集合，展示如何使用 Aspose.PDF for .NET 處理 PDF 文件中的註解。它提供了大量的程式碼片段，示範如何建立和操作各種類型的註釋，如文字、線條、圓形、矩形、多邊形、超連結等等。每個範例都包含完整的 C# 程式碼以及程式碼功能和預期輸出的詳細解釋。對於想要學習如何使用 Aspose.PDF 處理 PDF 文件中的註解的 .NET 開發人員來說，它是一個很好的資源。
@@ -35,11 +29,3 @@
 | [設定自由文字註釋格式](./setfreetextannotationformatting/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 在 PDF 文件中設定自由文字註解格式。 |  
 | [刪除單字](./strikeoutwords/) |透過本全面的逐步指南了解如何使用 Aspose.PDF for .NET 在 PDF 中刪除單字。提升您的文檔編輯技能。 |  
 | [更新自由文本 PDF 註釋](./updatefreetextannotation/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 更新 PDF 文件中的自由文字註解。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

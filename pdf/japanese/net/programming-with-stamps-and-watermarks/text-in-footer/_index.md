@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルのフッター内のテキスト
 
 ## 導入
 
 Aspose.PDF for .NET を使って PDF ファイルのフッターにカスタムテキストを追加したいとお考えですか？まさにうってつけです！ページ番号、日付、その他のカスタムテキストを追加したい場合でも、このチュートリアルでは手順全体を丁寧に解説します。堅牢な PDF 操作ライブラリである Aspose.PDF を使えば、フッターの追加は驚くほど簡単です。この記事では、PDF ファイルの各ページのフッターにテキストを追加する手順をステップバイステップで解説します。.NET アプリケーションで PDF のカスタマイズを自動化したい方にとって、この方法は迅速かつシンプルで最適です。
-
 
 ## 前提条件
 
@@ -143,11 +136,3 @@ Aspose.PDF for .NET を使用してPDFドキュメントにフッターを追加
 
 ### PDF から既存のフッターを削除するにはどうすればよいですか?  
 既存のスタンプをクリアするには、 `Page.DeleteStampById` 方法または使用して `RemoveStamp` すべてのスタンプを削除します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

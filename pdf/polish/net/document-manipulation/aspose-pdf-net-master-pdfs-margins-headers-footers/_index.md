@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET: Ustaw marginesy PDF i dostosuj nagłówki/stopki
 
 ## Wstęp
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### Wniosek
 W tym przewodniku szczegółowo opisano ustawianie marginesów stron, dodawanie nagłówków/stopek i dostosowywanie tabel w plikach PDF przy użyciu Aspose.PDF dla .NET. Wykonując te kroki, możesz ulepszyć układy dokumentów i poprawić prezentację zawartości pliku PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

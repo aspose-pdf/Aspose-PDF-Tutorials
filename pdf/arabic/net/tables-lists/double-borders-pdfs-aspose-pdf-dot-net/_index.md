@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تنفيذ الحدود المزدوجة في جداول PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -167,11 +160,3 @@ document.Save(dataDir);
 - [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/pdf/net/)
 - [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم والمجتمع](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

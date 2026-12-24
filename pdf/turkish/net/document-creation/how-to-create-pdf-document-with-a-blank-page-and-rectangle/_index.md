@@ -51,10 +51,6 @@ title: Boş sayfa ve dikdörtgen içeren PDF belgesi nasıl oluşturulur
 url: /tr/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boş sayfa ve dikdörtgen ile PDF belgesi nasıl oluşturulur
 
 Programmatically **PDF belgesi oluşturma** gerekiyorsa, bu kılavuz C#'ta tam bir çözüm gösterir. Boş bir sayfa eklemeyi, o sayfada bir dikdörtgen çizmeyi ve sonunda PDF dosyasını kaydetmeyi öğreneceksiniz. Örnek, .NET 6+ ve .NET Framework 4.5+ ile çalışan Aspose.PDF kütüphanesini kullanır.
@@ -239,9 +235,3 @@ Sonra, **metin ekleme**, **görüntü gömme** veya **çok sayfalı raporlar olu
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

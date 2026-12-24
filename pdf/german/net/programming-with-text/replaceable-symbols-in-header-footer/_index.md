@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Austauschbare Symbole in Kopf- und Fußzeile
 
 ## Einführung
@@ -213,11 +207,3 @@ Ja, mit Aspose.PDF können Sie unterschiedliche Kopf- und Fußzeilen für gerade
 
 ### Wie passe ich die Positionen von Kopf- und Fußzeilen an?  
 Sie können die Ränder und Ausrichtungseigenschaften anpassen, um die Position Ihrer Kopf- und Fußzeilen zu steuern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

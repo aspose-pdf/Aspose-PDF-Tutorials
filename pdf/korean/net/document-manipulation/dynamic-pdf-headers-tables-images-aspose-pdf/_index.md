@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 표와 이미지가 포함된 동적 PDF 헤더 마스터링
 
 ## 소개
@@ -160,11 +153,3 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/TableInHeaderFooterSection_out.pdf");
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 
 오늘 Aspose.PDF for .NET을 사용하여 역동적이고 시각적으로 매력적인 PDF를 만드는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

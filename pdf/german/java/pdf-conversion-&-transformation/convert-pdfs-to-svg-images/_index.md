@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren Sie PDFs in SVG-Bilder
-
 
 ## Einführung in die Konvertierung von PDFs in SVG-Bilder mit Aspose.PDF für Java
 
@@ -129,11 +122,3 @@ Sie können die SVG-Ausgabe anpassen, indem Sie Folgendes konfigurieren: `SvgSav
 ### Ist Aspose.PDF für Java für die Stapelverarbeitung von PDFs geeignet?
 
 Ja, Aspose.PDF für Java eignet sich gut für die Stapelverarbeitung von PDF-Dateien und ermöglicht so eine effiziente Handhabung mehrerer Dokumente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

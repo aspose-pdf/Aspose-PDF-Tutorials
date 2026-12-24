@@ -47,11 +47,6 @@ url: /ru/java/digital-signatures/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подписать pdf с помощью цифровых подписей Aspose.PDF for Java
 
 В этом руководстве вы узнаете **как подписать pdf** программно с помощью Aspose.PDF for Java. Независимо от того, нужно ли вам защитить контракты, счета или любой конфиденциальный документ, цифровые подписи гарантируют подлинность и целостность. Ниже представленные учебные материалы проведут вас через создание подписей, настройку их внешнего вида, проверку подписей, добавление временных меток и валидацию подписанных PDF — всё с понятными примерами кода на Java.
@@ -142,12 +137,3 @@ Aspose.PDF поддерживает **более 50 форматов** ввод�
 - [Создать и подписать PDF с Aspose.PDF for Java: Полное руководство по цифровым подписям в Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [Как реализовать пользовательские цифровые подписи PDF с помощью Aspose.PDF for Java](/pdf/java/digital-signatures/custom-pdf-digital-signatures-aspose-java/)
 - [Скрыть местоположение подписи в PDF с Java, используя Aspose.PDF](/pdf/java/digital-signatures/suppress-signature-location-pdf-java-aspose/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

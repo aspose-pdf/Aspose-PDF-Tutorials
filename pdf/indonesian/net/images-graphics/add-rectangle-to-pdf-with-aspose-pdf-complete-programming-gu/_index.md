@@ -63,10 +63,6 @@ title: Menambahkan Persegi Panjang ke PDF dengan Aspose.PDF – Panduan Pemrogra
 url: /id/net/images-graphics/add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Persegi Panjang ke PDF dengan Aspose.PDF – Panduan Pemrograman Lengkap
 
 Pernah perlu **menambahkan persegi panjang ke PDF** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kebingungan saat pertama kali bermain dengan perpustakaan PDF. Kabar baiknya, Aspose.PDF membuat seluruh proses menjadi sangat mudah, dan sekaligus Anda juga dapat **memvalidasi tanda tangan PDF** tanpa harus menambahkan alat tambahan.
@@ -250,8 +246,3 @@ Cobalah ide‑ide tersebut, ubah koordinat persegi panjang, atau ganti border hi
 - [How to Add a Line Object in PDF Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
 - [How to Add Page Stamps in PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [How to Add a Text Stamp Footer in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

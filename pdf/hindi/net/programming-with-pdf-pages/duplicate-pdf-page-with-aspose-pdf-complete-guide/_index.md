@@ -46,10 +46,6 @@ title: Aspose.Pdf के साथ PDF पेज डुप्लिकेट क
 url: /hi/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf के साथ PDF पेज डुप्लिकेट करें – पूर्ण गाइड
 
 क्या आपको कभी किसी दस्तावेज़ में **duplicate pdf page** करने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सा API कॉल काम करेगा? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते रहते हैं कि पेज को कैसे कॉपी, मूव या जोड़ें बिना मौजूदा पेजिनेशन को तोड़े। इस ट्यूटोरियल में हम एक व्यावहारिक उदाहरण के माध्यम से दिखाएंगे कि कैसे एक पेज को डुप्लिकेट करें, pdf में पेज इन्सर्ट करें, खाली पेज pdf जोड़ें, pdf पेजों को रीऑर्डर करें, और अंत में **save modified pdf** को डिस्क पर वापस सेव करें।
@@ -231,8 +227,3 @@ PDF manipulation completed. Check YOUR_DIRECTORY/updated.pdf
 - [Aspose.PDF .NET का उपयोग करके PDF में खाली पेज इन्सर्ट करें: एक व्यापक गाइड](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
 - [Aspose.PDF for .NET का उपयोग करके PDF के अंत में खाली पेज कैसे जोड़ें | चरण‑दर‑चरण गाइड](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Aspose.PDF for .NET का उपयोग करके PDF में पेज ब्रेक जोड़ें: एक पूर्ण गाइड](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer tout le texte du fichier PDF
 
 ## Introduction
@@ -148,11 +142,3 @@ Oui ! Vous pouvez commencer avec un essai gratuit disponible. [ici](https://rel
 
 ### Où puis-je acheter Aspose.PDF ?
 Vous pouvez l'acheter [ici](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 轻松创建动态 PDF：添加 HTML 内容
 
 在当今的数字时代，生成动态且视觉上引人入胜的 PDF 文档对于希望有效吸引受众的企业至关重要。无论您是创建报告、发票还是营销材料，将丰富的 HTML 内容添加到 PDF 中都能显著提升用户体验。本教程将指导您使用 Aspose.PDF .NET 将 HTML 片段无缝添加到 PDF 文档中，从而增强功能和美观度。
@@ -181,11 +174,3 @@ public class SavePDFDocument
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 
 现在您已经拥有了工具和知识，为什么不今天就开始尝试使用 Aspose.PDF for .NET 呢？
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

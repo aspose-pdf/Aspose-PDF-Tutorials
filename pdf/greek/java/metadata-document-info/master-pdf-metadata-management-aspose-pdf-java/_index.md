@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη διαχείριση μεταδεδομένων PDF με το Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -194,11 +189,3 @@ xmpMetaData.close();
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε το ταξίδι σας για να βελτιστοποιήσετε τη διαχείριση εγγράφων με το Aspose.PDF για Java σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

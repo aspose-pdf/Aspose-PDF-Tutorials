@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo PDF có gắn thẻ có thể truy cập được với Aspose.PDF cho .NET: Làm chủ tiêu đề và khối văn bản
 ## Giới thiệu
 Tạo tài liệu có thể truy cập được là điều tối quan trọng trong thế giới kỹ thuật số ngày nay. Cho dù bạn đang phát triển tài liệu giáo dục, báo cáo chính thức hay bất kỳ tài liệu nào phải có thể truy cập được trên toàn thế giới, thì các tệp PDF được gắn thẻ đều đóng vai trò quan trọng. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.PDF cho .NET để tạo các tài liệu PDF có thể truy cập được này một cách dễ dàng, tập trung vào việc thiết lập tiêu đề và ngôn ngữ, thêm tiêu đề ở nhiều cấp độ khác nhau và tạo các thành phần đoạn văn.
@@ -182,11 +175,3 @@ Bạn đã sẵn sàng tạo PDF có gắn thẻ của riêng mình chưa? Hãy 
 - [Truy cập dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - [Yêu cầu cấp phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

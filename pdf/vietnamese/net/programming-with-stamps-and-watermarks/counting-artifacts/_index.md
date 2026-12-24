@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đếm hiện vật trong tệp PDF
 
 ## Giới thiệu
@@ -122,11 +116,3 @@ Bạn có thể kiểm tra Aspose's [tài liệu](https://reference.aspose.com/p
 
 ### Làm thế nào để mua giấy phép cho Aspose.PDF?  
 Bạn có thể mua giấy phép cho Aspose.PDF từ họ [trang mua hàng](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية حذف عناصر القائمة من ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -172,12 +165,3 @@ A5: تأكد من أن مسار الترخيص الخاص بك صحيح وأنك
 - **يدعم**: [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك لإتقان Aspose.PDF لـ .NET من خلال استكشاف هذه الموارد وتحسين قدراتك في التعامل مع المستندات!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

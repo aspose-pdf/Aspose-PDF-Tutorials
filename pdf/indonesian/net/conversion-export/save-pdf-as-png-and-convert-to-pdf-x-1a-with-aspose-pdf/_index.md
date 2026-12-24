@@ -24,10 +24,6 @@ title: Simpan PDF sebagai PNG dan Konversi ke PDF/X‑1a dengan Aspose PDF
 url: /id/net/conversion-export/save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan PDF sebagai PNG dan Konversi ke PDF/X‑1a dengan Aspose PDF
 
 Pernah bertanya-tanya bagaimana cara **menyimpan PDF sebagai PNG** tanpa membuat kepala Anda berhamburan? Anda bukan satu-satunya—para pengembang terus menanyakan cara cepat untuk meraster halaman sambil tetap menjaga PDF asli tetap utuh. Dalam panduan ini kami akan membahas hal tersebut, serta menunjukkan cara **mengekspor PDF ke HTML**, menambahkan **watermark stamp PDF**, dan bahkan **mengonversi PDFX‑1a** untuk pipeline **ASP.NET PDF conversion** yang kuat.
@@ -242,8 +238,3 @@ Saat Anda mengintegrasikan kode ini ke dalam controller ASP.NET Core, ingat untu
 
 1. **Stream hasilnya** alih-alih menulis ke disk—gunakan `MemoryStream` dan kembalikan `FileResult`.
 2. **Dispose** objek `Document` dan perangkat dengan `using
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

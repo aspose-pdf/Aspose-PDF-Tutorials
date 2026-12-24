@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 中設定 XMP 元數據
 
 ## 介紹
@@ -185,11 +178,3 @@ output.Close();
 - **支援**： [Aspose 社群論壇](https://forum.aspose.com/c/pdf/10)
 
 透過實作提供的步驟和提示，您可以使用 Aspose.PDF for .NET 有效地管理 PDF 元資料。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

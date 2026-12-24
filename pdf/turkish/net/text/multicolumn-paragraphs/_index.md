@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF kullanarak PDF'de Çok Sütunlu Paragraflar
 
 .NET için Aspose.PDF, çok sütunlu paragrafları çıkarma ve değiştirme dahil olmak üzere PDF belgeleriyle çalışmak için güçlü bir API sağlar. Bu örnek, bir PDF'nin nasıl yükleneceğini, paragrafların nasıl çıkarılacağını ve değişiklikleri gözlemlemek için çok sütunlu paragraf biçimlendirmesinin nasıl etkinleştirileceğini gösterir. Aspose.PDF ile PDF dosyalarındaki paragraf yapılarını verimli bir şekilde düzenleyebilir, belge biçimlendirmesini ve içerik çıkarmayı sorunsuz hale getirebilirsiniz.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/text/multicolumn-paragraphs" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları:  
 Projenizde Aspose.PDF for .NET'i kullanmak için şu adımları izleyin:  
 
@@ -30,7 +19,6 @@ Projenizde Aspose.PDF for .NET'i kullanmak için şu adımları izleyin:
    ```powershell
    Install-Package Aspose.PDF
    ```  
-
 
 2. Lisans Başvurusu Yapın (İsteğe bağlı ancak önerilir):  
    - Lisans satın al [Aspose Satın Alma](https://purchase.aspose.com/buy) veya bir tane al [geçici lisans](https://purchase.aspose.com/temporary-license/).  
@@ -42,11 +30,3 @@ Projenizde Aspose.PDF for .NET'i kullanmak için şu adımları izleyin:
 ## Kaynaklar
 [Aspose.PDF Belgeleri](https://docs.aspose.com/pdf/net/)  
 [.NET için Aspose.PDF](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

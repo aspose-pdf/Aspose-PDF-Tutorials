@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มและแยกฟิลด์ฟอร์ม PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -184,11 +177,3 @@ editor.Save(dataDir + "/AddedFields_out.pdf");
 - **สนับสนุน:** [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางของคุณในการเชี่ยวชาญการจัดการ PDF ด้วย Aspose.PDF สำหรับ .NET และปลดล็อกศักยภาพของการประมวลผลเอกสารอัตโนมัติ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

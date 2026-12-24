@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में छवि के चारों ओर पाठ रखना
 
 ## परिचय
@@ -193,11 +187,3 @@ PDF में इमेज के चारों ओर टेक्स्ट �
 
 ### क्या पाठ में लिंक जोड़ना संभव है?
 निश्चित रूप से! आप HTML-स्वरूपित पाठ में हाइपरलिंक एम्बेड कर सकते हैं `<a>` टैग।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

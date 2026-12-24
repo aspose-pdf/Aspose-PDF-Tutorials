@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar imagen en archivo PDF
 
 ## Introducción
@@ -181,11 +175,3 @@ Sí, puedes cargar e insertar imágenes dinámicamente proporcionando la ruta de
 
 ### ¿Aspose.PDF permite agregar imágenes en masa a varias páginas?  
 Sí, puedes recorrer las páginas de un documento y agregar imágenes a varias páginas utilizando el mismo enfoque.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

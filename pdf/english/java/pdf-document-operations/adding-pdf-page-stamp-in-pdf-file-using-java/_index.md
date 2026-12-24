@@ -7,14 +7,7 @@ weight: 13
 url: /java/pdf-document-operations/adding-pdf-page-stamp-in-pdf-file-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adding PDF Page Stamp in the PDF File using Java
-
 
 ## Introduction to Adding PDF Page Stamp in the PDF File using Java
 
@@ -128,11 +121,3 @@ Aspose.PDF for Java is a commercial library, but you can evaluate it with a free
 ### Where can I find more documentation and examples?
 
 You can find comprehensive documentation and examples on the Aspose.PDF for Java documentation page: [here](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

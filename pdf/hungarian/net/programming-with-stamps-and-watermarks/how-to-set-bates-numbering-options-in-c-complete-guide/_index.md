@@ -54,10 +54,6 @@ title: Hogyan állítsuk be a Bates-számozási opciókat C#‑ban – teljes ú
 url: /hu/net/programming-with-stamps-and-watermarks/how-to-set-bates-numbering-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a Bates számozási beállításokat C#-ban – teljes útmutató
 
 Ha **hogyan állítsuk be a Bates számozási beállításokat** C#-ban, ez az útmutató lépésről lépésre végigvezet. Megtanulja, hogyan konfigurálja a kezdő számot, adjon hozzá előtagot, és alkalmazza a számozást egy Word dokumentum PDF‑re konvertálása során a GroupDocs API használatával.
@@ -246,8 +242,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Bates számozás PDF hozzáadása C#-ban – Teljes útmutató](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [Hogyan adjunk hozzá és testre szabjuk az oldalszámokat PDF‑ekben az Aspose.PDF for .NET használatával | Dokumentumkezelési útmutató](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Hogyan adjunk hozzá szöveges pecsét láblécet PDF‑ekhez az Aspose.PDF for .NET&#58; Lépésről‑lépésre útmutató](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

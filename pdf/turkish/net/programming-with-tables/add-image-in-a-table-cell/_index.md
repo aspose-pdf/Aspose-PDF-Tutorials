@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tablo Hücresine Resim Ekle
 
 ## giriiş
@@ -212,11 +206,3 @@ Aspose.PDF, özelliklerini keşfetmenize olanak tanıyan ücretsiz bir deneme su
 
 ### Aspose.PDF ile ilgili desteği nereden bulabilirim?  
 Ziyaret edebilirsiniz [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10) Topluluk yardımı ve sorun giderme için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -80,23 +80,11 @@ og_description: Kapj egy áttekinthető JSON jelentést és egymás mellett megj
 og_image_alt: Útmutató, amely bemutatja, hogyan lehet PDF űrlapokat összehasonlítani és JSON diff jelentést, valamint egymás mellett megjelenített vizuális diff-et készíteni az Aspose.Pdf for .NET használatával
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF űrlapok összehasonlítása és JSON & vizuális diff generálása az Aspose.Pdf for .NET használatával
 Ez a bemutató azt mutatja be, hogyan lehet két űrlapmezőket tartalmazó PDF-dokumentumot összehasonlítani az Aspose.Pdf for .NET segítségével. Automatikusan kiértékeli minden mező értékét, részletes JSON-jelentést készít a különbségekről, és egy egymás mellett megjelenített vizuális diff PDF-et hoz létre, hogy egy pillantással lásd a változásokat.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdf-forms" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -134,12 +122,3 @@ A: Győződj meg róla, hogy a fájlok sikeresen be vannak töltve (a `File.Exis
 
 **Q: Megőrzi-e az egymás mellett megjelenített diff PDF az eredeti űrlapmezőket?**  
 A: A `SideBySidePdfComparer.Compare` által generált vizuális diff egy új dokumentum, amely egymás mellett mutatja a különbségeket, és nem tartja meg a forrás PDF-ek interaktív űrlapmezőit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

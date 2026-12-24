@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Оптимизируйте PDF-файлы, сжимая изображения в Aspose.PDF
  
 Оптимизация файлов PDF необходима для уменьшения размера файла при сохранении качества документа. С Aspose.PDF для .NET вы можете эффективно сжимать изображения в PDF, используя встроенные параметры оптимизации. В этом руководстве показан простой пример C#, в котором загружается файл PDF, включается сжатие изображения, настраиваются параметры качества и сохраняется оптимизированный документ. Выполняя эти шаги, вы можете гарантировать, что ваши файлы PDF останутся легкими и простыми для распространения без ущерба для ясности.  
  
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/images/shrink-image" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Инструкция по установке:  
 Чтобы использовать Aspose.PDF для .NET, выполните следующие действия:  
@@ -54,11 +42,3 @@
 Ссылка API: [Aspose.PDF для .NET API](https://reference.aspose.com/pdf/net/)  
 Бесплатная пробная версия: [Бесплатная пробная версия Aspose](https://releases.aspose.com/)  
 Форум поддержки: [Поддержка Aspose](https://forum.aspose.com/c/pdf/10) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

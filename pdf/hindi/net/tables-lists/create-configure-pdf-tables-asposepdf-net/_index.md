@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF टेबल कैसे बनाएं और कॉन्फ़िगर करें
 
 ## परिचय
@@ -146,11 +139,3 @@ double tableWidth = table.GetWidth();
 - **Aspose.PDF डाउनलोड करें**: https://releases.aspose.com/pdf/net/
 - **लाइसेंस खरीदें**: https://purchase.aspose.com/buy
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: https://releases.aspose.com/pdf/net/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

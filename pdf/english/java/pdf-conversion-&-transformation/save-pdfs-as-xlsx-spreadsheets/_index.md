@@ -7,14 +7,7 @@ weight: 21
 url: /java/pdf-conversion-transformation/save-pdfs-as-xlsx-spreadsheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save PDFs as XLSX Spreadsheets
-
 
 Aspose.PDF for Java is a powerful API that allows developers to work with PDF documents in Java applications. In this step-by-step guide, we will explore how to use Aspose.PDF for Java to convert PDFs into XLSX spreadsheets. This conversion can be incredibly useful when you need to extract tabular data from PDF files for further analysis or manipulation in Excel. We will walk through the entire process, from setting up your Java environment to writing the code and saving the PDF data into an XLSX file.
 
@@ -91,11 +84,3 @@ Yes, you can customize the appearance and formatting of the XLSX file by adjusti
 ### Are there any limitations to PDF to XLSX conversion?
 
 The conversion accuracy may vary depending on the complexity and structure of the PDF document. It's essential to review the converted file and make any necessary adjustments.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

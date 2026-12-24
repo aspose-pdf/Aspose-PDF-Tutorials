@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar arquivo PDF multicamadas Segunda abordagem
 
 ## Introdução
@@ -153,11 +147,3 @@ Sim, você pode modificar a opacidade ajustando a `Alpha` componente do `Color` 
 
 ### Como posso mover elementos para posições diferentes no PDF?  
 Você pode ajustar o `Left` e `Top` propriedades do `FloatingBox` para reposicionar qualquer elemento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

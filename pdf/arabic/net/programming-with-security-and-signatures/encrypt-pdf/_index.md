@@ -57,23 +57,11 @@ og_description: قم بتأمين ملف PDF الخاص بك بإضافة كل �
 og_image_alt: دليل يوضح كيفية تشفير PDF باستخدام كلمات مرور المستخدم والمالك عبر AES‑256 في Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشفير PDF باستخدام كلمات مرور المستخدم والمالك باستخدام Aspose.PDF
 يُرشدك هذا البرنامج التعليمي إلى تحميل ملف PDF موجود باستخدام Aspose.PDF، وتطبيق قيود الأذونات، وتأمين المستند عن طريق تشفيره باستخدام كل من كلمة مرور المستخدم (العميل) وكلمة مرور المالك (المسؤول) بخوارزمية AES‑256، قبل حفظ الملف المحمي.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-security-and-signatures/encrypt-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -111,12 +99,3 @@ A: كلمة مرور المستخدم (`clientPwd`) مطلوبة لفتح ملف
 
 **Q: ماذا يحدث إذا قمت بتعيين نفس السلسلة لكلمة مرور العميل والمالك؟**  
 A: سيظل ملف PDF مشفرًا، لكن التمييز بين صلاحيات المستخدم والمالك يختفي؛ أي شخص يعرف كلمة المرور الواحدة يحصل على وصول كامل، مما يجعل إعداد الأذونات غير ذي جدوى.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

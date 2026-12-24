@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 從 PDF 中刪除圖形對象
 
 ## 介紹
@@ -154,11 +147,3 @@ doc.Save(dataDir + "No_Graphics_out.pdf");
 - **免費試用：** [開始免費試用](https://releases.aspose.com/pdf/net/)
 - **臨時執照：** [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [加入社群支持](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

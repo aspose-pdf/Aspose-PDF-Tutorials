@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置默认字体名称
 
 ## 介绍
@@ -141,11 +135,3 @@ pdfDocument.Dispose();
 
 ### 我可以将 PDF 渲染为 PNG 以外的其他图像格式吗？
 是的，Aspose.PDF 支持渲染为各种图像格式，例如 JPEG、BMP 和 TIFF。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

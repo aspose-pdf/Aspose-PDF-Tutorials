@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG-ből PDF-be
 
 ## Bevezetés
@@ -105,11 +99,3 @@ Az Aspose.PDF ingyenes próbaverziót kínál, de a teljes funkciók eléréséh
 
 ### Hol találok támogatást az Aspose.PDF-hez?
 Az Aspose közösség támogatását a következő címen kaphatod: [támogatási fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

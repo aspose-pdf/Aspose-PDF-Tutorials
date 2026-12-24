@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover fluxos não utilizados em arquivo PDF
 
 ## Introdução
@@ -27,7 +21,6 @@ Antes de mergulhar no guia passo a passo, vamos rever os pré-requisitos essenci
 2. .NET Framework: Certifique-se de ter o .NET Framework instalado. O Aspose.PDF para .NET funciona perfeitamente com várias versões do .NET.
 3. Noções básicas de C#: você deve ter uma compreensão básica de C# e programação orientada a objetos para acompanhar os trechos de código e explicações.
 4. Licença Temporária (Opcional): Para funcionalidades avançadas sem limitações, você pode solicitar uma [licença temporária](https://purchase.aspose.com/temporary-license/).
-
 
 ## Pacotes de importação
 
@@ -116,11 +109,3 @@ O Aspose.PDF para .NET oferece um teste gratuito com funcionalidade limitada. Pa
 
 ### Como obtenho uma licença temporária?
 Você pode facilmente solicitar um [licença temporária](https://purchase.aspose.com/temporary-license/) para testar todos os recursos do Aspose.PDF para .NET antes de fazer uma compra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

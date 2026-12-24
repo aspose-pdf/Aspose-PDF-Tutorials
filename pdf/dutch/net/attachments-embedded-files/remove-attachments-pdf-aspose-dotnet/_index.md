@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe verwijder je alle bijlagen uit een PDF met Aspose.PDF .NET
 
 ## Invoering
@@ -147,11 +140,3 @@ Probeer deze oplossing vandaag nog uit en ervaar zelf de voordelen!
 - **Gratis proefperiode**: Test functies met een gratis proefperiode op [Aspose gratis proefperiode](https://releases.aspose.com/pdf/net/).
 - **Tijdelijke licentie**: Krijg tijdelijke toegang via [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Zoek hulp en deel feedback over de [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

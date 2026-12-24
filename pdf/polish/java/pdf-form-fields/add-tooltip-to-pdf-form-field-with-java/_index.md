@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj podpowiedź do pola formularza PDF za pomocą Java
-
 
 ## Wprowadzenie do dodawania podpowiedzi do pola formularza PDF za pomocą języka Java
 
@@ -101,11 +94,3 @@ Podpowiedzi stanowią standardową funkcję plików PDF i są obsługiwane przez
 ### Czy mogę dodać podpowiedzi do elementów pliku PDF, które nie są elementami formularza?
 
 Nie, podpowiedzi są zazwyczaj powiązane z polami formularzy w dokumentach PDF. Jeśli musisz dodać podpowiedzi do elementów innych niż formularz, możesz potrzebować poznać inne techniki edycji PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

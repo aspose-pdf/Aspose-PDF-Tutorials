@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 掌握 PDF 中的自定义属性
 
 ## 介绍
@@ -158,12 +151,3 @@ Console.WriteLine($"Retrieved Value: {value}"); // 输出：测试值
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 按照本指南操作，您现在应该能够使用 Aspose.PDF for .NET 轻松管理 PDF 自定义属性。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

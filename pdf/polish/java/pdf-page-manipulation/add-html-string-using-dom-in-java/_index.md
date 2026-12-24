@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj ciąg HTML za pomocą DOM w Javie
-
 
 # Wstęp
 W tym samouczku pokażemy, jak dodawać ciągi HTML do dokumentów PDF za pomocą biblioteki Aspose.PDF for Java. Aspose.PDF to potężne narzędzie do pracy z plikami PDF w aplikacjach Java. Dodawanie zawartości HTML do pliku PDF może być przydatne w scenariuszach, w których chcesz uwzględnić dynamiczny lub sformatowany tekst w dokumencie PDF. Przeprowadzimy Cię przez ten proces za pomocą przykładów kodu, więc zacznijmy.
@@ -89,11 +82,3 @@ Jeśli masz jakiekolwiek pytania lub potrzebujesz dalszej pomocy, możesz skonta
 
 ### Czy mogę dodać obrazy wraz z treścią HTML do pliku PDF?
    Tak, możesz umieszczać obrazy w treści HTML, a Aspose.PDF wyrenderuje je w dokumencie PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

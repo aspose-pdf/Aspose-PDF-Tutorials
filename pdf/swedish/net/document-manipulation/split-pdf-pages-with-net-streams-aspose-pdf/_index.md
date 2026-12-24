@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dela PDF-sidor från en specifik sida med hjälp av .NET-strömmar med Aspose.PDF
 
 ## Introduktion
@@ -155,12 +148,3 @@ Genom att följa den här guiden har du lärt dig hur du delar upp PDF-filer fr�
 - **Gratis provperiod**Börja med en gratis provperiod för att testa alla funktioner: [Ladda ner gratis provperiod](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**Ansök om ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Behöver du hjälp? Besök Asposes supportforum på [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

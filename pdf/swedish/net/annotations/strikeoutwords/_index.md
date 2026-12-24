@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stryk ut ord
 
 ## Introduktion
@@ -178,11 +172,3 @@ Du kan justera tjockleken på den överstrukna linjen genom att modifiera `Borde
 ### Finns det något sätt att ångra överstrykningen efter att dokumentet har sparats?
 
 När dokumentet har sparats är överstrukningen permanent. Om du behöver behålla originaltexten utan överstrukningen kan du överväga att spara en säkerhetskopia av originaldokumentet innan du gör några ändringar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bepaal het vereiste veld in het PDF-formulier
 
 ## Invoering
@@ -111,11 +105,3 @@ De code wordt gewoon uitgevoerd en er wordt niets afgedrukt, omdat er geen verpl
 
 ### Kan ik bepalen of een veld verplicht is zonder de volledige PDF te laden?
 Nee, u moet de PDF in het geheugen laden om de velden te kunnen openen en analyseren met Aspose.PDF voor .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

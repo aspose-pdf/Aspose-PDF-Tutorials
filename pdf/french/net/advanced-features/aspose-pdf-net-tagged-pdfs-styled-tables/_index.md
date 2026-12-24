@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la création de PDF accessibles avec Aspose.PDF .NET : création de PDF balisés avec des tableaux stylisés
 
 ## Introduction
@@ -156,11 +149,3 @@ Vous maîtrisez désormais la création de documents PDF balisés accessibles av
 
 ## Recommandations de mots clés :
 [« PDF balisé accessible », « Aspose.PDF .NET », « Tableaux stylisés dans PDF », « Conformité PDF/UA », « Création de PDF structurés »]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

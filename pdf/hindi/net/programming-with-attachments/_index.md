@@ -6,12 +6,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # अनुलग्नकों के साथ प्रोग्रामिंग
 
 अनुलग्नकों के साथ प्रोग्रामिंग पर .NET के लिए Aspose.PDF ट्यूटोरियल PDF दस्तावेज़ों में अनुलग्नकों के साथ काम करने के लिए चरण-दर-चरण निर्देश प्रदान करते हैं। अनुलग्नकों को जोड़ने, निकालने और हटाने के साथ-साथ उनके गुणों को प्रबंधित करने का तरीका जानें।
@@ -27,11 +21,3 @@
 | [सभी अनुलग्नकों को पीडीएफ फाइल में प्राप्त करें](./get-all-the-attachments/) | इस चरण-दर-चरण ट्यूटोरियल में .NET के लिए Aspose.PDF का उपयोग करके PDF फ़ाइल से सभी अनुलग्नकों को निकालने का तरीका जानें। |  
 | [अनुलग्नक जानकारी प्राप्त करें](./get-attachment-info/) | इस व्यापक ट्यूटोरियल में .NET के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों से अनुलग्नक जानकारी प्राप्त करना सीखें। |  
 | [पीडीएफ फाइल में व्यक्तिगत अनुलग्नक प्राप्त करें](./get-individual-attachment/) | इस चरण-दर-चरण ट्यूटोरियल में .NET के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों से अलग-अलग अनुलग्नकों को निकालने का तरीका जानें। |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

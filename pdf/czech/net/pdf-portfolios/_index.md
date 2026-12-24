@@ -5,12 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výukové programy pro portfolio PDF a balíčky pro Aspose.PDF .NET
 
 Zvládněte tvorbu PDF portfolia s našimi podrobnými tutoriály Aspose.PDF pro .NET vývojáře. Tyto komplexní průvodce ukazují, jak vytvářet PDF portfolia obsahující více souborů, upravovat rozvržení a navigaci portfolia, extrahovat a manipulovat s vloženými dokumenty a programově implementovat pokročilé funkce portfolia. Každý tutoriál poskytuje funkční příklady kódu C# pro vytváření sofistikovaných balíčků dokumentů, které kombinují více souborů do jednoho, snadno ovladatelného kontejneru PDF, což je ideální pro distribuci souvisejících dokumentů jako soudržného celku.
@@ -30,11 +24,3 @@ Naučte se, jak efektivně spravovat a optimalizovat portfolia PDF pomocí Aspos
 - [Stáhnout Aspose.PDF pro Net](https://releases.aspose.com/pdf/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

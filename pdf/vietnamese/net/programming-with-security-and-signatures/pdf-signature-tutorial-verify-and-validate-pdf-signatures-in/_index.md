@@ -23,10 +23,6 @@ title: Hướng dẫn chữ ký PDF – Xác minh và xác thực chữ ký PDF 
 url: /vi/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn chữ ký PDF – Xác minh và Xác thực Chữ ký PDF trong C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để **kiểm tra tính hợp lệ của chữ ký** trên một tệp PDF mà bạn nhận được từ khách hàng chưa? Có thể bạn đã nhìn vào một tài liệu đã ký và nghĩ, “Liệu đây có thực sự được ký bởi cơ quan có thẩm quyền không?” Đó là một vấn đề phổ biến, đặc biệt khi bạn cần tự động hoá các kiểm tra tuân thủ. Trong **hướng dẫn chữ ký pdf** này, chúng tôi sẽ đi qua một **ví dụ chữ ký số** cho bạn thấy chính xác cách **xác minh chữ ký pdf** và **xác thực chữ ký pdf** đối với máy chủ Certificate Authority (CA) — không cần đoán mò.
@@ -244,8 +240,3 @@ Bạn hiện đã có nền tảng vững chắc để **xác minh chữ ký pdf
 Hãy thoải mái thử nghiệm—thay đổi URL CA, thử các tên chữ ký khác nhau, hoặc thậm chí ký các PDF của riêng bạn để thấy toàn bộ vòng lặp hoạt động. Nếu gặp khó khăn, các chú thích trong mã sẽ chỉ đường cho bạn, và cộng đồng luôn sẵn sàng giúp đỡ qua việc tìm kiếm.
 
 Chúc lập trình vui vẻ, và chúc mọi PDF của bạn luôn không bị giả mạo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

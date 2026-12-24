@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Định dạng văn bản trong tệp PDF được gắn thẻ với Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -163,11 +156,3 @@ Chúng tôi khuyến khích bạn thử giải pháp được thảo luận hôm
 - **Mua**: Mua giấy phép thông qua [Cổng thông tin mua hàng Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí qua [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời tại [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

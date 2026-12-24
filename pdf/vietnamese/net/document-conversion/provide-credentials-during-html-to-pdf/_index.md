@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cung cấp thông tin xác thực trong quá trình chuyển đổi HTML sang PDF
 
 ## Giới thiệu
@@ -143,11 +137,3 @@ Bạn có thể tạo nhiều loại tài liệu, bao gồm báo cáo, hóa đơ
 
 ### Tôi có thể tìm hỗ trợ cho Aspose.PDF ở đâu?
 Bạn có thể tìm thấy sự hỗ trợ và đặt câu hỏi trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

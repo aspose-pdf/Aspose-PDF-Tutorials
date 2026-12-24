@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание тегированных таблиц PDF с помощью Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -202,11 +195,3 @@ tableElement.Summary = "This table provides an overview of data across four colu
 
 ## Заключение
 Следуя этому руководству, вы узнали, как создавать таблицы PDF с тегами с помощью Aspose.PDF для .NET. Эти методы гарантируют, что ваши документы будут доступны и эффективно структурированы. Продолжайте изучать функции Aspose.PDF, чтобы улучшить ваши возможности обработки документов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj uporządkowaną listę HTML do dokumentów w Javie
-
 
 W tym samouczku przeprowadzimy Cię przez proces dodawania uporządkowanej listy HTML do dokumentów przy użyciu Aspose.PDF dla Java. Aspose.PDF dla Java to potężna biblioteka, która umożliwia tworzenie, manipulowanie i konwertowanie dokumentów PDF w aplikacjach Java. 
 
@@ -92,11 +85,3 @@ Aspose.PDF for Java jest biblioteką komercyjną i może być konieczne zakupien
 ### Czy Aspose.PDF udostępnia jakieś inne funkcje dla języka Java?
 
 Tak, Aspose.PDF dla Java oferuje szeroki zakres funkcji do pracy z dokumentami PDF, w tym ekstrakcję tekstu, konwersję PDF i wiele innych. Dokumentację można przejrzeć na stronie [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) Aby uzyskać szczegółowe informacje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

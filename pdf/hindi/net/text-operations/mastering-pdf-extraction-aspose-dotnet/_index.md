@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF निष्कर्षण में महारत हासिल करें
 
 ## परिचय
@@ -238,11 +231,3 @@ Aspose.PDF का उपयोग करते समय इष्टतम प�
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF के साथ PDF को कुशलतापूर्वक संभालने के लिए अपनी यात्रा शुरू करें और अपनी डेटा प्रोसेसिंग क्षमताओं को अगले स्तर तक ले जाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

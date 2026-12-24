@@ -7,15 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία στοιχείου πίνακα σε PDF χρησιμοποιώντας Java
-
-
 
 Οι πίνακες αποτελούν θεμελιώδες μέρος των εγγράφων PDF, επιτρέποντάς σας να παρουσιάζετε δεδομένα με δομημένο και οργανωμένο τρόπο. Σε αυτόν τον ολοκληρωμένο οδηγό, θα σας καθοδηγήσουμε στη διαδικασία δημιουργίας και προσαρμογής πινάκων σε έγγραφα PDF χρησιμοποιώντας Java και την ισχυρή βιβλιοθήκη Aspose.PDF για Java. Μέχρι το τέλος αυτού του σεμιναρίου, θα έχετε μια βαθιά κατανόηση του πώς να δημιουργείτε πίνακες που ταιριάζουν στις συγκεκριμένες ανάγκες σας.
 
@@ -126,11 +118,3 @@ pdfDocument.save("customized_table.pdf");
 
 ### Πού μπορώ να βρω επιλογές προσαρμογής πίνακα για προχωρημένους;
    Εξερευνήστε το [Aspose.PDF για τεκμηρίωση Java](https://reference.aspose.com/pdf/java/) για μια ολοκληρωμένη λίστα λειτουργιών και επιλογών προσαρμογής για πίνακες PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

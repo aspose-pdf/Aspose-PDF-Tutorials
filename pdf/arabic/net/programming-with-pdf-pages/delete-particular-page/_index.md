@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف صفحة معينة في ملف PDF
 
 ## مقدمة
@@ -60,7 +54,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 نحن نستخدم `Document` من Aspose.PDF لفتح ملف PDF. تأكد من استبدال `"DeleteParticularPage.pdf"` باسم ملف PDF الحالي. يقرأ هذا الكود ملف PDF ويُهيئه للتحرير.
 
 ## الخطوة 3: حذف صفحة معينة
@@ -71,7 +64,6 @@ Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 // حذف صفحة معينة
 pdfDocument.Pages.Delete(2);
 ```
-
 
 في هذا الخط، `Delete` يتم استدعاء الطريقة على `Pages` مجموعة من `pdfDocument`. نقوم بحذف الصفحة الثانية عن طريق المرور `2` كحجة. يمكنك تغيير هذا إلى رقم الصفحة الذي تريده. وهكذا، تختفي الصفحة!
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 هنا، نقوم بحفظ ملف PDF المعدّل تحت اسم جديد: `"DeleteParticularPage_out.pdf"`بهذه الطريقة، لن تُستبدل ملفات PDF الأصلية. بالطبع، يمكنك اختيار اسم أو مسار مختلف إن شئت.
 
 ## الخطوة 5: تأكيد النجاح
@@ -95,7 +86,6 @@ pdfDocument.Save(dataDir);
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 يُظهر هذا السطر رسالة تأكيد في وحدة التحكم. يُعلمك هذا السطر بحذف الصفحة بنجاح، ويُحدد موقع ملف PDF المحفوظ. تهانينا!
 
@@ -121,11 +111,3 @@ System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at
 
 ### هل يمكنني استعادة الصفحة المحذوفة؟
 بعد حذف صفحة وحفظ الملف، لا يمكنك استعادته. تأكد من الاحتفاظ بنسخة احتياطية من مستندك الأصلي عند الحاجة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

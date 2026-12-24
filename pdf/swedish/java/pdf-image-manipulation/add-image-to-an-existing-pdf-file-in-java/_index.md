@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till bild till en befintlig PDF-fil i Java
-
 
 ## Introduktion till att lägga till bild i en befintlig PDF-fil i Java
 
@@ -130,11 +123,3 @@ Du kan ställa in en bilds opacitet med hjälp av `setOpacity` metod för att ko
 ### Kan jag rotera den tillagda bilden?
 
 Ja, du kan använda `setRotate` metod för att rotera bilden efter behov.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

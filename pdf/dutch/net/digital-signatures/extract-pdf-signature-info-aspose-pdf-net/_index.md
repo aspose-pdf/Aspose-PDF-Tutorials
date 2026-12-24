@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-handtekeninginformatie extraheren met Aspose.PDF .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -176,11 +169,3 @@ Klaar om te implementeren? Ontdek vandaag nog de kracht van digitale handtekenin
 - **Gratis proefperiode**: [Start uw gratis proefperiode](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

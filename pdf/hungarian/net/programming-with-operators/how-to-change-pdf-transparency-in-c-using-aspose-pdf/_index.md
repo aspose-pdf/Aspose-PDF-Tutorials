@@ -37,10 +37,6 @@ title: Hogyan változtassuk meg a PDF átlátszóságát C#-ban az Aspose.Pdf ha
 url: /hu/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan változtassuk meg a PDF átlátszóságát C#-ban az Aspose.Pdf használatával
 
 Ha egy .NET projektben **PDF átlátszóságot** kell módosítania, ez az útmutató pontosan megmutatja, hogyan teheti ezt meg az Aspose.Pdf segítségével. Egy teljes, futtatható példát fog látni, amely módosítja a PDF átlátszatlanságát, beállít egy keverési módot, és frissíti az oldal grafikai állapot szótárát.
@@ -157,15 +153,8 @@ Ezek a változatok bemutatják az **modify PDF resources** rugalmasságát az As
 
 Az alábbiakban a teljes program látható, amelyet beilleszthet egy új Console App projektbe. Tartalmazza az összes szükséges `using` direktívát, hibakezelést és megjegyzéseket.
 
-
-
 ## Mit érdemes legközelebb megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
 - [PDF átlátszatlanság módosítása Aspose.PDF‑vel – Teljes C# útmutató](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

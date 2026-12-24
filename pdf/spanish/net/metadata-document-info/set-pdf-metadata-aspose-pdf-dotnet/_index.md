@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Establecer metadatos de documentos PDF con Aspose.PDF para .NET: Guía para desarrolladores
 
 ## Introducción
@@ -148,12 +141,3 @@ Aprendió a configurar la información de documentos PDF con Aspose.PDF para .NE
 - **Foro de soporte**: [Hacer las cuestiones](https://forum.aspose.com/c/pdf/10)
 
 Siguiendo esta guía, estará bien preparado para implementar la gestión de metadatos PDF en sus aplicaciones .NET con Aspose.PDF. ¡Que disfrute programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

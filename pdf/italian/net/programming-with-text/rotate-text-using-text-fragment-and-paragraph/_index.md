@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ruota il testo utilizzando il frammento di testo e il paragrafo
 
 ## Introduzione
@@ -191,11 +185,3 @@ Sì, puoi usufruire di una prova gratuita per esplorare le sue funzionalità pri
 ### Dove posso trovare supporto per Aspose.PDF?
 
 Per qualsiasi supporto o domanda, puoi visitare il [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

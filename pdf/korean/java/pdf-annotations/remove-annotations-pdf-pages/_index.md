@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 페이지에서 주석 제거
-
 
 ## Java용 Aspose.PDF 소개
 
@@ -36,7 +29,6 @@ Document pdfDocument = new Document("example.pdf");
 ```
 
 바꾸다 `"example.pdf"` PDF 파일의 경로를 포함합니다.
-
 
 ## 주석 식별 및 액세스
 
@@ -95,11 +87,3 @@ Java용 Aspose.PDF를 다음에서 다운로드할 수 있습니다. [여기](ht
 ### Java용 Aspose.PDF에 대한 더 많은 예제와 문서는 어디에서 찾을 수 있나요?
 
 자세한 문서와 예제는 Java 문서 페이지인 Aspose.PDF에서 확인하실 수 있습니다. [여기](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: PDF पूर्ण‑पृष्ठ नोटिस बनाएं –
 url: /hi/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF पूर्ण-पृष्ठ नोटिस बनाएं – त्वरित C# गाइड
 
 क्या आपको **PDF पूर्ण-पृष्ठ नोटिस** जल्दी बनाना है? इस ट्यूटोरियल में हम आपको C# का उपयोग करके किसी भी PDF पेज पर बड़ा टेक्स्ट ओवरले जोड़ने की प्रक्रिया दिखाएंगे।  
@@ -191,8 +187,3 @@ class Program
 अगली चुनौती के लिए तैयार हैं? इस तकनीक को डायनामिक डेटा के साथ मिलाकर देखें—डेटाबेस से नोटिस टेक्स्ट प्राप्त करें, विभाग के अनुसार अलग-अलग रंग लागू करें, या समानांतर में स्टैम्प किए गए PDFs का बैच जनरेट करें। संभावनाएँ अनंत हैं, और वही पैटर्न जो आपने अभी सीखा है, आपके काम आएगा।
 
 यदि आपको यह गाइड उपयोगी लगा, तो इसे थumbs‑up दें, टीम के साथ साझा करें, या अपनी वैरिएशन के साथ कमेंट छोड़ें। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

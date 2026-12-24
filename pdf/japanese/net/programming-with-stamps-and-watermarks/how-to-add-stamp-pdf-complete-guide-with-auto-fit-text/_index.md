@@ -45,10 +45,6 @@ title: スタンプPDFを追加する方法 – 自動フィットテキスト�
 url: /ja/net/programming-with-stamps-and-watermarks/how-to-add-stamp-pdf-complete-guide-with-auto-fit-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スタンプPDFの追加方法 – Auto‑Fitテキスト完全ガイド
 
 スタンプPDFの追加方法は、GUIエディタを開かずにドキュメントに注釈を付ける必要があるときに頻繁に出てくる質問です。長いラベルをPDFページにドロップして、端からはみ出してしまったことはありませんか？このチュートリアルでは、**Aspose.PDF for .NET** を使用し、**フォントサイズを自動的に調整**する方法を示してこの問題を解決します。
@@ -196,8 +192,3 @@ document.Pages[1].AddStamp(imgStamp);
 - [Aspose.PDF for .NET を使用した PDF へのテキストスタンプの追加方法](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
 - [Aspose.PDF for .NET を使用した PDF へのテキストスタンプの追加と配置 | ウォーターマークと背景](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [Aspose.PDF for .NET を使用した PDF への画像スタンプの追加：包括的ガイド](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

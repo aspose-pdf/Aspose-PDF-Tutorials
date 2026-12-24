@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.PDF für .NET Seitenstempel in PDFs hinzu
 
 In der heutigen digitalen Welt ist die programmgesteuerte Bearbeitung von PDF-Dokumenten für Unternehmen und Entwickler unerlässlich. Das Hinzufügen von Wasserzeichen, Logos oder Stempeln gewährleistet die Konsistenz aller Dokumente. Dieses Tutorial führt Sie durch das Hinzufügen von Seitenstempeln mit Aspose.PDF für .NET, einer robusten Bibliothek zur PDF-Bearbeitung.
@@ -154,11 +147,3 @@ Entdecken Sie zusätzliche Funktionen von Aspose.PDF für .NET, wie das Zusammen
 - **Kostenlose Testversion**: [Kostenlose Aspose-Testversionen](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz**: [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

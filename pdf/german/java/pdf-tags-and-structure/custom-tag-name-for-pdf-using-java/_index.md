@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefinierter Tag-Name für PDF mit Java
-
 
 In dieser Schritt-für-Schritt-Anleitung führen wir Sie durch die Festlegung benutzerdefinierter Tag-Namen für PDF-Dokumente mit Java und Aspose.PDF für Java. Benutzerdefinierte Tag-Namen verbessern die Zugänglichkeit Ihrer PDF-Dokumente und machen sie für Menschen mit Behinderungen benutzerfreundlicher.
 
@@ -111,11 +104,3 @@ Sie können Tools zum Testen der Barrierefreiheit und Bildschirmleseprogramme ve
 
 ### 5. Gibt es bewährte Methoden für die Auswahl benutzerdefinierter Tag-Namen?
 Wählen Sie Tag-Namen, die den Inhalt genau beschreiben, und befolgen Sie die Richtlinien zur Barrierefreiheit hinsichtlich Konsistenz und Klarheit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u de afbeeldingsgrootte in een PDF-document instelt met Aspose.PDF voor .NET
 
 ## Invoering
@@ -159,11 +152,3 @@ A: Ja, het kan samenwerken met bibliotheken als OpenXML of iText voor uitgebreid
 - **Gratis proefperiode**: [Probeer Aspose.PDF gratis](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forums](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

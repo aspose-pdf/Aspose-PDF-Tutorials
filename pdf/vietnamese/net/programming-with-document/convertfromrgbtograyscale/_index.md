@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi từ RGB sang thang độ xám
 
 ## Giới thiệu
@@ -127,11 +121,3 @@ Aspose.PDF cho .NET yêu cầu phải có giấy phép. Bạn có thể lấy m�
 ### Lợi ích của việc chuyển đổi PDF sang thang độ xám là gì?
 
 Chuyển đổi PDF sang thang độ xám giúp giảm lượng mực sử dụng khi in, giảm kích thước tệp và tạo giao diện chuyên nghiệp, tối giản.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

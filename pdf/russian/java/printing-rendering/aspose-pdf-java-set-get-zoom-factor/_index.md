@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java: как установить и получить уровни масштабирования PDF для улучшенного представления документа
 
 ## Введение
@@ -185,11 +180,3 @@ A4: Вы можете начать с бесплатной пробной вер
 - **Загрузить Aspose.PDF**: Получите последнюю версию с сайта [Релизы Aspose](https://releases.aspose.com/pdf/java/).
 - **Покупка и бесплатная пробная версия**: Начните с пробной версии или приобретите лицензию через [Страница покупки Aspose](https://purchase.aspose.com/buy).
 - **Поддерживать**: Присоединяйтесь к обсуждениям и получайте помощь на [Форум Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

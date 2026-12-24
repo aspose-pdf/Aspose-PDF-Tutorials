@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างตาราง PDF แบบพอดีอัตโนมัติด้วย Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -189,11 +182,3 @@ doc.Save(dataDir);
 - **ดาวน์โหลดห้องสมุด**- [การเปิดตัว NuGet](https://releases.aspose.com/pdf/net/)
 - **ซื้อใบอนุญาต**- [หน้าสั่งซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรีและการออกใบอนุญาต**- [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

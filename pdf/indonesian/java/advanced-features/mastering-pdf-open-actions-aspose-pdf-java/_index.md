@@ -67,11 +67,6 @@ url: /id/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kontrol Perilaku Pembukaan PDF dengan Aspose PDF Java – Panduan Lanjutan
 
 Mengontrol bagaimana PDF berperilaku saat dibuka—dikenal sebagai **perilaku pembukaan PDF**—dapat secara dramatis meningkatkan pengalaman pengguna akhir. Dalam **aspose pdf java tutorial** ini Anda akan belajar memuat PDF, menghapus aksi buka default, dan menyimpan hasilnya menggunakan **Aspose.PDF for Java**. Baik Anda membangun penampil khusus, pipeline pelaporan otomatis, atau platform e‑learning, menguasai perilaku pembukaan PDF memberi Anda kontrol tepat atas penyajian dokumen.
@@ -237,17 +232,8 @@ A: Apache PDFBox dan iText dapat memanipulasi open actions, tetapi mereka mungki
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Aspose.PDF Java Tutorial: Buka, Muat PDF & Akses Metadata XMP secara Efektif](/pdf/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/)
 - [Buat Daftar Isi (TOC) dalam PDF Menggunakan Aspose.PDF for Java: Panduan Pengembang](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Cara Mengenkripsi PDF Menggunakan AES-256 dengan Aspose.PDF for Java: Panduan Langkah demi Langkah](/pdf/java/security-permissions/encrypt-pdf-aes-256-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

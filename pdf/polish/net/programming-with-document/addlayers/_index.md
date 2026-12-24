@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj warstwy do pliku PDF
 
 ## Wstęp
@@ -157,11 +151,3 @@ Tak, możesz uzyskać dostęp do bezpłatnej wersji próbnej [Tutaj](https://rel
 
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.PDF?
 Możesz poprosić o pomoc na forum pomocy technicznej Aspose [Tutaj](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

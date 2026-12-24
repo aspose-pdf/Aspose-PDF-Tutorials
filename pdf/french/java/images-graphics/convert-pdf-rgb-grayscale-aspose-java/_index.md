@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir un PDF RVB en niveaux de gris avec Aspose.PDF pour Java : guide étape par étape
 
 ## Introduction
@@ -154,11 +149,3 @@ Pour plus d'informations et d'outils liés à Aspose.PDF :
 - **Soutien**: [Forums Aspose](https://forum.aspose.com/c/pdf/10)
 
 En suivant ce guide, vous pourrez convertir efficacement vos PDF de RVB en niveaux de gris avec Aspose.PDF pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

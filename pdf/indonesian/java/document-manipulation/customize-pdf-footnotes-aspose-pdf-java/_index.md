@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menyesuaikan Catatan Kaki dan Catatan Akhir PDF di Java Menggunakan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -184,11 +179,3 @@ A5: Ya, selalu kelola sumber daya secara efisien dengan menutup dokumen setelah 
 - **Uji Coba Gratis**: [Coba Aspose PDF Gratis](https://releases.aspose.com/pdf/java/)
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Komunitas Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Όνομα προσαρμοσμένης ετικέτας
 
 ## Εισαγωγή
@@ -223,11 +217,3 @@ document.Save(dataDir + "CustomTag.pdf");
 
 ### Πού μπορώ να βρω λεπτομερή τεκμηρίωση για το Aspose.PDF;  
 Η πλήρης τεκμηρίωση μπορεί να βρεθεί [εδώ](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

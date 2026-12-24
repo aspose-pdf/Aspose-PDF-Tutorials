@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF를 사용하여 .NET에서 PDF 양식 필드 이동: 단계별 가이드
 
 ## 소개
@@ -189,12 +182,3 @@ Aspose.PDF를 다른 .NET 애플리케이션과 통합하면 문서 관리 워�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이러한 기술을 익히면 PDF 조작 작업을 손쉽게 처리할 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

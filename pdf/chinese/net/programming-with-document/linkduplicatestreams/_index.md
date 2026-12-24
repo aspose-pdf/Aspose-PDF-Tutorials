@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 链接重复流
 
 ## 介绍
@@ -129,11 +123,3 @@ Aspose.PDF for .NET 是一个强大的库，允许开发人员以编程方式创
 
 ### 在哪里可以找到更多文档？
 您可以在 Aspose.PDF for .NET 上找到全面的文档 [这里](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

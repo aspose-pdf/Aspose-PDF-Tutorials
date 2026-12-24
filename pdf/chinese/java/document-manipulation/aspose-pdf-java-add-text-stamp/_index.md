@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 向 PDF 添加文本标记
 
 ## 介绍
@@ -182,11 +177,3 @@ pdfDocument.save("YOUR_OUTPUT_DIRECTORY/TextStamp_All_Pages_output.pdf");
 - **下载：** [获取 Aspose.PDF for Java](https://releases.aspose.com/pdf/java/)
 - **购买：** [购买许可证](https://purchase.aspose.com/buy)
 - **免费试用：** [从免费试用开始](https://releases.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

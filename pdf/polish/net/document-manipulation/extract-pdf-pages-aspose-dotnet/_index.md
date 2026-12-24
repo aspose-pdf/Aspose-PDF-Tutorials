@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić określone strony z pliku PDF za pomocą Aspose.PDF dla platformy .NET
 
 ## Wstęp
@@ -186,11 +179,3 @@ Aby uzyskać więcej informacji i wsparcie, przejrzyj poniższe zasoby:
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Mamy nadzieję, że ten przewodnik okazał się pomocny. Miłego kodowania i ciesz się odkrywaniem potężnych funkcji Aspose.PDF dla .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

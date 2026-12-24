@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasına Boş Sayfa Ekle
 
 ## giriiş
@@ -127,7 +121,6 @@ Betik çalıştığında konsolda bu mesajı görmelisiniz.
 
 Ve işte bu kadar! Aspose.PDF for .NET kullanarak PDF belgenize boş bir sayfa başarıyla eklediniz. Belgeleri otomatikleştiriyor, ayırıcılar ekliyor veya sadece anında PDF'leri değiştiriyor olun, Aspose.PDF bunu yapmanın basit ve etkili bir yolunu sunar.
 
-
 ## SSS
 
 ### Birden fazla sayfayı aynı anda ekleyebilir miyim?
@@ -144,11 +137,3 @@ Evet, Aspose.PDF hem .NET Framework'ü hem de .NET Core'u destekler.
 
 ### Kodu sınırlama olmadan nasıl test edebilirim?
 Bir talepte bulunabilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) Test amaçlı Aspose.PDF'nin tam işlevsel bir sürümü için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

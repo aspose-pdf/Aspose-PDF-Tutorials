@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Страница в EMF
 
 ## Введение
@@ -157,11 +151,3 @@ Aspose.PDF поддерживает несколько языков, включ�
 
 ### Где я могу найти поддержку по Aspose.PDF?
 Вы можете найти поддержку сообщества на их сайте [форум поддержки](https://forum.aspose.com/c/pdf/10), где вы можете задавать вопросы и общаться с другими пользователями.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

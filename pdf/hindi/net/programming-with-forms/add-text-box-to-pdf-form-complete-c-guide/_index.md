@@ -64,10 +64,6 @@ title: PDF फ़ॉर्म में टेक्स्ट बॉक्स �
 url: /hi/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF फ़ॉर्म में टेक्स्ट बॉक्स जोड़ें – पूर्ण C# गाइड
 
 क्या आपको कभी **PDF फ़ॉर्म में टेक्स्ट बॉक्स जोड़ने** की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कौन से API कॉल्स उपयोग करें? आप अकेले नहीं हैं। चाहे आप फ़ीडबैक कलेक्टर, कॉन्ट्रैक्ट‑साइनिंग पोर्टल, या एक साधारण टिप्पणी फ़ील्ड बना रहे हों, एक भरने योग्य टेक्स्ट बॉक्स सबसे अच्छा समाधान है। इस गाइड में हम **create fillable PDF textbox** बनाने के सटीक चरणों को दिखाएंगे और साथ ही आम प्रश्न **how to add comment field PDF** का उत्तर देंगे, Aspose.PDF for .NET का उपयोग करके।
@@ -260,7 +256,6 @@ Document doc = new Document(inputPath, new LoadOptions { Password = "secret" });
 
 *हैप्पी कोडिंग! यदि आपको कोई समस्या आती है, तो नीचे टिप्पणी छोड़ें और हम मिलकर ट्रबलशूट करेंगे।*
 
-
 ## अगला क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स को मास्टर कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -268,8 +263,3 @@ Document doc = new Document(inputPath, new LoadOptions { Password = "secret" });
 - [Aspose.PDF for .NET का उपयोग करके PDFs में TextBox फ़ील्ड कैसे जोड़ें: एक चरण‑दर‑चरण गाइड](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [Aspose.PDF for .NET का उपयोग करके PDF फ़ॉर्म फ़ील्ड कैसे जोड़ें और निकालें: एक व्यापक गाइड](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [Aspose.PDF for .NET (फ़ॉर्म्स और एनोटेशन्स) का उपयोग करके PDF टेक्स्ट में टूलटिप्स कैसे जोड़ें](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

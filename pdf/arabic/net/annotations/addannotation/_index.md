@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تعليق توضيحي لملف PDF
 
 ## مقدمة
@@ -134,11 +128,3 @@ Console.WriteLine("\nAnnotation added successfully.\nFile saved at " + dataDir);
 
 ### هل أحتاج إلى ترخيص لاستخدام Aspose.PDF لـ .NET؟
 نعم، لفتح جميع الميزات وتجنب أي قيود، ستحتاج إلى [رخصة](https://purchase.aspose.com/buy).يمكنك أيضًا الحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) للتقييم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

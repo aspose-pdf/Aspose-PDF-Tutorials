@@ -5,12 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF for .NET 的 PDF 影像和圖形教學
 
 了解如何使用我們全面的 Aspose.PDF .NET 教學透過視覺元素增強 PDF 文件。這些逐步指南教您如何插入、提取和處理圖像、創建和修改向量圖形、實現透明度和效果以及使用色彩空間。每個教學課程都提供了常見圖形操作的實用 C# 程式碼範例，幫助您建立有效結合文字和圖形元素的視覺豐富的 PDF 文件。
@@ -61,7 +55,6 @@ Aspose.PDF Net 程式碼教學
 ### [如何在 C# 中使用 Aspose.PDF 為 PDF 添加透明度](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 了解如何在 C# 中使用 Aspose.PDF 為 PDF 添加透明度。
 
-
 ### [如何在 C# 中使用 Aspose.PDF 為 PDF 新增形狀：逐步指南](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 
 了解如何使用 Aspose.PDF for .NET 在 C# 中向 PDF 添加各種形狀，如矩形、圓形或自訂路徑，並設定屬性與樣式。
@@ -108,7 +101,6 @@ Aspose.PDF Net 程式碼教學
 ### [如何使用 Aspose.PDF for .NET 在 PDF 頁眉中新增影像印章](./add-image-stamp-pdf-header-aspose-pdf/)
 了解如何使用 Aspose.PDF for .NET 將影像印章新增至 PDF 標題中，以增強品牌形象和專業性。
 
-
 ### [如何使用 Aspose.PDF for .NET 為 PDF 新增圖像圖章：綜合指南](./add-image-stamp-pdf-aspose-dotnet/)
 了解如何使用 Aspose.PDF for .NET 為您的 PDF 新增圖像印章（例如標誌或浮水印）。本指南涵蓋設定、實施和實際應用。
 
@@ -126,7 +118,6 @@ Aspose.PDF Net 程式碼教學
 
 ### [使用 Aspose.PDF 為 PDF 新增矩形 – 完整程式設計指南](./add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/)
 了解如何使用 Aspose.PDF 在 PDF 中建立矩形，涵蓋設定屬性、位置與樣式的完整程式碼示例。
-
 
 ### [如何使用 Aspose.PDF for .NET 從 PDF 檔案中刪除影像 - 完整指南](./delete-images-aspose-pdf-net/)
 了解如何使用 Aspose.PDF for .NET 有效地從 PDF 檔案中刪除影像。本指南涵蓋設定、程式碼範例和最佳實踐。
@@ -188,13 +179,8 @@ Aspose.PDF Net 程式碼教學
 ### [使用 Aspose.Pdf for .NET 設定 PDF 中的影像背景：綜合指南](./aspose-pdf-net-set-image-backgrounds/)
 了解如何使用 Aspose.PDF for .NET 設定影像背景來增強您的 PDF 文件。本指南涵蓋設定、實作和優化技巧。
 
-
 ### [使用 Aspose.PDF 在 C# 中新增圖形狀態 PDF：逐步指南](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 了解如何在 C# 中使用 Aspose.PDF 設定圖形狀態，以控制 PDF 的渲染效果。
-
-
-
-
 
 ## 其他資源
 
@@ -203,11 +189,3 @@ Aspose.PDF Net 程式碼教學
 - [下載 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

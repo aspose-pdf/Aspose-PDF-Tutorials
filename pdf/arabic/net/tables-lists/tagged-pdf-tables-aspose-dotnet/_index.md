@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء جداول PDF مُعلَّمة باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -202,11 +195,3 @@ tableElement.Summary = "This table provides an overview of data across four colu
 
 ## خاتمة
 باتباع هذا الدليل، ستتعلم كيفية إنشاء جداول PDF مُعلَّمة باستخدام Aspose.PDF لـ .NET. تضمن هذه التقنيات سهولة الوصول إلى مستنداتك وتنظيمها بفعالية. واصل استكشاف ميزات Aspose.PDF لتحسين قدراتك على معالجة المستندات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

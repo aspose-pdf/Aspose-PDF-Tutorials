@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Image Footers to PDFs Using Aspose.PDF .NET in C#
 
 ## Introduction
@@ -135,7 +128,6 @@ fileStamp.Close();
 
 ## Performance Considerations
 
-
 ## Conclusion
 
 You've now mastered adding image footers to PDFs using Aspose.PDF for .NET! This functionality is a powerful tool in your document management arsenal, enabling consistent branding and customization with ease. 
@@ -164,12 +156,3 @@ Ready to start enhancing your PDFs? Give it a try today!
 - **Support Forum**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 We hope you found this tutorial helpful. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vylepšení polí PDF pomocí Aspose.PDF Facades v .NET: Podrobný návod
 
 ## Zavedení
@@ -202,11 +195,3 @@ Aspose nabízí [fórum podpory](https://forum.aspose.com/c/pdf/10) kde můžete
 - **Licence k zakoupení:** Zakupte si licenci pro přístup k plným funkcím [zde](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí a otestujte si funkce [zde](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence:** Získejte prodlouženou zkušební licenci [zde](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

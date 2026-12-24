@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lägg till bilder och sidnummer till PDF-filer med Aspose.PDF för .NET: En komplett guide
 
 I dagens digitala värld är det viktigt att skapa professionellt utseende PDF-dokument, oavsett om du skriver rapporter, nyhetsbrev eller andra affärsdokument. Att lägga till personliga detaljer som bilder och sidnummer kan avsevärt förbättra presentationen av dina dokument. Den här guiden guidar dig genom hur du sömlöst integrerar dessa funktioner i dina PDF-filer med Aspose.PDF för .NET.
@@ -174,11 +167,3 @@ För mer detaljerad information och ytterligare funktioner:
 - [Gratis provperiod](https://releases.aspose.com/pdf/net/)
 - [Tillfällig licensinhämtning](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

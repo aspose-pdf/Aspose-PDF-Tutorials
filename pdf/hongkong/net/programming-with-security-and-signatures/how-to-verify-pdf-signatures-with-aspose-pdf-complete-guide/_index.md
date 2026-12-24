@@ -20,10 +20,6 @@ title: 如何使用 Aspose.PDF 驗證 PDF 簽名 – 完整指南
 url: /zh-hant/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF 驗證 PDF 簽章 – 完整指南
 
 有沒有想過要如何以程式方式 **驗證 PDF** 簽章？也許你正在建立文件審批工作流程，必須確保剛收到的 PDF 沒有被竄改。在本教學中，我們將逐步說明如何使用 Aspose.PDF for .NET **驗證 PDF 數位簽章**，同時也會探討可能遇到的 **digital signature verification pdf** 細節。
@@ -225,8 +221,3 @@ Press any key to exit...
 我們已完整說明如何使用 Aspose.PDF **驗證 PDF** 簽章，從載入檔案到解析詳細的驗證錯誤。現在你擁有一套穩固、可投入生產環境的 **digital signature verification pdf** 範例，能自信地 **check PDF signature validity**，並了解如何處理最常見的邊緣情況。
 
 使用你自己的已簽署文件試試看，嘗試不同的雜湊演算法，很快就能熟練於整個工作流程中自動化 **validate PDF digital signature** 檢查。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF ComboBox 필드를 만드는 방법: 포괄적인 개발자 가이드
 
 ## 소개
@@ -167,11 +160,3 @@ ComboBox 필드를 통합하면 데이터베이스나 웹 애플리케이션 등
 - **무료 체험**: Aspose.PDF의 기능을 테스트하려면 무료 평가판을 시작하세요.
 - **임시 면허**: 제한 없이 확장된 액세스 권한 획득
 - **지원하다**: 커뮤니티 포럼에서 도움을 받고 문제를 논의하세요
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

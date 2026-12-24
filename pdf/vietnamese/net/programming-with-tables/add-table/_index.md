@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Bảng Vào Tệp PDF
 
 ## Giới thiệu
@@ -144,11 +138,3 @@ Có, Aspose.PDF cho phép hợp nhất các ô theo chiều ngang hoặc chiều
 
 ### Tôi có thể thêm bảng vào một trang cụ thể trong tệp PDF không?
 Chắc chắn rồi! Thay vì `Pages[1]`, bạn có thể chỉ định bất kỳ số trang nào mà bạn muốn chèn bảng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

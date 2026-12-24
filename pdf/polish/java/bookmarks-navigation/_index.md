@@ -51,11 +51,6 @@ url: /pl/java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać zakładki PDF w Javie z Aspose.PDF
 
 Programowe dodawanie zakładek PDF pozwala przekształcić statyczny dokument w interaktywny, łatwy do nawigacji zasób. W tym przewodniku dowiesz się **jak dodać zakładki PDF** przy użyciu Aspose.PDF dla Javy, utworzyć spis treści (TOC), edytować preferencje podglądu i zapisać zaktualizowany plik — bez ręcznej edycji czy narzędzi firm trzecich.
@@ -181,12 +176,3 @@ O: Jedna licencja obejmuje wszystkie aplikacje na tym samym komputerze, ale zapo
 - [Jak zaktualizować zakładki PDF przy użyciu Aspose.PDF dla Java API: przewodnik krok po kroku](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Utwórz spis treści (TOC) w PDF przy użyciu Aspose.PDF dla Java: przewodnik dewelopera](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Pobierz zakładki PDF w Javie z Aspose.PDF – pełny przewodnik](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

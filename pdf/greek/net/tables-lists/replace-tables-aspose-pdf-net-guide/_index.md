@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αντικαταστήσετε πίνακες σε PDF χρησιμοποιώντας το Aspose.PDF .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -207,11 +200,3 @@ Install-Package Aspose.PDF
 
 4. **Τι πρέπει να κάνω εάν το έγγραφό μου είναι πολύ μεγάλο για αποτελεσματική επεξεργασία;**
    - Εξετάστε το ενδεχόμενο να χωρίσετε το έγγραφο ή να βελτιστοποιήσετε τον κώδικά σας επεξεργάζοντας μόνο τις απαραίτητες σελίδες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

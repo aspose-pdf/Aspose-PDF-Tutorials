@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extract Text from PDFs Using Aspose.PDF for .NET: A Complete Guide
 
 ## Introduction
@@ -191,11 +184,3 @@ A5: Aspose.PDF extracts text from PDFs.
 - **Support**: Engage with the community for help via [Aspose Forum](https://forum.aspose.com/c/pdf/10).
 
 We hope this guide empowers you to effectively manage PDF text extraction in your .NET projects using Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

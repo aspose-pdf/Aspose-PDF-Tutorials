@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een tekststempel toevoegen aan PDF's met Aspose.PDF voor .NET
 
 ## Invoering
@@ -175,12 +168,3 @@ hebt nu geleerd hoe u met Aspose.PDF voor .NET een tekststempel aan een PDF kunt
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Met deze handleiding bent u nu klaar om uw PDF-documenten te verbeteren met tekststempels met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

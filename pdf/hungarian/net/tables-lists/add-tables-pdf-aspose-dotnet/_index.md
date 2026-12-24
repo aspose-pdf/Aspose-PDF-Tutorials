@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Táblázatok hozzáadása PDF-fájlokhoz az Aspose.PDF for .NET használatával
 ## Bevezetés
 Nehezen tudsz táblázatokat beszúrni a PDF-dokumentumaidba .NET használatával? Ez az átfogó útmutató végigvezet a táblázatok PDF-fájlokhoz való egyszerű hozzáadásának folyamatán az Aspose.PDF for .NET segítségével. Akár fejlesztő vagy, aki automatizálja a jelentéskészítést, akár a dokumentumok megjelenítését szeretnéd javítani, ez az oktatóanyag minden szükséges eszközt és betekintést biztosít.
@@ -192,12 +185,3 @@ Az Aspose.PDF képességeinek további felfedezéséhez érdemes lehet áttanulm
    - Igen, a szegélystílusokat, szélességeket és színeket a `BorderInfo` osztály a további testreszabáshoz.
 3. **Lehetséges táblázatokat több oldalra is beilleszteni?**
    - Abszolút! Több oldalon keresztül is haladhatsz, és szükség szerint táblázatokat is hozzáadhatsz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

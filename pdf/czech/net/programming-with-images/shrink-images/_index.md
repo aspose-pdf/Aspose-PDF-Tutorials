@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmenšit obrázky v souboru PDF
 
 ## Zavedení
@@ -161,11 +155,3 @@ Aspose.PDF nabízí bezplatnou zkušební verzi, ale pro nepřetržité použív
 
 ### Kde mohu najít další podporu nebo dokumentaci?  
 Rozsáhlé zdroje naleznete na [Stránka s dokumentací Aspose ve formátu PDF](https://reference.aspose.com/pdf/net/) a klást otázky k tématu [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

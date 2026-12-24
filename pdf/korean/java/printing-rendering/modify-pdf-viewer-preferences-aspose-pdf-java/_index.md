@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 PDF 뷰어 기본 설정을 변경하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -176,11 +171,3 @@ Java용 Aspose.PDF를 사용할 때 성능을 최적화하기 위해 다음 팁�
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 따라 하면 Aspose.PDF for Java를 사용하여 PDF 뷰어 환경 설정을 수정할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

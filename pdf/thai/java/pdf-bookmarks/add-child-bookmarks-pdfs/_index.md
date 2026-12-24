@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มบุ๊กมาร์กย่อยลงใน PDF
-
 
 ## การแนะนำการเพิ่มบุ๊กมาร์กย่อยลงใน PDF
 
@@ -199,11 +192,3 @@ pdfDocument.save("output.pdf");
 ### Aspose.PDF สำหรับ Java เหมาะกับโปรเจ็กต์เชิงพาณิชย์หรือไม่
 
 ใช่ Aspose.PDF สำหรับ Java เหมาะสำหรับทั้งโปรเจ็กต์ส่วนบุคคลและเชิงพาณิชย์ และยังมีฟีเจอร์ต่างๆ มากมายสำหรับการจัดการและสร้าง PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

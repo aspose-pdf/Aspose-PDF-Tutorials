@@ -61,10 +61,6 @@ title: 在 PDF 表单中添加文本框 – 完整 C# 指南
 url: /zh/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 向 PDF 表单添加文本框 – 完整 C# 指南
 
 是否曾经需要**向 PDF 表单添加文本框**却不确定该使用哪些 API 调用？你并非唯一遇到此问题的人。无论你是在构建反馈收集器、合同签署门户，还是一个简单的评论字段，可填写的文本框都是首选方案。在本指南中，我们将逐步演示如何**创建可填写的 PDF 文本框**，并使用 Aspose.PDF for .NET 解答常见的查询**how to add comment field PDF**。
@@ -264,8 +260,3 @@ Document doc = new Document(inputPath, new LoadOptions { Password = "secret" });
 - [如何使用 Aspose.PDF for .NET 在 PDF 中添加 TextBox 字段：一步一步指南](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [如何使用 Aspose.PDF for .NET 添加和提取 PDF 表单字段：综合指南](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [如何使用 Aspose.PDF for .NET 为 PDF 文本添加工具提示（表单与注释）](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحويل صفحات PDF إلى صور باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -192,11 +185,3 @@ using (FileStream imageStream = new FileStream("image1.jpg", FileMode.Create))
 - **منتدى الدعم**: [دعم Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا البرنامج التعليمي، ستكون جاهزًا تمامًا لدمج تحويل PDF إلى صورة في تطبيقاتك باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

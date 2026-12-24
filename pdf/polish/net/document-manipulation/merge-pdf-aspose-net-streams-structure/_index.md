@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak scalać pliki PDF za pomocą Aspose.PDF dla .NET: łączenie strumieni i zachowanie logicznej struktury
 
 ## Wstęp
@@ -190,11 +183,3 @@ W tym samouczku nauczyłeś się, jak scalać pliki PDF za pomocą strumieni wej
 
 3. **Co powinienem zrobić, jeśli podczas łączenia wystąpią błędy?**
    - Sprawdź, czy pliki wejściowe nie są uszkodzone i czy wszystkie ścieżki do plików są poprawnie określone.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج الصورة
 
 ## مقدمة
@@ -142,11 +136,3 @@ using (Stream imageStream = sf.ExtractImage())
 
 ### أين يمكنني العثور على المزيد من الموارد لـ Aspose.PDF؟  
 يمكنك التحقق من [توثيق Aspose.PDF](https://reference.aspose.com/pdf/net/) لمزيد من الموارد والأمثلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

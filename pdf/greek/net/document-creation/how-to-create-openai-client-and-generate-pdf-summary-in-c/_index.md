@@ -39,10 +39,6 @@ title: Πώς να δημιουργήσετε πελάτη OpenAI και να δ
 url: /el/net/document-creation/how-to-create-openai-client-and-generate-pdf-summary-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε πελάτη OpenAI και να δημιουργήσετε σύνοψη PDF σε C#
 
 Αν χρειάζεστε **να δημιουργήσετε πελάτη OpenAI** για εργασίες επεξεργασίας εγγράφων, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, ολοκληρωμένη λύση. Θα δείτε πώς να μετατρέψετε ένα αρχείο PDF σε μια σύντομη σύνοψη, να ανακτήσετε τη σύνοψη τόσο ως απλό κείμενο όσο και ως νέο PDF, και τέλος να αποθηκεύσετε αυτή τη σύνοψη PDF στο δίσκο.
@@ -203,8 +199,3 @@ class Program
 
 - [Πώς να αρχικοποιήσετε τον πελάτη OpenAI API σε C# με Aspose.Pdf.AI και να συνοψίσετε PDF με AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [Πώς να μετατρέψετε PDF σε σύνοψη με Aspose.Pdf.AI σε C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

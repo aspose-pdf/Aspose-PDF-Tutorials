@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da DOM kullanarak HTML ekleyin ve İçeriği Üzerine Yazın
-
 
 ## giriiş
 
@@ -105,12 +98,3 @@ Bu eğitimde, DOM kullanarak bir PDF belgesine HTML içeriği eklemeyi ve Java'd
 
 ### 5. PDF'lerle çalışmak için başka Java kütüphaneleri var mı?
    Java için Aspose.PDF sağlam bir seçim olsa da, Java'da PDF'lerle çalışmak için iText ve PDFBox gibi alternatif kütüphaneleri inceleyebilirsiniz. Her kütüphanenin kendine özgü özellikleri ve yetenekleri vardır, bu nedenle projenizin ihtiyaçlarına en uygun olanı seçin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

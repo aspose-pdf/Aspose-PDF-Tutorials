@@ -24,10 +24,6 @@ title: Tambahkan Penomoran Bates ke DOCX dan Konversi ke PDF – Panduan Lengkap
 url: /id/net/document-conversion/add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Penomoran Bates ke DOCX dan Mengonversi ke PDF – Panduan Lengkap C#
 
 Pernahkah Anda perlu **add bates numbering** ke sebuah brief hukum tetapi tidak yakin cara mengotomatiskannya? Anda bukan satu-satunya. Di banyak firma proses manual menempelkan nomor pada setiap halaman sangat memakan waktu, dan risiko kehilangan nomor dapat menjadi mahal.  
@@ -229,8 +225,3 @@ Setiap topik ini dibangun di atas konsep inti yang sama—memuat dokumen, mengon
 Kami telah membahas solusi lengkap end‑to‑end untuk **add bates numbering** pada file DOCX, **convert docx to pdf**, dan **save document as pdf** dengan nomor halaman berurutan yang dapat disesuaikan. Kode singkat, dependensi minimal, dan pendekatan cukup fleksibel untuk proyek firma hukum kecil maupun pipeline perusahaan berskala besar.
 
 Cobalah, ubah prefix, bereksperimen dengan format nomor, dan Anda akan memiliki alat yang kuat dalam kotak peralatan pengembang Anda. Jika Anda menemukan keanehan atau memiliki ide untuk otomasi lebih lanjut, tinggalkan komentar di bawah—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

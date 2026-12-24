@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET'te Gradient Gölgelendirmeli Metin Ekleme: Adım Adım Kılavuz
 
 ## giriiş
@@ -156,11 +149,3 @@ A: Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10) Toplul
 - **Geçici Lisans**: Geçici lisans başvurusunda bulunun [Burada](https://purchase.aspose.com/temporary-license/)
 
 Bugün .NET'te PDF düzenleme konusunda ustalaşma yolculuğunuza başlayın ve Aspose.PDF ile sonsuz olasılıkların kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

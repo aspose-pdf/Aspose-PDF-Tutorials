@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Betűtípusok kinyerése PDF-ekből az Aspose.PDF for .NET használatával
 
 A betűtípusok kinyerése PDF dokumentumokból elengedhetetlen olyan feladatokhoz, mint a dokumentum konzisztenciájának elemzése, a fájlok digitális megőrzésre való előkészítése vagy a dokumentumok tipográfiájának feltárása. Ez az átfogó útmutató végigvezeti Önt az Aspose.PDF for .NET használatán, amellyel hatékonyan kinyerheti az összes betűtípust a PDF fájlokból.
@@ -147,11 +140,3 @@ betűtípusok PDF-ekből való kinyerése az Aspose.PDF for .NET segítségével
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ez az oktatóanyag átfogó útmutatást nyújt a betűtípusok PDF-ekből való kinyeréséhez az Aspose.PDF for .NET használatával, biztosítva a funkció zökkenőmentes integrációját a projektekbe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

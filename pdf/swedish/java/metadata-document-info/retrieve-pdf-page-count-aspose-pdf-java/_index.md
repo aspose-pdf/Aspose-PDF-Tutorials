@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man hämtar PDF-sidräkning med Aspose.PDF Java: En omfattande steg-för-steg-guide
 
 ## Introduktion
@@ -157,11 +152,3 @@ I den här guiden har du lärt dig hur du hämtar sidantal från PDF-dokument me
 - **Stöd:** [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10)
 
 Dyk ner i PDF-bearbetningens värld med Aspose.PDF för Java och förändra hur du hanterar dokumentrelaterade uppgifter i dina projekt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tekstvervanging in PDF's onder de knie krijgen met Aspose.PDF .NET: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -171,11 +164,3 @@ A5: Bezoek de Aspose-forums op [Aspose-ondersteuning](https://forum.aspose.com/c
 - **Gratis proefversie en tijdelijke licentie**: Begin met de gratis proefperiode of vraag een tijdelijke licentie aan [hier](https://releases.aspose.com/pdf/net/) of [hier](https://purchase.aspose.com/temporary-license/)
 
 We hopen dat je deze gids nuttig vond. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

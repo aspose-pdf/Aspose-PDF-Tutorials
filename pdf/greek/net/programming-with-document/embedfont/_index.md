@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενσωμάτωση γραμματοσειράς σε αρχείο PDF
 
 ## Εισαγωγή
@@ -154,11 +148,3 @@ Console.WriteLine("\nFont embedded successfully in a PDF file.\nFile saved at " 
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.PDF;
 Μπορείτε να βρείτε υποστήριξη και να κάνετε ερωτήσεις στο [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

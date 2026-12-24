@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ดึงข้อความจากแต่ละหน้าโดยใช้ Aspose.PDF สำหรับ .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -171,11 +164,3 @@ while (pdfExtractor.HasNextPageText())
 - **ใบอนุญาตชั่วคราว**:รับเวลาประเมินผลเพิ่มผ่าน [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/)
 
 ใช้พลังของ Aspose.PDF สำหรับ .NET ในโครงการถัดไปของคุณ และปลดล็อกการแยกข้อความ PDF ที่มีประสิทธิภาพในวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

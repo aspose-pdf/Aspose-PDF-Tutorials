@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF अनुलग्नक कैसे निकालें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -189,11 +182,3 @@ Aspose.PDF वर्कफ़्लो को स्वचालित करन
 - **सहयता मंच**: [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड का पालन करके, आप .NET के लिए Aspose.PDF का उपयोग करके PDF अनुलग्नकों को कुशलतापूर्वक संभालने में सक्षम हो जाएंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Info Lampiran
 
 ## Perkenalan
@@ -127,11 +121,3 @@ Anda bisa mendapatkan dukungan dari forum komunitas Aspose [Di Sini](https://for
 
 ### Jenis berkas apa yang dapat saya sematkan dalam PDF?
 Anda dapat menyematkan berbagai jenis file, termasuk gambar, dokumen, dan lembar kerja, selama didukung oleh format PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar archivos PDF a libros de Excel
-
 
 ## Exportar archivos PDF a libros de Excel con Aspose.PDF para Java
 
@@ -113,11 +106,3 @@ Aspose.PDF para Java se ocupa principalmente de archivos PDF, pero también ofre
 ### ¿Dónde puedo encontrar más documentación y recursos?
 
 Puede encontrar documentación completa y recursos adicionales para Aspose.PDF para Java en su sitio web en [aquí](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

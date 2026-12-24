@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παράθυρο Λήψης Εγγράφου
 
 # Εισαγωγή
 
 Εργάζεστε με αρχεία PDF και θέλετε περισσότερο έλεγχο στον τρόπο εμφάνισής τους κατά το άνοιγμα; Είτε πρόκειται για απόκρυψη της γραμμής μενού είτε για αλλαγή μεγέθους του παραθύρου ώστε να ταιριάζει στην πρώτη σελίδα, το Aspose.PDF για .NET σας παρέχει όλα τα εργαλεία που χρειάζεστε για να προσαρμόσετε τον τρόπο συμπεριφοράς ενός PDF όταν ανοίγει σε ένα πρόγραμμα προβολής. Σε αυτό το σεμινάριο, θα αναλύσουμε τον τρόπο ανάκτησης και χειρισμού των ρυθμίσεων του παραθύρου εγγράφου στο Aspose.PDF για .NET.
-
 
 # Προαπαιτούμενα
 
@@ -184,11 +177,3 @@ Console.WriteLine("PageMode : {0}", pdfDocument.PageMode);
 
 ### Μπορώ να κεντράρω το παράθυρο του εγγράφου όταν είναι ανοιχτό;
 Ναι, μπορείτε να το ελέγξετε αυτό ρυθμίζοντας το `CenterWindow` ιδιοκτησία.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

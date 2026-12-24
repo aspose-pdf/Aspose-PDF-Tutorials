@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # .NET için Aspose.PDF'yi Kullanarak PDF'de Çapraz Çizgiler Çizin
 
 .NET için Aspose.PDF, geliştiricilerin PDF belgelerini kolaylıkla oluşturmasını, düzenlemesini ve işlemesini sağlar. Bu örnekte, C# kullanarak bir PDF sayfasında iki çapraz çizginin programatik olarak nasıl çizileceğini gösteriyoruz. Bir PDF belgesini nasıl başlatacağınızı, sayfa özelliklerini nasıl ayarlayacağınızı, grafiksel öğeler nasıl ekleyeceğinizi ve nihai çıktıyı nasıl kaydedeceğinizi öğreneceksiniz. Bu kılavuz, bu işlevselliği .NET uygulamalarınıza entegre etmeyi kolaylaştıran adım adım bir yaklaşım sunar.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/graphs/drawing-line" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları:  
 
 Projenizde Aspose.PDF for .NET'i kullanmak için şu adımları izleyin:  
@@ -48,11 +37,3 @@ using Aspose.Pdf.Drawing;
 ## Faydalı Bağlantılar:  
 - Belgeler: [.NET için Aspose.PDF Belgeleri](https://docs.aspose.com/pdf/net/)  
 - API Referansı: [Aspose.PDF for .NET API Referansı](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

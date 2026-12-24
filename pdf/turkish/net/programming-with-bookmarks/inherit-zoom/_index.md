@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Yakınlaştırmayı Devral
 
 ## giriiş
@@ -139,11 +133,3 @@ Aspose.PDF için .NET lisansı satın alabilirsiniz [Burada](https://purchase.as
 
 ### Desteğe ihtiyacım olursa ne olur?
 Yardıma ihtiyacınız varsa Aspose destek forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Segnalibri PDF e tutorial di navigazione per Aspose.PDF .NET
 
 I nostri tutorial su segnalibri e navigazione mostrano come migliorare l'usabilità dei documenti PDF utilizzando Aspose.PDF in .NET. Queste guide passo passo illustrano la creazione e la gestione di gerarchie di segnalibri, l'implementazione di collegamenti ipertestuali interni ed esterni, la creazione di strutture di indice e l'ottimizzazione della navigazione dei documenti a livello di codice. Ogni tutorial include esempi pratici di codice C# per scenari di navigazione comuni, aiutandoti a creare documenti PDF di facile utilizzo con sistemi di navigazione intuitivi che migliorano l'esperienza di lettura.
@@ -141,11 +135,3 @@ Scopri come aggiornare dinamicamente i collegamenti PDF utilizzando Aspose.PDF p
 - [Scarica Aspose.PDF per Net](https://releases.aspose.com/pdf/net/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление разных заголовков в один PDF-файл с помощью Java
-
 
 ## Введение в добавление различных заголовков в один PDF-файл с использованием Java
 
@@ -118,11 +111,3 @@ pdfDocument.save("output.pdf");
 ### Где я могу найти больше примеров и документации по Aspose.PDF для Java?
 
 Вы можете изучить подробную документацию и примеры по адресу [Aspose.PDF для справочных материалов API Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

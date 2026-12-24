@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak XFDF Verilerini PDF'lere Nasıl Aktarabilirsiniz: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -225,12 +218,3 @@ A5: Resmi ziyaret edin [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/
 - **Aspose.PDF'yi indirin**: En son sürümü şu adresten edinin: [Aspose PDF Sürümleri](https://releases.aspose.com/pdf/net/)
 - **Lisans Satın Al**: Satın alma işleminizi şu adreste tamamlayın: [Aspose Ürünlerini Satın Alın](https://purchase.aspose.com/buy)
 - **Topluluk Forumu**Tartışmalara katılın [Aspose PDF Forum](https://forum.aspose.com/c/pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

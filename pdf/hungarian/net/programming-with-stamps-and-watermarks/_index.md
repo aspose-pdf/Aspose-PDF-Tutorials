@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programozás bélyegzőkkel és vízjelekkel
-
 
 Az Aspose.PDF „Bélyegzők és vízjelek programozása” című .NET oktatóanyagai végigvezetnek a bélyegzők és vízjelek PDF-dokumentumokhoz való hozzáadásának lépésein. Megtanulod, hogyan szabhatod testre a bélyegzőket, hogyan alkalmazhatsz szöveges és grafikus vízjeleket, valamint hogyan kezelheted azok helyzetét és megjelenését. Ezek az oktatóanyagok segítenek abban, hogy egyszerű és hatékony módon növeld a PDF-fájlok biztonságát és azonosíthatóságát.
 
@@ -57,10 +50,3 @@ Az Aspose.PDF „Bélyegzők és vízjelek programozása” című .NET oktatóa
 | [Bates-számozás beállítási lehetőségek C#-ban – Teljes útmutató](./how-to-set-bates-numbering-options-in-c-complete-guide/) | Tanulja meg, hogyan állíthatja be a Bates-számozás opcióit C#-ban az Aspose.PDF for .NET segítségével, részletes útmutatóval. |
 
 | [Hogyan adjunk hozzá vízjelet PDF-hez – Szöveges átfedés PDF-hez az Aspose használatával](./how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/) | Tanulja meg, hogyan adhat hozzá szöveges vízjelet PDF-fájlokhoz az Aspose.PDF for .NET segítségével lépésről lépésre útmutatóval. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

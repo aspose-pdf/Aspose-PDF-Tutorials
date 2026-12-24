@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेक्स्ट फ़्रैगमेंट और पैराग्राफ़ का उपयोग करके टेक्स्ट घुमाएँ
 
 ## परिचय
@@ -191,11 +185,3 @@ pdfDocument.Save(dataDir + "TextFragmentTests_Rotated3_out.pdf");
 ### मैं Aspose.PDF के लिए समर्थन कहां पा सकता हूं?
 
 किसी भी सहायता या प्रश्नों के लिए, आप यहां जा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

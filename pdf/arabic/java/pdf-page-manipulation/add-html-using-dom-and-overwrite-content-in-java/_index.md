@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة HTML باستخدام DOM واستبدال المحتوى في Java
-
 
 ## مقدمة
 
@@ -105,12 +98,3 @@ pdfDocument.save("output.pdf");
 
 ### 5. هل هناك أي مكتبات Java أخرى للعمل مع ملفات PDF؟
    مع أن Aspose.PDF لجافا خيارٌ ممتاز، يمكنك استكشاف مكتبات بديلة مثل iText وPDFBox للعمل مع ملفات PDF في جافا. لكل مكتبة ميزاتها وإمكانياتها الفريدة، لذا اختر المكتبة الأنسب لاحتياجات مشروعك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

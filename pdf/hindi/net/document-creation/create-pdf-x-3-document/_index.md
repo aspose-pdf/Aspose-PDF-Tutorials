@@ -64,23 +64,11 @@ og_description: PDF बनाने, पृष्ठ जोड़ने, PDF/X�
 og_image_alt: Aspose.Pdf for .NET का उपयोग करके PDF बनाने, तीन पृष्ठ जोड़ने, PDF/X‑3 में परिवर्तित करने और सहेजने का तरीका दर्शाने वाला गाइड।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET का उपयोग करके तीन पृष्ठों वाला PDF/X‑3 दस्तावेज़ बनाएं
 इस ट्यूटोरियल में आप सीखेंगे कि Aspose.Pdf for .NET के साथ नया PDF दस्तावेज़ कैसे जनरेट किया जाए, तीन खाली पृष्ठ कैसे डाले जाएँ, फ़ाइल को PDF/X‑3 अनुपालन में कैसे परिवर्तित किया जाए जबकि किसी भी रूपांतरण त्रुटि को कैप्चर किया जाए, और अंत में परिणाम को डिस्क पर लिखा जाए। यह तरीका तब उपयोगी होता है जब आपको शून्य से उद्योग‑मानक PDF/X‑3 फ़ाइलें बनानी हों।
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-creation/create-pdf-x-3-document" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -118,12 +106,3 @@ A: हाँ, `pdfDoc.Convert` मेथड `conversionLog` द्वारा �
 
 **Q: यदि समस्याग्रस्त ऑब्जेक्ट हटाने के बाद भी दस्तावेज़ को PDF/X‑3 अनुपालन नहीं बनाया जा सकता, तो क्या होता है?**  
 A: यदि रूपांतरण अभी भी विफल रहता है, तो Aspose.Pdf एक एक्सेप्शन फेंकेगा; `using` ब्लॉक फिर भी `Document` को डिस्पोज़ कर देगा, और कोई भी आंशिक आउटपुट सहेजा नहीं जाएगा क्योंकि `pdfDoc.Save` केवल सफल रूपांतरण के बाद ही कॉल किया जाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

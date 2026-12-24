@@ -20,10 +20,6 @@ title: Spara varje PDF‑lager med Aspose.Pdf – Steg‑för‑steg‑guide
 url: /sv/net/advanced-features/save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara varje PDF‑lager – Komplett C#‑handledning
 
 Har du någonsin behövt **save each PDF layer** från ett flerskiktsdokument men inte vetat var du ska börja? Du är inte ensam. Många utvecklare stöter på problem när en PDF innehåller designlager (tänk CAD‑ritningar eller arkitektoniska planer) och de behöver exportera varje lager som en separat fil. I den här guiden går vi igenom en praktisk lösning som låter dig **save each PDF layer** med bara några rader C#‑kod, samtidigt som vi visar hur du **split PDF by layers** och svarar på den vanliga frågan **how to extract PDF layers**.
@@ -278,8 +274,3 @@ Att förstå **how to extract PDF layers** låter dig bygga pipelines som automa
 Vi har gått igenom allt du behöver för att **save each PDF layer** med Aspose.Pdf, demonstrerat ett rent sätt att **split PDF by layers**, och besvarat den vanliga frågan **how to extract PDF layers** i en verklig C#‑miljö. Det kompletta kodexemplet är redo att kopieras och klistras in, och förklaringarna ger dig “varför” bakom varje rad—så att du kan anpassa lösningen för flersidiga dokument, anpassade namnkonventioner eller till och med integrera den i en större dokument‑bearbetningspipeline.
 
 Redo för nästa steg? Prova att kombinera denna lagerextraktion med Aspose.Pdf:s text‑extraktionsfunktioner för att automatiskt generera lager‑specifika rapporter, eller utforska **Aspose.Pdf**‑API:t för att slå samman de nyss skapade PDF‑filerna tillbaka till ett enda arkiv. Möjligheterna är oändliga, och nu kan du
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

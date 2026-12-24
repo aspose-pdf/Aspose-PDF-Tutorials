@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF de varias columnas
 
 ## Introducción
@@ -186,11 +180,3 @@ Sí, puedes usar etiquetas HTML dentro `HtmlFragment` Objetos para estilizar tu 
 
 ### ¿Cómo puedo agregar más páginas con el mismo diseño de columnas?
 Puedes agregar páginas adicionales usando `doc.Pages.Add()` y repita el proceso de agregar columnas y contenido para cada página.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

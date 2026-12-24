@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'lere Resim Başlığı Nasıl Eklenir: Kapsamlı Adım Adım Kılavuz
 ## giriiş
 PDF belgelerini markalamak ve biçimlendirmek, özellikle her sayfaya şirket logoları veya başlıklar gibi resim başlıkları eklemeniz gerektiğinde zorlayıcı olabilir. Bu kılavuz, PDF'lerinize etkili bir şekilde resim başlığı eklemek için Aspose.PDF for .NET'i kullanma konusunda size yol gösterecektir.
@@ -122,11 +115,3 @@ A5: Ücretsiz deneme mevcuttur. Ticari kullanım için bir lisans satın almayı
 - **Ücretsiz Deneme:** [Aspose.PDF'yi Ücretsiz Deneyin](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Forumları](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

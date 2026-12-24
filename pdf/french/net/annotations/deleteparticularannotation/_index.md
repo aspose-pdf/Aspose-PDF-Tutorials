@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer une annotation particulière dans un fichier PDF
 
 ## Introduction
@@ -101,12 +95,3 @@ Vous pouvez visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/pd
 
 ### Comment puis-je obtenir une licence temporaire pour Aspose.PDF ?
 Vous pouvez demander un permis temporaire via le [Page d'achat Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

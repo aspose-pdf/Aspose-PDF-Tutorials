@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'ye Sayfalar Nasıl Eklenir: Adım Adım Kılavuz
 
 ## giriiş
@@ -159,11 +152,3 @@ Denemeye hazır mısınız? Bu çözümü bugün projenize uygulayın ve belge i
 - **Ücretsiz Deneme**: Özellikleri ücretsiz olarak test edin [ücretsiz deneme bağlantısı](https://releases.aspose.com/pdf/net/).
 - **Geçici Lisans**: Geçici bir lisansla genişletilmiş denemelere erişin [Burada](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Tartışmalara katılın veya sorular sorun [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

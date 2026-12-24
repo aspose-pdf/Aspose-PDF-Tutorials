@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir des signets dans un fichier PDF
 
 ## Introduction
@@ -114,11 +108,3 @@ Vous pouvez demander une licence temporaire [ici](https://purchase.aspose.com/te
 
 ### Est-il possible d'acheter Aspose.PDF ?
 Oui, vous pouvez acheter Aspose.PDF sur leur site Web [ici](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

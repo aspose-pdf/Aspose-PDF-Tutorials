@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paragrafi multicolonna nel file PDF
 
 ## Introduzione
@@ -174,11 +168,3 @@ Puoi trovare la documentazione [Qui](https://reference.aspose.com/pdf/net/).
 
 ### Esiste una versione di prova disponibile per Aspose?  
 Sì, puoi scaricare una versione di prova gratuita [Qui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

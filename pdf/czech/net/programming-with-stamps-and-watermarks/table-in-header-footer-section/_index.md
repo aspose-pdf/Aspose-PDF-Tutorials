@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabulka v sekci záhlaví a zápatí
 
 ## Zavedení
@@ -257,11 +251,3 @@ O podporu se můžete obrátit prostřednictvím [Fórum Aspose](https://forum.a
 
 ### Mohu vytvářet tabulky v jiných částech PDF?
 Rozhodně! Tabulky můžete vytvářet i v zápatích a sekcích těla; stačí postupovat podle podobných kroků.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

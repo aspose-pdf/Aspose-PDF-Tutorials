@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除 PDF 檔案中的所有附件
 
 ## 介紹
@@ -128,11 +122,3 @@ Aspose.PDF 提供免費試用，但要獲得完整功能，您需要購買許可
 
 ### 如果遇到問題，如何獲得支援？
 您可以在 Aspose 社群上尋求協助 [支援論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

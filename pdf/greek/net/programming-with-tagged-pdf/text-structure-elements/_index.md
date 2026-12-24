@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στοιχεία δομής κειμένου σε αρχείο PDF
 
 ## Εισαγωγή
@@ -165,11 +159,3 @@ document.Save(dataDir + "TextStructureElement.pdf");
 
 ### Μπορώ να δημιουργήσω PDF σε άλλες γλώσσες προγραμματισμού με το Aspose;  
 Ναι, η Aspose προσφέρει βιβλιοθήκες για διάφορες γλώσσες προγραμματισμού, όπως Java, Python και άλλες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

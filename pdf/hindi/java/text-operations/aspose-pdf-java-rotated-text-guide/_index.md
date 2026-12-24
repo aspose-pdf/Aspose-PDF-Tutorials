@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF जावा गाइड: उन्नत दस्तावेज़ डिज़ाइन के लिए PDF में घुमाए गए टेक्स्ट को मास्टर करें
 
 **Aspose.PDF for Java का उपयोग करके PDF में घुमाए गए टेक्स्ट अंशों को बनाकर और स्टाइल करके अपने दस्तावेज़ डिज़ाइन को बेहतर बनाएँ। यह संपूर्ण मार्गदर्शिका आपको सेटअप से लेकर कार्यान्वयन तक की प्रक्रिया से परिचित कराएगी।**
@@ -160,11 +155,3 @@ A5: सुनिश्चित करें कि फ़ाइल पथ स�
 - **मुफ्त परीक्षण:** [Aspose.PDF निःशुल्क परीक्षण](https://releases.aspose.com/pdf/java/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

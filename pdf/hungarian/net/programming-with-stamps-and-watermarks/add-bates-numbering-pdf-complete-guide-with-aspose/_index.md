@@ -52,10 +52,6 @@ title: Bates-számozás hozzáadása PDF-hez – Teljes útmutató az Aspose-sza
 url: /hu/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates számozás PDF hozzáadása – Teljes programozási útmutató
 
 Valaha szükséged volt **add bates numbering pdf**-ra, de nem tudtad, hol kezdjed? Ha már gondoltad, *hogyan adjunk hozzá bates*-t egy jogi dokumentumhoz, jó helyen vagy. Ebben az útmutatóban egy gyakorlati, vég‑től‑végig példán keresztül mutatjuk be, amely nem csak a Bates számokat adja hozzá, hanem azt is megmutatja, hogyan **add page numbers pdf**, **add sequential numbers pdf**, és még egy kész **bates number pdf example**-t is biztosít.
@@ -240,8 +236,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan adjunk hozzá és testre szabjuk az oldalszámokat PDF‑ekben az Aspose.PDF for .NET használatával | Dokumentummanipulációs útmutató](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Hogyan adjunk hozzá oldalszám pecséteket PDF‑ekben az Aspose.PDF for .NET használatával | Vízjelek és háttér](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: Oldalszámok hozzáadása PDF‑ekhez FloatingBox használatával](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

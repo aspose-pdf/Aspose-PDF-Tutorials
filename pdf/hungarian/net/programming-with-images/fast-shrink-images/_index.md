@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gyorsan zsugorodó képek
 
 ## Bevezetés
@@ -188,11 +182,3 @@ Igen! A NuGet-en keresztüli hozzáadása gyerekjátékká teszi az integráció
 
 ### Hogyan kaphatok támogatást, ha problémákba ütközöm?
 Bármilyen kérdés vagy probléma esetén látogassa meg a [Aspose PDF fórum támogatásért](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

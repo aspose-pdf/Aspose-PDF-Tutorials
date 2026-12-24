@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET をマスターする: PDF の表とセルに LaTeX をシームレスに統合する
 ## 導入
 プロフェッショナルでダイナミックなPDFドキュメントを作成することは不可欠です。特に、数式や科学的な公式といった複雑なコンテンツを扱う場合はなおさらです。このチュートリアルでは、強力なAspose.PDF for .NETライブラリを用いて、LaTeXをPDFにシームレスに統合する方法を解説します。このガイドに従うことで、表やセル内にLaTeXテキストを組み込むことでPDFドキュメントの機能性を高め、より情報量が多く、視覚的に魅力的なものにすることができます。
@@ -148,11 +141,3 @@ Aspose.PDF を使用する際に最適なパフォーマンスを確保するに
    - 埋め込む前にコンテンツを最適化し、リソースを慎重に管理します。
 4. **どのような種類の LaTeX コンテンツを統合できますか?**
    - 数式や科学表記法を含む、LaTeX 形式のテキスト。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

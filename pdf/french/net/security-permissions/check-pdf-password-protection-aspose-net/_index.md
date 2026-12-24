@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment vérifier si un PDF est protégé par un mot de passe avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -169,11 +162,3 @@ Nous vous encourageons à essayer de mettre en œuvre la solution décrite ici e
 - **Essai gratuit**: Commencez votre essai à [Téléchargements gratuits d'Aspose](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**:Postulez-le via [Page de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**:Rejoignez les discussions de la communauté sur le [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

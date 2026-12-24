@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak převést stránku PDF na obrázek EMF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -172,11 +165,3 @@ V tomto tutoriálu jsme se zabývali tím, jak převést stránku PDF do obrázk
 - **Podpora**: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Začněte implementovat toto řešení ještě dnes a zefektivnite své pracovní postupy zpracování dokumentů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

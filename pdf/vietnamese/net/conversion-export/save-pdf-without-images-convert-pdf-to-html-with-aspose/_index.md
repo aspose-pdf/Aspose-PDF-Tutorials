@@ -40,10 +40,6 @@ title: Lưu PDF không có hình ảnh – Chuyển PDF sang HTML với Aspose
 url: /vi/net/conversion-export/save-pdf-without-images-convert-pdf-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu PDF mà không có hình ảnh – Chuyển PDF sang HTML với Aspose
 
 Bạn có bao giờ tự hỏi làm thế nào để **lưu PDF mà không có hình ảnh** khi bạn cần một phiên bản HTML cho một trang web nhẹ? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi các hình ảnh nhúng trong PDF làm tăng kích thước đầu ra, đặc biệt đối với các trang ưu tiên di động.  
@@ -245,8 +241,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [PDF to HTML Conversion Using Aspose.PDF .NET&#58; Save Images as External PNGs](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
 - [Convert PDF to HTML in .NET with Custom Image Paths Using Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
 - [Comprehensive Guide&#58; Convert PDF to HTML Using Aspose.PDF .NET with Custom Strategies](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

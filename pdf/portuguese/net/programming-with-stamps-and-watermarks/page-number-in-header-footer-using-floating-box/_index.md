@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Número de página no cabeçalho e rodapé usando caixa flutuante
 
 ## Introdução
@@ -153,11 +147,3 @@ Você pode percorrer todas as páginas do seu documento e aplicar a Caixa Flutua
 
 ### E se eu precisar de suporte para recursos adicionais?  
 Para quaisquer perguntas ou suporte adicionais, você pode visitar o [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

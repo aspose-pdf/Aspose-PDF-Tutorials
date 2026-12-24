@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Etiketleri ve Yapısı
 
 PDF etiketleri ve yapısı, erişilebilir ve iyi düzenlenmiş PDF belgeleri oluşturmada önemli bir rol oynar. Bu eğitim serisinde, PDF etiketleri ve yapı öğeleriyle verimli bir şekilde çalışmak için Java için Aspose.PDF'nin gücünden nasıl yararlanılacağını keşfedeceğiz. Bu eğitimler, hem acemi hem de deneyimli geliştiricilerin PDF erişilebilirliğinin önemini ve Java kullanarak bunu sorunsuz bir şekilde nasıl başaracaklarını anlamalarına yardımcı olmak için tasarlanmıştır.
@@ -42,11 +36,3 @@ Java ve Java için Aspose.PDF kullanarak PDF belgelerinde tabloların nasıl olu
 Java için Aspose.PDF ile PDF belgeleri için özel etiket adlarının nasıl ayarlanacağını öğrenin.
 ### [Java kullanarak PDF'de İllüstrasyon Yapı Elemanları](./illustration-structure-elements-in-pdf-using-java/)
 Aspose.PDF ile Java kullanarak PDF dosyalarında çizimler ve yapı öğelerinin nasıl oluşturulacağını öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

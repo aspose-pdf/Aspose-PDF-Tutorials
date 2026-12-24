@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET で SEO に最適化されたタグ付き PDF を作成する: 包括的なガイド
 
 今日のデジタル環境において、アクセシビリティが高く構造化されたドキュメントを作成することは、特にPDFファイルを扱う際に不可欠です。この包括的なガイドでは、Aspose.PDF for .NETを使用してタグ付きPDFを作成するプロセスを詳しく説明します。特に、ドキュメントのSEO効果とプラットフォーム間のユーザビリティを向上させるためのアクセシビリティに焦点を当てています。
@@ -199,11 +192,3 @@ Aspose.PDF for .NET を使用してタグ付きPDFを作成し、アクセシビ
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 これらのリソースを活用することで、Aspose.PDF for .NET を使ったアクセシブルな PDF ドキュメント作成に関する理解を深め、スキルをさらに向上させることができます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

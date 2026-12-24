@@ -7,12 +7,6 @@
 "weight": 460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 搜索文本并绘制矩形
 
 ## 介绍
@@ -60,7 +54,6 @@ using Aspose.Pdf.Facades;
 ```
 
 这使得您可以更轻松地访问 Aspose.PDF 库中的类和方法以执行任务。
-
 
 现在您已完成所有设置，让我们将在 PDF 中搜索文本并在其周围绘制矩形的过程分解为易于管理的步骤。
 
@@ -200,11 +193,3 @@ Aspose.PDF for .NET 设计用于 C# 和其他 .NET 语言。
 
 ### 我在哪里可以下载 Aspose.PDF for .NET？
 您可以从 Aspose 网站下载该库， [这里](https://releases。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

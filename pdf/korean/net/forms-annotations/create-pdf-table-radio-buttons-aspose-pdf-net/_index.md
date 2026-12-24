@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 표와 라디오 버튼이 있는 PDF 만들기
 ## 단계별 가이드
 ### 소개
@@ -150,11 +143,3 @@ Aspose.PDF for .NET의 유연성 덕분에 다양한 시스템에 통합할 수 
 - **임시 면허**: [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10)
 오늘부터 귀하의 프로젝트에 이러한 기능을 구현하고 Aspose.PDF for .NET으로 PDF 조작의 모든 잠재력을 활용해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

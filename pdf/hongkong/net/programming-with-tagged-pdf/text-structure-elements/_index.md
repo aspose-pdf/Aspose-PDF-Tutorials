@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF檔案中的文字結構元素
 
 ## 介紹
@@ -165,11 +159,3 @@ Aspose.PDF for .NET 是一個函式庫，可讓開發人員在 .NET 應用程式
 
 ### 我可以使用 Aspose 以其他程式語言建立 PDF 嗎？  
 是的，Aspose 提供各種程式語言的函式庫，包括 Java、Python 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

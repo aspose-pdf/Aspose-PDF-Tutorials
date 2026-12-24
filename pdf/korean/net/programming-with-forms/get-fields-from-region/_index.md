@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 지역의 필드 가져오기
 
 ## 소개
@@ -169,11 +163,3 @@ Aspose.PDF는 주로 .NET 애플리케이션을 대상으로 하지만 C#, VB.NE
 
 ### 문서와 지원은 어디에서 찾을 수 있나요?
 자세한 문서를 찾을 수 있습니다 [여기](https://reference.aspose.com/pdf/net/) 그리고 지원을 위해 커뮤니티에 가입하세요 [여기](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

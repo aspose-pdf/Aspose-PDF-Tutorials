@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF elsajátítása .NET-hez: PDF űrlapok hatékony kitöltése és összefűzése
 
 ## Bevezetés
@@ -190,11 +183,3 @@ Az Aspose.PDF for .NET segítségével a PDF űrlapok kitöltése és kötése g
 - **Támogatási fórum**: [Aspose PDF-támogatás](https://forum.aspose.com/c/pdf/10)
 
 Indulj el az utazásra az Aspose.PDF for .NET segítségével, és alakítsd át a PDF-ek kezelését az alkalmazásaidban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

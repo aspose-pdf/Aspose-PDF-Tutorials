@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu trúc phần tử thuộc tính trong PDF sử dụng Java
-
 
 ## Giới thiệu về các thành phần cấu trúc PDF
 
@@ -119,11 +112,3 @@ Có, bạn có thể tối ưu hóa mã xử lý PDF của mình bằng cách s�
 ### Aspose.PDF có phù hợp cho các dự án thương mại không?
 
 Có, Aspose.PDF là một thư viện mạnh mẽ phù hợp cho cả dự án cá nhân và thương mại, cung cấp các tính năng mở rộng để xử lý PDF bằng Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

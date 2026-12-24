@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till en textstämpel i en PDF med Aspose.PDF för .NET
 
 ## Introduktion
@@ -208,11 +201,3 @@ För vidare utforskning och hjälp:
 - **Supportforum**: [Aspose PDF-communityforum](https://forum.aspose.com/c/pdf/10)
 
 Genom att bemästra dessa tekniker kan du förbättra dina dokumentarbetsflöden och leverera professionellt markerade PDF-filer skräddarsydda efter specifika behov. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

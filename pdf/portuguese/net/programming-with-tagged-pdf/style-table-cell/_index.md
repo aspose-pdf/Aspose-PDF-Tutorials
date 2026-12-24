@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Célula da tabela de estilo
 
 ## Introdução
@@ -190,11 +184,3 @@ Com certeza! Você pode especificar fontes diferentes usando o `TextState` objet
 
 ### Como faço para baixar o Aspose.PDF para .NET?  
 Você pode baixá-lo do [página de lançamentos](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

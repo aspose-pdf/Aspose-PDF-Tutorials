@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFの新しいページに表のレンダリングを強制する
-
 
 ## Javaを使用してPDFの新しいページに表を強制的にレンダリングする方法の紹介
 
@@ -132,11 +125,3 @@ PDF生成中にエラーが発生した場合は、Javaコードに適切なエ�
 ### PDF ドキュメント内の特定のポイントで強制的に改ページすることはできますか?
 
 はい、PDF文書内の特定のポイントで改ページを強制的に行うことができます。 `IsInNewPage` この記事で説明されているプロパティ。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

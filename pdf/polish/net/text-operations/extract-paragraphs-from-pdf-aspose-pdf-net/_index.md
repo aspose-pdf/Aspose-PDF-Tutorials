@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić akapity z pliku PDF za pomocą Aspose.PDF .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -173,11 +166,3 @@ A5: Podany przykład koncentruje się na tekście. Aby wyodrębnić obraz, zapoz
 - **Dokumentacja**: [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **Pobierać**: [Najnowsze wydania](https://releases.aspose.com/pdf/net/)
 - **Zakup**: [Kup licencję](https://purchase.aspose.com/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

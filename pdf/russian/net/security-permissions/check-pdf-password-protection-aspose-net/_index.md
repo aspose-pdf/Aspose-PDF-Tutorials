@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как проверить, защищен ли PDF-файл паролем, с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -169,11 +162,3 @@ Console.WriteLine($"Is the PDF password protected? {encrypted}");
 - **Бесплатная пробная версия**: Начните пробную версию с [Бесплатные загрузки Aspose](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия**: Подайте заявку через [Страница временной лицензии](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: Присоединяйтесь к обсуждениям сообщества на [Форум Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

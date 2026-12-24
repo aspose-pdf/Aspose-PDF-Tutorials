@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχείριση μεταδεδομένων PDF σε Java με το Aspose.PDF: Ένας ολοκληρωμένος οδηγός
 
 **Εισαγωγή**
@@ -200,11 +195,3 @@ pdfDocument.save(outputDir + "/Updated_Information.pdf");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε σήμερα το ταξίδι σας για να τελειοποιήσετε τη διαχείριση μεταδεδομένων PDF σε Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 中建立彩色鏈接
 
 ## 介紹
@@ -180,11 +173,3 @@ contentEditor.Save(outputFilePath);
 - **支援論壇：** [Aspose PDF 社群支持](https://forum.aspose.com/c/pdf/10)
 
 透過遵循本指南，您可以使用互動式和視覺上吸引人的連結來增強您的 PDF。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

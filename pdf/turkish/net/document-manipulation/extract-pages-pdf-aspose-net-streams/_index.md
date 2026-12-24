@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF ile .NET'te Akışları Kullanarak PDF'den Sayfalar Nasıl Çıkarılır
 
 ## giriiş
@@ -157,12 +150,3 @@ PDF'leri birleştirme veya filigran ekleme gibi Aspose.PDF'nin diğer özellikle
 - **Destek Forumu**: [Aspose PDF Desteği](https://forum.aspose.com/c/pdf/10)
 
 Bu öğreticiyi yararlı bulduğunuzu umuyoruz. Herhangi bir sorunuz varsa veya daha fazla yardıma ihtiyacınız varsa, destek forumundan bize ulaşmaktan çekinmeyin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

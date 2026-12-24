@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesinde Gruplandırılmış Onay Kutuları
 
 ## giriiş
@@ -166,11 +160,3 @@ Evet, onay kutuları eklendikten sonra kenarlık stili, genişliği ve rengi gib
 
 ### Görüntüleri radyo düğmesi olarak kullanmak mümkün müdür?
 Evet, Aspose.PDF, özel görüntüleri radyo düğmeleri olarak kullanmanıza olanak tanır. `Appearance` her radyo düğmesi seçeneğinin özelliği.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

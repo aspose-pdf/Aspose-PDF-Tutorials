@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Anpassa PDF-visningsinställningar med Aspose.PDF för .NET: En omfattande guide
 
 ## Introduktion
@@ -180,11 +173,3 @@ A: Ja, hantera alltid resurser noggrant för att förhindra minnesläckor genom 
 - **Stöd**: [Aspose-forum](https://forum.aspose.com/c/pdf/10)
 
 Experimentera gärna med dessa inställningar och utforska hur de kan förbättra dina PDF-filer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

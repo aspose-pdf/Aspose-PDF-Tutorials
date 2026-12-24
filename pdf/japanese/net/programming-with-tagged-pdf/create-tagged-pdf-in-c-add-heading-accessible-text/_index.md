@@ -20,10 +20,6 @@ title: C#でタグ付きPDFを作成 – 見出しとアクセシブルテキス
 url: /ja/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessible-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でタグ付き PDF を作成 – 見出しとアクセシブルテキストを追加
 
 Ever needed to **タグ付き PDF を作成** files but weren’t sure where to start? In this tutorial we’ll walk through the exact steps to add heading to PDF, set accessible text, and even add a new page to PDF—all using Aspose.Pdf for .NET.  
@@ -186,8 +182,3 @@ After generating the file, open it in Adobe Acrobat:
 ### TL;DR
 
 これで、Aspose.Pdf を使用して **タグ付き PDF を作成** し、必要に応じて **PDF に見出しを追加**、**アクセシブルテキストを設定**、**PDF にページを追加** する方法が分かりました。上記の完全な実行可能サンプルは任意の .NET プロジェクトにすぐ組み込めます。さまざまな見出しレベルやフォント、追加タグを試してみてください—次のアクセシブルな PDF は数行のコードで作れます。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

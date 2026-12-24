@@ -43,16 +43,11 @@ title: Create Multi Page Form in C# with Aspose.Pdf – Step‑by‑Step Guide
 url: /net/programming-with-forms/create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Multi Page Form in C# with Aspose.Pdf – Complete Guide
 
 Ever wondered how to **create multi page form** in C# without wrestling with low‑level PDF specs? You're not the only one. Whether you're building a job‑application portal or a tax‑return wizard, a multi‑page PDF form can make data collection feel slick and professional.
 
 In this tutorial we’ll walk through a real‑world example that **adds textbox to pdf**, **creates pdf form field**, and finally **saves updated pdf**. By the end you’ll have a fully functional two‑page form you can drop into any .NET project.
-
 
 ## What You’ll Need
 
@@ -210,15 +205,8 @@ All of these build on the same concepts we covered while **creating multi page f
 
 Got a twist you’d like to share? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

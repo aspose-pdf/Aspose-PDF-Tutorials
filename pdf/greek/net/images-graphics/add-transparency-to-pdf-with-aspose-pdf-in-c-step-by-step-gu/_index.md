@@ -23,10 +23,6 @@ title: Προσθήκη διαφάνειας σε PDF με το Aspose PDF σε 
 url: /el/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Διαφάνειας σε PDF με Aspose PDF σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να προσθέσετε διαφάνεια σε αρχεία PDF** χωρίς να παλεύετε με τη χαμηλού επιπέδου σύνταξη PDF; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται έναν γρήγορο τρόπο να κάνουν σχήματα ή κείμενο ημιδιαφανές—σκεφτείτε υδατογραφήματα, επικάλυψη γραφικών ή διακριτικές ενδείξεις UI μέσα σε ένα έγγραφο.  
@@ -243,8 +239,3 @@ class AddTransparencyDemo
 
 ### Λειτουργεί αυτό με παλαιότερους προβολείς PDF;
 Οι περισσότεροι σύγχρονοι προβολείς (Adobe Reader, Foxit, Chrome) υποστηρίζουν τα βασικά κλειδιά `ca`/`CA` διαφάνειας. Πολύ παλιοί προβολείς μπορεί να τα αγνοήσουν και να αποδώσουν το σχήμα πλήρως αδιαφανές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

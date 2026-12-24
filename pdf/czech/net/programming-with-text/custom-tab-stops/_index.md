@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastní zarážky tabulace v souboru PDF
 
 ## Zavedení
@@ -169,11 +163,3 @@ Ne, můžete přidat tolik zarážek tabulace, kolik potřebujete, aby vyhovoval
 
 ### Mohu si přizpůsobit polohu zarážek tabulátoru?  
 Ano, můžete definovat přesnou pozici v pixelech pro každou zarážku tabulátoru tak, aby vyhovovala vašemu rozvržení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

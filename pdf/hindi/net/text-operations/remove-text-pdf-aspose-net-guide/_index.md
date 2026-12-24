@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF से सभी टेक्स्ट हटाने के लिए व्यापक गाइड
 
 ## परिचय
@@ -178,11 +171,3 @@ A5: पर जाएँ [Aspose समर्थन मंच](https://forum.aspo
 - **लाइसेंस खरीदें:** अपना लाइसेंस सुरक्षित रखें [यहाँ](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण एवं अस्थायी लाइसेंस:** उपलब्ध है [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/pdf/net/) और [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** मदद चाहिए? संपर्क करें [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

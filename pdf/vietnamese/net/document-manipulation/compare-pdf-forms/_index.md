@@ -75,23 +75,11 @@ og_description: Nhận báo cáo JSON rõ ràng và diff trực quan dạng side
 og_image_alt: Hướng dẫn cách so sánh các biểu mẫu PDF và tạo báo cáo JSON diff cùng diff trực quan dạng side‑by‑side bằng Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So sánh các biểu mẫu PDF và tạo JSON & Diff trực quan bằng Aspose.Pdf
 Hướng dẫn này trình bày cách so sánh hai tài liệu PDF có chứa các trường biểu mẫu bằng Aspose.Pdf for .NET. Nó tự động đánh giá giá trị của mỗi trường, tạo báo cáo JSON chi tiết về mọi khác biệt, và tạo một PDF diff trực quan dạng side‑by‑side để bạn có thể nhìn thấy các thay đổi ngay lập tức.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdf-forms" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -129,12 +117,3 @@ A: Đảm bảo các tệp đã được tải thành công (kiểm tra `File.Ex
 
 **Q: PDF diff side‑by‑side có giữ lại các trường biểu mẫu gốc không?**  
 A: Diff trực quan được tạo bởi `SideBySidePdfComparer.Compare` là một tài liệu mới hiển thị các khác biệt side‑by‑side và không giữ lại các trường biểu mẫu tương tác từ các PDF nguồn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

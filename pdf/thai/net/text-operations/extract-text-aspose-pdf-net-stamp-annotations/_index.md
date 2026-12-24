@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ดึงข้อความจากคำอธิบายแสตมป์โดยใช้ Aspose.PDF .NET: คู่มือที่ครอบคลุมสำหรับนักพัฒนา C#
 
 ## การแนะนำ
@@ -153,11 +146,3 @@ public static string GetDataDir_AsposePdf_StampsWatermarks()
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

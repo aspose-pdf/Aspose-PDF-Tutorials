@@ -46,10 +46,6 @@ title: Aspose.Pdf.AIで要約PDFを作成する – ステップバイステッ�
 url: /ja/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf.AIでサマリーPDFを作成 – ステップバイステップガイド
 
 既存のドキュメントから **サマリーPDF を作成** する必要がある場合、Aspose.Pdf.AI を使用すれば簡単です。このチュートリアルでは、**AI で PDF を要約** する方法、プレーンテキストの要約を取得する方法、そして結果を新しい PDF ファイルとして保存する方法を示します。
@@ -268,8 +264,3 @@ Summary PDF saved to YOUR_DIRECTORY/Summary_out.pdf
 
 - [C# で OpenAI クライアントを作成し PDF 要約を生成する方法](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [C# で Aspose.Pdf.AI を使用して PDF を要約に変換する方法](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

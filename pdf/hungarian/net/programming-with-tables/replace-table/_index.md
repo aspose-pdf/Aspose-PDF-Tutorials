@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat cseréje a PDF dokumentumban
 
 ## Bevezetés
@@ -164,11 +158,3 @@ Támogatást kaphatsz az Aspose fórumon keresztül [itt](https://forum.aspose.c
 
 ### Hogyan szerezhetek ideiglenes jogosítványt?  
 vásárlás előtt ideiglenes licencet kérhet a termék kiértékeléséhez. [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

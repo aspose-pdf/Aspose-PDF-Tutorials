@@ -46,10 +46,6 @@ title: Ověřte platnost PDF podpisu s Aspose.PDF – Kompletní C# průvodce
 url: /cs/net/programming-with-security-and-signatures/check-pdf-signature-validity-with-aspose-pdf-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zkontrolujte platnost podpisu PDF pomocí Aspose.PDF – Kompletní průvodce v C#
 
 Už jste se někdy zamysleli, jak **zkontrolovat platnost podpisu PDF** bez toho, abyste si trhali vlasy? Nejste v tom sami. Ať už potřebujete **ověřit digitální podpis pdf**, **validovat podpis pdf**, nebo jen **načíst podepsaný pdf** k inspekci, proces může působit trochu tajemně.  
@@ -248,8 +244,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [ověřit podpis PDF v C# – Kompletní průvodce validací digitálního podpisu PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Jak extrahovat informace o podpisu PDF pomocí Aspose.PDF .NET: Průvodce krok za krokem](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

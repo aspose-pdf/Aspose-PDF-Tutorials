@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 디지털로 로그인
 
 ## 소개
@@ -177,11 +171,3 @@ catch (Exception ex)
 
 ### 문제가 발생하면 어떻게 지원을 받을 수 있나요?
 지원을 받으려면 다음을 방문하세요. [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

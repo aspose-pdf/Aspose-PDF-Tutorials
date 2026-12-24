@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συμπλήρωση Αραβικού Κειμένου
 
 ## Εισαγωγή
@@ -126,11 +120,3 @@ Console.WriteLine("\nArabic text filled successfully in form field.\nFile saved 
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.PDF;
 Μπορείτε να λάβετε υποστήριξη επισκεπτόμενοι την [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

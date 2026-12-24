@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan konvertáljunk nagyméretű CGM képeket PDF-be az Aspose.PDF .NET használatával
 
 ### Bevezetés
@@ -143,11 +136,3 @@ Ezután érdemes lehet megfontolni az Aspose.PDF további funkcióinak felfedez�
 - **Támogatás**Csatlakozz a beszélgetésekhez vagy tegyél fel kérdéseket az Aspose támogatási fórumán [itt](https://forum.aspose.com/c/pdf/10).
 
 Ezt az átfogó útmutatót követve most már képes leszel nagyméretű CGM-képeket PDF-be konvertálni az Aspose.PDF .NET segítségével, amivel javíthatod a dokumentumfeldolgozási képességeidet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

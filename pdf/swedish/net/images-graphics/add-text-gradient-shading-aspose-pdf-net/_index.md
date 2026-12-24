@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lägg till text med gradientskuggning i Aspose.PDF för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -156,11 +149,3 @@ A: Besök [Aspose Supportforum](https://forum.aspose.com/c/pdf/10) för samhäll
 - **Tillfällig licens**Ansök om ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/)
 
 Ge dig ut på din resa mot att bemästra PDF-manipulation i .NET idag och lås upp oändliga möjligheter med Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

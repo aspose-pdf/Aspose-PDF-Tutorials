@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Çok Sütunlu Paragraflar
 
 ## giriiş
@@ -174,11 +168,3 @@ Belgeleri bulabilirsiniz [Burada](https://reference.aspose.com/pdf/net/).
 
 ### Aspose için deneme sürümü mevcut mu?  
 Evet, ücretsiz deneme sürümünü indirebilirsiniz [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

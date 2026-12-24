@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การจัดตำแหน่งข้อความหลักในกล่องลอย PDF ด้วย Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -199,12 +192,3 @@ doc.Save(dataDir + "FloatingBox_alignment_review_out.pdf");
 - **สนับสนุน:** หากต้องการความช่วยเหลือ โปรดไปที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
 
 ด้วยคู่มือนี้ คุณจะพร้อมแล้วที่จะใช้งานการจัดตำแหน่งข้อความภายในกล่องลอยโดยใช้ Aspose.PDF สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

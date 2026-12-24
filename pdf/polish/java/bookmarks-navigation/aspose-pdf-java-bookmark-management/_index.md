@@ -75,11 +75,6 @@ url: /pl/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak usunąć zakładki w PDF przy użyciu Aspose.PDF dla Javy
 
 ## Wprowadzenie
@@ -261,17 +256,8 @@ A: Odwiedź oficjalną [Dokumentację Aspose](https://reference.aspose.com/pdf/j
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane tutoriale
 
 - [Pobierz zakładki PDF w Javie z Aspose.PDF – Pełny przewodnik](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Jak tworzyć zakładki PDF i zarządzać nawigacją przy użyciu Aspose.PDF dla Javy](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Jak aktualizować zakładki PDF przy użyciu Aspose.PDF for Java API: Przewodnik krok po kroku](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

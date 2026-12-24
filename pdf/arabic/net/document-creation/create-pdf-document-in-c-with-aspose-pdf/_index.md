@@ -34,10 +34,6 @@ title: إنشاء مستند PDF في C# باستخدام Aspose.Pdf
 url: /ar/net/document-creation/create-pdf-document-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF في C# باستخدام Aspose.Pdf
 
 إذا كنت بحاجة إلى **إنشاء مستند PDF** برمجيًا، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. باستخدام Aspose.Pdf لـ .NET يمكنك إضافة صفحة PDF فارغة، إدراج فقرة إلى PDF، وتحديد موضع النص في PDF بدقة بكسل—كل ذلك في بضع أسطر من كود C#.
@@ -226,8 +222,3 @@ PDF created successfully at: C:\YourProject\bin\Debug\net6.0\output.pdf
 - [إنشاء مستند PDF باستخدام Aspose.PDF – إضافة صفحة، شكل وحفظ](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [كيفية إضافة صفحة فارغة في نهاية PDF باستخدام Aspose.PDF لـ .NET | دليل خطوة بخطوة](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [كيفية إضافة ختم نصي إلى PDF باستخدام Aspose.PDF .NET&#58; دليل شامل](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Aspose.Pdf ile PDF sıkıştırma – hızlı rehber
 url: /tr/net/performance-optimization/how-to-compress-pdf-with-aspose-pdf-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf ile PDF sıkıştırma – hızlı rehber
 
 PDF dosyalarını bulanık bir karmaşa haline getirmeden **pdf nasıl sıkıştırılır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Çoğu geliştirici, e‑posta ekleri, web yüklemeleri veya depolama limitleri için **pdf dosya boyutunu küçültmek** gerektiğinde bir duvara çarpar, ancak görüntü kalitesini kaybetmekten korkar.
@@ -196,8 +192,3 @@ Aspose.Pdf'nin yerleşik optimizatörünü kullanarak **pdf nasıl sıkıştır�
 Bir sonraki meydan okumaya hazır mısınız? Bu optimizatörü bir toplu betikle birleştirerek tüm bir klasörü işleyebilir veya isteğe bağlı `OptimizationOptions` ile son birkaç kilobaytı sıkıştırmayı deneyebilirsiniz. Aynı prensipler, masaüstü aracı, web API'si ya da sunucu tarafı toplu işi üzerinde çalışsanız da geçerlidir.
 
 PDF işleme, Aspose.Pdf tuhaflıkları veya .NET dosya I/O hakkında daha fazla sorunuz mu var? Aşağıya bir yorum bırakın, sohbeti sürdürelim. İyi sıkıştırmalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

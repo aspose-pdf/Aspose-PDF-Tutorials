@@ -23,10 +23,6 @@ title: Загрузка PDF‑документа в C# – Полное рук�
 url: /ru/net/programming-with-security-and-signatures/load-pdf-document-c-complete-guide-to-reading-and-listing-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load PDF Document C# – How to Read and List All Digital Signatures
 
 Когда‑то вам нужно **load PDF document C#**, чтобы увидеть, кто подписал файл? Возможно, вы проверяете контракты или создаёте процесс, блокирующий неподписанные документы. В любом случае проблема одна: у вас есть PDF, вы хотите **read PDF signatures**, и не хотите писать полуправильный парсер.
@@ -258,8 +254,3 @@ class Program
 ![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
 
 *Image alt text: load pdf document c# console output displaying list of signature names*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

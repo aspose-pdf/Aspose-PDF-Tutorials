@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-tabeller
-
 
 PDF-dokumentens värld är tabeller viktiga för att presentera data effektivt. Med Aspose.PDF för Java har det aldrig varit enklare att bemästra konsten att arbeta med PDF-tabeller. Våra omfattande handledningar guidar dig genom processen att skapa, formatera och förbättra tabeller i dina PDF-filer, samtidigt som du utnyttjar kraften i Java. Oavsett om du är en utvecklare som vill förbättra dina dokumentgenereringsfärdigheter eller helt enkelt vill skapa välstrukturerade PDF-tabeller, kommer dessa handledningar att utrusta dig med kunskapen och verktygen för att uppnå dina mål.
 
@@ -37,11 +30,3 @@ Lär dig hur du döljer översträckta cellkanter i PDF med Java med den stegvis
 Lär dig hur du manipulerar PDF-tabeller med hjälp av Java med Aspose.PDF för Java. Den här steg-för-steg-guiden täcker tabellextrahering, modifiering och mer för effektiv PDF-hantering.
 ### [Ta bort tabeller från befintlig PDF med Java](./remove-tables-from-existing-pdf-using-java/)
 Lär dig hur du enkelt tar bort tabeller från PDF-filer med hjälp av Java med Aspose.PDF för Java. Steg-för-steg-guide för effektiv borttagning av tabeller.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มไฟล์ swf เป็นคำอธิบาย PDF
 
 ## การแนะนำ
@@ -126,11 +120,3 @@ doc.Save(dataDir);
 
 ### ฉันสามารถลบหรือแทนที่คำอธิบายประกอบ SWF ที่มีอยู่แล้วใน PDF ได้หรือไม่
 ใช่ คุณสามารถลบหรือแทนที่คำอธิบายโดยเข้าถึง `Annotations` การรวบรวมหน้าและการใช้วิธีการที่เหมาะสม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

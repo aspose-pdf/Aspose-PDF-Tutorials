@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera länkar i PDF-fil
 
 ## Introduktion
@@ -151,11 +145,3 @@ Du kan få stöd från samhället genom deras [supportforum](https://forum.aspos
 
 ### Hur kan jag få en tillfällig licens för Aspose.PDF?
 Om du behöver ett tillfälligt körkort kan du ansöka om ett via detta [länk](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

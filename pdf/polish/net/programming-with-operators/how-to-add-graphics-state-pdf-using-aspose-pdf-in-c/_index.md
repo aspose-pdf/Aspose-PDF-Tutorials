@@ -36,10 +36,6 @@ title: Jak dodać stan graficzny PDF przy użyciu Aspose.PDF w C#
 url: /pl/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać graphics state pdf przy użyciu Aspose.PDF w C#
 
 Jeśli potrzebujesz **add graphics state pdf**, aby kontrolować krycie lub tryb mieszania, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Dzięki Aspose.PDF możesz edytować słownik zasobów strony i wstrzyknąć niestandardowy graphics state w zaledwie kilku linijkach kodu.
@@ -200,8 +196,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak dodać pieczątkę do PDF przy użyciu Aspose.Pdf – przewodnik krok po kroku](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
 - [Jak dodać obrazy do PDF przy użyciu Aspose.PDF for .NET&#58; przewodnik krok po kroku](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
 - [Jak usunąć grafikę z PDF przy użyciu Aspose.PDF .NET&#58; kompletny przewodnik](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

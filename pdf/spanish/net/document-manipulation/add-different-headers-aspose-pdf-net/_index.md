@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar diferentes encabezados en un PDF con Aspose.PDF para .NET: guía paso a paso
 
 ## Introducción
@@ -168,12 +161,3 @@ Ya has aprendido a agregar diferentes encabezados en archivos PDF con Aspose.PDF
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Siguiendo esta guía, estarás bien preparado para agregar diferentes encabezados a tus documentos PDF con Aspose.PDF para .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

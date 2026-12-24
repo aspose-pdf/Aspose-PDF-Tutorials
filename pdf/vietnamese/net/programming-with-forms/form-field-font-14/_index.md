@@ -7,18 +7,11 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phông chữ trường biểu mẫu 14
 
 ## Giới thiệu
 
 Khi làm việc với các tài liệu PDF, bạn thường tương tác với các trường biểu mẫu như hộp văn bản, danh sách thả xuống hoặc hộp kiểm. Nhưng điều gì xảy ra khi bạn cần thay đổi giao diện của các trường biểu mẫu đó? Ví dụ, nếu bạn muốn cập nhật phông chữ của hộp văn bản trong biểu mẫu PDF để cải thiện khả năng đọc hoặc mang lại giao diện chuyên nghiệp thì sao? Aspose.PDF for .NET giúp bạn thực hiện nhiệm vụ này một cách dễ dàng. 
-
 
 ## Điều kiện tiên quyết
 
@@ -124,11 +117,3 @@ Có, bạn có thể áp dụng các kiểu phông chữ như in đậm hoặc i
 
 ### Làm thế nào để kiểm tra phông chữ hiện tại của trường biểu mẫu trước khi thực hiện thay đổi?
 Bạn có thể lấy lại cài đặt phông chữ hiện tại bằng cách truy cập `DefaultAppearance` thuộc tính của trường biểu mẫu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

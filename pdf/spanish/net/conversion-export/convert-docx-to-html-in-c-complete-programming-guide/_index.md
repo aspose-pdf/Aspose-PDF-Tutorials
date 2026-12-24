@@ -49,10 +49,6 @@ title: Convertir docx a html en C# – Guía completa de programación
 url: /es/net/conversion-export/convert-docx-to-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir docx a html en C# – Guía completa de programación
 
 ¿Alguna vez te has preguntado cómo **convertir docx a html** sin volverte loco? No eres el único. Ya sea que estés construyendo una función de vista previa web, migrando contenido heredado, o simplemente necesites una forma rápida de mostrar documentos de Word en un navegador, convertir archivos DOCX a HTML es un obstáculo común.
@@ -241,8 +237,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Convertir HTML a PDF en C# usando Aspose.PDF: Guía completa](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
 - [Convertir PDF a HTML usando Aspose.PDF para .NET: Guía de salida en stream](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
 - [Convertir PDF a HTML en .NET con rutas de imagen personalizadas usando Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So betten Sie Schriftarten mit Aspose.PDF für .NET in PDFs ein: Ein umfassendes Tutorial
 
 ## Einführung
@@ -177,11 +170,3 @@ Bereit zum Ausprobieren? Implementieren Sie diese Schritte noch heute in Ihren P
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Die Einbettung von Schriftarten in Ihre PDFs mit Aspose.PDF für .NET kann die Dokumentzuverlässigkeit und Präsentationsqualität deutlich verbessern. Entdecken Sie die oben genannten Ressourcen, um mehr über diese leistungsstarke Bibliothek zu erfahren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

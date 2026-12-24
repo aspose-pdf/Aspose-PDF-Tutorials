@@ -24,10 +24,6 @@ title: Enregistrer un PDF optimisé en C# – Réduire la taille et nettoyer les
 url: /fr/net/performance-optimization/save-optimized-pdf-in-c-reduce-size-clean-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un PDF optimisé – Tutoriel complet C#
 
 Vous êtes-vous déjà demandé comment **enregistrer un PDF optimisé** sans passer des heures à ajuster les paramètres ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'un PDF généré gonfle à plusieurs mégaoctets, ou lorsque des ressources résiduelles alourdissent le fichier. La bonne nouvelle ? En quelques lignes, vous pouvez nettoyer une page PDF, réduire le fichier et obtenir un document léger, prêt pour la production.
@@ -214,8 +210,3 @@ En suivant ces étapes, vous **optimiserez la taille du PDF**, **réduirez la ta
 **Prochaines étapes** : vous pourriez explorer le traitement par lots de dossiers entiers, l’intégration de l’optimiseur dans une API ASP.NET, ou l’expérimentation de la protection par mot de passe après compression. Chacun de ces sujets prolonge naturellement les concepts abordés—n’hésitez donc pas à expérimenter et à partager vos découvertes.
 
 Des questions ou un PDF récalcitrant qui refuse de rétrécir ? Laissez un commentaire ci‑dessous, et résolvons le problème ensemble. Bon codage, et profitez de ces PDF plus légers !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

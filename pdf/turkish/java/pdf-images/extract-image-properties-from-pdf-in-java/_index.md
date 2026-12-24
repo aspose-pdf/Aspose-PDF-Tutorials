@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da PDF'den Görüntü Özelliklerini Çıkarma
-
 
 Aspose.PDF for Java, Java uygulamalarında PDF belgeleriyle çalışmanıza olanak tanıyan güçlü bir kütüphanedir. Bu adım adım kılavuzda, Aspose.PDF for Java kullanarak bir PDF belgesinden görüntü özelliklerinin nasıl çıkarılacağını inceleyeceğiz. Sürecin anlaşılmasını kolaylaştırmak için size kaynak kodu örnekleri sunacağız.
 
@@ -111,12 +104,3 @@ Evet, Aspose.PDF for Java kullanarak görüntüleri yeniden boyutlandırma, sık
 ### Java için Aspose.PDF hakkında daha fazla doküman ve örneği nerede bulabilirim?
 
 Java API dokümantasyonu için Aspose.PDF web sitesinde kapsamlı dokümanlara ve örneklere erişebilirsiniz: [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

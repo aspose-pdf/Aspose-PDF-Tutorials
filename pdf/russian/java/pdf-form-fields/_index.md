@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поля формы PDF
-
 
 Формы PDF являются важным инструментом для сбора и обработки данных. С Aspose.PDF для Java вы можете без усилий создавать, настраивать и управлять полями форм в ваших документах PDF. В этой серии руководств мы проведем вас через тонкости управления полями форм PDF с помощью Java. От базовых полей форм, таких как текстовые поля и кнопки, до более сложных элементов, таких как цифровые подписи, наши руководства охватывают все.
 
@@ -51,11 +44,3 @@
 Узнайте, как точно выравнивать объекты текстового штампа в PDF-файлах с помощью Java с Aspose.PDF для Java. Улучшите внешний вид и читаемость документа.
 ### [Извлечение текста из аннотации штампа в формате PDF с помощью Java](./extract-text-from-stamp-annotation-in-pdf-using-java/)
 Узнайте, как извлечь текст из аннотаций штампа в PDF с помощью Java с помощью этого всеобъемлющего руководства. Используйте Aspose.PDF для Java для эффективной обработки PDF-документов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

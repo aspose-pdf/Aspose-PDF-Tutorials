@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un rectangle rempli
 
 ## Introduction
@@ -179,11 +173,3 @@ Vous pouvez acheter Aspose.PDF en visitant la page d'achat [ici](https://purchas
 
 ### Quels types de formes puis-je créer avec Aspose.PDF ?
 Vous pouvez créer diverses formes, notamment des rectangles, des cercles, des lignes, etc., à l'aide de la bibliothèque Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: PDF에서 서명을 읽는 방법 – 완전한 C# 가이드
 url: /ko/net/programming-with-security-and-signatures/how-to-read-signatures-in-a-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에서 서명 읽는 방법 – 완전한 C# 가이드
 
 PDF 파일에서 **서명을 읽어야** 하는데 어디서 시작해야 할지 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다—개발자들은 디지털 서명 정보를 검증하거나 감사 목적으로 추출하려 할 때 종종 막히곤 합니다. 좋은 소식은 몇 줄의 C# 코드만으로 서명된 문서에 포함된 모든 서명 이름을 가져올 수 있으며, 실제로 어떻게 동작하는지 실시간으로 확인할 수 있다는 점입니다.
@@ -231,8 +227,3 @@ A: 아닙니다. iText 7, PDFSharp, Syncfusion 등 다른 옵션도 있습니�
 다음 단계가 궁금하신가요? 실제 인증서 바이트를 추출하거나, 서명자의 이름을 UI에 표시하거나, 검증 결과를 자동화된 워크플로에 연결해 보세요. 같은 패턴을 사용하면 콘솔 출력 대신 원하는 대상에 쉽게 적용할 수 있습니다.
 
 행복한 코딩 되시고, 여러분의 PDF가 언제나 안전하게 서명되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

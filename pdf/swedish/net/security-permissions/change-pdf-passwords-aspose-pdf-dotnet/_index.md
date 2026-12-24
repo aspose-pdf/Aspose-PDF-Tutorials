@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här ändrar du PDF-lösenord med Aspose.PDF för .NET: Säkra dina dokument enkelt
 
 ## Introduktion
@@ -154,11 +147,3 @@ Redo att testa det? Implementera dessa steg i dina egna projekt idag!
 - **Gratis provperiod:** [Starta gratis provperiod](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens:** [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

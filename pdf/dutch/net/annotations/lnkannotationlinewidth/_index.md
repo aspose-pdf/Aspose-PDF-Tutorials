@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lnk-annotatielijnbreedte
 
 ## Invoering
@@ -156,11 +150,3 @@ Absoluut! Je kunt zoveel inkttekeningen als je wilt op één pagina toevoegen do
 
 ### Hoe verwijder ik een inkt-annotatie uit een PDF?  
 U kunt een aantekening verwijderen met behulp van de `doc.Pages[1].Annotations.Delete(a1)` methode, waarbij `a1` is uw annotatieobject.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

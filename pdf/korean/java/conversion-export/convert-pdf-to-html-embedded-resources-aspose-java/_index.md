@@ -83,10 +83,6 @@ url: /ko/java/conversion-export/convert-pdf-to-html-embedded-resources-aspose-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF를 HTML로 변환하고 리소스를 포함하는 방법 (Aspose.PDF for Java 사용)
 
 ## 소개
@@ -254,11 +250,3 @@ A: 폼 변환은 제한적이며, 폼 데이터를 별도로 추출한 뒤 HTML�
 - [Convert PDF to Multipage HTML Using Aspose.PDF for Java](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [PDF to HTML Conversion: Capture Font Substitution Warnings Using Aspose.PDF for Java](/pdf/java/conversion-export/capture-font-substitution-warnings-pdf-html-conversion-asposepdf-java/)
 - [How to Convert PDF to HTML in Java Using Aspose.PDF: Exclude Specific Fonts](/pdf/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

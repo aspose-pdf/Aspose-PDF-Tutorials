@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавлять бесплатные текстовые аннотации в PDF-файлы с помощью Aspose.PDF для Java
 
 ## Введение
@@ -202,11 +197,3 @@ class SavePDF {
 
 **4-й квартал**: Как эффективно обрабатывать большие PDF-файлы?
 **А4**: Оптимизируйте использование памяти, обрабатывая документы по частям и оперативно освобождая ресурсы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

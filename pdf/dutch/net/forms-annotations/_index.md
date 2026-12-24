@@ -5,20 +5,12 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-formulieren en annotatiehandleidingen voor Aspose.PDF .NET
 
 Leer de interactieve functies van PDF's kennen met onze uitgebreide tutorials over Aspose.PDF-formulieren en -annotaties voor .NET-ontwikkelaars. Deze praktische handleidingen laten zien hoe u PDF-formulieren kunt maken en invullen, AcroForms- en XFA-functionaliteit kunt implementeren en annotaties, opmerkingen en markup-elementen kunt toevoegen en beheren. Elke tutorial biedt gedetailleerde C#-codevoorbeelden voor het maken van interactieve PDF-documenten die gebruikersinvoer, samenwerking en dynamische presentatie van content ondersteunen.
 
 ## Beschikbare tutorials
 
-
-{{< tutorial-card link="./exclude-annotations/" title="Side‑by‑Side PDF‑vergelijking met uitsluiting van annotaties met Aspose.Pdf for .NET" imgSrc="./exclude-annotations/images/thumb.png" >}}
 ### [Formuliervelden toevoegen aan PDF's met Aspose.PDF voor .NET: een uitgebreide handleiding](./add-pdf-form-fields-aspose-pdf-dotnet/)
 Leer hoe u tekst, selectievakjes, keuzelijsten met invoervakjes, keuzelijsten en velden met meerdere regels aan PDF's toevoegt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en integratietips.
 
@@ -36,7 +28,6 @@ Een codetutorial voor Aspose.PDF Net
 
 ### [Tekstvelden toevoegen aan PDF-formulieren met Aspose.PDF voor .NET: een uitgebreide handleiding](./add-textfields-pdf-aspose-dotnet-guide/)
 Leer hoe u dynamisch tekstvelden kunt toevoegen aan bestaande PDF-formulieren met Aspose.PDF voor .NET, waarmee u uw documentbeheer eenvoudig en nauwkeurig kunt verbeteren.
-
 
 ### [Automatiseer het invullen van PDF-formulieren met XML-gegevens met Aspose.PDF voor .NET](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Leer hoe u het invullen van PDF-formulieren kunt automatiseren met Aspose.PDF- en XML-gegevens. Volg deze handleiding voor efficiënte implementatie, prestatietips en praktische toepassingen.
@@ -233,7 +224,6 @@ Leer hoe u PDF-annotaties efficiënt kunt laden, openen en bewerken met Aspose.P
 ### [Beheers PDF-veldmanipulatie met Aspose.PDF voor .NET: een uitgebreide handleiding voor ontwikkelaars](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Leer hoe u velden in PDF's automatisch kunt lezen, toevoegen, wijzigen en verwijderen met Aspose.PDF voor .NET. Ideaal voor ontwikkelaars die hun documentworkflows willen stroomlijnen.
 
-
 ### [Beheers PDF-formuliermanipulatie in .NET met Arabische tekst met behulp van Aspose.PDF](./aspose-pdf-net-arabic-text-manipulation/)
 Leer hoe u PDF-formulieren met Arabische tekst efficiënt kunt laden en wijzigen met Aspose.PDF voor .NET. Stroomlijn moeiteloos de verwerking van uw meertalige documenten.
 
@@ -276,7 +266,6 @@ Leer hoe u tekenlimieten in PDF-velden kunt instellen en ophalen met Aspose.PDF 
 ### [PDF-annotaties bijwerken met Aspose.PDF voor .NET: een uitgebreide handleiding](./update-pdf-annotations-aspose-pdf-dotnet/)
 Leer hoe u PDF-annotaties programmatisch kunt bijwerken met Aspose.PDF voor .NET. Deze handleiding bevat tips voor installatie, implementatie en prestaties.
 
-
 ## Aanvullende bronnen
 
 - [Aspose.PDF voor Netdocumentatie](https://docs.aspose.com/pdf/net/)
@@ -284,11 +273,3 @@ Leer hoe u PDF-annotaties programmatisch kunt bijwerken met Aspose.PDF voor .NET
 - [Download Aspose.PDF voor Net](https://releases.aspose.com/pdf/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

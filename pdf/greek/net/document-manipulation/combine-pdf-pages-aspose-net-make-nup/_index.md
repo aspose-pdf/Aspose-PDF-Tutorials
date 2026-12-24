@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον χειρισμό PDF σε .NET: Συνδυασμός σελίδων PDF με το MakeNUp χρησιμοποιώντας το Aspose.PDF
 
 ## Εισαγωγή
@@ -186,12 +179,3 @@ pdfEditor.MakeNUp(inputStream, outputStream, numberOfColumns, numberOfRows, page
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε να εφαρμόζετε αυτές τις τεχνικές σήμερα και αναβαθμίστε τις δεξιότητές σας στον χειρισμό PDF με το Aspose.PDF για .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

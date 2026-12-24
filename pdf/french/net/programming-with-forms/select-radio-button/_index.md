@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sélectionner le bouton radio dans le document PDF
 
 ## Introduction
@@ -117,11 +111,3 @@ Oui, vous pouvez vérifier quel bouton radio est actuellement sélectionné en l
 
 ### Ai-je besoin d’une licence pour utiliser Aspose.PDF pour .NET ?  
 Oui, Aspose.PDF nécessite une licence pour bénéficier de toutes ses fonctionnalités. Vous pouvez obtenir une [permis temporaire](https://purchase.aspose.com/temporary-license/) ou utiliser un [essai gratuit](https://releases.aspose.com/) pour commencer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

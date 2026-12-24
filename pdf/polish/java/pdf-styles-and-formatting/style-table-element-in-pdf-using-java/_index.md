@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Styl elementu tabeli w PDF przy użyciu Java
-
 
 ## Wstęp
 
@@ -147,11 +140,3 @@ Tak, Aspose.PDF for Java jest kompatybilny z różnymi zintegrowanymi środowisk
 ### Gdzie mogę znaleźć więcej dokumentacji dla Aspose.PDF dla Java?
 
 Szczegółową dokumentację i odniesienia do interfejsu API dla Aspose.PDF dla języka Java można znaleźć pod adresem [Aspose.PDF dla dokumentacji Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

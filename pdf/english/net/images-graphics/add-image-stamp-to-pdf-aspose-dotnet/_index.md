@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Add Image Stamps to PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -150,11 +143,3 @@ A: Yes, adjust the `Rotation` property of the `Stamp` object to any desired angl
 - **Free Trial:** [Try Aspose for Free](https://releases.aspose.com/pdf/net/)
 - **Temporary License:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

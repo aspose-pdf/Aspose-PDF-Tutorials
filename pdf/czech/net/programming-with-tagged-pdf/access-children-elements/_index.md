@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k podřízeným prvkům
 
 ## Zavedení
@@ -178,11 +172,3 @@ Ano, Aspose.PDF podporuje .NET Core spolu s dalšími verzemi .NET Frameworku.
 
 ### Kde najdu další dokumentaci k Aspose.PDF?
 Další dokumentaci naleznete na [Stránka s dokumentací k Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

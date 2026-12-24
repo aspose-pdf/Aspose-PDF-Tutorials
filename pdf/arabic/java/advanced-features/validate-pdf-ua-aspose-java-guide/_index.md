@@ -71,12 +71,6 @@ url: /ar/java/advanced-features/validate-pdf-ua-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التحقق من صحة PDF باستخدام ترخيص Aspose PDF Java – دليل خطوة بخطوة
 
 ## المقدمة
@@ -234,17 +228,8 @@ doc.close();
 **تم الاختبار مع:** Aspose.PDF for Java 25.3  
 **المؤلف:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء ملفات PDF مُوسومة قابلة للوصول باستخدام Aspose.PDF for Java: دليل خطوة بخطوة](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [كيفية تصدير PDF إلى XML باستخدام Aspose.PDF for Java: دليل شامل](/pdf/java/conversion-export/export-pdf-xml-aspose-pdf-java-guide/)
 - [كيفية تحويل PDF إلى XML باستخدام Aspose.PDF for Java: دليل خطوة بخطوة](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidávání textu do PDF dokumentů pomocí Aspose.PDF pro .NET
 
 Aspose.PDF pro .NET je výkonné API pro zpracování PDF, které umožňuje vývojářům vytvářet, upravovat a převádět dokumenty PDF bez závislosti na Adobe Acrobatu. Tento příklad ukazuje, jak přidat stylizovaný text do existujícího dokumentu PDF s přesným umístěním, vlastními fonty a barevnými vlastnostmi. Knihovna Aspose.PDF poskytuje komplexní funkce pro manipulaci s textem v dokumentech PDF s jednoduchým a intuitivním programovacím rozhraním.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/add-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Pokyny k instalaci
 
@@ -46,11 +34,3 @@ PM> Install-Package Aspose.PDF
 ## Další zdroje
 - [Dokumentace k souboru Aspose.PDF pro .NET](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF pro referenční příručku k .NET API](https://reference.aspose.com/pdf/net/)
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseren van PDF-tekstvervanging met behulp van reguliere expressies en Aspose.PDF voor .NET
 
 ## Invoering
@@ -173,11 +166,3 @@ Klaar om je vaardigheden in PDF-manipulatie naar een hoger niveau te tillen? Pro
 - [Gratis proefperiode](https://releases.aspose.com/pdf/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

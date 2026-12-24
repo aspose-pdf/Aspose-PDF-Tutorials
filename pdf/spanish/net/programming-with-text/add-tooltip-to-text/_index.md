@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar información sobre herramientas al texto en un archivo PDF
 
 ## Introducción
@@ -185,11 +179,3 @@ Sí, puedes comprar una licencia u obtener una licencia temporal. Consulta las o
 
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.PDF?
 Puedes consultar la documentación [aquí](https://reference.aspose.com/pdf/net/) para obtener una orientación más detallada.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

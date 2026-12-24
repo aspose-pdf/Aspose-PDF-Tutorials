@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wasserzeichen aus PDF-Datei abrufen
 
 ## Einführung
@@ -121,11 +115,3 @@ Absolut! Die Schleife durchläuft alle Artefakte auf der Seite. Wenn also mehrer
 
 ### Ist Aspose.PDF mit .NET Core kompatibel?
 Ja, Aspose.PDF ist sowohl mit .NET Framework als auch mit .NET Core kompatibel und daher vielseitig für verschiedene Projekttypen einsetzbar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

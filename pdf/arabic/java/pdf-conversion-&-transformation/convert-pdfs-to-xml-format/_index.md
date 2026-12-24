@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ملفات PDF إلى تنسيق XML
-
 
 ## مقدمة لتحويل ملفات PDF إلى تنسيق XML باستخدام Aspose.PDF لـ Java
 
@@ -117,11 +110,3 @@ pdfDocument.save("output.xml", xmlOptions);
 ### أين يمكنني العثور على المزيد من الموارد حول Aspose.PDF لـ Java؟
 
 قم بزيارة Aspose.PDF للحصول على وثائق Java [هنا](https://reference.aspose.com/pdf/java/) للحصول على الموارد الشاملة والبرامج التعليمية ومراجع واجهة برمجة التطبيقات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

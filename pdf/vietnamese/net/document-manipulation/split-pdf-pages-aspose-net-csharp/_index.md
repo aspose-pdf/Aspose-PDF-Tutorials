@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chia các trang PDF thành các tệp riêng lẻ với Aspose.PDF .NET
 
 ## Giới thiệu
@@ -199,12 +192,3 @@ Hãy thử áp dụng giải pháp này vào dự án của bạn và xem sự k
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hướng dẫn này nhằm mục đích cung cấp cho bạn kiến thức để xử lý PDF hiệu quả. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

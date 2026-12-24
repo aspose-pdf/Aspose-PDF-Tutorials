@@ -77,10 +77,6 @@ url: /ar/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء PDF يمكن الوصول إليه في Java باستخدام دليل وضع العلامات Aspose.PDF
 
 ## مقدمة
@@ -302,10 +298,3 @@ implementation 'com.aspose:aspose-pdf:25.3'
 - [إنشاء وإدارة ملفات PDF ذات علامات باستخدام Aspose.PDF لـ Java: تحسين الوصولية في مستنداتك](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [إنشاء ملفات PDF قابلة للوصول مع الصور باستخدام Aspose.PDF لـ Java: دليل كامل لإنشاء PDF مع علامات](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [إنشاء جداول معلمة قابلة للوصول في PDF باستخدام Aspose.PDF لـ Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

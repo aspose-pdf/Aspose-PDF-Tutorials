@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 자바 스크립트 추가
 
 ## 소개
@@ -135,11 +129,3 @@ Aspose.PDF for .NET을 사용하여 PDF 파일에 JavaScript를 추가하면 인
 
 ### PDF에서 사용자 입력을 기반으로 JavaScript 작업을 트리거할 수 있나요?
 네, JavaScript를 양식 필드에 바인딩하여 사용자 입력에 따라 작업을 트리거할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

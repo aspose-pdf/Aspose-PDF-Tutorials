@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo PDF trong suốt với Aspose.PDF cho Java: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -205,11 +200,3 @@ Bạn đã học cách tạo PDF với các thành phần trong suốt bằng As
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí tại [Trang dùng thử miễn phí](https://releases.aspose.com/pdf/java/).
 - **Giấy phép tạm thời**: Nhận giấy phép tạm thời để kiểm tra đầy đủ các tính năng trên [trang](https://purchase.aspose.com/temporary-license/).
 - **Diễn đàn hỗ trợ**: Tham gia thảo luận và tìm kiếm sự trợ giúp trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

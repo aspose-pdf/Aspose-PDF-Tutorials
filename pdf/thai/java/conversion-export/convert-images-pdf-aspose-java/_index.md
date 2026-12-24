@@ -76,11 +76,6 @@ url: /th/java/conversion-export/convert-images-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีสร้าง PDF จากรูปภาพโดยใช้ Aspose.PDF for Java
 
 การแปลงรูปภาพเป็นเอกสาร PDF เป็นความต้องการทั่วไปสำหรับแอปพลิเคชัน Java จำนวนมาก ในบทแนะนำนี้คุณจะ **สร้าง PDF จากรูปภาพ** อย่างรวดเร็วและเชื่อถือได้ด้วย Aspose.PDF for Java ไม่ว่าคุณจะต้องการเก็บบันทึกภาพครอบครัว, สร้างรายงานที่มีสกรีนช็อตฝังอยู่, หรือดิจิไทซ์ใบเสร็จ ขั้นตอนต่อไปนี้จะให้โซลูชันพร้อมใช้งานในระดับการผลิต
@@ -277,20 +272,11 @@ doc.save("YOUR_OUTPUT_DIRECTORY/BufferedImage.pdf");
 **ทดสอบกับ:** Aspose.PDF for Java 25.3  
 **ผู้เขียน:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [Add and Change Images in PDFs Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/java/images-graphics/add-change-images-aspose-pdf-java/)
 - [Convert PDF to PNG Using Aspose.PDF for Java – A Comprehensive Guide](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
 - [Convert PDF to TIFF in Java: A Comprehensive Guide Using Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-tiff-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 page.getPageInfo().getMargin().setBottom(0);

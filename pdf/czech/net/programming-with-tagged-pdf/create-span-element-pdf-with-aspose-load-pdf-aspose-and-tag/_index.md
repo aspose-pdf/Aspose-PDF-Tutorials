@@ -51,10 +51,6 @@ title: Vytvořit span element PDF s Aspose – Načíst PDF pomocí Aspose a ozn
 url: /cs/net/programming-with-tagged-pdf/create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření elementu Span v PDF pomocí Aspose – Načtení PDF aspose a označení obsahu
 
 Už jste se někdy zamysleli, jak **create span element pdf** programově vytvořit při práci s Aspose.Pdf? Nejste v tom jediní. Mnoho vývojářů narazí na problém, když potřebují označit části existujícího dokumentu pro přístupnost nebo vlastní zpracování, a typické “hledání v dokumentaci” může být únavné.
@@ -243,8 +239,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit označené PDF pomocí Aspose.PDF pro .NET: Zlepšení přístupnosti](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
 - [Vytváření a správa označených PDF pomocí Aspose.PDF pro .NET: Zlepšení přístupnosti a SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Vytvoření a validace označených PDF pro přístupnost pomocí Aspose.PDF pro .NET](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

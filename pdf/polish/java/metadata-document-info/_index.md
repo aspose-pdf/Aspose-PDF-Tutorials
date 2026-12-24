@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące metadanych PDF i informacji o dokumencie dla Aspose.PDF Java
 
 Nasze samouczki dotyczące metadanych i informacji o dokumentach pokazują, jak zarządzać właściwościami dokumentów PDF za pomocą Aspose.PDF w Javie. Te praktyczne przewodniki przeprowadzą Cię przez dostęp do standardowych metadanych dokumentów i ich modyfikację, tworzenie niestandardowych pól metadanych, implementację metadanych XMP i pracę ze słownikami informacji o dokumentach. Każdy samouczek zawiera szczegółowe przykłady kodu Java do manipulowania metadanymi zgodnie ze standardami PDF, pomagając Ci tworzyć aplikacje, które zachowują właściwą atrybucję i klasyfikację dokumentów.
@@ -53,11 +48,3 @@ Dowiedz się, jak łatwo zarządzać metadanymi PDF za pomocą Aspose.PDF dla Ja
 - [Pobierz Aspose.PDF dla Java](https://releases.aspose.com/pdf/java/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में पीडीएफ की उत्पाद और निर्माण जानकारी प्राप्त करें
-
 
 ## जावा में पीडीएफ की उत्पाद और निर्माण जानकारी प्राप्त करने का परिचय
 
@@ -116,11 +109,3 @@ Aspose.PDF for Java एक शक्तिशाली लाइब्रेर�
 ### क्या Aspose.PDF for Java छोटी और बड़ी दोनों PDF फ़ाइलों के लिए उपयुक्त है?
 
 हां, Aspose.PDF for Java छोटी और बड़ी दोनों तरह की PDF फ़ाइलों को प्रोसेस करने के लिए उपयुक्त है। यह अलग-अलग साइज़ के PDF दस्तावेज़ों के साथ काम करने के लिए कुशल तरीके प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

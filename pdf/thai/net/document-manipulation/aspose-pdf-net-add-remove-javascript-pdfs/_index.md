@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มและลบฟังก์ชัน JavaScript ใน PDF โดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -188,12 +181,3 @@ A5: แม้ว่าจะเน้นเรื่องการโต้ต�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
 
 สำรวจแหล่งข้อมูลเหล่านี้เพื่อเพิ่มความเข้าใจและเสริมทักษะของคุณด้วย Aspose.PDF สำหรับ .NET สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

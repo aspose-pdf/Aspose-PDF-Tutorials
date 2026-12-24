@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία PDF με ετικέτες Master με το Aspose.PDF .NET: Βελτιώστε την προσβασιμότητα και την πλοήγηση
 
 Στο σημερινό ψηφιακό τοπίο, η διασφάλιση της προσβασιμότητας των εγγράφων είναι ζωτικής σημασίας. Είτε είστε προγραμματιστής είτε διαχειριστής περιεχομένου, η δημιουργία PDF με ετικέτες είναι ζωτικής σημασίας για να γίνουν τα έγγραφα πλοηγήσιμα και ευανάγνωστα από τους αναγνώστες οθόνης, ενισχύοντας έτσι την συμπερίληψη. Αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση του Aspose.PDF .NET για την αποτελεσματική δημιουργία και διαμόρφωση περιεχομένου PDF με ετικέτες.
@@ -173,11 +166,3 @@ bool isPdfUaCompliance = document.Validate(logFile, PdfFormat.PDF_UA_1);
 - **Υποστήριξη και Φόρουμ:** [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Καλή κωδικοποίηση και να θυμάστε να διατηρείτε την προσβασιμότητα στην πρώτη γραμμή των ψηφιακών σας έργων!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

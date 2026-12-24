@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yatay ve Dikey Radyo Düğmeleri
 
 ## giriiş
@@ -141,11 +135,3 @@ Kesinlikle! Aspose.PDF, metin alanları, onay kutuları ve açılır listeler da
 
 ### Aspose.PDF for .NET'i nereden satın alabilirim?
 Aspose.PDF for .NET'i şu adresten satın alabilirsiniz: [satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

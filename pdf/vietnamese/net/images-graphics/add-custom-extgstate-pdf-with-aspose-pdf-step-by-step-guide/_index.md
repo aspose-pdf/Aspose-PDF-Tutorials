@@ -38,10 +38,6 @@ title: Thêm ExtGState tùy chỉnh vào PDF với Aspose.PDF – hướng dẫn
 url: /vi/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm ExtGState PDF tùy chỉnh với Aspose.PDF – hướng dẫn từng bước
 
 Nếu bạn cần **thêm ExtGState PDF tùy chỉnh** để kiểm soát độ trong suốt và chế độ hòa trộn, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy một ví dụ hoàn chỉnh, có thể chạy được, minh họa **cách thiết lập độ trong suốt PDF** bằng Aspose.PDF cho .NET.
@@ -292,8 +288,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Cách Thêm Dấu Trang vào PDF bằng Aspose.PDF cho Java (Hướng Dẫn 2023)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [Cách Thêm Dấu Văn Bản vào PDF bằng Aspose.PDF cho Java: Hướng Dẫn Toàn Diện](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

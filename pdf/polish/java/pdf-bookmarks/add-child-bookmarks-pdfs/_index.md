@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie zakładek dziecięcych do plików PDF
-
 
 ## Wprowadzenie do dodawania zakładek podrzędnych do plików PDF
 
@@ -199,11 +192,3 @@ Oprócz akcji „GoTo” możesz dodać akcje „URI” otwierające łącza int
 ### Czy Aspose.PDF dla Java nadaje się do projektów komercyjnych?
 
 Tak, Aspose.PDF for Java nadaje się zarówno do projektów prywatnych, jak i komercyjnych, oferując szeroką gamę funkcji do generowania i manipulowania plikami PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

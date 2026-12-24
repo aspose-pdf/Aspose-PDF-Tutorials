@@ -44,10 +44,6 @@ title: Cách Thêm Hình Dạng vào PDF bằng Aspose.PDF trong C# – Hướng
 url: /vi/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Hình Vào PDF với Aspose.PDF trong C# – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách thêm hình vào PDF** mà không phải vật lộn với các luồng byte cấp thấp chưa? Trong nhiều ứng dụng thực tế, bạn cần làm nổi bật một vùng, gạch chân một điều khoản, hoặc chỉ đơn giản là vẽ một khung bao quanh trường chữ ký. Tin tốt là Aspose.PDF giúp việc này trở nên cực kỳ dễ dàng. Trong hướng dẫn này, chúng ta sẽ tải một tài liệu PDF trong C#, vẽ một hình chữ nhật, và lưu lại kết quả—không hơn, không kém.
@@ -257,14 +253,8 @@ Chúc lập trình vui vẻ, và mong PDF của bạn luôn hiển thị đúng 
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, giúp bạn mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để bạn nắm vững các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Tạo Tài Liệu PDF với Aspose.PDF – Thêm Trang, Hình & Lưu](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Cách Thêm và Tùy Chỉnh Số Trang trong PDF Sử Dụng Aspose.PDF for .NET | Hướng Dẫn Manipulation Tài Liệu](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Cách Thêm Liên Kết Hyperlink trong PDF Sử Dụng Aspose.PDF for .NET: Hướng Dẫn Toàn Diện](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Extract Image Information from PDFs Using Aspose.PDF for .NET
 
 ## Introduction
@@ -168,13 +161,3 @@ If an image is unnamed, it won't be included in `doc.Pages[1].Resources.Images.N
 
 ## Resources
 - **Documentation**: Comprehensive guides and API references can be found at [Aspose.PDF for .NET Documentation](https://docs.aspose.com/pdf/net/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

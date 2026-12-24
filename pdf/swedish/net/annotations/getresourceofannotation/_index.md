@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta annoteringsresurs
 
 ## Introduktion
@@ -195,11 +189,3 @@ För support, besök Aspose-forumet dedikerat till PDF [här](https://forum.aspo
 
 ### Kan jag köpa Aspose.PDF direkt?
 Absolut! Du kan köpa produkten via [köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

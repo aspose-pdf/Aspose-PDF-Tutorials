@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Értékek lekérése a PDF dokumentum összes mezőjéből
 
 ## Bevezetés
@@ -108,11 +102,3 @@ Az Aspose.PDF licencét a vásárlási oldalon vásárolhatja meg. [itt](https:/
 
 ### Mi van, ha támogatásra van szükségem?
 Ha bármilyen kérdése van, vagy segítségre van szüksége, látogasson el az Aspose támogatási fórumára [itt](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

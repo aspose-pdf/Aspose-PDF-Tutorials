@@ -6,12 +6,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البرمجة مع المرفقات
 
 تقدم دروس Aspose.PDF لـ .NET حول البرمجة باستخدام المرفقات تعليماتٍ خطوة بخطوة للتعامل مع المرفقات في مستندات PDF. تعلّم كيفية إضافة المرفقات واستخراجها وحذفها، بالإضافة إلى إدارة خصائصها.
@@ -27,11 +21,3 @@
 | [احصل على جميع المرفقات في ملف PDF](./get-all-the-attachments/) |تعرف على كيفية استخراج جميع المرفقات من ملف PDF باستخدام Aspose.PDF لـ .NET في هذا البرنامج التعليمي خطوة بخطوة. |  
 | [الحصول على معلومات المرفق](./get-attachment-info/) |تعرف على كيفية استرداد معلومات المرفقات من ملفات PDF باستخدام Aspose.PDF لـ .NET في هذا البرنامج التعليمي الشامل. |  
 | [احصل على المرفق الفردي في ملف PDF](./get-individual-attachment/) |تعرف على كيفية استخراج المرفقات الفردية من ملفات PDF باستخدام Aspose.PDF لـ .NET في هذا البرنامج التعليمي خطوة بخطوة. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

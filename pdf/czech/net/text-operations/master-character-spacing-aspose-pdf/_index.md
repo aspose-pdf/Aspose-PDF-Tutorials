@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí mezer mezi znaky v PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -221,11 +214,3 @@ Aspose.PDF nabízí komplexní funkce a snadné použití, což z něj činí ob
 
 **4. Má použití Aspose.PDF pro velké dokumenty nějaký dopad na výkon?**
 Přestože je soubor Aspose.PDF optimalizován pro výkon, zpracování velmi velkých dokumentů může vyžadovat další aspekty, jako je správa paměti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

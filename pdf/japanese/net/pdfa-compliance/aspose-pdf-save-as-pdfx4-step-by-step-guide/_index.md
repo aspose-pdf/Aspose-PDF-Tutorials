@@ -50,10 +50,6 @@ title: Aspose.pdfでPDF/X‑4として保存する：ステップバイステッ
 url: /ja/net/pdfa-compliance/aspose-pdf-save-as-pdfx4-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.pdf を pdfx4 として保存する: ステップバイステップ ガイド
 
 **aspose.pdf save as pdfx4** が必要な場合、このチュートリアルでは .NET プロジェクトにコピー＆ペーストできる正確なコードを示します。PDF を PDF/X‑4 に変換するのは、印刷業者やプリプレス ワークフローで標準準拠のファイルが必要なときに一般的で、Aspose.Pdf を使用すれば変換は簡単です。
@@ -223,8 +219,3 @@ Conversion completed successfully.
 
 - [pdfx4 変換チュートリアル – PDF 標準を設定し Aspose で PDF を変換](/pdf/english/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
 - [Aspose PDF 変換（C#）: 読み込み、PDF/X-4 へ変換、保存](/pdf/english/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

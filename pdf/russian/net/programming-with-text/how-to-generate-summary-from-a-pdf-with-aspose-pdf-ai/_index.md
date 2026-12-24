@@ -50,10 +50,6 @@ title: Как создать резюме из PDF с помощью Aspose.Pdf.
 url: /ru/net/programming-with-text/how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать резюме из PDF с помощью Aspose.Pdf.AI
 
 Создание резюме из PDF — это распространённая задача, когда нужно извлечь суть длинных отчётов, контрактов или научных статей. В этом руководстве показано, **как создать резюме** с помощью summary‑copilot Aspose.Pdf.AI, преобразуя любой PDF в лаконичный текстовый файл или PDF‑документ. Вы также узнаете, **как суммировать pdf**‑файлы, **преобразовать pdf в резюме** и **создать объекты summary copilot**, которые берут на себя всю тяжёлую работу.
@@ -241,8 +237,3 @@ class Program
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Как преобразовать PDF в резюме с помощью Aspose.Pdf.AI на C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

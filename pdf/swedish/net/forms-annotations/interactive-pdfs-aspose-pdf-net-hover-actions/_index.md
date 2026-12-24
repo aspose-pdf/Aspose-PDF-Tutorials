@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa interaktiva PDF-filer med Aspose.PDF .NET: Implementera muspekaråtgärder för förbättrat engagemang
 
 ## Introduktion
@@ -199,11 +192,3 @@ Redo att dyka djupare? Implementera dessa idéer i dina projekt och se hur de f�
 
 3. **Vilka är några vanliga problem när man lägger till interaktivitet i PDF-filer?**
    - Vanliga problem inkluderar felaktig placering av element eller att åtgärder inte utlöses på grund av felkonfigurerade egenskaper. Se till att alla koordinater och inställningar verifieras mot din dokumentlayout.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

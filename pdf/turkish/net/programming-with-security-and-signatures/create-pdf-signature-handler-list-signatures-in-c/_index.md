@@ -21,10 +21,6 @@ title: PDF İmza İşleyicisi Oluştur – C#'ta İmzaları Listele
 url: /tr/net/programming-with-security-and-signatures/create-pdf-signature-handler-list-signatures-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF İmza İşleyicisi Oluştur – C#'ta İmzaları Listeleme
 
 Ever needed to **create pdf signature handler** for a signed document but weren’t sure where to start? You’re not alone. In many enterprise workflows—think invoice approval or legal contracts—being able to pull out every digital signature from a PDF is a daily requirement. The good news? With Aspose.Pdf you can spin up a handler, enumerate every signature name, and even verify the signer, all in a handful of lines.
@@ -219,8 +215,3 @@ Sonraki adımda şunları keşfedebilirsiniz:
 Bunları deneyin, yakında elinizde tam özellikli bir PDF imzalama araç seti olacak. Sorularınız mı var ya da garip bir PDF uç durumu mu buldunuz? Aşağıya yorum bırakın—iyi kodlamalar!
 
 ![PDF İmza İşleyicisi akış şeması](https://example.com/placeholder.png "PDF İmza İşleyicisi")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

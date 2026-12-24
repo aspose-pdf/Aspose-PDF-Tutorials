@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.PDF .NET: ตั้งค่าฟอนต์สำหรับช่องฟอร์ม PDF ได้อย่างง่ายดาย
 
 ## การแนะนำ
@@ -145,11 +138,3 @@ A5: แม้ว่า Aspose.PDF จะแข็งแกร่ง แต่ข
 - **ทดลองใช้งานฟรี**:ลองใช้ Aspose.PDF ด้วยการทดลองใช้ฟรีจาก [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว**:เริ่มต้นด้วยใบอนุญาตชั่วคราวที่ [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**:เข้าร่วมการสนทนาชุมชนบน [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

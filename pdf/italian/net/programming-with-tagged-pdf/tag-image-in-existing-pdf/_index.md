@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tagga l'immagine nel PDF esistente
 
 ## Introduzione
@@ -165,11 +159,3 @@ Sì, Aspose.PDF consente di manipolare tabelle, intervalli e altri elementi stru
 
 ### Dove posso scaricare Aspose.PDF per .NET?
 Puoi scaricare l'ultima versione di Aspose.PDF per .NET [Qui](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

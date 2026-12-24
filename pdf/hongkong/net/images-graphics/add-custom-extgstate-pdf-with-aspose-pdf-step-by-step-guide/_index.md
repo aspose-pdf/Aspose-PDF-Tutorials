@@ -35,10 +35,6 @@ title: 使用 Aspose.PDF 新增自訂 ExtGState PDF – 一步一步教學
 url: /zh-hant/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF 新增自訂 ExtGState PDF – 步驟說明
 
 如果您需要 **add custom ExtGState PDF** 以控制不透明度和混合模式，本教學將逐步說明。您將看到一個完整、可執行的範例，示範如何使用 Aspose.PDF for .NET **how to set transparency PDF**。
@@ -289,8 +285,3 @@ class Program
 
 - [如何使用 Aspose.PDF for Java 為 PDF 添加頁面印章（2023 教學）](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [如何使用 Aspose.PDF for Java 為 PDF 添加文字印章：完整指南](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

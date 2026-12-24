@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Efek Teks Transparan dalam PDF dengan Aspose.PDF untuk .NET
 
 Sempurnakan dokumen PDF Anda dengan teks dan bentuk transparan menggunakan Aspose.PDF untuk .NET. Pustaka canggih ini memungkinkan Anda membuat dokumen yang menarik secara visual dengan menerapkan efek transparansi pada teks dan elemen grafis, cocok untuk tanda air, hamparan, dan desain dokumen kreatif.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/add-transparent-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Petunjuk Instalasi
 
@@ -50,11 +38,3 @@ Sempurnakan dokumen PDF Anda dengan teks dan bentuk transparan menggunakan Aspos
 - [Dokumentasi Aspose.PDF untuk .NET](https://docs.aspose.com/pdf/net/)
 - [Referensi API Aspose.PDF untuk .NET](https://reference.aspose.com/pdf/net/)
 - [Unduh Versi Terbaru](https://releases.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

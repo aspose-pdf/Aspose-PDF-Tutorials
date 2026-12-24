@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ta bort PDF-sidor med Aspose.PDF och C#-strömmar: En komplett guide
 Att bemästra Aspose.PDF för .NET låter dig effektivt hantera och manipulera PDF-filer. Den här guiden visar hur du tar bort specifika sidor med hjälp av strömmar i C#. Oavsett om du vill minska filstorlekar eller effektivisera dokument, har den här handledningen det du behöver.
 
@@ -156,11 +149,3 @@ För att fortsätta utforska Aspose.PDF-funktioner eller söka ytterligare hjäl
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din PDF-redigeringsresa med självförtroende och använd de robusta funktionerna i Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

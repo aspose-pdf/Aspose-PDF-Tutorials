@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij wyróżniony tekst w pliku PDF
 
 ## Wstęp
@@ -120,11 +114,3 @@ Tak, możesz łatwo zmodyfikować kod, aby zapisać wyodrębniony tekst w pliku 
 
 ### Czy Aspose.PDF obsługuje inne platformy poza .NET?  
 Tak, Aspose.PDF obsługuje również Javę i inne platformy, oferując podobną funkcjonalność w różnych środowiskach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

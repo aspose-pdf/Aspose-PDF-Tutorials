@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 텍스트에 도구 설명 추가
 
 ## 소개
@@ -185,11 +179,3 @@ Aspose.PDF for .NET을 사용하여 PDF 파일의 텍스트에 도구 설명을 
 
 ### Aspose.PDF에 대한 추가 문서는 어디에서 찾을 수 있나요?
 문서를 확인할 수 있습니다 [여기](https://reference.aspose.com/pdf/net/) 더 자세한 지침을 보려면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

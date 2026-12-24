@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni filigrana dal file PDF
 
 ## Introduzione
@@ -121,11 +115,3 @@ Assolutamente! Il ciclo itera attraverso tutti gli artefatti sulla pagina, quind
 
 ### Aspose.PDF è compatibile con .NET Core?
 Sì, Aspose.PDF è compatibile sia con .NET Framework che con .NET Core, il che lo rende versatile per vari tipi di progetti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

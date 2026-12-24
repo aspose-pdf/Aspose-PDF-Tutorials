@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst informace o příloze
-
 
 ## Zavedení
 
@@ -89,11 +82,3 @@ Aspose.PDF pro Javu podporuje širokou škálu formátů příloh, včetně PDF,
 ### Jak mohu přidat nové přílohy do PDF souboru?
 
 K dokumentu PDF můžete přidat přílohy pomocí `AttachmentCollection.add()` metoda. Jednoduše zadejte název, popis a obsah přílohy a ta bude přidána do dokumentu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

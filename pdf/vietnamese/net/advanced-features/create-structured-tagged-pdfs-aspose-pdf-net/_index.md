@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo PDF có cấu trúc được gắn thẻ có thể truy cập bằng Aspose.PDF cho .NET
 
 Trong bối cảnh kỹ thuật số ngày nay, việc đảm bảo tài liệu có thể truy cập được là rất quan trọng. Hướng dẫn này hướng dẫn bạn cách tạo tài liệu PDF có gắn thẻ có cấu trúc bằng Aspose.PDF cho .NET, giúp tăng cường khả năng truy cập và khả năng đọc của tệp PDF.
@@ -230,11 +223,3 @@ Bạn có thể cài đặt nó thông qua .NET CLI, Package Manager hoặc NuGe
 
 **Câu hỏi 3: Tôi có thể sử dụng Aspose.PDF miễn phí không?**
 Có, bạn có thể bắt đầu bằng giấy phép tạm thời để đánh giá các tính năng của nó.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

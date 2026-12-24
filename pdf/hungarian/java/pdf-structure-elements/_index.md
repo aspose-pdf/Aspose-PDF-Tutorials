@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF szerkezeti elemek
-
 
 ## Fedezze fel a PDF-felépítés alapjait
 
@@ -44,11 +37,3 @@ Tanulja meg, hogyan hozhat létre címkézett PDF-eket Java nyelven az Aspose.PD
 PDF szövegblokk-szerkezeti elemek elsajátítása Java nyelven - Lépésről lépésre útmutató az Aspose.PDF Java-ban való használatához.
 ### [Szövegszerkezeti elemek PDF-ben Java használatával](./text-structure-elements-in-pdf-using-java/)
 Tanuld meg, hogyan manipulálhatod a PDF szövegszerkezeteit Java nyelven az Aspose.PDF for Java segítségével. Fedezz fel lépésről lépésre szóló útmutatókat forráskóddal a hatékony PDF szövegkezeléshez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

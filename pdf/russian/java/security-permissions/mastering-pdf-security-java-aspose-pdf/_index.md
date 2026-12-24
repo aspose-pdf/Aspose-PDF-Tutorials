@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение безопасности PDF-файлов на Java: управление привилегиями документов с помощью Aspose.PDF
 
 ## Введение
@@ -213,11 +208,3 @@ fileSecurity.save(outputDir + "/output.pdf");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Это всеобъемлющее руководство снабдит вас знаниями по управлению и защите PDF-документов с помощью Aspose.PDF для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

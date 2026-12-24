@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare pagine di segnalibri in un PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -160,11 +153,3 @@ I passaggi successivi potrebbero includere l'esplorazione di ulteriori capacità
 - **Prova gratuita**: [Inizia la prova gratuita](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea**: [Ottieni la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Forum della comunità Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

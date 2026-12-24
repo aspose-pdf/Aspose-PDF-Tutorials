@@ -7,12 +7,6 @@
 "weight": 360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทนที่ข้อความในนิพจน์ทั่วไปในไฟล์ PDF
 
 ## การแนะนำ
@@ -147,11 +141,3 @@ Console.WriteLine("\nText replaced successfully based on a regular expression.\n
 
 ### ฉันสามารถแทนที่รูปภาพในไฟล์ PDF ได้หรือไม่?
 ใช่ Aspose.PDF สำหรับ .NET ยังรองรับการแทนที่รูปภาพและการจัดการภายในเอกสาร PDF ด้วย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

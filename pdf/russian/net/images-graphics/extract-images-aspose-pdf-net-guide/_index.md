@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как извлекать изображения из PDF-файлов с помощью Aspose.PDF для .NET: пошаговое руководство
 
 ## Введение
@@ -170,12 +163,3 @@ foreach (ImagePlacement imagePlacement in abs.ImagePlacements)
 - [Купить Aspose.PDF](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/pdf/net/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

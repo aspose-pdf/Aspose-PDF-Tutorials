@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 대시 길이
 
 ## 소개
@@ -150,11 +144,3 @@ Visual Studio에서 NuGet을 통해 설치하거나 다음에서 다운로드할
 
 ### Aspose.PDF for .NET 라이선스는 어디에서 구매할 수 있나요?
 라이센스를 구매할 수 있습니다 [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

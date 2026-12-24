@@ -53,11 +53,6 @@ url: /tr/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF Yer İşaretlerini Java ile Aspose.PDF for Java Kullanarak Nasıl Alabilirsiniz
 
 ## Giriş
@@ -229,9 +224,3 @@ A: `outlineItem.setTitle("New Title")` kullanın ve ardından değişiklikleri k
 - [Aspose.PDF for Java ile PDF Metadata Çıkarma ve Kaydetme](/pdf/java/metadata-document-info/aspose-pdf-java-metadata-extraction-saves/)
 - [Aspose.PDF for Java Kullanarak PDF Yer İşaretleri Oluşturma ve Navigasyonu Yönetme](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Aspose.PDF for Java Kullanarak PDF'lere Yer İşaretleri İçe Aktarma](/pdf/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

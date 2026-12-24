@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatcellák formázása PDF-ben Java használatával
-
 
 ## Bevezetés
 
@@ -106,11 +99,3 @@ Igen, az Aspose.PDF for Java egy kereskedelmi termék. A felhasználástól füg
 ### Hol találok további Aspose.PDF Java-hoz készült oktatóanyagokat és forrásokat?
 
 Átfogó oktatóanyagokért és dokumentációért látogassa meg az Aspose.PDF Java dokumentációt a következő címen: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

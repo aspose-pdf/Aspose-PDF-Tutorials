@@ -80,11 +80,6 @@ url: /nl/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-bladwijzers exporteren naar XML met Aspose.PDF voor Java
 
 ## Inleiding
@@ -263,17 +258,8 @@ A: De API exporteert standaard naar XML; je kunt echter de resulterende XML tran
 **Getest met:** Aspose.PDF 24.11 voor Java  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Aspose PDF Java Tutorial - PDF-bladwijzers uitbreiden met Aspose.PDF](/pdf/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/)
 - [PDF-bladwijzers ophalen Java met Aspose.PDF – Volledige gids](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Hoe PDF-bladwijzers bijwerken met Aspose.PDF voor Java: Een stapsgewijze gids](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

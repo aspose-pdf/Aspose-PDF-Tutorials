@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj dynamiczny formularz XFA na standardowy formularz AcroForm w formacie PDF
-
 
 ## Wprowadzenie do konwersji dynamicznego formularza XFA na standardowy formularz AcroForm w formacie PDF
 
@@ -94,11 +87,3 @@ Oczywiście! Możesz konwertować wiele formularzy XFA w jednym dokumencie PDF z
 ### Gdzie mogę pobrać Aspose.PDF dla Java?
 
 Bibliotekę Aspose.PDF dla języka Java można pobrać ze strony [ten link](https://releases.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Hak Istimewa PDF di .NET Menggunakan Aspose.PDF untuk Keamanan yang Lebih Baik
 
 ## Perkenalan
@@ -174,11 +167,3 @@ Jangan ragu untuk menjelajahi fitur lebih lanjut yang ditawarkan oleh Aspose.PDF
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis di [Halaman Rilis Aspose](https://releases.aspose.com/pdf/net/)
 - **Lisensi Sementara**: Permintaan melalui [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: Bergabunglah dalam diskusi atau ajukan pertanyaan di [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

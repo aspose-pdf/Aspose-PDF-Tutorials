@@ -22,10 +22,6 @@ title: 서명된 PDF 열기 – 디지털 서명을 읽는 방법
 url: /ko/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 서명된 PDF 열기 – 디지털 서명 읽기를 위한 전체 안내
 
 서명된 PDF 파일을 **열어**야 할 때, 실제로 서명이 존재하는지 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 기업 워크플로우—예를 들어 계약서, 청구서, 혹은 컴플라이언스 보고서—에서 PDF에 디지털 서명이 포함되어 있는지 여부는 그 안에 담긴 데이터만큼이나 중요합니다. 다행히도 몇 줄의 C# 코드와 Aspose.Pdf 라이브러리를 사용하면 **PDF에 서명 여부 확인**, **PDF 서명 읽기**, 그리고 **PDF 서명 가져오기**를 코드 내에서 바로 수행할 수 있습니다.
@@ -209,8 +205,3 @@ foreach (var name in signatureNames)
 코드를 자유롭게 실험하고, 자신의 워크플로에 맞게 조정하며, 겪은 문제점을 공유해 주세요. 즐거운 코딩 되시고, 여러분의 PDF가 언제나 안전하게 서명되길 바랍니다!  
 
 ![서명된 PDF 예시](open-signed-pdf.png "서명된 PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

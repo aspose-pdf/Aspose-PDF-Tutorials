@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kompresi Dekode Flate
 
 ## Perkenalan
@@ -116,11 +110,3 @@ Ya, untuk penggunaan komersial, Anda dapat membeli lisensi [Di Sini](https://pur
 
 ### Jenis dokumen apa yang dapat saya kerjakan di Aspose?  
 Aspose.PDF dapat menangani berbagai jenis dokumen PDF, termasuk teks, gambar, dan tata letak yang lebih kompleks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

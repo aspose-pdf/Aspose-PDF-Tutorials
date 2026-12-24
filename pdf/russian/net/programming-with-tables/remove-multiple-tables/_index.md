@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить несколько таблиц в документе PDF
 
 ## Введение
@@ -136,11 +130,3 @@ pdfDocument.Save(dataDir + "Table2_out.pdf");
 
 ### Как установить Aspose.PDF для .NET?
 Вы можете установить Aspose.PDF через NuGet в Visual Studio или загрузить его с сайта [Страница релизов Aspose](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

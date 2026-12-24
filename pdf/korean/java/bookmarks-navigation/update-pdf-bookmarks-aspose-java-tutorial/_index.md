@@ -68,10 +68,6 @@ url: /ko/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 북마크 페이지를 Aspose.PDF for Java로 설정하는 방법: 단계별 가이드
 
 ## 소개
@@ -276,11 +272,3 @@ A: 제한된 기능을 제공하는 [무료 체험](https://releases.aspose.com/
 - [Aspose.PDF for Java를 사용하여 PDF 북마크 생성 및 탐색 관리 방법](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Aspose.PDF를 사용한 Java PDF 북마크 검색 – 전체 가이드](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Aspose.PDF for Java를 사용하여 PDF 북마크를 XML로 내보내기: 종합 가이드](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

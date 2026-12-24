@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till utgångsdatum till PDF-filer med Aspose.PDF Java
 
 ## Introduktion
@@ -130,11 +125,3 @@ För att ytterligare förbättra dina färdigheter kan du överväga att utforsk
 - **Gratis provperiod**Testa funktioner med en gratis provperiod tillgänglig [här](https://releases.aspose.com/pdf/java/).
 - **Tillfällig licens**Ansök om en tillfällig förlängning av åtkomst till alla funktioner på [Asposes licenssida](https://purchase.aspose.com/temporary-license/).
 - **Stöd**För hjälp, besök [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

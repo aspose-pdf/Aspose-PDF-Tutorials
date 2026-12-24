@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw obraz jako tło strony w pliku PDF
 
 ## Wstęp
@@ -126,11 +120,3 @@ Jeśli nie chcesz już używać tła, po prostu usuń BackgroundArtifact z kolek
 
 ### Czy mogę dodać tekst lub inną treść w tle?
 Tak, obraz tła pozostaje na drugim planie, dzięki czemu możesz dodawać na nim tekst, tabele i inne elementy, podobnie jak w przypadku warstw w programie Photoshop.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

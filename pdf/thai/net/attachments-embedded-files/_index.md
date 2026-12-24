@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทช่วยสอนการแนบไฟล์ PDF และไฟล์ฝังตัวสำหรับ Aspose.PDF .NET
 
 เรียนรู้ฟังก์ชันการแนบไฟล์ PDF ด้วยบทช่วยสอน Aspose.PDF โดยละเอียดสำหรับนักพัฒนา .NET คำแนะนำทีละขั้นตอนเหล่านี้สาธิตวิธีการเพิ่ม แยก และจัดการไฟล์แนบ ฝังทรัพยากร เช่น แบบอักษรและรูปภาพ ทำงานกับเนื้อหาที่เชื่อมโยง และสร้างเอกสารประกอบด้วยโปรแกรม บทช่วยสอนแต่ละบทมีตัวอย่างโค้ด C# ในทางปฏิบัติที่แสดงวิธีการนำเอกสาร PDF ที่มีเนื้อหาฝังจากแหล่งต่างๆ มาใช้ และปรับปรุงเอกสารของคุณด้วยสื่อและทรัพยากรเสริม
@@ -57,11 +51,3 @@
 - [ดาวน์โหลด Aspose.PDF สำหรับ Net](https://releases.aspose.com/pdf/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

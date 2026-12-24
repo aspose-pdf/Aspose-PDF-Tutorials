@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser le fractionnement des pages dans les PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -184,11 +177,3 @@ A : Vérifiez les chemins d’accès aux fichiers, les autorisations et assurez
 - **Soutien**:Rejoignez la communauté et posez des questions - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 En utilisant Aspose.PDF pour .NET, vous disposez d'outils performants pour gérer efficacement les PDF. Lancez-vous et transformez vos flux de travail documentaire dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

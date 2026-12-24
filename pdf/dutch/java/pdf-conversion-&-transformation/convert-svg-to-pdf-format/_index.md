@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG naar PDF-formaat converteren
-
 
 ## Invoering
 
@@ -125,11 +118,3 @@ Ja, u kunt het uiterlijk van de geconverteerde PDF aanpassen door de paginagroot
 ### Waar kan ik meer documentatie en voorbeelden vinden?
 
 Uitgebreide documentatie en voorbeelden voor Aspose.PDF voor Java vindt u op de Aspose-website op [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

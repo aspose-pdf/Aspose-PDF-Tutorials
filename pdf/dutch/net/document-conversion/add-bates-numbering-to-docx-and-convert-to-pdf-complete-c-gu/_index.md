@@ -23,10 +23,6 @@ title: Bates‑nummering toevoegen aan DOCX en converteren naar PDF – Complete
 url: /nl/net/document-conversion/add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates-nummers toevoegen aan DOCX en converteren naar PDF – Complete C# gids
 
 Heb je ooit **bates-nummers moeten toevoegen** aan een juridisch memorandum, maar wist je niet hoe je dit moest automatiseren? Je bent niet de enige. In veel kantoren is het handmatig stempelen van elke pagina een enorme tijdverspilling, en het risico op een gemist nummer kan kostbaar zijn.  
@@ -228,8 +224,3 @@ Elk van deze onderwerpen bouwt voort op dezelfde kernconcepten — een docum
 We hebben een volledige, end‑to‑end oplossing doorlopen voor **bates-nummers toevoegen** aan een DOCX‑bestand, **docx naar pdf converteren**, en **document als pdf opslaan** met aangepaste, opeenvolgende paginanummers. De code is kort, de afhankelijkheden minimaal, en de aanpak flexibel genoeg voor zowel kleine kantoren als grootschalige enterprise‑pijplijnen.
 
 Probeer het, pas de prefix aan, experimenteer met nummerformaten, en je hebt een robuuste tool in je ontwikkelaars‑gereedschapskist. Als je tegen eigenaardigheden aanloopt of ideeën hebt voor verdere automatisering, laat dan een reactie achter — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

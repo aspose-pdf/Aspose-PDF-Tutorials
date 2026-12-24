@@ -34,10 +34,6 @@ title: C#에서 PDF의 서명을 추출하는 방법 – 단계별 가이드
 url: /ko/net/programming-with-security-and-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 서명을 추출하는 방법 – 단계별 가이드
 
 C#에서 PDF 파일의 **how to extract signatures**(서명을 추출하는 방법)이 필요하다면, 이 튜토리얼은 작성해야 할 정확한 코드를 보여줍니다. **load pdf document c#**(PDF 문서를 로드) 방법을 배우고, 모든 디지털 서명을 가져오며, 콘솔에 **print signature names**(서명 이름을 출력)하는 방법을 배웁니다.
@@ -243,8 +239,3 @@ class Program
 - [.NET에서 Aspose.PDF를 사용한 디지털 서명 구현 방법: 종합 가이드](/pdf/english/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
 - [Aspose.PDF .NET 마스터하기: PDF 파일에서 디지털 서명 검증 방법](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Aspose.PDF .NET을 사용하여 PDF 디지털 서명 제거하기 | 완전 가이드](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

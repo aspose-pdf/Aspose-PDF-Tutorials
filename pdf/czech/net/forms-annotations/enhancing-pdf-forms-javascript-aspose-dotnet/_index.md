@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vylepšení PDF formulářů pomocí JavaScriptu pomocí Aspose.PDF pro .NET
 ## Zavedení
 Hledáte způsob, jak do svých PDF formulářů přidat interaktivní prvky pomocí funkcí, jako je ověřování vstupů nebo vlastní formátování? Mnoho vývojářů se setkává s problémy při implementaci dynamického chování v polích PDF formulářů. Tato příručka vám pomůže nastavit akce JavaScriptu v polích PDF formulářů pomocí výkonné knihovny Aspose.PDF pro .NET, díky čemuž budou vaše dokumenty interaktivnější a uživatelsky přívětivější.
@@ -153,11 +146,3 @@ Zkuste tyto techniky implementovat do svých projektů a uvidíte, jak mohou vyl
 - **Bezplatná zkušební verze**: [Aspose.PDF Bezplatná zkušební verze](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Podpora fóra Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

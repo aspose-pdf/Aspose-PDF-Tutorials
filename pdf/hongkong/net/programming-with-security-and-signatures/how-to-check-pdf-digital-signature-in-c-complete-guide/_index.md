@@ -51,10 +51,6 @@ title: 如何在 C# 中檢查 PDF 數位簽名 – 完整指南
 url: /zh-hant/net/programming-with-security-and-signatures/how-to-check-pdf-digital-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中檢查 PDF 數位簽章 – 完整指南
 
 你是否曾經想過在 .NET 專案中**如何檢查 PDF 數位簽章**而不至於抓狂？你並非唯一有此困擾的開發者——在合規要求嚴格的情況下，開發者必須有可靠的方法驗證已簽署的 PDF。本教學將使用 Aspose.Pdf for C#，示範一個簡單、可投入生產的做法，立即告訴你簽章是完整還是已被破壞。  
@@ -263,8 +259,3 @@ Thumbprint: A1B2C3D4E5F60718293A...
 - [如何使用 Aspose.PDF .NET 提取 PDF 簽章資訊：逐步指南](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [如何使用 Aspose.PDF for .NET 從 PDF 簽章欄位提取圖像：逐步指南](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [數位簽章 Aspose Pdf Net 教程](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

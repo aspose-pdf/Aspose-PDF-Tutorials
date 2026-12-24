@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF를 사용하여 .NET에서 들여쓰기 텍스트가 있는 PDF를 만드는 방법
 
 ## 소개
@@ -179,11 +172,3 @@ document.Save(outputPath, SaveFormat.Pdf);
 - **지원하다:** [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10)
 
 이제 들여쓰기 텍스트 PDF를 쉽게 만들 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kenar Boşlukları veya Dolgu
 
 ## giriiş
@@ -207,11 +201,3 @@ Aspose topluluğu, ayrıntılı destek sunmaktadır [destek forumu](https://foru
 
 ### Geçici lisans almanın bir yolu var mı?
 Kesinlikle! Test amaçlı olarak geçici lisans başvurusunda bulunabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

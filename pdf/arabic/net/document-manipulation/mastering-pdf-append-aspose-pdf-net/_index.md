@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة ملفات PDF باستخدام Aspose.PDF في .NET
 
 ## مقدمة
@@ -158,11 +151,3 @@ pdfEditor.Append(dataDir + "input.pdf", dataDir + "input2.pdf", 1, 1, dataDir + 
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل الشامل، ستمتلك الآن المعرفة والمهارات اللازمة لإضافة ملفات PDF بفعالية باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

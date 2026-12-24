@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác trang PDF
-
 
 Trong lĩnh vực thao tác tài liệu PDF, khả năng kiểm soát và tối ưu hóa từng trang là tối quan trọng. Với Aspose.PDF for Java, những nhiệm vụ này trở nên đơn giản. Các hướng dẫn của chúng tôi sẽ hướng dẫn bạn qua những phức tạp của thao tác trang PDF, cho phép bạn sắp xếp lại, trích xuất và cải thiện các trang một cách dễ dàng. Cho dù bạn cần hợp nhất nhiều tệp PDF, chia nhỏ tài liệu hay thêm hình mờ, hướng dẫn từng bước và ví dụ về mã nguồn của chúng tôi sẽ giúp bạn đạt được mục tiêu thao tác trang PDF của mình một cách hiệu quả.
 
@@ -47,11 +40,3 @@ Tìm hiểu cách thao tác nội dung HTML trong Java bằng DOM (Mô hình đ�
 Tìm hiểu cách thêm chuỗi HTML vào tài liệu PDF bằng thư viện Aspose.PDF cho Java. Hướng dẫn từng bước này sẽ chỉ cho bạn quy trình với các ví dụ về mã nguồn.
 ### [Thêm văn bản xoay trong PDF bằng Java](./add-rotated-text-in-pdf-using-java/)
 Tìm hiểu cách chèn văn bản xoay vào tài liệu PDF bằng Java. Thực hiện theo hướng dẫn từng bước chi tiết này với các ví dụ mã để cải thiện PDF của bạn bằng văn bản xoay.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

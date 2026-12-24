@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalszámok elrejtése a tartalomjegyzékben
 
 ## Bevezetés
@@ -43,7 +37,6 @@ Most, hogy a környezeted elkészült és a csomagok importálása megtörtént,
 ## 1. lépés: PDF dokumentum inicializálása
 
 Az első dolog, amit tennünk kell, egy új PDF dokumentum létrehozása és egy oldal hozzáadása a tartalomjegyzékhez (TOC).
-
 
 ```csharp
 // A dokumentumok könyvtárának elérési útja.
@@ -157,11 +150,3 @@ Igen, minden tartalomjegyzék-bejegyzést a dokumentum egy adott szakaszához cs
 
 ### Szükségem van licencre az Aspose.PDF fájlhoz?
 Igen, érvényes engedély szükséges a termelési célú felhasználáshoz. Ideiglenes engedélyt is igényelhet. [itt](https://purchase.aspose.com/temporary-license/) a funkciók teszteléséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

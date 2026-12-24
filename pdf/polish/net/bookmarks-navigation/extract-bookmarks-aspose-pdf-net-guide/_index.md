@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić zakładki z pliku PDF za pomocą Aspose.PDF .NET: Podręcznik programisty
 
 ## Wstęp
@@ -174,11 +167,3 @@ Gotowy na głębsze zanurzenie? Wdróż to rozwiązanie w swoich projektach już
 - **Forum wsparcia**: [Zadaj pytanie lub zgłoś problem](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę ze sztuką wyodrębniania zakładek z plików PDF już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C#'ta PDF'e Dijital İmza Ekle – Tam Rehber
 url: /tr/net/digital-signatures/add-digital-signature-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Dijital İmza PDF Ekleme – Tam Kılavuz
 
 Hiç .NET projesinde **add digital signature PDF** eklemeniz gerekti ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz – birçok geliştirici bir PDF'yi sertifika ile imzalamaya çalıştığında aynı engelle karşılaşıyor. İyi haber? Doğru parçalar yerinde olduğunda oldukça basit ve sadece birkaç satır kodla **sign PDF with certificate** yapabileceksiniz.
@@ -204,8 +200,3 @@ Artık C#'ta bir PFX sertifikası kullanarak **add digital signature PDF** nası
 Bir sonraki adıma hazır mısınız? Kullanıcıların bir belge yükleyip anında imzalı bir kopya alabileceği bir web API'de PDF imzalamayı deneyin ya da imzalarınıza güvenilir bir zaman kaynağı eklemek için zaman damgası hizmetlerini keşfedin. Her iki konu da burada ele alınan **sign PDF with certificate** ve **create PKCS7 detached signature** kavramlarını doğal olarak genişletir.
 
 Sorularınız mı var ya da bir sorunla mı karşılaştınız? Yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Extract Text from a Specific Region of a PDF Using Aspose.PDF for Java
 
 In today's digital age, efficiently extracting specific information from documents is crucial for various business processes and automation tasks. One common challenge developers face is precisely extracting text from designated regions within a PDF document using Java. This comprehensive guide will help you implement this functionality with Aspose.PDF for Java—a robust library designed to handle complex PDF operations seamlessly.
@@ -166,11 +161,3 @@ Ready to apply what you've learned? Try implementing these techniques in your pr
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 By integrating Aspose.PDF for Java into your applications, you can unlock powerful capabilities to streamline document processing tasks. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

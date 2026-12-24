@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Képek hozzáadása PDF-ekhez az Aspose.PDF .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -179,12 +172,3 @@ A4: Igen, iterálhat a következőn keresztül: `pdfDocument.Pages` gyűjtemény
 - **Dokumentáció**: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)
 - **Letöltés**: [Aspose.PDF kiadások](https://releases.aspose.com/pdf/net/)
 - **Fórum**Csatlakozz az Aspose közösségi fórumhoz támogatásért és beszélgetésekért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: C#でPDFをPDF/X‑1Aに変換 – 完全ステップバイステップ�
 url: /ja/net/document-conversion/convert-pdf-to-pdf-x-1a-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF を PDF/X‑1A に変換する – 完全ステップバイステップガイド
 
 **PDF を PDF/X‑1A に変換**したいけれど、どの API 呼び出しが実際の処理を行うのか分からないことはありませんか？印刷用ワークフローでは PDF/X‑1A が必須条件になることが多く、普通の PDF から変換するのはまるで干し草の中の針を探すようです——特に **C# で PDF ドキュメントを読み込む** 方法をまだ模索中の場合はなおさらです。
@@ -283,8 +279,3 @@ PDF/X‑1A は透明度を許容しません。`ConvertErrorAction.Delete` フ�
 - [How to Convert PDF Page Size to A4 Using Aspose.PDF .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 - [How to Convert PDF to XPS Using Aspose.PDF for .NET&#58; A Developer's Guide](/pdf/english/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
 - [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step-by-Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

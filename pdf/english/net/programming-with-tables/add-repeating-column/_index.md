@@ -7,12 +7,6 @@ weight: 20
 url: /net/programming-with-tables/add-repeating-column/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Repeating Column In PDF Document
 
 ## Introduction
@@ -185,11 +179,3 @@ Yes, Aspose.PDF for .NET supports adding various types of content, including ima
 
 ### Can I customize the table layout further?
 Absolutely! Aspose.PDF provides extensive features for customizing table styles, including borders, padding, alignment, and more.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

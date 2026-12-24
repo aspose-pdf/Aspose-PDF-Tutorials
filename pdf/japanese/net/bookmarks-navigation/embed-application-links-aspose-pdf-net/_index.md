@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF にアプリケーション リンクを埋め込む方法
 
 ## 導入
@@ -157,11 +150,3 @@ PDF にアプリケーション リンクを埋め込むことは、次のよう
 - **ドキュメント**ガイドとAPIリファレンスについては、 [Aspose.PDF ドキュメント](https://reference。aspose.com/pdf/net/).
 - **ダウンロード**Aspose.PDF を取得する [Aspose リリース](https://releases。aspose.com/pdf/net/).
 - **購入と無料トライアル**無料トライアルまたは購入で全機能をご利用いただけます [Aspose 購入](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

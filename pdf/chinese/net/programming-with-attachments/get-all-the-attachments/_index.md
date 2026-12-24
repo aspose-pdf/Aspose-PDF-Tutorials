@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取 PDF 文件中的所有附件
 
 ## 介绍
@@ -160,11 +154,3 @@ Aspose.PDF for .NET 是一个库，允许开发人员以编程方式创建、操
 
 ### 在哪里可以找到该文档？
 可以找到 Aspose.PDF for .NET 的文档 [这里](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

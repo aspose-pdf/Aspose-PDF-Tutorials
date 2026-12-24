@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-zu-PNG-Schriftartenhinweise
 
 ## Einführung
@@ -134,11 +128,3 @@ Ja! Sie können eine kostenlose Testversion erhalten [Hier](https://releases.asp
 
 ### Wo erhalte ich Support für Aspose.PDF?
 Sie finden Support und Community-Diskussionen [Hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

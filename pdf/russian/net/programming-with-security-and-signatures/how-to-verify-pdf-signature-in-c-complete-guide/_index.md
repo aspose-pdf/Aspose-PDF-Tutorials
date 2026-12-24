@@ -24,10 +24,6 @@ title: Как проверить подпись PDF в C# – Полное ру
 url: /ru/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как проверить подпись PDF в C# – Полное руководство
 
 Когда‑нибудь задавались вопросом **how to verify pdf signature** в .NET‑проекте, не теряя волосы? Вы не одиноки. Во многих регулируемых отраслях подписанный PDF — окончательное слово, поэтому подтверждение того, что подпись всё ещё надёжна, это не просто приятное дополнение — это необходимость.  
@@ -243,8 +239,3 @@ dotnet run
 Экспериментируйте, добавляйте логирование или даже создавайте UI вокруг консольного вывода. Основы теперь в вашем арсенале, а горизонты — безграничны.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

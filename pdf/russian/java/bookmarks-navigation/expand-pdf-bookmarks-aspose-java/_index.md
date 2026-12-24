@@ -45,11 +45,6 @@ url: /ru/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как развернуть закладки в PDF с помощью Aspose.PDF for Java
 
 Если вы когда‑нибудь открывали огромный PDF и вручную щёлкали по панели оглавления, вы знаете, насколько это может быть раздражающим. В этом **Aspose PDF Java tutorial** мы покажем, **как автоматически развернуть закладки**, чтобы читатели видели полное содержание сразу при открытии файла. Вы узнаете, как загрузить PDF, настроить режим страницы просмотрщика, развернуть каждый элемент оглавления и сохранить результат — всё это с помощью нескольких строк кода на Java.
@@ -199,12 +194,3 @@ A5: Безусловно. Приобретите лицензию на стра�
 - [Как создать закладки PDF и управлять навигацией с помощью Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Как обновить закладки PDF с помощью Aspose.PDF for Java: пошаговое руководство](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Получить и отобразить закладки PDF на Java с Aspose.PDF – Полное руководство](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

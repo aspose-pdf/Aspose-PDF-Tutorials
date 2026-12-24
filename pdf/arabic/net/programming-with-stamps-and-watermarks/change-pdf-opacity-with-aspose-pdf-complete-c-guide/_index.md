@@ -21,10 +21,6 @@ title: تغيير شفافية PDF باستخدام Aspose.PDF – دليل C# �
 url: /ar/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير شفافية PDF – دليل عملي بلغة C#
 
 هل احتجت يوماً إلى **تغيير شفافية PDF** لكنك لم تكن متأكدًا من أي استدعاء API تستخدم؟ لست وحدك؛ مواصفات PDF تخفي تعديلات حالة الرسومات خلف عدد قليل من القواميس التي نادراً ما يتعامل معها المطورون.  
@@ -215,8 +211,3 @@ extGStateDict.Add(uniqueKey, customGraphicsState);
 بعد ذلك، قد ترغب في استكشاف تعديلات حالة رسومات أكثر تقدمًا مثل **تعيين شفافية الحد**، **ضبط سمك الخط**، أو حتى **تطبيق صور قناع ناعم**. كل ذلك على بُعد بضعة إدخالات في القاموس، بفضل مرونة مواصفات PDF وواجهة Aspose.NET.
 
 هل لديك حالة استخدام مختلفة—ربما تحتاج إلى **تحرير موارد PDF** لإضافة علامة مائية أو تغيير لون؟ النمط يبقى نفسه: حدد أو أنشئ القاموس المناسب، أضف أزواج المفتاح/القيمة، ثم احفظ. برمجة سعيدة، واستمتع بالتحكم الجديد في مظهر ملفات PDF!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: Nhập FDF vào PDF bằng C# – Hướng dẫn chi tiết từng bướ
 url: /vi/net/programming-with-forms/import-fdf-into-pdf-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhập FDF vào PDF bằng C# – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ thắc mắc làm sao **nhập FDF vào PDF** mà không cần mở Acrobat thủ công chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình doanh nghiệp, bạn nhận được một tệp FDF chứa các giá trị do người dùng nhập, và bạn cần đưa những giá trị này trực tiếp vào mẫu PDF có thể điền. Tin tốt là gì? Chỉ với vài dòng C# và thư viện Aspose.PDF for .NET, bạn có thể tự động hoá toàn bộ quá trình—không cần giao diện người dùng.
@@ -213,8 +209,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách nhập dữ liệu XFDF vào PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện](/pdf/english/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
 - [Cách nhập dữ liệu form PDF bằng C# và Aspose.PDF for .NET: Hướng dẫn đầy đủ](/pdf/english/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
 - [Xuất dữ liệu PDF sang FDF bằng Aspose.PDF for Java: Hướng dẫn toàn diện](/pdf/english/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

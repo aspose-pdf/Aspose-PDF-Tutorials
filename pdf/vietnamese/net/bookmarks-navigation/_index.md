@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn về dấu trang PDF và điều hướng cho Aspose.PDF .NET
 
 Hướng dẫn về dấu trang và điều hướng của chúng tôi sẽ chỉ cho bạn cách nâng cao khả năng sử dụng tài liệu PDF bằng Aspose.PDF trong .NET. Các hướng dẫn từng bước này bao gồm việc tạo và quản lý phân cấp dấu trang, triển khai siêu liên kết bên trong và bên ngoài, xây dựng cấu trúc mục lục và tối ưu hóa điều hướng tài liệu theo chương trình. Mỗi hướng dẫn đều bao gồm các ví dụ mã C# thực tế cho các tình huống điều hướng phổ biến, giúp bạn xây dựng các tài liệu PDF thân thiện với người dùng với các hệ thống điều hướng trực quan giúp cải thiện trải nghiệm đọc.
@@ -141,11 +135,3 @@ Tìm hiểu cách cập nhật liên kết PDF động bằng Aspose.PDF cho .NE
 - [Tải xuống Aspose.PDF cho Net](https://releases.aspose.com/pdf/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

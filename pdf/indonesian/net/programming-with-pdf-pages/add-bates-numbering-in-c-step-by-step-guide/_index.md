@@ -24,10 +24,6 @@ title: Tambahkan Penomoran Bates di C# – Panduan Langkah demi Langkah
 url: /id/net/programming-with-pdf-pages/add-bates-numbering-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Penomoran Bates di C# – Panduan Langkah‑ demi‑ Langkah
 
 Pernah bertanya‑tanya bagaimana cara **add bates numbering** ke dokumen Word tanpa membuat Anda stres? Anda bukan satu‑satunya. Dalam banyak proyek hukum atau kepatuhan, setiap halaman memerlukan identifier unik, dan melakukannya secara manual adalah mimpi buruk.  
@@ -185,8 +181,3 @@ Anda kini tahu **how to add bates numbering** ke file Word menggunakan C#. Tutor
 Siap untuk tantangan berikutnya? Coba gabungkan dengan proses batch yang mengulang folder berkas, atau jelajahi **add custom page numbers** di header/footer untuk tampilan yang lebih profesional. Bagaimanapun, Anda kini memiliki fondasi kuat untuk tugas otomasi legal‑tech atau kepatuhan apa pun.
 
 Punya pertanyaan atau contoh penggunaan menarik? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

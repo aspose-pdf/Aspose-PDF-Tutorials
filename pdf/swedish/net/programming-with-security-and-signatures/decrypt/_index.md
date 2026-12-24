@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dekryptera PDF-filen
 
 ## Introduktion
@@ -140,11 +134,3 @@ Ja, den stöder olika format som DOC, XML och bilder tillsammans med PDF-filer.
 
 ### Var kan jag få hjälp om jag behöver det?
 Du kan besöka [Aspose supportforum](https://forum.aspose.com/c/pdf/10) för hjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

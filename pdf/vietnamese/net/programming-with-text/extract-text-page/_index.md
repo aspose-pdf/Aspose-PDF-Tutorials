@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất trang văn bản trong tệp PDF
 
 ## Giới thiệu
@@ -140,11 +134,3 @@ Chắc chắn rồi! Bạn có thể dùng thử các tính năng của họ v�
 
 ### Tôi có thể tìm thấy hỗ trợ kỹ thuật cho Aspose.PDF ở đâu?
 Bạn có thể tìm kiếm sự giúp đỡ và hỗ trợ [đây](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

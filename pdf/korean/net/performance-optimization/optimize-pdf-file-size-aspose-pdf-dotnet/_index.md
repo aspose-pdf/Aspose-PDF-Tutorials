@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 종합 가이드: Aspose.PDF .NET을 사용하여 PDF 파일 크기를 최적화하여 공유 속도와 저장 효율성을 높이는 방법
 
 ## 소개
@@ -174,11 +167,3 @@ PDF를 최적화할 때 최적의 성능을 보장하려면 다음 사항을 고
 - **무료 체험**: [Aspose.PDF 무료 평가판 시작하기](https://releases.aspose.com/pdf/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

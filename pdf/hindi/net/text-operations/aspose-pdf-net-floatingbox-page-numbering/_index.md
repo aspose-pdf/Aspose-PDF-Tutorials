@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ फ्लोटिंगबॉक्स का उपयोग करके PDF में पृष्ठ क्रमांकन कैसे लागू करें
 
 ## परिचय
@@ -173,12 +166,3 @@ Aspose.PDF के साथ काम करते समय:
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 इस ट्यूटोरियल ने आपको Aspose.PDF की शक्तिशाली सुविधाओं का उपयोग करके अपने PDF दस्तावेज़ों को बेहतर बनाने के ज्ञान से लैस किया है। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

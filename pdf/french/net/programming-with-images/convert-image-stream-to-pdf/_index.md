@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir un flux d'images en fichier PDF
 
 ## Introduction
@@ -172,11 +166,3 @@ Vous pouvez postuler pour un [permis temporaire](https://purchase.aspose.com/tem
 
 ### Aspose.PDF prend-il en charge les fichiers PDF protégés par mot de passe ?
 Oui, Aspose.PDF vous permet de créer et de manipuler des fichiers PDF protégés par mot de passe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

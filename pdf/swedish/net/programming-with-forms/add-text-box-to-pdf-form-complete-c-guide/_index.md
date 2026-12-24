@@ -64,10 +64,6 @@ title: Lägg till en textruta i PDF‑formulär – komplett C#‑guide
 url: /sv/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till textruta i PDF-formulär – Komplett C#-guide
 
 Har du någonsin behövt **lägga till textruta i PDF-formulär** men varit osäker på vilka API‑anrop du ska använda? Du är inte ensam. Oavsett om du bygger en feedback‑samling, en portal för kontraktssignering eller ett enkelt kommentarfält, är en ifyllbar textruta den självklara lösningen. I den här guiden går vi igenom de exakta stegen för att **skapa ifyllbar PDF‑textruta** och svarar också på den vanliga frågan **hur man lägger till kommentarfält PDF** med Aspose.PDF för .NET.
@@ -267,8 +263,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man lägger till TextBox‑fält i PDF‑filer med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [Hur man lägger till och extraherar PDF‑formulärfält med Aspose.PDF för .NET: En omfattande guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [Hur man lägger till verktygstips i PDF‑text med Aspose.PDF för .NET (Formulär & Annotationer)](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

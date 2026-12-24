@@ -69,11 +69,6 @@ url: /vi/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm Chủ Chuyển Đổi PDF sang HTML với Thay Thế Phông Chữ Sử Dụng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -251,11 +246,3 @@ pdf.save(outputDir, options);
 - [Chuyển Đổi PDF sang HTML: Ghi Lại Cảnh Báo Thay Thế Phông Chữ Sử Dụng Aspose.PDF cho Java](/pdf/java/conversion-export/capture-font-substitution-warnings-pdf-html-conversion-asposepdf-java/)
 - [Cách Chuyển Đổi PDF sang HTML trong Java Sử Dụng Aspose.PDF: Loại Trừ Các Phông Chữ Cụ Thể](/pdf/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose-pdf/)
 - [pdf sang html java – Chuyển Đổi PDF sang HTML với Tài Nguyên Nhúng Sử Dụng Aspose.PDF cho Java](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

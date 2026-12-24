@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thay đổi mật khẩu PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -187,11 +180,3 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này tron
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Với hướng dẫn toàn diện này, giờ đây bạn đã có thể xử lý việc thay đổi mật khẩu PDF bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

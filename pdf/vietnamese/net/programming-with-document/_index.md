@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lập trình với Tài liệu
 
 Tài nguyên này bao gồm các hướng dẫn về tính năng lập trình với tài liệu của thư viện Aspose.PDF cho .NET. Đây là hướng dẫn chi tiết giải thích cách tạo và thao tác tài liệu PDF theo chương trình bằng thư viện Aspose.PDF cho .NET. Các hướng dẫn bao gồm nhiều chủ đề, bao gồm thêm văn bản, hình ảnh, bảng và đồ thị vào tài liệu PDF, làm việc với dấu trang, liên kết và chú thích, thêm bảo mật và chữ ký số vào tài liệu và tối ưu hóa kích thước và chất lượng của tài liệu PDF. Các hướng dẫn này là tài nguyên vô giá đối với các nhà phát triển muốn làm việc với tài liệu PDF theo chương trình bằng thư viện Aspose.PDF cho .NET.
@@ -64,10 +58,3 @@ Tài nguyên này bao gồm các hướng dẫn về tính năng lập trình v�
 | [Cách tạo từ điển PDF trống bằng Aspose.PDF trong C#](./how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/) | Hướng dẫn tạo một từ điển PDF trống bằng Aspose.PDF cho .NET trong C#. |  
 
 | [Tạo từ điển PDF trống và chỉnh sửa tài nguyên PDF bằng Aspose.PDF trong C#](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) | Hướng dẫn tạo từ điển PDF trống và chỉnh sửa tài nguyên PDF bằng Aspose.PDF cho .NET trong C#. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

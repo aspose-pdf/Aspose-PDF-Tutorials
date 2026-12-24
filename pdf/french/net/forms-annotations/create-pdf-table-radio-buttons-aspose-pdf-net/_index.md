@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer des PDF avec des tableaux et des boutons radio à l'aide d'Aspose.PDF .NET
 ## Guide étape par étape
 ### Introduction
@@ -150,11 +143,3 @@ A : Assurez-vous que les chemins d’accès aux fichiers sont corrects et véri
 - **Licence temporaire**: [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 Commencez à implémenter ces fonctionnalités dans vos projets dès aujourd'hui et libérez tout le potentiel de la manipulation PDF avec Aspose.PDF pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

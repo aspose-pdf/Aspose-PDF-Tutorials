@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس جداول وقوائم PDF لـ Aspose.PDF Java
 
 تعلّم كيفية إنشاء مستندات PDF منظمة جيدًا باستخدام دروسنا التعليمية بلغة جافا Aspose.PDF للجداول والقوائم. توضح هذه الأدلة التفصيلية كيفية إنشاء الجداول وتنسيقها، وتطبيق القوائم والمحتوى النقطي، واستخراج البيانات الجدولية، وإدارة أنماط الجداول برمجيًا. يتضمن كل درس أمثلة عملية لأكواد جافا توضح كيفية إنشاء مستندات PDF احترافية بتنسيق متناسق ومحتوى منظم، مما يُحسّن سهولة قراءة البيانات وعرضها.
@@ -53,11 +48,3 @@
 - [تنزيل Aspose.PDF لـ Java](https://releases.aspose.com/pdf/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

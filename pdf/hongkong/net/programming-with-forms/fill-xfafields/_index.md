@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 填寫 XFAFields
 
 ## 介紹
@@ -131,11 +125,3 @@ XFA（XML 表單架構）欄位允許在 PDF 文件內進行動態表單佈局�
 
 ### 我可以動態自訂欄位值嗎？
 是的，您可以根據使用者輸入、資料庫記錄或其他動態來源以程式設計方式設定欄位值。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

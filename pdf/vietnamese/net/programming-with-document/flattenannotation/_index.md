@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm phẳng chú thích trong tệp PDF
 
 ## Giới thiệu
@@ -125,11 +119,3 @@ Bạn có thể dùng thử miễn phí bằng cách truy cập [đây](https://
 
 ### Tôi có thể khôi phục chú thích đã làm phẳng trở lại dạng tương tác không?
 Không, sau khi chú thích được làm phẳng, chúng sẽ trở thành một phần của nội dung tĩnh và không thể trở lại dạng tương tác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XML konvertálása PDF-be az Aspose.PDF for .NET segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -211,11 +204,3 @@ Engedélyezd a naplózást az alkalmazásodon belül, vagy használj try-catch b
 - **Vásárlás:** Látogatás [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy) további információkért.
 - **Ingyenes próbaverzió:** Kezdje ingyenes próbaverzióval a következő címen: [Aspose ingyenes próbaverziók](https://downloads.aspose.com/pdf/net/).
 - **Ideiglenes engedély:** Kérjen ideiglenes engedélyt a [Aspose ideiglenes engedélyek](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identificeer of een afbeelding in een PDF gekleurd of zwart-wit is in Java
-
 
 ## Invoering
 
@@ -129,11 +122,3 @@ Ja, Aspose.PDF voor Java biedt functies voor beeldmanipulatie, waaronder het con
 ### Waar kan ik meer bronnen en documentatie vinden voor Aspose.PDF voor Java?
 
 U kunt uitgebreide documentatie en bronnen voor Aspose.PDF voor Java raadplegen op [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

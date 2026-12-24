@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa anteckningsstrukturelement i PDF med Java
-
 
 ## Introduktion till att skapa anteckningsstrukturelement i PDF med hjälp av Java
 
@@ -111,11 +104,3 @@ Du kan ange koordinater och dimensioner för anteckningen när du skapar den, s�
 ### Kan jag bifoga filer till anteckningen?
 
 Ja, du kan bifoga filer till anteckningen och ange ytterligare resurser eller referenser.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

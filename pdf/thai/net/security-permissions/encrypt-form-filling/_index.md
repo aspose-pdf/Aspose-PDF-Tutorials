@@ -66,23 +66,11 @@ og_description: ปกป้อง PDF ของคุณให้ผู้ใ�
 og_image_alt: ภาพหน้าจอที่แสดงขั้นตอนการเข้ารหัส PDF และจำกัดให้เป็นการกรอกแบบฟอร์มโดยใช้ Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้ารหัส PDF สำหรับการกรอกแบบฟอร์มเท่านั้นด้วย AES‑256 โดยใช้ Aspose.Pdf
 บทแนะนำนี้แสดงวิธีการปกป้อง PDF ที่มีอยู่เพื่อให้ผู้ใช้สามารถกรอกแบบฟอร์มได้เท่านั้น โดยอธิบายขั้นตอนการเปิดเอกสารด้วย Aspose.Pdf for .NET, จำกัดสิทธิ์การใช้งานให้เป็นการกรอกแบบฟอร์ม, ใช้การเข้ารหัส AES‑256, ตั้งรหัสผ่านผู้ดูและรหัสผ่านเจ้าของ, และสุดท้ายบันทึกไฟล์ที่ได้รับการปกป้อง
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -120,12 +108,3 @@ A: รหัสผ่านผู้ดู (`readPass`) จำเป็นต้
 
 **Q: หากฉันละเว้นอาร์กิวเมนต์ `permissionSet` หรือส่งค่า `Permissions.None`, PDF จะมีสิทธิ์อะไรหลังจากการเข้ารหัส?**  
 A: การส่งค่า `Permissions.None` (หรือการละเว้นอาร์กิวเมนต์) จะทำให้ PDF ไม่มีข้อจำกัดพิเศษ, หมายความว่ารหัสผ่านผู้ดูยังคงปกป้องไฟล์อยู่แต่ผู้ใช้สามารถทำการกระทำมาตรฐานทั้งหมด เช่น การพิมพ์และการคัดลอก
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

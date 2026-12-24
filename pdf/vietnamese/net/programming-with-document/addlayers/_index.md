@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm lớp vào tệp PDF
 
 ## Giới thiệu
@@ -157,11 +151,3 @@ Có, bạn có thể truy cập phiên bản dùng thử miễn phí [đây](htt
 
 ### Tôi có thể tìm hỗ trợ cho Aspose.PDF ở đâu?
 Bạn có thể yêu cầu trợ giúp trong diễn đàn hỗ trợ Aspose [đây](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

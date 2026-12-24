@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange radavstånd i PDF-fil
 
 ## Introduktion
@@ -154,11 +148,3 @@ Ja, för full funktionalitet behöver du en licens, som du kan skaffa [här](htt
 
 ### Hur ställer jag in radavståndet för flera stycken?  
 Du kan ansöka `TextFormattingOptions` till varje `TextFragment` eller `TextParagraph` för att kontrollera avståndet för flera rader eller stycken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

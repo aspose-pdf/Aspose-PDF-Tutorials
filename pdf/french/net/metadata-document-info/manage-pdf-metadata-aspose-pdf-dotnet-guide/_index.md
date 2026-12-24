@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gérer les métadonnées PDF avec Aspose.PDF pour .NET : Guide complet du développeur
 
 ## Introduction
@@ -170,11 +163,3 @@ Vous avez appris à gérer les métadonnées PDF avec Aspose.PDF pour .NET. Ce g
 - **Soutien**:Accédez au support communautaire sur le [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10).
 
 Passez à l’étape suivante dans la maîtrise d’Aspose.PDF pour .NET et améliorez vos capacités de gestion de documents dès aujourd’hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

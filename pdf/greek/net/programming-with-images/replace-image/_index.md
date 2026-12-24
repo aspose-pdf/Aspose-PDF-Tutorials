@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντικατάσταση εικόνας σε αρχείο PDF
 
 ## Εισαγωγή
@@ -146,11 +140,3 @@ Console.WriteLine("\nImage replaced successfully.\nFile saved at " + dataDir);
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.PDF με άλλες γλώσσες;
 Το Aspose.PDF προορίζεται κυρίως για .NET, αλλά υπάρχουν διαθέσιμες εκδόσεις και για άλλες γλώσσες προγραμματισμού, όπως Java ή Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

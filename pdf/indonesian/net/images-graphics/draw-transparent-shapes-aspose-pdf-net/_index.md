@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menggambar Bentuk Transparan dalam PDF Menggunakan Aspose.PDF .NET
 
 ## Perkenalan
@@ -226,11 +219,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menggambar bentuk tra
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Dengan menjelajahi sumber daya ini, Anda dapat memperdalam pemahaman dan memperluas kemampuan Anda dengan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

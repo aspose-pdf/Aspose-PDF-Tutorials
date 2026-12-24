@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabla en la sección de encabezado y pie de página
 
 ## Introducción
@@ -257,11 +251,3 @@ Puede solicitar ayuda a través de [Foro de Aspose](https://forum.aspose.com/c/p
 
 ### ¿Puedo crear tablas en otras secciones del PDF?
 ¡Por supuesto! También puedes crear tablas en pies de página y secciones del cuerpo; solo sigue los mismos pasos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

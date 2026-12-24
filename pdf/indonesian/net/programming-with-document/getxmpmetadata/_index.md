@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Metadata XMP
 
 ## Perkenalan
@@ -155,11 +149,3 @@ Anda dapat mengambil properti metadata standar dan kustom asalkan ada dalam PDF.
 
 ### Dapatkah saya menggunakan Aspose.PDF untuk .NET untuk menangani ekstraksi metadata PDF batch?
 Ya, Aspose.PDF untuk .NET mendukung pemrosesan batch, yang memungkinkan Anda menangani beberapa PDF secara berulang dan mengekstrak metadata dari setiap file.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

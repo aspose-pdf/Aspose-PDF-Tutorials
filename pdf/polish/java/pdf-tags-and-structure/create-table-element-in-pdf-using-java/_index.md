@@ -7,15 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz element tabeli w pliku PDF za pomocą języka Java
-
-
 
 Tabele są podstawową częścią dokumentów PDF, umożliwiającą prezentację danych w sposób uporządkowany i zorganizowany. W tym kompleksowym przewodniku przeprowadzimy Cię przez proces tworzenia i dostosowywania tabel w dokumentach PDF przy użyciu języka Java i potężnej biblioteki Aspose.PDF for Java. Pod koniec tego samouczka będziesz mieć głębokie zrozumienie, jak tworzyć tabele odpowiadające Twoim konkretnym potrzebom.
 
@@ -126,11 +118,3 @@ Wykonując te kroki, możesz tworzyć tabele, które odpowiadają Twoim konkretn
 
 ### Gdzie znajdę zaawansowane opcje dostosowywania tabeli?
    Odkryj [Aspose.PDF dla dokumentacji Java](https://reference.aspose.com/pdf/java/) aby uzyskać pełną listę funkcji i opcji dostosowywania tabel PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

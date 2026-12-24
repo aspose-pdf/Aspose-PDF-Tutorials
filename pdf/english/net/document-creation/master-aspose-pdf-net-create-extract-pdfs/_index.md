@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.PDF for .NET: Creating and Extracting PDF Documents
 
 ## Introduction
@@ -177,11 +170,3 @@ Ready to start implementing these powerful features? Dive in and transform how y
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Dive into the world of PDF manipulation with Aspose.PDF for .NET and enhance your document handling capabilities today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

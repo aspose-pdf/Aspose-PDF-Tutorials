@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # गंतव्य लिंक को PDF फ़ाइल में सेट करें
 
 ## परिचय
@@ -134,11 +128,3 @@ Aspose.PDF एक निःशुल्क परीक्षण संस्क
 
 ### मैं Aspose.PDF के लिए समर्थन कैसे प्राप्त करूं?
 आप इस तक पहुंच सकते हैं [सहयता मंच](https://forum.aspose.com/c/pdf/10) सहायता और पूछताछ के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

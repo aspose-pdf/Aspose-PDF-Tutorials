@@ -24,10 +24,6 @@ title: Convalida della firma digitale PDF in C# – Guida completa ad Aspose.PDF
 url: /it/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convalida della firma digitale PDF – Guida completa C# 
 
 Ti sei mai chiesto **come convalidare i file PDF con firma digitale** che arrivano da un partner o da un cliente? Forse ti è stato consegnato un contratto firmato e devi essere certo che la firma non sia stata manomessa. La buona notizia è che non devi scrivere codice crittografico da zero—Aspose.PDF rende il lavoro un gioco da ragazzi. In questo tutorial vedrai esattamente **come verificare la firma PDF** usando poche righe di C# e perché ogni passaggio è importante.
@@ -217,8 +213,3 @@ Abbiamo coperto **come convalidare i file PDF con firma digitale** usando Aspose
 - Combinare questo controllo con OCR (Aspose.OCR) per estrarre il testo firmato per le tracce di audit.  
 
 Provalo, modifica il percorso per puntare ai tuoi PDF firmati e lascia che il codice faccia il lavoro pesante. Se incontri problemi, lascia un commento—buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

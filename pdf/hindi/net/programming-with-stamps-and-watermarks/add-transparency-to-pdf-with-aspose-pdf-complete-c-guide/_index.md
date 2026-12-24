@@ -72,10 +72,6 @@ title: Aspose.PDF के साथ PDF में पारदर्शिता 
 url: /hi/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF के साथ PDF में पारदर्शिता जोड़ें – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है कि बिना भारी ग्राफ़िक्स एडिटर के **PDF में पारदर्शिता कैसे जोड़ें**? आप अकेले नहीं हैं। कई डेवलपर्स को PDFs को तुरंत संशोधित करने की जरूरत पड़ती है—जैसे वॉटरमार्क, ओवरले ग्राफ़िक्स, या हल्की शेडिंग—और सबसे आसान तरीका है अंतर्निहित PDF संसाधनों को सीधे संपादित करना।
@@ -258,8 +254,3 @@ using (var pdfDocument = new Document(inputPath))
 - [Aspose.PDF .NET का उपयोग करके PDF में टेक्स्ट स्टैम्प कैसे जोड़ें&#58; व्यापक गाइड](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Aspose.PDF for .NET का उपयोग करके PDFs में पेज स्टैम्प कैसे जोड़ें&#58; पूर्ण गाइड](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Aspose.PDF for .NET का उपयोग करके PDF में लाइन ऑब्जेक्ट कैसे जोड़ें&#58; चरण‑दर‑चरण गाइड](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

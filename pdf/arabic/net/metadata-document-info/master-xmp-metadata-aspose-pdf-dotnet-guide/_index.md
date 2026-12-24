@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان معالجة بيانات تعريف XMP باستخدام Aspose.PDF لـ .NET: دليلك الشامل
 
 ## مقدمة
@@ -178,12 +171,3 @@ xmpMetaData.Close();
 - **يدعم**:يمكنك الوصول إلى منتديات الدعم والمجتمع على [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
 
 بفضل هذا الدليل الشامل، أصبحتَ الآن مُجهّزًا لإدارة بيانات XMP الوصفية بكفاءة في ملفات PDF باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

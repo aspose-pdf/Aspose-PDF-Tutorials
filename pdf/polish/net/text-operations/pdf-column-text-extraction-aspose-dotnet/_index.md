@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wyodrębnianie tekstu z kolumn PDF przy użyciu Aspose.PDF dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -204,12 +197,3 @@ Co dalej? Odkryj więcej funkcji w [Dokumentacja Aspose](https://reference.aspos
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Zacznij już dziś wykorzystywać w pełni potencjał Aspose.PDF dla .NET i zmień sposób, w jaki obsługujesz dane PDF w swoich aplikacjach!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

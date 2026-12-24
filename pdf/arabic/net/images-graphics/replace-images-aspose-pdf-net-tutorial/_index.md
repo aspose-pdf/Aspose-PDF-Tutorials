@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استبدال صورة في مستند PDF باستخدام Aspose.PDF لـ .NET: دليل كامل
 
 ## مقدمة
@@ -148,12 +141,3 @@ A3: تنفيذ معالجة الاستثناءات للقبض على أي مشك
 - **يدعم**: [منتدى مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
 
 بفضل هذا الدليل، أصبحتَ الآن جاهزًا للتعامل مع استبدال الصور في ملفات PDF باحترافية. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

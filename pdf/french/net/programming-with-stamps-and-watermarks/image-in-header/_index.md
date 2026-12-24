@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Image dans l'en-tête
 
 ## Introduction
@@ -153,11 +147,3 @@ Absolument ! Le `ImageStamp` la classe prend en charge divers formats tels que J
 
 ### Comment insérer du texte avec l'image dans l'en-tête ?
 Vous pouvez utiliser le `TextStamp` cours en conjonction avec `ImageStamp` pour insérer à la fois du texte et des images dans l'en-tête.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

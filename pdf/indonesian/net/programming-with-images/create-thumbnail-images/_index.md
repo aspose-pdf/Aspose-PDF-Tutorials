@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Gambar Miniatur Dalam File PDF
 
 ## Perkenalan
@@ -153,11 +147,3 @@ Ya, file yang lebih besar dapat memerlukan waktu lebih lama untuk diproses terga
 
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dukungan?  
 Anda dapat menemukan lebih banyak sumber daya dan dukungan komunitas di [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

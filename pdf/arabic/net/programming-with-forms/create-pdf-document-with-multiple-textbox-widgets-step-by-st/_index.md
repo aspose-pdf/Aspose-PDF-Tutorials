@@ -23,17 +23,6 @@ title: إنشاء مستند PDF مع عدة أدوات TextBox – دليل خ�
 url: /ar/net/programming-with-forms/create-pdf-document-with-multiple-textbox-widgets-step-by-st/
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF مع عدة عناصر TextBox – دليل كامل
 
 هل احتجت يوماً إلى **create pdf document** يحتوي على نموذج به أكثر من عنصر TextBox؟ لست وحدك—غالباً ما يسأل المطورون، *“كيف أضيف حقول textbox pdf تظهر في مكانين؟”* الخبر السار هو أن Aspose.Pdf يجعل الأمر سهلًا. في هذا الدليل سنستعرض إنشاء PDF، إضافة صفحة فارغة pdf، بناء حقل نموذج، وأخيراً إظهار **how to add textbox pdf** برمجياً.
@@ -215,8 +204,3 @@ namespace AsposePdfMultiWidget
 ---
 
 *برمجة سعيدة! إذا واجهت أي صعوبات، اترك تعليقاً أدناه أو استكشف وثائق Aspose.Pdf للمزيد من التفاصيل. تذكر، أفضل طريقة لإتقان توليد PDF هي التجربة—فعدل الإحداثيات، أضف المزيد من العناصر Widget، وشاهد نموذجك ينبض بالحياة.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

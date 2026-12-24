@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF táblázatok és listák oktatóanyagok Aspose.PDF Java-hoz
 
 Tanulja meg, hogyan hozhat létre jól strukturált PDF dokumentumokat Aspose.PDF Java oktatóanyagaink segítségével táblázatokhoz és listákhoz. Ezek a részletes útmutatók bemutatják, hogyan hozhat létre és formázhat táblázatokat, hogyan valósíthat meg listákat és felsorolásjeles tartalmat, hogyan kinyerhet táblázatos adatokat, és hogyan kezelheti a táblázatstílusokat programozottan. Minden oktatóanyag működő Java kódpéldákat tartalmaz, amelyek bemutatják, hogyan hozhat létre professzionális PDF dokumentumokat egységes formázással és strukturált tartalommal, amely javítja az adatok olvashatóságát és megjelenítését.
@@ -53,11 +48,3 @@ Tanuld meg, hogyan adhatsz hozzá és módosíthatsz zökkenőmentesen tábláza
 - [Aspose.PDF letöltése Java-hoz](https://releases.aspose.com/pdf/java/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

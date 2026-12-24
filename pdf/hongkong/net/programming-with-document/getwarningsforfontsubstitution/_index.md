@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得字體替換警告
 
 ## 介紹
@@ -122,11 +116,3 @@ private void OnFontSubstitution(object sender, Document.FontSubstitutionEventArg
 
 ### 如何獲得 Aspose.PDF 的支援？
 您可以透過訪問 [Aspose 支援論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

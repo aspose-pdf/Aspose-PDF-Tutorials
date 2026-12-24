@@ -52,11 +52,6 @@ url: /th/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีดึงบุ๊กมาร์ค PDF ด้วย Java และ Aspose.PDF for Java
 
 ## บทนำ
@@ -227,8 +222,3 @@ A: ใช้ `outlineItem.setTitle("New Title")` แล้วเรียก `do
 - [การสกัดและบันทึกเมตาดาต้า PDF ขั้นสูงด้วย Aspose.PDF for Java](/pdf/java/metadata-document-info/aspose-pdf-java-metadata-extraction-saves/)
 - [วิธีสร้างบุ๊กมาร์ค PDF และจัดการการนำทางด้วย Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [วิธีนำเข้าบุ๊กมาร์คสู่ PDF ด้วย Aspose.PDF for Java](/pdf/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

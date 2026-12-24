@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een rechthoek met alfa-kleur
 
 ## Invoering
@@ -139,11 +133,3 @@ Aspose.PDF voor .NET biedt een gratis proefversie. Voor volledige toegang moet u
 ### Hoe kan ik ondersteuning krijgen als ik problemen ondervind?
 
 Voor ondersteuning kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/pdf/10) waar u vragen kunt stellen en antwoorden kunt vinden op veelvoorkomende problemen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

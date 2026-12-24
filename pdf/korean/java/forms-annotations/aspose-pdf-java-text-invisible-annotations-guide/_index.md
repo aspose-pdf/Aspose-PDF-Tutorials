@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 PDF에 텍스트 및 보이지 않는 주석 추가
 
 ## 소개
@@ -170,11 +165,3 @@ A: 주석의 좌표를 확인하고 페이지 경계 내에 있는지 확인하�
 - **지원 포럼:** [Aspose PDF 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 통해 Aspose.PDF를 사용하여 고급 PDF 주석 기능을 통해 Java 애플리케이션을 더욱 강화할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

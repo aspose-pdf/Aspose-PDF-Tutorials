@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γραμμή σχεδίασης
 
 ## Εισαγωγή
@@ -155,11 +149,3 @@ Console.WriteLine("\nLine drawn successfully across the page.\nFile saved at " +
 
 ### Τι γίνεται αν θέλω να προσθέσω γραμμές σε ένα υπάρχον PDF αντί να δημιουργήσω ένα νέο;
 Μπορείτε να φορτώσετε ένα υπάρχον PDF χρησιμοποιώντας `Document` και στη συνέχεια χρησιμοποιήστε παρόμοιες μεθόδους για να προσθέσετε γραμμές στις υπάρχουσες σελίδες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

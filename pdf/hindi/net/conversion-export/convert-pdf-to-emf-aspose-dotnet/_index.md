@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF पृष्ठ को EMF छवि में कैसे परिवर्तित करें
 
 ## परिचय
@@ -172,11 +165,3 @@ emfDevice.Process(pdfDocument.Pages[1], imageStream);
 - **सहायता**: [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 आज ही इस समाधान को लागू करना शुरू करें और अपने दस्तावेज़ प्रसंस्करण वर्कफ़्लो को सुव्यवस्थित करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

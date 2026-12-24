@@ -31,10 +31,6 @@ title: C# ile PDF'e Bates Numaralandırması Ekle – Tam Adım Adım Rehber
 url: /tr/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile PDF'ye Bates Numaralandırması Ekle – Tam Adım‑Adım Kılavuz
 
 PDF'ye **bates numbering** eklemeniz gerektiğinde ama C#'ta nereden başlayacağınızı bilemediğiniz oldu mu? Yalnız değilsiniz. Pek çok hukuk, tıp veya arşiv iş akışında, her sayfayı benzersiz bir tanımlayıcıyla damgalamak bir zorunluluktur ve bunu programlı olarak yapmak sonsuz manuel çabayı tasarruf ettirir.
@@ -206,8 +202,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgi
 - [Add page numbers pdf with C# – Full Step‑by‑Step Guide](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Add Images & Page Numbers to PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

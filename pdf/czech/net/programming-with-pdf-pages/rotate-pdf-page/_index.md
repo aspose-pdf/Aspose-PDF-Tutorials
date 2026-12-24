@@ -45,23 +45,11 @@ og_description: Rychle převraťte třetí stránku svého PDF vzhůru nohama po
 og_image_alt: Průvodce ukazující kód, který otáčí třetí stránku PDF o 180 stupňů pomocí Aspose.PDF pro .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otočte jednu stránku PDF o 180 stupňů pomocí Aspose.PDF pro .NET
 V tomto tutoriálu se naučíte, jak otočit třetí stránku PDF dokumentu o 180 stupňů pomocí Aspose.PDF pro .NET. Příklad ukazuje, jak načíst PDF, vybrat stránku 3, aplikovat otočení a uložit aktualizovaný soubor. Tento přístup vám umožní převrátit konkrétní stránku, aniž byste měnili orientaci ostatních stránek.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pdf-page" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -99,12 +87,3 @@ A: Otočení se aplikuje pouze na `PdfDocument` v paměti; musíte zavolat `pdfD
 
 **Q: Co se stane s anotacemi nebo formulářovými poli po otočení stránky?**  
 A: SDK automaticky přepočítá pozice anotací a formulářových polí, aby zůstaly správně zarovnané s novou orientací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

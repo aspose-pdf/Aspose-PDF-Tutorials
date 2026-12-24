@@ -7,12 +7,6 @@ weight: 150
 url: /net/programming-with-pdf-pages/update-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Update PDF Page Dimensions
 
 ## Introduction
@@ -162,11 +156,3 @@ You can find comprehensive documentation on Aspose.PDF [here](https://reference.
 
 ### Is there a support forum for Aspose.PDF users?
 Yes, Aspose has a dedicated support forum that you can access [here](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

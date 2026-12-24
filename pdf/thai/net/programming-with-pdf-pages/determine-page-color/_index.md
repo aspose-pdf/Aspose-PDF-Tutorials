@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดสีหน้า
 
 ## การแนะนำ
@@ -132,11 +126,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีอันท
 
 ### ฉันสามารถหาความช่วยเหลือหากประสบปัญหาได้ที่ไหน?
 คุณสามารถใช้ฟอรัมสนับสนุน Aspose ได้ [ที่นี่](https://forum.aspose.com/c/pdf/10) เพื่อขอความช่วยเหลือเกี่ยวกับความท้าทายใดๆ ที่คุณอาจประสบ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

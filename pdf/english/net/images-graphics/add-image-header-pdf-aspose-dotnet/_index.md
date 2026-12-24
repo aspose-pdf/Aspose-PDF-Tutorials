@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add an Image Header to PDFs Using Aspose.PDF for .NET: A Comprehensive Step-by-Step Guide
 ## Introduction
 Branding and formatting PDF documents can be challenging, especially when you need to add image headers like company logos or titles on every page. This guide will walk you through using Aspose.PDF for .NET to efficiently add an image header to your PDFs.
@@ -127,11 +120,3 @@ A5: A free trial is available. Consider purchasing a license for commercial use.
 - **Free Trial:** [Try Aspose.PDF for Free](https://releases.aspose.com/pdf/net/)
 - **Temporary License:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Forums](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

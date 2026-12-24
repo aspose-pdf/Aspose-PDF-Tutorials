@@ -25,10 +25,6 @@ title: Hogyan ellenőrizhetjük a PDF aláírásokat C#-ban – Teljes útmutat�
 url: /hu/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ellenőrizhetünk PDF aláírásokat C#‑ban – Teljes útmutató
 
 Gondolkodtál már azon, hogy **hogyan ellenőrizhetünk pdf** aláírásokat anélkül, hogy a hajadba ragadnál? Nem vagy egyedül – sok fejlesztő akad el, amikor meg kell erősítenie, hogy egy PDF digitális pecsétje még megbízható-e. A jó hír, hogy néhány C#‑sorral és a megfelelő könyvtárral **validate pdf signature** adatokat, **verify digital signature pdf** fájlokat, sőt **read pdf signatures** is elvégezhetünk audit célokra.  
@@ -224,8 +220,3 @@ Az *„how to verify pdf”* kérdéstől eljuttattuk egy termelés‑kész C# k
 Próbáld ki, finomítsd a naplózást a saját audit igényeidhez, majd lépj tovább a kapcsolódó feladatokra, mint a **validate pdf signature** időbélyegek kezelése vagy az ellenőrzés REST végponton keresztüli elérhetővé tétele. Ahogy mindig, tartsd naprakészen a könyvtárakat, és jó kódolást!
 
 ![Diagram showing the verification flow](/images/verify-pdf.png){alt="hogyan ellenőrizni a pdf-et"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

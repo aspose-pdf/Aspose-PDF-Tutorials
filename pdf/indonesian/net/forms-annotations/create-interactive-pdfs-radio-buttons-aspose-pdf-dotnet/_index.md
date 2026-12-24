@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat PDF Interaktif dengan Tombol Radio Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -178,11 +171,3 @@ Membuat dan mengonfigurasi dokumen PDF dengan tombol radio di .NET menggunakan A
 - **Uji Coba Gratis:** [Mulai Uji Coba Gratis](https://releases.aspose.com/pdf/net/)
 - **Lisensi Sementara:** [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

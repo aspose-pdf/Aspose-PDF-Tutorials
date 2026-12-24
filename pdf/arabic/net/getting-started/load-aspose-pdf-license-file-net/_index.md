@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحميل ترخيص Aspose.PDF من ملف في .NET: دليل شامل
 
 ## مقدمة
@@ -154,11 +147,3 @@ public static void Run()
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 يهدف هذا الدليل إلى تزويدك بالمعرفة والمهارات اللازمة لإدارة التراخيص بفعالية في تطبيقات .NET باستخدام Aspose.PDF. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

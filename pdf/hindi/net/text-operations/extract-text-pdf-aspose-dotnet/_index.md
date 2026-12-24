@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF से टेक्स्ट निकालें
 
 डिजिटल युग में, PDF दस्तावेज़ों से टेक्स्ट निकालना वित्त, प्रकाशन और कानूनी सेवाओं जैसे उद्योगों में एक आम आवश्यकता है। चाहे आप चालान, रिपोर्ट या पांडुलिपियों के साथ काम कर रहे हों, यह ट्यूटोरियल आपको कुशलतापूर्वक टेक्स्ट निकालने के लिए .NET के लिए Aspose.PDF का उपयोग करने के बारे में मार्गदर्शन करेगा।
@@ -145,11 +138,3 @@ Aspose.PDF के साथ काम करते समय, इन प्र�
 - **मुफ्त परीक्षण**: [निःशुल्क परीक्षण के साथ आरंभ करें](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

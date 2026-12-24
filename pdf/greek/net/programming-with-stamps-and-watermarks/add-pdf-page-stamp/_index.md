@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σφραγίδας σελίδας PDF σε αρχείο PDF
 
 ## Εισαγωγή
@@ -158,11 +152,3 @@ Console.WriteLine("\nPdf page stamp added successfully.\nFile saved at " + dataD
 
 ### Πού μπορώ να βρω περισσότερα δείγματα ή τεκμηρίωση;  
 Μπορείτε να δείτε το [Τεκμηρίωση Aspose.PDF](https://reference.aspose.com/pdf/net/) για περισσότερες λεπτομέρειες και παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

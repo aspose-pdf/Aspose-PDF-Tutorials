@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية التخلص من علامات HTML والأحرف الخاصة باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -149,11 +144,3 @@ doc.save(outputDir + "escapeHTMLTagsAndSpecialCharacters.pdf");
 - **شراء أو تجربة مجانية**:تعرف على المزيد حول الحصول على ترخيص عبر [شراء Aspose](https://purchase.aspose.com/buy) وابدأ بـ [نسخة تجريبية مجانية](https://releases.aspose.com/pdf/java/).
 
 إذا كان لديك أي أسئلة، تواصل معنا عبر [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

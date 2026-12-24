@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Déterminer le saut de tableau dans un fichier PDF
 
 ## Introduction
@@ -200,11 +194,3 @@ Si vous dépassez l'espace disponible, votre tableau ne rentrera pas dans la pag
 
 ### Où puis-je acheter la bibliothèque Aspose.PDF ?
 Vous pouvez acheter la bibliothèque auprès du [page d'achat](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

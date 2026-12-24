@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So extrahieren Sie PDF-Seiteninformationen und rendern Bilder mit Aspose.PDF für .NET
 
 ## Einführung
@@ -243,12 +236,3 @@ A: Ja, Sie können den Seitenbereich angeben, wenn Sie das Dokument laden und se
 
 **F: Welche Bildformate werden von Aspose.PDF für .NET unterstützt?**
 A: Gängige Formate wie PNG, JPEG, BMP und TIFF werden unterstützt. Eine vollständige Liste finden Sie in der offiziellen Dokumentation.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

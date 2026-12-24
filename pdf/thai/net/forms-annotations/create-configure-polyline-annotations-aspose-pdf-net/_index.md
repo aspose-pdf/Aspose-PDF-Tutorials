@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างและกำหนดค่าคำอธิบายโพลีไลน์ใน PDF โดยใช้ Aspose.PDF .NET
 
 การสร้างและกำหนดค่าคำอธิบายโพลีไลน์ด้วยโปรแกรมสามารถเพิ่มประสิทธิภาพการทำงานของเอกสาร PDF ได้อย่างมาก บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.PDF สำหรับ .NET ซึ่งเป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้นักพัฒนาสามารถจัดการไฟล์ PDF ได้อย่างราบรื่น
@@ -172,12 +165,3 @@ A5: Aspose.PDF รองรับการบูรณาการต่าง�
 - **สนับสนุน:** [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 การใช้ Aspose.PDF สำหรับ .NET จะช่วยให้คุณจัดการงานประมวลผลเอกสารได้อย่างมีประสิทธิภาพ และสร้าง PDF ที่มีข้อมูลและไดนามิกมากขึ้น ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

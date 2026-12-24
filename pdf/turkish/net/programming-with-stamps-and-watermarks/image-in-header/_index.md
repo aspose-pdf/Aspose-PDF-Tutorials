@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Başlıktaki Resim
 
 ## giriiş
@@ -153,11 +147,3 @@ Kesinlikle! `ImageStamp` sınıf JPG, PNG ve BMP gibi çeşitli formatları dest
 
 ### Başlığa resimle birlikte nasıl metin eklerim?
 Kullanabilirsiniz `TextStamp` sınıf ile birlikte `ImageStamp` Başlığa hem metin hem de resim eklemek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

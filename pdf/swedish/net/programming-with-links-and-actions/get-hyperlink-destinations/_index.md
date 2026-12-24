@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta hyperlänkdestinationer i PDF-fil
 
 ## Introduktion
@@ -161,11 +155,3 @@ Grundläggande programmeringskunskaper i C# eller ett annat .NET-språk hjälper
 
 ### Var kan jag hitta ytterligare stöd och dokumentation?
 Du kan bläddra bland [dokumentation](https://reference.aspose.com/pdf/net/) eller den [supportforum](https://forum.aspose.com/c/pdf/10) för hjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

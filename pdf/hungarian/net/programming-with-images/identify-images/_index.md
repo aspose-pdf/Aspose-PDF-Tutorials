@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek azonosítása PDF fájlban
 
 ## Bevezetés
@@ -155,11 +149,3 @@ Igen, az Aspose.PDF más színtereket is támogat, például a CMYK-t.
 
 ### Használhatom az Aspose.PDF-et képek kinyerésére és más formátumba konvertálására?  
 Igen, képeket kinyerhet és menthet különböző formátumokban, például PNG, JPEG stb.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

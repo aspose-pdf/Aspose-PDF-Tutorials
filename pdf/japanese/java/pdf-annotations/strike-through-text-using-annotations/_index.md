@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 注釈を使用してテキストに取り消し線を引く
-
 
 ## 注釈を使用したテキストの取り消し線の紹介
 
@@ -103,11 +96,3 @@ Aspose.PDF for Javaは様々なJavaバージョンと互換性があります。
 ### Aspose.PDF for Java に関するその他のリソースやドキュメントはどこで入手できますか?
 
 包括的なドキュメントと追加のリソースについては、Aspose.PDF for Java のドキュメント ページをご覧ください。 [ここ](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

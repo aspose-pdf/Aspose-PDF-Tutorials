@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stile riga tabella in PDF utilizzando Java
-
 
 ## Introduzione ad Aspose.PDF per Java
 
@@ -134,11 +127,3 @@ Sebbene Aspose.PDF per Java offra ampie opzioni di personalizzazione per le righ
 ### Dove posso trovare altre risorse per Aspose.PDF per Java?
 
 Per una documentazione completa e risorse aggiuntive, visitare [Qui](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

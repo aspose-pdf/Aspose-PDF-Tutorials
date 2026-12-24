@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 링크 텍스트 색상 업데이트
 
 ## 소개
@@ -139,11 +133,3 @@ Aspose.PDF는 유료 버전과 무료 체험판을 모두 제공합니다. 대�
 
 ### 문제가 발생하면 변경 사항을 어떻게 되돌릴 수 있나요?  
 수정된 문서는 항상 새 파일로 저장하고 원본은 그대로 두는 것이 좋습니다. 이렇게 하면 필요할 때 언제든지 원본으로 되돌릴 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

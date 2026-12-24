@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí tvorby PDF s Aspose.PDF v Javě: Bezproblémové přidávání stránek a grafů
 
 Vytváření dynamických PDF dokumentů je nezbytné v softwarových aplikacích, od generování sestav až po návrh interaktivních formulářů. S Aspose.PDF pro Javu mohou vývojáři efektivně programově vytvářet a upravovat PDF soubory. Tento tutoriál vás provede vytvářením stránek a grafických objektů v PDF dokumentu s využitím výkonných funkcí Aspose.PDF v Javě.
@@ -179,11 +174,3 @@ Doporučujeme vám vyzkoušet implementaci těchto řešení do vašich projekt�
 - [Bezplatný zkušební přístup](https://releases.aspose.com/pdf/java/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fóra podpory](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

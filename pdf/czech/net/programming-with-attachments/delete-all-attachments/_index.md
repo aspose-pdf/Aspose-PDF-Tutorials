@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smazat všechny přílohy v souboru PDF
 
 ## Zavedení
@@ -128,11 +122,3 @@ Komplexní dokumentaci pro .NET naleznete na Aspose.PDF. [zde](https://reference
 
 ### Jak získám podporu, pokud narazím na problémy?
 Pomoc můžete vyhledat v komunitě Aspose na jejich [fórum podpory](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

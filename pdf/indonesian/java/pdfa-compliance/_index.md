@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Kepatuhan PDF/A untuk Aspose.PDF Java
 
 Pelajari cara membuat dokumen PDF berkualitas arsip dengan tutorial Aspose.PDF kami yang komprehensif untuk kepatuhan PDF/A di Java. Panduan terperinci ini menunjukkan cara membuat dokumen yang sesuai dengan PDF/A-1b, PDF/A-2b, dan PDF/A-3b, memvalidasi PDF yang ada terhadap standar kepatuhan, mengonversi PDF standar ke format arsip, dan memecahkan masalah kepatuhan umum. Setiap tutorial menyediakan contoh kode Java yang berfungsi untuk skenario dokumen arsip, membantu Anda membangun aplikasi yang menghasilkan dokumen pelestarian jangka panjang yang memenuhi standar internasional.
@@ -32,11 +27,3 @@ Pelajari cara memvalidasi dokumen PDF terhadap standar PDF/A-1b menggunakan Aspo
 - [Unduh Aspose.PDF untuk Java](https://releases.aspose.com/pdf/java/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

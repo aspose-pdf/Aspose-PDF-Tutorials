@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Minh họa Cấu trúc Các yếu tố
 
 ## Giới thiệu
@@ -141,11 +135,3 @@ Có, Aspose.PDF là một thư viện trả phí, nhưng bạn có thể nhận 
 
 ### Có thể sửa đổi phần tử hình sau khi tạo PDF không?
 Sau khi lưu tệp PDF, bạn không thể chỉnh sửa trực tiếp nhưng có thể mở lại tài liệu, thực hiện thay đổi và lưu lại bằng Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

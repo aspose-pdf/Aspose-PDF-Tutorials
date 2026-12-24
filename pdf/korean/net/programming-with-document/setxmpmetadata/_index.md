@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 XMPMetadata 설정
 
 ## 소개
@@ -109,7 +103,6 @@ Console.WriteLine("\nXMP metadata in a pdf file setup successfully.\nFile saved 
 
 자, 이제 끝났습니다! 몇 가지 간단한 단계만으로 Aspose.PDF for .NET을 사용하여 PDF 파일에 XMP 메타데이터를 설정하는 방법을 알아보았습니다. PDF 파일에 생성 날짜, 사용자 지정 속성 또는 문서에 중요한 기타 메타데이터 등 추가 정보를 추가하는 좋은 방법입니다.
 
-
 ## 자주 묻는 질문
 
 ### PDF 파일의 XMP 메타데이터란 무엇입니까?  
@@ -126,11 +119,3 @@ XMP 메타데이터는 문서의 생성 날짜, 작성자, 사용자 정의 속�
 
 ### 암호화된 PDF의 메타데이터를 수정할 수 있나요?  
 PDF가 암호화된 경우 메타데이터를 수정하기 전에 먼저 암호를 해독해야 합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

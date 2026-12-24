@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET で PDF ブックマーク管理をマスター: XML ブックマークのインポートとエクスポート
 
 デジタルドキュメント管理の世界では、コンテンツを効率的に整理し、アクセスすることが生産性の鍵となります。システムを自動化する開発者であれ、ドキュメント内のセクションに素早くアクセスする必要があるプロフェッショナルであれ、PDFファイルのブックマーク管理は作業効率を大幅に向上させます。この包括的なガイドでは、Aspose.PDF for .NETを使用してブックマークをインポートおよびエクスポートし、XMLによるシームレスなブックマーク管理を実現する方法を解説します。
@@ -183,11 +176,3 @@ Aspose.PDF for .NET を使えば、PDF のブックマークを簡単に管理�
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 このガイドを読めば、PDFブックマークをプロのように扱えるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

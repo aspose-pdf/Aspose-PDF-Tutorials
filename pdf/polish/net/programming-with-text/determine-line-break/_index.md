@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określ podział wiersza w pliku PDF
 
 ## Wstęp
@@ -108,11 +102,3 @@ Tak, możesz znaleźć wsparcie poprzez [Forum PDF Aspose](https://forum.aspose.
 
 ### Czy mogę wypróbować Aspose.PDF przed zakupem?
 Oczywiście! Możesz poprosić o [bezpłatny okres próbny](https://releases.aspose.com/) aby przetestować funkcje biblioteki.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

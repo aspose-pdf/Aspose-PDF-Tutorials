@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan cseréljük le a szöveg első előfordulását egy PDF-ben az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -172,12 +165,3 @@ V: Tekintse át a keresési feltételeket, győződjön meg arról, hogy az Aspo
 - **Támogatási fórum**: [Kérdéseket tehet fel itt](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el PDF-szerkesztési útját az Aspose.PDF for .NET segítségével, és egyszerűsítse a dokumentumfeldolgozást alkalmazásaiban!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

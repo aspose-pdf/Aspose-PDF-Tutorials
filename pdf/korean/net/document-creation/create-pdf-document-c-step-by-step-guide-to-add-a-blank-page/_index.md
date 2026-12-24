@@ -23,10 +23,6 @@ title: C#로 PDF 문서 만들기 – 빈 페이지 추가 및 사각형 그리�
 url: /ko/net/document-creation/create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서 만들기 C# – 전체 안내
 
 보고 기능을 위해 **create PDF document C#**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 혼자가 아닙니다. 많은 프로젝트에서 첫 번째 장벽은 깨끗한 빈 페이지 PDF를 얻고 사각형 같은 간단한 그래픽을 그리는 것입니다.  
@@ -171,8 +167,3 @@ namespace PdfRectangleDemo
 ---
 
 *Happy coding!* 문제가 발생하면 아래에 댓글을 남겨 주세요. 그리고 기본을 마스터하면 복잡한 PDF 생성도 식은 죽 먹기라는 것을 기억하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

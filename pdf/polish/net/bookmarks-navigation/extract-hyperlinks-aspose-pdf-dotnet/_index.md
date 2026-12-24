@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić hiperłącza z plików PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -149,11 +142,3 @@ A: Sprawdź, czy dokument został poprawnie załadowany i sprawdź poprawność 
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mamy nadzieję, że ten samouczek był pomocny. Miłego kodowania i odkrywania tego, co Aspose.PDF może dla Ciebie zrobić!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

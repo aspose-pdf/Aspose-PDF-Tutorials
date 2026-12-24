@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 扁平化 PDF 檔案中的註釋
 
 ## 介紹
@@ -125,11 +119,3 @@ Console.WriteLine("\nFlattened annotations successfully.\nFile saved at " + data
 
 ### 我可以將扁平化的註解恢復為互動式的嗎？
 不可以，一旦註釋被扁平化，它們就會成為靜態內容的一部分，並且無法恢復到其互動形式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

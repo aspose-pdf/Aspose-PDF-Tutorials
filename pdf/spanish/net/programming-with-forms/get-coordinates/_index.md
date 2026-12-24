@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener las coordenadas del campo del formulario PDF
 
 ## Introducción
@@ -153,11 +147,3 @@ Aspose.PDF es compatible con aplicaciones .NET Framework y .NET Core. Para conoc
 
 ### ¿Dónde puedo obtener soporte para Aspose.PDF?
 Puede encontrar ayuda y hacer preguntas en Aspose [foro de soporte](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

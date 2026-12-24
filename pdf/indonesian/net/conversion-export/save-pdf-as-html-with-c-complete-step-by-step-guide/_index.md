@@ -25,10 +25,6 @@ title: Simpan PDF sebagai HTML dengan C# – Panduan Lengkap Langkah demi Langka
 url: /id/net/conversion-export/save-pdf-as-html-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan PDF sebagai HTML dengan C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernahkah Anda perlu **save PDF as HTML** tetapi tidak yakin bagaimana menjaga tata letak tetap utuh sambil juga mengubah dokumen sumber? Anda bukan satu‑satunya—para pengembang sering berurusan dengan perbaikan pagination, halaman kosong, dan tanda tangan digital sebelum konversi. Dalam tutorial ini kami akan menjelaskan satu alur kerja terpadu yang melakukan hal tersebut, dan kami juga akan menyisipkan cara **insert page into PDF**, **add blank PDF page**, dan **create PKCS7 detached signature** sepanjang jalan.
@@ -251,8 +247,3 @@ Cobalah hal‑hal tersebut, dan Anda akan memiliki pipeline PDF‑to‑HTML yang
 ![Diagram menunjukkan PDF dimuat, halaman disisipkan, tanda tangan diterapkan, kemudian output HTML](/images/save-pdf-as-html-workflow.png "alur kerja menyimpan pdf sebagai html")
 
 *Teks alt gambar:* **diagram alur kerja menyimpan pdf sebagai html**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

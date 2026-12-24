@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Déterminer la progression vers le fichier PDF
 
 ## Introduction
@@ -109,7 +103,6 @@ Console.ReadLine();
 
 Félicitations ! Vous venez d'apprendre à suivre la progression d'une conversion PDF avec Aspose.PDF pour .NET. En suivant ces étapes simples, vous pourrez intégrer efficacement des fonctionnalités de manipulation PDF à vos applications. N'oubliez pas que cette bibliothèque offre de nombreuses fonctionnalités au-delà de la simple progression de la conversion ; n'hésitez donc pas à consulter sa documentation complète. [ici](https://reference.aspose.com/pdf/net/).
 
-
 ## FAQ
 
 ### Qu'est-ce qu'Aspose.PDF pour .NET ?  
@@ -126,11 +119,3 @@ Absolument ! Vous trouverez du soutien communautaire sur le forum Aspose. [ici]
 
 ### Comment obtenir une licence temporaire pour Aspose.PDF ?  
 Pour demander une licence temporaire pour évaluation, vous pouvez suivre ce lien : [Licence temporaire](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

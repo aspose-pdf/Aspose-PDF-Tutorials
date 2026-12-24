@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kreslení čáry přes stránku v PDF pomocí Javy
-
 
 ## Úvod do kreslení čar přes stránku v PDF pomocí Javy
 
@@ -137,11 +130,3 @@ Chcete-li přidat text nad řádek, můžete použít `TextFragment` třída pos
 ### Kde najdu další příklady a dokumentaci k Aspose.PDF pro Javu?
 
 Komplexní dokumentaci a další příklady naleznete na stránce s dokumentací k Aspose.PDF pro Javu: [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

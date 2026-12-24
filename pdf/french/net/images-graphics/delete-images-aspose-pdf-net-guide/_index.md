@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment supprimer des images d'un PDF avec Aspose.PDF .NET : guide complet
 
 ## Introduction
@@ -191,11 +184,3 @@ A5 : Rejoignez le [Forum Aspose](https://forum.aspose.com/c/pdf/10) pour le sout
 - **Essai gratuit**: Commencez par un essai gratuit pour évaluer les fonctionnalités sur [Essai gratuit d'Aspose](https://releases.aspose.com/pdf/net/) 
 
 Adoptez la puissance d'Aspose.PDF pour .NET et améliorez vos capacités de traitement de documents dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

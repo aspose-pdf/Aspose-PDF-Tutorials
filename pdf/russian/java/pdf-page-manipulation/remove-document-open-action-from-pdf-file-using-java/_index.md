@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить действие открытия документа из файла PDF с помощью Java
-
 
 ## Введение в удаление действия открытия документа из файла PDF с помощью Java
 
@@ -115,11 +108,3 @@ pdfDocument.save("output.pdf");
 ### Где я могу найти более подробную информацию об Aspose.PDF для Java?
 
 Подробную документацию и примеры для Aspose.PDF для Java можно найти по адресу [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

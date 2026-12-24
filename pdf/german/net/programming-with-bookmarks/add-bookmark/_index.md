@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lesezeichen in PDF-Datei hinzufügen
 
 ## Einführung
@@ -140,11 +134,3 @@ Eine umfassende Dokumentation finden Sie auf Aspose.PDF für .NET [Hier](https:/
 
 ### Wie erhalte ich Support für Aspose.PDF?
 Für Unterstützung besuchen Sie bitte die [Aspose-Supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

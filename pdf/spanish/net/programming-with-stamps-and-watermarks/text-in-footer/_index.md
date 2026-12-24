@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texto en el pie de página del archivo PDF
 
 ## Introducción
 
 ¿Quieres añadir texto personalizado al pie de página de un archivo PDF con Aspose.PDF para .NET? ¡Estás en el lugar indicado! Ya sea que quieras incluir números de página, fechas o cualquier otro texto personalizado, este tutorial te guiará por todo el proceso. Con Aspose.PDF, una potente biblioteca de manipulación de PDF, añadir un pie de página es increíblemente fácil. En este artículo, exploraremos el proceso paso a paso para añadir texto al pie de página de cada página de tu archivo PDF. Es rápido, sencillo y perfecto para quienes desean automatizar la personalización de PDF en sus aplicaciones .NET.
-
 
 ## Prerrequisitos
 
@@ -143,11 +136,3 @@ Sí, puedes utilizarlo `ImageStamp` para agregar imágenes al pie de página de 
 
 ### ¿Cómo puedo eliminar un pie de página existente de un PDF?  
 Puedes borrar los sellos existentes usando el `Page.DeleteStampById` método o mediante el uso `RemoveStamp` para eliminar todos los sellos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

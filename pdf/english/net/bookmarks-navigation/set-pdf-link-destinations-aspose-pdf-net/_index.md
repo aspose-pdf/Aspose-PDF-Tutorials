@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set PDF Link Destinations with Aspose.PDF for .NET
 
 ## Introduction
@@ -184,11 +177,3 @@ Ready to take on more challenges? Implement this solution today!
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Explore these resources to further your understanding and capabilities with Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

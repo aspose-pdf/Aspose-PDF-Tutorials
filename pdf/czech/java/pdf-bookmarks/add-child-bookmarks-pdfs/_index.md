@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání podřízených záložek do PDF souborů
-
 
 ## Úvod k přidávání podzáložek do PDF
 
@@ -199,11 +192,3 @@ Kromě akcí „Přejít na“ můžete přidat akce jako „URI“ pro otevřen
 ### Je Aspose.PDF pro Javu vhodný pro komerční projekty?
 
 Ano, Aspose.PDF pro Javu je vhodný pro osobní i komerční projekty a nabízí širokou škálu funkcí pro manipulaci s PDF a jejich generování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

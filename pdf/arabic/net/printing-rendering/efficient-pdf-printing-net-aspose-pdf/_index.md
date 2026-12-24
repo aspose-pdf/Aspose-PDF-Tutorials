@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان طباعة PDF بتنسيق .NET باستخدام Aspose.PDF: إعدادات الطابعة الافتراضية والمخصصة
 
 ## مقدمة
@@ -191,12 +184,3 @@ if (printDialog.ShowDialog() == DialogResult.OK)
 - **يدعم**: [منتدى مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
 
 بالاستفادة من ميزات Aspose.PDF القوية، يمكنك تحسين تطبيقات .NET لديك بإمكانيات طباعة PDF فعّالة ومُصممة خصيصًا لتلبية احتياجاتك. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

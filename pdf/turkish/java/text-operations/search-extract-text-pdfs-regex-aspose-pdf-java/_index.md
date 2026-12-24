@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF ile Düzenli İfadeler Kullanarak Metin Arama ve Çıkarma
 
 ## giriiş
@@ -174,11 +169,3 @@ Aspose.PDF güçlü olsa da, bazı karmaşık düzenler veya standart dışı ya
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Bugün Aspose.PDF for Java'yı deneyin ve PDF işleme görevlerinizi kolaylaştırın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

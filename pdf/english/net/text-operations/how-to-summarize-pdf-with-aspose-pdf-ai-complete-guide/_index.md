@@ -59,10 +59,6 @@ title: How to summarize PDF with Aspose.Pdf.AI – complete guide
 url: /net/text-operations/how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to summarize PDF with Aspose.Pdf.AI – complete guide
 
 If you need to **how to summarize PDF** in a .NET application, this tutorial shows you a ready‑to‑run solution. You’ll see how to convert a PDF to summary, generate PDF summary files, and extract summary from PDF using Aspose.Pdf.AI and the OpenAI service.
@@ -240,17 +236,10 @@ Experiment with different temperature values, prompt engineering, and custom pos
 
 *You now have a complete, production‑ready solution for summarizing PDFs using Aspose.Pdf.AI and OpenAI. Implement it, adapt it, and let the AI handle the heavy lifting of content extraction.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Extract PDF Page Properties Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
 - [How to Extract Images from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
 - [How to Extract Hyperlinks from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera en specifik sidregion till en bild i PDF med Java
-
 
 ## Introduktion till att konvertera en specifik sidregion till en bild i PDF med hjälp av Java
 
@@ -97,11 +90,3 @@ Aspose.PDF för Java erbjuder ett brett utbud av funktioner, inklusive skapande,
 ### Finns det några licenskrav för att använda Aspose.PDF för Java?
 
 Ja, Aspose.PDF för Java är ett kommersiellt bibliotek, och du behöver en giltig licens för att använda det i produktionsapplikationer. Du kan få en licens från Asposes webbplats.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

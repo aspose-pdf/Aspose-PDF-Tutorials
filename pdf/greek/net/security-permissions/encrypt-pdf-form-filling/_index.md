@@ -80,23 +80,11 @@ og_description: Ασφαλίστε το PDF σας με AES‑256 και επι�
 og_image_alt: Στιγμιότυπο οθόνης που δείχνει κώδικα Aspose.Pdf for .NET που κρυπτογραφεί ένα PDF και το περιορίζει μόνο στη συμπλήρωση φορμών
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κρυπτογράφηση PDF ώστε να επιτρέπεται μόνο η συμπλήρωση φορμών χρησιμοποιώντας Aspose.Pdf
 Σε αυτό το σεμινάριο θα μάθετε πώς να ανοίξετε ένα υπάρχον PDF με Aspose.Pdf for .NET, να εφαρμόσετε κρυπτογράφηση AES‑256, να ορίσετε κωδικούς πρόσβασης προβολής και ιδιοκτήτη, και να περιορίσετε τα δικαιώματα του εγγράφου ώστε οι παραλήπτες να μπορούν μόνο να συμπληρώνουν πεδία φόρμας. Αυτή η προσέγγιση είναι χρήσιμη όταν χρειάζεται να προστατεύσετε το περιεχόμενο ενώ εξακολουθείτε να επιτρέπετε στους χρήστες να συμπληρώνουν διαδραστικές φόρμες. Ο κώδικας περιγράφει κάθε βήμα και αποθηκεύει το ασφαλισμένο PDF έτοιμο για διανομή.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -134,12 +122,3 @@ A: Ναι. Το πρώτο όρισμα είναι ο κωδικός πρόσβ�
 
 **Q: Τι συμβαίνει αν το PDF προέλευσης είναι ήδη προστατευμένο με κωδικό πρόσβασης;**  
 A: Το Aspose.Pdf θα προκαλέσει εξαίρεση όταν προσπαθήσει να ανοίξει ένα ήδη κρυπτογραφημένο αρχείο· πρέπει πρώτα να το ανοίξετε με τον υπάρχοντα κωδικό πρόσβασης, να αφαιρέσετε ή να τροποποιήσετε την προστασία και, στη συνέχεια, να εφαρμόσετε τις νέες ρυθμίσεις κρυπτογράφησης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

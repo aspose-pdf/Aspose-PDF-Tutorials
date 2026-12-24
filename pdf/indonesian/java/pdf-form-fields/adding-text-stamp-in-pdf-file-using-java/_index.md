@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Cap Teks di File PDF menggunakan Java
-
 
 ## Pengantar Menambahkan Cap Teks di File PDF menggunakan Java
 
@@ -125,11 +118,3 @@ textStamp.setRotation(45);
 ### Di mana saya dapat menemukan lebih banyak dokumentasi dan contoh untuk Aspose.PDF untuk Java?
 
 Anda dapat menemukan dokumentasi dan contoh lengkap untuk Aspose.PDF untuk Java di situs web dokumentasi: [Dokumentasi Aspose.PDF untuk Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

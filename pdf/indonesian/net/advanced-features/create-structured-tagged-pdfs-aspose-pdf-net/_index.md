@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Buat PDF Bertagar Terstruktur yang Mudah Diakses Menggunakan Aspose.PDF untuk .NET
 
 Dalam lanskap digital saat ini, memastikan bahwa dokumen dapat diakses adalah hal yang penting. Tutorial ini memandu Anda dalam membuat dokumen PDF berlabel terstruktur menggunakan Aspose.PDF for .NET, yang meningkatkan aksesibilitas dan keterbacaan PDF Anda.
@@ -230,11 +223,3 @@ Anda dapat menginstalnya melalui .NET CLI, Package Manager, atau UI NuGet Packag
 
 **Q3: Dapatkah saya menggunakan Aspose.PDF secara gratis?**
 Ya, Anda dapat memulai dengan lisensi sementara untuk mengevaluasi fitur-fiturnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

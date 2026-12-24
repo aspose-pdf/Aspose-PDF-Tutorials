@@ -7,12 +7,6 @@
 "weight": 480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ค้นหาข้อความด้วย Dot Net Regex
 
 ## การแนะนำ
@@ -160,11 +154,3 @@ Aspose.PDF เป็นไลบรารี .NET ที่ช่วยให้
 
 ### มีเวอร์ชันทดลองใช้สำหรับ Aspose.PDF หรือไม่
 ใช่ คุณสามารถดาวน์โหลดรุ่นทดลองใช้งานฟรีได้จาก [หน้าวางจำหน่าย Aspose](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmazione con collegamenti e azioni
 
 La pagina del tutorial "Programmazione con collegamenti e azioni" su Aspose.PDF per .NET offre una risorsa preziosa per gli sviluppatori che desiderano padroneggiare la creazione e la gestione di collegamenti e azioni nei documenti PDF. Questi tutorial approfonditi forniscono esempi di codice e spiegazioni dettagliate per aiutarvi ad aggiungere collegamenti ipertestuali, azioni per i moduli e altro ancora ai vostri documenti PDF. Che siate principianti o utenti esperti, questi tutorial vi guideranno attraverso l'uso efficace delle funzionalità di collegamenti e azioni di Aspose.PDF per .NET, consentendovi di creare documenti PDF interattivi e dinamici.
@@ -30,11 +24,3 @@ La pagina del tutorial "Programmazione con collegamenti e azioni" su Aspose.PDF 
 | [Specificare la pagina durante la visualizzazione](./specify-page-when-viewing/) | Scopri come specificare una pagina da visualizzare in un PDF utilizzando Aspose.PDF per .NET. Migliora la navigazione utente con questa semplice guida. |  
 | [Aggiorna i link nel file PDF](./update-links/) Scopri come aggiornare il colore del testo del link in un file PDF utilizzando Aspose.PDF per .NET. Questa guida passo passo ti guiderà passo passo in ogni dettaglio con esempi facili da seguire. |  
 | [Aggiorna il colore del testo del collegamento nel file PDF](./update-link-text-color/) | Aggiorna senza sforzo i link nei tuoi file PDF utilizzando Aspose.PDF per .NET con questa guida completa passo passo. Semplifica la modifica dei tuoi PDF. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

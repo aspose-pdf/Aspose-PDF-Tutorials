@@ -24,10 +24,6 @@ title: 如何在 C# 中使用 Aspose PDF 將 PDF 轉換為 PDF/X‑4
 url: /zh-hant/net/document-conversion/how-to-convert-pdf-to-pdf-x-4-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose PDF 將 PDF 轉換為 PDF/X‑4
 
 有沒有想過 **如何將 PDF** 轉換成更嚴格的 PDF/X‑4 標準，卻不想抓狂？你並不孤單。許多開發者在需要可靠、程式化的方式來確保 PDF/X‑4 相容性時會卡關——尤其是當來源 PDF 來自各種上游系統時。
@@ -206,8 +202,3 @@ A: 註解在 PDF/X‑4 中是被允許的，會在轉換後保留下來。若發
 ![Diagram illustrating the how to convert pdf workflow using Aspose PDF in C#](https://example.com/convert-pdf-workflow.png "how to convert pdf workflow diagram")
 
 *Image alt text: "how to convert pdf workflow diagram showing load, convert, and save steps"*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

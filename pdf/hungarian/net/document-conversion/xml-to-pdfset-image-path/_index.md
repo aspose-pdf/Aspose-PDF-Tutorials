@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML PDF-beállításaKépútvonal beállítása
 
 ## Bevezetés
@@ -140,11 +134,3 @@ Nagy XML fájlok esetén érdemes lehet kisebb részekre bontani őket, vagy lap
 
 ### Használhatom az Aspose.PDF-et más programozási nyelvekkel?
 Az Aspose.PDF több platformon is elérhető, beleértve a Javát is, de a .NET verzió kifejezetten C# és VB.NET nyelvekhez készült.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как объединить PDF-файлы в Java с помощью Aspose.PDF
 ## Подробное пошаговое руководство
 
@@ -157,11 +152,3 @@ A5: Используйте блоки try-catch для обработки иск
 - **Бесплатная пробная версия**: [Бесплатная версия Aspose PDF](https://releases.aspose.com/pdf/java/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

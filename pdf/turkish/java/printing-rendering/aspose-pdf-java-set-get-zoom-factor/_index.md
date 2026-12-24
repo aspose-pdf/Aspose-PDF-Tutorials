@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java: Gelişmiş Belge Sunumu için PDF Yakınlaştırma Düzeyleri Nasıl Ayarlanır ve Elde Edilir
 
 ## giriiş
@@ -185,11 +180,3 @@ Açma eylemi, belge açıldığında yakınlaştırmayı uygular. Sayfaya özgü
 - **Aspose.PDF'yi indirin**: En son sürümü şu adresten edinin: [Aspose Sürümleri](https://releases.aspose.com/pdf/java/).
 - **Satın al ve Ücretsiz Deneme**: Deneme sürümüyle başlayın veya şu adresten bir lisans satın alın: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).
 - **Destek**: Tartışmalara katılın ve yardım alın [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

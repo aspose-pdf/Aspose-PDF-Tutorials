@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validar arquivo PDF
 
 ## Introdução
@@ -142,11 +136,3 @@ Revise o arquivo de log de saída (`ua-20.xml`) para problemas específicos e at
 
 ### Posso obter uma versão de teste do Aspose.PDF?  
 Sim! Você pode baixar uma versão de teste gratuita no [Página de lançamentos do Aspose](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF tương tác với chú thích màn hình trong .NET sử dụng Aspose.PDF
 ## Giới thiệu
 Biến đổi tài liệu PDF tĩnh của bạn thành trải nghiệm động bằng cách nhúng nội dung đa phương tiện như video hoặc âm thanh thông qua chú thích màn hình. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách triển khai chú thích màn hình trong .NET bằng thư viện Aspose.PDF mạnh mẽ.
@@ -143,11 +136,3 @@ Bạn có thể nhúng các tệp SWF (video), clip âm thanh và các định d
 - [Dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

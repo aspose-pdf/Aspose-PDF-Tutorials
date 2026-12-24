@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين الإشارة المرجعية إلى بداية صفحة PDF
-
 
 ## مقدمة لتعيين الإشارة المرجعية في بداية صفحة PDF
 
@@ -106,11 +99,3 @@ pdfDocument.save("sample.pdf");
 ### أين يمكنني العثور على المزيد من دروس Aspose.PDF لـ Java؟
 
 يمكنك العثور على المزيد من دروس Aspose.PDF لجافا والوثائق على موقع Aspose الإلكتروني. كما يمكنك تصفح وثائق Aspose.PDF للتعرف على إمكانياتها واستخداماتها بالتفصيل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

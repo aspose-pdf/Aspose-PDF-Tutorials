@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 掌握 PDF 中的字元間距
 
 ## 介紹
@@ -221,11 +214,3 @@ Aspose.PDF 提供全面的功能和易用性，使其成為開發人員執行 PD
 
 **4. 使用 Aspose.PDF 處理大型文件時會對效能產生影響嗎？**
 雖然 Aspose.PDF 針對效能進行了最佳化，但處理非常大的文件可能需要額外考慮，例如記憶體管理。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

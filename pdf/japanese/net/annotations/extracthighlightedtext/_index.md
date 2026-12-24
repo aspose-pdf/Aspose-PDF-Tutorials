@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の強調表示されたテキストを抽出する
 
 ## 導入
@@ -120,11 +114,3 @@ Aspose.PDF for .NET を使ってPDFからハイライトされたテキストを
 
 ### Aspose.PDF は .NET 以外のプラットフォームもサポートしていますか?  
 はい、Aspose.PDF は Java やその他のプラットフォームもサポートしており、さまざまな環境で同様の機能を提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

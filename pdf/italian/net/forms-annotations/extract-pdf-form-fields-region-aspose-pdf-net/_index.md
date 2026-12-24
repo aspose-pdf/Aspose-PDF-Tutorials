@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come estrarre i campi del modulo PDF da una regione specifica utilizzando Aspose.PDF .NET
 
 ## Introduzione
@@ -166,12 +159,3 @@ R5: Le alternative includono iTextSharp e Pdfium. Tuttavia, Aspose.PDF offre fun
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Intraprendi il tuo viaggio con Aspose.PDF e semplifica subito le tue attività di elaborazione PDF!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

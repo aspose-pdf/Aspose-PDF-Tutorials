@@ -22,10 +22,6 @@ title: C# में PDF दस्तावेज़ बनाएं – PDF म�
 url: /hi/net/document-creation/create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF दस्तावेज़ बनाएं – PDF में पेज जोड़ें और आयत बनाएं
 
 क्या आपको **PDF दस्तावेज़ बनाना** C# में चाहिए था लेकिन शुरू नहीं कर पाए? आप अकेले नहीं हैं—ज्यादातर डेवलपर्स को प्रोग्रामेटिक PDF जनरेशन पर पहली बार काम करते समय यही समस्या आती है। अच्छी खबर यह है कि Aspose.Pdf के साथ आप कुछ ही लाइनों में PDF बना सकते हैं, PDF में पेज जोड़ सकते हैं, उस पर आयत ड्रॉ कर सकते हैं, और फिर PDF को फ़ाइल में सेव कर सकते हैं।
@@ -213,8 +209,3 @@ class Program
 हमने C# में Aspose.Pdf का उपयोग करके **PDF दस्तावेज़ बनाना**, **PDF में पेज जोड़ना**, **आयत कैसे जोड़ें**, और अंत में **PDF को फ़ाइल में सेव** करना कवर किया। पूरा उदाहरण बॉक्स से बाहर काम करता है, और ऊपर दिए गए टिप्स आपको सबसे आम समस्याओं से बचाएंगे।
 
 इसे आज़माएँ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

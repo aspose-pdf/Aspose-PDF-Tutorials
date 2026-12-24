@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort bokmärken från PDF-filer
-
 
 ## Introduktion till att ta bort bokmärken från PDF-filer med Aspose.PDF för Java
 
@@ -154,11 +147,3 @@ Aspose.PDF för Java är ett kommersiellt bibliotek och kan kräva en licens fö
 ### Var kan jag hitta mer dokumentation och resurser för Aspose.PDF för Java?
 
 Du hittar omfattande dokumentation och resurser för Aspose.PDF för Java på Aspose-dokumentationslänken: [Aspose.PDF för Java-dokumentation](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

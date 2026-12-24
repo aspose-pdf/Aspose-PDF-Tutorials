@@ -40,10 +40,6 @@ title: 이미지 없이 PDF 저장 – Aspose로 PDF를 HTML로 변환
 url: /ko/net/conversion-export/save-pdf-without-images-convert-pdf-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 없이 PDF 저장 – Aspose로 PDF를 HTML로 변환
 
 HTML 버전이 필요한 가벼운 웹 페이지에서 **이미지 없이 PDF를 저장**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 PDF에 포함된 이미지 때문에 출력 파일이 부풀어 오르는 문제에 부딪히곤 합니다. 특히 모바일‑퍼스트 사이트에서는 더욱 큰 고민이 됩니다.  
@@ -238,17 +234,10 @@ class PdfToHtmlWithoutImages
 
 즐거운 코딩 되시고, 문제가 발생하면 언제든 댓글로 알려 주세요!
 
-
 ## 다음에 배울 내용은 무엇인가요?
-
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 완전한 코드 예제와 단계별 설명을 제공합니다.
 
 - [PDF to HTML Conversion Using Aspose.PDF .NET&#58; Save Images as External PNGs](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
 - [Convert PDF to HTML in .NET with Custom Image Paths Using Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
 - [Comprehensive Guide&#58; Convert PDF to HTML Using Aspose.PDF .NET with Custom Strategies](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

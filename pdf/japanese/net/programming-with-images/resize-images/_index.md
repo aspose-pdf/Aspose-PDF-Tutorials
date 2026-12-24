@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の画像のサイズを変更する
 
 ## 導入
@@ -167,11 +161,3 @@ Aspose.PDF for .NET は、開発者がプログラムによって PDF ドキュ�
 
 ### Aspose.PDF の問題に関するサポートはどこで受けられますか?
 Asposeフォーラムでサポートを受けることができます [ここ](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

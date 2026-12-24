@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รูปภาพและหมายเลขหน้าในส่วนหัวส่วนท้ายแบบอินไลน์
 
 ## การแนะนำ
@@ -166,11 +160,3 @@ pdf1.Save(dataDir + "ImageAndPageNumberInHeaderFooter_UsingInlineParagraph_out.p
 
 ### ฉันต้องมีใบอนุญาตเพื่อใช้ Aspose.PDF สำหรับ .NET หรือไม่?
 ใช่ Aspose.PDF ต้องมีใบอนุญาตสำหรับการใช้งานจริง แต่คุณสามารถเริ่มต้นด้วย [ทดลองใช้ฟรีที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

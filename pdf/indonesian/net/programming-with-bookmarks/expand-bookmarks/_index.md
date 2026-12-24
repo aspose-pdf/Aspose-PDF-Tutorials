@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perluas Bookmark Dalam File PDF
 
 ## Perkenalan
@@ -131,11 +125,3 @@ Tentu saja! Anda bisa mendapatkan dukungan dari komunitas Aspose [Di Sini](https
 
 ### Bagaimana cara membeli lisensi untuk Aspose.PDF?
 Anda dapat membeli lisensi untuk Aspose.PDF [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

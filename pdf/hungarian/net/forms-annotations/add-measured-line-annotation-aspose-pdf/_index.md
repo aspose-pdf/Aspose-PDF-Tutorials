@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatunk hozzá mért vonalas megjegyzést PDF-hez az Aspose.PDF .NET segítségével
 
 ## Bevezetés
@@ -195,11 +188,3 @@ Fedezze fel az Aspose.PDF .NET által kínált egyéb funkciókat, például a s
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Reméljük, hogy ez az oktatóanyag hasznosnak bizonyult a PDF-ekhez mért vonalas megjegyzések hozzáadásában. Kísérletezz az Aspose.PDF .NET különböző funkcióival, hogy még több lehetőséget tárj fel dokumentumaidban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

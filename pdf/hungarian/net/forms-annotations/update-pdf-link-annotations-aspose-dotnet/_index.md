@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-linkekhez tartozó jegyzetek frissítése az Aspose.PDF for .NET segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -156,12 +149,3 @@ A: Gyakori problémák közé tartozik az oldalak/kommentárok helytelen indexel
 - **Támogatási fórum**: [Kérdések feltevése](https://forum.aspose.com/c/pdf/10)
 
 Ezt az átfogó útmutatót követve felkészült leszel a PDF-ekben található linkannotációk kezelésére az Aspose.PDF for .NET használatával. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

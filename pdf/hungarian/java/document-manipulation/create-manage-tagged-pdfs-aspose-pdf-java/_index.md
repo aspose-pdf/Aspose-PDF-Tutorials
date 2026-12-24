@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Címkézett PDF-ek létrehozása és kezelése az Aspose.PDF for Java használatával: A dokumentumok akadálymentesítésének javítása
 
 ## Bevezetés
@@ -195,11 +190,3 @@ Az Aspose.PDF for Java segítségével címkézett PDF-ek létrehozása hatékon
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

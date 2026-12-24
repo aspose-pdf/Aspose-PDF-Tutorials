@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oldalak beszúrása PDF-be Aspose.PDF használatával .NET-hez: Teljes útmutató
 
 ## Bevezetés
@@ -157,11 +150,3 @@ Készen állsz kipróbálni? Alkalmazd a megoldást a projektjeidben még ma!
 - [Ingyenes próbaverzió](https://releases.aspose.com/pdf/net/)
 - [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

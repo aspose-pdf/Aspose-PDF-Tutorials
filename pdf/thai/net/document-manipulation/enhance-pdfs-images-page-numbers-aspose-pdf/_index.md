@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มรูปภาพและหมายเลขหน้าลงใน PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ในโลกดิจิทัลทุกวันนี้ การสร้างเอกสาร PDF ที่ดูเป็นมืออาชีพถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะกำลังร่างรายงาน จดหมายข่าว หรือเอกสารทางธุรกิจใดๆ การเพิ่มรายละเอียดส่วนตัว เช่น รูปภาพและหมายเลขหน้า จะช่วยปรับปรุงการนำเสนอเอกสารของคุณได้อย่างมาก คู่มือนี้จะแนะนำคุณตลอดกระบวนการผสานรวมคุณลักษณะเหล่านี้เข้ากับ PDF ของคุณอย่างราบรื่นโดยใช้ Aspose.PDF สำหรับ .NET
@@ -174,11 +167,3 @@ doc.Save(outputFilePath);
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/pdf/net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

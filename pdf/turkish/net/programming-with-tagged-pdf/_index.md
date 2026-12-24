@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Etiketli PDF ile Programlama
-
 
 Aspose.PDF for .NET'in "Etiketli PDF'lerle Programlama" öğreticileri, bu kitaplığı kullanarak etiketli PDF'leri düzenleme ve oluşturma konusunda size yol gösterir. İçerik yapıları oluşturmayı, etiketli öğeleri yönetmeyi, PDF/UA uyumluluğunu doğrulamayı ve PDF belgelerinin erişilebilirliğini iyileştirmeyi öğrenin. Bu öğreticiler, etiketli PDF'lerle programlama konusunda derinlemesine bir anlayış sağlar ve Aspose.PDF for .NET'in gücünden en iyi şekilde yararlanmanıza yardımcı olur.
 
@@ -53,11 +46,3 @@ Aspose.PDF for .NET'in "Etiketli PDF'lerle Programlama" öğreticileri, bu kitap
 | [Aspose.Pdf ile PDF'yi Etiketleme – Tam Programlama Kılavuzu](./how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/) | Aspose.Pdf for .NET kullanarak PDF'leri etiketlemeyi adım adım öğrenin. |
 | [Aspose ile Span Elemanı PDF Oluştur – PDF'yi Yükle ve İçeriği Etiketle](./create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/) | Aspose.PDF for .NET kullanarak bir PDF'yi yükleyip span öğesi ekleyerek içeriği etiketlemeyi öğrenin. |
 | [Aspose.PDF kullanarak PDF'ye erişilebilirlik etiketleri ekleme](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) | PDF'ye erişilebilirlik etiketleri ekleyerek erişilebilirliği artırın. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

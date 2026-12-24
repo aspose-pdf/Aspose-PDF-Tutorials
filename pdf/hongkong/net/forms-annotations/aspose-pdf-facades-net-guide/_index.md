@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 .NET 中的 Aspose.PDF Facades 增強 PDF 欄位：逐步指南
 
 ## 介紹
@@ -202,11 +195,3 @@ Aspose 提供 [支援論壇](https://forum.aspose.com/c/pdf/10) 您可以在這�
 - **購買許可證：** 購買許可證以獲得完整功能存取權限 [這裡](https://purchase.aspose.com/buy)
 - **免費試用：** 從免費試用開始測試功能 [這裡](https://releases.aspose.com/pdf/net/)
 - **臨時執照：** 取得延長試用許可證 [這裡](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahera bilder från PDF-filer med Aspose.PDF för Java: En steg-för-steg-guide
 
 ## Introduktion
@@ -151,11 +146,3 @@ Vi uppmuntrar dig att experimentera med koden och anpassa den till dina specifik
 - [Gratis provperiod](https://releases.aspose.com/pdf/java/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

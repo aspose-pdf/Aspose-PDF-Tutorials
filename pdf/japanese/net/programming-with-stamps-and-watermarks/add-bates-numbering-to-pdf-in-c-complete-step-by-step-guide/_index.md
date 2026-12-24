@@ -27,10 +27,6 @@ title: C#でPDFにベイツ番号を付ける – 完全ステップバイステ
 url: /ja/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でPDFにベーツ番号を追加する – 完全ステップバイステップガイド
 
 PDFに **add bates numbering** を追加したいと思ったことはありませんか？C#でどこから始めればいいか分からないことも多いでしょう。法律、医療、アーカイブなどのワークフローでは、各ページに固有の識別子をスタンプすることが必須で、プログラムで自動化すれば手作業の手間が劇的に削減されます。
@@ -202,8 +198,3 @@ class Program
 - [Add page numbers pdf with C# – Full Step‑by‑Step Guide](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Add Images & Page Numbers to PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

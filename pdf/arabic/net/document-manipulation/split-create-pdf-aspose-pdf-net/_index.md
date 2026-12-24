@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تقسيم وإنشاء ملفات PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -213,12 +206,3 @@ using (FileStream outputStream = new FileStream(outputPath, FileMode.Create))
 
 ## موارد
 - **التوثيق:** [وثائق Aspose.PDF .NET](https://reference.aspose.com/pdf/net)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

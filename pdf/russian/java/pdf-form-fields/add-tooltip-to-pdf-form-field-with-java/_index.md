@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить подсказку в поле формы PDF с помощью Java
-
 
 ## Введение в добавление подсказки в поле формы PDF с помощью Java
 
@@ -101,11 +94,3 @@ pdfDocument.save("sample.pdf");
 ### Можно ли добавлять всплывающие подсказки к элементам, не являющимся формами, в PDF-файле?
 
 Нет, подсказки обычно связаны с полями форм в документах PDF. Если вам нужно добавить подсказки к элементам, не являющимся формами, вам, возможно, придется изучить другие методы редактирования PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

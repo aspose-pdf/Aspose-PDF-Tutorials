@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF का उपयोग करके PDF में सुलभ टैग की गई तालिकाएँ बनाएँ
 
 सुलभ दस्तावेज़ बनाना यह सुनिश्चित करने के लिए महत्वपूर्ण है कि सभी उपयोगकर्ता, चाहे उनकी क्षमता कुछ भी हो, आपकी सामग्री के साथ प्रभावी ढंग से बातचीत कर सकें। यह ट्यूटोरियल आपको शक्तिशाली Aspose.PDF for Java लाइब्रेरी का उपयोग करके टैग किए गए PDF में तालिकाएँ बनाने और कॉन्फ़िगर करने के बारे में मार्गदर्शन करेगा। इन चरणों का पालन करके, आप सीखेंगे कि Aspose.PDF की मज़बूत सुविधाओं का लाभ उठाते हुए दस्तावेज़ की पहुँच को कैसे बढ़ाया जाए।
@@ -233,11 +228,3 @@ document.save("AccessibleTaggedTable.pdf");
 ## निष्कर्ष
 
 इस ट्यूटोरियल का अनुसरण करके, आपने सीखा है कि जावा के लिए Aspose.PDF का उपयोग करके PDF में सुलभ टैग की गई तालिकाएँ कैसे बनाई जाती हैं। यह प्रक्रिया न केवल आपके दस्तावेज़ों की उपयोगिता को बढ़ाती है बल्कि पहुँच मानकों के अनुपालन को भी सुनिश्चित करती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

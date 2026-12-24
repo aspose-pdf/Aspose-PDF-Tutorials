@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 .NET 中的 Aspose.PDF 建立自訂 PDF 圖章：開發人員指南
 
 ## 介紹
@@ -225,11 +218,3 @@ Aspose.PDF for .NET 除了添加印章之外還提供了多種可能性。以下
 - **支援論壇**： [Aspose 社區支持](https://forum.aspose.com/c/pdf/10)
 
 遵循本指南，您應該能夠開始在專案中使用 Aspose.PDF for .NET。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

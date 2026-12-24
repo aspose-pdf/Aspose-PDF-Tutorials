@@ -35,10 +35,6 @@ title: C# में संशोधित PDF को कैसे सहेज�
 url: /hi/net/document-manipulation/how-to-save-modified-pdf-and-add-bates-numbering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में संशोधित PDF को सहेजें और Bates नंबरिंग जोड़ें
 
 यदि आपको कानूनी‑शैली की Bates नंबरिंग लागू करने के बाद **संशोधित PDF** फ़ाइलें **सहेजनी** हैं, तो समाधान यहीं है। यह ट्यूटोरियल आपको C# में PDF दस्तावेज़ लोड करने, Bates नंबर जोड़ने, एक कस्टम शैप डालने, और अंत में **Aspose.PDF** के साथ **संशोधित PDF को सहेजने** की प्रक्रिया दिखाता है। चाहे आप केस फ़ाइलें तैयार कर रहे हों या दस्तावेज़ वर्कफ़्लो को स्वचालित कर रहे हों, आपको एक पूर्ण, चलाने योग्य उदाहरण मिलेगा।
@@ -246,8 +242,3 @@ namespace PdfProcessingDemo
 
 - [How to Add Shape to PDF with Aspose.PDF in C# – Step‑by‑Step Guide](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

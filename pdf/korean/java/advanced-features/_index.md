@@ -48,10 +48,6 @@ url: /ko/java/advanced-features/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 레이어 생성 Java – 고급 Aspose.PDF 기능
 
 Java에서 **PDF 레이어를 생성**하려는 경우, 올바른 곳에 오셨습니다. 이 허브는 선택적 콘텐츠 그룹(레이어)부터 PDF/UA 접근성 검증, 포트폴리오 등에 이르는 고급 PDF 기술을 안내하는 가장 포괄적인 Aspose.PDF for Java 튜토리얼을 모아두었습니다. 인터랙티브 문서, 접근성 PDF, 풍부한 미디어 패키지를 만들든, 이 가이드는 바로 실행할 수 있는 Java 코드와 명확한 단계별 설명을 제공합니다. Aspose.PDF는 **50개 이상의 입력 및 출력 형식**을 지원하므로, 거의 모든 문서 유형을 다루면서 애플리케이션을 가볍게 유지할 수 있습니다.
@@ -131,10 +127,3 @@ A: 물론 가능합니다. 각 레이어의 콘텐츠에 태그를 지정하면 
 - [Aspose.PDF Java를 사용한 PDF를 HTML로 변환하고 레이어 렌더링](/pdf/java/advanced-features/aspose-pdf-java-layer-rendering-guide/)
 - [Aspose PDF Java 튜토리얼: PDF 열기 동작 제어 방법 – 고급 가이드](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [PDF/UA-1 준수를 위한 Aspose.PDF Java로 PDF 접근성 확인 방법](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

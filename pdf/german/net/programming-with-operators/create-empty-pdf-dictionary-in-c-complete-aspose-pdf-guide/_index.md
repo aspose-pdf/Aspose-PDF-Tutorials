@@ -37,10 +37,6 @@ title: Leeres PDF‑Wörterbuch in C# erstellen – Vollständiger Aspose.Pdf‑
 url: /de/net/programming-with-operators/create-empty-pdf-dictionary-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leeres PDF‑Dictionary in C# erstellen – Vollständiger Aspose.Pdf‑Leitfaden
 
 Haben Sie sich schon einmal gefragt, wie man **leere PDF‑Dictionary**‑Einträge erstellt, wenn man den Grafik‑Status eines PDFs anpasst? Sie sind nicht allein – viele Entwickler stoßen auf dieses Problem, wenn sie Opazität oder Mischmodi programmgesteuert ändern wollen. In diesem Tutorial zeigen wir Ihnen eine konkrete Lösung mit Aspose.Pdf für C#, die exakt erklärt, wie man einen neuen Grafik‑Status in das *ExtGState*‑Dictionary einer bestehenden PDF‑Datei einfügt.
@@ -249,16 +245,9 @@ Von hier aus können Sie:
 - Eine Bibliothek wiederverwendbarer Grafik‑Status für Branding oder Wasserzeichen aufbauen.  
 -
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

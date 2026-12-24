@@ -23,10 +23,6 @@ title: दस्तावेज़ PDF सहेजें – कैसे ज�
 url: /hi/net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document PDF – कैसे जोड़ें एक एलिप्स और Convert DOCX to PDF
 
 क्या आपको कभी Word फ़ाइल को संशोधित करने के बाद **save document pdf** करने की ज़रूरत पड़ी, लेकिन अंतिम PDF पर आकार (shape) डालने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई प्रोजेक्ट्स – इनवॉइस, कॉन्ट्रैक्ट, या डिज़ाइन मॉक‑अप्स – में आपको **convert docx to pdf** *और* परिणामस्वरूप फ़ाइल पर ग्राफ़िक ड्रॉ करना पड़ता है।
@@ -196,8 +192,3 @@ Console.WriteLine("DOCX successfully exported to PDF.");
 निर्देशांक (coordinates) को बदलने, एलिप्स को किसी अन्य आकार से बदलने, या कई पेजों को चेन करने में संकोच न करें। जब आप **convert docx to pdf** को प्रोग्रामेटिक ड्रॉइंग के साथ मिलाते हैं तो संभावनाएँ असीमित हैं।
 
 कोई सवाल है? टिप्पणी करें, या लाइब्रेरी की आधिकारिक डॉक्यूमेंटेशन में गहरी कस्टमाइज़ेशन के लिए देखें। हैप्पी कोडिंग, और अपने नए‑स्टाइल्ड PDFs का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

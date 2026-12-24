@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-bladwijzers itereren met Aspose.PDF voor .NET
 
 Welkom bij deze uitgebreide handleiding over het doorlopen van bladwijzers in een PDF-document met Aspose.PDF voor .NET. Deze tutorial helpt u bij het effectief laden en parseren van PDF-bestanden, het extraheren van bladwijzergegevens en het verkennen van praktische toepassingen van deze mogelijkheden.
@@ -180,12 +173,3 @@ A: Loop recursief door onderliggende bladwijzers met behulp van een methode die 
 - **Ondersteuningsforum**: [Aspose PDF-ondersteuning](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met het implementeren van deze technieken en ontgrendel het volledige potentieel van het beheren van PDF-bladwijzers in uw .NET-toepassingen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

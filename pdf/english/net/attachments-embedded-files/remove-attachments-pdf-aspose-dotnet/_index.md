@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Remove All Attachments from a PDF Using Aspose.PDF .NET
 
 ## Introduction
@@ -152,11 +145,3 @@ Try implementing this solution today and experience the benefits firsthand!
 - **Free Trial**: Test features with a free trial at [Aspose Free Trial](https://releases.aspose.com/pdf/net/).
 - **Temporary License**: Get temporary access via [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).
 - **Support**: Seek help and share feedback on the [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Document PDF opslaan – Hoe een ellips toe te voegen & DOCX naar PDF con
 url: /nl/net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Document PDF opslaan – Hoe een ellips toe te voegen en DOCX naar PDF te converteren
 
 Heb je ooit een **document pdf opslaan** moeten doen nadat je een Word‑bestand had aangepast, maar wist je niet hoe je een vorm op de uiteindelijke PDF kon plaatsen? Je bent niet de enige. In veel projecten – facturen, contracten of design‑mock‑ups – moet je **docx naar pdf converteren** *en* een grafisch element op het resulterende bestand tekenen.  
@@ -196,8 +192,3 @@ We begonnen met het probleem: **document pdf opslaan** na het toevoegen van een 
 Voel je vrij om de coördinaten aan te passen, de ellips te vervangen door een andere vorm, of meerdere pagina’s te combineren. De mogelijkheden zijn eindeloos wanneer je **docx naar pdf converteren** combineert met programmatic drawing.
 
 Vragen? Laat een reactie achter, of bekijk de officiële documentatie van de bibliotheek voor diepere aanpassingen. Veel programmeerplezier, en geniet van je nieuw gestileerde PDF’s!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

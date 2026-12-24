@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menggambar Garis Diagonal di Halaman PDF dengan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -176,11 +171,3 @@ Anda telah mempelajari cara menggunakan Aspose.PDF untuk Java guna membuat dokum
 - **Unduh**:Dapatkan versi terbaru dari [Pusat Rilis Aspose](https://releases.aspose.com/pdf/java/).
 - **Pembelian & Uji Coba**: Mengunjungi [Aspose Pembelian](https://purchase.aspose.com/buy) untuk lisensi dan uji coba.
 - **Mendukung**Bergabunglah dalam diskusi atau cari bantuan di [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

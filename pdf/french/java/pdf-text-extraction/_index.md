@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraction de texte PDF
-
 
 Dans notre série complète de tutoriels, nous vous présentons en détail l'extraction de texte PDF avec Aspose.PDF pour Java. Que vous soyez un développeur expérimenté ou un novice en manipulation de PDF, ces tutoriels vous fourniront les connaissances et le code source nécessaires pour extraire efficacement du texte de documents PDF. Grâce à la puissante bibliothèque Java d'Aspose.PDF, vous découvrirez diverses méthodes, techniques et bonnes pratiques d'extraction de texte, vous permettant ainsi de récupérer facilement le contenu textuel de vos fichiers PDF.
 
@@ -29,11 +22,3 @@ Nos tutoriels se concentrent non seulement sur l'extraction de texte, mais mette
 ## Tutoriels d'extraction de texte PDF
 ### [Extraction de contenu PDF balisé à l'aide de Java](./tagged-pdf-content-extraction-using-java/)
 Exploitez toute la puissance de l'extraction de contenu PDF balisé en Java avec Aspose.PDF pour Java. Ce guide étape par étape fournit des exemples de code source pour un accès fluide au contenu PDF structuré.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

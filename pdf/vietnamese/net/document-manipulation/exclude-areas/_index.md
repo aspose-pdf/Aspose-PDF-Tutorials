@@ -72,23 +72,11 @@ og_description: Xem cách bỏ qua các khu vực đã chọn trong so sánh PDF
 og_image_alt: Hướng dẫn hiển thị so sánh PDF cạnh nhau với các vùng hình chữ nhật bị loại trừ bằng Aspose.Pdf cho .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So sánh PDF trong khi bỏ qua các khu vực cụ thể bằng Aspose.Pdf cho .NET
 Hướng dẫn này trình bày cách so sánh hai tài liệu PDF cạnh nhau bằng Aspose.Pdf cho .NET trong khi loại trừ các vùng hình chữ nhật được chỉ định khỏi quá trình phân tích. Bằng cách định nghĩa các khu vực loại trừ trong mỗi tệp, PDF diff được tạo ra chỉ làm nổi bật những thay đổi quan trọng, giúp dễ dàng tập trung vào các khác biệt liên quan.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/exclude-areas" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -129,12 +117,3 @@ A: Aspose.Pdf im lặng bỏ qua các hình chữ nhật nằm hoàn toàn ngoà
 
 **Q: Làm thế nào tôi có thể loại trừ cùng một vùng trên mỗi trang của một PDF?**  
 A: Các mảng `ExcludeAreas` áp dụng cho từng trang, vì vậy bạn cần thêm cùng một `Rectangle` vào bộ sưu tập của mỗi trang (ví dụ, lặp qua `pdf.Pages` và gán mảng) trước khi gọi `SideBySidePdfComparer.Compare`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

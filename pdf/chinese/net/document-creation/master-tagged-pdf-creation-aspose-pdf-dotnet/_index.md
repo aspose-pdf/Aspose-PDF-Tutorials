@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 掌握标签 PDF 的创建
 
 ## 介绍
@@ -189,11 +182,3 @@ public class AddImageAsLink
 - **优化图像尺寸**：使用适当大小的图像来减少加载时间和文件大小。
 ## 结论
 在正确的指导下，使用 Aspose.PDF for .NET 创建带标签的 PDF 非常简单。通过设置文档属性、添加链接和嵌入图像，您可以创建易于访问且 SEO 友好的文档。继续探索 Aspose.PDF 的功能，并深入研究其全面的文档。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

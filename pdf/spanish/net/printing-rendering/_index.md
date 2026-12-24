@@ -5,12 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriales de impresión y renderizado de PDF para Aspose.PDF .NET
 
 Aprenda a crear documentos PDF listos para imprimir e implementar funciones de renderizado con nuestros tutoriales de Aspose.PDF para desarrolladores .NET. Estas completas guías muestran cómo controlar los parámetros de impresión, renderizar páginas PDF en varios formatos, implementar funciones de paginación y maquetación, y crear documentos optimizados para impresión mediante programación. Cada tutorial incluye ejemplos de código C# funcionales para escenarios de impresión comunes, lo que le ayudará a crear aplicaciones con capacidades de impresión profesionales para la distribución de documentos tanto digitales como físicos.
@@ -56,8 +50,6 @@ Aprenda a convertir PDFs a PNG, generar HTML y aplicar marcas de agua usando Asp
 ### [Cómo renderizar PDF como PNG en C# – Guía paso a paso](./how-to-render-pdf-as-png-in-c-step-by-step-guide/)
 Aprenda a convertir páginas PDF a imágenes PNG usando Aspose.PDF para .NET con C#. Siga esta guía paso a paso.
 
-
-
 ## Recursos adicionales
 
 - [Documentación de Aspose.PDF para la red](https://docs.aspose.com/pdf/net/)
@@ -65,11 +57,3 @@ Aprenda a convertir páginas PDF a imágenes PNG usando Aspose.PDF para .NET con
 - [Descargar Aspose.PDF para Net](https://releases.aspose.com/pdf/net/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

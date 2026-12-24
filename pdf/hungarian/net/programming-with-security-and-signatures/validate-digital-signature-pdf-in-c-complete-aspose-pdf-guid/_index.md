@@ -25,10 +25,6 @@ title: Digitális aláírás PDF ellenőrzése C#-ban – Teljes Aspose.PDF útm
 url: /hu/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitális aláírás PDF ellenőrzése – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan lehet ellenőrizni a digitális aláírású PDF** fájlokat, amelyek egy partner vagy ügyfél részéről érkeznek? Lehet, hogy egy aláírt szerződést kaptál, és biztosnak kell lenned abban, hogy az aláírást nem manipulálták. A jó hír, hogy nem kell a kriptográfiai kódot a semmiből írni – az Aspose.PDF a feladatot gyerekjátékra könnyíti. Ebben az útmutatóban pontosan megmutatjuk, **hogyan ellenőrizheted a PDF aláírást** néhány C# sorral, és miért fontos minden egyes lépés.
@@ -218,8 +214,3 @@ Ennek a logikának a mikroservice-be ágyazása lehetővé teszi a verifikáció
 - Kombináld ezt az ellenőrzést OCR-rel (Aspose.OCR), hogy kinyerd az aláírt szöveget audit nyomokhoz.  
 
 Próbáld ki, módosítsd az útvonalat, hogy a saját aláírt PDF-jeidre mutasson, és hagyd, hogy a kód végezze a nehéz munkát. Ha bármilyen problémába ütközöl, írj egy megjegyzést – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

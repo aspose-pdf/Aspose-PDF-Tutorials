@@ -54,10 +54,6 @@ title: Validar firma PDF en C# – guía completa de Aspose.Pdf
 url: /es/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validar firma PDF en C# – guía completa de Aspose.Pdf
 
 Si necesita **validar firma PDF** en una aplicación .NET, este tutorial le muestra exactamente cómo hacerlo. Aprenderá a **verificar firma digital PDF** usando Aspose.Pdf, a elegir el algoritmo hash correcto y a **comprobar la validez de la firma PDF** para una o varias firmas.
@@ -255,9 +251,3 @@ Al dominar estas extensiones, convertirá un script de validación simple en una
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Buat Dokumen PDF dengan Aspose.PDF – Tambahkan Halaman, Bentuk & Simpan
 url: /id/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen PDF dengan Aspose.PDF – Tambahkan Halaman, Bentuk & Simpan
 
 Pernah membutuhkan untuk **membuat dokumen pdf** dalam C# tetapi tidak yakin harus mulai dari mana? Anda bukan satu-satunya—para pengembang terus bertanya, *“bagaimana cara menambahkan halaman ke pdf dan menggambar bentuk tanpa membuat file menjadi terlalu besar?”* Kabar baiknya, Aspose.PDF membuat seluruh proses terasa seperti berjalan di taman.
@@ -209,8 +205,3 @@ Anda sekarang tahu cara **create pdf document** dengan Aspose.PDF, **add page to
 Siap untuk langkah selanjutnya? Cobalah mengganti persegi panjang merah dengan gambar logo, bereksperimen dengan orientasi halaman yang berbeda, atau menghasilkan daftar isi secara otomatis. API Aspose.PDF cukup kaya untuk menangani faktur, laporan, bahkan formulir interaktif—jadi silakan buat PDF tersebut bekerja untuk Anda.
 
 Jika Anda mengalami kendala, tinggalkan komentar di bawah. Selamat coding, dan semoga PDF Anda selalu berada dalam margin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

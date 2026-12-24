@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen barrierefreier getaggter PDFs in Java mit Aspose.PDF
 
 ## Einführung
@@ -188,11 +183,3 @@ Als Nächstes können Sie mit erweiterten Funktionen von Aspose.PDF experimentie
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose PDF-Dokumentation](https://reference.aspose.com/pdf/java/)
 - **Herunterladen**: Zugriff auf die neuesten Versionen über [Aspose-Veröffentlichungen](https://releases.aspos)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

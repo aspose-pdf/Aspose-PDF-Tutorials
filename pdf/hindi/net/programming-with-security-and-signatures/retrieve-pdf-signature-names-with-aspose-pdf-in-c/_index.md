@@ -52,10 +52,6 @@ title: Aspose.PDF का उपयोग करके C# में PDF हस्
 url: /hi/net/programming-with-security-and-signatures/retrieve-pdf-signature-names-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF के साथ C# में PDF सिग्नेचर नाम प्राप्त करें
 
 क्या आपको कभी **PDF सिग्नेचर नाम प्राप्त** करने की ज़रूरत पड़ी है लेकिन आपको नहीं पता था कि कौन सा API कॉल उपयोग करना है? आप अकेले नहीं हैं—कई डेवलपर्स साइन किए गए PDFs के साथ काम करते समय इस समस्या का सामना करते हैं। अच्छी खबर? Aspose.PDF for .NET के साथ आप C# में एक PDF दस्तावेज़ लोड कर सकते हैं और कुछ ही लाइनों में हर सिग्नेचर फ़ील्ड का नाम निकाल सकते हैं।
@@ -248,8 +244,3 @@ foreach (var name in signatureNames)
 - [Aspose.PDF के साथ PDFs से डिजिटल सिग्नेचर जानकारी निकालें](/pdf/english/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Aspose PDF से PDFs की डिजिटल सिग्नेचर जानकारी निकालें](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Aspose PDF से PDFs की डिजिटल सिग्नेचर जानकारी निकालें](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

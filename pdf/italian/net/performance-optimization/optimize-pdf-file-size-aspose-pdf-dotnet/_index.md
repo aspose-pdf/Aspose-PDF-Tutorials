@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guida completa: Ottimizza le dimensioni dei file PDF utilizzando Aspose.PDF .NET per una condivisione più rapida e un'archiviazione più efficiente
 
 ## Introduzione
@@ -174,11 +167,3 @@ Seguendo questa guida, hai imparato come ottimizzare efficacemente le dimensioni
 - **Prova gratuita**: [Inizia con la prova gratuita di Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea**: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

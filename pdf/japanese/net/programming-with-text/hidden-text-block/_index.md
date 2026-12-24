@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF ファイル内の隠しテキストブロック
 
 ## 導入
@@ -197,11 +191,3 @@ Visual StudioのNuGetパッケージマネージャーからインストール�
 
 ### Aspose.PDF に関するサポートが必要な場合はどうすればよいですか?  
 お気軽にサポートをご依頼ください [Asposeフォーラム](https://forum.aspose.com/c/pdf/10) ご質問や問題が発生した場合には、お問い合わせください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

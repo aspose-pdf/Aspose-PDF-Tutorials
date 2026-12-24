@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF مع محاذاة النص لمحتوى صف الجدول
 
 يوفر Aspose.PDF لـ .NET واجهة برمجة تطبيقات فعّالة لإنشاء مستندات PDF وتحريرها ومعالجتها برمجيًا. يوضح هذا المثال كيفية إنشاء ملف PDF يحتوي على جدول مُهيكل يتكون من 10 صفوف و3 أعمدة. يُملأ كل صف بالمحتوى ديناميكيًا، ويُنسّق الجدول بحدود رمادية فاتحة. يرشدك هذا الدليل خطوة بخطوة خلال تهيئة المستند، وتحديد الجدول، وتعيين الخصائص، وأخيرًا حفظ ملف PDF الناتج. يُبسّط Aspose.PDF لـ .NET إنشاء ملفات PDF في تطبيقات C#، مما يجعله مثاليًا لإنشاء التقارير الآلية، وإنشاء الفواتير، وعرض البيانات المُهيكلة.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/text-alignment-for-table-row-content" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت:  
 لاستخدام Aspose.PDF لـ .NET في مشروعك، اتبع الخطوات التالية:  
 
@@ -45,11 +34,3 @@
 ## لمزيد من التفاصيل
 - التوثيق: [توثيق Aspose.PDF لـ .NET](https://docs.aspose.com/pdf/net/)  
 - مرجع واجهة برمجة التطبيقات: [مرجع Aspose.PDF لـ API .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

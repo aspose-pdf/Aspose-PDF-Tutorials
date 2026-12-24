@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj tabelę do istniejącego dokumentu PDF za pomocą Java
-
 
 ## Wprowadzenie do dodawania tabeli w istniejącym dokumencie PDF przy użyciu języka Java
 
@@ -144,11 +137,3 @@ Możesz dostosować obramowania komórek, dostosowując `BorderInfo` właściwo�
 ### Czy mogę wyodrębnić dane z istniejących tabel w dokumencie PDF?
 
 Tak, możesz wyodrębnić dane z istniejących tabel w dokumencie PDF za pomocą Aspose.PDF dla Java. Zapoznaj się z dokumentacją, aby poznać metody wyodrębniania i przykłady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

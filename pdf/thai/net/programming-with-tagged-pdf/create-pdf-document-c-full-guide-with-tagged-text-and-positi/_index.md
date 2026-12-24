@@ -28,10 +28,6 @@ title: สร้างเอกสาร PDF ด้วย C# – คู่มื
 url: /th/net/programming-with-tagged-pdf/create-pdf-document-c-full-guide-with-tagged-text-and-positi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร PDF ด้วย C# – คู่มือเต็มพร้อมข้อความที่มีแท็กและการกำหนดตำแหน่ง
 
 เคยสงสัยไหมว่า **create PDF document C#** อย่างไรที่ไม่เพียงดูดีแต่ยังมีโครงสร้างที่เหมาะสมสำหรับการเข้าถึง? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องเพิ่มหน้าเปล่า pdf, ฝังเนื้อหาที่มีแท็ก, และกำหนดตำแหน่งข้อความอย่างแม่นยำ—ทั้งหมดในครั้งเดียว
@@ -182,8 +178,3 @@ Happy coding!
 
 - [สร้างเอกสาร PDF ด้วย Aspose.PDF – เพิ่มหน้า, รูปร่าง & บันทึก](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [สร้าง Tagged PDFs ด้วย Aspose.PDF for .NET: คู่มือครบเพื่อเพิ่มการเข้าถึงและโครงสร้างเอกสาร](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

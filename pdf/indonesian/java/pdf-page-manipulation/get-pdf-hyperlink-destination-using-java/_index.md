@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Tujuan Hyperlink PDF menggunakan Java
-
 
 ## Perkenalan
 
@@ -93,11 +86,3 @@ Anda dapat mengubah atau menghapus hyperlink dengan mengakses anotasi tautan dan
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.PDF untuk Java?
 
 Anda dapat menemukan dokumentasi terperinci untuk Aspose.PDF untuk Java di [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

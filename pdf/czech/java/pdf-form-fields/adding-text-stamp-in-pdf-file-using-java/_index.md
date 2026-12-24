@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání textového razítka do PDF souboru pomocí Javy
-
 
 ## Úvod do přidávání textového razítka do PDF souboru pomocí Javy
 
@@ -125,11 +118,3 @@ textStamp.setRotation(45);
 ### Kde najdu další dokumentaci a příklady pro Aspose.PDF pro Javu?
 
 Komplexní dokumentaci a příklady pro Aspose.PDF pro Javu naleznete na webových stránkách s dokumentací: [Aspose.PDF pro dokumentaci k Javě](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

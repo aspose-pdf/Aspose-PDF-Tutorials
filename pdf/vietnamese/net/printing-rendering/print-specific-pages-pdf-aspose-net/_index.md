@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách in các trang cụ thể từ PDF bằng Aspose.PDF cho .NET trong C#
 
 ## Giới thiệu
@@ -179,12 +172,3 @@ Khám phá các tính năng khác của Aspose.PDF, chẳng hạn như chỉnh s
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và nâng cao khả năng in PDF của bạn với Aspose.PDF cho .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

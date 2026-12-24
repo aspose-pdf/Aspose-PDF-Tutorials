@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här lägger du till anteckningar för bifogade filer i PDF-filer med Aspose.PDF för .NET
 
 ## Introduktion
@@ -160,12 +153,3 @@ För att fortsätta utforska, överväg att integrera den här lösningen med an
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din resa med Aspose.PDF för .NET och frigör potentialen hos dynamisk PDF-manipulation!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Polylijnannotaties in PDF's maken en configureren met Aspose.PDF .NET
 
 Het programmatisch maken en configureren van polylijnannotaties kan de functionaliteit van PDF-documenten aanzienlijk verbeteren. Deze tutorial begeleidt u bij het gebruik van Aspose.PDF voor .NET, een krachtige bibliotheek waarmee ontwikkelaars PDF-bestanden naadloos kunnen bewerken.
@@ -172,12 +165,3 @@ A5: Aspose.PDF ondersteunt verschillende integraties, waaronder cloudservices en
 - **Steun:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Door Aspose.PDF voor .NET te gebruiken, kunt u uw documentverwerking stroomlijnen en dynamischere, informatieve PDF's maken. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

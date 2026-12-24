@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-tabellen maken en stylen met Aspose.PDF voor Java
 
 ## Invoering
@@ -188,11 +183,3 @@ Volgende stappen kunnen zijn: experimenteren met extra documentelementen of deze
    - Overweeg om uw gegevensstructuren te optimaliseren en bewerkingen binnen lussen te minimaliseren.
 3. **Is er ondersteuning voor meertalige PDF's?**
    - Ja, Aspose.PDF ondersteunt meerdere talen. Zorg ervoor dat de tekstcodering correct is ingesteld.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

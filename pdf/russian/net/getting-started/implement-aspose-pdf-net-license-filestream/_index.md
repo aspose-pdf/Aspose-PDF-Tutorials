@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.PDF .NET: реализация лицензии с использованием FileStream
 
 ## Введение
@@ -188,11 +181,3 @@ public class LoadLicenseFromStreamObject
 - **Поддерживать**: Взаимодействуйте с сообществом на [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому всеобъемлющему руководству, вы на пути к освоению Aspose.PDF .NET и использованию всего набора его функций в своих приложениях. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

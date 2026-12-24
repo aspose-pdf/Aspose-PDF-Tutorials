@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 표 추가
 
 ## 소개
@@ -144,11 +138,3 @@ doc.Save(dataDir);
 
 ### PDF의 특정 페이지에 표를 추가할 수 있나요?
 물론입니다! 대신 `Pages[1]`표를 삽입할 페이지 번호를 지정할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

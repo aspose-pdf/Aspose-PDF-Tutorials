@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay thế toàn bộ văn bản trong tệp PDF
 
 ## Giới thiệu
@@ -170,11 +164,3 @@ Diễn đàn cộng đồng Aspose là nơi tuyệt vời để được trợ g
 
 ### Có mất phí khi sử dụng Aspose.PDF sau thời gian dùng thử không?
 Có, Aspose.PDF là sản phẩm trả phí. Bạn có thể xem các tùy chọn mua hàng [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

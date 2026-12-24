@@ -7,12 +7,6 @@
 "weight": 470
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seite „Textsegmente in PDF-Datei suchen“
 
 ## Einführung
@@ -42,7 +36,6 @@ using System;
 ```
 
 Nachdem wir nun das Wesentliche geklärt haben, können wir direkt mit der Schritt-für-Schritt-Anleitung beginnen.
-
 
 ## Schritt 1: Laden Sie das PDF-Dokument
 
@@ -161,11 +154,3 @@ Ja, sobald Sie ein `TextFragment`können Sie die Texteigenschaften ändern.
 
 ### Ist diese Methode auf verschlüsselte PDFs anwendbar?
 Ja, solange Sie das PDF mit dem richtigen Passwort entsperren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

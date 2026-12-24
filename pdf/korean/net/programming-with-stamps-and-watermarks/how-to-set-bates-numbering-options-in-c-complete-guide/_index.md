@@ -51,10 +51,6 @@ title: C#에서 베이츠 번호 매기기 옵션 설정 방법 – 완전 가�
 url: /ko/net/programming-with-stamps-and-watermarks/how-to-set-bates-numbering-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 베이츠 번호 매기기 옵션 설정 방법 – 완전 가이드
 
 C#에서 **베이츠 번호 매기기 옵션 설정 방법**이 필요하다면, 이 가이드는 정확한 단계들을 안내합니다. 시작 번호를 설정하고, 접두사를 추가하며, GroupDocs API를 사용해 Word 문서를 PDF로 변환하면서 번호 매기기를 적용하는 방법을 배울 수 있습니다.
@@ -245,8 +241,3 @@ viewer.View(viewOptions); // OCR step
 - [C#에서 베이츠 번호 매기기 PDF 추가 – 완전 가이드](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [Aspose.PDF for .NET을 사용해 PDF에 페이지 번호 추가 및 맞춤 설정 방법 | 문서 조작 가이드](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Aspose.PDF for .NET을 사용해 PDF에 텍스트 스탬프 바닥글 추가 방법&#58; 단계별 가이드](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

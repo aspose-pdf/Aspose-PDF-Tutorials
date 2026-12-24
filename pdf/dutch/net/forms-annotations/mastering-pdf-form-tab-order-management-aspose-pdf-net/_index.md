@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimaliseer de tabvolgorde van PDF-formulieren met Aspose.PDF .NET
 
 ## Invoering
@@ -196,11 +189,3 @@ Klaar om je PDF-beheervaardigheden naar een hoger niveau te tillen? Probeer deze
 
 4. **Is Aspose.PDF gratis te gebruiken?**
    Hoewel er een gratis proefversie beschikbaar is, moet u voor volledige functionaliteit een licentie kopen of een tijdelijke licentie verkrijgen. [Aspose's site](https://purchase.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

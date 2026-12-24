@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So ersetzen Sie Tabellen in PDFs mit Aspose.PDF .NET: Eine umfassende Anleitung
 
 ## Einführung
@@ -207,11 +200,3 @@ Im nächsten Schritt können Sie erweiterte Funktionen von Aspose.PDF wie Textex
 
 4. **Was soll ich tun, wenn mein Dokument zu groß für eine effiziente Verarbeitung ist?**
    - Erwägen Sie, das Dokument aufzuteilen oder Ihren Code zu optimieren, indem Sie nur die erforderlichen Seiten verarbeiten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

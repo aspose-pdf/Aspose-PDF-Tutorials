@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a segurança de PDF em Java: Manipulando privilégios de documentos com Aspose.PDF
 
 ## Introdução
@@ -213,11 +208,3 @@ Experimente implementar privilégios de documento no seu próximo projeto usando
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Este guia completo fornece o conhecimento necessário para gerenciar e proteger documentos PDF usando o Aspose.PDF para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

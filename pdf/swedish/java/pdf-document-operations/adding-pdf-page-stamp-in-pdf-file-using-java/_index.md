@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till PDF-sidstämpel i PDF-filen med Java
-
 
 ## Introduktion till att lägga till PDF-sidstämpel i PDF-filen med Java
 
@@ -128,11 +121,3 @@ Aspose.PDF för Java är ett kommersiellt bibliotek, men du kan utvärdera det m
 ### Var kan jag hitta mer dokumentation och exempel?
 
 Du hittar omfattande dokumentation och exempel på dokumentationssidan Aspose.PDF för Java: [här](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

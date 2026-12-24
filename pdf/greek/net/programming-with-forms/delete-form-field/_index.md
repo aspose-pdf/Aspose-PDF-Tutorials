@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή πεδίου φόρμας σε έγγραφο PDF
 
 ## Εισαγωγή
@@ -103,11 +97,3 @@ Console.WriteLine("\nParticular field deleted successfully.\nFile saved at " + d
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.PDF;
 Μπορείτε να λάβετε υποστήριξη από το φόρουμ της κοινότητας Aspose [εδώ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

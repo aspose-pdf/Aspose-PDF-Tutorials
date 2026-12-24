@@ -36,10 +36,6 @@ title: C#'ta değiştirilmiş PDF'yi kaydetme ve Bates numaralandırması ekleme
 url: /tr/net/document-manipulation/how-to-save-modified-pdf-and-add-bates-numbering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifiye PDF'yi Kaydetme ve C#'ta Bates Numaralandırma Ekleme
 
 Yasal‑stil Bates numaralandırması uyguladıktan sonra **modifiye PDF** dosyalarını **kaydetmeniz** gerekiyorsa, çözüm burada. Bu öğretici, C#'ta bir PDF belgesi yüklemeyi, Bates numaraları eklemeyi, özel bir şekil eklemeyi ve sonunda Aspose.PDF ile **modifiye PDF'yi kaydetmeyi** adım adım gösterir. İster dava dosyaları hazırlıyor olun ister belge iş akışlarını otomatikleştiriyor olun, eksiksiz, çalıştırılabilir bir örnek elde edeceksiniz.
@@ -247,8 +243,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 
 - [C# ile Aspose.PDF Kullanarak PDF'ye Şekil Ekleme – Adım Adım Kılavuz](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Aspose.PDF ile PDF Belgesi Oluşturma – Sayfa, Şekil Ekle ve Kaydet](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF Kaynaklarından Görüntüyü Sil
-
 
 Bu adım adım kılavuzda, Aspose.PDF for Java kütüphanesini kullanarak bir PDF belgesinden resim silme sürecini adım adım anlatacağız. Aspose.PDF, PDF dosyalarını programatik olarak düzenlemenize olanak tanıyan güçlü bir Java API'sidir. Bir PDF'e içerik eklemeniz, değiştirmeniz veya kaldırmanız gerekip gerekmediğine bakılmaksızın, Aspose.PDF ihtiyacınız olan araçları sağlar.
 
@@ -128,11 +121,3 @@ Evet, Aspose.PDF for Java kullanarak bir PDF'den belirli resimleri silebilirsini
 ### Aspose.PDF for Java diğer PDF düzenleme görevleri için uygun mudur?
 
 Evet, Aspose.PDF for Java, metin, resim, açıklama ve daha fazlasını ekleme dahil olmak üzere çeşitli PDF düzenleme görevlerini işleyebilen çok yönlü bir kütüphanedir. Java uygulamalarında PDF dosyalarıyla çalışmak için kapsamlı bir çözümdür.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

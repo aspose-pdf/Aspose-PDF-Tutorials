@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa tất cả các dấu trang trong tệp PDF
 
 ## Giới thiệu
@@ -114,11 +108,3 @@ Chắc chắn rồi! Bạn có thể thêm dấu trang mới bằng cách sử d
 
 ### Tôi có thể tìm thêm tài liệu về Aspose.PDF ở đâu?
 Bạn có thể tìm thấy tài liệu toàn diện về [Trang web Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

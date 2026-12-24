@@ -26,10 +26,6 @@ title: 'Εμπιστευτικό υδατογράφημα PDF με το Aspose: 
 url: /el/net/programming-with-stamps-and-watermarks/confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF με εμπιστευτικό υδατογράφημα – Πώς να προσθέσετε σφραγίδα κειμένου στην πρώτη σελίδα
 
 Έχετε ποτέ χρειαστεί ένα **confidential watermark PDF** αλλά δεν ήσασταν σίγουροι πώς να προσθέσετε μια ετικέτα μόνο στην πρώτη σελίδα; Δεν είστε μόνοι—πολλοί προγραμματιστές παλεύουν με το «Πώς να προσθέσω μια εμπιστευτική ετικέτα χωρίς να χαλάσω τη διάταξη;»
@@ -245,8 +241,3 @@ class Program
 * Αντικαταστήστε τη σφραγίδα κειμένου με σφραγίδα εικόνας (`ImageStamp`) για ενσωμάτωση λογότυπου.
 * Συνδυάστε αυτήν την προσέγγιση με βρόχο για δημιουργία ενός **aspose pdf watermark** σε ολόκληρο το έγγραφο.
 * Ενσωματώστε τον κώδικα σε ένα ASP.NET Core API ώστε οι χρήστες να μπορούν να ανεβάζουν PDF και να λαμβάνουν εκδόσεις με υδατογράφημα άμεσα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

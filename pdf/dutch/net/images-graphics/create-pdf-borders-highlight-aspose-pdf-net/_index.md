@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maak visueel aantrekkelijke PDF-documenten met randmarkeringen met Aspose.PDF .NET
 ## Invoering
 In de digitale wereld van vandaag is het creëren van gestructureerde en visueel aantrekkelijke documenten essentieel voor effectieve communicatie. Of u nu rapporten, facturen of presentaties voorbereidt, het is essentieel dat uw inhoud opvalt. Met de Aspose.PDF .NET-bibliotheek kunt u naadloos alinea's uit PDF's extraheren en markeren met aangepaste randen, waardoor uw documenten aantrekkelijker en professioneler worden. Deze tutorial begeleidt u bij de implementatie van deze functie met behulp van C#.
@@ -153,11 +146,3 @@ A5: Absoluut. Je kunt de aangepaste PDF exporteren of integreren in webapplicati
 - Randen rond tekst tekenen
 - PDF-uiterlijk aanpassen
 - Efficiënte PDF-manipulatie
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

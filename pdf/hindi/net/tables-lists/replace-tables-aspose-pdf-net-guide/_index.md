@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF में तालिकाओं को कैसे बदलें: एक व्यापक गाइड
 
 ## परिचय
@@ -207,11 +200,3 @@ Install-Package Aspose.PDF
 
 4. **यदि मेरा दस्तावेज़ इतना बड़ा है कि उसे कुशलतापूर्वक संसाधित नहीं किया जा सकता तो मुझे क्या करना चाहिए?**
    - दस्तावेज़ को विभाजित करने या केवल आवश्यक पृष्ठों को संसाधित करके अपने कोड को अनुकूलित करने पर विचार करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

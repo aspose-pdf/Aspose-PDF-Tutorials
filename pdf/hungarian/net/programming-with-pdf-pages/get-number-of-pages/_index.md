@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalak számának lekérése PDF fájlban
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Az Aspose egy átfogó támogatói fórumot biztosít, ahol kérdéseket tehetsz
 
 ### Kérhetek ideiglenes jogosítványt?
 Természetesen! Az Aspose.PDF összes funkciójának kipróbálásához ideiglenes licencet kérhet a következő címen: [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa sidnummer när du lägger till innehållsförteckning
 
 ## Introduktion
@@ -144,11 +138,3 @@ Ja, du kan begära en tillfällig licens för Aspose.PDF [här](https://purchase
 
 ### Var kan jag köpa Aspose.PDF för .NET?
 Du kan köpa Aspose.PDF för .NET [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

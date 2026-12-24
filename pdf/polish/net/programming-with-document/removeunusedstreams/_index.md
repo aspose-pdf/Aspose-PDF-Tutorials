@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń nieużywane strumienie w pliku PDF
 
 ## Wstęp
@@ -27,7 +21,6 @@ Zanim przejdziemy do szczegółowego przewodnika, omówmy podstawowe wymagania w
 2. .NET Framework: Upewnij się, że masz zainstalowany .NET Framework. Aspose.PDF dla .NET działa bezproblemowo z różnymi wersjami .NET.
 3. Podstawowa znajomość języka C#: Aby móc śledzić fragmenty kodu i wyjaśnienia, powinieneś posiadać podstawową znajomość języka C# i programowania obiektowego.
 4. Licencja tymczasowa (opcjonalna): Aby uzyskać dostęp do zaawansowanych funkcji bez ograniczeń, możesz poprosić o [licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
-
 
 ## Importuj pakiety
 
@@ -116,11 +109,3 @@ Aspose.PDF dla .NET oferuje bezpłatną wersję próbną z ograniczoną funkcjon
 
 ### Jak uzyskać tymczasową licencję?
 Możesz łatwo poprosić o [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) w celu przetestowania wszystkich możliwości Aspose.PDF dla .NET przed dokonaniem zakupu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

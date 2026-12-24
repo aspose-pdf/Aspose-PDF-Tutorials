@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان استخدام Aspose.PDF لـ .NET: فتح ملفات PDF وتعديلها وحفظها بسهولة
 
 ## مقدمة
@@ -222,11 +215,3 @@ formEditor.Dispose();
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 يوفر هذا البرنامج التعليمي أساسيات استخدام Aspose.PDF مع .NET. استكشف الميزات والقدرات الإضافية لتحسين وظائف معالجة ملفات PDF في تطبيقك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

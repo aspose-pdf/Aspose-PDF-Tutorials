@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 PDF 테이블 만들기 및 스타일 지정: 종합 가이드
 
 ## 소개
@@ -214,11 +209,3 @@ A4: 다음과 같은 방법을 사용하세요. `setColSpan()` 그리고 `setBac
 **질문 5: PDF 표에 이미지를 추가할 수 있나요?**
 
 A5: 네, Aspose.PDF API를 사용하여 표 셀에 이미지를 삽입할 수 있습니다. 이미지 추가에 대한 자세한 내용은 해당 설명서를 참조하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

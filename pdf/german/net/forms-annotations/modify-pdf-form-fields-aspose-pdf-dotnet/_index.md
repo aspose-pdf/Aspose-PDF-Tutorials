@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So ändern Sie PDF-Formularfelder mit Aspose.PDF für .NET: Eine vollständige Anleitung
 
 ## Einführung
@@ -188,11 +181,3 @@ A5: Die [offizielle Dokumentation](https://reference.aspose.com/pdf/net/) bietet
 - **Unterstützung**: https://forum.aspose.com/c/pdf/10
 
 Nachdem Sie nun über das Wissen verfügen, PDF-Formularfelder mit Aspose.PDF für .NET zu ändern, beginnen Sie mit dem Experimentieren und sehen Sie, wie es Ihre Dokumentverarbeitungsaufgaben rationalisieren kann!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

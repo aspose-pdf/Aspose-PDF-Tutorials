@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFA'ya Ek Ekle
 
 ## giriiş
@@ -131,11 +125,3 @@ Adobe Acrobat ve Aspose.PDF gibi çeşitli PDF araçlarını kullanarak bir PDF'
 
 ### PDF belgesinden eki kaldırmak mümkün müdür?  
 Evet, Aspose.PDF'ye erişerek bir PDF belgesinden eki kaldırabilirsiniz. `EmbeddedFiles` belirli öğelerin toplanması ve kaldırılması `FileSpecification`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

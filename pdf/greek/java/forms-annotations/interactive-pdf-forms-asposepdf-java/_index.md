@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε διαδραστικές φόρμες PDF με ευκολία χρησιμοποιώντας το Aspose.PDF Java
 
 ## Εισαγωγή
@@ -267,11 +262,3 @@ doc.save(outputDir + "/RadioButtonTableSample.pdf");
 - Ελέγξτε ξανά τις συντεταγμένες του πίνακα και των κελιών, εάν οι επιλογές δεν εμφανίζονται σωστά.
 
 Αυτός ο οδηγός σάς παρέχει τα εργαλεία που χρειάζεστε για να δημιουργήσετε διαδραστικές φόρμες PDF χρησιμοποιώντας το Aspose.PDF για Java. Πειραματιστείτε με διαφορετικούς τύπους πεδίων και διαμορφώσεις για να προσαρμόσετε τα έγγραφά σας σε συγκεκριμένες απαιτήσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

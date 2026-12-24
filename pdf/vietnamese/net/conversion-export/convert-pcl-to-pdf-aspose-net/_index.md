@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi PCL sang PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -151,11 +144,3 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách chuyển đ
 - **Mua giấy phép**: Mua trực tiếp qua [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
 - **Bản dùng thử miễn phí và giấy phép tạm thời**: Truy cập phiên bản dùng thử tại [Thử nghiệm Aspose](https://releases.aspose.com/pdf/net/) hoặc xin giấy phép tạm thời thông qua [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Nếu có bất kỳ câu hỏi nào, hãy liên hệ qua [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

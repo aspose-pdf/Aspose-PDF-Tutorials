@@ -63,11 +63,6 @@ url: /vi/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Thêm Dấu Trang vào PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -246,17 +241,8 @@ Trả lời: Sau khi lưu, mở PDF bằng bất kỳ trình xem nào và kiểm
 **Tested With:** Aspose.PDF for Java v25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách Tạo Dấu Trang PDF và Quản Lý Điều Hướng Bằng Aspose.PDF cho Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Xuất Dấu Trang PDF sang XML Bằng Aspose.PDF cho Java: Hướng Dẫn Toàn Diện](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [Tạo Mục Lục PDF Java – Dấu Trang & Điều Hướng Aspose.PDF](/pdf/java/bookmarks-navigation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till bildfot till PDF-filer med Aspose.PDF .NET i C#
 
 ## Introduktion
@@ -171,12 +164,3 @@ Redo att börja förbättra dina PDF-filer? Testa det idag!
 - **Supportforum**: [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10)
 
 Vi hoppas att du tyckte att den här handledningen var hjälpsam. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

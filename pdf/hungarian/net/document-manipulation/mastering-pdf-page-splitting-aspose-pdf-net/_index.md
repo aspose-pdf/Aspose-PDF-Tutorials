@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF oldalak felosztása az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -166,12 +159,3 @@ Keressen olyan kifejezéseket, mint az „Aspose.PDF .NET oldalfelosztás” vag
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Reméljük, hogy informatívnak és hasznosnak találtad ezt az útmutatót. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

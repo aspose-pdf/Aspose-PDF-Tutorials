@@ -70,10 +70,6 @@ url: /sv/java/advanced-features/aspose-pdf-java-create-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man taggar PDF med en tillfällig Aspose.PDF-licens i Java
 
 ## Introduktion
@@ -294,10 +290,3 @@ A: Absolut – besök [Aspose's Support Forum](https://forum.aspose.com/c/pdf/10
 - [Skapa och hantera taggade PDF-filer med Aspose.PDF för Java: Förbättra tillgänglighet i dina dokument](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Skapa tillgängliga PDF-filer med bilder med Aspose.PDF för Java: En komplett guide till taggad PDF-skapande](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Skapa tillgängliga taggade tabeller i PDF-filer med Aspose.PDF för Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

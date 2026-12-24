@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF sang PDFA
 
 ## Giới thiệu
@@ -117,7 +111,6 @@ Thông báo này chỉ ra rằng quá trình đã hoàn tất và bạn có th�
 
 Và đó là hướng dẫn từng bước đơn giản để chuyển đổi PDF thành tài liệu tuân thủ PDF/A bằng Aspose.PDF cho .NET. Chỉ với một vài dòng mã, bạn có thể đảm bảo các tệp của mình được lưu giữ ở định dạng tuân thủ có thể vượt qua thử thách của thời gian.
 
-
 ## Câu hỏi thường gặp
 
 ### PDF/A là gì?
@@ -134,11 +127,3 @@ Bạn có thể chọn ghi lại lỗi, đưa ra ngoại lệ hoặc ngăn chặ
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.PDF ở đâu?
 Để được hỗ trợ, vui lòng truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

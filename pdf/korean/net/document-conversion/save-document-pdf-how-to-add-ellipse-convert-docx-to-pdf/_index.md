@@ -22,10 +22,6 @@ title: 문서 PDF 저장 – 타원 추가 및 DOCX를 PDF로 변환하는 방�
 url: /ko/net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 PDF 저장 – 타원 추가 및 DOCX를 PDF로 변환하는 방법
 
 Word 파일을 수정한 후 **save document pdf**가 필요했지만 최종 PDF에 도형을 넣는 방법을 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트—청구서, 계약서, 디자인 목업—에서 **convert docx to pdf** *와* 결과 파일에 그래픽을 그려야 합니다.  
@@ -195,8 +191,3 @@ Console.WriteLine("DOCX successfully exported to PDF.");
 좌표를 자유롭게 조정하고, 타원을 다른 도형으로 교체하거나 여러 페이지를 연결해 보세요. **convert docx to pdf**와 프로그래밍 기반 그리기를 결합하면 가능성은 무한합니다.
 
 궁금한 점이 있나요? 댓글을 남기거나 라이브러리 공식 문서를 확인해 더 깊이 있는 커스터마이징을 탐색해 보세요. 즐거운 코딩 되시고, 새롭게 스타일링된 PDF를 마음껏 활용하시기 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

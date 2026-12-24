@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF oldalak elforgatása Aspose.PDF használatával .NET-ben: Fejlesztői útmutató
 
 ## Bevezetés
@@ -215,11 +208,3 @@ Igen, az Aspose egy felhőalapú API-t kínál, amely integrálható a felhőpla
 - [Ingyenes próbaverzió](https://releases.aspose.com/pdf/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Felhő API dokumentáció](https://products.aspose.cloud/pdf/family/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

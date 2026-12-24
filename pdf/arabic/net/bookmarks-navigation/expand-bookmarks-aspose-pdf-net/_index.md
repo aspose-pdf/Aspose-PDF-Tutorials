@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية توسيع جميع الإشارات المرجعية في ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 تُعدّ إدارة المستندات بفعالية أمرًا بالغ الأهمية في عالمنا الرقمي اليوم، خاصةً عند التعامل مع ملفات PDF التي تحتوي على إشارات مرجعية متعددة. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.PDF لـ .NET لتوسيع جميع الإشارات المرجعية بسهولة، مما يوفر الوقت ويُبسّط سير عملك.
@@ -150,11 +143,3 @@ doc.Save("YOUR_OUTPUT_DIRECTORY/BookmarksPageView_out.pdf");
 - [نسخة تجريبية مجانية](https://releases.aspose.com/pdf/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

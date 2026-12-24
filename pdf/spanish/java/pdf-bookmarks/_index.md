@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marcadores PDF
-
 
 En el ámbito de la manipulación de documentos PDF, los marcadores son una función invaluable para mejorar la navegación y la experiencia del usuario. Con Aspose.PDF para Java, nuestros tutoriales le guiarán en el arte de crear marcadores PDF interactivos que harán que sus documentos no solo sean informativos, sino también muy accesibles. En estos tutoriales, adquirirá experiencia práctica en la creación de marcadores, la definición de su jerarquía y su vinculación a contenido específico dentro de sus PDF.
 
@@ -40,11 +33,3 @@ Aprenda a ver marcadores expandidos en archivos PDF con Aspose.PDF para Java. Me
 Aprenda a recuperar marcadores PDF de manera eficiente usando Aspose.PDF para Java en esta guía completa.
 ### [Actualizar marcadores en archivos PDF](./update-bookmarks-pdfs/)
 Aprenda a actualizar marcadores PDF eficientemente con Aspose.PDF para Java. Nuestra guía paso a paso simplifica el proceso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

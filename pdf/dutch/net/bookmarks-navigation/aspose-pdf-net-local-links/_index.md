@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lokale links toevoegen in PDF's met Aspose.PDF voor .NET: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -185,12 +178,3 @@ Controleer de bestandsrechten, zorg dat de paden correct zijn en controleer of u
 - **Steun**: [Aspose Forums](https://forum.aspose.com/c/pdf/10)
 
 Ontdek deze bronnen om je begrip te verdiepen en je vaardigheden met Aspose.PDF voor .NET te verbeteren. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: كيفية إخفاء معلومات PDF باستخدام Aspose.Pdf – 
 url: /ar/net/security-permissions/how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل PDF باستخدام Aspose.Pdf – دليل خطوة بخطوة كامل
 
 هل تساءلت يومًا **كيف تقوم بتعديل PDF** دون عناء؟ سواء كنت تمسح بطاقات الهوية الشخصية من عقد أو تزيل الجداول السرية قبل المشاركة، فإن الحاجة إلى إزالة البيانات الحساسة من PDF هي واقع يومي للعديد من المطورين.  
@@ -239,8 +235,3 @@ namespace PdfRedactionDemo
 - [كيفية إزالة تعليقات PDF باستخدام Aspose.PDF for .NET: دليل كامل](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
 - [كيفية إزالة بيانات التعريف المحددة من ملفات PDF باستخدام Aspose.PDF for Java: دليل شامل](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
 - [كيفية إزالة جميع المرفقات من PDF باستخدام Aspose.PDF .NET: دليل شامل](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

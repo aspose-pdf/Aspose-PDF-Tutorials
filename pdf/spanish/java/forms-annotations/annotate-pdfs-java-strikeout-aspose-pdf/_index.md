@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo anotar archivos PDF en Java con anotaciones tachadas usando Aspose.PDF
 
 Descubra todo el potencial de la manipulación de PDF con Aspose.PDF para Java aprendiendo a anotar y guardar archivos PDF con anotaciones tachadas. Esta guía completa le guiará en la inicialización de un documento, la búsqueda de fragmentos de texto, la creación de anotaciones y el guardado de su documento anotado.
@@ -193,11 +188,3 @@ Puedes agregarlo mediante las dependencias de Maven o Gradle, como se muestra en
 
 **2. ¿Puedo realizar anotaciones en archivos PDF que no sean tachados usando Aspose.PDF para Java?**
 Sí, puedes crear varias anotaciones como resaltados, subrayados y más.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

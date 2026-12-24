@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zamień stronę tekstową w pliku PDF
 
 ## Wstęp
@@ -145,11 +139,3 @@ Aby usunąć tekst, wystarczy zastąpić go pustym ciągiem (`""`).
 
 ### Czy biblioteka Aspose.PDF obsługuje zastępowanie tekstu w plikach PDF chronionych hasłem?
 Tak, ale przed wykonaniem zamiany tekstu konieczne jest odblokowanie pliku PDF poprzez podanie hasła.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

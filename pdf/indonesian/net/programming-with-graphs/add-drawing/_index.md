@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Gambar Dalam File PDF
 
 ## Perkenalan
@@ -180,11 +174,3 @@ Dokumentasi tersedia di [Situs dokumentasi Aspose](https://reference.aspose.com/
 ### Bagaimana cara mendapatkan dukungan untuk Aspose.PDF untuk .NET?
 
 Untuk dukungan, Anda dapat mengunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

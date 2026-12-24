@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение создания и изменения PDF-файлов с помощью Aspose.PDF для Java
 Создание, изменение и улучшение документов PDF программным способом может быть сложной задачей из-за их сложной структуры. С Aspose.PDF для Java разработчики могут эффективно управлять этими задачами, используя надежные примеры кода. Это руководство проведет вас через создание и сохранение нового документа PDF, добавление страниц и вставку фоновых изображений.
 
@@ -184,11 +179,3 @@ Aspose.PDF позволяет вам создать новый PDF с миним
 - **Покупка**: Приобретите лицензию для доступа к полным функциям по адресу [Покупка Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: Попробуйте Aspose.PDF с бесплатной пробной версией от [здесь](https://releases.aspose.com/pdf/java/)
 - **Временная лицензия**: Запросить через [эта ссылка](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

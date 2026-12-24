@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Buat dan Kustomisasi Tabel PDF dengan Aspose.PDF untuk Java
 
 Dalam lingkungan digital saat ini, menyusun dokumen secara efektif sangat penting bagi bisnis dan pengembang. Baik Anda membuat laporan atau mengotomatiskan pembuatan dokumen, tabel dapat meningkatkan keterbacaan dan profesionalisme PDF Anda secara signifikan. Tutorial ini akan memandu Anda menggunakan Aspose.PDF untuk Java guna membuat dan menyesuaikan tabel dalam dokumen PDF dengan mudah.
@@ -206,11 +201,3 @@ Mengapa tidak mencobanya? Sempurnakan PDF Anda hari ini dengan tabel yang disesu
 - [Dokumentasi](https://reference.aspose.com/pdf/java/)
 - [Aspose PDF untuk Repositori GitHub Java](https://github.com/aspose-pdf/Aspose.Pdf-for-Java)
 - [Repositori Maven Central - Aspose.PDF untuk Java](https://search.maven.org/artifact/com.aspose/aspose-pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

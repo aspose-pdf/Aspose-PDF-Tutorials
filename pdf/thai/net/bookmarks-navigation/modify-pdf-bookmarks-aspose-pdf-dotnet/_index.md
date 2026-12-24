@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแก้ไขบุ๊กมาร์ก PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -188,11 +181,3 @@ Aspose.PDF สำหรับ .NET นำเสนอแอปพลิเคช
 - **ฟอรั่มการสนับสนุน:** [เข้าร่วมชุมชน](https://forum.aspose.com/c/pdf/10)
 
 ด้วยเครื่องมือและความรู้เหล่านี้ คุณจะสามารถจัดการ PDF ได้อย่างมีประสิทธิภาพมากขึ้น ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

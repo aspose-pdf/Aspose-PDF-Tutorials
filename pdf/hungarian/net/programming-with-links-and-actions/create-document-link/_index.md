@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumhivatkozás létrehozása
 
 ## Bevezetés
@@ -160,11 +154,3 @@ Kapcsolatba léphet a következő címen: [Aspose Támogatási Fórum](https://f
 
 ### Hogyan szerezhetek ideiglenes jogosítványt?
 Ideiglenes jogosítványt szerezhet a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF sang SVG
 
 ## Giới thiệu
@@ -125,11 +119,3 @@ Bạn có thể tìm kiếm sự giúp đỡ từ [Diễn đàn hỗ trợ Aspos
 
 ### Tôi có thể sử dụng Aspose.PDF cho mục đích thương mại không?
 Có, bạn có thể mua giấy phép sử dụng thương mại từ [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

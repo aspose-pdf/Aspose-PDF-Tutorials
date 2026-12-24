@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Cap Teks ke PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -208,11 +201,3 @@ Untuk eksplorasi dan bantuan lebih lanjut:
 - **Forum Dukungan**: [Forum Komunitas PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan menguasai teknik-teknik ini, Anda dapat meningkatkan alur kerja dokumen Anda dan menghasilkan PDF bertanda profesional yang disesuaikan dengan kebutuhan spesifik. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nastavení metadat dokumentu PDF pomocí Aspose.PDF pro .NET: Průvodce pro vývojáře
 
 ## Zavedení
@@ -148,12 +141,3 @@ Naučili jste se, jak nastavit informace o PDF dokumentech pomocí Aspose.PDF pr
 - **Fórum podpory**: [Ptejte se](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu byste měli být dobře vybaveni k implementaci správy metadat PDF ve vašich .NET aplikacích pomocí Aspose.PDF. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

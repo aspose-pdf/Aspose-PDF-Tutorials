@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz wymiary SVG
 
 ## Wstęp
@@ -121,11 +115,3 @@ Możesz uzyskać wsparcie od [Forum Aspose](https://forum.aspose.com/c/pdf/10).
 
 ### Jak uzyskać tymczasową licencję na Aspose.PDF?
 Możesz poprosić o [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) ze strony internetowej Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

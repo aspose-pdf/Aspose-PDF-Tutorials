@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF fájlok visszafejtése tulajdonos jelszavával az Aspose.PDF for Java segítségével: Teljes útmutató
 
 ## Bevezetés
@@ -180,11 +175,3 @@ Fedezze fel az Aspose.PDF könyvtár további funkcióit, vagy fontolja meg a me
 - [Ingyenes próbaverzió](https://releases.aspose.com/pdf/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

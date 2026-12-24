@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Tautan Dokumen
 
 ## Perkenalan
@@ -160,11 +154,3 @@ Anda dapat menghubungi kami melalui [Forum Dukungan Aspose](https://forum.aspose
 
 ### Bagaimana cara memperoleh lisensi sementara?
 Anda dapat memperoleh lisensi sementara melalui [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

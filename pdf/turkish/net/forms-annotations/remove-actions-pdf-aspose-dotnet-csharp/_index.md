@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF'yi Kullanarak PDF'lerden Eylemleri Kaldırma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -178,11 +171,3 @@ Bu eğitimde, C# dilinde Aspose.PDF for .NET kullanarak PDF dosyalarından belge
 - **Ücretsiz Deneme**Ücretsiz deneme sürümüyle işlevleri test etmeye başlayın [Burada](https://releases.aspose.com/pdf/net/).
 - **Geçici Lisans**: Sınırlama olmaksızın tam erişim için geçici lisans başvurusunda bulunun [Burada](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Yardıma ihtiyacınız varsa, şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

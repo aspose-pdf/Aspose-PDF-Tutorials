@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteren van RGB naar grijstinten
 
 ## Invoering
@@ -127,11 +121,3 @@ Aspose.PDF voor .NET vereist een licentie. U kunt een [tijdelijke licentie](http
 ### Wat zijn de voordelen van het converteren van PDF's naar grijstinten?
 
 Door PDF's naar grijstinten te converteren, verbruikt u minder inkt bij het afdrukken, wordt de bestandsgrootte kleiner en krijgt u een professionele, minimalistische uitstraling.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

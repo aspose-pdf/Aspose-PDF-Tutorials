@@ -51,11 +51,6 @@ url: /ar/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إضافة فهرس إلى PDF باستخدام Aspose.PDF للغة Java: دليل المطور
 
 ## المقدمة
@@ -223,16 +218,8 @@ import com.aspose.pdf.Heading;
 import com.aspose.pdf.TextSegment;
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية إنشاء إشارات PDF وإدارة التنقل باستخدام Aspose.PDF للغة Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [إنشاء إشارات PDF باستخدام Aspose.PDF للغة Java - الفتح، الحفظ وإضافة إشارات](/pdf/java/bookmarks-navigation/master-aspose-pdf-java-open-save-bookmarks/)
 - [كيفية تحديث إشارات PDF باستخدام Aspose.PDF للغة Java: دليل خطوة بخطوة](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

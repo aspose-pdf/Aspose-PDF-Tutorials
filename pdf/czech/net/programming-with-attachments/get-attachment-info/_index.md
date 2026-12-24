@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat informace o příloze
 
 ## Zavedení
@@ -127,11 +121,3 @@ Podporu můžete získat na fóru komunity Aspose [zde](https://forum.aspose.com
 
 ### Jaké typy souborů mohu vložit do PDF?
 Můžete vkládat různé typy souborů, včetně obrázků, dokumentů a tabulek, pokud jsou podporovány formátem PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

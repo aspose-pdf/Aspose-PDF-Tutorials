@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Delete Images from PDF Files with Aspose.PDF for .NET
 
 ## Introduction
@@ -146,7 +139,6 @@ Next steps include exploring more advanced document editing capabilities and int
 **1. How do I delete all images from a PDF using Aspose.PDF for .NET?**
    - Use a loop through the `Resources.Images` collection on each page, calling the `Delete` method.
 
-
 **3. Can I use Aspose.PDF to edit other elements in a PDF document?**
    - Yes! It supports text extraction, addition of watermarks, and more.
 
@@ -165,12 +157,3 @@ Next steps include exploring more advanced document editing capabilities and int
 - **Support Forum:** [Aspose PDF Support](https://forum.aspose.com/c/pdf/10)
 
 With this comprehensive guide, you're well-equipped to manage images in PDFs using Aspose.PDF for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

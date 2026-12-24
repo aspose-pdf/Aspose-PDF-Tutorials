@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa các luồng không sử dụng trong tệp PDF
 
 ## Giới thiệu
@@ -27,7 +21,6 @@ Trước khi đi sâu vào hướng dẫn từng bước, chúng ta hãy cùng x
 2. .NET Framework: Đảm bảo bạn đã cài đặt .NET framework. Aspose.PDF cho .NET hoạt động liền mạch với nhiều phiên bản .NET khác nhau.
 3. Hiểu biết cơ bản về C#: Bạn nên có hiểu biết cơ bản về C# và lập trình hướng đối tượng để theo dõi các đoạn mã và giải thích.
 4. Giấy phép tạm thời (Tùy chọn): Đối với các chức năng nâng cao không có giới hạn, bạn có thể yêu cầu [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
 
 ## Nhập gói
 
@@ -116,11 +109,3 @@ Aspose.PDF cho .NET cung cấp bản dùng thử miễn phí với chức năng 
 
 ### Làm thế nào để tôi có được giấy phép tạm thời?
 Bạn có thể dễ dàng yêu cầu một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để kiểm tra đầy đủ khả năng của Aspose.PDF cho .NET trước khi mua.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

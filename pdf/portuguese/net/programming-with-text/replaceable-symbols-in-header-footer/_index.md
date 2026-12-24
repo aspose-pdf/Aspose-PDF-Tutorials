@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Símbolos substituíveis no cabeçalho e rodapé
 
 ## Introdução
@@ -213,11 +207,3 @@ Sim, o Aspose.PDF permite que você especifique diferentes cabeçalhos e rodapé
 
 ### Como ajusto as posições do cabeçalho e do rodapé?  
 Você pode ajustar as margens e as propriedades de alinhamento para controlar a posição dos seus cabeçalhos e rodapés.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

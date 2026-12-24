@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Oluştur
 
 ## giriiş
@@ -188,11 +182,3 @@ Ziyaret edin [destek forumu](https://fveyaum.aspose.com/c/pdf/10) or [indirmek](
 
 ### Aspose.PDF'i nasıl satın alabilirim?
 Kütüphaneyi doğrudan şu adresten satın alabilirsiniz: [satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

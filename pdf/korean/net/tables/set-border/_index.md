@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF를 사용하여 이중 테두리 표가 있는 PDF 만들기
 
 이 예제는 Aspose.PDF for .NET을 사용하여 셀의 상단과 하단에 이중 테두리가 있는 표를 포함하는 PDF 문서를 만드는 방법을 보여줍니다. 단계별 지침을 따라 애플리케이션에 이 기능을 원활하게 구현하세요.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/set-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 설치 지침
 Aspose.PDF for .NET을 시작하려면 다음 설치 지침을 따르세요.
@@ -46,11 +34,3 @@ Aspose.PDF for .NET을 시작하려면 다음 설치 지침을 따르세요.
 ## 자세한 내용은 다음을 참조하세요.  
 [.NET 설명서용 Aspose.PDF](https://docs.aspose.com/pdf/net/)  
 [.NET API 참조용 Aspose.PDF](https://reference.aspose.com/pdf/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

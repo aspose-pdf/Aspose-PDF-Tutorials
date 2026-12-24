@@ -56,11 +56,6 @@ url: /sv/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man sparar PDF utan bilagor effektivt med Aspose.PDF för Java
 
 ## Introduktion
@@ -227,17 +222,8 @@ A: Posta frågor eller felrapporter på [Aspose Support Forum](https://forum.asp
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Behärska Aspose.PDF Java: Åtkomst och hantering av inbäddade filer i PDF‑er](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [Hur man extraherar inbäddade filer från en PDF‑portfölj med Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [Optimera PDF‑filer snabbt med Aspose.PDF för Java: En omfattande guide](/pdf/java/performance-optimization/master-aspose-pdf-java-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

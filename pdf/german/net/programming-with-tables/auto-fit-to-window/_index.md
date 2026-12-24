@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatisch an Fenster anpassen
 
 ## Einführung
@@ -166,11 +160,3 @@ Sie können die Tabellen- und Zellenstile weiter anpassen, indem Sie Eigenschaft
 
 ### Ist es möglich, diese Tabelle in andere Formate als PDF zu exportieren?  
 Absolut! Aspose.PDF unterstützt den Export in verschiedene Formate wie HTML, DOCX und mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

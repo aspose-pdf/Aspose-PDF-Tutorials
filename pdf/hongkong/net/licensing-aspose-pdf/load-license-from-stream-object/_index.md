@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從流對象載入許可證
 
 ## 介紹
@@ -128,11 +122,3 @@ Console.WriteLine("License set successfully.");
 
 ### 我該如何檢查許可證是否申請成功？  
 通常，您可以透過檢視輸出文件中是否有浮水印來判斷許可證是否已成功套用。此外， `SetLicense` 如果方法成功，則不會拋出異常。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

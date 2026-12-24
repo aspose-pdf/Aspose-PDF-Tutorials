@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Több PDF fájl hozzáfűzése az Aspose.PDF for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -176,12 +169,3 @@ Sikeresen megtanultad, hogyan fűzhetsz hozzá több PDF-fájlt az Aspose.PDF .N
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével felvértezve magad azzal a tudással rendelkezel, hogy hatékonyan fűzhetsz hozzá PDF-ekhez az Aspose.PDF segítségével .NET-ben. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

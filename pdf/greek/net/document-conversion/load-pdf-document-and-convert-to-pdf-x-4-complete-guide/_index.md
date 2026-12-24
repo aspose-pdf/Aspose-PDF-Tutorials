@@ -60,10 +60,6 @@ title: Φόρτωση εγγράφου PDF και μετατροπή σε PDF/X�
 url: /el/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση Εγγράφου PDF και Μετατροπή σε PDF/X‑4 – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **φορτώσετε ένα έγγραφο PDF** σε μια εφαρμογή .NET και δεν ήξερες πώς να το κάνετε συμβατό με PDF/X‑4; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν αυτό το εμπόδιο όταν προσπαθούν να πληρούν τα πρότυπα εκτύπωσης. Σε αυτόν τον οδηγό θα περάσουμε βήμα‑βήμα **πώς να μετατρέψετε pdfx4**, δείχνοντάς σας τον κώδικα για **αποθήκευση του μετατρεπόμενου pdf** στο τέλος της διαδικασίας.
@@ -223,8 +219,3 @@ Conversion complete! File saved to YOUR_DIRECTORY\converted-pdfx4.pdf
 
 - [How to Convert PDFs to PDF/X-4 Using Aspose.PDF for .NET: Step-by-Step Guide](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step‑By‑Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

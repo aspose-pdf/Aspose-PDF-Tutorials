@@ -30,10 +30,6 @@ title: 在 C# 中以自訂數位簽章儲存已簽署的 PDF
 url: /zh-hant/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用自訂數位簽章在 C# 中儲存已簽署的 PDF
 
 如果您需要以程式方式 **save signed PDF** 檔案，本指南將為您提供完整解決方案。您將學習如何使用 Aspose.PDF 加入數位簽章 PDF、注入您自己的私鑰邏輯，並將最終文件寫入磁碟。
@@ -205,8 +201,3 @@ class Program
 - [如何使用 C# 驗證 PDF 簽章 – 完整 Aspose 指南](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
 - [如何使用 Aspose.PDF .NET&#58; 提取 PDF 簽章資訊 – 步驟說明指南](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [在 C# 中驗證數位簽章 PDF – 完整 Aspose-Pdf 指南](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

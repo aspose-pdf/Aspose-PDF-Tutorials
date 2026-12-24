@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-ből PPT-be
 
 ## Bevezetés
@@ -115,11 +109,3 @@ Igen, testreszabhatja a `PptxSaveOptions` a kimeneti fájl különböző beáll�
 
 ### Hol találok további dokumentációt?
 Átfogó dokumentációt talál az Aspose.PDF for .NET oldalon. [itt](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

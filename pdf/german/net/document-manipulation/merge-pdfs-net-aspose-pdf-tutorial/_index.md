@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So führen Sie PDFs in .NET mit Aspose.PDF mit Datei-Arrays zusammen
 
 ## Einführung
@@ -161,11 +154,3 @@ A5: Überprüfen Sie Dateipfade und Berechtigungen und stellen Sie sicher, dass 
 - **Support-Forum:** [Aspose Support-Community](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um PDFs mit Aspose.PDF für .NET zusammenzuführen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

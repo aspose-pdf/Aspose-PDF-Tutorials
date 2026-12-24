@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding in voettekst
 
 ## Invoering
@@ -140,11 +134,3 @@ U kunt hulp zoeken op de [Aspose Supportforum](https://forum.aspose.com/c/pdf/10
 
 ### Kan ik dit proces automatiseren voor meerdere PDF's?
 Jazeker! Je kunt door meerdere bestanden heen loopen en hetzelfde proces op elk bestand toepassen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

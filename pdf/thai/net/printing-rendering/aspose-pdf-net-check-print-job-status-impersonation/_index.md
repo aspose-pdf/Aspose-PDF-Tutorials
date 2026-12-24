@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.PDF .NET: ตรวจสอบสถานะงานพิมพ์และใช้การปลอมตัวเพื่อการพิมพ์ที่ปลอดภัย
 
 ในสภาพแวดล้อมดิจิทัลที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน ธุรกิจต่างๆ มักเผชิญกับความท้าทายในการจัดการงานพิมพ์ด้วยโปรแกรมภายในแอปพลิเคชันระดับองค์กร คู่มือที่ครอบคลุมนี้จะแสดงวิธีการใช้ประโยชน์จาก Aspose.PDF .NET เพื่อตรวจสอบสถานะของงานพิมพ์และดำเนินการพิมพ์ภายใต้บริบทผู้ใช้ที่แตกต่างกันโดยใช้การปลอมแปลง คุณลักษณะเหล่านี้มีความจำเป็นสำหรับการรักษาความปลอดภัยและความยืดหยุ่นที่เพิ่มขึ้น
@@ -178,12 +171,3 @@ using (new Impersonator("OwnerUserName", "SomeDomain", "OwnerUserNamePassword"))
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเจาะลึกความสามารถของ Aspose.PDF และปรับปรุงเวิร์กโฟลว์การประมวลผลเอกสารของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

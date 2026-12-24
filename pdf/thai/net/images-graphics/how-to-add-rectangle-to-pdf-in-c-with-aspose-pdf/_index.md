@@ -32,10 +32,6 @@ title: วิธีเพิ่มสี่เหลี่ยมลงใน PDF
 url: /th/net/images-graphics/how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มสี่เหลี่ยมผืนผ้าใน PDF ด้วย C# และ Aspose.Pdf
 
 หากคุณต้องการ **เพิ่มสี่เหลี่ยมผืนผ้าใน PDF** ในแอปพลิเคชัน C# คู่มือนี้จะแสดงขั้นตอนที่แน่นอน คุณจะโหลดเอกสาร PDF, เข้าถึงหน้าแรก, สร้างรูปสี่เหลี่ยม, และบันทึกการเปลี่ยนแปลงกลับไปยังดิสก์ โซลูชันนี้ทำงานกับ Aspose.Pdf .NET 2024‑R2 และไม่ต้องใช้เครื่องมือภายนอกใด ๆ
@@ -210,9 +206,3 @@ class AddRectangleExample
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

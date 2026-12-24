@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFA sang PDF
 
 ## Giới thiệu
@@ -106,11 +100,3 @@ Bạn có thể tìm kiếm sự hỗ trợ từ cộng đồng Aspose [đây](h
 
 ### Làm thế nào để tôi có thể xin được giấy phép tạm thời?
 Bạn có thể nộp đơn xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

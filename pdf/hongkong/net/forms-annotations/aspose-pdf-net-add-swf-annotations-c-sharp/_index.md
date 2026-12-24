@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 PDF 操作：使用 Aspose.PDF .NET 新增 SWF 註釋
 
 ## 介紹
@@ -234,11 +227,3 @@ public class FeatureSavePDF
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 立即開始使用 Aspose.PDF for .NET 將動態多媒體內容整合到您的 PDF 中！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

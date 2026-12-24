@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF űrlapmezők hozzáadása és kinyerése az Aspose.PDF for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -184,11 +177,3 @@ Ellenőrizd, hogy a PDF megfelelően van-e formázva, és győződj meg arról, 
 - **Támogatás:** [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el a PDF-manipuláció elsajátításának útját az Aspose.PDF for .NET segítségével, és aknázza ki az automatizált dokumentumfeldolgozásban rejlő lehetőségeket!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

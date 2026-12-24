@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォント置換を使用してPDFをHTMLに変換する
-
 
 このステップバイステップガイドでは、Aspose.PDF for Javaを使用して、フォント置換機能を使ってPDFドキュメントをHTMLに変換する方法を説明します。フォント置換機能は、HTMLで容易に利用できないフォントを使用したPDFドキュメントを扱う際に非常に重要な機能です。このチュートリアルを最後まで学習すれば、ドキュメントの整合性を維持しながらシームレスな変換を実行できるようになります。
 
@@ -120,11 +113,3 @@ Aspose.PDF for Java は、PDF ドキュメント内で HTML レンダリング�
 ### Aspose.PDF for Java は大規模な PDF から HTML への変換に適していますか?
 
 はい、Aspose.PDF for Javaは、小規模から大規模まで、PDFからHTMLへの変換に最適です。堅牢なパフォーマンスとカスタマイズオプションにより、様々なプロジェクトに最適な選択肢となります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

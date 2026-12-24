@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficient PDF Page Manipulation with Aspose.PDF for .NET
 
 ## Introduction
@@ -195,11 +188,3 @@ You've now mastered essential techniques to manipulate PDFs using Aspose.PDF for
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Start manipulating PDFs efficiently with Aspose.PDF today and unlock new potential in your document handling tasks!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

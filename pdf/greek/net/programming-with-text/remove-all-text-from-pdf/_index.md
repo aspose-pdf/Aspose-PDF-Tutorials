@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση όλου του κειμένου από το PDF
 
 ## Εισαγωγή
@@ -136,11 +130,3 @@ pdfDocument.Save(dataDir + "RemoveAllText_out.pdf", Aspose.Pdf.SaveFormat.Pdf);
 
 ### Πώς μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.PDF;
 Μπορείτε να αποκτήσετε μια προσωρινή άδεια χρήσης από τον ιστότοπο της Aspose ακολουθώντας αυτόν τον σύνδεσμο: [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

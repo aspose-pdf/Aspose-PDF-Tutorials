@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF με εικόνα με ετικέτα σε Java
-
 
 ## Εισαγωγή στη δημιουργία PDF με ετικέτες εικόνας σε Java χρησιμοποιώντας το Aspose.PDF για Java
 
@@ -103,11 +96,3 @@ pdfDocument.save("tagged_image.pdf");
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.PDF για Java;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση για το Aspose.PDF για Java στο [Ιστότοπος τεκμηρίωσης Aspose](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

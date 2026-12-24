@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmeren met annotaties
 
 Een uitgebreide verzameling tutorials die laten zien hoe u met annotaties in PDF-documenten kunt werken met Aspose.PDF voor .NET. Het biedt een breed scala aan codefragmenten die laten zien hoe u verschillende soorten annotaties kunt maken en bewerken, zoals tekst, lijnen, cirkels, rechthoeken, polygonen, hyperlinks en nog veel meer. Elk voorbeeld bevat de volledige C#-code, samen met een gedetailleerde uitleg van de functionaliteit van de code en de verwachte output. Het is een uitstekende bron voor .NET-ontwikkelaars die willen leren hoe ze met annotaties in PDF-documenten kunnen werken met Aspose.PDF.
@@ -35,11 +29,3 @@ Een uitgebreide verzameling tutorials die laten zien hoe u met annotaties in PDF
 | [Stel de opmaak van tekstannotaties in](./setfreetextannotationformatting/) | Leer hoe u de opmaak van vrije tekstannotaties in PDF-documenten kunt instellen met Aspose.PDF voor .NET met behulp van deze stapsgewijze handleiding. |  
 | [Woorden doorhalen](./strikeoutwords/) | Leer hoe je woorden in een PDF doorhaalt met Aspose.PDF voor .NET met deze uitgebreide stapsgewijze handleiding. Verbeter je vaardigheden in het bewerken van documenten. |  
 | [Gratis tekst PDF-annotatie bijwerken](./updatefreetextannotation/) Leer hoe u vrije tekstannotaties in PDF-documenten kunt bijwerken met Aspose.PDF voor .NET met deze stapsgewijze handleiding. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

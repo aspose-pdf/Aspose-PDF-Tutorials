@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Menata Tabel dalam Dokumen PDF Menggunakan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -212,11 +207,3 @@ A: Anda dapat menyesuaikan batas, pengisi sel, perataan teks, gaya font, dan ban
 
 **Q5: Bagaimana cara menangani kumpulan data besar saat membuat tabel dalam PDF dengan Aspose.PDF untuk Java?**
 A: Optimalkan kinerja dengan membagi data menjadi beberapa halaman jika perlu dan manfaatkan teknik manajemen memori yang efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ title: Thêm độ trong suốt vào PDF với Aspose.PDF – Hướng dẫn C# 
 url: /vi/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm độ trong suốt vào PDF với Aspose.PDF – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **thêm độ trong suốt vào file PDF** mà không cần một trình chỉnh sửa đồ họa nặng? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần tinh chỉnh PDF nhanh chóng—ví dụ như dấu watermark, đồ họa phủ lên, hoặc bóng mờ nhẹ—và cách dễ nhất là chỉnh sửa trực tiếp các tài nguyên PDF bên trong.
@@ -258,8 +254,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET&#58; Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [How to Add Page Stamps in PDFs Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [How to Add a Line Object in PDF Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

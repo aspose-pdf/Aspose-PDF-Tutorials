@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldal PNG-be
 
 ## Bevezetés
@@ -143,11 +137,3 @@ Igen! Ideiglenes jogosítványt szerezhet. [itt](https://purchase.aspose.com/tem
 
 ### Hogyan oldhatom meg az Aspose.PDF használata során felmerülő problémákat?  
 Támogatásért látogassa meg az Aspose fórumot [itt](https://forum.aspose.com/c/pdf/10), ahol a közösség tagjai és a fejlesztők megvitatják a problémákat és a megoldásokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

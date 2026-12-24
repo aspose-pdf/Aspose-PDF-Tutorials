@@ -60,10 +60,6 @@ title: Aspose.PDF로 PDF에 사각형 추가 – 완전 프로그래밍 가이�
 url: /ko/net/images-graphics/add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF를 사용하여 PDF에 사각형 추가 – 완전 프로그래밍 가이드
 
 PDF에 **add rectangle to PDF**가 필요했지만 어디서 시작해야 할지 몰랐던 적 있나요? 당신만 그런 것이 아니라—많은 개발자들이 PDF 라이브러리를 처음 사용할 때 이 장벽에 부딪힙니다. 좋은 소식은 Aspose.PDF가 전체 과정을 간단하게 만들어 주며, 동시에 **validate PDF signature**도 추가 도구 없이 수행할 수 있다는 점입니다.
@@ -247,8 +243,3 @@ Console.WriteLine($"Signature OK: {signatureOk}, Border intact: {borderIntact}")
 - [How to Add a Line Object in PDF Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
 - [How to Add Page Stamps in PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [How to Add a Text Stamp Footer in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

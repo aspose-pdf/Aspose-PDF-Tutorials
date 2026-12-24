@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak skonfigurować licencję Aspose.PDF za pomocą strumienia w Javie
 
 ## Wstęp
@@ -185,11 +180,3 @@ tym samouczku nauczyłeś się, jak ustawić licencję Aspose.PDF za pomocą str
 - **Forum wsparcia:** [Wsparcie społeczności Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ten samouczek ma na celu zapewnienie solidnych podstaw do pracy z Aspose.PDF dla Java, zapewniając, że Twoje projekty będą wydajne i łatwe w utrzymaniu. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

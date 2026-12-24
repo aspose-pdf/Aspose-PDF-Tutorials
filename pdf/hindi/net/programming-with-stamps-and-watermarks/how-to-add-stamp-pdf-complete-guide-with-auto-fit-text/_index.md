@@ -47,10 +47,6 @@ title: स्टैम्प PDF कैसे जोड़ें – ऑटो�
 url: /hi/net/programming-with-stamps-and-watermarks/how-to-add-stamp-pdf-complete-guide-with-auto-fit-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to add stamp pdf – Complete Guide with Auto‑Fit Text
 
 How to add stamp pdf एक अक्सर पूछा जाने वाला प्रश्न है जब आपको किसी दस्तावेज़ को GUI एडिटर खोले बिना एनोटेट करना हो। क्या आपने कभी लंबा लेबल PDF पेज पर ड्रॉप किया है और देखा है कि वह किनारों से बाहर निकल रहा है? इस ट्यूटोरियल में हम इस समस्या को **Aspose.PDF for .NET** का उपयोग करके हल करेंगे और दिखाएंगे कि **फ़ॉन्ट आकार को स्वचालित रूप से फिट करने** के लिए कैसे समायोजित किया जाए।
@@ -200,8 +196,3 @@ document.Pages[1].AddStamp(imgStamp);
 - [How to Add a Text Stamp to PDFs Using Aspose.PDF for .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
 - [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีอ่านลายเซ็นใน PDF ด้วย C# �
 url: /th/net/digital-signatures/how-to-read-signatures-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่านลายเซ็นใน PDF ด้วย C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **วิธีอ่านลายเซ็น** ที่ฝังอยู่ในไฟล์ PDF แล้ว? บางทีคุณอาจกำลังสร้างแดชบอร์ดการปฏิบัติตามกฎ, หรือแค่ต้องการตรวจสอบสัญญาที่ลงนามก่อนที่ข้อมูลจะเข้าสู่ฐานข้อมูลของคุณ ข่าวดีคือด้วยเพียงไม่กี่บรรทัดของ C# และไลบรารี Aspose.Pdf คุณก็สามารถดึงชื่อลายเซ็นออกจากไฟล์ได้โดยไม่ต้องตรวจสอบด้วยตนเอง
@@ -225,8 +221,3 @@ Signature1, Signature2, Signature3
 พร้อมก้าวต่อไปหรือยัง? ลองผสานกับ `DigitalSignatureUtil` ของ Aspose เพื่อสกัดใบรับรองผู้ลงนาม, หรือส่งรายการลายเซ็นไปยังแดชบอร์ดการปฏิบัติตามที่แจ้งเตือนสัญญาที่ยังไม่ได้ลงนาม. ความเป็นไปได้ไม่มีที่สิ้นสุด—เพียงจำไว้ว่า **load PDF document C#**, **list PDF signatures**, และ **get digital signatures PDF** ทุกครั้งที่ต้องการการตรวจสอบอย่างรวดเร็ว
 
 ขอให้เขียนโค้ดสนุกและ PDF ของคุณปลอดภัยจากการปลอมแปลงเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

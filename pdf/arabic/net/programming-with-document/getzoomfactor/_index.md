@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على عامل التكبير في ملف PDF
 
 ## مقدمة
@@ -119,11 +113,3 @@ else
 
 ### هل يمكنني استخدام Aspose.PDF في تطبيقات الويب؟
 بالتأكيد! يُمكن استخدام Aspose.PDF في تطبيقات سطح المكتب والويب، مما يجعله متعدد الاستخدامات لتلبية احتياجات التطوير المختلفة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

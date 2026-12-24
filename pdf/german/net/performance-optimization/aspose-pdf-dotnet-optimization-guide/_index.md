@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Umfassender Leitfaden zur PDF-Optimierung in .NET mit Aspose.PDF
 
 ## Einführung
@@ -215,12 +208,3 @@ Entdecken Sie erweiterte Funktionen wie das Ausfüllen von Formularen, die Texte
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um Ihre PDFs mit Aspose.PDF für .NET effizient zu optimieren. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

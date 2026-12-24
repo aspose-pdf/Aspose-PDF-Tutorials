@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Style de cellule de tableau
 
 ## Introduction
@@ -190,11 +184,3 @@ Absolument ! Vous pouvez spécifier différentes polices à l'aide de l'icône 
 
 ### Comment télécharger Aspose.PDF pour .NET ?  
 Vous pouvez le télécharger à partir du [page des communiqués](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

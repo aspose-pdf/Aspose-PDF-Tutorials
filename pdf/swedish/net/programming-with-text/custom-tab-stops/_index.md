@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassade tabbstopp i PDF-fil
 
 ## Introduktion
@@ -169,11 +163,3 @@ Nej, du kan lägga till så många tabbstopp som du behöver för att uppfylla d
 
 ### Kan jag anpassa tabbstoppens position?  
 Ja, du kan definiera den exakta pixelpositionen för varje tabbstopp så att den passar din layout.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

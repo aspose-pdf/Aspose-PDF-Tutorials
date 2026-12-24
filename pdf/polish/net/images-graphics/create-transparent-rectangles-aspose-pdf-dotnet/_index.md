@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć przezroczyste prostokąty w plikach PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -187,12 +180,3 @@ Dostępna jest bezpłatna wersja próbna. Aby uzyskać pełny dostęp, rozważ z
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Opanowując te techniki, jesteś na dobrej drodze do tworzenia dynamicznych i wizualnie bogatych dokumentów PDF. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

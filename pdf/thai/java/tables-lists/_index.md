@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับตารางและรายการ PDF สำหรับ Aspose.PDF Java
 
 เรียนรู้วิธีการสร้างเอกสาร PDF ที่มีโครงสร้างที่ดีด้วยบทช่วยสอน Aspose.PDF Java สำหรับตารางและรายการ คำแนะนำโดยละเอียดเหล่านี้จะแสดงวิธีการสร้างและจัดรูปแบบตาราง การนำรายการและเนื้อหาแบบหัวข้อไปใช้ การแยกข้อมูลแบบตาราง และการจัดการรูปแบบตารางด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Java ที่ใช้งานได้จริง ซึ่งจะแสดงวิธีการสร้างเอกสาร PDF แบบมืออาชีพที่มีการจัดรูปแบบที่สม่ำเสมอและเนื้อหาที่มีโครงสร้าง ซึ่งช่วยเพิ่มความสามารถในการอ่านและการนำเสนอข้อมูล
@@ -53,11 +48,3 @@
 - [ดาวน์โหลด Aspose.PDF สำหรับ Java](https://releases.aspose.com/pdf/java/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

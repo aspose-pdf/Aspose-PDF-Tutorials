@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Struktura stylu textu v souboru PDF
 
 ## Zavedení
@@ -151,11 +145,3 @@ Rozhodně! Knihovna nabízí intuitivní metody pro stylování textu, díky če
 
 ### Je k dispozici dočasná licence?
 Ano, můžete požádat o dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

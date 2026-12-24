@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer un tableau dans un document PDF
 
 ## Introduction
@@ -140,11 +134,3 @@ Oui, vous pouvez examiner le contenu des tables avant de les supprimer en accéd
 
 ### Ai-je besoin d’une licence payante pour utiliser Aspose.PDF pour .NET ?  
 Aspose.PDF propose un essai gratuit, mais pour bénéficier de toutes les fonctionnalités, vous devrez acheter un [licence](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

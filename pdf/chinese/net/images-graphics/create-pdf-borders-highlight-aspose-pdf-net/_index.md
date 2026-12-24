@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 创建具有边框高亮的视觉吸引力 PDF 文档
 ## 介绍
 在当今的数字世界中，创建结构清晰、视觉吸引力强的文档对于有效沟通至关重要。无论您是在准备报告、发票还是演示文稿，确保内容脱颖而出都至关重要。使用 Aspose.PDF .NET 库，您可以无缝地从 PDF 中提取段落，并使用自定义边框突出显示，从而使您的文档更具吸引力和专业性。本教程将指导您使用 C# 实现此功能。
@@ -153,11 +146,3 @@ A5：当然可以。您可以导出修改后的 PDF，或者将其集成到 Web 
 - 在文本周围绘制边框
 - 自定义 PDF 外观
 - 高效的 PDF 操作
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

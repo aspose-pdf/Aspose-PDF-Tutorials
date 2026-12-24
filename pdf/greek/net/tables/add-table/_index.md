@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη πίνακα σε υπάρχον PDF χρησιμοποιώντας το Aspose.PDF
 
 Η προσθήκη ενός πίνακα σε ένα υπάρχον έγγραφο PDF είναι μια συνήθης απαίτηση για τη δημιουργία αναφορών, τιμολογίων ή παρουσιάσεων δομημένων δεδομένων. Με το Aspose.PDF για .NET, μπορείτε εύκολα να δημιουργήσετε και να εισαγάγετε έναν πίνακα σε ένα έγγραφο PDF, προσαρμόζοντας παράλληλα την εμφάνιση και τη δομή του.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/add-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Εγκατάσταση  
 
 Για να χρησιμοποιήσετε το Aspose.PDF για .NET, ακολουθήστε τα εξής βήματα:  
@@ -41,11 +30,3 @@
 3. Ανατρέξτε στην Τεκμηρίωση  
    - [Aspose.PDF για τεκμηρίωση .NET](https://docs.aspose.com/pdf/net/)  
    - [Αναφορά API Aspose.PDF](https://reference.aspose.com/pdf/net/)  
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

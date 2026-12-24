@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET: Nastavení okrajů PDF a úprava záhlaví/zápatí
 
 ## Zavedení
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### Závěr
 Tato příručka podrobně popisuje nastavení okrajů stránek, přidání záhlaví/zápatí a úpravu tabulek v PDF souborech pomocí Aspose.PDF pro .NET. Dodržováním těchto kroků můžete vylepšit rozvržení dokumentů a prezentaci obsahu PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

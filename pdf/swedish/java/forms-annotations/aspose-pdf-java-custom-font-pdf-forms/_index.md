@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in anpassade teckensnitt i PDF-formulärfält med Aspose.PDF för Java
 
 ## Introduktion
@@ -163,11 +158,3 @@ Redo att gå vidare? Utforska resurserna nedan eller delta i våra diskussioner!
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Med den här guiden är du väl rustad för att anpassa dina PDF-filer med anpassade teckensnitt och förbättra användarupplevelsen i dina applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

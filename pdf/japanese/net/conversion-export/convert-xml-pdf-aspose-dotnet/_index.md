@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET で XML を PDF に変換する: ステップバイステップガイド
 
 ## 導入
@@ -211,11 +204,3 @@ XSLT 構文を再確認し、XML データの構造と一致していること�
 - **購入：** 訪問 [Aspose 購入ページ](https://purchase.aspose.com/buy) 詳細についてはこちらをご覧ください。
 - **無料トライアル:** まずは無料トライアルから [Aspose 無料トライアル](https://downloads。aspose.com/pdf/net/).
 - **一時ライセンス:** 一時ライセンスを申請する [Aspose 一時ライセンス](https://purchase。aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

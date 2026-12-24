@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tambahkan Cap Tanggal & Waktu ke PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -182,11 +175,3 @@ Untuk kinerja optimal saat menggunakan Aspose.PDF untuk .NET:
 Dengan mengintegrasikan Aspose.PDF untuk .NET, Anda dapat menambahkan fitur penandaan tanggal dan anotasi ke dokumen PDF, sehingga meningkatkan fungsionalitas. Alat-alat ini meningkatkan integritas data dan menyederhanakan pengelolaan dokumen.
 
 Bereksperimenlah dengan konfigurasi berbeda dan jelajahi fitur-fitur tambahan yang disediakan oleh Aspose.PDF untuk memenuhi kebutuhan spesifik Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

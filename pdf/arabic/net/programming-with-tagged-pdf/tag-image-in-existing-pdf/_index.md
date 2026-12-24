@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # وضع علامة على الصورة في ملف PDF الموجود
 
 ## مقدمة
@@ -165,11 +159,3 @@ Aspose.PDF for .NET هي مكتبة قوية تستخدم لإنشاء وتحر�
 
 ### أين يمكنني تنزيل Aspose.PDF لـ .NET؟
 يمكنك تنزيل أحدث إصدار من Aspose.PDF لـ .NET [هنا](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

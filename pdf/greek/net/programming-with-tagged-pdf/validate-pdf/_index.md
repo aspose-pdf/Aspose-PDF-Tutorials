@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επικύρωση αρχείου PDF
 
 ## Εισαγωγή
@@ -142,11 +136,3 @@ else
 
 ### Μπορώ να λάβω μια δοκιμαστική έκδοση του Aspose.PDF;  
 Ναι! Μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από το [Σελίδα κυκλοφοριών Aspose](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

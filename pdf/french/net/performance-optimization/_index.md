@@ -5,12 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriels d'optimisation des performances PDF pour Aspose.PDF .NET
 
 Apprenez à créer des applications de traitement PDF hautes performances grâce à nos tutoriels d'optimisation Aspose.PDF pour .NET. Ces guides pratiques présentent des techniques de gestion efficace de la mémoire, des améliorations du temps d'exécution et des stratégies pour gérer efficacement les documents PDF volumineux. Chaque tutoriel inclut des exemples détaillés de code C# et des bonnes pratiques pour optimiser les aspects critiques des performances, garantissant ainsi la réactivité et la fiabilité de vos applications, même avec des documents PDF volumineux.
@@ -49,7 +43,6 @@ Maîtrisez l'art de convertir des fichiers SVG en PDF avec précision et efficac
 ### [Désintégrer les polices dans les fichiers PDF avec Aspose.PDF pour .NET : réduire la taille des fichiers et améliorer les performances](./optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 Découvrez comment désincorporer les polices de vos fichiers PDF avec Aspose.PDF pour .NET. Optimisez les performances de vos PDF, réduisez la taille de vos fichiers et améliorez les temps de chargement grâce à ce guide étape par étape.
 
-
 ### [Comment optimiser un PDF en C# – ajouter une page blanche, exporter en HTML, signer](./how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/)
 Apprenez à ajouter une page vierge, exporter le PDF en HTML et appliquer une signature numérique avec Aspose.PDF pour .NET.
 
@@ -65,8 +58,6 @@ Apprenez à réduire rapidement la taille d'un PDF en C# avec Aspose.PDF grâce 
 ### [Comment compresser un PDF avec Aspose.Pdf en C# – Guide complet étape par étape](./how-to-compress-pdf-with-aspose-pdf-in-c-complete-step-st/)
 Apprenez à compresser efficacement vos fichiers PDF en C# avec Aspose.Pdf grâce à ce guide détaillé pas à pas.
 
-
-
 ## Ressources supplémentaires
 
 - [Aspose.PDF pour la documentation réseau](https://docs.aspose.com/pdf/net/)
@@ -74,11 +65,3 @@ Apprenez à compresser efficacement vos fichiers PDF en C# avec Aspose.Pdf grâc
 - [Télécharger Aspose.PDF pour Internet](https://releases.aspose.com/pdf/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

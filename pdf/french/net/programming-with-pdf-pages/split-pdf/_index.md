@@ -54,23 +54,11 @@ og_description: Tutoriel rapide pour diviser un PDF à la page 10 en utilisant A
 og_image_alt: Guide montrant comment diviser un PDF après la dixième page en utilisant Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diviser un PDF après la dixième page avec Aspose.Pdf
 Diviser un PDF en documents séparés peut simplifier la distribution et le traitement. Ce tutoriel vous guide dans l’utilisation d’Aspose.Pdf for .NET pour diviser un PDF immédiatement après la dixième page, créant ainsi deux fichiers distincts. Suivez le code étape par étape pour extraire les dix premières pages et les pages restantes avec seulement quelques lignes de C#.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/split-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -108,12 +96,3 @@ A: Oui, Aspose.Pdf conserve tous les objets au niveau de la page (signets, annot
 
 **Q: Comment devrais‑je nommer les fichiers de sortie pour les deux parties créées par la division ?**  
 A: Après avoir appelé `Split`, vous obtenez deux objets `PdfDocument`; vous devez appeler `Save("FirstPart.pdf")` sur le premier et `Save("SecondPart.pdf")` sur le second, en fournissant vous‑même des noms de fichiers distincts.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

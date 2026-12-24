@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penurunan Harga ke PDF
 
 ## Perkenalan
@@ -94,12 +88,3 @@ Ya, Anda bisa mendapatkan dukungan dari komunitas Aspose [Di Sini](https://forum
 
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose.PDF?
 Anda dapat meminta lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

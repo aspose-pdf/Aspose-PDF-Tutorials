@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF構造要素
-
 
 ## PDF構造の基本を学ぶ
 
@@ -44,11 +37,3 @@ Aspose.PDF for Javaを使って、Javaでタグ付きPDFを作成する方法を
 Java で PDF テキスト ブロック構造要素をマスターする - Aspose.PDF for Java を使用したステップバイステップ ガイド。
 ### [Javaを使用したPDFのテキスト構造要素](./text-structure-elements-in-pdf-using-java/)
 Aspose.PDF for Java を使用して、Java で PDF テキスト構造を操作する方法を学びましょう。ソースコード付きのステップバイステップガイドで、効率的な PDF テキスト処理を学習できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: 'Учебник по подписи PDF: проверка цифрово�
 url: /ru/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-a-pdf-s-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf signature tutorial – Проверка цифровой подписи PDF в C#
 
 Ever needed a **pdf signature tutorial** because you weren’t sure whether a signed PDF was still trustworthy? You’re not alone. In many compliance‑heavy projects we have to **check pdf signature** status before we let a document proceed downstream.  
@@ -248,8 +244,3 @@ We’ve just walked through a concise **pdf signature tutorial** that shows exac
 Feel free to tweak the example – perhaps switch to `ValidationMode.Integrity` for a lighter check, or integrate the code into an ASP.NET endpoint that validates uploads on the fly. The core concepts stay the same, and you now have a solid foundation for any **validate pdf digital signature** challenge you might face.
 
 Got questions or run into a tricky PDF? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw obramowanie w pliku PDF na tabelę
 
 ## Wstęp
@@ -184,11 +178,3 @@ Tak! Możesz tworzyć i dodawać tyle tabel, ile potrzebujesz na tej samej stron
 
 ### Czy istnieje sposób na zastosowanie stylów do komórek tabeli?  
 Oczywiście! Możesz ustawić różne właściwości, takie jak kolor tła, styl tekstu i wyrównanie na `Cell` obiekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

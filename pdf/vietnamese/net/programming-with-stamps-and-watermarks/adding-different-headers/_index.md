@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm các tiêu đề khác nhau vào tệp PDF
 
 ## Giới thiệu
@@ -149,11 +143,3 @@ Bạn có thể sử dụng `VerticalAlignment.Center` để làm được đi�
 
 ### Tôi có thể tìm thêm thông tin về Aspose.PDF ở đâu?  
 Bạn có thể kiểm tra [tài liệu](https://reference.aspose.com/pdf/net/) để biết hướng dẫn chi tiết và ví dụ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

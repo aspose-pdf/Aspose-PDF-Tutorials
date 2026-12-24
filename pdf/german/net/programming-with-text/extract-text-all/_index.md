@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gesamten Text in PDF-Datei extrahieren
 
 ## Einführung
@@ -147,11 +141,3 @@ Support und Community-Diskussionen finden Sie auf der [Aspose-Forum](https://for
 
 ### In welchen Formaten kann ich den extrahierten Text speichern?
 Sie können den Text in verschiedenen Formaten speichern, beispielsweise `.txt`, `.docx`, oder sogar direkt in eine Datenbank.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

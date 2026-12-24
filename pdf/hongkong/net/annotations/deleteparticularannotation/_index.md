@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除 PDF 檔案中的特定註釋
 
 ## 介紹
@@ -101,12 +95,3 @@ Aspose.PDF for .NET 是一個強大的程式庫，可讓開發人員以程式設
 
 ### 如何取得 Aspose.PDF 的臨時授權？
 您可以透過 [Aspose購買頁面](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

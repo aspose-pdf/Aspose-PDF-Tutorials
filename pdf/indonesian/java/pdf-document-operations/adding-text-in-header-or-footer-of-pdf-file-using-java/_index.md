@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Teks di Header atau Footer File PDF menggunakan Java
-
 
 ## Pengenalan Menambahkan Teks di Header atau Footer File PDF menggunakan Java
 
@@ -94,11 +87,3 @@ Tentu saja! Aspose.PDF untuk Java memungkinkan Anda menambahkan konten dinamis s
 ### Di mana saya dapat menemukan informasi dan contoh lebih lanjut untuk Aspose.PDF untuk Java?
 
 Anda dapat menjelajahi dokumentasi Aspose.PDF untuk Java di [Di Sini](https://reference.aspose.com/pdf/java/) untuk informasi mendalam dan contoh kode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-watermerken en achtergronden tutorials voor Aspose.PDF .NET
 
 Beheers de branding en beveiliging van documenten met onze Aspose.PDF-tutorials voor watermerken en achtergronden voor .NET-ontwikkelaars. Deze praktische handleidingen laten zien hoe u tekst- en afbeeldingswatermerken toevoegt, aangepaste achtergronden implementeert, paginadecoratie-elementen toepast en transparantie en positionering bepaalt. Elke tutorial bevat werkende C#-codevoorbeelden die laten zien hoe u uw PDF-documenten kunt verbeteren met professioneel ogende watermerken en achtergronden om de status, het eigenaarschap of de vertrouwelijkheid van het document aan te geven, zonder de leesbaarheid te verliezen.
@@ -54,11 +48,3 @@ Leer hoe u eenvoudig watermerken uit PDF-bestanden kunt extraheren met Aspose.PD
 - [Download Aspose.PDF voor Net](https://releases.aspose.com/pdf/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

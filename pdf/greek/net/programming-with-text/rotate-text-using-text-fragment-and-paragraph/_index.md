@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περιστροφή κειμένου χρησιμοποιώντας τμήμα κειμένου και παράγραφο
 
 ## Εισαγωγή
@@ -191,11 +185,3 @@ pdfDocument.Save(dataDir + "TextFragmentTests_Rotated3_out.pdf");
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.PDF;
 
 Για οποιαδήποτε υποστήριξη ή απορία, μπορείτε να επισκεφθείτε την [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

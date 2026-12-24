@@ -56,11 +56,6 @@ url: /zh/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何标记 PDF：使用 Aspose.PDF for Java 创建可访问的 PDF
 
 创建 **可访问的 PDF** 文档对于确保所有用户（包括依赖辅助技术的用户）能够阅读和交互您的内容至关重要。在本教程中，您将学习 **如何标记 PDF** 文件的逻辑结构、生成样式化表格、设置文档语言以及添加替代文本，以便屏幕阅读器正确解释 PDF。
@@ -286,17 +281,8 @@ System.out.println("Document saved successfully.");
 **已测试：** Aspose.PDF for Java 25.3  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.PDF for Java 创建带图像的可访问 PDF：标记 PDF 创建完整指南](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 在 PDF 中创建可访问的标记表格](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 创建和管理标记 PDF：提升文档的可访问性](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

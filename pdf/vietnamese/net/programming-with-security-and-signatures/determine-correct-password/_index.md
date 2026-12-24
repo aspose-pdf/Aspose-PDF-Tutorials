@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác định mật khẩu đúng trong tệp PDF
 
 ## Giới thiệu
@@ -145,11 +139,3 @@ Mở khóa PDF chỉ hợp pháp nếu bạn có quyền truy cập nội dung. 
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.PDF ở đâu?
 Để được giải đáp thắc mắc và hỗ trợ, bạn có thể truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

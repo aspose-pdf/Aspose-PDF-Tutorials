@@ -46,10 +46,6 @@ url: /hu/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre címkézett PDF-et az Aspise.PDF for Java segítségével
 
 Ebben az útmutatóban megtanulja, **hogyan hozzon létre címkézett PDF** fájlokat az Aspose.PDF for Java használatával. A címkézés logikai struktúrát ad hozzá, amelyet a képernyőolvasók értelmezhetnek, lehetővé téve a PDF/UA megfelelőség elérését, a PDF nyelvének beállítását, valamint fejlécek és bekezdések beágyazását egy teljesen hozzáférhető dokumentumhoz. Lépésről lépésre végigvezetjük a folyamatot.
@@ -214,10 +210,3 @@ Látogassa meg az [Aspose hivatalos dokumentációját](https://reference.aspose
 - [Címkézett PDF-ek létrehozása és kezelése az Aspose.PDF for Java használatával: A hozzáférhetőség javítása dokumentumaiban](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Elérhető PDF-ek képekkel az Aspose.PDF for Java használatával: Teljes útmutató a címkézett PDF létrehozásához](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Elérhető címkézett táblázatok létrehozása PDF-ekben az Aspose.PDF for Java használatával](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

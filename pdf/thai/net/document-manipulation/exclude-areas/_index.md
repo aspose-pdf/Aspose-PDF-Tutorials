@@ -59,23 +59,11 @@ og_description: ดูวิธีข้ามพื้นที่ที่เ�
 og_image_alt: คู่มือแสดงการเปรียบเทียบ PDF เคียงข้างพร้อมพื้นที่สี่เหลี่ยมที่ถูกยกเว้นโดยใช้ Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปรียบเทียบ PDF โดยละเว้นพื้นที่เฉพาะด้วย Aspose.Pdf
 บทแนะนำนี้แสดงวิธีเปรียบเทียบเอกสาร PDF สองไฟล์เคียงข้างด้วย Aspose.Pdf for .NET โดยละเว้นพื้นที่สี่เหลี่ยมที่กำหนดไว้จากการวิเคราะห์ โดยการกำหนดพื้นที่ที่ต้องยกเว้นในแต่ละไฟล์ ไฟล์ diff PDF ที่สร้างขึ้นจะเน้นเฉพาะการเปลี่ยนแปลงที่สำคัญ ทำให้ง่ายต่อการมุ่งเน้นความแตกต่างที่เกี่ยวข้อง.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/exclude-areas" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -116,12 +104,3 @@ A: Aspose.Pdf จะละเว้นสี่เหลี่ยมที่อ
 
 **Q: ฉันจะละเว้นพื้นที่เดียวกันบนทุกหน้าของ PDF ได้อย่างไร?**  
 A: อาร์เรย์ `ExcludeAreas` จะใช้ต่อหน้า ดังนั้นคุณต้องเพิ่ม `Rectangle` เดียวกันลงในคอลเลกชันของแต่ละหน้า (เช่น วนลูปผ่าน `pdf.Pages` และกำหนดอาร์เรย์) ก่อนเรียก `SideBySidePdfComparer.Compare`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

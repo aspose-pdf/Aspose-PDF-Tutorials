@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как удалить действия открытия PDF-файла с помощью Aspose.PDF для .NET: полное руководство
 
 ## Введение
@@ -168,12 +161,3 @@ A: Проверьте пути и при необходимости исполь
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы сможете уверенно манипулировать PDF-файлами в соответствии со своими конкретными потребностями, используя Aspose.PDF для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

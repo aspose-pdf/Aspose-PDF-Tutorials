@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # หน้าสู่ EMF
 
 ## การแนะนำ
@@ -157,11 +151,3 @@ Aspose.PDF รองรับหลายภาษา รวมถึง C#, Jav
 
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.PDF ได้ที่ไหน
 คุณสามารถค้นหาการสนับสนุนชุมชนได้ที่ [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)ซึ่งคุณสามารถถามคำถามและมีส่วนร่วมกับผู้ใช้รายอื่นได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

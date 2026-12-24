@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding opslaan in XImage-collectie
 
 ## Invoering
@@ -169,11 +163,3 @@ kunt hulp zoeken bij de Aspose-community [hier](https://forum.aspose.com/c/pdf/1
 
 ### Is er een manier om compressie toe te passen op de afbeeldingen die aan de PDF zijn toegevoegd?
 Ja, wanneer u afbeeldingen aan de PDF toevoegt, kunt u het afbeeldingsfiltertype opgeven om compressiemethoden zoals Flate te gebruiken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

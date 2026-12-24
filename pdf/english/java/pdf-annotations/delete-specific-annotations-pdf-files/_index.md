@@ -7,14 +7,7 @@ weight: 12
 url: /java/pdf-annotations/delete-specific-annotations-pdf-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete Specific Annotations in PDF Files
-
 
 ## Introduction to Delete Specific Annotations in PDF Files
 
@@ -97,11 +90,3 @@ Yes, Aspose.PDF for Java requires a valid license for commercial use. You can ob
 ### Where can I find more documentation and resources for Aspose.PDF for Java?
 
 You can access comprehensive documentation and resources for Aspose.PDF for Java at [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

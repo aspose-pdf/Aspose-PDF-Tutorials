@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργήστε ένα φυλλάδιο PDF με το Aspose.PDF .NET χρησιμοποιώντας ροές: Ένας οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -170,11 +163,3 @@ pdfEditor.MakeBooklet(inputStream, outputStream);
 - **Υποστήριξη**: [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε το ταξίδι σας για την τελειοποίηση του Aspose.PDF για .NET και βελτιώστε τις λύσεις διαχείρισης εγγράφων σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

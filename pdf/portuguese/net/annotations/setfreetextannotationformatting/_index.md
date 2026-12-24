@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir formatação de anotação de texto livre
 
 ## Introdução
@@ -155,11 +149,3 @@ Com certeza! Você pode personalizar a fonte, o tamanho, a cor e outras propried
 
 ### Onde posso comprar o Aspose.PDF para .NET?
 Você pode comprar uma licença para Aspose.PDF [aqui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

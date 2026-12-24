@@ -7,12 +7,6 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechercher et obtenir tout le texte
 
 ## Introduction
@@ -145,11 +139,3 @@ Aspose.PDF ne prend pas en charge l'OCR. Pour les PDF numérisés, un outil OCR 
 
 ### Comment gérer les PDF cryptés ?  
 Si votre PDF est protégé par mot de passe, vous pouvez le déverrouiller à l'aide d'Aspose.PDF en fournissant le mot de passe lors du chargement du document.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Güvenli Lisans
 
 ## giriiş
@@ -68,7 +62,6 @@ using (Stream zip = new SecureLicense().GetType().Assembly.GetManifestResourceSt
 }
 ```
 
-
 - Akış zip: Bu satır, derlemeye gömülü lisans dosyasını okumak için bir akış başlatır.
 - ZipFile zf: Burada, yeni bir örnek oluşturuyoruz `ZipFile` zip dosyasının içeriğini okumak için.
 - MemoryStream ms: Bu bellek akışı çıkarılan lisans dosyasını tutacaktır.
@@ -121,11 +114,3 @@ Belgeler şu adreste bulunabilir: [Aspose PDF Belgeleri](https://reference.aspos
 
 ### Ehliyetimle ilgili sorun yaşarsam ne yapmalıyım?
 Herhangi bir sorunla karşılaşırsanız, yardım isteyebilirsiniz. [Aspose destek forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

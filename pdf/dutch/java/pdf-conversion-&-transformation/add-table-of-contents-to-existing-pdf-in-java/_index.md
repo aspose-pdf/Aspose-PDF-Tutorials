@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inhoudsopgave toevoegen aan een bestaande PDF in Java
-
 
 ## Invoering
 In deze stapsgewijze handleiding leren we hoe u een inhoudsopgave toevoegt aan een bestaande PDF in Java met behulp van de Aspose.PDF voor Java-bibliotheek. Een inhoudsopgave is een handige functie in PDF-documenten waarmee lezers snel door het document kunnen navigeren.
@@ -106,11 +99,3 @@ Ja, u kunt een proefversie van Aspose.PDF voor Java downloaden van [Aspose.Aanko
 Uitgebreide tutorials en documentatie voor Aspose.PDF voor Java vindt u op de website: [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
 
 In dit artikel hebben we besproken hoe u een inhoudsopgave kunt toevoegen aan een bestaand PDF-document met behulp van de Aspose.PDF voor Java-bibliotheek. Deze functie kan de bruikbaarheid van uw PDF-documenten aanzienlijk verbeteren, waardoor lezers gemakkelijk naar specifieke secties of hoofdstukken kunnen navigeren. Daarnaast hebben we besproken hoe u de weergave van de inhoudsopgave kunt aanpassen en paginanummers kunt genereren. Aspose.PDF voor Java biedt een breed scala aan mogelijkheden voor PDF-bewerking, waardoor het een krachtige tool is voor het werken met PDF's in Java-applicaties. Als u meer hulp nodig hebt of meer functies van Aspose.PDF voor Java wilt verkennen, raadpleeg dan zeker hun documentatie en tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

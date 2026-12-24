@@ -36,10 +36,6 @@ title: 'Paragraaf‑PDF maken met Aspose: grafische elementen toevoegen en pagin
 url: /nl/net/document-creation/create-paragraph-pdf-aspose-add-graphics-and-insert-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alinea PDF maken met Aspose: graphics toevoegen en pagina invoegen
 
 Als je **create paragraph PDF aspose** moet maken terwijl je werkt met bestaande PDF's, laat deze gids je precies zien hoe. Je ziet hoe je graphics pdf toevoegt, een alinea aan een pdf-pagina toevoegt, en een specifieke pdf-pagina benadert in slechts een paar regels C#.
@@ -179,8 +175,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [PDF-document maken met Aspose.PDF – pagina toevoegen, vorm & opslaan](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Hoe PDF te maken in C# – pagina toevoegen, rechthoek tekenen & opslaan](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [Hoe een lege pagina toevoegen aan het einde van een PDF met Aspose.PDF voor .NET | Stapsgewijze handleiding](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

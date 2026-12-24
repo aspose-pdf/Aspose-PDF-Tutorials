@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εντοπίσετε αλλαγές σελίδας πίνακα σε PDF χρησιμοποιώντας το Aspose.PDF .NET
 
 ## Εισαγωγή
@@ -228,11 +221,3 @@ if ((PageHeight - TotalObjectsHeight) <= 10)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Εξοπλισμένοι με αυτές τις δεξιότητες, είστε πλέον έτοιμοι να αντιμετωπίσετε σύνθετες εργασίες δημιουργίας PDF χρησιμοποιώντας το Aspose.PDF για .NET. Απολαύστε τη δημιουργία απρόσκοπτων και επαγγελματικών εγγράφων!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

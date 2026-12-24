@@ -21,10 +21,6 @@ title: 在 C# 中建立標記 PDF – 步驟指南
 url: /zh-hant/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 建立標記 PDF – 步驟指南
 
 如果你需要快速 **create tagged PDF**，本指南會一步一步告訴你如何操作。對於在 PDF 中加入段落同時保持文件可存取性而感到困擾嗎？我們會逐行說明程式碼，解釋每個部分的意義，最後提供一個可直接放入專案的即用範例。
@@ -239,8 +235,3 @@ paragraph.Segments.Add(tf);
 準備好進一步嗎？可嘗試將此方法與表格、圖片或自訂標題標記結合，打造完整結構的報告。亦可探索 Aspose 的 *PdfConverter*，自動將現有 PDF 轉換為標記版本。
 
 祝程式開發順利，願你的 PDF 同時兼具美觀 **與** 可存取性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

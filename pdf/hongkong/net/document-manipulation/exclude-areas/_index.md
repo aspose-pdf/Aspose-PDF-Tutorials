@@ -52,23 +52,11 @@ og_description: 了解如何在並排 PDF 比較中跳過選取的區域，並�
 og_image_alt: 使用 Aspose.Pdf for .NET 的排除矩形區域的並排 PDF 比較指南
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Pdf for .NET 在忽略特定區域的情況下比較 PDF
 本教學示範如何使用 Aspose.Pdf for .NET 逐頁並排比較兩個 PDF 文件，同時排除指定的矩形區域。透過在每個檔案中定義排除區域，產生的差異 PDF 只會突顯重要變更，讓您更容易聚焦於相關差異。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/exclude-areas" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -109,12 +97,3 @@ A: Aspose.Pdf 會靜默忽略完全位於頁面外的矩形，對比較結果不
 
 **Q: 如何在 PDF 的每一頁上排除相同的區域？**  
 A: `ExcludeAreas` 陣列是依頁應用的，因此需要將相同的 `Rectangle` 加入每一頁的集合（例如，遍歷 `pdf.Pages` 並指派陣列）再呼叫 `SideBySidePdfComparer.Compare`。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

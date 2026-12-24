@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo cambiar contraseñas de PDF con Aspose.PDF para .NET: una guía completa
 
 ## Introducción
@@ -187,11 +180,3 @@ Te animamos a que pruebes a implementar estas soluciones en tus proyectos. Explo
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
 
 Con esta guía completa, ya está preparado para gestionar los cambios de contraseñas de PDF con Aspose.PDF para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

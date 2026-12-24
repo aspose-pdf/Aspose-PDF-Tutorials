@@ -35,10 +35,6 @@ title: Jak vytvořit souhrnný PDF s Aspose.Pdf.AI a OpenAI
 url: /cs/net/document-creation/how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit souhrnný PDF s Aspose.Pdf.AI a OpenAI
 
 Pokud potřebujete **automaticky vytvářet souhrnné PDF** soubory, Aspose.Pdf.AI to usnadňuje. Tento tutoriál vás provede nastavením klíče OpenAI API, konfigurací sumarizace a generováním PDF souhrnu v C#. Na konci budete vědět **jak sumarizovat PDF** dokumenty, **jak vytvořit souhrnné** soubory a jak **bezpečně nastavit klíč OpenAI API**.
@@ -247,16 +243,9 @@ class Program
 
 **Očekávaný výstup**
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která navazují na techniky předvedené v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Jak vytvořit OpenAI klienta a vygenerovat PDF souhrn v C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Vytvořit souhrnný PDF pomocí Aspose.Pdf.AI API v C# – krok za krokem průvodce](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إدارة الإشارات المرجعية في ملفات PDF باستخدام Aspose.PDF .NET: استيراد وتصدير الإشارات المرجعية في ملفات XML
 
 في عالم إدارة المستندات الرقمية، يُعدّ تنظيم المحتوى والوصول إليه بكفاءة أمرًا أساسيًا لتحقيق الإنتاجية. سواء كنت مطورًا تُدير أنظمةً أو محترفًا تحتاج إلى وصول سريع إلى أقسام المستندات، فإن إدارة الإشارات المرجعية في ملفات PDF تُحسّن الكفاءة بشكل كبير. سيُرشدك هذا الدليل الشامل إلى كيفية استيراد وتصدير الإشارات المرجعية باستخدام Aspose.PDF لـ .NET، مما يُتيح لك إدارة الإشارات المرجعية بسلاسة باستخدام XML.
@@ -183,11 +176,3 @@ bookmarkEditor.ExportBookmarksToXML(xmlOutputPath);
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 بفضل هذا الدليل، أصبحتَ الآن جاهزًا للتعامل مع إشارات مرجعية PDF باحترافية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

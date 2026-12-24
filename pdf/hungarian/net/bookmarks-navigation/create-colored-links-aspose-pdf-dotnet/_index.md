@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Színes hivatkozások létrehozása PDF-ekben az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -180,11 +173,3 @@ Fedezze fel az Aspose.PDF további funkcióit, vagy kísérletezzen különböz�
 - **Támogatási fórum:** [Aspose PDF közösségi támogatás](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével interaktív és vizuálisan vonzó linkekkel gazdagíthatod PDF-fájljaidat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

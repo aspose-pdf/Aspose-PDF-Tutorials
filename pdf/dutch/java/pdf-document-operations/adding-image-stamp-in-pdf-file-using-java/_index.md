@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een afbeeldingstempel toevoegen aan een PDF-bestand met behulp van Java
-
 
 ## Inleiding tot het toevoegen van een afbeeldingstempel aan een PDF-bestand met behulp van Java
 
@@ -97,11 +90,3 @@ Aspose.PDF voor Java ondersteunt verschillende afbeeldingsformaten, zoals PNG, J
 ### Waar kan ik meer voorbeelden en documentatie voor Aspose.PDF voor Java vinden?
 
 Uitgebreide documentatie en voorbeelden vindt u op de Aspose.PDF voor Java-website op [hier](https://reference.aspose.com/pdf/java/.)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

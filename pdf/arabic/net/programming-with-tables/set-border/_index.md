@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين الحدود في جدول PDF
 
 ## مقدمة
@@ -184,11 +178,3 @@ doc.Save(dataDir);
 
 ### هل هناك طريقة لتطبيق الأنماط على خلايا الجدول؟  
 بالتأكيد! يمكنك ضبط خصائص متنوعة مثل لون الخلفية، ونمط النص، والمحاذاة على `Cell` هدف.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

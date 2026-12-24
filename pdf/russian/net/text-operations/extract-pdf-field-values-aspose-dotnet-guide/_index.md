@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Извлечение значений полей PDF с помощью Aspose.PDF для .NET: пошаговое руководство
 
 ## Введение
@@ -178,11 +171,3 @@ foreach (Field formField in pdfDocument.Form)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Начните свой путь к мастерству работы с PDF-файлами с помощью Aspose.PDF для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

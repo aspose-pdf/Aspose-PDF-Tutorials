@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ील्ड सीमा निर्धारित करें
 
 ## परिचय
@@ -132,11 +126,3 @@ Console.WriteLine("\nField added successfully with limit.\nFile saved at " + dat
 
 ### मैं Aspose.PDF के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 आप यहां जाकर सहायता प्राप्त कर सकते हैं [Aspose फ़ोरम](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

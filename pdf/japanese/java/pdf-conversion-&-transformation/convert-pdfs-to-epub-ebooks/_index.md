@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFをEPUB電子書籍に変換する
-
 
 ## PDFをEPUB電子書籍に変換する方法の紹介
 
@@ -111,11 +104,3 @@ pdfDocument.save("output.epub", saveOptions);
 ### Aspose.PDF for Java のテクニカル サポートは受けられますか?
 
 はい、Aspose は優れた技術サポートを提供しています。ライブラリに関して問題が発生した場合やご質問がある場合は、サポートチームまでお問い合わせください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

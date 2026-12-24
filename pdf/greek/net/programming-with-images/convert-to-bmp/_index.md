@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή σε BMP
 
 ## Εισαγωγή
@@ -47,7 +41,6 @@ using System;
 
 Το πρώτο πράγμα που θα κάνουμε είναι να ορίσουμε τη διαδρομή προς το έγγραφο PDF. Αυτό κάνει την υπόλοιπη διαδικασία πολύ εύκολη. Θα χρησιμοποιήσουμε μια απλή μεταβλητή για να αποθηκεύσουμε τον κατάλογο όπου βρίσκεται το αρχείο σας.
 
-
 ```csharp
 // Η διαδρομή προς τον κατάλογο εγγράφων.
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -59,7 +52,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 Τώρα που ορίσαμε τη διαδρομή του αρχείου μας, ας φορτώσουμε το έγγραφο PDF στη μνήμη χρησιμοποιώντας το Aspose.PDF. `Document` αντικείμενο. Αυτό το αντικείμενο θα μας επιτρέψει να χειριστούμε το PDF και να το μετατρέψουμε σε μορφή εικόνας.
 
-
 ```csharp
 // Άνοιγμα εγγράφου
 Document pdfDocument = new Document(dataDir + "AddImage.pdf");
@@ -70,7 +62,6 @@ Document pdfDocument = new Document(dataDir + "AddImage.pdf");
 ## Βήμα 3: Επανάληψη σελίδων PDF
 
 Τα PDF μπορούν να έχουν πολλές σελίδες, σωστά; Επομένως, πρέπει να κάνουμε επανάληψη σε κάθε σελίδα και να τις μετατρέψουμε ξεχωριστά σε εικόνες BMP. Με αυτόν τον τρόπο, λαμβάνουμε μια ξεχωριστή εικόνα για κάθε σελίδα.
-
 
 ```csharp
 for (int pageCount = 1; pageCount <= pdfDocument.Pages.Count; pageCount++)
@@ -85,7 +76,6 @@ for (int pageCount = 1; pageCount <= pdfDocument.Pages.Count; pageCount++)
 
 Στη συνέχεια, για κάθε σελίδα, πρέπει να δημιουργήσουμε ένα `FileStream` που θα χειριστεί το αρχείο BMP εξόδου. Κάθε εικόνα θα ονομαστεί δυναμικά, με βάση τον αριθμό σελίδας.
 
-
 ```csharp
 using (FileStream imageStream = new FileStream("image" + pageCount + "_out" + ".bmp", FileMode.Create))
 {
@@ -99,7 +89,6 @@ using (FileStream imageStream = new FileStream("image" + pageCount + "_out" + ".
 
 Πριν από τη μετατροπή του PDF σε BMP, πρέπει να ορίσουμε την ανάλυση της εικόνας εξόδου. Θα την ορίσουμε σε 300 DPI (Κουκκίδες ανά ίντσα), η οποία παρέχει μια καλή ισορροπία μεταξύ της ποιότητας της εικόνας και του μεγέθους του αρχείου.
 
-
 ```csharp
 // Δημιουργία αντικειμένου ανάλυσης
 Resolution resolution = new Resolution(300);
@@ -110,7 +99,6 @@ Resolution resolution = new Resolution(300);
 ## Βήμα 6: Δημιουργία συσκευής BMP
 
 Τώρα έρχεται το μαγικό κομμάτι! Δημιουργούμε ένα `BmpDevice` αντικείμενο που λαμβάνει την ανάλυσή μας ως παράμετρο. Αυτή η συσκευή είναι υπεύθυνη για τη μετατροπή της σελίδας PDF σε εικόνα BMP.
-
 
 ```csharp
 // Δημιουργία συσκευής BMP με καθορισμένα χαρακτηριστικά
@@ -123,7 +111,6 @@ BmpDevice bmpDevice = new BmpDevice(resolution);
 
 Αφού έχετε ρυθμίσει όλα τα στοιχεία, ήρθε η ώρα να μετατρέψετε τη σελίδα PDF σε εικόνα BMP και να την αποθηκεύσετε στο `FileStream`Σε αυτό το βήμα συμβαίνει όλη η δράση!
 
-
 ```csharp
 // Μετατρέψτε μια συγκεκριμένη σελίδα και αποθηκεύστε την εικόνα σε ροή
 bmpDevice.Process(pdfDocument.Pages[pageCount], imageStream);
@@ -134,7 +121,6 @@ bmpDevice.Process(pdfDocument.Pages[pageCount], imageStream);
 ## Βήμα 8: Κλείστε τη ροή
 
 Αφού αποθηκευτεί η εικόνα BMP, είναι απαραίτητο να κλείσετε την `FileStream` για να διασφαλιστεί ότι όλα τα δεδομένα εγγράφονται στο αρχείο και οι πόροι απελευθερώνονται σωστά.
-
 
 ```csharp
 // Κλείσιμο ροής
@@ -163,11 +149,3 @@ imageStream.Close();
 
 ### Πώς μπορώ να χειριστώ κρυπτογραφημένα PDF;
 Το Aspose.PDF μπορεί να ανοίξει κρυπτογραφημένα PDF, αρκεί να δώσετε τον σωστό κωδικό πρόσβασης κατά τη φόρτωση του εγγράφου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

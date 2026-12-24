@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie mit Aspose.PDF für Java einen zentrierten Textstempel in PDFs
 
 ## Einführung
@@ -189,11 +184,3 @@ Bereit, Ihre PDFs zu verbessern? Beginnen Sie noch heute mit der Implementierung
 - Kostenlose Testversion: [Testen Sie Aspose PDF für Java](https://releases.aspose.com/pdf/java/)
 - Temporäre Lizenz: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - Unterstützung: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

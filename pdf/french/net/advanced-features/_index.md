@@ -5,12 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriels sur les fonctionnalités PDF avancées pour Aspose.PDF .NET
 
 Explorez les fonctionnalités PDF avancées grâce à nos tutoriels Aspose.PDF complets pour les développeurs .NET. Ces guides détaillés couvrent l'implémentation de calques PDF et de groupes de contenu optionnels, la création de portfolios et de packages PDF, l'amélioration de l'accessibilité grâce aux balises et à la structure, et l'exploitation de fonctionnalités PDF spécialisées. Chaque tutoriel fournit des exemples de code C# fonctionnels pour des fonctionnalités PDF sophistiquées, vous aidant à créer des solutions documentaires exploitant pleinement les fonctionnalités avancées de la spécification PDF.
@@ -89,11 +83,3 @@ Apprenez à générer automatiquement un PDF récapitulatif à l'aide d'Aspose.P
 - [Télécharger Aspose.PDF pour Internet](https://releases.aspose.com/pdf/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

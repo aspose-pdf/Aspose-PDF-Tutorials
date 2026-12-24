@@ -27,10 +27,6 @@ title: 在 C# 中為 PDF 添加 Bates 編號 – 完整逐步指南
 url: /zh-hant/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中為 PDF 添加 Bates 編號 – 完整步驟指南
 
 是否曾需要在 PDF 中 **添加 Bates 編號**，卻不知在 C# 中從何開始？你並不孤單。在許多法律、醫療或檔案管理的工作流程中，於每頁蓋上唯一識別碼是必須的，而以程式方式完成則可省下大量手動工作。
@@ -202,8 +198,3 @@ class Program
 - [使用 C# 為 PDF 添加頁碼 – 完整步驟指南](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [如何使用 Aspose.PDF for .NET 在 PDF 中添加與自訂頁碼 | 文件操作指南](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [使用 Aspose.PDF for .NET 為 PDF 添加圖像與頁碼：完整指南](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

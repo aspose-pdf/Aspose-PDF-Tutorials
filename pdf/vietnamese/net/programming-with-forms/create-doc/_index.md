@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài Liệu
 
 ## Giới thiệu
@@ -188,11 +182,3 @@ Ghé thăm [diễn đàn hỗ trợ](https://fhoặcum.aspose.com/c/pdf/10) or [
 
 ### Làm thế nào để tôi mua Aspose.PDF?
 Bạn có thể mua thư viện trực tiếp từ [trang mua hàng](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

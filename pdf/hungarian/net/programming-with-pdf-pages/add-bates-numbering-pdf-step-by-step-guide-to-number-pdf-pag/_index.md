@@ -25,10 +25,6 @@ title: Bates-számozás hozzáadása PDF-hez – Lépésről lépésre útmutat�
 url: /hu/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates számozás PDF-hez – Teljes C# oktatóanyag
 
 Valaha szükséged volt már **add bates numbering pdf** fájlok hozzáadására, de nem tudtad, hol kezdjed? Nem vagy egyedül – jogi csapatok, auditorok és archivisták is ugyanazzal a problémával küzdenek. A jó hír? Néhány C# sorral és az Aspose.Pdf könyvtárral automatikusan **number pdf pages** tudsz számozni, és még a **add sequential pdf numbers** funkcióval is testreszabott elő- és utótagokkal, valamint elhelyezéssel is rendelkezhetsz.
@@ -235,8 +231,3 @@ Készen állsz a következő lépésre? Próbáld meg kombinálni ezt a megköze
 Nyugodtan kísérletezz, oszd meg a tapasztalataidat, vagy tegyél fel kérdéseket a megjegyzésekben. Boldog kódolást, és legyenek a PDF-jeid mindig tökéletesen indexelve!
 
 ![Képernyőképernyő egy PDF oldalról, amelyen a Bates számok alul‑jobbra vannak elhelyezve](https://example.com/images/bates-numbered.png "add bates numbering pdf példa")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

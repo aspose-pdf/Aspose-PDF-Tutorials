@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo cây phần tử cấu trúc trong PDF bằng Java
 
 Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn quy trình tạo Structure Element Tree trong tài liệu PDF bằng Aspose.PDF cho Java. Structure Element Tree rất cần thiết để làm cho tài liệu PDF dễ truy cập và có cấu trúc tốt, đặc biệt là đối với người dùng khiếm thị phụ thuộc vào trình đọc màn hình. Chúng tôi sẽ cung cấp cho bạn hướng dẫn từng bước và mã nguồn Java để thực hiện điều này.
@@ -105,11 +99,3 @@ Có, Aspose.PDF for Java cung cấp các tính năng gắn thẻ theo chương t
 ### Một số biện pháp tốt nhất để tạo tài liệu PDF có thể truy cập được là gì?
 
 Một số biện pháp tốt nhất bao gồm thêm văn bản thay thế vào hình ảnh, sử dụng cấu trúc tiêu đề phù hợp, cung cấp liên kết mô tả và đảm bảo thứ tự đọc hợp lý cho nội dung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

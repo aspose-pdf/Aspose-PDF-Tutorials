@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kořenová struktura v PDF pomocí Javy
-
 
 ## Zavedení
 
@@ -102,11 +95,3 @@ Text z dokumentu PDF můžete extrahovat iterací jeho textových fragmentů a e
 ### Mohu pomocí Aspose.PDF pro Javu převést dokument PDF do jiných formátů, jako je Word nebo Excel?
 
 Ano, Aspose.PDF pro Javu podporuje převod PDF dokumentů do různých formátů, včetně Wordu a Excelu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

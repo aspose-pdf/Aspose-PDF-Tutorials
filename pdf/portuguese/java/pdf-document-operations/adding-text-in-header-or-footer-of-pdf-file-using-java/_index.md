@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar texto no cabeçalho ou rodapé do arquivo PDF usando Java
-
 
 ## Introdução à adição de texto no cabeçalho ou rodapé de um arquivo PDF usando Java
 
@@ -94,11 +87,3 @@ Com certeza! O Aspose.PDF para Java permite adicionar conteúdo dinâmico, como 
 ### Onde posso encontrar mais informações e exemplos para Aspose.PDF para Java?
 
 Você pode explorar a documentação do Aspose.PDF para Java em [aqui](https://reference.aspose.com/pdf/java/) para informações detalhadas e exemplos de código.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

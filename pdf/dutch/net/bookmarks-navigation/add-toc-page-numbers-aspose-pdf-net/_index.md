@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een inhoudsopgave met paginanummers toevoegen aan PDF's met Aspose.PDF .NET
 
 ## Invoering
@@ -167,12 +160,3 @@ Ja, Aspose.PDF voor .NET werkt goed in webomgevingen zoals ASP.NET, zodat u PDF'
 - **Ondersteuningsforum**: [Word lid van de Aspose-community](https://forum.aspose.com/c/pdf/10)
 
 We hopen dat deze handleiding nuttig is geweest voor het verbeteren van uw PDF-documentbeheermogelijkheden. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

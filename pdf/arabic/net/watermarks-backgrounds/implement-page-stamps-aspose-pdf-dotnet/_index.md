@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة طوابع الصفحات في ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 في عالمنا الرقمي اليوم، يُعدّ تعديل مستندات PDF برمجيًا أمرًا بالغ الأهمية للشركات والمطورين. إضافة العلامات المائية والشعارات والطوابع تضمن الاتساق بين المستندات. يرشدك هذا البرنامج التعليمي إلى كيفية إضافة طوابع الصفحات باستخدام Aspose.PDF لـ .NET، وهي مكتبة فعّالة لمعالجة ملفات PDF.
@@ -154,11 +147,3 @@ fileStamp.Close();
 - **نسخة تجريبية مجانية**: [تجارب مجانية لـ Aspose](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**: [التقدم بطلب للحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

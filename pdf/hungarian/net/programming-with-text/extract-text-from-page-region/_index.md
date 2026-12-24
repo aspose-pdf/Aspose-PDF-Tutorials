@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése az oldal régiójából PDF fájlban
 
 ## Bevezetés
@@ -131,11 +125,3 @@ Igen, használhatod `TextFragmentAbsorber` kulcsszó alapú szövegkinyeréshez.
 
 ### Hogyan kinyerhetek szöveget egy titkosított PDF-ből?
 Először a helyes jelszó megadásával kell visszafejtened a PDF-et, majd folytatnod kell a szöveg kinyerését.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

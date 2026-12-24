@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحكم في ترتيب المستطيل Z في ملف PDF
 
 ## مقدمة
@@ -147,11 +141,3 @@ doc1.Save(dataDir);
 
 ### هل يمكنني الحصول على ترخيص مؤقت لـ Aspose.PDF؟
 بالتأكيد! يمكنك التقدم بطلب للحصول على رخصة مؤقتة. [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

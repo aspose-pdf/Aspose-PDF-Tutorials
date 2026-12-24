@@ -70,23 +70,11 @@ og_description: คู่มือขั้นตอนต่อขั้นต�
 og_image_alt: คู่มือแสดงวิธีทำให้ขนาดหน้าเท่ากันและเปรียบเทียบ PDF สองไฟล์ด้วย Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปรียบเทียบ PDF ที่มีขนาดหน้าต่างกันโดยใช้ Aspose.PDF
 ในบทแนะนำนี้คุณจะได้เรียนรู้วิธีเปรียบเทียบเอกสาร PDF สองไฟล์ที่มีขนาดหน้าที่ไม่ตรงกัน เราจะทำให้ขนาดของหน้าที่แรกตรงกันก่อน, จากนั้นตั้งค่า GraphicalPdfComparer เพื่อค้นหาการเปลี่ยนแปลง, และสุดท้ายสร้าง PDF ที่ไฮไลท์ความแตกต่างอย่างเห็นภาพ วิธีนี้ช่วยให้คุณตรวจพบความแตกต่างของเนื้อหาได้อย่างแม่นยำแม้ไฟล์ต้นทางจะไม่มีขนาดสม่ำเสมอ
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -124,12 +112,3 @@ A: การคัดลอก `PageInfo` จะถ่ายโอน MediaBox, 
 
 **Q: ฉันสามารถเพิ่มความแม่นยำของการตรวจจับให้เกินความละเอียด 200 dpi เริ่มต้นได้หรือไม่?**  
 A: ได้, คุณสามารถตั้งค่า `Resolution` ที่สูงกว่า (เช่น `new Resolution(300)`) บน `GraphicalPdfComparer`; วิธีนี้จะให้การเปรียบเทียบพิกเซลที่ละเอียดขึ้นแต่จะทำให้การประมวลผลช้าลงและใช้หน่วยความจำมากขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

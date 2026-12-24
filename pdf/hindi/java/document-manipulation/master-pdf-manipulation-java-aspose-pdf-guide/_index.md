@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF का उपयोग करके जावा में PDF मैनिपुलेशन में महारत हासिल करना: एक व्यापक गाइड
 
 ## परिचय
@@ -197,11 +192,3 @@ Aspose.PDF के साथ काम करते समय, इन सुझ�
 - **खरीद विकल्प:** लाइसेंसिंग और खरीदारी के बारे में अधिक जानें [यहाँ](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण:** निःशुल्क परीक्षण के साथ आरंभ करें [Aspose निःशुल्क डाउनलोड](https://releases.aspose.com/pdf/java/).
 - **अस्थायी लाइसेंस:** अस्थायी लाइसेंस के माध्यम से पूर्ण पहुँच प्राप्त करें [इस लिंक](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

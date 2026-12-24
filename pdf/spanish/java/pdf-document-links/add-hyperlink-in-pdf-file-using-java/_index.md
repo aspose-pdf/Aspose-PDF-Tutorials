@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar hipervínculo a un archivo PDF usando Java
-
 
 ## Introducción a cómo agregar hipervínculos en archivos PDF usando Java
 
@@ -107,11 +100,3 @@ Sí, existen otras bibliotecas como iText y PDFBox que también se pueden utiliz
 ### ¿Cómo puedo personalizar la apariencia de los hipervínculos en un PDF?
 
 Puede configurar varias propiedades de hipervínculos, como color, estilo de borde y resaltado, para personalizar su apariencia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer propiedades de imagen de un PDF en Java
-
 
 Aspose.PDF para Java es una potente biblioteca que permite trabajar con documentos PDF en aplicaciones Java. En esta guía paso a paso, exploraremos cómo extraer propiedades de imagen de un documento PDF con Aspose.PDF para Java. Le proporcionaremos ejemplos de código fuente para facilitar la comprensión del proceso.
 
@@ -111,12 +104,3 @@ Sí, puedes modificar las propiedades de las imágenes, como redimensionarlas, c
 ### ¿Dónde puedo encontrar más documentación y ejemplos de Aspose.PDF para Java?
 
 Puede acceder a documentación completa y ejemplos en el sitio web de documentación de la API de Aspose.PDF para Java: [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

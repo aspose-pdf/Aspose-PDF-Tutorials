@@ -42,11 +42,6 @@ url: /vi/java/advanced-features/validate-pdf-accessibility-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xác thực PDF với Aspose.PDF Java cho tuân thủ PDF/UA-1
 
 ## Giới thiệu
@@ -189,12 +184,3 @@ A: Truy cập [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) để nh
 - [Tạo PDF có thẻ Java – Tính năng nâng cao Aspose.PDF](/pdf/java/advanced-features/create-tagged-pdf-aspose-java/)
 - [Cách gắn thẻ PDF trong Java với Aspose.PDF: Nâng cao khả năng truy cập và cấu trúc](/pdf/java/advanced-features/java-pdf-tagging-aspose-pdf-enhancement/)
 - [Cách xác thực PDF cho tuân thủ PDF/A-1b bằng Aspose.PDF cho Java](/pdf/java/pdfa-compliance/validate-pdfs-aspose-pdf-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中识别 PDF 中的图像是彩色还是黑白
-
 
 ## 介绍
 
@@ -129,11 +122,3 @@ Aspose.PDF for Java 为 PDF 文档中的图像提供高精度的颜色检测。�
 ### 在哪里可以找到有关 Aspose.PDF for Java 的更多资源和文档？
 
 您可以在以下位置访问 Aspose.PDF for Java 的综合文档和资源 [这里](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Iterare una collezione C# – Guida semplice per scorrere gli elementi
 url: /it/net/programming-with-operators/iterate-collection-c-simple-guide-to-loop-over-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterare una Collezione C# – Come Scorrere gli Elementi con un Esempio di Loop Foreach
 
 Ti è mai capitato di dover **iterare una collezione C#** ma non eri sicuro quale costrutto ti fornisse il codice più pulito? Non sei il solo. In molti progetti finiamo per scrivere loop `for` prolissi solo per stampare qualche stringa—perdendo tempo e leggibilità. La buona notizia? Un singolo loop `foreach` può estrarre ogni nome da un oggetto e **visualizzare una lista di stringhe** in pochi secondi.
@@ -220,8 +216,3 @@ Da qui potresti esplorare:
 - Usare `IAsyncEnumerable<T>` per stream asincroni
 
 Provali e vedrai quanto sia versatile il costrutto `foreach`. Hai domande su casi limite o prestazioni? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

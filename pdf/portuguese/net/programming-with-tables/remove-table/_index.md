@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover tabela em documento PDF
 
 ## Introdução
@@ -140,11 +134,3 @@ Sim, você pode examinar o conteúdo das tabelas antes de removê-las acessando-
 
 ### Preciso de uma licença paga para usar o Aspose.PDF para .NET?  
 O Aspose.PDF oferece um teste gratuito, mas para funcionalidade completa, você precisará adquirir um [licença](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

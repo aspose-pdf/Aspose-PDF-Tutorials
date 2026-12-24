@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ověřit shodu PDF dokumentů s PDF/A-1b pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -156,11 +151,3 @@ Chcete-li dále prozkoumat funkce Aspose.PDF, zvažte experimentování s možno
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu k zvládnutí validace PDF s Aspose.PDF pro Javu a zvyšte spolehlivost svých digitálních dokumentů ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

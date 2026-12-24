@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得 XMP 元數據
 
 ## 介紹
@@ -155,11 +149,3 @@ XMP 元資料是儲存檔案資訊的標準，例如建立日期、作者和其�
 
 ### 我可以使用 Aspose.PDF for .NET 來處理批次 PDF 元資料擷取嗎？
 是的，Aspose.PDF for .NET 支援批次處理，讓您可以循環處理多個 PDF 並從每個檔案中提取元資料。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

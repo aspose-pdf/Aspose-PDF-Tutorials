@@ -19,10 +19,6 @@ title: 使用 Aspose PDF 在 C# 中为 PDF 添加透明度 – 步骤指南
 url: /zh/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose PDF 在 C# 中为 PDF 添加透明度 – 完整教程
 
 是否曾经想过 **如何为 PDF 文件添加透明度**，而不必与低层次的 PDF 语法搏斗？你并不孤单。许多开发者需要一种快速方式来让形状或文字半透明——比如水印、叠加图形，或文档内部的细微 UI 提示。
@@ -239,8 +235,3 @@ class AddTransparencyDemo
 
 ### 这在旧版 PDF 查看器中有效吗？
 大多数现代查看器（Adobe Reader、Foxit、Chrome）都支持基本的 `ca`/`CA` 不透明度键。非常老旧的阅读器可能会忽略这些键，导致形状呈现为完全不透明。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

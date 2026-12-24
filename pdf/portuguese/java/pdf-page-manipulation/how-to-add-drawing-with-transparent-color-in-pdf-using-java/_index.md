@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como adicionar desenho com cor transparente em PDF usando Java
-
 
 ## Introdução
 
@@ -111,11 +104,3 @@ Você pode especificar o caminho e o nome do arquivo desejado ao chamar o `save`
 ### Onde posso encontrar mais informações e documentação sobre o Aspose.PDF para Java?
 
 Você pode consultar a documentação do Aspose.PDF para Java em [aqui](https://reference.aspose.com/pdf/java/) para obter informações abrangentes sobre o uso da API, incluindo exemplos de código detalhados e guias.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

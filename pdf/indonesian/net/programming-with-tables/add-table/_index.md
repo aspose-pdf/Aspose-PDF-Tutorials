@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Tabel Dalam File PDF
 
 ## Perkenalan
@@ -144,11 +138,3 @@ Ya, Aspose.PDF memungkinkan penggabungan sel secara horizontal atau vertikal men
 
 ### Bisakah saya menambahkan tabel ke halaman tertentu dalam PDF?
 Tentu saja! Alih-alih `Pages[1]`, Anda dapat menentukan nomor halaman di mana Anda ingin tabel disisipkan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

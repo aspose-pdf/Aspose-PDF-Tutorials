@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่ม HTML โดยใช้ DOM
 
 ## การแนะนำ
@@ -145,11 +139,3 @@ Console.WriteLine("\nHTML using DOM added successfully.\nFile saved at " + dataD
 
 ### รองรับแท็ก HTML ประเภทใดบ้าง?
 แท็ก HTML มาตรฐานส่วนใหญ่เช่น `<p>`- `<b>`- `<i>`- `<table>`และอื่นๆ ได้รับการรองรับทำให้มีความยืดหยุ่นสำหรับประเภทเนื้อหาต่างๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

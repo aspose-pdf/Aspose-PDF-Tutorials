@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz element struktury notatki
 
 ## Wstęp
@@ -162,11 +156,3 @@ Zgodność ze standardem PDF/UA gwarantuje, że dokumenty PDF są dostępne dla 
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.PDF?
 Aby uzyskać pomoc, odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/pdf/10) gdzie możesz zadawać pytania i dzielić się swoimi doświadczeniami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

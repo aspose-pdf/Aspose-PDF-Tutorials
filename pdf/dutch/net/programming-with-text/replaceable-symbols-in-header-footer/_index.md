@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vervangbare symbolen in koptekst en voettekst
 
 ## Invoering
@@ -213,11 +207,3 @@ Ja, met Aspose.PDF kunt u verschillende kop- en voetteksten opgeven voor even en
 
 ### Hoe pas ik de positie van de kop- en voetteksten aan?  
 U kunt de marges en uitlijningseigenschappen aanpassen om de positie van uw kopteksten en voetteksten te bepalen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

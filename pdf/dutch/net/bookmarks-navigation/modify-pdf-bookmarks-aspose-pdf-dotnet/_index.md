@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-bladwijzers wijzigen met Aspose.PDF voor .NET: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -188,11 +181,3 @@ Klaar voor de volgende stap? Implementeer deze oplossingen in uw projecten en er
 - **Ondersteuningsforum:** [Word lid van de community](https://forum.aspose.com/c/pdf/10)
 
 Met deze tools en kennis bent u goed toegerust om uw PDF's effectiever te beheren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

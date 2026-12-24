@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET：設定 PDF 頁邊距和自訂頁首/頁尾
 
 ## 介紹
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### 結論
 本指南詳細介紹了使用 Aspose.PDF for .NET 設定頁邊距、新增頁首/頁尾以及自訂 PDF 中的表格。透過遵循這些步驟，您可以增強文件佈局並改善 PDF 內容的呈現方式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

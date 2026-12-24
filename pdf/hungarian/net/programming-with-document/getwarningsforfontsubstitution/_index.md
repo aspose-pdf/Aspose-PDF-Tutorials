@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Figyelmeztetések fogadása betűtípus-helyettesítés esetén
 
 ## Bevezetés
@@ -122,11 +116,3 @@ Részletes dokumentációt az Aspose.PDF for .NET fájlban talál. [itt](https:/
 
 ### Hogyan kaphatok támogatást az Aspose.PDF fájlhoz?
 Támogatást kaphatsz, ha ellátogatsz a következő oldalra: [Aspose támogatói fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converta PDFs em HTML com caminhos de imagem personalizados no .NET
 
 ## Transforme seus PDFs em HTML interativo usando Aspose.PDF para .NET
@@ -184,11 +177,3 @@ Ao trabalhar com Aspose.PDF:
 
 ## Conclusão
 Neste tutorial, você aprendeu a converter PDFs para HTML no .NET usando o Aspose.PDF e, ao mesmo tempo, personalizar os caminhos das imagens. Esse recurso aprimora a integração de conteúdo PDF em aplicativos web, garantindo um gerenciamento eficiente de recursos e a qualidade da apresentação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

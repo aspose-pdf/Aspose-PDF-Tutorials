@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف التعليقات التوضيحية المحددة في ملفات PDF
-
 
 ## مقدمة لحذف تعليقات محددة في ملفات PDF
 
@@ -97,11 +90,3 @@ pdfDocument.save("modified.pdf");
 ### أين يمكنني العثور على مزيد من الوثائق والموارد الخاصة بـ Aspose.PDF لـ Java؟
 
 يمكنك الوصول إلى الوثائق والموارد الشاملة لـ Aspose.PDF لـ Java على [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

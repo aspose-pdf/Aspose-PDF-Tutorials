@@ -46,10 +46,6 @@ title: How to Remove Embedded Fonts PDF – Step‑by‑Step C# Guide
 url: /net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Remove Embedded Fonts PDF – Complete C# Tutorial
 
 Ever wondered **how to remove embedded fonts PDF** files that keep ballooning in size? You're not the only one. In many projects—think automated report generators or batch‑processing pipelines—those hidden font streams can add megabytes for no good reason. The good news? With a few lines of C# and Aspose.Pdf you can strip those fonts cleanly, and the result is a leaner, more portable document.
@@ -209,7 +205,6 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.pdf"))
 
 ## Performance Considerations
 
-
 ## Wrap‑Up
 
 We’ve just covered **how to remove embedded fonts PDF** files using Aspose.Pdf and a few concise C# commands. The key steps are:
@@ -223,14 +218,8 @@ With this knowledge you can shrink PDFs on the fly, improve download times, and 
 
 Got a different use‑case? Perhaps you need to keep certain fonts while removing others, or you’re curious about **Aspose.Pdf** licensing options. Dive into the official Aspose documentation or fire away in the comments—happy coding!
 
-
 ## Related Tutorials
 
 - [Unembed Fonts in PDFs Using Aspose.PDF for .NET&#58; Reduce File Size and Improve Performance](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [How to Embed and Subset Fonts in PDFs Using Aspose.PDF for .NET - A Comprehensive Guide](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [How to Remove All Attachments from a PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

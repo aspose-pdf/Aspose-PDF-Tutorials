@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET'te PDF İşlemede Ustalaşma: Aspose.PDF Kullanarak MakeNUp ile PDF Sayfalarını Birleştirme
 
 ## giriiş
@@ -186,12 +179,3 @@ Denemeye hazır mısınız? Aspose.PDF'nin ücretsiz deneme sürümünü indirer
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu teknikleri bugün uygulamaya başlayın ve PDF düzenleme becerilerinizi Aspose.PDF for .NET ile bir üst seviyeye taşıyın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

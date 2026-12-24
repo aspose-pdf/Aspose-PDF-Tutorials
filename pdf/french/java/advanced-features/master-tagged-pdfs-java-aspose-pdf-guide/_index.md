@@ -77,10 +77,6 @@ url: /fr/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un PDF accessible en Java à l'aide du guide de balisage Aspose.PDF
 
 ## Introduction
@@ -306,10 +302,3 @@ Vous disposez maintenant d'une feuille de route complète, étape par étape, po
 - [Créer et gérer des PDF balisés avec Aspose.PDF pour Java : améliorer l'accessibilité de vos documents](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Créer des PDF accessibles avec images en utilisant Aspose.PDF pour Java : guide complet de création de PDF balisés](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Créer des tableaux balisés accessibles dans les PDF avec Aspose.PDF pour Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

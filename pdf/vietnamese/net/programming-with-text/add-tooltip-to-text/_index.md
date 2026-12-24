@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm chú giải công cụ vào văn bản trong tệp PDF
 
 ## Giới thiệu
@@ -185,11 +179,3 @@ Hoàn toàn có thể! Aspose.PDF cho phép thêm nhiều thành phần tương 
 
 ### Tôi có thể tìm thêm tài liệu về Aspose.PDF ở đâu?
 Bạn có thể kiểm tra tài liệu [đây](https://reference.aspose.com/pdf/net/) để được hướng dẫn chi tiết hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

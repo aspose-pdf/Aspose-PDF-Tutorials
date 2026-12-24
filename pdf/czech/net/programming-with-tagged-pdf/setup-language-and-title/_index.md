@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení jazyka a názvu
 
 ## Zavedení
@@ -164,7 +158,6 @@ A takhle je váš výtvor dokončen a uložen! Považujte to za zalepení obálk
 
 Vytváření tagovaných PDF souborů pomocí Aspose.PDF pro .NET není jen o kódování; jde o to, aby vaše dokumenty byly přístupné a přátelské pro všechny čtenáře. Naučili jste se, jak nastavit názvy, jazyky a dokonce i přidat do PDF několik vícejazyčných odstavců. S těmito dovednostmi jste na dobré cestě k tvorbě inkluzivního digitálního obsahu. 
 
-
 ## Často kladené otázky
 
 ### Co je to tagovaný PDF?
@@ -181,11 +174,3 @@ I když si to můžete vyzkoušet zdarma, pro produkční použití je vyžadov�
 
 ### Kde najdu více informací o Aspose.PDF?
 Komplexní dokumentaci a podporu k souboru Aspose.PDF naleznete v souboru [zde](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

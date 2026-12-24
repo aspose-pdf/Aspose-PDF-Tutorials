@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF بجدول ذي حدود مزدوجة باستخدام Aspose.PDF
 
 يوضح هذا المثال كيفية إنشاء مستند PDF باستخدام Aspose.PDF لـ .NET، مع جدول ذي حدود مزدوجة في أعلى وأسفل الخلايا. اتبع التعليمات خطوة بخطوة لتطبيق هذه الميزة بسلاسة في تطبيقاتك.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/set-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## تعليمات التثبيت
 للبدء في استخدام Aspose.PDF لـ .NET، يرجى اتباع تعليمات التثبيت التالية:
@@ -46,11 +34,3 @@
 ## لمزيد من التفاصيل:  
 [توثيق Aspose.PDF لـ .NET](https://docs.aspose.com/pdf/net/)  
 [مرجع Aspose.PDF لـ API .NET](https://reference.aspose.com/pdf/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

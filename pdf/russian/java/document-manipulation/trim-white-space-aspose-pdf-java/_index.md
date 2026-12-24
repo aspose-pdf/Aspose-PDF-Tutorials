@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Обрезка пустого пространства вокруг страниц PDF с помощью Aspose.PDF для Java
 ## Введение
 Избыточное пустое пространство в документах PDF может привести к неэффективному использованию пространства, особенно при печати или отображении их в цифровом виде. **Aspose.PDF для Java**, вы можете легко обрезать эти ненужные поля, чтобы повысить профессионализм и компактность ваших документов.
@@ -114,11 +109,3 @@ document.save(outputFilePath);
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, чтобы изучить возможности [Бесплатные пробные версии Aspose](https://releases.aspose.com/pdf/java/)
 - **Временная лицензия**: Подайте заявку на временную лицензию через [Временные лицензии Aspose](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: Получите помощь от сообщества Aspose по их [Форум](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

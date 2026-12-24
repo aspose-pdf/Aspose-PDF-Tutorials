@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-melléklet adatainak lekérése az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -161,11 +154,3 @@ Próbáld meg megvalósítani a megoldást a következő projektedben, hogy els�
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezzel az útmutatóval most már képes leszel hatékonyan kezelni a PDF-mellékleteket az Aspose.PDF for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

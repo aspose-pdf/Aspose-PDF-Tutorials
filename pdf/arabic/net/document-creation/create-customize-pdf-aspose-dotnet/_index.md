@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إنشاء ملفات PDF وتخصيصها باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -192,11 +185,3 @@ pdfDocument.Save(outputPath);
 
 **3. كيف يتعامل Aspose.PDF مع ملفات PDF الكبيرة؟**
 تم تحسين Aspose.PDF لتحسين الأداء ويمكنه إدارة المستندات الكبيرة بكفاءة من خلال العمليات الموفرة للذاكرة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

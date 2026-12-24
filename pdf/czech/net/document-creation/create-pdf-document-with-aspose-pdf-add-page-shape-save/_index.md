@@ -22,10 +22,6 @@ title: Vytvořte PDF dokument s Aspose.PDF – Přidejte stránku, tvar a uložt
 url: /cs/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF dokumentu pomocí Aspose.PDF – Přidání stránky, tvaru a uložení
 
 Už jste někdy potřebovali **vytvořit PDF dokument** v C#, ale nevedeli ste, kde začít? Nejste v tom sami — vývojáři se neustále ptají: *„jak přidat stránku do PDF a nakreslit tvary, aniž by soubor explodoval?“* Dobrou zprávou je, že Aspose.PDF dělá celý proces jako procházku v parku.
@@ -207,8 +203,3 @@ Nyní víte, jak **vytvořit PDF dokument** pomocí Aspose.PDF, **přidat strán
 Jste připraveni na další krok? Zkuste nahradit červený obdélník logem, poexperimentujte s různými orientacemi stránek nebo automaticky vygenerujte obsah. API Aspose.PDF je dostatečně bohaté na faktury, reporty i interaktivní formuláře — takže do toho a udělejte z PDF nástroj, který vám bude sloužit.
 
 Pokud narazíte na potíže, zanechte komentář níže. Šťastné kódování a ať vaše PDF vždy zůstávají v rámci okrajů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

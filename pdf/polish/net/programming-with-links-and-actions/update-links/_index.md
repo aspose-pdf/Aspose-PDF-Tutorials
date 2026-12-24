@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizuj łącza w pliku PDF
 
 ## Wstęp
@@ -167,11 +161,3 @@ Możesz zwrócić się o pomoc do nich [forum](https://forum.aspose.com/c/pdf/10
 
 ### Jak mogę uzyskać tymczasową licencję na potrzeby testów?
 Możesz poprosić o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

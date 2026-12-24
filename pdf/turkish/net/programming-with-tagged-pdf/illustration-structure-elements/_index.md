@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İllüstrasyon Yapı Elemanları
 
 ## giriiş
@@ -141,11 +135,3 @@ Evet, Aspose.PDF ücretli bir kütüphanedir, ancak bir tane alabilirsiniz. [ge�
 
 ### PDF oluşturulduktan sonra şekil öğesini değiştirmek mümkün müdür?
 PDF kaydedildikten sonra doğrudan üzerinde değişiklik yapamazsınız; ancak Aspose.PDF'i kullanarak belgeyi yeniden açabilir, değişiklikler yapabilir ve tekrar kaydedebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

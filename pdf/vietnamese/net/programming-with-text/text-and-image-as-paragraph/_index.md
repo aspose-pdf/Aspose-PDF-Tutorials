@@ -7,12 +7,6 @@
 "weight": 530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Văn bản và hình ảnh như đoạn văn trong tệp PDF
 
 ## Giới thiệu
@@ -172,11 +166,3 @@ Có, Aspose.PDF cho phép bạn thêm siêu liên kết trong các đoạn văn 
 
 ### Tôi có thể tùy chỉnh phông chữ và kiểu chữ của văn bản không?  
 Chắc chắn rồi! Bạn có thể dễ dàng tùy chỉnh phông chữ, màu sắc và các thuộc tính kiểu dáng khác của đoạn văn bản.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

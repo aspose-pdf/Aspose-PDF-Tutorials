@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 添加和提取 PDF 表单字段：综合指南
 
 ## 介绍
@@ -184,11 +177,3 @@ editor.Save(dataDir + "/AddedFields_out.pdf");
 - **支持：** [Aspose PDF 论坛](https://forum.aspose.com/c/pdf/10)
 
 踏上使用 Aspose.PDF for .NET 掌握 PDF 操作的旅程，释放自动化文档处理的潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

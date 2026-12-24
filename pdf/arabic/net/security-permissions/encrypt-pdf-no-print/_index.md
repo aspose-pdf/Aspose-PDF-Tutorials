@@ -61,23 +61,11 @@ og_description: احمِ ملف PDF الخاص بك باستخدام تشفير 
 og_image_alt: لقطة شاشة تُظهر كود Aspose.PDF for .NET الذي يشفر ملف PDF ويعطل الطباعة.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشفير PDF بدون إذن طباعة باستخدام Aspose.PDF
 يوضح هذا البرنامج التعليمي كيفية فتح ملف PDF موجود باستخدام Aspose.PDF for .NET، وتطبيق تشفير AES‑256 مع عدم منح أي أذونات—مما يعطل الطباعة فعليًا—وحفظ المستند المؤمّن، وتأكيد الحماية بفتح الملف باستخدام كلمة مرور المشاهد. اتبع الشيفرة خطوة بخطوة لضمان عدم إمكانية طباعة ملف PDF بعد التشفير.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-no-print" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -118,12 +106,3 @@ A: افتح الملف المحمي باستخدام كلمة مرور المش�
 
 **Q: ما هو الخطأ الذي يُرمى إذا لم يكن `original.pdf` موجودًا، وكيف يجب التعامل معه؟**  
 A: يتحقق الكود من وجود `File.Exists(sourceFile)` ويكتب خطأً إلى `Console.Error` قبل الإرجاع، مما يمنع حدوث `FileNotFoundException` من قبل مُنشئ `Document`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

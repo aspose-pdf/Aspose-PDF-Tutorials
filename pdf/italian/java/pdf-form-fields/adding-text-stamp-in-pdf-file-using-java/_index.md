@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere un timbro di testo nel file PDF utilizzando Java
-
 
 ## Introduzione all'aggiunta di timbri di testo nei file PDF tramite Java
 
@@ -125,11 +118,3 @@ textStamp.setRotation(45);
 ### Dove posso trovare ulteriore documentazione ed esempi per Aspose.PDF per Java?
 
 È possibile trovare documentazione completa ed esempi per Aspose.PDF per Java sul sito web della documentazione: [Documentazione di Aspose.PDF per Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Putar Halaman PDF ke Lanskap dengan Aspose.PDF untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -158,11 +153,3 @@ A: Ya, meskipun uji coba gratis tersedia, akses penuh memerlukan pembelian lisen
 - **Mendukung**: [Forum Komunitas Aspose](https://forum.aspose.com/c/pdf/10)
 
 Kami harap panduan ini membantu Anda memulai Aspose.PDF untuk Java. Jika Anda memiliki pertanyaan, jangan ragu untuk menghubungi kami melalui saluran dukungan yang tercantum di atas. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

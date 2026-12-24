@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseren van het invullen van PDF-formulieren met XML-gegevens met Aspose.PDF voor .NET
 
 ## Invoering
@@ -159,11 +152,3 @@ Klaar om uw applicaties te verbeteren? Implementeer deze oplossing en zie het ve
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Het implementeren van XML-gegevensimport in PDF-formulieren met Aspose.PDF voor .NET is eenvoudig en kan de productiviteit aanzienlijk verhogen. Begin vandaag nog met experimenteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

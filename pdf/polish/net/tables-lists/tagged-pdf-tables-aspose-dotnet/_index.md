@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie oznaczonych tabel PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -202,11 +195,3 @@ tableElement.Summary = "This table provides an overview of data across four colu
 
 ## Wniosek
 Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak tworzyć oznaczone tabele PDF przy użyciu Aspose.PDF dla .NET. Te techniki zapewniają, że Twoje dokumenty są dostępne i skutecznie ustrukturyzowane. Kontynuuj eksplorację funkcji Aspose.PDF, aby zwiększyć możliwości przetwarzania dokumentów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

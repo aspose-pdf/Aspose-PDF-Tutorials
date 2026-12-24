@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan töröljünk minden PDF-jegyzetet az Aspose.PDF for .NET használatával C#-ban
 
 ## Bevezetés
@@ -187,11 +180,3 @@ Javasoljuk, hogy próbáld ki ezeket a megoldásokat, és fedezd fel az Aspose.P
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezt az útmutatót követve hatékonyan kezelheti és egyszerűsítheti PDF-jegyzetkészítési folyamatait az Aspose.PDF for .NET segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

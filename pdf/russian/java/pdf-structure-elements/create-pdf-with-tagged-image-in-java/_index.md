@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать PDF с тегированным изображением на Java
-
 
 ## Введение в создание PDF-файлов с тегированным изображением в Java с использованием Aspose.PDF для Java
 
@@ -103,11 +96,3 @@ Aspose.PDF для Java — это коммерческая библиотека,
 ### Где я могу найти дополнительную документацию по Aspose.PDF для Java?
 
 Подробную документацию по Aspose.PDF для Java можно найти на сайте [Сайт документации Aspose](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

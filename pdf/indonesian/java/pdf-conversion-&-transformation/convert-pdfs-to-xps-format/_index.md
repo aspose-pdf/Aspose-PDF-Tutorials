@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi PDF ke Format XPS
-
 
 ## Pengantar Konversi PDF ke Format XPS
 
@@ -112,11 +105,3 @@ Ya, Anda dapat menyesuaikan hasil konversi XPS untuk mengontrol aspek-aspek sepe
 ### Apakah ada batasan pada konversi PDF ke XPS?
 
 Batasan dapat bervariasi berdasarkan lisensi dan kompleksitas dokumen PDF. Periksa dokumentasi dan detail lisensi untuk informasi spesifik tentang batasan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

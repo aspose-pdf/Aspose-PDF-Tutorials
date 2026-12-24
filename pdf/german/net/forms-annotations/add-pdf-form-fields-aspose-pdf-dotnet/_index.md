@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hinzufügen von Formularfeldern zu PDFs mit Aspose.PDF für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -200,11 +193,3 @@ Diese Anleitung bietet einen umfassenden Ansatz zum Hinzufügen verschiedener Fo
 
 **F4: Kann ich Formularfelder programmgesteuert hinzufügen, ohne vorhandene Inhalte zu ändern?**
 - Ja, Sie können Formularfelder hinzufügen, ohne den vorhandenen Inhalt zu ändern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

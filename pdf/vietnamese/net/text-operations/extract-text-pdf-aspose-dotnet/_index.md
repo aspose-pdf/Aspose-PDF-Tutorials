@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Trích xuất văn bản từ PDF với Aspose.PDF cho .NET
 
 Trong thời đại kỹ thuật số, trích xuất văn bản từ tài liệu PDF là yêu cầu phổ biến trong các ngành như tài chính, xuất bản và dịch vụ pháp lý. Cho dù bạn đang làm việc với hóa đơn, báo cáo hay bản thảo, hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.PDF cho .NET để trích xuất văn bản hiệu quả.
@@ -145,11 +138,3 @@ Bây giờ bạn đã biết cách trích xuất văn bản từ các trang PDF 
 - **Dùng thử miễn phí**: [Bắt đầu với bản dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: [Xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

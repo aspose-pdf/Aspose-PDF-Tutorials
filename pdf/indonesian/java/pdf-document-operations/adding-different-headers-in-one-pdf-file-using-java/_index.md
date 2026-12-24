@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Header Berbeda dalam Satu File PDF menggunakan Java
-
 
 ## Pengantar Menambahkan Header Berbeda dalam Satu File PDF menggunakan Java
 
@@ -118,11 +111,3 @@ Ya, Aspose.PDF untuk Java memerlukan lisensi yang valid untuk digunakan dalam li
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi untuk Aspose.PDF untuk Java?
 
 Anda dapat menjelajahi dokumentasi dan contoh yang komprehensif di [Referensi API Aspose.PDF untuk Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

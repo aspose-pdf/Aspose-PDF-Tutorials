@@ -7,12 +7,6 @@
 "weight": 540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textsegmente in der PDF-Datei
 
 ## Einführung
@@ -147,11 +141,3 @@ Sie können sich an die Aspose-Support-Community wenden [Hier](https://forum.asp
 
 ### Wie erwerbe ich eine Lizenz für Aspose.PDF?
 Sie können eine Lizenz kaufen [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

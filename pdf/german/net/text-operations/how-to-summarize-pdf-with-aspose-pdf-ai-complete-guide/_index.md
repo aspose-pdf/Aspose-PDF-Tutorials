@@ -67,10 +67,6 @@ title: Wie man PDFs mit Aspose.Pdf.AI zusammenfasst – vollständige Anleitung
 url: /de/net/text-operations/how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDFs mit Aspose.Pdf.AI zusammenfasst – vollständige Anleitung
 
 Wenn Sie in einer .NET‑Anwendung **PDFs zusammenfassen** müssen, zeigt Ihnen dieses Tutorial eine sofort einsatzbereite Lösung. Sie sehen, wie man ein PDF in eine Zusammenfassung umwandelt, PDF‑Zusammenfassungsdateien erstellt und eine Zusammenfassung aus einem PDF extrahiert, wobei Aspose.Pdf.AI und der OpenAI‑Dienst verwendet werden.
@@ -271,8 +267,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man PDF‑Seiten‑Eigenschaften mit Aspose.PDF .NET extrahiert: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
 - [Wie man Bilder aus PDFs mit Aspose.PDF für .NET extrahiert: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
 - [Wie man Hyperlinks aus PDFs mit Aspose.PDF für .NET extrahiert: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

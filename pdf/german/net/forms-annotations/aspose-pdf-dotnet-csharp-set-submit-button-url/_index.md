@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET meistern: URLs für PDF-Senden-Schaltflächen in C# festlegen
 
 ## Einführung
@@ -172,11 +165,3 @@ Um die Sache noch weiter zu vertiefen, können Sie sich auch eingehender mit and
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Nutzen Sie die Leistungsfähigkeit von Aspose.PDF für .NET, um Ihre Dokumenten-Workflows noch heute zu optimieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmazione con i moduli
 
 tutorial "Programmazione con i moduli" di Aspose.PDF per .NET sono risorse essenziali per gli sviluppatori che desiderano creare e manipolare moduli PDF interattivi. Questi tutorial forniscono un'introduzione dettagliata alle funzionalità di creazione, modifica e compilazione di moduli PDF utilizzando la libreria Aspose.PDF per .NET. Imparerai come creare campi modulo, aggiungere pulsanti, eseguire convalide e calcoli ed estrarre dati dai moduli compilati. Con questi tutorial, sarai in grado di sviluppare potenti applicazioni per la manipolazione di moduli PDF nel tuo progetto .NET.
@@ -55,10 +49,3 @@ Questi tutorial forniscono anche esempi di codice dettagliati, spiegazioni chiar
 | [Aggiungi casella di testo al modulo PDF – Guida completa C#](./add-text-box-to-pdf-form-complete-c-guide/) | Scopri come aggiungere una casella di testo a un modulo PDF con Aspose.PDF per .NET in questa guida completa passo passo. |
 | [Importa FDF in PDF con C# – Guida completa passo‑passo](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) | Scopri come importare file FDF in un PDF usando C# con Aspose.PDF per .NET in questa guida dettagliata passo passo. |
 | [Crea documento PDF con più widget di casella di testo – Guida passo‑passo](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | Scopri come creare un documento PDF con più widget di casella di testo usando Aspose.PDF per .NET in questa guida passo‑passo. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

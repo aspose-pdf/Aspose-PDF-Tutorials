@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat PDF Berlabel dengan Gambar di .NET Menggunakan Aspose.PDF
 
 ## Perkenalan
@@ -154,12 +147,3 @@ Jelajahi fitur tambahan Aspose.PDF, seperti memanipulasi dokumen yang ada atau m
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan ini, Anda dapat dengan yakin membuat dokumen PDF yang dapat diakses dan memenuhi kebutuhan semua pengguna, sehingga memastikan inklusivitas dan kepatuhan terhadap standar aksesibilitas. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

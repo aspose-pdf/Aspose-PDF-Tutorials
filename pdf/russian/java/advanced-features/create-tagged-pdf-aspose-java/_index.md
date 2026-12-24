@@ -38,11 +38,6 @@ url: /ru/java/advanced-features/create-tagged-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как пометить PDF Java с помощью Aspose.PDF – Доступность и SEO
 
 ## Введение
@@ -271,16 +266,8 @@ A: Оптимизируйте использование памяти с пом�
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создание и управление помеченными PDF с использованием Aspose.PDF for Java: Повышение доступности в ваших документах](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Создание доступных помеченных таблиц в PDF с помощью Aspose.PDF for Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [Как проверить доступность PDF с Aspose.PDF Java для соответствия PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

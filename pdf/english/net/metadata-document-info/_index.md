@@ -5,12 +5,6 @@ weight: 12
 url: "/net/metadata-document-info/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Metadata and Document Information Tutorials for Aspose.PDF .NET
 
 Our metadata and document information tutorials show you how to manage PDF document properties using Aspose.PDF in .NET. These practical guides walk through accessing and modifying standard document metadata, creating custom metadata fields, implementing XMP metadata, and working with document information dictionaries. Each tutorial includes detailed C# code examples for manipulating metadata in compliance with PDF standards, helping you build applications that maintain proper document attribution and classification.
@@ -66,11 +60,3 @@ Learn how to efficiently set metadata like author, title, and keywords in PDFs u
 - [Download Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

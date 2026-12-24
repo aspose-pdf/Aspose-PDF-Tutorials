@@ -7,14 +7,7 @@ weight: 16
 url: /java/pdf-bookmarks/update-bookmarks-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Update Bookmarks in PDFs
-
 
 ## Introduction
 
@@ -116,11 +109,3 @@ While Aspose.PDF for Java is a versatile library, it's essential to review the d
 ### Where can I find more resources and documentation for Aspose.PDF for Java?
 
 You can find comprehensive documentation, tutorials, and additional resources for Aspose.PDF for Java on the Aspose website: [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

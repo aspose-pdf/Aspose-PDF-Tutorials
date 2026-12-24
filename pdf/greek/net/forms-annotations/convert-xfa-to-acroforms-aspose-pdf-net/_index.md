@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή φορμών XFA σε AcroForms χρησιμοποιώντας το Aspose.PDF για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -158,12 +151,3 @@ document.Save(outputPath);
 - **Υποστήριξη:** [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε τον χειρισμό PDF με το Aspose.PDF για .NET και μεταμορφώστε τον τρόπο που χειρίζεστε τις μετατροπές φορμών στα έργα σας!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

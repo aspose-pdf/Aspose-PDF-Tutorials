@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transparenten Text in PDF-Datei hinzufügen
 
 ## Einführung
@@ -163,11 +157,3 @@ Sie können verschiedene Formen wie Kreise, Ellipsen und Linien hinzufügen, um 
 
 ### Kann ich mehrere transparente Textfragmente hinzufügen?  
 Absolut! Sie können mehrere erstellen und hinzufügen `TextFragment` Instanzen mit unterschiedlichen Transparenzstufen und Textinhalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

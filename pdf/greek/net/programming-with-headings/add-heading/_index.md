@@ -79,23 +79,11 @@ og_description: Μάθετε να δημιουργείτε ένα PDF, να ορ
 og_image_alt: Οδηγός που δείχνει πώς να προσθέσετε μια επικεφαλίδα, να ορίσετε τη γλώσσα και τον τίτλο σε PDF χρησιμοποιώντας το Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Επικεφαλίδας, Γλώσσας και Τίτλου σε PDF χρησιμοποιώντας το Aspose.PDF
 Αυτό το σεμινάριο σας καθοδηγεί στη δημιουργία ενός νέου εγγράφου PDF με το Aspose.PDF for .NET, στην ανάθεση προεπιλεγμένης γλώσσας και τίτλου εγγράφου, και στην εισαγωγή μιας επικεφαλίδας επιπέδου‑1. Θα δείτε πώς να εργάζεστε με τις κλάσεις Document, ITaggedContent, StructureElement και HeaderElement για να παραγάγετε ένα σωστά ετικετοποιημένο PDF κατάλληλο για εργαλεία προσβασιμότητας.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -136,12 +124,3 @@ A: `SetTitle` γράφει τη δοθείσα συμβολοσειρά στο �
 
 **Q: Τι συμβαίνει αν παραλείψω το `rootElement.AppendChild(header)`;**  
 A: Το στοιχείο επικεφαλίδας δεν θα προστεθεί στο δέντρο λογικής δομής, επομένως δεν θα εμφανιστεί στην έξοδο του PDF ούτε θα αναγνωριστεί ως επικεφαλίδα από εργαλεία προσβασιμότητας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

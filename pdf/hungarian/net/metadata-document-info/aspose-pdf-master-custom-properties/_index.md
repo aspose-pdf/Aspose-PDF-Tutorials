@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni tulajdonságok elsajátítása PDF fájlokban az Aspose.PDF for .NET segítségével
 
 ## Bevezetés
@@ -158,12 +151,3 @@ Fedezze fel a további lehetőségeket ezen technikák meglévő projektekbe val
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével most már felkészült leszel arra, hogy könnyedén kezelhesd a PDF egyéni tulajdonságait az Aspose.PDF for .NET használatával. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

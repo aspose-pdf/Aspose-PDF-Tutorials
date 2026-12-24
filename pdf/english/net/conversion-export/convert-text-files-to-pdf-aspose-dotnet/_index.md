@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convert Text Files to PDF Using Aspose.PDF for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -187,11 +180,3 @@ What's next? Try implementing this solution in a real-world scenario and explore
 - **Free Trial**: Start with a free trial at [Aspose Free Trials](https://releases.aspose.com/pdf/net/).
 - **Temporary License**: Obtain a temporary license for full-feature evaluation at [Get Temporary License](https://purchase.aspose.com/temporary-license/).
 - **Support**: For assistance, check out the [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

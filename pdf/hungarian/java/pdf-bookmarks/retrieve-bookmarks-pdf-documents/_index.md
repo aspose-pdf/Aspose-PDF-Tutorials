@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvjelzők lekérése PDF dokumentumokból
-
 
 ## Bevezetés
 
@@ -121,11 +114,3 @@ Igen, az Aspose.PDF for Java bizonyos felhasználási esetekhez érvényes licen
 ### Hol találok további dokumentációt és támogatást?
 
 Az Aspose.PDF for Java fájlhoz átfogó dokumentációt és támogatást talál a következő címen: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

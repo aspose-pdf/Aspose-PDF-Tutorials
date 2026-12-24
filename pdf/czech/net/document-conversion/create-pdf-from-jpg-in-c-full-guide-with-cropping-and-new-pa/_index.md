@@ -22,10 +22,6 @@ title: Vytvořte PDF z JPG v C# – Kompletní průvodce s ořezáváním a nov�
 url: /cs/net/document-conversion/create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z JPG v C# – Kompletní průvodce ořezáváním a novými stránkami
 
 Už jste někdy potřebovali **create PDF from JPG**, ale nebyli jste si jisti, jak zachovat jen tu část, kterou skutečně chcete? Nejste v tom sami. V mnoha aplikacích – například fakturách, účtenkách nebo foto‑knihách – vývojáři musí převést obrázek na PDF a zároveň odstranit nežádoucí okraje.  
@@ -252,8 +248,3 @@ Vyzkoušejte to: změňte logiku ořezu, experimentujte s A4 stránkami nebo spo
 - **Sloučit více PDF** pomocí `pdfDocument.Pages.AddRange(otherDoc.Pages);`.  
 
 Každé z těchto témat staví na základech, které jste právě zvládli, takže jste dobře připraveni je prozkoumat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

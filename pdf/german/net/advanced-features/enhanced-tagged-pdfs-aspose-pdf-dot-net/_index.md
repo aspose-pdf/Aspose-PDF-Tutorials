@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie barrierefreie, getaggte PDFs mit Aspose.PDF für .NET: Verbessern Sie Titel, Alternativtext und Layout
 
 ## Einführung
@@ -202,11 +195,3 @@ Versuchen Sie, diese Verbesserungen für verschiedene Dokumenttypen zu implement
 - [Dokumentation](https://reference.aspose.com/pdf/net/)
 - [Herunterladen](https://releases.aspose.com/pdf/net/)
 - [Lizenz erwerben](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

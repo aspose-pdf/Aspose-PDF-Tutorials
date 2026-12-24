@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как импортировать данные формы PDF с помощью C# и Aspose.PDF для .NET: полное руководство
 
 ## Введение
@@ -156,11 +149,3 @@ form.Save(dataDir + "ImportDataFromPdf_out.pdf");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Отправьтесь в путешествие с Aspose.PDF для .NET и измените способ обработки PDF-форм в своих приложениях уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

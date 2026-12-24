@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz element struktury w pliku PDF za pomocą Java
 
 tym samouczku pokażemy, jak utworzyć element struktury w pliku PDF przy użyciu języka Java z biblioteką Aspose.PDF. Elementy struktury są niezbędne do udostępniania dokumentów PDF i zapewnienia logicznej struktury treści.
@@ -93,11 +87,3 @@ Możesz użyć stylów i atrybutów CSS, aby dostosować wygląd elementów stru
 ### Czy elementy struktury są wymagane we wszystkich plikach PDF?
 
 Choć elementy struktury są niezbędne dla zapewnienia dostępności, ich zastosowanie zależy od konkretnych wymagań dokumentów PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

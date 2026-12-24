@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับความกว้างของตารางในไฟล์ PDF
 
 ## การแนะนำ
@@ -140,11 +134,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีอันท
 
 ### ข้อกำหนดของระบบสำหรับ Aspose.PDF คืออะไร  
 คุณต้องมีสภาพแวดล้อมการพัฒนาที่เข้ากันได้กับ .NET ข้อกำหนดเฉพาะสามารถพบได้ใน [หน้าเอกสาร Aspose](https://reference-aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

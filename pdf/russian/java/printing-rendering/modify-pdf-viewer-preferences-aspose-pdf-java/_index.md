@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как изменить настройки просмотра PDF-файлов с помощью Aspose.PDF для Java: подробное руководство
 
 ## Введение
@@ -176,11 +171,3 @@ contentEditor.save(outputDir + "/ChangePreference_output.pdf");
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы будете хорошо подготовлены к изменению настроек просмотра PDF-файлов с помощью Aspose.PDF для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

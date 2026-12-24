@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 숫자 스타일 적용
 
 ## 소개
@@ -177,11 +171,3 @@ Console.WriteLine("\nNumber style applied successfully in headings.\nFile saved 
 
 ### Aspose.PDF에 대한 임시 라이선스를 받으려면 어떻게 해야 하나요?  
 임시면허를 취득할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/) 제한 없이 Aspose.PDF를 테스트해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

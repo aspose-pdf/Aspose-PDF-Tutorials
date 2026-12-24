@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rahmen in PDF-Datei extrahieren
 
 ## Einführung
@@ -42,7 +36,6 @@ using Aspose.Pdf.Annotations;
 ```
 
 Nachdem wir nun die Grundlagen abgedeckt haben, fahren wir mit der Schritt-für-Schritt-Anleitung fort, in der wir jeden Teil des Codes aufschlüsseln und im Detail erklären.
-
 
 ## Schritt 1: Laden des PDF-Dokuments
 
@@ -77,7 +70,6 @@ Hier ist eine Aufschlüsselung:
 - Die Matrix definiert, wie Grafiken transformiert werden. Wir benötigen eine Inversionsmatrix, da PDF und .NET unterschiedliche Koordinatensysteme haben.
 
 ## Schritt 3: PDF-Inhalte verarbeiten
-
 
 Die PDF-Datei besteht aus einer Reihe von Zeichenbefehlen und wir müssen jeden dieser Befehle verarbeiten, um die Randinformationen zu identifizieren und zu extrahieren.
 
@@ -172,11 +164,3 @@ Wenn Ihre PDF-Datei keine sichtbaren Ränder enthält, führt die Grafikextrakti
 
 ### Kann ich die Ausgabe in anderen Formaten als PNG speichern?  
 Ja, ändern Sie einfach die `ImageFormat.Png` in ein anderes unterstütztes Format wie `ImageFormat.Jpeg`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

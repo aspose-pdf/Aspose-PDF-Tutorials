@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 取得 PDF 的產品和建置訊息
-
 
 ## Java 取得 PDF 產品及建置資訊簡介
 
@@ -116,11 +109,3 @@ Aspose.PDF for Java 是一個功能強大的函式庫，但與任何軟體一樣
 ### Aspose.PDF for Java 適合小型和大型 PDF 檔案？
 
 是的，Aspose.PDF for Java 適合處理小型和大型 PDF 檔案。它提供了處理不同大小的 PDF 文件的有效方法。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

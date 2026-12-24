@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Buat Tombol Radio PDF Interaktif Menggunakan Aspose.PDF untuk .NET
 ## Formulir & Anotasi
 ### Cara Membuat dan Mengonfigurasi Tombol Radio dalam PDF Menggunakan Aspose.PDF untuk .NET
@@ -200,11 +193,3 @@ Dalam tutorial ini, Anda telah mempelajari cara memuat, mengonfigurasi, dan meny
    - Ya, Aspose.PDF memungkinkan opsi penyesuaian terperinci untuk batas, ukuran, dan tata letak.
 4. **Apakah ada batasan jumlah bidang tombol radio yang dapat saya tambahkan?**
    - Meskipun terdapat batasan praktis berdasarkan ukuran dan kompleksitas dokumen, Aspose.PDF mendukung konfigurasi formulir yang luas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

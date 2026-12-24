@@ -68,10 +68,6 @@ url: /ko/java/conversion-export/convert-pdf-to-excel-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.PDF를 사용하여 PDF를 XLSX로 저장하는 방법
 
 ## 소개
@@ -264,10 +260,3 @@ A: `ExcelSaveOptions`는 `setColumnWidth()` 및 `setCellFormatting()`과 같은 
 - [Aspose.PDF for Java를 사용하여 PDF를 XML로 변환하는 방법: 단계별 가이드](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [Aspose.PDF for Java를 사용하여 PDF를 PPTX로 변환 - 완전 가이드](/pdf/java/conversion-export/aspose-pdf-java-convert-pdfs-to-pptx/)
 - [Aspose.PDF for Java를 사용하여 PDF를 JPEG로 변환: 단계별 가이드](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

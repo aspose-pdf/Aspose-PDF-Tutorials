@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hlavní průvodce nahrazováním písem v PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -163,12 +156,3 @@ Experimentujte s dalšími funkcemi, které nabízí Aspose.PDF, a vylepšete si
 - **Fórum podpory:** [Podpora PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu budete dobře vybaveni pro zpracování substitucí písem ve vašich .NET aplikacích pomocí Aspose.PDF. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

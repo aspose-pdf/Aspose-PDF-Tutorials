@@ -41,10 +41,6 @@ title: Simpan PDF tanpa gambar – Konversi PDF ke HTML dengan Aspose
 url: /id/net/conversion-export/save-pdf-without-images-convert-pdf-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan PDF tanpa gambar – Konversi PDF ke HTML dengan Aspose
 
 Pernah bertanya-tanya bagaimana cara **menyimpan PDF tanpa gambar** ketika Anda membutuhkan versi HTML untuk halaman web yang ringan? Anda bukan satu‑satunya. Banyak pengembang mengalami masalah ketika gambar yang tertanam dalam PDF memperberat output, terutama untuk situs mobile‑first.  
@@ -246,8 +242,3 @@ Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan 
 - [PDF ke HTML dengan Aspose.PDF .NET: Simpan Gambar sebagai PNG Eksternal](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
 - [Konversi PDF ke HTML di .NET dengan Jalur Gambar Kustom Menggunakan Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
 - [Panduan Komprehensif: Konversi PDF ke HTML Menggunakan Aspose.PDF .NET dengan Strategi Kustom](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

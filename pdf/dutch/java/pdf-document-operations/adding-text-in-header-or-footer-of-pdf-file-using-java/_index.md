@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst toevoegen aan de kop- of voettekst van een PDF-bestand met behulp van Java
-
 
 ## Inleiding tot het toevoegen van tekst in de kop- of voettekst van een PDF-bestand met behulp van Java
 
@@ -94,11 +87,3 @@ Absoluut! Met Aspose.PDF voor Java kunt u dynamische inhoud, zoals paginanummers
 ### Waar kan ik meer informatie en voorbeelden vinden voor Aspose.PDF voor Java?
 
 U kunt de Aspose.PDF voor Java-documentatie bekijken op [hier](https://reference.aspose.com/pdf/java/) voor diepgaande informatie en codevoorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

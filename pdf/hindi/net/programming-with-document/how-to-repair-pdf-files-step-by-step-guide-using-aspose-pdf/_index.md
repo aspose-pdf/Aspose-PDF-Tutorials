@@ -23,10 +23,6 @@ title: PDF फ़ाइलों की मरम्मत कैसे कर�
 url: /hi/net/programming-with-document/how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF फ़ाइलों की मरम्मत कैसे करें – पूर्ण Aspose.Pdf ट्यूटोरियल
 
 PDF फ़ाइलों को खोलने से इनकार करने वाली समस्या कई डेवलपर्स के लिए सामान्य सिरदर्द है। यदि आपने कभी दस्तावेज़ खोलने की कोशिश की और “फ़ाइल भ्रष्ट है” चेतावनी देखी, तो आप इस निराशा को समझते हैं। इस ट्यूटोरियल में हम **Aspose.Pdf** लाइब्रेरी का उपयोग करके टूटे हुए PDF फ़ाइलों को ठीक करने का व्यावहारिक, बिना झंझट वाला तरीका दिखाएंगे, और साथ ही भ्रष्ट PDF को उपयोगी फ़ॉर्मेट में बदलने पर भी चर्चा करेंगे।
@@ -223,8 +219,3 @@ class PdfRepairDemo
 इस ज्ञान को अपनाएँ, बड़े बैच के साथ प्रयोग करें, और इस रूटीन को अपने मौजूदा दस्तावेज़‑प्रोसेसिंग पाइपलाइन में इंटीग्रेट करें। अगला कदम आप **भ्रष्ट PDF** को स्कैन किए गए इमेजेज़ के लिए **मरम्मत** करने या OCR के साथ मिलाकर सर्चेबल टेक्स्ट निकालने की खोज कर सकते हैं। संभावनाएँ अनंत हैं—हैप्पी कोडिंग!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

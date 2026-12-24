@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriales de imágenes y gráficos PDF con Aspose.PDF para Java
 
 Descubra cómo mejorar documentos PDF con elementos visuales con nuestros completos tutoriales de Java para Aspose.PDF. Estas guías paso a paso le enseñan a insertar, extraer y manipular imágenes, crear y modificar gráficos vectoriales, implementar transparencias y efectos, y trabajar con espacios de color. Cada tutorial proporciona ejemplos prácticos de código Java para operaciones gráficas comunes, lo que le ayuda a crear documentos PDF visualmente impactantes que combinan eficazmente texto y elementos gráficos.
@@ -83,11 +78,3 @@ Aprenda a cargar y procesar imágenes eficientemente en documentos PDF con Aspos
 - [Descargar Aspose.PDF para Java](https://releases.aspose.com/pdf/java/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

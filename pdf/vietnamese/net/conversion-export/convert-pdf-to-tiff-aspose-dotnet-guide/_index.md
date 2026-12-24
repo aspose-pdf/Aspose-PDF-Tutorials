@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn toàn diện: Chuyển đổi PDF sang TIFF bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -171,12 +164,3 @@ A: Phiên bản dùng thử có thể chèn hình mờ vào tệp tin đầu ra 
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy thoải mái liên hệ trên diễn đàn nếu có bất kỳ thắc mắc nào hoặc chia sẻ kinh nghiệm triển khai giải pháp này. Chúc bạn lập trình vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

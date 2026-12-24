@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić obrazy z plików PDF za pomocą Aspose.PDF .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -180,11 +173,3 @@ W celu dalszych poszukiwań i uzyskania wsparcia:
 - **Pobierz najnowszą wersję**: [Aspose wydaje wersję PDF .NET](https://releases.aspose.com/pdf/net/)
 - **Kup licencję**: [Kup produkty Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Uzyskaj bezpłatną wersję próbną Aspose.PDF](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

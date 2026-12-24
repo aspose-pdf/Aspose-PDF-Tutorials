@@ -7,12 +7,6 @@
 "weight": 450
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cari Teks dan Tambahkan Hyperlink
 
 ## Perkenalan
@@ -172,11 +166,3 @@ Ya, Anda dapat menemukan dukungan dan diskusi komunitas [Di Sini](https://forum.
 
 ### Bagaimana cara memperoleh lisensi sementara untuk Aspose.PDF?  
 Anda dapat meminta lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

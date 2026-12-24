@@ -23,10 +23,6 @@ title: Cách sửa chữa tệp PDF – Hướng dẫn từng bước sử dụn
 url: /vi/net/programming-with-document/how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sửa Các Tệp PDF – Hướng Dẫn Đầy Đủ Aspose.Pdf
 
 Cách sửa các tệp pdf mà không mở được là một vấn đề thường gặp đối với nhiều nhà phát triển. Nếu bạn từng cố gắng mở một tài liệu mà chỉ nhận được cảnh báo “tệp bị hỏng”, bạn sẽ hiểu được sự bực bội. Trong hướng dẫn này, chúng ta sẽ đi qua một phương pháp thực tế, không rườm rà để khắc phục các tệp PDF bị hỏng bằng thư viện **Aspose.Pdf**, đồng thời đề cập đến việc chuyển đổi PDF hỏng sang định dạng có thể sử dụng được.
@@ -223,8 +219,3 @@ Chúng ta đã đề cập đến **how to repair pdf** files với Aspose.Pdf, 
 Hãy áp dụng kiến thức này, thử nghiệm với các batch lớn hơn, và tích hợp quy trình vào pipeline xử lý tài liệu hiện có của bạn. Tiếp theo bạn có thể khám phá **repair corrupted pdf** cho ảnh quét, hoặc kết hợp với OCR để trích xuất văn bản có thể tìm kiếm. Khả năng là vô hạn—chúc bạn lập trình vui vẻ!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

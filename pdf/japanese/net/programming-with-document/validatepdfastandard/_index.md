@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルの検証標準
 
 ## 導入
@@ -96,11 +90,3 @@ PDF/A は、電子文書のデジタル保存用に特別に設計された PDF 
 
 ### Aspose.PDF のサポートはどこで受けられますか?
 サポートを見つけたり質問したりできます [Asposeフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

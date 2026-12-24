@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでPDF内の四角形のZオーダーを制御する
-
 
 ## 導入
 
@@ -111,11 +104,3 @@ Aspose.PDF for Javaをインストールするには、次の場所からライ�
 ### Aspose.PDF for Java のその他の例やドキュメントはどこで入手できますか?
 
 詳細なドキュメントとより多くのコード例については、 [Aspose.PDF for Java ドキュメント](https://reference.aspose.com/pdf/java/) ページ。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

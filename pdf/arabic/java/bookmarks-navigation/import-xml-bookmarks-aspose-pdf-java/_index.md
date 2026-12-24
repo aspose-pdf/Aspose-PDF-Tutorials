@@ -63,11 +63,6 @@ url: /ar/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة إشارات مرجعية إلى ملفات PDF باستخدام Aspose.PDF for Java
 
 ## مقدمة
@@ -246,17 +241,8 @@ public class PdfSetup {
 **تم الاختبار مع:** Aspose.PDF for Java v25.3  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية إنشاء إشارات مرجعية PDF وإدارة التنقل باستخدام Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [تصدير إشارات مرجعية PDF إلى XML باستخدام Aspose.PDF for Java: دليل شامل](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [إنشاء فهرس PDF Java – إشارات مرجعية & تنقل Aspose.PDF](/pdf/java/bookmarks-navigation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

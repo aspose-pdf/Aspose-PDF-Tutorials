@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man bäddar in anpassade teckensnitt i PDF-filer med Aspose.PDF för .NET
 
 ## Introduktion
@@ -173,11 +166,3 @@ Testa alltid dina PDF-filer i flera visningsprogram för att säkerställa enhet
 - **Supportforum:** [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Börja bädda in teckensnitt i dina PDF-filer idag och ta kontroll över dokumentets presentation!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

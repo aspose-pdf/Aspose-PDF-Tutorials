@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw właściwości dla okna dialogowego drukowania
 
 ## Wstęp
@@ -128,11 +122,3 @@ Drukowanie dwustronne oznacza drukowanie po obu stronach arkusza papieru, co poz
 
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.PDF?
 Dostęp do pomocy technicznej można uzyskać za pośrednictwem [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

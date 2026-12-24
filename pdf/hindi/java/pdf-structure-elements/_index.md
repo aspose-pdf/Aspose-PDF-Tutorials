@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ संरचना तत्व
-
 
 ## पीडीएफ संरचना की मूल बातें जानें
 
@@ -44,11 +37,3 @@ Aspose.PDF for Java के साथ Java में टैग की गई PDF 
 जावा में पीडीएफ टेक्स्ट ब्लॉक संरचना तत्वों को मास्टर करें - जावा के लिए Aspose.PDF का उपयोग करके एक चरण-दर-चरण गाइड।
 ### [जावा का उपयोग करके पीडीएफ में पाठ संरचना तत्व](./text-structure-elements-in-pdf-using-java/)
 जावा के लिए Aspose.PDF का उपयोग करके जावा में PDF टेक्स्ट संरचनाओं में हेरफेर करना सीखें। कुशल PDF टेक्स्ट हैंडलिंग के लिए स्रोत कोड के साथ चरण-दर-चरण मार्गदर्शिकाएँ देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET で四角形を追加してページを構成する
 
 ## PDF操作をマスターする：ステップバイステップガイド
@@ -208,12 +201,3 @@ Aspose.PDF for .NET を使用して PDF を操作する場合は、次のパフ�
 - [Aspose.PDF ドキュメント](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF for .NET API リファレンス](https://apireference.aspose.com/pdf/net) 
 - [Aspose.PDF ライセンス情報](https://purchase.aspose.com/buy-pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

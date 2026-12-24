@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มข้อความที่หมุนใน PDF โดยใช้ Java
-
 
 ## การแนะนำ
 
@@ -122,11 +115,3 @@ pdfDocument.save("output.pdf");
 
 ### 5. มีไลบรารีอื่นสำหรับทำงานกับ PDF ใน Java หรือไม่
    ใช่ มีไลบรารีหลายตัว เช่น iText และ PDFBox ที่ใช้สำหรับจัดการ PDF ใน Java แต่ละไลบรารีมีคุณลักษณะและความสามารถเฉพาะตัว ดังนั้นควรเลือกไลบรารีที่เหมาะกับความต้องการของโครงการของคุณมากที่สุด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

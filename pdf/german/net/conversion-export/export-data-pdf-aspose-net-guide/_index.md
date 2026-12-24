@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So exportieren Sie Daten mit Aspose.PDF für .NET in PDF: Eine vollständige Anleitung
 
 ## Einführung
@@ -153,11 +146,3 @@ Implementieren Sie diese Lösung gerne in Ihren Projekten und beobachten Sie, wi
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/pdf/net/)
 
 Weitere Hilfe erhalten Sie auf der [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) um mit anderen Entwicklern in Kontakt zu treten oder Hilfe vom Aspose-Supportteam zu erhalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

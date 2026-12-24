@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF를 이진화된 TIFF로 변환하는 방법
 
 ## 소개
@@ -206,12 +199,3 @@ PDF를 이진화된 TIFF 이미지로 변환하는 이 기술은 여러 가지 �
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 솔루션을 프로젝트에 구현하여 문서 처리 및 분석을 간소화해 보세요. 문제가 발생하면 Aspose 지원 포럼을 통해 문의해 주세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF 和 C# Streams 删除 PDF 页面：完整指南
 掌握 Aspose.PDF for .NET 可以帮助您高效地管理和操作 PDF 文件。本指南将向您展示如何使用 C# 中的流删除特定页面。无论您是想减小文件大小还是简化文档，本教程都能满足您的需求。
 
@@ -156,11 +149,3 @@ cpdfEditor.Delete(inputStream, pagesToDelete, outputStream);
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 利用 Aspose.PDF for .NET 的强大功能，自信地踏上您的 PDF 操作之旅。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF akadálymentesítésének javítása az Aspose.PDF .NET segítségével
 
 A digitális világban elengedhetetlen a hozzáférhető dokumentumok létrehozása. Akár hivatalos jelentéseken, akár oktatási anyagokon dolgozik, a PDF-fájlok akadálymentesítése megfelelő eszközök nélkül bonyolult lehet. Ez az útmutató bemutatja, hogyan használható az Aspose.PDF .NET a PDF-dokumentumok hatékony címkézésére az akadálymentesítés érdekében. Ezeket a lépéseket követve megtanulhatja, hogyan állíthatja be a dokumentumok címeit és nyelveit, hogyan hozhat létre logikai struktúrákat és sok mást.
@@ -177,11 +170,3 @@ Az útmutató követésével megtanultad, hogyan használhatod az Aspose.PDF .NE
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezen technikák munkafolyamatba való integrálásával biztosíthatja, hogy PDF-fájljai ne csak megfeleljenek az akadálymentesítési szabványoknak, hanem jobb felhasználói élményt is nyújtsanak mindenki számára.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

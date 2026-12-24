@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET에서 FloatingBox를 사용하여 PDF에 페이지 번호 매기기를 구현하는 방법
 
 ## 소개
@@ -173,12 +166,3 @@ Aspose.PDF로 작업할 때:
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 튜토리얼에서는 Aspose.PDF의 강력한 기능을 활용하여 PDF 문서를 개선하는 방법을 알려드립니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

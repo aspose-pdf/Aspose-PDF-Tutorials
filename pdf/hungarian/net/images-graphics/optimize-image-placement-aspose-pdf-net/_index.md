@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Képelhelyezés optimalizálásának elsajátítása az Aspose.PDF for .NET segítségével
 
 ## Bevezetés
@@ -185,12 +178,3 @@ Fedezze fel a lehetőségeket az Aspose.PDF funkcióinak nagyobb projektekbe val
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el az útját, hogy magabiztosan optimalizálja a képek elhelyezését a PDF-ekben az Aspose.PDF for .NET segítségével. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

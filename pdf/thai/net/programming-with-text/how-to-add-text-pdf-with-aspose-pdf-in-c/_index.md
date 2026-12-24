@@ -56,10 +56,6 @@ title: วิธีเพิ่มข้อความใน PDF ด้วย A
 url: /th/net/programming-with-text/how-to-add-text-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มข้อความใน PDF ด้วย Aspose.PDF ใน C#
 
 หากคุณต้องการ **วิธีเพิ่มข้อความใน PDF** อย่างเป็นโปรแกรมมิ่ง คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าจะทำอย่างไรด้วย Aspose.PDF for .NET คุณจะได้เรียนรู้การวางตำแหน่งข้อความใน PDF, การแทรกข้อความในหน้า PDF, และการเข้าถึงหน้า PDF เฉพาะโดยไม่ต้องออกจาก IDE ของคุณ
@@ -206,8 +202,3 @@ namespace PdfTextAdder
 - [วิธีเพิ่มสแตมป์ข้อความลงใน PDF ด้วย Aspose.PDF .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [วิธีหมุนข้อความใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนโดยละเอียด](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
 - [เพิ่ม, แก้ไข, และดึงข้อความด้วย Aspose.PDF for .NET](/pdf/english/net/programming-with-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

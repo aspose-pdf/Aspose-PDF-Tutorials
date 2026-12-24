@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заменить изображение в существующем PDF-файле с помощью Java
-
 
 ## Введение в замену изображения в существующем PDF-файле с помощью Java
 
@@ -114,11 +107,3 @@ Aspose.PDF для Java поддерживает широкий спектр фо
 ### Как я могу получить поддержку или дополнительную помощь?
 
 Для получения дополнительной поддержки и ресурсов вы можете посетить документацию по Aspose.PDF для Java по адресу [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

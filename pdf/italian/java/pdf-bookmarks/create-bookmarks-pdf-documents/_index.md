@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare segnalibri nei documenti PDF
-
 
 ## Introduzione
 
@@ -107,11 +100,3 @@ Sì, puoi creare segnalibri che rimandano a sezioni specifiche all'interno di un
 ### Dove posso trovare ulteriore documentazione ed esempi?
 
 È possibile accedere a una documentazione completa e a un'ampia gamma di esempi sul sito di documentazione di Aspose [Qui](https://reference.aspose.com/pdf/java/)È una risorsa preziosa per padroneggiare Aspose.PDF per Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

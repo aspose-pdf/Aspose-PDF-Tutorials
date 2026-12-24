@@ -7,14 +7,7 @@ weight: 12
 url: /java/pdf-structure-elements/create-note-structure-element-in-pdf-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Note Structure Element in PDF using Java
-
 
 ## Introduction to Create Note Structure Element in PDF using Java
 
@@ -111,11 +104,3 @@ You can specify the coordinates and dimensions of the note when creating it, all
 ### Can I attach files to the note?
 
 Yes, you can attach files to the note, providing additional resources or references.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

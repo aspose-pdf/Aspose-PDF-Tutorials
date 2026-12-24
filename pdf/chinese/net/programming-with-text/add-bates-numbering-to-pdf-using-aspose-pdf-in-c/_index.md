@@ -31,10 +31,6 @@ title: 使用 Aspose.PDF 在 C# 中为 PDF 添加 Bates 编号
 url: /zh/net/programming-with-text/add-bates-numbering-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用 Aspose.PDF 为 PDF 添加 Bates 编号
 
 如果您需要**为 PDF 文件添加 Bates 编号**，本指南将向您展示一个完整、可直接运行的解决方案。您将看到如何**加载 PDF 文档**、配置 Bates 编号选项，并将带编号的文件写回磁盘——全部使用 Aspose.PDF for .NET。
@@ -211,8 +207,3 @@ static void ApplyBatesNumbering(string src, string dst, string prefix, int start
 
 - [Create PDF Document C# – Add Bates Numbering](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
 - [Add Bates Numbering PDF – Step‑by‑Step Guide to Number PDF Pages](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

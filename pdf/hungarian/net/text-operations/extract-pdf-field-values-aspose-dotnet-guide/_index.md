@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF mezőértékek kinyerése az Aspose.PDF for .NET segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -178,11 +171,3 @@ Készen állsz, hogy elkezdjed? Menj a következő oldalra: [Aspose dokumentáci
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el a PDF-manipuláció elsajátításának útját még ma az Aspose.PDF for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

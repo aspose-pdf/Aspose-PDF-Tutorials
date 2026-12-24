@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texto no rodapé do arquivo PDF
 
 ## Introdução
 
 Deseja adicionar texto personalizado ao rodapé de um arquivo PDF usando o Aspose.PDF para .NET? Você está no lugar certo! Seja para incluir números de página, datas ou qualquer outro texto personalizado, este tutorial o guiará por todo o processo. Com o Aspose.PDF, uma robusta biblioteca de manipulação de PDF, adicionar um rodapé é incrivelmente fácil. Neste artigo, exploraremos o processo passo a passo para adicionar texto ao rodapé de cada página do seu arquivo PDF. É rápido, simples e perfeito para quem deseja automatizar as personalizações de PDF em seus aplicativos .NET.
-
 
 ## Pré-requisitos
 
@@ -143,11 +136,3 @@ Com certeza! Você pode especificar os números de página onde deseja o rodapé
 
 ### Como posso remover um rodapé existente de um PDF?  
 Você pode limpar os carimbos existentes usando o `Page.DeleteStampById` método ou usando `RemoveStamp` para remover todos os selos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

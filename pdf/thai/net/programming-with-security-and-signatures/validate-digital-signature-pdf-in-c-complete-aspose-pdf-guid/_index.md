@@ -23,10 +23,6 @@ title: ตรวจสอบลายเซ็นดิจิทัล PDF ด�
 url: /th/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบลายเซ็นดิจิทัลใน PDF – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีตรวจสอบลายเซ็นดิจิทัลในไฟล์ PDF** ที่ได้รับจากพาร์ทเนอร์หรือคลายเอนต์บ้างไหม? บางทีคุณอาจได้รับสัญญาที่ลงนามและต้องการมั่นใจว่าลายเซ็นไม่ได้ถูกดัดแปลง ข่าวดีคือคุณไม่ต้องเขียนโค้ดการเข้ารหัสตั้งแต่ต้น—Aspose.PDF ทำให้งานนี้ง่ายเหมือนเค้ก ในบทแนะนำนี้คุณจะได้เห็น **วิธีตรวจสอบลายเซ็น PDF** ด้วยเพียงไม่กี่บรรทัดของ C# และทำไมแต่ละขั้นตอนถึงสำคัญ
@@ -216,8 +212,3 @@ class Program
 - ผสานการตรวจสอบนี้กับ OCR (Aspose.OCR) เพื่อดึงข้อความที่ลงนามสำหรับ audit trail  
 
 ลองใช้งาน ปรับเส้นทางให้ชี้ไปยัง PDF ที่คุณลงนามของคุณเอง แล้วปล่อยให้โค้ดทำงานหนัก หากเจอปัญหาใดๆ คอมเมนต์มาได้—ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

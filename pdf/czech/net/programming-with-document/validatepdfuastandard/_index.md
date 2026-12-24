@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověření standardu PDF UA
 
 ## Zavedení
@@ -103,7 +97,6 @@ Tím se do konzole vypíše zpráva s informací, zda PDF soubor splňuje standa
 
 Ověřování přístupnosti PDF souborů je v dnešním digitálním prostředí klíčové. Zajištěním, aby vaše PDF soubory splňovaly standard PDF/UA, zpřístupníte svůj obsah všem, včetně osob s postižením. Díky Aspose.PDF pro .NET je tento proces přímočarý a efektivní a umožňuje vám rychle ověřit vaše dokumenty.
 
-
 ## Často kladené otázky
 
 ### Co je PDF/UA a proč je důležitý?  
@@ -120,11 +113,3 @@ Můžete se odvolat na [dokumentace](https://reference.aspose.com/pdf/net/) pro 
 
 ### Jaký je výstupní formát výsledků validace?  
 Výsledky validace se ukládají do souboru XML, který poskytuje podrobné informace o všech problémech s dodržováním standardu PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

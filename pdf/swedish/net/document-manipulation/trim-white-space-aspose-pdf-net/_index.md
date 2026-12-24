@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här tar du bort vitt utrymme från PDF-filer med Aspose.PDF för .NET: En omfattande guide
 
 ## Introduktion
@@ -197,11 +190,3 @@ A: Aspose erbjuder en testversion som inkluderar alla funktioner med vissa begr�
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Testa att implementera lösningen idag och upplev effektiv PDF-bearbetning med Aspose.PDF för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengatur Font Default & Mengekstrak Info PDF Menggunakan Aspose.PDF Java
 
 ## Perkenalan
@@ -89,11 +84,3 @@ Terakhir, simpan dokumen Anda dengan pengaturan yang diperbarui:
 ```java
 doc.save("YOUR_OUTPUT_DIRECTORY/output_out.pdf\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

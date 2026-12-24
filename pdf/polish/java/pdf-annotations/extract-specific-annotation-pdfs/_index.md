@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij konkretne adnotacje z plików PDF
-
 
 ## Wstęp
 
@@ -120,11 +113,3 @@ Tak, Aspose.PDF for Java jest zaprojektowany do wydajnej obsługi małych i duż
 ### Czy mogę dostosować format wyjściowy podczas wyodrębniania adnotacji?
 
 Tak, możesz dostosować format wyjściowy podczas wyodrębniania adnotacji na podstawie swoich wymagań. Aspose.PDF dla Java oferuje elastyczność w przetwarzaniu i formatowaniu wyodrębnionych danych adnotacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

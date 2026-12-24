@@ -21,10 +21,6 @@ title: Aspose.PDF로 PDF 불투명도 변경 – 완전 C# 가이드
 url: /ko/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 불투명도 변경 – 실용적인 C# 튜토리얼
 
 PDF **불투명도 변경**이 필요했지만 어떤 API 호출을 사용해야 할지 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. PDF 사양은 그래픽‑스테이트 조정을 몇 개의 딕셔너리 뒤에 숨겨 두어 대부분의 개발자가 거의 건드리지 않습니다.  
@@ -215,8 +211,3 @@ We’ve covered everything you need to **change PDF opacity** with Aspose.PDF: o
 Next, you might want to explore more advanced graphic‑state tweaks like **set stroke opacity**, **adjust line width**, or even **apply soft‑mask images**. All of those are just a few dictionary entries away, thanks to the flexibility of the PDF spec and Aspose’s .NET API.
 
 Got a different use case—maybe you need to **edit PDF resources** for a watermark or a color‑change? The pattern stays the same: locate or create the relevant dictionary, add your key/value pairs, and save. Happy coding, and enjoy the newfound control over PDF appearance!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

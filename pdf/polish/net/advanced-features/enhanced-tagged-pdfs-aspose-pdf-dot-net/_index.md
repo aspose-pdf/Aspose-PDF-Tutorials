@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie dostępnych, oznaczonych plików PDF przy użyciu Aspose.PDF dla .NET: Ulepszanie tytułów, tekstu alternatywnego i układu
 
 ## Wstęp
@@ -202,11 +195,3 @@ Spróbuj wdrożyć te udoskonalenia w różnych typach dokumentów i poznaj doda
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)
 - [Pobierać](https://releases.aspose.com/pdf/net/)
 - [Kup licencję](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

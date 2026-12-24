@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekening toevoegen in PDF-bestand
 
 ## Invoering
@@ -180,11 +174,3 @@ Documentatie is beschikbaar op de [Aspose documentatiesite](https://reference.as
 ### Hoe krijg ik ondersteuning voor Aspose.PDF voor .NET?
 
 Voor ondersteuning kunt u terecht op de [Aspose-forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

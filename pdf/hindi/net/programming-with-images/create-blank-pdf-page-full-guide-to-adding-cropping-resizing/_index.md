@@ -22,10 +22,6 @@ title: खाली PDF पेज बनाएं – इमेज जोड़�
 url: /hi/net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ब्लैंक PDF पेज बनाएं – पूरा C# ट्यूटोरियल
 
 क्या आपको कभी **ब्लैंक PDF पेज** बनाकर उस पर इमेज डालनी पड़ी हो, लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं। कई रियल‑वर्ल्ड एप्लिकेशन्स—जैसे इनवॉइस, प्रोडक्ट कैटलॉग, या त्वरित रिपोर्ट जेनरेटर—में आपको एक नया PDF कैनवास चाहिए, उस पर इमेज डालनी है, शायद उसे ट्रिम करना है, और अंत में उसका साइज एडजस्ट करना है।  
@@ -260,8 +256,3 @@ class CreatePdfWithCroppedImage
 कोई नया आइडिया या ट्विस्ट है? कमेंट करें, और चर्चा जारी रखें। हैप्पी कोडिंग!  
 
 ![ब्लैंक PDF पेज पर क्रॉप्ड इमेज बनाना C# के साथ](https://example.com/placeholder-image.png "ब्लैंक PDF पेज पर क्रॉप्ड इमेज बनाना C# के साथ")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

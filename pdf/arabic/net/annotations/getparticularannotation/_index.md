@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على تعليق خاص في ملف PDF
 
 ## مقدمة
@@ -126,11 +120,3 @@ Console.WriteLine("Contents : {0} ", textAnnotation.Contents);
 
 ### هل يمكنني تعديل خصائص التعليق التوضيحي بعد استرجاعه؟  
 بالتأكيد! بمجرد حصولك على الشرح التوضيحي، يمكنك تعديل خصائصه مثل `Title`، `Subject`، و `Contents` قبل حفظ المستند مرة أخرى.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создавать пользовательские таблицы в PDF-файлах с помощью Aspose.PDF .NET
 ## Введение
 Создание профессионально выглядящих PDF-документов программным способом имеет важное значение в современном цифровом мире. Независимо от того, создаете ли вы отчеты, счета-фактуры или любой документ, требующий структурированного представления данных, наличие правильных инструментов имеет решающее значение. **Aspose.PDF для .NET** упрощает создание и обработку PDF-файлов.
@@ -136,11 +129,3 @@ Aspose.PDF для .NET универсален и может использова
 - **Покупка:** [Купить Aspose.PDF](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** [Начать бесплатную пробную версию](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

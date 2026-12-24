@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML till PDF
 
 ## Introduktion
@@ -127,11 +121,3 @@ Du kan få stöd genom att besöka [Aspose-forumet](https://forum.aspose.com/c/p
 
 ### Var kan jag köpa Aspose.PDF?
 Du kan köpa en licens för Aspose.PDF [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

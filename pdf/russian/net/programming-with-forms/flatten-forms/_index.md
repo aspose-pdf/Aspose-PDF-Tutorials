@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сглаживание форм в PDF-документе
 
 ## Введение
@@ -122,11 +116,3 @@ Aspose.PDF предлагает бесплатную пробную версию
 
 ### Что делать, если у меня возникнут проблемы?
 Если у вас возникнут какие-либо проблемы, не стесняйтесь обращаться за поддержкой по адресу [Форум Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

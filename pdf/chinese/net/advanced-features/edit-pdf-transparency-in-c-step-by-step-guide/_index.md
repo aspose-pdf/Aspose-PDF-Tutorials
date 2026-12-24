@@ -17,10 +17,6 @@ title: 在 C# 中编辑 PDF 透明度 – 步骤指南
 url: /zh/net/advanced-features/edit-pdf-transparency-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 编辑 PDF 透明度 – 完整 C# 教程
 
 是否曾经需要**编辑 PDF 透明度**却不知从何入手？你并不是唯一的开发者——许多人在尝试让 PDF 的某些部分半透明而不想重写整个文件时都会卡住。好消息是？使用 Aspose.Pdf，你可以直接在资源字典中调整不透明度和混合模式，然后**保存修改后的 PDF**文件，只需几行代码。
@@ -176,8 +172,3 @@ pdfDocument.Save("YOUR_DIRECTORY/output.pdf");
 ---
 
 *祝编码愉快！如果遇到任何问题，欢迎在下方留言或查阅 Aspose.Pdf API 参考文档获取更深入的内容。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

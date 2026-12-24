@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF を使用して .NET で PDF フォーム フィールドを移動する: ステップバイステップ ガイド
 
 ## 導入
@@ -189,12 +182,3 @@ Aspose.PDF を他の .NET アプリケーションと統合すると、ドキュ
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 これらのスキルを習得すれば、PDF操作タスクを簡単にこなせるようになります。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

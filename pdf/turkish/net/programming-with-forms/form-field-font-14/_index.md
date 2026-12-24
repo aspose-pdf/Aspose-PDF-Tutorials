@@ -7,18 +7,11 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Form Alanı Yazı Tipi 14
 
 ## giriiş
 
 PDF belgeleriyle çalışırken, metin kutuları, açılır listeler veya onay kutuları gibi form alanlarıyla etkileşim kurmak yaygındır. Peki bu form alanlarının görünümünü değiştirmeniz gerektiğinde ne olur? Örneğin, okunabilirliği artırmak veya profesyonel bir görünüm kazandırmak için bir PDF formundaki metin kutusunun yazı tipini güncellemek isterseniz ne olur? Aspose.PDF for .NET bu görevi kolaylaştırır. 
-
 
 ## Ön koşullar
 
@@ -124,11 +117,3 @@ Evet, font özelliklerini uygun şekilde değiştirerek kalın veya italik gibi 
 
 ### Değişiklik yapmadan önce bir form alanının geçerli yazı tipini nasıl kontrol edebilirim?
 Mevcut yazı tipi ayarlarına erişmek için şuraya tıklayabilirsiniz: `DefaultAppearance` form alanının özelliği.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

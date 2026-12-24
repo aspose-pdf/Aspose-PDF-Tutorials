@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 迭代 PDF 書籤
 
 歡迎閱讀本指南，了解如何使用 Aspose.PDF for .NET 遍歷 PDF 文件中的書籤。本教學將幫助您有效地載入和解析 PDF 文件、提取書籤資料並探索這些功能的實際應用。
@@ -180,12 +173,3 @@ foreach (OutlineItemCollection outlineItem in pdfDocument.Outlines)
 - **支援論壇**： [Aspose PDF 支持](https://forum.aspose.com/c/pdf/10)
 
 立即開始實施這些技術，並充分發揮 .NET 應用程式中管理 PDF 書籤的潛力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

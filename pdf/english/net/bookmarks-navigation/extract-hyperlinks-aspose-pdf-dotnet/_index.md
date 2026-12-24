@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Extract Hyperlinks from PDFs Using Aspose.PDF for .NET
 
 ## Introduction
@@ -154,11 +147,3 @@ A: Verify that your document is properly loaded and check the validity of paths 
 - **Support:** [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 We hope this tutorial has been helpful. Happy coding, and explore more of what Aspose.PDF can do for you!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

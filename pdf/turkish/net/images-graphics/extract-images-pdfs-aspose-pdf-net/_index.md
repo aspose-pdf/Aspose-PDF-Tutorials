@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF Akışlarından Görüntüleri Çıkarın
 
 ## giriiş
@@ -180,11 +173,3 @@ C: Evet, görüntüleri kaydetmeden önce System.Drawing gibi .NET kütüphanele
 - **Destek Forumu:** [Aspose PDF Desteği](https://forum.aspose.com/c/pdf/10)
 
 Daha detaylı bilgi ve yardım için bu kaynakları keşfetmekten çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

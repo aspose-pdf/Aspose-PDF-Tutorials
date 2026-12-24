@@ -34,10 +34,6 @@ title: Aspose.PDF ile C#'ta boş PDF sözlüğü nasıl oluşturulur
 url: /tr/net/programming-with-document/how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF ile C#'ta boş PDF sözlüğü nasıl oluşturulur
 
 PDF dosyası işlerken **boş PDF sözlüğü** oluşturmanız gerekiyorsa, bu rehber Aspose.PDF for .NET kullanarak bunu tam olarak nasıl yapacağınızı gösterir. Şeffaflığı, karışım modlarını veya herhangi bir özel grafik durumunu ayarlıyor olun, aşağıdaki adımlar `ExtGState` sözlüğünü güvenli ve verimli bir şekilde düzenlemenizi sağlar.
@@ -217,17 +213,10 @@ Artık **boş PDF sözlüğü oluşturma** nesnelerini Aspose.PDF ile nasıl olu
 
 Sonraki adımda, **PDF manipulation C#**, gelişmiş şeffaflık efektleri için özel **ExtGState dictionary** girişleri ekleme veya **CosPdfDictionary** kullanarak yazı tipleri ya da XObject'ler gibi diğer kaynak türlerini değiştirme gibi ilgili konuları keşfedebilirsiniz. Birden fazla grafik durumu deneyerek PDF'lerinizde karmaşık görsel efektler oluşturun.
 
-
 ## What Should You Learn Next?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları ayrıntılı olarak ele alan kaynaklardır. Her biri, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

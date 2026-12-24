@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Semua Teks Dari PDF
 
 ## Perkenalan
@@ -136,11 +130,3 @@ Ya, Anda dapat memanipulasi gambar dalam PDF seperti halnya teks, menggunakan me
 
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose.PDF?
 Anda dapat memperoleh lisensi sementara dari situs web Aspose dengan mengikuti tautan ini: [Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

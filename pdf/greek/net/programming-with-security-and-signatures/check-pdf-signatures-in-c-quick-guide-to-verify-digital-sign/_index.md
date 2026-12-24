@@ -20,10 +20,6 @@ title: Έλεγχος υπογραφών PDF σε C# – Σύντομος οδη
 url: /el/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-quick-guide-to-verify-digital-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος Υπογραφών PDF σε C# – Σύντομος Οδηγός για την Επαλήθευση Ψηφιακών Υπογραφών
 
 Έχετε αναρωτηθεί ποτέ πώς να **check PDF signatures** χωρίς να τσακώσετε τα μαλλιά σας; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να **extract digital signature pdf** πληροφορίες γρήγορα, ειδικά όταν αυτοματοποιούν ροές εργασίας εγγράφων. Σε αυτό το tutorial θα δείτε μια πλήρη, έτοιμη‑για‑εκτέλεση λύση που φορτώνει ένα PDF, εξάγει κάθε όνομα υπογραφής και το εκτυπώνει στην κονσόλα. Καμία ασαφής αναφορά—μόνο συγκεκριμένος κώδικας και σαφείς εξηγήσεις.
@@ -226,8 +222,3 @@ class Program
 Έχετε ερωτήσεις ή εντοπίσατε μια περίπτωση που δεν καλύψαμε; Αφήστε ένα σχόλιο παρακάτω ή στείλτε μου μήνυμα στο GitHub. Καλό coding, και εύχομαι τα PDFs σας να είναι πάντα σωστά υπογεγραμμένα! 
 
 ![Παράδειγμα ελέγχου υπογραφών PDF](/images/check-pdf-signatures.png "Στιγμιότυπο οθόνης που δείχνει την έξοδο της κονσόλας του ελέγχου υπογραφών pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

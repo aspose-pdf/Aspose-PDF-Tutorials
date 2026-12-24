@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechten behouden
 
 ## Invoering
@@ -148,11 +142,3 @@ Meer voorbeelden en tutorials vindt u in de [documentatie](https://reference.asp
 
 ### Wat moet ik doen als ik problemen ondervind?
 Als u problemen ondervindt, controleer dan de [ondersteuningsforum](https://forum.aspose.com/c/pdf/10) om hulp van de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

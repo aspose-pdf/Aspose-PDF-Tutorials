@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-bladwijzers
-
 
 Bladwijzers zijn een onmisbare functie voor het bewerken van PDF-documenten en verbeteren zo de navigatie en gebruikerservaring. Met Aspose.PDF voor Java begeleiden onze tutorials u bij het maken van interactieve PDF-bladwijzers die uw documenten niet alleen informatief, maar ook zeer toegankelijk maken. In deze tutorials doet u praktische ervaring op met het maken van bladwijzers, het definiëren van hun hiërarchie en het koppelen ervan aan specifieke content in uw PDF's.
 
@@ -40,11 +33,3 @@ Leer hoe u uitgebreide bladwijzers in pdf's kunt bekijken met Aspose.PDF voor Ja
 Leer in deze uitgebreide handleiding hoe u PDF-bladwijzers efficiënt kunt ophalen met Aspose.PDF voor Java.
 ### [Bladwijzers in PDF's bijwerken](./update-bookmarks-pdfs/)
 Leer hoe u PDF-bladwijzers efficiënt kunt bijwerken met Aspose.PDF voor Java. Onze stapsgewijze handleiding vereenvoudigt het proces.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

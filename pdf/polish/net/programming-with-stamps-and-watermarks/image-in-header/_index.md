@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obraz w nagłówku
 
 ## Wstęp
@@ -153,11 +147,3 @@ Absolutnie! `ImageStamp` Klasa obsługuje różne formaty, takie jak JPG, PNG i 
 
 ### Jak wstawić tekst wraz z obrazkiem w nagłówku?
 Możesz użyć `TextStamp` klasa w połączeniu z `ImageStamp` aby wstawić tekst i obrazy do nagłówka.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

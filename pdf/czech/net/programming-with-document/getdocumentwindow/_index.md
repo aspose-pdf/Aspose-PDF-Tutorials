@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Okno Získat dokument
 
 # Zavedení
 
 Pracujete s PDF soubory a chcete mít větší kontrolu nad tím, jak se zobrazují po otevření? Ať už jde o skrytí panelu nabídek nebo změnu velikosti okna tak, aby se vešlo na první stránku, Aspose.PDF pro .NET vám poskytuje všechny nástroje, které potřebujete k přizpůsobení chování PDF souboru při otevření v prohlížeči. V tomto tutoriálu si ukážeme, jak v Aspose.PDF pro .NET načíst a manipulovat s nastavením okna dokumentu.
-
 
 # Předpoklady
 
@@ -184,11 +177,3 @@ Posuvníky můžete samozřejmě skrýt nastavením `HideWindowUI` majetek `true
 
 ### Mohu po otevření vycentrovat okno dokumentu?
 Ano, můžete to ovládat nastavením `CenterWindow` vlastnictví.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

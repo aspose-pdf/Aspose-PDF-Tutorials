@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 從 PDF 擷取 XMP 元資料：完整指南
 
 ## 介紹
@@ -159,11 +152,3 @@ A5：是的，Aspose.PDF 與 ASP.NET 應用程式相容，並且可以無縫整�
 - **支援論壇**： [Aspose PDF 支持](https://forum.aspose.com/c/pdf/10)
 
 我們希望本教學有助於理解如何使用 Aspose.PDF 處理 XMP 元資料。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

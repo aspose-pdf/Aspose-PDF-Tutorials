@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # คู่มือ: การตั้งค่า XMP Metadata ด้วย Aspose.PDF .NET
 
 ## การแนะนำ
@@ -159,11 +152,3 @@ pdfDocument.Save(dataDir);
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/pdf/net/)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและใช้ประโยชน์จากศักยภาพทั้งหมดของ Aspose.PDF ในโครงการของคุณ สำหรับการสนับสนุนเพิ่มเติม โปรดไปที่ [ฟอรั่ม PDF Aspose](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

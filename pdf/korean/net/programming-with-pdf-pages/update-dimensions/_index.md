@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 페이지 크기 업데이트
 
 ## 소개
@@ -162,11 +156,3 @@ Aspose.PDF에서 포괄적인 문서를 찾을 수 있습니다. [여기](https:
 
 ### Aspose.PDF 사용자를 위한 지원 포럼이 있나요?
 예, Aspose에는 액세스할 수 있는 전담 지원 포럼이 있습니다. [여기](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

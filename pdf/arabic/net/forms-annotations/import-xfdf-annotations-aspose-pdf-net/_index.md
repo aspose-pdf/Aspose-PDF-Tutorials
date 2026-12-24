@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استيراد تعليقات XFDF إلى ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -178,11 +171,3 @@ public class ImportAnnotationsFromXFDF
 - **نسخة تجريبية مجانية**:اختبر الميزات من خلال النسخة التجريبية المجانية المتوفرة على [صفحة التنزيل](https://releases.aspose.com/pdf/net/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت للاختبار الموسع في [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:لأي أسئلة أو مشكلات، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF पृष्ठ गणना हेरफेर में महारत हासिल करें
 
 आज के डिजिटल परिदृश्य में, दस्तावेज़ों का कुशलतापूर्वक प्रबंधन करना आवश्यक है। यदि आप PDF के साथ काम कर रहे हैं - चाहे पृष्ठों की गिनती या संशोधन की प्रक्रिया को स्वचालित करना हो - तो आपको .NET के लिए Aspose.PDF में एक शक्तिशाली समाधान मिलेगा। यह मार्गदर्शिका आपको PDF दस्तावेज़ों में पृष्ठ गणना को सहजता से प्राप्त करने और संशोधित करने के लिए तैयार करने में मदद करेगी।
@@ -153,11 +146,3 @@ pdfDocument.Save(outputDir);
 - **मुफ्त परीक्षण**: [निःशुल्क परीक्षण शुरू करें](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

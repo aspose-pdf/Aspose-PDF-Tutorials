@@ -25,12 +25,6 @@ title: Cara Mengekstrak Tanda Tangan dari PDF di C# – Panduan Langkah demi Lan
 url: /id/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekstrak Tanda Tangan dari PDF di C# – Tutorial Lengkap
 
 Pernah bertanya‑tanya **cara mengekstrak tanda tangan** dari PDF tanpa membuat rambut Anda rontok? Anda bukan satu‑satunya. Banyak pengembang perlu mengaudit kontrak yang ditandatangani, memverifikasi keasliannya, atau sekadar mencantumkan penandatangan dalam laporan. Kabar baik? Dengan beberapa baris C# dan pustaka Aspose.PDF Anda dapat membaca tanda tangan PDF, memuat dokumen PDF gaya C#, dan mengambil setiap tanda tangan digital yang tertanam dalam file.
@@ -253,8 +247,3 @@ Silakan bereksperimen—ganti output console dengan logger, dorong hasil ke basi
 Selamat coding, semoga PDF Anda selalu ditandatangani dengan benar! 
 
 ![cara mengekstrak tanda tangan dari PDF menggunakan C#](/images/how-to-extract-signatures-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

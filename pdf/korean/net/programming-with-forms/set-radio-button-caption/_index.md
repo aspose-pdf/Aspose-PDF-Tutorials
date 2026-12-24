@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 라디오 버튼 캡션 설정
 
 ## 소개
@@ -156,11 +150,3 @@ Aspose.PDF는 다양한 버전의 .NET을 지원합니다. 특정 .NET 버전과
 
 ### 다른 양식 필드도 비슷하게 조작할 수 있나요?
 네, 비슷한 기술을 PDF 문서의 다른 유형의 양식 필드에도 적용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić informacje o podpisie cyfrowym z plików PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -238,11 +231,3 @@ Więcej informacji i wsparcie:
 - [Forum wsparcia społeczności](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, jesteś teraz wyposażony, aby pewnie wyodrębniać i weryfikować podpisy cyfrowe w dokumentach PDF przy użyciu Aspose.PDF dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

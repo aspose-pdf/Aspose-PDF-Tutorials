@@ -36,10 +36,6 @@ title: C#에서 빈 PDF 사전 만들기 – 완전한 Aspose.Pdf 가이드
 url: /ko/net/programming-with-operators/create-empty-pdf-dictionary-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 빈 PDF 사전 만들기 – 완전한 Aspose.Pdf 가이드
 
 PDF의 그래픽 상태를 조정할 때 **빈 PDF 사전** 항목을 어떻게 만들 수 있을지 궁금했던 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 투명도나 블렌드 모드를 프로그래밍 방식으로 조정하려다 이 문제에 부딪힙니다. 이 튜토리얼에서는 Aspose.Pdf for C#을 사용한 구체적인 해결책을 단계별로 안내하며, 기존 PDF의 *ExtGState* 사전에 새로운 그래픽 상태를 삽입하는 방법을 정확히 보여드립니다.
@@ -254,8 +250,3 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
 
 - [Aspose.PDF for .NET을 사용해 PDF에서 점선 만들기: 단계별 가이드](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Aspose.PDF for .NET을 사용해 PDF에 사각형 만들기 및 채우기: 단계별 가이드](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

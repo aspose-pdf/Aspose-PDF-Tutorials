@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertissez des feuilles de calcul Excel en tableaux PDF avec Aspose.PDF pour .NET
 
 Dans un monde où les données sont omniprésentes, la conversion des feuilles de calcul Excel vers un format plus accessible et portable comme le PDF est essentielle pour un partage fluide des informations entre plateformes et appareils. Ce guide complet vous guidera dans l'exportation des données d'une feuille de calcul Excel vers un tableau PDF grâce à Aspose.PDF pour .NET, une bibliothèque puissante qui simplifie la création et la manipulation de documents dans l'environnement .NET.
@@ -190,12 +183,3 @@ En suivant ce guide, vous avez appris à exporter les données d'une feuille de 
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 En tirant parti de ces ressources et des connaissances acquises dans ce tutoriel, vous serez parfaitement équipé pour intégrer la conversion Excel en PDF à vos applications .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

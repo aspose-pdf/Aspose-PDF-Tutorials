@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Firma digital con sello de tiempo en archivo PDF
 
 ## Introducción
@@ -149,11 +143,3 @@ Recibirás una excepción si la contraseña es incorrecta, así que asegúrate d
 
 ### ¿Puedo hacer la firma invisible?  
 Sí, puedes pasar `false` hacia `Sign` parámetro de visibilidad del método para hacer la firma invisible.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

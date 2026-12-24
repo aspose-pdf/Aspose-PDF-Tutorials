@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF A1 Với Aspose Pdf
 
 ## Giới thiệu
@@ -134,11 +128,3 @@ Chắc chắn rồi! Aspose cung cấp một [dùng thử miễn phí](https://r
 
 ### Lợi ích của việc sử dụng PDF/A-1 là gì?  
 PDF/A-1 đảm bảo tính toàn vẹn của tài liệu, được chấp nhận rộng rãi để lưu trữ và đảm bảo tài liệu của bạn vẫn có thể truy cập được trong tương lai.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

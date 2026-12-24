@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF avec une image balisée en Java
-
 
 ## Introduction à la création de PDF avec des images balisées en Java avec Aspose.PDF pour Java
 
@@ -103,11 +96,3 @@ Oui, il existe plusieurs autres bibliothèques permettant de travailler avec des
 ### Où puis-je trouver plus de documentation sur Aspose.PDF pour Java ?
 
 Vous pouvez trouver une documentation complète pour Aspose.PDF pour Java sur le [Site de documentation Aspose](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

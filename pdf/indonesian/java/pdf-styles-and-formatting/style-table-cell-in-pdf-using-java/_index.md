@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gaya Tabel Sel dalam PDF menggunakan Java
-
 
 ## Perkenalan
 
@@ -106,11 +99,3 @@ Ya, Aspose.PDF untuk Java adalah produk komersial. Anda mungkin perlu memperoleh
 ### Di mana saya dapat menemukan lebih banyak tutorial dan sumber daya Aspose.PDF untuk Java?
 
 Untuk tutorial dan dokumentasi yang lengkap, kunjungi dokumentasi Aspose.PDF untuk Java di [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

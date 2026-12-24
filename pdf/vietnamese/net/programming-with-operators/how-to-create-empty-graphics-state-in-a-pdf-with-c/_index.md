@@ -34,10 +34,6 @@ title: Cách tạo trạng thái đồ họa rỗng trong PDF bằng C#
 url: /vi/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo trạng thái đồ họa trống trong PDF bằng C#
 
 Nếu bạn cần **tạo trạng thái đồ họa trống** trong một PDF, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác bằng C# và Aspose.Pdf. Bạn sẽ thấy một ví dụ hoàn chỉnh, có thể chạy được, thêm một mục mới vào từ điển ExtGState của trang mà không ảnh hưởng đến nội dung hiện có.
@@ -240,8 +236,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách tạo đường nét đứt trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Cách xóa đồ họa khỏi PDF bằng Aspose.PDF .NET: Hướng dẫn đầy đủ](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [Tạo và tô hình chữ nhật trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

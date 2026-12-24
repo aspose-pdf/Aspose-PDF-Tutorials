@@ -7,18 +7,11 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập kích thước hình ảnh trong tệp PDF
 
 ## Giới thiệu
 
 Làm việc với PDF là yêu cầu chung của nhiều ứng dụng và khả năng thao tác các thành phần trong tệp PDF có thể rất quan trọng. Cho dù bạn đang xây dựng trình tạo báo cáo hay thêm nội dung động vào PDF, thì việc kiểm soát kích thước hình ảnh trong tài liệu của bạn là một tính năng thiết yếu. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn cách đặt kích thước hình ảnh trong tệp PDF bằng Aspose.PDF cho .NET. Thư viện mạnh mẽ này cung cấp khả năng kiểm soát toàn diện đối với nội dung PDF và chúng tôi sẽ chia nhỏ từng bước để cho bạn thấy việc này dễ dàng như thế nào. Cuối cùng, bạn sẽ tự tin thay đổi kích thước hình ảnh và hiểu cách chức năng này có thể cải thiện quy trình làm việc PDF của bạn.
-
 
 ## Điều kiện tiên quyết
 
@@ -166,11 +159,3 @@ Aspose.PDF chủ yếu hoạt động với điểm, nhưng bạn có thể chuy
 
 ### Làm thế nào để định vị hình ảnh ở vị trí cụ thể trên trang?  
 Bạn có thể thiết lập `Image.LowerLeftX` Và `Image.LowerLeftY` thuộc tính để định vị hình ảnh trên trang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

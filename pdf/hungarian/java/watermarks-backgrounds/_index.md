@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF vízjelek és hátterek oktatóanyagok Aspose.PDF Java-hoz
 
 Sajátítsa el a dokumentumok arculatának és védelmének elsajátítását az Aspose.PDF vízjelekkel és hátterekkel foglalkozó Java-fejlesztőknek szóló oktatóanyagaink segítségével. Ezek a gyakorlati útmutatók bemutatják, hogyan adhat hozzá szöveges és képi vízjeleket, hogyan valósíthat meg egyéni háttereket, alkalmazhat oldaldekorációs elemeket, valamint hogyan szabályozhatja az átlátszóságot és a pozicionálást. Minden oktatóanyag működő Java-kódpéldákat tartalmaz, amelyek bemutatják, hogyan javíthatja PDF-dokumentumait professzionális megjelenésű vízjelekkel és hátterekkel, amelyek jelzik a dokumentum állapotát, tulajdonjogát vagy bizalmas jellegét, miközben megőrzi az olvashatóságot.
@@ -29,11 +24,3 @@ Tanuld meg, hogyan adhatsz hozzá egyszerűen oldalbélyegzőket PDF-dokumentuma
 - [Aspose.PDF letöltése Java-hoz](https://releases.aspose.com/pdf/java/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

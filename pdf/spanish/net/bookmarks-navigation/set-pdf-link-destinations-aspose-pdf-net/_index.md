@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo configurar destinos de enlaces PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -179,11 +172,3 @@ Al trabajar con Aspose.PDF para .NET:
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Explora estos recursos para ampliar tu comprensión y habilidades con Aspose.PDF para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

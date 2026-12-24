@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa các đối tượng không sử dụng trong tệp PDF
 
 ## Giới thiệu
@@ -120,11 +114,3 @@ Sau khi bạn đã lưu tệp PDF đã tối ưu hóa, bạn không thể khôi 
 
 ### Có cần giấy phép để sử dụng Aspose.PDF cho .NET không?
 Có, Aspose.PDF cho .NET yêu cầu giấy phép để mở khóa tất cả các tính năng. Bạn có thể có được một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) hoặc mua giấy phép đầy đủ [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

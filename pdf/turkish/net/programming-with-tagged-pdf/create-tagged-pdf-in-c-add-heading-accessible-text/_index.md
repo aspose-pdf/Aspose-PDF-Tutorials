@@ -22,10 +22,6 @@ title: C#'ta Etiketli PDF Oluşturma – Başlık ve Erişilebilir Metin Ekle
 url: /tr/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessible-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Etiketli PDF Oluşturma – Başlık ve Erişilebilir Metin Ekleme
 
 Hiç **etiketli PDF** dosyaları oluşturmanız gerekti ama nereden başlayacağınızı bilemediğiniz oldu mu? Bu öğreticide, PDF'e başlık ekleme, erişilebilir metin ayarlama ve hatta PDF'e yeni bir sayfa ekleme adımlarını Aspose.Pdf for .NET kullanarak adım adım göstereceğiz.  
@@ -190,8 +186,3 @@ Tüm bunlar, **create tagged pdf** dosyaları oluşturmak için şimdi sahip old
 ### TL;DR
 
 Artık Aspose.Pdf kullanarak **create tagged pdf**, **add heading to pdf**, **set accessible text** ve gerektiğinde **add page to pdf** nasıl yapılır biliyorsunuz. Yukarıdaki tam, çalıştırılabilir örnek herhangi bir .NET projesine eklenmeye hazır. Farklı başlık seviyeleri, yazı tipleri ve ek etiketlerle deneyler yapın—bir sonraki erişilebilir PDF'iniz sadece birkaç satır uzakta. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

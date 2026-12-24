@@ -52,11 +52,6 @@ url: /de/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-Seite in Bild konvertieren und zuschneiden mit Aspose.PDF Java
 
 Wenn Sie **eine PDF-Seite in ein Bild konvertieren** und dabei einen bestimmten Bereich zuschneiden möchten, sind Sie hier genau richtig. Dieser Leitfaden führt Sie Schritt für Schritt durch das Zuschneiden eines Rechtecks von einer PDF-Seite und das anschließende Rendern dieses Bereichs als hochauflösendes BMP‑Bild mit Aspose.PDF für Java. Am Ende haben Sie einen wiederverwendbaren Code‑Snippet, der in jede Dokumentverarbeitungspipeline passt.
@@ -226,17 +221,8 @@ Wenn Sie diesem Leitfaden folgen, haben Sie nun eine solide Grundlage für die *
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [PDF‑Seitenbild nach BMP extrahieren mit Aspose.PDF für Java](/pdf/java/conversion-export/convert-pdf-pages-to-bmp-aspose-java/)
 - [PDF nach HTML in Java konvertieren mit eingebetteten PNG‑Bildern using Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [PDF nach PNG konvertieren mit Aspose.PDF für Java – Ein umfassender Leitfaden](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

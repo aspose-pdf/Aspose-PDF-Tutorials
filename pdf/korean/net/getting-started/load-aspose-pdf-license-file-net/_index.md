@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET에서 파일에서 Aspose.PDF 라이선스 로드: 포괄적인 가이드
 
 ## 소개
@@ -154,11 +147,3 @@ public static void Run()
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드는 Aspose.PDF를 사용하여 .NET 애플리케이션의 라이선스를 효과적으로 관리하는 데 필요한 지식과 기술을 제공하는 것을 목표로 합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

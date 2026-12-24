@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF'lerde Görüntü Entegrasyonuna Hakim Olmak: Java için Aspose.PDF'yi Kullanarak Adım Adım Kılavuz
 
 ## giriiş
@@ -212,11 +207,3 @@ Bu kılavuz, Aspose.PDF for Java kullanarak mevcut veya yeni PDF belgelerine nas
 
 4. **Aspose.PDF ile çalışırken istisnaları nasıl ele alırım?**
    - Dosya işlemleri sırasında ortaya çıkabilecek IOException'ları veya diğer istisnaları yönetmek için try-catch bloklarını kullanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

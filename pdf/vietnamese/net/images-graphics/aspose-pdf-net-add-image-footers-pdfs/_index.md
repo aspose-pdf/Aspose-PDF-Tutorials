@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm chân trang hình ảnh vào PDF bằng Aspose.PDF .NET trong C#
 
 ## Giới thiệu
@@ -171,12 +164,3 @@ Bạn đã sẵn sàng để bắt đầu cải thiện tệp PDF của mình ch
 - **Diễn đàn hỗ trợ**: [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Chúng tôi hy vọng bạn thấy hướng dẫn này hữu ích. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

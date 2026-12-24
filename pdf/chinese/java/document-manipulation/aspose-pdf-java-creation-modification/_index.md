@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 掌握 PDF 创建和修改
 由于 PDF 文档结构复杂，以编程方式创建、修改和增强 PDF 文档可能颇具挑战性。借助 Aspose.PDF for Java，开发人员可以使用强大的代码示例高效地完成这些任务。本教程将指导您创建和保存新的 PDF 文档、添加页面以及插入背景图像。
 
@@ -184,11 +179,3 @@ Aspose.PDF 允许您使用最少的代码创建新的 PDF。操作方法如下�
 - **购买**：获取完整功能访问权限的许可证 [Aspose 购买](https://purchase.aspose.com/buy)
 - **免费试用**：免费试用 Aspose.PDF [这里](https://releases.aspose.com/pdf/java/)
 - **临时执照**：通过以下方式请求 [此链接](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

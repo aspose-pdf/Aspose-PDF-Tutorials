@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # संरचना तत्व वृक्ष बनाएँ
 
 ## परिचय
@@ -208,11 +202,3 @@ document.Save(dataDir + "StructureElementsTree.pdf");
 
 ### मैं अस्थायी लाइसेंस के लिए कैसे आवेदन कर सकता हूँ?
 आप अस्थायी लाइसेंस के लिए आवेदन कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

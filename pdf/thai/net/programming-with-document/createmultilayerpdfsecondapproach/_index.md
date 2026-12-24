@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ PDF หลายชั้นด้วยแนวทางที่สอง
 
 ## การแนะนำ
@@ -153,11 +147,3 @@ Aspose.PDF รองรับรูปแบบภาพต่างๆ รว�
 
 ### ฉันจะย้ายองค์ประกอบไปยังตำแหน่งต่างๆ ใน PDF ได้อย่างไร  
 คุณสามารถปรับเปลี่ยนได้ `Left` และ `Top` คุณสมบัติของ `FloatingBox` เพื่อเปลี่ยนตำแหน่งองค์ประกอบใดๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание PDF-файлов с текстовыми границами с помощью Aspose.PDF для .NET: подробное руководство
 
 Создание профессиональных и индивидуальных PDF-документов имеет важное значение в разработке программного обеспечения. Это руководство проведет вас через создание PDF-документа с нуля с помощью **Aspose.PDF для .NET**сосредоточившись на добавлении текста с рамкой на страницы PDF-файла.
@@ -178,11 +171,3 @@ document.Save(outputDir + "PDFWithTextBorder_out.pdf");
 - **Бесплатная пробная версия:** [Попробуйте Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия:** [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Сообщество Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

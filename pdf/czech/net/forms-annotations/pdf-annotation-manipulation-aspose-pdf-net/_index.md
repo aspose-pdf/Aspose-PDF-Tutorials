@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní manipulace s anotacemi PDF v .NET s knihovnou Aspose.PDF
 
 ## Zavedení
@@ -194,12 +187,3 @@ V tomto tutoriálu jsme prozkoumali, jak manipulovat s anotacemi PDF pomocí Asp
 - [Stáhnout Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
 - [Stáhnout zkušební verzi zdarma](https://releases.aspose.com/pdf/net/downloads) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

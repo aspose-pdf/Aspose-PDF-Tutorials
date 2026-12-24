@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF의 텍스트 스탬프 객체에 대한 정렬 정의
-
 
 ## 소개
 
@@ -117,11 +110,3 @@ Java용 Aspose.PDF를 설치하려면 다음 단계를 따르세요.
 ### 고급 정렬 옵션을 사용할 수 있나요?
 
 네, Aspose.PDF for Java는 텍스트 스탬프를 가로 및 세로로 가운데 정렬하고, 특정 가장자리에 정렬하는 등 고급 정렬 옵션을 제공합니다. 자세한 예시는 설명서를 참조하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj pieczątkę strony PDF w pliku PDF
 
 ## Wstęp
@@ -158,11 +152,3 @@ Tak, możesz utworzyć dowolną liczbę `PdfPageStamp` obiekty według potrzeb i
 
 ### Gdzie mogę znaleźć więcej próbek i dokumentacji?  
 Możesz sprawdzić [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) po więcej szczegółów i przykładów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

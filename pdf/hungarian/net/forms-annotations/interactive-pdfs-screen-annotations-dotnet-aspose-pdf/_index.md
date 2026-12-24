@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Interaktív PDF-ek képernyőjegyzetekkel .NET-ben az Aspose.PDF használatával
 ## Bevezetés
 Alakítsa át statikus PDF-dokumentumait dinamikus élményekké multimédiás tartalmak, például videók vagy hanganyagok beágyazásával képernyőjegyzetek segítségével. Ez az átfogó oktatóanyag bemutatja, hogyan valósíthat meg képernyőjegyzeteket .NET-ben a hatékony Aspose.PDF könyvtár segítségével.
@@ -143,11 +136,3 @@ Győződjön meg arról, hogy a fájlelérési utak helyesek és elérhetőek. A
 - [Ingyenes próbaverzió](https://releases.aspose.com/pdf/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

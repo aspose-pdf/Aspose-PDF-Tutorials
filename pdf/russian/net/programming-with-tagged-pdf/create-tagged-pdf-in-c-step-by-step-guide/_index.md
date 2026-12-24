@@ -22,10 +22,6 @@ title: Создание помеченного PDF в C# – пошагово�
 url: /ru/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание помечённого PDF в C# – пошаговое руководство
 
 Если вам нужно **быстро создать помечённый PDF**, это руководство покажет, как именно это сделать. Трудно добавить абзац в PDF, сохранив доступность документа? Мы пройдем каждую строку кода, объясним, почему каждый элемент важен, и закончим готовым к запуску примером, который вы можете вставить в свой проект.
@@ -240,8 +236,3 @@ paragraph.Segments.Add(tf);
 Готовы к следующему шагу? Попробуйте комбинировать этот подход с таблицами, изображениями или пользовательскими тегами заголовков, чтобы построить полностью структурированный отчёт. Или изучите *PdfConverter* от Aspose, чтобы автоматически преобразовывать существующие PDF‑файлы в помеченные версии.
 
 Счастливого кодинга, и пусть ваши PDF будут одновременно красивыми **и** доступными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

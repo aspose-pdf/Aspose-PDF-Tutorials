@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Borda em Arquivo PDF
 
 ## Introdução
@@ -42,7 +36,6 @@ using Aspose.Pdf.Annotations;
 ```
 
 Agora que abordamos o básico, vamos passar para o guia passo a passo, onde detalharemos cada parte do código.
-
 
 ## Etapa 1: Carregando o documento PDF
 
@@ -77,7 +70,6 @@ Aqui está uma análise:
 - matriz define como os gráficos serão transformados; precisamos de uma matriz de inversão porque PDF e .NET têm sistemas de coordenadas diferentes.
 
 ## Etapa 3: Processando o conteúdo do PDF
-
 
 O arquivo PDF é uma série de comandos de desenho, e precisamos processar cada um desses comandos para identificar e extrair as informações da borda.
 
@@ -172,11 +164,3 @@ Se o seu PDF não contiver bordas visíveis, o processo de extração de gráfic
 
 ### Posso salvar a saída em formatos diferentes de PNG?  
 Sim, basta mudar o `ImageFormat.Png` para outro formato suportado, como `ImageFormat.Jpeg`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

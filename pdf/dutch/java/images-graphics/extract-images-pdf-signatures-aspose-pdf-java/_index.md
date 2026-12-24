@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Afbeeldingen uit PDF-handtekeningen extraheren met Aspose.PDF Java: een uitgebreide handleiding
 
 Het automatiseren van de extractie van afbeeldingen uit handtekeningvelden in PDF-documenten met behulp van Java kan de workflow voor het beheren van contracten, juridische documenten of formulieren met elektronische handtekeningen aanzienlijk verbeteren. Deze uitgebreide handleiding begeleidt u bij het gebruik van de Aspose.PDF-bibliotheek in Java om deze ingesloten afbeeldingen efficiënt te extraheren.
@@ -169,11 +164,3 @@ Volgende stappen kunnen bestaan uit het integreren van deze functionaliteiten in
 - [Gratis proefversie](https://releases.aspose.com/pdf/java/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

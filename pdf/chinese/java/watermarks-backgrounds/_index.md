@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java 的 PDF 水印和背景教程
 
 使用我们面向 Java 开发人员的 Aspose.PDF 水印和背景教程，掌握文档品牌化和保护技巧。这些实用指南演示了如何添加文本和图像水印、实现自定义背景、应用页面装饰元素以及控制透明度和位置。每个教程都包含 Java 代码示例，展示如何使用专业水印和背景增强 PDF 文档，以指示文档状态、所有权或机密性，同时保持可读性。
@@ -29,11 +24,3 @@
 - [下载 Aspose.PDF for Java](https://releases.aspose.com/pdf/java/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: PDF vízjel hozzáadása – Szöveges átfedés PDF hozzáadása az Aspo
 url: /hu/net/programming-with-stamps-and-watermarks/how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk vízjelet PDF-hez – Szöveges átfedés PDF-hez az Aspose segítségével
 
 Gondolkodtál már **hogyan adjunk vízjelet PDF** fájlokhoz anélkül, hogy nehézkes szerkesztőt kellene keresned? Nem vagy egyedül. Sok projektben – gondoljunk automatizált jelentéskészítésre vagy kötegelt számlafeldolgozásra – egy finom vízjel vagy egy egyedi szöveges átfedés döntő lehet a professzionális szállítás és a rendezetlen oldalak között.
@@ -285,8 +281,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [How to Add a Rotating Image Watermark to PDFs Using Aspose.PDF for .NET](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET: Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

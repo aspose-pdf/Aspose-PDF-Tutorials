@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 将页面插入 PDF：分步指南
 
 ## 介绍
@@ -159,11 +152,3 @@ count = pdfEditor.Insert(sourcePdf, 1, pagesToInsertPdf, pagesToInsert, outputPd
 - **免费试用**：使用免费测试功能 [免费试用链接](https://releases。aspose.com/pdf/net/).
 - **临时执照**：使用临时许可证访问延长试用版 [这里](https://purchase。aspose.com/temporary-license/).
 - **支持**：加入讨论或提问 [Aspose PDF 论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

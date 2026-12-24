@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изображение в нижнем колонтитуле
 
 ## Введение
@@ -140,11 +134,3 @@ Console.WriteLine("\nImage in footer added successfully.\nFile saved at " + data
 
 ### Можно ли автоматизировать этот процесс для нескольких PDF-файлов?
 Да! Вы можете перебрать несколько файлов и применить один и тот же процесс к каждому.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst roteren met behulp van alinea in PDF-bestand
 
 ## Invoering
@@ -180,11 +174,3 @@ Absoluut! Je kunt contact opnemen met [Aspose-ondersteuning](https://forum.aspos
 
 ### Hoe kan ik een tijdelijke licentie voor Aspose.PDF verkrijgen?
 U kunt een tijdelijke licentie kopen bij [De website van Aspose](https://purchase.aspose.com/temporary-license/) om alle functies van de bibliotheek uit te proberen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

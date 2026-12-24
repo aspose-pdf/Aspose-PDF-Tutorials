@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF avec des tableaux et une pagination
  
 Aspose.PDF pour .NET est une bibliothèque puissante qui permet aux développeurs de créer, manipuler et convertir des documents PDF par programmation. Dans cet exemple, nous montrons comment générer un fichier PDF, ajouter un tableau avec des bordures rouges, le remplir de 200 lignes et insérer des sauts de page automatiques toutes les 10 lignes. Cette approche garantit une mise en forme structurée du contenu et une pagination fluide pour les grands ensembles de données.  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/insert-page-break/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Instructions d'installation  
 Pour démarrer avec Aspose.PDF pour .NET, suivez ces étapes :  
@@ -52,11 +40,3 @@ Pour démarrer avec Aspose.PDF pour .NET, suivez ces étapes :
 ## Pour plus de détails
 documentation, visite [Documentation Aspose.PDF pour .NET](https://docs.aspose.com/pdf/net/).  
 Consultez la référence API sur [Référence de l'API Aspose.PDF pour .NET](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

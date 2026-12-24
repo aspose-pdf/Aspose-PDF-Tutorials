@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء إشارات مرجعية في مستندات PDF
-
 
 ## مقدمة
 
@@ -107,11 +100,3 @@ pdfDocument.save("output.pdf");
 ### أين يمكنني العثور على مزيد من الوثائق والأمثلة؟
 
 يمكنك الوصول إلى وثائق شاملة ومجموعة واسعة من الأمثلة على موقع وثائق Aspose [هنا](https://reference.aspose.com/pdf/java/)إنه مورد قيم لإتقان Aspose.PDF لـ Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dynamische PDF-Kopfzeilen mit Tabellen und Bildern mit Aspose.PDF .NET meistern
 
 ## Einführung
@@ -160,11 +153,3 @@ Für weitere Informationen können Sie mit verschiedenen Header-Elementen experi
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Begeben Sie sich noch heute auf die Reise, um mit Aspose.PDF für .NET dynamische, optisch ansprechende PDFs zu erstellen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

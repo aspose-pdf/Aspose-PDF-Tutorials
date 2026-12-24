@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서에서 테이블 제거
 
 ## 소개
@@ -140,11 +134,3 @@ pdfDocument.Save(dataDir + "Table_out.pdf");
 
 ### Aspose.PDF for .NET을 사용하려면 유료 라이선스가 필요합니까?  
 Aspose.PDF는 무료 평가판을 제공하지만 전체 기능을 사용하려면 구매해야 합니다. [특허](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

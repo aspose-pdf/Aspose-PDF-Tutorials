@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Elemen Struktur dalam PDF menggunakan Java
 
 Dalam tutorial ini, kita akan mempelajari cara membuat elemen struktur dalam PDF menggunakan Java dengan pustaka Aspose.PDF. Elemen struktur sangat penting untuk membuat dokumen PDF dapat diakses dan menyediakan struktur yang logis untuk konten.
@@ -93,11 +87,3 @@ Anda dapat menggunakan gaya dan atribut CSS untuk menyesuaikan tampilan elemen s
 ### Apakah elemen struktur diperlukan untuk semua PDF?
 
 Meskipun elemen struktur penting untuk aksesibilitas, penggunaannya bergantung pada persyaratan spesifik dokumen PDF Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

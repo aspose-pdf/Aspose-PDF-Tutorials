@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用してテキスト枠付きの PDF を作成する: 包括的なガイド
 
 ソフトウェア開発において、プロフェッショナルでカスタマイズされたPDFドキュメントの作成は不可欠です。このチュートリアルでは、 **Aspose.PDF .NET 版**PDF ページに境界線付きのテキストを追加することに重点を置いています。
@@ -178,11 +171,3 @@ PDF、特に大きなドキュメントを扱うときは、次のヒントを�
 - **無料トライアル:** [Aspose.PDF を試す](https://releases.aspose.com/pdf/net/)
 - **一時ライセンス:** [リクエストはこちら](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [Aspose コミュニティ](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

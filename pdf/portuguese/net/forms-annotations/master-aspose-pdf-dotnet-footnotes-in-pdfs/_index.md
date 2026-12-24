@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.PDF .NET para adicionar e personalizar notas de rodapé em PDFs
 
 A criação de documentos PDF dinâmicos e informativos geralmente requer contexto ou referências adicionais que as notas de rodapé podem fornecer. Seja citando fontes, fornecendo explicações ou adicionando dados suplementares, as notas de rodapé são elementos essenciais para uma documentação detalhada. Este tutorial guiará você pelo processo de uso. **Aspose.PDF para .NET** para adicionar e personalizar notas de rodapé em seus PDFs com facilidade.
@@ -232,11 +225,3 @@ Considere explorar outros recursos, como adicionar hiperlinks ou criptografar PD
 ### Recursos adicionais
 - [Documentação Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [Fórum da Comunidade Aspose](https://forum.aspose.com/c/pdf/9) para suporte e discussões.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

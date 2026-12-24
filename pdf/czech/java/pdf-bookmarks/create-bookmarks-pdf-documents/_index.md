@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření záložek v dokumentech PDF
-
 
 ## Zavedení
 
@@ -107,11 +100,3 @@ Ano, můžete si vytvořit záložky, které odkazují na konkrétní sekce na s
 ### Kde najdu další dokumentaci a příklady?
 
 Komplexní dokumentaci a širokou škálu příkladů naleznete na stránkách s dokumentací Aspose. [zde](https://reference.aspose.com/pdf/java/)Je to cenný zdroj pro zvládnutí Aspose.PDF pro Javu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

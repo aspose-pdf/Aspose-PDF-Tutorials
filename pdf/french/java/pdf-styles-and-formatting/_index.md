@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Styles et formatage PDF
-
 
 Les styles et la mise en forme PDF sont essentiels pour créer des documents PDF attrayants et professionnels. Dans cette série de tutoriels, nous approfondirons ces sujets en exploitant la puissance d'Aspose.PDF pour Java. Que vous soyez un développeur souhaitant améliorer ses compétences en manipulation de PDF ou un designer souhaitant peaufiner l'esthétique de ses documents, ces tutoriels vous permettront de maîtriser les styles et la mise en forme PDF avec Java.
 
@@ -45,11 +38,3 @@ Apprenez à styliser des tableaux dans vos documents PDF avec Java et Aspose.PDF
 Apprenez à styliser les lignes d'un tableau PDF en Java avec Aspose.PDF pour Java. Personnalisez les couleurs, ajoutez des bordures et bien plus encore dans ce guide complet.
 ### [Structure du texte de style dans un PDF à l'aide de Java](./style-text-structure-in-pdf-using-java/)
 Apprenez à styliser les structures de texte de vos PDF avec Java grâce à notre guide étape par étape. Personnalisez les polices, les couleurs, les hyperliens et bien plus encore pour des documents d'aspect professionnel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 驗證 PDF UA 標準
 
 ## 介紹
@@ -103,7 +97,6 @@ else
 
 在當今數位優先的環境中，驗證 PDF 的可近性至關重要。透過確保您的 PDF 符合 PDF/UA 標準，您可以讓所有人（包括殘障人士）存取您的內容。使用 Aspose.PDF for .NET，流程簡單且高效，可讓您快速驗證您的文件。
 
-
 ## 常見問題解答
 
 ### 什麼是 PDF/UA？為什麼它很重要？  
@@ -120,11 +113,3 @@ PDF/UA 代表通用可訪問性，是確保殘障使用者能夠存取 PDF 文�
 
 ### 驗證結果的輸出格式是什麼？  
 驗證結果保存在 XML 文件中，該文件提供有關 PDF/UA 標準合規性問題的詳細資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

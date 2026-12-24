@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルの復号化
 
 ## 導入
@@ -140,11 +134,3 @@ Aspose.PDFは無料ではありませんが、 [無料トライアル](https://r
 
 ### 必要な場合はどこでサポートを受けられますか?
 訪問することができます [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10) 援助をお願いします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

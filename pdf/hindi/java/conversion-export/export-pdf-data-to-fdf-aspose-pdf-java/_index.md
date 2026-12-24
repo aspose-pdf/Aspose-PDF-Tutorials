@@ -75,11 +75,6 @@ url: /hi/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java का उपयोग करके PDF फ़ॉर्म डेटा को FDF में निर्यात करें
 
 ## परिचय
@@ -239,12 +234,3 @@ A: हाँ – Aspose.PDF दोनों चेक्ड और अनचे�
 - [Java में Aspose.PDF का उपयोग करके PDF फ़ॉर्म फ़ील्ड संशोधित करें: एक व्यापक गाइड](/pdf/java/forms-annotations/aspose-pdf-java-modify-form-fields/)
 - [Aspose.PDF for Java का उपयोग करके PDF फ़ॉर्म फ़ील्ड में कस्टम फ़ॉन्ट कैसे सेट करें](/pdf/java/forms-annotations/aspose-pdf-java-custom-font-pdf-forms/)
 - [Aspose PDF Java ट्यूटोरियल: PDFs में एम्बेडेड फ़ाइलों तक पहुंच और प्रबंधन](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

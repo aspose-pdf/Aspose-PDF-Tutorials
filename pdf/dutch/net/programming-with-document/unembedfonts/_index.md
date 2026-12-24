@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwijder lettertypen en optimaliseer PDF-bestanden
 
 ## Invoering
@@ -136,11 +130,3 @@ U kunt lettertypen verwijderen, afbeeldingen comprimeren, ongebruikte objecten v
 
 ### Waar kan ik Aspose.PDF voor .NET kopen?
 U kunt een licentie kopen bij de [Aspose-aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

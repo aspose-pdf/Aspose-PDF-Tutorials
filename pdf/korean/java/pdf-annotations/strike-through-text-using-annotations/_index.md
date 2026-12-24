@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 주석을 사용하여 텍스트 취소선
-
 
 ## 주석을 사용한 취소선 텍스트 소개
 
@@ -103,11 +96,3 @@ Aspose.PDF for Java는 다양한 Java 버전과 호환됩니다. Java 환경에 
 ### Java용 Aspose.PDF에 대한 추가 리소스와 문서는 어디에서 찾을 수 있나요?
 
 포괄적인 문서와 추가 리소스를 보려면 Java 문서 페이지인 Aspose.PDF를 방문하세요. [여기](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar campo de formulário em documento PDF usando Java
-
 
 ## Introdução
 
@@ -217,11 +210,3 @@ Para extrair dados enviados por meio de um formulário PDF, você precisará pro
 ### Posso gerar formulários PDF dinamicamente com base na entrada do usuário?
 
 Sim, você pode gerar formulários PDF dinamicamente com base na entrada do usuário usando o Aspose.PDF para Java. Dependendo da entrada do usuário ou da lógica do aplicativo, você pode criar documentos PDF com campos e layouts de formulário variados. Essa flexibilidade permite gerar formulários personalizados, adaptados às necessidades ou cenários específicos do usuário.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

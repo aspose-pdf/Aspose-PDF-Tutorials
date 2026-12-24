@@ -6,14 +6,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programozás képekkel
-
 
 Az Aspose.PDF for .NET „Képekkel programozás” című oktatóanyagai végigvezetnek a PDF dokumentumokban található képek manipulálásának és kezelésének lépésein. Ismerje meg, hogyan szúrhat be, vonhat ki, méretezhet át és szerkeszthet képeket vizuálisan gazdag PDF dokumentumok létrehozása érdekében. Ezek a lépésről lépésre szóló oktatóanyagok világos kódpéldákat és részletes magyarázatokat tartalmaznak, amelyek segítenek elsajátítani az Aspose.PDF for .NET képekkel kapcsolatos funkcióit. Fejlessze PDF programozási készségeit ezekkel a gyakorlati oktatóanyagokkal, és gazdagítsa dokumentumait vonzó és informatív képekkel.
 
@@ -51,11 +44,3 @@ Az Aspose.PDF for .NET „Képekkel programozás” című oktatóanyagai végig
 | [Kép tárolása az XImage gyűjteményben](./store-image-in-ximage-collection/) | Tanulja meg, hogyan tárolhat képeket az XImage gyűjteményben az Aspose.PDF for .NET használatával ebben a teljes, lépésről lépésre szóló útmutatóban. |  
 | [Üres PDF oldal létrehozása – Teljes útmutató képek hozzáadásához, vágásához és átméretezéséhez](./create-blank-pdf-page-full-guide-to-adding-cropping-resizing/) | Ismerje meg, hogyan hozhat létre üres PDF oldalt, majd adjon hozzá, vágjon és méretezzen képeket az Aspose.PDF for .NET segítségével. |
 | [Kép vágása PDF-ben az Aspose.PDF segítségével – Teljes útmutató](./crop-image-in-pdf-with-aspose-pdf-complete-guide/) | Tanulja meg, hogyan vághat le képeket PDF-ben az Aspose.PDF for .NET segítségével lépésről lépésre útmutatóval. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

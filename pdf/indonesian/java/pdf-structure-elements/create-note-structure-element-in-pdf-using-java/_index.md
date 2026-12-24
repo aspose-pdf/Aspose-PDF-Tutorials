@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Elemen Struktur Catatan dalam PDF menggunakan Java
-
 
 ## Pengantar Membuat Elemen Struktur Catatan dalam PDF menggunakan Java
 
@@ -111,11 +104,3 @@ Anda dapat menentukan koordinat dan dimensi catatan saat membuatnya, sehingga An
 ### Bisakah saya melampirkan file ke catatan tersebut?
 
 Ya, Anda dapat melampirkan file ke catatan, yang menyediakan sumber daya atau referensi tambahan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

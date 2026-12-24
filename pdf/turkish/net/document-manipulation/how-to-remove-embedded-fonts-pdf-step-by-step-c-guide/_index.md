@@ -47,10 +47,6 @@ title: PDF'de Gömülü Yazı Tiplerini Kaldırma – Adım Adım C# Rehberi
 url: /tr/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'de Gömülü Yazı Tiplerini Nasıl Kaldırılır – Tam C# Öğreticisi
 
 Ever wondered **PDF'de gömülü yazı tiplerini nasıl kaldırılır** files that keep ballooning in size? You're not the only one. In many projects—think automated report generators or batch‑processing pipelines—those hidden font streams can add megabytes for no good reason. The good news? With a few lines of C# and Aspose.Pdf you can strip those fonts cleanly, and the result is a leaner, more portable document.
@@ -231,8 +227,3 @@ Farklı bir kullanım senaryonuz mu var? Belki bazı yazı tiplerini tutup diğe
 - [Aspose.PDF for .NET&#58; Dosya Boyutunu Azaltma ve Performansı Artırma](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [Aspose.PDF for .NET ile PDF'lerde Yazı Tiplerini Gömme ve Alt Kümeleme - Kapsamlı Rehber](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [Aspose.PDF .NET&#58; PDF'den Tüm Ekleri Kaldırma - Kapsamlı Rehber](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

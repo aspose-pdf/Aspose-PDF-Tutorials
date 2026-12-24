@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Paragrafları Çıkar
 
 ## giriiş
@@ -149,11 +143,3 @@ Aspose Destek Forumunda yardım isteyebilirsiniz [Burada](https://forum.aspose.c
 
 ### Aspose.PDF için ücretsiz deneme sürümü mevcut mu?
 Evet, Aspose web sitesinden ücretsiz deneme sürümünü indirebilirsiniz [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

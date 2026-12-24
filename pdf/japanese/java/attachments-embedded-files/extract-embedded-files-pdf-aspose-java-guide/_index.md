@@ -57,11 +57,6 @@ url: /ja/java/attachments-embedded-files/extract-embedded-files-pdf-aspose-java-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用して PDF から埋め込みファイルを抽出する方法：包括的ガイド
 
 ## はじめに
@@ -193,8 +188,6 @@ A: `FileSpecification` オブジェクトを保存前に MIME タイプ（`image
 **テスト対象:** Aspose.PDF for Java 25.3  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String fileName = fileSpecification.getName();
 String description = fileSpecification.getDescription();
@@ -206,10 +199,3 @@ String mimeType = fileSpecification.getMIMEType();
 - [Aspose.PDF for Java を使用した PDF 埋め込み添付の作成方法 - 開発者ガイド](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Aspose.PDF Java を使用して PDF ポートフォリオから埋め込みファイルを抽出する方法](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [Aspose.PDF Java マスター：PDF の埋め込みファイルへのアクセスと管理](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

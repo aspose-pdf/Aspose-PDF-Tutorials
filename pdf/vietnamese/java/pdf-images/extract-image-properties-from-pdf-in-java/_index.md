@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất thuộc tính hình ảnh từ PDF trong Java
-
 
 Aspose.PDF for Java là một thư viện mạnh mẽ cho phép bạn làm việc với các tài liệu PDF trong các ứng dụng Java. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách trích xuất các thuộc tính hình ảnh từ một tài liệu PDF bằng Aspose.PDF for Java. Chúng tôi sẽ cung cấp cho bạn các ví dụ về mã nguồn để giúp bạn dễ hiểu quy trình này.
 
@@ -111,12 +104,3 @@ Có, bạn có thể sửa đổi các thuộc tính hình ảnh như thay đổ
 ### Tôi có thể tìm thêm tài liệu và ví dụ về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể truy cập tài liệu và ví dụ toàn diện trên trang web tài liệu API Aspose.PDF dành cho Java: [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

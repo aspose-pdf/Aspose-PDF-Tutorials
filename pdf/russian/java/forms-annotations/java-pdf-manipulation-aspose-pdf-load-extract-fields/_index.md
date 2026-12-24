@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Обработка PDF-файлов Java: загрузка и извлечение полей с помощью Aspose.PDF для Java
 ## Введение
 Легко управляйте документами PDF в приложениях Java, извлекая определенные данные, автоматизируя обработку форм или получая доступ к контенту структурированным образом. Это руководство покажет вам, как использовать мощь Aspose.PDF для Java, делая эти задачи бесшовными.
@@ -131,11 +126,3 @@ Field[] fields = form.getFieldsInRect(rectangle);
 - [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 Используя Aspose.PDF, вы можете значительно оптимизировать задачи обработки PDF в ваших приложениях Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

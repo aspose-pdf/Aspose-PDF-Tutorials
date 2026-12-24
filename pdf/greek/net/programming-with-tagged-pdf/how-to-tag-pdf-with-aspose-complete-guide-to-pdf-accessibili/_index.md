@@ -26,13 +26,6 @@ title: Πώς να προσθέσετε ετικέτες σε PDF με το Aspo
 url: /el/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Επισήμανση PDF με Aspose – Πλήρης Οδηγός για Ετικέτες Προσβασιμότητας PDF
 
 Έχετε αναρωτηθεί ποτέ **πώς να επισήμανση PDF** ώστε οι αναγνώστες οθόνης να το διαβάζουν όπως ένα βιβλίο; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν εμπόδια όταν πρέπει να κάνουν τα PDF προσβάσιμα αλλά δεν ξέρουν ποιες κλήσεις API δημιουργούν πραγματικά τη λογική δομή. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα ένα πρακτικό, ολοκληρωμένο παράδειγμα που δείχνει ακριβώς πώς να επισήμανση PDF αρχεία με το Aspose, να ορίσετε τη σειρά των στοιχείων και να προσθέσετε ένα στοιχείο επικεφαλίδας PDF. Στο τέλος θα έχετε ένα πλήρως επισημασμένο έγγραφο έτοιμο για ελέγχους συμμόρφωσης.
@@ -251,8 +244,3 @@ namespace AsposeTagPdfDemo
 ![how to tag pdf example](/images/how-to-tag-pdf.png "Screenshot showing a tagged PDF outline – how to tag pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

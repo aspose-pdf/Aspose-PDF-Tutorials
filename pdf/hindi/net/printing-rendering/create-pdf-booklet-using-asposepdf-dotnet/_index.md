@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF बुकलेट कैसे बनाएं
 
 ## परिचय
@@ -152,12 +145,3 @@ Aspose.PDF .NET के साथ PDF पुस्तिकाएँ बनान
 - **सहायता**: चर्चा में शामिल हों और सहायता प्राप्त करें [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10). 
 
 हमें उम्मीद है कि यह गाइड आपको Aspose.PDF .NET का उपयोग करके पेशेवर बुकलेट फ़ॉर्मेटिंग के साथ अपने PDF दस्तावेज़ों को बेहतर बनाने में सक्षम बनाएगी। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

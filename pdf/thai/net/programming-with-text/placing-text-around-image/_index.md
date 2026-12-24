@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การวางข้อความรอบรูปภาพในไฟล์ PDF
 
 ## การแนะนำ
@@ -193,11 +187,3 @@ doc.Save(dataDir + "PlacingTextAroundImage_out.pdf");
 
 ### สามารถเพิ่มลิงก์ลงในข้อความได้หรือไม่?
 แน่นอน! คุณสามารถฝังไฮเปอร์ลิงก์ในข้อความในรูปแบบ HTML ได้โดยใช้ `<a>` แท็ก
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ url: /hu/java/conversion-export/capture-font-substitution-warnings-pdf-html-conv
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF to HTML átalakítás: betűtípus helyettesítési figyelmeztetések rögzítése az Aspose.PDF for Java segítségével
 
 ## Bevezetés
@@ -228,11 +224,3 @@ A: A helyettesítések naplózásának terhe minimális, általában csak néhá
 - [PDF to HTML átalakítás betűtípus helyettesítéssel az Aspose.PDF for Java használatával](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
 - [pdf to html java – PDF konvertálása HTML-re beágyazott erőforrásokkal az Aspose.PDF for Java használatával](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 - [PDF konvertálása többoldalas HTML-re az Aspose.PDF for Java használatával: Teljes útmutató](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

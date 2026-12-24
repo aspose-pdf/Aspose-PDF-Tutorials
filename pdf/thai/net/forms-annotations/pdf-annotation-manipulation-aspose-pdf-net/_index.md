@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การจัดการคำอธิบายประกอบ PDF อย่างมีประสิทธิภาพใน .NET ด้วยไลบรารี Aspose.PDF
 
 ## การแนะนำ
@@ -194,12 +187,3 @@ ditor.Save(dataDir + "PdfAnnotationEditorFeatures_out.pdf");
 - [ดาวน์โหลด Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/pdf/net/downloads) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

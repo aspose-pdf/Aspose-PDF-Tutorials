@@ -49,23 +49,11 @@ og_description: 使用 AES‑256 保護您的 PDF，讓使用者只能填寫表�
 og_image_alt: 螢幕截圖顯示 Aspose.Pdf for .NET 程式碼，該程式碼會加密 PDF 並限制僅能填寫表單
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Pdf for .NET 加密 PDF 以僅允許填寫表單
 在本教學中，您將學習如何使用 Aspose.Pdf for .NET 開啟既有 PDF、套用 AES‑256 加密、設定檢視者與擁有者密碼，並限制文件權限，使收件者只能填寫表單欄位。當您需要保護內容同時允許使用者完成互動式表單時，此方法非常實用。程式碼會逐步說明每個步驟，並將已保護的 PDF 儲存以供發佈。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -103,12 +91,3 @@ A: 是的。第一個參數是授予有限權限的使用者（檢視者）密�
 
 **Q: 如果來源 PDF 已經有密碼保護，會發生什麼情況？**  
 A: Aspose.Pdf 在嘗試開啟已加密的檔案時會拋出例外；您必須先使用現有密碼開啟它，移除或修改保護，然後再套用新的加密設定。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Anleitung: Festlegen von XMP-Metadaten mit Aspose.PDF .NET
 
 ## Einführung
@@ -159,11 +152,3 @@ Erkunden Sie die umfangreiche Dokumentation oder experimentieren Sie mit anderen
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/pdf/net/)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und das volle Potenzial von Aspose.PDF in Ihren Projekten zu nutzen. Weitere Unterstützung finden Sie im [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

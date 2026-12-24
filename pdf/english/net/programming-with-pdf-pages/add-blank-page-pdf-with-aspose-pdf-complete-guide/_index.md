@@ -45,10 +45,6 @@ title: Add Blank Page PDF with Aspose.PDF – Complete Guide
 url: /net/programming-with-pdf-pages/add-blank-page-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Blank Page PDF with Aspose.PDF – Complete Guide
 
 Ever needed to **add blank page PDF** files on the fly but weren't sure which API call would do the trick? You're not the only one—developers constantly juggle inserting pages, copying sections, and reshuffling content when automating reports or invoices. The good news? With Aspose.PDF for .NET you can handle all of that in a handful of lines.
@@ -176,17 +172,10 @@ What’s next? Try combining this approach with **text extraction** to insert a 
 
 Got questions about edge cases or need help with a specific PDF layout? Leave a comment, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Add Page Breaks in PDF Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

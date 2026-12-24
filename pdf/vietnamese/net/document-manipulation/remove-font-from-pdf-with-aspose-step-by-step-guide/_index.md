@@ -22,10 +22,6 @@ title: Xóa phông chữ khỏi PDF bằng Aspose – Hướng dẫn từng bư�
 url: /vi/net/document-manipulation/remove-font-from-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Phông chữ khỏi PDF – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **xóa phông chữ khỏi file PDF** vì chúng làm tăng kích thước tài liệu hoặc bạn không có giấy phép phù hợp? Bạn không phải là người duy nhất. Trong nhiều quy trình doanh nghiệp, dữ liệu PDF tăng không cần thiết khi phông chữ vẫn được nhúng, và việc loại bỏ chúng có thể giảm hàng megabyte cho file cuối cùng.  
@@ -280,8 +276,3 @@ Tất cả những điều này dựa trên ý tưởng cốt lõi **remove embe
 Chúng ta vừa đi qua một cách ngắn gọn, sẵn sàng cho môi trường production để **remove font from PDF** bằng Aspose.Pdf cho .NET. Bằng cách load tài liệu, truy cập tài nguyên trang, dùng `DictionaryEditor`, và cuối cùng lưu lại, bạn có thể xóa dữ liệu phông không mong muốn trong vài giây. Mẫu tương tự cho phép bạn **edit PDF resources**, **delete PDF fonts**, và thậm chí **remove embedded fonts** trên toàn bộ bộ sưu tập PDF.
 
 Hãy thử trên một file mẫu, điều chỉnh vòng lặp để bao phủ tất cả các trang, và bạn sẽ thấy giảm kích thước ngay lập tức mà không mất khả năng đọc văn bản. Có câu hỏi về các trường hợp đặc biệt hoặc cần trợ giúp với việc thay thế phông? Để lại bình luận bên dưới—chúc coding vui!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

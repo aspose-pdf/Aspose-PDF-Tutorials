@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में तालिका में हेरफेर करें
 
 ## परिचय
@@ -150,11 +144,3 @@ Aspose.PDF मुफ़्त नहीं है, लेकिन आप इस
 
 ### मैं .NET के लिए Aspose.PDF कैसे स्थापित करूं?  
 आप आसानी से Visual Studio में NuGet पैकेज मैनेजर के माध्यम से Aspose.PDF स्थापित कर सकते हैं या इसे से डाउनलोड कर सकते हैं [Aspose PDF डाउनलोड पृष्ठ](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

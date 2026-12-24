@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # A PDF-megjelenítő beállításainak módosítása az Aspose.PDF for Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -176,11 +171,3 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan módosíthatók a PDF-megjele
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével minden szükséges eszközzel módosíthatja a PDF-megjelenítő beállításait az Aspose.PDF for Java használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat dan Kustomisasi PDF dengan Persegi Panjang
 
 Panduan ini menunjukkan cara membuat dokumen PDF menggunakan Aspose.PDF untuk .NET, dengan menggabungkan persegi panjang berwarna-warni dengan indeks Z yang berbeda untuk mengontrol pelapisannya. Ikuti petunjuk langkah demi langkah untuk menambahkan bentuk ke PDF Anda dan menyimpan dokumen, yang akan meningkatkan kemampuan pembuatan PDF aplikasi Anda.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/graphs/control-rectangle-z-order" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Petunjuk Instalasi
 1. Pastikan Anda telah menyiapkan lingkungan pengembangan .NET (seperti Visual Studio).
@@ -36,11 +24,3 @@ Panduan ini menunjukkan cara membuat dokumen PDF menggunakan Aspose.PDF untuk .N
 ## Untuk dokumentasi terperinci, kunjungi:  
 - [Dokumentasi Aspose.PDF untuk .NET](https://docs.aspose.com/pdf/net/)  
 - [Referensi API untuk Aspose.PDF untuk .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

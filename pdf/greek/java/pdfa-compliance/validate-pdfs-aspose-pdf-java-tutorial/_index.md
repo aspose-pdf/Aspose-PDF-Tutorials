@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να επικυρώσετε έγγραφα PDF για συμμόρφωση με PDF/A-1b χρησιμοποιώντας το Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -156,11 +151,3 @@ pdfDocument.validate(outputDir + "/validation-result-A1B.xml", PdfFormat.PDF_A_1
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε την επικύρωση PDF με το Aspose.PDF για Java και βελτιώστε την αξιοπιστία των ψηφιακών σας εγγράφων σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So entfernen Sie PDF-Anmerkungen mit Aspose.PDF für .NET: Eine vollständige Anleitung
 
 ## Einführung
@@ -153,12 +146,3 @@ A5: Obwohl die direkte Vorschau nicht Teil dieser Funktion ist, können Sie die 
 - **Support-Forum**: [Fragen stellen](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser Anleitung können Sie Ihren Dokumentenverwaltungsprozess verbessern und die Leistungsfähigkeit von Aspose.PDF für .NET optimal nutzen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

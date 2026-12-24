@@ -24,10 +24,6 @@ title: एकाधिक टेक्स्टबॉक्स विजेट�
 url: /hi/net/programming-with-forms/create-pdf-document-with-multiple-textbox-widgets-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कई TextBox विजेट्स के साथ PDF दस्तावेज़ बनाएं – पूर्ण ट्यूटोरियल
 
 क्या आपको कभी **PDF दस्तावेज़** बनाना पड़ा है जिसमें एक फ़ॉर्म में एक से अधिक टेक्स्टबॉक्स विजेट हों? आप अकेले नहीं हैं—डेवलपर्स अक्सर पूछते हैं, *“मैं दो जगह पर दिखने वाले टेक्स्टबॉक्स PDF फ़ील्ड कैसे जोड़ूँ?”* अच्छी खबर यह है कि Aspose.Pdf इसे बहुत आसान बना देता है। इस गाइड में हम PDF बनाना, एक खाली पेज जोड़ना, फ़ॉर्म फ़ील्ड बनाना, और अंत में **टेक्स्टबॉक्स PDF** विजेट्स को प्रोग्रामेटिकली कैसे जोड़ें, यह दिखाएंगे।
@@ -209,8 +205,3 @@ namespace AsposePdfMultiWidget
 ---
 
 *कोडिंग का आनंद लें! यदि कोई समस्या आती है, तो नीचे कमेंट करें या Aspose.Pdf दस्तावेज़ीकरण में गहराई से देखें। याद रखें, PDF जेनरेशन में महारत हासिल करने का सबसे अच्छा तरीका प्रयोग है—तो निर्देशांक बदलें, और अधिक विजेट्स जोड़ें, और देखें आपका फ़ॉर्म जीवंत होता हुआ।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

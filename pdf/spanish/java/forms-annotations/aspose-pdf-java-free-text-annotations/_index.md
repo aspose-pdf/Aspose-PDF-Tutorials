@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo añadir anotaciones de texto libres a archivos PDF con Aspose.PDF para Java
 
 ## Introducción
@@ -202,11 +197,3 @@ Siguiendo esta guía, ha aprendido a abrir y enlazar un documento PDF, definir l
 
 **T4**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?
 **A4**:Optimice el uso de la memoria procesando documentos en fragmentos y liberando recursos rápidamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σφραγίδες Αριθμού Σελίδας σε Αρχείο PDF
 
 ## Εισαγωγή
@@ -162,11 +156,3 @@ Console.WriteLine("\nPage number stamp added successfully.\nFile saved at " + da
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.PDF σε άλλες γλώσσες προγραμματισμού;  
 Ενώ αυτός ο οδηγός εστιάζει στο .NET, το Aspose διαθέτει βιβλιοθήκες για Java, Python και άλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

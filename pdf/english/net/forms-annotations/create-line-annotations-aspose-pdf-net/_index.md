@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create Line Annotations with Aspose.PDF for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -211,11 +204,3 @@ You've now learned how to create line annotations using Aspose.PDF for .NET. By 
 - **Support Forum**: [Aspose Support](https://forum.aspose.com/c/pdf/10)
 
 By following this comprehensive guide, you should be well-equipped to implement line annotations using Aspose.PDF for .NET in your projects.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

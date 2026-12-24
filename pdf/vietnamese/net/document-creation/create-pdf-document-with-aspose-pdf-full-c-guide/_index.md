@@ -23,10 +23,6 @@ title: Tạo tài liệu PDF với Aspose.PDF – Hướng dẫn đầy đủ C#
 url: /vi/net/document-creation/create-pdf-document-with-aspose-pdf-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu PDF với Aspose.PDF – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ cần **tạo tài liệu pdf** từ đầu trong một dự án .NET và tự hỏi nên bắt đầu từ đâu chưa? Bạn không đơn độc; nhiều nhà phát triển gặp cùng một khó khăn khi yêu cầu đầu tiên là “tạo một PDF có thể điền được với cùng một ô nhập liệu trên ba trang.” Tin tốt? Với Aspose.PDF bạn có thể tạo nhanh một PDF chuyên nghiệp chỉ với vài dòng mã.
@@ -228,8 +224,3 @@ Chạy chương trình, điều hướng tới `C:\Temp\`, và mở PDF đã t�
 - **Xung đột tên trường:** Hai trường không thể có cùng tên đầy đủ. Nếu bạn gặp lỗi về tên trùng lặp, hãy kiểm tra lại chuỗi bạn truyền vào `Form.Add`.
 - **Giấy phép vs. Đánh giá:** Phiên bản đánh giá sẽ thêm watermark trên mỗi trang. Triển khai giấy phép hợp lệ để loại bỏ nó trong môi trường sản xuất.
 - **Hiệu suất:** Thêm hàng trăm trang trong một vòng lặp là ổn, nhưng nếu bạn cần tạo PDF rất lớn (hàng nghìn trang), hãy cân nhắc sử dụng
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

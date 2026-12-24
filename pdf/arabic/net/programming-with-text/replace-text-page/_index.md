@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال صفحة النص في ملف PDF
 
 ## مقدمة
@@ -145,11 +139,3 @@ pdfDocument.Save(dataDir + "ReplaceTextPage_out.pdf");
 
 ### هل تدعم مكتبة Aspose.PDF استبدال النص في ملفات PDF المحمية بكلمة مرور؟
 نعم، ولكنك بحاجة إلى إلغاء قفل ملف PDF من خلال توفير كلمة المرور قبل إجراء استبدال النص.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

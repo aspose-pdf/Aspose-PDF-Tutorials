@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat a vyhledat skrytý text v souboru PDF
 
 ## Zavedení
@@ -167,11 +161,3 @@ Dokumentaci si můžete prohlédnout [zde](https://reference.aspose.com/pdf/net/
 
 ### Jak mohu získat podporu, pokud narazím na problémy?  
 Pro podporu můžete navštívit fóra Aspose [zde](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Supprimer les signets PDF avec Aspose.PDF pour .NET : guide complet
 
 ## Introduction
@@ -187,12 +180,3 @@ Prêt à mettre ces connaissances en pratique ? Essayez de les mettre en pratiq
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Lancez-vous dans votre parcours de gestion PDF avec Aspose.PDF pour .NET et rationalisez vos flux de travail de documents comme jamais auparavant !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

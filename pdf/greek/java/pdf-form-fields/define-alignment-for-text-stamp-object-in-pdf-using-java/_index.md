@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός ευθυγράμμισης για αντικείμενο σφραγίδας κειμένου σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή
 
@@ -117,11 +110,3 @@ textStamp.setHorizontalAlignment(HorizontalAlignment.Center);
 ### Υπάρχουν διαθέσιμες επιλογές προηγμένης ευθυγράμμισης;
 
 Ναι, το Aspose.PDF για Java προσφέρει προηγμένες επιλογές ευθυγράμμισης, όπως κεντράρισμα σφραγίδων κειμένου τόσο οριζόντια όσο και κάθετα, ευθυγράμμιση σε συγκεκριμένες άκρες και πολλά άλλα. Εξερευνήστε την τεκμηρίωση για λεπτομερή παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

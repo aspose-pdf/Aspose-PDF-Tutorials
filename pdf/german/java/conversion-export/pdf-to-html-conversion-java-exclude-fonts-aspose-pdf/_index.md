@@ -70,11 +70,6 @@ url: /de/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So konvertieren Sie PDF zu HTML in Java mit Aspose.PDF: Bestimmte Schriftarten ausschließen
 
 ## Einführung
@@ -277,17 +272,8 @@ A: Besuchen Sie das Aspose‑Dokumentationsportal oder kontaktieren Sie den Aspo
 **Getestet mit:** Aspose.PDF for Java 25.3  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man PDF zu HTML mit eingebetteten Ressourcen mit Aspose.PDF für Java konvertiert](/pdf/java/conversion-export/convert-pdf-to-html-embedded-resources-aspose-java/)
 - [PDF zu mehrseitigem HTML mit Aspose.PDF für Java konvertieren: Ein vollständiger Leitfaden](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [PDF zu JPEG mit Aspose.PDF für Java konvertieren: Schritt‑für‑Schritt‑Anleitung](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

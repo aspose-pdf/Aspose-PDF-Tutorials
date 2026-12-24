@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie getaggte PDFs mit Bildern in .NET mit Aspose.PDF
 
 ## Einführung
@@ -154,12 +147,3 @@ Entdecken Sie zusätzliche Funktionen von Aspose.PDF, z. B. die Bearbeitung vorh
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser Anleitung erstellen Sie barrierefreie PDF-Dokumente für alle Nutzer und gewährleisten so Inklusivität und die Einhaltung der Barrierefreiheitsstandards. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή συγκεκριμένης σχολίασης από PDF
-
 
 ## Εισαγωγή
 
@@ -120,11 +113,3 @@ for (Annotation annotation : page.getAnnotations()) {
 ### Μπορώ να προσαρμόσω τη μορφή εξόδου κατά την εξαγωγή σχολιασμών;
 
 Ναι, μπορείτε να προσαρμόσετε τη μορφή εξόδου κατά την εξαγωγή σχολιασμών με βάση τις απαιτήσεις σας. Το Aspose.PDF για Java προσφέρει ευελιξία στην επεξεργασία και τη μορφοποίηση των εξαγόμενων δεδομένων σχολιασμών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

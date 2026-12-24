@@ -6,12 +6,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Sayfalarıyla Programlama
 
 Aspose.PDF for .NET için "PDF Sayfalarıyla Programlama" belgeleri, bir PDF dosyasındaki sayfaların işlenmesi ve yönetilmesinde ustalaşmanıza yardımcı olmak için adım adım eğitimler sunar. Sayfaları nasıl ekleyeceğinizi, kaldıracağınızı, çıkaracağınızı ve yeniden düzenleyeceğinizi ve ayrıca boyut, yönlendirme ve kenar boşlukları gibi sayfa özelliklerini nasıl yapılandıracağınızı öğreneceksiniz. Bu eğitimler sizi pratik örneklerle yönlendirecek ve .NET uygulamalarınızda PDF sayfalarıyla etkili bir şekilde çalışmanız için gereken bilgiyi sağlayacaktır.
@@ -19,18 +13,6 @@ Aspose.PDF for .NET için "PDF Sayfalarıyla Programlama" belgeleri, bir PDF dos
 Eğitimler, adım adım talimatlar, ayrıntılı kod örnekleri ve anlaşılmasını kolaylaştırmak için net açıklamalar içerir. İster yeni başlayan ister deneyimli bir geliştirici olun, bu kaynaklar Aspose.PDF for .NET tarafından sunulan PDF sayfa düzenleme özelliklerinde ustalaşmanıza yardımcı olacak ve uygulama geliştirme projeleriniz için yeni olasılıklar açacaktır.
 
 ## Eğitimler
-
-{{< tutorial-card link="./rotate-pdf-page/" title="Aspose.PDF for .NET ile Tek Bir PDF Sayfasını 180 Derece Döndürün" imgSrc="./rotate-pdf-page/images/thumb.png" >}}
-
-{{< tutorial-card link="./split-pdf/" title="Aspose.Pdf for .NET Kullanarak PDF'i Onuncu Sayfadan Sonra Böl" imgSrc="./split-pdf/images/thumb.png" >}}
-
-{{< tutorial-card link="./rotate-pages/" title="Aspose.Pdf for .NET ile Her PDF Sayfasını 180° Döndürün" imgSrc="./rotate-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-pages/" title="Aspose.Pdf for .NET ile PDF Sayfalarını Sayfa Sayfa Karşılaştırın" imgSrc="./compare-pdf-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdfs/" title="Aspose.PDF for .NET kullanarak farklı sayfa boyutlarına sahip PDF'leri karşılaştırın" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/" title="Aspose.PDF ile C#'ta PDF Sayfa Kaynaklarını Düzenleme" imgSrc="./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/images/thumb.png" >}}
 
 | Başlık | Açıklama |
 | --- | --- | 
@@ -58,11 +40,3 @@ Eğitimler, adım adım talimatlar, ayrıntılı kod örnekleri ve anlaşılmas�
 | [C# ile Bates Numaralandırması Ekle – Tam Adım‑Adım Kılavuz](./add-bates-numbering-in-c-step-by-step-guide/) | Aspose.PDF for .NET kullanarak C# ile PDF dosyalarına Bates numaralandırması eklemeyi adım adım öğrenin. |
 | [Aspose.Pdf ile PDF Sayfasını Kopyala – Tam Kılavuz](./duplicate-pdf-page-with-aspose-pdf-complete-guide/) | Aspose.PDF for .NET kullanarak bir PDF sayfasını nasıl kopyalayacağınızı adım adım öğrenin. |
 | [Aspose ile Bates Numaralandırması PDF Ekle – Tam Adım‑Adım Kılavuz](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Aspose.PDF for .NET kullanarak PDF dosyalarına Bates numaralandırması eklemeyi adım adım öğrenin. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

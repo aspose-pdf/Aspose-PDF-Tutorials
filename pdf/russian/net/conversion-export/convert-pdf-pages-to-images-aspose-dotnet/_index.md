@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Преобразование страниц PDF в изображения в .NET с помощью Aspose.PDF
 
 **Заголовок:** Преобразование PDF-файлов в изображения с помощью Aspose.PDF .NET: простая установка шрифтов по умолчанию
@@ -177,11 +170,3 @@ pngDevice.Process(pdfDocument.Pages[1], imageStream);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Попробуйте реализовать эти шаги сегодня и выведите свои навыки обработки документов на новый уровень с Aspose.PDF для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

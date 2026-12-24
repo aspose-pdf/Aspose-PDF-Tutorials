@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF ile PDF Başlık Özelleştirmede Ustalaşma
 
 ## giriiş
@@ -191,11 +186,3 @@ Artık Aspose.PDF for Java kullanarak PDF belgelerinize başlık ekleme sanatın
 - **Ücretsiz Deneme**:Aspose.PDF'i web sitelerinden ücretsiz deneme sürümüyle deneyin.
 - **Geçici Lisans**: Geliştirme sırasında tüm özelliklerin kilidini açmak için geçici bir lisans edinin.
 - **Destek**: Herhangi bir sorunuz varsa, şu adresi ziyaret edin: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/) Toplum desteği ve yardımı için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

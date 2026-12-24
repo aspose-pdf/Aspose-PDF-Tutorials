@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.PDF .NET for Adding and Customizing Footnotes in PDFs
 
 Creating dynamic and informative PDF documents often requires additional context or references that footnotes can provide. Whether it's citing sources, providing explanations, or adding supplementary data, footnotes are essential elements for detailed documentation. This tutorial will guide you through the process of using **Aspose.PDF for .NET** to add and customize footnotes in your PDFs with ease.
@@ -229,11 +222,3 @@ Consider exploring further features like adding hyperlinks or encrypting PDFs wi
 ### Additional Resources
 - [Aspose.PDF Documentation](https://docs.aspose.com/pdf/net/)
 - [Aspose Community Forum](https://forum.aspose.com/c/pdf/9) for support and discussions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

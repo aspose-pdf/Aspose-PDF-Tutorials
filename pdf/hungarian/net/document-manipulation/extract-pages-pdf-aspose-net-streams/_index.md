@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oldalak kinyerése PDF-ből Streamek használatával .NET-ben az Aspose.PDF segítségével
 
 ## Bevezetés
@@ -157,12 +150,3 @@ Fedezze fel az Aspose.PDF egyéb funkcióit, például a PDF-ek egyesítését v
 - **Támogatási fórum**: [Aspose PDF-támogatás](https://forum.aspose.com/c/pdf/10)
 
 Reméljük, hasznosnak találtad ezt az oktatóanyagot. Ha bármilyen kérdésed van, vagy további segítségre van szükséged, ne habozz kapcsolatba lépni velünk a támogatási fórumon keresztül. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

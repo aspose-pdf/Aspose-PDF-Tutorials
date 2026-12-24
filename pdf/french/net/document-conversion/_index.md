@@ -6,12 +6,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion de documents
 
 Dans les tutoriels de conversion de documents Aspose.PDF pour .NET, vous apprendrez à convertir différents types de documents, tels que Word, Excel, HTML, images, etc., en fichiers PDF. Vous apprendrez à convertir un document existant grâce à des options de conversion avancées telles que la mise en page, les polices, les images, les tableaux, etc. Ces tutoriels vous guideront également dans la conversion de documents PDF vers d'autres formats, tels que Word, Excel, HTML, images, etc. 
@@ -80,10 +74,3 @@ Vous apprendrez à définir les paramètres de conversion, à extraire du texte 
 | [Comment définir l'ICC dans la conversion PDF Aspose – Guide complet](./how-to-set-icc-in-aspose-pdf-conversion-complete-guide/) | Apprenez à configurer le profil ICC lors de la conversion PDF avec Aspose.PDF pour .NET grâce à ce guide complet étape par étape. |
 | [Comment utiliser Aspose pour convertir un PDF en PDF/X‑1A avec ICC](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | Apprenez à convertir un PDF en PDF/X‑1A en utilisant un profil ICC avec Aspose.PDF pour .NET. |
 | [Comment enregistrer un PDF avec Aspose – Guide complet de conversion C#](./how-to-save-pdf-with-aspose-complete-c-conversion-guide/) | Apprenez à enregistrer un PDF avec Aspose en C# grâce à ce guide complet étape par étape. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

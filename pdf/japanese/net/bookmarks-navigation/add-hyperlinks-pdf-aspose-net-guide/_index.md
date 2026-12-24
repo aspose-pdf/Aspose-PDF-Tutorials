@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF にハイパーリンクを追加する方法: 包括的なガイド
 
 ## 導入
@@ -179,11 +172,3 @@ A: 強力ではありますが、商用アプリケーションのライセン�
 - **サポートフォーラム**： [Aspose PDF サポート](https://forum.aspose.com/c/pdf/10)
 
 これらのリソースを活用して理解を深め、Aspose.PDF for .NET の可能性を最大限に活用しましょう。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

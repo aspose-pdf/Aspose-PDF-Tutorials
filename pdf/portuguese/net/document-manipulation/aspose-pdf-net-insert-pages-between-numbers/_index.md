@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Inserir páginas em PDF usando Aspose.PDF para .NET: um guia completo para manipulação perfeita de documentos
 
 ## Introdução
@@ -161,12 +154,3 @@ As próximas etapas incluem explorar recursos adicionais fornecidos pelo Aspose.
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
 
 Comece a implementar esse poderoso recurso de manipulação de PDF hoje mesmo e leve seu gerenciamento de documentos para o próximo nível!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البرمجة باستخدام العناوين
 
 دروس Aspose.PDF لـ .NET ترشدك خطوة بخطوة لإتقان برمجة العناوين في مستندات PDF. تعلم كيفية إضافة العناوين وتنسيقها ومعالجتها لتحسين بنية ملفات PDF.
@@ -20,16 +14,6 @@
 
 ## دروس تعليمية
 
-{{< tutorial-card link="./add-heading/" title="إضافة عنوان، لغة، وعنوان إلى ملف PDF باستخدام Aspose.PDF for .NET" imgSrc="./add-heading/images/thumb.png" >}}
-
 | العنوان | الوصف |
 | --- | --- | 
 | [تطبيق نمط الأرقام في ملف PDF](./apply-number-style/) |تعرف على كيفية تطبيق أنماط الأرقام المختلفة (الأرقام الرومانية والأبجدية) على العناوين في ملف PDF باستخدام Aspose.PDF لـ .NET من خلال هذا الدليل خطوة بخطوة. |   
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

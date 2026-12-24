@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # محاذاة النص لمحتوى صف الجدول
 
 ## مقدمة
@@ -144,11 +138,3 @@ Aspose.PDF عبارة عن مكتبة قوية لإنشاء مستندات PDF �
 
 ### أين يمكنني الحصول على الدعم لـ Aspose.PDF؟
 لأي استفسارات أو مشكلات، يمكنك التواصل مع دعم مجتمع Aspose [هنا](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดเรียงเนื้อหาใหม่โดยใช้การแทนที่ข้อความ
 
 ## การแนะนำ
@@ -138,11 +132,3 @@ Aspose.PDF ยังมีวิธีการต่างๆ ในการ�
 
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.PDF ได้อย่างไร
 คุณสามารถค้นหาความช่วยเหลือได้จาก [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,11 +72,6 @@ url: /es/java/conversion-export/export-pdf-xml-aspose-pdf-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exportar PDF a XML usando Aspose.PDF para Java: Guía completa
 
 ## Introducción
@@ -287,12 +282,3 @@ Ahora dispone de un flujo de trabajo completo y listo para producción para expo
 - [Cómo convertir PDFs a XML usando Aspose.PDF para Java: Guía paso a paso](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [Exportar marcadores de PDF a XML usando Aspose.PDF para Java: Guía completa](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [Tutoriales de conversión y exportación de PDF con Aspose.PDF Java](/pdf/java/conversion-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

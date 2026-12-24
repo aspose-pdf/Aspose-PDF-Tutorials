@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تراخيص Aspose.PDF وAspose.Words لإنشاء ملفات PDF في Java
 
 ## مقدمة
@@ -181,11 +176,3 @@ doc.save(outputFilePath); // حفظ ملف PDF
 - **منتدى الدعم:** [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 يهدف هذا الدليل إلى تمكينك من المهارات اللازمة لاستخدام Aspose.PDF وAspose.Words بشكل فعال في مشاريع Java الخاصة بك، وتعزيز قدرات معالجة المستندات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Carica documento PDF C# – Guida completa alla lettura e all'elenco dell
 url: /it/net/programming-with-security-and-signatures/load-pdf-document-c-complete-guide-to-reading-and-listing-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carica documento PDF C# – Come leggere e elencare tutte le firme digitali
 
 Ti è mai capitato di **caricare un documento PDF C#** solo per vedere chi lo ha firmato? Forse stai auditando contratti o costruendo un flusso di lavoro che blocca i file non firmati. In ogni caso, il problema è lo stesso: hai un PDF, vuoi **leggere le firme PDF**, e non vuoi scrivere un parser a metà.
@@ -257,8 +253,3 @@ Provalo, modifica il formato di output, o integra il codice in una pipeline di e
 ![Screenshot dell'output della console che mostra i nomi delle firme – esempio carica documento pdf c#](image-placeholder.png "output console carica documento pdf c#")
 
 *Testo alternativo dell'immagine: output console carica documento pdf c# che mostra l'elenco dei nomi delle firme*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara mengompres PDF dengan Aspose.Pdf – Panduan Cepat
 url: /id/net/performance-optimization/how-to-compress-pdf-with-aspose-pdf-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara mengompres pdf dengan Aspose.Pdf – panduan singkat
 
 Pernah bertanya-tanya **cara mengompres pdf** tanpa mengubahnya menjadi berantakan kabur? Anda tidak sendirian. Kebanyakan pengembang menemui kebuntuan ketika harus **mengurangi ukuran file pdf** untuk lampiran email, unggahan web, atau batas penyimpanan, namun mereka takut kehilangan kualitas gambar.  
@@ -198,8 +194,3 @@ Kami telah membahas **cara mengompres pdf** menggunakan optimizer bawaan Aspose.
 Siap untuk tantangan berikutnya? Coba rangkaikan optimizer ini dengan skrip batch untuk memproses seluruh folder, atau bereksperimen dengan `OptimizationOptions` opsional untuk mengurangi beberapa kilobyte terakhir. Prinsip yang sama berlaku apakah Anda bekerja pada alat desktop, API web, atau pekerjaan batch sisi server.
 
 Punya pertanyaan lebih lanjut tentang penanganan PDF, keunikan Aspose.Pdf, atau I/O file .NET? Tinggalkan komentar di bawah, dan mari teruskan diskusi. Selamat mengompres!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

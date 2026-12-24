@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga sidbrytning i PDF-fil
 
 ## Introduktion
@@ -160,11 +154,3 @@ Absolut! Du kan infoga sidbrytningar genom att lägga till nya sidor direkt elle
 
 ### Är det möjligt att hantera PDF-layouter dynamiskt?  
 Ja, Aspose.PDF tillhandahåller olika verktyg för att dynamiskt hantera layouten, inklusive hantering av sidbrytningar, marginaler och mer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

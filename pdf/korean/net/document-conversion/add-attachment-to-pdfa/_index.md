@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFA에 첨부 파일 추가
 
 ## 소개
@@ -131,11 +125,3 @@ Adobe Acrobat, Aspose.PDF 등 다양한 PDF 도구를 사용하여 PDF/A 표준�
 
 ### PDF 문서에서 첨부 파일을 제거할 수 있나요?  
 예, Aspose.PDF를 사용하여 PDF 문서에서 첨부 파일을 제거할 수 있습니다. `EmbeddedFiles` 특정 항목을 수집하고 제거합니다. `FileSpecification`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

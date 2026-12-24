@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF에 페이지 번호가 포함된 목차를 추가하는 방법
 
 ## 소개
@@ -167,12 +160,3 @@ Aspose.PDF for .NET의 기능을 더욱 자세히 알아보려면 기본 사항�
 - **지원 포럼**: [Aspose 커뮤니티에 가입하세요](https://forum.aspose.com/c/pdf/10)
 
 이 가이드가 PDF 문서 관리 능력 향상에 도움이 되었기를 바랍니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

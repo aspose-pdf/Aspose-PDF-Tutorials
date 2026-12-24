@@ -5,12 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorials zu PDF-Metadaten und Dokumentinformationen für Aspose.PDF .NET
 
 Unsere Tutorials zu Metadaten und Dokumentinformationen zeigen Ihnen, wie Sie PDF-Dokumenteigenschaften mit Aspose.PDF in .NET verwalten. Diese praktischen Anleitungen führen Sie durch den Zugriff auf und die Bearbeitung von Standarddokumentmetadaten, die Erstellung benutzerdefinierter Metadatenfelder, die Implementierung von XMP-Metadaten und die Arbeit mit Dokumentinformationswörterbüchern. Jedes Tutorial enthält detaillierte C#-Codebeispiele zur Bearbeitung von Metadaten gemäß PDF-Standards und unterstützt Sie beim Erstellen von Anwendungen, die die korrekte Zuordnung und Klassifizierung von Dokumenten gewährleisten.
@@ -66,11 +60,3 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET Metadaten wie Autor, Titel und Sc
 - [Laden Sie Aspose.PDF für Net herunter](https://releases.aspose.com/pdf/net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 表セルのスタイル
 
 ## 導入
@@ -190,11 +184,3 @@ Aspose.PDF for .NET を使用した PDF の表のスタイル設定は、強力�
 
 ### Aspose.PDF for .NET をダウンロードするにはどうすればいいですか?  
 ダウンロードはこちらから [リリースページ](https://releases。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

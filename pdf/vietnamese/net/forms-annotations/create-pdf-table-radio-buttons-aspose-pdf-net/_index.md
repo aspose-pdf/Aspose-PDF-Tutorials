@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo PDF với Bảng & Nút Radio Sử dụng Aspose.PDF .NET
 ## Hướng dẫn từng bước
 ### Giới thiệu
@@ -150,11 +143,3 @@ A: Đảm bảo đường dẫn tệp chính xác và kiểm tra các vấn đ�
 - **Giấy phép tạm thời**: [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 Hãy bắt đầu triển khai các tính năng này vào dự án của bạn ngay hôm nay và khai thác toàn bộ tiềm năng xử lý PDF với Aspose.PDF cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

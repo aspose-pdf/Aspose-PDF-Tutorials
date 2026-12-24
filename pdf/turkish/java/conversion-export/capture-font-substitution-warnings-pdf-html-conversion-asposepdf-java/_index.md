@@ -76,10 +76,6 @@ url: /tr/java/conversion-export/capture-font-substitution-warnings-pdf-html-conv
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'den HTML'ye dönüşüm: Aspose.PDF for Java ile yazı tipi ikame uyarılarını yakalama
 
 ## Giriş
@@ -228,11 +224,3 @@ C: İkameleri kaydetmenin ek yükü çok azdır, genellikle sadece birkaç milis
 - [Aspose.PDF for Java Kullanarak Yazı Tipi İkamesi ile PDF'den HTML'ye Dönüşüm](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
 - [pdf to html java – Aspose.PDF for Java Kullanarak Gömülü Kaynaklarla PDF'i HTML'ye Dönüştür](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 - [Aspose.PDF for Java Kullanarak PDF'i Çok Sayfalı HTML'ye Dönüştürme: Tam Kılavuz](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

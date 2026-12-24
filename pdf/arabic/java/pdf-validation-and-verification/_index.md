@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من صحة ملفات PDF
-
 
 في مجال مستندات PDF، يُعدّ ضمان صحتها وسلامتها أمرًا بالغ الأهمية. ستُزوّدك سلسلة الدروس التعليمية التي نقدمها حول التحقق من صحة ملفات PDF باستخدام Aspose.PDF لجافا بالخبرة اللازمة للتحقق من صحة ملفات PDF، واكتشاف أي تعديلات، وضمان توافقها مع معايير الصناعة. تُلبّي هذه الدروس التعليمية احتياجات المطورين، وخبراء ضمان الجودة، وكل من يهتم بموثوقية مستندات PDF الخاصة به.
 
@@ -33,11 +26,3 @@
 ## دروس التحقق والتحقق من صحة ملفات PDF
 ### [التحقق من صحة ملف PDF في Java](./validate-pdf-in-java/)
 تعرف على كيفية التحقق من صحة مستندات PDF في Java باستخدام Aspose.PDF، مما يضمن سلامة ملفات PDF الخاصة بك وتوافقها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

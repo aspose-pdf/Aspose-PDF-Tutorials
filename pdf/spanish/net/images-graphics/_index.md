@@ -5,12 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriales de imágenes y gráficos PDF con Aspose.PDF para .NET
 
 Descubra cómo mejorar documentos PDF con elementos visuales con nuestros completos tutoriales de Aspose.PDF .NET. Estas guías paso a paso le enseñan a insertar, extraer y manipular imágenes, crear y modificar gráficos vectoriales, implementar transparencias y efectos, y trabajar con espacios de color. Cada tutorial proporciona ejemplos prácticos de código C# para operaciones gráficas comunes, lo que le ayuda a crear documentos PDF visualmente impactantes que combinan eficazmente texto y elementos gráficos.
@@ -42,19 +36,16 @@ Aprenda a agregar rectángulos a documentos PDF usando Aspose.PDF para .NET con 
 
 ### [Cómo añadir transparencia a PDF usando Aspose.PDF en C#](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 
-
 ### [Cómo añadir una forma a un PDF con Aspose.PDF en C#: guía paso a paso](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Aprenda a dibujar y personalizar formas en documentos PDF usando Aspose.PDF para .NET con C#. Siga esta guía paso a paso.
 
 ### [Agregar ExtGState personalizado a PDF con Aspose.PDF – guía paso a paso](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Aprenda a crear y aplicar un ExtGState personalizado en documentos PDF usando Aspose.PDF para .NET.
 
-
 ### [Añadir estado gráfico a PDF con Aspose.PDF en C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 
 ### [Identificación eficiente de imágenes PDF con Aspose.PDF para .NET](./master-image-identification-aspose-pdf-net/)
 Aprenda a identificar imágenes en escala de grises y RGB en archivos PDF con Aspose.PDF para .NET. Este tutorial abarca la instalación, la extracción de imágenes y consejos de rendimiento.
-
 
 ### [Convierta secuencias de imágenes a archivos PDF de forma eficiente con Aspose.PDF para .NET](./convert-image-stream-to-pdf-aspose-dotnet/)
 Aprenda a convertir secuencias de imágenes en documentos PDF de calidad profesional con Aspose.PDF para .NET. Siga esta guía paso a paso para optimizar sus flujos de trabajo con documentos.
@@ -65,7 +56,6 @@ Un tutorial de código para Aspose.PDF Net
 
 ### [Crear archivos PDF con bordes resaltados con Aspose.PDF .NET: una guía completa para desarrolladores](./create-pdf-borders-highlight-aspose-pdf-net/)
 Aprenda a crear documentos PDF visualmente atractivos extrayendo y resaltando párrafos con Aspose.PDF .NET. Mejore la legibilidad de sus documentos con bordes personalizados.
-
 
 ### [Cómo crear archivos PDF etiquetados con imágenes en .NET usando Aspose.PDF](./create-tagged-pdf-image-dotnet/)
 Aprenda a crear archivos PDF accesibles, etiquetados e incrustados con imágenes usando Aspose.PDF para .NET. Mejore la accesibilidad y la presentación de los documentos para todos los usuarios.
@@ -85,8 +75,6 @@ Aprenda a eliminar eficientemente todas las imágenes de un PDF con Aspose.PDF p
 Aprenda a superponer imágenes en PDFs, agregar una máscara y habilitar la selección automática de bandeja con Aspose.PDF para .NET.
 ### [Dibujar formas transparentes en archivos PDF con Aspose.PDF .NET](./draw-transparent-shapes-aspose-pdf-net/)
 Un tutorial de código para Aspose.PDF Net
-
-
 
 ### [Añadir transparencia a PDF con Aspose PDF en C# – Guía paso a paso](./add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Aprenda
@@ -155,12 +143,3 @@ Aprenda a reemplazar imágenes en documentos PDF de forma eficiente con Aspose.P
 Aprenda a reemplazar imágenes en documentos PDF de forma eficiente con Aspose.PDF para .NET. Optimice las actualizaciones de sus documentos con esta completa guía para desarrolladores.
 ### [Cómo configurar el tamaño de una imagen en un PDF usando Aspose.PDF para .NET](./set-image-size-pdf-aspose-dotnet/)
 Aprenda a ajustar el tamaño de las imágenes en archivos PDF con Aspose.PDF para .NET, perfecto para crear documentos y presentaciones profesionales.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ermitteln Sie die Anzahl der Seiten in einer PDF-Datei
 
 ## Einführung
@@ -114,11 +108,3 @@ Aspose bietet ein umfassendes Support-Forum, in dem Sie Fragen stellen und Hilfe
 
 ### Kann ich eine vorläufige Lizenz beantragen?
 Absolut! Sie können eine temporäre Lizenz anfordern, um alle Funktionen von Aspose.PDF auszuprobieren, indem Sie die [Seite mit temporärer Lizenz](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

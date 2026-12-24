@@ -32,10 +32,6 @@ title: Cara mendapatkan tanda tangan dari dokumen Word di C#
 url: /id/net/digital-signatures/how-to-get-signatures-from-a-word-document-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mendapatkan tanda tangan dari dokumen Word dalam C#
 
 Jika Anda perlu **how to get signatures** dari file Microsoft Word, tutorial ini menunjukkan kode yang tepat dan menjelaskan mengapa setiap langkah penting. Anda juga akan belajar cara **read digital signatures** yang diterapkan dengan Microsoft Office atau alat penandatangan pihak ketiga.
@@ -238,8 +234,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Buka PDF yang Ditandatangani – Cara Membaca Digital Signatures-nya](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 - [Cara Mengekstrak Signatures dari PDF dalam C# – Panduan Langkah‑per‑Langkah](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

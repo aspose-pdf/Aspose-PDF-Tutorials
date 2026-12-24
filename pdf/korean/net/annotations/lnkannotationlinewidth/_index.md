@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lnk 주석 선 너비
 
 ## 소개
@@ -156,11 +150,3 @@ Console.WriteLine("\nInk annotation line width setup successfully.\nFile saved a
 
 ### PDF에서 잉크 주석을 제거하려면 어떻게 해야 하나요?  
 다음을 사용하여 주석을 제거할 수 있습니다. `doc.Pages[1].Annotations.Delete(a1)` 방법, 여기서 `a1` 주석 객체입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF के साथ .NET में स्ट्रीम्स का उपयोग करके PDF से पेज कैसे निकालें?
 
 ## परिचय
@@ -157,12 +150,3 @@ Aspose.PDF की अन्य विशेषताओं जैसे PDF क�
 - **सहयता मंच**: [Aspose PDF समर्थन](https://forum.aspose.com/c/pdf/10)
 
 हमें उम्मीद है कि आपको यह ट्यूटोरियल मददगार लगा होगा। अगर आपके कोई सवाल हैं या आपको और सहायता की ज़रूरत है, तो सहायता फ़ोरम के ज़रिए संपर्क करने में संकोच न करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

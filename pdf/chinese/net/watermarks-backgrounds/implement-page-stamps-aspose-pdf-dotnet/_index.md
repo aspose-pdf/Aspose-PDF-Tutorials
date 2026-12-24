@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 中添加页面图章
 
 在当今的数字时代，以编程方式修改 PDF 文档对于企业和开发者来说至关重要。添加水印、徽标或图章可确保文档之间的一致性。本教程将指导您使用 Aspose.PDF for .NET（一个强大的 PDF 操作库）添加页面图章。
@@ -154,11 +147,3 @@ fileStamp.Close();
 - **免费试用**： [Aspose 免费试用](https://releases.aspose.com/pdf/net/)
 - **临时执照**： [申请临时执照](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

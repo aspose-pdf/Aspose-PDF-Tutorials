@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة حقول نماذج PDF واستخراجها باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -184,11 +177,3 @@ editor.Save(dataDir + "/AddedFields_out.pdf");
 - **يدعم:** [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك نحو إتقان التعامل مع ملفات PDF باستخدام Aspose.PDF لـ .NET واكتشف إمكانات معالجة المستندات الآلية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

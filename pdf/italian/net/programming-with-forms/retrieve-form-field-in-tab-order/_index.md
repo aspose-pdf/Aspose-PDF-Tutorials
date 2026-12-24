@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recupera il campo del modulo in ordine di tabulazione
 
 ## Introduzione
@@ -148,11 +142,3 @@ Se non si imposta esplicitamente l'ordine di tabulazione, i campi seguiranno l'o
 
 ### È possibile aggiungere nuovi campi al modulo tramite programmazione?  
 Sì, Aspose.PDF consente di creare e aggiungere nuovi campi modulo a livello di programmazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

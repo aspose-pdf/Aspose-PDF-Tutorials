@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Waarden ophalen uit alle velden in PDF-document
 
 ## Invoering
@@ -108,11 +102,3 @@ U kunt een licentie voor Aspose.PDF kopen door de aankooppagina te bezoeken [hie
 
 ### Wat als ik ondersteuning nodig heb?
 Als u vragen heeft of hulp nodig heeft, kunt u het Aspose-ondersteuningsforum bezoeken [hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

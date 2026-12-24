@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στοιχείο πίνακα στυλ
 
 ## Εισαγωγή
@@ -198,11 +192,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ### Ποιο είναι το όφελος από τη χρήση περιεχομένου με ετικέτες;
 Το περιεχόμενο με ετικέτες βελτιώνει την προσβασιμότητα των εγγράφων και βοηθά στη διασφάλιση της συμμόρφωσης με πρότυπα όπως το PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

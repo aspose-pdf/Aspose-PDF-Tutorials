@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Serbest Metin Açıklama Biçimlendirmesini Ayarla
 
 ## giriiş
@@ -155,11 +149,3 @@ Kesinlikle! Açıklamaların yazı tipini, boyutunu, rengini ve diğer özellikl
 
 ### Aspose.PDF for .NET'i nereden satın alabilirim?
 Aspose.PDF için bir lisans satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

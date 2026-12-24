@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ trích xuất văn bản từ PDF: Hướng dẫn đầy đủ sử dụng Aspose.PDF cho .NET trong C#
 
 ## Giới thiệu
@@ -155,12 +148,3 @@ Chúng tôi khuyến khích bạn triển khai giải pháp này trong các dự
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/pdf/net/) 
 
 Bắt đầu hành trình quản lý hiệu quả các tài liệu PDF với Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

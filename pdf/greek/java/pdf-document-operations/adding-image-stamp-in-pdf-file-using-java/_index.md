@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σφραγίδας εικόνας σε αρχείο PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στην προσθήκη σφραγίδας εικόνας σε αρχείο PDF χρησιμοποιώντας Java
 
@@ -97,11 +90,3 @@ pdfDocument.save("output.pdf");
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση για το Aspose.PDF για Java;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και παραδείγματα στον ιστότοπο Aspose.PDF για Java στη διεύθυνση [εδώ](https://reference.aspose.com/pdf/java/.)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

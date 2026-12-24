@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加密PDF文件
 
 ## 介紹
@@ -120,11 +114,3 @@ Aspose.PDF支援多種演算法，包括RC4，AES等。您可以選擇適合您�
 
 ### 我可以在哪裡找到進一步的幫助或支援？
 如有任何疑問或需要協助，歡迎訪問 [Aspose 支援論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

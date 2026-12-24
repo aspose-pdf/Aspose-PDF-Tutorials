@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách hợp nhất các tệp PDF bằng Aspose.PDF cho .NET: Nối luồng và bảo toàn cấu trúc logic
 
 ## Giới thiệu
@@ -190,11 +183,3 @@ Trong hướng dẫn này, bạn đã học cách hợp nhất các tệp PDF b�
 
 3. **Tôi phải làm gì nếu gặp lỗi trong quá trình nối?**
    - Đảm bảo các tệp đầu vào của bạn không bị hỏng và tất cả đường dẫn tệp đều được chỉ định chính xác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

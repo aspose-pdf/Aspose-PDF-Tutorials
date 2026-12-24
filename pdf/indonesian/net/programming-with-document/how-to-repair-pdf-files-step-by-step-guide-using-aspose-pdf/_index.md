@@ -23,10 +23,6 @@ title: Cara Memperbaiki File PDF – Panduan Langkah demi Langkah Menggunakan As
 url: /id/net/programming-with-document/how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memperbaiki File PDF – Tutorial Lengkap Aspose.Pdf
 
 Cara memperbaiki file pdf yang menolak dibuka adalah masalah umum bagi banyak pengembang. Jika Anda pernah mencoba membuka dokumen hanya untuk melihat peringatan “file rusak”, Anda tahu betapa frustrasinya. Dalam tutorial ini kami akan membahas cara praktis dan langsung untuk memperbaiki file PDF yang rusak menggunakan pustaka **Aspose.Pdf**, serta sedikit tentang mengonversi PDF yang rusak menjadi format yang dapat digunakan.
@@ -223,8 +219,3 @@ Kami telah membahas **how to repair pdf** dengan Aspose.Pdf, mulai dari instalas
 Gunakan pengetahuan ini, coba dengan batch yang lebih besar, dan integrasikan rutinitas ke pipeline pemrosesan dokumen Anda yang sudah ada. Selanjutnya Anda mungkin ingin mengeksplor **repair corrupted pdf** untuk gambar yang dipindai, atau menggabungkannya dengan OCR untuk mengekstrak teks yang dapat dicari. Kemungkinannya tak terbatas—selamat coding!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Περιεχομένου σε Αρχείο PDF
 
 ## Εισαγωγή
@@ -161,11 +155,3 @@ Console.WriteLine("\nTOC added successfully to an existing PDF.\nFile saved at "
 
 ### Υποστηρίζει το Aspose.PDF πολυεπίπεδα TOC;  
 Ναι, το Aspose.PDF υποστηρίζει πολυεπίπεδα TOC για σύνθετα έγγραφα με υποενότητες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

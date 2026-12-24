@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-lettertypebeheer onder de knie krijgen met Aspose.PDF .NET
 
 ## Invoering
@@ -146,11 +139,3 @@ A5: Bezoek [Tijdelijke licentiepagina van Aspose](https://purchase.aspose.com/te
   - Aankoop: [Nu kopen](https://purchase.aspose.com/buy)
   - Tijdelijke licentie: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: Krijg hulp van de community op [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

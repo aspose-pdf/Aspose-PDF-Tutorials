@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Разделите страницы PDF на отдельные файлы с помощью Aspose.PDF .NET
 
 ## Введение
@@ -199,12 +192,3 @@ inputStream.Close();
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Цель этого руководства — предоставить вам знания для эффективной работы с PDF-файлами. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

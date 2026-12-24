@@ -7,12 +7,6 @@
 "weight": 430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suchen und Abrufen einer Textseite in einer PDF-Datei
 
 ## Einführung
@@ -141,11 +135,3 @@ Ja, Aspose.PDF ermöglicht es Ihnen, neben Text auch Bilder zu extrahieren. Übe
 
 ### Was ist, wenn ich weitere Hilfe oder Unterstützung benötige?  
 Hilfe erhalten Sie jederzeit von der [Aspose Support Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

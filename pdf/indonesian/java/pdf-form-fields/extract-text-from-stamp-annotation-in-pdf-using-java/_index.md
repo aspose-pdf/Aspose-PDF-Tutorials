@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Anotasi Stempel di PDF menggunakan Java
-
 
 ## Pengantar untuk Mengekstrak Teks dari Anotasi Stempel dalam PDF menggunakan Java
 
@@ -115,11 +108,3 @@ Aspose.PDF untuk Java dirancang untuk menangani dokumen PDF dengan berbagai ukur
 ### Bagaimana saya dapat mengakses sumber daya dan dokumentasi tambahan untuk Aspose.PDF untuk Java?
 
 Untuk dokumentasi lengkap dan sumber daya tambahan, kunjungi dokumentasi Aspose.PDF untuk Java di [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

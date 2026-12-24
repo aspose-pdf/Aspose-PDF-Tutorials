@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener información del archivo en un archivo PDF
 
 ## Introducción
@@ -120,11 +114,3 @@ Sí, puedes obtener una prueba gratuita desde [Sitio web de Aspose](https://rele
 
 ### ¿Dónde puedo encontrar soporte para Aspose.PDF?
 Puede encontrar ayuda y hacer preguntas en el [Foro de Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

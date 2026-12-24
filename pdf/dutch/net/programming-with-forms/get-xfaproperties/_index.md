@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ontvang XFAProperties
 
 ## Invoering
@@ -133,12 +127,3 @@ kunt ondersteuning krijgen door het Aspose-forum te bezoeken [hier](https://foru
 
 ### Is er een tijdelijke licentie beschikbaar?
 Ja, u kunt een tijdelijke licentie voor Aspose.PDF aanvragen [hier](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

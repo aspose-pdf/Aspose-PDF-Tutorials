@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Actualizar enlaces en archivos PDF
 
 ## Introducción
@@ -167,11 +161,3 @@ Puedes contactar con su equipo de soporte para obtener ayuda. [foro](https://for
 
 ### ¿Cómo puedo obtener una licencia temporal para realizar pruebas?
 Puede solicitar una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

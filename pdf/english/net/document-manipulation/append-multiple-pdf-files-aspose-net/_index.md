@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Append Multiple PDF Files Using Aspose.PDF for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -181,12 +174,3 @@ You've successfully learned how to append multiple PDF files using Aspose.PDF's 
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 By following this guide, you've equipped yourself with the knowledge to effectively append PDFs using Aspose.PDF in .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraction d'image
 
 ## Introduction
@@ -142,11 +136,3 @@ Vous pouvez enregistrer les images extraites dans différents formats, notamment
 
 ### Où puis-je trouver plus de ressources pour Aspose.PDF ?  
 Vous pouvez vérifier le [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/) pour plus de ressources et d'exemples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

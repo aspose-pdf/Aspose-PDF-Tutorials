@@ -5,12 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF Első lépések oktatóanyagok .NET fejlesztőknek
 
 Kezdje el utazását ezekkel a nélkülözhetetlen Aspose.PDF oktatóanyagokkal, amelyek végigvezetik Önt a telepítésen, a licencelési konfiguráción és az első PDF-dokumentumok létrehozásán .NET-ben. Kezdőbarát útmutatóink bemutatják, hogyan állíthatja be fejlesztői környezetét, hogyan inicializálhatja az Aspose.PDF könyvtárat, és hogyan hajthatja végre az alapvető PDF-műveleteket. Kövesse ezeket az oktatóanyagokat, hogy gyorsan elsajátítsa az alapokat, és felkészüljön a .NET-alkalmazásokban a haladóbb PDF-manipulációs feladatokra.
@@ -46,11 +40,3 @@ Ismerje meg, hogyan telepíthet NuGet csomagokat PowerShell parancsokkal, részl
 - [Aspose.PDF letöltése netre](https://releases.aspose.com/pdf/net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

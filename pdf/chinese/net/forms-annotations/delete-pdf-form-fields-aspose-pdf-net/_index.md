@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 .NET 中使用 Aspose.PDF 删除 PDF 表单字段：分步指南
 
 ## 介绍
@@ -195,11 +188,3 @@ A5：确保您的许可证文件已正确引用并使用 `SetLicense` 方法在�
 - **支持**： [Aspose 社区论坛](https://forum.aspose.com/c/pdf/10)
 
 请随意探索和利用 Aspose.PDF for .NET 来增强您的 PDF 管理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

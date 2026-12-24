@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhúng Phông chữ Chuẩn Type 1 vào Tệp PDF
 
 ## Giới thiệu
@@ -133,11 +127,3 @@ Có! Aspose.PDF hỗ trợ nhúng nhiều loại phông chữ khác nhau ngoài 
 
 ###5. Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?
 Bạn có thể tìm thấy sự hỗ trợ cho các sản phẩm Aspose tại [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: تحقق من توقيعات PDF في C# – دليل سريع للتحق
 url: /ar/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-quick-guide-to-verify-digital-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحقق من توقيعات PDF في C# – دليل سريع للتحقق من التوقيعات الرقمية
 
 هل تساءلت يومًا كيف **check PDF signatures** دون أن تشد شعرك؟ لست وحدك. يحتاج العديد من المطورين إلى **extract digital signature pdf** بسرعة، خاصةً عند أتمتة تدفقات عمل المستندات. في هذا الدرس سترى حلاً كاملاً جاهزًا للتنفيذ يقوم بتحميل ملف PDF، استخراج كل اسم توقيع، وطباعة النتائج على وحدة التحكم. لا مراجع غامضة—فقط كود ملموس وتفسيرات واضحة.
@@ -207,8 +203,3 @@ class Program
 هل لديك أسئلة، أو لاحظت حالة خاصة لم نغطها؟ اترك تعليقًا أدناه أو راسلني على GitHub. برمجة سعيدة، ولتكن ملفات PDF دائمًا موقعة بشكل صحيح! 
 
 ![Check PDF signatures example](/images/check-pdf-signatures.png "Screenshot showing console output of check pdf signatures")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

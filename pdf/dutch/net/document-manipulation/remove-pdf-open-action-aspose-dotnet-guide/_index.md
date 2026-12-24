@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-openacties verwijderen met Aspose.PDF voor .NET: een complete handleiding
 
 ## Invoering
@@ -168,12 +161,3 @@ iTextSharp en PDFsharp kunnen ook overwogen worden, maar deze missen mogelijk ee
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, kunt u PDF's met Aspose.PDF voor .NET met vertrouwen bewerken en aan uw specifieke behoeften aanpassen. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění grafických objektů v souboru PDF
 
 ## Zavedení
@@ -159,11 +153,3 @@ Ano, Aspose.PDF podporuje širokou škálu funkcí pro manipulaci s obrázky, v�
 ### Jak mohu kontaktovat podporu pro Aspose.PDF?
 
 Pro technickou podporu navštivte [Fórum podpory Aspose.PDF](https://forum.aspose.com/c/pdf/10) aby získal pomoc od týmu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

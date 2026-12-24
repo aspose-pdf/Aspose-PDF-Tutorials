@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 在 .NET 中使用自訂圖像路徑將 PDF 轉換為 HTML
 
 ## 使用 Aspose.PDF for .NET 將 PDF 轉換為互動式 HTML
@@ -184,11 +177,3 @@ namespace PdfToHtmlConversion
 
 ## 結論
 在本教學中，您學習如何使用 Aspose.PDF 在 .NET 中將 PDF 轉換為 HTML，同時自訂影像路徑。此功能透過確保高效的資源管理和演示質量，增強了 PDF 內容與 Web 應用程式的整合。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

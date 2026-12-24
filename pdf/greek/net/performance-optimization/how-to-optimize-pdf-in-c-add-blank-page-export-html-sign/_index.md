@@ -26,10 +26,6 @@ title: 'Πώς να βελτιστοποιήσετε PDF σε C#: Προσθήκ
 url: /el/net/performance-optimization/how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να βελτιστοποιήσετε PDF σε C# – Προσθήκη κενής σελίδας, Εξαγωγή σε HTML, Υπογραφή
 
 Έχετε αναρωτηθεί ποτέ **πώς να βελτιστοποιήσετε PDF** αρχεία σε ένα έργο .NET χωρίς να θυσιάζετε την ποιότητα; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν χρειάζεται να μειώσουν μεγάλα PDF, να προσθέσουν μια επιπλέον σελίδα ή να τοποθετήσουν μια ψηφιακή υπογραφή στην κορυφή—ενώ ταυτόχρονα μπορούν να σερβίρουν μια έκδοση HTML σε προγράμματα περιήγησης.  
@@ -205,8 +201,3 @@ class Program
         var signature = new PdfFileSignature(pdfDocument);
         var pkcs7 = new PKCS7Detached("YOUR_DIRECTORY/mycert.pfx", "pwd", DigestHashAlgorithm.Sha3_256
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

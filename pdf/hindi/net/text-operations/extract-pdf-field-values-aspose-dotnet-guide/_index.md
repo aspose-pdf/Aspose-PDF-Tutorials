@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF फ़ील्ड मान निकालें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -178,11 +171,3 @@ Aspose.PDF के साथ काम करते समय, प्रदर्
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 आज ही Aspose.PDF for .NET के साथ PDF हेरफेर में महारत हासिल करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

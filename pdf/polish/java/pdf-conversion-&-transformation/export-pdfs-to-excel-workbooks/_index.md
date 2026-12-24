@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportuj pliki PDF do skoroszytów programu Excel
-
 
 ## Eksportuj pliki PDF do skoroszytów programu Excel za pomocą Aspose.PDF dla języka Java
 
@@ -113,11 +106,3 @@ Aspose.PDF for Java służy przede wszystkim do obsługi plików PDF, ale umożl
 ### Gdzie mogę znaleźć więcej dokumentacji i materiałów?
 
 Pełną dokumentację i dodatkowe zasoby dla Aspose.PDF dla języka Java można znaleźć na stronie internetowej: [Tutaj](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

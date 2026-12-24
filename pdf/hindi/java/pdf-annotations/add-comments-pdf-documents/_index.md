@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ों में टिप्पणियाँ जोड़ें
-
 
 ## पीडीएफ दस्तावेज़ों में टिप्पणियाँ जोड़ने का परिचय
 
@@ -91,11 +84,3 @@ PDF दस्तावेज़ों में टिप्पणियाँ �
 ### मैं प्रोग्रामेटिक रूप से पीडीएफ से टिप्पणियाँ कैसे निकाल सकता हूँ?
 
 आप दस्तावेज़ के एनोटेशन के माध्यम से पुनरावृत्ति करके Java के लिए Aspose.PDF का उपयोग करके PDF दस्तावेज़ से टिप्पणियाँ निकाल सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

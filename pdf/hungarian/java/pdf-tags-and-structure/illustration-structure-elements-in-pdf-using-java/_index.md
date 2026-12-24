@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Illusztrációs szerkezeti elemek PDF-ben Java használatával
-
 
 # Illusztrációs szerkezeti elemek PDF-ben Java használatával
 
@@ -124,11 +117,3 @@ Ha bármilyen kérdése van, vagy további segítségre van szüksége, bátran 
    Tekintse meg az Aspose.PDF Java API dokumentációját, ahol rengeteg példát és forrást talál.
    
 Most már készen állsz arra, hogy lebilincselő és informatív PDF dokumentumokat készíts Java és Aspose.PDF segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

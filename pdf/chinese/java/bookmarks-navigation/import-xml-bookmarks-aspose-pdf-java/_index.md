@@ -63,11 +63,6 @@ url: /zh/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 为 PDF 添加书签
 
 ## 介绍
@@ -246,17 +241,8 @@ A: 保存后，在任意阅读器中打开 PDF 并检查书签面板；也可以
 **已测试版本:** Aspose.PDF for Java v25.3  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何使用 Aspose.PDF for Java 创建 PDF 书签并管理导航](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [使用 Aspose.PDF for Java 将 PDF 书签导出为 XML：完整指南](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [创建 PDF 目录（Java） – Aspose.PDF 书签与导航](/pdf/java/bookmarks-navigation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

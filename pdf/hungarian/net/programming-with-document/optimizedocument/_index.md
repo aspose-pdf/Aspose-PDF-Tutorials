@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum optimalizálása
 
 ## Bevezetés
@@ -117,11 +111,3 @@ Nem jelentősen! Az Aspose.PDF intelligens tömörítési technikákat használ,
 
 ### Vissza lehet állítani az optimalizálást?
 Nem, a PDF optimalizálása és mentése után a módosítások véglegesek. Mindig készítsen biztonsági másolatot az eredeti fájlról.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

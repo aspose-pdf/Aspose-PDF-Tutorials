@@ -32,10 +32,6 @@ title: C# में Word दस्तावेज़ से हस्ताक�
 url: /hi/net/digital-signatures/how-to-get-signatures-from-a-word-document-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Word दस्तावेज़ से सिग्नेचर कैसे प्राप्त करें
 
 यदि आपको Microsoft Word फ़ाइल से **how to get signatures** प्राप्त करने की आवश्यकता है, तो यह ट्यूटोरियल आपको सटीक कोड दिखाता है और समझाता है कि प्रत्येक चरण क्यों महत्वपूर्ण है। आप यह भी सीखेंगे कि कैसे **read digital signatures** को पढ़ा जाए जो Microsoft Office या किसी थर्ड‑पार्टी साइनिंग टूल से लागू किए गए हों।
@@ -240,8 +236,3 @@ class SignatureReader
 
 - [Open Signed PDF – How to Read Its Digital Signatures](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 - [How to Extract Signatures from a PDF in C# – Step‑by‑Step Guide](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

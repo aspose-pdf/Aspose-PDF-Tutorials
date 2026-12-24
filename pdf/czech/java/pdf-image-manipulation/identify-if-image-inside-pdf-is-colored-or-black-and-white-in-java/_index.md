@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zjistěte, zda je obrázek uvnitř PDF barevný nebo černobílý v Javě
-
 
 ## Zavedení
 
@@ -129,11 +122,3 @@ Ano, Aspose.PDF pro Javu nabízí funkce pro manipulaci s obrázky, včetně př
 ### Kde najdu další zdroje a dokumentaci k Aspose.PDF pro Javu?
 
 Komplexní dokumentaci a zdroje pro soubor Aspose.PDF pro Javu naleznete na adrese [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

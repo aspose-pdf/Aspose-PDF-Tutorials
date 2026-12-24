@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une arborescence d'éléments de structure dans un PDF à l'aide de Java
 
 Dans ce tutoriel, nous vous expliquerons comment créer une arborescence d'éléments de structure dans un document PDF avec Aspose.PDF pour Java. Les arborescences d'éléments de structure sont essentielles pour rendre les documents PDF accessibles et bien structurés, notamment pour les utilisateurs malvoyants qui utilisent des lecteurs d'écran. Nous vous fournirons des instructions étape par étape et le code source Java pour y parvenir.
@@ -105,11 +99,3 @@ Oui, Aspose.PDF pour Java fournit des fonctionnalités permettant de baliser par
 ### Quelles sont les meilleures pratiques pour créer des documents PDF accessibles ?
 
 Certaines bonnes pratiques incluent l’ajout de texte alternatif aux images, l’utilisation d’une structure de titre appropriée, la fourniture de liens descriptifs et la garantie d’un ordre de lecture logique du contenu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

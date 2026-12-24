@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء MobiXML من ملفات PDF
-
 
 ## مقدمة
 
@@ -80,11 +73,3 @@ Aspose.PDF لجافا هي مكتبة تجارية، وقد تحتاج إلى ش
 ### أين يمكنني العثور على مزيد من الوثائق والموارد الخاصة بـ Aspose.PDF لـ Java؟
 
 يمكنك العثور على وثائق وموارد شاملة لـ Aspose.PDF لـ Java على [مراجع Aspose.PDF لـ Java API](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 110
 url: /net/programming-with-links-and-actions/specify-page-when-viewing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specify Page When Viewing
 
 ## Introduction
@@ -174,11 +168,3 @@ You can check the [documentation](https://reference.aspose.com/pdf/net/) for mor
 
 ### Is there a free trial available for Aspose.PDF for .NET?
 Yes! You can download a free trial of Aspose.PDF [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

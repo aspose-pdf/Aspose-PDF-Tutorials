@@ -7,12 +7,6 @@ weight: 60
 url: /net/annotations/extracthighlightedtext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Highlighted Text In PDF File
 
 ## Introduction
@@ -120,11 +114,3 @@ Yes, you can easily modify the code to save the extracted text to a text file or
 
 ### Does Aspose.PDF support other platforms besides .NET?  
 Yes, Aspose.PDF also supports Java and other platforms, offering similar functionality across different environments.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tùy chỉnh PDF bằng Aspose.PDF cho .NET: Thiết lập lề trang và vẽ đường
 
 ## Giới thiệu
@@ -175,11 +168,3 @@ Tạo PDF với lề trang tùy chỉnh và vẽ đường là những tính nă
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình làm chủ việc tạo và tùy chỉnh PDF với Aspose.PDF cho .NET và tận dụng các tính năng mạnh mẽ của nó ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

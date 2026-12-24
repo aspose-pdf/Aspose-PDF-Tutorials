@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер извлечения текста из PDF-файлов с помощью Aspose.PDF для .NET: руководство разработчика
 
 ## Введение
@@ -148,11 +141,3 @@ using (TextWriter tw = new StreamWriter("YOUR_OUTPUT_DIRECTORY\extracted-text.tx
 - [Бесплатный пробный доступ](https://releases.aspose.com/pdf/net/)
 - [Заявление на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Поддержка и форумы](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

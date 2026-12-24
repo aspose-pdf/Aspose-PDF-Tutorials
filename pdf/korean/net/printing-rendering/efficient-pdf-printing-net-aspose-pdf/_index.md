@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF를 사용한 .NET PDF 인쇄 마스터하기: 기본 및 사용자 지정 프린터 설정
 
 ## 소개
@@ -191,12 +184,3 @@ if (printDialog.ShowDialog() == DialogResult.OK)
 - **지원하다**: [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF의 강력한 기능을 활용하면 필요에 맞는 강력한 PDF 인쇄 기능으로 .NET 애플리케이션을 더욱 강화할 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

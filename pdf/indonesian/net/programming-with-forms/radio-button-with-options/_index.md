@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tombol Radio Dengan Opsi
 
 ## Perkenalan
@@ -208,11 +202,3 @@ Ya, Anda dapat menjelajahi fungsionalitas Aspose.PDF dengan mengunduh [versi uji
 
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.PDF?
 Untuk dukungan, Anda dapat mengunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan dari para ahli dan anggota masyarakat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

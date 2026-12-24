@@ -24,10 +24,6 @@ title: Δημιουργία υπογεγραμμένου PDF σε C# – Οδη�
 url: /el/net/programming-with-security-and-signatures/create-signed-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Υπογεγραμμένου PDF σε C# – Οδηγός Βήμα‑Βήμα
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε υπογεγραμμένα PDF** αρχεία από μια εφαρμογή .NET; Δεν είστε ο μόνος—οι εταιρείες ζητούν συνεχώς PDF που δεν μπορούν να αλλοιωθούν για συμβόλαια, τιμολόγια ή κανονιστικές αναφορές. Τα καλά νέα είναι ότι με το Aspose.Pdf μπορείτε να το κάνετε με λίγες γραμμές κώδικα, και θα έχετε μια νομικά δεσμευτική υπογραφή που μπορεί να επαληθευτεί σε οποιονδήποτε προβολέα PDF.
@@ -226,8 +222,3 @@ class Program
 Δοκιμάστε το—υπογράψτε ένα δοκιμαστικό συμβόλαιο, επαληθεύστε το στο Adobe Acrobat και, στη συνέχεια, ενσωματώστε τον κώδικα στη δική σας ροή εργασίας. Αν αντιμετωπίσετε προβλήματα, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε την επίσημη τεκμηρίωση του Aspose για επιπλέον παραδείγματα.
 
 Καλή προγραμματιστική δουλειά, και ας παραμείνουν τα PDF σας αδιάσπαστα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

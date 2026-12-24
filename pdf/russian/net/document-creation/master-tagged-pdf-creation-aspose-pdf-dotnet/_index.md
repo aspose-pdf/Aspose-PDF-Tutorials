@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер создания PDF-файлов с тегами с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -189,11 +182,3 @@ public class AddImageAsLink
 - **Оптимизировать размеры изображений**: Используйте изображения подходящего размера, чтобы сократить время загрузки и размер файлов.
 ## Заключение
 Создание тегированных PDF-файлов с помощью Aspose.PDF для .NET не вызывает затруднений при правильном руководстве. Задавая свойства документа, добавляя ссылки и встраивая изображения, вы можете создавать доступные, SEO-дружественные документы. Продолжайте изучать возможности Aspose.PDF, изучая его исчерпывающую документацию.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

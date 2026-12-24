@@ -33,10 +33,6 @@ title: C#'ta Aspose.Pdf ile grafik durumunu PDF'ye ekleyin
 url: /tr/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf ile C#'ta PDF'e grafik durumu ekleme
 
 Eğer bir belgeye **PDF grafik durumu eklemek** istiyorsanız, bu öğretici Aspose.Pdf for .NET ile bunu nasıl yapacağınızı adım adım gösterir. Rehberin sonunda **PDF şeffaflığını değiştirme** konusunda da bilgi sahibi olacak ve istediğiniz çizim işlemine özel opaklık değerleri uygulayabileceksiniz.
@@ -186,16 +182,9 @@ Oluşan `output.pdf`, orijinal ile aynı görsel içeriği taşır, ancak `GS0` 
 
 Aşağıda, bir konsol uygulamasına kopyalayıp yapıştırabileceğiniz tam program yer alıyor. Lisans yükleme, hata yönetimi ve her adımı açıklayan yorumlar içerir.
 
-
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan içeriklerdir. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri sunar; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Add Transparency to PDF with Aspose PDF in C# – Step‑by‑Step Guide](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

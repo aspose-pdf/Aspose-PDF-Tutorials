@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar dica de ferramenta ao campo
 
 ## Introdução
@@ -119,11 +113,3 @@ Não, cada campo de formulário só pode ter uma dica de ferramenta. Se precisar
 
 ### Adicionar dicas de ferramentas aumenta o tamanho do arquivo PDF?  
 A adição de dicas de ferramentas tem um impacto mínimo no tamanho do arquivo, então você não deve notar nenhuma diferença significativa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

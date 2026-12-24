@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een SVG-afbeelding in een PDF-tabelcel insluiten met Aspose.PDF voor .NET
 
 ## Invoering
@@ -171,12 +164,3 @@ Laad het PDF-bestand met behulp van Aspose.PDF, pas het indien nodig aan door af
 - **Steun:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Deze uitgebreide gids geeft je de kennis en tools die je nodig hebt om je PDF's te verbeteren met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

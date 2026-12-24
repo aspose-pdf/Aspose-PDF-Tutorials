@@ -23,10 +23,6 @@ title: Zmiana przezroczystości PDF przy użyciu Aspose.PDF – Kompletny przewo
 url: /pl/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmiana przezroczystości PDF – Praktyczny samouczek C#
 
 Kiedykolwiek potrzebowałeś **change PDF opacity** ale nie byłeś pewien, którego wywołania API użyć? Nie jesteś sam; specyfikacja PDF ukrywa modyfikacje stanu graficznego za kilkoma słownikami, których większość programistów nigdy nie dotyka.
@@ -203,8 +199,3 @@ Omówiliśmy wszystko, co potrzebne, aby **change PDF opacity** przy użyciu Asp
 Następnie możesz chcieć zbadać bardziej zaawansowane modyfikacje stanu graficznego, takie jak **set stroke opacity**, **adjust line width**, czy nawet **apply soft‑mask images**. Wszystko to jest oddalone o kilka wpisów słownika, dzięki elastyczności specyfikacji PDF i API .NET Aspose.
 
 Masz inny przypadek użycia — może potrzebujesz **edit PDF resources** dla znaku wodnego lub zmiany koloru? Wzorzec pozostaje ten sam: znajdź lub utwórz odpowiedni słownik, dodaj swoje pary klucz/wartość i zapisz. Szczęśliwego kodowania i ciesz się nowo zdobytą kontrolą nad wyglądem PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

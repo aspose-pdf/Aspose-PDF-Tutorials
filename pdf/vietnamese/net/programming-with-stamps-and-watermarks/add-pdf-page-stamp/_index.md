@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Con Dấu Trang PDF Vào Tệp PDF
 
 ## Giới thiệu
@@ -158,11 +152,3 @@ Có, bạn có thể tạo nhiều `PdfPageStamp` các đối tượng theo nhu 
 
 ### Tôi có thể tìm thêm mẫu hoặc tài liệu ở đâu?  
 Bạn có thể kiểm tra [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) để biết thêm chi tiết và ví dụ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

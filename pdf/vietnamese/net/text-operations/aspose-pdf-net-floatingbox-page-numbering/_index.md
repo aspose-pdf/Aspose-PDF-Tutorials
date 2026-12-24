@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai đánh số trang trong PDF bằng FloatingBox với Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -173,12 +166,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách tíc
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Hướng dẫn này cung cấp cho bạn kiến thức để cải thiện tài liệu PDF của mình bằng các tính năng mạnh mẽ của Aspose.PDF. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

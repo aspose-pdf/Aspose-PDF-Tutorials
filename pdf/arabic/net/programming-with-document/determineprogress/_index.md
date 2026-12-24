@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد التقدم إلى ملف PDF
 
 ## مقدمة
@@ -109,7 +103,6 @@ Console.ReadLine();
 
 تهانينا! لقد تعلمتَ للتو كيفية تحديد تقدم تحويل ملف PDF باستخدام Aspose.PDF لـ .NET. باتباع هذه الخطوات البسيطة، يمكنك دمج ميزات معالجة ملفات PDF بفعالية في تطبيقاتك. تذكر أن هذه المكتبة توفر مجموعة واسعة من الإمكانيات التي تتجاوز مجرد متابعة تقدم التحويل، لذا لا تتردد في استكشاف وثائقها الشاملة. [هنا](https://reference.aspose.com/pdf/net/).
 
-
 ## الأسئلة الشائعة
 
 ### ما هو Aspose.PDF لـ .NET؟  
@@ -126,11 +119,3 @@ Aspose.PDF for .NET هي مكتبة شاملة تسمح للمطورين بإن�
 
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.PDF؟  
 لتقديم طلب الحصول على ترخيص مؤقت للتقييم، يمكنك اتباع هذا الرابط: [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

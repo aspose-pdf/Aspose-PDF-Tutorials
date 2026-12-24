@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie uma árvore de elementos de estrutura em PDF usando Java
 
 Neste tutorial, mostraremos o processo de criação de uma Árvore de Elementos Estruturais em um documento PDF usando o Aspose.PDF para Java. Árvores de Elementos Estruturais são essenciais para tornar documentos PDF acessíveis e bem estruturados, especialmente para usuários com deficiência visual que dependem de leitores de tela. Forneceremos instruções passo a passo e o código-fonte Java para isso.
@@ -105,11 +99,3 @@ Sim, o Aspose.PDF para Java fornece recursos para marcar programaticamente docum
 ### Quais são algumas práticas recomendadas para criar documentos PDF acessíveis?
 
 Algumas práticas recomendadas incluem adicionar texto alternativo às imagens, usar estrutura de título adequada, fornecer links descritivos e garantir uma ordem de leitura lógica para o conteúdo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creación de folletos PDF con Aspose.PDF para .NET: un tutorial completo
 
 ## Introducción
@@ -154,11 +147,3 @@ Este tutorial le proporciona las habilidades necesarias para crear y configurar 
 - **Licencia temporal**: [Solicitar licencia temporal](https://purchase.aspose.com/temporary-license/) 
 
 Con esta guía completa, estará listo para aprovechar el potencial de Aspose.PDF para .NET en sus aplicaciones. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

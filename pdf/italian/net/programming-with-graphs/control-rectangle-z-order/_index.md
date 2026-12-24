@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controllo dell'ordine Z del rettangolo nel file PDF
 
 ## Introduzione
@@ -147,11 +141,3 @@ Puoi visitare il [Forum di supporto di Aspose](https://forum.aspose.com/c/pdf/10
 
 ### Posso ottenere una licenza temporanea per Aspose.PDF?
 Assolutamente! Puoi richiedere una licenza temporanea. [Qui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

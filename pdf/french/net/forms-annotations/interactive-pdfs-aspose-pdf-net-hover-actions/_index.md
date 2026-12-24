@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Création de PDF interactifs avec Aspose.PDF .NET : implémentation d'actions de survol pour un engagement accru
 
 ## Introduction
@@ -199,11 +192,3 @@ Prêt à approfondir le sujet ? Mettez en œuvre ces idées dans vos projets et
 
 3. **Quels sont les problèmes courants lors de l’ajout d’interactivité aux PDF ?**
    - Les problèmes courants incluent un positionnement incorrect des éléments ou des actions qui ne se déclenchent pas en raison de propriétés mal configurées. Assurez-vous que toutes les coordonnées et tous les paramètres sont vérifiés par rapport à la mise en page de votre document.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

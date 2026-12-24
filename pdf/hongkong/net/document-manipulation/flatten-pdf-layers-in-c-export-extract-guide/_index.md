@@ -49,10 +49,6 @@ title: 在 C# 中平面化 PDF 圖層 – 匯出與提取指南
 url: /zh-hant/net/document-manipulation/flatten-pdf-layers-in-c-export-extract-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中平面化 PDF 圖層 – 匯出與抽取指南
 
 是否曾需要 **平面化 PDF 圖層**，卻不知從何下手？你並不孤單。無論是要整理多圖層的設計檔，或是為了歸檔而準備 PDF，學會 **如何平面化圖層** 都能為你省下許多麻煩。
@@ -244,8 +240,3 @@ foreach (var layer in layers.Where(l => l.Id % 2 == 0))
 - [Add Layers To PDF File](/pdf/english/net/programming-with-document/addlayers/)
 - [Add Colored Line Layers to PDFs Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
 - [How to create pdf layers with Aspose.PDF for Java – Step-by-Step Guide](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

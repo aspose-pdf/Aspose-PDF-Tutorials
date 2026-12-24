@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة ختم صورة إلى تذييل ملف PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -170,12 +163,3 @@ pdfDocument.Save(outputPath);
 - **منتدى الدعم:** [دعم مجتمع Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك لتحسين مستندات PDF الخاصة بك باستخدام Aspose.PDF لـ .NET، واستفد من ميزاته القوية اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

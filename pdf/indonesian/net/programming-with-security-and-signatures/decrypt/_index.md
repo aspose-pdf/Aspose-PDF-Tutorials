@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dekripsi File PDF
 
 ## Perkenalan
@@ -140,11 +134,3 @@ Ya, ia mendukung berbagai format seperti DOC, XML, dan gambar selain PDF.
 
 ### Di mana saya bisa mendapatkan bantuan jika saya membutuhkannya?
 Anda dapat mengunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

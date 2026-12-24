@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 删除 PDF 文件中未使用的流
 
 ## 介绍
@@ -27,7 +21,6 @@
 2. .NET Framework：确保您已安装.NET Framework。Aspose.PDF for .NET 可与各种版本的.NET无缝兼容。
 3. 对 C# 的基本了解：您应该对 C# 和面向对象编程有基本的了解，才能理解代码片段和解释。
 4. 临时许可证（可选）：对于不受限制的高级功能，您可以申请 [临时执照](https://purchase。aspose.com/temporary-license/).
-
 
 ## 导入包
 
@@ -116,11 +109,3 @@ Aspose.PDF for .NET 提供功能有限的免费试用版。如需完整使用，
 
 ### 如何获得临时驾照？
 您可以轻松请求 [临时执照](https://purchase.aspose.com/temporary-license/) 在购买之前测试 Aspose.PDF for .NET 的全部功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

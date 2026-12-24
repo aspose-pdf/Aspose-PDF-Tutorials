@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer des tableaux balisés accessibles dans les PDF avec Aspose.PDF pour Java
 
 Créer des documents accessibles est essentiel pour garantir que tous les utilisateurs, quelles que soient leurs capacités, puissent interagir efficacement avec votre contenu. Ce tutoriel vous guidera dans la création et la configuration de tableaux dans des PDF balisés à l'aide de la puissante bibliothèque Aspose.PDF pour Java. En suivant ces étapes, vous apprendrez à améliorer l'accessibilité de vos documents tout en tirant parti des fonctionnalités performantes d'Aspose.PDF.
@@ -233,11 +228,3 @@ document.save("AccessibleTaggedTable.pdf");
 ## Conclusion
 
 En suivant ce tutoriel, vous avez appris à créer des tableaux balisés accessibles dans des PDF avec Aspose.PDF pour Java. Ce processus améliore non seulement la convivialité de vos documents, mais garantit également leur conformité aux normes d'accessibilité.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

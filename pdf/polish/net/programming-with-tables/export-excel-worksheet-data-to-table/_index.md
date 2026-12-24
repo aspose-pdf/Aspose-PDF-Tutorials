@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportuj dane z arkusza kalkulacyjnego Excel do tabeli
 
 ## Wstęp
@@ -201,11 +195,3 @@ Tak, Aspose.Cells jest zaprojektowany do wydajnej obsługi dużych plików Excel
 
 ### Jak mogę dodać więcej stron do pliku PDF?
 Możesz użyć `pdfDocument.Pages.Add()` aby dodać tyle stron, ile potrzebujesz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener metadatos XMP
 
 ## Introducción
@@ -155,11 +149,3 @@ Puede recuperar propiedades de metadatos estándar y personalizadas siempre que 
 
 ### ¿Puedo usar Aspose.PDF para .NET para gestionar la extracción de metadatos de PDF por lotes?
 Sí, Aspose.PDF para .NET admite el procesamiento por lotes, lo que le permite manejar múltiples PDF en un bucle y extraer metadatos de cada archivo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

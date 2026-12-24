@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Tabel ke PDF yang Ada Menggunakan Aspose.PDF
 
 Menambahkan tabel ke dokumen PDF yang sudah ada merupakan persyaratan umum untuk membuat laporan, faktur, atau presentasi data terstruktur. Dengan Aspose.PDF untuk .NET, Anda dapat dengan mudah membuat dan menyisipkan tabel ke dalam dokumen PDF sambil menyesuaikan tampilan dan strukturnya.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/add-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instalasi  
 
 Untuk menggunakan Aspose.PDF untuk .NET, ikuti langkah-langkah berikut:  
@@ -41,11 +30,3 @@ Untuk menggunakan Aspose.PDF untuk .NET, ikuti langkah-langkah berikut:
 3. Lihat Dokumentasi  
    - [Dokumentasi Aspose.PDF untuk .NET](https://docs.aspose.com/pdf/net/)  
    - [Referensi API Aspose.PDF](https://reference.aspose.com/pdf/net/)  
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

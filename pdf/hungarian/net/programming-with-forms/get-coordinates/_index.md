@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF űrlap mezőkoordinátáinak lekérése
 
 ## Bevezetés
@@ -153,11 +147,3 @@ Az Aspose.PDF kompatibilis a .NET Framework és a .NET Core alkalmazásokkal. A 
 
 ### Hol kaphatok támogatást az Aspose.PDF-hez?
 Támogatást találhatsz és kérdéseket tehetsz fel az Aspose-ban [támogatási fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

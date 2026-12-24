@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak usunąć akcje otwierania plików PDF za pomocą Aspose.PDF dla .NET: kompletny przewodnik
 
 ## Wstęp
@@ -168,12 +161,3 @@ Można rozważyć użycie iTextSharp lub PDFsharp, ale mogą one nie posiadać n
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, możesz pewnie manipulować plikami PDF, aby spełnić swoje specyficzne potrzeby, używając Aspose.PDF dla .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

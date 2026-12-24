@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Listaelemek hozzáadása PDF űrlapokhoz az Aspose.PDF .NET használatával: Teljes útmutató
 ## Bevezetés
 A digitális korban a PDF űrlapok dinamikus listabeállítások hozzáadásával történő fejlesztése elengedhetetlen a dokumentum-munkafolyamatok automatizálásához, a kérdőívek frissítéséhez vagy az interaktivitás növeléséhez. Ez az útmutató bemutatja, hogyan adhat hozzá listaelemeket egy meglévő PDF űrlaphoz az Aspose.PDF for .NET használatával.
@@ -138,11 +131,3 @@ Készen állsz kipróbálni? Alkalmazd ezeket a megoldásokat a következő proj
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.PDF for .NET ismereteit és bővítsd a képességeidet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

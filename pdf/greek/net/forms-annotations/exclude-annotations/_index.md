@@ -85,23 +85,11 @@ og_description: Εκτελέστε ένα diff PDF πλάι‑πλάι που π
 og_image_alt: Οδηγός που δείχνει μια σύγκριση PDF πλάι‑πλάι που εξαιρεί περιοχές σχολίων χρησιμοποιώντας το Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σύγκριση PDF Πλάι‑πλάι με Εξαίρεση Σχολίων με Aspose.Pdf
 Αυτό το σεμινάριο δείχνει πώς να συγκρίνετε δύο αρχεία PDF χρησιμοποιώντας το Aspose.Pdf for .NET ενώ αγνοείτε οποιοδήποτε περιεχόμενο σχολίων. Εξάγει τα πλαίσια περιορισμού όλων των σχολίων από κάθε έγγραφο, τα περνά στο SideBySideComparisonOptions και στη συνέχεια εκτελεί μια σύγκριση πλάι‑πλάι. Το αποτέλεσμα είναι ένα diff PDF που επισημαίνει μόνο τις αλλαγές χωρίς σχόλια.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/forms-annotations/exclude-annotations" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -142,12 +130,3 @@ A: Ναι, ορίστε `compareOpts.ExcludeTables = true;` – αυτή η ση
 
 **Q: Τι γίνεται αν η ιδιότητα `Rect` ενός σχολίου είναι null – θα πετάξει ο κώδικας εξαίρεση;**  
 A: Ο κώδικας ελέγχει `if (a != null && a.Rect != null)` πριν την προσθήκη στη λίστα, έτσι τα null ορθογώνια απλώς παραλείπονται και δεν πετιέται εξαίρεση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi l'azione di apertura del documento dal file PDF utilizzando Java
-
 
 ## Introduzione alla rimozione dell'azione di apertura del documento dal file PDF utilizzando Java
 
@@ -115,11 +108,3 @@ No, esistono altre librerie e strumenti disponibili per lavorare con i PDF in Ja
 ### Dove posso trovare maggiori informazioni su Aspose.PDF per Java?
 
 Puoi trovare documentazione completa ed esempi per Aspose.PDF per Java su [Qui](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

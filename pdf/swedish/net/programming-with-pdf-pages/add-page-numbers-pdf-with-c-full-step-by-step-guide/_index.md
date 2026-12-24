@@ -24,10 +24,6 @@ title: Lägg till sidnummer i PDF med C# – Fullständig steg‑för‑steg‑g
 url: /sv/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till sidnummer i PDF med C# – Komplett programmeringshandledning
 
 Har du någonsin behövt **lägga till sidnummer i pdf**‑filer men inte vetat var du ska börja? Du är inte ensam—utvecklare frågar ständigt hur man stämplar nummer, sidfötter eller till och med en Bates‑liknande identifierare på varje sida i en PDF.  
@@ -220,8 +216,3 @@ Vi har gått igenom allt du behöver för att **lägga till sidnummer i pdf**‑
 Nästa steg kan vara att utforska mer avancerade scenarier—som att hämta sidfotstexten från en databas, använda olika typsnitt per avsnitt, eller generera en separat index‑PDF som listar alla Bates‑nummer. Alla dessa utökningar bygger på samma grundidéer som vi visat här, så du är väl förberedd att expandera lösningen i takt med att dina krav växer.  
 
 Prova det, justera stilen, och låt mig veta i kommentarerna hur det fungerade för dig. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

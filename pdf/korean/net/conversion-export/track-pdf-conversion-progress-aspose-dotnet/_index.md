@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 변환 진행 상황을 추적하는 방법: 단계별 가이드
 
 ## 소개
@@ -173,11 +166,3 @@ A: 귀하의 `CustomProgressHandler` 이벤트가 올바르게 설정되었고 �
 - **지원하다**질문과 도움이 필요하면 다음을 방문하세요. [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10)
 
 이제 필요한 정보를 모두 갖추었으니 Aspose.PDF의 진행 상황 추적 기능을 프로젝트에 통합하여 문서 처리 역량을 강화하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

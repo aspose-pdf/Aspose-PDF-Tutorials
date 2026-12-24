@@ -48,10 +48,6 @@ title: Come aggiungere un timbro PDF – Guida completa con testo auto‑adattan
 url: /it/net/programming-with-stamps-and-watermarks/how-to-add-stamp-pdf-complete-guide-with-auto-fit-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere un timbro PDF – Guida completa con testo Auto‑Fit
 
 Come aggiungere un timbro PDF è una domanda frequente ogni volta che devi annotare un documento senza aprire un editor GUI. Hai mai provato a posizionare un'etichetta lunga su una pagina PDF e hai visto che trabocca oltre i bordi? In questo tutorial risolveremo il problema usando **Aspose.PDF for .NET** e mostrandoti come **regolare automaticamente la dimensione del carattere per adattarla**.
@@ -199,8 +195,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come aggiungere un timbro di testo ai PDF usando Aspose.PDF per .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
 - [Come aggiungere e allineare timbri di testo nei PDF usando Aspose.PDF per .NET | Filigrane e sfondi](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [Come aggiungere un timbro immagine a un PDF usando Aspose.PDF per .NET: Guida completa](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

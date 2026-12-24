@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF를 사용하여 Java에서 접근 가능한 태그가 지정된 PDF 만들기
 
 ## 소개
@@ -188,11 +183,3 @@ Aspose.PDF for Java를 사용하여 태그가 지정된 PDF를 만들고 구성�
 ## 자원
 - **선적 서류 비치**: 자세한 가이드를 살펴보세요 [Aspose PDF 문서](https://reference.aspose.com/pdf/java/)
 - **다운로드**: 최신 버전에 액세스하려면 다음을 사용하세요. [Aspose 릴리스](https://releases.aspos)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@ weight: 13
 url: /java/pdf-images/drawing-line-across-the-page-in-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drawing Line Across the Page in PDF with Java
-
 
 ## Introduction to Drawing Line Across the Page in PDF with Java
 
@@ -137,11 +130,3 @@ To add text above the line, you can use the `TextFragment` class provided by Asp
 ### Where can I find more examples and documentation for Aspose.PDF for Java?
 
 You can find comprehensive documentation and more examples on the Aspose.PDF for Java documentation page: [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

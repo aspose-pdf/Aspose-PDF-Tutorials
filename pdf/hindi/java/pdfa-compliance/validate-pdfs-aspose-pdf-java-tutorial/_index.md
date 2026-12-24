@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF का उपयोग करके PDF/A-1b अनुपालन के लिए PDF दस्तावेज़ों को कैसे सत्यापित करें
 
 ## परिचय
@@ -156,11 +151,3 @@ Aspose.PDF की विशेषताओं को और अधिक जा�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for Java के साथ PDF सत्यापन में निपुणता प्राप्त करने की अपनी यात्रा शुरू करें और आज ही अपने डिजिटल दस्तावेजों की विश्वसनीयता बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

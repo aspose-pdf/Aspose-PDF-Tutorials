@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Usuwanie stron PDF za pomocą Aspose.PDF i strumieni C#: kompletny przewodnik
 Mastering Aspose.PDF for .NET pozwala na efektywne zarządzanie plikami PDF i manipulowanie nimi. Ten przewodnik pokaże Ci, jak usuwać określone strony za pomocą strumieni w C#. Niezależnie od tego, czy chcesz zmniejszyć rozmiary plików, czy usprawnić dokumenty, ten samouczek Ci pomoże.
 
@@ -156,11 +149,3 @@ Aby kontynuować poznawanie funkcji Aspose.PDF lub uzyskać dalszą pomoc:
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij swoją podróż w manipulacji PDF z pewnością siebie, wykorzystując solidne funkcje Aspose.PDF dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

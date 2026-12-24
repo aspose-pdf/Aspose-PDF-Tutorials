@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργήστε προσβάσιμα δομημένα PDF με ετικέτες χρησιμοποιώντας το Aspose.PDF για .NET
 
 Στο σημερινό ψηφιακό τοπίο, η διασφάλιση της προσβασιμότητας των εγγράφων είναι ζωτικής σημασίας. Αυτό το σεμινάριο σας καθοδηγεί στη δημιουργία δομημένων εγγράφων PDF με ετικέτες χρησιμοποιώντας το Aspose.PDF για .NET, το οποίο βελτιώνει την προσβασιμότητα και την αναγνωσιμότητα των PDF σας.
@@ -230,11 +223,3 @@ document.Save(Path.Combine(dataDir, "NestedDivisionsInArticles.pdf"));
 
 **Ε3: Μπορώ να χρησιμοποιήσω το Aspose.PDF δωρεάν;**
 Ναι, μπορείτε να ξεκινήσετε με μια προσωρινή άδεια χρήσης για να αξιολογήσετε τα χαρακτηριστικά του.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

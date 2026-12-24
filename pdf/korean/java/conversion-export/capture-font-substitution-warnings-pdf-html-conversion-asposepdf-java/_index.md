@@ -74,10 +74,6 @@ url: /ko/java/conversion-export/capture-font-substitution-warnings-pdf-html-conv
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF to HTML 변환: Aspose.PDF for Java를 사용한 글꼴 대체 경고 캡처
 
 ## 소개
@@ -229,11 +225,3 @@ A: 대체 로그 기록 오버헤드는 최소이며 보통 몇 밀리초만 추
 - [Aspose.PDF for Java를 사용한 글꼴 대체가 포함된 PDF to HTML 변환](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
 - [pdf to html java – Aspose.PDF for Java를 사용해 임베디드 리소스로 PDF를 HTML로 변환](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 - [Aspose.PDF for Java를 사용해 PDF를 다중 페이지 HTML로 변환: 완전 가이드](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

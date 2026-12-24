@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TOC में पृष्ठ संख्या छिपाएँ
 
 ## परिचय
@@ -43,7 +37,6 @@ using Aspose.Pdf.Text;
 ## चरण 1: अपना PDF दस्तावेज़ आरंभ करें
 
 पहली चीज़ जो हमें करने की ज़रूरत है वह है एक नया पीडीएफ दस्तावेज़ बनाना और उसमें विषय-सूची (TOC) के लिए एक पृष्ठ जोड़ना।
-
 
 ```csharp
 // दस्तावेज़ निर्देशिका का पथ.
@@ -157,11 +150,3 @@ PDF में विषय-सूची बनाना और पेज नं�
 
 ### क्या मुझे Aspose.PDF के लिए लाइसेंस की आवश्यकता है?
 हां, उत्पादन उपयोग के लिए वैध लाइसेंस की आवश्यकता है। आप एक अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/) सुविधाओं का परीक्षण करने के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

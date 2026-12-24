@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Εκπαιδευτικά βίντεο για προγραμματιστές Java
 
 Ξεκινήστε το ταξίδι σας με αυτά τα βασικά σεμινάρια Aspose.PDF που σας καθοδηγούν στην εγκατάσταση, τη διαμόρφωση αδειών χρήσης και τη δημιουργία των πρώτων σας εγγράφων PDF σε Java. Οι οδηγοί μας, κατάλληλοι για αρχάριους, δείχνουν πώς να ρυθμίσετε το περιβάλλον ανάπτυξής σας, να αρχικοποιήσετε τη βιβλιοθήκη Aspose.PDF και να εκτελέσετε βασικές λειτουργίες PDF. Ακολουθήστε αυτά τα σεμινάρια για να κατανοήσετε γρήγορα τα βασικά και να προετοιμαστείτε για πιο προηγμένες εργασίες χειρισμού PDF στις εφαρμογές Java που διαθέτετε.
@@ -32,11 +27,3 @@
 - [Λήψη Aspose.PDF για Java](https://releases.aspose.com/pdf/java/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

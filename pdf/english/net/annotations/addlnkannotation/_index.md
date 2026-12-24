@@ -7,12 +7,6 @@ weight: 20
 url: /net/annotations/addlnkannotation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add lnk Annotation
 
 ## Introduction
@@ -160,11 +154,3 @@ You can check out the [documentation](https://reference.aspose.com/pdf/net/) for
 
 ### What to do if I need support?
 If you encounter any issues, you can seek help on the [support forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

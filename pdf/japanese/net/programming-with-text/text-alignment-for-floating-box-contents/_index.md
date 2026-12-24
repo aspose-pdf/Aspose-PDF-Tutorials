@@ -7,12 +7,6 @@
 "weight": 520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のフローティングボックスコンテンツのテキスト配置
 
 ## 導入
@@ -140,11 +134,3 @@ Aspose.PDF は無料試用版を提供していますが、完全な機能を使
 
 ### Aspose.PDF の詳細情報はどこで入手できますか?  
 詳細なドキュメントは以下をご覧ください。 [ここ](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

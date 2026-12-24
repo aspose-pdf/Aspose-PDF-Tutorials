@@ -73,11 +73,6 @@ url: /vi/java/conversion-export/export-pdf-xml-aspose-pdf-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xuất PDF sang XML bằng Aspose.PDF cho Java: Hướng Dẫn Toàn Diện
 
 ## Giới thiệu
@@ -283,11 +278,3 @@ Bạn đã có quy trình hoàn chỉnh, sẵn sàng cho môi trường sản xu
 - [Cách chuyển PDF sang XML bằng Aspose.PDF cho Java: Hướng dẫn từng bước](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [Xuất dấu trang PDF sang XML bằng Aspose.PDF cho Java: Hướng dẫn toàn diện](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [Các hướng dẫn chuyển đổi và xuất PDF với Aspose.PDF Java](/pdf/java/conversion-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

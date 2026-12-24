@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να μετατρέψετε PDF σε PDF/A χρησιμοποιώντας το Aspose.PDF για Java: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -165,11 +160,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/createPDFA3AndAttachXMLFile.pdf");
 - **Λήψη**: Αποκτήστε πρόσβαση στην πιο πρόσφατη έκδοση της βιβλιοθήκης από [Aspose Κυκλοφορίες](https://releases.aspose.com/pdf/java/).
 - **Αγορά**: Αποκτήστε την άδειά σας μέσω [Αγορά Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή**: Ξεκινήστε να πειραματίζεστε με μια δωρεάν δοκιμαστική περίοδο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

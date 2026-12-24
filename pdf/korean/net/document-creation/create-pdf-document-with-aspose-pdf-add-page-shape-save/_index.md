@@ -22,10 +22,6 @@ title: Aspose.PDF로 PDF 문서 만들기 – 페이지, 도형 추가 및 저�
 url: /ko/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF로 PDF 문서 만들기 – 페이지 추가, 도형 삽입 및 저장
 
 C#에서 **create pdf document**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 계속해서 *“pdf에 페이지를 추가하고 도형을 그리면서 파일이 커지지 않게 하려면 어떻게 해야 하나요?”* 라고 묻습니다. 좋은 소식은 Aspose.PDF가 전체 과정을 마치 공원 산책처럼 쉽게 만들어 준다는 것입니다.
@@ -207,8 +203,3 @@ Shape exceeds page boundaries – adjust before saving.
 다음 단계가 준비되셨나요? 빨간 사각형을 로고 이미지로 교체하거나, 다양한 페이지 방향을 실험하거나, 자동으로 목차를 생성해 보세요. Aspose.PDF API는 인보이스, 보고서, 인터랙티브 폼까지 처리할 만큼 풍부하니, PDF를 여러분의 요구에 맞게 활용해 보세요.
 
 문제에 부딪히면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, PDF가 항상 여백 안에 머물길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

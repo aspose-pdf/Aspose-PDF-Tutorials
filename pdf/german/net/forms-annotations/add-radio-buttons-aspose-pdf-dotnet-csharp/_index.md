@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.PDF für .NET Optionsfelder zu PDFs hinzu (C#-Anleitung)
 
 ## Einführung
@@ -187,11 +180,3 @@ Bereit für den nächsten Schritt? Setzen Sie dies in einem realen Projekt um un
 - **Unterstützung**: [Aspose Forum - PDF-Bereich](https://forum.aspose.com/c/pdf/10)
 
 Wenn Sie dieser Anleitung folgen, sind Sie auf dem besten Weg, die Implementierung von Optionsfeldern in PDFs mit Aspose.PDF für .NET zu meistern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

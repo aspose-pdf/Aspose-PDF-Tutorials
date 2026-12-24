@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDFs mit Aspose.PDF für .NET verschlüsseln und entschlüsseln: So sichern Sie Ihre Dokumente ganz einfach
 
 ## Einführung
@@ -169,11 +162,3 @@ In dieser Anleitung erfahren Sie, wie Sie PDF-Dokumente mit Aspose.PDF für .NET
 - [Kostenlose Testversion](https://releases.aspose.com/pdf/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

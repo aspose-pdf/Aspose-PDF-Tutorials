@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extraction de champs de formulaire PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -177,12 +170,3 @@ Pour une prochaine étape, envisagez d'explorer des fonctionnalités plus avanc�
 - [Acheter une licence](https://purchase.aspose.com/buy)
 - [Licence d'essai gratuite](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

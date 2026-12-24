@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फॉर्म फ़ील्ड निर्देशांक प्राप्त करें
 
 ## परिचय
@@ -153,11 +147,3 @@ Aspose.PDF .NET Framework और .NET Core अनुप्रयोगों क
 
 ### मुझे Aspose.PDF के लिए समर्थन कहां मिल सकता है?
 आप Aspose में सहायता पा सकते हैं और प्रश्न पूछ सकते हैं [सहयता मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में रूट संरचना
-
 
 ## परिचय
 
@@ -102,11 +95,3 @@ Aspose.PDF for Java हाइपरलिंक, बुकमार्क और
 ### क्या मैं Java के लिए Aspose.PDF के साथ PDF दस्तावेज़ को Word या Excel जैसे अन्य प्रारूपों में परिवर्तित कर सकता हूँ?
 
 हां, Java के लिए Aspose.PDF PDF दस्तावेजों को Word और Excel सहित विभिन्न प्रारूपों में परिवर्तित करने का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

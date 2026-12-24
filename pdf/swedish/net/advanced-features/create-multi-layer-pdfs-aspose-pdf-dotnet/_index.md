@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar en PDF med flera lager med Aspose.PDF för .NET
 
 ## Introduktion
@@ -170,11 +163,3 @@ Redo att dyka djupare? Börja experimentera idag!
 - **Gratis provperiod**Testa funktioner med en testperiod på [Aspose Gratis Provperiod](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**Få en tillfällig licens från [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Besök [Aspose-forumet](https://forum.aspose.com/c/pdf/10) för hjälp
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

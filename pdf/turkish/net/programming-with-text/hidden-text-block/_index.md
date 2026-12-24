@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Gizli Metin Bloğu
 
 ## giriiş
@@ -197,11 +191,3 @@ Kesinlikle! Ücretsiz denemeyi şuradan alabilirsiniz: [Aspose sürüm sayfası]
 
 ### Aspose.PDF ile ilgili yardıma ihtiyacım olursa ne yapmalıyım?  
 Destek almaktan çekinmeyin [Aspose forumu](https://forum.aspose.com/c/pdf/10) Herhangi bir soru veya sorunla karşılaştığınızda bize ulaşın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

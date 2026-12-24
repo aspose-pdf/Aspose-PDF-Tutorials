@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wyodrębnianie czcionek z plików PDF za pomocą Aspose.PDF dla .NET
 
 Ekstrakcja czcionek z dokumentów PDF jest kluczowa dla zadań takich jak analiza spójności dokumentu, przygotowywanie plików do cyfrowej konserwacji lub eksploracja typografii w dokumentach. Ten kompleksowy przewodnik przeprowadzi Cię przez korzystanie z Aspose.PDF dla .NET, aby wydajnie wyodrębnić wszystkie czcionki z plików PDF.
@@ -147,11 +140,3 @@ Wyodrębnianie czcionek z plików PDF za pomocą Aspose.PDF dla .NET to potężn
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 W tym samouczku znajdziesz kompleksowy przewodnik po wyodrębnianiu czcionek z plików PDF przy użyciu Aspose.PDF dla platformy .NET, który umożliwi bezproblemową integrację tej funkcjonalności z Twoimi projektami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

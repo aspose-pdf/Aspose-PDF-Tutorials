@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la manipulación de PDF etiquetados en Java con Aspose.PDF
 
 ## Introducción
@@ -191,11 +186,3 @@ Ya domina los fundamentos del acceso y la modificación de elementos PDF etiquet
 - [Descargar la última versión](https://releases.aspose.com/pdf/java/)
 - [Comprar suscripciones](https://purchase.aspose.com/buy)
 - [Información de prueba gratuita](https://releases.aspose.com/pdf/java/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

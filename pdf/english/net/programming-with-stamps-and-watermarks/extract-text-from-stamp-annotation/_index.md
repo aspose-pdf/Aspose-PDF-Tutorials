@@ -7,12 +7,6 @@ weight: 80
 url: /net/programming-with-stamps-and-watermarks/extract-text-from-stamp-annotation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text From Stamp Annotation
 
 ## Introduction
@@ -128,11 +122,3 @@ Aspose.PDF for .NET offers a wide range of features including text manipulation,
 
 ### Is Aspose.PDF for .NET free?  
 Aspose.PDF for .NET offers a free trial, but to access the full set of features, you’ll need to purchase a license. You can also apply for a [temporary license](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

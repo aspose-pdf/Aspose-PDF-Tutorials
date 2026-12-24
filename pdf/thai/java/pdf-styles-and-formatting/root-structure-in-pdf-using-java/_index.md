@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โครงสร้างรากใน PDF โดยใช้ Java
-
 
 ## การแนะนำ
 
@@ -102,11 +95,3 @@ Aspose.PDF สำหรับ Java นำเสนอฟีเจอร์ขั
 ### ฉันสามารถแปลงเอกสาร PDF เป็นรูปแบบอื่น เช่น Word หรือ Excel ด้วย Aspose.PDF สำหรับ Java ได้หรือไม่
 
 ใช่ Aspose.PDF สำหรับ Java รองรับการแปลงเอกสาร PDF เป็นรูปแบบต่างๆ รวมถึง Word และ Excel
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

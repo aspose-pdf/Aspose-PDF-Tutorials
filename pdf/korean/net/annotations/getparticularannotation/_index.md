@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 특정 주석 추가
 
 ## 소개
@@ -126,11 +120,3 @@ Aspose.PDF를 사용하면 주석을 추가하는 것도 간단합니다. 다음
 
 ### 주석을 검색한 후에 해당 주석의 속성을 편집할 수 있나요?  
 물론입니다! 주석이 있으면 다음과 같이 속성을 수정할 수 있습니다. `Title`, `Subject`, 그리고 `Contents` 문서를 다시 저장하기 전에.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

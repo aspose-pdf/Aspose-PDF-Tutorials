@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java für erweiterte PDF-Viewer-Anpassungen beherrschen
 ## Einführung
 In der heutigen digitalen Welt ist die effiziente Verwaltung von Dokumentpräsentationen für Unternehmen und Privatpersonen gleichermaßen entscheidend. Ob Sie eine Präsentation vorbereiten oder Dokumente online teilen – optisch ansprechende und benutzerfreundliche PDFs können den entscheidenden Unterschied machen. Diese Anleitung zeigt Ihnen, wie Sie die Leistungsfähigkeit von Aspose.PDF Java nutzen können, um Ihre PDF-Viewer-Einstellungen mühelos anzupassen. Von der Zentrierung von Dokumentfenstern auf dem Bildschirm bis hin zur Festlegung von Leserichtungen – dieses Tutorial vermittelt Ihnen praktische Fähigkeiten zur Optimierung Ihrer PDFs.
@@ -224,11 +219,3 @@ Aspose.PDF Java bietet eine Reihe von Anpassungsfunktionen, die in verschiedenen
 3. **E-Commerce-Dokumente**Dokumenttitel zur besseren Erkennung in der Titelleiste anzeigen.
 
 Wenn Sie dieser Anleitung folgen, können Sie Aspose.PDF Java nutzen, um ein maßgeschneidertes PDF-Anzeigeerlebnis zu erstellen, das Ihren spezifischen Anforderungen entspricht.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

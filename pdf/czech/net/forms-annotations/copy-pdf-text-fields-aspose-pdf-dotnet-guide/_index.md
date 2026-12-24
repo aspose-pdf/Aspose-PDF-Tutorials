@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak kopírovat textová pole PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -167,11 +160,3 @@ Vydejte se na cestu automatizace pracovních postupů s PDF pomocí těchto tech
 - **Bezplatná zkušební verze**Vyzkoušejte funkce souboru Aspose.PDF s bezplatnou zkušební verzí na adrese [Bezplatná zkušební verze Aspose](https://releases.aspose.com/pdf/net/).
 - **Dočasná licence**Požádejte o dočasnou licenci, abyste mohli využít všechny funkce.
 - **Podpora**Zapojte se do diskuse na [Fórum Aspose](https://forum.aspose.com/c/pdf/10) pro pomoc a tipy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

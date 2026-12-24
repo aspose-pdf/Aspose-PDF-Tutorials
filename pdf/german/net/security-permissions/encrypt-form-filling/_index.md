@@ -84,23 +84,11 @@ og_description: Sichern Sie Ihr PDF, sodass Benutzer nur Formulare ausfüllen k�
 og_image_alt: Screenshot, der die Schritte zum Verschlüsseln eines PDFs und zur Beschränkung auf das Ausfüllen von Formularen mit Aspose.Pdf für .NET zeigt
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF nur zum Ausfüllen von Formularen mit AES‑256 verschlüsseln mit Aspose.Pdf für .NET
 Dieses Tutorial zeigt, wie man ein vorhandenes PDF schützt, sodass Benutzer nur die Formulare ausfüllen können. Es führt durch das Öffnen des Dokuments mit Aspose.Pdf für .NET, das Beschränken der Berechtigungen auf das Ausfüllen von Formularen, das Anwenden von AES‑256‑Verschlüsselung, das Festlegen von Viewer‑ und Owner‑Passwörtern und schließlich das Speichern der gesicherten Datei.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -138,12 +126,3 @@ A: Das Viewer‑Passwort (`readPass`) wird benötigt, um das PDF zu öffnen und 
 
 **Q: Wenn ich das Argument `permissionSet` weglasse oder `Permissions.None` übergebe, welche Berechtigungen hat das PDF nach der Verschlüsselung?**  
 A: Die Übergabe von `Permissions.None` (oder das Weglassen des Arguments) führt zu einem PDF ohne besondere Einschränkungen, das heißt, das Viewer‑Passwort schützt weiterhin die Datei, aber Benutzer können alle üblichen Aktionen wie Drucken und Kopieren ausführen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

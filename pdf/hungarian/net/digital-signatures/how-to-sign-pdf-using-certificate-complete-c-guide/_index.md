@@ -41,10 +41,6 @@ title: Hogyan aláírjunk PDF-et tanúsítvánnyal – Teljes C# útmutató
 url: /hu/net/digital-signatures/how-to-sign-pdf-using-certificate-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan írj alá PDF-et tanúsítvánnyal – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan írj alá pdf-et tanúsítvánnyal** anélkül, hogy bonyolult parancssori eszközökkel küzdenél? Nem vagy egyedül. Sok fejlesztőnek kell egy megbízható digitális aláírást beágyazni egy PDF-be – gondolj szerződésekre, számlákra vagy megfelelőségi jelentésekre –, és tiszta, programozható módot szeretnének ehhez.
@@ -257,8 +253,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Digitally Sign PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
 - [How to Digitally Sign PDFs with Timestamps using Aspose.PDF .NET | Security & Permissions Guide](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
 - [Digitally Sign a PDF with Custom Appearance Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

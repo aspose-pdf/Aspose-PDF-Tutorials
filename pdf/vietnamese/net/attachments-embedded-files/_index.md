@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn về Tệp đính kèm PDF và Tệp nhúng cho Aspose.PDF .NET
 
 Làm chủ chức năng đính kèm PDF với hướng dẫn chi tiết Aspose.PDF dành cho nhà phát triển .NET của chúng tôi. Các hướng dẫn từng bước này trình bày cách thêm, trích xuất và quản lý tệp đính kèm, nhúng các tài nguyên như phông chữ và hình ảnh, làm việc với nội dung được liên kết và tạo tài liệu hợp nhất theo chương trình. Mỗi hướng dẫn cung cấp các ví dụ mã C# thực tế cho thấy cách triển khai các tài liệu PDF phong phú có chứa nội dung được nhúng từ nhiều nguồn khác nhau, nâng cao tài liệu của bạn bằng các tài liệu và tài nguyên bổ sung.
@@ -57,11 +51,3 @@ Tìm hiểu cách trích xuất và quản lý thông tin tệp nhúng trong PDF
 - [Tải xuống Aspose.PDF cho Net](https://releases.aspose.com/pdf/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

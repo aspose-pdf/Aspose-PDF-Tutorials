@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 사용하지 않는 스트림 제거
 
 ## 소개
@@ -27,7 +21,6 @@
 2. .NET Framework: .NET Framework가 설치되어 있는지 확인하세요. Aspose.PDF for .NET은 다양한 버전의 .NET과 원활하게 호환됩니다.
 3. C#에 대한 기본 이해: 코드 조각과 설명을 따라가려면 C#과 객체 지향 프로그래밍에 대한 기본적인 이해가 있어야 합니다.
 4. 임시 라이센스(선택 사항): 제한 없이 고급 기능을 사용하려면 다음을 요청할 수 있습니다. [임시 면허](https://purchase.aspose.com/temporary-license/).
-
 
 ## 패키지 가져오기
 
@@ -116,11 +109,3 @@ Aspose.PDF for .NET은 제한된 기능의 무료 평가판을 제공합니다. 
 
 ### 임시면허는 어떻게 받을 수 있나요?
 쉽게 요청할 수 있습니다 [임시 면허](https://purchase.aspose.com/temporary-license/) 구매하기 전에 Aspose.PDF for .NET의 모든 기능을 테스트해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

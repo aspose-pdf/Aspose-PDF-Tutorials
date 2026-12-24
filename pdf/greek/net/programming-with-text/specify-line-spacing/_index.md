@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορισμός απόστασης μεταξύ γραμμών σε αρχείο PDF
 
 ## Εισαγωγή
@@ -154,11 +148,3 @@ doc.Save(dataDir);
 
 ### Πώς μπορώ να ορίσω την απόσταση μεταξύ γραμμών για πολλές παραγράφους;  
 Μπορείτε να κάνετε αίτηση `TextFormattingOptions` σε κάθε `TextFragment` ή `TextParagraph` για να ελέγξετε την απόσταση για πολλές γραμμές ή παραγράφους.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

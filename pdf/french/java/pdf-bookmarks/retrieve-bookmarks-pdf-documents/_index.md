@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Récupérer les signets des documents PDF
-
 
 ## Introduction
 
@@ -121,11 +114,3 @@ Oui, Aspose.PDF pour Java peut nécessiter une licence valide pour certains cas 
 ### Où puis-je accéder à une documentation et à une assistance supplémentaires ?
 
 Vous pouvez trouver une documentation complète et une assistance pour Aspose.PDF pour Java à l'adresse [ici](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

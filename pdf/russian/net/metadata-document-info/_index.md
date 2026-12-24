@@ -5,12 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебники по метаданным PDF и информации о документе для Aspose.PDF .NET
 
 Наши руководства по метаданным и информации о документе покажут вам, как управлять свойствами документа PDF с помощью Aspose.PDF в .NET. Эти практические руководства пошагово описывают доступ к стандартным метаданным документа и их изменение, создание пользовательских полей метаданных, реализацию метаданных XMP и работу со словарями информации о документе. Каждое руководство включает подробные примеры кода C# для управления метаданными в соответствии со стандартами PDF, помогая вам создавать приложения, которые поддерживают правильную атрибуцию и классификацию документа.
@@ -66,11 +60,3 @@
 - [Загрузить Aspose.PDF для Net](https://releases.aspose.com/pdf/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

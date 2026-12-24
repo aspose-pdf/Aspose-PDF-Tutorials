@@ -26,10 +26,6 @@ title: 'Конфиденциальный водяной знак PDF с Aspose: 
 url: /ru/net/programming-with-stamps-and-watermarks/confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конфиденциальный водяной знак PDF – Как добавить текстовый штамп на первую страницу
 
 Когда‑то вам нужен был **confidential watermark PDF**, но вы не знали, как нанести метку только на первую страницу? Вы не одиноки — многие разработчики задаются вопросом «Как добавить конфиденциальную метку, не испортив макет?»
@@ -251,8 +247,3 @@ class Program
 * Интегрировать код в ASP.NET Core API, чтобы пользователи могли загружать PDF и получать их с водяным знаком «на лету».
 
 Попробуйте, поиграйте с размерами, и пусть техника **add text stamp pdf** станет постоянным инструментом в вашем арсенале защиты документов. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

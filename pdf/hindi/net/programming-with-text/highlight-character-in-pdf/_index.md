@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में अक्षर हाइलाइट करें
 
 ## परिचय
@@ -167,11 +161,3 @@ catch (Exception ex)
 
 ### मैं अधिक दस्तावेज कहां पा सकता हूं?
 आप इसका संदर्भ ले सकते हैं [Aspose.PDF दस्तावेज़ीकरण](https://reference.aspose.com/pdf/net/) कार्यान्वयन और सुविधाओं पर अधिक विस्तृत जानकारी के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

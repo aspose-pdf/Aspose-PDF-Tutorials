@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ย่อหน้าหลายคอลัมน์ในไฟล์ PDF
 
 ## การแนะนำ
@@ -174,11 +168,3 @@ Aspose.PDF เป็นไลบรารีอันทรงพลังที
 
 ### มีเวอร์ชันทดลองใช้สำหรับ Aspose หรือไม่  
 ใช่ คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีได้ [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

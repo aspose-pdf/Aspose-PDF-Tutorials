@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การแยกไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -238,11 +231,3 @@ namespace PdfImageExtraction
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางของคุณเพื่อจัดการ PDF อย่างมีประสิทธิภาพด้วย Aspose.PDF สำหรับ .NET และยกระดับความสามารถในการประมวลผลข้อมูลของคุณสู่ขั้นต่อไป!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

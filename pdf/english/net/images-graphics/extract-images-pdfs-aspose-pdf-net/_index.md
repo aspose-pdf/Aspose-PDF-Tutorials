@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extract Images from PDF Streams Using Aspose.PDF for .NET
 
 ## Introduction
@@ -187,11 +180,3 @@ A: Yes, you can manipulate images using .NET libraries such as System.Drawing or
 - **Support Forum:** [Aspose PDF Support](https://forum.aspose.com/c/pdf/10)
 
 Feel free to explore these resources for more detailed information and assistance. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

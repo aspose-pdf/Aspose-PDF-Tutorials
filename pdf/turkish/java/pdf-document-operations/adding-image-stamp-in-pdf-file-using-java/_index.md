@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF Dosyasına Resim Damgası Ekleme
-
 
 ## Java kullanarak PDF Dosyasına Resim Damgası Eklemeye Giriş
 
@@ -97,11 +90,3 @@ Java için Aspose.PDF, damgalama için PNG, JPEG, GIF ve BMP gibi çeşitli resi
 ### Java için Aspose.PDF için daha fazla örnek ve dokümanı nerede bulabilirim?
 
 Java için Aspose.PDF web sitesinde kapsamlı dokümantasyon ve örnekler bulabilirsiniz. [Burada](https://reference.aspose.com/pdf/java/.)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

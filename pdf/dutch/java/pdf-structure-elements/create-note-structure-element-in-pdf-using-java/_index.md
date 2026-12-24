@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een notitiestructuurelement in PDF met behulp van Java
-
 
 ## Inleiding tot het maken van notitiestructuurelementen in PDF met behulp van Java
 
@@ -111,11 +104,3 @@ Bij het maken van de notitie kunt u de coördinaten en afmetingen opgeven. Zo ku
 ### Kan ik bestanden aan de notitie toevoegen?
 
 Ja, u kunt bestanden aan de notitie toevoegen met aanvullende bronnen of referenties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

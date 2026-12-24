@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ربط ملفات PDF
 
 ## مقدمة
@@ -117,7 +111,6 @@ System.Console.WriteLine("\nPDFs are concatenated successfully.\nFile saved at "
 
 تهانينا! لقد تعلمتَ للتو كيفية دمج ملفات PDF باستخدام Aspose.PDF لـ .NET! تُسهّل هذه المكتبة القوية مهامًا مثل دمج المستندات وتُحسّن فعاليتها. سواءً كنت تُبسّط سير عملك أو تُحضّر مستنداتك للمشاركة، فإنّ معرفة كيفية التعامل مع ملفات PDF برمجيًا ستكون بلا شك مفيدة.
 
-
 ## الأسئلة الشائعة
 
 ### ما هو Aspose.PDF لـ .NET؟  
@@ -134,11 +127,3 @@ Aspose.PDF for .NET هي مكتبة تسمح للمطورين بإنشاء مل�
 
 ### هل يمكنني الحصول على ترخيص مؤقت لـ Aspose.PDF؟  
 نعم، تقدم Aspose ترخيصًا مؤقتًا يمكنك طلبه [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

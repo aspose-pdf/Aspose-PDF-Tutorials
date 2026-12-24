@@ -26,10 +26,6 @@ title: PDF digitális aláírás ellenőrzése C#-ban – Teljes útmutató
 url: /hu/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF digitális aláírás ellenőrzése C#‑ben – Teljes útmutató
 
 Valaha szükséged volt **PDF digitális aláírás ellenőrzésére**, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok fejlesztő akad el, amikor meg kell erősíteni, hogy egy aláírt PDF még mindig megbízható-e, különösen, ha a dokumentum több rendszer között mozog.  
@@ -271,8 +267,3 @@ Boldog kódolást, és legyenek a PDF‑jeid mindig megbízhatóak!
 ---
 
 ![PDF digitális aláírás ellenőrzése diagram](verify-pdf-signature.png "PDF digitális aláírás ellenőrzése")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

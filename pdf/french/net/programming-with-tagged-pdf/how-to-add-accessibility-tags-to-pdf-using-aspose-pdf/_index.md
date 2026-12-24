@@ -63,10 +63,6 @@ title: Comment ajouter des balises d'accessibilité à un PDF avec Aspose.PDF
 url: /fr/net/programming-with-tagged-pdf/how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter des balises d’accessibilité à un PDF avec Aspose.PDF
 
 Si vous devez **ajouter des balises d’accessibilité à des fichiers PDF**, ce guide vous montre une solution complète avec Aspose.PDF pour .NET. Que vous prépariez des documents juridiques, des e‑books ou des rapports devant respecter la conformité PDF/UA, vous apprendrez à créer un PDF balisé que les lecteurs d’écran peuvent interpréter.
@@ -264,8 +260,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer des PDF balisés avec Aspose.PDF pour .NET : Guide complet pour améliorer l’accessibilité et la structure des documents](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Créer et gérer des PDF balisés avec Aspose.PDF pour .NET : Améliorer l’accessibilité et le SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET : Améliorer l’accessibilité PDF grâce au balisage](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

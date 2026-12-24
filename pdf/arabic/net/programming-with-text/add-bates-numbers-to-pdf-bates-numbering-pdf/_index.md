@@ -22,10 +22,6 @@ title: إضافة أرقام بايتس إلى PDF – ترقيم بايتس PDF
 url: /ar/net/programming-with-text/add-bates-numbers-to-pdf-bates-numbering-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة أرقام باتس إلى PDF – دليل كامل
 
 هل احتجت يوماً إلى **إضافة أرقام باتس** إلى ملف PDF لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—الفرق القانونية، المدققون، وأي شخص يتعامل مع مجموعات مستندات ضخمة يواجه هذه المشكلة يوميًا. الخبر السار؟ باستخدام Aspose.Pdf for .NET يمكنك رش هذه الأرقام على كل صفحة ببضع أسطر فقط.
@@ -180,8 +176,3 @@ class Program
 ما الخطوة التالية؟ جرّب استبدال موقع `BottomCenter` بنمط ترويسة، جرب البادئات الديناميكية (مثل معرفات القضايا من قاعدة بيانات)، أو اجمع هذا مع ميزات استخراج النص في Aspose لإنشاء فهرس قابل للبحث لمستنداتك المرقمة حديثًا. السماء هي الحد، وقد اكتسبت أداة قوية للتحكم في المستندات.
 
 برمجة سعيدة، ولتظل ملفات PDF الخاصة بك دائمًا مرقمة بشكل مثالي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

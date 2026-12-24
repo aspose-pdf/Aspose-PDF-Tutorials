@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan módosíthatjuk a bélyegzők pozícióját PDF dokumentumokban az Aspose.PDF .NET segítségével
 
 ## Bevezetés
@@ -197,11 +190,3 @@ Igen, az Aspose felhőalapú API-kat kínál, amelyek lehetővé teszik az integ
 - **Ingyenes próbaverzió**: [Kezdés](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

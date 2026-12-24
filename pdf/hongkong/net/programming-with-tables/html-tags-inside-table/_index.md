@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 檔案中表格內的 HTML 標籤
 
 ## 介紹
@@ -159,11 +153,3 @@ doc.Save(dataDir + "HTMLInsideTableCell_out.pdf");
 
 ### 我可以為 PDF 文件新增多個表格嗎？  
 是的，您可以透過簡單地重複新增表格的步驟將多個表格新增至 PDF 文件中，每個表格位於 PDF 的新頁面或新部分。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

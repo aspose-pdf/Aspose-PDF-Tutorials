@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξαγωγή Κειμένου σε Κύρια Αρχεία PDF με το Aspose.PDF για .NET: Ένας Πλήρης Οδηγός
 
 ## Εισαγωγή
@@ -200,11 +193,3 @@ Console.WriteLine(paragraph1First.Text);
 - [Δωρεάν δοκιμή](https://releases.aspose.com/pdf/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

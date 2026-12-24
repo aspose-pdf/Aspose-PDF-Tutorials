@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Stempel Gambar Dalam File PDF
 
 ## Perkenalan
@@ -141,11 +135,3 @@ Anda dapat mengatur `Rotate` milik `ImageStamp` objek untuk memutar gambar pada 
 
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.PDF?  
 Anda dapat menjelajahi referensi dan dokumentasi API lengkap [Di Sini](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

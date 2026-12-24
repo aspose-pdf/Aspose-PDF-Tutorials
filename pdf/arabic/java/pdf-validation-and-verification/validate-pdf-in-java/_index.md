@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من صحة ملف PDF في Java
-
 
 في مجال معالجة المستندات، يُعدّ ضمان سلامة ملفات PDF وصلاحيتها أولوية قصوى. غالبًا ما يُكلّف مطورو جافا أنفسهم بمسؤولية التحقق من صحة ملفات PDF لضمان خلوها من الأخطاء أو التلف أو أي مشاكل أخرى قد تعيق استخدامها. لحسن الحظ، مع Aspose.PDF لجافا، أصبحت هذه العملية سهلة وفعّالة. سيرشدك هذا الدليل الشامل خلال عملية التحقق من صحة ملفات PDF في جافا باستخدام Aspose.PDF لجافا، مع أمثلة على الكود المصدري.
 
@@ -84,7 +77,6 @@ public class PDFValidator {
 
 يُعدّ التحقق من صحة ملفات PDF في جافا باستخدام Aspose.PDF لجافا إجراءً أساسيًا لضمان موثوقية وسلامة مستنداتك. باتباع هذا الدليل الشامل والاستفادة من الكود المصدري المُقدّم، يمكنك دمج التحقق من صحة ملفات PDF بسلاسة في تطبيقات جافا.
 
-
 ## الأسئلة الشائعة
 
 ### ما الذي يستلزم التحقق من صحة ملف PDF؟
@@ -101,11 +93,3 @@ public class PDFValidator {
 
 ### أين يمكنني الوصول إلى معلومات أكثر شمولاً فيما يتعلق بـ Aspose.PDF لـ Java؟
    يمكنك الاطلاع على وثائق واجهة برمجة التطبيقات على [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) للحصول على رؤى وأمثلة شاملة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

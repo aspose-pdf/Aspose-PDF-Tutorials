@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a assinatura e verificação de PDF com Aspose.PDF .NET: um guia completo
 
 ## Introdução
@@ -224,11 +217,3 @@ A: Use o `SignatureAppearance` propriedade para especificar uma imagem ou gráfi
 - **Apoiar**: [Suporte do Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ao dominar essas técnicas, você estará bem equipado para implementar soluções de assinatura de PDF seguras e eficientes usando o Aspose.PDF para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

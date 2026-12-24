@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF A1 con Aspose Pdf
 
 ## Introducción
@@ -134,11 +128,3 @@ Puede descargar Aspose.PDF para .NET desde [Página de lanzamiento de Aspose](ht
 
 ### ¿Cuáles son los beneficios de utilizar PDF/A-1?  
 PDF/A-1 garantiza la integridad del documento, es ampliamente aceptado para archivar y garantiza que sus documentos permanezcan accesibles en el futuro.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

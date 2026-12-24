@@ -61,10 +61,6 @@ title: เพิ่มสี่เหลี่ยมผืนผ้าใน PDF
 url: /th/net/images-graphics/add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มสี่เหลี่ยมผืนผ้าใน PDF ด้วย Aspose.PDF – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้องการ **add rectangle to PDF** แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคนี้เมื่อต้องทำงานกับไลบรารี PDF ครั้งแรก ข่าวดีคือ Aspose.PDF ทำให้กระบวนการทั้งหมดเป็นเรื่องง่าย และในขณะเดียวกันคุณยังสามารถ **validate PDF signature** ได้โดยไม่ต้องใช้เครื่องมือเพิ่มเติม
@@ -248,8 +244,3 @@ Console.WriteLine($"Signature OK: {signatureOk}, Border intact: {borderIntact}")
 - [วิธีเพิ่มวัตถุเส้นใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนโดยละเอียด](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
 - [วิธีเพิ่มสแตมป์หน้าใน PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [วิธีเพิ่มสแตมป์ข้อความส่วนท้ายใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนโดยละเอียด](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

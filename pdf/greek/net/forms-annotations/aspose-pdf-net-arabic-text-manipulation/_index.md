@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον χειρισμό φορμών PDF σε .NET με αραβικό κείμενο χρησιμοποιώντας το Aspose.PDF
 
 ## Εισαγωγή
@@ -179,11 +172,3 @@ pdfDocument.Save(outputDir);
 - **Φόρουμ Υποστήριξης**: [Γίνετε μέλος της κοινότητας Aspose](https://forum.aspose.com/c/pdf/10)
 
 Τώρα που έχετε εξοπλίσει τον εαυτό σας με τις γνώσεις για να εργαστείτε με PDF σε .NET, προχωρήστε και ξεκινήστε να εφαρμόζετε αυτές τις ισχυρές λειτουργίες στα έργα σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

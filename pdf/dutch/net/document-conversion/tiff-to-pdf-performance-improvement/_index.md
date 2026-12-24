@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prestatieverbetering van TIFF naar PDF
 
 ## Invoering
@@ -205,11 +199,3 @@ Absoluut! Aspose.PDF ondersteunt verschillende afbeeldingsformaten en u kunt dez
 
 ### Is het mogelijk om watermerken toe te voegen aan de gegenereerde PDF?  
 Ja, met Aspose.PDF kun je watermerken aan je PDF toevoegen. Dit kun je doen nadat je alle afbeeldingen aan het document hebt toegevoegd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

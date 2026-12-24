@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master PDF Bookmark Management with Aspose.PDF .NET: Import and Export XML Bookmarks
 
 In the world of digital document management, efficiently organizing and accessing content is key to productivity. Whether you're a developer automating systems or a professional needing quick access to sections in documents, managing bookmarks in PDF files can enhance efficiency significantly. This comprehensive guide will walk you through importing and exporting bookmarks using Aspose.PDF for .NET, enabling seamless bookmark management with XML.
@@ -188,11 +181,3 @@ Ready to enhance your digital documents? Try implementing these solutions today!
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 With this guide, you're now equipped to handle PDF bookmarks like a pro. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

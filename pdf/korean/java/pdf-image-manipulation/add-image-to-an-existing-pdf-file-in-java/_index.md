@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 기존 PDF 파일에 이미지 추가
-
 
 ## Java에서 기존 PDF 파일에 이미지 추가하기 소개
 
@@ -130,11 +123,3 @@ pdfDocument.save("output.pdf");
 ### 추가한 이미지를 회전할 수 있나요?
 
 네, 사용할 수 있습니다 `setRotate` 필요에 따라 이미지를 회전하는 방법입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

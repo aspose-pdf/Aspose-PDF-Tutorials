@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके तालिकाओं में गोल कोनों को कैसे लागू करें: एक व्यापक डेवलपर गाइड
 
 ## परिचय
@@ -169,11 +162,3 @@ Aspose.PDF क्या प्रदान करता है, यह जान
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 आज ही .NET के लिए Aspose.PDF के साथ अपने दस्तावेज़ प्रसंस्करण वर्कफ़्लो को बढ़ाने के लिए इन तकनीकों को लागू करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

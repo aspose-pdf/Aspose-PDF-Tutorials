@@ -22,10 +22,6 @@ title: Aspose로 PDF에 베이츠 번호 매기기 추가 – 완전 가이드
 url: /ko/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose로 bates 번호 매기기 PDF 추가 – 완전 가이드
 
 PDF 파일에 **bates 번호 매기기**를 추가해야 하는데 어디서 시작해야 할지 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다—법무팀, 감사인, 그리고 대용량 문서 묶음을 다루는 모든 사람들은 이 문제에 자주 직면합니다. 좋은 소식은? Aspose.Pdf for .NET을 사용하면 몇 줄의 코드만으로 해결할 수 있으며, **새 페이지 PDF 추가**, **bates 번호 적용**, 그리고 나중에 **bates 번호 업데이트**하는 방법까지 배울 수 있습니다.
@@ -211,8 +207,3 @@ class Program
 - 보관용 문서가 필요하다면 Aspose의 PDF/A 호환 기능을 탐색해 보세요.
 
 시도해 보고 정렬을 조정하거나 다른 스탬프 텍스트를 실험해 보세요. 라이브러리가 무거운 작업을 대신해 줄 것입니다. 문제가 생기면 Aspose 커뮤니티 포럼에서 질문해 보세요—행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

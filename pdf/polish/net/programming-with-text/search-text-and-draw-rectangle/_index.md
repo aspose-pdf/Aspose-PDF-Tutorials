@@ -7,12 +7,6 @@
 "weight": 460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyszukaj tekst i narysuj prostokąt
 
 ## Wstęp
@@ -60,7 +54,6 @@ using Aspose.Pdf.Facades;
 ```
 
 Dzięki temu dostęp do klas i metod w bibliotece Aspose.PDF podczas wykonywania zadań będzie łatwiejszy.
-
 
 Teraz, gdy wszystko już skonfigurowałeś, możemy podzielić proces wyszukiwania tekstu w pliku PDF i rysowania wokół niego prostokąta na mniejsze, łatwiejsze do wykonania kroki.
 
@@ -200,11 +193,3 @@ Możesz odwiedzić forum pomocy technicznej Aspose, aby uzyskać pomoc dotycząc
 
 ### Gdzie mogę pobrać Aspose.PDF dla platformy .NET?
 Bibliotekę można pobrać ze strony internetowej Aspose, [Tutaj](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

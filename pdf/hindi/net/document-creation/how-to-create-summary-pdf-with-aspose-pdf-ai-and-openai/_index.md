@@ -36,10 +36,6 @@ title: Aspose.Pdf.AI और OpenAI के साथ सारांश PDF क�
 url: /hi/net/document-creation/how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf.AI और OpenAI के साथ सारांश PDF कैसे बनाएं
 
 यदि आपको **सारांश PDF** फ़ाइलें स्वचालित रूप से बनानी हैं, तो Aspose.Pdf.AI इसे सरल बनाता है। यह ट्यूटोरियल आपको OpenAI API कुंजी सेट करने, सारांशण को कॉन्फ़िगर करने और C# में PDF सारांश उत्पन्न करने की प्रक्रिया दिखाता है। अंत तक आप जान जाएंगे **PDF दस्तावेज़ों का सारांश कैसे बनाएं**, **सारांश फ़ाइलें कैसे बनाएं**, और **OpenAI API कुंजी को सुरक्षित रूप से कैसे सेट करें**।
@@ -250,16 +246,9 @@ class Program
 
 **Expected output**
 
-
-
 ## आपको आगे क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
 - [How to create OpenAI client and generate a PDF summary in C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Generate a summary PDF with Aspose.Pdf.AI API in C# – step‑by‑step guide](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

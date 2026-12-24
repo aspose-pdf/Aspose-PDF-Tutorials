@@ -50,10 +50,6 @@ title: Buat opsi tanda tangan di C# – panduan lengkap untuk penandatanganan di
 url: /id/net/programming-with-security-and-signatures/create-signature-options-in-c-full-guide-to-digital-signing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat opsi tanda tangan di C# – panduan lengkap untuk penandatanganan digital
 
 Buat opsi tanda tangan di C# untuk mengonfigurasi alur kerja tanda tangan digital. Tutorial ini menunjukkan cara menerapkan tanda tangan digital, mengimplementasikan fungsi hash khusus, dan menandatangani dokumen menggunakan kelas `SignatureOptions`. Jika Anda pernah perlu menandatangani PDF, XML, atau payload biner apa pun dari aplikasi .NET, langkah‑langkah di bawah ini memberikan solusi siap‑jalankan.
@@ -306,8 +302,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Mengubah Bahasa Tanda Tangan PDF dengan Aspose.PDF untuk .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
 - [Tutorial Tanda Tangan Digital Aspose Pdf Net](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
 - [Tutorial Tanda Tangan Digital Aspose Pdf Net](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

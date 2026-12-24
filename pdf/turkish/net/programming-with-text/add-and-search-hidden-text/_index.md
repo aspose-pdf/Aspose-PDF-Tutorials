@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasına Gizli Metin Ekleme ve Arama
 
 ## giriiş
@@ -167,11 +161,3 @@ Belgelere erişebilirsiniz [Burada](https://reference.aspose.com/pdf/net/).
 
 ### Sorun yaşarsam nasıl destek alabilirim?  
 Destek için Aspose forumlarını ziyaret edebilirsiniz [Burada](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

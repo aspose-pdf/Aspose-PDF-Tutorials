@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 中创建结构元素树
 
 在本教程中，我们将引导您使用 Aspose.PDF for Java 在 PDF 文档中创建结构元素树。结构元素树对于确保 PDF 文档易于访问且结构良好至关重要，尤其对于依赖屏幕阅读器的视障用户而言。我们将提供分步说明和 Java 源代码来实现此目的。
@@ -105,11 +99,3 @@ pdfDocument.save("output.pdf");
 ### 创建可访问 PDF 文档的一些最佳做法是什么？
 
 一些最佳实践包括为图像添加替代文本、使用适当的标题结构、提供描述性链接以及确保内容的逻辑阅读顺序。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

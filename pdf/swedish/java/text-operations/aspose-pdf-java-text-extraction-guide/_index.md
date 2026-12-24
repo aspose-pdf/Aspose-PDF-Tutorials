@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraktion av mastertext från PDF-filer med Aspose.PDF Java: En omfattande guide
 
 ## Introduktion
@@ -218,11 +213,3 @@ För att ytterligare förbättra dina färdigheter, utforska ytterligare funktio
 - **Supportforum**: [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10)
 
 Vi hoppas att den här handledningen har utrustat dig med verktygen och kunskapen för att börja använda Aspose.PDF för Java i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

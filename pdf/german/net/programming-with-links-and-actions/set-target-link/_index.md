@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ziellink in PDF-Datei festlegen
 
 ## Einführung
@@ -164,11 +158,3 @@ Sie können PDF-Dokumente erstellen, bearbeiten und manipulieren, einschließlic
 
 ### Wo finde ich weitere Beispiele oder Unterstützung für Aspose.PDF?
 Umfangreiche Dokumentation und Community-Support finden Sie auf der [Aspose PDF-Dokumentationsseite](https://reference.aspose.com/pdf/net/) und die [Support-Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

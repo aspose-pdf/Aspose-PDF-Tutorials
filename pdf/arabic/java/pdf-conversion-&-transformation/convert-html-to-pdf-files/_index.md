@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ملفات HTML إلى PDF
-
 
 ## مقدمة لتحويل ملفات HTML إلى PDF
 
@@ -108,11 +101,3 @@ pdfDocument.save("output.pdf");
 ### هل هناك أي قيود على تحويل HTML إلى PDF؟
 
 على الرغم من أن Aspose.PDF for Java متعدد الاستخدامات، إلا أن صفحات الويب المعقدة ذات المحتوى الديناميكي قد تتطلب تكوينًا إضافيًا للتحويل الأمثل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # तालिका तत्व बनाएँ
 
 ## परिचय
@@ -192,11 +186,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ### मैं Aspose.PDF में PDF/UA अनुपालन का परीक्षण कैसे करूँ?
 आप इसका उपयोग कर सकते हैं `Validate` यह जाँचने की विधि कि क्या दस्तावेज़ पीडीएफ/यूए मानकों का अनुपालन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Replace Tables in PDFs Using Aspose.PDF .NET: A Comprehensive Guide
 
 ## Introduction
@@ -212,11 +205,3 @@ As a next step, consider exploring more advanced features of Aspose.PDF like tex
 
 4. **What should I do if my document is too large to process efficiently?**
    - Consider splitting the document or optimizing your code by processing only necessary pages.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

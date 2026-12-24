@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar el borde de una celda extendida en un PDF usando Java
-
 
 ## Introducción a cómo ocultar el borde de celdas extendidas en PDF usando Java
 
@@ -118,11 +111,3 @@ Sí, existen otras bibliotecas como Apache PDFBox e iText que puedes explorar pa
 ### ¿Puedo ocultar bordes de forma selectiva para celdas específicas?
 
 ¡Por supuesto! Puedes aplicar la lógica de ocultación de bordes selectivamente según la estructura y el diseño de tu tabla.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

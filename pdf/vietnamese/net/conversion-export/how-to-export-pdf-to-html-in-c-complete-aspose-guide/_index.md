@@ -42,10 +42,6 @@ title: Cách xuất PDF sang HTML trong C# – Hướng dẫn đầy đủ của
 url: /vi/net/conversion-export/how-to-export-pdf-to-html-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất PDF sang HTML trong C# – Hướng dẫn đầy đủ của Aspose
 
 Bạn đã bao giờ tự hỏi **cách xuất PDF** sang định dạng thân thiện với web mà không mất bố cục chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—như báo cáo tự động hoặc cổng xem trước tài liệu—**cách xuất PDF** nhanh chóng trở thành nút thắt.  
@@ -291,8 +287,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chuyển đổi PDF sang HTML bằng Aspose.PDF cho .NET: Hướng dẫn xuất luồng](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
 - [Chuyển đổi PDF sang HTML với Aspose.PDF cho .NET: Bảo tồn phông chữ ở định dạng TTF và WOFF](/pdf/english/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
 - [Chuyển đổi HTML sang PDF trong C# bằng Aspose.PDF: Hướng dẫn đầy đủ](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

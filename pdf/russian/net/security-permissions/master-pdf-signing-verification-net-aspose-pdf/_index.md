@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер подписания и проверки PDF-файлов в .NET с Aspose.PDF
 
 В сегодняшнюю цифровую эпоху обеспечение подлинности и целостности документов имеет первостепенное значение. Независимо от того, являетесь ли вы разработчиком, работающим над безопасными системами управления документами, или бизнес-профессионалом, ищущим надежные решения для электронных подписей, овладение подписанием и проверкой PDF может стать переломным моментом. Это всеобъемлющее руководство проведет вас через реализацию подписания и проверки PDF с помощью Aspose.PDF для .NET — мощной библиотеки, которая упрощает эти задачи.
@@ -230,11 +223,3 @@ bool isSignatureVerified2 = pdfVerify.VerifySignature("Signature from Alice");
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Это всеобъемлющее руководство должно помочь вам эффективно внедрять решения для подписи и проверки PDF с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

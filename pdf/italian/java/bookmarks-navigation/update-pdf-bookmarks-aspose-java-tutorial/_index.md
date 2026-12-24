@@ -71,10 +71,6 @@ url: /it/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare la pagina del segnalibro PDF usando Aspose.PDF per Java: guida passo‑a‑passo
 
 ## Introduzione
@@ -279,10 +275,3 @@ Pronto per provarlo? Scarica la libreria dai link qui sotto e inizia subito a ag
 - [Come creare segnalibri PDF e gestire la navigazione usando Aspose.PDF per Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Recuperare i segnalibri PDF Java con Aspose.PDF – Guida completa](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Esportare i segnalibri PDF in XML usando Aspose.PDF per Java: Guida completa](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

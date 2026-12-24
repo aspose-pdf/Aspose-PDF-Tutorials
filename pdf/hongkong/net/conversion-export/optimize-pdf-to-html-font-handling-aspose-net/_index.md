@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 掌握 PDF 到 HTML 的轉換及字體處理
 ## 介紹
 將 PDF 文件轉換為 HTML 同時保持準確的字體渲染是開發人員面臨的常見挑戰。本教學提供了使用 Aspose.PDF for .NET 在轉換過程中有效管理字體的全面指南，確保 HTML 輸出的風格一致且可讀性強。
@@ -173,11 +166,3 @@ private static string CustomResourcesProcessing(SaveOptions.ResourceSavingInfo r
 - **支援論壇**： [在 Aspose 論壇上提問](https://forum.aspose.com/c/pdf/10)
 
 透過實施這些策略並探索更多功能，邁出文件轉換之旅的下一步。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

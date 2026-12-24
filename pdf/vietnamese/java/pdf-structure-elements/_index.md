@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Các thành phần cấu trúc PDF
-
 
 ## Khám phá những điều cơ bản về cấu trúc PDF
 
@@ -44,11 +37,3 @@ Tìm hiểu cách tạo PDF được gắn thẻ trong Java với Aspose.PDF cho
 Nắm vững các thành phần cấu trúc khối văn bản PDF trong Java - Hướng dẫn từng bước sử dụng Aspose.PDF cho Java.
 ### [Cấu trúc văn bản trong PDF sử dụng Java](./text-structure-elements-in-pdf-using-java/)
 Tìm hiểu cách thao tác cấu trúc văn bản PDF trong Java bằng Aspose.PDF cho Java. Khám phá hướng dẫn từng bước với mã nguồn để xử lý văn bản PDF hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

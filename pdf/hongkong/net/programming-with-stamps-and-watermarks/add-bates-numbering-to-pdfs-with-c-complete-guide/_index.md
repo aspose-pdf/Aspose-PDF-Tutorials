@@ -21,10 +21,6 @@ title: 使用 C# 為 PDF 添加 Bates 編號 – 完整指南
 url: /zh-hant/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdfs-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 中加入 Bates 編號（C#） – 完整指南
 
 曾經需要 **add bates numbering** 到 PDF 但不確定從哪裡開始嗎？你並不孤單——法律團隊、稽核人員以及任何處理大量文件的人都會經常碰到這個障礙。好消息是？只要幾行 C# 程式碼，就能自動在每頁蓋上自訂識別碼，並且你還會學到 **how to add custom page numbers**。
@@ -214,8 +210,3 @@ class Program
 下一步？嘗試將此功能與批次處理器結合，遍歷資料夾中的 PDF，或試驗不同的前綴以因應各案件類型。你也可以在編號後合併多個 PDF——對於建立完整的案件資料夾非常有用。
 
 對於邊緣案例有疑問，或想了解如何將編號嵌入頁腳而非頁首？歡迎留言，祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

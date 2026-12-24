@@ -58,10 +58,6 @@ title: Aspose.Pdf로 PDF에 태그 지정하는 방법 – 완전 프로그래�
 url: /ko/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf로 PDF에 태그 지정하기 – 완전 프로그래밍 가이드
 
 스크린 리더가 마치 원본 문서처럼 PDF를 읽을 수 있도록 **PDF에 태그를 지정하는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 접근성은 이제 선택이 아니라 현대 앱에 필수적인 요소이며, 가장 빠른 방법은 **프로그래밍 방식으로 PDF에 태그를 추가**하는 것입니다. 이 튜토리얼에서는 강력한 Aspose.Pdf .NET 라이브러리를 사용해 **접근 가능한 PDF** 파일을 **생성**하고 **접근 가능한 PDF**를 **저장**하는 정확한 단계를 살펴보겠습니다.
@@ -266,8 +262,3 @@ for (int i = 1; i <= pdfDocument.Pages.Count; i++)
 - [Aspose.PDF for Java로 PDF에 태그 지정하기 - 접근 가능한 PDF](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
 - [Aspose.PDF를 사용한 Java PDF 태그 지정: 접근성 및 구조화를 위한 완전 가이드](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
 - [Aspose.PDF for Java를 사용해 이미지가 포함된 접근 가능한 PDF 만들기](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

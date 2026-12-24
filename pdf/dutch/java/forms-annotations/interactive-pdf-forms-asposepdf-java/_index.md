@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak eenvoudig interactieve PDF-formulieren met Aspose.PDF Java
 
 ## Invoering
@@ -267,11 +262,3 @@ doc.save(outputDir + "/RadioButtonTableSample.pdf");
 - Controleer de tabel- en celcoördinaten nogmaals als de opties niet correct worden weergegeven.
 
 Deze handleiding biedt u de tools die u nodig hebt om interactieve PDF-formulieren te maken met Aspose.PDF voor Java. Experimenteer met verschillende veldtypen en configuraties om uw documenten aan te passen aan uw specifieke vereisten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

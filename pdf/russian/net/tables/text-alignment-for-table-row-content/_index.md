@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать PDF-файл с выравниванием текста для содержимого строк таблицы
 
 Aspose.PDF для .NET предоставляет мощный API для создания, редактирования и обработки PDF-документов программным способом. В этом примере показано, как создать PDF-файл, содержащий структурированную таблицу с 10 строками и 3 столбцами. Каждая строка динамически заполняется содержимым, а таблица форматируется светло-серыми границами. Пошаговое руководство проведет вас через инициализацию документа, определение таблицы, настройку свойств и, наконец, сохранение выходного PDF-файла. Aspose.PDF для .NET упрощает создание PDF-файлов в приложениях C#, что делает его идеальным для автоматизированного создания отчетов, создания счетов-фактур и структурированного представления данных.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/text-alignment-for-table-row-content" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке:  
 Чтобы использовать Aspose.PDF для .NET в своем проекте, выполните следующие действия:  
 
@@ -45,11 +34,3 @@ Aspose.PDF для .NET предоставляет мощный API для соз
 ## Для более подробной информации
 - Документация: [Документация Aspose.PDF для .NET](https://docs.aspose.com/pdf/net/)  
 - Ссылка API: [Справочник по API Aspose.PDF для .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,11 +70,6 @@ url: /el/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να Μετατρέψετε PDF σε HTML με Java Χρησιμοποιώντας το Aspose.PDF: Εξαίρεση Συγκεκριμένων Γραμματοσειρών
 
 ## Εισαγωγή
@@ -275,17 +270,8 @@ pdfDocument.save(outputDir + "/ExcludeFontResourcesWithAdditionalOptions.html", 
 **Δοκιμάστηκε Με:** Aspose.PDF for Java 25.3  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Σεμινάρια
 
 - [Πώς να Μετατρέψετε PDF σε HTML με Ενσωματωμένους Πόρους Χρησιμοποιώντας το Aspose.PDF για Java](/pdf/java/conversion-export/convert-pdf-to-html-embedded-resources-aspose-java/)
 - [Μετατροπή PDF σε Πολυσελίδες HTML Χρησιμοποιώντας το Aspose.PDF για Java: Ένας Πλήρης Οδηγός](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [Μετατροπή PDF σε JPEG χρησιμοποιώντας το Aspose.PDF για Java: Οδηγός Βήμα‑Βήμα](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

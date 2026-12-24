@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # HTML formázása PDF-be az Aspose.PDF for .NET használatával: lépésről lépésre útmutató
 ## Bevezetés
 C# segítségével szeretne HTML szöveget professzionálisan formázott PDF dokumentumokká konvertálni? Sok fejlesztőnek nehézséget okoz az egységes stílus fenntartása a konvertálás során. Ez az útmutató bemutatja az Aspose.PDF for .NET hatékony funkcióját, amely leegyszerűsíti a HTML-tartalom formázását a PDF-ekben.
@@ -121,11 +114,3 @@ Megtanultad, hogyan formázhatod a HTML karakterláncokat a PDF dokumentumokban 
 - **Ingyenes próbaverzió:** [Kezdés](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély:** [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** Csatlakozz a közösséghez a [Aspose Fórum](https://forum.aspose.com/c/pdf/10) kérdések vagy problémák esetén.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

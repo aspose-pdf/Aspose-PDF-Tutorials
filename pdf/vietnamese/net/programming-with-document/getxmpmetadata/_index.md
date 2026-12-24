@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận siêu dữ liệu XMP
 
 ## Giới thiệu
@@ -155,11 +149,3 @@ Bạn có thể lấy cả thuộc tính siêu dữ liệu chuẩn và tùy ch�
 
 ### Tôi có thể sử dụng Aspose.PDF cho .NET để xử lý việc trích xuất siêu dữ liệu PDF hàng loạt không?
 Có, Aspose.PDF cho .NET hỗ trợ xử lý hàng loạt, cho phép bạn xử lý nhiều tệp PDF trong một vòng lặp và trích xuất siêu dữ liệu từ mỗi tệp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

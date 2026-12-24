@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tag e struttura PDF
 
 I tag e la struttura dei PDF svolgono un ruolo fondamentale nella creazione di documenti PDF accessibili e ben organizzati. In questa serie di tutorial, esploreremo come sfruttare la potenza di Aspose.PDF per Java per lavorare in modo efficiente con i tag e gli elementi della struttura dei PDF. Questi tutorial sono pensati per aiutare sia gli sviluppatori alle prime armi che quelli esperti a comprendere l'importanza dell'accessibilità dei PDF e come ottenerla senza problemi utilizzando Java.
@@ -42,11 +36,3 @@ Scopri come creare e personalizzare tabelle nei documenti PDF utilizzando Java e
 Scopri come impostare nomi di tag personalizzati per i documenti PDF utilizzando Java con Aspose.PDF per Java.
 ### [Elementi della struttura dell'illustrazione in PDF utilizzando Java](./illustration-structure-elements-in-pdf-using-java/)
 Scopri come creare illustrazioni ed elementi strutturali nei file PDF utilizzando Java con Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

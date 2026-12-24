@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření strukturního prvku v PDF pomocí Javy
 
 tomto tutoriálu se podíváme na to, jak vytvořit strukturní prvek v PDF pomocí Javy s knihovnou Aspose.PDF. Strukturní prvky jsou nezbytné pro zpřístupnění dokumentů PDF a pro zajištění logické struktury obsahu.
@@ -93,11 +87,3 @@ Styly a atributy CSS můžete použít k přizpůsobení vzhledu strukturních p
 ### Jsou strukturní prvky povinné pro všechny PDF soubory?
 
 I když jsou strukturní prvky nezbytné pro přístupnost, jejich použití závisí na specifických požadavcích vašich PDF dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

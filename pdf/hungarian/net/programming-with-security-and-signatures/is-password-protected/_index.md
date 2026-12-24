@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelszóval védett
 
 ## Bevezetés
@@ -124,11 +118,3 @@ Az Aspose.PDF for .NET licencét a következő címen vásárolhatja meg: [itt](
 
 ### Mi van, ha ideiglenes jogosítványra van szükségem?
 Az Aspose ideiglenes licencet kínál, amelyet igényelhet. [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 打开并提取 PDF 中的嵌入文件
 
 ## 介绍
@@ -182,12 +175,3 @@ A5：是的，它广泛兼容，但请务必在官方文档中检查具体版本
 - **支持论坛：** [Aspose PDF 支持](https://forum.aspose.com/c/pdf/10)
 
 立即开始使用 Aspose.PDF for .NET 之旅并简化您的文档管理流程！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

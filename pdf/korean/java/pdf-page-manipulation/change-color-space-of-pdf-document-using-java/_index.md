@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF 문서의 색상 공간 변경
-
 
 ## Java를 이용한 PDF 문서 색상 공간 변경 소개
 
@@ -122,11 +115,3 @@ Aspose.PDF for Java를 효과적으로 사용하려면 기본적인 Java 프로�
 ### 여러 개의 PDF 문서를 일괄적으로 변환할 수 있나요?
 
 네, Aspose.PDF for Java를 사용하면 여러 PDF 문서의 일괄 처리를 자동화할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

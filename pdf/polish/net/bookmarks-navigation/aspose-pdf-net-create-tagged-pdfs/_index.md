@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie dostępnych, oznaczonych plików PDF za pomocą Aspose.PDF dla platformy .NET: Opanowanie nagłówków i bloków tekstowych
 ## Wstęp
 Tworzenie dostępnych dokumentów jest kluczowe w dzisiejszym cyfrowym świecie. Niezależnie od tego, czy tworzysz materiały edukacyjne, oficjalne raporty, czy jakikolwiek dokument, który musi być powszechnie dostępny, oznaczone pliki PDF odgrywają kluczową rolę. Ten samouczek przeprowadzi Cię przez proces używania Aspose.PDF dla .NET, aby z łatwością tworzyć dostępne dokumenty PDF, skupiając się na ustawianiu tytułów i języków, dodawaniu nagłówków różnych poziomów i tworzeniu elementów akapitu.
@@ -182,11 +175,3 @@ Gotowy, aby utworzyć własne oznaczone pliki PDF? Spróbuj wdrożyć rozwiązan
 - [Bezpłatny dostęp próbny](https://releases.aspose.com/pdf/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

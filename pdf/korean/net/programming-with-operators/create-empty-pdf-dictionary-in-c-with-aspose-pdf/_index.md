@@ -45,10 +45,6 @@ title: Aspose.Pdf를 사용하여 C#에서 빈 PDF 사전 만들기
 url: /ko/net/programming-with-operators/create-empty-pdf-dictionary-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.Pdf를 사용하여 빈 PDF 사전 만들기
 
 PDF 파일을 다루는 동안 **create empty PDF dictionary** 객체를 만들어야 할 경우, 이 가이드는 Aspose.Pdf 라이브러리를 사용해 C#에서 정확히 어떻게 수행하는지 보여줍니다. 사용자 정의 그래픽 상태를 구축하든, 새로운 리소스를 추가하든, 나중에 사용할 템플릿을 준비하든, 아래 단계는 완전하고 실행 가능한 솔루션을 제공합니다.
@@ -266,8 +262,3 @@ class Program
 - [Aspose.PDF for .NET을 사용하여 PDF에서 점선 만들기: 단계별 가이드](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Aspose.PDF .NET을 사용하여 PDF에서 그래픽 제거하기: 완전 가이드](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [Aspose.PDF for .NET을 사용하여 다중 레이어 PDF 만들기: 종합 가이드](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

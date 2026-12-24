@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lampiran PDF
-
 
 Lampiran PDF merupakan fitur yang berharga untuk meningkatkan konten dan interaktivitas dokumen PDF Anda. Dalam rangkaian tutorial kami, yang didukung oleh Aspose.PDF untuk Java, kami akan memandu Anda melalui proses pengelolaan lampiran PDF dengan mudah. Apakah Anda ingin menambahkan file, gambar, atau data lain ke PDF Anda atau mengekstrak lampiran dari dokumen yang ada, tutorial ini akan membekali Anda dengan keterampilan untuk melakukannya secara efisien.
 
@@ -35,11 +28,3 @@ Pelajari cara menghapus lampiran dari PDF di Java dengan Aspose.PDF. Panduan lan
 Pelajari cara mengambil lampiran PDF di Java menggunakan Aspose.PDF. Panduan langkah demi langkah dengan contoh kode untuk mengelola lampiran dokumen PDF.
 ### [Daftar Semua Lampiran dalam Dokumen PDF](./list-all-attachments-pdf-documents/)
 Temukan Cara Mencantumkan Lampiran dalam PDF menggunakan Aspose.PDF untuk Java. Panduan Langkah demi Langkah untuk Mengekstrak Lampiran PDF dengan Mudah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

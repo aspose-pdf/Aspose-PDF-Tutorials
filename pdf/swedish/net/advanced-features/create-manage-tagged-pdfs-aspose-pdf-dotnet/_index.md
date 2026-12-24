@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa och hantera taggade PDF-filer med Aspose.PDF för .NET
 
 ## Introduktion
@@ -189,11 +182,3 @@ Utforska mer avancerade funktioner i Aspose.PDF, som att lägga till bilder elle
 - **Tillfällig licens:** [Begär här](https://purchase.aspose.com/temporary-license/)
 
 Testa att implementera dessa lösningar idag för att förbättra dina dokumenthanteringsmöjligheter!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

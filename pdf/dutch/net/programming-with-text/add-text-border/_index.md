@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstrand toevoegen in PDF-bestand
 
 ## Invoering
@@ -161,11 +155,3 @@ Absoluut! Je kunt ondersteuning krijgen door de [Aspose-ondersteuningsforum](htt
 
 ### Wat als ik een tijdelijk rijbewijs nodig heb?
 Aspose biedt een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) Optie voor ontwikkelaars die de bibliotheek gedurende een beperkte tijd moeten evalueren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

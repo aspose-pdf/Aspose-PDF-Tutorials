@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak Metin ve Görüntülerle Profesyonel PDF'ler Oluşturun
 
 ## giriiş
@@ -201,11 +194,3 @@ Bu teknikleri bugün projelerinizde uygulamaya çalışın ve yarattığı fark�
 - "PDF'ler .NET Oluştur"
 - "Aspose.PDF metin görüntüleri"
 - "Aspose ile belge oluşturma"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -87,23 +87,11 @@ og_description: एक साइड‑बाय‑साइड PDF डिफ़ 
 og_image_alt: Aspose.Pdf for .NET का उपयोग करके एनोटेशन क्षेत्रों को बाहर रखने वाली साइड‑बाय‑साइड PDF तुलना दर्शाने वाला मार्गदर्शिका
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET के साथ एनोटेशनों को बाहर रखते हुए साइड‑बाय‑साइड PDF तुलना
 यह ट्यूटोरियल दिखाता है कि Aspose.Pdf for .NET का उपयोग करके दो PDF फ़ाइलों की तुलना कैसे करें, जबकि किसी भी एनोटेशन सामग्री को अनदेखा किया जाए। यह प्रत्येक दस्तावेज़ से सभी एनोटेशन के बाउंडिंग बॉक्स निकालता है, उन क्षेत्रों को SideBySideComparisonOptions में पास करता है, और फिर साइड‑बाय‑साइड तुलना चलाता है। परिणाम एक डिफ़ PDF है जो केवल गैर‑एनोटेशन परिवर्तन को हाइलाइट करता है।
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/forms-annotations/exclude-annotations" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -144,12 +132,3 @@ A: हां, `compareOpts.ExcludeTables = true;` सेट करें – य
 
 **Q: यदि किसी एनोटेशन की `Rect` प्रॉपर्टी null है – क्या कोड अपवाद फेंकेगा?**  
 A: कोड सूची में जोड़ने से पहले `if (a != null && a.Rect != null)` जांचता है, इसलिए null रेक्टेंगल को बस छोड़ दिया जाता है और कोई अपवाद नहीं फेंका जाता।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

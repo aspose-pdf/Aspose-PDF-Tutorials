@@ -7,12 +7,6 @@
 "weight": 410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # หมุนข้อความโดยใช้ตัวสร้างย่อหน้าและข้อความในไฟล์ PDF
 
 ## การแนะนำ
@@ -161,11 +155,3 @@ Aspose.PDF ช่วยให้คุณสามารถจัดการร
 
 ### ฉันจะได้รับใบอนุญาตชั่วคราวสำหรับ Aspose.PDF ได้อย่างไร
 คุณสามารถขอใบอนุญาตชั่วคราวเพื่อวัตถุประสงค์การทดสอบได้จาก [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

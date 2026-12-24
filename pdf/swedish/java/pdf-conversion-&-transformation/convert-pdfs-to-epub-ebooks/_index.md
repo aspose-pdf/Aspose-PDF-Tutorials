@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera PDF-filer till EPUB-e-böcker
-
 
 ## Introduktion till att konvertera PDF-filer till EPUB-e-böcker
 
@@ -111,11 +104,3 @@ Ja, du kan batchkonvertera flera PDF-filer till EPUB genom att iterera igenom di
 ### Finns teknisk support tillgänglig för Aspose.PDF för Java?
 
 Ja, Aspose erbjuder utmärkt teknisk support. Du kan kontakta deras supportteam om du stöter på problem eller har frågor om biblioteket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

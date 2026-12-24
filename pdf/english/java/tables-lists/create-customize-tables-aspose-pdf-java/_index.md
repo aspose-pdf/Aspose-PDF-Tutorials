@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create and Customize PDF Tables with Aspose.PDF for Java
 
 In today's digital environment, structuring documents effectively is crucial for businesses and developers. Whether you're generating reports or automating document creation, tables can significantly enhance the readability and professionalism of your PDFs. This tutorial will guide you through using Aspose.PDF for Java to effortlessly create and customize tables in PDF documents.
@@ -211,11 +206,3 @@ Why not give it a try? Enhance your PDFs today with customized tables using Aspo
 - [Documentation](https://reference.aspose.com/pdf/java/)
 - [Aspose PDF for Java GitHub Repository](https://github.com/aspose-pdf/Aspose.Pdf-for-Java)
 - [Maven Central Repository - Aspose.PDF for Java](https://search.maven.org/artifact/com.aspose/aspose-pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

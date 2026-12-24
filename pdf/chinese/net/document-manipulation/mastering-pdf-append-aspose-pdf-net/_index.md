@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在.NET中使用Aspose.PDF附加PDF
 
 ## 介绍
@@ -158,11 +151,3 @@ pdfEditor.Append(dataDir + "input.pdf", dataDir + "input2.pdf", 1, 1, dataDir + 
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/pdf/10)
 
 通过遵循本指南，您现在应该掌握了使用 Aspose.PDF for .NET 有效附加 PDF 文件所需的知识和技能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

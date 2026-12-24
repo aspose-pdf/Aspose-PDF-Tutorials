@@ -50,10 +50,6 @@ title: Hogyan adjon hozzá pecset PDF-et – Teljes útmutató automatikusan ill
 url: /hu/net/programming-with-stamps-and-watermarks/how-to-add-stamp-pdf-complete-guide-with-auto-fit-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá stamp pdf – Teljes útmutató automatikus méretezéssel
 
 A stamp pdf hozzáadása gyakori kérdés, amikor egy dokumentumot szeretne megjegyzésekkel ellátni anélkül, hogy GUI szerkesztőt nyitna meg. Próbált már valaha egy hosszú címkét egy PDF oldalra helyezni, és látta, hogy a szélén túlcsordul? Ebben az útmutatóban megoldjuk ezt a problémát az **Aspose.PDF for .NET** használatával, és megmutatjuk, hogyan **állíthatja be automatikusan a betűméretet, hogy illeszkedjen**.
@@ -200,8 +196,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan adjon hozzá szövegpecsétet PDF-ekhez az Aspose.PDF for .NET használatával](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
 - [Hogyan adjon hozzá és igazítson szövegpecséteket PDF-ekhez az Aspose.PDF for .NET használatával | Vízjelek és háttér](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [Hogyan adjon hozzá képecséttel PDF-et az Aspose.PDF for .NET használatával: Átfogó útmutató](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

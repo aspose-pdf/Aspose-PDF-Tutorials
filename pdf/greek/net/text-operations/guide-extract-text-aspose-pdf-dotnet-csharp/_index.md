@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με την εξαγωγή κειμένου από PDF: Ένας πλήρης οδηγός χρήσης του Aspose.PDF για .NET σε C#
 
 ## Εισαγωγή
@@ -155,12 +148,3 @@ File.WriteAllText(dataDir + "/output_out.txt", text);
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/pdf/net/) 
 
 Ξεκινήστε το ταξίδι σας για να διαχειριστείτε αποτελεσματικά έγγραφα PDF με το Aspose.PDF για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

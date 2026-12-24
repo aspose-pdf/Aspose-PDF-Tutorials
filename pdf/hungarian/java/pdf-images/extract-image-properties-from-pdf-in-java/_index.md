@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képtulajdonságok kinyerése PDF-ből Java-ban
-
 
 Az Aspose.PDF for Java egy hatékony könyvtár, amely lehetővé teszi PDF dokumentumokkal való munkát Java alkalmazásokban. Ebben a lépésről lépésre bemutatott útmutatóban bemutatjuk, hogyan lehet képtulajdonságokat kinyerni egy PDF dokumentumból az Aspose.PDF for Java segítségével. Forráskód-példákat is megadunk, hogy a folyamat könnyen érthető legyen.
 
@@ -111,12 +104,3 @@ Igen, az Aspose.PDF for Java segítségével módosíthatja a kép tulajdonsága
 ### Hol találok további dokumentációt és példákat az Aspose.PDF for Java-hoz?
 
 Átfogó dokumentációt és példákat az Aspose.PDF for Java API dokumentációs weboldalán talál: [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

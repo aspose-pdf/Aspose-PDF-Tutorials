@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thoát khỏi thẻ HTML và ký tự đặc biệt bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -149,11 +144,3 @@ Hướng dẫn này đề cập đến việc thoát khỏi các thẻ HTML và 
 - **Mua hoặc dùng thử miễn phí**Tìm hiểu thêm về việc xin giấy phép thông qua [Mua Aspose](https://purchase.aspose.com/buy) và bắt đầu với một [Dùng thử miễn phí](https://releases.aspose.com/pdf/java/).
 
 Nếu bạn có bất kỳ câu hỏi nào, hãy liên hệ qua [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

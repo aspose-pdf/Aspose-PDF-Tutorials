@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Font yang Disematkan dan Optimalkan File PDF
 
 ## Perkenalan
@@ -136,11 +130,3 @@ Anda dapat membatalkan sematan font, mengompres gambar, menghapus objek yang tid
 
 ### Di mana saya dapat membeli Aspose.PDF untuk .NET?
 Anda dapat membeli lisensi dari [Halaman pembelian Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF oldalak felosztása külön fájlokra az Aspose.PDF for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -144,11 +137,3 @@ Fedezze fel tovább ezt a funkciót nagyobb alkalmazásokba integrálva, vagy au
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezekkel az erőforrásokkal felkészülhetsz arra, hogy jobban felfedezd és megvalósítsd az Aspose.PDF robusztus funkcióit a projektjeidben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extraer valores de campos PDF con Aspose.PDF para .NET: guía paso a paso
 
 ## Introducción
@@ -178,11 +171,3 @@ Siguiendo esta guía, ha aprendido a extraer valores de campo de archivos PDF co
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Embárquese hoy mismo en su viaje hacia el dominio de la manipulación de PDF con Aspose.PDF para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

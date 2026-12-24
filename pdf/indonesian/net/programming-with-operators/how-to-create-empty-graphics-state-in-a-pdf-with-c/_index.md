@@ -34,10 +34,6 @@ title: Cara membuat status grafis kosong dalam PDF dengan C#
 url: /id/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat graphics state kosong dalam PDF dengan C#
 
 Jika Anda perlu **membuat graphics state kosong** dalam PDF, panduan ini menunjukkan secara tepat cara melakukannya dengan C# dan Aspose.Pdf. Anda akan melihat contoh lengkap yang dapat dijalankan yang menambahkan entri baru ke kamus ExtGState halaman tanpa memengaruhi konten yang ada.
@@ -242,8 +238,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Membuat Garis Putus-putus dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Cara Menghapus Grafik dari PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [Membuat & Mengisi Persegi Panjang dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

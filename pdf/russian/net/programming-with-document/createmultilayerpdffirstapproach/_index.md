@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание многослойного PDF-файла. Первый подход
 
 ## Введение
@@ -160,11 +154,3 @@ pdf.Save(dataDir + "CreateMultiLayerPdf_out.pdf");
 
 ### Есть ли способ просмотреть PDF-файл перед сохранением?  
 Сам по себе Aspose.PDF не предоставляет функцию предварительного просмотра, но вы можете открыть сохраненный файл в любой программе просмотра PDF-файлов, чтобы проверить результат.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

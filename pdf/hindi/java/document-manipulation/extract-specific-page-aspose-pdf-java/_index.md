@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF का उपयोग करके PDF से विशिष्ट पृष्ठ कैसे निकालें
 
 ## परिचय
@@ -173,11 +168,3 @@ extractedPageDocument.save("YOUR_OUTPUT_DIRECTORY/extracted_pages.pdf");
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/pdf/java/)
 - [अस्थायी लाइसेंस अधिग्रहण](https://purchase.aspose.com/temporary-license/)
 - [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

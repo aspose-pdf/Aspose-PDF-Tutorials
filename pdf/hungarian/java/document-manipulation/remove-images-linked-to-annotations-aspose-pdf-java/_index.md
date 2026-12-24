@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan távolítsuk el a PDF-ekben található jegyzetekhez kapcsolt képeket az Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -183,11 +178,3 @@ Az Aspose.PDF képességeinek további felfedezéséhez érdemes lehet más funk
 - [Dokumentáció](https://reference.aspose.com/pdf/java/)
 - [Letöltési könyvtár](https://releases.aspose.com/pdf/java/)
 - [Licenc vásárlása](https://www.aspose.com/purchase-pdf.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

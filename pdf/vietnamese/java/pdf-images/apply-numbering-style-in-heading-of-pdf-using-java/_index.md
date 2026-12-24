@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng kiểu đánh số trong tiêu đề của PDF bằng Java
-
 
 ## Giới thiệu về Aspose.PDF cho Java
 
@@ -123,11 +116,3 @@ Có, Aspose.PDF for Java cung cấp khả năng xuất tài liệu PDF có tiêu
 ### Tôi có thể tìm thêm ví dụ và tài liệu về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu toàn diện, ví dụ mã và tham chiếu API cho Aspose.PDF dành cho Java trên trang web tài liệu tại [đây](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

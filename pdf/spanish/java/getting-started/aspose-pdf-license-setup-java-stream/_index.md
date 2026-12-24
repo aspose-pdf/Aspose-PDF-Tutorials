@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar una licencia Aspose.PDF mediante una secuencia en Java
 
 ## Introducción
@@ -185,11 +180,3 @@ En este tutorial, aprendiste a configurar una licencia de Aspose.PDF mediante un
 - **Foro de soporte:** [Soporte comunitario de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Este tutorial te proporciona una base sólida para trabajar con Aspose.PDF para Java, garantizando así la eficiencia y el mantenimiento de tus proyectos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

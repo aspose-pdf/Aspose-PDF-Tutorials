@@ -70,23 +70,11 @@ og_description: Säkra din PDF med AES‑256‑kryptering och se till att den in
 og_image_alt: Skärmdump som visar Aspose.PDF för .NET‑kod som krypterar en PDF och inaktiverar utskrift.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kryptera PDF utan utskriftsbehörighet med Aspose.PDF för .NET
 Denna handledning visar hur man öppnar en befintlig PDF med Aspose.PDF för .NET, tillämpar AES‑256‑kryptering utan att bevilja några behörigheter—vilket i praktiken inaktiverar utskrift—sparar det säkrade dokumentet och bekräftar skyddet genom att öppna det med visarlösenordet. Följ den steg‑för‑steg‑koden för att säkerställa att din PDF inte kan skrivas ut efter kryptering.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-no-print" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -127,12 +115,3 @@ A: Öppna den skyddade filen med visarlösenordet (`new Document(securedFile, vi
 
 **Q: Vilket fel kastas om `original.pdf` inte finns, och hur ska jag hantera det?**  
 A: Koden kontrollerar `File.Exists(sourceFile)` och skriver ett fel till `Console.Error` innan den returnerar, vilket förhindrar att en `FileNotFoundException` kastas av `Document`‑konstruktorn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

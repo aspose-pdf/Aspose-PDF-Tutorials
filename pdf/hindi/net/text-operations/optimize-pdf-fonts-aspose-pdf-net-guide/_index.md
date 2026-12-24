@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # व्यापक ट्यूटोरियल: Aspose.PDF .NET के साथ PDF फ़ॉन्ट्स का अनुकूलन
 ## परिचय
 पीडीएफ में फ़ॉन्ट का प्रबंधन फ़ाइल आकार को कम करने और दक्षता में सुधार करने के लिए महत्वपूर्ण है। यह गाइड अनावश्यक फ़ॉन्ट को हटाने के लिए Aspose.PDF .NET का उपयोग करने पर ध्यान केंद्रित करता है, उन्हें Arial Bold जैसे पेशेवर फ़ॉन्ट से बदल देता है।
@@ -139,11 +132,3 @@ doc.Save(outputDir);
 - [मुफ्त परीक्षण](https://releases.aspose.com/pdf/net/)
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

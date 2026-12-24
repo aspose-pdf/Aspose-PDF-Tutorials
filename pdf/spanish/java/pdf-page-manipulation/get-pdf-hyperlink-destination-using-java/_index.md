@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener el destino del hipervínculo PDF mediante Java
-
 
 ## Introducción
 
@@ -93,11 +86,3 @@ Puede modificar o eliminar hipervínculos accediendo a las anotaciones de enlace
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.PDF para Java?
 
 Puede encontrar documentación detallada de Aspose.PDF para Java en [aquí](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में TOC जोड़ें
 
 ## परिचय
@@ -161,11 +155,3 @@ Console.WriteLine("\nTOC added successfully to an existing PDF.\nFile saved at "
 
 ### क्या Aspose.PDF बहु-स्तरीय TOCs का समर्थन करता है?  
 हां, Aspose.PDF उप-अनुभागों वाले जटिल दस्तावेज़ों के लिए बहु-स्तरीय TOCs का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

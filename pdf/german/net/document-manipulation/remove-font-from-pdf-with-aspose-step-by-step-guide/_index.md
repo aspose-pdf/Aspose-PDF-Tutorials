@@ -24,10 +24,6 @@ title: Schriftart aus PDF mit Aspose entfernen – Schritt‑für‑Schritt‑An
 url: /de/net/document-manipulation/remove-font-from-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schrift aus PDF entfernen – Komplettes C#‑Tutorial
 
 Haben Sie jemals **Schrift aus PDF**‑Dateien entfernen müssen, weil sie die Dokumentgröße aufblähen oder Sie einfach nicht die richtige Lizenz haben? Sie sind nicht allein. In vielen Unternehmens‑Pipelines wächst das PDF‑Payload unnötig, wenn Schriften eingebettet bleiben, und das Entfernen kann Megabytes von der endgültigen Datei einsparen.  
@@ -254,8 +250,3 @@ All dies baut auf der Kernidee des **Entfernens eingebetteter Schriften** auf un
 Wir haben gerade einen knappen, produktionsbereiten Weg gezeigt, um **Schrift aus PDF** mit Aspose.Pdf für .NET zu **entfernen**. Durch das Laden des Dokuments, den Zugriff auf die Seiten‑Ressourcen, die Verwendung eines `DictionaryEditor` und schließlich das Speichern des Ergebnisses können Sie unerwünschte Schrift‑Daten in Sekunden löschen. Das gleiche Muster ermöglicht Ihnen **PDF‑Ressourcen zu bearbeiten**, **PDF‑Schriften zu löschen** und sogar **eingebettete Schriften** in einer gesamten Dokumentensammlung zu entfernen.
 
 Probieren Sie es an einer Beispieldatei aus, passen Sie die Schleife an, um alle Seiten abzudecken, und Sie werden sofortige Größenreduktionen sehen, ohne den lesbaren Text zu opfern. Haben Sie Fragen zu Sonderfällen oder benötigen Hilfe bei der Schrift‑substitution? Hinterlassen Sie unten einen Kommentar – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

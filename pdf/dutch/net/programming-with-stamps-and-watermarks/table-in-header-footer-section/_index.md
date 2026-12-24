@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel in koptekst-voettekstsectie
 
 ## Invoering
@@ -257,11 +251,3 @@ U kunt contact opnemen voor ondersteuning via de [Aspose-forum](https://forum.as
 
 ### Kan ik tabellen maken in andere secties van de PDF?
 Absoluut! Je kunt ook tabellen maken in voetteksten en hoofdteksten; volg hiervoor dezelfde stappen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

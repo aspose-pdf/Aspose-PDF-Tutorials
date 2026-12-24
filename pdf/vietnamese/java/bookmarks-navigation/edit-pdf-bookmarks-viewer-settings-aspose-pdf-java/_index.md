@@ -55,11 +55,6 @@ url: /vi/java/bookmarks-navigation/edit-pdf-bookmarks-viewer-settings-aspose-pdf
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xem Trang Đơn PDF trong Java – Thay Đổi Bố Cục & Chỉnh Sửa Dấu Trang
 
 ## Giới thiệu
@@ -250,10 +245,3 @@ A: Re‑calculate destinations using the current page indices after any structur
 - [Cách Thay đổi Tùy chọn Trình xem PDF bằng Aspose.PDF cho Java: Hướng dẫn Toàn diện](/pdf/java/printing-rendering/modify-pdf-viewer-preferences-aspose-pdf-java/)
 - [Cách Tạo Dấu trang PDF và Quản lý Điều hướng bằng Aspose.PDF cho Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Hướng dẫn Dấu trang PDF và Điều hướng cho Aspose.PDF Java](/pdf/java/bookmarks-navigation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

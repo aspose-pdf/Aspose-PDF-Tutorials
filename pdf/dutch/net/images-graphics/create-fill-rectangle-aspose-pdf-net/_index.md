@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rechthoeken maken en vullen in PDF's met Aspose.PDF voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -183,11 +176,3 @@ A5: Houd u aan de standaard PDF-functies en test uw documenten in verschillende 
 ## Bronnen
 - **Documentatie:** [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)
 - **Downloadbibliotheek:** [Releases Aspose.PDF voor .NET](https://releases.aspose.com/pdf/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

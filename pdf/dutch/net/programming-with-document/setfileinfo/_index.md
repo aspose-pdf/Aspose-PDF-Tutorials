@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestandsinfo instellen in PDF-bestand
 
 ## Invoering
@@ -135,11 +129,3 @@ U kunt de licentie voor Aspose.PDF kopen via de [aankooppagina](https://purchase
 
 ### Wat als ik ondersteuning nodig heb?
 Als u vragen heeft of hulp nodig heeft, kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

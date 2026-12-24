@@ -24,10 +24,6 @@ title: Hur man validerar signaturer i PDF med Aspose – C#‑handledning
 url: /sv/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man validerar signaturer i PDF med Aspose – C#‑handledning
 
 Har du någonsin funderat **hur man validerar signaturer** i en PDF du just fått? Kanske påstår filen att den är signerad, men du måste vara säker på att signaturen inte har manipulerats. I den här guiden går vi igenom ett komplett, färdigt exempel som **kontrollerar PDF digital signature**‑status, **validerar PDF signatures**, och till och med visar hur du **verifierar PDF signature C#**‑kod med Aspose.PDF.
@@ -235,8 +231,3 @@ Nu när du vet **hur man validerar signaturer** med Aspose kanske du vill utfors
 
 - **Signera PDF‑filer själv** – se vår “Add a Digital Signature to PDF using Aspose”‑handledning.  
 - **Kontrollera PDF digital signature** med andra bibliotek (t.ex.,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

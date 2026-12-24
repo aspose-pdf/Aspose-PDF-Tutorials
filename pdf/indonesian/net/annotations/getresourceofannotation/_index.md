@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Sumber Anotasi
 
 ## Perkenalan
@@ -195,11 +189,3 @@ Untuk dukungan, kunjungi forum Aspose yang didedikasikan untuk PDF [Di Sini](htt
 
 ### Bisakah saya membeli Aspose.PDF secara langsung?
 Tentu saja! Anda dapat membeli produk melalui [halaman pembelian](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

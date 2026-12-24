@@ -91,23 +91,11 @@ og_description: Futtasson egy oldal‑oldali PDF diff-et, amely kihagyja az öss
 og_image_alt: Útmutató egy oldal‑oldali PDF összehasonlításhoz, amely kizárja az annotációs területeket az Aspose.Pdf for .NET használatával
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Side‑by‑Side PDF összehasonlítás annotációk kizárásával az Aspose.Pdf for .NET segítségével
 Ez az útmutató bemutatja, hogyan lehet két PDF fájlt összehasonlítani az Aspose.Pdf for .NET használatával, miközben figyelmen kívül hagyjuk az annotációk tartalmát. Kinyeri az összes annotáció körülhatároló dobozát minden dokumentumból, ezeket a területeket a SideBySideComparisonOptions-ba adja, majd egy oldal‑oldali összehasonlítást hajt végre. Az eredmény egy diff PDF, amely csak a nem‑annotációs változásokat emeli ki.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/forms-annotations/exclude-annotations" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -148,12 +136,3 @@ A: Igen, állítsa be a `compareOpts.ExcludeTables = true;` – ez a jelző az `
 
 **Q: Mi van, ha egy annotáció `Rect` tulajdonsága null – a kód kivételt dob?**  
 A: A kód ellenőrzi, hogy `if (a != null && a.Rect != null)` mielőtt hozzáadná a listához, így a null téglalapok egyszerűen kihagyásra kerülnek, és nem dobódik kivétel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

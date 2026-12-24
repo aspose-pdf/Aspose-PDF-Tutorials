@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt tiêu đề nút radio
 
 ## Giới thiệu
@@ -156,11 +150,3 @@ Aspose.PDF hỗ trợ nhiều phiên bản .NET. Đảm bảo bạn kiểm tra k
 
 ### Tôi có thể thao tác các trường biểu mẫu khác theo cách tương tự không?
 Có, các kỹ thuật tương tự có thể được áp dụng cho các loại trường biểu mẫu khác trong tài liệu PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

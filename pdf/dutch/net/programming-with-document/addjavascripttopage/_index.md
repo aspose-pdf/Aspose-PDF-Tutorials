@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javascript toevoegen aan PDF-bestand
 
 ## Invoering
@@ -135,11 +129,3 @@ De meeste JavaScript-acties werken in PDF-viewers die interactieve PDF's onderst
 
 ### Kan ik JavaScript-acties activeren op basis van gebruikersinvoer in de PDF?
 Ja, u kunt JavaScript aan formuliervelden koppelen om acties te activeren op basis van gebruikersinvoer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

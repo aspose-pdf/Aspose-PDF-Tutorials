@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zarządzanie metadanymi PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik dla programistów
 
 ## Wstęp
@@ -170,11 +163,3 @@ Udało Ci się nauczyć, jak zarządzać metadanymi PDF za pomocą Aspose.PDF dl
 - **Wsparcie**:Uzyskaj dostęp do wsparcia społeczności na [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10).
 
 Zrób kolejny krok w kierunku opanowania programu Aspose.PDF for .NET i już dziś zwiększ swoje możliwości zarządzania dokumentami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

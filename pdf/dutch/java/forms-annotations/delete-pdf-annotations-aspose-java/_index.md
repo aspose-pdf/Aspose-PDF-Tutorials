@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-annotaties verwijderen met Aspose.PDF voor Java: een stapsgewijze handleiding
 
 ## Invoering
@@ -130,11 +125,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u efficiënt alle annotaties
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Bekijk deze bronnen gerust voor meer informatie en ondersteuning. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

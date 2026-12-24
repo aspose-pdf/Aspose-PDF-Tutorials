@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 檔案中新增 PDF 頁面戳
 
 ## 介紹
@@ -158,11 +152,3 @@ Console.WriteLine("\nPdf page stamp added successfully.\nFile saved at " + dataD
 
 ### 在哪裡可以找到更多樣本或文件？  
 您可以查看 [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/) 了解更多詳細資訊和範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

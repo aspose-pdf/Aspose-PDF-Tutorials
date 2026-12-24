@@ -7,12 +7,6 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tìm kiếm và lấy tất cả văn bản
 
 ## Giới thiệu
@@ -145,11 +139,3 @@ Aspose.PDF không hỗ trợ OCR. Đối với PDF được quét, bạn sẽ c�
 
 ### Tôi phải xử lý các tệp PDF được mã hóa như thế nào?  
 Nếu tệp PDF của bạn được bảo vệ bằng mật khẩu, bạn có thể mở khóa bằng Aspose.PDF bằng cách cung cấp mật khẩu khi tải tài liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

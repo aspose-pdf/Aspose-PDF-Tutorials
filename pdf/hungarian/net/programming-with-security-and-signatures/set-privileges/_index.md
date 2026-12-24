@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jogosultságok beállítása PDF fájlban
 
 ## Bevezetés
@@ -137,11 +131,3 @@ Az Aspose.PDF számos algoritmust támogat, beleértve az AES-128-at, az AES-256
 
 ### Van az Aspose.PDF próbaverziója?  
 Igen, letölthetsz egy ingyenes próbaverziót a [Aspose PDF Ingyenes Próbaverzió](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

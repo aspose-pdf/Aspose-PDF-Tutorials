@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF'yi Kullanarak PDF'lerde JavaScript Entegrasyonunu Ustalaştırma
 
 ## giriiş
@@ -174,11 +169,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/afterPrintingAndSaving.pdf");
 
 ## Çözüm
 Bu eğitimde, Aspose.PDF for Java kullanarak PDF belgelerinizde dinamik özellikleri nasıl uygulayacağınızı öğrendiniz. Farklı belge düzeylerinde JavaScript eylemleri eklemekten, form alanlarını biçimlendirme ve doğrulama ile geliştirmeye kadar, bu yetenekler PDF'lerinizin etkileşimini ve işlevselliğini önemli ölçüde iyileştirebilir. Aspose.PDF'nin potansiyelini daha fazla keşfetmek için, dijital imzalar veya şifreleme gibi ek işlevlerle denemeler yapmayı düşünün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

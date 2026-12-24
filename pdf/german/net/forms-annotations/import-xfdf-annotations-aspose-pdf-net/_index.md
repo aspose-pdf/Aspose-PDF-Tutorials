@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So importieren Sie XFDF-Anmerkungen in PDFs mit Aspose.PDF für .NET
 
 ## Einführung
@@ -178,11 +171,3 @@ Sind Sie bereit, Ihre neuen Fähigkeiten in die Tat umzusetzen? Versuchen Sie, d
 - **Kostenlose Testversion**: Testen Sie die Funktionen mit einer kostenlosen Testversion unter [Download-Seite](https://releases.aspose.com/pdf/net/).
 - **Temporäre Lizenz**Erhalten Sie eine temporäre Lizenz für erweiterte Tests unter [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Bei Fragen oder Problemen besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Tạo tài liệu PDF với đánh số Bates trong C# – Hướng dẫn
 url: /vi/net/programming-with-stamps-and-watermarks/create-pdf-document-with-bates-numbering-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu PDF với đánh số Bates trong C#
 
 Bạn đã bao giờ cần **create PDF document** trong C# và tự hỏi làm thế nào để thêm một số Bates mà không làm rối mình không? Bạn không phải là người duy nhất—các công ty luật, tòa án, và thậm chí một số nhóm tuân thủ doanh nghiệp đều gặp phải vấn đề này mỗi ngày. Tin tốt? Chỉ với vài dòng mã Aspose.Pdf, bạn có thể tạo một PDF mới, thêm một trang trống, và dán một số Bates hợp lệ trong một quy trình liền mạch.
@@ -175,8 +171,3 @@ Nếu bạn sẵn sàng tiến xa hơn, hãy cân nhắc:
 - Thêm bảo mật (bảo vệ bằng mật khẩu) với `pdfDocument.Encrypt(...)`.
 
 Hãy thoải mái thử nghiệm, phá vỡ và đặt câu hỏi trong phần bình luận. Chúc lập trình vui vẻ, và chúc các PDF của bạn luôn được dán dấu hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

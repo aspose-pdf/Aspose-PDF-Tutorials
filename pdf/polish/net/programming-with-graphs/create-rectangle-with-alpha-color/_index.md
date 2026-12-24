@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz prostokąt z kolorem alfa
 
 ## Wstęp
@@ -139,11 +133,3 @@ Aspose.PDF dla .NET oferuje bezpłatną wersję próbną. Aby uzyskać pełny do
 ### Jak mogę uzyskać pomoc, jeśli napotkam problemy?
 
 Aby uzyskać pomoc, możesz odwiedzić stronę [Forum Aspose](https://forum.aspose.com/c/pdf/10) gdzie możesz zadać pytania i znaleźć odpowiedzi na typowe problemy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Číslo stránky v záhlaví a zápatí pomocí plovoucího rámečku
 
 ## Zavedení
@@ -153,11 +147,3 @@ Můžete procházet všechny stránky v dokumentu a na každou z nich podobným 
 
 ### Co když potřebuji podporu pro další funkce?  
 V případě dalších dotazů nebo potřeby podpory můžete navštívit [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optionsfeld im PDF-Dokument auswählen
 
 ## Einführung
@@ -117,11 +111,3 @@ Ja, Sie können überprüfen, welches Optionsfeld aktuell ausgewählt ist, indem
 
 ### Benötige ich eine Lizenz, um Aspose.PDF für .NET zu verwenden?  
 Ja, Aspose.PDF benötigt eine Lizenz für die volle Funktionalität. Sie erhalten eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) oder verwenden Sie eine [kostenlose Testversion](https://releases.aspose.com/) um loszulegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

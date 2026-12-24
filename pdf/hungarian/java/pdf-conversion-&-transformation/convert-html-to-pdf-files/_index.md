@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML fájlok konvertálása PDF fájlokká
-
 
 ## Bevezetés a HTML fájlok PDF-be konvertálásához
 
@@ -108,11 +101,3 @@ Az Aspose.PDF for Java segítségével beállíthatja az oldalmargókat a PDF-be
 ### Vannak-e korlátozások a HTML PDF-be konvertálására?
 
 Bár az Aspose.PDF Java-hoz sokoldalú, a dinamikus tartalmú összetett weboldalak további konfigurációt igényelhetnek az optimális konverzió érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

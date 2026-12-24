@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में स्टाइल टेबल तत्व
-
 
 ## परिचय
 
@@ -147,11 +140,3 @@ pdfDocument.save("styled_table_example.pdf");
 ### मैं Java के लिए Aspose.PDF हेतु अधिक दस्तावेज़ कहां पा सकता हूं?
 
 आप Java के लिए Aspose.PDF के विस्तृत दस्तावेज़ और API संदर्भ यहां पा सकते हैं [जावा दस्तावेज़ीकरण के लिए Aspose.PDF](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

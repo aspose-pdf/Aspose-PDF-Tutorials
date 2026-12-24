@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 更新 PDF 中的書籤標題和樣式
 ## 介紹
 透過自訂書籤增強 PDF 文件的視覺吸引力。使用 Aspose.PDF for .NET，可以無縫更新書籤標題並套用斜體和粗體等樣式。本教學將指導您使用 Aspose.PDF 有效地更新 PDF 書籤。
@@ -141,11 +134,3 @@ A5：在保存邏輯周圍實作 try-catch 區塊，以優雅地管理文件操�
 - **免費試用：** [Aspose.PDF 免費試用](https://releases.aspose.com/pdf/net/)
 - **臨時執照：** [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [加入 Aspose PDF 論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

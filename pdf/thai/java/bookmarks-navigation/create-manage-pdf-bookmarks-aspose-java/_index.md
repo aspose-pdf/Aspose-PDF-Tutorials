@@ -55,11 +55,6 @@ url: /th/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างที่คั่น PDF ด้วย Java – การนำทางด้วย Aspose.PDF
 
 ## บทนำ
@@ -234,12 +229,3 @@ A5: ปรับปรุงสภาพแวดล้อมของคุณ�
 - [วิธีอัปเดตที่คั่น PDF ด้วย Aspose.PDF for Java: คู่มือขั้นตอน](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [ดึงที่คั่น PDF ด้วย Java และ Aspose.PDF – คู่มือเต็ม](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [สร้างสารบัญ (TOC) ใน PDF ด้วย Aspose.PDF for Java: คู่มือสำหรับนักพัฒนา](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

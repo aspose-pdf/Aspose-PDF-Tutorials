@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Determinar a senha correta no arquivo PDF
 
 ## Introdução
@@ -145,11 +139,3 @@ Desbloquear um PDF só é legal se você tiver permissão para acessar o conteú
 
 ### Onde posso obter suporte para o Aspose.PDF?
 Para dúvidas e suporte, você pode visitar o [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

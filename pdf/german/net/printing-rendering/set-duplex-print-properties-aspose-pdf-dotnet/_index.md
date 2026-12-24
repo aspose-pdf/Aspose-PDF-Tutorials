@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie Duplexdruckeigenschaften in PDFs mit Aspose.PDF für .NET fest
 
 ## Einführung
@@ -174,11 +167,3 @@ Ausführlichere Beispiele und erweiterte Funktionen finden Sie im [Aspose.PDF-Do
 - **Unterstützung:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Begeben Sie sich noch heute auf die Reise zur Beherrschung der PDF-Manipulation mit Aspose.PDF für .NET und verbessern Sie Ihre Möglichkeiten zur Dokumentenverarbeitung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks Dari Anotasi Prangko
 
 ## Perkenalan
@@ -128,11 +122,3 @@ Aspose.PDF untuk .NET menawarkan berbagai fitur termasuk manipulasi teks, penang
 
 ### Apakah Aspose.PDF untuk .NET gratis?  
 Aspose.PDF untuk .NET menawarkan uji coba gratis, tetapi untuk mengakses rangkaian fitur lengkap, Anda perlu membeli lisensi. Anda juga dapat mengajukan permohonan [lisensi sementara](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

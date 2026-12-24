@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 統計 PDF 中的頁數
 
 ## 介紹
@@ -179,11 +172,3 @@ namespace Aspose.Pdf.Examples.CSharp.AsposePDF.Pages
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 有了這個全面的指南，您現在就可以使用 Aspose.PDF for .NET 輕鬆處理 PDF 頁面計數任務。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

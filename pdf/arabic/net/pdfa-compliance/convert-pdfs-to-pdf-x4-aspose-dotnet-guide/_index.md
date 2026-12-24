@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحويل ملفات PDF إلى PDF/X-4 باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -181,11 +174,3 @@ document.Save(YOUR_OUTPUT_DIRECTORY + "/PDFToPDFX4_out.pdf");
 - **يدعم:** [منتدى مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
 
 نأمل أن يُمكّنك هذا الدليل من استخدام Aspose.PDF لـ .NET بفعالية في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

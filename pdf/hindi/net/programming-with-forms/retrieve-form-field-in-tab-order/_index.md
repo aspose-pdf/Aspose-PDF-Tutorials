@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टैब क्रम में फ़ॉर्म फ़ील्ड पुनर्प्राप्त करें
 
 ## परिचय
@@ -148,11 +142,3 @@ foreach (Field field in doc1.Form)
 
 ### क्या प्रोग्रामेटिक रूप से नये फॉर्म फ़ील्ड जोड़ना संभव है?  
 हां, Aspose.PDF आपको प्रोग्रामेटिक रूप से नए फॉर्म फ़ील्ड बनाने और जोड़ने की अनुमति देता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

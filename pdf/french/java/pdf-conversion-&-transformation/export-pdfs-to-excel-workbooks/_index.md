@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter des fichiers PDF vers des classeurs Excel
-
 
 ## Exporter des fichiers PDF vers des classeurs Excel à l'aide d'Aspose.PDF pour Java
 
@@ -113,11 +106,3 @@ Aspose.PDF pour Java traite principalement des fichiers PDF, mais il offre égal
 ### Où puis-je trouver plus de documentation et de ressources ?
 
 Vous pouvez trouver une documentation complète et des ressources supplémentaires pour Aspose.PDF pour Java sur leur site Web à l'adresse [ici](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

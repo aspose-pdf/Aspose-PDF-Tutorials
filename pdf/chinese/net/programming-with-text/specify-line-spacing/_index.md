@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 指定 PDF 文件中的行距
 
 ## 介绍
@@ -154,11 +148,3 @@ doc.Save(dataDir);
 
 ### 如何设置多个段落的行距？  
 您可以申请 `TextFormattingOptions` 对每一个 `TextFragment` 或者 `TextParagraph` 控制多行或段落的间距。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

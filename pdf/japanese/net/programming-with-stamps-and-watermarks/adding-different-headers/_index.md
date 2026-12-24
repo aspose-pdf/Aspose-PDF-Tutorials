@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルに異なるヘッダーを追加する
 
 ## 導入
@@ -149,11 +143,3 @@ Console.WriteLine("\nDifferent headers added successfully.\nFile saved at " + da
 
 ### Aspose.PDF の詳細情報はどこで入手できますか?  
 ぜひチェックしてみてください [ドキュメント](https://reference.aspose.com/pdf/net/) 詳細なガイドと例については、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java를 사용하여 PDF를 PDF/A로 변환하는 방법: 단계별 가이드
 
 ## 소개
@@ -165,11 +160,3 @@ A: 활용하다 `FileSpecification` 문서 생성 과정에서 XML과 같은 파
 - **다운로드**: 최신 라이브러리 버전에 액세스하세요 [Aspose 릴리스](https://releases.aspose.com/pdf/java/).
 - **구입**: 면허증을 받으세요 [Aspose 구매](https://purchase.aspose.com/buy).
 - **무료 체험**: 무료 체험판으로 실험을 시작하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

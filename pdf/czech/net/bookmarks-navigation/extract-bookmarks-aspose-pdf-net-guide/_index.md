@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak extrahovat záložky z PDF pomocí Aspose.PDF .NET: Průvodce pro vývojáře
 
 ## Zavedení
@@ -174,11 +167,3 @@ Jste připraveni ponořit se hlouběji? Implementujte toto řešení ve svých p
 - **Fórum podpory**: [Ptejte se nebo nahlaste problémy](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu k zvládnutí extrakce záložek z PDF ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

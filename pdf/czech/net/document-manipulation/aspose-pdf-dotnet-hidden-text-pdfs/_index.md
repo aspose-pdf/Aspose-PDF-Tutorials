@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat skrytý a prohledávatelný text v PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -188,11 +181,3 @@ Pro další informace a podporu:
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu s Aspose.PDF pro .NET a odemkněte plný potenciál manipulace s PDF ve vašich aplikacích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

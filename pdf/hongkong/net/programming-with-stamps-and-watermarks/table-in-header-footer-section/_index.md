@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 頁首頁尾部分中的表格
 
 ## 介紹
@@ -257,11 +251,3 @@ Aspose.PDF for .NET 是一個強大的程式庫，可讓開發人員以程式設
 
 ### 我可以在 PDF 的其他部分建立表格嗎？
 絕對地！您也可以在頁腳和正文部分建立表格；只需按照類似的步驟即可。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

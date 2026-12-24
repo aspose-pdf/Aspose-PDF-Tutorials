@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo PDF có văn bản thụt lề trong .NET bằng Aspose.PDF
 
 ## Giới thiệu
@@ -179,11 +172,3 @@ Bây giờ bạn đã biết cách tạo PDF với các dòng văn bản thụt 
 - **Ủng hộ:** [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bây giờ bạn đã có thể dễ dàng tạo tệp PDF có văn bản thụt lề. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Omfattande guide till PDF-delning i .NET med Aspose.PDF
 
 den digitala tidsåldern är det avgörande för både företag och privatpersoner att hantera dokument effektivt. Oavsett om du arbetar med omfattande rapporter eller segmenterad data kan det avsevärt öka produktiviteten att lära sig dela upp PDF-filer i mindre avsnitt. Den här guiden tar dig igenom hanteringen av filströmmar och dela upp sidor i en PDF med Aspose.PDF .NET.
@@ -148,11 +141,3 @@ Redo att ta dina dokumenthanteringsfärdigheter till nästa nivå? Implementera 
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din resa mot att bli en PDF-manipulationsexpert idag med Aspose.PDF för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

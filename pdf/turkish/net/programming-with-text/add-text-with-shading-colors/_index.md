@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasına Gölgelendirme Renkleriyle Metin Ekleme
 
 ## giriiş
@@ -124,7 +118,6 @@ Değiştirilen PDF şu adla kaydedilecektir: `"text_out.pdf"` daha önce belirtt
 
 İşte karşınızda! Sadece birkaç kolay adımda, .NET için Aspose.PDF kullanarak bir PDF'deki metne gölgelendirmeyi başarıyla uyguladınız. Bu özellik yalnızca belirli metinleri vurgulamaya yardımcı olmakla kalmaz, aynı zamanda belgelerinize cilalı, profesyonel bir dokunuş da katar. İster görsel olarak ilgi çekici raporlar oluşturuyor olun, ister metninizin belirli bölümlerini öne çıkarmanız gereksin, bu teknik oyunun kurallarını değiştirir.
 
-
 ## SSS
 
 ### Birden fazla metin parçasına aynı anda gölgelendirme uygulayabilir miyim?
@@ -141,11 +134,3 @@ Yazı tipi boyutu, stil ve kalınlık gibi özellikleri TextState nesnesi üzeri
 
 ### Yeni eklenen metne gölgelendirme ekleyebilir miyim?
 Evet, bu kılavuzda anlatılan yöntemi kullanarak PDF'e yeni metin ekleyebilir ve gölgelendirme uygulayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

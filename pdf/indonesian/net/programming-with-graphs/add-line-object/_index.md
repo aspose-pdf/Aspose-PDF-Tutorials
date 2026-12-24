@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Objek Garis Dalam File PDF
 
 ## Perkenalan
@@ -174,11 +168,3 @@ Anda dapat membeli lisensi untuk Aspose.PDF [Di Sini](https://purchase.aspose.co
 
 ### Apa yang harus saya lakukan jika saya menemui masalah?
 Jika Anda menghadapi masalah apa pun, Anda dapat mencari bantuan dari forum dukungan Aspose [Di Sini](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

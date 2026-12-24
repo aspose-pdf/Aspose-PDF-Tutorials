@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obrazy PDF
-
 
 W świecie dokumentów PDF obrazy są często integralną częścią skutecznego przekazywania informacji. W naszej serii samouczków ujawnimy sztukę manipulacji obrazami PDF przy użyciu Aspose.PDF dla Javy. Niezależnie od tego, czy jesteś programistą, który chce poprawić umiejętności obsługi obrazów, czy po prostu chcesz tworzyć wizualnie atrakcyjne pliki PDF, te samouczki będą Twoim przewodnikiem po opanowaniu sztuki pracy z obrazami w plikach PDF opartych na Javie.
 
@@ -47,11 +40,3 @@ Dowiedz się, jak wyodrębnić właściwości obrazu z plików PDF w Javie za po
 Dowiedz się, jak wyodrębnić obrazy z pliku PDF za pomocą Java z Aspose.PDF dla Java. Przewodnik krok po kroku z kodem źródłowym. Odblokuj wyodrębnianie obrazów PDF teraz.
 ### [Pobierz nazwy obrazów osadzonych w pliku PDF za pomocą Java](./get-name-of-images-embedded-in-pdf-file-using-java/)
 Dowiedz się, jak wyodrębnić osadzone nazwy obrazów z plików PDF za pomocą Java i Aspose.PDF dla Java. Przewodnik krok po kroku z kodem źródłowym do wydajnej ekstrakcji danych PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

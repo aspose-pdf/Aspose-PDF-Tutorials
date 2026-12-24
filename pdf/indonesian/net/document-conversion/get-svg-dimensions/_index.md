@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Dimensi SVG
 
 ## Perkenalan
@@ -121,11 +115,3 @@ Anda bisa mendapatkan dukungan dari [Forum Aspose](https://forum.aspose.com/c/pd
 
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose.PDF?
 Anda dapat meminta [lisensi sementara](https://purchase.aspose.com/temporary-license/) dari situs web Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

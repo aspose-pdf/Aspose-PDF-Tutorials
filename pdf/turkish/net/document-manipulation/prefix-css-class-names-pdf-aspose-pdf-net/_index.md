@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'lerde CSS Sınıf Adlarına Önek Nasıl Eklenir
 
 ## giriiş
@@ -173,11 +166,3 @@ Denemeye hazır mısınız? Projelerinize dalın ve bu çözümün belge işleme
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Projelerinizde Aspose.PDF for .NET'in yeteneklerini daha derin anlamak ve genişletmek için bu kaynakları inceleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

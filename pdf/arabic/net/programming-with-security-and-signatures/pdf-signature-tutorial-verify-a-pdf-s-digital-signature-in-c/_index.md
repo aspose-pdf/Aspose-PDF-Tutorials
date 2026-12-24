@@ -23,10 +23,6 @@ title: 'دليل توقيع PDF: التحقق من التوقيع الرقمي �
 url: /ar/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-a-pdf-s-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل توقيع PDF – التحقق من التوقيع الرقمي لملف PDF في C#
 
 هل احتجت يومًا إلى **دليل توقيع PDF** لأنك لم تكن متأكدًا مما إذا كان ملف PDF الموقع لا يزال موثوقًا؟ لست وحدك. في العديد من المشاريع التي تتطلب امتثالًا عاليًا علينا **التحقق من توقيع PDF** قبل أن نسمح للوثيقة بالانتقال إلى المراحل التالية.  
@@ -225,8 +221,3 @@ dotnet run
 لا تتردد في تعديل المثال – ربما التحول إلى `ValidationMode.Integrity` لفحص أخف، أو دمج الكود في نقطة نهاية ASP.NET تتحقق من التحميلات مباشرة. المفاهيم الأساسية تبقى كما هي، والآن لديك أساس قوي لأي تحدي **التحقق من صحة التوقيع الرقمي لملف PDF** قد تواجهه.  
 
 هل لديك أسئلة أو واجهت PDF معقد؟ اترك تعليقًا أدناه، وتمنياتنا بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

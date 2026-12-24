@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить поле формы в PDF-документ с помощью Java
-
 
 ## Введение
 
@@ -217,11 +210,3 @@ outputStream.close();
 ### Могу ли я динамически генерировать PDF-формы на основе данных, введенных пользователем?
 
 Да, вы можете динамически генерировать формы PDF на основе пользовательского ввода с помощью Aspose.PDF для Java. В зависимости от пользовательского ввода или логики приложения вы можете создавать документы PDF с различными полями форм и макетами. Эта гибкость позволяет генерировать настраиваемые формы, соответствующие конкретным потребностям или сценариям пользователя.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

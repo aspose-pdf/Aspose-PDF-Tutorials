@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создавайте и настраивайте таблицы PDF с помощью Aspose.PDF для Java
 
 В современной цифровой среде эффективное структурирование документов имеет решающее значение для предприятий и разработчиков. Независимо от того, создаете ли вы отчеты или автоматизируете создание документов, таблицы могут значительно повысить читабельность и профессионализм ваших PDF-файлов. Это руководство проведет вас через использование Aspose.PDF для Java для легкого создания и настройки таблиц в PDF-документах.
@@ -206,11 +201,3 @@ row2.getCells().add("item3");
 - [Документация](https://reference.aspose.com/pdf/java/)
 - [Aspose PDF для репозитория Java GitHub](https://github.com/aspose-pdf/Aspose.Pdf-for-Java)
 - [Центральный репозиторий Maven — Aspose.PDF для Java](https://search.maven.org/artifact/com.aspose/aspose-pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

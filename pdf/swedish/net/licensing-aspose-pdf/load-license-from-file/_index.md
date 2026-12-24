@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda licens från fil
 
 ## Introduktion
@@ -111,11 +105,3 @@ Se till att sökvägen till licensfilen är korrekt och att filen är tillgängl
 
 ### Är det möjligt att ansöka om en mätlicens?  
 Ja, Aspose.PDF stöder mätad licensiering, vilket gör att du bara betalar för de resurser du förbrukar. Detta kan konfigureras på liknande sätt genom att initiera `Metered` klass och inställning av nycklarna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

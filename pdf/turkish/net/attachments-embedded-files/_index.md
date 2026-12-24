@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET için PDF Ekleri ve Gömülü Dosyalar Eğitimleri
 
 .NET geliştiricileri için detaylı Aspose.PDF eğitimlerimizle PDF eki işlevselliğinde ustalaşın. Bu adım adım kılavuzlar, dosya eklerini nasıl ekleyeceğinizi, çıkaracağınızı ve yöneteceğinizi, yazı tipleri ve resimler gibi kaynakları nasıl yerleştireceğinizi, bağlantılı içerikle nasıl çalışacağınızı ve bileşik belgeleri programatik olarak nasıl oluşturacağınızı gösterir. Her eğitim, çeşitli kaynaklardan gömülü içerik içeren zengin PDF belgelerinin nasıl uygulanacağını gösteren pratik C# kod örnekleri sunar ve belgelerinizi tamamlayıcı materyaller ve kaynaklarla geliştirir.
@@ -57,11 +51,3 @@ Aspose.PDF for .NET kullanarak PDF'lerdeki gömülü dosya bilgilerini zahmetsiz
 - [Aspose.PDF'yi Net için indirin](https://releases.aspose.com/pdf/net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

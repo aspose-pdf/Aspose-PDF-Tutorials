@@ -25,10 +25,6 @@ title: 'Poufny znak wodny PDF z Aspose: Dodaj tekstowy stempel na pierwszej stro
 url: /pl/net/programming-with-stamps-and-watermarks/confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Poufny znak wodny PDF – Jak dodać tekstowy stempel na pierwszej stronie
 
 Kiedykolwiek potrzebowałeś **confidential watermark PDF**, ale nie wiedziałeś, jak nanieść etykietę tylko na pierwszą stronę? Nie jesteś sam — wielu programistów zastanawia się „Jak dodać poufny znak bez psucia układu?”.
@@ -250,8 +246,3 @@ Masz teraz solidny, gotowy do produkcji sposób na **dodanie poufnej etykiety** 
 * Zintegruj kod z API ASP.NET Core, aby użytkownicy mogli przesyłać PDF‑y i otrzymywać wersje ze znakiem wodnym w locie.
 
 Wypróbuj, dopasuj wymiary i niech technika **add text stamp pdf** stanie się stałym elementem Twojego zestawu narzędzi do zabezpieczania dokumentów. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

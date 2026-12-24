@@ -45,10 +45,6 @@ title: Wie man einer PDF mit Aspose.PDF in C# eine Form hinzufügt – Schritt�
 url: /de/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So fügen Sie einer PDF mit Aspose.PDF in C# eine Form hinzu – Vollständiges Tutorial
 
 Haben Sie sich jemals gefragt, **wie man einer PDF eine Form hinzufügt**, ohne sich mit Low‑Level‑Byte‑Streams herumzuschlagen? In vielen realen Anwendungen müssen Sie einen Bereich hervorheben, einen Absatz unterstreichen oder einfach ein Begrenzungsfeld für ein Unterschriftsfeld zeichnen. Die gute Nachricht ist, dass Aspose.PDF das kinderleicht macht. In diesem Leitfaden laden wir ein PDF‑Dokument in C#, zeichnen ein Rechteck und speichern das Ergebnis – nichts weiter, nichts weniger.
@@ -263,8 +259,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [PDF-Dokument mit Aspose.PDF erstellen – Seite, Form hinzufügen & speichern](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Wie man Seitenzahlen in PDFs mit Aspose.PDF für .NET hinzufügt und anpasst | Leitfaden zur Dokumentmanipulation](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Wie man Hyperlinks in PDFs mit Aspose.PDF für .NET hinzufügt: Ein umfassender Leitfaden](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

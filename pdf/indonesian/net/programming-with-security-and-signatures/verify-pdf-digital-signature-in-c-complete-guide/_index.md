@@ -26,12 +26,6 @@ title: Verifikasi Tanda Tangan Digital PDF di C# – Panduan Lengkap
 url: /id/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-complete-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verifikasi Tanda Tangan Digital PDF di C# – Panduan Lengkap
 
 Pernah membutuhkan untuk **memverifikasi tanda tangan digital PDF** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika harus memastikan apakah PDF yang ditandatangani masih dapat dipercaya, terutama ketika dokumen tersebut berpindah antar sistem.  
@@ -275,8 +269,3 @@ Selamat coding, dan semoga semua PDF Anda tetap dapat dipercaya!
 ---
 
 ![Diagram verifikasi tanda tangan digital PDF](verify-pdf-signature.png "Verifikasi tanda tangan digital PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

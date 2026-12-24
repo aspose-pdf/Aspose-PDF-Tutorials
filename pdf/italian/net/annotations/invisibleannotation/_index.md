@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Annotazione invisibile nel file PDF
 
 ## Introduzione
@@ -124,11 +118,3 @@ Ripeti semplicemente il processo di creazione delle annotazioni per ogni annotaz
 
 ### Cosa succede se il mio documento PDF è composto da più pagine?  
 È possibile specificare il numero di pagina durante la creazione dell'annotazione modificando il `doc.Pages[1]` all'indice della pagina desiderata.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

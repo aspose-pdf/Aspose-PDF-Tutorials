@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeeldingen toevoegen aan PDF's met Aspose.PDF voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -225,13 +218,3 @@ Controleer de coördinaatwaarden en zorg dat ze overeenkomen met de afmetingen v
 - **Licentie kopen**: [Aspose Aankoop](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Aspose PDF gratis proefversie](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: [Aspose Aankoop Tijdelijke Licentie](https://purchase.aspose.com/temporary-license)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

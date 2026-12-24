@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat tabulky do PDF souborů pomocí Aspose.PDF pro .NET
 ## Zavedení
 Máte potíže s vkládáním tabulek do PDF dokumentů pomocí .NET? Tato komplexní příručka vás provede procesem snadného přidávání tabulek do PDF souborů pomocí Aspose.PDF pro .NET. Ať už jste vývojář automatizující generování sestav, nebo potřebujete vylepšit prezentaci dokumentů, tento tutoriál vám poskytne všechny potřebné nástroje a informace.
@@ -192,12 +185,3 @@ Chcete-li dále prozkoumat možnosti Aspose.PDF, zvažte ponoření se do dokume
    - Ano, styly, šířky a barvy ohraničení můžete upravit pomocí `BorderInfo` třída pro větší přizpůsobení.
 3. **Je možné přidat tabulky na více stránek?**
    - Rozhodně! Můžete iterovat přes více stránek a podle potřeby přidávat tabulky.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

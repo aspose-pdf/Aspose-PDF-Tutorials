@@ -7,12 +7,6 @@
 "weight": 540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszegmensek PDF fájlban
 
 ## Bevezetés
@@ -147,11 +141,3 @@ Felveheted a kapcsolatot az Aspose támogató közösségével [itt](https://for
 
 ### Hogyan vásárolhatok licencet az Aspose.PDF fájlhoz?
 Vásárolhatsz licencet [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

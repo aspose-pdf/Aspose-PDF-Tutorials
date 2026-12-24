@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ambil Informasi Lampiran
-
 
 ## Perkenalan
 
@@ -89,11 +82,3 @@ Aspose.PDF untuk Java mendukung berbagai macam format lampiran, termasuk PDF, ga
 ### Bagaimana cara menambahkan lampiran baru ke PDF?
 
 Anda dapat menambahkan lampiran ke dokumen PDF menggunakan `AttachmentCollection.add()` metode. Cukup berikan nama, deskripsi, dan konten lampiran, dan lampiran akan ditambahkan ke dokumen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 中内联结构元素
-
 
 ## 使用 Java 实现 PDF 中的内联结构元素简介
 
@@ -220,11 +213,3 @@ textFragment.getTextState().setStructureElement(inlineTextElement);
 ### 如何在 PDF 中创建超链接？
 
 要在 PDF 中创建超链接，请使用 Aspose.PDF for Java 创建 `LinkAnnotation` 并将其与所需的文本或元素关联。指定超链接的目标 URL 或操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

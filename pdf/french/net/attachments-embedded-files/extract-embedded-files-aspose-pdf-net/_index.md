@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ouvrir et extraire des fichiers intégrés d'un PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -182,12 +175,3 @@ A5 : Oui, il est largement compatible, mais vérifiez toujours la compatibilité
 - **Forum d'assistance :** [Prise en charge d'Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.PDF pour .NET et rationalisez vos processus de gestion de documents !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hình ảnh CGM sang PDF
 
 ## Giới thiệu
@@ -134,11 +128,3 @@ Bạn có thể khám phá tài liệu đầy đủ [đây](https://reference.as
 
 ### Có phiên bản dùng thử nào cho Aspose.PDF không?  
 Có, bạn có thể sử dụng phiên bản dùng thử miễn phí để kiểm tra tất cả các tính năng của Aspose.PDF cho .NET. Tải xuống [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

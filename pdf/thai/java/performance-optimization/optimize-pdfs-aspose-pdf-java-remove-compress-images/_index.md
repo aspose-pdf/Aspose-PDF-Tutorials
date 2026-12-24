@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเพิ่มประสิทธิภาพไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ Java: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -185,11 +180,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/compressingPDFWithImages_out.pdf");
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและเพิ่มศักยภาพของ Aspose.PDF ในโครงการของคุณ สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer des PDF balisés avec Aspose.PDF pour .NET : guide complet
 
 ## Introduction
@@ -194,12 +187,3 @@ Prêt à créer des PDF plus accessibles ? Adoptez la solution dès aujourd'hui
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 Commencez à créer des documents PDF plus accessibles et structurés avec Aspose.PDF dès aujourd'hui !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

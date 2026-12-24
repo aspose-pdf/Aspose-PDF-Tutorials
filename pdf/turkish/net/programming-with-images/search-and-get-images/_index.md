@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Görüntüleri Ara ve Al
 
 ## giriiş
@@ -127,11 +121,3 @@ Kesin bir sınır yok; PDF dosyasının kendisine bağlı.
 
 ### Çıkarılan görüntüleri diske kaydedebilir miyim?  
 Evet, görüntüleri kullanarak diske kaydedebilirsiniz. `XImage` Kodunuzdaki nesne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

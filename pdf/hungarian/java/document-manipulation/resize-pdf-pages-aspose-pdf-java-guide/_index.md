@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF oldalak átméretezése Aspose.PDF Java használatával: Fejlesztői útmutató az automatizált elrendezéskezeléshez
 
 ## Bevezetés
@@ -196,11 +191,3 @@ A2: A híváskor megadhatja az oldalszámokat, így átméretezheti az összes o
 
 **3. kérdés: Hogyan kezeljem a kivételeket a PDF feldolgozása során?**
 3. válasz: Használjon try-catch blokkokat a kód körül a potenciális hibák szabályos kezeléséhez, és tájékozott üzeneteket biztosítson a hibaelhárításhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ẩn số trang trong mục lục
 
 ## Giới thiệu
@@ -43,7 +37,6 @@ Bây giờ môi trường của bạn đã sẵn sàng và các gói đã đư�
 ## Bước 1: Khởi tạo tài liệu PDF của bạn
 
 Điều đầu tiên chúng ta cần làm là tạo một tài liệu PDF mới và thêm một trang cho Mục lục (TOC).
-
 
 ```csharp
 // Đường dẫn đến thư mục tài liệu.
@@ -157,11 +150,3 @@ Có, bạn có thể liên kết từng mục lục với một phần cụ th�
 
 ### Tôi có cần giấy phép sử dụng Aspose.PDF không?
 Có, cần có giấy phép hợp lệ để sử dụng sản xuất. Bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/) để kiểm tra các tính năng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

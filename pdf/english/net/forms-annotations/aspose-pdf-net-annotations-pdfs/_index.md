@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Enhance PDFs with Annotations Using Aspose.PDF for .NET: A Comprehensive Guide
 ## Introduction
 Enhancing your PDF documents with informative and visually engaging annotations can greatly improve their clarity and utility. Whether you're highlighting key points or providing additional context, callout annotations are an effective solution. In this tutorial, we'll guide you through using Aspose.PDF for .NET to create FreeTextAnnotations with callouts and import XFDF annotations.
@@ -166,12 +159,3 @@ In this tutorial, we explored how to add callout annotations using Aspose.PDF fo
 ## FAQ Section
 **Q: What is the primary purpose of using Aspose.PDF for .NET?**
 A: It allows developers to create, manipulate, and annotate PDF files programmatically.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

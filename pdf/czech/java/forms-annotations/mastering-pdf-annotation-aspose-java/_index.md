@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí práce s anotacemi PDF pomocí Aspose.PDF v Javě: Komplexní průvodce
 
 ## Zavedení
@@ -181,11 +176,3 @@ Nyní byste měli mít solidní představu o tom, jak otevírat a procházet ano
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu k zvládnutí manipulace s PDF s Aspose.PDF v Javě a odemkněte plný potenciál vašich řešení pro správu dokumentů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản được tô sáng trong tệp PDF
 
 ## Giới thiệu
@@ -120,11 +114,3 @@ Có, bạn có thể dễ dàng sửa đổi mã để lưu văn bản đã trí
 
 ### Aspose.PDF có hỗ trợ các nền tảng khác ngoài .NET không?  
 Có, Aspose.PDF cũng hỗ trợ Java và các nền tảng khác, cung cấp chức năng tương tự trên nhiều môi trường khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

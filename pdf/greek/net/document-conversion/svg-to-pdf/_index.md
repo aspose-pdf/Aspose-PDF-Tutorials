@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG σε PDF
 
 ## Εισαγωγή
@@ -105,11 +99,3 @@ doc.Save(dataDir + "SVGToPDF_out.pdf");
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.PDF;
 Μπορείτε να λάβετε υποστήριξη από την κοινότητα Aspose στο [φόρουμ υποστήριξης](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

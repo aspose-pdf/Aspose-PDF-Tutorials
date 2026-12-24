@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar comentários a documentos PDF
-
 
 ## Introdução à adição de comentários em documentos PDF
 
@@ -91,11 +84,3 @@ O número de comentários que você pode adicionar a um documento PDF depende de
 ### Como posso extrair comentários de um PDF programaticamente?
 
 Você pode extrair comentários de um documento PDF usando o Aspose.PDF para Java iterando pelas anotações do documento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

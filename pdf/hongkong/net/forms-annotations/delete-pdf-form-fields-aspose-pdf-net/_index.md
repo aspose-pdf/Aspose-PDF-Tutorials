@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 .NET 中使用 Aspose.PDF 刪除 PDF 表單欄位：逐步指南
 
 ## 介紹
@@ -195,11 +188,3 @@ A5：確保您的許可證文件已正確引用並使用 `SetLicense` 方法在�
 - **支援**： [Aspose 社群論壇](https://forum.aspose.com/c/pdf/10)
 
 請隨意探索並利用 Aspose.PDF for .NET 來增強您的 PDF 管理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

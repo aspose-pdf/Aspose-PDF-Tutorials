@@ -7,15 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Elemen Tabel dalam PDF menggunakan Java
-
-
 
 Tabel merupakan bagian mendasar dari dokumen PDF, yang memungkinkan Anda menyajikan data secara terstruktur dan teratur. Dalam panduan lengkap ini, kami akan memandu Anda melalui proses pembuatan dan penyesuaian tabel dalam dokumen PDF menggunakan Java dan pustaka Aspose.PDF for Java yang canggih. Di akhir tutorial ini, Anda akan memiliki pemahaman mendalam tentang cara membuat tabel yang sesuai dengan kebutuhan spesifik Anda.
 
@@ -126,11 +118,3 @@ Dengan mengikuti langkah-langkah ini, Anda dapat membuat tabel yang sesuai denga
 
 ### Di mana saya dapat menemukan opsi penyesuaian tabel tingkat lanjut?
    Jelajahi [Dokumentasi Aspose.PDF untuk Java](https://reference.aspose.com/pdf/java/) untuk daftar lengkap fitur dan opsi penyesuaian untuk tabel PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

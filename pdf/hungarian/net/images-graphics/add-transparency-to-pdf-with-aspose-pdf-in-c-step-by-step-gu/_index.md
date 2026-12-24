@@ -22,10 +22,6 @@ title: Átlátszóság hozzáadása PDF-hez Aspose PDF C#-ban – Lépésről l�
 url: /hu/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Átlátszóság hozzáadása PDF-hez az Aspose PDF‑vel C#‑ban – Teljes útmutató
 
 Gondolkodtál már **arról, hogyan lehet átlátszóságot adni PDF** fájlokhoz anélkül, hogy alacsony szintű PDF szintaxissal kellene bajlódni? Nem vagy egyedül. Sok fejlesztőnek gyors megoldásra van szüksége, hogy alakzatokat vagy szöveget félig átlátszóvá tegyen – gondolj csak vízjelekre, átfedő grafikákra vagy finom UI‑tippjekre a dokumentumon belül.  
@@ -242,8 +238,3 @@ A `ExtGStateAdded.pdf` megnyitásakor egy kék téglalap látható a (100, 500
 
 ### Működik ez régebbi PDF‑olvasókkal?
 A legtöbb modern megjelenítő (Adobe Reader, Foxit, Chrome) támogatja az alap `ca`/`CA` átlátszósági kulcsokat. Nagyon régi olvasók esetleg figyelmen kívül hagyhatják ezeket, és a formát teljesen átlátszatlanul jeleníthetik meg.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

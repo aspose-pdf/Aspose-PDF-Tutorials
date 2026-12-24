@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Öffnen-Aktion entfernen
 
 ## Einführung
@@ -132,11 +126,3 @@ Ja, Sie können die `OpenAction` Eigentum zu `null` um alle offenen Aktionen zu 
 
 ### Wo finde ich Unterstützung, wenn ich auf ein Problem stoße?
 Besuchen Sie das Aspose-Forum für Unterstützung bei PDF-bezogenen Problemen [Hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

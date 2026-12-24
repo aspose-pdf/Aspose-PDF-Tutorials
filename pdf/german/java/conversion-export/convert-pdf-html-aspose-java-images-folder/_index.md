@@ -62,12 +62,6 @@ url: /de/java/conversion-export/convert-pdf-html-aspose-java-images-folder/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose PDF Java Lizenz – PDF zu HTML mit Bildern konvertieren
 
 ## Einführung
@@ -250,12 +244,3 @@ A: Die Option `setSpecialFolderForAllImages` wird ab Version 25.3 unterstützt
 - [PDF zu HTML in Java mit eingebetteten PNG‑Bildern mithilfe von Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [PDF zu HTML mit eingebetteten Ressourcen mithilfe von Aspose.PDF für Java](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 - [PDF zu mehrseitigem HTML mit Aspose.PDF für Java: Ein vollständiger Leitfaden](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

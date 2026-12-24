@@ -5,12 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебники по работе с текстом в формате PDF для Aspose.PDF .NET
 
 Наши руководства по текстовым операциям предоставляют подробные инструкции по управлению текстовым содержимым в документах PDF с помощью .NET. Следуйте этим практическим руководствам, чтобы узнать, как добавлять, форматировать, заменять и извлекать текст, работать с различными шрифтами и стилями текста, реализовывать функцию текстового поиска и создавать насыщенные текстом документы PDF. Эти руководства включают полные примеры кода C# для распространенных текстовых операций, помогая вам создавать приложения, которые могут точно управлять текстовым содержимым в файлах PDF.
@@ -179,11 +173,3 @@
 - [Загрузить Aspose.PDF для Net](https://releases.aspose.com/pdf/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

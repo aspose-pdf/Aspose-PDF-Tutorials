@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj region strony na DOM
 
 ## Wstęp
@@ -149,11 +143,3 @@ Obszerne samouczki i przykłady znajdziesz w [dokumentacja](https://reference.as
 
 ### Jak mogę uzyskać pomoc, jeśli napotkam problemy?  
 Dostęp do pomocy technicznej można uzyskać za pośrednictwem [Forum Aspose](https://forum.aspose.com/c/pdf/10), gdzie możesz zadawać pytania i dzielić się swoimi spostrzeżeniami z innymi użytkownikami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

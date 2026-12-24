@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto de una región de página en un archivo PDF
 
 ## Introducción
@@ -131,11 +125,3 @@ Sí, puedes utilizarlo `TextFragmentAbsorber` para la extracción de texto basad
 
 ### ¿Cómo extraigo texto de un PDF cifrado?
 Primero deberá descifrar el PDF proporcionando la contraseña correcta y luego proceder con la extracción del texto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

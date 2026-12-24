@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 附加多个 PDF 文件：分步指南
 
 ## 介绍
@@ -176,12 +169,3 @@ pdfEditor.Append(inputStream, portStreams, 1, 1, outputStream);
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 通过遵循本指南，您将掌握在 .NET 中使用 Aspose.PDF 高效附加 PDF 的知识。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

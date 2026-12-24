@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Check and Manage PDF Passwords Using Aspose.PDF for Java
 
 Are you dealing with secure PDF documents in your business processes or need to automate access checks? This comprehensive guide will show you how to use Aspose.PDF for Java to determine if a PDF is password-protected, retrieve security details, and identify the correct password from an array.
@@ -179,11 +174,3 @@ As next steps, consider integrating these features into larger systems or explor
 - [Free Trial](https://releases.aspose.com/pdf/java/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

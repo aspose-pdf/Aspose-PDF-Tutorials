@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener marcadores en archivo PDF
 
 ## Introducción
@@ -114,11 +108,3 @@ Puede solicitar una licencia temporal [aquí](https://purchase.aspose.com/tempor
 
 ### ¿Es posible comprar Aspose.PDF?
 Sí, puedes comprar Aspose.PDF desde su sitio web [aquí](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

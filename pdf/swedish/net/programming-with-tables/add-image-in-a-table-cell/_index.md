@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till bild i en tabellcell
 
 ## Introduktion
@@ -212,11 +206,3 @@ Aspose.PDF erbjuder en gratis provperiod som låter dig utforska dess funktioner
 
 ### Var kan jag hitta support angående Aspose.PDF?  
 Du kan besöka [Aspose Supportforum](https://forum.aspose.com/c/pdf/10) för hjälp och felsökning i samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

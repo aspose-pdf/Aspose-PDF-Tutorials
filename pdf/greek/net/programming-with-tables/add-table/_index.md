@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη πίνακα σε αρχείο PDF
 
 ## Εισαγωγή
@@ -144,11 +138,3 @@ doc.Save(dataDir);
 
 ### Μπορώ να προσθέσω έναν πίνακα σε μια συγκεκριμένη σελίδα στο PDF;
 Απολύτως! Αντί για `Pages[1]`, μπορείτε να καθορίσετε οποιονδήποτε αριθμό σελίδας όπου θέλετε να εισαχθεί ο πίνακας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

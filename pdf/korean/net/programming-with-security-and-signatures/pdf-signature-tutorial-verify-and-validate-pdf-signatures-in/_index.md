@@ -22,10 +22,6 @@ title: PDF 서명 튜토리얼 – C#에서 PDF 서명 확인 및 검증
 url: /ko/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf 서명 튜토리얼 – C#에서 PDF 서명 확인 및 검증
 
 클라이언트로부터 받은 PDF의 **서명 유효성**을 확인하고 싶으신가요? 서명된 문서를 보고 “정말 올바른 권한자가 서명했을까?” 라고 고민해 본 적이 있다면, 이는 자동화된 컴플라이언스 검사 시 흔히 겪는 문제입니다. 이번 **pdf 서명 튜토리얼**에서는 **디지털 서명 예제**를 통해 **pdf 서명 확인** 및 **pdf 서명 검증**을 인증 기관(CA) 서버와 연동해 수행하는 방법을 단계별로 보여드립니다—추측 없이 바로 구현할 수 있습니다.
@@ -244,8 +240,3 @@ Aspose 대신 iText7 로 교체해도 개념은 동일합니다:
 CA URL을 바꾸거나 서명 이름을 다르게 지정해 보면서 자유롭게 실험해 보세요. 직접 PDF에 서명해 전체 흐름을 체험해 보는 것도 좋은 방법입니다. 문제가 발생하면 코드 주석이 방향을 제시하고, 커뮤니티 검색을 통해 추가 도움을 받을 수 있습니다.
 
 행복한 코딩 되시고, 모든 PDF가 변조되지 않도록 안전하게 유지하시길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

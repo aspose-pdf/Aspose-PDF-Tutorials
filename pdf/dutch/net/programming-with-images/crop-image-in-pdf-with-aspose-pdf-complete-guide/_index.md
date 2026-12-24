@@ -43,10 +43,6 @@ title: Afbeelding bijsnijden in PDF met Aspose.PDF – Complete gids
 url: /nl/net/programming-with-images/crop-image-in-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding bijsnijden in PDF met Aspose.PDF – Complete gids
 
 Heb je je ooit afgevraagd hoe je **crop image in PDF** kunt uitvoeren zonder een grafische editor te gebruiken? Je bent niet de enige. In veel rapporten, facturen of e‑books heb je slechts een deel van een afbeelding nodig — misschien de hoek van een logo of een fragment van een grafiek — en wil je het direct in de PDF plaatsen.  
@@ -257,8 +253,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe afbeeldinggrootte instellen in een PDF met Aspose.PDF voor .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
 - [Hoe een afbeeldingstempel toevoegen aan een PDF met Aspose.PDF voor .NET&#58; Een uitgebreide gids](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Hoe afbeeldingsinformatie uit PDF's te extraheren met Aspose.PDF voor .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

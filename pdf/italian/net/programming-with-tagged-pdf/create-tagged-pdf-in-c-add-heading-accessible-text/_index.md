@@ -24,10 +24,6 @@ title: Crea PDF con tag in C# – Aggiungi intestazione e testo accessibile
 url: /it/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessible-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF taggato in C# – Aggiungi intestazione e testo accessibile
 
 Hai mai avuto bisogno di **create tagged PDF** file ma non sapevi da dove cominciare? In questo tutorial ti guideremo passo passo per aggiungere un'intestazione al PDF, impostare testo accessibile e persino aggiungere una nuova pagina al PDF—tutto usando Aspose.Pdf per .NET.  
@@ -190,8 +186,3 @@ Tutto questo si basa sulla base che ora possiedi per i file **create tagged pdf*
 ### TL;DR
 
 Ora sai come **create tagged pdf** usando Aspose.Pdf, **add heading to pdf**, **set accessible text** e **add page to pdf** quando necessario. L'esempio completo e eseguibile sopra è pronto per essere inserito in qualsiasi progetto .NET. Sperimenta con diversi livelli di intestazione, font e tag aggiuntivi—il tuo prossimo PDF accessibile è a poche righe di distanza. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

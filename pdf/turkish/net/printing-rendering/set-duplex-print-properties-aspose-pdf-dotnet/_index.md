@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanılarak PDF'lerde Dubleks Yazdırma Özellikleri Nasıl Ayarlanır
 
 ## giriiş
@@ -174,11 +167,3 @@ Daha ayrıntılı örnekler ve gelişmiş işlevler için şu adresi ziyaret edi
 - **Destek:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET ile PDF düzenlemelerinde ustalaşma yolculuğunuza başlayın ve bugün belge işleme yeteneklerinizi geliştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

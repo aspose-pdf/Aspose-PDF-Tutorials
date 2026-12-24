@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التوقيع رقميًا باستخدام ختم الوقت في ملف PDF
 
 ## مقدمة
@@ -149,11 +143,3 @@ signature.Save(dataDir + "DigitallySignWithTimeStamp_out.pdf");
 
 ### هل يمكنني جعل التوقيع غير مرئي؟  
 نعم يمكنك المرور `false` الى `Sign` معلمة الرؤية الخاصة بالطريقة لجعل التوقيع غير مرئي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

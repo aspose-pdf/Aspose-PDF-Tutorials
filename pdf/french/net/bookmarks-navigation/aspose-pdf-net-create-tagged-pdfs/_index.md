@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Création de PDF balisés accessibles avec Aspose.PDF pour .NET : maîtrise des en-têtes et des blocs de texte
 ## Introduction
 Créer des documents accessibles est crucial dans le monde numérique d'aujourd'hui. Que vous développiez des supports pédagogiques, des rapports officiels ou tout autre document devant être universellement accessible, les PDF balisés jouent un rôle essentiel. Ce tutoriel vous guidera dans l'utilisation d'Aspose.PDF pour .NET pour créer facilement ces documents PDF accessibles, en vous concentrant sur la définition des titres et des langues, l'ajout d'en-têtes de différents niveaux et la création d'éléments de paragraphe.
@@ -182,11 +175,3 @@ Prêt à créer vos propres PDF balisés ? Essayez la solution dès aujourd'hui
 - [Accès d'essai gratuit](https://releases.aspose.com/pdf/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

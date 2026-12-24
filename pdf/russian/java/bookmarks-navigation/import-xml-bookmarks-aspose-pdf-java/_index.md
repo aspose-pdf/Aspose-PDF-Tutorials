@@ -63,11 +63,6 @@ url: /ru/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить закладки в PDF с помощью Aspose.PDF for Java
 
 ## Введение
@@ -246,17 +241,8 @@ public class PdfSetup {
 **Тестировано с:** Aspose.PDF for Java v25.3  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебники
 
 - [Как создать закладки PDF и управлять навигацией с помощью Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Экспорт закладок PDF в XML с помощью Aspose.PDF for Java: Полное руководство](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [Создание оглавления PDF на Java – закладки и навигация Aspose.PDF](/pdf/java/bookmarks-navigation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

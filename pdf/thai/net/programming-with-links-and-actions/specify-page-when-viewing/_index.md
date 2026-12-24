@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ระบุหน้าเมื่อดู
 
 ## การแนะนำ
@@ -174,11 +168,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ช
 
 ### มีรุ่นทดลองใช้งานฟรีสำหรับ Aspose.PDF สำหรับ .NET หรือไม่
 ใช่! คุณสามารถดาวน์โหลด Aspose.PDF รุ่นทดลองใช้งานฟรีได้ [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل CGM إلى ملفات PDF
 
 ## مقدمة
@@ -109,11 +103,3 @@ CGM تعني Computer Graphics Metafile، وهو تنسيق ملف يستخدم 
 
 ### كيف يمكنني شراء ترخيص لـ Aspose.PDF؟
 يمكنك شراء ترخيص من [صفحة شراء Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

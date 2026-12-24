@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ दस्तावेज़ कॉन्फ़िगरेशन और तालिका रेंडरिंग में महारत हासिल करना
 
 ## परिचय
@@ -225,11 +218,3 @@ Aspose.PDF की अधिक उन्नत सुविधाओं का �
    - यह .NET फ्रेमवर्क 2.0 और बाद के संस्करणों के साथ-साथ .NET कोर और .NET स्टैंडर्ड परियोजनाओं के साथ संगत है।
 5. **एंटरप्राइज़ वातावरण में Aspose.PDF के लिए कुछ सामान्य उपयोग के मामले क्या हैं?**
    - दस्तावेज़ निर्माण को स्वचालित करना, व्यावसायिक अनुप्रयोगों में पीडीएफ प्रसंस्करण को एकीकृत करना, तथा रिपोर्टिंग क्षमताओं को बढ़ाना।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

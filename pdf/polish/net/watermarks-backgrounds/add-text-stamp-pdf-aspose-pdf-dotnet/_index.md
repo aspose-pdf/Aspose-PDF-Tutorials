@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać stempel tekstowy do pliku PDF za pomocą Aspose.PDF .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -167,12 +160,3 @@ W tym samouczku nauczyłeś się, jak dodawać stempel tekstowy do plików PDF z
 - **Bezpłatna wersja próbna**: [Wypróbuj darmową wersję](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

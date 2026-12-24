@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 檢索和顯示 PDF 版本信息
 
 ## 介紹
@@ -163,12 +156,3 @@ cvar assemblyVersion = BuildVersionInfo.AssemblyVersion;
 - [支援和社區論壇](https://forum.aspose.com/c/pdf/10)
 
 透過這份全面的指南，您可以使用 Aspose.PDF 管理 .NET 應用程式中的版本資訊。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

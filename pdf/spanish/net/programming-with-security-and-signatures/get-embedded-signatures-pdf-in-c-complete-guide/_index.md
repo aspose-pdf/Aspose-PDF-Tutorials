@@ -55,10 +55,6 @@ title: Obtener PDF con firmas incrustadas en C# – Guía completa
 url: /es/net/programming-with-security-and-signatures/get-embedded-signatures-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener firmas incrustadas en PDF con C# – Guía completa
 
 ¿Alguna vez te has preguntado cómo **obtener firmas incrustadas en PDF** sin tener que hurgar en documentación poco clara? No eres el único. Ya sea que estés construyendo un verificador de cumplimiento o simplemente necesites auditar contratos firmados, extraer esos campos de firma ocultos es un punto de dolor frecuente.
@@ -321,16 +317,9 @@ Siéntete libre de experimentar con las variaciones mencionadas en la sección *
 
 ¿Tienes preguntas o encuentras algún problema? Deja un comentario abajo, ¡y feliz codificación!
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Verify PDF Signatures Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm phần tử cấu trúc vào phần tử trong PDF bằng Java
-
 
 ## Giới thiệu về Thêm phần tử cấu trúc vào phần tử trong PDF bằng Java
 
@@ -125,11 +118,3 @@ Có, còn có các thư viện khác như Apache PDFBox và iText cũng cung c�
 ### Tôi có thể tìm thêm tài liệu về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể truy cập tài liệu về Aspose.PDF cho Java tại [đây](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

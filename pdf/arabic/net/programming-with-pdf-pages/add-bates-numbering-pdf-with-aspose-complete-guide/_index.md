@@ -22,10 +22,6 @@ title: إضافة ترقيم بايتس إلى ملف PDF باستخدام Aspos
 url: /ar/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ترقيم بايتس PDF باستخدام Aspose – دليل كامل
 
 هل احتجت يومًا إلى **add bates numbering pdf** للملفات لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—ففرق القانونية، المدققون، وأي شخص يتعامل مع حزم مستندات ضخمة يواجه هذه المشكلة بانتظام. الخبر السار؟ باستخدام Aspose.Pdf لـ .NET يمكنك إنجاز ذلك ببضع أسطر فقط، وستتعلم أيضًا كيفية **add new page pdf**، **apply bates number**، و**update bates numbering** لاحقًا.
@@ -211,8 +207,3 @@ class Program
 - استكشف ميزات التوافق مع PDF/A في Aspose إذا كنت تحتاج مستندات قابلة للأرشفة.
 
 جرّبه، عدّل المحاذاة، جرب نصوص ختم مختلفة، ودع المكتبة تتولى الجزء الصعب. إذا واجهت أي صعوبات، منتديات مجتمع Aspose مكان رائع لطرح الأسئلة—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

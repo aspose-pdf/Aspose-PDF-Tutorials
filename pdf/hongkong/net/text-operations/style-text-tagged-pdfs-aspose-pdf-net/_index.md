@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 設定標籤 PDF 中的文字樣式
 
 ## 介紹
@@ -163,11 +156,3 @@ document.Save(dataDir + "StyledTaggedPdf.pdf");
 - **購買**：透過購買許可證 [Aspose 購買門戶](https://purchase.aspose.com/buy)
 - **免費試用**：透過以下方式開始免費試用 [Aspose 免費試用](https://releases.aspose.com/pdf/net/)
 - **臨時執照**：取得臨時駕照 [Aspose 臨時許可證](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

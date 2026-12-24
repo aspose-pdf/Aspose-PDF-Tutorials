@@ -21,10 +21,6 @@ title: AsposeでPDFに機密透かしを付ける：最初のページにテキ�
 url: /ja/net/programming-with-stamps-and-watermarks/confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 機密透かし PDF – 最初のページにテキストスタンプを追加する方法
 
 **confidential watermark PDF** が必要だったことはありますか、しかし最初のページだけにラベルを貼り付ける方法が分からなかったことはありませんか？ あなたは一人ではありません—多くの開発者が「レイアウトを崩さずに機密ラベルを追加するにはどうすればいいか」で悩んでいます。  
@@ -246,8 +242,3 @@ class Program
 * コードを ASP.NET Core API に統合し、ユーザーが PDF をアップロードして即座に透かし入りバージョンを取得できるようにする。
 
 試してみて、寸法を調整し、**add text stamp pdf** 手法をドキュメントセキュリティツールボックスの定番にしましょう。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

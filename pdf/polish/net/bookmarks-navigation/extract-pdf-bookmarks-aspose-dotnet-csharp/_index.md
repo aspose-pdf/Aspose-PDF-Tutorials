@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wyodrębnianie zakładek PDF za pomocą Aspose.PDF dla .NET
 
 Witamy w kompleksowym przewodniku na temat wyodrębniania zakładek z dokumentów PDF przy użyciu biblioteki Aspose.PDF w C#. Ten samouczek jest idealny dla deweloperów, którzy chcą udoskonalić możliwości obsługi dokumentów w swojej aplikacji lub dla każdego, kto jest zainteresowany wydajnym zarządzaniem dokumentami.
@@ -161,12 +154,3 @@ Poznaj inne funkcje pakietu Aspose.PDF, takie jak edycja lub dodawanie zakładek
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i ulepszyć implementację Aspose.PDF dla .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 為 PDF 新增附件：開發人員完整指南
 
 ## 介紹
@@ -160,12 +153,3 @@ pdfDocument.Save(dataDir);
 - **支援和社區論壇**： [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
 
 我們希望本指南對您有所幫助。深入了解 Aspose.PDF .NET，增強您的 PDF 處理能力，並簡化您的文件工作流程！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

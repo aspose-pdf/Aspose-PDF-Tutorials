@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 배치
 
 ## 소개
@@ -128,11 +122,3 @@ Aspose.PDF는 PNG, JPEG, BMP 등 다양한 형식을 지원합니다.
 
 ### Aspose.PDF for .NET은 모든 .NET 프레임워크에서 작동합니까?  
 네, .NET Framework, .NET Core, .NET 5 이상을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

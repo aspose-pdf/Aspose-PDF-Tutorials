@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поворот текста с использованием фрагмента текста и абзаца
 
 ## Введение
@@ -191,11 +185,3 @@ Aspose.PDF для .NET — это надежная библиотека, кот�
 ### Где я могу найти поддержку по Aspose.PDF?
 
 Для любой поддержки или вопросов вы можете посетить [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

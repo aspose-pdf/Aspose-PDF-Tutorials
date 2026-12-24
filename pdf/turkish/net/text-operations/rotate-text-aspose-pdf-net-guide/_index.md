@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'lerdeki Metni Döndürme: Adım Adım Kılavuz
 
 ## giriiş
@@ -190,11 +183,3 @@ A5: Yaygın sorunlar arasında yanlış hizalama veya beklenmeyen dönüşler bu
 - **Destek**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu takip ederek, artık Aspose.PDF for .NET'i kullanarak PDF belgelerinizdeki metni güvenle ve yaratıcılıkla döndürmek için donanımlısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

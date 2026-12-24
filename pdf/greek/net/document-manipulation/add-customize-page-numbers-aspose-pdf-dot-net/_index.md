@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε και να προσαρμόσετε αριθμούς σελίδων σε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -194,11 +187,3 @@ testDocument.Close();
 - **Υποστήριξη:** [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Ενσωματώνοντας αυτές τις τεχνικές στη ροή εργασίας σας, μπορείτε να διασφαλίσετε ότι τα έγγραφα PDF σας είναι επαγγελματικά και εύκολα στην πλοήγηση. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

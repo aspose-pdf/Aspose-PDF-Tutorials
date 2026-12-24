@@ -44,10 +44,6 @@ title: Как добавить фигуру в PDF с помощью Aspose.PDF 
 url: /ru/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить форму в PDF с помощью Aspose.PDF на C# – Полный учебник
 
 Вы когда‑нибудь задумывались **как добавить форму в PDF** без борьбы с низкоуровневыми потоками байтов? Во многих реальных приложениях вам нужно выделить область, подчеркнуть пункт или просто нарисовать ограничивающий прямоугольник для поля подписи. Хорошая новость в том, что Aspose.PDF делает это проще простого. В этом руководстве мы загрузим PDF‑документ на C#, нарисуем прямоугольник и сохраним результат — ничего лишнего, ничего недостающего.
@@ -260,8 +256,3 @@ Document pdfDoc = new Document(inputPath, new LoadOptions { Password = "mySecret
 - [Создать PDF‑документ с Aspose.PDF – добавить страницу, форму и сохранить](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Как добавить и настроить номера страниц в PDF с помощью Aspose.PDF для .NET | Руководство по манипуляции документами](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Как добавить гиперссылки в PDF с помощью Aspose.PDF для .NET: Полное руководство](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

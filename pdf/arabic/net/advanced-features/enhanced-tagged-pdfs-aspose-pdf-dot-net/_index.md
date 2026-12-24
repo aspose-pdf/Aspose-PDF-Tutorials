@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء ملفات PDF مُعلَّمة وسهلة الوصول باستخدام Aspose.PDF لـ .NET: تحسين العناوين والنص البديل والتخطيط
 
 ## مقدمة
@@ -202,11 +195,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY/TH_out_movedspan.pdf");
 - [التوثيق](https://reference.aspose.com/pdf/net/)
 - [تحميل](https://releases.aspose.com/pdf/net/)
 - [شراء الترخيص](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

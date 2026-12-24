@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Tablo Genişliğini Al
 
 ## giriiş
@@ -140,11 +134,3 @@ Lisansı şu şekilde satın alabilirsiniz: [satın alma sayfası](https://purch
 
 ### Aspose.PDF için sistem gereksinimleri nelerdir?  
 .NET uyumlu bir geliştirme ortamına ihtiyacınız var. Belirli gereksinimler şu adreste bulunabilir: [Aspose dokümantasyon sayfası](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

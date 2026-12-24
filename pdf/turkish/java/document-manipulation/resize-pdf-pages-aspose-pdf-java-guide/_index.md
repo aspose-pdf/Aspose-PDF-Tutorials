@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java Kullanarak PDF Sayfalarını Yeniden Boyutlandırma: Otomatik Düzen Yönetimine Yönelik Bir Geliştirici Kılavuzu
 
 ## giriiş
@@ -196,11 +191,3 @@ A2: Çağrı sırasında sayfa numaralarını belirterek tüm sayfaları veya be
 
 **S3: PDF işleme sırasında istisnaları nasıl ele alabilirim?**
 C3: Olası hataları zarif bir şekilde ele almak ve sorun giderme için bilgilendirici mesajlar sağlamak amacıyla kodunuzun etrafında try-catch blokları kullanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

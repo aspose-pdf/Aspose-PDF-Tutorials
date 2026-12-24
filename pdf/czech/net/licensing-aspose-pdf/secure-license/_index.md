@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zabezpečená licence v souboru PDF
 
 ## Zavedení
@@ -68,7 +62,6 @@ using (Stream zip = new SecureLicense().GetType().Assembly.GetManifestResourceSt
 }
 ```
 
-
 - Stream zip: Tento řádek inicializuje stream pro čtení licenčního souboru vloženého do sestavení.
 - ZipFile zf: Zde vytvoříme novou instanci `ZipFile` pro čtení obsahu zip souboru.
 - MemoryStream ms: Tento paměťový proud bude obsahovat extrahovaný licenční soubor.
@@ -121,11 +114,3 @@ Dokumentaci naleznete na adrese [Dokumentace Aspose PDF](https://reference.aspos
 
 ### Co mám dělat, když narazím na problémy s licencí?
 Pokud narazíte na jakékoli problémy, můžete požádat o pomoc od [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

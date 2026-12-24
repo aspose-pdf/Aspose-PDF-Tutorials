@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم إلى صفحات
 
 ## مقدمة
@@ -128,11 +122,3 @@ foreach (Page pdfPage in pdfDocument.Pages)
 
 ### هل يمكنني استخدام Aspose.PDF في Azure Functions؟
 بالتأكيد! كمكتبة .NET، يمكنك استخدامها بسلاسة ضمن Azure Functions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

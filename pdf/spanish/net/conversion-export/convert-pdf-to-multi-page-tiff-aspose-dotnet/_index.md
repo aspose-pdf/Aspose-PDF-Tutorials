@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo convertir un PDF a un TIFF de varias páginas con Aspose.PDF .NET
 
 ## Introducción
@@ -183,11 +176,3 @@ R: Aspose.PDF admite la conversión de documentos muy grandes, pero asegúrese d
 - **Apoyo**: [Foro de PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Sumérjase en el mundo de la conversión de documentos con Aspose.PDF para .NET y transforme su forma de gestionar archivos PDF hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

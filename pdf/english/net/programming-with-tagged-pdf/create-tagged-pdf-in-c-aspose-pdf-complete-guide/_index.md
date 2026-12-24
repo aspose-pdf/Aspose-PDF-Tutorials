@@ -22,16 +22,11 @@ title: Create Tagged PDF in C# – Aspose PDF Complete Guide
 url: /net/programming-with-tagged-pdf/create-tagged-pdf-in-c-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Tagged PDF in C# – Aspose PDF Complete Guide
 
 Ever needed to **create tagged PDF** files but weren’t sure where to start? In many compliance scenarios—think PDF/UA or Section 508—you’ll have to **how to tag PDF** so screen‑readers can navigate the content.  
 
 In this tutorial we’ll walk through a complete, runnable example that **adds a blank page pdf**, creates a **span element**, and finally saves the document. By the end you’ll have a fully‑tagged PDF you can open in Adobe Acrobat and verify the structure. No external references required; just copy, paste, and run.
-
 
 **Prerequisites**  
 - A .NET development environment (Visual Studio or the `dotnet` CLI).  
@@ -174,8 +169,3 @@ You now know how to **create tagged PDF** files with Aspose.PDF, **how to tag PD
 Next steps? Try replacing the span with a `/P` (paragraph) tag, experiment with multilingual text, or generate a table of contents that also respects the tag hierarchy. The more you play with the **create tagged pdf** API, the more accessible your documents become—no extra cost, just a few extra lines of code.
 
 Happy coding, and feel free to drop a comment if you hit any snags!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

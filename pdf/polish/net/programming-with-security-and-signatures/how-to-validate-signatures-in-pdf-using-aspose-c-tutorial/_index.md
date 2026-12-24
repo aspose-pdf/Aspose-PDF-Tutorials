@@ -24,10 +24,6 @@ title: Jak weryfikować podpisy w PDF przy użyciu Aspose – samouczek C#
 url: /pl/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak weryfikować podpisy w PDF przy użyciu Aspose – samouczek C#
 
 Zastanawiałeś się kiedyś **jak weryfikować podpisy** w otrzymanym PDF? Może plik twierdzi, że jest podpisany, ale musisz mieć pewność, że podpis nie został podrobiony. W tym przewodniku przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przykład, który **sprawdza status cyfrowego podpisu PDF**, **weryfikuje podpisy PDF**, a nawet pokazuje, jak **zweryfikować kod C# podpisu PDF** przy użyciu Aspose.PDF.
@@ -235,8 +231,3 @@ Teraz, gdy wiesz **jak weryfikować podpisy** przy użyciu Aspose, możesz rozwa
 
 - **Podpisywanie PDF‑ów samodzielnie** – zobacz nasz samouczek „Add a Digital Signature to PDF using Aspose”.  
 - **Sprawdzanie cyfrowego podpisu PDF** przy użyciu innych bibliotek (np.,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

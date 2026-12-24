@@ -75,11 +75,6 @@ url: /fr/java/conversion-export/save-document-as-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Enregistrer un document PDF Java avec Aspose.PDF pour Java
 
 ## Introduction
@@ -232,17 +227,8 @@ Prêt à commencer à enregistrer vos documents en PDF ? Mettez en œuvre cett
 **Tested With:** Aspose.PDF 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Créer des PDF professionnels avec Aspose.PDF pour Java : Guide complet](/pdf/java/document-creation/create-professional-pdfs-aspose-pdf-java/)
 - [Convertir PDF en JPEG en Java avec Aspose.PDF : Guide complet](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-guide/)
 - [Comment ajouter des numéros de page aux PDF avec Aspose.PDF pour Java : Guide complet](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

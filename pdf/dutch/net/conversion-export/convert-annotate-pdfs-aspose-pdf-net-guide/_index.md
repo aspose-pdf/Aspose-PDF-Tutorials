@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF's converteren en annoteren met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 Het efficiënt beheren van digitale documenten is tegenwoordig essentieel voor bedrijven en particulieren. Het converteren van PDF-bestanden naar afbeeldingen of het markeren van tekst verbetert de zichtbaarheid en bruikbaarheid van documenten. Deze handleiding laat zien hoe u **Aspose.PDF voor .NET** voor deze taken.
@@ -187,11 +180,3 @@ Volgende stappen kunnen bestaan uit het verkennen van de aanvullende functionali
 ## FAQ-sectie
 1. **Kan ik alle pagina's van een PDF naar afbeeldingen converteren?**
    Ja, u kunt elke pagina doorlopen en het conversieproces toepassen om afbeeldingen van elke pagina te extraheren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

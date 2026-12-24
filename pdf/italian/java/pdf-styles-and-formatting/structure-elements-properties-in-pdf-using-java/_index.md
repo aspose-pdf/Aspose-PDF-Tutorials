@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proprietà degli elementi della struttura in PDF utilizzando Java
-
 
 ## Introduzione agli elementi della struttura PDF
 
@@ -119,11 +112,3 @@ Sì, puoi ottimizzare il codice di elaborazione dei PDF utilizzando strutture da
 ### Aspose.PDF è adatto a progetti commerciali?
 
 Sì, Aspose.PDF è una potente libreria adatta sia a progetti personali che commerciali, che offre funzionalità estese per la manipolazione di PDF in Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

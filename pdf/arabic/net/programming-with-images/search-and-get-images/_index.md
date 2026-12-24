@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البحث والحصول على الصور في ملف PDF
 
 ## مقدمة
@@ -127,11 +121,3 @@ Aspose.PDF for .NET هي مكتبة مدفوعة الأجر، ولكن يمكن�
 
 ### هل يمكنني حفظ الصور المستخرجة على القرص؟  
 نعم، يمكنك حفظ الصور على القرص باستخدام `XImage` الكائن في الكود الخاص بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

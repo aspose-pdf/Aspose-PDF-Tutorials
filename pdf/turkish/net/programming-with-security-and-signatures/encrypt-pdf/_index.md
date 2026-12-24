@@ -66,23 +66,11 @@ og_description: PDF'nizi birkaç dakika içinde hem kullanıcı hem de sahibi pa
 og_image_alt: Aspose.PDF for .NET'te kullanıcı ve sahibi parolalarıyla AES‑256 kullanarak bir PDF'nin nasıl şifreleneceğini gösteren rehber
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET kullanarak Kullanıcı ve Sahibi Parolalarıyla PDF Şifreleme
 Bu öğreticide, Aspose.PDF ile mevcut bir PDF'nin nasıl yükleneceği, izin kısıtlamalarının nasıl uygulanacağı ve belgeyi hem kullanıcı (istemci) hem de sahibi (yönetici) parolasıyla AES‑256 algoritması kullanarak şifreleyip korumalı dosyayı kaydetmeden önce nasıl güvence altına alacağınız adım adım anlatılmaktadır.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-security-and-signatures/encrypt-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -120,12 +108,3 @@ A: Kullanıcı parolası (`clientPwd`) PDF'yi açmak için gereklidir ve belirle
 
 **Q: İstemci ve yönetici parolaları için aynı dizeyi ayarlarsam ne olur?**  
 A: PDF hâlâ şifrelenir, ancak kullanıcı ve sahibi ayrıcalıkları arasındaki fark ortadan kalkar; tek bir parolayı bilen herkes tam erişim elde eder ve izin ayarı etkisiz hâle gelir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: 檢查 PDF 簽署 – 如何在 C# 中使用 Aspose.PDF 列出簽署
 url: /zh-hant/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 檢查 PDF 簽章 – 完整 C# 指南
 
 是否曾需要 **檢查 PDF 簽章**，卻不確定哪個 API 呼叫能真正顯示它們？你並不孤單。許多開發者在收到帶有未知數位簽章的合約或報告時，會卡住，因為他們需要以程式方式驗證其存在。  
@@ -270,8 +266,3 @@ class Program
 - 結合此邏輯與 PDF 呈現，在 UI 中標示已簽署的欄位。
 
 試試看，依你的情境調整程式碼，讓簽章自行說明一切。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

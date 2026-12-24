@@ -19,10 +19,6 @@ title: C#에서 PDF 투명도 편집 – 단계별 가이드
 url: /ko/net/advanced-features/edit-pdf-transparency-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 투명도 편집 – 완전 C# 튜토리얼
 
 PDF 투명도를 **편집**해야 할 때가 있었지만 어디서 시작해야 할지 몰랐나요? 당신만 그런 것이 아닙니다—많은 개발자들이 전체 파일을 다시 작성하지 않고 PDF의 일부를 반투명하게 만들려고 할 때 벽에 부딪히곤 합니다. 좋은 소식은? Aspose.Pdf를 사용하면 리소스 사전에서 직접 불투명도와 블렌드 모드를 조정하고, 몇 줄의 코드만으로 **수정된 PDF** 파일을 **저장**할 수 있습니다.
@@ -178,8 +174,3 @@ pdfDocument.Save("YOUR_DIRECTORY/output.pdf");
 ---
 
 *행복한 코딩 되세요! 문제가 발생하면 아래에 댓글을 남기거나 Aspose.Pdf API 레퍼런스를 확인해 더 깊이 파고들어 보세요.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

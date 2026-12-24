@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crea e modifica segnalibri PDF con Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -184,11 +177,3 @@ A: Ottimizza i percorsi dei file e gestisci la memoria in modo efficiente con `u
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Intraprendi oggi stesso il tuo viaggio per padroneggiare la gestione dei segnalibri PDF con Aspose.PDF per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

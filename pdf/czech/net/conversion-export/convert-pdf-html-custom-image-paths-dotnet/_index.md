@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod PDF do HTML s vlastními cestami k obrázkům v .NET
 
 ## Transformujte své PDF soubory do interaktivního HTML pomocí Aspose.PDF pro .NET
@@ -184,11 +177,3 @@ Při práci s Aspose.PDF:
 
 ## Závěr
 V tomto tutoriálu jste se naučili, jak převádět PDF soubory do HTML v .NET pomocí Aspose.PDF a zároveň upravovat cesty k obrázkům. Tato funkce vylepšuje integraci PDF obsahu do webových aplikací tím, že zajišťuje efektivní správu zdrojů a kvalitu prezentace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Add Bates Numbering to PDF in C# – Complete Step‑by‑Step Guide
 url: /net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Bates Numbering to PDF in C# – Complete Step‑by‑Step Guide
 
 Ever needed to **add bates numbering** to a PDF but weren’t sure where to start in C#? You’re not alone. In many legal, medical, or archival workflows, stamping each page with a unique identifier is a must, and doing it programmatically saves endless manual effort.
@@ -82,7 +78,6 @@ if (doc.Pages.Count == 0)
 
 *Why this step?* Loading the PDF gives us a manipulable object model. Without it, we can’t attach a **bates numbering prefix** or any other metadata.
 
-
 ## Step 2: Configure Bates Numbering
 
 Next, we define how the numbering should look. The `BatesNArtifact` class lets you specify a prefix, a starting number, and padding (how many digits to reserve). It also provides alignment and margin properties for positioning.
@@ -118,7 +113,6 @@ doc.Pages.AddBatesNumbering(batesArtifact);
 ```
 
 If you need the numbers in a different location, you can tweak the `Position` or alignment properties of `BatesNArtifact`.
-
 
 ## Step 4: Save the Updated PDF
 
@@ -196,17 +190,10 @@ Ready for the next challenge? Try experimenting with **add sequential page numbe
 
 If you’ve got questions about customizing the layout, handling encrypted PDFs, or integrating this into an ASP.NET API, drop a comment below. Happy coding, and may your PDFs always be perfectly numbered!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Add page numbers pdf with C# – Full Step‑by‑Step Guide](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Add Images & Page Numbers to PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

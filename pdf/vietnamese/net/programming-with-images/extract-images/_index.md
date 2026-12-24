@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất hình ảnh từ tệp PDF
 
 ## Giới thiệu
@@ -135,11 +129,3 @@ Có, miễn là bạn cung cấp đúng mật khẩu, Aspose.PDF cho .NET có th
 
 ### Làm thế nào để cài đặt Aspose.PDF cho .NET?
 Bạn có thể tải nó xuống từ [Aspose.PDF cho trang .NET](https://releases.aspose.com/pdf/net/) hoặc cài đặt bằng NuGet trong Visual Studio.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

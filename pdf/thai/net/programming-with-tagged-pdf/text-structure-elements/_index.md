@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # องค์ประกอบโครงสร้างข้อความในไฟล์ PDF
 
 ## การแนะนำ
@@ -165,11 +159,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ช
 
 ### ฉันสามารถสร้าง PDF ในภาษาการเขียนโปรแกรมอื่น ๆ ด้วย Aspose ได้หรือไม่  
 ใช่ Aspose นำเสนอไลบรารีสำหรับภาษาการเขียนโปรแกรมต่าง ๆ รวมถึง Java, Python และอื่นๆ อีกมากมาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

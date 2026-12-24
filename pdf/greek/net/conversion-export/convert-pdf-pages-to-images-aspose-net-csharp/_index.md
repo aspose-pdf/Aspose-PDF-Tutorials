@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να μετατρέψετε σελίδες PDF σε εικόνες χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -192,11 +185,3 @@ using (FileStream imageStream = new FileStream("image1.jpg", FileMode.Create))
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ακολουθώντας αυτό το σεμινάριο, είστε πλήρως εξοπλισμένοι για να ενσωματώσετε τη μετατροπή PDF σε εικόνα στις εφαρμογές σας χρησιμοποιώντας το Aspose.PDF για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

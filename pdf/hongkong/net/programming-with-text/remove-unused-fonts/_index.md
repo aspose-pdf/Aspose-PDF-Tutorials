@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除 PDF 檔案中未使用的字體
 
 ## 介紹
@@ -151,11 +145,3 @@ catch (Exception ex)
 
 ### 是否有其他方法可以刪除未使用的字體？
 儘管其他程式庫或工具可能提供類似的功能，但 Aspose.PDF for .NET 在這方面非常有效率。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

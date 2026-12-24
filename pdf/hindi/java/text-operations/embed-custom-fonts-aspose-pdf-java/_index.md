@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF का उपयोग करके PDF में कस्टम फ़ॉन्ट एम्बेड करें
 
 ## परिचय
@@ -162,11 +157,3 @@ Aspose.PDF की क्षमताओं का पता लगाना ज�
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/pdf/java/)
 
 अधिक सहायता के लिए, समुदाय से जुड़ें [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10). हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

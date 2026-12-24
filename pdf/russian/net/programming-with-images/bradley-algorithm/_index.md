@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Алгоритм Брэдли
 
 ## Введение
@@ -161,11 +155,3 @@ System.Console.WriteLine("Conversion using Bradley algorithm performed successfu
 
 ### Подходит ли алгоритм Брэдли для OCR?
 Да, алгоритм Брэдли часто используется при предварительной обработке OCR, поскольку он повышает контрастность текста в отсканированных документах.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

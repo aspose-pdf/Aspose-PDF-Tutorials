@@ -22,10 +22,6 @@ title: إنشاء PDF من JPG في C# – دليل كامل مع القص وإ�
 url: /ar/net/document-conversion/create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من JPG في C# – دليل كامل مع القص وإضافة صفحات جديدة
 
 هل احتجت يوماً إلى **إنشاء PDF من JPG** لكن لم تكن متأكدًا من كيفية الاحتفاظ بالجزء الذي تريده فقط؟ لست وحدك. في العديد من التطبيقات—مثل الفواتير، الإيصالات، أو كتب الصور—يجب على المطورين تحويل صورة إلى PDF مع التخلص من الحواف غير المرغوب فيها.  
@@ -256,8 +252,3 @@ Aspose.Pdf يتعامل مع PNG بنفس طريقة JPEG. إذا كان الم�
 - **دمج ملفات PDF متعددة** باستخدام `pdfDocument.Pages.AddRange(otherDoc.Pages);`.  
 
 كل من هذه المواضيع يبني على الأساسيات التي تعلمتها الآن، لذا أنت في موقع جيد لاستكشافها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

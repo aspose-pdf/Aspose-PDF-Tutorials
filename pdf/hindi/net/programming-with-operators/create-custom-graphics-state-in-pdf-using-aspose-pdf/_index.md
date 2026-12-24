@@ -34,10 +34,6 @@ title: Aspose.Pdf का उपयोग करके PDF में कस्ट
 url: /hi/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf का उपयोग करके PDF में कस्टम ग्राफ़िक्स स्टेट बनाएं
 
 यदि आपको PDF में **कस्टम ग्राफ़िक्स स्टेट** बनाना है, तो यह गाइड आपको Aspose.Pdf for .NET के साथ इसे कैसे करना है, बिल्कुल दिखाता है। ट्यूटोरियल के अंत तक आप **PDF संसाधनों को संपादित** कर सकेंगे, एक नया ग्राफ़िक्स‑स्टेट डिक्शनरी इंजेक्ट कर सकेंगे, और **ट्रांसपेरेंसी PDF** कंटेंट जोड़ सकेंगे बिना अपने C# प्रोजेक्ट से बाहर निकले।
@@ -238,15 +234,9 @@ class Program
             extGStateDict.Add(graphicsStateName, newGraphics
 ```
 
-
 ## आगे क्या सीखें?
 
 नीचे दिए गए ट्यूटोरियल्स निकटतम संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण करने में मदद करेंगे।
 
 - [Aspose.PDF .NET का उपयोग करके PDFs में कस्टम टेबल बनाना](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Aspose Pdf Net में कस्टम PDF स्टैम्प बनाएं](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

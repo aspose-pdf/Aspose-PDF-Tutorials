@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में लिंक टेक्स्ट का रंग अपडेट करें
 
 ## परिचय
@@ -139,11 +133,3 @@ Aspose.PDF सशुल्क और निःशुल्क परीक्ष
 
 ### यदि कुछ गलत हो जाए तो मैं परिवर्तनों को कैसे पूर्ववत कर सकता हूँ?  
 संशोधित दस्तावेज़ को नई फ़ाइल के रूप में सहेजना हमेशा एक अच्छा अभ्यास है, मूल दस्तावेज़ को अपरिवर्तित छोड़ना। इस तरह, यदि आवश्यक हो तो आप हमेशा मूल दस्तावेज़ पर वापस जा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

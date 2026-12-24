@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personnaliser les paramètres d'affichage PDF avec Aspose.PDF pour .NET : un guide complet
 
 ## Introduction
@@ -180,11 +173,3 @@ R : Oui, gérez toujours les ressources avec soin pour éviter les fuites de mé
 - **Soutien**: [Forums Aspose](https://forum.aspose.com/c/pdf/10)
 
 N'hésitez pas à expérimenter ces paramètres et à découvrir comment ils peuvent améliorer vos PDF !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

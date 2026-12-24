@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 태그가 지정된 PDF로 프로그래밍하기
-
 
 Aspose.PDF for .NET의 "태그가 지정된 PDF 프로그래밍" 튜토리얼은 이 라이브러리를 사용하여 태그가 지정된 PDF를 조작하고 생성하는 방법을 안내합니다. 콘텐츠 구조를 생성하고, 태그가 지정된 요소를 관리하고, PDF/UA 준수 여부를 검증하고, PDF 문서의 접근성을 개선하는 방법을 알아보세요. 이 튜토리얼은 태그가 지정된 PDF 프로그래밍에 대한 심층적인 이해를 제공하고 Aspose.PDF for .NET의 강력한 기능을 최대한 활용하는 데 도움을 줍니다.
 
@@ -53,10 +46,3 @@ Aspose.PDF for .NET의 "태그가 지정된 PDF 프로그래밍" 튜토리얼은
 | [Aspose.Pdf로 PDF에 태그 지정 – 완전 프로그래밍 가이드](./how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/) | Aspose.PDF를 사용하여 PDF에 태그를 지정하고 접근성을 확보하는 전체 단계별 가이드입니다. |
 | [Aspose로 스팬 요소 PDF 만들기 – PDF 로드 및 태그 지정](./create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/) | Aspose.PDF for .NET을 사용하여 PDF를 로드하고 스팬 요소를 추가하여 콘텐츠에 태그를 지정하는 방법을 단계별로 안내합니다. |
 | [Aspose.PDF를 사용하여 PDF에 접근성 태그 추가하기](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) | Aspose.PDF를 활용해 PDF에 접근성 태그를 추가하는 방법을 단계별로 안내합니다. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

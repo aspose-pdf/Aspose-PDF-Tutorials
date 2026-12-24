@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.PDF .NET: convertire PDF in HTML con CSS personalizzato
 
 ## Introduzione
@@ -209,11 +202,3 @@ Pronti a migliorare le vostre soluzioni di gestione documentale? Provatelo e ved
 - **Acquistare**: [Acquista Aspose.PDF](https://purchase.aspose.com/buy)
 - **Prova gratuita**: [Inizia la prova gratuita](https://downloads.aspose.com/Pdf)
 - **Licenza temporanea**: [Ottieni la licenza temporanea](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

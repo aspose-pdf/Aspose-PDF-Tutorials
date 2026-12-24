@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy số trang PDF bằng Aspose.PDF Java: Hướng dẫn từng bước toàn diện
 
 ## Giới thiệu
@@ -157,11 +152,3 @@ Trong hướng dẫn này, bạn đã học cách lấy số trang từ tài li�
 - **Ủng hộ:** [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Khám phá thế giới xử lý PDF với Aspose.PDF cho Java và thay đổi cách bạn xử lý các tác vụ liên quan đến tài liệu trong các dự án của mình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#로 PDF에 베이츠 번호 추가하기 – 완전 가이드
 url: /ko/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdfs-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 PDF에 Bates 번호 추가 – 완전 가이드
 
 PDF에 **Bates 번호**를 추가해야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—법무팀, 감사인, 그리고 대량 문서를 다루는 모든 사람들이 이 문제에 자주 부딪힙니다. 좋은 소식은? 몇 줄의 C# 코드만으로 각 페이지에 사용자 정의 식별자를 자동으로 스탬프할 수 있으며, **사용자 정의 페이지 번호를 추가하는 방법**도 배울 수 있습니다.
@@ -215,8 +211,3 @@ class Program
 다음 단계는? PDF 폴더를 순회하는 배치 프로세서와 결합하거나, 사건 유형별로 다른 접두사를 실험해 보세요. 번호를 매긴 후 여러 PDF를 병합하는 것도 고려해 볼 수 있습니다—전체 사건 번들을 구성하는 데 유용합니다.
 
 엣지 케이스에 대한 질문이 있거나 헤더가 아니라 푸터에 번호를 삽입하는 방법을 보고 싶다면 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

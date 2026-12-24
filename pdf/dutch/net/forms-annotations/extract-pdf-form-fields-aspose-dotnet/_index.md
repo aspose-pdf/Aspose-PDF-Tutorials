@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-formuliervelden extraheren met Aspose.PDF .NET
 
 ## Invoering
@@ -177,12 +170,3 @@ Overweeg als volgende stap om meer geavanceerde functies te verkennen, zoals het
 - [Koop een licentie](https://purchase.aspose.com/buy)
 - [Gratis proeflicentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

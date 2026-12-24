@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF füzetek létrehozása Aspose.PDF .NET segítségével C#-ban: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -182,11 +175,3 @@ További olvasmányokért és forrásokért:
 - **Támogatási fórum**: [Aspose PDF közösség](https://forum.aspose.com/c/pdf/10)
 
 Ennek az oktatóanyagnak a követésével most már felkészült leszel arra, hogy professzionális PDF füzeteket készíts az Aspose.PDF for .NET használatával C# projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,11 +46,6 @@ url: /fr/java/digital-signatures/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment signer des PDF avec les signatures numériques Aspose.PDF pour Java
 
 Dans ce guide, vous découvrirez **comment signer des PDF** de façon programmatique en utilisant Aspose.PDF pour Java. Que vous ayez besoin de protéger des contrats, des factures ou tout document confidentiel, les signatures numériques garantissent l’authenticité et l’intégrité. Les tutoriels ci‑dessous vous accompagnent dans la création de signatures, la personnalisation de leur apparence, la vérification des signatures, l’ajout de timestamps et la validation des PDF signés — le tout avec des exemples de code Java clairs.
@@ -141,12 +136,3 @@ R : Oui, la bibliothèque peut incorporer les informations de révocation et l
 - [Créer et signer des PDF avec Aspose.PDF pour Java : Guide complet des signatures numériques en Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [Comment implémenter des signatures numériques PDF personnalisées avec Aspose.PDF pour Java](/pdf/java/digital-signatures/custom-pdf-digital-signatures-aspose-java/)
 - [Supprimer l’emplacement de la signature dans un PDF avec Java et Aspose.PDF](/pdf/java/digital-signatures/suppress-signature-location-pdf-java-aspose/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

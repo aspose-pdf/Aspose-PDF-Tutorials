@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text im Header der PDF-Datei
 
 ## Einführung
@@ -150,11 +144,3 @@ Sie können bestimmte Seiten ansprechen, indem Sie in Ihrer Schleife über die S
 
 ### Wo finde ich weitere Beispiele und Tutorials?
 Der [Aspose.PDF-Dokumentation](https://reference.aspose.com/pdf/net/) bietet zahlreiche Beispiele und Tutorials, die Ihnen dabei helfen, tiefer einzutauchen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

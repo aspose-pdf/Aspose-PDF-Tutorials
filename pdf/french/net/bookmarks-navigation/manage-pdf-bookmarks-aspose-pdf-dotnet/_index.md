@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gérer les signets PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -151,11 +144,3 @@ Prêt à approfondir la gestion des PDF ? Essayez d'implémenter ces solutions 
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 En suivant ce guide, vous pourrez intégrer efficacement la gestion des signets PDF à vos applications .NET avec Aspose.PDF. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

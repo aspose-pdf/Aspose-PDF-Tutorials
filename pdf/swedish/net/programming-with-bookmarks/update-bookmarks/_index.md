@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera bokmärken i PDF-fil
 
 ## Introduktion
@@ -127,11 +121,3 @@ För att lägga till nya bokmärken kan du skapa en ny instans av `OutlineItemCo
 
 ### Behöver jag en licens för att använda Aspose.PDF för .NET?  
 Ja, du behöver en licens för produktionsanvändning. Du kan dock få en [tillfällig licens](https://purchase.aspose.com/temporary-license/) för utvecklingsändamål eller använda [gratis provperiod](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

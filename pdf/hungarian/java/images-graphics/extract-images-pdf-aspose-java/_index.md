@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képek kinyerése PDF fájlokból az Aspose.PDF for Java használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -151,11 +146,3 @@ Javasoljuk, hogy kísérletezzen a kóddal, és igazítsa azt az Ön igényeihez
 - [Ingyenes próbaverzió](https://releases.aspose.com/pdf/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

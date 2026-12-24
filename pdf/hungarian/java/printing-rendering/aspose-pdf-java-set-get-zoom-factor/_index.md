@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java: PDF nagyítási szintek beállítása és lekérése a továbbfejlesztett dokumentumbemutatáshoz
 
 ## Bevezetés
@@ -185,11 +180,3 @@ A megnyitás művelet a dokumentum megnyitásakor alkalmazza a nagyítást. Az o
 - **Aspose.PDF letöltése**: Szerezd meg a legújabb verziót innen: [Aspose kiadások](https://releases.aspose.com/pdf/java/).
 - **Vásárlás és ingyenes próbaverzió**: Kezdje próbaverzióval, vagy vásároljon licencet a következő címen: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).
 - **Támogatás**: Csatlakozz a beszélgetésekhez és kérj segítséget a következő címen: [Aspose Fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

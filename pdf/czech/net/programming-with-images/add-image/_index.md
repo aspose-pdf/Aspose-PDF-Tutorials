@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat obrázek do PDF souboru
 
 ## Zavedení
@@ -181,11 +175,3 @@ Ano, obrázky můžete dynamicky načítat a vkládat zadáním cesty k souboru 
 
 ### Umožňuje Aspose.PDF hromadné přidávání obrázků na více stránek?  
 Ano, můžete procházet stránky v dokumentu a přidávat obrázky na více stránek pomocí stejného přístupu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

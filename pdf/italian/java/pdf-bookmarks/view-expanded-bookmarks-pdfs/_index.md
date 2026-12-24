@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visualizza i segnalibri espansi nei PDF
-
 
 ## Introduzione
 
@@ -90,11 +83,3 @@ Sì, Aspose.PDF per Java offre opzioni per personalizzare l'aspetto e il comport
 ### Esiste una versione di prova di Aspose.PDF per Java?
 
 Sì, puoi provare una versione di valutazione gratuita di Aspose.PDF per Java prima di decidere di acquistarlo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

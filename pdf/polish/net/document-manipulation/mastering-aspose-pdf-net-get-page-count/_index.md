@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak liczyć strony w pliku PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -179,11 +172,3 @@ W tym samouczku nauczyłeś się liczyć strony w dokumencie PDF za pomocą Aspo
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dzięki temu kompleksowemu przewodnikowi będziesz teraz w pełni przygotowany do łatwego wykonywania zadań związanych z liczeniem stron w plikach PDF przy użyciu Aspose.PDF dla platformy .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

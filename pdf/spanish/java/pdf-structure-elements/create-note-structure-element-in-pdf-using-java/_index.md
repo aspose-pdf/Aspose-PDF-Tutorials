@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un elemento de estructura de nota en un PDF usando Java
-
 
 ## Introducción a la creación de un elemento de estructura de notas en PDF con Java
 
@@ -111,11 +104,3 @@ Puede especificar las coordenadas y dimensiones de la nota al crearla, lo que le
 ### ¿Puedo adjuntar archivos a la nota?
 
 Sí, puedes adjuntar archivos a la nota, proporcionando recursos o referencias adicionales.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

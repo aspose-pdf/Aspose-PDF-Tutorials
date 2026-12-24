@@ -24,10 +24,6 @@ title: Periksa PDF untuk Tanda Tangan – Cara Menampilkan Daftar Tanda Tangan d
 url: /id/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Periksa PDF untuk Tanda Tangan – Panduan Lengkap C#
 
 Pernah **memeriksa PDF untuk tanda tangan** tetapi tidak yakin panggilan API mana yang sebenarnya akan menampilkannya? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika sebuah kontrak atau laporan datang dengan tanda tangan digital yang tidak diketahui dan mereka perlu memverifikasi keberadaannya secara programatis.  
@@ -275,8 +271,3 @@ Langkah selanjutnya mungkin meliputi:
 - Menggabungkan logika ini dengan rendering PDF untuk menyorot bidang yang ditandatangani di UI.
 
 Cobalah, sesuaikan kode untuk skenario Anda, dan biarkan tanda tangan berbicara untuk dirinya sendiri. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

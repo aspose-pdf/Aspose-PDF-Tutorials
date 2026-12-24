@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบรูปภาพจากไฟล์ PDF โดยใช้ Java
-
 
 ในคู่มือทีละขั้นตอนนี้ เราจะมาดูวิธีการลบรูปภาพออกจากไฟล์ PDF โดยใช้ภาษาการเขียนโปรแกรม Java ด้วยความช่วยเหลือของ Aspose.PDF สำหรับ Java Aspose.PDF เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้ผู้พัฒนาสามารถทำงานกับไฟล์ PDF ได้ด้วยการเขียนโปรแกรม ทำให้เป็นตัวเลือกที่เหมาะสำหรับงานนี้
 
@@ -162,11 +155,3 @@ pdfDocument.save("modified.pdf");
 ### มีข้อจำกัดใด ๆ สำหรับการลบรูปภาพด้วย Aspose.PDF สำหรับ Java หรือไม่
 
 แม้ว่า Aspose.PDF สำหรับ Java จะเป็นเครื่องมือที่มีประสิทธิภาพสำหรับการทำงานกับ PDF แต่การตระหนักถึงข้อจำกัดที่อาจเกิดขึ้นก็เป็นสิ่งสำคัญ ไฟล์ PDF ที่ซับซ้อนบางไฟล์ซึ่งมีรูปภาพที่เข้ารหัสหรือบีบอัดอาจสร้างปัญหาในการลบรูปภาพ โปรดตรวจสอบเอกสารและปรึกษาฝ่ายสนับสนุนของ Aspose สำหรับกรณีเฉพาะ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

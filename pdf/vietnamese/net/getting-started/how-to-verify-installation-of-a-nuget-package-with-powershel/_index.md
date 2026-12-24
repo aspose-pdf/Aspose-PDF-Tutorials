@@ -24,10 +24,6 @@ title: Cách xác minh việc cài đặt gói NuGet bằng PowerShell
 url: /vi/net/getting-started/how-to-verify-installation-of-a-nuget-package-with-powershel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xác minh việc cài đặt một gói NuGet bằng PowerShell
 
 Xác minh việc cài đặt một gói NuGet trong PowerShell là một nhiệm vụ phổ biến đối với các quản trị viên Windows. Nếu bạn từng tự hỏi liệu gói đã thực sự được cài đặt trên hệ thống của mình chưa, hướng dẫn này sẽ cho bạn thấy cách xác minh việc cài đặt một cách chính xác—không cần đoán mò.  
@@ -185,8 +181,3 @@ Bây giờ bạn đã biết **how to verify installation** của bất kỳ gó
 Tiếp theo? Hãy thử thay `Aspose.PDF` bằng thư viện khác, thử nghiệm với `-Scope CurrentUser`, hoặc viết script cài đặt hàng loạt nhiều gói cho một máy trạm mới. Và nếu gặp vấn đề, hãy nhớ các mẹo khắc phục ở trên—đặc biệt là kiểm tra provider và execution‑policy.
 
 Chúc bạn scripting vui vẻ, và hy vọng các lần cài đặt của bạn luôn có thể xác minh được!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

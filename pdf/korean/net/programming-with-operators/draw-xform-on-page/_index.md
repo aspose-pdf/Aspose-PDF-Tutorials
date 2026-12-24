@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 페이지에 XForm 그리기
 
 ## 소개
@@ -199,11 +193,3 @@ Aspose.PDF는 무료 체험판을 제공하지만, 체험 기간 이후에도 �
 
 ### 더 자세한 문서는 어디에서 찾을 수 있나요?
 전체 Aspose.PDF 문서를 찾을 수 있습니다. [여기](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

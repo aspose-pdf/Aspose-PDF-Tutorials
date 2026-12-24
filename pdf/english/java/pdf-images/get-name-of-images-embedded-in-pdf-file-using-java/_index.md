@@ -7,12 +7,6 @@ weight: 14
 url: /java/pdf-images/get-name-of-images-embedded-in-pdf-file-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Name of Images Embedded in PDF File using Java
 
 ## Introduction
@@ -106,11 +100,3 @@ If you encounter any problems or have questions about using Aspose.PDF for Java,
 ### Is Aspose.PDF for Java free to use?
 
 Aspose.PDF for Java is a commercial library with a free trial available. You can explore its features during the trial period and consider purchasing a license for continued use.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

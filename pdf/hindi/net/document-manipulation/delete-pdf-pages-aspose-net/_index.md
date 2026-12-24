@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF से पेज कैसे हटाएँ: एक व्यापक गाइड
 
 ## परिचय
@@ -145,11 +138,3 @@ using Aspose.Pdf;
 - **मुफ्त परीक्षण**: परीक्षण के उद्देश्य से परीक्षण संस्करण से शुरू करें [इस लिंक](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस**: बिना किसी लागत के विस्तारित पहुँच के लिए आवेदन करें [यहाँ](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: हमारी चर्चा में शामिल हों [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10) सहायता प्राप्त करने और ज्ञान साझा करने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendera tabell i PDF-dokument
 
 ## Introduktion
@@ -181,11 +175,3 @@ Ja, testversionen kan ha vissa begränsningar, till exempel vattenstämpel på g
 
 ### Var kan jag hitta mer information om Aspose.PDF-funktioner?  
 Du kan utforska den omfattande dokumentationen som finns tillgänglig [här](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

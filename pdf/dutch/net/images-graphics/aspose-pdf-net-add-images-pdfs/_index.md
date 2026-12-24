@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeeldingen toevoegen aan PDF's met Aspose.PDF .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -179,12 +172,3 @@ A5: Zorg ervoor dat uw bestandspaden correct zijn, dat de afbeeldingen de onders
 - **Documentatie**: [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)
 - **Download**: [Aspose.PDF-releases](https://releases.aspose.com/pdf/net/)
 - **Forum**: Sluit u aan bij het Aspose-communityforum voor ondersteuning en discussies.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

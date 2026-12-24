@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 從 PDF 擷取並列出影像：綜合指南
 
 ## 介紹
@@ -167,11 +162,3 @@ A5：Aspose.PDF 旨在與流行的 Java 框架無縫協作。查看他們的文�
 - **支援**： [Aspose PDF 論壇](https://forum.aspose.com/c/pdf/10)
 
 立即開始使用 Aspose.PDF 的旅程，並使用 Java 控制您的 PDF 處理任務！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

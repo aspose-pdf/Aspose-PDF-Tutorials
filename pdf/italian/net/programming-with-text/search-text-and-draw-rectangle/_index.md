@@ -7,12 +7,6 @@
 "weight": 460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cerca testo e disegna rettangolo
 
 ## Introduzione
@@ -60,7 +54,6 @@ using Aspose.Pdf.Facades;
 ```
 
 In questo modo è più semplice accedere alle classi e ai metodi all'interno della libreria Aspose.PDF per le tue attività.
-
 
 Ora che hai impostato tutto, scomponiamo il processo di ricerca di testo in un PDF e di disegno di un rettangolo attorno ad esso in passaggi gestibili.
 
@@ -200,11 +193,3 @@ Puoi visitare il forum di supporto di Aspose per ricevere assistenza in merito a
 
 ### Dove posso scaricare Aspose.PDF per .NET?
 È possibile scaricare la libreria dal sito web di Aspose, [Qui](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: C# ile PDF'de boş grafik durumu nasıl oluşturulur
 url: /tr/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile PDF'de boş grafik durumu nasıl oluşturulur
 
 PDF'de **boş grafik durumu** oluşturmanız gerekiyorsa, bu kılavuz C# ve Aspose.Pdf ile bunu tam olarak nasıl yapacağınızı gösterir. Sayfanın ExtGState sözlüğüne yeni bir giriş ekleyen, mevcut içeriği etkilemeyen eksiksiz, çalıştırılabilir bir örnek göreceksiniz.
@@ -240,8 +236,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose.PDF for .NET ile PDF'lerde Kesikli Çizgiler Nasıl Oluşturulur: Adım Adım Kılavuz](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Aspose.PDF .NET ile PDF'lerden Grafik Nasıl Kaldırılır: Tam Kılavuz](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [Aspose.PDF for .NET ile PDF'lerde Dikdörtgen Oluşturma ve Doldurma: Adım Adım Kılavuz](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

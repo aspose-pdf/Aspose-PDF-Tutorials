@@ -7,12 +7,6 @@ weight: 290
 url: /net/programming-with-forms/text-box/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text Box
 
 ## Introduction
@@ -178,11 +172,3 @@ You can add text boxes, checkboxes, radio buttons, dropdowns, and more.
 
 ### How can I obtain a temporary license for Aspose.PDF?
 You can request a temporary license from [this link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

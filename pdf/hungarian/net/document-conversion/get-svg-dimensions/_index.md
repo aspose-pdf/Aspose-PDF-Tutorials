@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG méretek lekérése
 
 ## Bevezetés
@@ -121,11 +115,3 @@ Támogatást kaphatsz a [Aspose fórum](https://forum.aspose.com/c/pdf/10).
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.PDF fájlhoz?
 Kérhet egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) az Aspose weboldaláról.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

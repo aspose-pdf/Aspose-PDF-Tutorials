@@ -21,10 +21,6 @@ title: Aspose PDF を使用した C# での PDF のマスク処理方法 – 完
 url: /ja/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose PDF を使用した PDF の赤字（情報隠蔽）完全ガイド
 
 「**PDF を赤字処理**」する方法を、手間なく知りたくありませんか？たとえば、機密ロゴが隠された契約書や、削除すべきプレースホルダー画像が残っているレポートを受け取ったことがあるかもしれません。そのような時、手動の Acrobat のウィザードに頼らず、確実にコンテンツを除去できるプログラム的な方法が欲しいでしょう。
@@ -224,8 +220,3 @@ foreach (Page page in pdfDocument.Pages)
 - 赤字処理後に「サニタイズ済み」旨の **透かしを埋め込む**。
 
 ぜひ試してみて、画像名ロジックを自分のファイルに合わせて調整してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

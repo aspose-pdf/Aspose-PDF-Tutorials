@@ -58,10 +58,6 @@ title: Как добавить текст в PDF с помощью Aspose.PDF н
 url: /ru/net/programming-with-text/how-to-add-text-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить текст PDF с помощью Aspose.PDF на C#
 
 Если вам нужно **how to add text PDF** программным способом, это руководство покажет, как сделать это с помощью Aspose.PDF для .NET. Вы научитесь позиционировать текст в PDF, вставлять текст на страницу PDF и получать доступ к конкретной странице PDF, не покидая вашу IDE.
@@ -199,7 +195,6 @@ namespace PdfTextAdder
 
 ![how to add text PDF example](image.png)
 
-
 ## Что вам следует изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -207,8 +202,3 @@ namespace PdfTextAdder
 - [Как добавить текстовый штамп в PDF с помощью Aspose.PDF .NET: Полное руководство](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Как повернуть текст в PDF с помощью Aspose.PDF для .NET: Пошаговое руководство](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
 - [Добавление, редактирование и извлечение текста с помощью Aspose.PDF для .NET](/pdf/english/net/programming-with-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar tabla de contenido a un PDF existente en Java
-
 
 ## Introducción
 En esta guía paso a paso, aprenderemos a agregar una tabla de contenido a un PDF existente en Java usando la biblioteca Aspose.PDF para Java. La tabla de contenido es una función útil en los documentos PDF que permite a los lectores navegar rápidamente por el documento.
@@ -106,11 +99,3 @@ Sí, puedes descargar una versión de prueba de Aspose.PDF para Java desde [Aspo
 Puede encontrar tutoriales completos y documentación sobre Aspose.PDF para Java en el sitio web en [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
 
 En este artículo, hemos explorado cómo agregar una tabla de contenido a un documento PDF existente usando la biblioteca Aspose.PDF para Java. Esta función puede mejorar considerablemente la usabilidad de sus documentos PDF, permitiendo a los lectores navegar fácilmente a secciones o capítulos específicos. Además, hemos explicado cómo personalizar la apariencia de la tabla de contenido y generar números de página. Aspose.PDF para Java ofrece una amplia gama de funciones de manipulación de PDF, lo que lo convierte en una potente herramienta para trabajar con archivos PDF en aplicaciones Java. Si necesita más ayuda o desea explorar más funciones de Aspose.PDF para Java, consulte su documentación y tutoriales.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 소책자 만들기: 포괄적인 튜토리얼
 
 ## 소개
@@ -154,11 +147,3 @@ public class Feature2_MakeBookletFromPDF
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/) 
 
 이 포괄적인 가이드를 통해 애플리케이션에서 Aspose.PDF for .NET의 강력한 기능을 활용할 준비가 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

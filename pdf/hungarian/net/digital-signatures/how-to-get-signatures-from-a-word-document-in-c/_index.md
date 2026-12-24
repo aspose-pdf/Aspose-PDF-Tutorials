@@ -33,10 +33,6 @@ title: Hogyan lehet aláírásokat kinyerni egy Word-dokumentumból C#-ban
 url: /hu/net/digital-signatures/how-to-get-signatures-from-a-word-document-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aláírások lekérése egy Word dokumentumból C#-ban
 
 Ha **hogyan lehet aláírásokat lekérni** egy Microsoft Word fájlból, ez a tutorial megmutatja a pontos kódot, és elmagyarázza, miért fontos minden lépés. Emellett megtanulja, hogyan **digitális aláírások olvasása** a Microsoft Office vagy egy harmadik fél aláíróeszköze által alkalmazott aláírásokat.
@@ -239,8 +235,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 
 - [Open Signed PDF – How to Read Its Digital Signatures](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 - [How to Extract Signatures from a PDF in C# – Step‑by‑Step Guide](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

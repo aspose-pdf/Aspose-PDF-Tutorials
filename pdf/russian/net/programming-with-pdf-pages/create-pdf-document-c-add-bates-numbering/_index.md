@@ -24,10 +24,6 @@ title: Создание PDF‑документа на C# – Добавлени�
 url: /ru/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF‑документа C# – Добавление нумерации Бейтса
 
 Когда‑то вам нужно **создать PDF‑документ C#**, а затем пометить каждую страницу уникальным идентификатором для юридических или архивных целей? Вы не одиноки — юридические фирмы, суды и крупные корпорации постоянно задают вопрос: «Как автоматически добавить нумерацию Бейтса в мои PDF‑файлы?» Хорошая новость в том, что несколькими строками кода можно сгенерировать PDF, нанести нумерацию Бейтса на каждую страницу и сохранить результат, не открывая редактор.
@@ -187,8 +183,3 @@ class Program
 Happy coding, and may your PDFs always be perfectly numbered! 
 
 ![Скриншот PDF‑просмотрщика, показывающий create pdf document c# с применёнными номерами Бейтса](image-placeholder.png "create pdf document c# with Bates numbers")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

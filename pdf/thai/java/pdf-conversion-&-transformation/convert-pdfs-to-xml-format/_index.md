@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงไฟล์ PDF เป็นรูปแบบ XML
-
 
 ## บทนำสู่การแปลงไฟล์ PDF เป็นรูปแบบ XML โดยใช้ Aspose.PDF สำหรับ Java
 
@@ -117,11 +110,3 @@ Aspose.PDF สำหรับ Java มีตัวเลือกต่างๆ
 ### ฉันสามารถหาแหล่งข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.PDF สำหรับ Java ได้ที่ไหน
 
 เยี่ยมชม Aspose.PDF สำหรับเอกสาร Java [ที่นี่](https://reference.aspose.com/pdf/java/) สำหรับทรัพยากรที่ครอบคลุม บทช่วยสอน และเอกสารอ้างอิง API
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz PDF Hyperlink Destination za pomocą Java
-
 
 ## Wstęp
 
@@ -93,11 +86,3 @@ Hiperłącza można modyfikować i usuwać, uzyskując dostęp do adnotacji łą
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.PDF dla Java?
 
 Szczegółową dokumentację Aspose.PDF dla języka Java można znaleźć pod adresem [Tutaj](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

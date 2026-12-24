@@ -65,11 +65,6 @@ url: /zh/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.PDF for Java 进行字体替换的 PDF 转 HTML 转换
 
 ## 简介
@@ -247,11 +242,3 @@ pdf.save(outputDir, options);
 - [PDF 转 HTML 转换：使用 Aspose.PDF for Java 捕获字体替换警告](/pdf/java/conversion-export/capture-font-substitution-warnings-pdf-html-conversion-asposepdf-java/)
 - [如何在 Java 中使用 Aspose.PDF 将 PDF 转换为 HTML：排除特定字体](/pdf/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose-pdf/)
 - [pdf to html java – 使用 Aspose.PDF for Java 将 PDF 转换为带嵌入资源的 HTML](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

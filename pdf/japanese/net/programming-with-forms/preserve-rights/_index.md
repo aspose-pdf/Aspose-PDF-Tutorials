@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 権利を守る
 
 ## 導入
@@ -148,11 +142,3 @@ Aspose.PDF for .NET は、開発者がプログラムによって PDF ドキュ�
 
 ### 問題が発生した場合はどうすればよいですか?
 問題が発生した場合は、 [サポートフォーラム](https://forum.aspose.com/c/pdf/10) コミュニティからの支援を求めます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

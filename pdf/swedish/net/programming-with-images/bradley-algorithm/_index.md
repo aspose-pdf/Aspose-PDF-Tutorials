@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bradley-algoritmen
 
 ## Introduktion
@@ -161,11 +155,3 @@ För bilder av hög kvalitet rekommenderas generellt 300 DPI. Du kan dock juster
 
 ### Är Bradley-algoritmen lämplig för OCR?
 Ja, Bradley-algoritmen används ofta i OCR-förbehandling eftersom den förbättrar textkontrasten i skannade dokument.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

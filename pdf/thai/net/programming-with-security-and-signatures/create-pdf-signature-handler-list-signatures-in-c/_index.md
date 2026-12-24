@@ -21,10 +21,6 @@ title: สร้างตัวจัดการลายเซ็น PDF – �
 url: /th/net/programming-with-security-and-signatures/create-pdf-signature-handler-list-signatures-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF Signature Handler – แสดงรายการลายเซ็นใน C#
 
 เคยต้อง **สร้าง pdf signature handler** สำหรับเอกสารที่ลงลายเซ็นแล้วแต่ไม่รู้ว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ในกระบวนการทำงานขององค์กรหลายแห่ง—เช่น การอนุมัติใบแจ้งหนี้หรือสัญญากฎหมาย—การดึงลายเซ็นดิจิทัลทุกอันจาก PDF เป็นความต้องการประจำวัน ข่าวดีคือ? ด้วย Aspose.Pdf คุณสามารถสร้าง handler, แสดงรายการชื่อลายเซ็นทั้งหมด, และแม้กระทั่งตรวจสอบผู้ลงลายเซ็นได้ เพียงไม่กี่บรรทัดโค้ด
@@ -219,8 +215,3 @@ class Program
 ลองทำตามดู แล้วคุณจะมีชุดเครื่องมือการลงลายเซ็น PDF ครบวงจรในมือ หากมีคำถามหรือเจอกรณี PDF ที่แปลกประหลาด แสดงความคิดเห็นด้านล่าง—ขอให้สนุกกับการเขียนโค้ด!  
 
 ![สร้าง PDF Signature Handler flowchart](https://example.com/placeholder.png "สร้าง PDF Signature Handler")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konverze a transformace PDF
-
 
 ## Úvod do Aspose.PDF pro Javu
 
@@ -75,11 +68,3 @@ Naučte se, jak vylepšit interaktivitu PDF pomocí JavaScriptu pomocí Aspose.P
 Naučte se, jak přidávat vrstvy do PDF souboru pomocí Javy s Aspose.PDF pro Javu. Tato podrobná příručka obsahuje zdrojový kód a snadno se zabývá manipulací s PDF.
 ### [Přidání obsahu do existujícího PDF v Javě](./add-table-of-contents-to-existing-pdf-in-java/)
 Naučte se, jak přidat obsah do PDF v Javě pomocí Aspose.PDF pro Javu. Vylepšete navigaci v dokumentu s tímto podrobným návodem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

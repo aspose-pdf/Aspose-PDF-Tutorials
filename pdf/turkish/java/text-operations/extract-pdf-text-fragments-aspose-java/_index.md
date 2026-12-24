@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java ile PDF Metin Parçaları Nasıl Çıkarılır: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -219,11 +214,3 @@ Bu kılavuzu takip ederek artık Aspose.PDF for Java kullanarak PDF'lerden metin
    - Ücretsiz deneme sürümü mevcut, ancak tüm işlevlerden yararlanmak için lisans satın almayı veya geçici bir lisans edinmeyi düşünebilirsiniz.
 5. **Aspose.PDF için ek kaynakları ve desteği nerede bulabilirim?**
    - Resmi ziyaret edin [Aspose belgeleri](https://docs.aspose.com/pdf/java/) ve daha fazla bilgi ve yardım için topluluk forumlarını ziyaret edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузить лицензию из файла
 
 ## Введение
@@ -111,11 +105,3 @@ Console.WriteLine("License set successfully.");
 
 ### Можно ли применить тарифицированную лицензию?  
 Да, Aspose.PDF поддерживает измеренное лицензирование, которое позволяет вам платить только за потребляемые ресурсы. Это можно настроить аналогичным образом, инициализировав `Metered` класс и настройка ключей.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

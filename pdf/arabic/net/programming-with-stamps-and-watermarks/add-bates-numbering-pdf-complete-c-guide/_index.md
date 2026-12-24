@@ -21,10 +21,6 @@ title: إضافة ترقيم بايتس إلى PDF – دليل C# الكامل
 url: /ar/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ترقيم Bates إلى ملفات PDF – دليل C# الكامل
 
 هل احتجت يومًا إلى **add Bates numbering PDF** ملفات لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. الفرق القانونية، المدققون، وأي شخص يتعامل مع مجموعات مستندات كبيرة يسأل باستمرار، “كيف يمكنني إضافة أرقام Bates دون كسر التخطيط؟” الخبر السار هو أنه باستخدام Aspose.Pdf for .NET يمكنك حقن تلك الأرقام كتذييل بسيط—بدون الحاجة إلى تحرير يدوي.
@@ -208,8 +204,3 @@ using var doc = new Document("secure.pdf", new LoadOptions { Password = "mySecre
 هل أنت مستعد للخطوة التالية؟ جرّب دمج هذه التقنية مع استخراج النص عبر OCR لإدراج كلمات مفتاحية قابلة للبحث بجانب أرقام Bates الخاصة بك، أو أتمتة العملية لمجلدات كاملة باستخدام `Directory.GetFiles`. الاحتمالات لا حصر لها، والأساس الذي تملكه الآن سيجعل تلك الإضافات سهلة.
 
 برمجة سعيدة، ولتكن ملفات PDF الخاصة بك دائمًا مرقمة بشكل مثالي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

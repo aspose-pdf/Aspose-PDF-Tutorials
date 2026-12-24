@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF με ετικέτες κειμένου σε Java
-
 
 ## Εισαγωγή στη δημιουργία PDF με ετικέτες κειμένου σε Java
 
@@ -95,11 +88,3 @@ document.save("tagged_pdf_example.pdf");
 ### Πού μπορώ να βρω περισσότερους πόρους και τεκμηρίωση για το Aspose.PDF για Java;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και αναφορές για το Aspose.PDF για Java στον ιστότοπο του Aspose. [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

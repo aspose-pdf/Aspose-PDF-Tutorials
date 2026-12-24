@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering PDF Page Count Manipulation with Aspose.PDF for .NET
 
 In today's digital landscape, efficiently managing documents is essential. If you're working with PDFs—whether automating the process of counting or modifying pages—you'll find a powerful solution in Aspose.PDF for .NET. This guide will help you seamlessly retrieve and prepare for modifying page counts within PDF documents.
@@ -158,11 +151,3 @@ Explore additional features of Aspose.PDF by diving into the documentation or ex
 - **Free Trial**: [Start a Free Trial](https://releases.aspose.com/pdf/net/)
 - **Temporary License**: [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Cách khởi tạo client OpenAI và tóm tắt PDF bằng AI
 url: /vi/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách khởi tạo client OpenAI và tóm tắt PDF bằng AI
 
 Nếu bạn cần **khởi tạo client OpenAI** trong một dự án .NET và **tóm tắt PDF bằng AI**, hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, có thể chạy được. Bạn sẽ học cách thiết lập client, tạo một summary copilot, trích xuất bản tóm tắt ngắn gọn từ PDF, và cuối cùng **chuyển đổi bản tóm tắt sang PDF**—tất cả với mã rõ ràng và giải thích chi tiết.
@@ -207,8 +203,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất & Chuyển đổi vùng PDF thành hình ảnh với Aspose.PDF](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Trích xuất và Chuyển đổi Vùng PDF Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Trích xuất và Chuyển đổi Vùng PDF Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

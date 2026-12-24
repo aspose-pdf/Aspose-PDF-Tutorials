@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تضمين روابط التطبيقات في ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -157,11 +150,3 @@ contentEditor.Save(dataDir + "/CreateApplicationLink_out.pdf");
 - **التوثيق**:استكشف الأدلة ومراجع واجهة برمجة التطبيقات على [توثيق Aspose.PDF](https://reference.aspose.com/pdf/net/).
 - **تحميل**:احصل على Aspose.PDF من [إصدارات Aspose](https://releases.aspose.com/pdf/net/).
 - **الشراء والتجربة المجانية**:يمكنك الوصول إلى الميزات الكاملة عبر تجربة مجانية أو الشراء من [شراء Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

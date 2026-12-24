@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oříznutí stránky PDF a její převod na obrázek pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -175,11 +168,3 @@ Pro další zkoumání a podporu:
 - **Fórum podpory:** [Fóra komunity Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu můžete efektivně využít Aspose.PDF ke zlepšení vašich úkolů zpracování dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة نص مُدار في PDF باستخدام Java
-
 
 ## مقدمة
 
@@ -122,11 +115,3 @@ pdfDocument.save("output.pdf");
 
 ### 5. هل هناك مكتبات أخرى للعمل مع ملفات PDF في Java؟
    نعم، تتوفر العديد من المكتبات، مثل iText وPDFBox، لمعالجة ملفات PDF بلغة جافا. لكل مكتبة ميزاتها وقدراتها الفريدة، لذا اختر المكتبة الأنسب لاحتياجات مشروعك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 90
 url: /net/programming-with-forms/fill-xfafields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fill XFAFields
 
 ## Introduction
@@ -131,11 +125,3 @@ You can easily loop through multiple PDFs in your code and apply the same logic 
 
 ### Can I customize the field values dynamically?
 Yes, you can set field values programmatically based on user input, database records, or other dynamic sources.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

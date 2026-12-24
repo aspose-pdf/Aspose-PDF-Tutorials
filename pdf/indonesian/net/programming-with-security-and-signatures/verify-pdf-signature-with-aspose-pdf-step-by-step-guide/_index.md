@@ -22,10 +22,6 @@ title: Verifikasi Tanda Tangan PDF dengan Aspose.Pdf – Panduan Langkah demi La
 url: /id/net/programming-with-security-and-signatures/verify-pdf-signature-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verifikasi Tanda Tangan PDF – Tutorial Pemrograman Lengkap
 
 Pernah perlu **memverifikasi tanda tangan PDF** tetapi tidak yakin panggilan API mana yang sebenarnya memberi tahu Anda apakah tanda tangan masih dapat dipercaya? Anda tidak sendirian. Dalam banyak alur kerja perusahaan, PDF yang ditandatangani adalah langkah akhir, dan tanda tangan yang rusak dapat menghentikan seluruh proses.  
@@ -257,8 +253,3 @@ Kita baru saja **memverifikasi integritas tanda tangan PDF** menggunakan Aspose.
 Dengan pengetahuan ini Anda dapat menyematkan verifikasi tanda tangan ke dalam alur kerja dokumen otomatis, pipeline kepatuhan, atau aplikasi C# apa pun yang perlu mempercayai PDF. Selanjutnya, Anda dapat mengeksplorasi **cara memvalidasi timestamp tanda tangan**, mengintegrasikan dengan layanan PKI, atau mengganti Aspose dengan alternatif sumber terbuka jika lisensi menjadi masalah.
 
 Punya pertanyaan tentang kasus tepi, atau ingin melihat cara **memvalidasi tanda tangan pdf digital** dalam API web? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 建立帶有表格的 PDF 文檔
 
 在當今的數位環境中，建立專業且結構良好的 PDF 文件至關重要，因為文件和資訊共享是關鍵。使用 Aspose.PDF for Java，您可以有效率地產生包含整齊排列的表格的 PDF。本綜合指南將指導您設定環境並使用 Java 製作 PDF 文件。
@@ -193,11 +188,3 @@ for (int i = 1; i <= 120; i++) {
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 有了這些資源和上述指南，您就可以開始使用 Aspose.PDF for Java 建立動態 PDF 文件。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

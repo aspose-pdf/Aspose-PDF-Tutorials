@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć ukryty i wyszukiwalny tekst w plikach PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -188,11 +181,3 @@ Więcej informacji i wsparcie:
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę z Aspose.PDF dla platformy .NET i odkryj pełen potencjał edycji plików PDF w swoich aplikacjach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFドキュメントリンク
-
 
 PDFドキュメントの世界では、リンクはナビゲーションとインタラクティブ性に不可欠です。Aspose.PDF for Javaを使えば、PDFドキュメントのリンク設定がかつてないほど簡単になります。チュートリアルでは、Javaを使ってPDF内にハイパーリンク、ブックマーク、インタラクティブ要素を作成する手順を解説します。経験豊富な開発者でも初心者でも、これらのチュートリアルを活用すれば、クリック可能なリンクを追加してPDFドキュメントを充実させ、魅力的なユーザーエクスペリエンスを提供できるようになります。
 
@@ -37,11 +30,3 @@ Aspose.PDF for Java チュートリアルで、Java で PDF ドキュメント�
 Javaを使ってPDFファイルにハイパーリンクを追加する方法を、ステップバイステップの説明とソースコードで学びましょう。インタラクティブ機能でPDFドキュメントを強化できます。
 ### [Javaを使用して別のPDFドキュメントへのリンクを作成する](./create-a-link-to-another-pdf-document-using-java/)
 Aspose.PDF for Java を使って、Java で PDF ドキュメントリンクを簡単に作成する方法を学びましょう。PDF のインタラクティブ機能に関するステップバイステップガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

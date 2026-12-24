@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PDF 文件中的頁面區域提取文本
 
 ## 介紹
@@ -131,11 +125,3 @@ tw.Close();
 
 ### 如何從加密的 PDF 中提取文字？
 您需要先提供正確的密碼來解密 PDF，然後繼續提取文字。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

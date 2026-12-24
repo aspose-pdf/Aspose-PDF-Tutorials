@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alterar senha em arquivo PDF
 
 ## Introdução
@@ -129,11 +123,3 @@ Você pode usar um loop para processar vários PDFs se eles estiverem em um dire
 
 ### Onde posso encontrar mais informações sobre o Aspose.PDF?
 Para documentação detalhada, acesse [Aspose.Referência](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

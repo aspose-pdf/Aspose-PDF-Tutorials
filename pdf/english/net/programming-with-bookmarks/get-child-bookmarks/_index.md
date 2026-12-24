@@ -7,12 +7,6 @@ weight: 80
 url: /net/programming-with-bookmarks/get-child-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Child Bookmarks In PDF File
 
 ## Introduction
@@ -132,11 +126,3 @@ You can buy a license for Aspose.PDF [here](https://purchase.aspose.com/buy).
 
 ### What if I need support?
 If you have any questions or need assistance, you can visit the Aspose support forum [here](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

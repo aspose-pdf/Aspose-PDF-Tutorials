@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить HTML с помощью DOM и перезаписать содержимое в Java
-
 
 ## Введение
 
@@ -105,12 +98,3 @@ pdfDocument.save("output.pdf");
 
 ### 5. Существуют ли другие библиотеки Java для работы с PDF-файлами?
    Хотя Aspose.PDF для Java — надежный выбор, вы можете изучить альтернативные библиотеки, такие как iText и PDFBox для работы с PDF-файлами в Java. Каждая библиотека имеет свои уникальные функции и возможности, поэтому выберите ту, которая лучше всего соответствует потребностям вашего проекта.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

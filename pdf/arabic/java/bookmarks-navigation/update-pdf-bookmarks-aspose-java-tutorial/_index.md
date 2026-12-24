@@ -70,10 +70,6 @@ url: /ar/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين صفحة إشارة PDF باستخدام Aspose.PDF للـ Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -274,10 +270,3 @@ pdfDocument.save(outputDir + "BookmarkUpdated_output.pdf");
 - [كيفية إنشاء إشارات PDF وإدارة التنقل باستخدام Aspose.PDF للـ Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [استرجاع إشارات PDF في Java باستخدام Aspose.PDF – دليل كامل](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [تصدير إشارات PDF إلى XML باستخدام Aspose.PDF للـ Java: دليل شامل](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

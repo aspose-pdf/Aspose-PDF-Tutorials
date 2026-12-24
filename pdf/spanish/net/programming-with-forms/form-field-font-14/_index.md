@@ -7,18 +7,11 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fuente del campo de formulario 14
 
 ## Introducción
 
 Al trabajar con documentos PDF, es habitual interactuar con campos de formulario como cuadros de texto, menús desplegables o casillas de verificación. Pero ¿qué ocurre cuando se necesita cambiar la apariencia de dichos campos? Por ejemplo, ¿qué ocurre si se desea actualizar la fuente de un cuadro de texto en un formulario PDF para mejorar la legibilidad o darle un aspecto profesional? Aspose.PDF para .NET facilita esta tarea. 
-
 
 ## Prerrequisitos
 
@@ -124,11 +117,3 @@ Sí, puedes aplicar estilos de fuente como negrita o cursiva modificando las pro
 
 ### ¿Cómo puedo verificar la fuente actual de un campo de formulario antes de realizar cambios?
 Puede recuperar la configuración de fuente actual accediendo a `DefaultAppearance` propiedad del campo de formulario.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

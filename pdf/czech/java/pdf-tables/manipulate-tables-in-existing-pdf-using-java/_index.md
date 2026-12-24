@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s tabulkami v existujícím PDF pomocí Javy
-
 
 ## Úvod do manipulace s tabulkami v existujícím PDF pomocí Javy
 
@@ -140,11 +133,3 @@ Ano, Aspose.PDF pro Javu umožňuje vytvářet složité tabulky se sloučenými
 ### Podporuje Aspose.PDF pro Javu export PDF tabulek do jiných formátů?
 
 Ano, Aspose.PDF pro Javu podporuje export tabulek PDF do jiných formátů, jako je Excel a CSV. Data tabulek můžete do těchto formátů převést pro další analýzu nebo zpracování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

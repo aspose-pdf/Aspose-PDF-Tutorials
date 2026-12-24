@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة جدول في مستند PDF موجود باستخدام Java
-
 
 ## مقدمة لإضافة جدول في مستند PDF موجود باستخدام Java
 
@@ -144,11 +137,3 @@ pdfDocument.save("modified-document.pdf");
 ### هل يمكنني استخراج البيانات من الجداول الموجودة في مستند PDF؟
 
 نعم، يمكنك استخراج البيانات من جداول موجودة في مستند PDF باستخدام Aspose.PDF لجافا. راجع الوثائق للاطلاع على طرق الاستخراج والأمثلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

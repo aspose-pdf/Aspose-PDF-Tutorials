@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild und Seitenzahl im Kopf- und Fußzeilenbereich
 
 ## Einführung
@@ -165,11 +159,3 @@ Ja, Sie können den Fußzeilentext und das Format ganz einfach Ihren Anforderung
 
 ### Ist technischer Support verfügbar?
 Ja, Aspose bietet dedizierten Support über sein Forum. Sie können um Hilfe bitten [Hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Właściwości elementów konstrukcyjnych w pliku PDF
 
 ## Wstęp
@@ -172,11 +166,3 @@ Tak! Możesz zadać swoje pytania na [Forum wsparcia Aspose](https://forum.aspos
 
 ### Gdzie mogę dowiedzieć się więcej na temat pracy z Aspose.PDF?
 Sprawdź [dokumentacja](https://reference.aspose.com/pdf/net/) aby uzyskać szczegółowe wskazówki i dodatkowe funkcje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

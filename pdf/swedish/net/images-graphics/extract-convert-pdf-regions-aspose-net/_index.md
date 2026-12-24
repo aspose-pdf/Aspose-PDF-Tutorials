@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra PDF-manipulation: Extrahera och konvertera specifika PDF-sidregioner till bilder med Aspose.PDF .NET
 
 ## Introduktion
@@ -204,11 +197,3 @@ Redo att ta dina PDF-bearbetningsfärdigheter till nästa nivå? Fördjupa dig i
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Omfamna kraften i Aspose.PDF .NET för att förbättra dina PDF-hanteringsmöjligheter och effektivisera dina dokumentbehandlingsarbetsflöden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

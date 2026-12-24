@@ -7,12 +7,6 @@ weight: 40
 url: /net/programming-with-attachments/get-all-the-attachments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get All The Attachments In PDF File
 
 ## Introduction
@@ -160,11 +154,3 @@ Yes, you can obtain a temporary license for Aspose.PDF [here](https://purchase.a
 
 ### Where can I find the documentation?
 The documentation for Aspose.PDF for .NET can be found [here](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

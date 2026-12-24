@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Właściwości elementów struktury w PDF przy użyciu Java
-
 
 ## Wprowadzenie do elementów struktury PDF
 
@@ -119,11 +112,3 @@ Tak, możesz zoptymalizować kod przetwarzania PDF, używając wydajnych struktu
 ### Czy Aspose.PDF nadaje się do projektów komercyjnych?
 
 Tak, Aspose.PDF to potężna biblioteka odpowiednia zarówno do projektów prywatnych, jak i komercyjnych, oferująca rozbudowane funkcje do edycji plików PDF w języku Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

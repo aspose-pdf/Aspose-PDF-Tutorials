@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 C# 中的 Aspose.PDF for .NET 掌握 PDF/A 驗證
 
 ## 介紹
@@ -165,11 +158,3 @@ PDF/A 驗證在以下幾個實際場景中至關重要：
 - **免費試用：** [試試 Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **臨時執照：** [在此請求](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [Aspose PDF 支持](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

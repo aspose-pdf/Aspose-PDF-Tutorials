@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání otočeného textu do PDF pomocí Javy
-
 
 ## Zavedení
 
@@ -122,11 +115,3 @@ Vylepšete své PDF dokumenty snadným začleněním otočeného textu díky fun
 
 ### 5. Existují v Javě i jiné knihovny pro práci s PDF soubory?
    Ano, pro manipulaci s PDF v Javě je k dispozici několik knihoven, například iText a PDFBox. Každá knihovna má své jedinečné funkce a možnosti, proto si vyberte tu, která nejlépe vyhovuje potřebám vašeho projektu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

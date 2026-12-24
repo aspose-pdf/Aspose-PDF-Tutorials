@@ -75,11 +75,6 @@ url: /ar/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية حذف العلامات المرجعية في PDF باستخدام Aspose.PDF for Java
 
 ## المقدمة
@@ -261,17 +256,8 @@ implementation 'com.aspose:aspose-pdf:25.3'
 **تم الاختبار مع:** Aspose.PDF for Java 25.3  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [استرجاع علامات مرجعية PDF في Java باستخدام Aspose.PDF – دليل كامل](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [كيفية إنشاء علامات مرجعية PDF وإدارة التنقل باستخدام Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [كيفية تحديث علامات مرجعية PDF باستخدام Aspose.PDF for Java API: دليل خطوة بخطوة](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

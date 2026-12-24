@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF till PDF prestandaförbättring
 
 ## Introduktion
@@ -205,11 +199,3 @@ Absolut! Aspose.PDF stöder olika bildformat, och du kan lägga till dem på ett
 
 ### Är det möjligt att lägga till vattenstämplar i den genererade PDF-filen?  
 Ja, Aspose.PDF låter dig lägga till vattenstämplar i din PDF. Detta kan göras efter att du har lagt till alla bilder i dokumentet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

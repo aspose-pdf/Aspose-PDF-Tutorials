@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trích xuất văn bản chính từ PDF bằng Aspose.PDF Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -218,11 +213,3 @@ Trong hướng dẫn này, chúng ta đã khám phá cách trích xuất văn b�
 - **Diễn đàn hỗ trợ**: [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Chúng tôi hy vọng hướng dẫn này đã trang bị cho bạn các công cụ và kiến thức để bắt đầu tận dụng Aspose.PDF cho Java trong các dự án của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

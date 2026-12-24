@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen von Text in Kopf- oder Fußzeile einer PDF-Datei mit Java
-
 
 ## Einführung in das Hinzufügen von Text in Kopf- oder Fußzeilen von PDF-Dateien mit Java
 
@@ -94,11 +87,3 @@ Absolut! Mit Aspose.PDF für Java können Sie mithilfe von Platzhaltern und Vari
 ### Wo finde ich weitere Informationen und Beispiele zu Aspose.PDF für Java?
 
 Sie können die Aspose.PDF-Dokumentation für Java unter folgender Adresse erkunden: [Hier](https://reference.aspose.com/pdf/java/) für ausführliche Informationen und Codebeispiele.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

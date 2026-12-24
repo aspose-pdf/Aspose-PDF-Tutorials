@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 移动表单字段
 
 ## 介绍
@@ -122,11 +116,3 @@ Console.WriteLine("\nForm field moved successfully to a new location.\nFile save
 
 ### 我可以一次移动多个表单字段吗？
 是的，通过访问每个表单字段并修改其 `Rect` 属性，您可以同时移动多个字段。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

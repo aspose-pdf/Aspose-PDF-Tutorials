@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter uma imagem em PDF usando Java
-
 
 ## Introdução
 
@@ -99,11 +92,3 @@ Aspose.PDF para Java não impõe limitações rígidas quanto ao tamanho da imag
 ### Posso proteger com senha o documento PDF gerado?
 
 Sim, você pode adicionar proteção por senha ao documento PDF gerado usando o Aspose.PDF para Java. Consulte a documentação da biblioteca para obter orientações sobre como adicionar recursos de segurança aos seus documentos PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

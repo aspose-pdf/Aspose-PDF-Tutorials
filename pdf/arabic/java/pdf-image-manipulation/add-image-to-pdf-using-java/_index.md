@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة صورة إلى ملف PDF باستخدام Java
-
 
 ## مقدمة لإضافة صورة إلى PDF باستخدام Java
 
@@ -118,11 +111,3 @@ Aspose.PDF for Java هي مكتبة تجارية، ولكنها تقدم نسخ�
 ### هل يمكنني إضافة الصور إلى أماكن محددة في صفحة PDF؟
 
 نعم، يمكنك تحديد الموضع الدقيق للصورة داخل صفحة PDF عن طريق ضبط الهوامش العلوية واليسرى، كما هو موضح في الخطوة 4.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

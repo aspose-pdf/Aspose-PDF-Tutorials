@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání HTML řetězce pomocí DOM v Javě
-
 
 # Zavedení
 V tomto tutoriálu se podíváme na to, jak přidávat HTML řetězce do PDF dokumentů pomocí knihovny Aspose.PDF pro Javu. Aspose.PDF je výkonný nástroj pro práci s PDF soubory v Java aplikacích. Přidání HTML obsahu do PDF může být užitečné v situacích, kdy chcete do PDF dokumentu zahrnout dynamický nebo formátovaný text. Provedeme vás tímto procesem s příklady kódu, takže pojďme začít.
@@ -89,11 +82,3 @@ Pokud máte jakékoli dotazy nebo potřebujete další pomoc, neváhejte se obr�
 
 ### Mohu do PDF přidat obrázky spolu s HTML obsahem?
    Ano, do HTML obsahu můžete vložit obrázky a Aspose.PDF je v PDF dokumentu zobrazí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # HTML-címkék és speciális karakterek kihagyása az Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -149,11 +144,3 @@ Az Aspose.PDF for Java használatához ismerd meg a további funkciókat, mint p
 - **Vásárlás vagy ingyenes próbaverzió**További információ a licenc beszerzéséről a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy) és kezdj egy [Ingyenes próbaverzió](https://releases.aspose.com/pdf/java/).
 
 Ha bármilyen kérdése van, keressen minket a [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

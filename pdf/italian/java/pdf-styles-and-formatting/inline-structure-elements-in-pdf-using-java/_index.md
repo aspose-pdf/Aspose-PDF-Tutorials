@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elementi di struttura in linea in PDF utilizzando Java
-
 
 ## Introduzione agli elementi della struttura in linea in PDF utilizzando Java
 
@@ -220,11 +213,3 @@ I PDF accessibili sono vantaggiosi per gli utenti con disabilità perché offron
 ### Come posso creare collegamenti ipertestuali in un PDF?
 
 Per creare collegamenti ipertestuali in un PDF, utilizzare Aspose.PDF per Java per creare un `LinkAnnotation` e associarlo al testo o all'elemento desiderato. Specificare l'URL di destinazione o l'azione per il collegamento ipertestuale.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

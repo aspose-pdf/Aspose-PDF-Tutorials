@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come unire più PDF in modo efficiente utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -172,11 +165,3 @@ Pronti a prendere il controllo delle vostre attività di unione PDF? Provate a i
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Con queste risorse a tua disposizione, sarai pronto ad affrontare qualsiasi sfida di unione di PDF utilizzando Aspose.PDF per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

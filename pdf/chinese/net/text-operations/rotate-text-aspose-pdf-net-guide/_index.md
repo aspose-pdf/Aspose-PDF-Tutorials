@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 旋转 PDF 中的文本：分步指南
 
 ## 介绍
@@ -190,11 +183,3 @@ A5：常见问题包括错位或意外旋转。确保 `Rotation` 属性设置正
 - **支持**： [Aspose PDF 论坛](https://forum.aspose.com/c/pdf/10)
 
 按照本指南操作，您现在可以自信地使用 Aspose.PDF for .NET 旋转 PDF 文档中的文本，并发挥您的创造力。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So extrahieren Sie Dokumentinformationen mit Aspose.PDF für .NET
 
 ## Einführung
@@ -192,11 +185,3 @@ A5: Besuch [Offizielle Dokumentation von Aspose](https://reference.aspose.com/pd
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit diesem umfassenden Leitfaden sind Sie bestens gerüstet, Aspose.PDF für .NET in Ihren Projekten zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

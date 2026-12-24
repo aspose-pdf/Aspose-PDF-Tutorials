@@ -22,15 +22,6 @@ title: C#에서 PDF 서명 검증 – 완전한 프로그래밍 가이드
 url: /ko/net/programming-with-security-and-signatures/verify-pdf-signature-in-c-complete-programming-guide/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 서명 검증 – 완전 프로그래밍 가이드
 
 실시간으로 **PDF 서명을 검증**해야 할 때가 있나요? 많은 기업 워크플로우에서 손상되었거나 만료된 디지털 씰은 처리를 중단시킬 수 있기 때문에, PDF의 진위 여부를 프로그래밍적으로 확인하는 방법을 아는 것이 중요합니다. 이 튜토리얼에서는 Aspose.Pdf를 사용해 C#에서 PDF 서명을 검증하는 과정을 단계별로 안내하고, **PDF 디지털 서명 검증** 및 **PDF 서명 상태 확인**을 IDE를 떠나지 않고 수행하는 방법도 보여드립니다.
@@ -221,8 +212,3 @@ Press any key to exit...
 다음 단계는 무엇인가요? 이 검증 로직을 웹 API에 통합해 손상된 서명이 포함된 PDF 업로드를 차단하거나, 감사 로그용 서명자 정보를 추출해 보세요. 두 시나리오 모두 방금 익힌 핵심 개념을 기반으로 합니다.
 
 코딩 즐겁게, 그리고 PDF가 안전하게 서명되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

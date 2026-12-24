@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF를 사용하여 Java에서 PDF 파일을 연결하는 방법
 ## 포괄적인 단계별 가이드
 
@@ -157,11 +152,3 @@ A5: 다음과 같은 예외를 처리하려면 try-catch 블록을 사용하세�
 - **무료 체험**: [Aspose PDF 무료 버전](https://releases.aspose.com/pdf/java/)
 - **임시 면허**: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

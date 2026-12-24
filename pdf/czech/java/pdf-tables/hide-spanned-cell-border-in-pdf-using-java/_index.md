@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skrýt ohraničení rozložené buňky v PDF pomocí Javy
-
 
 ## Úvod do skrytí ohraničení buněk v PDF pomocí Javy
 
@@ -118,11 +111,3 @@ Ano, existují i další knihovny jako Apache PDFBox a iText, které můžete pr
 ### Mohu selektivně skrýt ohraničení pro konkrétní buňky?
 
 Jistě! Logiku skrytí ohraničení můžete selektivně použít na základě struktury a návrhu tabulky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

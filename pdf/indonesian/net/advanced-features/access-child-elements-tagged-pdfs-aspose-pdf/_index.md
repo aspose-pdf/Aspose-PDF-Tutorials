@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengakses dan Memodifikasi Elemen Anak dalam PDF yang Ditandai Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -178,12 +171,3 @@ A: Ya, Anda dapat mengakses dukungan melalui forum Aspose atau menghubungi layan
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan ini, Anda sudah berada di jalur yang tepat untuk mengelola dan menyempurnakan PDF yang diberi tag secara efektif menggunakan Aspose.PDF for .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

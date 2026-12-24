@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatunk láblécet egy PDF dokumentum minden oldalához az Aspose.PDF for .NET használatával?
 
 ## Bevezetés
@@ -187,11 +180,3 @@ V: Teljesen egyetértek. Az Aspose.PDF számos rendszerrel integrálható a doku
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.PDF for .NET megértését és hatékonyabban használd azt. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

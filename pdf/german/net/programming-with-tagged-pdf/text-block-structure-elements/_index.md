@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textblockstrukturelemente
 
 ## Einführung
@@ -162,11 +156,3 @@ Sie können es kostenlos testen mit einem [vorläufige Lizenz](https://purchase.
 
 ### Wie kann ich die Zugänglichkeit meiner PDF-Datei weiter verbessern?
 Sie können die Zugänglichkeit verbessern, indem Sie detailliertere Tags und Alternativtexte für Bilder hinzufügen und semantische Strukturelemente verwenden, um ein umfassenderes Erlebnis für unterstützende Technologien zu bieten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,11 +58,6 @@ url: /hi/java/attachments-embedded-files/extract-embedded-files-pdf-aspose-java-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java का उपयोग करके PDFs से एम्बेडेड फ़ाइलें निकालने का संपूर्ण मार्गदर्शक
 
 ## परिचय
@@ -194,8 +189,6 @@ A: सहेजने से पहले `FileSpecification` ऑब्जेक
 **परीक्षित संस्करण:** Aspose.PDF for Java 25.3  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String fileName = fileSpecification.getName();
 String description = fileSpecification.getDescription();
@@ -207,10 +200,3 @@ String mimeType = fileSpecification.getMIMEType();
 - [Aspose.PDF for Java के साथ PDF एम्बेडेड अटैचमेंट कैसे बनाएं - एक डेवलपर गाइड](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Aspose.PDF Java का उपयोग करके PDF पोर्टफ़ोलियो से एम्बेडेड फ़ाइलें कैसे निकालें](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [Aspose.PDF Java में निपुण बनें: PDFs में एम्बेडेड फ़ाइलों तक पहुँच और प्रबंधन](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

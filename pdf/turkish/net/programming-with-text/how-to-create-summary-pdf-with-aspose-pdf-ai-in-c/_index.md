@@ -57,10 +57,6 @@ title: C#'ta Aspose.Pdf.AI ile özet PDF nasıl oluşturulur
 url: /tr/net/programming-with-text/how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf.AI ile C#’ta özet PDF nasıl oluşturulur
 
 PDF özet dosyalarını otomatik olarak **oluşturmanız** gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Aspose.Pdf.AI kullanarak **PDF özetleyebilir**, düz metin özetleri alabilir ve yalnızca en önemli bilgileri içeren yeni bir PDF oluşturabilirsiniz.
@@ -274,15 +270,9 @@ Bundan sonra çok‑dilli özetleme, özel prompt mühendisliği veya özet olu�
 
 İyi kodlamalar, kalın PDF’leri özlü, paylaşılabilir özetlere dönüştürmenin tadını çıkarın!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [How to Create a PDF Portfolio Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

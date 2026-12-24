@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 複製 PDF 文字欄位：逐步指南
 
 ## 介紹
@@ -167,11 +160,3 @@ using (var formEditor = new FormEditor())
 - **免費試用**：免費試用 Aspose.PDF 功能 [Aspose 免費試用](https://releases。aspose.com/pdf/net/).
 - **臨時執照**：申請臨時許可證以探索全部功能。
 - **支援**加入討論 [Aspose 論壇](https://forum.aspose.com/c/pdf/10) 尋求幫助和提示。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

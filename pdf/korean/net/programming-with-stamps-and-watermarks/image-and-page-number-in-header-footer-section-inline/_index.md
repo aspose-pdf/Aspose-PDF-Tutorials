@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 헤더 푸터 섹션 인라인의 이미지 및 페이지 번호
 
 ## 소개
@@ -166,11 +160,3 @@ pdf1.Save(dataDir + "ImageAndPageNumberInHeaderFooter_UsingInlineParagraph_out.p
 
 ### Aspose.PDF for .NET을 사용하려면 라이선스가 필요합니까?
 예, Aspose.PDF는 프로덕션 사용을 위해 라이선스가 필요하지만 다음과 같이 시작할 수 있습니다. [무료 체험은 여기를 클릭하세요](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

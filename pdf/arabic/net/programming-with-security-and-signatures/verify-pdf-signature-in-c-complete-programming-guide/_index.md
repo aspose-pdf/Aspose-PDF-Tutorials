@@ -22,10 +22,6 @@ title: تحقق من توقيع PDF في C# – دليل برمجي شامل
 url: /ar/net/programming-with-security-and-signatures/verify-pdf-signature-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من توقيع PDF في C# – دليل برمجة كامل
 
 هل احتجت يوماً إلى **التحقق من توقيع PDF** بشكل فوري؟ في العديد من سير عمل المؤسسات يمكن أن يتوقف المعالجة إذا كان الختم الرقمي مكسوراً أو منتهي الصلاحية، لذا فإن معرفة كيفية فحص أصالة PDF برمجياً أمر حيوي. يوضح لك هذا الدرس كيفية التحقق من توقيع PDF باستخدام Aspose.Pdf في C#، وسنظهر لك أيضاً كيفية **التحقق من صحة التوقيع الرقمي للـ PDF** و**فحص حالة توقيع PDF** دون مغادرة بيئة التطوير المتكاملة الخاصة بك.
@@ -216,8 +212,3 @@ Press any key to exit...
 هل أنت مستعد للخطوة التالية؟ جرّب دمج منطق التحقق هذا في واجهة ويب API ترفض ملفات PDF المرفوعة التي تحتوي على توقيعات معرضة للخطر، أو استكشف كيفية استخراج تفاصيل الموقع للتدقيق. كلا السيناريوهين يبنيان على نفس المفاهيم الأساسية التي إتقنتها الآن.
 
 برمجة سعيدة، ولتظل ملفات PDF الخاصة بك موقعة بأمان!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

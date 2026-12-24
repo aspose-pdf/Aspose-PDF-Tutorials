@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแยกฟิลด์ฟอร์ม PDF จากภูมิภาคเฉพาะโดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -166,12 +159,3 @@ A5: ทางเลือกอื่นได้แก่ iTextSharp และ 
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.PDF และปรับปรุงงานการประมวลผล PDF ของคุณวันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

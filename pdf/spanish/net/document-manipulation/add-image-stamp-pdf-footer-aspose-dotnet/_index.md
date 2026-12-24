@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar un sello de imagen al pie de página de un PDF usando Aspose.PDF .NET
 
 ## Introducción
@@ -170,12 +163,3 @@ Siguiendo este tutorial, aprendiste a agregar un sello de imagen al pie de pági
 - **Foro de soporte:** [Soporte de la comunidad Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ¡Embárquese en su viaje para mejorar sus documentos PDF con Aspose.PDF para .NET y aproveche sus potentes funciones hoy mismo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

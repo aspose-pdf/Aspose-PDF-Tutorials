@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel weergeven in PDF-document
 
 ## Invoering
@@ -181,11 +175,3 @@ Ja, de proefversie kan bepaalde beperkingen hebben, zoals watermerken op gegener
 
 ### Waar kan ik meer informatie vinden over de functies van Aspose.PDF?  
 U kunt de uitgebreide documentatie die beschikbaar is, bekijken [hier](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

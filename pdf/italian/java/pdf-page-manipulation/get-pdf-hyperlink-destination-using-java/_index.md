@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni la destinazione del collegamento ipertestuale PDF utilizzando Java
-
 
 ## Introduzione
 
@@ -93,11 +86,3 @@ Aspose.PDF per Java consente di recuperare sia i collegamenti ipertestuali inter
 ### Dove posso trovare ulteriore documentazione su Aspose.PDF per Java?
 
 Puoi trovare la documentazione dettagliata per Aspose.PDF per Java su [Qui](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

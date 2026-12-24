@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Buat dan Kelola Bookmark dalam PDF dengan Aspose.PDF .NET
 
 ## Perkenalan
@@ -187,11 +180,3 @@ Siap mencoba menambahkan penanda ke PDF Anda sendiri? Cobalah dan lihat hasilnya
 - **Mendukung**: [Forum Komunitas](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan ini, Anda telah menemukan cara yang ampuh untuk menyempurnakan dokumen PDF Anda dengan bookmark menggunakan Aspose.PDF for .NET. Jelajahi lebih jauh dan integrasikan lebih banyak fitur sesuai kebutuhan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

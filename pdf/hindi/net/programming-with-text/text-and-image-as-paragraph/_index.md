@@ -7,12 +7,6 @@
 "weight": 530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में पैराग्राफ के रूप में पाठ और छवि
 
 ## परिचय
@@ -172,11 +166,3 @@ Console.WriteLine("\nText and image added successfully as inline paragraphs.\nFi
 
 ### क्या मैं पाठ का फ़ॉन्ट और शैली अनुकूलित कर सकता हूँ?  
 बिल्कुल! आप टेक्स्ट अंशों के फ़ॉन्ट, रंग और अन्य स्टाइलिंग गुणों को आसानी से अनुकूलित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

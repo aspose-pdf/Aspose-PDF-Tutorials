@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET elsajátítása: PDF beküldő gomb URL-címeinek beállítása C#-ban
 
 ## Bevezetés
@@ -172,11 +165,3 @@ További információkért érdemes lehet mélyebben is megvizsgálni az Aspose.
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Használja ki az Aspose.PDF for .NET erejét, hogy még ma egyszerűsítse dokumentumkezelési munkafolyamatait!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

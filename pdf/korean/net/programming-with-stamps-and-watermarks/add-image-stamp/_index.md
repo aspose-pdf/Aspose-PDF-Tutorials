@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 이미지 스탬프 추가
 
 ## 소개
@@ -141,11 +135,3 @@ Aspose.PDF는 JPEG, PNG, BMP 등 다양한 이미지 형식을 지원합니다.
 
 ### Aspose.PDF에 대한 추가 문서는 어디에서 찾을 수 있나요?  
 전체 API 참조 및 문서를 탐색할 수 있습니다. [여기](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

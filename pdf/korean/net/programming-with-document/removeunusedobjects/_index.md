@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 사용하지 않는 객체 제거
 
 ## 소개
@@ -120,11 +114,3 @@ Word 문서를 편집한 후 "저장"을 누르는 것과 같습니다. 변경 �
 
 ### Aspose.PDF for .NET을 사용하려면 라이센스가 필요합니까?
 네, Aspose.PDF for .NET을 사용하려면 모든 기능을 사용하려면 라이선스가 필요합니다. [임시 면허](https://purchase.aspose.com/temporary-license/) 또는 전체 라이센스를 구매하세요 [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υπογραφή με έξυπνη κάρτα χρησιμοποιώντας το πεδίο υπογραφής
 
 ## Εισαγωγή
@@ -197,11 +191,3 @@ using (PdfFileSignature pdfSign = new PdfFileSignature(new Document(dataDir + "e
 
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση στο Aspose.PDF;
 Μπορείτε να ελέγξετε το [Τεκμηρίωση Aspose.PDF](https://reference.aspose.com/pdf/net/) για περισσότερες λεπτομέρειες και παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

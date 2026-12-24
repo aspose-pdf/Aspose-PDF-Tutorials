@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создавать и настраивать таблицы PDF с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -146,11 +139,3 @@ double tableWidth = table.GetWidth();
 - **Загрузить Aspose.PDF**: https://releases.aspose.com/pdf/net/
 - **Лицензии на покупку**: https://purchase.aspose.com/buy
 - **Бесплатная пробная версия и временная лицензия**: https://releases.aspose.com/pdf/net/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

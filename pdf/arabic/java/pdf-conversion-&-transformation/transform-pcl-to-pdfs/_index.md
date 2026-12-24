@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل PCL إلى ملفات PDF
-
 
 في هذا الدليل التفصيلي، سنستكشف كيفية تحويل ملفات PCL (لغة أوامر الطابعة) إلى ملفات PDF باستخدام واجهة برمجة التطبيقات القوية Aspose.PDF لـ Java. سواء كنت تعمل على ملفات PCL قديمة أو تحتاج إلى تحويلها لإدارة المستندات الحديثة، سيشرح لك هذا البرنامج التعليمي العملية بأمثلة برمجية مفصلة.
 
@@ -127,11 +120,3 @@ pdfDocument.save("output.pdf");
 ### كيف يمكنني الحصول على الدعم الفني لـ Aspose.PDF لـ Java؟
 
 يمكنك الوصول إلى الدعم الفني والوثائق المتعلقة بملف Aspose.PDF لجافا على موقع Aspose الإلكتروني. كما يمكنك العثور على موارد مفيدة ومنتديات مجتمعية لمساعدتك في حل المشكلات والأسئلة الشائعة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak osadzać łącza aplikacji w plikach PDF za pomocą Aspose.PDF dla platformy .NET
 
 ## Wstęp
@@ -157,11 +150,3 @@ Aby uzyskać bardziej szczegółowe wskazówki lub pomoc, odwiedź stronę [Foru
 - **Dokumentacja**:Przeglądaj przewodniki i odniesienia do API na stronie [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/).
 - **Pobierać**:Pobierz Aspose.PDF z [Wydania Aspose](https://releases.aspose.com/pdf/net/).
 - **Zakup i bezpłatna wersja próbna**:Uzyskaj dostęp do pełnych funkcji za pośrednictwem bezpłatnej wersji próbnej lub kupując na stronie [Zakup Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

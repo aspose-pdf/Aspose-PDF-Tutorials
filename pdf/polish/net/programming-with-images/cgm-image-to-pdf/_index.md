@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obraz CGM do PDF
 
 ## Wstęp
@@ -134,11 +128,3 @@ Możesz zapoznać się z pełną dokumentacją [Tutaj](https://reference.aspose.
 
 ### Czy jest dostępna wersja próbna Aspose.PDF?  
 Tak, możesz użyć bezpłatnej wersji próbnej, aby przetestować wszystkie funkcje Aspose.PDF dla .NET. Pobierz ją [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

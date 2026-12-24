@@ -7,12 +7,6 @@ weight: 110
 url: /net/programming-with-security-and-signatures/sign-with-smart-card-using-pdf-file-signature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sign With Smart Card Using PDF File Signature
 
 ## Introduction
@@ -174,11 +168,3 @@ You can obtain a digital certificate from a trusted certificate authority (CA) o
 
 ### Is there a trial version of Aspose.PDF available?
 Yes, you can download a free trial version from the [Aspose website](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

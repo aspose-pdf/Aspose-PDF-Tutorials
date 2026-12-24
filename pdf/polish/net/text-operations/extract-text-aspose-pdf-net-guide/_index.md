@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wyodrębnij tekst z plików PDF za pomocą Aspose.PDF dla .NET: kompletny przewodnik
 
 ## Wstęp
@@ -187,11 +180,3 @@ A5: Aspose.PDF obsługuje Unicode i może dokładnie wyodrębniać tekst z dokum
 - **Wsparcie**:Współpracuj ze społecznością, aby uzyskać pomoc za pośrednictwem [Forum Aspose](https://forum.aspose.com/c/pdf/10).
 
 Mamy nadzieję, że ten przewodnik pomoże Ci skutecznie zarządzać wyodrębnianiem tekstu z plików PDF w projektach .NET za pomocą Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

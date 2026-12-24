@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة بيانات PDF باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -194,11 +189,3 @@ xmpMetaData.close();
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك لتبسيط إدارة المستندات باستخدام Aspose.PDF لـ Java اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

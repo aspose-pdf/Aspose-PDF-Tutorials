@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 提取 PDF 文本片段：综合指南
 
 ## 介绍
@@ -219,11 +214,3 @@ public class AsposePdfSetup {
    - 可以免费试用，但要获得完整功能，请考虑购买许可证或获取临时许可证。
 5. **在哪里可以找到 Aspose.PDF 的额外资源和支持？**
    - 访问官方 [Aspose 文档](https://docs.aspose.com/pdf/java/) 和社区论坛以获取更多信息和帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

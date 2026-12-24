@@ -73,23 +73,11 @@ og_description: Védje PDF-ét AES‑256-tal, és engedje a felhasználóknak, h
 og_image_alt: Képernyőkép, amely az Aspose.Pdf for .NET kódot mutatja, amely PDF-et titkosít és csak űrlapkitöltésre korlátozza
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF titkosítása, hogy csak űrlapkitöltés legyen engedélyezve az Aspose.Pdf for .NET használatával
 Ebben a bemutatóban megtanulja, hogyan nyithat meg egy meglévő PDF-et az Aspose.Pdf for .NET segítségével, alkalmazhat AES‑256 titkosítást, állíthatja be a megjelenítő- és tulajdonosjelszavakat, és korlátozhatja a dokumentum jogosultságait úgy, hogy a címzettek csak űrlapmezőket tölthessenek ki. Ez a megközelítés akkor hasznos, ha a tartalmat védeni kell, miközben a felhasználók interaktív űrlapok kitöltését engedélyezzük. A kód lépésről lépésre végigvezet, és elmenti a biztosított PDF-et, amely készen áll a terjesztésre.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -127,12 +115,3 @@ A: Igen. Az első argumentum a felhasználói (megtekintő) jelszó, amely a kor
 
 **Q: Mi történik, ha a forrás PDF már jelszóval védett?**  
 A: Az Aspose.Pdf kivételt dob, ha egy már titkosított fájlt próbál megnyitni; először a meglévő jelszóval kell megnyitni, eltávolítani vagy módosítani a védelmet, majd alkalmazni az új titkosítási beállításokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

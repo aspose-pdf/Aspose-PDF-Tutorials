@@ -7,12 +7,6 @@ weight: 120
 url: /net/programming-with-document/embedfont/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embed Font In PDF File
 
 ## Introduction
@@ -154,11 +148,3 @@ Yes, you can download a free trial of Aspose.PDF from the [website](https://rele
 
 ### Where can I find support for Aspose.PDF?
 You can find support and ask questions on the [Aspose forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

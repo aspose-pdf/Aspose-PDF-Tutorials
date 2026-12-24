@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 첨부 파일
-
 
 PDF 첨부 파일은 PDF 문서의 내용과 상호 작용성을 향상시키는 데 중요한 기능입니다. Aspose.PDF for Java 기반의 튜토리얼 시리즈를 통해 PDF 첨부 파일을 손쉽게 관리하는 방법을 안내해 드립니다. PDF에 파일, 이미지 또는 기타 데이터를 추가하거나 기존 문서에서 첨부 파일을 추출하는 등 어떤 작업을 하든, 이 튜토리얼을 통해 효율적으로 작업할 수 있는 기술을 익힐 수 있습니다.
 
@@ -35,11 +28,3 @@ Aspose.PDF를 사용하여 Java에서 PDF의 첨부 파일을 제거하는 방�
 Aspose.PDF를 사용하여 Java에서 PDF 첨부 파일을 가져오는 방법을 알아보세요. PDF 문서 첨부 파일 관리를 위한 코드 예제가 포함된 단계별 가이드입니다.
 ### [PDF 문서의 모든 첨부 파일 나열](./list-all-attachments-pdf-documents/)
 Aspose.PDF for Java를 사용하여 PDF 첨부 파일 목록을 만드는 방법을 알아보세요. PDF 첨부 파일을 쉽게 추출하는 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 載入和迭代 PDF 文件並提取鏈接
 
 在當今數位時代，有效地管理和提取 PDF 文件中的資訊對於企業和開發人員來說都至關重要。本綜合教學將逐步指導您如何使用 Aspose.PDF for .NET 載入 PDF 文件、遍歷其頁面以及提取超連結註解。
@@ -170,12 +163,3 @@ public static void ExtractLinkAnnotations(Page page)
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/pdf/10)
 
 透過遵循本指南，您將掌握使用 Aspose.PDF for .NET 有效管理 PDF 文件的技能。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

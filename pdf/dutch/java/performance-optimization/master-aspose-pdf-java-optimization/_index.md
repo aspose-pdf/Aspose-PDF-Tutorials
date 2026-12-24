@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimaliseer PDF-bestanden snel met Aspose.PDF voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -151,11 +146,3 @@ Bezoek de [Aspose Community Forum](https://forum.aspose.com/c/pdf/10) voor hulp 
 - **Licentie kopen:** Voor alle functies, bezoek de [aankooppagina](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie:** Probeer Aspose.PDF gratis uit of vraag een tijdelijke licentie aan op [hier](https://releases.aspose.com/pdf/java/) En [hier](https://purchase.aspose.com/temporary-license/), respectievelijk.
 - **Steun:** Betrek de gemeenschap bij de [Aspose Forum](https://forum.aspose.com/c/pdf/10) voor vragen of hulp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

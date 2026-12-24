@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF űrlapmezők
-
 
 A PDF űrlapok nélkülözhetetlen eszközök az adatok gyűjtéséhez és feldolgozásához. Az Aspose.PDF for Java segítségével könnyedén létrehozhat, testreszabhat és kezelhet űrlapmezőket PDF dokumentumaiban. Ebben az oktatóanyag-sorozatban végigvezetjük Önt a PDF űrlapmezők Java használatával történő kezelésének bonyolultságain. Az alapvető űrlapmezőktől, mint például a szövegmezők és gombok, a fejlettebb elemekig, mint például a digitális aláírások, oktatóanyagaink mindent lefednek.
 
@@ -51,11 +44,3 @@ Tanulja meg lépésről lépésre, hogyan szabályozhatja a képminőséget, ami
 Tanulja meg, hogyan igazíthatja pontosan a szövegbélyegző objektumokat PDF-ekben Java használatával az Aspose.PDF for Java segítségével. Javítsa a dokumentum megjelenését és olvashatóságát.
 ### [Szöveg kinyerése bélyegzőjegyzetekből PDF-ben Java használatával](./extract-text-from-stamp-annotation-in-pdf-using-java/)
 Tanulja meg, hogyan kinyerhet szöveget PDF-ben lévő bélyegzőjegyzetekből Java használatával ebből az átfogó útmutatóból. Használja az Aspose.PDF-et Java-hoz a hatékony PDF-dokumentumfeldolgozáshoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ bảo mật PDF trong Java: Thao tác quyền tài liệu với Aspose.PDF
 
 ## Giới thiệu
@@ -213,11 +208,3 @@ Hãy thử triển khai đặc quyền tài liệu trong dự án tiếp theo c�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hướng dẫn toàn diện này cung cấp cho bạn kiến thức để quản lý và bảo mật tài liệu PDF bằng Aspose.PDF cho Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

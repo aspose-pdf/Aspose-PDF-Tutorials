@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Anotasi Spesifik dari PDF
-
 
 ## Perkenalan
 
@@ -120,11 +113,3 @@ Ya, Aspose.PDF untuk Java dirancang untuk menangani dokumen PDF kecil dan besar 
 ### Dapatkah saya menyesuaikan format keluaran saat mengekstrak anotasi?
 
 Ya, Anda dapat menyesuaikan format output saat mengekstrak anotasi berdasarkan kebutuhan Anda. Aspose.PDF untuk Java menawarkan fleksibilitas dalam memproses dan memformat data anotasi yang diekstrak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

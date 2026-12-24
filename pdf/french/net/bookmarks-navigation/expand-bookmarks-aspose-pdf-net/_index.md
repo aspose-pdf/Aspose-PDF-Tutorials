@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment développer tous les signets dans les fichiers PDF avec Aspose.PDF pour .NET
 
 Dans le paysage numérique actuel, la gestion efficace des documents est essentielle, notamment lorsqu'il s'agit de fichiers PDF contenant de nombreux signets. Ce tutoriel vous guidera dans l'utilisation d'Aspose.PDF pour .NET pour développer facilement tous vos signets, gagner du temps et optimiser votre flux de travail.
@@ -150,11 +143,3 @@ En suivant ce guide, vous pourrez utiliser efficacement Aspose.PDF pour .NET afi
 - [Version d'essai gratuite](https://releases.aspose.com/pdf/net/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握從 PDF 擷取文字：在 C# 中使用 Aspose.PDF for .NET 的完整指南
 
 ## 介紹
@@ -155,12 +148,3 @@ File.WriteAllText(dataDir + "/output_out.txt", text);
 - [免費試用和臨時許可證](https://releases.aspose.com/pdf/net/) 
 
 開始使用 Aspose.PDF for .NET 高效管理 PDF 文件的旅程。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

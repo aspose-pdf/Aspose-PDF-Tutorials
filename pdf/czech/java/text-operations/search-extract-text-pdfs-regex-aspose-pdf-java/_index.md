@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vyhledávat a extrahovat text pomocí regulárních výrazů s Aspose.PDF pro Javu
 
 ## Zavedení
@@ -174,11 +169,3 @@ Přestože je Aspose.PDF výkonný nástroj, některá složitá rozvržení neb
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Experimentujte s Aspose.PDF pro Javu ještě dnes a zefektivnite své úlohy zpracování PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

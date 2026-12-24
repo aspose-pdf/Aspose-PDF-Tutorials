@@ -25,10 +25,6 @@ title: Cómo agregar un sello a PDF con Aspose.Pdf – Guía paso a paso
 url: /es/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar una marca de agua a PDF con Aspose.Pdf – Guía paso a paso
 
 **Cómo agregar una marca de agua** a un PDF es una necesidad frecuente cuando deseas identificar, certificar o simplemente anotar un documento. ¿Alguna vez te has preguntado la forma más fácil de colocar una marca de agua PDF sin lidiar con gráficos de bajo nivel? En este tutorial recorreremos una solución completa, lista para ejecutar, que no solo muestra **cómo agregar una marca de agua**, sino que también explica *por qué* cada línea es importante.
@@ -213,8 +209,3 @@ Ahora sabes **cómo agregar una marca de agua** a un PDF usando Aspose.Pdf, cóm
 ¿Listo para el siguiente paso? Prueba a marcar cada página en un bucle, experimenta con diferentes fuentes, o combina marcas de imagen y texto para crear un sello de aspecto profesional. El cielo es el límite, y con Aspose.Pdf tienes un motor confiable bajo el capó.
 
 Si encontraste algún obstáculo, deja un comentario o consulta la documentación de Aspose.Pdf para opciones de personalización más profundas. ¡Feliz marcado!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

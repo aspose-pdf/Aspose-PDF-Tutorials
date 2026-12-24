@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Многоколоночные абзацы в PDF с использованием Aspose.PDF
 
 Aspose.PDF для .NET предоставляет мощный API для работы с PDF-документами, включая извлечение и изменение многоколоночных абзацев. Этот пример демонстрирует, как загрузить PDF-файл, извлечь абзацы и включить многоколоночное форматирование абзацев для наблюдения за изменениями. С Aspose.PDF вы можете эффективно управлять структурами абзацев в PDF-файлах, делая форматирование документа и извлечение контента бесшовными.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/text/multicolumn-paragraphs" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке:  
 Чтобы использовать Aspose.PDF для .NET в своем проекте, выполните следующие действия:  
 
@@ -30,7 +19,6 @@ Aspose.PDF для .NET предоставляет мощный API для раб
    ```powershell
    Install-Package Aspose.PDF
    ```  
-
 
 2. Применить лицензию (необязательно, но рекомендуется):  
    - Приобрести лицензию у [Покупка Aspose](https://purchase.aspose.com/buy) или получить [временная лицензия](https://purchase.aspose.com/temporary-license/).  
@@ -42,11 +30,3 @@ Aspose.PDF для .NET предоставляет мощный API для раб
 ## Ресурсы
 [Документация Aspose.PDF](https://docs.aspose.com/pdf/net/)  
 [Aspose.PDF для .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

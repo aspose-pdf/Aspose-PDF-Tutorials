@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa applikationslänk i PDF-fil
 
 ## Introduktion
@@ -159,11 +153,3 @@ Absolut! För supportrelaterade frågor, besök [Aspose PDF-supportforum](https:
 
 ### Hur får jag en tillfällig licens för Aspose?  
 Du kan få en tillfällig licens från [den här sidan](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้าง PDF ที่มีข้อความเยื้องใน .NET โดยใช้ Aspose.PDF
 
 ## การแนะนำ
@@ -179,11 +172,3 @@ document.Save(outputPath, SaveFormat.Pdf);
 - **สนับสนุน:** [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 ตอนนี้คุณพร้อมที่จะสร้าง PDF แบบมีข้อความเยื้องย่อหน้าได้อย่างง่ายดายแล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,11 +68,6 @@ url: /id/java/digital-signatures/suppress-signature-location-pdf-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menyembunyikan Lokasi Tanda Tangan dalam PDF dengan Java menggunakan Aspose.PDF
 
 ## Pendahuluan
@@ -270,12 +265,3 @@ A: Tidak. Bidang visual terpisah dari hash kriptografis yang mendasarinya; tanda
 - [Buat dan Tanda Tangani PDF dengan Aspose.PDF untuk Java: Panduan Lengkap Tanda Tangan Digital di Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [Kuasi Tanda Tangan Digital dalam PDF menggunakan Aspose.PDF untuk Java: Panduan Komprehensif](/pdf/java/digital-signatures/master-digital-signatures-pdf-java-guide/)
 - [Cara Menambahkan Tanggal Kedaluwarsa ke PDF Menggunakan Aspose.PDF Java untuk Keamanan Dokumen](/pdf/java/document-manipulation/aspose-pdf-java-expires-pdf-javascript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

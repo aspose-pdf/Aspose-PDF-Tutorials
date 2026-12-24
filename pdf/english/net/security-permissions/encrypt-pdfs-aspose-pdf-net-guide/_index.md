@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Encrypt PDF Files Using Aspose.PDF .NET: A Comprehensive Guide to Security and Permissions
 
 ## Introduction
@@ -190,11 +183,3 @@ Ready to take the next step? Try implementing these features in your projects to
 - **Support**: Join the discussion on [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 By following this guide, you're well-equipped to secure your PDF files using Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

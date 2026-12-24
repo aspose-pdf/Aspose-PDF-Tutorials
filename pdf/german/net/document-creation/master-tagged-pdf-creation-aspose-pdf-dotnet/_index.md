@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie getaggte PDFs mit Aspose.PDF für .NET
 
 ## Einführung
@@ -189,11 +182,3 @@ So optimieren Sie die Leistung bei der Arbeit mit Aspose.PDF:
 - **Bildgrößen optimieren**: Verwenden Sie Bilder mit geeigneter Größe, um Ladezeiten und Dateigrößen zu reduzieren.
 ## Abschluss
 Mit der richtigen Anleitung ist das Erstellen getaggter PDFs mit Aspose.PDF für .NET ganz einfach. Durch Festlegen von Dokumenteigenschaften, Hinzufügen von Links und Einbetten von Bildern erstellen Sie barrierefreie, SEO-freundliche Dokumente. Entdecken Sie die Funktionen von Aspose.PDF weiter und lesen Sie die umfassende Dokumentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creazione di tabelle accessibili in PDF taggati con Aspose.PDF per .NET
 
 **Introduzione**
@@ -223,12 +216,3 @@ Ora hai imparato come creare tabelle formattate in PDF con tag utilizzando Aspos
 
 ## Risorse
 - [Documentazione Aspose.PDF](https://docs.aspose.com/pdf/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

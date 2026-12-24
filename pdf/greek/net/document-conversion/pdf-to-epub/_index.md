@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF σε EPUB
 
 ## Εισαγωγή
@@ -119,11 +113,3 @@ pdfDocument.Save(dataDir + "PDFToEPUB_out.epub", options);
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.PDF για άλλες μορφές;
 Απολύτως! Το Aspose.PDF υποστηρίζει διάφορες μορφές, όπως DOCX, HTML και άλλες. Ελέγξτε την τεκμηρίωση για λεπτομέρειες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

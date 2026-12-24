@@ -60,10 +60,6 @@ title: Aspose.Pdf ile PDF Etiketleme – Tam Programlama Rehberi
 url: /tr/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf ile PDF Etiketleme – Tam Programlama Rehberi
 
 PDF'yi **nasıl etiketleyeceğinizi** hiç merak ettiniz mi, böylece ekran okuyucular onu yerel bir belge gibi okuyabilir? Tek başınıza değilsiniz. Erişilebilirlik artık bir lüks değil; modern uygulamalar için bir zorunluluktur ve buna en hızlı ulaşmanın yolu **PDF'ye programlı olarak etiket eklemektir**. Bu öğreticide, güçlü Aspose.Pdf .NET kütüphanesini kullanarak **erişilebilir PDF** dosyaları **oluşturma** ve **erişilebilir PDF** çıktısını **kaydetme** adımlarını adım adım göstereceğiz.
@@ -266,8 +262,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [How to Tag PDF with Aspose.PDF for Java - Accessible PDFs](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
 - [How to Tag PDF in Java using Aspose.PDF: A Complete Guide for Accessibility and Structuring](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
 - [How to Create Accessible PDFs with Images Using Aspose.PDF for Java](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

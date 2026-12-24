@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ trích xuất văn bản trong PDF bằng Aspose.PDF Java
 
 Trong thời đại kỹ thuật số ngày nay, việc xử lý hiệu quả các tệp PDF là rất quan trọng đối với cả doanh nghiệp và cá nhân. Cho dù bạn là nhà phát triển muốn tự động hóa quá trình xử lý tài liệu hay cần trích xuất thông tin cụ thể từ PDF, việc sử dụng đúng công cụ có thể tạo nên sự khác biệt. Hướng dẫn này tập trung vào việc tận dụng Aspose.PDF cho Java để tìm kiếm và trích xuất văn bản từ các tài liệu PDF—một nhiệm vụ thiết yếu trong nhiều quy trình làm việc.
@@ -145,11 +140,3 @@ A: Kiểm tra [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) và tài 
 - **Tài liệu:** Khám phá hướng dẫn toàn diện tại [Tài liệu Aspose](https://reference.aspose.com/pdf/java/).
 - **Tải xuống:** Bắt đầu với Aspose.PDF từ [đây](https://releases.aspose.com/pdf/java/).
 - **Mua:** Hãy cân nhắc mua giấy phép để truy cập không bị gián đoạn tại [Mua Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

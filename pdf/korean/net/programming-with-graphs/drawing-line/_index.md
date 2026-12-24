@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 선 그리기
 
 ## 소개
@@ -155,11 +149,3 @@ Aspose.PDF for .NET을 사용하여 PDF 문서에 선을 그리는 것은 단계
 
 ### 새 PDF를 만드는 대신 기존 PDF에 줄을 추가하려면 어떻게 해야 하나요?
 기존 PDF를 로드하려면 다음을 사용하세요. `Document` 그런 다음 비슷한 방법을 사용하여 기존 페이지에 줄을 추가합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

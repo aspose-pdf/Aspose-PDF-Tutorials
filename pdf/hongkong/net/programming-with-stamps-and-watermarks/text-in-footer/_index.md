@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 檔案頁尾中的文字
 
 ## 介紹
 
 您是否希望使用 Aspose.PDF for .NET 在 PDF 檔案的頁尾中新增自訂文字？您來對地方了！無論您想包含頁碼、日期還是任何其他自訂文本，本教程都會引導您完成整個過程。使用 Aspose.PDF（一個強大的 PDF 操作庫），新增頁尾變得非常容易。在本文中，我們將逐步探討在 PDF 檔案的每一頁頁腳中新增文字的過程。它快速、簡單，非常適合想要在 .NET 應用程式中自動化 PDF 客製化的人。
-
 
 ## 先決條件
 
@@ -143,11 +136,3 @@ Console.WriteLine("\nText in footer added successfully.\nFile saved at " + dataD
 
 ### 如何從 PDF 中刪除現有的頁尾？  
 您可以使用 `Page.DeleteStampById` 方法或使用 `RemoveStamp` 刪除所有郵票。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

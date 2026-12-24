@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Подробное руководство: конвертация PDF в HTML с помощью Aspose.PDF .NET с пользовательскими стратегиями
 
 ## Введение
@@ -229,11 +222,3 @@ private static string CustomSaveOfFontsAndImages(SaveOptions.ResourceSavingInfo 
    - Ознакомьтесь с документацией Aspose.PDF для получения советов по устранению неполадок и форумами сообщества для получения поддержки.
 5. **Есть ли способ просмотреть преобразованный HTML-код перед его сохранением?**
    - Хотя прямой предварительный просмотр недоступен, вы можете сохранить промежуточные результаты и просмотреть их в веб-браузере для проверки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

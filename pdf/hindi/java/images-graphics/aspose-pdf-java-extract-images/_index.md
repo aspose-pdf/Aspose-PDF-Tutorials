@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF का उपयोग करके PDF से चित्र निकालें और सूचीबद्ध करें: एक व्यापक मार्गदर्शिका
 
 ## परिचय
@@ -167,11 +162,3 @@ A5: Aspose.PDF को लोकप्रिय जावा फ्रेमव�
 - **सहायता**: [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 आज ही Aspose.PDF के साथ अपनी यात्रा शुरू करें, और Java में अपने PDF प्रसंस्करण कार्यों पर नियंत्रण रखें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

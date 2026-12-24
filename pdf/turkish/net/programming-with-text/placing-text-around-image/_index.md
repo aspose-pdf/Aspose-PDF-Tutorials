@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Görüntünün Etrafına Metin Yerleştirme
 
 ## giriiş
@@ -193,11 +187,3 @@ Evet, kullanarak `MarginInfo` nesnesi, öğeler arasındaki dolguyu ve kenar bo�
 
 ### Metne bağlantı eklemek mümkün mü?
 Kesinlikle! HTML biçimli metne köprü metinleri yerleştirebilirsiniz. `<a>` etiket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

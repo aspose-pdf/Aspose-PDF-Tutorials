@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中设置 XMPMetadata
 
 ## 介绍
@@ -109,7 +103,6 @@ Console.WriteLine("\nXMP metadata in a pdf file setup successfully.\nFile saved 
 
 就这样！只需几个简单的步骤，我们就学会了如何使用 Aspose.PDF for .NET 在 PDF 文件中设置 XMP 元数据。这是一种向 PDF 文件添加额外信息的好方法，无论是创建日期、自定义属性，还是任何其他对文档重要的元数据。
 
-
 ## 常见问题解答
 
 ### PDF 文件中的 XMP 元数据是什么？  
@@ -126,11 +119,3 @@ XMP 元数据是指 PDF 文件中嵌入的数据，用于描述文档的各种�
 
 ### 我可以修改加密 PDF 的元数据吗？  
 如果 PDF 已加密，则需要先解密才能修改元数据。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

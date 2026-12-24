@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kotak Centang yang Dikelompokkan dalam Dokumen PDF
 
 ## Perkenalan
@@ -166,11 +160,3 @@ Ya, Anda dapat mengubah properti seperti gaya batas, lebar, dan warna setelah ko
 
 ### Apakah mungkin untuk menggunakan gambar sebagai tombol radio?
 Ya, Aspose.PDF memungkinkan Anda menggunakan gambar khusus sebagai tombol radio dengan mengatur `Appearance` properti dari setiap opsi tombol radio.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

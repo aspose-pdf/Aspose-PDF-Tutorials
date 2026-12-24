@@ -71,12 +71,6 @@ url: /cs/java/advanced-features/validate-pdf-ua-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ověřit PDF pomocí licence Aspose PDF Java – krok za krokem
 
 ## Úvod
@@ -234,17 +228,8 @@ Vydejte se na cestu k přístupnosti PDF využitím Aspose.PDF for Java ještě 
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvořit přístupné označené PDF pomocí Aspose.PDF pro Java: krok za krokem](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [Jak exportovat PDF do XML pomocí Aspose.PDF pro Java: kompletní průvodce](/pdf/java/conversion-export/export-pdf-xml-aspose-pdf-java-guide/)
 - [Jak převést PDF na XML pomocí Aspose.PDF pro Java: krok za krokem](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

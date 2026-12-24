@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otimize arquivos PDF rapidamente com Aspose.PDF para Java: um guia completo
 
 ## Introdução
@@ -151,11 +146,3 @@ Visite o [Fórum da Comunidade Aspose](https://forum.aspose.com/c/pdf/10) para o
 - **Licença de compra:** Para obter todos os recursos, visite o [página de compra](https://purchase.aspose.com/buy)
 - **Teste gratuito e licença temporária:** Experimente o Aspose.PDF gratuitamente ou solicite uma licença temporária em [aqui](https://releases.aspose.com/pdf/java/) e [aqui](https://purchase.aspose.com/temporary-license/), respectivamente.
 - **Apoiar:** Envolva-se com a comunidade no [Fórum Aspose](https://forum.aspose.com/c/pdf/10) para quaisquer dúvidas ou assistência.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل Aspose.PDF Java: إتقان النص المُدار في ملفات PDF لتحسين تصميم المستندات
 
 **حسّن تصميم مستندك بإنشاء وتنسيق أجزاء نصية مُدارة في ملفات PDF باستخدام Aspose.PDF لجافا. سيرشدك هذا الدليل الشامل خلال العملية، من الإعداد إلى التنفيذ.**
@@ -160,11 +155,3 @@ A5: تأكد من صحة مسارات الملفات، وإغلاق الموار
 - **نسخة تجريبية مجانية:** [تجارب مجانية لـ Aspose.PDF](https://releases.aspose.com/pdf/java/)
 - **رخصة مؤقتة:** [الحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

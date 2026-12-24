@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизация настроек принтера с помощью Aspose.PDF .NET для улучшенной печати PDF-файлов
 
 Устали вручную настраивать параметры принтера каждый раз при печати PDF? Это подробное руководство показывает, как автоматизировать процесс печати с помощью мощной библиотеки Aspose.PDF для .NET. Узнайте, как без усилий настроить автоматическое изменение размера, автоматический поворот страниц, указать принтеры и оптимизировать рендеринг шрифтов.
@@ -153,11 +146,3 @@ viewer.RenderingOptions.SystemFontsNativeRendering = true;
 - Бесплатная пробная версия: [Испытания Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - Временная лицензия: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - Поддерживать: [Форум Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

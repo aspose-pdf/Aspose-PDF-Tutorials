@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Etiquetas y estructura de PDF
 
 Las etiquetas y la estructura de PDF son fundamentales para crear documentos PDF accesibles y bien organizados. En esta serie de tutoriales, exploraremos cómo aprovechar el potencial de Aspose.PDF para Java para trabajar eficientemente con etiquetas y elementos de estructura de PDF. Estos tutoriales están diseñados para ayudar tanto a desarrolladores principiantes como experimentados a comprender la importancia de la accesibilidad de PDF y cómo lograrla sin problemas con Java.
@@ -42,11 +36,3 @@ Descubra cómo crear y personalizar tablas en documentos PDF con Java y Aspose.P
 Aprenda a establecer nombres de etiquetas personalizados para documentos PDF usando Java con Aspose.PDF para Java.
 ### [Elementos de estructura de ilustración en PDF usando Java](./illustration-structure-elements-in-pdf-using-java/)
 Aprenda a crear ilustraciones y estructurar elementos en archivos PDF usando Java con Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

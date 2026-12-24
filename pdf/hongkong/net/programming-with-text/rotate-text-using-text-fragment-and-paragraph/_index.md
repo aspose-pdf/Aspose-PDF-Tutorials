@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用文字片段和段落旋轉文本
 
 ## 介紹
@@ -191,11 +185,3 @@ Aspose.PDF for .NET 是一個強大的程式庫，可讓開發人員使用 .NET 
 ### 在哪裡可以找到對 Aspose.PDF 的支援？
 
 如需任何支援或疑問，您可以訪問 [Aspose 支援論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

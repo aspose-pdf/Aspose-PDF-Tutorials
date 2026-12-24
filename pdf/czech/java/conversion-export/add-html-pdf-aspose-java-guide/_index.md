@@ -57,11 +57,6 @@ url: /cs/java/conversion-export/add-html-pdf-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit PDF z HTML pomocí Aspose.PDF pro Java
 
 ## Úvod
@@ -239,17 +234,8 @@ A: Ano — vytvořte objekt `HeaderFooter`, připojte jej pomocí `doc.getPa
 **Testováno s:** Aspose.PDF pro Java 25.3  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Mistrovská konverze HTML do PDF pomocí Aspose.PDF pro Java: Kompletní průvodce](/pdf/java/conversion-export/html-to-pdf-aspose-java-tutorial/)
 - [aspose pdf html fragment – Přidání HTML do PDF s Java](/pdf/java/conversion-export/add-html-to-pdf-aspose-java/)
 - [Konverze PDF na vícestránkový HTML pomocí Aspose.PDF pro Java: Kompletní průvodce](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

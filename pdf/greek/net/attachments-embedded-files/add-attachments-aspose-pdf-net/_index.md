@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε συνημμένα σε PDF χρησιμοποιώντας το Aspose.PDF .NET: Ένας πλήρης οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -160,12 +153,3 @@ pdfDocument.Save(dataDir);
 - **Φόρουμ Υποστήριξης και Κοινότητας**: [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ελπίζουμε ότι αυτός ο οδηγός σας φάνηκε χρήσιμος. Βυθιστείτε στο Aspose.PDF .NET, βελτιώστε τις δυνατότητες χειρισμού PDF και βελτιστοποιήστε τις ροές εργασίας των εγγράφων σας σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

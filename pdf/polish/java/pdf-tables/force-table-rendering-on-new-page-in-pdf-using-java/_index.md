@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wymuś renderowanie tabeli na nowej stronie w PDF przy użyciu Java
-
 
 ## Wprowadzenie do renderowania tabeli sił na nowej stronie w pliku PDF przy użyciu języka Java
 
@@ -132,11 +125,3 @@ Tak, Aspose.PDF for Java nadaje się do generowania plików PDF na dużą skalę
 ### Czy mogę wymusić podział stron w określonych miejscach dokumentu PDF?
 
 Tak, możesz wymusić podział stron w określonych punktach dokumentu PDF, manipulując `IsInNewPage` nieruchomość, jak pokazano w tym artykule.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

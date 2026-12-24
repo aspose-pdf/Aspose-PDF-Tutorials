@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar taggade PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -177,11 +170,3 @@ Redo att prova det? Använd det du lärt dig idag och börja skapa mer tillgäng
 - **Köpa**Köp en licens för fullständig åtkomst på [Aspose köpwebbplats](https://purchase.aspose.com/buy)
 - **Gratis provperiod**Börja med en gratis provperiod på [den här länken](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**: Erhåll en tillfällig licens från [här](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat obrazové pozadí do plovoucích rámečků PDF pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -154,11 +149,3 @@ Jste připraveni tyto dovednosti uplatnit? Zkuste implementovat řešení ve sv�
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.PDF zdarma](https://releases.aspose.com/pdf/java/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

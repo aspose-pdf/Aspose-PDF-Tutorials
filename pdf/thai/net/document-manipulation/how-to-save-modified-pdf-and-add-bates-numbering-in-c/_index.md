@@ -34,10 +34,6 @@ title: วิธีบันทึก PDF ที่แก้ไขแล้ว�
 url: /th/net/document-manipulation/how-to-save-modified-pdf-and-add-bates-numbering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก PDF ที่แก้ไขแล้วและเพิ่มหมายเลข Bates ใน C#
 
 หากคุณต้องการ **บันทึก PDF ที่แก้ไขแล้ว** หลังจากใช้หมายเลข Bates แบบกฎหมาย โซลูชันนี้อยู่ที่นี่เลย บทเรียนนี้จะพาคุณผ่านการโหลดเอกสาร PDF ใน C# การเพิ่มหมายเลข Bates การแทรกรูปทรงแบบกำหนดเอง และสุดท้าย **บันทึก PDF ที่แก้ไขแล้ว** ด้วย Aspose.PDF ไม่ว่าคุณจะกำลังเตรียมไฟล์คดีหรืออัตโนมัติกระบวนการทำงานของเอกสาร คุณจะได้รับตัวอย่างที่สมบูรณ์และสามารถรันได้
@@ -245,8 +241,3 @@ namespace PdfProcessingDemo
 
 - [วิธีเพิ่มรูปทรงลงใน PDF ด้วย Aspose.PDF ใน C# – คู่มือขั้นตอนโดยละเอียด](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [สร้างเอกสาร PDF ด้วย Aspose.PDF – เพิ่มหน้า, รูปทรง และบันทึก](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

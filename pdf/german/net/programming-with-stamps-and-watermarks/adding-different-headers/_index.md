@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen verschiedener Kopfzeilen in einer PDF-Datei
 
 ## Einführung
@@ -149,11 +143,3 @@ Sie können `VerticalAlignment.Center` Stellen Sie dafür sicher, dass es perfek
 
 ### Wo finde ich weitere Informationen zu Aspose.PDF?  
 Sie können sich die [Dokumentation](https://reference.aspose.com/pdf/net/) für detaillierte Anleitungen und Beispiele.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

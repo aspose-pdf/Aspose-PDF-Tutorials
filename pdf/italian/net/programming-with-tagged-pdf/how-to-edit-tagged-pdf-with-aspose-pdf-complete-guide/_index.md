@@ -30,10 +30,6 @@ title: Come modificare PDF taggati con Aspose.Pdf – Guida completa
 url: /it/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come modificare PDF con tag usando Aspere.Pdf – Guida completa
 
 Ti sei mai chiesto **come modificare file PDF con tag** senza rompere la struttura? Forse devi inserire una nota nascosta, regolare i tag di accessibilità o semplicemente riposizionare un pezzo di testo per conformità. Qualunque sia il caso, sei nel posto giusto. In questo tutorial percorreremo un esempio pratico usando **Aspose.Pdf**, mostrandoti le basi della *modifica di PDF con tag* mantenendo intatto il flusso logico del documento.
@@ -217,8 +213,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Create Tagged PDFs with Images in .NET Using Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET: An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

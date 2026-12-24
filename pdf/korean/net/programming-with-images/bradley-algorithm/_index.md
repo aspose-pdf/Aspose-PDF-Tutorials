@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 브래들리 알고리즘
 
 ## 소개
@@ -161,11 +155,3 @@ System.Console.WriteLine("Conversion using Bradley algorithm performed successfu
 
 ### 브래들리 알고리즘은 OCR에 적합합니까?
 네, 브래들리 알고리즘은 OCR 전처리에 자주 사용되는데, 스캔한 문서의 텍스트 대비를 향상시키기 때문입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

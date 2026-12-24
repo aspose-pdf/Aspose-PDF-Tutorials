@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tekst uit PDF-bestanden extraheren met Aspose.PDF voor .NET: een uitgebreide C#-handleiding
 
 ## Invoering
@@ -185,11 +178,3 @@ In deze tutorial hebben we uitgelegd hoe je Aspose.PDF voor .NET kunt gebruiken 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Met deze handleiding bent u klaar om tekstextractie uit PDF's te implementeren en optimaliseren met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

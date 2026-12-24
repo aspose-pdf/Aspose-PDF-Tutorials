@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επιβολή απόδοσης πίνακα σε νέα σελίδα σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στην επιβολή απόδοσης πίνακα σε νέα σελίδα σε PDF χρησιμοποιώντας Java
 
@@ -132,11 +125,3 @@ pdfDocument.save("output.pdf");
 ### Μπορώ να επιβάλω αλλαγές σελίδας σε συγκεκριμένα σημεία του εγγράφου PDF;
 
 Ναι, μπορείτε να επιβάλετε αλλαγές σελίδας σε συγκεκριμένα σημεία του εγγράφου PDF χειριζόμενοι το `IsInNewPage` ιδιοκτησίας όπως παρουσιάζεται σε αυτό το άρθρο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

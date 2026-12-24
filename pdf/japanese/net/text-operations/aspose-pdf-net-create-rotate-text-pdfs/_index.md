@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET で PDF テキスト操作をマスター: PDF 内のテキストの回転とカスタマイズ
 
 ## 導入
@@ -201,12 +194,3 @@ A: もう一度確認してください `Position` 座標を指定して、ペ�
 
 ## リソース
 - **ドキュメント**： [Aspose.PDF for .NET ドキュメント](https://www.aspose.com/docs/display/pdfnet/Home)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルにページ内容を入れる
 
 ## 導入
@@ -135,11 +129,3 @@ PDF ドキュメントを作成、編集、変換、保護するなど、さま�
 
 ### Aspose.PDF のサポートをリクエストするにはどうすればよいですか?
 サポートフォーラムにアクセスできます [ここ](https://forum.aspose.com/c/pdf/10) ご質問がありましたら、お気軽にお問い合わせください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

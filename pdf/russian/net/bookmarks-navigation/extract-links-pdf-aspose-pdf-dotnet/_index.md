@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как извлечь гиперссылки из PDF-файла с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -198,11 +191,3 @@ A5: Не существует никаких внутренних огранич
 - **Форум поддержки**: [Поддержка Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Начните свой путь к освоению Aspose.PDF для .NET и воспользуйтесь всеми его возможностями по управлению и извлечению контента из PDF-файлов!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

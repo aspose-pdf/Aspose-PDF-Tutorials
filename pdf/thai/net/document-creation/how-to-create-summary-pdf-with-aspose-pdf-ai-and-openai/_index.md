@@ -34,10 +34,6 @@ title: วิธีสร้างไฟล์ PDF สรุปด้วย Aspo
 url: /th/net/document-creation/how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง PDF สรุปด้วย Aspose.Pdf.AI และ OpenAI
 
 หากคุณต้องการ **สร้างไฟล์ PDF สรุป** โดยอัตโนมัติ Aspose.Pdf.AI ทำให้ขั้นตอนง่ายขึ้นอย่างมาก บทเรียนนี้จะพาคุณผ่านการตั้งค่า OpenAI API key, การกำหนดค่าการสรุป, และการสร้าง PDF สรุปด้วย C# เมื่อเสร็จแล้วคุณจะรู้ **วิธีสรุปเอกสาร PDF**, **วิธีสร้างไฟล์สรุป**, และ **วิธีตั้งค่า OpenAI API key** อย่างปลอดภัย
@@ -248,16 +244,9 @@ class Program
 
 **ผลลัพธ์ที่คาดหวัง**
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานครบถ้วนพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [How to create OpenAI client and generate a PDF summary in C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Generate a summary PDF with Aspose.Pdf.AI API in C# – step‑by‑step guide](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

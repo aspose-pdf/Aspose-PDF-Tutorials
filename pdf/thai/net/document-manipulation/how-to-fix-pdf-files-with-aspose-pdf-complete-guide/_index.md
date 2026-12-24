@@ -29,10 +29,6 @@ title: วิธีแก้ไขไฟล์ PDF ด้วย Aspose.Pdf – �
 url: /th/net/document-manipulation/how-to-fix-pdf-files-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขไฟล์ PDF ด้วย Aspose.Pdf – คู่มือฉบับสมบูรณ์
 
 การแก้ไขไฟล์ PDF ที่ไม่เปิดได้อาจเป็นปัญหาที่ทำให้ศีรษะเจ็บจริง ๆ โดยเฉพาะเมื่อเอกสารนั้นมีความสำคัญต่อภารกิจ โชคดีที่ด้วย Aspose.Pdf สำหรับ .NET คุณสามารถเปิด PDF ที่เสียหาย, ซ่อมแซม PDF ที่เสียหาย, และได้สำเนาที่สะอาดโดยไม่ต้องเหนื่อยมาก ในบทเรียนนี้เราจะอธิบาย **วิธีแก้ไข PDF** ทีละขั้นตอน ตั้งแต่การโหลดไฟล์ที่เสียจนถึงการบันทึกเวอร์ชันที่ซ่อมแล้วซึ่งผู้อ่าน PDF ใดก็ยอมรับได้
@@ -202,8 +198,6 @@ IsPdfValid(outputPath);
 
 ด้านล่างเป็นโปรแกรมเต็มที่รวมแนวปฏิบัติที่ดีที่สุดทั้งหมดที่เราได้พูดถึง คัดลอกและวางลงในโปรเจกต์คอนโซลใหม่แล้วรัน – คุณจะเห็นผลลัพธ์ในคอนโซลบ่งบอกความสำเร็จหรือความล้มเหลว
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -211,8 +205,3 @@ IsPdfValid(outputPath);
 - [วิธีซ่อมแซมไฟล์ PDF – คู่มือ C# ฉบับสมบูรณ์กับ Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
 - [วิธีรวมไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET: การต่อสตรีมและการรักษาโครงสร้างเชิงตรรกะ](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
 - [วิธีต่อท้ายไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET: คู่มือฉบับครอบคลุม](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

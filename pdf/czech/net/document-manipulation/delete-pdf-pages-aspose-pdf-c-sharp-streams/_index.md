@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mazání stránek PDF pomocí Aspose.PDF a C# streamů: Kompletní průvodce
 Zvládnutí Aspose.PDF pro .NET vám umožní efektivně spravovat a manipulovat se soubory PDF. Tato příručka vám ukáže, jak odstranit konkrétní stránky pomocí streamů v C#. Ať už chcete zmenšit velikost souborů nebo zefektivnit dokumenty, tento tutoriál vám pomůže.
 
@@ -156,11 +149,3 @@ Chcete-li pokračovat v prozkoumávání funkcí Aspose.PDF nebo vyhledat dalš�
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu manipulace s PDF s jistotou a využijte robustní funkce Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

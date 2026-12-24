@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elemen Struktur Teks dalam PDF menggunakan Java
-
 
 ## Pengenalan Elemen Struktur Teks dalam PDF menggunakan Java
 
@@ -138,11 +131,3 @@ Tentu saja! Aspose.PDF untuk Java adalah alat yang hebat untuk membuat faktur, l
 ### Di mana saya dapat menemukan lebih banyak dokumentasi dan sumber daya untuk Aspose.PDF untuk Java?
 
 Anda dapat menemukan dokumentasi dan sumber daya lengkap untuk Aspose.PDF untuk Java di situs web: [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

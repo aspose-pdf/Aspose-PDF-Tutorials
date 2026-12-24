@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة إزالة JavaScript إلى مستند PDF
 
 ## مقدمة
@@ -148,11 +142,3 @@ Console.WriteLine("Javascript added/removed successfully.");
 
 ### هل يؤثر إزالة JavaScript على بقية محتوى PDF؟
 لا، إزالة جافا سكريبت تؤثر فقط على النص البرمجي، بينما يبقى محتوى ملف PDF دون تغيير.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

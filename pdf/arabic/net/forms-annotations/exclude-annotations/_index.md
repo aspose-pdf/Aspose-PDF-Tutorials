@@ -76,23 +76,11 @@ og_description: نفّذ مقارنة PDF جنبًا إلى جنب تتخطى ج
 og_image_alt: دليل يوضح مقارنة PDF جنبًا إلى جنب تستثني مناطق التعليقات باستخدام Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مقارنة PDF جنبًا إلى جنب مع استبعاد التعليقات التوضيحية باستخدام Aspose.Pdf
 يوضح هذا البرنامج التعليمي كيفية مقارنة ملفي PDF باستخدام Aspose.Pdf for .NET مع تجاهل أي محتوى تعليقات توضيحية. يقوم باستخراج مربعات حدود جميع التعليقات من كل مستند، ويُدخل تلك المناطق في SideBySideComparisonOptions، ثم يُجري مقارنة جنبًا إلى جنب. النتيجة هي ملف PDF للفرق يبرز فقط التغييرات غير المتعلقة بالتعليقات.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/forms-annotations/exclude-annotations" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -133,12 +121,3 @@ A: نعم، عيّن `compareOpts.ExcludeTables = true;` – هذه العلام
 
 **Q: ماذا لو كانت خاصية `Rect` للتعليق ذات قيمة null – هل سيتسبب الكود في استثناء؟**  
 A: يتحقق الكود من `if (a != null && a.Rect != null)` قبل الإضافة إلى القائمة، لذا يتم تخطي المستطيلات ذات القيمة null ببساطة ولا يُرمى أي استثناء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

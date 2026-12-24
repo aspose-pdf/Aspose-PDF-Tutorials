@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thu nhỏ tài liệu PDF
 
 ## Giới thiệu
@@ -29,7 +23,6 @@ Trước khi đi sâu vào chi tiết, hãy đảm bảo rằng bạn có mọi 
 4. PDF mẫu: Bạn cũng sẽ cần một tệp PDF mẫu để làm việc. Trong hướng dẫn này, chúng tôi sẽ sử dụng "ShrinkDocument.pdf."
 
 Khi bạn đã có tất cả những điều này, bạn đã sẵn sàng để bắt đầu viết mã!
-
 
 ## Nhập gói
 
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 Các `"YOUR DOCUMENT DIRECTORY"` chỉ là một trình giữ chỗ. Thay thế nó bằng đường dẫn thực tế nơi tài liệu PDF của bạn được lưu trữ.
 
 Bằng cách chỉ định đường dẫn tệp, bạn đảm bảo chương trình biết nơi tìm tài liệu bạn muốn thu nhỏ. Nếu không có điều này, chương trình sẽ không biết tệp nào cần tối ưu hóa.
-
 
 ## Bước 2: Mở Tài liệu PDF
 
@@ -124,11 +116,3 @@ Hoàn toàn có thể! Bạn có thể lặp qua một thư mục PDF và áp d�
 
 ### Có cách nào để thu nhỏ tệp PDF hơn nữa nếu phương pháp này không giảm đủ kích thước không?
 Có, bạn có thể giảm thêm kích thước tệp bằng cách nén hình ảnh, giảm độ phân giải hoặc xóa siêu dữ liệu không cần thiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

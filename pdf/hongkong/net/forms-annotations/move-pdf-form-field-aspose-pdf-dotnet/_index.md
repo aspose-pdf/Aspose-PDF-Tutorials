@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 行動 PDF 表單欄位：逐步指南
 
 ## 介紹
@@ -159,12 +152,3 @@ using Aspose.Pdf;
 - **支援論壇**： [Aspose PDF 論壇](https://forum.aspose.com/c/pdf/10)
 
 透過遵循本指南，您可以使用 Aspose.PDF for .NET 透過動態 PDF 操作來增強您的應用程式。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

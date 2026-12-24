@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों को अनुकूलित कैसे करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -185,11 +180,3 @@ Aspose.PDF का उपयोग करते समय इष्टतम प�
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
 
 अपनी समझ को गहरा करने और अपनी परियोजनाओं में Aspose.PDF की क्षमता को अधिकतम करने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

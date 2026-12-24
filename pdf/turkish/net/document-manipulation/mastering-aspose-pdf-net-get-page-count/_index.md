@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'deki Sayfaları Nasıl Sayabilirim?
 
 ## giriiş
@@ -179,11 +172,3 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak bir PDF belgesindeki sayfaların 
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kapsamlı kılavuzla artık Aspose.PDF for .NET'i kullanarak PDF sayfa sayma görevlerini kolaylıkla halletmek için gereken donanıma sahipsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

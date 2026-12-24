@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF med flera kolumner
 
 ## Introduktion
@@ -186,11 +180,3 @@ Ja, du kan använda HTML-taggar inuti `HtmlFragment` objekt för att formatera d
 
 ### Hur kan jag lägga till fler sidor med samma kolumnlayout?
 Du kan lägga till ytterligare sidor med hjälp av `doc.Pages.Add()` och upprepa processen med att lägga till kolumner och innehåll för varje sida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

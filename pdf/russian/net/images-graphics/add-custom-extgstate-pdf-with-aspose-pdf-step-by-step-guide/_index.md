@@ -39,10 +39,6 @@ title: Добавление пользовательского ExtGState в PDF 
 url: /ru/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление пользовательского ExtGState PDF с Aspose.PDF – пошаговое руководство
 
 Если вам нужно **добавить пользовательский ExtGState PDF** для управления непрозрачностью и режимами наложения, это руководство покажет, как это сделать. Вы увидите полностью готовый пример, демонстрирующий **как установить прозрачность PDF** с помощью Aspose.PDF для .NET.
@@ -295,8 +291,3 @@ class Program
 
 - [Как добавить штамп страницы в PDF с помощью Aspose.PDF для Java (руководство 2023)]( /pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [Как добавить текстовый штамп в PDF с помощью Aspose.PDF для Java: Полное руководство](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

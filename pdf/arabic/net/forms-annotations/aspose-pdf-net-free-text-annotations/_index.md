@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعليقات التوضيحية في ملفات PDF باستخدام Aspose.PDF .NET: إضافة نص مجاني إلى مستنداتك
 
 ## مقدمة
@@ -184,11 +177,3 @@ public static void AddFreeTextAnnotation()
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح لتحسين مستندات PDF بإضافة تعليقات نصية مجانية باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

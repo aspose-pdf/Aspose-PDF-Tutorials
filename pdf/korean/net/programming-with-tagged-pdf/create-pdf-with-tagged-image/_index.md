@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 태그가 지정된 이미지로 PDF 만들기
 
 ## 소개
@@ -156,11 +150,3 @@ Aspose.PDF for .NET을 사용하여 태그가 지정된 이미지로 PDF를 만�
 
 ### Aspose.PDF에 대한 지원은 어떻게 받을 수 있나요?
 방문하시면 지원을 받으실 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

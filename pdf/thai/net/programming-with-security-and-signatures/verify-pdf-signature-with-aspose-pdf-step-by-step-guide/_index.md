@@ -20,10 +20,6 @@ title: ตรวจสอบลายเซ็น PDF ด้วย Aspose.Pdf �
 url: /th/net/programming-with-security-and-signatures/verify-pdf-signature-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบลายเซ็น PDF – บทเรียนการเขียนโปรแกรมแบบครบถ้วน
 
 เคยต้อง **ตรวจสอบลายเซ็น PDF** แต่ไม่แน่ใจว่า API ใดบอกได้ว่าลายเซ็นยังคงเชื่อถือได้หรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายกระบวนการขององค์กร PDF ที่ลงลายเซ็นเป็นขั้นตอนสุดท้าย และลายเซ็นที่เสียหายอาจทำให้กระบวนการทั้งหมดหยุดชะงัก  
@@ -255,8 +251,3 @@ Signature1: Valid
 ด้วยความรู้เหล่านี้คุณสามารถฝังการตรวจสอบลายเซ็นลงในเวิร์กโฟลว์เอกสารอัตโนมัติ, ระบบปฏิบัติตาม, หรือแอป C# ใด ๆ ที่ต้องการความเชื่อถือใน PDF ต่อไป คุณอาจสำรวจ **วิธีตรวจสอบ timestamp ของลายเซ็น**, เชื่อมต่อกับบริการ PKI, หรือเปลี่ยนจาก Aspose ไปใช้โซลูชันโอเพนซอร์สหากเรื่องไลเซนส์เป็นข้อกังวล  
 
 มีคำถามเกี่ยวกับกรณีขอบหรืออยากดูวิธี **ตรวจสอบลายเซ็น PDF ดิจิทัล** ใน Web API? แสดงความคิดเห็นด้านล่างและขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

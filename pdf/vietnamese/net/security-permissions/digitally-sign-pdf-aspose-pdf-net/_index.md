@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách ký số vào tài liệu PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -188,11 +181,3 @@ Sẵn sàng đưa khả năng xử lý PDF của bạn lên một tầm cao mớ
    - Có, bạn có thể lặp qua nhiều tệp PDF, áp dụng quy trình ký theo từng bước bằng cách sử dụng các kỹ thuật xử lý hàng loạt.
 3. **Tôi phải xử lý các loại quyền truy cập khác nhau trong quá trình xác minh chữ ký như thế nào?**
    - Sử dụng `DocMDPAccessPermissions` để chỉ định và kiểm tra các mức quyền khác nhau khi xác minh các tài liệu đã ký.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

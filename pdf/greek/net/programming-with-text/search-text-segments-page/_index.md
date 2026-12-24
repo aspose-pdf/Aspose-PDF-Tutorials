@@ -7,12 +7,6 @@
 "weight": 470
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναζήτηση σελίδας τμημάτων κειμένου σε αρχείο PDF
 
 ## Εισαγωγή
@@ -42,7 +36,6 @@ using System;
 ```
 
 Έχοντας όλα τα απαραίτητα στη θέση τους, ας προχωρήσουμε κατευθείαν στον οδηγό βήμα προς βήμα.
-
 
 ## Βήμα 1: Φόρτωση του εγγράφου PDF
 
@@ -161,11 +154,3 @@ Foreground Color : System.Drawing.Color [Black]
 
 ### Είναι αυτή η μέθοδος εφαρμόσιμη σε κρυπτογραφημένα PDF;
 Ναι, αρκεί να ξεκλειδώσετε το PDF χρησιμοποιώντας τον σωστό κωδικό πρόσβασης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

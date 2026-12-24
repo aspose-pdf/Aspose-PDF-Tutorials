@@ -30,10 +30,6 @@ title: เพิ่มหมายเลข Bates ให้กับ PDF ด้�
 url: /th/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่ม Bates Numbering ให้กับ PDF ใน C# – คู่มือขั้นตอนเต็ม
 
 เคยต้องการ **เพิ่ม bates numbering** ให้กับ PDF แต่ไม่แน่ใจว่าจะเริ่มจากไหนใน C# หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายกระบวนการทำงานด้านกฎหมาย, การแพทย์ หรือการจัดเก็บเอกสาร การประทับหมายเลขที่เป็นเอกลักษณ์บนแต่ละหน้าเป็นสิ่งจำเป็น และการทำแบบอัตโนมัติช่วยประหยัดแรงงานมืออย่างมหาศาล
@@ -205,8 +201,3 @@ class Program
 - [เพิ่มหมายเลขหน้า PDF ด้วย C# – คู่มือขั้นตอนเต็ม](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [วิธีเพิ่มและปรับแต่งหมายเลขหน้าใน PDF ด้วย Aspose.PDF สำหรับ .NET | คู่มือการจัดการเอกสาร](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [เพิ่มรูปภาพและหมายเลขหน้าใน PDF ด้วย Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

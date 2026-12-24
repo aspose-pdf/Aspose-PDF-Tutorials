@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทส่งท้ายสำหรับ PDF
 
 ## การแนะนำ
@@ -124,11 +118,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ช
 
 ### มีใบอนุญาตชั่วคราวให้ใช้หรือไม่?
 ใช่ คุณสามารถขอใบอนุญาตชั่วคราวสำหรับ Aspose.PDF ได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

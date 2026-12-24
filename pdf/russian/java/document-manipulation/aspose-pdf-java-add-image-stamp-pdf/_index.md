@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение манипуляций с PDF-файлами: добавление штампа изображения с помощью Aspose.PDF Java
 
 ## Введение
@@ -195,11 +190,3 @@ pdfDocument.save(outputDir + "/PageNumberStamp_output.pdf");
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/pdf/java/)
 
 Изучите эти ресурсы, чтобы углубить свои знания и раскрыть весь потенциал Aspose.PDF. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

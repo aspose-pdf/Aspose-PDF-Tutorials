@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG Boyutlarını Alın
 
 ## giriiş
@@ -121,11 +115,3 @@ Destek alabilirsiniz [Aspose forumu](https://forum.aspose.com/c/pdf/10).
 
 ### Aspose.PDF için geçici lisansı nasıl alabilirim?
 Bir talepte bulunabilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) Aspose web sitesinden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

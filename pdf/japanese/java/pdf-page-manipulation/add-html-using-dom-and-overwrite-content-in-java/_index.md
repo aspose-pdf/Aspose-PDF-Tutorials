@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでDOMを使用してHTMLを追加し、コンテンツを上書きする
-
 
 ## 導入
 
@@ -105,12 +98,3 @@ pdfDocument.save("output.pdf");
 
 ### 5. PDF を操作するための他の Java ライブラリはありますか?
    Aspose.PDF for Javaは堅牢な選択肢ですが、JavaでPDFを操作するには、iTextやPDFBoxなどの代替ライブラリを検討することもできます。各ライブラリには独自の機能と性能があるため、プロジェクトのニーズに最適なものを選択してください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

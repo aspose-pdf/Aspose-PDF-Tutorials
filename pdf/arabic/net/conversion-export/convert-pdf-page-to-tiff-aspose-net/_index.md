@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل PDF إلى TIFF باستخدام Aspose.PDF .NET: دليل شامل
 
 ## مقدمة
@@ -191,11 +184,3 @@ A3: معالجة ملفات PDF على دفعات وإدارة الموارد ب
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 من خلال الاستفادة من Aspose.PDF لـ .NET، يمكنك إدارة مستندات PDF وتحويلها إلى صور TIFF بكفاءة، مما يعزز سير عمل إدارة المستندات لديك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

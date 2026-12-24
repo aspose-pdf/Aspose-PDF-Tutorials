@@ -20,10 +20,6 @@ title: Zapisz każdą warstwę PDF z Aspose.Pdf – przewodnik krok po kroku
 url: /pl/net/advanced-features/save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz każdą warstwę PDF – Kompletny samouczek C#
 
 Czy kiedykolwiek potrzebowałeś **save each PDF layer** z dokumentu wielowarstwowego, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam. Wielu programistów napotyka problem, gdy PDF zawiera warstwy projektowe (pomyśl o rysunkach CAD lub planach architektonicznych) i muszą wyeksportować każdą z nich jako osobny plik. W tym przewodniku przeprowadzimy Cię przez praktyczne rozwiązanie, które pozwala **save each PDF layer** przy użyciu kilku linii kodu C#, a także pokaże, jak **split PDF by layers** i odpowie na częste pytanie **how to extract PDF layers**.
@@ -278,8 +274,3 @@ Zrozumienie **how to extract PDF layers** pozwala budować pipeline’y, które 
 Omówiliśmy wszystko, co potrzebujesz, aby **save each PDF layer** przy użyciu Aspose.Pdf, przedstawiliśmy czysty sposób na **split PDF by layers** i odpowiedzieliśmy na częste pytanie **how to extract PDF layers** w rzeczywistym środowisku C#. Pełny przykład kodu jest gotowy do skopiowania i wklejenia, a wyjaśnienia dostarczają „dlaczego” za każdą linią — dzięki czemu możesz dostosować rozwiązanie do dokumentów wielostronicowych, własnych konwencji nazewnictwa lub nawet zintegrować je z większym pipeline’em przetwarzania dokumentów.
 
 Gotowy na kolejny krok? Spróbuj połączyć to wyodrębnianie warstw z funkcjami ekstrakcji tekstu Aspose.Pdf, aby automatycznie generować raporty specyficzne dla warstw, lub zbadaj API **Aspose.Pdf** w celu scalania nowo utworzonych PDF‑ów z powrotem do jednego archiwum. Możliwości są nieograniczone, a teraz Ty
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

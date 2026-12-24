@@ -24,10 +24,6 @@ title: Erstelle ein getagtes PDF in C# – Schritt‑für‑Schritt‑Anleitung
 url: /de/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tagged PDF in C# erstellen – Komplettes Tutorial
 
 Haben Sie schon einmal **ein tagged PDF** in C# erstellen wollen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein; Barrierefreiheit ist heutzutage ein Muss, und ein tagged PDF ist das Rückgrat eines konformen Dokuments. In diesem Tutorial gehen wir Schritt für Schritt durch ein Praxisbeispiel, das **ein Bild zum PDF hinzufügt**, die Position der Figur festlegt und **zeigt, wie man ein PDF taggt** mit Aspose.Pdf. Am Ende haben Sie ein vollständig getaggtes PDF, das Sie an jeden weitergeben können.
@@ -276,8 +272,3 @@ Bereit für die nächste Herausforderung? Versuchen Sie, Tabellen mit `<Table>`�
 Wenn Sie auf ein Problem stoßen oder einen Anwendungsfall haben, der hier nicht abgedeckt ist, hinterlassen Sie einen Kommentar unten. Viel Spaß beim Taggen und beim Erstellen von PDFs, die jeder lesen kann! 
 
 ![Diagramm, das ein PDF mit einem Figure‑Tag und Bild zeigt – veranschaulicht, wie man ein tagged pdf erstellt](placeholder-image.png "create tagged pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

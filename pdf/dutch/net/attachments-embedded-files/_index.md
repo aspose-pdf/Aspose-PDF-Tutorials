@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-bijlagen en ingesloten bestanden - tutorials voor Aspose.PDF .NET
 
 Leer de functionaliteit van PDF-bijlagen kennen met onze gedetailleerde Aspose.PDF-tutorials voor .NET-ontwikkelaars. Deze stapsgewijze handleidingen laten zien hoe u bestandsbijlagen kunt toevoegen, extraheren en beheren, bronnen zoals lettertypen en afbeeldingen kunt insluiten, met gekoppelde content kunt werken en programmatisch samengestelde documenten kunt maken. Elke tutorial biedt praktische C#-codevoorbeelden die laten zien hoe u rijke PDF-documenten kunt implementeren met ingesloten content uit verschillende bronnen, en hoe u uw documenten kunt verbeteren met aanvullend materiaal en bronnen.
@@ -57,11 +51,3 @@ Leer hoe u moeiteloos ingesloten bestandsinformatie in PDF's kunt extraheren en 
 - [Download Aspose.PDF voor Net](https://releases.aspose.com/pdf/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvářet tagované PDF soubory s obrázky v .NET pomocí Aspose.PDF
 
 ## Zavedení
@@ -154,12 +147,3 @@ Prozkoumejte další funkce souboru Aspose.PDF, jako je manipulace s existujíc�
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto průvodce můžete s jistotou vytvářet přístupné dokumenty PDF, které uspokojí všechny uživatele, a tím zajistíte inkluzivitu a shodu se standardy přístupnosti. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

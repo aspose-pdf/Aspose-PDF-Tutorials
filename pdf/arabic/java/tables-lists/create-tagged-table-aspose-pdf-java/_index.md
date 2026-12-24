@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء جداول مُعلَّمة يمكن الوصول إليها في ملفات PDF باستخدام Aspose.PDF لـ Java
 
 إنشاء مستندات سهلة الوصول أمرٌ بالغ الأهمية لضمان تفاعل جميع المستخدمين، بغض النظر عن قدراتهم، بفعالية مع محتواك. سيرشدك هذا البرنامج التعليمي خلال إنشاء وتكوين الجداول داخل ملفات PDF المُعلَّمة باستخدام مكتبة Aspose.PDF القوية لجافا. باتباع هذه الخطوات، ستتعلم كيفية تحسين إمكانية الوصول إلى المستندات مع الاستفادة من ميزات Aspose.PDF القوية.
@@ -233,11 +228,3 @@ document.save("AccessibleTaggedTable.pdf");
 ## خاتمة
 
 باتباع هذا البرنامج التعليمي، ستتعلم كيفية إنشاء جداول مُعلَّمة سهلة الوصول في ملفات PDF باستخدام Aspose.PDF لجافا. هذه العملية لا تُحسِّن سهولة استخدام مستنداتك فحسب، بل تضمن أيضًا الامتثال لمعايير إمكانية الوصول.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

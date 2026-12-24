@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 所有頁面轉為 TIFF
 
 ## 介紹
@@ -163,11 +157,3 @@ Aspose.PDF 支援各種格式，包括 TIFF、PNG、JPEG 等。
 
 ### 我可以在哪裡獲得 Aspose.PDF 的支援？
 您可以透過造訪 Aspose 論壇獲得支持 [這裡](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorot Karakter Dalam File PDF
 
 ## Perkenalan
@@ -167,11 +161,3 @@ Ya, lisensi yang valid diperlukan untuk penggunaan komersial, tetapi Anda dapat 
 
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut?
 Anda dapat merujuk ke [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) untuk informasi lebih rinci tentang implementasi dan fitur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

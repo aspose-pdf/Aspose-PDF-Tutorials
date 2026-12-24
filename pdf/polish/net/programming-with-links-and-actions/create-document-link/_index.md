@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz łącze do dokumentu
 
 ## Wstęp
@@ -160,11 +154,3 @@ Możesz skontaktować się z nami za pomocą [Forum wsparcia Aspose](https://for
 
 ### Jak uzyskać tymczasową licencję?
 Możesz nabyć tymczasową licencję poprzez [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

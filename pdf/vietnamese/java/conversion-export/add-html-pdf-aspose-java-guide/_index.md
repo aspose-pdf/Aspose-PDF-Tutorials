@@ -57,11 +57,6 @@ url: /vi/java/conversion-export/add-html-pdf-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo PDF từ HTML bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -235,17 +230,8 @@ A: Có—tạo đối tượng `HeaderFooter`, gắn nó vào `doc.getPages().ad
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Master HTML to PDF Conversion Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/java/conversion-export/html-to-pdf-aspose-java-tutorial/)
 - [aspose pdf html fragment – Add HTML to PDF with Java](/pdf/java/conversion-export/add-html-to-pdf-aspose-java/)
 - [Convert PDF to Multipage HTML Using Aspose.PDF for Java: A Complete Guide](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

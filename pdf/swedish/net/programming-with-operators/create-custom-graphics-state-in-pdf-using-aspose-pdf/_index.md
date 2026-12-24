@@ -34,10 +34,6 @@ title: Skapa anpassat grafiskt tillstånd i PDF med Aspose.Pdf
 url: /sv/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa anpassat grafikläge i PDF med Aspose.Pdf
 
 Om du behöver **skapa anpassat grafikläge** i en PDF, visar den här guiden exakt hur du gör det med Aspose.Pdf för .NET. I slutet av handledningen kommer du att kunna **redigera PDF-resurser**, injicera en ny grafik‑tillståndsordbok och **lägga till transparens-PDF**-innehåll utan att lämna ditt C#-projekt.
@@ -240,15 +236,9 @@ class Program
             extGStateDict.Add(graphicsStateName, newGraphics
 ```
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
 - [Hur man skapar anpassade tabeller i PDF:er med Aspose.PDF .NET](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Skapa anpassade PDF-stämplar Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

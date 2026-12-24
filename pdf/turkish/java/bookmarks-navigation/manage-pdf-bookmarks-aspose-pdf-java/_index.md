@@ -65,11 +65,6 @@ url: /tr/java/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF Taslağı Oluşturma ve Yer İmlerini Yönetme Aspose.PDF for Java
 
 ## Giriş
@@ -278,12 +273,3 @@ Kendi projelerinizde bu çözümü [denemekten çekinmeyin](https://releases.asp
 - [Aspose.PDF Java için PDF Yer İmleri ve Navigasyon Öğreticileri](/pdf/java/bookmarks-navigation/)
 - [Aspose PDF Java Öğreticisi: PDF Açma Eylemlerini Kontrol Etme – İleri Düzey Kılavuz](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Etkileşimli PDF Oluşturma - Aspose.PDF for Java ile JavaScript Bağlantıları Ekleme](/pdf/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: C#でAspose.PDFを使用してPDFにテキストを追加する方法
 url: /ja/net/programming-with-text/how-to-add-text-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF を使用した C# でのテキスト PDF の追加方法
 
 プログラムで **how to add text PDF** を追加する必要がある場合、このガイドでは Aspose.PDF for .NET を使用して正確に行う方法を示します。IDE を離れることなく、PDF にテキストを配置する方法、テキスト PDF ページを挿入する方法、特定の PDF ページにアクセスする方法を学べます。
@@ -197,7 +193,6 @@ namespace PdfTextAdder
 
 ![テキスト PDF 追加例](image.png)
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
@@ -205,8 +200,3 @@ namespace PdfTextAdder
 - [Aspose.PDF .NET を使用した PDF へのテキストスタンプの追加方法: 包括的ガイド](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Aspose.PDF for .NET を使用した PDF のテキスト回転方法: ステップバイステップガイド](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
 - [Aspose.PDF for .NET を使用したテキストの追加、編集、抽出](/pdf/english/net/programming-with-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

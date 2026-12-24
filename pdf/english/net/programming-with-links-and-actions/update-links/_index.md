@@ -7,12 +7,6 @@ weight: 120
 url: /net/programming-with-links-and-actions/update-links/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Update Links In PDF File
 
 ## Introduction
@@ -167,11 +161,3 @@ You can reach out for support in their [forum](https://forum.aspose.com/c/pdf/10
 
 ### How can I obtain a temporary license for testing?
 You can request a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

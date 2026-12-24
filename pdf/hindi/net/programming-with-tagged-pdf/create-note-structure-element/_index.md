@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नोट संरचना तत्व बनाएँ
 
 ## परिचय
@@ -162,11 +156,3 @@ Console.WriteLine(String.Format("PDF/UA compliance: {0}", isPdfUaCompliance));
 
 ### मुझे Aspose.PDF के लिए समर्थन कहां मिल सकता है?
 सहायता के लिए, यहां जाएं [Aspose फ़ोरम](https://forum.aspose.com/c/pdf/10) जहां आप प्रश्न पूछ सकते हैं और अपने अनुभव साझा कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

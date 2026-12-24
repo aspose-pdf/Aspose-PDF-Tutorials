@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Platt avkodningskomprimering
 
 ## Introduktion
@@ -116,11 +110,3 @@ Ja, för kommersiellt bruk kan du köpa en licens [här](https://purchase.aspose
 
 ### Vilka typer av dokument kan jag arbeta med i Aspose?  
 Aspose.PDF kan hantera olika typer av PDF-dokument, inklusive text, bilder och mer komplexa layouter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

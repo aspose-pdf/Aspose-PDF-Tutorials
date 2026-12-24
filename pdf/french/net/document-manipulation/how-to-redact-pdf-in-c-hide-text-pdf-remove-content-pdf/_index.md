@@ -26,10 +26,6 @@ title: Comment caviarder un PDF en C# – Masquer le texte d’un PDF et supprim
 url: /fr/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment masquer du texte PDF en C# – Masquer le texte PDF & Supprimer le contenu PDF
 
 Vous vous êtes déjà demandé **comment masquer un PDF** sans passer des heures à bricoler avec des outils tiers ? Vous n'êtes pas seul. Dans de nombreux projets très réglementés, vous devez masquer du texte PDF, supprimer les données confidentielles, tout en conservant le reste du document intact.  
@@ -223,8 +219,3 @@ Essayez-le sur vos propres fichiers, expérimentez avec plusieurs rectangles, et
 --- 
 
 ![exemple de rédaction de PDF](redaction-example.png){: .align-center alt="exemple de rédaction de PDF"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

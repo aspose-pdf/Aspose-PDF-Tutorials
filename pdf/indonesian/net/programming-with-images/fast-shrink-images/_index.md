@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gambar Cepat Menyusut
 
 ## Perkenalan
@@ -188,11 +182,3 @@ Ya! Menambahkannya melalui NuGet membuat integrasi menjadi mudah, dan dokumentas
 
 ### Bagaimana saya bisa mendapatkan dukungan jika saya menghadapi masalah?
 Untuk pertanyaan atau masalah apa pun, kunjungi [Forum Aspose PDF untuk dukungan](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

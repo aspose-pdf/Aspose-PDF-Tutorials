@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất hình ảnh
 
 ## Giới thiệu
@@ -142,11 +136,3 @@ Bạn có thể lưu hình ảnh đã trích xuất ở nhiều định dạng k
 
 ### Tôi có thể tìm thêm tài nguyên cho Aspose.PDF ở đâu?  
 Bạn có thể kiểm tra [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) để biết thêm tài nguyên và ví dụ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

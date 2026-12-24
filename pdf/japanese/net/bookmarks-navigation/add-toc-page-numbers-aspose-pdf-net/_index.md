@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET を使用して PDF にページ番号付きの目次を追加する方法
 
 ## 導入
@@ -167,12 +160,3 @@ Aspose.PDF for .NET の機能をさらに詳しく調べるには、基本に慣
 - **サポートフォーラム**： [Asposeコミュニティに参加する](https://forum.aspose.com/c/pdf/10)
 
 このガイドが、PDFドキュメント管理機能の向上に役立つことを願っています。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

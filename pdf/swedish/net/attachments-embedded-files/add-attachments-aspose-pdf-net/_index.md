@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till bilagor till PDF-filer med Aspose.PDF .NET: En komplett guide för utvecklare
 
 ## Introduktion
@@ -160,12 +153,3 @@ A: Strömma data istället för att ladda hela filer i minnet när man hanterar 
 - **Support- och communityforum**: [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
 
 Vi hoppas att den här guiden har varit till hjälp. Fördjupa dig i Aspose.PDF .NET, förbättra dina PDF-hanteringsfunktioner och effektivisera dina dokumentarbetsflöden idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

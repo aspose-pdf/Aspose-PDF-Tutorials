@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložené strukturní prvky v PDF pomocí Javy
-
 
 ## Úvod do inline strukturních prvků v PDF pomocí Javy
 
@@ -220,11 +213,3 @@ Přístupné PDF soubory jsou výhodné pro uživatele se zdravotním postižen�
 ### Jak mohu v PDF vytvořit hypertextové odkazy?
 
 Chcete-li v PDF vytvořit hypertextové odkazy, použijte k tomu soubor Aspose.PDF pro Javu. `LinkAnnotation` a přidružte jej k požadovanému textu nebo prvku. Zadejte cílovou URL adresu nebo akci pro hypertextový odkaz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

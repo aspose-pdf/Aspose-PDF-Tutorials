@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF का उपयोग करके PDF पासवर्ड की जांच और प्रबंधन कैसे करें
 
 क्या आप अपनी व्यावसायिक प्रक्रियाओं में सुरक्षित PDF दस्तावेज़ों से निपट रहे हैं या आपको एक्सेस जाँच को स्वचालित करने की आवश्यकता है? यह व्यापक मार्गदर्शिका आपको बताएगी कि Java के लिए Aspose.PDF का उपयोग कैसे करें ताकि यह निर्धारित किया जा सके कि PDF पासवर्ड-संरक्षित है या नहीं, सुरक्षा विवरण प्राप्त करें और किसी सरणी से सही पासवर्ड की पहचान करें।
@@ -174,11 +169,3 @@ Java के लिए Aspose.PDF के साथ काम करते सम�
 - [मुफ्त परीक्षण](https://releases.aspose.com/pdf/java/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

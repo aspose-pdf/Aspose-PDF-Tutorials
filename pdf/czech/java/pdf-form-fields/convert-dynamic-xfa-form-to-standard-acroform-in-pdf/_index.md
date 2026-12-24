@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod dynamického formuláře XFA na standardní AcroForm v PDF
-
 
 ## Úvod do převodu dynamického formuláře XFA do standardního AcroFormu v PDF
 
@@ -94,11 +87,3 @@ Rozhodně! Pomocí Aspose.PDF pro Javu můžete převést více formulářů XFA
 ### Kde si mohu stáhnout Aspose.PDF pro Javu?
 
 Knihovnu Aspose.PDF pro Javu si můžete stáhnout z [tento odkaz](https://releases.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

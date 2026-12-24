@@ -6,12 +6,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmation avec des formulaires
 
 Les tutoriels Aspose.PDF pour .NET « Programmation avec des formulaires » sont des ressources essentielles pour les développeurs souhaitant créer et manipuler des formulaires PDF interactifs. Ces tutoriels offrent une introduction détaillée aux fonctionnalités de création, de modification et de remplissage de formulaires PDF avec la bibliothèque Aspose.PDF pour .NET. Vous apprendrez à créer des champs de formulaire, à ajouter des boutons, à effectuer des validations et des calculs, et à extraire des données des formulaires complétés. Grâce à ces tutoriels, vous serez capable de développer des applications performantes pour manipuler des formulaires PDF dans votre projet .NET.
@@ -57,10 +51,3 @@ Ces tutoriels proposent également des exemples de code détaillés, des explica
 | [Comment créer un PDF avec Aspose – Ajouter un champ à la collection](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Apprenez à créer un PDF et à ajouter un champ à une collection avec Aspose.PDF pour .NET grâce à ce guide étape par étape. |  
 
 | [Créer un document PDF avec plusieurs widgets de zone de texte – Guide étape par étape](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | Créez un PDF contenant plusieurs zones de texte avec Aspose.PDF pour .NET. Guide complet étape par étape. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

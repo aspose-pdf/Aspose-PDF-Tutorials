@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعديل حقول نماذج PDF باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -188,11 +181,3 @@ form.Save(outputPath);
 - **يدعم**: https://forum.aspose.com/c/pdf/10
 
 الآن بعد أن أصبحت لديك المعرفة اللازمة لتعديل حقول نموذج PDF باستخدام Aspose.PDF لـ .NET، ابدأ في التجربة وشاهد كيف يمكنه تبسيط مهام معالجة المستندات لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

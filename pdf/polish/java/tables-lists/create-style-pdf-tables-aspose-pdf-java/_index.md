@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i stylizować tabele PDF za pomocą Aspose.PDF dla Java
 
 ## Wstęp
@@ -188,11 +183,3 @@ Następne kroki mogą obejmować eksperymentowanie z dodatkowymi elementami doku
    - Rozważ optymalizację struktur danych i minimalizację operacji w pętlach.
 3. **Czy istnieją funkcje obsługi wielojęzycznych plików PDF?**
    - Tak, Aspose.PDF obsługuje wiele języków. Upewnij się, że kodowanie tekstu jest ustawione poprawnie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

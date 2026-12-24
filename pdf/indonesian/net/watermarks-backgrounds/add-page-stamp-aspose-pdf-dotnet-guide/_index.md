@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Stempel Halaman dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -153,11 +146,3 @@ Dalam panduan ini, kami telah menjelajahi cara menambahkan stempel halaman mengg
 - **Uji Coba Gratis**:Mulai bereksperimen dengan [Uji Coba Gratis Aspose](https://releases.aspose.com/pdf/net/) 
 
 Kami harap panduan ini membantu Anda mengintegrasikan page stamping ke dalam aplikasi Anda dengan lancar. Jika Anda merasa panduan ini bermanfaat, pertimbangkan untuk membagikannya dengan orang lain yang mungkin mendapat manfaat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

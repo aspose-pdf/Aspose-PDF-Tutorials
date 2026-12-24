@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-Anmerkungsmanipulation mit Aspose.PDF .NET meistern
 
 ## Einführung
@@ -213,12 +206,3 @@ In diesem Handbuch erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF-Dokumente 
 Weitere Informationen zu den Funktionen von Aspose.PDF finden Sie in der offiziellen [Aspose.PDF-Dokumentation](https://docs.aspose.com/pdf/net/).
 
 **Schlüsselwörter:** PDF-Anmerkungen mit Aspose.PDF .NET beherrschen, PDF-Anmerkungen bearbeiten, PDFs in .NET laden und darauf zugreifen
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

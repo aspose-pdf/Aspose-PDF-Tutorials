@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # पीडीएफ हेरफेर में महारत हासिल करना: Aspose.PDF .NET का उपयोग करके विशिष्ट पीडीएफ पृष्ठ क्षेत्रों को छवियों में निकालें और परिवर्तित करें
 
 ## परिचय
@@ -204,11 +197,3 @@ ms.Close();
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 अपनी पीडीएफ हैंडलिंग क्षमताओं को बढ़ाने और अपने दस्तावेज़ प्रसंस्करण वर्कफ़्लो को सुव्यवस्थित करने के लिए Aspose.PDF .NET की शक्ति को अपनाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

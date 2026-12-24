@@ -20,10 +20,6 @@ title: ドキュメントをPDFとして保存 – 楕円の追加方法とDOCX�
 url: /ja/net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントPDFを保存 – 楕円を追加しDOCXをPDFに変換する方法
 
 Wordファイルを調整した後に **save document pdf** が必要になったことはありませんか？しかし、最終的なPDFに図形を配置する方法が分からないこともあるでしょう。あなたは一人ではありません。多くのプロジェクト—請求書、契約書、デザインモックアップ—では **convert docx to pdf** *and* 結果のファイルにグラフィックを描画する必要があります。  
@@ -191,8 +187,3 @@ Console.WriteLine("DOCX successfully exported to PDF.");
 座標を調整したり、楕円を別の形状に置き換えたり、複数ページを連結したりして自由にカスタマイズしてください。**convert docx to pdf** とプログラムによる描画を組み合わせれば、可能性は無限です。
 
 質問がありますか？コメントを残すか、ライブラリの公式ドキュメントでさらにカスタマイズ方法を確認してください。コーディングを楽しんで、スタイリッシュな PDF をお楽しみください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

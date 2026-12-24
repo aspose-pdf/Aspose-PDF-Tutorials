@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie dostępnych oznaczonych plików PDF w Javie przy użyciu Aspose.PDF
 
 ## Wstęp
@@ -188,11 +183,3 @@ Następne kroki obejmują eksperymentowanie z bardziej zaawansowanymi funkcjami 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja PDF Aspose](https://reference.aspose.com/pdf/java/)
 - **Pobierać**:Uzyskaj dostęp do najnowszych wersji za pośrednictwem [Wydania Aspose](https://releases.aspos)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

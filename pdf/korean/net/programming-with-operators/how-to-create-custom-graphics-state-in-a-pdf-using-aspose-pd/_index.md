@@ -36,10 +36,6 @@ title: Aspose.Pdf를 사용하여 PDF에서 사용자 정의 그래픽 상태를
 url: /ko/net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf를 사용하여 PDF에서 사용자 정의 그래픽 상태 만들기
 
 PDF에서 **사용자 정의 그래픽 상태**를 만들어야 하는 경우, 이 튜토리얼에서는 Aspose.Pdf for .NET을 사용한 전체 과정을 보여줍니다. 페이지의 리소스 사전을 편집하고, 투명도와 블렌드 모드 매개변수를 정의한 뒤, 업데이트된 파일을 디스크에 저장하는 방법을 확인할 수 있습니다.
@@ -200,15 +196,8 @@ PDF 페이지는 자신의 리소스(폰트, 이미지, 그래픽 상태 등)를
 
 코드를 다중 페이지 문서, 다른 불투명도 값, 또는 대체 블렌드 모드에 맞게 자유롭게 적용해 보세요. 실험을 통해 PDF 워크플로우에서 사용자 정의 그래픽 상태가 제공하는 전체 잠재력을 발견할 수 있습니다.
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [How to create empty graphics state in a PDF with C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

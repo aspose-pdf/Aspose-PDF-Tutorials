@@ -57,11 +57,6 @@ url: /th/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การแปลง Java PDF เป็น Excel ด้วย Aspose.PDF – คู่มือขั้นตอนต่อขั้นตอน
 
 ## บทนำ
@@ -185,12 +180,3 @@ public class PDFToExcelConverter {
 - [วิธีแปลง PDF เป็น XML ด้วย Aspose.PDF สำหรับ Java: คู่มือขั้นตอนต่อขั้นตอน](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [ส่งออกข้อมูล PDF ไปยัง FDF ด้วย Aspose.PDF สำหรับ Java: คู่มือเชิงลึก](/pdf/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)
 - [แปลง PDF เป็น PNG ด้วย Aspose.PDF สำหรับ Java – คู่มือเชิงลึก](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

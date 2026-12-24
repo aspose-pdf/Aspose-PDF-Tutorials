@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีสร้าง PDF ที่สามารถเข้าถึงได้พร้อมรูปภาพโดยใช้ Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -176,11 +171,3 @@ A5: เข้าร่วมฟอรัม ให้ข้อเสนอแน
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.PDF สำหรับ Java วันนี้ และเปลี่ยนแปลงวิธีการสร้างเนื้อหาที่สามารถเข้าถึงได้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

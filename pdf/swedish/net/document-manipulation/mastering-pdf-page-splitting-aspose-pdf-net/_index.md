@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man delar PDF-sidor med Aspose.PDF för .NET
 
 ## Introduktion
@@ -166,12 +159,3 @@ Leta efter termer som "Aspose.PDF .NET siddelning" eller "C# dela PDF-sidor med 
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Vi hoppas att du tyckte att den här guiden var informativ och användbar. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

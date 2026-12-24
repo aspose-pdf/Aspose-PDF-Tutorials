@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF के साथ जावा में टैग किए गए PDF हेरफेर में महारत हासिल करें
 
 ## परिचय
@@ -191,11 +186,3 @@ document.save(dataDir + "/ModifiedTaggedPDF.pdf");
 - [नवीनतम संस्करण डाउनलोड करें](https://releases.aspose.com/pdf/java/)
 - [सदस्यता खरीदें](https://purchase.aspose.com/buy)
 - [निःशुल्क परीक्षण जानकारी](https://releases.aspose.com/pdf/java/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

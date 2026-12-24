@@ -76,23 +76,11 @@ og_description: Ottieni un report JSON chiaro e un diff visivo affiancato di due
 og_image_alt: Guida che mostra come confrontare i moduli PDF e produrre un report JSON delle differenze e un diff visivo affiancato usando Aspose.Pdf per .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Confronta i moduli PDF e genera JSON e diff visivo usando Aspose.Pdf per .NET
 Questo tutorial dimostra come confrontare due documenti PDF che contengono campi modulo con Aspose.Pdf per .NET. Valuta automaticamente i valori di ciascun campo, produce un report JSON dettagliato di eventuali differenze e crea un PDF di diff visivo affiancato in modo da vedere le modifiche a colpo d'occhio.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdf-forms" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -130,12 +118,3 @@ A: Assicurati che i file siano caricati correttamente (controllo `File.Exists`) 
 
 **Q: Il PDF di diff affiancato manterrà i campi modulo originali?**  
 A: Il diff visivo generato da `SideBySidePdfComparer.Compare` è un nuovo documento che mostra le differenze affiancate e non conserva i campi modulo interattivi dei PDF di origine.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

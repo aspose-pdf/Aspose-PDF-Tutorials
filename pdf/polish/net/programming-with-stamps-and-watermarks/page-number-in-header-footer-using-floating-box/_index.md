@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Numer strony w nagłówku i stopce za pomocą pola pływającego
 
 ## Wstęp
@@ -153,11 +147,3 @@ Możesz przeglądać wszystkie strony dokumentu i w podobny sposób stosować do
 
 ### A co, jeśli będę potrzebować wsparcia dla dodatkowych funkcji?  
 W przypadku dodatkowych pytań lub chęci uzyskania pomocy, możesz odwiedzić stronę [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

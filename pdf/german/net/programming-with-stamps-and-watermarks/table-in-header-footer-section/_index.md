@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelle im Kopf-/Fußzeilenbereich
 
 ## Einführung
@@ -257,11 +251,3 @@ Sie erreichen uns über die [Aspose-Forum](https://forum.aspose.com/c/pdf/10).
 
 ### Kann ich in anderen Abschnitten des PDF Tabellen erstellen?
 Absolut! Sie können Tabellen auch in Fußzeilen und Textabschnitten erstellen. Führen Sie dazu einfach die gleichen Schritte aus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

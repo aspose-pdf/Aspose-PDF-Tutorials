@@ -53,10 +53,6 @@ title: Weryfikacja podpisu PDF w C# – kompletny przewodnik Aspose.Pdf
 url: /pl/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Walidacja podpisu PDF w C# – kompletny przewodnik Aspose.Pdf
 
 Jeśli potrzebujesz **zweryfikować podpis PDF** w aplikacji .NET, ten tutorial pokaże Ci dokładnie, jak to zrobić. Nauczysz się **sprawdzać cyfrowy podpis PDF** przy użyciu Aspose.Pdf, wybrać właściwy algorytm skrótu oraz **sprawdzić ważność podpisu PDF** dla jednego lub wielu podpisów.
@@ -252,9 +248,3 @@ Opanowując te rozszerzenia, przekształcisz prosty skrypt walidacji w solidne, 
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

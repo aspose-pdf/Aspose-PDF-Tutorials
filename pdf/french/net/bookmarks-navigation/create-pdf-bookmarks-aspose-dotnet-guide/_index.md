@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer des signets PDF dans .NET avec Aspose.PDF : guide complet
 
 ## Introduction
@@ -166,11 +159,3 @@ A5 : Visitez le site officiel [Documentation .NET d'Aspose.PDF](https://referenc
 - **Essai gratuit :** [Essayez Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire :** [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Assistance du forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

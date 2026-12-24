@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF にページスタンプを追加する方法: 完全ガイド
 
 ## 導入
@@ -153,11 +146,3 @@ Aspose.PDF を使用する際にスムーズなパフォーマンスを確保す
 - **無料トライアル**実験を始める [Aspose 無料トライアル](https://releases.aspose.com/pdf/net/) 
 
 このガイドが、ページスタンプをアプリケーションにシームレスに統合する一助となれば幸いです。お役に立てましたら、ぜひ他の方と共有して、役立つ情報を共有してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

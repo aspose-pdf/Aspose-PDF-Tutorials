@@ -67,10 +67,6 @@ title: Cara merangkum PDF dengan Aspose.Pdf.AI – panduan lengkap
 url: /id/net/text-operations/how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara merangkum PDF dengan Aspose.Pdf.AI – panduan lengkap
 
 Jika Anda perlu **cara merangkum PDF** dalam aplikasi .NET, tutorial ini menunjukkan solusi siap‑jalankan. Anda akan melihat cara mengonversi PDF menjadi ringkasan, menghasilkan file ringkasan PDF, dan mengekstrak ringkasan dari PDF menggunakan Aspose.Pdf.AI dan layanan OpenAI.
@@ -271,8 +267,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Cara Mengekstrak Properti Halaman PDF Menggunakan Aspose.PDF .NET: Panduan Langkah-demi-Langkah](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
 - [Cara Mengekstrak Gambar dari PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah-demi-Langkah](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
 - [Cara Mengekstrak Tautan Hiper dari PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah-demi-Langkah](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

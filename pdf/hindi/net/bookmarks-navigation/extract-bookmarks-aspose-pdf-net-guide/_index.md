@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF से बुकमार्क कैसे निकालें: एक डेवलपर गाइड
 
 ## परिचय
@@ -174,11 +167,3 @@ namespace AsposePdfBookmarkExtractor
 - **सहयता मंच**: [प्रश्न पूछें या समस्याएँ रिपोर्ट करें](https://forum.aspose.com/c/pdf/10)
 
 आज ही पीडीएफ बुकमार्क निष्कर्षण में निपुणता प्राप्त करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

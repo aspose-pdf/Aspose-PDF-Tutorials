@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra anpassning av PDF-huvuden med Aspose.PDF för Java
 
 ## Introduktion
@@ -191,11 +186,3 @@ Du har nu bemästrat konsten att lägga till rubriker i dina PDF-dokument med As
 - **Gratis provperiod**Testa Aspose.PDF med en gratis testversion som finns tillgänglig på deras webbplats.
 - **Tillfällig licens**Skaffa en tillfällig licens för att låsa upp alla funktioner under utvecklingen.
 - **Stöd**För eventuella frågor, besök [Aspose PDF-forum](https://forum.aspose.com/c/pdf/) för stöd och hjälp från samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

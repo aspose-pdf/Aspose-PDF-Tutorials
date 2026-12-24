@@ -7,12 +7,6 @@ weight: 160
 url: /net/annotations/updatefreetextannotation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Update Free Text PDF Annotation
 
 ## Introduction
@@ -123,11 +117,3 @@ You can buy Aspose.PDF by visiting the [purchase page](https://purchase.aspose.c
 
 ### What should I do if I encounter issues?
 If you face any issues, you can seek help from the Aspose support forum [here](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

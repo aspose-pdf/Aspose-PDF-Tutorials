@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pola formularza PDF
-
 
 Formularze PDF są niezbędnym narzędziem do gromadzenia i przetwarzania danych. Dzięki Aspose.PDF for Java możesz bez wysiłku tworzyć, dostosowywać i manipulować polami formularzy w dokumentach PDF. W tej serii samouczków przeprowadzimy Cię przez zawiłości zarządzania polami formularzy PDF przy użyciu Java. Od podstawowych pól formularzy, takich jak pola tekstowe i przyciski, po bardziej zaawansowane elementy, takie jak podpisy cyfrowe, nasze samouczki obejmują wszystko.
 
@@ -51,11 +44,3 @@ Dowiedz się, jak kontrolować jakość obrazu podczas dodawania stempli graficz
 Dowiedz się, jak precyzyjnie wyrównać obiekty stempla tekstowego w plikach PDF za pomocą języka Java z Aspose.PDF dla języka Java. Popraw wygląd i czytelność dokumentu.
 ### [Wyodrębnij tekst z adnotacji stempla w pliku PDF za pomocą Java](./extract-text-from-stamp-annotation-in-pdf-using-java/)
 Dowiedz się, jak wyodrębnić tekst z adnotacji Stamp w PDF przy użyciu Java z tego kompleksowego przewodnika. Użyj Aspose.PDF dla Java do wydajnego przetwarzania dokumentów PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

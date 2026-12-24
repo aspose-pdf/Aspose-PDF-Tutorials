@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja z RGB do skali szarości
 
 ## Wstęp
@@ -127,11 +121,3 @@ Aspose.PDF dla .NET wymaga licencji. Możesz uzyskać [licencja tymczasowa](http
 ### Jakie są zalety konwersji plików PDF do skali szarości?
 
 Konwersja plików PDF do skali szarości pozwala zmniejszyć zużycie tuszu podczas drukowania, zmniejszyć rozmiar pliku i uzyskać profesjonalny, minimalistyczny wygląd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

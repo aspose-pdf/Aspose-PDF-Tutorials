@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimalizace PDF dokumentu
 
 ## Zavedení
@@ -117,11 +111,3 @@ Můžete porovnat velikosti souborů před optimalizací a po ní. Navíc si mů
 
 ### Můžu vrátit optimalizaci zpět?
 Ne, jakmile je PDF optimalizován a uložen, změny jsou trvalé. Vždy byste si měli uchovávat zálohu původního souboru.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

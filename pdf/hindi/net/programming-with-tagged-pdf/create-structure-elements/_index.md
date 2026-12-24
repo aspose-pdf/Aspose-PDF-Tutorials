@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # संरचना तत्व बनाएँ
 
 ## परिचय
@@ -202,11 +196,3 @@ document.Save(dataDir + "StructureElements.pdf");
 
 ### क्या कोई निःशुल्क परीक्षण उपलब्ध है?
 बिलकुल! निःशुल्क परीक्षण देखें [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

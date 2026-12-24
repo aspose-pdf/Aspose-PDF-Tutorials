@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buộc hiển thị bảng trên trang mới trong PDF bằng Java
-
 
 ## Giới thiệu về Force Table Rendering trên trang mới trong PDF bằng Java
 
@@ -132,11 +125,3 @@ Có, Aspose.PDF for Java phù hợp để tạo PDF quy mô lớn và cung cấp
 ### Tôi có thể ngắt trang tại những điểm cụ thể trong tài liệu PDF không?
 
 Có, bạn có thể buộc ngắt trang tại các điểm cụ thể trong tài liệu PDF bằng cách thao tác `IsInNewPage` tài sản như đã trình bày trong bài viết này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

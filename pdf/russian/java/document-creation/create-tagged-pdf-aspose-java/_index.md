@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание доступных тегированных PDF-файлов на Java с использованием Aspose.PDF
 
 ## Введение
@@ -188,11 +183,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/StructureElementsPdfDocument.pdf");
 ## Ресурсы
 - **Документация**: Изучите подробные руководства на [Документация Aspose PDF](https://reference.aspose.com/pdf/java/)
 - **Скачать**: Доступ к последним версиям через [Релизы Aspose](https://releases.aspos)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

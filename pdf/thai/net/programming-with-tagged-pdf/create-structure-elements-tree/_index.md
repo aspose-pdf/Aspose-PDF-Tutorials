@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างโครงสร้างองค์ประกอบแบบต้นไม้
 
 ## การแนะนำ
@@ -208,11 +202,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีอันท
 
 ### ฉันสามารถสมัครใบอนุญาตชั่วคราวได้อย่างไร?
 คุณสามารถสมัครขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -82,23 +82,11 @@ og_description: Formatea rápidamente celdas de tabla en un PDF con colores, bor
 og_image_alt: Guía que muestra cómo dar estilo al color de fondo, borde y relleno de celdas de tabla en un PDF usando Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizar el fondo, bordes y relleno de celdas de tabla en PDFs con Aspose.Pdf
 En este tutorial verás cómo generar un documento PDF, añadir una tabla de dos columnas y controlar con precisión la apariencia de cada celda. Al establecer colores de fondo, definir bordes y ajustar el relleno, puedes hacer que los datos de la tabla destaquen y tengan un aspecto pulido. El ejemplo usa las clases Aspose.Pdf Document y Table para demostrar cada opción de estilo.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -136,12 +124,3 @@ A: Sí, crea un `BorderInfo` con un `BorderSide` específico (p. ej., `new Bor
 
 **Q: ¿Cómo añado una tercera fila a la tabla después del código mostrado?**  
 A: Instancia una nueva `Row` con `Row newRow = dataTable.Rows.Add();` y luego agrega celdas a `newRow.Cells` como en las filas anteriores.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

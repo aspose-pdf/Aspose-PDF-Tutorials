@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggia l'arte di combinare i PDF con Aspose.PDF per .NET
 
 ## Introduzione
@@ -175,12 +168,3 @@ Pronti a provarlo? Scoprite le nostre risorse e iniziate a implementare queste s
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Speriamo che questo tutorial ti aiuti a padroneggiare l'arte di combinare file PDF usando Aspose.PDF per .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

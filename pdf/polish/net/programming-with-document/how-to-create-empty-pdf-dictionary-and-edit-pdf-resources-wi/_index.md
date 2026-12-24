@@ -49,10 +49,6 @@ title: Jak utworzyć pusty słownik PDF i edytować zasoby PDF przy użyciu Aspo
 url: /pl/net/programming-with-document/how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć pusty słownik PDF i edytować zasoby PDF przy użyciu Aspose.PDF w C#
 
 Jeśli potrzebujesz **utworzyć pusty słownik PDF** i następnie **edytować zasoby PDF** w aplikacji C#, ten przewodnik pokaże Ci dokładne kroki. Zobaczysz kompletny, działający przykład, który dodaje niestandardowy stan graficzny do pierwszej strony istniejącego pliku PDF.
@@ -277,8 +273,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Utwórz niestandardowy stan graficzny w PDF przy użyciu Aspose.Pdf](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [Jak utworzyć pusty stan graficzny w PDF przy użyciu C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

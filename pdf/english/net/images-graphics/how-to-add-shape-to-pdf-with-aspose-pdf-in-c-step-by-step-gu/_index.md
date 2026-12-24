@@ -44,10 +44,6 @@ title: How to Add Shape to PDF with Aspose.PDF in C# – Step‑by‑Step Guide
 url: /net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Shape to PDF with Aspose.PDF in C# – Complete Tutorial
 
 Ever wondered **how to add shape to PDF** without wrestling with low‑level byte streams? In many real‑world apps you need to highlight a region, underline a clause, or simply draw a bounding box for a signature field. The good news is that Aspose.PDF makes this a breeze. In this guide we’ll load a PDF document in C#, draw a rectangle, and save the result—nothing more, nothing less.
@@ -255,17 +251,10 @@ Feel free to experiment—maybe draw a watermark, highlight a table cell, or out
 
 Happy coding, and may your PDFs always look exactly how you intend!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [How to Add Hyperlinks in PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

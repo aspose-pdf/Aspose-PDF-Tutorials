@@ -72,11 +72,6 @@ url: /ko/java/conversion-export/export-pdf-xml-aspose-pdf-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java를 사용한 PDF를 XML로 내보내기: 완전 가이드
 
 ## 소개
@@ -285,11 +280,3 @@ A: 체험판은 페이지 수 제한(보통 10페이지)을 두지만, 정식 �
 - [Aspose.PDF for Java를 사용한 PDF를 XML로 변환하는 단계별 가이드](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [Aspose.PDF for Java를 사용한 PDF 북마크를 XML로 내보내기: 종합 가이드](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [Aspose.PDF Java를 활용한 PDF 변환 및 내보내기 튜토리얼](/pdf/java/conversion-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

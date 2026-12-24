@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية دمج وإدراج صفحات فارغة في ملفات PDF باستخدام .NET و Aspose.PDF
 
 ## مقدمة
@@ -177,11 +170,3 @@ pdfEditor.Concatenate(inputFile1, inputFile2, blankPagePath, outputPath);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 سيزودك هذا البرنامج التعليمي بالمعرفة اللازمة لتنفيذ ربط ملفات PDF وإدراج صفحات فارغة بكفاءة باستخدام Aspose.PDF لـ .NET. استكشف المزيد من الميزات، وخصّص سير عملك، وحسّن قدرات معالجة مستنداتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

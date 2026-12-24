@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Satır Aralığını Belirleyin
 
 ## giriiş
@@ -154,11 +148,3 @@ Evet, tam işlevsellik için edinebileceğiniz bir lisansa ihtiyacınız olacak 
 
 ### Birden fazla paragraf için satır aralığını nasıl ayarlarım?  
 Başvurabilirsiniz `TextFormattingOptions` her birine `TextFragment` veya `TextParagraph` birden fazla satır veya paragraf için aralıkları kontrol etmek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

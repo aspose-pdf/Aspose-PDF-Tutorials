@@ -51,11 +51,6 @@ url: /es/java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar marcadores PDF en Java con Aspose.PDF
 
 Agregar marcadores PDF programáticamente le permite convertir un documento estático en un recurso interactivo y fácil de navegar. En esta guía aprenderá **cómo agregar marcadores PDF** usando Aspose.PDF para Java, crear una Tabla de Contenidos (TOC), editar las preferencias del visor y guardar el archivo actualizado, todo sin edición manual ni herramientas de terceros.
@@ -181,12 +176,3 @@ R: Una sola licencia cubre todas las aplicaciones en la misma máquina, pero rev
 - [Cómo actualizar marcadores PDF usando la API de Aspose.PDF para Java: Guía paso a paso](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Crear una Tabla de Contenidos (TOC) en PDFs usando Aspose.PDF para Java: Guía para desarrolladores](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Recuperar marcadores PDF Java con Aspose.PDF – Guía completa](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

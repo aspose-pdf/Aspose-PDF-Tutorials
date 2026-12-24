@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasını Doğrula
 
 ## giriiş
@@ -142,11 +136,3 @@ Kontrol edebilirsiniz [Aspose.PDF belgeleri](https://reference.aspose.com/pdf/ne
 
 ### Aspose.PDF'in deneme sürümünü alabilir miyim?  
 Evet! Ücretsiz deneme sürümünü şuradan indirebilirsiniz: [Aspose sürüm sayfası](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

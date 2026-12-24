@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการตรวจจับข้อความและรูปภาพใน PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -183,11 +176,3 @@ Aspose.PDF รองรับการแปลงเป็นรูปแบบ
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ 30 วันที่ [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/pdf/net/).
 - **ใบอนุญาตชั่วคราว**:ยื่นขอใบอนุญาตชั่วคราวเพื่อขยายระยะเวลาทดสอบ
 - **สนับสนุน**: เข้าร่วมชุมชนบน [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10) เพื่อขอความช่วยเหลือและการหารือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

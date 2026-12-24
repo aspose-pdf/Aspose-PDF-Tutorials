@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 애플리케이션 링크를 포함하는 방법
 
 ## 소개
@@ -157,11 +150,3 @@ PDF에 애플리케이션 링크를 포함하는 것은 다음과 같은 시나�
 - **선적 서류 비치**: 가이드와 API 참조를 탐색하세요 [Aspose.PDF 문서](https://reference.aspose.com/pdf/net/).
 - **다운로드**: Aspose.PDF를 다음에서 받으세요. [Aspose 릴리스](https://releases.aspose.com/pdf/net/).
 - **구매 및 무료 체험**: 무료 체험판을 통해 전체 기능에 액세스하거나 다음에서 구매하세요. [Aspose 구매](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

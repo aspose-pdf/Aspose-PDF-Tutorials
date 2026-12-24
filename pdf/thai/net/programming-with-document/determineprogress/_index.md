@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดความคืบหน้าไปยังไฟล์ PDF
 
 ## การแนะนำ
@@ -109,7 +103,6 @@ Console.ReadLine();
 
 ขอแสดงความยินดี! คุณเพิ่งเรียนรู้วิธีการกำหนดความคืบหน้าของการแปลง PDF โดยใช้ Aspose.PDF สำหรับ .NET เมื่อทำตามขั้นตอนง่ายๆ เหล่านี้ คุณจะสามารถผสานรวมฟีเจอร์การจัดการ PDF ลงในแอปพลิเคชันของคุณได้อย่างมีประสิทธิภาพ โปรดจำไว้ว่าไลบรารีนี้มีคุณสมบัติมากมายนอกเหนือจากความคืบหน้าในการแปลง ดังนั้นอย่าลังเลที่จะสำรวจเอกสารประกอบที่ครอบคลุม [ที่นี่](https://reference-aspose.com/pdf/net/).
 
-
 ## คำถามที่พบบ่อย
 
 ### Aspose.PDF สำหรับ .NET คืออะไร?  
@@ -126,11 +119,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ค
 
 ### ฉันจะขอใบอนุญาตชั่วคราวสำหรับ Aspose.PDF ได้อย่างไร  
 หากต้องการขอใบอนุญาตชั่วคราวเพื่อการประเมิน คุณสามารถทำตามลิงก์นี้: [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

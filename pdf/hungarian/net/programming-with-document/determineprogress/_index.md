@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF fájlba való készítés folyamatának meghatározása
 
 ## Bevezetés
@@ -109,7 +103,6 @@ Console.ReadLine();
 
 Gratulálunk! Megtanultad, hogyan határozhatod meg egy PDF konvertálás előrehaladását az Aspose.PDF for .NET segítségével. Ezeket az egyszerű lépéseket követve hatékonyan integrálhatod a PDF-manipulációs funkciókat az alkalmazásaidba. Ne feledd, hogy ez a könyvtár a konvertálás előrehaladásán túl számos más funkciót is kínál, ezért ne habozz böngészni a kiterjedt dokumentációját. [itt](https://reference.aspose.com/pdf/net/).
 
-
 ## GYIK
 
 ### Mi az Aspose.PDF .NET-hez?  
@@ -126,11 +119,3 @@ Természetesen! Közösségi támogatást találhatsz az Aspose fórumon. [itt](
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.PDF fájlhoz?  
 Ideiglenes engedély igényléséhez értékeléshez kövesse az alábbi linket: [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

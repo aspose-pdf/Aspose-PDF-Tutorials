@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να διαγράψετε σελίδες από ένα PDF χρησιμοποιώντας το Aspose.PDF .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -145,11 +138,3 @@ using Aspose.Pdf;
 - **Δωρεάν δοκιμή**: Ξεκινήστε με μια δοκιμαστική έκδοση για σκοπούς δοκιμής από [αυτός ο σύνδεσμος](https://releases.aspose.com/pdf/net/)
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για εκτεταμένη πρόσβαση χωρίς χρέωση [εδώ](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: Συμμετέχετε στη συζήτηση στο [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10) για να λάβετε βοήθεια και να μοιραστείτε γνώσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

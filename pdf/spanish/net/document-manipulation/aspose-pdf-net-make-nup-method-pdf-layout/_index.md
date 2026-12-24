@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando el método MakeNUp de Aspose.PDF .NET para diseños PDF eficientes
 
 ## Introducción
@@ -151,11 +144,3 @@ En este tutorial, explicamos cómo configurar y utilizar Aspose.PDF. `MakeNUp` M
 - **Compra:** Adquiera una licencia para acceder a todas las funciones en [Sitio de compras de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita:** Comience con una prueba gratuita para evaluar las funciones visitando el sitio [página de descarga](https://releases.aspose.com/pdf/net/).
 - **Licencia temporal:** Obtenga una licencia temporal a través de este [enlace](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

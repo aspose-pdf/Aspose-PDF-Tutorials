@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Niewidoczna adnotacja w pliku PDF
 
 ## Wstęp
@@ -124,11 +118,3 @@ Po prostu powtórz proces tworzenia adnotacji dla każdej adnotacji, którą chc
 
 ### Co zrobić, jeśli mój dokument PDF ma wiele stron?  
 Numer strony można określić podczas tworzenia adnotacji, zmieniając `doc.Pages[1]` do żądanego indeksu strony.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

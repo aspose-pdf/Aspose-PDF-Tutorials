@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF의 텍스트 구조 스타일 지정
-
 
 ## 소개
 
@@ -211,11 +204,3 @@ PDF 문서에 워터마크 텍스트 조각을 추가하여 PDF 문서를 보호
 ### Java용 Aspose.PDF에 대한 추가 정보와 문서는 어디에서 찾을 수 있나요?
 
 Java용 Aspose.PDF에 대한 포괄적인 설명서는 다음에서 찾을 수 있습니다. [여기](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ मास्टर टैग की गई पीडीएफ रचना
 
 ## परिचय
@@ -189,11 +182,3 @@ Aspose.PDF के साथ काम करते समय प्रदर्�
 - **छवि आकार अनुकूलित करें**: लोड समय और फ़ाइल आकार को कम करने के लिए उचित आकार की छवियों का उपयोग करें।
 ## निष्कर्ष
 .NET के लिए Aspose.PDF का उपयोग करके टैग किए गए PDF बनाना सही मार्गदर्शन के साथ सरल है। दस्तावेज़ गुण सेट करके, लिंक जोड़कर और छवियाँ एम्बेड करके, आप सुलभ, SEO-अनुकूल दस्तावेज़ बना सकते हैं। इसके व्यापक दस्तावेज़ीकरण में तल्लीन होकर Aspose.PDF की क्षमताओं का अन्वेषण करना जारी रखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

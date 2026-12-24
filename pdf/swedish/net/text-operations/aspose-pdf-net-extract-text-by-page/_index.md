@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahera text från varje sida med Aspose.PDF för .NET: En omfattande guide
 
 ## Introduktion
@@ -171,11 +164,3 @@ Redo att ta det vidare? Implementera dessa tekniker i ditt nästa projekt och se
 - **Tillfällig licens**Få mer utvärderingstid genom [Aspose tillfälliga licenser](https://purchase.aspose.com/temporary-license/)
 
 Omfamna kraften i Aspose.PDF för .NET i ditt nästa projekt och lås upp effektiv PDF-textutvinning idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

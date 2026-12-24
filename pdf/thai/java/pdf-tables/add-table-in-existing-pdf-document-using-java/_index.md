@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มตารางในเอกสาร PDF ที่มีอยู่โดยใช้ Java
-
 
 ## บทนำสู่การเพิ่มตารางในเอกสาร PDF ที่มีอยู่โดยใช้ Java
 
@@ -144,11 +137,3 @@ pdfDocument.save("modified-document.pdf");
 ### ฉันสามารถดึงข้อมูลจากตารางที่มีอยู่แล้วในเอกสาร PDF ได้หรือไม่
 
 ใช่ คุณสามารถดึงข้อมูลจากตารางที่มีอยู่ในเอกสาร PDF ได้โดยใช้ Aspose.PDF สำหรับ Java โปรดดูเอกสารประกอบสำหรับวิธีการดึงข้อมูลและตัวอย่าง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

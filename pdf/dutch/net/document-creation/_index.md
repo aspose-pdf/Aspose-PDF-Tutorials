@@ -5,21 +5,12 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zelfstudies voor het maken van PDF-documenten met Aspose.PDF voor .NET
 
 Onze tutorials over documentcreatie bieden uitgebreide begeleiding bij het programmatisch genereren van PDF-bestanden in .NET. Volg deze stapsgewijze handleidingen om te leren hoe u PDF-documenten helemaal zelf kunt maken, sjablonen kunt gebruiken, kunt converteren vanuit andere formaten en eigenschappen op documentniveau kunt implementeren. Deze praktische tutorials bevatten complete codevoorbeelden voor verschillende scenario's voor documentcreatie, waarmee u robuuste PDF-generatiemogelijkheden in uw .NET-applicaties kunt bouwen.
 
 ## Beschikbare tutorials
 
-
-
-{{< tutorial-card link="./create-pdf-x-3-document/" title="PDF/X‑3‑document met drie pagina's maken met Aspose.Pdf voor .NET" imgSrc="./create-pdf-x-3-document/images/thumb.png" >}}
 ### [PDF-boekjes maken met Aspose.PDF voor .NET: een stapsgewijze handleiding](./aspose-pdf-net-create-booklets-tutorial/)
 Leer hoe u professionele PDF-boekjes maakt met Aspose.PDF voor .NET. Deze tutorial behandelt de installatie, implementatie en praktische toepassingen.
 ### [PDF-document maken met Aspose in C# – een stapsgewijze handleiding](./create-pdf-document-with-aspose-in-c-step-by-step-guide/)
@@ -87,7 +78,6 @@ Leer hoe u met Aspose.PDF voor .NET en C# Bates-nummers toevoegt aan PDF-documen
 ### [PDF-document maken – lege pagina toevoegen, rechthoek tekenen en opslaan](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 Leer hoe u een PDF-document maakt, een lege pagina toevoegt, een rechthoek tekent en het bestand opslaat met Aspose.PDF voor .NET.
 
-
 ### [PDF-document maken met Aspose.PDF – volledige C#-handleiding](./create-pdf-document-with-aspose-pdf-full-c-guide/)
 Leer stap voor stap hoe u een PDF-document maakt met Aspose.PDF in C#, inclusief codevoorbeelden en best practices.
 
@@ -121,11 +111,3 @@ Leer hoe u een PDF-paragraaf maakt, grafische elementen toevoegt en een pagina i
 - [Download Aspose.PDF voor Net](https://releases.aspose.com/pdf/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

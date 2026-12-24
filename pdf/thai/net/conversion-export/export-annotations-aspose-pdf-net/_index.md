@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการส่งออกคำอธิบายประกอบ PDF โดยใช้ Aspose.PDF .NET
 
 **ส่งออกคำอธิบายประกอบ PDF อย่างมีประสิทธิภาพด้วย Aspose.PDF .NET**
@@ -163,12 +156,3 @@ class PdfAnnotationEditor(annotationEditor) {
 - **ซื้อใบอนุญาต**- [ซื้อเลย](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [รับการทดลองใช้ฟรี](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So extrahieren Sie PDF-Anhänge mit Aspose.PDF für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -189,11 +182,3 @@ Aspose.PDF unterstützt verschiedene Integrationen, darunter Cloud-Dienste wie A
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/pdf/10)
 
 Wenn Sie dieser Anleitung folgen, sind Sie bestens gerüstet, um PDF-Anhänge mit Aspose.PDF für .NET effizient zu verarbeiten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Radioknapp
 
 ## Introduktion
@@ -148,11 +142,3 @@ Absolut! Aspose.PDF stöder olika formulärfält, inklusive textfält, kryssruto
 
 ### Var kan jag köpa Aspose.PDF för .NET?
 Du kan köpa en licens för Aspose.PDF [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-documenten valideren op PDF/A-1b-compatibiliteit met Aspose.PDF voor Java
 
 ## Invoering
@@ -156,11 +151,3 @@ Als u de functies van Aspose.PDF verder wilt verkennen, kunt u vervolgens experi
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met het beheersen van PDF-validatie met Aspose.PDF voor Java en verbeter de betrouwbaarheid van uw digitale documenten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

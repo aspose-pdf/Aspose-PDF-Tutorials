@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat hypertextové odkazy do PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -179,11 +172,3 @@ A: I když je to výkonné, mějte na paměti náklady na licence pro komerční
 - **Fórum podpory**: [Podpora PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a využili plný potenciál Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

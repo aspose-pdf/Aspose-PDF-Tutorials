@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание динамических заголовков PDF-файлов с таблицами и изображениями с помощью Aspose.PDF .NET
 
 ## Введение
@@ -160,11 +153,3 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/TableInHeaderFooterSection_out.pdf");
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 
 Начните свой путь к созданию динамичных, визуально привлекательных PDF-файлов уже сегодня с Aspose.PDF для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

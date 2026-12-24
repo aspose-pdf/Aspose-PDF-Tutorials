@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF AB標準の検証
 
 ## 導入
@@ -20,7 +14,6 @@
 今日の急速に進化するデジタル世界において、PDF準拠規格は、デジタル文書の長期保存、アクセシビリティ、そして信頼性を確保する上で極めて重要な役割を果たしています。PDFを日常的に扱う方であれば、PDF/A規格についてご存知でしょう。これは、電子文書をアーカイブし、その内容と外観を長期にわたって維持するために設計された規格です。しかし、PDFがこの規格を満たしているかどうかをどのように検証すればよいのでしょうか？
 
 Aspose.PDF for .NET を使えば、PDF の PDF/A 準拠を検証するのは想像以上に簡単です。わずか数行のコードで PDF を PDF/A 標準に準拠しているか検証する方法を詳しく見ていきましょう。 
-
 
 ## 前提条件
 
@@ -106,11 +99,3 @@ PDF/Aは、電子文書のアーカイブと長期保存を目的として設計
 
 ### PDF が PDF/A 検証に合格しなかった場合はどうなりますか?
 PDFが検証に失敗した場合、XML結果ファイルで具体的な問題点の詳細が提供されます。その後、Aspose.PDFの強力な編集機能を使用して、ドキュメントを適切に修正できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

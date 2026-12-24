@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавлять и извлекать поля формы PDF с помощью Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -184,11 +177,3 @@ editor.Save(dataDir + "/AddedFields_out.pdf");
 - **Поддерживать:** [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Начните свой путь к освоению обработки PDF-файлов с помощью Aspose.PDF для .NET и раскройте потенциал автоматизированной обработки документов!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

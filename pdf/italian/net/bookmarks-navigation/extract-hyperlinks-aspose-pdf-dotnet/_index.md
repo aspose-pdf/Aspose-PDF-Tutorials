@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come estrarre collegamenti ipertestuali dai PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -149,11 +142,3 @@ A: Verifica che il documento sia caricato correttamente e controlla la validità
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Speriamo che questo tutorial ti sia stato utile. Buona programmazione e scopri di più su cosa Aspose.PDF può fare per te!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

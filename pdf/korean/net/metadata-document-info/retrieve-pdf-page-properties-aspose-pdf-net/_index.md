@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 페이지 속성을 검색하는 방법(단계별 가이드)
 
 ## 소개
@@ -207,12 +200,3 @@ pageEditor.BindPdf(dataDir + "/input.pdf");
 - **지원 포럼**: [포럼에 질문하기](https://forum.aspose.com/c/pdf/10)
 
 이러한 도구와 지식을 활용하면 Aspose.PDF for .NET을 사용하여 PDF 페이지 속성을 효율적으로 관리할 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

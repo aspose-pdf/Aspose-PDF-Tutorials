@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Lisensi Aspose.PDF Menggunakan Stream di Java
 
 ## Perkenalan
@@ -185,11 +180,3 @@ Dalam tutorial ini, Anda telah mempelajari cara menetapkan lisensi Aspose.PDF me
 - **Forum Dukungan:** [Dukungan Komunitas Aspose](https://forum.aspose.com/c/pdf/10)
 
 Tutorial ini bertujuan untuk memberi Anda dasar yang kuat untuk bekerja dengan Aspose.PDF untuk Java, memastikan proyek Anda efisien dan mudah dikelola. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

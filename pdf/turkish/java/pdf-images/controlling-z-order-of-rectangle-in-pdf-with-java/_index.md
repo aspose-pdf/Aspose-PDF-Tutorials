@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile PDF'deki Dikdörtgenin Z-Sırasını Kontrol Etme
-
 
 ## giriiş
 
@@ -111,11 +104,3 @@ Evet, Aspose.PDF for Java çok yönlüdür ve hem temel PDF görevlerinde hem de
 ### Java için Aspose.PDF için daha fazla örnek ve dokümanı nerede bulabilirim?
 
 Ayrıntılı belgeleri ve daha fazla kod örneğini şu adreste inceleyebilirsiniz: [Java belgeleri için Aspose.PDF](https://reference.aspose.com/pdf/java/) sayfa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

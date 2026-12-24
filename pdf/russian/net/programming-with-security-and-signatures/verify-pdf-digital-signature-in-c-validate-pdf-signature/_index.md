@@ -34,10 +34,6 @@ title: Проверка цифровой подписи PDF в C# – вали�
 url: /ru/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-validate-pdf-signature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверка цифровой подписи PDF в C# – проверка подписи PDF
 
 Если вам необходимо **проверить цифровую подпись PDF** в .NET‑приложении, это руководство покажет, как **проверять подпись PDF** программно с помощью Aspose.PDF. Вы увидите полный, исполняемый пример, который загружает подписанный PDF, проверяет каждую подпись и сообщает, была ли какая‑либо подпись изменена.
@@ -231,8 +227,3 @@ Signature ID: 1, Compromised: False
 
 - [Проверка подписи PDF в C# – полное руководство по проверке цифровой подписи PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net проверка цифровой подписи](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

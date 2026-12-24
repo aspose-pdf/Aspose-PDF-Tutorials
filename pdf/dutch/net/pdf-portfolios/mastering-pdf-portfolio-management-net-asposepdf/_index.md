@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-portfoliobeheer in .NET onder de knie krijgen met Aspose.PDF
 
 ## Invoering
@@ -178,11 +171,3 @@ Klaar om deze kennis in de praktijk te brengen? Probeer het vandaag nog!
 - **Gratis proefperiode:** Test functies uit via een gratis proefversie die beschikbaar is op [Aspose's gratis releasepagina](https://releases.aspose.com/pdf/net/).
 - **Tijdelijke licentie:** Verkrijg een evaluatielicentie van [Aspose Tijdelijke Licenties](https://purchase.aspose.com/temporary-license/).
 - **Steun:** Voor vragen en ondersteuning kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

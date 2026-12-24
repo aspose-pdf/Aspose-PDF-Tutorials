@@ -32,10 +32,6 @@ title: ตรวจสอบลายเซ็น PDF ด้วย C# และ 
 url: /th/net/programming-with-security-and-signatures/verify-pdf-signature-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบลายเซ็น PDF ใน C# ด้วย Aspose.PDF – คู่มือเต็ม
 
 หากคุณต้องการ **ตรวจสอบลายเซ็น PDF** ในแอปพลิเคชัน .NET คู่มือนี้จะแสดงวิธีทำอย่างกระชับด้วย Aspose.PDF คุณจะได้เรียนรู้วิธี **ตรวจสอบลายเซ็นดิจิทัล PDF**, **แสดงรายการลายเซ็น PDF**, และตรวจจับลายเซ็นที่เสียหายในไม่กี่บรรทัดของโค้ด
@@ -257,8 +253,3 @@ Signature compromised
 
 - [ตรวจสอบลายเซ็น PDF ใน C# – คู่มือเต็มเพื่อ Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Добавление текста в PDF с помощью Aspose.PDF для Java: пошаговое руководство
 
 ## Введение
@@ -184,11 +179,3 @@ A: Да, при звонке укажите желаемый номер стра
 - **Скачать:** [Выпуски Aspose PDF](https://releases.aspose.com/pdf/java/)
 - **Покупка:** [Купить лицензию Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** [Попробуйте бесплатную лицензию](https://www.aspose.com/purchase/free-trial.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

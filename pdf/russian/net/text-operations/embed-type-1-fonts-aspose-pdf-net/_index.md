@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Внедрение шрифтов Type 1 в PDF-файлы с помощью Aspose.PDF .NET
 
 ## Введение
@@ -175,12 +168,3 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/EmbeddedFonts-updated_out.pdf");
 - **Поддерживать**: [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Начните свой путь к освоению Aspose.PDF для .NET уже сегодня и возьмите под полный контроль все ваши потребности в обработке документов!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

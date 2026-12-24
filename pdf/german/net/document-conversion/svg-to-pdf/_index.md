@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG zu PDF
 
 ## Einführung
@@ -105,11 +99,3 @@ Aspose.PDF bietet eine kostenlose Testversion an. Für den vollen Funktionsumfan
 
 ### Wo finde ich Unterstützung für Aspose.PDF?
 Sie können Unterstützung von der Aspose-Community erhalten auf deren [Support-Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

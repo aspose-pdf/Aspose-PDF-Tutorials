@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přidání barevných čarových vrstev do PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -197,11 +190,3 @@ Nyní jste se naučili, jak přidat do PDF vrstvy s červenými, zelenými a mod
 - "Vylepšení PDF dokumentů"
 - "Přidat řádky do PDF"
 - "Techniky vizualizace PDF"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

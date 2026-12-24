@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come stampare pagine specifiche da un PDF utilizzando Aspose.PDF per .NET in C#
 
 ## Introduzione
@@ -179,12 +172,3 @@ Esplora altre funzionalità di Aspose.PDF, come la modifica o l'unione di docume
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Esplora queste risorse per approfondire le tue conoscenze e migliorare le tue capacità di stampa PDF con Aspose.PDF per .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

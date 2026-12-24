@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에서 텍스트 추출: 완전한 가이드
 
 ## 소개
@@ -187,11 +180,3 @@ A5: Aspose.PDF는 유니코드를 지원하며 다양한 언어 인코딩이 적
 - **지원하다**: 커뮤니티에 도움을 요청하세요. [Aspose 포럼](https://forum.aspose.com/c/pdf/10).
 
 이 가이드가 Aspose.PDF를 사용하여 .NET 프로젝트에서 PDF 텍스트 추출을 효과적으로 관리하는 데 도움이 되기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

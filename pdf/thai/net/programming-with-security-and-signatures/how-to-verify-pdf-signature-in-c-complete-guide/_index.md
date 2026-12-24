@@ -22,10 +22,6 @@ title: วิธีตรวจสอบลายเซ็น PDF ใน C# – 
 url: /th/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจสอบลายเซ็น PDF ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีตรวจสอบลายเซ็น pdf** ในโครงการ .NET โดยไม่ต้องบิดหัวของคุณไหม? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น ในหลายอุตสาหกรรมที่มีการควบคุม PDF ที่ลงลายเซ็นเป็นคำสั่งสุดท้าย ดังนั้นการยืนยันว่าลายเซ็นยังคงเชื่อถือได้จึงเป็นสิ่งที่จำเป็นมากกว่าการมีไว้ใช้—มันเป็นข้อบังคับ  
@@ -241,8 +237,3 @@ dotnet run
 ทดลองเพิ่ม logging, สร้าง UI รอบคอนโซลเอาต์พุต หรือปรับแต่งตามต้องการ พื้นฐานตอนนี้อยู่ในเครื่องมือของคุณแล้วและไม่มีขีดจำกัดใด ๆ
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

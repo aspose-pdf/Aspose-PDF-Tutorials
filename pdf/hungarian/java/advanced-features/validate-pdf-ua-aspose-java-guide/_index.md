@@ -72,12 +72,6 @@ url: /hu/java/advanced-features/validate-pdf-ua-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ellenőrizhetjük a PDF-et az Aspose PDF Java licenccel – Lépésről‑lépésre útmutató
 
 ## Bevezetés
@@ -235,17 +229,8 @@ Induljon el a PDF hozzáférhetőség felé vezető úton az Aspose.PDF for Java
 **Tesztelve a következővel:** Aspose.PDF for Java 25.3  
 **Szerző:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hozzon létre hozzáférhető címkézett PDF-eket az Aspose.PDF for Java-val: Lépésről‑lépésre útmutató](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [PDF exportálása XML-be az Aspose.PDF for Java használatával: Teljes útmutató](/pdf/java/conversion-export/export-pdf-xml-aspose-pdf-java-guide/)
 - [PDF-ek konvertálása XML-be az Aspose.PDF for Java-val: Lépésről‑lépésre útmutató](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić strony z pliku PDF za pomocą strumieni w .NET z Aspose.PDF
 
 ## Wstęp
@@ -157,12 +150,3 @@ Poznaj inne funkcje Aspose.PDF, takie jak scalanie plików PDF lub dodawanie zna
 - **Forum wsparcia**: [Wsparcie Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Mamy nadzieję, że ten samouczek okazał się pomocny. Jeśli masz jakieś pytania lub potrzebujesz dalszej pomocy, nie wahaj się skontaktować z nami za pośrednictwem forum wsparcia. Szczęśliwego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

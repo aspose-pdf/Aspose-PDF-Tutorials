@@ -65,10 +65,6 @@ title: วิธีสรุป PDF ด้วย Aspose.Pdf.AI – คู่ม�
 url: /th/net/text-operations/how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสรุป PDF ด้วย Aspose.Pdf.AI – คู่มือฉบับสมบูรณ์
 
 หากคุณต้องการ **วิธีสรุป PDF** ในแอปพลิเคชัน .NET นี้เป็นโซลูชันพร้อมใช้งานที่คุณสามารถรันได้ทันที คุณจะได้เห็นวิธีแปลง PDF เป็นสรุป, สร้างไฟล์สรุป PDF, และดึงสรุปจาก PDF ด้วย Aspose.Pdf.AI และบริการ OpenAI
@@ -262,7 +258,6 @@ var options = OpenAISummaryCopilotOptions.Create()
 
 *คุณมีโซลูชันพร้อมผลิตภัณฑ์สำหรับสรุป PDF ด้วย Aspose.Pdf.AI และ OpenAI แล้ว นำไปใช้งาน ปรับแต่ง และให้ AI จัดการงานสกัดเนื้อหาที่หนักหน่วง*
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่นในโปรเจกต์ของคุณ
@@ -270,8 +265,3 @@ var options = OpenAISummaryCopilotOptions.Create()
 - [How to Extract PDF Page Properties Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
 - [How to Extract Images from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
 - [How to Extract Hyperlinks from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

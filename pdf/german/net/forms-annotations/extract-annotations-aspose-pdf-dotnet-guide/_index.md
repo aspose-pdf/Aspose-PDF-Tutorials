@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie extrahierte Anmerkungen mit Aspose.PDF für .NET: Ein Entwicklerhandbuch
 
 ## Einführung
@@ -163,11 +156,3 @@ Im nächsten Schritt können Sie weitere Funktionen von Aspose.PDF erkunden, bei
 - **Kostenlose Testversion**: Testen Sie die Bibliothek mit einer kostenlosen Testversion unter [Aspose-Veröffentlichungen](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz**: Erwerben Sie eine temporäre Lizenz von [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: Weitere Hilfe finden Sie im [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

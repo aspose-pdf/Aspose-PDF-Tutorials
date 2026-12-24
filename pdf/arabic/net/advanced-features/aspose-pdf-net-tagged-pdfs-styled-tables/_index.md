@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إنشاء ملفات PDF سهلة الوصول باستخدام Aspose.PDF .NET: إنشاء ملفات PDF مُعلَّمة باستخدام جداول مُنسَّقة
 
 ## مقدمة
@@ -156,11 +149,3 @@ for (int colIndex = 0; colIndex < 3; colIndex++) {
 
 ## توصيات الكلمات الرئيسية:
 ["ملف PDF مُعلَّم يمكن الوصول إليه"، "Aspose.PDF .NET"، "جداول مُصمَّمة في PDF"، "توافق PDF/UA"، "إنشاء PDF مُنظَّم"]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

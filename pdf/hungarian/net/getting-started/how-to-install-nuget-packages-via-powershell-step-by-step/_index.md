@@ -24,10 +24,6 @@ title: Hogyan telepítsünk NuGet csomagokat PowerShell segítségével – lép
 url: /hu/net/getting-started/how-to-install-nuget-packages-via-powershell-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan telepítsünk nuget csomagokat PowerShell segítségével – lépésről lépésre
 
 Gondolkodtál már azon, **hogyan telepítsünk nuget** csomagokat anélkül, hogy megnyitnád a Visual Studio‑t? Nem vagy egyedül. Sok CI pipeline‑ban vagy friss gépeken a leggyorsabb megoldás, ha PowerShell‑be lépsz – lehetőleg *run powershell as admin* – és hagyod, hogy a csomagkezelő elvégezze a dolgát.
@@ -154,8 +150,3 @@ Az ellenőrzési lépés változatlan marad; csak ne felejtsd el a `-Source` kap
 Következő lépések? Próbálj meg több csomagot egyetlen scriptbe felvenni, fedezd fel a `-Scope` paramétert a projekt helyi telepítéséhez, vagy kombináld ezeket a parancsokat a `Invoke-Expression`‑nel, hogy egy könnyűsúlyú telepítőt építs a csapatod számára. És ha elakadsz, ne feledd a **how to verify package** lépést – a verzió megtekintése a `Get-Package`‑ben gyakran a leggyorsabb módja a probléma felderítésének.
 
 Boldog PowerShell‑ozást! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

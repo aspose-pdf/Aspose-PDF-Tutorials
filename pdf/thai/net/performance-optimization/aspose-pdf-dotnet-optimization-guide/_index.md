@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # คู่มือครอบคลุมสำหรับการเพิ่มประสิทธิภาพ PDF ใน .NET โดยใช้ Aspose.PDF
 
 ## การแนะนำ
@@ -215,12 +208,3 @@ doc.Save(outFile);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถเพิ่มประสิทธิภาพ PDF ของคุณได้อย่างมีประสิทธิภาพโดยใช้ Aspose.PDF สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

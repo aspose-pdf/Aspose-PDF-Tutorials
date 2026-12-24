@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βελτιστοποιήστε το PDF συμπιέζοντας εικόνες στο Aspose.PDF
  
 Η βελτιστοποίηση των αρχείων PDF είναι απαραίτητη για τη μείωση του μεγέθους του αρχείου, διατηρώντας παράλληλα την ποιότητα του εγγράφου. Με το Aspose.PDF για .NET, μπορείτε να συμπιέσετε αποτελεσματικά εικόνες σε ένα PDF χρησιμοποιώντας ενσωματωμένες επιλογές βελτιστοποίησης. Αυτός ο οδηγός παρουσιάζει ένα απλό παράδειγμα C# όπου φορτώνεται ένα αρχείο PDF, ενεργοποιείται η συμπίεση εικόνας, προσαρμόζονται οι ρυθμίσεις ποιότητας και αποθηκεύεται το βελτιστοποιημένο έγγραφο. Ακολουθώντας αυτά τα βήματα, μπορείτε να διασφαλίσετε ότι τα PDF σας παραμένουν ελαφριά και εύκολα στην κοινή χρήση χωρίς συμβιβασμούς στη σαφήνεια.  
  
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/images/shrink-image" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Οδηγίες εγκατάστασης:  
 Για να χρησιμοποιήσετε το Aspose.PDF για .NET, ακολουθήστε τα εξής βήματα:  
@@ -54,11 +42,3 @@
 Αναφορά API: [Aspose.PDF για .NET API](https://reference.aspose.com/pdf/net/)  
 Δωρεάν δοκιμή: [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/)  
 Φόρουμ υποστήριξης: [Υποστήριξη Aspose](https://forum.aspose.com/c/pdf/10) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplacer les polices manquantes
 
 ## Introduction
@@ -117,11 +111,3 @@ Absolument ! Aspose.PDF prend en charge la conversion vers différents formats,
 
 ### Où puis-je trouver de l'aide pour Aspose.PDF ?
 Vous pouvez trouver du soutien et poser des questions sur le forum Aspose [ici](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

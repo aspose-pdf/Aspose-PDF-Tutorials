@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menghapus Bookmark di PDF menggunakan Aspose.PDF .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -188,11 +181,3 @@ J: Pertimbangkan untuk mengenkripsi PDF Anda atau mengatur izin menggunakan fitu
 - **Mendukung:** [Forum Komunitas PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan panduan lengkap ini, Anda akan diperlengkapi dengan baik untuk mengelola bookmark dalam dokumen PDF Anda secara efektif menggunakan Aspose.PDF for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

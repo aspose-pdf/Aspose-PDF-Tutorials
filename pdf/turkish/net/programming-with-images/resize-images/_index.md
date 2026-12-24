@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Resimleri Yeniden Boyutlandırma
 
 ## giriiş
@@ -167,11 +161,3 @@ Hayır, Aspose.PDF Java ve Android dahil olmak üzere çeşitli platformlar içi
 
 ### Aspose.PDF sorunlarıyla ilgili desteği nereden alabilirim?
 Aspose forumunda destek bulabilirsiniz [Burada](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

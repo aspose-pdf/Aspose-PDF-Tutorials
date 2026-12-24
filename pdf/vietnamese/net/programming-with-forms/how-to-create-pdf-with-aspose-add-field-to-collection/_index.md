@@ -22,10 +22,6 @@ title: Cách tạo PDF với Aspose – Thêm trường vào bộ sưu tập
 url: /vi/net/programming-with-forms/how-to-create-pdf-with-aspose-add-field-to-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo PDF với Aspose – Thêm Trường vào Bộ Sưu Tập
 
 Bạn đã bao giờ tự hỏi **cách tạo PDF** một cách lập trình và cần một trường biểu mẫu xuất hiện trên nhiều trang chưa? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp, chúng ta phải tạo hoá đơn, hợp đồng hoặc báo cáo cho phép người dùng nhập cùng một thông tin trên nhiều trang. Tin tốt? Aspose.PDF làm cho việc này trở nên dễ dàng.
@@ -228,8 +224,3 @@ Mỗi chủ đề trên dựa trên những nguyên tắc cơ bản chúng ta đ
 ## Kết Luận
 
 Bạn giờ đã có một ví dụ toàn diện về **cách tạo PDF** với Aspose, cách **thêm trường vào bộ sưu tập**, cách **thêm widget**, và cách **lưu PDF**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

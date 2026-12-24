@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thêm mục danh sách vào biểu mẫu PDF bằng Aspose.PDF .NET: Hướng dẫn đầy đủ
 ## Giới thiệu
 Trong thời đại kỹ thuật số, việc tăng cường các biểu mẫu PDF bằng cách thêm các tùy chọn danh sách động là điều cần thiết để tự động hóa quy trình làm việc của tài liệu, cập nhật biểu mẫu khảo sát hoặc tăng tính tương tác. Hướng dẫn này hướng dẫn bạn cách thêm các mục danh sách vào biểu mẫu PDF hiện có bằng Aspose.PDF cho .NET.
@@ -138,11 +131,3 @@ Sẵn sàng thử chưa? Triển khai các giải pháp này vào dự án tiế
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 Khám phá các tài nguyên này để hiểu sâu hơn và mở rộng khả năng của bạn với Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

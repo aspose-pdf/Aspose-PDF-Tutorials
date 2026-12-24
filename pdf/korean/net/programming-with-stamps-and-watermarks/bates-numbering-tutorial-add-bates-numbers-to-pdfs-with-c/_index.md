@@ -21,10 +21,6 @@ title: '베이츠 번호 매기기 튜토리얼: C#로 PDF에 베이츠 번호 �
 url: /ko/net/programming-with-stamps-and-watermarks/bates-numbering-tutorial-add-bates-numbers-to-pdfs-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 베이츠 번호 매기기 튜토리얼 – C#에서 PDF에 베이츠 번호 추가
 
 PDF에 페이지 번호를 추가하면서 법률 스타일의 베이츠 번호를 삽입하는 방법이 궁금하셨나요? 혼자가 아닙니다. 이 **bates numbering tutorial**에서는 Aspose.Pdf for .NET을 사용하여 PDF의 모든 페이지에 사용자 정의 접두사, 앞쪽 0 채우기, 정확한 위치 지정으로 스탬프를 찍는 방법을 모두 안내합니다.
@@ -198,8 +194,3 @@ namespace BatesNumberingDemo
 ---
 
 *Happy coding! If you hit any snags or have ideas for further customization, feel free to drop a comment below. The world of PDF manipulation is vast, but with a solid **bates numbering tutorial** under your belt, you’re already ahead of the curve.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

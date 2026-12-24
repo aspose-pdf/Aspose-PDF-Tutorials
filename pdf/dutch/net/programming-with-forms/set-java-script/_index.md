@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Script instellen
 
 ## Invoering
@@ -147,11 +141,3 @@ U kunt via hun ondersteuning toegang krijgen tot [forum](https://forum.aspose.co
 
 ### Is er een manier om Aspose.PDF te testen zonder het te kopen?  
 Ja! Aspose biedt een [gratis proefperiode](https://releases.aspose.com/) om de functies van de bibliotheek te testen voordat u tot aankoop overgaat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

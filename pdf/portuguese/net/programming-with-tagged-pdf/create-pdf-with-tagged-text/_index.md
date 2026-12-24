@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF com texto marcado
 
 ## Introdução
@@ -181,11 +175,3 @@ Sim, o Aspose.PDF foi projetado para funcionar em várias plataformas .NET, incl
 
 ### Onde posso encontrar suporte para o Aspose.PDF?  
 Você pode visitar o [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10) para quaisquer dúvidas ou problemas que você encontrar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

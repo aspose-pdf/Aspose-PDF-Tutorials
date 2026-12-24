@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alana Araç İpucu Ekle
 
 ## giriiş
@@ -119,11 +113,3 @@ Hayır, her form alanı yalnızca bir araç ipucu içerebilir. Daha fazla bilgi 
 
 ### Araç ipuçlarının eklenmesi PDF dosyasının boyutunu artırır mı?  
 Araç ipuçlarının eklenmesinin dosya boyutu üzerinde çok az etkisi vardır, bu nedenle önemli bir fark görmemelisiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

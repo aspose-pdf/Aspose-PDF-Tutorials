@@ -7,12 +7,6 @@ weight: 70
 url: /net/document-conversion/mht-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHT To PDF
 
 ## Introduction
@@ -114,11 +108,3 @@ Check the Aspose support forum for assistance. You can find it [here](https://fo
 
 ### Can I use Aspose.PDF for other file formats?
 Absolutely! Aspose.PDF supports various formats, including HTML, DOCX, and more.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

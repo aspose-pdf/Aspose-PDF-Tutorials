@@ -7,14 +7,7 @@ weight: 14
 url: /java/pdf-structure-elements/create-pdf-with-tagged-text-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF with Tagged Text in Java
-
 
 ## Introduction to Create PDF with Tagged Text in Java
 
@@ -95,11 +88,3 @@ Aspose.PDF for Java is a commercial library, but it offers a trial version that 
 ### Where can I find more resources and documentation for Aspose.PDF for Java?
 
 You can find comprehensive documentation and references for Aspose.PDF for Java on the site of Aspose [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

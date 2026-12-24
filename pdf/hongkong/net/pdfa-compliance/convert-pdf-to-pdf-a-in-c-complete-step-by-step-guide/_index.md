@@ -20,10 +20,6 @@ title: 在 C# 中將 PDF 轉換為 PDF/A – 完整逐步指南
 url: /zh-hant/net/pdfa-compliance/convert-pdf-to-pdf-a-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 PDF 轉換為 PDF/A – 完整步驟指南
 
 有沒有想過要 **將 PDF 轉換成 PDF/A**，卻找不到簡潔的文件說明？你並不是唯一的開發者。許多程式設計師都需要一個可靠的方法，把普通的 PDF 變成可存檔的 PDF/A 檔案，而好消息是 Aspose.Pdf 讓這件事變得相當輕鬆。在本教學中，我們也會回答「**如何轉換 PDF/A**」的常見疑問，並示範如何在 C# 專案中 **啟用 PDF/A 轉換**。
@@ -208,8 +204,3 @@ foreach (var file in System.IO.Directory.GetFiles(inputFolder, "*.pdf"))
 有特殊需求嗎？比如需要保留 **XMP metadata** 或嵌入 **PDF/A‑3 附件**？歡迎留言，我們一起探討。
 
 *祝程式開發順利，讓你的檔案永遠可讀！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

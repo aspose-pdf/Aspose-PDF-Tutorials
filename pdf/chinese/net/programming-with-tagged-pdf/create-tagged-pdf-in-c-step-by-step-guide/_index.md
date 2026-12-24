@@ -20,10 +20,6 @@ title: 在 C# 中创建带标签的 PDF – 步骤指南
 url: /zh/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建带标签的 PDF – 完整教程
 
 是否曾经需要在 C# 中**创建带标签的 PDF**却不知从何入手？你并不孤单；如今可访问性已是必需，而带标签的 PDF 是合规文档的核心。本教程将通过一个真实案例，演示如何**向 PDF 添加图像**、设置图形的位置，并展示使用 Aspose.Pdf **如何为 PDF 添加标签**。完成后，你将拥有一个可以交付给任何人的完整带标签的 PDF。
@@ -272,8 +268,3 @@ pdfDocument.Convert(ConvertFormat.PdfA1b);
 如果遇到问题或有未覆盖的使用场景，欢迎在下方留言。祝你标记愉快，享受构建人人可读的 PDF 的过程！
 
 ![展示带有 Figure 标签和图像的 PDF 的示意图 – 说明如何创建带标签的 PDF](placeholder-image.png "创建带标签的 PDF 示例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

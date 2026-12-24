@@ -86,23 +86,11 @@ og_description: Thực hiện một PDF diff side‑by‑side bỏ qua tất c�
 og_image_alt: Hướng dẫn cho thấy một so sánh PDF side‑by‑side loại trừ các vùng chú thích bằng Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So sánh PDF Side‑by‑Side loại trừ chú thích với Aspose.Pdf
 Hướng dẫn này cho thấy cách so sánh hai tệp PDF bằng Aspose.Pdf for .NET trong khi bỏ qua bất kỳ nội dung chú thích nào. Nó trích xuất các hộp giới hạn của tất cả các chú thích từ mỗi tài liệu, đưa các vùng đó vào SideBySideComparisonOptions, và sau đó thực hiện so sánh side‑by‑side. Kết quả là một PDF diff chỉ làm nổi bật các thay đổi không phải chú thích.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/forms-annotations/exclude-annotations" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -143,12 +131,3 @@ A: Có, đặt `compareOpts.ExcludeTables = true;` – cờ này hoạt động 
 
 **Q: Nếu thuộc tính `Rect` của một chú thích là null – mã sẽ ném ngoại lệ không?**  
 A: Mã kiểm tra `if (a != null && a.Rect != null)` trước khi thêm vào danh sách, vì vậy các hình chữ nhật null chỉ bị bỏ qua và không có ngoại lệ nào được ném.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

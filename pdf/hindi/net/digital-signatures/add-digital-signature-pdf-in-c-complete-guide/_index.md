@@ -24,10 +24,6 @@ title: C# में PDF में डिजिटल सिग्नेचर �
 url: /hi/net/digital-signatures/add-digital-signature-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में डिजिटल सिग्नेचर PDF जोड़ें – पूर्ण गाइड
 
 क्या आपको कभी **डिजिटल सिग्नेचर PDF** को .NET प्रोजेक्ट में जोड़ने की ज़रूरत पड़ी, लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं – कई डेवलपर्स को पहली बार सर्टिफ़िकेट से PDF साइन करने पर यही समस्या आती है। अच्छी खबर? सही टूल्स होने पर यह काफी आसान है, और आप कुछ ही लाइनों के कोड से **sign PDF with certificate** कर पाएँगे।
@@ -204,8 +200,3 @@ Aspose.PDF डॉक्यूमेंट को स्ट्रीम करत
 अगला कदम तैयार है? वेब API में PDF साइनिंग लागू करें ताकि यूज़र्स डॉक्यूमेंट अपलोड कर सकें और तुरंत साइन किया हुआ कॉपी प्राप्त कर सकें, या टाइमस्टैम्पिंग सर्विसेज़ को एक्सप्लोर करें ताकि सिग्नेचर में भरोसेमंद टाइम सोर्स एम्बेड हो सके। दोनों टॉपिक स्वाभाविक रूप से यहाँ कवर किए गए **sign PDF with certificate** और **create PKCS7 detached signature** की अवधारणाओं को विस्तारित करेंगे।
 
 कोई सवाल या समस्या? कमेंट डालें, और हैप्पी कोडिंग! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

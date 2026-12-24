@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách trích xuất thông tin trang PDF và hiển thị hình ảnh bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -243,12 +236,3 @@ A: Có, bạn có thể chỉ định phạm vi trang khi tải tài liệu và 
 
 **H: Aspose.PDF hỗ trợ những định dạng hình ảnh nào cho .NET?**
 A: Các định dạng phổ biến như PNG, JPEG, BMP và TIFF được hỗ trợ. Kiểm tra tài liệu chính thức để biết danh sách đầy đủ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تلميح الأدوات إلى النص في ملف PDF
 
 ## مقدمة
@@ -185,11 +179,3 @@ Aspose.PDF for .NET هي مكتبة تتيح للمطورين إنشاء مست�
 
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.PDF؟
 يمكنك الاطلاع على الوثائق [هنا](https://reference.aspose.com/pdf/net/) لمزيد من الإرشادات المتعمقة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

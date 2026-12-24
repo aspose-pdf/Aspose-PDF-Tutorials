@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer une page particulière dans un fichier PDF
 
 ## Introduction
@@ -60,7 +54,6 @@ Ensuite, nous allons ouvrir le fichier PDF pour le manipuler. C'est là que la m
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 Nous utilisons le `Document` classe d'Aspose.PDF pour ouvrir le fichier PDF. Assurez-vous de remplacer `"DeleteParticularPage.pdf"` avec le nom de votre fichier PDF. Ce code lit le PDF et le prépare pour l'édition.
 
 ## Étape 3 : Supprimer une page particulière
@@ -71,7 +64,6 @@ Passons maintenant à l'étape que vous attendiez : la suppression de la page 
 // Supprimer une page particulière
 pdfDocument.Pages.Delete(2);
 ```
-
 
 Dans cette ligne, le `Delete` la méthode est appelée sur le `Pages` collection de la `pdfDocument`Nous supprimons la deuxième page en passant `2` comme argument. Vous pouvez le remplacer par le numéro de page de votre choix. Et voilà, la page disparaît !
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 Ici, nous enregistrons le PDF modifié sous un nouveau nom : `"DeleteParticularPage_out.pdf"`De cette façon, vous n'écraserez pas le PDF d'origine. Bien sûr, n'hésitez pas à choisir un nom ou un chemin différent si vous le souhaitez.
 
 ## Étape 5 : Confirmer le succès
@@ -95,7 +86,6 @@ Enfin, nous ajouterons un petit message pour nous informer que tout s'est dérou
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 Cette ligne affiche un message de confirmation sur la console. Elle indique que la page a bien été supprimée et indique l'emplacement du fichier PDF enregistré. C'est une petite tape dans le dos !
 
@@ -121,11 +111,3 @@ Vous pouvez utiliser un essai gratuit ou demander un [permis temporaire](https:/
 
 ### Puis-je restaurer une page supprimée ?
 Une fois une page supprimée et le fichier enregistré, vous ne pouvez pas le restaurer. Assurez-vous de disposer d'une sauvegarde de votre document original si nécessaire.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

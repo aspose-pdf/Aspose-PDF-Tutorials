@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Pdf for .NET 添加文本框字段：分步指南
 
 ## 介绍
@@ -168,12 +161,3 @@ Console.WriteLine("\nTextbox field added successfully.\nFile saved at " + dataDi
 - **免费试用和临时许可证：** 开始免费试用或通过以下方式申请临时许可证 [Aspose 免费试用](https://releases.aspose.com/pdf/net/)
 
 立即开始使用 Aspose.PDF for .NET 掌握 PDF 操作！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

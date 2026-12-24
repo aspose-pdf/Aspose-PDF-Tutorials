@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Aspose.PDF .NET för att lägga till och anpassa fotnoter i PDF-filer
 
 Att skapa dynamiska och informativa PDF-dokument kräver ofta ytterligare sammanhang eller referenser som fotnoter kan ge. Oavsett om det handlar om att citera källor, ge förklaringar eller lägga till kompletterande data, är fotnoter viktiga element för detaljerad dokumentation. Den här handledningen guidar dig genom processen att använda **Aspose.PDF för .NET** för att enkelt lägga till och anpassa fotnoter i dina PDF-filer.
@@ -232,11 +225,3 @@ I den här guiden utforskade vi hur man lägger till och anpassar fotnoter med h
 ### Ytterligare resurser
 - [Aspose.PDF-dokumentation](https://docs.aspose.com/pdf/net/)
 - [Aspose Community Forum](https://forum.aspose.com/c/pdf/9) för stöd och diskussioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear elemento de estructura de notas
 
 ## Introducción
@@ -162,11 +156,3 @@ La conformidad con PDF/UA garantiza que los PDF sean accesibles para personas co
 
 ### ¿Dónde puedo obtener soporte para Aspose.PDF?
 Para obtener ayuda, visite el sitio [Foro de Aspose](https://forum.aspose.com/c/pdf/10) Donde podrás hacer preguntas y compartir tus experiencias.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

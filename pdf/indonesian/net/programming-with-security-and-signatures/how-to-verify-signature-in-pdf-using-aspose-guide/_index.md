@@ -24,10 +24,6 @@ title: Cara Memverifikasi Tanda Tangan dalam PDF menggunakan Aspose – Panduan
 url: /id/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memverifikasi Tanda Tangan di PDF menggunakan Aspose – Panduan
 
 Pernah bertanya-tanya **bagaimana cara memverifikasi tanda tangan** pada PDF tanpa membuat pusing? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika mereka perlu *memeriksa keabsahan tanda tangan pdf* dalam aplikasi .NET, terutama ketika tanda tangan bergantung pada Certificate Authority (CA) dan respons OCSP.
@@ -216,8 +212,3 @@ Kami telah membahas **bagaimana cara memverifikasi tanda tangan** dalam PDF meng
 Siap untuk langkah selanjutnya? Coba ganti URL OCSP dengan CA Anda sendiri, bereksperimen dengan banyak tanda tangan, atau integrasikan logika verifikasi ke dalam API ASP.NET yang memvalidasi PDF yang diunggah pengguna secara real‑time. Konsep yang Anda pelajari di sini—*digital signature verification pdf*, *check pdf signature validity*, dan *how to validate signature*—dapat dipindahkan ke banyak proyek .NET, sehingga Anda akan menemukan mereka berguna berulang kali.
 
 Ada pertanyaan lain? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

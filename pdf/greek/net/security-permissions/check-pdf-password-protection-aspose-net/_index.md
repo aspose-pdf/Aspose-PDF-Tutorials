@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ελέγξετε εάν ένα PDF προστατεύεται με κωδικό πρόσβασης χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -169,11 +162,3 @@ Console.WriteLine($"Is the PDF password protected? {encrypted}");
 - **Δωρεάν δοκιμή**Ξεκινήστε τη δοκιμαστική σας περίοδο στις [Δωρεάν Λήψεις Aspose](https://releases.aspose.com/pdf/net/)
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση μέσω [Σελίδα Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**Συμμετέχετε στις συζητήσεις της κοινότητας σχετικά με το [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

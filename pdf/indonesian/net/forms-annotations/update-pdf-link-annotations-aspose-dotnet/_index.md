@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memperbarui Anotasi Tautan PDF dengan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -156,12 +149,3 @@ A: Masalah umum meliputi pengindeksan halaman/anotasi yang salah dan jalur file 
 - **Forum Dukungan**: [Ajukan Pertanyaan](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan lengkap ini, Anda akan siap menangani anotasi tautan dalam PDF menggunakan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Διαχείριση σελιδοδεικτών PDF με το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -151,11 +144,3 @@ Document pdfDocument = new Document(Path.Combine(dataDir, "GetBookmarks.pdf"));
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να ενσωματώσετε αποτελεσματικά τη διαχείριση σελιδοδεικτών PDF στις εφαρμογές .NET σας χρησιμοποιώντας το Aspose.PDF. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

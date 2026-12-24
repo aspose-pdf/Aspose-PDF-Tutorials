@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh Tab dừng trong tệp PDF
 
 ## Giới thiệu
@@ -169,11 +163,3 @@ Không, bạn có thể thêm bao nhiêu điểm dừng tab tùy thích để ph
 
 ### Tôi có thể tùy chỉnh vị trí dừng tab không?  
 Có, bạn có thể xác định vị trí pixel chính xác cho mỗi điểm dừng tab để phù hợp với bố cục của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

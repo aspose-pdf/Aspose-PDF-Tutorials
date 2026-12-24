@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz konkretną stronę
 
 ## Wstęp
@@ -142,11 +136,3 @@ Tak, możesz. Aspose.PDF pozwala konwertować strony PDF do różnych formatów 
 
 ### Czy liczba stron, które mogę wyodrębnić, jest ograniczona?  
 Nie, nie ma ograniczeń co do liczby stron, które możesz wyodrębnić lub z którymi możesz pracować, pod warunkiem, że obsługuje to Twoja licencja.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

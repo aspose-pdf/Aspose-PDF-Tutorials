@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создавайте профессиональные PDF-файлы с текстом и изображениями с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -201,11 +194,3 @@ Install-Package Aspose.PDF
 - «Создание PDF-файлов .NET»
 - "Текстовые изображения Aspose.PDF"
 - «Создание документов с помощью Aspose»
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFに構造要素を作成する
 
 このチュートリアルでは、JavaとAspose.PDFライブラリを使用してPDFに構造要素を作成する方法を説明します。構造要素は、PDFドキュメントのアクセシビリティを高め、コンテンツに論理的な構造を提供するために不可欠です。
@@ -93,11 +87,3 @@ CSS スタイルと属性を使用して、PDF ドキュメント内の構造要
 ### すべての PDF に構造要素は必要ですか?
 
 構造要素はアクセシビリティに不可欠ですが、その使用方法は PDF ドキュメントの特定の要件によって異なります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

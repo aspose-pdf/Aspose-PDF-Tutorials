@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master PDF Text Extraction in .NET Using Aspose.PDF
 
 **Unlock the Power of Aspose.PDF for .NET: Extract and Search Text from PDF Documents Efficiently**
@@ -168,12 +161,3 @@ A: Yes, the library includes functionality to extract images along with text.
 - **Free Trial**: [Aspose Free Trials](https://releases.aspose.com/pdf/net/)
 - **Temporary License**: [Apply for Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Support](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

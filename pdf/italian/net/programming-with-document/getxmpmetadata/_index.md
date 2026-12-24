@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni metadati XMP
 
 ## Introduzione
@@ -155,11 +149,3 @@ Se il PDF è protetto da password, sarà necessario immettere la password quando
 
 ### Posso usare Aspose.PDF per .NET per gestire l'estrazione batch di metadati PDF?
 Sì, Aspose.PDF per .NET supporta l'elaborazione in batch, consentendo di gestire più PDF in un ciclo ed estrarre metadati da ciascun file.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

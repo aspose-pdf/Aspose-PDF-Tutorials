@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการนำเข้าคำอธิบายประกอบ XFDF ลงใน PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -178,11 +171,3 @@ public class ImportAnnotationsFromXFDF
 - **ทดลองใช้งานฟรี**:ทดลองใช้คุณสมบัติต่างๆ พร้อมทดลองใช้งานฟรีได้ที่ [หน้าดาวน์โหลด](https://releases-aspose.com/pdf/net/).
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวเพื่อทดสอบขยายเวลาได้ที่ [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**: หากมีคำถามหรือปัญหาใด ๆ โปรดไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

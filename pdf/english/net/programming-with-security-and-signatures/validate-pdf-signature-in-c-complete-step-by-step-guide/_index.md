@@ -30,10 +30,6 @@ title: Validate PDF Signature in C# – Complete Step‑by‑Step Guide
 url: /net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validate PDF Signature in C# – Complete Step‑by‑Step Guide
 
 Ever needed to **validate PDF signature** in a .NET application but weren’t sure where to start? You’re not the only one—many developers hit that wall when building document workflows that require trust. The good news is that with a few lines of code you can **verify PDF digital signature**, check its integrity, and even pull revocation data from an OCSP server.
@@ -236,13 +232,7 @@ From here you might explore:
 
 Feel free to tweak the OCSP endpoint, plug in your own certificate store, or extend the logging to suit your environment. Happy coding, and may every PDF you handle be trustworthy!
 
-
 ## Related Tutorials
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้การจัดการ PDF อย่างเชี่ยวชาญ: การเพิ่มตราประทับภาพด้วย Aspose.PDF Java
 
 ## การแนะนำ
@@ -195,11 +190,3 @@ pdfDocument.save(outputDir + "/PageNumberStamp_output.pdf");
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/pdf/java/)
 
 สำรวจแหล่งข้อมูลเหล่านี้เพื่อทำความเข้าใจอย่างลึกซึ้งยิ่งขึ้นและใช้ประโยชน์จากศักยภาพทั้งหมดของ Aspose.PDF ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

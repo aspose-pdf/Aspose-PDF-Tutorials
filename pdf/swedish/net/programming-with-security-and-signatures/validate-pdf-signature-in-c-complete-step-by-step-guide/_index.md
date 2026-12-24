@@ -31,10 +31,6 @@ title: Validera PDF‑signatur i C# – Komplett steg‑för‑steg‑guide
 url: /sv/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validera PDF‑signatur i C# – Komplett steg‑för‑steg‑guide
 
 Har du någonsin behövt **validera PDF‑signatur** i en .NET‑applikation men varit osäker på var du ska börja? Du är inte ensam—många utvecklare stöter på samma problem när de bygger dokumentarbetsflöden som kräver förtroende. Den goda nyheten är att med några rader kod kan du **verifiera PDF‑digital signatur**, kontrollera dess integritet och till och med hämta återkallningsdata från en OCSP‑server.
@@ -230,8 +226,3 @@ Känn dig fri att justera OCSP‑endpointen, ansluta din egen certifikatbutik el
 
 - [verifiera pdf‑signatur i C# – Komplett guide för att validera digital signatur PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net verifiera digital signatur](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

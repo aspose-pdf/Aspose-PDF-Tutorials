@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استخراج النص من ملفات PDF باستخدام Aspose.PDF لـ Java: دليل المطور
 
 في عصرنا الرقمي، يُعدّ استخراج النصوص من مستندات PDF مهمةً بالغة الأهمية للمطورين الذين يسعون إلى أتمتة معالجة البيانات أو تحليل المحتوى. سيشرح لك هذا البرنامج التعليمي كيفية تحقيق ذلك باستخدام Aspose.PDF لـ Java، موفرًا حلاً فعّالاً بأقل جهد.
@@ -158,11 +153,3 @@ A5. نعم، تُعد المكتبات مثل Apache PDFBox وiText بدائل �
 - **تحميل**: [إصدارات Aspose.PDF](https://releases.aspose.com/pdf/)
 - **رخصة**: [الحصول على الترخيص](https://purchase.aspose.com/buy)
 - **منتدى المجتمع**: [انضم إلى المناقشة](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

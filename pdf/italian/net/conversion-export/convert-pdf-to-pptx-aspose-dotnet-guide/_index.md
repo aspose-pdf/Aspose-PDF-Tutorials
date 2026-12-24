@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converti PDF in PPTX con Aspose.PDF per .NET: una guida passo passo
 
 ## Introduzione
@@ -191,11 +184,3 @@ Pronti a provarlo? Immergetevi nel [Documentazione Aspose.PDF](https://reference
 - **Acquisto e licenza**: Visita [Pagina di acquisto Aspose](https://purchase.aspose.com/buy)
 - **Prova gratuita**: Prova le funzionalità di Aspose.PDF con una prova gratuita disponibile su [Pagina dei download](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea**: Richiedi una licenza temporanea per l'accesso completo alle funzionalità da [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

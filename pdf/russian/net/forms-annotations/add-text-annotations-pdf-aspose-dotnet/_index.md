@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить текстовые аннотации в PDF-документ с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -175,11 +168,3 @@ A5: Да, Aspose.PDF подходит как для личных, так и дл
 - **Бесплатная пробная версия:** Начните с бесплатной пробной версии, чтобы протестировать функции [Страница релизов](https://releases.aspose.com/pdf/net/).
 - **Временная лицензия:** Получите временную лицензию для полного доступа к функциям [Страница временной лицензии](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать:** Присоединяйтесь к обсуждениям или задавайте вопросы в [Форум Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

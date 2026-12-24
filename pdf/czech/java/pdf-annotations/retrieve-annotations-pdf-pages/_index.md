@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení anotací ze stránek PDF
-
 
 ## Zavedení
 
@@ -90,11 +83,3 @@ Ano, Aspose.PDF pro Javu je vhodný pro osobní i firemní použití. Nabízí v
 ### Mohu automatizovat proces vyhledávání anotací pomocí Aspose.PDF pro Javu?
 
 Ano, proces načítání anotací můžete automatizovat pomocí Aspose.PDF pro Javu. Můžete vytvářet skripty nebo aplikace, které programově načítají anotace z dokumentů PDF, což z něj činí cenný nástroj pro pracovní postupy zpracování dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

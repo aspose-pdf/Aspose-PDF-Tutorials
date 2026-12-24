@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild och sidnummer i sidhuvuds- och sidfotsavsnittet infogat
 
 ## Introduktion
@@ -166,11 +160,3 @@ Ja, du kan använda `TextState` objekt för att ändra textens teckensnitt, stor
 
 ### Behöver jag en licens för att använda Aspose.PDF för .NET?
 Ja, Aspose.PDF kräver en licens för produktionsanvändning, men du kan börja med en [gratis provperiod här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

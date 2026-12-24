@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบรูปภาพจากไฟล์ PDF
 
 ## การแนะนำ
@@ -117,11 +111,3 @@ Console.WriteLine("\nImages deleted successfully.\nFile saved at " + dataDir);
 
 ### สามารถย้อนกลับการลบรูปภาพได้หรือไม่?
 ไม่ เมื่อลบรูปภาพและบันทึก PDF แล้ว คุณจะไม่สามารถย้อนกลับการดำเนินการได้ ขอแนะนำให้สำรองไฟล์ PDF ต้นฉบับไว้เสมอ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

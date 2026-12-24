@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta alla bilagor i PDF-fil
 
 ## Introduktion
@@ -160,11 +154,3 @@ Ja, du kan få en tillfällig licens för Aspose.PDF [här](https://purchase.asp
 
 ### Var kan jag hitta dokumentationen?
 Dokumentationen för Aspose.PDF för .NET finns [här](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

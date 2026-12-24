@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение редактирования PDF-файлов с помощью Aspose.PDF на Java
 
 ## Введение
@@ -183,11 +178,3 @@ editor.save(outputDirectory);
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/pdf/java/)
 
 Изучите эти ресурсы, чтобы углубить свое понимание редактирования PDF и мощных возможностей Aspose.PDF для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

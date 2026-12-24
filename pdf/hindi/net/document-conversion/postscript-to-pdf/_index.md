@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पोस्टस्क्रिप्ट को पीडीएफ में बदलें
 
 ## परिचय
@@ -124,11 +118,3 @@ pdfDocument.Save(dataDir + "PSToPDF.pdf");
 
 ### क्या कोई अस्थायी लाइसेंस उपलब्ध है?
 हां, आप Aspose.PDF के लिए अस्थायी लाइसेंस का अनुरोध कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

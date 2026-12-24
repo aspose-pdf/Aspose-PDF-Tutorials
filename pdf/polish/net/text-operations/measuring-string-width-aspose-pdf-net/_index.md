@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zmierzyć szerokość ciągu w Aspose.PDF dla .NET: przewodnik po użyciu czcionki i stanu tekstu
 
 ## Wstęp
@@ -199,11 +192,3 @@ A5: Aspose.PDF obsługuje szeroki zakres wersji .NET, w tym starsze i nowsze wer
 - **Wsparcie**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę z Aspose.PDF dla platformy .NET już dziś i zrewolucjonizuj sposób obsługi tekstu w plikach PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

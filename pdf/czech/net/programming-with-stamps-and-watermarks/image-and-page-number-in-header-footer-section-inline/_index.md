@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obrázek a číslo stránky v sekci záhlaví a zápatí v textu
 
 ## Zavedení
@@ -166,11 +160,3 @@ Ano, můžete použít `TextState` objekt pro změnu písma, velikosti a stylu t
 
 ### Potřebuji licenci k používání Aspose.PDF pro .NET?
 Ano, Aspose.PDF vyžaduje licenci pro produkční použití, ale můžete začít s [bezplatná zkušební verze zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

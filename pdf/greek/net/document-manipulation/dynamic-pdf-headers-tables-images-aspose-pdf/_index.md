@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατανόηση δυναμικών κεφαλίδων PDF με πίνακες και εικόνες χρησιμοποιώντας το Aspose.PDF .NET
 
 ## Εισαγωγή
@@ -160,11 +153,3 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/TableInHeaderFooterSection_out.pdf");
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 
 Ξεκινήστε το ταξίδι σας για να δημιουργήσετε δυναμικά, οπτικά ελκυστικά PDF σήμερα με το Aspose.PDF για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

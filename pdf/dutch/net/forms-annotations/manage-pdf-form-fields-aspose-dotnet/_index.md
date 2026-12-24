@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-formuliervelden toevoegen en extraheren met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -184,11 +177,3 @@ Controleer of het PDF-bestand correct is opgemaakt en zorg dat alle benodigde ma
 - **Steun:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Ga aan de slag met het beheersen van PDF-manipulatie met Aspose.PDF voor .NET en ontgrendel de mogelijkheden van geautomatiseerde documentverwerking!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF'yi Kullanarak PDF'lere Özel Yazı Tipleri Gömün
 
 ## giriiş
@@ -162,11 +157,3 @@ Aspose.PDF'nin yeteneklerini keşfetmeye devam etmek için form işleme veya dij
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/pdf/java/)
 
 Daha fazla yardım için topluluğa katılın [Aspose Forum](https://forum.aspose.com/c/pdf/10). Keyifli kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.PDF .NET: Periksa Status Pekerjaan Cetak dan Gunakan Peniruan Identitas untuk Pencetakan Aman
 
 Dalam lingkungan digital yang serba cepat saat ini, bisnis sering menghadapi tantangan dalam mengelola pekerjaan cetak secara terprogram dalam aplikasi perusahaan. Panduan komprehensif ini menunjukkan cara memanfaatkan Aspose.PDF .NET untuk memeriksa status pekerjaan cetak dan menjalankan pencetakan dalam konteks pengguna yang berbeda menggunakan peniruan identitas. Fitur-fitur ini penting untuk meningkatkan keamanan dan fleksibilitas.
@@ -178,12 +171,3 @@ Lanjutkan langkah ini lebih jauh dengan menjelajahi fitur-fitur tambahan di pust
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Jelajahi sumber daya ini untuk mempelajari lebih dalam kemampuan Aspose.PDF dan meningkatkan alur kerja pemrosesan dokumen Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

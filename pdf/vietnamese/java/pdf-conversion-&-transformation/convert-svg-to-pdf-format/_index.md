@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi SVG sang định dạng PDF
-
 
 ## Giới thiệu
 
@@ -125,11 +118,3 @@ Có, bạn có thể tùy chỉnh giao diện của tệp PDF đã chuyển đ�
 ### Tôi có thể tìm thêm tài liệu và ví dụ ở đâu?
 
 Bạn có thể tìm thấy tài liệu và ví dụ toàn diện về Aspose.PDF cho Java trên trang web Aspose tại [đây](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

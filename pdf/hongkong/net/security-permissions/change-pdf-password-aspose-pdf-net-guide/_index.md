@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 變更 PDF 密碼：綜合指南
 
 ## 介紹
@@ -187,11 +180,3 @@ Console.WriteLine("\nPDF file password changed successfully.\nFile saved at " + 
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 透過這份綜合指南，您現在可以使用 Aspose.PDF for .NET 處理 PDF 密碼變更。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

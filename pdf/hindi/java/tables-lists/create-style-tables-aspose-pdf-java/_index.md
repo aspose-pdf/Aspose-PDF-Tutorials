@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF के साथ PDF टेबल बनाना और स्टाइल करना: एक व्यापक गाइड
 
 ## परिचय
@@ -214,11 +209,3 @@ A4: जैसे तरीकों का उपयोग करें `setColS
 **प्रश्न 5: क्या मैं अपनी पीडीएफ तालिकाओं में चित्र जोड़ सकता हूँ?**
 
 A5: हाँ, आप Aspose.PDF के API का उपयोग करके टेबल सेल में इमेज डाल सकते हैं। इमेज जोड़ने के बारे में विस्तृत निर्देशों के लिए उनके दस्तावेज़ देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

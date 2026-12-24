@@ -6,12 +6,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование документов
 
 В руководствах по конвертации документов Aspose.PDF для .NET вы узнаете, как конвертировать различные типы документов, такие как Word, Excel, HTML, изображения и т. д., в файлы PDF. Вы узнаете, как конвертировать существующий документ, используя расширенные параметры конвертации, такие как макет, шрифты, изображения, таблицы и т. д. Руководства также помогут вам конвертировать документы PDF в другие форматы, такие как Word, Excel, HTML, изображения и т. д. 
@@ -80,11 +74,3 @@
 | [Конвертировать DOCX в PDF на C# – Полное пошаговое руководство](./convert-docx-to-pdf-in-c-complete-step-by-step-guide/) | Узнайте, как конвертировать файлы DOCX в PDF с помощью Aspose.PDF для .NET в этом полном пошаговом руководстве на C#. |
 | [Сохранить документ PDF – Как добавить эллипс и конвертировать DOCX в PDF](./save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/) | Узнайте, как добавить эллипс в PDF‑документ и конвертировать DOCX в PDF с помощью Aspose.PDF для .NET. |
 | [Как использовать Aspose для конвертации PDF в PDF/X‑1A с ICC](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | Узнайте, как конвертировать PDF в PDF/X‑1A с использованием ICC профиля с помощью Aspose.PDF для .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

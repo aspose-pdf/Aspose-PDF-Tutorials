@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So extrahieren Sie PDF-Textfragmente mit Aspose.PDF für Java: Eine umfassende Anleitung
 
 ## Einführung
@@ -219,11 +214,3 @@ Mit dieser Anleitung können Sie nun Textfragmente aus PDFs mit Aspose.PDF für 
    - Eine kostenlose Testversion ist verfügbar. Um jedoch die volle Funktionalität nutzen zu können, sollten Sie den Kauf einer Lizenz oder den Erwerb einer temporären Lizenz in Erwägung ziehen.
 5. **Wo finde ich zusätzliche Ressourcen und Support für Aspose.PDF?**
    - Besuchen Sie die offizielle [Aspose-Dokumentation](https://docs.aspose.com/pdf/java/) und Community-Foren für weitere Informationen und Unterstützung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

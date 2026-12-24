@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تطبيق الزوايا المستديرة في الجداول باستخدام Aspose.PDF لـ .NET: دليل شامل للمطورين
 
 ## مقدمة
@@ -169,11 +162,3 @@ tab1.Border = bInfo;
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 ابدأ في تنفيذ هذه التقنيات لتحسين سير عمل معالجة المستندات لديك باستخدام Aspose.PDF لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

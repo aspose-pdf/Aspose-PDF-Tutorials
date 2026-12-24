@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abrufen von Anmerkungen aus PDF-Seiten
-
 
 ## Einführung
 
@@ -90,11 +83,3 @@ Ja, Aspose.PDF für Java eignet sich sowohl für den privaten als auch für den 
 ### Kann ich den Annotation-Abrufprozess mit Aspose.PDF für Java automatisieren?
 
 Ja, Sie können den Abruf von Anmerkungen mit Aspose.PDF für Java automatisieren. Sie können Skripte oder Anwendungen erstellen, die Anmerkungen programmgesteuert aus PDF-Dokumenten abrufen. Dies macht Aspose.PDF zu einem wertvollen Werkzeug für die Dokumentenverarbeitung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

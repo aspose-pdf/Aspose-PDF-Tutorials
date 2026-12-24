@@ -57,23 +57,11 @@ og_description: Aspose.Pdf for .NET에서 AES‑256 암호화와 비밀번호를
 og_image_alt: Aspose.Pdf for .NET을 사용하여 PDF를 암호화하고 양식 입력으로 제한하는 단계들을 보여주는 스크린샷
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET을 사용하여 AES‑256으로 양식 입력 전용 PDF 암호화
 이 튜토리얼은 기존 PDF를 보호하여 사용자가 양식만 작성할 수 있도록 하는 방법을 보여줍니다. Aspose.Pdf for .NET으로 문서를 열고, 권한을 양식 입력으로 제한하고, AES‑256 암호화를 적용하며, 뷰어 비밀번호와 소유자 비밀번호를 설정한 뒤, 최종적으로 보안된 파일을 저장하는 과정을 단계별로 안내합니다.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -111,12 +99,3 @@ A: 뷰어 비밀번호(`readPass`)는 PDF를 열고 지정된 권한을 적용�
 
 **Q: `permissionSet` 인수를 생략하거나 `Permissions.None`을 전달하면 암호화 후 PDF는 어떤 권한을 갖게 되나요?**  
 A: `Permissions.None`을 전달하거나 인수를 생략하면 특별한 제한이 없는 PDF가 생성됩니다. 즉, 뷰어 비밀번호는 파일을 보호하지만 사용자는 인쇄 및 복사와 같은 모든 일반 작업을 수행할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

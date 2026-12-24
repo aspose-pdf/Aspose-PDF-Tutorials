@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-összefűzés elsajátítása az Aspose.PDF for .NET segítségével: Fejlesztői útmutató
 
 ## Bevezetés
@@ -186,12 +179,3 @@ További információkért az Aspose.PDF fájlról, tekintse meg ezeket a forrá
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose PDF-et ingyen](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose támogatás](https://www.aspose.com/community/forums/aspose.pdf-product-family/29.aspx)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add a Text Stamp to a PDF Using Aspose.PDF for .NET
 
 ## Introduction
@@ -215,11 +208,3 @@ For further exploration and assistance:
 - **Support Forum**: [Aspose PDF Community Forum](https://forum.aspose.com/c/pdf/10)
 
 By mastering these techniques, you can enhance your document workflows and deliver professionally marked PDFs tailored to specific needs. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

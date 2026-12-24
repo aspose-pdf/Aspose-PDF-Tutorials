@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη θυγατρικών σελιδοδεικτών σε PDF
-
 
 ## Εισαγωγή στην Προσθήκη Θυγατρικών Σελιδοδεικτών σε PDF
 
@@ -199,11 +192,3 @@ pdfDocument.save("output.pdf");
 ### Είναι το Aspose.PDF για Java κατάλληλο για εμπορικά έργα;
 
 Ναι, το Aspose.PDF για Java είναι κατάλληλο τόσο για προσωπικά όσο και για εμπορικά έργα και προσφέρει ένα ευρύ φάσμα λειτουργιών για χειρισμό και δημιουργία PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

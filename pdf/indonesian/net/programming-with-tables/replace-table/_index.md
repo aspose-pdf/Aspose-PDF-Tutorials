@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ganti Tabel Dalam Dokumen PDF
 
 ## Perkenalan
@@ -164,11 +158,3 @@ Anda bisa mendapatkan dukungan melalui forum Aspose [Di Sini](https://forum.aspo
 
 ### Bagaimana cara memperoleh lisensi sementara?  
 Anda dapat meminta lisensi sementara untuk mengevaluasi produk sebelum melakukan pembelian [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

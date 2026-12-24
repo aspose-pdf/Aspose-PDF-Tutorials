@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa toàn bộ văn bản khỏi tệp PDF bằng Aspose.PDF .NET
 
 Trong thời đại kỹ thuật số ngày nay, việc quản lý và thao tác tài liệu PDF hiệu quả là rất quan trọng đối với cả doanh nghiệp và cá nhân. Cho dù bạn muốn bảo vệ thông tin nhạy cảm hay chỉ đơn giản là xóa nội dung văn bản không cần thiết, việc học cách xóa toàn bộ văn bản khỏi tệp PDF bằng Aspose.PDF .NET có thể cực kỳ hữu ích. Hướng dẫn từng bước này sẽ hướng dẫn bạn thực hiện quy trình, đảm bảo tài liệu của bạn được điều chỉnh chính xác để đáp ứng nhu cầu của bạn.
@@ -183,11 +176,3 @@ A5: Những thách thức phổ biến bao gồm việc sử dụng bộ nhớ n
 - **Dùng thử miễn phí**: [Hãy thử Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

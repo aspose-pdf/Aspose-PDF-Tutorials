@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 테이블 내부 HTML 태그
 
 ## 소개
@@ -159,11 +153,3 @@ doc.Save(dataDir + "HTMLInsideTableCell_out.pdf");
 
 ### PDF 문서에 표를 두 개 이상 추가할 수 있나요?  
 네, PDF 문서에 여러 개의 표를 추가할 수 있습니다. 각 표를 PDF의 새 페이지나 섹션에 추가하는 단계를 반복하면 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

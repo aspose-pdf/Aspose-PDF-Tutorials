@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szegély kivonása PDF fájlból
 
 ## Bevezetés
@@ -42,7 +36,6 @@ using Aspose.Pdf.Annotations;
 ```
 
 Most, hogy az alapokkal tisztában vagyunk, térjünk át a lépésről lépésre szóló útmutatóra, ahol a kód egyes részeit részletesen elmagyarázzuk, és lebontjuk.
-
 
 ## 1. lépés: A PDF dokumentum betöltése
 
@@ -77,7 +70,6 @@ System.Drawing.Color strokeColor = System.Drawing.Color.FromArgb(0, 0, 0);
 - mátrix határozza meg, hogyan alakulnak át a grafikák; inverziós mátrixra van szükségünk, mivel a PDF és a .NET eltérő koordináta-rendszerrel rendelkezik.
 
 ## 3. lépés: PDF-tartalom feldolgozása
-
 
 A PDF fájl rajzolási parancsok sorozata, és mindegyik parancsot fel kell dolgoznunk a szegélyinformációk azonosításához és kinyeréséhez.
 
@@ -172,11 +164,3 @@ Ha a PDF fájl nem tartalmaz látható szegélyeket, előfordulhat, hogy a grafi
 
 ### Elmenthetem a kimenetet PNG-n kívül más formátumban is?  
 Igen, egyszerűen változtasd meg a `ImageFormat.Png` egy másik támogatott formátumra, például `ImageFormat.Jpeg`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

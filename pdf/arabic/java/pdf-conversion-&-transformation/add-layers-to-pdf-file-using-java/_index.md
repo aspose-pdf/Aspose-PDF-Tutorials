@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة طبقات إلى ملف PDF باستخدام Java
 
 في هذا الدليل التفصيلي، سنستكشف كيفية إضافة طبقات إلى ملف PDF باستخدام جافا مع مكتبة Aspose.PDF لجافا. تُمكّنك الطبقات، المعروفة أيضًا باسم مجموعات المحتوى الاختيارية (OCGs)، من تنظيم المحتوى داخل مستند PDF والتحكم في وضوحه. يُعد هذا مفيدًا بشكل خاص عند إنشاء ملفات PDF تفاعلية أو توفير طرق عرض مختلفة للمستند نفسه.
@@ -116,13 +110,4 @@ pdfDocument.save("document_with_layers.pdf");
 ### أين يمكنني العثور على مزيد من الوثائق والأمثلة لـ Aspose.PDF لـ Java؟
 يمكنك العثور على وثائق شاملة وأمثلة أكواد لملف Aspose.PDF لـ Java على موقع Aspose الإلكتروني: [توثيق Aspose.PDF لـ Java](https://reference.aspose.com/pdf/java/).
 
-
 في هذا الدليل الشامل، تناولنا عملية إضافة طبقات إلى ملف PDF باستخدام جافا باستخدام Aspose.PDF لجافا. تعلمت كيفية إعداد بيئة التطوير الخاصة بك، ودمج المكتبة، وإنشاء مستند PDF، وإضافة طبقات، وتنظيمها، وحفظ ملف PDF المعدّل. نأمل أن يكون هذا الدليل مفيدًا وغنيًا بالمعلومات لتلبية احتياجاتك في معالجة ملفات PDF. إذا كانت لديك أي أسئلة أخرى، يُرجى مراجعة قسم الأسئلة الشائعة أو زيارة وثائق Aspose.PDF لجافا لمزيد من التفاصيل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

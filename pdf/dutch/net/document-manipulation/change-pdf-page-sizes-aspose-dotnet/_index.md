@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u de paginagrootte van een PDF-bestand kunt wijzigen met Aspose.PDF voor .NET
 
 ## Invoering
@@ -178,12 +171,3 @@ Klaar om deze oplossing in uw projecten te implementeren? Duik in de [Aspose.PDF
 
 **5. Hoe ga ik om met licentieproblemen bij het gebruik van Aspose.PDF?**
 - Volg de stappen om een tijdelijke of volledige licentie te verkrijgen van [Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

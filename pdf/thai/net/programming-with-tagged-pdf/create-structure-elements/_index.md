@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างองค์ประกอบโครงสร้าง
 
 ## การแนะนำ
@@ -202,11 +196,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ช
 
 ### มีการทดลองใช้ฟรีหรือไม่?
 แน่นอน! ลองทดลองใช้ฟรีดูสิ [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

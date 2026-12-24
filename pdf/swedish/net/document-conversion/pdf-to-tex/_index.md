@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF till TeX
 
 ## Introduktion
@@ -122,12 +116,3 @@ Du kan hitta stöd och ställa frågor på [Aspose-forumet](https://forum.aspose
 
 ### Hur får jag en tillfällig licens för Aspose.PDF?
 Du kan ansöka om ett tillfälligt körkort från [köpsida](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Aliran Gambar ke File PDF
 
 ## Perkenalan
@@ -172,11 +166,3 @@ Anda dapat mengajukan permohonan [lisensi sementara](https://purchase.aspose.com
 
 ### Apakah Aspose.PDF mendukung PDF yang dilindungi kata sandi?
 Ya, Aspose.PDF memungkinkan Anda membuat dan memanipulasi file PDF yang dilindungi kata sandi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

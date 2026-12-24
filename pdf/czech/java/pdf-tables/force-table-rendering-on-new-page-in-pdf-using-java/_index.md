@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vynucení vykreslování tabulky na nové stránce v PDF pomocí Javy
-
 
 ## Úvod do vynuceného vykreslování tabulky na nové stránce v PDF pomocí Javy
 
@@ -132,11 +125,3 @@ Ano, Aspose.PDF pro Javu je vhodný pro generování PDF ve velkém měřítku a
 ### Mohu vynutit zalomení stránek na konkrétních místech v dokumentu PDF?
 
 Ano, můžete vynutit zalomení stránek v určitých bodech dokumentu PDF manipulací s `IsInNewPage` nemovitost, jak je ukázáno v tomto článku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

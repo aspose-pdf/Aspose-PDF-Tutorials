@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hình ảnh và số trang trong phần Header Footer
 
 ## Giới thiệu
@@ -165,11 +159,3 @@ Có, bạn có thể dễ dàng tùy chỉnh văn bản và định dạng chân
 
 ### Có hỗ trợ kỹ thuật không?
 Có, Aspose cung cấp hỗ trợ chuyên dụng thông qua diễn đàn của họ. Bạn có thể liên hệ để được trợ giúp [đây](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

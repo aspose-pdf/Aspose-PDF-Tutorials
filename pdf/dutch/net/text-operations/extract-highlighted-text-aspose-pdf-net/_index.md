@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gemarkeerde tekst uit PDF's extraheren met Aspose.PDF voor .NET
 
 ## Invoering
@@ -203,11 +196,3 @@ A: Gebruik NuGet om het pakket te installeren en voeg vervolgens de benodigde ri
 - **Steun**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met de implementatie van deze functies en profiteer van alle mogelijkheden van PDF-manipulatie met Aspose.PDF voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

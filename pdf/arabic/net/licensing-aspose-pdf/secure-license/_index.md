@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ترخيص آمن في ملف PDF
 
 ## مقدمة
@@ -68,7 +62,6 @@ using (Stream zip = new SecureLicense().GetType().Assembly.GetManifestResourceSt
 }
 ```
 
-
 - تدفق zip: يقوم هذا السطر بتهيئة تدفق لقراءة ملف الترخيص المضمن في التجميع.
 - ZipFile zf: هنا، نقوم بإنشاء مثيل جديد من `ZipFile` لقراءة محتويات ملف zip.
 - MemoryStream ms: سيحمل مجرى الذاكرة هذا ملف الترخيص المستخرج.
@@ -121,11 +114,3 @@ Aspose.PDF for .NET هي مكتبة قوية تسمح للمطورين بإنش�
 
 ### ماذا يجب أن أفعل إذا واجهت مشاكل مع ترخيصي؟
 إذا واجهت أي مشاكل، يمكنك طلب المساعدة من [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

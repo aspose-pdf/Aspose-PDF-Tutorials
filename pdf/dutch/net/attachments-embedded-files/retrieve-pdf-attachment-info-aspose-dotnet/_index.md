@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-bijlagegegevens ophalen met Aspose.PDF voor .NET
 
 ## Invoering
@@ -161,11 +154,3 @@ Probeer de oplossing in uw volgende project uit en zie zelf hoe krachtig Aspose.
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Met deze handleiding bent u nu in staat om PDF-bijlagen effectief te verwerken met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

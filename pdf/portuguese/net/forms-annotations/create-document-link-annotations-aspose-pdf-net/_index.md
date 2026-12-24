@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crie anotações de links de documentos em PDFs usando Aspose.PDF para .NET: um guia completo
 
 ## Introdução
@@ -213,12 +206,3 @@ Neste tutorial, abordamos como criar e configurar anotações de links em docume
 - **Teste grátis**: [Comece com o teste gratuito do Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Licença Temporária**: [Solicitar licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Comunidade de Suporte Aspose](https://forum.aspose.com/c/pdf/10) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

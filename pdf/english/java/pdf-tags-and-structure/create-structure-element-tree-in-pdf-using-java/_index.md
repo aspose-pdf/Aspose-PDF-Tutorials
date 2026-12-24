@@ -7,12 +7,6 @@ weight: 11
 url: /java/pdf-tags-and-structure/create-structure-element-tree-in-pdf-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Structure Element Tree in PDF using Java
 
 In this tutorial, we'll walk you through the process of creating a Structure Element Tree in a PDF document using Aspose.PDF for Java. Structure Element Trees are essential for making PDF documents accessible and well-structured, particularly for visually impaired users who rely on screen readers. We'll provide you with step-by-step instructions and Java source code to achieve this.
@@ -105,11 +99,3 @@ Yes, Aspose.PDF for Java provides features to programmatically tag existing PDF 
 ### What are some best practices for creating accessible PDF documents?
 
 Some best practices include adding alternative text to images, using proper heading structure, providing descriptive links, and ensuring a logical reading order for content.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

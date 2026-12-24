@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar data de validade a PDFs usando Aspose.PDF Java
 
 ## Introdução
@@ -130,11 +125,3 @@ Para aprimorar ainda mais suas habilidades, considere explorar funcionalidades a
 - **Teste grátis**: Teste os recursos com um teste gratuito disponível [aqui](https://releases.aspose.com/pdf/java/).
 - **Licença Temporária**: Solicite uma extensão temporária de acesso a todos os recursos em [Página de licenciamento da Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**Para obter assistência, visite o [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

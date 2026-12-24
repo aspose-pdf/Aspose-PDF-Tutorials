@@ -19,10 +19,6 @@ title: Редактирование прозрачности PDF в C# — по
 url: /ru/net/advanced-features/edit-pdf-transparency-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Редактирование прозрачности PDF – Полный учебник C#
 
 Когда‑то вам нужно **отредактировать прозрачность PDF**, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с проблемой, пытаясь сделать части PDF полупрозрачными без полной перезаписи файла. Хорошая новость? С Aspose.Pdf вы можете менять непрозрачность и режимы наложения прямо в словаре ресурсов, а затем **сохранить изменённый PDF** всего в несколько строк кода.
@@ -178,8 +174,3 @@ pdfDocument.Save("YOUR_DIRECTORY/output.pdf");
 ---
 
 *Счастливого кодинга! Если возникнут проблемы, оставляйте комментарий ниже или обратитесь к справочнику Aspose.Pdf API для более глубокого изучения.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

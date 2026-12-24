@@ -33,10 +33,6 @@ title: Jak używać walidatora w C# – Kompletny przewodnik po sprawdzaniu waż
 url: /pl/net/programming-with-security-and-signatures/how-to-use-validator-in-c-complete-guide-to-checking-signatu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać walidatora w C# – Kompletny przewodnik po sprawdzaniu ważności podpisu
 
 Zastanawiałeś się kiedyś **jak używać walidatora**, aby mieć pewność, że cyfrowy podpis w dokumencie Word jest nadal wiarygodny? Nie jesteś sam. W wielu projektach o wysokich wymaganiach zgodności, uszkodzony lub podrobiony podpis może sparaliżować cały przepływ pracy. Dobra wiadomość? Kilka linijek C# wystarczy, aby załadować plik DOCX, skierować `SignatureValidator` do serwera CA i natychmiast dowiedzieć się, czy podpis przechodzi weryfikację.  
@@ -252,16 +248,9 @@ Każdy z tych tematów naturalnie wprowadza nasze drugorzędne słowa kluczowe �
 
 *Miłego kodowania! Jeśli napotkasz problem, zostaw komentarz poniżej lub napisz do mnie na Twitterze. Dbajmy o to, by podpisy były zawsze godne zaufania.*
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

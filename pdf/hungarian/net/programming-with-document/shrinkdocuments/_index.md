@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentumok zsugorítása
 
 ## Bevezetés
@@ -29,7 +23,6 @@ Mielőtt belemennénk a részletekbe, győződjünk meg róla, hogy mindennel re
 4. Minta PDF: Szükséged lesz egy minta PDF fájlra is a munkához. Ebben az oktatóanyagban a „ShrinkDocument.pdf” fájlt fogjuk használni.
 
 Ha mindezek megvannak, máris elkezdheted a kódolást!
-
 
 ## Csomagok importálása
 
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 A `"YOUR DOCUMENT DIRECTORY"` csak egy helyőrző. Cserélje le a PDF-dokumentum tényleges tárolási útvonalára.
 
 A fájl elérési útjának megadásával biztosíthatja, hogy a program tudja, hol találja a zsugorítani kívánt dokumentumot. Enélkül a program nem fogja tudni, hogy melyik fájlt optimalizálja.
-
 
 ## 2. lépés: Nyissa meg a PDF dokumentumot
 
@@ -124,11 +116,3 @@ Természetesen! Végigmehetsz egy PDF-könyvtáron, és alkalmazhatod az optimal
 
 ### Van mód a PDF-ek további zsugorítására, ha ez a módszer nem csökkenti a méretet eléggé?
 Igen, a fájlméretet tovább csökkentheti a képek tömörítésével, a felbontás csökkentésével vagy a felesleges metaadatok eltávolításával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

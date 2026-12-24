@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้าง PDF หลายชั้นโดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -170,11 +163,3 @@ pdf.Save("path\to\your\CreateMultiLayerPdf_out.pdf");
 - **ทดลองใช้งานฟรี**:ทดสอบฟีเจอร์ต่างๆ ด้วยรุ่นทดลองใช้งานที่ [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว**:รับใบอนุญาตชั่วคราวจาก [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**: เยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10) เพื่อขอความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

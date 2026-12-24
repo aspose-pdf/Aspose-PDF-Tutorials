@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عناصر هيكل الرسم التوضيحي
 
 ## مقدمة
@@ -141,11 +135,3 @@ document.Save(dataDir + "IllustrationStructureElements.pdf");
 
 ### هل من الممكن تعديل عنصر الشكل بعد إنشاء ملف PDF؟
 بمجرد حفظ ملف PDF، لن تتمكن من تعديله بشكل مباشر، ولكن يمكنك إعادة فتح المستند وإجراء التغييرات وحفظه مرة أخرى باستخدام Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

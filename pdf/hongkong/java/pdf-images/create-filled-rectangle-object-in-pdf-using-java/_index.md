@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 中建立填充矩形對象
-
 
 ## 使用 Java 在 PDF 中建立填充矩形物件的簡介
 
@@ -113,11 +106,3 @@ Aspose.PDF for Java 是一個商業庫，您可能需要購買許可證才能在
 ### 在哪裡可以找到更多使用 Aspose.PDF for Java 的範例？
 
 您可以在 Aspose 網站上找到有關如何使用 Aspose.PDF for Java 的更多範例和詳細文件： [這裡](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

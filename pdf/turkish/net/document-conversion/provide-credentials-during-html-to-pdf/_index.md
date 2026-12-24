@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den PDF'e Geçiş Sırasında Kimlik Bilgilerini Sağlayın
 
 ## giriiş
@@ -143,11 +137,3 @@ Aspose.PDF'i kullanarak raporlar, faturalar ve formlar dahil olmak üzere çok �
 
 ### Aspose.PDF için desteği nerede bulabilirim?
 Destek bulabilir ve soru sorabilirsiniz. [Aspose destek forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

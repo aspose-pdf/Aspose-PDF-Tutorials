@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中搜索并获取图像
 
 ## 介绍
@@ -127,11 +121,3 @@ Aspose.PDF for .NET 是一个付费库，但您可以下载一个月的免费试
 
 ### 我可以将提取的图像保存到磁盘吗？  
 是的，您可以使用 `XImage` 代码中的对象。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

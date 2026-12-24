@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία στοιχείου δομής σημειώσεων σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στη δημιουργία στοιχείου δομής σημειώσεων σε PDF χρησιμοποιώντας Java
 
@@ -111,11 +104,3 @@ pdfDocument.save("output.pdf");
 ### Μπορώ να επισυνάψω αρχεία στη σημείωση;
 
 Ναι, μπορείτε να επισυνάψετε αρχεία στη σημείωση, παρέχοντας πρόσθετους πόρους ή αναφορές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

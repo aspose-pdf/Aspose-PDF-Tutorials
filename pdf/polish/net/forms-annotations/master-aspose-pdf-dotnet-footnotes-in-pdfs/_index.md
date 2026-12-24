@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.PDF .NET do dodawania i dostosowywania przypisów w plikach PDF
 
 Tworzenie dynamicznych i informacyjnych dokumentów PDF często wymaga dodatkowego kontekstu lub odniesień, które mogą zapewnić przypisy. Niezależnie od tego, czy chodzi o cytowanie źródeł, udzielanie wyjaśnień, czy dodawanie danych uzupełniających, przypisy są niezbędnymi elementami szczegółowej dokumentacji. Ten samouczek przeprowadzi Cię przez proces korzystania z **Aspose.PDF dla .NET** aby z łatwością dodawać i dostosowywać przypisy w plikach PDF.
@@ -232,11 +225,3 @@ Rozważ skorzystanie z innych funkcji, takich jak dodawanie hiperłączy lub szy
 ### Dodatkowe zasoby
 - [Dokumentacja Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [Forum społeczności Aspose](https://forum.aspose.com/c/pdf/9) w celu uzyskania wsparcia i dyskusji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل ألوان RGB إلى ألوان CMYK في مستند PDF باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -206,11 +201,3 @@ for (int j = 1; j <= contents.size(); j++) {
 
 **س: هل هناك قيود على عملية التحويل هذه؟**
 ج: قد لا تُحفظ بعض الفروق الدقيقة في تمثيل الألوان تمامًا بسبب اختلاف نماذج الألوان. اختبرها مع مستنداتك الخاصة للحصول على أفضل النتائج.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

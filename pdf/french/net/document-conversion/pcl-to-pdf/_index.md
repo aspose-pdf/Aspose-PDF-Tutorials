@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PCL vers PDF
 
 ## Introduction
@@ -117,11 +111,3 @@ Vous trouverez une documentation détaillée sur le [Site Web d'Aspose](https://
 
 ### Que faire si je rencontre une erreur lors de la conversion ?
 Consultez le message d’exception pour plus de détails et consultez le forum d’assistance Aspose pour obtenir de l’aide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

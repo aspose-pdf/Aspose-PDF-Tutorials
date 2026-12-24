@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sostituisci immagine nel file PDF
 
 ## Introduzione
@@ -146,11 +140,3 @@ Aspose offre una prova gratuita, ma per un utilizzo illimitato è necessario acq
 
 ### Posso usare Aspose.PDF con altri linguaggi?
 Aspose.PDF è principalmente per .NET, ma sono disponibili anche versioni per altri linguaggi di programmazione, come Java o Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

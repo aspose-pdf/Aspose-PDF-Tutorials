@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET での PDF 操作をマスターする: Aspose.PDF を使用して PDF ページを MakeNUp と組み合わせる
 
 ## 導入
@@ -186,12 +179,3 @@ Aspose.Pdf.NETのMakeNUp機能を使用してPDFページを整理する方法�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 今すぐこれらのテクニックを実装し、Aspose.PDF for .NET を使用して PDF 操作スキルを次のレベルに引き上げましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

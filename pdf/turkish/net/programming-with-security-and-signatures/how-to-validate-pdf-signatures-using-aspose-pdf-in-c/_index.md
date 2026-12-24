@@ -59,10 +59,6 @@ title: C#'ta Aspose.PDF kullanarak PDF imzalarını nasıl doğrularız
 url: /tr/net/programming-with-security-and-signatures/how-to-validate-pdf-signatures-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF ile C#'ta PDF imzalarını nasıl doğrularsınız
 
 Dijital imzalar içeren **how to validate pdf** dosyalarını doğrulamanız gerekiyorsa, bu kılavuz size eksiksiz, hemen çalıştırılabilir bir çözüm sunar. **verify pdf digital signature** nasıl yapılır, belirli imza nesnesini nasıl alırsınız ve doğrulama sonrasında faydalı bilgileri nasıl çıkarırsınız öğreneceksiniz — tümü Aspose.PDF for .NET kütüphanesi ile.
@@ -231,15 +227,8 @@ Tüm bu uzantılar, **validate pdf signature**, **extract pdf signature** ve **v
 
 Artık Aspose.PDF for .NET ile **how to validate pdf** dosyalarını nasıl doğrulayacağınızı, **retrieve pdf signature** nasıl alacağınızı, uygun hash algoritmasını nasıl ayarlayacağınızı ve başarılı bir kontrol sonrası **extract pdf signature** detaylarını nasıl elde edeceğinizi biliyorsunuz. Bu uçtan uca örnek, imzalı PDF'lerin bütünlüğünü herhangi bir .NET uygulamasında otomatik belge‑doğrulama boru hatları oluşturmak için sağlam bir temel sağlar.
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step‑By‑Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

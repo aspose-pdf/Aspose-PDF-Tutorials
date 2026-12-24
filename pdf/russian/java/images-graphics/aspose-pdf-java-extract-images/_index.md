@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Извлечение и составление списка изображений из PDF-файлов с помощью Aspose.PDF для Java: подробное руководство
 
 ## Введение
@@ -167,11 +162,3 @@ A5: Aspose.PDF разработан для бесперебойной работ
 - **Поддерживать**: [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Начните свое путешествие с Aspose.PDF сегодня и возьмите под контроль задачи обработки PDF-файлов на Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

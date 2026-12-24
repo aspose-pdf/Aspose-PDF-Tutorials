@@ -60,10 +60,6 @@ url: /th/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resourc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง PDF เป็น HTML พร้อมฝังทรัพยากรทั้งหมดโดยใช้ Aspose.PDF for Java
 
 ## บทนำ
@@ -254,11 +250,3 @@ A: ปรับขนาดรูปภาพและบีบอัด CSS/JS 
 - [วิธีฝังรูป PNG ใน HTML จาก PDF ด้วย Aspose.PDF Java](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [แปลง PDF เป็น HTML หลายหน้าโดยใช้ Aspose.PDF for Java: คู่มือฉบับสมบูรณ์](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [การแปลง PDF เป็น HTML พร้อมการแทนที่ฟอนต์โดยใช้ Aspose.PDF for Java](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

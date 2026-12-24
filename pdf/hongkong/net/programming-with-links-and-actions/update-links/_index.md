@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更新 PDF 文件中的鏈接
 
 ## 介紹
@@ -167,11 +161,3 @@ Aspose.PDF 支援各種 .NET Framework 版本。請務必檢查其網站上的�
 
 ### 我如何獲得臨時測試許可證？
 您可以申請臨時駕照 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

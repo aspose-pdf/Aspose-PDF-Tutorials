@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 양식 필드를 추가하고 추출하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -184,11 +177,3 @@ PDF가 올바르게 형식화되었는지 확인하고 필드에 액세스하는
 - **지원하다:** [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET을 사용하여 PDF 조작을 마스터하는 여정을 시작하고 자동화된 문서 처리의 잠재력을 열어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

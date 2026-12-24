@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést PDF do PDF/A pomocí Aspose.PDF pro Javu: Podrobný návod
 
 ## Zavedení
@@ -165,11 +160,3 @@ A: Použijte `FileSpecification` třída pro připojení souborů, jako jsou XML
 - **Stáhnout**: Získejte přístup k nejnovější verzi knihovny z [Aspose Releases](https://releases.aspose.com/pdf/java/).
 - **Nákup**Získejte si řidičský průkaz [Nákup Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze**Začněte experimentovat s bezplatnou zkušební verzí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

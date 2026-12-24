@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε συνημμένα σε αρχεία PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -167,11 +160,3 @@ contentEditor.Save("YOUR_OUTPUT_DIRECTORY\\AddAttachment_out.pdf");
 - **Υποστήριξη**: [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας και να αξιοποιήσετε πλήρως τις δυνατότητες του Aspose.PDF για .NET στις εφαρμογές σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

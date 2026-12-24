@@ -7,12 +7,6 @@
 "weight": 440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyszukaj wyrażenie regularne w pliku PDF
 
 ## Wstęp
@@ -154,11 +148,3 @@ Tak, Aspose.PDF pozwala na podświetlanie lub nawet zastępowanie tekstu po jego
 
 ### Jak poradzić sobie z błędami, jeśli wzorzec nie zostanie znaleziony?
 Jeśli nie znaleziono żadnych pasujących wyników, `TextFragmentCollection` będzie pusty. Możesz poradzić sobie z tym scenariuszem za pomocą prostego sprawdzenia przed pętleniem wyników.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

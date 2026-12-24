@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compilare i campi del modulo in un documento PDF con Java
-
 
 ## Introduzione
 
@@ -125,11 +118,3 @@ Sì, sono previsti costi di licenza per l'utilizzo di Aspose.PDF per Java in pro
 ### Dove posso trovare altri esempi di codice e documentazione per Aspose.PDF per Java?
 
 È possibile trovare documentazione completa ed esempi di codice per Aspose.PDF per Java su [pagina di documentazione](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

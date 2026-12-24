@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF oldalak szétválasztása egy adott oldalról .NET streamek használatával az Aspose.PDF segítségével
 
 ## Bevezetés
@@ -155,12 +148,3 @@ Az útmutató követésével megtanultad, hogyan oszthatsz fel PDF fájlokat egy
 - **Ingyenes próbaverzió**Kezdje egy ingyenes próbaverzióval az összes funkció kipróbálásához: [Ingyenes próbaverzió letöltése](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**: Ideiglenes engedély igénylése [itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Segítségre van szüksége? Látogassa meg az Aspose támogatási fórumát a következő címen: [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

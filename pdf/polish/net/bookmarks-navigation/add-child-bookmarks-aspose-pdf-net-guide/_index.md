@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać zakładkę podrzędną do plików PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -153,11 +146,3 @@ Gotowy na ulepszenie swoich plików PDF? Spróbuj wdrożyć te zmiany w swoim na
 - [Bezpłatny dostęp próbny](https://releases.aspose.com/pdf/net/)
 - [Informacje o licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Fora wsparcia](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

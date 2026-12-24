@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire des annotations spécifiques à partir de fichiers PDF
-
 
 ## Introduction
 
@@ -120,11 +113,3 @@ Oui, Aspose.PDF pour Java est conçu pour gérer efficacement les documents PDF,
 ### Puis-je personnaliser le format de sortie lors de l'extraction des annotations ?
 
 Oui, vous pouvez personnaliser le format de sortie lors de l'extraction des annotations selon vos besoins. Aspose.PDF pour Java offre une grande flexibilité dans le traitement et le formatage des données d'annotation extraites.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

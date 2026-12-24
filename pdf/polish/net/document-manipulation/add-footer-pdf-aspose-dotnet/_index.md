@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać stopkę do każdej strony dokumentu PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -187,11 +180,3 @@ A: Oczywiście. Aspose.PDF można zintegrować z różnymi systemami w celu udos
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i ulepszyć korzystanie z Aspose.PDF dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

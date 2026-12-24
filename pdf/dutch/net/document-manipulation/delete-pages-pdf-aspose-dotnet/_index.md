@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Specifieke pagina's efficiënt uit een PDF verwijderen met Aspose.PDF voor .NET
 
 ## Invoering
@@ -170,12 +163,3 @@ Probeer deze oplossing gerust uit in uw volgende .NET-toepassing!
 - **Ondersteuningsforum**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Met deze hulpmiddelen bent u goed toegerust om Aspose.PDF voor .NET in uw projecten te gebruiken. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF'lere Metin Damgası Nasıl Eklenir
 
 ## giriiş
@@ -175,12 +168,3 @@ Artık Aspose.PDF for .NET kullanarak bir PDF'e metin damgası eklemeyi, görün
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzla artık Aspose.PDF for .NET kullanarak PDF belgelerinizi metin damgalarıyla zenginleştirebileceksiniz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

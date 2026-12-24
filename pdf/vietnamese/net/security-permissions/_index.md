@@ -5,24 +5,12 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn về Bảo mật và Quyền PDF cho Aspose.PDF .NET
 
 Hướng dẫn về bảo mật và quyền của chúng tôi trình bày cách bảo vệ tài liệu PDF bằng Aspose.PDF cho .NET. Các hướng dẫn từng bước này hướng dẫn bạn cách triển khai bảo vệ bằng mật khẩu, áp dụng chữ ký số, cấu hình quyền tài liệu, biên tập nội dung nhạy cảm và kiểm soát quyền truy cập vào tệp PDF của bạn theo chương trình. Mỗi hướng dẫn bao gồm các ví dụ mã C# hoàn chỉnh cho các tình huống bảo mật phổ biến, giúp bạn xây dựng các ứng dụng duy trì tính bảo mật và toàn vẹn của tài liệu.
 
 ## Hướng dẫn có sẵn
 
-
-{{< tutorial-card link="./encrypt-pdf-form-filling/" title="Mã hóa PDF để chỉ cho phép điền biểu mẫu bằng Aspose.Pdf cho .NET" imgSrc="./encrypt-pdf-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-form-filling/" title="Mã hóa PDF chỉ cho phép điền biểu mẫu bằng AES‑256 sử dụng Aspose.Pdf cho .NET" imgSrc="./encrypt-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-pdf-no-print/" title="Mã hóa PDF không cho phép in bằng Aspose.PDF for .NET" imgSrc="./encrypt-pdf-no-print/images/thumb.png" >}}
 ### [Thay đổi mật khẩu PDF bằng Aspose.PDF cho .NET](./change-pdf-password-aspose-pdf-net-guide/)
 Hướng dẫn mã cho Aspose.PDF Net
 
@@ -59,13 +47,11 @@ Tìm hiểu cách thiết lập và quản lý quyền PDF bằng Aspose.PDF cho
 ### [Cách đặt ngày hết hạn cho tệp PDF bằng Aspose.PDF cho .NET (Hướng dẫn C#)](./set-pdf-expiry-date-aspose-dotnet/)
 Tìm hiểu cách đặt ngày hết hạn trên PDF bằng Aspose.PDF cho .NET trong C#. Hướng dẫn này bao gồm cài đặt, cấu hình và triển khai với các ví dụ mã chi tiết.
 
-
 ### [Làm chủ việc ký và xác minh PDF trong .NET bằng Aspose.PDF: Hướng dẫn toàn diện](./master-pdf-signing-verification-net-aspose-pdf/)
 Tìm hiểu cách triển khai chữ ký số an toàn và xác minh cho PDF trong .NET với Aspose.PDF. Làm chủ việc ký, xác minh và tối ưu hóa quy trình làm việc tài liệu của bạn.
 
 ### [Làm chủ việc biên tập PDF với Aspose.PDF .NET: Hướng dẫn toàn diện để xử lý tài liệu an toàn](./mastering-pdf-redaction-aspose-pdf-net-guide/)
 Tìm hiểu cách biên tập PDF an toàn bằng Aspose.PDF .NET. Hướng dẫn này đề cập đến các phương pháp tiếp cận dựa trên chú thích và facades, đảm bảo tài liệu của bạn vẫn tuân thủ.
-
 
 ### [Mở khóa và giải mã tệp PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ](./unlock-decrypt-pdf-files-aspose-pdf-net/)
 Tìm hiểu cách mở khóa và giải mã các tệp PDF được bảo vệ bằng Aspose.PDF cho .NET trong C#. Hướng dẫn này bao gồm thiết lập, các bước giải mã và các biện pháp thực hành tốt nhất.
@@ -83,11 +69,3 @@ Tìm hiểu cách biên tập nội dung nhạy cảm trong PDF bằng Aspose.Pd
 - [Tải xuống Aspose.PDF cho Net](https://releases.aspose.com/pdf/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

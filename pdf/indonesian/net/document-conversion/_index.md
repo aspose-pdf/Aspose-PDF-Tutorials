@@ -6,12 +6,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Dokumen
 
 Dalam tutorial konversi dokumen Aspose.PDF untuk .NET, Anda akan mempelajari cara mengonversi berbagai jenis dokumen seperti Word, Excel, HTML, gambar, dll. ke file PDF. Anda akan mempelajari cara mengonversi dokumen yang sudah ada menggunakan opsi konversi tingkat lanjut seperti tata letak, font, gambar, tabel, dan banyak lagi. Tutorial ini juga akan memandu Anda mengonversi dokumen PDF ke format lain, seperti Word, Excel, HTML, gambar, dll. 
@@ -73,19 +67,9 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Buat Gambar PDF dengan Aspose.Pdf – Panduan Langkah‑per‑Langkah](./create-pdf-image-with-aspose-pdf-step-by-step-guide/) | Pelajari cara membuat gambar PDF menggunakan Aspose.Pdf dengan panduan langkah demi langkah ini. Bahasa Indonesia:  
 | [Cara Mengonversi PDF dengan Aspose – Panduan Lengkap Langkah‑per‑Langkah](./how-to-convert-pdf-with-aspose-complete-step-by-step-guide/) | Pelajari cara mengonversi PDF menggunakan Aspose dengan panduan langkah demi langkah yang lengkap dan mudah diikuti. Bahasa Indonesia:  
 
-
-
-
 | [Tambahkan profil ICC dan konversi PDF ke PDF/X‑4 – Panduan C#](./add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/) | Pelajari cara menambahkan profil ICC dan mengonversi PDF ke PDF/X‑4 menggunakan Aspose.PDF untuk .NET dengan panduan C# langkah demi langkah. |
 | [Tambahkan Penomoran Bates ke DOCX dan Konversi ke PDF – Panduan Lengkap C#](./add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/) | Pelajari cara menambahkan penomoran Bates pada file DOCX dan mengonversinya ke PDF menggunakan Aspose.PDF untuk .NET dengan contoh kode C# lengkap. |  
 | [Simpan Dokumen PDF – Cara Menambahkan Elips & Mengonversi DOCX ke PDF](./save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/) | Pelajari cara menyimpan dokumen PDF, menambahkan bentuk elips, dan mengonversi file DOCX ke PDF menggunakan Aspose.PDF untuk .NET. |  
 | [Mengonversi docx ke pdf dalam C# – Panduan Lengkap Langkah demi Langkah](./convert-docx-to-pdf-in-c-complete-step-by-step-guide/) | Pelajari cara mengonversi file DOCX ke PDF menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah lengkap ini. |  
 | [Cara Mengatur ICC dalam Konversi Aspose PDF – Panduan Lengkap](./how-to-set-icc-in-aspose-pdf-conversion-complete-guide/) | Pelajari cara mengatur profil ICC saat mengonversi PDF menggunakan Aspose.PDF untuk .NET dalam panduan lengkap ini. Bahasa Indonesia:  
 | [Konversi Aspose PDF di C# – Panduan Langkah‑per‑Langkah](./aspose-pdf-conversion-in-c-step-by-step-guide/) | Pelajari cara mengonversi PDF menggunakan Aspose.PDF di C# dengan panduan langkah demi langkah ini. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertera PDF RGB till gråskala med Aspose.PDF för Java: En steg-för-steg-guide
 
 ## Introduktion
@@ -154,11 +149,3 @@ För mer information och verktyg relaterade till Aspose.PDF:
 - **Stöd**: [Aspose-forum](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden kan du effektivt konvertera dina PDF-filer från RGB till gråskala med hjälp av Aspose.PDF för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

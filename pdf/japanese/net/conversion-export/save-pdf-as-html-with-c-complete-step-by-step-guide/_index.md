@@ -23,10 +23,6 @@ title: C#でPDFをHTMLとして保存する – 完全ステップバイステ�
 url: /ja/net/conversion-export/save-pdf-as-html-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF を HTML として保存 – 完全ステップバイステップガイド
 
 PDF を **save PDF as HTML** したいが、レイアウトを保ちつつソースドキュメントを調整する方法が分からないことはありませんか？ あなただけではありません—開発者は変換前にページングの修正、空白ページ、デジタル署名などを頻繁に扱います。このチュートリアルでは、まさにそれを実現する単一の統合ワークフローを順に解説し、途中で **insert page into PDF**、**add blank PDF page**、**create PKCS7 detached signature** の方法も紹介します。
@@ -249,8 +245,3 @@ namespace PdfToHtmlDemo
 ![Diagram showing PDF loaded, pages inserted, signature applied, then HTML output](/images/save-pdf-as-html-workflow.png "save pdf as html workflow")
 
 *Image alt text:* **save pdf as html workflow diagram**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

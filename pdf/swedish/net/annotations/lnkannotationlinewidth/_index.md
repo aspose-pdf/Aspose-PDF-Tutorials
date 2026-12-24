@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lnk Annotationslinjebredd
 
 ## Introduktion
@@ -156,11 +150,3 @@ Absolut! Du kan lägga till så många bläckanteckningar du vill på en enda si
 
 ### Hur tar jag bort en bläckanteckning från en PDF?  
 Du kan ta bort en anteckning med hjälp av `doc.Pages[1].Annotations.Delete(a1)` metod, där `a1` är ditt annoteringsobjekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

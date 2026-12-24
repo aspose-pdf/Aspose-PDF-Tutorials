@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een structuurelementboom in PDF met behulp van Java
 
 In deze tutorial leiden we je door het proces van het maken van een structuurelementboom in een PDF-document met behulp van Aspose.PDF voor Java. Structuurelementbomen zijn essentieel om PDF-documenten toegankelijk en goed gestructureerd te maken, met name voor slechtziende gebruikers die afhankelijk zijn van schermlezers. We geven je stapsgewijze instructies en Java-broncode om dit te bereiken.
@@ -105,11 +99,3 @@ Ja, Aspose.PDF voor Java biedt functies om bestaande PDF-documenten programmatis
 ### Wat zijn enkele best practices voor het maken van toegankelijke PDF-documenten?
 
 Enkele best practices zijn onder meer het toevoegen van alternatieve tekst aan afbeeldingen, het gebruiken van een correcte kopstructuur, het opnemen van beschrijvende links en het zorgen voor een logische leesvolgorde voor de inhoud.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

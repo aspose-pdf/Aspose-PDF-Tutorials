@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zploštit anotaci v souboru PDF
 
 ## Zavedení
@@ -125,11 +119,3 @@ Bezplatnou zkušební verzi můžete získat na [zde](https://releases.aspose.co
 
 ### Mohu vrátit zploštělé anotace zpět do interaktivního stavu?
 Ne, jakmile jsou anotace sloučeny, stanou se součástí statického obsahu a nelze je vrátit do interaktivní podoby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

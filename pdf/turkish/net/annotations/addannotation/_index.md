@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Açıklaması Ekle
 
 ## giriiş
@@ -134,11 +128,3 @@ Evet, açıklamalar kullanılarak kaldırılabilir `Annotations.Delete` Aspose.P
 
 ### Aspose.PDF for .NET'i kullanmak için lisansa ihtiyacım var mı?
 Evet, tüm özelliklerin kilidini açmak ve herhangi bir sınırlamadan kaçınmak için bir [lisans](https://purchase.aspose.com/buy)Ayrıca bir tane de alabilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) Değerlendirme için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

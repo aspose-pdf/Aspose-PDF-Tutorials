@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการลบหน้าเฉพาะจาก PDF อย่างมีประสิทธิภาพโดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -170,12 +163,3 @@ class PdfPageDeleter {
 - **ฟอรั่มสนับสนุน**- [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมแล้วสำหรับการเริ่มใช้ Aspose.PDF สำหรับ .NET ในโปรเจ็กต์ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σφραγίδας κειμένου σε αρχείο PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στην προσθήκη σφραγίδας κειμένου σε αρχείο PDF χρησιμοποιώντας Java
 
@@ -125,11 +118,3 @@ textStamp.setRotation(45);
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και παραδείγματα για το Aspose.PDF για Java;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και παραδείγματα για το Aspose.PDF για Java στον ιστότοπο τεκμηρίωσης: [Aspose.PDF για τεκμηρίωση Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

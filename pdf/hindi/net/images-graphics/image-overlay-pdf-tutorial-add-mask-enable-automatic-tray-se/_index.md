@@ -77,10 +77,6 @@ title: इमेज ओवरले पीडीएफ ट्यूटोरि�
 url: /hi/net/images-graphics/image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज ओवरले PDF ट्यूटोरियल – मास्क जोड़ें और ऑटोमैटिक ट्रे चयन सक्षम करें
 
 क्या आपने कभी सोचा है कि **image overlay pdf** को बिना घंटों तक लो‑लेवल PDF स्ट्रीम्स के साथ झंझट किए कैसे बनाया जाए? आप अकेले नहीं हैं। चाहे आप व्यावसायिक प्रेस के लिए प्रिंट‑रेडी फाइलें तैयार कर रहे हों या सिर्फ एक लोगो के पीछे वॉटरमार्क छिपाना चाहते हों, इमेज को ओवरले करने का साफ़ तरीका एक आवश्यक कौशल है।  
@@ -263,8 +259,3 @@ Aspose.Pdf या PDF प्रिंटिंग के बारे में 
 - [Aspose.PDF for .NET का उपयोग करके PDF में इमेज स्टैम्प कैसे जोड़ें: एक व्यापक गाइड](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Aspose.PDF for .NET का उपयोग करके PDFs में इमेज हेडर कैसे जोड़ें: चरण‑दर‑चरण गाइड](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [Aspose.PDF .NET का उपयोग करके C# में PDFs में इमेज फुटर कैसे जोड़ें](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

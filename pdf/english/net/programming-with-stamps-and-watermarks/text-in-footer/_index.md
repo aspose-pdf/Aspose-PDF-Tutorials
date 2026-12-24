@@ -7,18 +7,11 @@ weight: 180
 url: /net/programming-with-stamps-and-watermarks/text-in-footer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text In Footer Of PDF File
 
 ## Introduction
 
 Are you looking to add custom text in the footer of a PDF file using Aspose.PDF for .NET? You're in the right place! Whether you want to include page numbers, dates, or any other custom text, this tutorial will walk you through the entire process. With Aspose.PDF, a robust PDF manipulation library, adding a footer is incredibly easy. In this article, we’ll explore the step-by-step process to add text to the footer of every page in your PDF file. It’s quick, simple, and perfect for those who want to automate PDF customizations in their .NET applications.
-
 
 ## Prerequisites
 
@@ -143,11 +136,3 @@ Absolutely! You can specify the page numbers where you want the footer by target
 
 ### How can I remove an existing footer from a PDF?  
 You can clear existing stamps using the `Page.DeleteStampById` method or by using `RemoveStamp` to remove all stamps.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

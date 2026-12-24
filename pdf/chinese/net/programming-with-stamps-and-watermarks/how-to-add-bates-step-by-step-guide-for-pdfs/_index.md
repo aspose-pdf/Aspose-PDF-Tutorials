@@ -21,10 +21,6 @@ title: 如何添加贝茨编号 – PDF 分步指南
 url: /zh/net/programming-with-stamps-and-watermarks/how-to-add-bates-step-by-step-guide-for-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何添加 Bates – 完整 PDF 指南
 
 有没有想过 **如何添加 bates** 到法律 PDF 而不破坏可搜索的文本？你并不是唯一的。在许多律师事务所和电子取证项目中，Bates 编号是必备的页脚，但你也希望它对 OCR 工具不可见。本教程展示了使用 Aspose.Pdf for .NET **如何添加 bates**，并在此过程中还会涉及 **add bates number pdf**、**add custom stamp pdf**、**add invisible watermark pdf**，甚至 **add page footer pdf** 的完整解决方案。
@@ -216,8 +212,3 @@ page.AddStamp(footerStamp);
 下一步？尝试将文本 stamp 替换为图像 stamp，实验不同的 artifact 类型，或将此逻辑集成到批处理服务中，实现对文件夹中所有文档的自动 Bates 编号。可能性无限，而您已经拥有了坚实的基础。
 
 祝编码愉快，愿您的 PDF 永远编号精准！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výukové programy pro obrázky a grafiku v PDF s Aspose.PDF pro .NET
 
 Objevte, jak vylepšit PDF dokumenty vizuálními prvky pomocí našich komplexních tutoriálů Aspose.PDF .NET. Tyto podrobné návody vás naučí, jak vkládat, extrahovat a manipulovat s obrázky, vytvářet a upravovat vektorovou grafiku, implementovat průhlednost a efekty a pracovat s barevnými prostory. Každý tutoriál poskytuje praktické příklady kódu C# pro běžné grafické operace a pomáhá vám vytvářet vizuálně bohaté PDF dokumenty, které efektivně kombinují text a grafické prvky.
@@ -75,7 +69,6 @@ Výukový program pro kódování Aspose.PDF Net
 ### [Rychlé zmenšování obrázků v PDF pomocí Aspose.PDF .NET: Efektivní optimalizace a komprese obrázků](./optimize-pdf-images-aspose-net-fast-compression/)
 Naučte se, jak zmenšit obrázky v PDF souborech pomocí Aspose.PDF pro .NET, zmenšit velikost souborů a zároveň zachovat kvalitu. Ideální pro rychlejší načítání a efektivní ukládání.
 
-
 ### [Jak přidat zápatí obrázků do PDF pomocí Aspose.PDF .NET v C#](./aspose-pdf-net-add-image-footers-pdfs/)
 Naučte se, jak přidat zápatí obrázků do PDF dokumentů pomocí Aspose.PDF pro .NET v tomto podrobném návodu. Ideální pro branding a přizpůsobení.
 
@@ -97,7 +90,6 @@ Naučte se, jak přidat záhlaví obrázků do PDF dokumentů pomocí Aspose.PDF
 ### [Jak přidat obrazové razítko do záhlaví PDF pomocí Aspose.PDF pro .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Naučte se, jak přidávat obrázková razítka do záhlaví PDF pomocí Aspose.PDF pro .NET, a jak tak vylepšit značku a profesionalitu.
 
-
 ### [Jak přidat obrazové razítko do PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce](./add-image-stamp-pdf-aspose-dotnet/)
 Naučte se, jak do PDF souborů přidávat obrazová razítka, jako jsou loga nebo vodoznaky, pomocí Aspose.PDF pro .NET. Tato příručka se zabývá nastavením, implementací a praktickými aplikacemi.
 
@@ -112,8 +104,6 @@ Naučte se, jak vytvářet přístupné tagované PDF soubory s vloženými obr�
 
 ### [Jak vytvořit průhledné obdélníky v PDF pomocí Aspose.PDF pro .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Naučte se, jak vylepšit své PDF dokumenty vytvořením obdélníků s alfa průhledností pomocí Aspose.PDF pro .NET. Postupujte podle tohoto podrobného návodu.
-
-
 
 ### [Jak odstranit obrázky ze souborů PDF pomocí Aspose.PDF pro .NET - Kompletní průvodce](./delete-images-aspose-pdf-net/)
 Naučte se, jak efektivně mazat obrázky ze souborů PDF pomocí Aspose.PDF pro .NET. Tato příručka se zabývá nastavením, příklady kódu a osvědčenými postupy.
@@ -181,12 +171,8 @@ Naučte se, jak přidat průhlednost do PDF dokumentů pomocí Aspose.PDF v C# k
 ### [Jak přidat průhlednost do PDF pomocí Aspose.PDF v C#](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 Naučte se, jak pomocí Aspose.PDF v C# přidat průhlednost do PDF dokumentů, včetně nastavení alfa kanálu a efektů.
 
-
 ### [Přidání vlastního ExtGState PDF pomocí Aspose.PDF: Podrobný návod](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Naučte se, jak pomocí Aspose.PDF vytvořit a použít vlastní ExtGState pro nastavení průhlednosti a dalších grafických parametrů v PDF.
-
-
-
 
 ## Další zdroje
 
@@ -195,11 +181,3 @@ Naučte se, jak pomocí Aspose.PDF vytvořit a použít vlastní ExtGState pro n
 - [Stáhnout Aspose.PDF pro Net](https://releases.aspose.com/pdf/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

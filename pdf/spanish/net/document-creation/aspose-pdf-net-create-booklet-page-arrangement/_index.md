@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Título: Cómo crear un folleto PDF con Aspose.PDF .NET: Dominando la organización de páginas
 
 ## Introducción
@@ -185,11 +178,3 @@ Para explorar más a fondo las capacidades de Aspose.PDF, considere profundizar 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Feliz codificación y esperamos que esta guía te ayude a agilizar tu proceso de creación de folletos en PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить таблицу в PDF-файл
 
 ## Введение
@@ -144,11 +138,3 @@ doc.Save(dataDir);
 
 ### Могу ли я добавить таблицу на определенную страницу PDF-файла?
 Конечно! Вместо того, чтобы `Pages[1]`, вы можете указать любой номер страницы, на которую вы хотите вставить таблицу.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

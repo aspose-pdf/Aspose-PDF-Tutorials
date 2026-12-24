@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Lampiran ke PDFA
 
 ## Perkenalan
@@ -131,11 +125,3 @@ Anda dapat memeriksa kepatuhan PDF dengan standar PDF/A menggunakan berbagai ala
 
 ### Apakah mungkin untuk menghapus lampiran dari dokumen PDF?  
 Ya, Anda dapat menghapus lampiran dari dokumen PDF menggunakan Aspose.PDF dengan mengakses `EmbeddedFiles` pengumpulan dan penghapusan spesifik `FileSpecification`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

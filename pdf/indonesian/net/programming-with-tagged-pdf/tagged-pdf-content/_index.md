@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konten PDF yang Ditandai
 
 ## Perkenalan
@@ -136,11 +130,3 @@ Ya! Anda dapat memulai dengan versi uji coba gratis dengan mengunjungi [Tautan U
 
 ### Bagaimana saya bisa mendapatkan dukungan untuk Aspose.PDF?
 Untuk pertanyaan atau masalah dukungan apa pun, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

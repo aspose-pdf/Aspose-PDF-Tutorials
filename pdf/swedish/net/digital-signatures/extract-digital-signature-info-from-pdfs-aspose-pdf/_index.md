@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar digital signaturinformation från PDF-filer med Aspose.PDF för .NET
 
 ## Introduktion
@@ -238,11 +231,3 @@ För mer information och support:
 - [Forum för samhällsstöd](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden är du nu rustad att säkert extrahera och verifiera digitala signaturer i PDF-dokument med hjälp av Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Kontrollera PDF för signaturer – Hur man listar signaturer i C# med As
 url: /sv/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Check PDF for Signatures – Complete C# Guide
 
 Har du någonsin behövt **check PDF for signatures** men var osäker på vilket API‑anrop som faktiskt avslöjar dem? Du är inte ensam. Många utvecklare stöter på problem när ett kontrakt eller en rapport anländer med en okänd digital signatur och de behöver verifiera dess närvaro programatiskt.  
@@ -262,8 +258,3 @@ Nästa steg kan inkludera:
 - Kombinera denna logik med PDF‑rendering för att markera signerade fält i ett UI.
 
 Prova det, justera koden för ditt eget scenario, och låt signaturerna tala för sig själva. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

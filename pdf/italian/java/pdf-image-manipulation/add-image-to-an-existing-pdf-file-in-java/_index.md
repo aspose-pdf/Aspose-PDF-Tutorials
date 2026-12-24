@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere un'immagine a un file PDF esistente in Java
-
 
 ## Introduzione all'aggiunta di immagini a un file PDF esistente in Java
 
@@ -130,11 +123,3 @@ Sì, Aspose.PDF per Java supporta vari formati di immagine come JPEG, PNG, BMP e
 ### Posso ruotare l'immagine aggiunta?
 
 Sì, puoi usare il `setRotate` metodo per ruotare l'immagine secondo necessità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

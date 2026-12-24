@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 將 PCL 轉換為 PDF：完整指南
 
 ## 介紹
@@ -151,11 +144,3 @@ memoryStream.Seek(0, SeekOrigin.Begin);
 - **購買許可證**：直接透過 [Aspose 購買頁面](https://purchase。aspose.com/buy).
 - **免費試用和臨時許可證**：訪問試用版 [Aspose 試驗](https://releases.aspose.com/pdf/net/) 或透過以下方式取得臨時許可證 [臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
 - **支援**：如有任何疑問，請聯繫 [Aspose 支援論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

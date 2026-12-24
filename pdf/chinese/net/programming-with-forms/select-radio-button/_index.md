@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文档中选择单选按钮
 
 ## 介绍
@@ -117,11 +111,3 @@ Console.WriteLine("\nRadioButton from group selected successfully.\nFile saved a
 
 ### 我需要许可证才能使用 Aspose.PDF for .NET 吗？  
 是的，Aspose.PDF 需要许可证才能使用全部功能。您可以获取 [临时执照](https://purchase.aspose.com/temporary-license/) 或者使用 [免费试用](https://releases.aspose.com/) 开始吧。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

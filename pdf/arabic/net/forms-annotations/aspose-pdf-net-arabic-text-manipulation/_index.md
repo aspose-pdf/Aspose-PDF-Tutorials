@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع نماذج PDF في .NET مع النص العربي باستخدام Aspose.PDF
 
 ## مقدمة
@@ -179,11 +172,3 @@ pdfDocument.Save(outputDir);
 - **منتدى الدعم**: [انضم إلى مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
 
 الآن بعد أن أصبحت لديك المعرفة اللازمة للعمل مع ملفات PDF في .NET، يمكنك المضي قدمًا والبدء في تنفيذ هذه الميزات القوية في مشاريعك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

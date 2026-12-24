@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanılarak Belirli PDF Sayfaları Nasıl Çıkarılır ve Kaydedilir
 
 ## giriiş
@@ -157,11 +150,3 @@ Bu yönleri anlayarak PDF düzenleme yeteneklerinizi güvenle daha da geliştire
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET ile ilgili bilginizi ve yeteneklerinizi genişletmek için bu kaynaklara dalın ve her türlü PDF zorluğunun üstesinden gelmek için iyi donanımlı olduğunuzdan emin olun. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

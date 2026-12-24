@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML hozzáadása DOM és PDF felülírás használatával
 
 ## Bevezetés
@@ -157,11 +151,3 @@ Igen, az Aspose rendelkezik SDK-kkal .NET, Java, C++ és sok más nyelvhez!
 
 ### Hol találok támogatást az Aspose.PDF-hez?
 Látogass el az Aspose támogatási fórumára [itt](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

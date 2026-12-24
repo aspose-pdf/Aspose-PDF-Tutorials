@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Descifrar archivo PDF
 
 ## Introducción
@@ -140,11 +134,3 @@ Sí, admite varios formatos como DOC, XML e imágenes además de PDF.
 
 ### ¿Dónde puedo obtener ayuda si la necesito?
 Puedes visitar el [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10) para obtener ayuda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

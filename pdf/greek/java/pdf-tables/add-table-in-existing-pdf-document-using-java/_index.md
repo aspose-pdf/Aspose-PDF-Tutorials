@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη πίνακα σε υπάρχον έγγραφο PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στην Προσθήκη Πίνακα σε Υπάρχον Έγγραφο PDF χρησιμοποιώντας Java
 
@@ -144,11 +137,3 @@ pdfDocument.save("modified-document.pdf");
 ### Μπορώ να εξαγάγω δεδομένα από υπάρχοντες πίνακες σε ένα έγγραφο PDF;
 
 Ναι, μπορείτε να εξαγάγετε δεδομένα από υπάρχοντες πίνακες σε ένα έγγραφο PDF χρησιμοποιώντας το Aspose.PDF για Java. Ανατρέξτε στην τεκμηρίωση για μεθόδους εξαγωγής και παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

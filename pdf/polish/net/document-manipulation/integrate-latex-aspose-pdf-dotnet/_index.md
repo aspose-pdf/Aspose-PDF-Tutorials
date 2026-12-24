@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.PDF .NET: Bezproblemowa integracja LaTeX w tabelach i komórkach PDF
 ## Wstęp
 Tworzenie profesjonalnych i dynamicznych dokumentów PDF jest niezbędne, zwłaszcza gdy obejmuje złożone treści, takie jak wyrażenia matematyczne i wzory naukowe. Ten samouczek pokaże Ci, jak bezproblemowo zintegrować LaTeX z plikami PDF przy użyciu potężnej biblioteki Aspose.PDF dla .NET. Postępując zgodnie z tym przewodnikiem, ulepszysz swoje dokumenty PDF, włączając tekst LaTeX do tabel i komórek, dzięki czemu będą bardziej informacyjne i atrakcyjne wizualnie.
@@ -148,11 +141,3 @@ Ten samouczek zawiera kompleksowy przewodnik na temat korzystania z Aspose.PDF d
    - Zoptymalizuj treść przed jej osadzeniem i ostrożnie zarządzaj zasobami.
 4. **Jakie typy treści LaTeX można integrować?**
    - Dowolny tekst w formacie LaTeX, łącznie z wyrażeniami matematycznymi i notacją naukową.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

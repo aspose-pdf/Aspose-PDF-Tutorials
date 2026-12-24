@@ -63,10 +63,6 @@ title: إضافة مربع نص إلى نموذج PDF – دليل C# الكام
 url: /ar/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مربع نص إلى نموذج PDF – دليل C# كامل
 
 هل احتجت يوماً إلى **إضافة مربع نص إلى نموذج PDF** لكن لم تكن متأكدًا من أي استدعاءات API تستخدم؟ لست وحدك. سواءً كنت تبني أداة جمع ملاحظات، أو بوابة توقيع عقود، أو حقل تعليقات بسيط، فإن مربع النص القابل للملء هو الحل المثالي. في هذا الدليل سنستعرض الخطوات الدقيقة **لإنشاء مربع نص PDF قابل للملء** وسنجيب أيضًا على السؤال الشائع **كيفية إضافة حقل تعليقات PDF** باستخدام Aspose.PDF for .NET.
@@ -259,7 +255,6 @@ Document doc = new Document(inputPath, new LoadOptions { Password = "secret" });
 
 *برمجة سعيدة! إذا واجهت أي صعوبات، اترك تعليقًا أدناه وسنساعدك في حلها.*
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -267,8 +262,3 @@ Document doc = new Document(inputPath, new LoadOptions { Password = "secret" });
 - [How to Add TextBox Fields in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [How to Add Tooltips to PDF Text Using Aspose.PDF for .NET ( Forms & Annotations )](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

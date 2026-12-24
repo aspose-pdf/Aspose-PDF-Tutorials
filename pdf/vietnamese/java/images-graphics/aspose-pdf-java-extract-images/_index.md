@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trích xuất và liệt kê hình ảnh từ PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -167,11 +162,3 @@ A5: Aspose.PDF được thiết kế để hoạt động liền mạch với c�
 - **Ủng hộ**: [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình với Aspose.PDF ngay hôm nay và kiểm soát các tác vụ xử lý PDF của bạn bằng Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

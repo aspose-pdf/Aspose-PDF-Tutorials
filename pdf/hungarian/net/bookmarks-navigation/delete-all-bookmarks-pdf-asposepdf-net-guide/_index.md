@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az összes könyvjelző hatékony törlése PDF-ekből az Aspose.PDF for .NET segítségével
 
 ## Bevezetés
@@ -144,12 +137,3 @@ A: Problémák adódhatnak helytelen fájlútvonalakból vagy nem létező köny
 - **Támogatási fórum:** [Aspose PDF közösségi támogatás](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el az Aspose.PDF for .NET elsajátításának útját, és egyszerűsítse dokumentumkezelési folyamatait még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u gratis tekstannotaties aan PDF's kunt toevoegen met Aspose.PDF voor Java
 
 ## Invoering
@@ -202,11 +197,3 @@ Probeer deze technieken in uw projecten te implementeren om documentbeheertaken 
 
 **Q4**: Hoe verwerk ik grote PDF-bestanden efficiënt?
 **A4**: Optimaliseer het geheugengebruik door documenten in delen te verwerken en bronnen snel vrij te geven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

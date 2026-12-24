@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงภาพจากไฟล์ PDF โดยใช้ Java
-
 
 ในคู่มือทีละขั้นตอนนี้ เราจะมาสำรวจวิธีการแยกภาพจากไฟล์ PDF โดยใช้ Java และไลบรารี Aspose.PDF สำหรับ Java การแยกภาพจาก PDF อาจเป็นงานที่มีประโยชน์ในแอปพลิเคชันต่างๆ ตั้งแต่การวิเคราะห์เนื้อหาไปจนถึงการจัดการภาพ เมื่ออ่านบทช่วยสอนนี้จบ คุณจะสามารถแยกภาพจาก PDF โดยใช้ Java ได้อย่างมีประสิทธิภาพ
 
@@ -88,11 +81,3 @@ Aspose.PDF สำหรับ Java รองรับรูปแบบ PDF ห�
 ### ฉันสามารถหาทรัพยากรและเอกสารเพิ่มเติมได้ที่ไหน
 
 คุณสามารถค้นหาเอกสารประกอบ บทช่วยสอน และตัวอย่างที่ครอบคลุมสำหรับ Aspose.PDF สำหรับ Java บนเว็บไซต์: [เอกสาร Aspose.PDF สำหรับ Java](https://reference-aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

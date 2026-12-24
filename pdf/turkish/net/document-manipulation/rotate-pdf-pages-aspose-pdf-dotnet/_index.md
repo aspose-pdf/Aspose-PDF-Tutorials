@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET'te Aspose.PDF Kullanarak PDF Sayfalarını Döndürme: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -215,11 +208,3 @@ Evet, Aspose bulut platformlarında barındırılan uygulamalara entegre edilebi
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/pdf/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Bulut API Belgeleri](https://products.aspose.cloud/pdf/family/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,11 +24,6 @@ title: PowerShell ile NuGet paketlerini nasıl kurulur – adım adım
 url: /tr/net/getting-started/how-to-install-nuget-packages-via-powershell-step-by-step/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerShell ile NuGet paketlerini nasıl kurulur – adım adım
 
 Visual Studio'yu açmadan **nuget paketlerini nasıl kuracağınızı** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok CI boru hattında ya da yeni makinelerde en hızlı yol PowerShell'e geçmek—tercihen *run powershell as admin*—ve paket yöneticisinin işini yapmasına izin vermektir.
@@ -157,8 +152,3 @@ PowerShell'i **run powershell as admin** olarak açıp, belirli bir sürümü in
 Sonraki adımlar? Birden fazla paketi tek bir script'e ekleyin, bir proje için yerel kurulum yapmayı sağlayan `-Scope` parametresini keşfedin veya bu komutları `Invoke-Expression` ile birleştirerek ekibiniz için hafif bir kurucu oluşturun. Bir sorunla karşılaşırsanız, **how to verify package** adımını hatırlayın—`Get-Package` çıktısında sürümü görmek genellikle problemi en hızlı tespit etmenizi sağlar.
 
 PowerShell ile mutlu kodlamalar! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

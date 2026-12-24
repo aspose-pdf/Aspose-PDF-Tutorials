@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření přístupných tagovaných PDF souborů pomocí Aspose.PDF pro .NET: Zvládnutí záhlaví a textových bloků
 ## Zavedení
 Vytváření přístupných dokumentů je v dnešním digitálním světě klíčové. Ať už vyvíjíte vzdělávací materiály, oficiální zprávy nebo jakýkoli dokument, který musí být všeobecně přístupný, tagované PDF soubory hrají zásadní roli. Tento tutoriál vás provede používáním Aspose.PDF pro .NET k snadnému vytváření těchto přístupných PDF dokumentů se zaměřením na nastavení názvů a jazyků, přidávání záhlaví různých úrovní a vytváření prvků odstavce.
@@ -182,11 +175,3 @@ Jste připraveni vytvářet si vlastní tagované PDF soubory? Zkuste toto řeš
 - [Bezplatný zkušební přístup](https://releases.aspose.com/pdf/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

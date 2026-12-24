@@ -35,10 +35,6 @@ title: 'PDF bekezdés létrehozása Aspose: grafika hozzáadása és oldal besz�
 url: /hu/net/document-creation/create-paragraph-pdf-aspose-add-graphics-and-insert-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paragrafus PDF létrehozása Aspose‑val: grafika hozzáadása és oldal beszúrása
 
 Ha **paragrafus PDF‑t szeretne létrehozni Aspose‑szal** meglévő PDF‑ekkel dolgozva, ez az útmutató pontosan megmutatja, hogyan. Megtanulja, hogyan adjon hozzá grafikát PDF‑hez, hogyan helyezzen el egy paragrafust egy PDF‑oldalon, és hogyan érje el a kívánt PDF‑oldalt néhány C# sorral.
@@ -178,8 +174,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [PDF dokumentum létrehozása Aspose.PDF‑vel – oldal hozzáadása, alakzat és mentés](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Hogyan hozzunk létre PDF‑et C#‑ban – oldal hozzáadása, téglalap rajzolása és mentés](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [Üres oldal hozzáadása PDF végéhez Aspose.PDF for .NET használatával | Lépésről‑lépésre útmutató](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

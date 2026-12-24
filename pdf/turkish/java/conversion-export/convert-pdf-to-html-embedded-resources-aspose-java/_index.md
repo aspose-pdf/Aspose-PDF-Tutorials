@@ -85,10 +85,6 @@ url: /tr/java/conversion-export/convert-pdf-to-html-embedded-resources-aspose-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'yi Aspose.PDF for Java kullanarak gömülü kaynaklarla HTML'ye nasıl dönüştürülür
 
 ## Giriş
@@ -256,11 +252,3 @@ A: Form dönüşümü sınırlıdır; form verilerini ayrı olarak çıkarmanız
 - [Aspose.PDF for Java kullanarak PDF'yi Çok Sayfalı HTML'ye Dönüştür](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [PDF'den HTML'ye Dönüşüm: Aspose.PDF for Java ile Yazı Tipi Değiştirme Uyarılarını Yakalama](/pdf/java/conversion-export/capture-font-substitution-warnings-pdf-html-conversion-asposepdf-java/)
 - [Aspose.PDF Kullanarak Java'da PDF'yi HTML'ye Dönüştürme: Belirli Yazı Tiplerini Hariç Tutma](/pdf/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

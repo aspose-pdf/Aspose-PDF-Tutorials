@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Retrieve and Display PDF Version Information Using Aspose.PDF for .NET
 
 ## Introduction
@@ -168,12 +161,3 @@ Ready to take the next step? Try implementing this solution in your project toda
 - [Support and Community Forum](https://forum.aspose.com/c/pdf/10)
 
 With this comprehensive guide, you’re well-equipped to manage version information in your .NET applications using Aspose.PDF. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

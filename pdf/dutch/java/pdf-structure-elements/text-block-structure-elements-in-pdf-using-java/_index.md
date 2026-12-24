@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstblokstructuurelementen in PDF met behulp van Java
-
 
 ## Inleiding tot tekstblokstructuurelementen in PDF met behulp van Java
 
@@ -94,11 +87,3 @@ Met Aspose.PDF voor Java kunt u tekst binnen een tekstblok opmaken door de tekst
 ### Waar kan ik meer bronnen en documentatie vinden voor Aspose.PDF voor Java?
 
 U kunt uitgebreide documentatie en bronnen voor Aspose.PDF voor Java raadplegen op [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

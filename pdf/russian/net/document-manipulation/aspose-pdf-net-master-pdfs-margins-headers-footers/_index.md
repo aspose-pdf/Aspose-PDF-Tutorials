@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET: установка полей PDF-файла и настройка верхних и нижних колонтитулов
 
 ## Введение
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### Заключение
 В этом руководстве подробно описывается настройка полей страниц, добавление верхних и нижних колонтитулов и настройка таблиц в PDF-файлах с использованием Aspose.PDF для .NET. Выполнив эти шаги, вы сможете улучшить макеты документов и представление содержимого PDF-файлов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

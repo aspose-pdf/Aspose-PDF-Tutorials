@@ -51,10 +51,6 @@ title: ดึงลายเซ็น PDF ใน C# – คู่มือกา
 url: /th/net/programming-with-security-and-signatures/retrieve-pdf-signatures-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึง PDF Signatures ใน C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าจะแ **retrieve PDF signatures** จากเอกสารที่ลงลายเซ็นโดยไม่ต้องบิดผมของคุณ? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างแดชบอร์ดการปฏิบัติตามหรือแค่ต้องการตรวจสอบชุดของ PDF การที่สามารถ **read pdf digital signatures** ได้เป็นทักษะที่มีประโยชน์สำหรับนักพัฒนา .NET ทุกคน
@@ -306,8 +302,3 @@ class Program
 - [Check PDF Signatures in C# – How to Read Signed PDF Files](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Mastering Aspose.PDF .NET&#58; How to Verify Digital Signatures in PDF Files](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

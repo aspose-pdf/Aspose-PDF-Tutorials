@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić wyróżniony tekst z plików PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -203,11 +196,3 @@ A: Użyj NuGet do zainstalowania pakietu, a następnie dodaj niezbędne dyrektyw
 - **Wsparcie**: [Forum społeczności Aspose](https://forum.aspose.com/c/pdf/10)
 
 Zacznij wdrażać te funkcje już dziś i wykorzystaj pełen potencjał edycji plików PDF dzięki Aspose.PDF dla platformy .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

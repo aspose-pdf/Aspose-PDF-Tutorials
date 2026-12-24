@@ -20,12 +20,6 @@ title: 为 DOCX 添加贝茨编号并转换为 PDF – 完整 C# 指南
 url: /zh/net/document-conversion/add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 为 DOCX 添加 Bates 编号并转换为 PDF – 完整 C# 指南
 
 是否曾需要 **add bates numbering** 到法律简报中，却不确定如何自动化？你并非唯一遇到此问题的人。在许多事务所，手动在每页盖章是极耗时的工作，而且漏掉编号的风险代价高昂。  
@@ -227,8 +221,3 @@ namespace BatesNumberingDemo
 我们已经完整演示了一个端到端的解决方案，能够对 DOCX 文件 **add bates numbering**，**convert docx to pdf**，并 **save document as pdf**，使用自定义的顺序页码。代码简短，依赖最小，且方法足够灵活，适用于小型律所项目和大规模企业流水线。
 
 试一试，调整前缀，实验不同的数字格式，你就拥有了开发者工具箱中的强大工具。如果遇到奇怪的问题或有进一步自动化的想法，欢迎在下方留言——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

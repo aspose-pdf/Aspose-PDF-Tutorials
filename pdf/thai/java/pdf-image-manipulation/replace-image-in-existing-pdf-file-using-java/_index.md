@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทนที่รูปภาพในไฟล์ PDF ที่มีอยู่โดยใช้ Java
-
 
 ## บทนำเกี่ยวกับการแทนที่รูปภาพในไฟล์ PDF ที่มีอยู่โดยใช้ Java
 
@@ -114,11 +107,3 @@ Aspose.PDF สำหรับ Java รองรับรูปแบบภาพ
 ### ฉันจะได้รับการสนับสนุนหรือความช่วยเหลือเพิ่มเติมได้อย่างไร
 
 สำหรับการสนับสนุนและทรัพยากรเพิ่มเติม คุณสามารถเยี่ยมชมเอกสารสำหรับ Aspose.PDF สำหรับ Java ได้ที่ [ที่นี่](https://reference-aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

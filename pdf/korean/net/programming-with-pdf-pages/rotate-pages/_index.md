@@ -50,23 +50,11 @@ og_description: 몇 줄의 C# 코드만으로 PDF의 모든 페이지를 뒤집�
 og_image_alt: Aspose.Pdf for .NET을 사용하여 PDF의 모든 페이지를 180도 회전하는 방법을 보여주는 가이드
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET을 사용하여 모든 PDF 페이지를 180° 회전하기
 이 튜토리얼은 Aspose.Pdf Document 클래스를 사용하여 기존 PDF 문서의 각 페이지를 180도 회전하는 방법을 보여줍니다. 전체 페이지 회전을 적용하면 뒤집힌 스캔을 빠르게 수정하거나 문서를 다시 정렬할 수 있으며, 문서를 다시 만들 필요가 없습니다. 예제는 C#으로 작성되었으며 .NET 플랫폼에서 작동합니다.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -104,12 +92,3 @@ A: Aspose.Pdf의 `Pages` 컬렉션은 1부터 시작하지만, `foreach` 반복�
 
 **Q: `destinationFile`에 동일한 파일명을 사용하면 원본 PDF가 덮어쓰기 되나요?**  
 A: `pdfDoc.Save(destinationFile)`을 호출하면 해당 이름의 기존 파일이 덮어쓰기 되므로, 원본을 보관해야 할 경우 다른 파일명을 사용하거나 백업해 두세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

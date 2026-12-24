@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách Thêm Nhiều Tệp PDF Sử Dụng Aspose.PDF cho .NET: Hướng Dẫn Từng Bước
 
 ## Giới thiệu
@@ -176,12 +169,3 @@ Bạn đã học thành công cách thêm nhiều tệp PDF bằng thư viện .
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách làm theo hướng dẫn này, bạn đã trang bị cho mình kiến thức để thêm tệp PDF hiệu quả bằng Aspose.PDF trong .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

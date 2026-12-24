@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Komentar ke Dokumen PDF
-
 
 ## Pengantar untuk Menambahkan Komentar ke Dokumen PDF
 
@@ -91,11 +84,3 @@ Jumlah komentar yang dapat Anda tambahkan ke dokumen PDF bergantung pada berbaga
 ### Bagaimana cara mengekstrak komentar dari PDF secara terprogram?
 
 Anda dapat mengekstrak komentar dari dokumen PDF menggunakan Aspose.PDF untuk Java dengan mengulangi anotasi dokumen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

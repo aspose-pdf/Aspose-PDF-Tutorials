@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-documenten met tabellen maken met Aspose.PDF voor Java
 
 Het creëren van professionele en goed gestructureerde PDF-documenten is cruciaal in de huidige digitale omgeving, waar documentatie en informatiedeling essentieel zijn. Met Aspose.PDF voor Java kunt u efficiënt PDF's genereren met overzichtelijke tabellen. Deze uitgebreide handleiding begeleidt u bij het instellen van uw omgeving en het maken van een PDF-document met Java.
@@ -193,11 +188,3 @@ In deze handleiding hebben we uitgelegd hoe je Aspose.PDF voor Java kunt gebruik
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Met deze bronnen en de bovenstaande handleiding bent u goed toegerust om dynamische PDF-documenten te maken met Aspose.PDF voor Java. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

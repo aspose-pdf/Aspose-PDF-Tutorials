@@ -25,10 +25,6 @@ title: Stempel zum PDF hinzufügen – Wasserzeichen auf der ersten Seite anwend
 url: /de/net/programming-with-stamps-and-watermarks/add-stamp-to-pdf-apply-watermark-pdf-on-first-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stempel zu PDF hinzufügen – Wasserzeichen‑PDF auf der ersten Seite anwenden
 
 Haben Sie jemals **add stamp to PDF** benötigt, wussten aber nicht, wo Sie anfangen sollen? Vielleicht möchten Sie auch **apply watermark PDF** auf derselben Seite, oder einfach schnell **add note to PDF** für Reviewer hinterlassen. In diesem Tutorial führen wir Sie durch ein vollständiges, sofort ausführbares C#‑Beispiel, das genau das tut, und erklären das „Warum“ jeder Zeile, damit Sie es an jedes Szenario anpassen können.
@@ -231,8 +227,3 @@ Haben Sie einen anderen Anwendungsfall, z. B. das Anbringen eines vertrauliche
 Viel Spaß beim Programmieren, und möge Ihr PDF stets genau so gestempelt sein, wie Sie es benötigen!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

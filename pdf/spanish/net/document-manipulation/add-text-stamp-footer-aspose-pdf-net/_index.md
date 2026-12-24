@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo añadir un pie de página con sello de texto en archivos PDF con Aspose.PDF para .NET: guía paso a paso
 
 ## Introducción
@@ -179,11 +172,3 @@ Los próximos pasos incluyen explorar funciones más avanzadas de Aspose.PDF o i
 - [Licencia de compra](https://purchase.aspose.com/buy)
 - [Prueba gratuita y licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

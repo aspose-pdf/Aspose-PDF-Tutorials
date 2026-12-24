@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение манипуляций с PDF-файлами в .NET с помощью Aspose.PDF
 
 ## Введение
@@ -226,12 +219,3 @@ Aspose.PDF предлагает широкий спектр возможност
 - Внедрение мер безопасности, таких как шифрование и цифровые подписи
 
 Освоив Aspose.PDF для .NET, вы сможете значительно улучшить рабочие процессы обработки документов.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

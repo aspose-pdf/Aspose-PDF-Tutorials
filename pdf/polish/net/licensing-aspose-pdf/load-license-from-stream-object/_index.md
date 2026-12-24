@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Załaduj licencję z obiektu strumieniowego
 
 ## Wstęp
@@ -128,11 +122,3 @@ Ważna licencja jest zazwyczaj niezależna od wersji, ale zawsze warto sprawdzi�
 
 ### Jak mogę sprawdzić, czy licencja została zastosowana pomyślnie?  
 Zwykle można stwierdzić, czy licencja została zastosowana pomyślnie, sprawdzając brak znaków wodnych w dokumentach wyjściowych. Ponadto `SetLicense` metoda nie zgłasza wyjątku w przypadku powodzenia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

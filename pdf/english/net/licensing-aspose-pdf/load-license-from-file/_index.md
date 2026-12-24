@@ -7,12 +7,6 @@ weight: 20
 url: /net/licensing-aspose-pdf/load-license-from-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load License From File
 
 ## Introduction
@@ -111,11 +105,3 @@ Ensure that the path to the license file is correct and that the file is accessi
 
 ### Is it possible to apply a metered license?  
 Yes, Aspose.PDF supports metered licensing, which allows you to pay only for the resources you consume. This can be set up similarly by initializing the `Metered` class and setting the keys.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

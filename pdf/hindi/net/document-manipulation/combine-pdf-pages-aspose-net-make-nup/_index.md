@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET में PDF मैनिपुलेशन में महारत हासिल करना: Aspose.PDF का उपयोग करके PDF पृष्ठों को MakeNUp के साथ संयोजित करना
 
 ## परिचय
@@ -186,12 +179,3 @@ Aspose.PDF का उपयोग करते समय इष्टतम प�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 आज ही इन तकनीकों को लागू करना शुरू करें और .NET के लिए Aspose.PDF के साथ अपने PDF हेरफेर कौशल को अगले स्तर तक ले जाएं!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

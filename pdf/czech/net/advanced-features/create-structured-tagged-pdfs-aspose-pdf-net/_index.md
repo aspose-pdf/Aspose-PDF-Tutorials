@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvářejte přístupné strukturované tagované PDF soubory pomocí Aspose.PDF pro .NET
 
 V dnešní digitální krajině je zajištění přístupnosti dokumentů klíčové. Tento tutoriál vás provede vytvářením strukturovaných tagovaných PDF dokumentů pomocí Aspose.PDF pro .NET, což zlepšuje přístupnost a čitelnost vašich PDF souborů.
@@ -230,11 +223,3 @@ Můžete jej nainstalovat pomocí rozhraní .NET CLI, Správce balíčků nebo u
 
 **Q3: Mohu používat Aspose.PDF zdarma?**
 Ano, můžete začít s dočasnou licencí, abyste si mohli vyzkoušet její funkce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

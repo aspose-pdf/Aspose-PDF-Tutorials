@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 스탬프 주석에서 텍스트 추출: C# 개발자를 위한 종합 가이드
 
 ## 소개
@@ -153,11 +146,3 @@ Aspose.PDF를 사용하는 동안 최적의 성능을 보장하려면 다음 팁
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

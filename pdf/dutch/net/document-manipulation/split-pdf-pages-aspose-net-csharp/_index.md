@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Splits PDF-pagina's in afzonderlijke bestanden met Aspose.PDF .NET
 
 ## Invoering
@@ -199,12 +192,3 @@ Probeer deze oplossing eens uit in uw projecten en zie het verschil!
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Deze gids geeft je de kennis om efficiënt met PDF's om te gaan. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

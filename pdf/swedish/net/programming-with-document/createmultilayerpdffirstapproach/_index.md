@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa flerskiktad PDF-fil Första metoden
 
 ## Introduktion
@@ -160,11 +154,3 @@ Du kan använda populära bildformat som PNG, JPEG, BMP och GIF.
 
 ### Finns det något sätt att förhandsgranska PDF-filen innan man sparar den?  
 Aspose.PDF i sig har ingen förhandsgranskningsfunktion, men du kan öppna den sparade filen i valfri PDF-läsare för att kontrollera resultatet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

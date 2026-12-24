@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cserélhető szimbólumok megjelenítése PDF fájlban
 
 ## Bevezetés
@@ -185,11 +179,3 @@ Az Aspose.PDF elsősorban a .NET nyelveket támogatja, beleértve a C#-t, a VB.N
 
 ### Hol találok további dokumentációt az Aspose.PDF-ről?
 Részletes dokumentációt találhat a [Aspose weboldal](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

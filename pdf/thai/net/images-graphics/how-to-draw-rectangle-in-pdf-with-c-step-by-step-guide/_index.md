@@ -22,10 +22,6 @@ title: วิธีวาดสี่เหลี่ยมใน PDF ด้ว�
 url: /th/net/images-graphics/how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวาดสี่เหลี่ยมใน PDF ด้วย C# – คู่มือขั้นตอนต่อขั้นตอน
 
 เคยสงสัย **วิธีวาดสี่เหลี่ยม** ใน PDF โดยไม่ต้องต่อสู้กับไวยากรณ์ PDF ระดับต่ำหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องแสดงกล่องขอบเขต, พื้นที่ไฮไลท์, หรือองค์ประกอบตกแต่งง่าย ๆ ภายในเอกสารที่สร้างขึ้น ข่าวดีคือ? ด้วย Aspose.Pdf for .NET กระบวนการเป็นเรื่องง่ายเหมือนเค้ก
@@ -222,8 +218,3 @@ We’ve covered **how to draw rectangle** in a PDF using Aspose.Pdf for C#. By c
 Next, you might explore **draw shape on pdf** beyond rectangles—think circles, polylines, or even custom SVG paths. Or dive into text rendering, image insertion, and PDF form manipulation to build full‑featured reports. The Aspose.Pdf library offers a rich API, and with the fundamentals covered here you’re ready to experiment.
 
 Happy coding, and may your PDFs always look exactly how you envision!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nyelv és cím beállítása
 
 ## Bevezetés
@@ -164,7 +158,6 @@ document.Save(dataDir + "SetupLanguageAndTitle.pdf");
 
 Az Aspose.PDF for .NET segítségével címkézett PDF-ek létrehozása nem csak a kódolásról szól; arról is, hogy a dokumentumokat minden olvasó számára hozzáférhetővé és felhasználóbaráttá tegyük. Megtanultad, hogyan állíts be címeket, nyelveket, sőt, hogyan adj hozzá több többnyelvű bekezdést a PDF-edhez. Ezekkel a készségekkel jó úton haladsz a befogadó digitális tartalom létrehozása felé. 
 
-
 ## GYIK
 
 ### Mi az a címkézett PDF?
@@ -181,11 +174,3 @@ Bár ingyenesen kipróbálható, éles használathoz licenc szükséges. Érdeme
 
 ### Hol találok további információkat az Aspose.PDF-ről?
 Átfogó dokumentációt és támogatást talál az Aspose.PDF fájlhoz. [itt](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

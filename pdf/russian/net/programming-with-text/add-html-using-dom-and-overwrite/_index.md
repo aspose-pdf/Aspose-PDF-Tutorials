@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить HTML с помощью DOM и перезаписать PDF
 
 ## Введение
@@ -157,11 +151,3 @@ Aspose.PDF для .NET — мощная библиотека для создан
 
 ### Где я могу найти поддержку по Aspose.PDF?
 Вы можете посетить форум поддержки Aspose [здесь](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

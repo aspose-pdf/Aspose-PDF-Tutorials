@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la création et la personnalisation de PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -192,11 +185,3 @@ Oui, Aspose.PDF s'intègre parfaitement à divers environnements .NET, vous perm
 
 **3. Comment Aspose.PDF gère-t-il les fichiers PDF volumineux ?**
 Aspose.PDF est optimisé pour les performances et peut gérer efficacement des documents volumineux grâce à des opérations économes en mémoire.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

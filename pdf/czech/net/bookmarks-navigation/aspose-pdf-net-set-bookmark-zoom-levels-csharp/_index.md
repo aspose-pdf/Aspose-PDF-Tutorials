@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit úrovně přiblížení záložek v PDF pomocí Aspose.PDF pro .NET (Průvodce C#)
 
 ## Zavedení
@@ -147,11 +140,3 @@ Gratulujeme! Nyní jste zvládli umění nastavování úrovní přiblížení z
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose zdarma](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

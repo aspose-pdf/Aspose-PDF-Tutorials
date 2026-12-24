@@ -77,10 +77,6 @@ url: /vi/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo PDF có khả năng truy cập trong Java bằng hướng dẫn gắn thẻ Aspose.PDF
 
 ## Giới thiệu
@@ -303,10 +299,3 @@ Bạn hiện đã có một lộ trình đầy đủ, từng bước cho các d�
 - [Tạo và Quản lý PDF có thẻ bằng Aspose.PDF cho Java: Nâng cao khả năng truy cập trong tài liệu của bạn](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Tạo PDF có khả năng truy cập với hình ảnh bằng Aspose.PDF cho Java: Hướng dẫn đầy đủ về tạo PDF có thẻ](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Tạo bảng có thẻ truy cập được trong PDF bằng Aspose.PDF cho Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

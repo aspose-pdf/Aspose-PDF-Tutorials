@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の列テキストの抽出
 
 ## 導入
@@ -139,11 +133,3 @@ Console.WriteLine("\nColumns text extracted successfully from Pages of PDF Docum
 
 ### 何千ページもの大きな PDF ファイルを処理するにはどうすればよいでしょうか?  
 大きな PDF の場合、メモリ使用量の増加を避けるために、一度に数ページからテキストを抽出してドキュメントをチャンク単位で処理します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

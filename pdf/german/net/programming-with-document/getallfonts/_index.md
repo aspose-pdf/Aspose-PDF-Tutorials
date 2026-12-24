@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle Schriftarten in der PDF-Datei abrufen
 
 ## Einführung
@@ -118,11 +112,3 @@ Absolut! Mit Aspose.PDF können Sie unter anderem Text, Bilder und Metadaten ext
 
 ### Wie erhalte ich Support für Aspose.PDF?
 Sie erhalten Unterstützung durch den Besuch der [Aspose-Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

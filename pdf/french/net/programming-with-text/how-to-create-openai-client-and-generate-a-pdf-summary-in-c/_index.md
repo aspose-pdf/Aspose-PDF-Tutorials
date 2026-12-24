@@ -37,10 +37,6 @@ title: Comment créer un client OpenAI et générer un résumé PDF en C#
 url: /fr/net/programming-with-text/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un client OpenAI et générer un résumé PDF en C#
 
 Si vous devez **create OpenAI client** qui peut lire un PDF et renvoyer un résumé concis, ce tutoriel vous montre exactement comment le faire. À la fin du guide, vous serez capable de **convert PDF to summary**, de produire un document **generate PDF summary**, et de **save summary PDF** sur le disque—tout cela avec Aspose.Pdf.AI.
@@ -252,8 +248,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 
 - [Comment convertir un PDF en résumé avec Aspose.Pdf.AI en C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 - [Comment créer un livret PDF avec Aspose.PDF .NET : guide complet](/pdf/english/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

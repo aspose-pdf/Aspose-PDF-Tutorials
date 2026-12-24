@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une info-bulle au champ
 
 ## Introduction
@@ -119,11 +113,3 @@ Non, chaque champ de formulaire ne peut contenir qu'une seule info-bulle. Si vou
 
 ### L'ajout d'info-bulles augmente-t-il la taille du fichier PDF ?  
 L'ajout d'infobulles a un impact minimal sur la taille du fichier, vous ne devriez donc pas remarquer de différence significative.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

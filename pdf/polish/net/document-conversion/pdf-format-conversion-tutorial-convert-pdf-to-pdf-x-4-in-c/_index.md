@@ -47,10 +47,6 @@ title: Samouczek konwersji formatu PDF – Konwersja PDF do PDF/X‑4 w C#
 url: /pl/net/document-conversion/pdf-format-conversion-tutorial-convert-pdf-to-pdf-x-4-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek konwersji formatu PDF – Konwersja PDF do PDF/X-4 w C#
 
 Zastanawiałeś się kiedyś, jak **load PDF document C#** kod i potem przekształcić ten plik w PDF/X‑4 gotowy do druku? Nie jesteś jedyny. W wielu pipeline'ach produkcyjnych zwykły PDF po prostu nie wystarczy — standardy zgodności takie jak PDF/X‑4 wymagają bardzo konkretnej struktury. Ten **pdf format conversion tutorial** pokaże Ci dokładnie, jak wziąć zwykły PDF, przetworzyć go przy użyciu Aspose.Pdf i otrzymać czysty plik PDF/X‑4.
@@ -246,8 +242,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 
 - [Jak przekonwertować PDF do XML przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [Jak śledzić postęp konwersji PDF przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

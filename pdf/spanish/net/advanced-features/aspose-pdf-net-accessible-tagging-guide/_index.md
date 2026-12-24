@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mejorar la accesibilidad de PDF con Aspose.PDF .NET
 
 En el mundo digital, crear documentos accesibles es esencial. Ya sea que trabajes con informes oficiales o materiales educativos, garantizar la accesibilidad de tus PDF puede ser complejo sin las herramientas adecuadas. Esta guía explica cómo usar Aspose.PDF .NET para etiquetar documentos PDF de forma eficaz y asegurar su accesibilidad. Siguiendo estos pasos, aprenderás a configurar títulos e idiomas para documentos, crear estructuras lógicas y mucho más.
@@ -177,11 +170,3 @@ Siguiendo esta guía, ha aprendido a usar Aspose.PDF .NET para mejorar la accesi
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
 
 Al integrar estas técnicas en su flujo de trabajo, garantiza que sus PDF no solo cumplan con los estándares de accesibilidad, sino que también ofrezcan una mejor experiencia de usuario para todos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

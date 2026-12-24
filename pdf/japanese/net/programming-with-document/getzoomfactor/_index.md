@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルでズーム率を取得する
 
 ## 導入
@@ -119,11 +113,3 @@ else
 
 ### Aspose.PDF を Web アプリケーションで使用できますか?
 もちろんです！Aspose.PDF はデスクトップ アプリケーションと Web アプリケーションの両方で使用できるため、さまざまな開発ニーズに幅広く対応できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ील्ड में टूलटिप जोड़ें
 
 ## परिचय
@@ -119,11 +113,3 @@ Console.WriteLine("\nTooltip added successfully.\nFile saved at " + dataDir);
 
 ### क्या टूलटिप्स जोड़ने से पीडीएफ फाइल का आकार बढ़ जाता है?  
 टूलटिप्स जोड़ने से फ़ाइल आकार पर न्यूनतम प्रभाव पड़ता है, इसलिए आपको कोई महत्वपूर्ण अंतर नज़र नहीं आएगा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

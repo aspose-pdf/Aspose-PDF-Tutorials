@@ -37,10 +37,6 @@ title: 使用 C# 建立 PDF/X‑4 文件 – 步驟指南
 url: /zh-hant/net/document-creation/create-pdf-x-4-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 PDF/X‑4 文件（C#）– 步驟指南
 
 如果您需要 **建立 PDF/X‑4 文件（C#）**，本教學將完整示範如何操作。您將會看到如何將一般 PDF 轉換為 PDFX4、加入自訂圖形狀態，並產生 AI 驅動的摘要——全部使用 Aspose.Pdf for .NET。
@@ -280,8 +276,3 @@ class Program
 
 - [使用 Aspose.PDF for .NET 建立標記化 PDF：提升可存取性與文件結構的完整指南](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [如何使用 Aspose.PDF .NET 將 PDF 頁面尺寸轉換為 A4 | 文件操作指南](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

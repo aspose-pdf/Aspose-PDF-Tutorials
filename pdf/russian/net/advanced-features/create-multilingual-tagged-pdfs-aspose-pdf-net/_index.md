@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание многоязычных тегированных PDF-файлов с помощью Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -212,11 +205,3 @@ document.Save(outputDirectory + "/MultilingualParagraphs.pdf");
 - **Форум поддержки**: [Поддержка сообщества Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Начните внедрять эти функции уже сегодня, чтобы улучшить свои процессы документооборота с помощью Aspose.PDF для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

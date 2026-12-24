@@ -71,11 +71,6 @@ url: /hi/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java का उपयोग करके फ़ॉन्ट प्रतिस्थापन के साथ PDF से HTML रूपांतरण में महारत
 
 ## परिचय
@@ -253,11 +248,3 @@ pdf.save(outputDir, options);
 - [PDF को HTML रूपांतरण: Aspose.PDF for Java का उपयोग करके फ़ॉन्ट प्रतिस्थापन चेतावनियों को कैप्चर करना](/pdf/java/conversion-export/capture-font-substitution-warnings-pdf-html-conversion-asposepdf-java/)
 - [Java में Aspose.PDF का उपयोग करके PDF को HTML में कैसे बदलें: विशिष्ट फ़ॉन्ट को बाहर रखें](/pdf/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose-pdf/)
 - [pdf to html java – Aspose.PDF for Java का उपयोग करके एम्बेडेड रिसोर्सेज़ के साथ PDF को HTML में बदलें](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

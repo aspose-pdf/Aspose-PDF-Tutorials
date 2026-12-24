@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo và chỉnh sửa PDF với Aspose.PDF cho Java
 Việc tạo, sửa đổi và cải thiện tài liệu PDF theo chương trình có thể là một thách thức do cấu trúc phức tạp của chúng. Với Aspose.PDF for Java, các nhà phát triển có thể quản lý các tác vụ này một cách hiệu quả bằng cách sử dụng các ví dụ mã mạnh mẽ. Hướng dẫn này hướng dẫn bạn cách tạo và lưu tài liệu PDF mới, thêm trang và chèn hình nền.
 
@@ -184,11 +179,3 @@ Sẵn sàng để lặn sâu hơn? Truy cập [Tài liệu Aspose](https://refer
 - **Mua**: Nhận giấy phép để truy cập đầy đủ tính năng tại [Mua Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: Hãy thử Aspose.PDF với bản dùng thử miễn phí từ [đây](https://releases.aspose.com/pdf/java/)
 - **Giấy phép tạm thời**: Yêu cầu thông qua [liên kết này](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

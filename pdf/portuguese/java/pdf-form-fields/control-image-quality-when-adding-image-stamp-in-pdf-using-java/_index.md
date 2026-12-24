@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controle a qualidade da imagem ao adicionar carimbo de imagem em PDF usando Java
-
 
 ## Introdução ao controle de qualidade de imagem ao adicionar carimbo de imagem em PDF usando Java
 
@@ -102,11 +95,3 @@ Você pode integrar esse processo de carimbo de imagem ao seu aplicativo Java se
 ### Onde posso encontrar mais documentação sobre Aspose.PDF para Java?
 
 Você pode consultar a documentação do Aspose.PDF para Java [aqui](https://reference.aspose.com/pdf/java/) para obter informações detalhadas sobre seus recursos e uso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

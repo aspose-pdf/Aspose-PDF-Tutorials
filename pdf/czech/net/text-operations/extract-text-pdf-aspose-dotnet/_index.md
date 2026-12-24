@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahujte text z PDF pomocí Aspose.PDF pro .NET
 
 digitálním věku je extrakce textu z PDF dokumentů běžným požadavkem v různých odvětvích, jako jsou finance, vydavatelství a právní služby. Ať už pracujete s fakturami, zprávami nebo rukopisy, tento tutoriál vás provede efektivním používáním Aspose.PDF pro .NET k extrakci textu.
@@ -145,11 +138,3 @@ Pro další čtení a nástroje:
 - **Bezplatná zkušební verze**: [Začněte s bezplatnými zkušebními verzemi](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence**: [Žádost o dočasné licence](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

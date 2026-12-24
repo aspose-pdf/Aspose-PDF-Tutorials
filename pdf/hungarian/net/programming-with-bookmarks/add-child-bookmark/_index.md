@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gyermekkönyvjelző hozzáadása PDF fájlban
 
 ## Bevezetés
@@ -158,12 +152,3 @@ Az Aspose.PDF ingyenes próbaverziót kínál, de a teljes funkcionalitás elér
 
 ### Mi van, ha problémákba ütközöm?
 Ha bármilyen problémába ütközik, segítséget kérhet a [Aspose támogatói fórum](https://forum.aspose.com/c/pdf/10).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

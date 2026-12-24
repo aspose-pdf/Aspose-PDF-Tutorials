@@ -51,10 +51,6 @@ title: Jak stworzyć dokument PDF z pustą stroną i prostokątem
 url: /pl/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć dokument PDF z pustą stroną i prostokątem
 
 Jeśli potrzebujesz **utworzyć dokument PDF** programowo, ten przewodnik przedstawia kompletną rozwiązanie w C#. Dowiesz się, jak dodać pustą stronę, narysować prostokąt na tej stronie oraz ostatecznie zapisać plik PDF. Przykład wykorzystuje bibliotekę Aspose.PDF, która działa z .NET 6+ oraz .NET Framework 4.5+.
@@ -241,9 +237,3 @@ Następnie poznaj tematy pokrewne, takie jak **dodawanie tekstu**, **osadzanie o
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

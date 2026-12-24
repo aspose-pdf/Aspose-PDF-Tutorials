@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie dzielenia stron w plikach PDF za pomocą Aspose.PDF .NET
 
 ## Wstęp
@@ -184,11 +177,3 @@ A: Sprawdź ścieżki plików, uprawnienia i upewnij się, że plik PDF ma wysta
 - **Wsparcie**:Dołącz do społeczności i zadawaj pytania - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Wykorzystując Aspose.PDF dla .NET, jesteś wyposażony w solidny zestaw narzędzi do efektywnego obsługiwania plików PDF. Zanurz się i zacznij transformować swoje przepływy pracy nad dokumentami już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

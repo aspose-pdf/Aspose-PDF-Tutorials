@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Anotasi PDF dengan Aspose.PDF .NET: Menambahkan Teks Bebas ke Dokumen Anda
 
 ## Perkenalan
@@ -184,11 +177,3 @@ Jelajahi fitur-fitur lain yang ditawarkan oleh Aspose.PDF, seperti menambahkan b
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan ini, Anda sudah berada di jalur yang tepat untuk menyempurnakan dokumen PDF dengan anotasi teks gratis menggunakan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

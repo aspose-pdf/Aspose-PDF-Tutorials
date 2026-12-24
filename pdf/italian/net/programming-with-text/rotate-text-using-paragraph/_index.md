@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ruotare il testo utilizzando il paragrafo nel file PDF
 
 ## Introduzione
@@ -180,11 +174,3 @@ Assolutamente! Puoi contattare [Supporto Aspose](https://forum.aspose.com/c/pdf/
 
 ### Come posso ottenere una licenza temporanea per Aspose.PDF?
 Puoi acquistare una licenza temporanea da [Il sito web di Aspose](https://purchase.aspose.com/temporary-license/) per provare tutte le funzionalità della libreria.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

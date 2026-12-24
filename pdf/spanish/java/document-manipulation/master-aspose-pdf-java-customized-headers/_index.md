@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la personalización de encabezados PDF con Aspose.PDF para Java
 
 ## Introducción
@@ -191,11 +186,3 @@ Ya dominas el arte de añadir encabezados a tus documentos PDF con Aspose.PDF pa
 - **Prueba gratuita**Pruebe Aspose.PDF con una prueba gratuita disponible en su sitio web.
 - **Licencia temporal**:Obtenga una licencia temporal para desbloquear todas las funciones durante el desarrollo.
 - **Apoyo**:Para cualquier consulta, visite el [Foro de PDF de Aspose](https://forum.aspose.com/c/pdf/) para apoyo y asistencia de la comunidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

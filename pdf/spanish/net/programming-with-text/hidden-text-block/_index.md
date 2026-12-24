@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bloque de texto oculto en archivo PDF
 
 ## Introducción
@@ -197,11 +191,3 @@ Sí, más allá de los bloques de texto ocultos, puedes agregar botones, hiperv�
 
 ### ¿Qué pasa si necesito ayuda con Aspose.PDF?  
 No dudes en buscar ayuda en el [Foro de Aspose](https://forum.aspose.com/c/pdf/10) Para cualquier duda o problema que pueda surgir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

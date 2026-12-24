@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo dấu trang trong tài liệu PDF
-
 
 ## Giới thiệu
 
@@ -107,11 +100,3 @@ Có, bạn có thể tạo dấu trang liên kết đến các phần cụ thể
 ### Tôi có thể tìm thêm tài liệu và ví dụ ở đâu?
 
 Bạn có thể truy cập tài liệu toàn diện và nhiều ví dụ trên trang tài liệu Aspose [đây](https://reference.aspose.com/pdf/java/). Đây là nguồn tài nguyên giá trị để thành thạo Aspose.PDF cho Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

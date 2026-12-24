@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc biên tập PDF với Aspose.PDF trong Java
 
 ## Giới thiệu
@@ -183,11 +178,3 @@ Sẵn sàng bắt đầu chưa? Hãy tìm hiểu thêm nhiều tài nguyên hơn
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/pdf/java/)
 
 Khám phá các tài nguyên này để hiểu sâu hơn về biên tập PDF và khả năng mạnh mẽ của Aspose.PDF cho Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

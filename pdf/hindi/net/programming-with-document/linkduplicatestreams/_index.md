@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डुप्लिकेट स्ट्रीम लिंक करें
 
 ## परिचय
@@ -129,11 +123,3 @@ pdfDocument.Save(dataDir);
 
 ### मैं अधिक दस्तावेज कहां पा सकता हूं?
 आप .NET के लिए Aspose.PDF पर व्यापक दस्तावेज़ पा सकते हैं [यहाँ](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

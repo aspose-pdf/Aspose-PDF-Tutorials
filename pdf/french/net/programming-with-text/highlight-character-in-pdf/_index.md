@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mettre en évidence un caractère dans un fichier PDF
 
 ## Introduction
@@ -167,11 +161,3 @@ Oui, une licence valide est requise pour une utilisation commerciale, mais vous 
 
 ### Où puis-je trouver plus de documentation ?
 Vous pouvez vous référer à la [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/) pour des informations plus détaillées sur la mise en œuvre et les fonctionnalités.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

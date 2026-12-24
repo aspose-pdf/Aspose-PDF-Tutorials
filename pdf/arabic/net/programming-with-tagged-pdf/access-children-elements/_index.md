@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عناصر الوصول للأطفال
 
 ## مقدمة
@@ -178,11 +172,3 @@ document.Save(dataDir + "AccessChildrenElements.pdf");
 
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.PDF؟
 يمكنك العثور على وثائق إضافية على [صفحة توثيق Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,14 +6,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ऑपरेटरों के साथ प्रोग्रामिंग
-
 
 Aspose.PDF for .NET के "ऑपरेटर्स के साथ प्रोग्रामिंग" ट्यूटोरियल आपको PDF प्रोग्रामिंग में ऑपरेटर्स के साथ काम करने के लिए आवश्यक अवधारणाओं और तकनीकों के बारे में मार्गदर्शन करते हैं। आप सीखेंगे कि ऑपरेटर्स का उपयोग करके PDF दस्तावेज़ों की सामग्री, लेआउट और गुणों में कैसे हेरफेर किया जाए। ये ट्यूटोरियल आपको सामान्य संचालन में महारत हासिल करने और Aspose.PDF for .NET के साथ कस्टम PDF दस्तावेज़ बनाने में मदद करेंगे। अपने PDF प्रोग्रामिंग कौशल को समृद्ध करने और पेशेवर दिखने वाले दस्तावेज़ बनाने के लिए इन ट्यूटोरियल का पालन करें।
 
@@ -32,11 +25,3 @@ Aspose.PDF for .NET के "ऑपरेटर्स के साथ प्र�
 | [C# के साथ PDF में खाली ग्राफ़िक्स स्टेट बनाना](./how-to-create-empty-graphics-state-in-a-pdf-with-c/) | C# का उपयोग करके PDF में खाली ग्राफ़िक्स स्टेट बनाने की चरण-दर-स्टेज मार्गदर्शिका। |  
 | [Aspose.PDF के साथ C# में ग्राफ़िक्स स्टेट PDF कैसे जोड़ें](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | .NET के लिए Aspose.PDF का उपयोग करके C# में ग्राफ़िक्स स्टेट PDF जोड़ने की चरण-दर-स्टेज मार्गदर्शिका। |
 | [Aspose.Pdf का उपयोग करके PDF में कस्टम ग्राफ़िक्स स्टेट बनाएं](./how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/) | Aspose.PDF का उपयोग करके PDF में कस्टम ग्राफ़िक्स स्टेट बनाने की चरण‑दर‑चरण गाइड। |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

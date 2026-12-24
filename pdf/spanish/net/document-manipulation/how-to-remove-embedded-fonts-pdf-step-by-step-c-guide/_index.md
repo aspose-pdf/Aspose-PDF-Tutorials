@@ -47,10 +47,6 @@ title: Cómo eliminar fuentes incrustadas en PDF – Guía paso a paso en C#
 url: /es/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo eliminar fuentes incrustadas PDF – Tutorial completo en C#
 
 ¿Alguna vez te has preguntado **cómo eliminar fuentes incrustadas PDF** que hacen que los archivos se inflen en tamaño? No eres el único. En muchos proyectos—piense en generadores de informes automatizados o pipelines de procesamiento por lotes—esos flujos de fuentes ocultas pueden añadir megabytes sin una buena razón. ¿La buena noticia? Con unas pocas líneas de C# y Aspose.Pdf puedes eliminar esas fuentes de forma limpia, y el resultado es un documento más ligero y portátil.
@@ -234,8 +230,3 @@ Con este conocimiento puedes reducir PDFs al vuelo, mejorar los tiempos de desca
 - [Desincrustar fuentes en PDFs usando Aspose.PDF para .NET&#58; reducir tamaño de archivo y mejorar rendimiento](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [Cómo incrustar y subestablecer fuentes en PDFs usando Aspose.PDF para .NET - Guía completa](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [Cómo eliminar todos los archivos adjuntos de un PDF usando Aspose.PDF .NET&#58; Guía completa](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

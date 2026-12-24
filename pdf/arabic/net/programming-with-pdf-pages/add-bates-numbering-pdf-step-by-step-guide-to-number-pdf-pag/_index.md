@@ -23,10 +23,6 @@ title: إضافة ترقيم بايتس إلى PDF – دليل خطوة بخط�
 url: /ar/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ترقيم Bates إلى PDF – دليل C# الكامل
 
 هل احتجت يوماً إلى **add bates numbering pdf** للملفات لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—ففرق القانونية، المدققون، والأرشيفيون يواجهون نفس المشكلة. الخبر السار؟ ببضع أسطر من C# ومكتبة Aspose.Pdf يمكنك **number pdf pages** تلقائيًا، وستحصل أيضًا على مرونة **add sequential pdf numbers** مع بادئات، لاحقات، ومواقع مخصصة.
@@ -233,8 +229,3 @@ pdfDocument.AddBatesNumbering(confidentialOptions);
 لا تتردد في التجربة، مشاركة ما توصلت إليه، أو طرح أسئلة في التعليقات. برمجة سعيدة، ولتظل ملفات PDF الخاصة بك دائمًا مفهرسة بشكل مثالي! 
 
 ![Screenshot of a PDF page with Bates numbers in the bottom‑right corner](https://example.com/images/bates-numbered.png "add bates numbering pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

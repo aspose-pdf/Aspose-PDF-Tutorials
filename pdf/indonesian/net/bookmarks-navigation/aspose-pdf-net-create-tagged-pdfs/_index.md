@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat PDF Bertag yang Dapat Diakses dengan Aspose.PDF untuk .NET: Menguasai Header dan Blok Teks
 ## Perkenalan
 Membuat dokumen yang mudah diakses sangatlah penting di dunia digital saat ini. Baik Anda sedang mengembangkan materi pendidikan, laporan resmi, atau dokumen apa pun yang harus dapat diakses secara universal, PDF yang diberi tag memegang peranan penting. Tutorial ini akan memandu Anda menggunakan Aspose.PDF untuk .NET guna membuat dokumen PDF yang mudah diakses ini dengan mudah, dengan fokus pada pengaturan judul dan bahasa, menambahkan tajuk dari berbagai tingkatan, dan membuat elemen paragraf.
@@ -182,11 +175,3 @@ Siap membuat PDF bertag Anda sendiri? Coba terapkan solusinya hari ini!
 - [Akses Uji Coba Gratis](https://releases.aspose.com/pdf/net/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

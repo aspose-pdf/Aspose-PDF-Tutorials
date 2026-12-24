@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการนับหน้า PDF ด้วย Aspose.PDF สำหรับ .NET
 
 ในภูมิทัศน์ดิจิทัลของปัจจุบัน การจัดการเอกสารอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญ หากคุณกำลังทำงานกับ PDF ไม่ว่าจะใช้กระบวนการนับหรือแก้ไขหน้าอัตโนมัติ คุณจะพบโซลูชันอันทรงพลังใน Aspose.PDF สำหรับ .NET คู่มือนี้จะช่วยให้คุณเรียกค้นและเตรียมการแก้ไขจำนวนหน้าในเอกสาร PDF ได้อย่างราบรื่น
@@ -153,11 +146,3 @@ pdfDocument.Save(outputDir);
 - **ทดลองใช้งานฟรี**- [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

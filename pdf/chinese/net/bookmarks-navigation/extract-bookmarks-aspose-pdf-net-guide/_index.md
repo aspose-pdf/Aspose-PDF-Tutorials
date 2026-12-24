@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 从 PDF 中提取书签：开发人员指南
 
 ## 介绍
@@ -174,11 +167,3 @@ namespace AsposePdfBookmarkExtractor
 - **支持论坛**： [提出问题或报告问题](https://forum.aspose.com/c/pdf/10)
 
 立即踏上掌握 PDF 书签提取的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

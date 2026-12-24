@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF zu PDFA
 
 ## Einführung
@@ -117,7 +111,6 @@ Diese Meldung zeigt lediglich an, dass der Vorgang abgeschlossen ist und Sie Ihr
 
 Und da haben Sie es – eine einfache Schritt-für-Schritt-Anleitung zur Konvertierung einer PDF-Datei in ein PDF/A-kompatibles Dokument mit Aspose.PDF für .NET. Mit nur wenigen Codezeilen können Sie sicherstellen, dass Ihre Dateien in einem kompatiblen Format erhalten bleiben, das den Anforderungen der Zeit entspricht.
 
-
 ## Häufig gestellte Fragen
 
 ### Was ist PDF/A?
@@ -134,11 +127,3 @@ Sie können Fehler protokollieren, Ausnahmen auslösen oder sie je nach Bedarf �
 
 ### Wo erhalte ich Support für Aspose.PDF?
 Wenn Sie Hilfe benötigen, besuchen Sie bitte die [Aspose-Supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

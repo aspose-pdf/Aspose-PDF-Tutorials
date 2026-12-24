@@ -5,12 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF for .NET 的 PDF 图像和图形教程
 
 使用我们全面的 Aspose.PDF .NET 教程，了解如何使用可视化元素增强 PDF 文档。这些分步指南将教您如何插入、提取和操作图像，如何创建和修改矢量图形，如何实现透明度和效果，以及如何使用色彩空间。每个教程都提供了常见图形操作的实用 C# 代码示例，帮助您构建视觉丰富的 PDF 文档，有效地结合文本和图形元素。
@@ -35,19 +29,15 @@
 ### [使用 Aspose.PDF for .NET 将 SVG 转换为 PDF：分步指南](./svg-to-pdf-aspose-pdf-net-tutorial/)
 学习如何使用 Aspose.PDF for .NET 将 SVG 文件无缝转换为高质量的 PDF。本教程包含代码示例和性能技巧，内容全面。
 
-
 ### [使用 Aspose.PDF for .NET 在 PDF 中创建和填充矩形：分步指南](./create-fill-rectangle-aspose-pdf-net/)
 学习如何使用 Aspose.PDF for .NET 在 PDF 文档中创建和填充矩形。本分步指南涵盖了从设置到使用 C# 实现的所有内容。
-
 
 ### [如何使用 C# 在 PDF 中绘制矩形：分步指南](./how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/)
 学习使用 C# 和 Aspose.PDF for .NET 在 PDF 中绘制矩形的步骤，包括位置、尺寸和样式的设置。
 
-
 ### [使用 Aspose.PDF for .NET 向 PDF 添加矩形：完整编程指南](./add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/)
 ### [如何使用 Aspose.PDF for .NET 在 C# 中向 PDF 添加矩形](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 学习使用 Aspose.PDF for .NET 在 C# 中向 PDF 文档添加矩形的步骤。
-
 
 ### [使用 .NET 中的 Aspose.PDF 创建自定义 PDF 图章](./create-custom-pdf-stamps-aspose-pdf-net/)
 Aspose.PDF Net 代码教程
@@ -65,7 +55,6 @@ Aspose.PDF Net 代码教程
 本指南演示如何使用 Aspose.PDF 在 C# 中为 PDF 文档的元素设置透明度，实现更丰富的视觉效果。
 
 ### [使用 Aspose.PDF for .NET 添加图形状态 PDF](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
-
 
 ### [使用 Aspose.PDF for .NET 实现高效的 PDF 图像识别](./master-image-identification-aspose-pdf-net/)
 学习如何使用 Aspose.PDF for .NET 识别 PDF 中的灰度和 RGB 图像。本教程涵盖安装、图像提取和性能技巧。
@@ -88,7 +77,6 @@ Aspose.PDF Net 代码教程
 ### [使用 Aspose.PDF .NET 快速缩小 PDF 中的图像：高效优化和压缩图像](./optimize-pdf-images-aspose-net-fast-compression/)
 了解如何使用 Aspose.PDF for .NET 压缩 PDF 文件中的图像，在保持质量的同时减小文件大小。非常适合快速加载和高效存储。
 
-
 ### [如何在 C# 中使用 Aspose.PDF .NET 向 PDF 添加图像页脚](./aspose-pdf-net-add-image-footers-pdfs/)
 本指南将逐步指导您如何使用 Aspose.PDF for .NET 将图像页脚添加到 PDF 文档。非常适合品牌推广和个性化定制。
 
@@ -110,7 +98,6 @@ Aspose.PDF Net 代码教程
 ### [如何使用 Aspose.PDF .NET 在 PDF 页眉中添加图像印章](./add-image-stamp-pdf-header-aspose-pdf/)
 了解如何使用 Aspose.PDF for .NET 将图像印章添加到 PDF 标题中，以增强品牌形象和专业性。
 
-
 ### [如何使用 Aspose.PDF .NET 向 PDF 添加图像图章：综合指南](./add-image-stamp-pdf-aspose-dotnet/)
 了解如何使用 Aspose.PDF for .NET 为您的 PDF 添加图像图章，例如徽标或水印。本指南涵盖设置、实施和实际应用。
 
@@ -125,7 +112,6 @@ Aspose.PDF Net 代码教程
 
 ### [如何使用 Aspose.PDF for .NET 在 PDF 中创建透明矩形](./create-transparent-rectangles-aspose-pdf-dotnet/)
 了解如何使用 Aspose.PDF for .NET 创建具有 Alpha 透明度的矩形来增强 PDF 文档。请遵循本分步指南。
-
 
 ### [如何使用 Aspose.PDF for .NET 从 PDF 文件中删除图像 - 完整指南](./delete-images-aspose-pdf-net/)
 了解如何使用 Aspose.PDF for .NET 高效地从 PDF 文件中删除图像。本指南涵盖设置、代码示例和最佳实践。
@@ -190,15 +176,11 @@ Aspose.PDF Net 代码教程
 ### [图像叠加 PDF 教程 – 添加遮罩并启用自动托盘选择](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)
 ### [使用 Aspose.PDF for .NET 添加自定义 ExtGState PDF – 分步指南](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 
-
 ### [使用 Aspose.PDF for .NET 实现高效的 PDF 图像识别](./master-image-identification-aspose-pdf-net/)
 学习如何使用 Aspose.PDF for .NET 识别 PDF 中的灰度和 RGB 图像。本教程涵盖安装、图像提取和性能技巧。
 
 ### [使用 Aspose.PDF for .NET 实现高效的 PDF 图像识别](./master-image-identification-aspose-pdf-net/)
 学习如何使用 Aspose.PDF for .NET 识别 PDF 中的灰度和 RGB 图像。本教程涵盖安装、图像提取和性能技巧。
-
-
-
 
 ## 其他资源
 
@@ -207,11 +189,3 @@ Aspose.PDF Net 代码教程
 - [下载 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

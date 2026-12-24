@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come unire file PDF in .NET utilizzando Aspose.PDF con array di file
 
 ## Introduzione
@@ -161,11 +154,3 @@ A5: Controllare i percorsi dei file, le autorizzazioni e assicurarsi che tutti i
 - **Forum di supporto:** [Comunità di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Con questa guida, sarai pronto per unire file PDF usando Aspose.PDF per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

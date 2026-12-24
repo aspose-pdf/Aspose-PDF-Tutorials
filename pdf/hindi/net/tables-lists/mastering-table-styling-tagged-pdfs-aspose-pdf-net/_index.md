@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ टैग किए गए PDF में टेबल स्टाइलिंग में महारत हासिल करना: एक व्यापक गाइड
 ## परिचय
 दिखने में आकर्षक और सुलभ PDF दस्तावेज़ बनाना बहुत ज़रूरी है, खासकर तब जब टेबल जैसे जटिल डेटा से निपटना हो। स्टाइल वाली टेबल बनाना जो सौंदर्य की दृष्टि से आकर्षक और सुलभता मानकों के अनुरूप हो, चुनौतीपूर्ण हो सकता है। यह ट्यूटोरियल आपको .NET के लिए Aspose.PDF का उपयोग करके टैग की गई PDF में स्टाइल वाली टेबल सेल बनाने के बारे में बताता है—यह एक शक्तिशाली टूल है जिसे इस कार्य को सरल और कुशल बनाने के लिए डिज़ाइन किया गया है।
@@ -189,11 +182,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ## निष्कर्ष
 इस गाइड में .NET के लिए Aspose.PDF का उपयोग करके टैग किए गए PDF में टेबल को स्टाइल करने के लिए एक व्यापक दृष्टिकोण प्रदान किया गया है। इन चरणों का पालन करके, आप अपने PDF दस्तावेज़ों की सुंदरता और पहुँच को बढ़ा सकते हैं, जिससे PDF/UA जैसे उद्योग मानकों का अनुपालन सुनिश्चित हो सके।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

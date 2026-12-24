@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 中创建透明矩形
 
 ## 介绍
@@ -187,12 +180,3 @@ Alpha 透明度是指颜色的不透明度级别，允许图形元素产生半�
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/pdf/10)
 
 掌握这些技巧后，您就能轻松创建动态且视觉丰富的 PDF 文档。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

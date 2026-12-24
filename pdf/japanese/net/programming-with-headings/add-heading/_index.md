@@ -54,23 +54,11 @@ og_description: .NET の数行のコードで PDF を作成し、言語とタイ
 og_image_alt: Aspose.PDF for .NET を使用して PDF に見出し、言語、タイトルを追加する方法を示すガイド
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET を使用して PDF に見出し、言語、タイトルを追加する
 このチュートリアルでは、Aspose.PDF for .NET を使用して新しい PDF ドキュメントを作成し、デフォルト言語とドキュメントタイトルを割り当て、レベル 1 の見出しを挿入する手順を説明します。Document、ITaggedContent、StructureElement、HeaderElement クラスを使用して、アクセシビリティツールに適した適切にタグ付けされた PDF を生成する方法がわかります。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -111,12 +99,3 @@ A: `SetTitle` は指定された文字列を PDF のドキュメントメタデ�
 
 **Q: `rootElement.AppendChild(header)` を省略するとどうなりますか？**  
 A: 見出し要素が論理構造ツリーに追加されないため、PDF の出力に表示されず、アクセシビリティツールでも見出しとして認識されません。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

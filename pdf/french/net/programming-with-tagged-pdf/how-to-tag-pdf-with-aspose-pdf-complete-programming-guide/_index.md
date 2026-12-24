@@ -60,10 +60,6 @@ title: Comment baliser un PDF avec Aspose.Pdf – Guide complet de programmation
 url: /fr/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment baliser un PDF avec Aspose.Pdf – Guide complet de programmation
 
 Vous vous êtes déjà demandé **comment baliser un PDF** afin que les lecteurs d’écran puissent le lire comme un document natif ? Vous n’êtes pas le seul. L’accessibilité n’est plus un simple « nice‑to‑have » ; c’est une nécessité pour les applications modernes, et le moyen le plus rapide d’y parvenir est de **ajouter des balises à un PDF** de façon programmatique. Dans ce tutoriel, nous parcourrons les étapes exactes pour **générer des PDF accessibles** et **enregistrer la sortie PDF accessible** en utilisant la puissante bibliothèque Aspose.Pdf pour .NET.
@@ -262,8 +258,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment baliser un PDF avec Aspose.PDF pour Java - PDF accessibles](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
 - [Comment baliser un PDF en Java avec Aspose.PDF : guide complet pour l’accessibilité et la structuration](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
 - [Comment créer des PDF accessibles avec images en utilisant Aspose.PDF pour Java](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 建立可存取的標籤 PDF：增強標題、替代文字和佈局
 
 ## 介紹
@@ -202,11 +195,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY/TH_out_movedspan.pdf");
 - [文件](https://reference.aspose.com/pdf/net/)
 - [下載](https://releases.aspose.com/pdf/net/)
 - [購買許可證](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

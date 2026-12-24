@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm chú thích PDF
 
 ## Giới thiệu
@@ -134,11 +128,3 @@ Có, chú thích có thể được xóa bằng cách sử dụng `Annotations.D
 
 ### Tôi có cần giấy phép để sử dụng Aspose.PDF cho .NET không?
 Có, để mở khóa tất cả các tính năng và tránh mọi hạn chế, bạn sẽ cần một [giấy phép](https://purchase.aspose.com/buy). Bạn cũng có thể nhận được một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để đánh giá.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

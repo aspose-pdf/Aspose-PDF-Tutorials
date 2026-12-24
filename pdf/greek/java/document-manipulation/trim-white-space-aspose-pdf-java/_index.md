@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Περικοπή κενού χώρου γύρω από σελίδες PDF με το Aspose.PDF για Java
 ## Εισαγωγή
 Ο υπερβολικός λευκός χώρος στα έγγραφα PDF μπορεί να οδηγήσει σε αναποτελεσματική χρήση του χώρου, ειδικά κατά την εκτύπωση ή την ψηφιακή εμφάνισή τους. **Aspose.PDF για Java**, μπορείτε εύκολα να περικόψετε αυτά τα περιττά περιθώρια για να βελτιώσετε τον επαγγελματισμό και τη συμπαγή μορφή των εγγράφων σας.
@@ -114,11 +109,3 @@ document.save(outputFilePath);
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμή για να εξερευνήσετε τις λειτουργίες στο [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/pdf/java/)
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για προσωρινή άδεια μέσω [Προσωρινές Άδειες Aspose](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**Λάβετε βοήθεια από την κοινότητα Aspose σχετικά με τους [Δικαστήριο](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

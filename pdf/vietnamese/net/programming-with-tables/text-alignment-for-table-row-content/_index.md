@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Căn chỉnh văn bản cho nội dung hàng bảng
 
 ## Giới thiệu
@@ -144,11 +138,3 @@ Có, Aspose.PDF có thể được tích hợp liền mạch vào các ứng d�
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.PDF ở đâu?
 Đối với bất kỳ thắc mắc hoặc vấn đề nào, bạn có thể liên hệ với bộ phận hỗ trợ cộng đồng Aspose [đây](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -17,10 +17,6 @@ title: 在 C# 中檢查 PDF 簽名 – 驗證數位簽署的快速指南
 url: /zh-hant/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-quick-guide-to-verify-digital-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中檢查 PDF 簽名 – 快速驗證數位簽章指南
 
 有沒有想過如何在不抓狂的情況下 **check PDF signatures**？你並不孤單。許多開發人員需要快速 **extract digital signature pdf** 資訊，特別是在自動化文件工作流程時。本教學將展示一個完整、可直接執行的解決方案，載入 PDF、提取每個簽名名稱，並將其列印到主控台。沒有模糊的說明——只有具體的程式碼與清晰的解釋。
@@ -205,8 +201,3 @@ class Program
 有任何問題，或發現我們未提及的特殊情況？歡迎在下方留言或於 GitHub 上私訊我。祝開發愉快，願您的 PDF 永遠正確簽署！ 
 
 ![Check PDF signatures example](/images/check-pdf-signatures.png "Screenshot showing console output of check pdf signatures")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

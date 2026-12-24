@@ -22,10 +22,6 @@ title: Vytvořte podepsaný PDF v C# – krok za krokem
 url: /cs/net/programming-with-security-and-signatures/create-signed-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření podepsaného PDF v C# – krok za krokem průvodce
 
 Už jste někdy potřebovali **vytvořit podepsané PDF** soubory z .NET aplikace? Nejste jediní — firmy neustále požadují nefalšovatelné PDF pro smlouvy, faktury nebo regulační zprávy. Dobrou zprávou je, že s Aspose.Pdf to zvládnete v několika řádcích a získáte právně závazný podpis, který lze ověřit v libovolném PDF prohlížeči.
@@ -224,8 +220,3 @@ Dále můžete zkoumat **jak podepsat PDF s časovým razítkem** nebo **vklád�
 Vyzkoušejte to — podepište testovací smlouvu, ověřte ji v Adobe Acrobat a poté integrujte kód do vlastního workflow. Pokud narazíte na problémy, zanechte komentář níže nebo si prohlédněte oficiální dokumentaci Aspose pro další příklady.
 
 Šťastné kódování a ať jsou vaše PDF nefalšovatelné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

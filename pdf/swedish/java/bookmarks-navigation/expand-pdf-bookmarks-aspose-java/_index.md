@@ -45,11 +45,6 @@ url: /sv/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man expanderar bokmärken i PDF med Aspose.PDF för Java
 
 Om du någonsin har öppnat en massiv PDF och behövt klicka igenom innehållsfältet manuellt, vet du hur frustrerande det kan vara. I den här **Aspose PDF Java‑handledning** kommer vi att visa dig **hur du automatiskt expanderar bokmärken** så att läsarna ser hela innehållsförteckningen så snart filen öppnas. Du kommer att lära dig att ladda en PDF, konfigurera sidläget för visaren, expandera varje innehållspost och spara resultatet — allt med bara några rader Java‑kod.
@@ -198,11 +193,3 @@ A5: Absolut. Skaffa en licens från [Aspose Purchase page](https://purchase.aspo
 - [Hur man skapar PDF‑bokmärken och hanterar navigation med Aspose.PDF för Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Hur man uppdaterar PDF‑bokmärken med Aspose.PDF för Java: En steg‑för‑steg‑guide](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Hämta PDF‑bokmärken i Java med Aspose.PDF – Fullständig guide](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

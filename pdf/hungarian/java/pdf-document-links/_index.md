@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum linkek
-
 
 PDF dokumentumok világában a linkek elengedhetetlenek a navigációhoz és az interaktivitáshoz. Az Aspose.PDF for Java segítségével a PDF dokumentumok linkjeinek elsajátítása még soha nem volt ilyen egyszerű. Oktatóanyagaink végigvezetnek a PDF fájlokban található hiperhivatkozások, könyvjelzők és interaktív elemek létrehozásának folyamatán, mindezt Java használatával. Akár tapasztalt fejlesztő, akár kezdő, ezek az oktatóanyagok felkészítik Önt arra, hogy kattintható linkekkel gazdagítsa PDF dokumentumait, és magával ragadó felhasználói élményt nyújtson.
 
@@ -37,11 +30,3 @@ Fedezze fel a PDF dokumentumok Java nyelvű hivatkozásainak lehetőségeit az A
 Tanulja meg, hogyan adhat hozzá hiperhivatkozásokat PDF fájlokhoz Java használatával lépésről lépésre bemutatott utasítások és forráskód segítségével. Turbózza fel PDF dokumentumait interaktív módon.
 ### [Hivatkozás létrehozása egy másik PDF dokumentumra Java használatával](./create-a-link-to-another-pdf-document-using-java/)
 Tanuld meg, hogyan hozhatsz létre PDF dokumentumhivatkozásokat könnyedén Java nyelven az Aspose.PDF for Java segítségével. Lépésről lépésre útmutató a PDF interaktivitáshoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

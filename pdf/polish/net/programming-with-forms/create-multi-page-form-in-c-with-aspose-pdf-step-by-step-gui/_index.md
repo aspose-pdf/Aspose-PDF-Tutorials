@@ -47,10 +47,6 @@ title: Tworzenie wielostronicowego formularza w C# z Aspose.Pdf – przewodnik k
 url: /pl/net/programming-with-forms/create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz formularz wielostronicowy w C# z Aspose.Pdf – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **utworzyć formularz wielostronicowy** w C# bez walki z niskopoziomowymi specyfikacjami PDF? Nie jesteś jedyny. Niezależnie od tego, czy budujesz portal aplikacji o pracę, czy kreator zeznania podatkowego, wielostronicowy formularz PDF może sprawić, że zbieranie danych będzie wyglądało elegancko i profesjonalnie.
@@ -228,8 +224,3 @@ Masz własny pomysł, którym chcesz się podzielić? Dodaj komentarz poniżej i
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak dodać i wyodrębnić pola formularza PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

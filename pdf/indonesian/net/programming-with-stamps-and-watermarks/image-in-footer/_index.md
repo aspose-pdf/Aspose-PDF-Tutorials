@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gambar di Footer
 
 ## Perkenalan
@@ -140,11 +134,3 @@ Anda dapat mencari bantuan di [Forum Dukungan Aspose](https://forum.aspose.com/c
 
 ### Bisakah saya mengotomatiskan proses ini untuk beberapa PDF?
 Ya! Anda dapat mengulang beberapa berkas dan menerapkan proses yang sama pada setiap berkas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

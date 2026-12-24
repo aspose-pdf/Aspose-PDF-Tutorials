@@ -22,10 +22,6 @@ title: 'Учебник по нумерации Бейтса: добавлени�
 url: /ru/net/programming-with-stamps-and-watermarks/bates-numbering-tutorial-add-bates-numbers-to-pdfs-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководство по нумерации Бейтса – Добавление номеров Бейтса в PDF на C#
 
 Задумывались когда‑нибудь, как добавить номера страниц в PDF, одновременно внедрив юридический номер Бейтса? Вы не одиноки. В этом **bates numbering tutorial** мы пройдемся по всему, что нужно знать, чтобы поставить штамп на каждую страницу PDF с пользовательским префиксом, ведущими нулями и точным позиционированием — используя Aspose.Pdf for .NET.
@@ -197,8 +193,3 @@ namespace BatesNumberingDemo
 Все эти темы опираются на те же концепции, которые вы только что изучили, поэтому вы хорошо подготовлены к расширению своего набора инструментов для автоматизации PDF.
 
 *Счастливого кодинга! Если столкнётесь с проблемами или у вас есть идеи для дальнейшей кастомизации, смело оставляйте комментарий ниже. Мир манипуляций с PDF огромен, но имея прочное **bates numbering tutorial** в арсенале, вы уже опережаете остальных.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

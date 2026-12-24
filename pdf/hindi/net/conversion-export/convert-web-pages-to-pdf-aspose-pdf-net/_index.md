@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके वेब पेजों को PDF में कैसे बदलें: एक व्यापक गाइड
 
 ## परिचय
@@ -177,11 +170,3 @@ A5: Aspose.PDF स्थिर सामग्री पर केंद्र�
 - **सहायता**: [Aspose फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 अब जब आप इस ज्ञान से लैस हैं, तो क्यों न इसे आज़माया जाए? वेब पेजों को PDF में बदलने का प्रयोग करें और जानें कि आप अपने प्रोजेक्ट में इस शक्तिशाली सुविधा का लाभ कैसे उठा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

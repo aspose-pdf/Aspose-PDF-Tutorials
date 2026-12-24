@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So zählen Sie Seiten in einer PDF-Datei mit Aspose.PDF für .NET
 
 ## Einführung
@@ -179,11 +172,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.PDF für .NET Seiten in
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit diesem umfassenden Leitfaden sind Sie nun bestens gerüstet, um PDF-Seitenzählaufgaben mit Aspose.PDF für .NET problemlos zu bewältigen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

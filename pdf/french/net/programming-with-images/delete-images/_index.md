@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les images du fichier PDF
 
 ## Introduction
@@ -117,11 +111,3 @@ Vous pouvez inspecter visuellement le PDF en l'ouvrant dans un lecteur PDF. Vous
 
 ### Est-il possible d'annuler la suppression de l'image ?
 Non, une fois l'image supprimée et le PDF enregistré, vous ne pouvez pas annuler l'action. Il est toujours recommandé de conserver une sauvegarde du fichier PDF d'origine.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

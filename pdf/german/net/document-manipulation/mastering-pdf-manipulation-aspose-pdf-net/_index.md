@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der PDF-Seitenanzahlmanipulation mit Aspose.PDF für .NET
 
 In der heutigen digitalen Landschaft ist effizientes Dokumentenmanagement unerlässlich. Wenn Sie mit PDFs arbeiten – sei es zur Automatisierung des Zählens oder Änderns von Seiten – finden Sie in Aspose.PDF für .NET eine leistungsstarke Lösung. Diese Anleitung hilft Ihnen beim nahtlosen Abrufen und Vorbereiten der Seitenanzahl in PDF-Dokumenten.
@@ -153,11 +146,3 @@ Entdecken Sie zusätzliche Funktionen von Aspose.PDF, indem Sie in die Dokumenta
 - **Kostenlose Testversion**: [Kostenlose Testversion starten](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

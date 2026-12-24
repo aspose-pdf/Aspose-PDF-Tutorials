@@ -63,23 +63,11 @@ og_description: Xem chính xác những gì đã thay đổi giữa hai PDF vớ
 og_image_alt: Hướng dẫn cách so sánh các trang PDF cạnh nhau và tạo báo cáo diff bằng Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So sánh các trang PDF từng trang với Aspose.Pdf
 Hướng dẫn này cho thấy cách sử dụng TextPdfComparer của Aspose.Pdf để thực hiện so sánh từng trang của hai tài liệu PDF. Bạn sẽ học cách phát hiện sự khác biệt trên mỗi trang và tạo một PDF báo cáo diff làm nổi bật các thay đổi đó. Ví dụ sẽ hướng dẫn tải các PDF nguồn, chạy quá trình so sánh và lưu báo cáo kết quả.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdf-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -117,12 +105,3 @@ A: Mẫu kiểm tra sự tồn tại của tệp dựa trên thư mục làm vi�
 
 **Q: Tôi có thể so sánh các PDF được bảo vệ bằng mật khẩu với đoạn mã này không?**  
 A: Có, nhưng bạn phải tải mỗi Document bằng một đối tượng LoadOptions bao gồm mật khẩu (ví dụ: `new Document(path, new LoadOptions { Password = \"pwd\" })`) trước khi gọi bộ so sánh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

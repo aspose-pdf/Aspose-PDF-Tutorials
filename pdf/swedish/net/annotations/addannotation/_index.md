@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till PDF-annotering
 
 ## Introduktion
@@ -134,11 +128,3 @@ Ja, anteckningar kan tas bort med hjälp av `Annotations.Delete` metod tillhanda
 
 ### Behöver jag en licens för att använda Aspose.PDF för .NET?
 Ja, för att låsa upp alla funktioner och undvika eventuella begränsningar behöver du en [licens](https://purchase.aspose.com/buy)Du kan också få en [tillfällig licens](https://purchase.aspose.com/temporary-license/) för utvärdering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

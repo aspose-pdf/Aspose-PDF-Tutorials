@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सम्मिश्रण पटी
 
 ## परिचय
@@ -131,11 +125,3 @@ Console.WriteLine("\nCombobox field added successfully.\nFile saved at " + dataD
 
 ### क्या मुझे .NET के लिए Aspose.PDF का उपयोग करने के लिए लाइसेंस की आवश्यकता है?
 जबकि .NET के लिए Aspose.PDF एक निःशुल्क परीक्षण प्रदान करता है, आपको पूर्ण कार्यक्षमता के लिए एक वैध लाइसेंस की आवश्यकता होगी। आप एक प्राप्त कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) सभी सुविधाओं का परीक्षण करने के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

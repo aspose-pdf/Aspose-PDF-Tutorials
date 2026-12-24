@@ -7,12 +7,6 @@ weight: 290
 url: /net/programming-with-text/remove-all-text-from-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove All Text From PDF
 
 ## Introduction
@@ -136,11 +130,3 @@ Yes, you can manipulate images in a PDF similar to text, using the appropriate m
 
 ### How do I get a temporary license for Aspose.PDF?
 You can acquire a temporary license from Aspose’s website by following this link: [Temporary License](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

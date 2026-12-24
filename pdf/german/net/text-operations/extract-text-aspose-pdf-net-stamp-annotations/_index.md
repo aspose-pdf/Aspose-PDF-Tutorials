@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Text aus Stempelanmerkungen mit Aspose.PDF .NET extrahieren: Ein umfassender Leitfaden für C#-Entwickler
 
 ## Einführung
@@ -153,11 +146,3 @@ Entdecken Sie weitere Funktionen von Aspose.PDF, wie Wasserzeichen oder Formular
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

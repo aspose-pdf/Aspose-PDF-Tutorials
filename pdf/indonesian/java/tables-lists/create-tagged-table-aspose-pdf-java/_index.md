@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Tabel Bertag yang Dapat Diakses dalam PDF Menggunakan Aspose.PDF untuk Java
 
 Membuat dokumen yang mudah diakses sangat penting untuk memastikan bahwa semua pengguna, terlepas dari kemampuannya, dapat berinteraksi secara efektif dengan konten Anda. Tutorial ini akan memandu Anda membuat dan mengonfigurasi tabel dalam PDF yang diberi tag menggunakan pustaka Aspose.PDF for Java yang canggih. Dengan mengikuti langkah-langkah ini, Anda akan mempelajari cara meningkatkan aksesibilitas dokumen sekaligus memanfaatkan fitur-fitur Aspose.PDF yang tangguh.
@@ -233,11 +228,3 @@ document.save("AccessibleTaggedTable.pdf");
 ## Kesimpulan
 
 Dengan mengikuti tutorial ini, Anda telah mempelajari cara membuat tabel bertag yang dapat diakses dalam PDF menggunakan Aspose.PDF untuk Java. Proses ini tidak hanya meningkatkan kegunaan dokumen Anda tetapi juga memastikan kepatuhan terhadap standar aksesibilitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

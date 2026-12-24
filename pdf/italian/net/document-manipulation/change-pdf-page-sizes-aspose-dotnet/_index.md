@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come modificare le dimensioni delle pagine PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -178,12 +171,3 @@ Pronti a iniziare a implementare questa soluzione nei vostri progetti? Immergete
 
 **5. Come posso gestire i problemi di licenza quando utilizzo Aspose.PDF?**
 - Segui i passaggi per acquisire una licenza temporanea o completa da [Posare](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

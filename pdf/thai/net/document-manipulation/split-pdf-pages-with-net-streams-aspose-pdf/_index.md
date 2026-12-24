@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แยกหน้า PDF จากหน้าเฉพาะโดยใช้ .NET Streams กับ Aspose.PDF
 
 ## การแนะนำ
@@ -155,12 +148,3 @@ PdfFileEditor pdfEditor = new PdfFileEditor();
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อทดสอบคุณสมบัติทั้งหมด: [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว**:การขอใบอนุญาตชั่วคราว [ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**:ต้องการความช่วยเหลือหรือไม่? เยี่ยมชมฟอรัมสนับสนุน Aspose ได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

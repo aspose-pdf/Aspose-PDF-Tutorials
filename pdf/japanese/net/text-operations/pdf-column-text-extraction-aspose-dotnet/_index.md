@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF 列からテキストを抽出する: 包括的なガイド
 
 ## 導入
@@ -204,12 +197,3 @@ Aspose.PDF for .NET を使って PDF から列形式のテキストを抽出す�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 今すぐ Aspose.PDF for .NET の可能性を最大限に活用し、アプリケーションでの PDF データの処理方法を変革しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

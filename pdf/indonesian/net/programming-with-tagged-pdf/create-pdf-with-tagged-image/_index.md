@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF dengan Gambar yang Ditandai
 
 ## Perkenalan
@@ -156,11 +150,3 @@ Ya! Anda dapat mengakses uji coba gratis [Di Sini](https://releases.aspose.com/)
 
 ### Bagaimana saya bisa mendapatkan dukungan untuk Aspose.PDF?
 Anda bisa mendapatkan dukungan dengan mengunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

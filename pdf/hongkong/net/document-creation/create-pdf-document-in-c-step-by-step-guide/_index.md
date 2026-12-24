@@ -21,10 +21,6 @@ title: 在 C# 中建立 PDF 文件 – 步驟指南
 url: /zh-hant/net/document-creation/create-pdf-document-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立 PDF 文件 – 步驟指南
 
 曾經需要在 C# 中 **建立 pdf document**，但不知從何開始嗎？你並非唯一——開發者常常詢問如何即時產生用於發票、報告或互動表單的 PDF。於本教學中，我們將逐步示範完整、可執行的範例，說明如何向 PDF 新增頁面、在頁面之間連結欄位，最後 **save pdf c#** 到磁碟。
@@ -243,8 +239,3 @@ namespace PdfDemo
 
             // Step 6: Save the PDF document
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

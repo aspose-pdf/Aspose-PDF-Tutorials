@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg een geordende HTML-lijst toe aan documenten
 
 ## Invoering
@@ -139,11 +133,3 @@ Nee, nadat de bibliotheek is geïnstalleerd, werkt deze offline.
 
 ### Waar kan ik ondersteuning vinden voor Aspose.PDF?
 kunt ondersteuning zoeken en met andere gebruikers communiceren op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

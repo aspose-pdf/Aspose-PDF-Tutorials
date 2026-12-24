@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất các trang cụ thể từ PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -173,11 +168,3 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này vào
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/pdf/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

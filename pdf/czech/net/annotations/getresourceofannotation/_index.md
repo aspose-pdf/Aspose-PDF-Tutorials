@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat zdroj anotací
 
 ## Zavedení
@@ -195,11 +189,3 @@ Pro podporu navštivte fórum Aspose věnované PDF [zde](https://forum.aspose.c
 
 ### Mohu si Aspose.PDF zakoupit přímo?
 Rozhodně! Produkt si můžete koupit prostřednictvím [stránka nákupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

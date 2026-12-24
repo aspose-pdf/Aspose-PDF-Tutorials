@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak cyfrowo podpisać dokument PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -188,11 +181,3 @@ Gotowy, aby przenieść swoje możliwości obsługi plików PDF na wyższy pozio
    - Tak, można przeglądać wiele plików PDF, stosując proces podpisywania iteracyjnie, korzystając z technik przetwarzania wsadowego.
 3. **Jak obsługiwać różne typy uprawnień dostępu podczas weryfikacji podpisu?**
    - Używać `DocMDPAccessPermissions` aby określić i sprawdzić różne poziomy uprawnień podczas weryfikacji podpisanych dokumentów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

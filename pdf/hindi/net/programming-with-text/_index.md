@@ -6,12 +6,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पाठ के साथ प्रोग्रामिंग
 
 Aspose.PDF के "टेक्स्ट के साथ प्रोग्रामिंग" ट्यूटोरियल .NET के लिए आपके PDF दस्तावेज़ों में टेक्स्ट के साथ काम करने के लिए निर्देशों की एक विस्तृत श्रृंखला प्रदान करते हैं। आप सीखेंगे कि टेक्स्ट कैसे जोड़ें, इसे फ़ॉन्ट और शैलियों के साथ फ़ॉर्मेट करें, मौजूदा सामग्री को संपादित करें और टेक्स्ट संबंधी जानकारी निकालें। ट्यूटोरियल में संरेखण, टेक्स्ट टेबल और कीवर्ड शोध को प्रबंधित करने जैसे उन्नत विषयों को भी शामिल किया गया है। ये चरण-दर-चरण संसाधन आपको .NET के लिए Aspose.PDF के साथ टेक्स्ट में हेरफेर करने के सभी पहलुओं में महारत हासिल करने में मदद करेंगे।
@@ -79,10 +73,3 @@ Aspose.PDF के "टेक्स्ट के साथ प्रोग्र�
 | [Aspose.Pdf.AI के साथ PDF से सारांश कैसे उत्पन्न करें](./how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/) | Aspose.Pdf.AI का उपयोग करके PDF फ़ाइल से स्वचालित रूप से सारांश उत्पन्न करने की प्रक्रिया सीखें। |
 | [C# में OpenAI क्लाइंट बनाना और PDF सारांश उत्पन्न करना](./how-to-create-openai-client-and-generate-pdf-summary-in-c/) | Aspose.PDF और OpenAI के साथ C# में क्लाइंट बनाकर PDF सारांश कैसे उत्पन्न करें, सीखें। |
 | [C# में OpenAI क्लाइंट बनाकर AI के साथ PDF का सारांश कैसे बनाएं](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | C# में OpenAI क्लाइंट बनाकर AI के साथ PDF का सारांश कैसे बनाएं। |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

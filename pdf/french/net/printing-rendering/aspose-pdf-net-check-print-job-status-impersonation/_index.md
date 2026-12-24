@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtrisez Aspose.PDF .NET : vérifiez l'état des travaux d'impression et utilisez l'emprunt d'identité pour une impression sécurisée
 
 Dans l'environnement numérique actuel en constante évolution, les entreprises rencontrent souvent des difficultés pour gérer les tâches d'impression par programmation au sein des applications d'entreprise. Ce guide complet explique comment exploiter Aspose.PDF .NET pour vérifier l'état d'une tâche d'impression et exécuter l'impression dans différents contextes utilisateur grâce à l'emprunt d'identité. Ces fonctionnalités sont essentielles pour une sécurité et une flexibilité accrues.
@@ -178,12 +171,3 @@ Poursuivez ces étapes en explorant des fonctionnalités supplémentaires de la 
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Explorez ces ressources pour approfondir les fonctionnalités d'Aspose.PDF et améliorer vos flux de traitement de documents. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Určit průběh převodu do PDF souboru
 
 ## Zavedení
@@ -109,7 +103,6 @@ Console.ReadLine();
 
 Gratulujeme! Právě jste se naučili, jak pomocí Aspose.PDF pro .NET zjistit průběh konverze PDF. Dodržováním těchto jednoduchých kroků můžete efektivně integrovat funkce pro manipulaci s PDF do svých aplikací. Nezapomeňte, že tato knihovna nabízí širokou škálu možností nad rámec pouhého sledování průběhu konverze, takže neváhejte a prozkoumejte její rozsáhlou dokumentaci. [zde](https://reference.aspose.com/pdf/net/).
 
-
 ## Často kladené otázky
 
 ### Co je Aspose.PDF pro .NET?  
@@ -126,11 +119,3 @@ Rozhodně! Podporu komunity najdete na fóru Aspose. [zde](https://forum.aspose.
 
 ### Jak získám dočasnou licenci pro Aspose.PDF?  
 Chcete-li požádat o dočasnou licenci pro vyhodnocení, můžete kliknout na tento odkaz: [Dočasná licence](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

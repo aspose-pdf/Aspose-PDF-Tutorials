@@ -25,10 +25,6 @@ title: Сохранить PDF в HTML с помощью C# — Полное по
 url: /ru/net/conversion-export/save-pdf-as-html-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить PDF как HTML с C# – Полное пошаговое руководство
 
 Когда‑нибудь вам нужно было **save PDF as HTML**, но вы не знали, как сохранить макет неизменным и при этом подправить исходный документ? Вы не одиноки — разработчики часто сталкиваются с исправлением нумерации страниц, добавлением пустых страниц и цифровыми подписями перед конвертацией. В этом руководстве мы пройдем единый, связный рабочий процесс, который делает именно это, и также покажем, как **insert page into PDF**, **add blank PDF page** и **create PKCS7 detached signature**.
@@ -231,8 +227,3 @@ namespace PdfToHtmlDemo
 ![Диаграмма, показывающая загрузку PDF, вставку страниц, применение подписи и вывод HTML](/images/save-pdf-as-html-workflow.png "workflow сохранения pdf как html")
 
 *Текст альтернативы изображения:* **save pdf as html workflow diagram**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

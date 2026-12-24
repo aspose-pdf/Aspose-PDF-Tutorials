@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET: PDF मार्जिन सेट करें और हेडर/फुटर कस्टमाइज़ करें
 
 ## परिचय
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### निष्कर्ष
 इस गाइड में पेज मार्जिन सेट करने, हेडर/फुटर जोड़ने और .NET के लिए Aspose.PDF का उपयोग करके PDF में टेबल को कस्टमाइज़ करने के बारे में विस्तार से बताया गया है। इन चरणों का पालन करके, आप दस्तावेज़ लेआउट को बेहतर बना सकते हैं और अपनी PDF सामग्री की प्रस्तुति में सुधार कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

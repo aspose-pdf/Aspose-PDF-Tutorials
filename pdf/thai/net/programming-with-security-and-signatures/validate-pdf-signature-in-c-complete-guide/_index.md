@@ -23,10 +23,6 @@ title: ตรวจสอบลายเซ็น PDF ใน C# – คู่ม
 url: /th/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบลายเซ็น PDF ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **ตรวจสอบลายเซ็น PDF** แต่ไม่รู้จะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายแอปพลิเคชันระดับองค์กร เราต้องพิสูจน์ว่า PDF มาจากแหล่งที่เชื่อถือได้จริง และวิธีที่ง่ายที่สุดคือการเรียก Certificate Authority (CA) จาก C#  
@@ -254,8 +250,3 @@ class Program
 ลองปรับเปลี่ยน URL ของ CA ให้เป็น endpoint จริงของคุณ, ทดลองกับ PDF ที่มีหลายลายเซ็น, หรือรวมตรรกะนี้กับ Web API ที่ตรวจสอบไฟล์อัปโหลดแบบเรียลไทม์ ไม่จำกัดอะไรเลย — ตอนนี้คุณมีพื้นฐานที่มั่นคงและอ้างอิงได้สำหรับการต่อยอดต่อไป
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में पारदर्शी टेक्स्ट जोड़ें
 
 ## परिचय
@@ -163,11 +157,3 @@ PDF में पारदर्शी टेक्स्ट जोड़ना 
 
 ### क्या मैं एकाधिक पारदर्शी पाठ अंश जोड़ सकता हूँ?  
 बिल्कुल! आप कई बना सकते हैं और जोड़ सकते हैं `TextFragment` विभिन्न पारदर्शिता स्तरों और पाठ सामग्री वाले उदाहरण।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

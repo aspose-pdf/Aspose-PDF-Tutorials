@@ -22,10 +22,6 @@ title: كيفية رسم مستطيل في PDF باستخدام C# – دليل 
 url: /ar/net/images-graphics/how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم مستطيل في PDF باستخدام C# – دليل خطوة بخطوة
 
 هل تساءلت يومًا **كيفية رسم مستطيل** في PDF دون الحاجة إلى التعامل مع صsyntax منخفض المستوى؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تصور صندوق حدود، أو منطقة تمييز، أو عنصر زخرفي بسيط داخل مستند مُولد. الخبر السار؟ مع Aspose.Pdf for .NET العملية سهلة للغاية.
@@ -222,8 +218,3 @@ float y = (float)(150 * mmToPt);
 بعد ذلك، يمكنك استكشاف **رسم أشكال على PDF** بخلاف المستطيلات—مثل الدوائر، الخطوط المتعددة، أو حتى مسارات SVG مخصصة. أو الغوص في رسم النصوص، إدراج الصور، ومعالجة نماذج PDF لبناء تقارير متكاملة. مكتبة Aspose.Pdf تقدم API غني، ومع الأساسيات التي غطيناها الآن أنت جاهز للتجربة.
 
 برمجة سعيدة، ولتظهر ملفات PDF دائمًا كما تتخيل!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

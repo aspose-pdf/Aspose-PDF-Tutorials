@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มความคิดเห็นในเอกสาร PDF
-
 
 ## บทนำสู่การเพิ่มความคิดเห็นในเอกสาร PDF
 
@@ -91,11 +84,3 @@ Aspose.PDF สำหรับ Java ช่วยให้คุณสามาร
 ### ฉันจะดึงความคิดเห็นจาก PDF โดยใช้โปรแกรมได้อย่างไร
 
 คุณสามารถดึงความคิดเห็นจากเอกสาร PDF ได้โดยใช้ Aspose.PDF สำหรับ Java โดยทำซ้ำผ่านคำอธิบายประกอบของเอกสาร
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: PDF format dönüşüm öğreticisi – C#'ta PDF'yi PDF/X-4'e dönüşt�
 url: /tr/net/document-conversion/pdf-format-conversion-tutorial-convert-pdf-to-pdf-x-4-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF format dönüşüm öğreticisi – PDF'yi C#'ta PDF/X-4'e dönüştürme
 
 Hiç **load PDF document C#** kodunu nasıl kullanıp ardından bu dosyayı baskıya hazır bir PDF/X‑4'e dönüştürebileceğinizi merak ettiniz mi? Tek başınıza değilsiniz. Birçok üretim hattında sıradan bir PDF yeterli olmaz—PDF/X‑4 gibi uyumluluk standartları çok belirli bir yapı gerektirir. Bu **pdf format conversion tutorial** size normal bir PDF'yi alıp Aspose.Pdf üzerinden geçirerek temiz bir PDF/X‑4 dosyası elde etmenin tam olarak nasıl yapılacağını gösterecek.
@@ -241,13 +237,7 @@ Sırada ne? `PdfFormat.PDF_X_4` yerine PDF/A‑2B gibi diğer standartları dene
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Aspose.PDF for .NET Kullanarak PDF'yi XML'e Dönüştürme: Adım Adım Kılavuz](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [Aspose.PDF for .NET ile PDF Dönüşüm İlerlemesini İzleme: Adım Adım Kılavuz](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

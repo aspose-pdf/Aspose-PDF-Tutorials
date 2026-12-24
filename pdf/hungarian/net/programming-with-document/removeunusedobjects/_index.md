@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nem használt objektumok eltávolítása a PDF fájlból
 
 ## Bevezetés
@@ -120,11 +114,3 @@ Miután mentette az optimalizált PDF-et, a módosításokat csak akkor vonhatja
 
 ### Szükséges licenc az Aspose.PDF for .NET használatához?
 Igen, az Aspose.PDF for .NET licencet igényel az összes funkció feloldásához. Szerezhet egyet [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) vagy vásároljon teljes licencet [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

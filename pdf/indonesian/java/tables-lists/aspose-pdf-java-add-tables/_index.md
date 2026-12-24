@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.PDF Java: Menambahkan dan Menyesuaikan Tabel dalam Dokumen PDF
 
 ## Perkenalan
@@ -195,11 +190,3 @@ A: Gunakan API untuk mengekspor data langsung ke PDF dari basis data atau lembar
 
 **T: Apakah ada cara untuk mengotomatiskan pembuatan tabel dalam proses batch?**
 A: Ya, Anda dapat membuat skrip dan mengotomatiskan tugas-tugas ini menggunakan pustaka Java Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

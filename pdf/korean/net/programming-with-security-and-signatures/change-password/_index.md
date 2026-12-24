@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 비밀번호 변경
 
 ## 소개
@@ -129,11 +123,3 @@ PDF 파일의 비밀번호를 변경하는 것은 어려운 작업처럼 보일 
 
 ### Aspose.PDF에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 자세한 설명서는 다음으로 이동하세요. [Aspose.Reference](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Jak ověřit PDF – Kompletní průvodce C# pro digitální podpisy
 url: /cs/net/programming-with-security-and-signatures/how-to-verify-pdf-complete-c-guide-for-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ověřit PDF – Kompletní průvodce C# pro digitální podpisy
 
 Už jste se někdy zamýšleli **jak ověřit PDF** soubory, které přicházejí od partnera nebo klienta? Možná jste dostali smlouvu a potřebujete se ujistit, že vložený digitální podpis je stále důvěryhodný. **To je běžný problém** pro každého, kdo pracuje s podepsanými PDF v automatizovaném workflow.
@@ -253,8 +249,3 @@ Probrali jsme **jak ověřit PDF** podpisy od začátku do konce pomocí C#. Pr�
 Pokud se vám tento návod hodil, dejte mu hvězdičku na GitHubu, sdílejte ho s kolegy, nebo zanechte komentář níže s vlastními tipy. Šťastné programování a ať jsou vaše PDF důvěryhodná!  
 
 ![how to verify pdf example](/images/verify-pdf.png "how to verify pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

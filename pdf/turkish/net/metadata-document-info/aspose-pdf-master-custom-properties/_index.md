@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET ile PDF'lerde Özel Özelliklerin Ustası Olma
 
 ## giriiş
@@ -158,12 +151,3 @@ Bu teknikleri mevcut projelerinize entegre ederek veya Aspose.PDF'in sunduğu ek
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu takip ederek, artık Aspose.PDF for .NET kullanarak PDF özel özelliklerini kolayca yönetmek için iyi bir donanıma sahip olmalısınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

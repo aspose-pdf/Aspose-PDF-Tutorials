@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除單字
 
 ## 介紹
@@ -178,11 +172,3 @@ document.Save(dataDir);
 ### 儲存文件後，有沒有辦法撤銷刪除線？
 
 一旦文件被保存，刪除線就是永久性的。如果您需要保留不含刪除線的原始文本，請考慮在套用任何修改之前儲存原始文件的備份。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

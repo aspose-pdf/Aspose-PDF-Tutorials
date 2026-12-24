@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 建立並驗證標籤的 PDF 以實現可訪問性
 
 建立可存取的 PDF 文件對於螢幕閱讀器相容性至關重要，符合 PDF/UA 等可存取性標準。本指南將協助您使用 Aspose.PDF for .NET 建立標籤的 PDF 並驗證其合規性，從而增強文件的可存取性。
@@ -180,11 +173,3 @@ Ensuring tagged PDFs comply with PDF/UA standards is vital for accessibility.
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 使用 Aspose.PDF for .NET 擁抱可存取的 PDF 並使您的內容被普遍理解！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

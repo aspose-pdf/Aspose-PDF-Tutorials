@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excluir todos os favoritos no arquivo PDF
 
 ## Introdução
@@ -114,11 +108,3 @@ Com certeza! Você pode adicionar novos favoritos usando o `Outlines` propriedad
 
 ### Onde posso encontrar mais documentação sobre o Aspose.PDF?
 Você pode encontrar documentação completa sobre o [Site Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

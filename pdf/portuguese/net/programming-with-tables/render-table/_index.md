@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar tabela em documento PDF
 
 ## Introdução
@@ -181,11 +175,3 @@ Sim, a versão de teste pode ter certas limitações, como marcas d'água nos do
 
 ### Onde posso encontrar mais informações sobre os recursos do Aspose.PDF?  
 Você pode explorar a documentação abrangente disponível [aqui](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jegyzetstruktúra elem létrehozása
 
 ## Bevezetés
@@ -162,11 +156,3 @@ A PDF/UA megfelelőség biztosítja, hogy a PDF-ek hozzáférhetőek legyenek a 
 
 ### Hol kaphatok támogatást az Aspose.PDF-hez?
 Támogatásért látogassa meg a [Aspose fórum](https://forum.aspose.com/c/pdf/10) ahol kérdéseket tehetsz fel és megoszthatod a tapasztalataidat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

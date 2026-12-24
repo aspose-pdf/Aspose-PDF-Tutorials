@@ -51,10 +51,6 @@ title: كيفية إنشاء مستند PDF بصفحة فارغة ومستطيل
 url: /ar/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند PDF بصفحة فارغة ومستطيل
 
 إذا كنت بحاجة إلى **إنشاء مستند PDF** برمجيًا، يوضح هذا الدليل حلاً كاملاً بلغة C#. ستتعلم كيفية إضافة صفحة فارغة، ورسم مستطيل على تلك الصفحة، وأخيرًا حفظ ملف PDF. يستخدم المثال مكتبة Aspose.PDF، التي تعمل مع .NET 6+ و .NET Framework 4.5+.
@@ -241,9 +237,3 @@ class Program
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

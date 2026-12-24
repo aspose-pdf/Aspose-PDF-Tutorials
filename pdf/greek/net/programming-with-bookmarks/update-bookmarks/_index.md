@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενημέρωση σελιδοδεικτών σε αρχείο PDF
 
 ## Εισαγωγή
@@ -127,11 +121,3 @@ Console.WriteLine("\nBookmarks updated successfully.\nFile saved at " + dataDir)
 
 ### Χρειάζομαι άδεια χρήσης για να χρησιμοποιήσω το Aspose.PDF για .NET;  
 Ναι, θα χρειαστείτε άδεια για χρήση παραγωγής. Ωστόσο, μπορείτε να αποκτήσετε μια [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) για αναπτυξιακούς σκοπούς ή για χρήση του [δωρεάν δοκιμή](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

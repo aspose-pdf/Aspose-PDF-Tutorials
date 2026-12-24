@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment remplacer la première occurrence de texte dans un PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -172,12 +165,3 @@ R : Compatible avec .NET Framework 4.0+ ou .NET Core/5+/6+. Assurez-vous de la c
 - **Forum d'assistance**: [Posez vos questions ici](https://forum.aspose.com/c/pdf/10)
 
 Lancez-vous dans votre aventure de manipulation PDF avec Aspose.PDF pour .NET et rationalisez le traitement des documents dans vos applications !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

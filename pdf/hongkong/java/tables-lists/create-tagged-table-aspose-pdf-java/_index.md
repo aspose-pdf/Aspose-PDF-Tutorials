@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 在 PDF 中建立可存取的標籤表
 
 建立可存取的文件對於確保所有使用者（無論能力如何）都能有效地與您的內容互動至關重要。本教學將指導您使用強大的 Aspose.PDF for Java 庫在標記的 PDF 中建立和配置表格。透過遵循這些步驟，您將學習如何在利用 Aspose.PDF 的強大功能的同時增強文件的可存取性。
@@ -233,11 +228,3 @@ document.save("AccessibleTaggedTable.pdf");
 ## 結論
 
 透過學習本教學課程，您已經學會如何使用 Aspose.PDF for Java 在 PDF 中建立可存取的標記表。此過程不僅增強了文件的可用性，而且還確保符合可訪問性標準。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

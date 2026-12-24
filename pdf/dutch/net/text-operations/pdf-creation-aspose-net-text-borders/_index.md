@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF's met tekstranden maken met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 Het maken van professionele en op maat gemaakte PDF-documenten is essentieel in softwareontwikkeling. Deze tutorial begeleidt je bij het maken van een PDF-document vanaf nul met behulp van **Aspose.PDF voor .NET**waarbij de nadruk ligt op het toevoegen van tekst met een rand aan uw PDF-pagina's.
@@ -178,11 +171,3 @@ Klaar om dieper te duiken? Probeer uw oplossingen te implementeren en verken de 
 - **Gratis proefperiode:** [Probeer Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie:** [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose-gemeenschap](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

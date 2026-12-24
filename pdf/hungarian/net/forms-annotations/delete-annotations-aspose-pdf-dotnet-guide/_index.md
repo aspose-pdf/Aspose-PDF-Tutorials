@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Törölje a jegyzeteket PDF-ekből az Aspose.PDF for .NET segítségével
 
 ## Bevezetés
@@ -157,11 +150,3 @@ További információkért látogasson el ide:
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose.PDF-et ingyen](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

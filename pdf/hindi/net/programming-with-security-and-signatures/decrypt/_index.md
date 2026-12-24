@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल को डिक्रिप्ट करें
 
 ## परिचय
@@ -140,11 +134,3 @@ Aspose.PDF मुफ़्त नहीं है, लेकिन आप इस
 
 ### यदि मुझे सहायता की आवश्यकता हो तो मैं कहां से सहायता प्राप्त कर सकता हूं?
 आप यहां जा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10) सहायता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

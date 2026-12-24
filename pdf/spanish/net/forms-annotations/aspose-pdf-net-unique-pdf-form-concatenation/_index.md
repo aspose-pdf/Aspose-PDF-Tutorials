@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo concatenar formularios PDF con identificadores de campo únicos mediante Aspose.PDF .NET
 
 ## Introducción
@@ -170,11 +163,3 @@ Como siguiente paso, explore las funciones más avanzadas de Aspose.PDF para .NE
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
 
 Al aprovechar Aspose.PDF para .NET, puede optimizar sus procesos de gestión de formularios PDF y garantizar la precisión de los datos en todas las aplicaciones. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

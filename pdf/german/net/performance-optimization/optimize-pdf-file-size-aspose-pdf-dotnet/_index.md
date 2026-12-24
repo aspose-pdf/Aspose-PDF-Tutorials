@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Umfassender Leitfaden: Optimieren Sie die PDF-Dateigröße mit Aspose.PDF .NET für schnellere Freigabe und Speichereffizienz
 
 ## Einführung
@@ -174,11 +167,3 @@ In dieser Anleitung erfahren Sie, wie Sie PDF-Dateigrößen mit Aspose.PDF für 
 - **Kostenlose Testversion**: [Beginnen Sie mit der kostenlosen Testversion von Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

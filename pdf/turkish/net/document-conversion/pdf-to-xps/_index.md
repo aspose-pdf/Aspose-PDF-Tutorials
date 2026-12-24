@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'den XPS'e
 
 ## giriiş
@@ -114,11 +108,3 @@ Aspose topluluğundan yardım isteyebilirsiniz [destek forumu](https://forum.asp
 
 ### Aspose.PDF için geçici lisans alabilir miyim?
 Evet, değerlendirme amaçlı olarak geçici bir lisans talebinde bulunabilirsiniz. [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

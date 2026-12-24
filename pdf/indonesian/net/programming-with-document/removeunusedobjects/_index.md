@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Objek yang Tidak Digunakan Dalam File PDF
 
 ## Perkenalan
@@ -120,11 +114,3 @@ Setelah Anda menyimpan PDF yang telah dioptimalkan, Anda tidak dapat mengembalik
 
 ### Apakah diperlukan lisensi untuk menggunakan Aspose.PDF untuk .NET?
 Ya, Aspose.PDF untuk .NET memerlukan lisensi untuk membuka semua fitur. Anda dapat memperoleh lisensi [lisensi sementara](https://purchase.aspose.com/temporary-license/) atau membeli lisensi penuh [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

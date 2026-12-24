@@ -51,10 +51,6 @@ title: Cách xác thực chữ ký PDF với Tổ chức chứng chỉ trong C#
 url: /vi/net/programming-with-security-and-signatures/how-to-validate-pdf-signatures-with-a-certificate-authority/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xác thực chữ ký PDF với Tổ chức chứng chỉ (Certificate Authority) trong C#
 
 Nếu bạn cần **how to validate pdf** các tệp chứa chữ ký số, hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Dù bạn đang xây dựng dịch vụ quy trình tài liệu hay công cụ kiểm tra tuân thủ, bạn sẽ học cách xác minh chữ ký PDF, xác thực chữ ký PDF với một CA đáng tin cậy, và xử lý kết quả trong một chương trình C# sạch sẽ.
@@ -254,8 +250,3 @@ Hãy thoải mái thử nghiệm với các CA khác nhau, kho tin cậy tùy ch
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Verify PDF Signature in C# – Complete Guide](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

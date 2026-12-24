@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bepaal regeleinde in PDF-bestand
 
 ## Invoering
@@ -108,11 +102,3 @@ Ja, u kunt ondersteuning vinden via de [Aspose PDF Forum](https://forum.aspose.c
 
 ### Kan ik Aspose.PDF uitproberen voordat ik het koop?
 Zeker! U kunt een [gratis proefperiode](https://releases.aspose.com/) om de functies van de bibliotheek te testen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

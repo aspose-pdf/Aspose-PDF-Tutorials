@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF ile Sahip Parolasını Kullanarak PDF Dosyalarını Şifreleyin: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -180,11 +175,3 @@ Aspose.PDF kütüphanesinin ek özelliklerini keşfedin veya bu çözümü mevcu
 - [Ücretsiz Deneme](https://releases.aspose.com/pdf/java/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

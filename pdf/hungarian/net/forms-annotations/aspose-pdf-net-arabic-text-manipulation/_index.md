@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF űrlapkezelés elsajátítása .NET-ben arab szöveggel az Aspose.PDF használatával
 
 ## Bevezetés
@@ -179,11 +172,3 @@ Készen állsz arra, hogy ezeket a készségeket a gyakorlatban is alkalmazd? Ve
 - **Támogatási fórum**: [Csatlakozz az Aspose közösséghez](https://forum.aspose.com/c/pdf/10)
 
 Most, hogy felvértezve magad a .NET-ben PDF-ekkel való munkához szükséges tudással, kezdd el beépíteni ezeket a hatékony funkciókat a projektjeidbe!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

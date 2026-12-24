@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Odebrání akcí z PDF souborů pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -178,11 +171,3 @@ V tomto tutoriálu jsme prozkoumali, jak efektivně odstranit akce otevření do
 - **Bezplatná zkušební verze**Začněte testovat funkce s bezplatnou zkušební verzí [zde](https://releases.aspose.com/pdf/net/).
 - **Dočasná licence**Pro plný přístup bez omezení si požádejte o dočasnou licenci. [zde](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Pokud potřebujete pomoc, navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

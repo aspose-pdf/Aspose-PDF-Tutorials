@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET: Configurar márgenes de PDF y personalizar encabezados y pies de página
 
 ## Introducción
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### Conclusión
 Esta guía detalla cómo configurar los márgenes de página, añadir encabezados y pies de página y personalizar tablas en archivos PDF con Aspose.PDF para .NET. Siguiendo estos pasos, podrá mejorar el diseño de sus documentos y la presentación de su contenido PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

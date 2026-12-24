@@ -5,12 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET 的 PDF 文件包和软件包教程
 
 通过我们面向 .NET 开发人员的详细 Aspose.PDF 教程，掌握 PDF 文件包的创建方法。这些全面的指南演示了如何创建包含多个文件的 PDF 文件包、自定义文件包布局和导航、提取和操作嵌入的文档，以及如何以编程方式实现高级文件包功能。每个教程都提供了 C# 代码示例，用于构建复杂的文档包，将多个文件合并到一个可导航的 PDF 容器中，非常适合将相关文档作为一个整体进行分发。
@@ -30,11 +24,3 @@
 - [下载 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Java 中的流设置 Aspose.PDF 许可证
 
 ## 介绍
@@ -185,11 +180,3 @@ Aspose.PDF for Java 功能多样，可以集成到众多应用程序中：
 - **支持论坛：** [Aspose 社区支持](https://forum.aspose.com/c/pdf/10)
 
 本教程旨在为您提供使用 Aspose.PDF for Java 的坚实基础，确保您的项目高效且易于维护。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

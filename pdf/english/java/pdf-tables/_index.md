@@ -7,14 +7,7 @@ weight: 19
 url: /java/pdf-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Tables
-
 
 In the world of PDF documents, tables are essential for presenting data effectively. With Aspose.PDF for Java, mastering the art of working with PDF tables has never been easier. Our comprehensive tutorials will guide you through the process of creating, formatting, and enhancing tables in your PDF files, all while harnessing the power of Java. Whether you're a developer looking to improve your document generation skills or simply want to create well-structured PDF tables, these tutorials will equip you with the knowledge and tools to achieve your goals.
 
@@ -37,11 +30,3 @@ Learn how to hide spanned cell borders in PDF using Java with step-by-step Aspos
 Learn how to manipulate PDF tables using Java with Aspose.PDF for Java. This step-by-step guide covers table extraction, modification, and more for effective PDF handling.
 ### [Remove Tables from Existing PDF using Java](./remove-tables-from-existing-pdf-using-java/)
 Learn how to easily remove tables from PDFs using Java with Aspose.PDF for Java. Step-by-step guide for efficient table removal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

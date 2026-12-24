@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'leri Excel Çalışma Kitaplarına Aktar
-
 
 ## Java için Aspose.PDF'yi kullanarak PDF'leri Excel Çalışma Kitaplarına Aktarın
 
@@ -113,11 +106,3 @@ Java için Aspose.PDF öncelikle PDF dosyalarıyla ilgilenir, ancak PDF'leri HTM
 ### Daha fazla doküman ve kaynağı nerede bulabilirim?
 
 Java için Aspose.PDF'e ilişkin kapsamlı belgeleri ve ek kaynakları web sitelerinde bulabilirsiniz: [Burada](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

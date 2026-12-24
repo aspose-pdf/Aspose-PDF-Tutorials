@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε ένα PDF με πίνακες και σελιδοποίηση
  
 Το Aspose.PDF για .NET είναι μια ισχυρή βιβλιοθήκη που επιτρέπει στους προγραμματιστές να δημιουργούν, να χειρίζονται και να μετατρέπουν έγγραφα PDF μέσω προγραμματισμού. Σε αυτό το παράδειγμα, παρουσιάζουμε πώς να δημιουργήσετε ένα αρχείο PDF, να προσθέσετε έναν πίνακα με κόκκινα περιγράμματα, να τον συμπληρώσετε με 200 γραμμές και να εισαγάγετε αυτόματες αλλαγές σελίδας μετά από κάθε 10 γραμμές. Αυτή η προσέγγιση διασφαλίζει δομημένη μορφοποίηση περιεχομένου και απρόσκοπτη σελιδοποίηση για μεγάλα σύνολα δεδομένων.  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/insert-page-break/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Οδηγίες εγκατάστασης  
 Για να ξεκινήσετε με το Aspose.PDF για .NET, ακολουθήστε τα εξής βήματα:  
@@ -52,11 +40,3 @@
 ## Για λεπτομερείς
 τεκμηρίωση, επισκεφθείτε [Aspose.PDF για τεκμηρίωση .NET](https://docs.aspose.com/pdf/net/).  
 Δείτε την αναφορά API στη διεύθυνση [Aspose.PDF για αναφορά API .NET](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

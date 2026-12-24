@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การวาดเส้นข้ามหน้าใน PDF ด้วย Java
-
 
 ## บทนำสู่การวาดเส้นข้ามหน้าใน PDF ด้วย Java
 
@@ -137,11 +130,3 @@ line.getGraphInfo().getDashArray().add(2f);
 ### ฉันสามารถหาตัวอย่างและเอกสารเพิ่มเติมสำหรับ Aspose.PDF สำหรับ Java ได้ที่ไหน
 
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมและตัวอย่างเพิ่มเติมได้ที่หน้าเอกสาร Aspose.PDF สำหรับ Java: [ที่นี่](https://reference-aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

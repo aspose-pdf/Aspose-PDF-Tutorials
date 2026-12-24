@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить отметку даты и времени в файл PDF
 
 ## Введение
@@ -192,11 +186,3 @@ Aspose.PDF предлагает бесплатную пробную версию
 
 ### Где я могу найти больше примеров использования Aspose.PDF?
 Вы можете изучить больше примеров и руководств в [Документация Aspose.PDF](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

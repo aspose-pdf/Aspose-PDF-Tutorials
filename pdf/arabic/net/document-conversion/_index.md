@@ -6,12 +6,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل المستندات
 
 في دروس تحويل مستندات Aspose.PDF لـ .NET، ستتعلم كيفية تحويل أنواع مختلفة من المستندات، مثل Word وExcel وHTML والصور، وغيرها، إلى ملفات PDF. ستتعلم كيفية تحويل مستند موجود باستخدام خيارات تحويل متقدمة، مثل التخطيط والخطوط والصور والجداول وغيرها. كما سترشدك الدروس إلى كيفية تحويل مستندات PDF إلى صيغ أخرى، مثل Word وExcel وHTML والصور، وغيرها. 
@@ -80,10 +74,3 @@
 | [كيفية تعيين ICC في تحويل Aspose PDF – دليل كامل](./how-to-set-icc-in-aspose-pdf-conversion-complete-guide/) | تعلم كيفية تعيين ملف ICC أثناء تحويل المستندات باستخدام Aspose.PDF لـ .NET خطوة بخطوة. |
 | [تحويل Aspose PDF في C# – دليل خطوة بخطوة](./aspose-pdf-conversion-in-c-step-by-step-guide/) |تعلم كيفية تحويل ملفات PDF باستخدام Aspose.PDF في C# عبر دليل خطوة بخطوة. |
 | [كيفية استخدام Aspose لتحويل PDF إلى PDF/X‑1A مع ICC](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | تعلم كيفية تحويل ملفات PDF إلى PDF/X‑1A مع تضمين ملف ICC باستخدام Aspose.PDF لـ .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

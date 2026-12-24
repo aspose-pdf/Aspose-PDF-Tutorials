@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में पारदर्शी रंग के साथ ड्राइंग कैसे जोड़ें
-
 
 ## परिचय
 
@@ -111,11 +104,3 @@ public class AddDrawingToPDF {
 ### मैं Java के लिए Aspose.PDF के बारे में अधिक जानकारी और दस्तावेज़ कहां पा सकता हूं?
 
 आप जावा दस्तावेज़ के लिए Aspose.PDF का संदर्भ यहां ले सकते हैं [यहाँ](https://reference.aspose.com/pdf/java/) विस्तृत कोड उदाहरणों और मार्गदर्शिकाओं सहित API का उपयोग करने के बारे में व्यापक जानकारी के लिए कृपया देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

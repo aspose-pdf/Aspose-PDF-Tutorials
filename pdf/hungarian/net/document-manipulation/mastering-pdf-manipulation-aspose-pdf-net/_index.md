@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF oldalszám-manipuláció elsajátítása az Aspose.PDF for .NET segítségével
 
 A mai digitális világban elengedhetetlen a dokumentumok hatékony kezelése. Ha PDF-ekkel dolgozik – akár az oldalak számlálásának automatizálásáról, akár módosításáról van szó –, az Aspose.PDF for .NET hatékony megoldást kínál. Ez az útmutató segít zökkenőmentesen lekérni és előkészíteni az oldalszámokat a PDF-dokumentumokban.
@@ -153,11 +146,3 @@ Fedezze fel az Aspose.PDF további funkcióit a dokumentáció elolvasásával v
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió indítása](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stílustábla cella
 
 ## Bevezetés
@@ -190,11 +184,3 @@ Természetesen! Különböző betűtípusokat adhatsz meg a `TextState` objektum
 
 ### Hogyan tölthetem le az Aspose.PDF fájlt .NET-hez?  
 Letöltheted innen: [kiadások oldala](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

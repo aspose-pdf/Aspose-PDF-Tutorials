@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wielowarstwowy plik PDF Drugie podejście
 
 ## Wstęp
@@ -153,11 +147,3 @@ Tak, możesz zmienić krycie, dostosowując `Alpha` składnik `Color` obiekt.
 
 ### Jak mogę przesuwać elementy w inne miejsca w pliku PDF?  
 Możesz dostosować `Left` I `Top` właściwości `FloatingBox` aby zmienić położenie dowolnego elementu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

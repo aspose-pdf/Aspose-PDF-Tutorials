@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập Thuộc tính cho Hộp thoại In
 
 ## Giới thiệu
@@ -128,11 +122,3 @@ In hai mặt là in trên cả hai mặt của một trang giấy, có thể ti�
 
 ### Tôi có thể tìm hỗ trợ cho Aspose.PDF ở đâu?
 Bạn có thể truy cập hỗ trợ thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

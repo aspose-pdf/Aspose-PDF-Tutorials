@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Persegi Panjang Terisi
 
 ## Perkenalan
@@ -179,11 +173,3 @@ Anda dapat membeli Aspose.PDF dengan mengunjungi halaman pembelian [Di Sini](htt
 
 ### Jenis bentuk apa yang dapat saya buat dengan Aspose.PDF?
 Anda dapat membuat berbagai bentuk, termasuk persegi panjang, lingkaran, garis, dan banyak lagi, menggunakan pustaka Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

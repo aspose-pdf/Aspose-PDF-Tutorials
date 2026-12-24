@@ -7,12 +7,6 @@
 "weight": 520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textausrichtung für schwebende Boxinhalte in PDF-Dateien
 
 ## Einführung
@@ -140,11 +134,3 @@ Absolut! Sie können Floating-Boxen verschiedene Inhalte, einschließlich Bilder
 
 ### Wo finde ich weitere Informationen zu Aspose.PDF?  
 Eine ausführliche Dokumentation finden Sie [Hier](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

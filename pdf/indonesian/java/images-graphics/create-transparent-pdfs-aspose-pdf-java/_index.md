@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Buat PDF Transparan dengan Aspose.PDF untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -205,11 +200,3 @@ Anda telah mempelajari cara membuat PDF dengan elemen transparan menggunakan Asp
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis di [Halaman Uji Coba Gratis](https://releases.aspose.com/pdf/java/).
 - **Lisensi Sementara**: Dapatkan lisensi sementara untuk menguji fitur lengkap di sini [halaman](https://purchase.aspose.com/temporary-license/).
 - **Forum Dukungan**: Bergabunglah dalam diskusi dan cari bantuan di [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

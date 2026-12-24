@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF برسوم بيانية شفافة باستخدام Aspose.PDF  
 
 يُسهّل Aspose.PDF لـ .NET إنشاء مستندات PDF ومعالجتها برمجيًا. في هذا المثال، نوضح كيفية إنشاء مستند PDF وإضافة رسم بياني يحتوي على مستطيل بلون تعبئة شفاف. ستتعلم كيفية إعداد الألوان وإضافة الصفحات ورسم الأشكال مع التحكم الدقيق في الشفافية. يوفر هذا البرنامج التعليمي دليلًا تفصيليًا، يتضمن مقتطفات من التعليمات البرمجية وشروحات لمساعدتك على دمج Aspose.PDF في تطبيقات .NET.    
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/graphs/add-drawing" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت:  
 
 لاستخدام Aspose.PDF لـ .NET، اتبع الخطوات التالية:  
@@ -48,11 +37,3 @@ using Aspose.Pdf.Drawing;
 ## روابط مفيدة 
 التوثيق: [توثيق Aspose.PDF لـ .NET](https://docs.aspose.com/pdf/net/)  
 مرجع واجهة برمجة التطبيقات: [مرجع Aspose.PDF لـ API .NET](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

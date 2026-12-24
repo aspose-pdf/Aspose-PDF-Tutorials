@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm nội dung HTML vào PDF bằng Aspose.PDF .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -205,11 +198,3 @@ Sẵn sàng nâng cao kỹ năng của bạn? Hãy thử khám phá các tính n
 - **Ủng hộ**:Tham gia cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bắt đầu hành trình tạo PDF động và mở ra những khả năng mới trong quản lý và trình bày tài liệu. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

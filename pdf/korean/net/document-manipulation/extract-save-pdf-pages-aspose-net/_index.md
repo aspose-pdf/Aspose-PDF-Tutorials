@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 특정 PDF 페이지를 추출하고 저장하는 방법
 
 ## 소개
@@ -157,11 +150,3 @@ PDF 작업 시 성능을 최적화하는 것이 중요합니다.
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET에 대한 지식과 역량을 확장하고, 어떤 PDF 과제도 해결할 수 있는 만반의 준비를 갖추기 위해 다음 리소스를 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

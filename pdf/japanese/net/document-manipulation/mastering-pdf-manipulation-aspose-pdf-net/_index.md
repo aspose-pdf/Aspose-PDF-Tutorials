@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET で PDF のページ数操作をマスターする
 
 今日のデジタル環境において、ドキュメントの効率的な管理は不可欠です。PDF を扱う場合、ページ数のカウントや変更の自動化など、あらゆる場面で Aspose.PDF for .NET が強力なソリューションとなります。このガイドは、PDF ドキュメント内のページ数をシームレスに取得し、変更するための準備を行う方法を説明します。
@@ -153,11 +146,3 @@ Aspose.PDF for .NET を使用してPDFのページ数を取得し、変更する
 - **無料トライアル**： [無料トライアルを始める](https://releases.aspose.com/pdf/net/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose PDF フォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

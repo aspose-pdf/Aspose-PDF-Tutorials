@@ -50,10 +50,6 @@ title: Как создать клиент OpenAI и сгенерировать P
 url: /ru/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать клиент OpenAI и сгенерировать PDF‑резюме на C#
 
 Если вам нужно **создать клиент OpenAI** в .NET‑приложении, этот учебник покажет, как это сделать, и как превратить любой PDF в лаконичное, сгенерированное ИИ резюме. Вы увидите, как **преобразовать PDF в резюме**, получить текст и **сохранить резюме** в новый PDF‑файл — всё с помощью Aspose.Pdf.AI.
@@ -262,8 +258,3 @@ class PdfSummarizer
 - [How to Create PDF in C# – Add Page, Draw Rectangle & Save](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [Learn How to Generate PDF Documents with Aspose.PDF for .NET](/pdf/english/net/document-creation/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET – Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

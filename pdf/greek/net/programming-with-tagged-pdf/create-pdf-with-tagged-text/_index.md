@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF με κείμενο με ετικέτες
 
 ## Εισαγωγή
@@ -181,11 +175,3 @@ document.Save(dataDir + "PDFwithTaggedText.pdf");
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.PDF;  
 Μπορείτε να επισκεφθείτε το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10) για τυχόν απορίες ή προβλήματα που αντιμετωπίζετε.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

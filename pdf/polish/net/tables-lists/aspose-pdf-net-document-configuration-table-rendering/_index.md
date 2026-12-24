@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie konfiguracji dokumentów i renderowania tabel za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -225,11 +218,3 @@ Poznaj bardziej zaawansowane funkcje Aspose.PDF, zagłębiając się w jego komp
    - Jest zgodny z .NET Framework 2.0 i nowszymi wersjami, a także projektami .NET Core i .NET Standard.
 5. **Jakie są typowe przypadki użycia pliku Aspose.PDF w środowiskach korporacyjnych?**
    - Automatyzacja generowania dokumentów, integracja przetwarzania plików PDF w aplikacjach biznesowych i udoskonalenie możliwości raportowania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

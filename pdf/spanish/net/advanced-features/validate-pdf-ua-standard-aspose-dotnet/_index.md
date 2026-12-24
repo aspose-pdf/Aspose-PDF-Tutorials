@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo validar archivos PDF según el estándar PDF/UA usando Aspose.PDF para .NET
 
 ## Introducción
@@ -179,12 +172,3 @@ Por supuesto, la biblioteca se puede integrar sin problemas con aplicaciones y s
 - **Licencia temporal:** Solicite una licencia temporal a través de [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/)
 
 Este tutorial te proporciona todo lo necesario para empezar a validar archivos PDF según los estándares de accesibilidad usando Aspose.PDF en .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

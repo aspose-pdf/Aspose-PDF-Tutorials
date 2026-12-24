@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء حقل ComboBox في PDF باستخدام Aspose.PDF لـ .NET: دليل شامل للمطورين
 
 ## مقدمة
@@ -167,11 +160,3 @@ doc.Save(dataDir);
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية لاختبار قدرات Aspose.PDF
 - **رخصة مؤقتة**:الحصول على وصول موسع دون قيود
 - **يدعم**:احصل على المساعدة وناقش المشكلات في منتدى المجتمع
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

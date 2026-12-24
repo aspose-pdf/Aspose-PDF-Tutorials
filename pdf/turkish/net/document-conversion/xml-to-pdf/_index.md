@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML'den PDF'e
 
 ## giriiş
@@ -141,11 +135,3 @@ Evet, Aspose.PDF HTML, resim ve metin dosyaları gibi çeşitli formatların PDF
 
 ### Büyük XML dosyalarını nasıl işlerim?
 Büyük XML dosyaları için Aspose.PDF'in etkili bellek yönetimi özelliklerini kullanabilir ve performans sorunlarını önlemek için XML'i segmentler halinde işleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

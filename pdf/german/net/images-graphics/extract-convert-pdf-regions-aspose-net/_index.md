@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-Manipulation meistern: Extrahieren und konvertieren Sie bestimmte PDF-Seitenbereiche in Bilder mit Aspose.PDF .NET
 
 ## Einführung
@@ -204,11 +197,3 @@ Sind Sie bereit, Ihre PDF-Verarbeitungsfähigkeiten auf die nächste Stufe zu he
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Nutzen Sie die Leistungsfähigkeit von Aspose.PDF .NET, um Ihre PDF-Verarbeitungsfunktionen zu verbessern und Ihre Dokumentverarbeitungs-Workflows zu optimieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

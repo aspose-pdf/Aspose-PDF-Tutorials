@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Διαδραστικά PDF με σχολιασμούς οθόνης σε .NET χρησιμοποιώντας το Aspose.PDF
 ## Εισαγωγή
 Μετατρέψτε τα στατικά σας έγγραφα PDF σε δυναμικές εμπειρίες ενσωματώνοντας περιεχόμενο πολυμέσων, όπως βίντεο ή ήχο, μέσω σχολιασμών οθόνης. Αυτό το ολοκληρωμένο σεμινάριο θα σας καθοδηγήσει στον τρόπο υλοποίησης σχολιασμών οθόνης στο .NET χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.PDF.
@@ -143,11 +136,3 @@ using (Stream source = data.Contents)
 - [Δωρεάν δοκιμή](https://releases.aspose.com/pdf/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

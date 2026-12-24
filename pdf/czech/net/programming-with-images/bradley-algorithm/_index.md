@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bradleyho algoritmus
 
 ## Zavedení
@@ -161,11 +155,3 @@ Pro vysoce kvalitní obrázky se obecně doporučuje 300 DPI. Tuto hodnotu však
 
 ### Je Bradleyho algoritmus vhodný pro OCR?
 Ano, Bradleyho algoritmus se často používá v předzpracování OCR, protože zvyšuje kontrast textu ve skenovaných dokumentech.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

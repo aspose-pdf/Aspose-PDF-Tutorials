@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Osadzanie niestandardowych czcionek w plikach PDF za pomocą Aspose.PDF dla języka Java
 
 ## Wstęp
@@ -162,11 +157,3 @@ Aby kontynuować eksplorację możliwości Aspose.PDF, rozważ zanurzenie się w
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/pdf/java/)
 
 Aby uzyskać dalszą pomoc, dołącz do społeczności na [Forum Aspose](https://forum.aspose.com/c/pdf/10). Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

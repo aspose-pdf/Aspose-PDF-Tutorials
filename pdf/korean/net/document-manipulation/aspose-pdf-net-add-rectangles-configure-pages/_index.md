@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 사각형 추가 및 페이지 구성
 
 ## PDF 조작 마스터하기: 단계별 가이드
@@ -208,12 +201,3 @@ Aspose.PDF for .NET을 사용하여 PDF로 작업할 때 다음과 같은 성능
 - [Aspose.PDF 문서](https://docs.aspose.com/pdf/net/)
 - [.NET API 참조용 Aspose.PDF](https://apireference.aspose.com/pdf/net) 
 - [Aspose.PDF 라이선스 정보](https://purchase.aspose.com/buy-pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

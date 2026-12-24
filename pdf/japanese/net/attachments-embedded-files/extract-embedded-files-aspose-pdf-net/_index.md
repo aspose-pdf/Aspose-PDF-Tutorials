@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET を使用して PDF から埋め込みファイルを開き、抽出する方法
 
 ## 導入
@@ -182,12 +175,3 @@ A5: はい、幅広い互換性がありますが、公式ドキュメントで�
 - **サポートフォーラム:** [Aspose PDF サポート](https://forum.aspose.com/c/pdf/10)
 
 今すぐ Aspose.PDF for .NET を導入し、ドキュメント管理プロセスを効率化しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

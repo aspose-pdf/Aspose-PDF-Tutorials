@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit rozvržení PDF s vícenásobným zobrazením na jeden list pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -162,11 +155,3 @@ Chcete-li prohloubit své znalosti o možnostech Aspose.PDF, zvažte prozkoumán
 - **Podpora**Získejte pomoc od komunity na fóru Aspose [zde](https://forum.aspose.com/c/pdf/10). 
 
 Začněte implementovat svá rozvržení N-up PDF ještě dnes a zefektivnite své procesy správy dokumentů s Aspose.PDF pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmazione con sicurezza e firme
 
 Il tutorial "Programmare con sicurezza e firme" illustra le funzionalità di sicurezza e firma per i documenti PDF. Imparerai come proteggere i tuoi file PDF con password, aggiungere firme digitali e verificare l'integrità dei documenti firmati.
@@ -19,8 +13,6 @@ Il tutorial "Programmare con sicurezza e firme" illustra le funzionalità di sic
 Questo tutorial offre una panoramica dettagliata di metodi e tecniche per garantire la riservatezza e l'autenticità dei file PDF. Imparerai a gestire i certificati digitali, aggiungere autorizzazioni di sicurezza, applicare policy di sicurezza e altro ancora. Grazie a questi tutorial, sarai in grado di proteggere i tuoi documenti PDF in modo affidabile e professionale.
 
 ## Tutorial
-
-{{< tutorial-card link="./encrypt-pdf/" title="Crittografa PDF con password utente e proprietario usando Aspose.PDF per .NET" imgSrc="./encrypt-pdf/images/thumb.png" >}}
 
 | Titolo | Descrizione |
 | --- | --- | 
@@ -83,9 +75,3 @@ Questo tutorial offre una panoramica dettagliata di metodi e tecniche per garant
 | [Convalida firma digitale PDF in C# – Guida completa Aspose.PDF](./validate-pdf-digital-signature-in-c-complete-aspose-pdf-guid/) | Scopri come convalidare firme digitali nei PDF usando C# e Aspose.PDF per .NET con C#. Guida passo passo completa. |
 | [Convalida firma PDF in C# – guida completa Aspose.Pdf](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) | Scopri come convalidare le firme PDF in C# con Aspose.Pdf, guida completa passo passo. |
 | [Convalida firma PDF in C# – Guida completa C#](./validate-pdf-signature-in-c-complete-c-guide/) | Scopri come convalidare le firme PDF in C# con Aspose.PDF per .NET, passo passo. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

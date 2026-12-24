@@ -56,10 +56,6 @@ title: PDFドキュメントを読み込み、PDF/X‑4に変換する – 完�
 url: /ja/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFドキュメントを読み込み、PDF/X‑4に変換 – 完全ガイド
 
 .NETアプリで **PDFドキュメントを読み込む** 必要があって、PDF/X‑4準拠にする方法が分からなかったことはありませんか？ あなただけではありません—印刷基準を満たそうとする多くの開発者が同じ壁にぶつかります。このチュートリアルでは **pdfx4への変換方法** をステップバイステップで解説し、プロセスの最後に **変換されたPDFを保存** するコードを示します。  
@@ -219,8 +215,3 @@ PDF 変換に関して他に質問がある、またはここで扱っていな�
 
 - [Aspose.PDF for .NET を使用して PDF を PDF/X‑4 に変換する方法：ステップバイステップガイド](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [Aspose.PDF for .NET を使用して PDF ページを画像に変換する方法（ステップバイステップガイド）](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

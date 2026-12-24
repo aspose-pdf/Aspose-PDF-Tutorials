@@ -64,23 +64,11 @@ og_description: احصل على تقرير JSON واضح وفارق بصري ج�
 og_image_alt: دليل يوضح كيفية مقارنة نماذج PDF وإنتاج تقرير فرق بصيغة JSON وفارق بصري جنبًا إلى جنب باستخدام Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قارن نماذج PDF وأنشئ فرقًا بصريًا وتقرير JSON باستخدام Aspose.Pdf
 يوضح هذا البرنامج التعليمي كيفية مقارنة مستندي PDF يحتويان على حقول نماذج باستخدام Aspose.Pdf for .NET. يقوم تلقائيًا بتقييم قيم كل حقل، وينتج تقرير JSON مفصل لأي اختلافات، ويُنشئ ملف PDF بصري يُظهر الفروق جنبًا إلى جنب لتتمكن من رؤية التغييرات بنظرة سريعة.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdf-forms" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -118,12 +106,3 @@ A: تأكد من تحميل الملفات بنجاح (تحقق `File.Exists`) �
 
 **Q: هل سيحافظ ملف PDF للفروق جنبًا إلى جنب على حقول النماذج الأصلية؟**  
 A: الفارق البصري الذي يولده `SideBySidePdfComparer.Compare` هو مستند جديد يُظهر الفروق جنبًا إلى جنب ولا يحتفظ بالحقول التفاعلية من ملفات PDF المصدر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατανόηση των σχολίων γραμμών με το Aspose.PDF .NET: Ένας ολοκληρωμένος οδηγός C#
 
 Δυσκολεύεστε να εξαγάγετε και να διαχειριστείτε ιδιότητες σχολίων γραμμών από PDF χρησιμοποιώντας C#; Ρίξτε μια ματιά σε αυτόν τον ολοκληρωμένο οδηγό για την αξιοποίηση της δύναμης του Aspose.PDF για .NET. Αυτό το σεμινάριο θα σας καθοδηγήσει στην αποτελεσματική ανάγνωση σχολίων γραμμών, αξιοποιώντας τις ιδιότητές τους, όπως η αναλογία κλίμακας, η ετικέτα μονάδας, ο συντελεστής μετατροπής και ο διαχωριστής κλασμάτων. Εξερευνήστε πώς να ρυθμίσετε το περιβάλλον σας, να εφαρμόσετε λειτουργίες, να εξερευνήσετε πρακτικές εφαρμογές και να βελτιστοποιήσετε την απόδοση.
@@ -160,11 +153,3 @@ var lineAnnotation = (LineAnnotation)doc.Pages[1].Annotations[1];
 - **Δωρεάν δοκιμή**: [Ξεκινήστε με μια δωρεάν δοκιμή](https://releases.aspose.com/pdf/net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε προσωρινή άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Γίνετε μέλος του φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

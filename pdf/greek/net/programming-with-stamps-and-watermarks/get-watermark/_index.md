@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη υδατογραφήματος από αρχείο PDF
 
 ## Εισαγωγή
@@ -121,11 +115,3 @@ Console.WriteLine(artifact.Subtype + " " + artifact.Text + " " + artifact.Rectan
 
 ### Είναι το Aspose.PDF συμβατό με το .NET Core;
 Ναι, το Aspose.PDF είναι συμβατό τόσο με το .NET Framework όσο και με το .NET Core, γεγονός που το καθιστά ευέλικτο για διάφορους τύπους έργων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

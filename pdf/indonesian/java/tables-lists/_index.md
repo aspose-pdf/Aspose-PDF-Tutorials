@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Tabel dan Daftar PDF untuk Aspose.PDF Java
 
 Pelajari cara membuat dokumen PDF terstruktur dengan baik dengan tutorial Java Aspose.PDF kami untuk tabel dan daftar. Panduan terperinci ini menunjukkan cara membuat dan memformat tabel, menerapkan daftar dan konten berpoin, mengekstrak data tabular, dan mengelola gaya tabel secara terprogram. Setiap tutorial menyertakan contoh kode Java yang berfungsi yang menunjukkan cara membuat dokumen PDF profesional dengan format yang konsisten dan konten terstruktur yang meningkatkan keterbacaan dan penyajian data.
@@ -53,11 +48,3 @@ Pelajari cara menambahkan dan menyesuaikan tabel dalam dokumen PDF dengan mudah 
 - [Unduh Aspose.PDF untuk Java](https://releases.aspose.com/pdf/java/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ヘッダーフッターセクションの画像とページ番号
 
 ## 導入
@@ -165,11 +159,3 @@ Aspose.PDF は、ヘッダーとフッターに JPG、PNG、BMP などの最も�
 
 ### テクニカルサポートは受けられますか?
 はい、Asposeはフォーラムを通じて専用のサポートを提供しています。お気軽にお問い合わせください。 [ここ](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

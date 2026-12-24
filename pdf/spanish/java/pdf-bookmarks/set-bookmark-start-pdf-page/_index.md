@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer marcador al inicio de la página PDF
-
 
 ## Introducción a la función Establecer marcador al inicio de la página PDF
 
@@ -106,11 +99,3 @@ Aspose.PDF para Java es compatible con Java 1.6 o superior. Asegúrese de que su
 ### ¿Dónde puedo encontrar más tutoriales de Aspose.PDF para Java?
 
 Puede encontrar más tutoriales y documentación de Aspose.PDF para Java en el sitio web de Aspose. Además, puede explorar la documentación de Aspose.PDF para conocer sus funciones y uso en detalle.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

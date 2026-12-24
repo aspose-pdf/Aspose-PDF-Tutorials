@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء عنصر هيكلي في PDF باستخدام Java
 
 في هذا البرنامج التعليمي، سنستكشف كيفية إنشاء عنصر هيكلي في ملف PDF باستخدام جافا مع مكتبة Aspose.PDF. تُعد عناصر الهيكل أساسية لتسهيل الوصول إلى مستندات PDF وتوفير هيكل منطقي للمحتوى.
@@ -93,11 +87,3 @@ pdfDocument.save("structured_document.pdf");
 ### هل عناصر الهيكل مطلوبة لجميع ملفات PDF؟
 
 على الرغم من أن عناصر الهيكل ضرورية لإمكانية الوصول، إلا أن استخدامها يعتمد على المتطلبات المحددة لمستندات PDF الخاصة بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

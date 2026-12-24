@@ -7,12 +7,6 @@ weight: 190
 url: /net/programming-with-images/large-cgm-image-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Large CGM Image to PDF
 
 ## Introduction
@@ -122,11 +116,3 @@ The [support forum](https://forum.aspose.com/c/pdf/10) is a great resource for a
 
 ### Is there a temporary license for Aspose.PDF?
 Yes, you can obtain a [temporary license](https://purchase.aspose.com/temporary-license/) to evaluate the full feature set.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /cs/java/advanced-features/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF vrstev v Javě – pokročilé funkce Aspose.PDF
 
 Pokud hledáte **vytvořit PDF vrstvy v Javě**, jste na správném místě. Tento hub shromažďuje nejkomplexnější tutoriály Aspose.PDF pro Java, které vás provede pokročilými technikami PDF—od volitelných skupin obsahu (vrstev) po validaci přístupnosti PDF/UA, portfolia a další. Ať už vytváříte interaktivní dokumenty, přístupné PDF nebo balíčky bohatých médií, tyto průvodce vám poskytují připravený Java kód a jasná krok‑za‑krokem vysvětlení. Aspose.PDF podporuje **více než 50 vstupních a výstupních formátů**, takže můžete pracovat prakticky s jakýmkoli typem dokumentu a zároveň udržet svou aplikaci lehkou.
@@ -138,17 +134,8 @@ A: Rozhodně. Můžete označit obsah každé vrstvy, což umožní čtečkám o
 **Testováno s:** Aspose.PDF for Java 24.11  
 **Autor:** Aspose
 
-
-
 ## Související tutoriály
 
 - [Převést PDF na HTML a renderovat vrstvy s Aspose.PDF Java](/pdf/java/advanced-features/aspose-pdf-java-layer-rendering-guide/)
 - [Tutoriál Aspose PDF Java: Jak kontrolovat PDF Open Actions – Pokročilý průvodce](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Jak zkontrolovat přístupnost PDF pomocí Aspose.PDF Java pro shodu s PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

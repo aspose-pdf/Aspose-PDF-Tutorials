@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az összes szöveg eltávolítása a PDF fájlból
 
 ## Bevezetés
@@ -148,11 +142,3 @@ Igen! Ingyenes próbaverzióval kezdheted [itt](https://releases.aspose.com/).
 
 ### Hol tudom megvásárolni az Aspose.PDF fájlt?
 Megveheted [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj pliki PDF do formatu XPS
-
 
 ## Wprowadzenie do konwersji plików PDF do formatu XPS
 
@@ -112,11 +105,3 @@ Tak, możesz dostosować wyjście konwersji XPS, aby kontrolować takie aspekty,
 ### Czy istnieją jakieś ograniczenia dotyczące konwersji plików PDF do XPS?
 
 Ograniczenia mogą się różnić w zależności od licencji i złożoności dokumentu PDF. Sprawdź dokumentację i szczegóły dotyczące licencji, aby uzyskać szczegółowe informacje na temat ograniczeń.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

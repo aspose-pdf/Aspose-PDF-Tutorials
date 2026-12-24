@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้ารหัสไฟล์ PDF
 
 ## การแนะนำ
@@ -120,11 +114,3 @@ Aspose.PDF รองรับอัลกอริทึมต่างๆ ม�
 
 ### ฉันสามารถหาความช่วยเหลือหรือการสนับสนุนเพิ่มเติมได้ที่ไหน
 หากมีคำถามหรือต้องการความช่วยเหลือ โปรดเยี่ยมชม [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

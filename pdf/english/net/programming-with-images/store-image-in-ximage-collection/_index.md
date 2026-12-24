@@ -7,12 +7,6 @@ weight: 290
 url: /net/programming-with-images/store-image-in-ximage-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Store Image In XImage Collection
 
 ## Introduction
@@ -169,11 +163,3 @@ You can seek assistance from the Aspose community [here](https://forum.aspose.co
 
 ### Is there a way to apply compression to the images added to the PDF?
 Yes, when adding images to the PDF, you can specify the image filter type to use compression methods like Flate.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

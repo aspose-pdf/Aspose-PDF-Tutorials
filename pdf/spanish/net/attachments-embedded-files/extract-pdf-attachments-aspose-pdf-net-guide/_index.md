@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo extraer y guardar archivos PDF adjuntos con Aspose.PDF .NET: una guía completa
 
 ## Introducción
@@ -156,12 +149,3 @@ A: Sí, modificar el `outputFilePath` variable en el código para adaptarse a su
 - **Prueba gratuita:** [Obtenga una prueba gratuita](https://releases.aspose.com/pdf/net/)
 - **Licencia temporal:** [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foro de la comunidad de Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

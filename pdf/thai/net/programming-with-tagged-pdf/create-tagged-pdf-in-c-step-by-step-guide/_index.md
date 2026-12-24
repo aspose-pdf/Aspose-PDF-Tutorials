@@ -22,10 +22,6 @@ title: สร้างไฟล์ PDF ที่มีแท็กใน C# – 
 url: /th/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่มีแท็กใน C# – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **create tagged PDF** อย่างรวดเร็ว คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน คุณกำลังประสบปัญหาในการเพิ่มย่อหน้าลงใน PDF พร้อมกับทำให้เอกสารเข้าถึงได้หรือไม่? เราจะเดินผ่านแต่ละบรรทัดของโค้ด อธิบายว่าทำไมแต่ละส่วนจึงสำคัญ และสรุปด้วยตัวอย่างที่พร้อมรันที่คุณสามารถนำไปใส่ในโปรเจกต์ของคุณได้
@@ -240,8 +236,3 @@ paragraph.Segments.Add(tf);
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองผสานวิธีนี้กับตาราง, รูปภาพ, หรือแท็กหัวข้อแบบกำหนดเองเพื่อสร้างรายงานที่มีโครงสร้างเต็มรูปแบบ หรือสำรวจ *PdfConverter* ของ Aspose เพื่อแปลง PDF ที่มีอยู่เป็นเวอร์ชันที่มีแท็กโดยอัตโนมัติ
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน และขอให้ PDF ของคุณทั้งสวยงาม **และ** เข้าถึงได้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

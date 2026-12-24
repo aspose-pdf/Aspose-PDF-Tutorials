@@ -29,10 +29,6 @@ title: Aspose.PdfでPDFファイルを修正する方法 – 完全ガイド
 url: /ja/net/document-manipulation/how-to-fix-pdf-files-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PdfでPDFファイルを修復する方法 – 完全ガイド
 
 開けないPDFファイルを修復するのは本当に頭痛の種です。特に文書がミッションクリティカルな場合はなおさらです。幸い、Aspose.Pdf for .NET を使えば、破損したPDFを開き、修復し、汗をかくことなくクリーンなコピーを取得できます。このチュートリアルでは、**PDFの修復方法** をステップバイステップで解説します。破損したファイルの読み込みから、どのPDFリーダーでも受け入れられる修復済みバージョンの保存までを網羅します。
@@ -202,8 +198,6 @@ IsPdfValid(outputPath);
 
 以下は、ここまで説明したベストプラクティスをすべて組み込んだ完全なプログラムです。新しいコンソールプロジェクトにコピペして実行すると、成功か失敗かがコンソールに表示されます。
 
-
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を応用した、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
@@ -211,8 +205,3 @@ IsPdfValid(outputPath);
 - [PDFファイルの修復方法 – Aspose.Pdf を使用した完全な C# ガイド](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
 - [Aspose.PDF for .NET を使用した PDF ファイルの結合方法：ストリーム連結と論理構造の保持](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
 - [Aspose.PDF for .NET を使用した PDF ファイルの追加方法：包括的ガイド](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

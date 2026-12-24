@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Okraje nebo odsazení
 
 ## Zavedení
@@ -207,11 +201,3 @@ Komunita Aspose nabízí podrobnou podporu prostřednictvím svých [fórum podp
 
 ### Existuje způsob, jak získat dočasnou licenci?
 Rozhodně! Pro účely testování si můžete požádat o dočasnou licenci. [zde](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

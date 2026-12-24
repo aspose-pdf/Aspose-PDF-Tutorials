@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML naar PDFSet-afbeeldingspad
 
 ## Invoering
@@ -140,11 +134,3 @@ Voor grote XML-bestanden kunt u overwegen om deze in kleinere secties op te spli
 
 ### Kan ik Aspose.PDF gebruiken met andere programmeertalen?
 Aspose.PDF is beschikbaar voor meerdere platforms, waaronder Java, maar de .NET-versie is specifiek ontworpen voor C# en VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

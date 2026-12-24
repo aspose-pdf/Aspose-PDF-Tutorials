@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como desabilitar a compactação de arquivos no Aspose.PDF para .NET: um guia passo a passo
 
 ## Introdução
@@ -183,11 +176,3 @@ A principal limitação pode ser o aumento do tamanho do arquivo; portanto, é i
 - **Teste grátis**: [Testes gratuitos do Aspose PDF](https://releases.aspose.com/pdf/net/)
 - **Solicitação de Licença Temporária**: [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Comunidade de Suporte do Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

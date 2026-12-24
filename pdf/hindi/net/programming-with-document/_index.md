@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ के साथ प्रोग्रामिंग
 
 संसाधन में Aspose.PDF for .NET लाइब्रेरी के प्रोग्रामिंग विद डॉक्यूमेंट फीचर पर ट्यूटोरियल शामिल हैं। यह एक विस्तृत गाइड है जो बताता है कि Aspose.PDF for .NET लाइब्रेरी का उपयोग करके प्रोग्रामेटिक रूप से PDF दस्तावेज़ कैसे बनाएं और उनमें हेरफेर करें। ट्यूटोरियल में कई तरह के विषय शामिल हैं, जिसमें PDF दस्तावेज़ों में टेक्स्ट, इमेज, टेबल और ग्राफ़ जोड़ना, बुकमार्क, लिंक और एनोटेशन के साथ काम करना, दस्तावेज़ों में सुरक्षा और डिजिटल हस्ताक्षर जोड़ना और PDF दस्तावेज़ों के आकार और गुणवत्ता को अनुकूलित करना शामिल है। ट्यूटोरियल उन डेवलपर्स के लिए एक अमूल्य संसाधन हैं जो Aspose.PDF for .NET लाइब्रेरी का उपयोग करके प्रोग्रामेटिक रूप से PDF दस्तावेज़ों के साथ काम करना चाहते हैं।
@@ -64,10 +58,3 @@
 | [C# में Aspose.PDF के साथ खाली PDF शब्दकोश बनाएं](./how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/) | .NET के लिए Aspose.PDF का उपयोग करके C# में खाली PDF शब्दकोश कैसे बनाएं, इस चरण‑दर‑चरण मार्गदर्शिका में सीखें। |
 
 | [Aspose.PDF के साथ खाली PDF डिक्शनरी बनाना और PDF संसाधनों को संपादित करना C# में](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) | C# में Aspose.PDF का उपयोग करके खाली PDF डिक्शनरी बनाना और PDF संसाधनों को संपादित करना सीखें। |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Címkézett PDF-ek létrehozása az Aspose.PDF for .NET segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -177,11 +170,3 @@ Készen állsz kipróbálni? Alkalmazd a ma tanultakat, és kezdj el akadálymen
 - **Vásárlás**: Teljes hozzáférésért vásároljon licencet a következő címen: [Aspose beszerzési oldal](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**Kezdje egy ingyenes próbaverzióval a következő címen: [ezt a linket](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**Szerezzen be egy ideiglenes engedélyt [itt](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

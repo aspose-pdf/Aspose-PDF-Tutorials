@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 表单字段
-
 
 PDF 表单是收集和处理数据的重要工具。使用 Aspose.PDF for Java，您可以轻松创建、自定义和操作 PDF 文档中的表单字段。在本系列教程中，我们将指导您使用 Java 管理 PDF 表单字段的复杂细节。从文本框和按钮等基本表单字段到数字签名等更高级的元素，我们的教程涵盖了所有内容。
 
@@ -51,11 +44,3 @@ PDF 表单是收集和处理数据的重要工具。使用 Aspose.PDF for Java�
 学习如何使用 Aspose.PDF for Java 和 Java 语言在 PDF 中精确对齐文本标记对象。增强文档外观和可读性。
 ### [使用 Java 从 PDF 中的印章注释中提取文本](./extract-text-from-stamp-annotation-in-pdf-using-java/)
 本指南全面介绍如何使用 Java 从 PDF 中的图章注释中提取文本。使用 Aspose.PDF for Java 高效处理 PDF 文档。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

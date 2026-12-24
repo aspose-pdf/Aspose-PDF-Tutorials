@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.PDF .NET pro přístupné PDF: Ověřování a zpracování dokumentů PDF/UA-1
 
 ## Zavedení
@@ -185,11 +178,3 @@ Pro další zkoumání a podporu zvažte tyto zdroje:
 - **Fórum podpory:** [Podpora komunity Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu k přístupné a efektivní správě PDF s Aspose.PDF pro .NET a zajistěte si tak inkluzivní digitální zážitky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kitöltött téglalap létrehozása
 
 ## Bevezetés
@@ -179,11 +173,3 @@ Az Aspose.PDF fájlt a vásárlási oldalon vásárolhatja meg. [itt](https://pu
 
 ### Milyen típusú alakzatokat hozhatok létre az Aspose.PDF fájllal?
 Az Aspose.PDF könyvtár segítségével különféle alakzatokat hozhat létre, beleértve a téglalapokat, köröket, vonalakat és egyebeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

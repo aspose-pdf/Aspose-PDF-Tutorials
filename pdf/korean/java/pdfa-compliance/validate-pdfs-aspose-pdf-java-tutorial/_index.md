@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java를 사용하여 PDF/A-1b 규정 준수를 위해 PDF 문서를 검증하는 방법
 
 ## 소개
@@ -156,11 +151,3 @@ Aspose.PDF의 기능을 더 자세히 알아보려면 다음으로 문서 변환
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for Java를 사용하여 PDF 검증을 완벽하게 익히는 여정을 시작하고 오늘부터 디지털 문서의 안정성을 높여보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

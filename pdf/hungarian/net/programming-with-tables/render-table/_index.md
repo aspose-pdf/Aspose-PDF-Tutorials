@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat megjelenítése PDF dokumentumban
 
 ## Bevezetés
@@ -181,11 +175,3 @@ Igen, a próbaverziónak lehetnek bizonyos korlátozásai, például vízjel a l
 
 ### Hol találok további információt az Aspose.PDF funkcióiról?  
 Böngészheti a rendelkezésre álló átfogó dokumentációt [itt](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

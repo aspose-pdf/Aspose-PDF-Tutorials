@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak Etiketli PDF İçerik Çıkarımı
-
 
 Etiketli PDF'ler, engelli bireyler için erişilebilir hale getirecek ve otomatik içerik çıkarmada yardımcı olacak şekilde yapılandırılmıştır. Bu adım adım kılavuzda, Java ve Aspose.PDF for Java kitaplığını kullanarak etiketli PDF'lerden içerik çıkarmayı inceleyeceğiz. Süreci açık ve erişilebilir hale getirmek için kaynak kodu örnekleri sunacağız.
 
@@ -93,7 +86,6 @@ Java projenizi derleyin ve çalıştırın. PDF'den çıkarılan etiketli içeri
 
 Java ve Aspose.PDF for Java kullanarak etiketli PDF'lerden içerik çıkarmak, erişilebilirlik uyumluluğu ve veri analizi dahil olmak üzere çeşitli uygulamalar için önemlidir. Bu adım adım kılavuzu izleyerek ve sağlanan kaynak kodunu kullanarak, etiketli PDF içerik çıkarmayı Java uygulamalarınıza kolayca dahil edebilirsiniz.
 
-
 ## SSS
 
 ### Etiketli PDF nedir?
@@ -110,11 +102,3 @@ Java ve Aspose.PDF for Java kullanarak etiketli PDF'lerden içerik çıkarmak, e
 
 ### Java için Aspose.PDF hakkında daha fazla bilgiyi nerede bulabilirim?
    API belgelerine şu adresten bakın: [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) Detaylı bilgi ve örnekler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

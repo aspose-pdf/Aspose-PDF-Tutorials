@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compila il campo del modulo PDF
 
 ## Introduzione
@@ -130,11 +124,3 @@ Puoi ottenere supporto visitando il [Forum di supporto di Aspose](https://forum.
 
 ### Dove posso acquistare Aspose.PDF per .NET?
 È possibile acquistare Aspose.PDF per .NET da [pagina di acquisto](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

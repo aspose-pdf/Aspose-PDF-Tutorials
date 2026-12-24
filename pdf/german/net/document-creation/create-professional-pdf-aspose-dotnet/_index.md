@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie ein professionelles PDF-Dokument mit Aspose.PDF für .NET
 
 ## Einführung
@@ -203,12 +196,3 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.PDF für .NET das Layou
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF für .NET-Dokumentation](https://reference.aspose.com/pdf/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

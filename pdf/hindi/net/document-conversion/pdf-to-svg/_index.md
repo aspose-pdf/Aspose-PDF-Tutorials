@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ से एसवीजी
 
 ## परिचय
@@ -125,11 +119,3 @@ doc.Save(dataDir + "PDFToSVG_out.svg", saveOptions);
 
 ### क्या मैं व्यावसायिक उद्देश्यों के लिए Aspose.PDF का उपयोग कर सकता हूँ?
 हां, आप वाणिज्यिक उपयोग के लिए लाइसेंस खरीद सकते हैं। [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

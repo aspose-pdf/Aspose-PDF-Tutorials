@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie PDF in PDF/A mit Aspose.PDF .NET: Eine Schritt-für-Schritt-Anleitung zur Einhaltung
 
 ## Einführung
@@ -201,11 +194,3 @@ Bereit es auszuprobieren? Besuchen Sie die [Aspose-Dokumentation](https://refere
 
 **5. Wo finde ich weitere Informationen zum Umgang mit verschiedenen PDF/A-Standards?**
    - Besuchen Sie die [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/) für umfassende Leitfäden zu verschiedenen Standards.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

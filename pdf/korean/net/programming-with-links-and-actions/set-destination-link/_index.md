@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 대상 링크 설정
 
 ## 소개
@@ -134,11 +128,3 @@ Aspose.PDF는 무료 체험판을 제공합니다. 더 자세한 내용을 보�
 
 ### Aspose.PDF에 대한 지원은 어떻게 받을 수 있나요?
 당신은 접근할 수 있습니다 [지원 포럼](https://forum.aspose.com/c/pdf/10) 도움과 문의사항이 있으시면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizovat záložky v souboru PDF
 
 ## Zavedení
@@ -127,11 +121,3 @@ Chcete-li přidat nové záložky, můžete vytvořit novou instanci `OutlineIte
 
 ### Potřebuji licenci k používání Aspose.PDF pro .NET?  
 Ano, pro produkční použití budete potřebovat licenci. Můžete si však pořídit [dočasná licence](https://purchase.aspose.com/temporary-license/) pro účely vývoje nebo pro použití [bezplatná zkušební verze](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

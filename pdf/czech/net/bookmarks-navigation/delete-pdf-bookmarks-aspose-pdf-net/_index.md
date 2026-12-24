@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Odstranění záložek PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -187,12 +180,3 @@ Jste připraveni uvést tyto znalosti do praxe? Zkuste je implementovat v reáln
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu správy PDF s Aspose.PDF pro .NET a zefektivnite své pracovní postupy s dokumenty jako nikdy předtím!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

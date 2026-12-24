@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Uygulama Bağlantısı Oluştur
 
 ## giriiş
@@ -159,11 +153,3 @@ Kesinlikle! Destekle ilgili herhangi bir sorunuz varsa, şu adresi ziyaret edin:
 
 ### Aspose için geçici lisansı nasıl alabilirim?  
 Geçici lisansı şuradan alabilirsiniz: [bu sayfa](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

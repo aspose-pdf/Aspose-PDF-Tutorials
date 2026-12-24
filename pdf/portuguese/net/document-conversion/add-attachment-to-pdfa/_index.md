@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar anexo ao PDFA
 
 ## Introdução
@@ -131,11 +125,3 @@ Você pode verificar a conformidade de um PDF com os padrões PDF/A usando diver
 
 ### É possível remover um anexo de um documento PDF?  
 Sim, você pode remover um anexo de um documento PDF usando Aspose.PDF acessando o `EmbeddedFiles` coleta e remoção do específico `FileSpecification`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Cách Kiểm Tra Chữ Ký Số PDF trong C# – Hướng Dẫn Toàn Di�
 url: /vi/net/programming-with-security-and-signatures/how-to-check-pdf-digital-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Kiểm Tra Chữ Ký Kỹ Thuật Số PDF trong C# – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách kiểm tra pdf digital signature** trong dự án .NET mà không phải đau đầu không? Bạn không phải là người duy nhất—các nhà phát triển luôn cần một cách đáng tin cậy để xác thực các PDF đã ký, đặc biệt khi tuân thủ là yếu tố quan trọng. Trong hướng dẫn này, chúng ta sẽ đi qua một phương pháp đơn giản, sẵn sàng cho môi trường production bằng Aspose.Pdf cho C# giúp bạn ngay lập tức biết chữ ký còn nguyên vẹn hay đã bị phá vỡ.
@@ -261,17 +257,10 @@ Trong hướng dẫn này, chúng ta đã trả lời **how to check pdf digital
 
 Bạn sẽ học gì tiếp theo? Hãy thử thêm hỗ trợ cho nhiều chữ ký trong cùng một file, hoặc khám phá xác thực timestamp cho việc xác thực lâu dài. Bạn cũng có thể xem
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [How to Extract Images from PDF Signature Fields using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

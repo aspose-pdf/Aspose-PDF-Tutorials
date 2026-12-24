@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verander oriëntatie
 
 ## Invoering
@@ -143,11 +137,3 @@ Ja, je kunt beginnen met een [gratis proefperiode](https://releases.aspose.com/)
 
 ### Kan ik de wijzigingen ongedaan maken nadat ik ze heb opgeslagen?  
 Zodra u het document opslaat, zijn de wijzigingen permanent. Zorg ervoor dat u aan een kopie werkt of een back-up van het originele bestand bewaart.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

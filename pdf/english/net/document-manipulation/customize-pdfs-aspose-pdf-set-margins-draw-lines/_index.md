@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Customize PDFs with Aspose.PDF for .NET: Set Page Margins and Draw Lines
 
 ## Introduction
@@ -180,11 +173,3 @@ Creating PDFs with custom page margins and drawing lines are powerful features p
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey to master PDF creation and customization with Aspose.PDF for .NET, and take advantage of its robust features today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

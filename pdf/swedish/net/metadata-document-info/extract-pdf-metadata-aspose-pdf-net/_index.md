@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar dokumentinformation med Aspose.PDF för .NET
 
 ## Introduktion
@@ -192,11 +185,3 @@ A5: Besök [Asposes officiella dokumentation](https://reference.aspose.com/pdf/n
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Med den här omfattande guiden är du väl rustad att utnyttja Aspose.PDF för .NET i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

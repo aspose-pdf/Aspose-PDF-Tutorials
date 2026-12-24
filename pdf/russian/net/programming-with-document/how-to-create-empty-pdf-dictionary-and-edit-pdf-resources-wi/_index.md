@@ -50,10 +50,6 @@ title: Как создать пустой словарь PDF и редактир
 url: /ru/net/programming-with-document/how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать пустой словарь PDF и редактировать ресурсы PDF с помощью Aspose.PDF в C#
 
 Если вам нужно **создать пустой словарь PDF** и затем **редактировать ресурсы PDF** в приложении C#, это руководство покажет точные шаги. Вы увидите полностью готовый, исполняемый пример, который добавляет пользовательское графическое состояние на первую страницу существующего PDF.
@@ -280,8 +276,3 @@ PDF updated successfully.
 
 - [Создание пользовательского графического состояния в PDF с помощью Aspose.Pdf](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [Как создать пустое графическое состояние в PDF с C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

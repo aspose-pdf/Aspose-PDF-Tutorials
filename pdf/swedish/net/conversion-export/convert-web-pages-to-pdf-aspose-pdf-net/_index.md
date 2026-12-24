@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man konverterar webbsidor till PDF med Aspose.PDF .NET: En omfattande guide
 
 ## Introduktion
@@ -177,11 +170,3 @@ A5: Aspose.PDF fokuserar på statiskt innehåll. Interaktiva element bevaras van
 - **Stöd**: [Aspose-forum](https://forum.aspose.com/c/pdf/10)
 
 Nu när du har den här kunskapen, varför inte prova? Experimentera med att konvertera webbsidor till PDF-filer och upptäck de otaliga sätt du kan utnyttja den här kraftfulla funktionen i dina projekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

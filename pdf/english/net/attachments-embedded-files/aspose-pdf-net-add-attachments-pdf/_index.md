@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Attachments to PDF Files Using Aspose.PDF for .NET
 
 ## Introduction
@@ -172,11 +165,3 @@ A: Use the `RemoveAttachments` method to detach files previously added via `AddD
 - **Support**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Explore these resources to deepen your understanding and leverage the full potential of Aspose.PDF for .NET in your applications.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

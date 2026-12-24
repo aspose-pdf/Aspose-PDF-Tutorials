@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Buat PDF Bertag yang Dapat Diakses Menggunakan Aspose.PDF untuk .NET: Tingkatkan Judul, Teks Alt, dan Tata Letak
 
 ## Perkenalan
@@ -202,11 +195,3 @@ Cobalah menerapkan penyempurnaan ini pada berbagai jenis dokumen dan jelajahi ke
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)
 - [Unduh](https://releases.aspose.com/pdf/net/)
 - [Beli Lisensi](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

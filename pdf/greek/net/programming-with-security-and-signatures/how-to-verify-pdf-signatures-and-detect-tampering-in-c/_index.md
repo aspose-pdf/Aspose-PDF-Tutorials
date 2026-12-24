@@ -35,10 +35,6 @@ title: Πώς να επαληθεύσετε τις υπογραφές PDF και
 url: /el/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-and-detect-tampering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επαληθεύσετε τις υπογραφές PDF και να ανιχνεύσετε παραβίαση σε C#
 
 Αν χρειάζεστε να **how to verify pdf** αρχεία προγραμματιστικά, αυτός ο οδηγός σας δείχνει έναν αξιόπιστο τρόπο για να επικυρώσετε μια υπογραφή PDF και να ελέγξετε το PDF για αλλαγές χρησιμοποιώντας τη βιβλιοθήκη Aspose.Pdf. Στο τέλος του tutorial θα μπορείτε να εντοπίσετε εάν ένα έγγραφο έχει τροποποιηθεί μετά την υπογραφή του.
@@ -224,8 +220,3 @@ Signature 0 compromised: False
 
 - [Πώς να εξάγετε πληροφορίες υπογραφής PDF χρησιμοποιώντας το Aspose.PDF .NET: Οδηγός βήμα-βήμα](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Έλεγχος PDF για υπογραφές – Πώς να καταγράψετε τις υπογραφές σε C# με το Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

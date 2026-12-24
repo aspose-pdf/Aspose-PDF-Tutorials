@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Concatenate PDF Forms with Unique Field IDs Using Aspose.PDF .NET
 
 ## Introduction
@@ -175,11 +168,3 @@ As a next step, explore more advanced features of Aspose.PDF for .NET and consid
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 By leveraging Aspose.PDF for .NET, you can streamline your PDF form management processes and ensure data accuracy across applications. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

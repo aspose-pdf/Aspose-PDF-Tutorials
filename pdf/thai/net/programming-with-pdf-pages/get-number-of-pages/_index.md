@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับจำนวนหน้าในไฟล์ PDF
 
 ## การแนะนำ
@@ -114,11 +108,3 @@ Aspose มีฟอรัมสนับสนุนที่ครอบคล�
 
 ### ฉันสามารถสมัครใบอนุญาตชั่วคราวได้หรือไม่?
 แน่นอน! คุณสามารถขอใบอนุญาตชั่วคราวเพื่อทดลองใช้คุณสมบัติทั้งหมดของ Aspose.PDF ได้โดยไปที่ [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

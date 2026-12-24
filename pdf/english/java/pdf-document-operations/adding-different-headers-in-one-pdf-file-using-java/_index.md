@@ -7,14 +7,7 @@ weight: 11
 url: /java/pdf-document-operations/adding-different-headers-in-one-pdf-file-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adding Different Headers in One PDF File using Java
-
 
 ## Introduction to Adding Different Headers in One PDF File using Java
 
@@ -118,11 +111,3 @@ Yes, Aspose.PDF for Java requires a valid license to use in a production environ
 ### Where can I find more examples and documentation for Aspose.PDF for Java?
 
 You can explore the comprehensive documentation and examples at [Aspose.PDF for Java API References](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

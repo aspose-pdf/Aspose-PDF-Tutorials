@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF 파일에 텍스트 스탬프 추가
-
 
 ## Java를 사용하여 PDF 파일에 텍스트 스탬프 추가 소개
 
@@ -125,11 +118,3 @@ textStamp.setRotation(45);
 ### Java용 Aspose.PDF에 대한 추가 문서와 예제는 어디에서 찾을 수 있나요?
 
 Java용 Aspose.PDF에 대한 포괄적인 설명서와 예제는 다음 설명서 웹사이트에서 찾을 수 있습니다. [Java 문서용 Aspose.PDF](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

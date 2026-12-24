@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF 在 .NET 中实现带有屏幕注释的交互式 PDF
 ## 介绍
 通过屏幕注释嵌入视频或音频等多媒体内容，将静态 PDF 文档转化为动态体验。本教程将指导您如何使用强大的 Aspose.PDF 库在 .NET 中实现屏幕注释。
@@ -143,11 +136,3 @@ using (Stream source = data.Contents)
 - [免费试用](https://releases.aspose.com/pdf/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

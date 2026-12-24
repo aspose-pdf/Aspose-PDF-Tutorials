@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 為 PDF 文件新增影像印章
 
 ## 介紹
@@ -177,11 +170,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY/" + "AddImageStampAsBackgroundInFloatingBox
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
 
 透過利用這些資源，您可以進一步增強對 Aspose.PDF for .NET 的理解和能力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

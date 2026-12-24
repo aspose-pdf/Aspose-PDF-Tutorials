@@ -42,11 +42,6 @@ url: /zh-hant/java/conversion-export/convert-pdfs-searchable-text-aspose-tessera
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF 與 Tesseract OCR 在 Java 中製作可搜尋的 PDF
 
 ## 介紹
@@ -262,17 +257,8 @@ A: 支援 Windows、Linux 與 macOS。確保已安裝 Java 8 以上，且執行�
 **測試環境：** Aspose.PDF 24.11 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.PDF Java 從 PDF 中擷取文字：開發人員完整指南](/pdf/java/text-operations/aspose-pdf-java-extract-text-pdfs/)
 - [如何使用 Aspose.PDF for Java 將 PDF 轉換為 XPS 並保留可選文字](/pdf/java/conversion-export/convert-pdf-to-xps-aspose-pdf-java-selectable-text/)
 - [如何使用 Aspose.PDF for Java 將 PDF 轉換為 XML：逐步指南](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

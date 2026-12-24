@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulera tabeller i befintlig PDF med Java
-
 
 ## Introduktion till att manipulera tabeller i befintliga PDF-filer med Java
 
@@ -140,11 +133,3 @@ Ja, Aspose.PDF för Java låter dig skapa komplexa tabeller med sammanfogade cel
 ### Har Aspose.PDF för Java stöd för export av PDF-tabeller till andra format?
 
 Ja, Aspose.PDF för Java stöder export av PDF-tabeller till andra format som Excel och CSV. Du kan konvertera tabelldata till dessa format för vidare analys eller bearbetning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Halaman Tertentu dari PDF Menggunakan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -173,11 +168,3 @@ Kami mendorong Anda untuk mencoba menerapkan solusi ini dalam proyek Anda dan me
 - [Versi Uji Coba Gratis](https://releases.aspose.com/pdf/java/)
 - [Akuisisi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Dukungan Komunitas Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

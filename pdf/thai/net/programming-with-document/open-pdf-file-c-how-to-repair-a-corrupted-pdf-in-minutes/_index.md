@@ -21,10 +21,6 @@ title: เปิดไฟล์ PDF ด้วย C# – วิธีซ่อม
 url: /th/net/programming-with-document/open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิดไฟล์ PDF ด้วย C# – การซ่อมไฟล์ PDF ที่เสียหาย
 
 เคยต้อง **open PDF file C#** แล้วพบว่าเอกสารเสียหายหรือไม่? นั่นเป็นช่วงเวลาที่ทำให้หงุดหงิด—แอปของคุณโยน exception ผู้ใช้มองเห็นการดาวน์โหลดที่พัง และคุณก็สงสัยว่าไฟล์นั้นยังสามารถกู้คืนได้หรือไม่ ข่าวดีคือ การเสียหายของ PDF ส่วนใหญ่สามารถแก้ไขได้ในหน่วยความจำ และด้วยไม่กี่บรรทัดของ C# คุณก็สามารถเปลี่ยนไฟล์ที่พังให้กลายเป็น PDF ที่สะอาดและดูได้อีกครั้ง
@@ -209,8 +205,3 @@ Exception ที่เกิดขึ้นที่นี่มักหมา�
 ขั้นตอนต่อไป? ลองนำสแนปช็อตนี้ไปใส่ใน background service ที่ตรวจสอบโฟลเดอร์สำหรับไฟล์อัปโหลดใหม่ หรือขยายให้ประมวลผลเป็นชุดหลายพันไฟล์ต่อคืน คุณอาจทดลองเพิ่ม OCR เพื่อกู้ข้อความจากสตรีมภาพที่เสียหาย หรือใช้ Cloud PDF repair API สำหรับไฟล์ที่ไลบรารีท้องถิ่นไม่สามารถจัดการได้
 
 ขอให้เขียนโค้ดสนุกและ PDF ของคุณสุขภาพดีเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

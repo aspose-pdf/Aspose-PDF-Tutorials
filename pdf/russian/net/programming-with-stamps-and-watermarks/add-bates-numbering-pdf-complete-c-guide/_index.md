@@ -23,10 +23,6 @@ title: Добавить нумерацию Бейтса в PDF – Полное 
 url: /ru/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление нумерации Бейтса в PDF – Полное руководство на C#  
 
 Когда‑нибудь вам нужно было **add Bates numbering PDF** файлы, но вы не знали, с чего начать? Вы не одиноки. Юридические команды, аудиторы и любые люди, работающие с большими наборами документов, постоянно спрашивают: «Как добавить Bates numbers без нарушения макета?» Хорошая новость в том, что с Aspose.Pdf for .NET вы можете внедрить эти номера в виде простого нижнего колонтитула — без ручного редактирования.
@@ -210,8 +206,3 @@ using var doc = new Document("secure.pdf", new LoadOptions { Password = "mySecre
 Готовы к следующему шагу? Попробуйте сочетать эту технику с извлечением текста OCR, чтобы внедрить поисковые ключевые слова рядом с вашими номерами Бейтса, или автоматизировать процесс для целых папок, используя `Directory.GetFiles`. Возможности безграничны, а полученная база упростит любые дальнейшие расширения.
 
 Удачной разработки, и пусть ваши PDF всегда будут идеально пронумерованы!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Convert PDF to XPS Using Aspose.PDF for .NET: A Developer's Guide
 
 ## Introduction
@@ -148,11 +141,3 @@ A5: Visit the [Aspose.PDF .NET Reference](https://reference.aspose.com/pdf/net/)
 - **Free Trial**: Start with a free trial from [Aspose's Release Page](https://releases.aspose.com/pdf/net/)
 - **Temporary License**: Request here: [Aspose Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: Join discussions and get help on the [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

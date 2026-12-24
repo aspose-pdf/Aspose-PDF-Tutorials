@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Bản Vẽ Vào Tệp PDF
 
 ## Giới thiệu
@@ -180,11 +174,3 @@ Tài liệu có sẵn tại [Trang web tài liệu Aspose](https://reference.asp
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.PDF dành cho .NET?
 
 Để được hỗ trợ, bạn có thể truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

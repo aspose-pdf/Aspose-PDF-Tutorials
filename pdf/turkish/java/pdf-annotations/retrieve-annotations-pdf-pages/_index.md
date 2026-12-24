@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Sayfalarından Açıklamaları Al
-
 
 ## giriiş
 
@@ -90,11 +83,3 @@ Evet, Aspose.PDF for Java hem kişisel hem de kurumsal kullanım için uygundur.
 ### Aspose.PDF for Java'yı kullanarak açıklama alma sürecini otomatikleştirebilir miyim?
 
 Evet, Java için Aspose.PDF kullanarak açıklama alma sürecini otomatikleştirebilirsiniz. PDF belgelerinden açıklamaları programatik olarak alan betikler veya uygulamalar oluşturabilir ve bu da onu belge işleme iş akışları için değerli bir araç haline getirir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

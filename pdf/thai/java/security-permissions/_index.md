@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับ PDF ด้านความปลอดภัยและการอนุญาตสำหรับ Aspose.PDF Java
 
 บทช่วยสอนด้านความปลอดภัยและการอนุญาตสิทธิ์ของเราจะแสดงวิธีการปกป้องเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ Java คำแนะนำทีละขั้นตอนเหล่านี้จะสอนคุณถึงวิธีการนำการป้องกันด้วยรหัสผ่านมาใช้ การใช้ลายเซ็นดิจิทัล การกำหนดค่าการอนุญาตสิทธิ์ในเอกสาร การแก้ไขเนื้อหาที่ละเอียดอ่อน และการควบคุมการเข้าถึงไฟล์ PDF ของคุณโดยใช้โปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Java ที่สมบูรณ์สำหรับสถานการณ์ความปลอดภัยทั่วไป ซึ่งจะช่วยให้คุณสร้างแอปพลิเคชันที่รักษาความลับและความสมบูรณ์ของเอกสารได้
@@ -44,11 +39,3 @@
 - [ดาวน์โหลด Aspose.PDF สำหรับ Java](https://releases.aspose.com/pdf/java/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση σχολίων από σελίδες PDF
-
 
 ## Εισαγωγή
 
@@ -90,11 +83,3 @@ for (com.aspose.pdf.Annotation annotation : page.getAnnotations()) {
 ### Μπορώ να αυτοματοποιήσω τη διαδικασία ανάκτησης σχολίων χρησιμοποιώντας το Aspose.PDF για Java;
 
 Ναι, μπορείτε να αυτοματοποιήσετε τη διαδικασία ανάκτησης σχολίων χρησιμοποιώντας το Aspose.PDF για Java. Μπορείτε να δημιουργήσετε σενάρια ή εφαρμογές που ανακτούν μέσω προγραμματισμού σχολιασμούς από έγγραφα PDF, καθιστώντας το ένα πολύτιμο εργαλείο για τις ροές εργασίας επεξεργασίας εγγράφων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

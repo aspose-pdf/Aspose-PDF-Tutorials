@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Flatten PDF Form Fields Using Aspose.PDF for .NET: A Developer's Guide
 
 ## Introduction
@@ -157,11 +150,3 @@ Absolutely. It can work alongside databases and enterprise applications to enhan
 - **Support:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Explore these resources to deepen your understanding and enhance your implementation of Aspose.PDF for .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

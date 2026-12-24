@@ -7,12 +7,6 @@
 "weight": 410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用文本段落和生成器在 PDF 文件中旋转文本
 
 ## 介绍
@@ -161,11 +155,3 @@ Aspose.PDF 也允许您处理图像！您可以使用 `Image` 以类似的方式
 
 ### 如何获得 Aspose.PDF 的临时许可证？
 您可以从 [临时许可证页面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

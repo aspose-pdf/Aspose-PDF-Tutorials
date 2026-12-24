@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить свойство выноски в файле PDF
 
 ## Введение
@@ -160,11 +154,3 @@ The `Save()` Метод сохраняет документ в указанно�
 ### Ограничивается ли форматированный текстовый контент HTML?
 
 The `RichText` Свойство поддерживает подмножество HTML, позволяя включать стилизованный текст и базовое форматирование.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

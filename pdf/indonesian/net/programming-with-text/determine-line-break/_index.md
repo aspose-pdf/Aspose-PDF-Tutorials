@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menentukan Pemutusan Baris dalam File PDF
 
 ## Perkenalan
@@ -108,11 +102,3 @@ Ya, Anda dapat menemukan dukungan melalui [Forum PDF Aspose](https://forum.aspos
 
 ### Bisakah saya mencoba Aspose.PDF sebelum membeli?
 Tentu saja! Anda dapat meminta [uji coba gratis](https://releases.aspose.com/) untuk menguji fitur perpustakaan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

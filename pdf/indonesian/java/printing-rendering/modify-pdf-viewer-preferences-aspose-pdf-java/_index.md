@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengubah Preferensi Penampil PDF Menggunakan Aspose.PDF untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -176,11 +171,3 @@ Dalam panduan ini, kami telah menjajaki cara mengubah preferensi penampil PDF me
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan ini, Anda akan diperlengkapi dengan baik untuk mengubah preferensi penampil PDF menggunakan Aspose.PDF untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

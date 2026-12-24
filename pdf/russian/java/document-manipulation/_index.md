@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по работе с PDF-документами для Aspose.PDF Java
 
 Освойте манипуляции с PDF-документами с помощью наших подробных учебных пособий по Java Aspose.PDF. Эти пошаговые руководства показывают, как работать со структурой документа, изменять существующие PDF-файлы, разделять и объединять документы, добавлять и удалять страницы и организовывать содержимое PDF программным способом. Каждое учебное пособие включает рабочие примеры кода Java, заметки по реализации и передовые методы, которые помогут вам создавать приложения, эффективно манипулирующие PDF-документами с помощью чистого, поддерживаемого кода.
@@ -116,11 +111,3 @@
 - [Загрузить Aspose.PDF для Java](https://releases.aspose.com/pdf/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

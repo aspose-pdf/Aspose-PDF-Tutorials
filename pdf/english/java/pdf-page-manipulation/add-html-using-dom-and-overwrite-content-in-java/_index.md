@@ -7,14 +7,7 @@ weight: 13
 url: /java/pdf-page-manipulation/add-html-using-dom-and-overwrite-content-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add HTML using DOM and Overwrite Content in Java
-
 
 ## Introduction
 
@@ -105,12 +98,3 @@ In this tutorial, we've learned how to add HTML content to a PDF document using 
 
 ### 5. Are there any other Java libraries for working with PDFs?
    While Aspose.PDF for Java is a robust choice, you can explore alternative libraries such as iText and PDFBox for working with PDFs in Java. Each library has its unique features and capabilities, so choose the one that best suits your project's needs.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

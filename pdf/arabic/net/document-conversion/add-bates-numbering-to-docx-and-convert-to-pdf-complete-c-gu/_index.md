@@ -22,11 +22,6 @@ title: إضافة ترقيم بايتس إلى ملفات DOCX وتحويلها 
 url: /ar/net/document-conversion/add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ترقيم بايتس إلى DOCX وتحويله إلى PDF – دليل C# الكامل
 
 هل احتجت يومًا إلى **add bates numbering** في مذكرة قانونية لكنك لم تكن متأكدًا من كيفية أتمتتها؟ لست وحدك. في العديد من المكاتب العملية اليدوية لطباعة كل صفحة تستغرق وقتًا طويلاً، وخطر فقدان رقم يمكن أن يكون مكلفًا.  
@@ -228,8 +223,3 @@ namespace BatesNumberingDemo
 استعرضنا حلًا كاملًا من البداية إلى النهاية لـ **add bates numbering** إلى ملف DOCX، **convert docx to pdf**، و**save document as pdf** بأرقام صفحات متسلسلة مخصصة. الكود قصير، الاعتمادات قليلة، والنهج مرن بما يكفي لكل من مشاريع مكاتب المحاماة الصغيرة والأنابيب المؤسسية الضخمة.
 
 جرّبه، عدّل البادئة، جرب تنسيقات الأرقام، وستحصل على أداة قوية في صندوق أدوات المطور الخاص بك. إذا صادفتك أي مشاكل أو كان لديك أفكار لأتمتة إضافية، اترك تعليقًا أدناه—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

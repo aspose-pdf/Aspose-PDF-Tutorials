@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildplaceringar
 
 ## Introduktion
@@ -128,11 +122,3 @@ Ja, det kan du, men du måste låsa upp PDF-filen med lämpliga inloggningsuppgi
 
 ### Fungerar Aspose.PDF för .NET på alla .NET-ramverk?  
 Ja, den stöder .NET Framework, .NET Core och .NET 5 och senare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

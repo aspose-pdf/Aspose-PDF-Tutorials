@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Стиль ячейки таблицы в PDF с использованием Java
-
 
 ## Введение
 
@@ -106,11 +99,3 @@ pdfDocument.save("StyledTable.pdf");
 ### Где я могу найти больше учебных пособий и ресурсов Aspose.PDF для Java?
 
 Подробные руководства и документацию можно найти в документации Aspose.PDF для Java по адресу [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

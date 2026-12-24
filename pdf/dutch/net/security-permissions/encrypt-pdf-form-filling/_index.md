@@ -75,23 +75,11 @@ og_description: Beveilig je PDF met AES‑256 en laat gebruikers formulieren inv
 og_image_alt: Schermafbeelding die Aspose.Pdf for .NET‑code toont die een PDF versleutelt en beperkt tot alleen formulierinvulling
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF versleutelen om alleen formulierinvulling toe te staan met Aspose.Pdf
 In deze tutorial leer je hoe je een bestaande PDF opent met Aspose.Pdf for .NET, AES‑256‑versleuteling toepast, viewer- en owner-wachtwoorden instelt, en de permissies van het document beperkt zodat ontvangers alleen formuliervelden kunnen invullen. Deze aanpak is handig wanneer je de inhoud wilt beschermen, maar gebruikers toch interactieve formulieren wilt laten invullen. De code loopt stap voor stap door het proces en slaat de beveiligde PDF op, klaar voor distributie.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -129,12 +117,3 @@ A: Ja. Het eerste argument is het gebruikers‑ (viewer) wachtwoord dat de beper
 
 **Q: Wat gebeurt er als de bron‑PDF al met een wachtwoord is beveiligd?**  
 A: Aspose.Pdf zal een uitzondering gooien bij het proberen te openen van een al versleuteld bestand; je moet het eerst openen met het bestaande wachtwoord, de bescherming verwijderen of aanpassen, en vervolgens de nieuwe versleutelingsinstellingen toepassen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

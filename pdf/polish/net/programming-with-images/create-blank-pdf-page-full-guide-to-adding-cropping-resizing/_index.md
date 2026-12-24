@@ -24,10 +24,6 @@ title: Utwórz pustą stronę PDF – Kompletny przewodnik po dodawaniu, przycin
 url: /pl/net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz pustą stronę PDF – Kompletny samouczek C#
 
 Czy kiedykolwiek potrzebowałeś **utworzyć pustą stronę PDF** i następnie dodać na niej obraz, ale nie wiedziałeś od czego zacząć? Nie jesteś sam. W wielu rzeczywistych aplikacjach — pomyśl o fakturach, katalogach produktów czy szybkich generatorach raportów — będziesz potrzebował czystego płótna PDF, wrzucić na nie obraz, ewentualnie przyciąć go i ostatecznie dopasować rozmiar.  
@@ -242,8 +238,3 @@ Następnie możesz spróbować dodać adnotacje tekstowe, generować tabele lub 
 Masz pomysł, który chcesz wypróbować? zostaw komentarz i kontynuujmy dyskusję. Szczęśliwego kodowania!  
 
 ![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

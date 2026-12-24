@@ -38,10 +38,6 @@ title: Ajouter un ExtGState PDF personnalisé avec Aspose.PDF – guide étape p
 url: /fr/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un ExtGState PDF personnalisé avec Aspose.PDF – guide étape par étape
 
 Si vous devez **ajouter un ExtGState PDF personnalisé** pour contrôler l'opacité et les modes de fusion, ce tutoriel vous montre exactement comment faire. Vous verrez un exemple complet et exécutable qui démontre **comment définir la transparence PDF** en utilisant Aspose.PDF pour .NET.
@@ -292,8 +288,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 
 - [Comment ajouter un tampon de page aux PDF avec Aspose.PDF pour Java (Guide 2023)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [Comment ajouter un tampon de texte au PDF avec Aspose.PDF pour Java : Guide complet](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

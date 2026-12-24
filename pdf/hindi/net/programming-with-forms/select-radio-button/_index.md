@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ में रेडियो बटन का चयन करें
 
 ## परिचय
@@ -117,11 +111,3 @@ Console.WriteLine("\nRadioButton from group selected successfully.\nFile saved a
 
 ### क्या मुझे .NET के लिए Aspose.PDF का उपयोग करने के लिए लाइसेंस की आवश्यकता है?  
 हां, Aspose.PDF को पूर्ण कार्यक्षमता के लिए लाइसेंस की आवश्यकता है। आप एक लाइसेंस प्राप्त कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) या का उपयोग करें [मुफ्त परीक्षण](https://releases.aspose.com/) प्रारंभ करना।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

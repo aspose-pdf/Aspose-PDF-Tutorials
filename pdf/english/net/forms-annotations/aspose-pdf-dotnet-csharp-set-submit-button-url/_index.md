@@ -12,13 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.PDF .NET: Setting PDF Submit Button URLs in C#
 
 ## Introduction
@@ -178,11 +171,3 @@ For further exploration, consider diving deeper into other functionalities offer
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Embrace the power of Aspose.PDF for .NET to streamline your document workflows today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

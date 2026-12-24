@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna barevného prostoru dokumentu PDF pomocí Javy
-
 
 ## Úvod do změny barevného prostoru dokumentu PDF pomocí Javy
 
@@ -122,11 +115,3 @@ Pro efektivní používání Aspose.PDF pro Javu jsou vyžadovány základní zn
 ### Mohu dávkově převést více PDF dokumentů?
 
 Ano, dávkové zpracování více PDF dokumentů můžete automatizovat pomocí Aspose.PDF pro Javu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

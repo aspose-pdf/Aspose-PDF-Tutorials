@@ -40,11 +40,6 @@ url: /zh-hant/java/advanced-features/validate-pdf-accessibility-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF Java 驗證 PDF 以符合 PDF/UA-1 標準
 
 ## 介紹
@@ -187,12 +182,3 @@ A：前往 [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) 取得社�
 - [建立標記 PDF（Java） – 進階 Aspose.PDF 功能](/pdf/java/advanced-features/create-tagged-pdf-aspose-java/)
 - [如何在 Java 中使用 Aspose.PDF 標記 PDF：提升可及性與結構](/pdf/java/advanced-features/java-pdf-tagging-aspose-pdf-enhancement/)
 - [如何使用 Aspose.PDF for Java 驗證 PDF 是否符合 PDF/A-1b 標準](/pdf/java/pdfa-compliance/validate-pdfs-aspose-pdf-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

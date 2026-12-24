@@ -31,10 +31,6 @@ title: PDF-handtekening valideren in C# – Complete stap‑voor‑stap gids
 url: /nl/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-handtekening valideren in C# – Complete stapsgewijze gids
 
 Heb je ooit **een PDF-handtekening moeten valideren** in een .NET‑applicatie, maar wist je niet waar je moest beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen die muur aan bij het bouwen van document‑workflows die vertrouwen vereisen. Het goede nieuws is dat je met een paar regels code **de digitale PDF‑handtekening kunt verifiëren**, de integriteit kunt controleren en zelfs intrekkingsgegevens van een OCSP‑server kunt ophalen.
@@ -230,8 +226,3 @@ Voel je vrij om het OCSP‑eindpunt aan te passen, je eigen certificaat‑store 
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

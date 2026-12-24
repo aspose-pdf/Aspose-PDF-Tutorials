@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καταμέτρηση τεχνουργημάτων σε αρχείο PDF
 
 ## Εισαγωγή
@@ -122,11 +116,3 @@ Console.WriteLine("Page contains " + count + " watermarks");
 
 ### Πώς μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.PDF;  
 Μπορείτε να αγοράσετε μια άδεια χρήσης για το Aspose.PDF από την ιστοσελίδα τους. [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

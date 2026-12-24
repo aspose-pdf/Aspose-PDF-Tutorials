@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text i sidfoten på PDF-filen
 
 ## Introduktion
 
 Vill du lägga till anpassad text i sidfoten på en PDF-fil med Aspose.PDF för .NET? Då har du kommit rätt! Oavsett om du vill inkludera sidnummer, datum eller annan anpassad text, kommer den här handledningen att guida dig genom hela processen. Med Aspose.PDF, ett robust PDF-manipulationsbibliotek, är det otroligt enkelt att lägga till en sidfot. I den här artikeln utforskar vi steg-för-steg-processen för att lägga till text i sidfoten på varje sida i din PDF-fil. Det är snabbt, enkelt och perfekt för dem som vill automatisera PDF-anpassningar i sina .NET-applikationer.
-
 
 ## Förkunskapskrav
 
@@ -143,11 +136,3 @@ Absolut! Du kan ange sidnumren där du vill ha sidfoten genom att rikta in dig p
 
 ### Hur kan jag ta bort en befintlig sidfot från en PDF?  
 Du kan ta bort befintliga stämplar med hjälp av `Page.DeleteStampById` metod eller genom att använda `RemoveStamp` att ta bort alla stämplar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

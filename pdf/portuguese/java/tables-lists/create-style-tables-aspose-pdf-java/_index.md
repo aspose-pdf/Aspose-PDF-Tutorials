@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criação e estilização de tabelas PDF com Aspose.PDF para Java: um guia completo
 
 ## Introdução
@@ -214,11 +209,3 @@ A4: Use métodos como `setColSpan()` e `setBackgroundColor()` para estilizar cé
 **P5: Posso adicionar imagens às minhas tabelas em PDF?**
 
 R5: Sim, você pode inserir imagens em células de tabela usando a API do Aspose.PDF. Consulte a documentação para obter instruções detalhadas sobre como adicionar imagens.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

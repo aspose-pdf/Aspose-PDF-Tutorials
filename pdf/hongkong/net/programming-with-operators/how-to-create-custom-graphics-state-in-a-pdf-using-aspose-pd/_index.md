@@ -34,10 +34,6 @@ title: 如何使用 Aspose.Pdf 在 PDF 中建立自訂圖形狀態
 url: /zh-hant/net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Pdf 在 PDF 中建立自訂圖形狀態
 
 如果您需要 **建立自訂圖形狀態**（custom graphics state）於 PDF，本教學將示範使用 Aspose.Pdf for .NET 完整的操作流程。您將會看到如何編輯頁面的資源字典、定義透明度與混合模式參數，並將更新後的檔案寫回磁碟。
@@ -203,8 +199,3 @@ PDF 頁面會將其資源（字型、影像、圖形狀態等）儲存在附屬�
 以下教學與本指南所示技術密切相關，能協助您進一步掌握 API 功能並探索其他實作方式：
 
 - [How to create empty graphics state in a PDF with C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

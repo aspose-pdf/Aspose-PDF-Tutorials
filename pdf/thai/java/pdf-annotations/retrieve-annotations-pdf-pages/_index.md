@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงคำอธิบายจากหน้า PDF
-
 
 ## การแนะนำ
 
@@ -90,11 +83,3 @@ Aspose.PDF สำหรับ Java รองรับการเรียกค
 ### ฉันสามารถใช้ Aspose.PDF สำหรับ Java เพื่อทำให้กระบวนการดึงข้อมูลคำอธิบายเป็นแบบอัตโนมัติได้หรือไม่
 
 ใช่ คุณสามารถทำให้กระบวนการค้นหาคำอธิบายประกอบเป็นแบบอัตโนมัติได้โดยใช้ Aspose.PDF สำหรับ Java คุณสามารถสร้างสคริปต์หรือแอปพลิเคชันที่ค้นหาคำอธิบายประกอบจากเอกสาร PDF โดยอัตโนมัติ ทำให้เป็นเครื่องมือที่มีประโยชน์สำหรับเวิร์กโฟลว์การประมวลผลเอกสาร
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

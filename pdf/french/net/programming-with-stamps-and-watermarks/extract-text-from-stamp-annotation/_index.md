@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire le texte de l'annotation du tampon
 
 ## Introduction
@@ -128,11 +122,3 @@ Aspose.PDF pour .NET offre une large gamme de fonctionnalités, notamment la man
 
 ### Aspose.PDF pour .NET est-il gratuit ?  
 Aspose.PDF pour .NET propose un essai gratuit, mais pour accéder à l'ensemble des fonctionnalités, vous devrez acheter une licence. Vous pouvez également demander une licence. [permis temporaire](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

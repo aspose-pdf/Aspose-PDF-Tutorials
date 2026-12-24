@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 첨부 파일 정보 검색
-
 
 ## 소개
 
@@ -89,11 +82,3 @@ Aspose.PDF for Java는 PDF, 이미지, 문서 등 다양한 첨부 파일 형식
 ### PDF에 새로운 첨부 파일을 추가하려면 어떻게 해야 하나요?
 
 PDF 문서에 첨부 파일을 추가하려면 다음을 사용하세요. `AttachmentCollection.add()` 방법입니다. 첨부 파일의 이름, 설명, 내용을 입력하면 문서에 추가됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

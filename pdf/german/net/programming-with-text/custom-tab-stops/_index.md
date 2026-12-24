@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefinierte Tabstopps in PDF-Dateien
 
 ## Einführung
@@ -169,11 +163,3 @@ Nein, Sie können so viele Tabstopps hinzufügen, wie Sie für Ihre Designanford
 
 ### Kann ich die Position der Tabstopps anpassen?  
 Ja, Sie können die genaue Pixelposition für jeden Tabstopp entsprechend Ihrem Layout definieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

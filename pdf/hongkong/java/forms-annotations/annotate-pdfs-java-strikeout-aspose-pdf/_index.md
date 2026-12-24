@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF 在 Java 中為 PDF 新增刪除線註釋
 
 透過學習如何使用刪除線註解來註解和保存 PDF 文件，釋放使用 Aspose.PDF for Java 進行 PDF 操作的全部潛力。本綜合指南將引導您初始化文件、搜尋文字片段、建立註釋以及保存已註釋的文件。
@@ -193,11 +188,3 @@ Aspose.PDF for Java 可用於各種場景，例如：
 
 **2. 我可以使用 Aspose.PDF for Java 對 PDF 進行刪除線以外的註解嗎？**
 是的，您可以建立各種註釋，如高亮、底線等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

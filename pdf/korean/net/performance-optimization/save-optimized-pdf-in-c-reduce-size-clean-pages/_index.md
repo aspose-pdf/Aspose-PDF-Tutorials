@@ -22,10 +22,6 @@ title: C#에서 최적화된 PDF 저장 – 크기 축소 및 페이지 정리
 url: /ko/net/performance-optimization/save-optimized-pdf-in-c-reduce-size-clean-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 최적화된 PDF 저장 – 완전 C# 튜토리얼
 
 설정 조정을 위해 몇 시간을 소비하지 않고 **save optimized PDF** 하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 생성된 PDF가 몇 메가바이트까지 부풀어 오르거나 남은 리소스로 인해 파일이 비대해지는 상황에 부딪히곤 합니다. 좋은 소식은? 몇 줄의 코드만으로 PDF 페이지를 정리하고 파일을 축소하여 가볍고 프로덕션 준비가 된 문서를 만들 수 있다는 것입니다.
@@ -212,8 +208,3 @@ C#에서 **save optimized pdf** 파일을 만들기 위해 필요한 모든 것�
 **다음 단계**로는 전체 폴더를 배치 처리하거나, 옵티마이저를 ASP.NET API에 통합하거나, 압축 후 비밀번호 보호를 실험해 볼 수 있습니다. 이 주제들은 모두 지금 논의한 개념을 자연스럽게 확장하므로 자유롭게 실험하고 결과를 공유해 보세요.
 
 질문이 있거나 축소가 되지 않는 까다로운 PDF가 있나요? 아래에 댓글을 남겨 주세요. 함께 문제를 해결해 봅시다. 즐거운 코딩 되시고, 더 가벼워진 PDF를 마음껏 활용하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lekerekített sarkok megvalósítása táblázatokban az Aspose.PDF for .NET használatával: Átfogó fejlesztői útmutató
 
 ## Bevezetés
@@ -169,11 +162,3 @@ Az Aspose.PDF további felfedezéséhez érdemes alaposabban áttanulmányozni a
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el alkalmazni ezeket a technikákat, hogy még ma fejlessze dokumentumfeldolgozási munkafolyamatait az Aspose.PDF for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

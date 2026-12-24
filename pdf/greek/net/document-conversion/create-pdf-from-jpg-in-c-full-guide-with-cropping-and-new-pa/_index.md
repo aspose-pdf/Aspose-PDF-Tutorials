@@ -23,10 +23,6 @@ title: Δημιουργία PDF από JPG σε C# – Πλήρης Οδηγός
 url: /el/net/document-conversion/create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF από JPG σε C# – Πλήρης Οδηγός με Κοπή και Νέες Σελίδες
 
 Έχετε ποτέ χρειαστεί να **create PDF from JPG** αλλά δεν ήσασταν σίγουροι πώς να κρατήσετε μόνο το τμήμα που θέλετε πραγματικά; Δεν είστε μόνοι. Σε πολλές εφαρμογές—σκεφτείτε τιμολόγια, αποδείξεις ή φωτοβολώματα—οι προγραμματιστές πρέπει να μετατρέψουν μια εικόνα σε PDF ενώ απορρίπτουν τις ανεπιθύμητες άκρες.  
@@ -239,8 +235,3 @@ foreach (var path in imagePaths)
 - **Merge multiple PDFs** χρησιμοποιώντας το `pdfDocument.Pages.AddRange(otherDoc.Pages);`.  
 
 Κάθε ένα από αυτά τα θέματα βασίζεται στα θεμέλια που μόλις κατακτήσατε, οπότε είστε καλά προετοιμασμένοι να τα εξερευνήσετε
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

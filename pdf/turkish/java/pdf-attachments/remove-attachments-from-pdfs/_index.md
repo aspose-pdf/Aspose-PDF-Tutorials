@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'lerden Ekleri Kaldır
-
 
 ## PDF'lerden Ekleri Kaldırmaya Giriş
 
@@ -94,11 +87,3 @@ Evet, Aspose.PDF birçok programlama dili için mevcuttur ve bu da onu çeşitli
 ### Aspose.PDF for Java ile ilgili daha fazla yardıma nasıl ulaşabilirim?
 
 Java belgeleri için Aspose.PDF'i şu adresten ziyaret edebilirsiniz: [Burada](https://reference.aspose.com/pdf/java/) Detaylı bilgi ve örnekler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak číst dokument Word a extrahovat konkrétní stránku z Wordu – pr
 url: /cs/net/programming-with-document/how-to-read-word-document-and-extract-specific-page-from-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst Word dokument a extrahovat konkrétní stránku z Wordu – kompletní C# tutoriál  
 
 Už jste se někdy zamýšleli **jak programově číst Word dokument** a získat jen tu část, kterou potřebujete? Možná budujete systém pro správu případů, který musí vytáhnout Batesovo číslo ze stránky 2 právního podání. V takovém scénáři budete potřebovat **extrahovat konkrétní stránku z Wordu** bez načítání celého souboru do paměti při každém použití.  
@@ -210,8 +206,3 @@ namespace WordPageExtractor
 
 * **Pro tip:** Pokud zpracováváte mnoho dokumentů v dávce, znovu použijte jednu instanci licence `Annotation`, abyste se vyhnuli opakovaným kontrolám licence.  
 * **Dejte si pozor na:** Word soubory, které obsahují skryté sekce (např. poznámky pod čarou
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

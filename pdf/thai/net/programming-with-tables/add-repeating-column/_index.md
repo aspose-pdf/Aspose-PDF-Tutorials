@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มคอลัมน์ที่ซ้ำกันในเอกสาร PDF
 
 ## การแนะนำ
@@ -185,11 +179,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีอันท
 
 ### ฉันสามารถปรับแต่งเค้าโครงตารางเพิ่มเติมได้หรือไม่
 แน่นอน! Aspose.PDF มีฟีเจอร์มากมายในการปรับแต่งรูปแบบตาราง รวมถึงขอบ การเติมช่องว่าง การจัดตำแหน่ง และอื่นๆ อีกมากมาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

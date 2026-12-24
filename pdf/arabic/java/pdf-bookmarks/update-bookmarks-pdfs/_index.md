@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث الإشارات المرجعية في ملفات PDF
-
 
 ## مقدمة
 
@@ -116,11 +109,3 @@ pdfDocument.save("updated_example.pdf");
 ### أين يمكنني العثور على المزيد من الموارد والوثائق الخاصة بـ Aspose.PDF لـ Java؟
 
 يمكنك العثور على وثائق شاملة ودروس تعليمية وموارد إضافية لـ Aspose.PDF لـ Java على موقع Aspose الإلكتروني: [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 頁眉頁尾部分中的圖像和頁碼
 
 ## 介紹
@@ -165,11 +159,3 @@ Aspose.PDF 支援大多數常見的圖片格式，如頁首和頁尾的 JPG、PN
 
 ### 有技術支援嗎？
 是的，Aspose 透過其論壇提供專門支援。您可以尋求協助 [這裡](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

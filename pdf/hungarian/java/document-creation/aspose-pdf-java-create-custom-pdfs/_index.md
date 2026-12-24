@@ -77,10 +77,6 @@ url: /hu/java/document-creation/aspose-pdf-java-create-custom-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A PDF létrehozásának és testreszabásának elsajátítása az Aspose.PDF for Java-val
 
 ## Bevezetés
@@ -290,10 +286,3 @@ A: Igen—tegyél fel kérdéseket a [Support Forum](https://forum.aspose.com/c/
 - [Create Professional PDFs Using Aspose.PDF for Java: A Complete Guide](/pdf/java/document-creation/create-professional-pdfs-aspose-pdf-java/)
 - [Comprehensive Guide: Create and Style PDFs with Aspose.PDF for Java](/pdf/java/document-creation/create-style-pdfs-aspose-pdf-java/)
 - [How to Add Page Numbers to PDFs Using Aspose.PDF for Java: A Complete Guide](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

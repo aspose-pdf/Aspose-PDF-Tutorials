@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертируйте PDF-файлы в изображения SVG
-
 
 ## Введение в преобразование PDF-файлов в изображения SVG с помощью Aspose.PDF для Java
 
@@ -129,11 +122,3 @@ Aspose.PDF для Java — это коммерческая библиотека 
 ### Подходит ли Aspose.PDF для Java для пакетной обработки PDF-файлов?
 
 Да, Aspose.PDF для Java хорошо подходит для пакетной обработки PDF-файлов, что делает его эффективным при работе с несколькими документами.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

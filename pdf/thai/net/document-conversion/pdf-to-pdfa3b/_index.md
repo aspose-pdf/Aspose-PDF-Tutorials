@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF เป็น PDFA3b
 
 ## การแนะนำ
@@ -116,11 +110,3 @@ Aspose.PDF เสนอให้ทดลองใช้งานฟรี แ�
 
 ### จะได้รับการสนับสนุนสำหรับ Aspose.PDF ได้อย่างไร?
 หากคุณพบปัญหาหรือมีคำถามใด ๆ โปรดติดต่อฝ่ายสนับสนุนชุมชนได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

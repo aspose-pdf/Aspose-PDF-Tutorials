@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Supprimer des actions des fichiers PDF à l'aide d'Aspose.PDF pour .NET : un guide complet
 
 ## Introduction
@@ -178,11 +171,3 @@ Dans ce tutoriel, nous avons découvert comment supprimer efficacement les actio
 - **Essai gratuit**Commencez à tester les fonctionnalités avec un essai gratuit disponible [ici](https://releases.aspose.com/pdf/net/).
 - **Licence temporaire**:Pour un accès complet sans limitations, demandez une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
 - **Soutien**: Si vous avez besoin d'aide, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

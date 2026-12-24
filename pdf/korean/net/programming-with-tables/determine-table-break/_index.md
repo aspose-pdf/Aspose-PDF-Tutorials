@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 테이블 나누기 확인
 
 ## 소개
@@ -200,11 +194,3 @@ Aspose 커뮤니티에서 유용한 정보를 찾고 지원을 받을 수 있습
 
 ### Aspose.PDF 라이브러리는 어디서 구매할 수 있나요?
 도서관에서 구매하실 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

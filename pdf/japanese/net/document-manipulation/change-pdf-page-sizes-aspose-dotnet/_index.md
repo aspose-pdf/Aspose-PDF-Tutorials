@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF のページサイズを変更する方法
 
 ## 導入
@@ -178,12 +171,3 @@ Aspose.PDF の PDF ファイルの結合、分割、暗号化といった機能�
 
 **5. Aspose.PDF を使用する際にライセンスの問題をどのように処理すればよいですか?**
 - 一時ライセンスまたは完全ライセンスを取得するには、以下の手順に従ってください。 [アポーズ](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

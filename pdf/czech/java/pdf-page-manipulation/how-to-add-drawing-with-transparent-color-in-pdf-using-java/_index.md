@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat kresbu s průhlednou barvou do PDF pomocí Javy
-
 
 ## Zavedení
 
@@ -111,11 +104,3 @@ Při volání můžete zadat požadovanou cestu k souboru a jeho název. `save` 
 ### Kde najdu více informací a dokumentaci k Aspose.PDF pro Javu?
 
 Dokumentaci k Javě naleznete v souboru Aspose.PDF na adrese [zde](https://reference.aspose.com/pdf/java/) pro komplexní informace o používání API, včetně podrobných příkladů kódu a průvodců.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

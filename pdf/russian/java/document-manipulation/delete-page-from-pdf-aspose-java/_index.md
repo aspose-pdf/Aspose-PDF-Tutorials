@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Удалить страницу из PDF с помощью Aspose.PDF для Java
 
 ## Введение
@@ -148,11 +143,3 @@ pdfDocument1.save(outputDir + "/Updated_document.pdf");
 - **Временная лицензия**: [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 Погрузитесь глубже в работу с PDF-файлами с помощью Aspose.PDF и улучшите свои приложения уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

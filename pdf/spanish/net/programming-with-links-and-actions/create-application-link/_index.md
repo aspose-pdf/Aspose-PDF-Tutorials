@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un enlace de aplicación en un archivo PDF
 
 ## Introducción
@@ -159,11 +153,3 @@ Sí, puedes acceder a una prueba gratuita de Aspose.PDF [aquí](https://releases
 
 ### ¿Cómo obtengo una licencia temporal para Aspose?  
 Puede obtener una licencia temporal en [esta página](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

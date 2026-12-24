@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG-afmetingen ophalen
 
 ## Invoering
@@ -121,11 +115,3 @@ U kunt ondersteuning krijgen van de [Aspose-forum](https://forum.aspose.com/c/pd
 
 ### Hoe krijg ik een tijdelijke licentie voor Aspose.PDF?
 kunt een verzoek indienen [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) van de Aspose-website.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

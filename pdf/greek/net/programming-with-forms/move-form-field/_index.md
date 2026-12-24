@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετακίνηση πεδίου φόρμας
 
 ## Εισαγωγή
@@ -122,11 +116,3 @@ Console.WriteLine("\nForm field moved successfully to a new location.\nFile save
 
 ### Μπορώ να μετακινήσω πολλά πεδία φόρμας ταυτόχρονα;
 Ναι, αποκτώντας πρόσβαση σε κάθε πεδίο φόρμας και τροποποιώντας το `Rect` ιδιότητα, μπορείτε να μετακινήσετε πολλά πεδία ταυτόχρονα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 提取 PDF 页面属性
 
 ## 介绍
@@ -170,11 +165,3 @@ Box 属性定义了 PDF 页面中用于打印和裁剪的各个区域，例如 A
 - **支持论坛：** [Aspose PDF 支持](https://forum.aspose.com/c/pdf/10)
 
 开始在您的 Java 项目中实施此解决方案并充分利用 Aspose.PDF 的潜力来增强文档管理！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

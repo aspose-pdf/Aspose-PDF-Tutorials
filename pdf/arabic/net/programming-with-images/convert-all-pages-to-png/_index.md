@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل جميع الصفحات إلى PNG
 
 ## مقدمة
@@ -153,11 +147,3 @@ System.Console.WriteLine("PDF pages are converted to PNG successfully!");
 
 ### أين يمكنني العثور على المزيد من المستندات والموارد لاستخدام Aspose.PDF؟
 يمكنك الوصول إلى وثائق موسعة ودعم المجتمع [هنا](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

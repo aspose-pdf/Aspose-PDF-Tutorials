@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF fájlok validálása a PDF/UA szabvány alapján az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -179,12 +172,3 @@ A könyvtár természetesen zökkenőmentesen integrálható .NET alkalmazásokk
 - **Ideiglenes engedély:** Ideiglenes engedélyt igényeljen a következő címen: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 
 Ez az oktatóanyag mindent tartalmaz, amire szükséged van ahhoz, hogy elkezdhesd a PDF-ek akadálymentesítési szabványokkal való ellenőrzését az Aspose.PDF használatával .NET-ben. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # HTML rendezett lista hozzáadása PDF-hez Aspose.PDF for Java segítségével
 ## Bevezetés
 dinamikus és vizuálisan vonzó PDF dokumentumok létrehozása elengedhetetlen a mai digitális környezetben. Ez az oktatóanyag végigvezeti Önt egy HTML rendezett lista új PDF dokumentumhoz való hozzáadásának folyamatán az Aspose.PDF for Java használatával, ezáltal javítva a dokumentációs munkafolyamatot.
@@ -111,11 +106,3 @@ Próbáld ki ezt a megoldást a következő projektedben! Fedezz fel különböz
 - **Vásárlás**: [Aspose licenc vásárlása](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose-t ingyen](https://releases.aspose.com/pdf/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Hogyan készítsünk összefoglaló PDF-et az Aspose.Pdf.AI-val C#-ban
 url: /hu/net/programming-with-text/how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk összefoglaló PDF-et az Aspose.Pdf.AI segítségével C#-ban
 
 Ha **automatikusan szeretne összefoglaló PDF** fájlokat létrehozni, ez a bemutató pontosan megmutatja, hogyan. Az Aspose.Pdf.AI használatával **összefoglalhat PDF** dokumentumokat, lekérheti a sima szöveges összefoglalókat, és új PDF-et generálhat, amely csak a legfontosabb információkat tartalmazza.
@@ -276,15 +272,9 @@ Innen tovább felfedezheti a fejlett funkciókat, például a többnyelvű össz
 
 Jó kódolást, és élvezze a nehéz PDF‑ek tömör, megosztható összefoglalókká alakítását!
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsék a további API‑funkciók elsajátítását és alternatív megvalósítási megközelítések felfedezését saját projektjeiben.
 
 - [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [How to Create a PDF Portfolio Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

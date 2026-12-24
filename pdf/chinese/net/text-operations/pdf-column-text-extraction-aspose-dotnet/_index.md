@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 从 PDF 列中提取文本：综合指南
 
 ## 介绍
@@ -204,12 +197,3 @@ public static void UsingScaleFactor()
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 立即开始充分利用 Aspose.PDF for .NET 的潜力，并改变您在应用程序中处理 PDF 数据的方式！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

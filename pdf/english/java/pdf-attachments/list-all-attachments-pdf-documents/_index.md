@@ -7,14 +7,7 @@ weight: 13
 url: /java/pdf-attachments/list-all-attachments-pdf-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # List All Attachments in PDF Documents
-
 
 ## Introduction to List All Attachments in PDF Documents
 
@@ -102,11 +95,3 @@ Aspose.PDF for Java can handle PDFs of various sizes, but the performance may va
 ### Where can I find more resources and documentation for Aspose.PDF for Java?
 
 You can find comprehensive documentation and resources for Aspose.PDF for Java at [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

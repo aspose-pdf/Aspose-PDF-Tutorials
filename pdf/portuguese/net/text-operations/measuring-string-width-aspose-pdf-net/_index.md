@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como medir a largura de uma string no Aspose.PDF para .NET: um guia sobre o uso de fontes e TextState
 
 ## Introdução
@@ -199,11 +192,3 @@ R5: O Aspose.PDF suporta uma ampla variedade de versões do .NET, incluindo iter
 - **Apoiar**: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Embarque em sua jornada com o Aspose.PDF para .NET hoje mesmo e revolucione a maneira como você lida com texto em PDFs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

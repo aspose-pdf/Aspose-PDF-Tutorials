@@ -22,10 +22,6 @@ title: C#에서 베이츠 번호 매기기 추가 – 단계별 가이드
 url: /ko/net/programming-with-pdf-pages/add-bates-numbering-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 베이츠 번호 추가 – 단계별 가이드
 
 머리카락을 뽑을 정도로 **add bates numbering**을 Word 문서에 넣는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 법률·컴플라이언스 프로젝트에서 각 페이지마다 고유 식별자가 필요하고, 이를 수작업으로 하는 것은 악몽과도 같습니다.  
@@ -183,8 +179,3 @@ You now know **how to add bates numbering** to a Word file using C#. The tutoria
 Ready for the next challenge? Try combining this with a batch processor that loops through a folder of files, or explore **add custom page numbers** in the header/footer for a more polished look. Either way, you’ve got a solid foundation for any legal‑tech or compliance automation task.
 
 Got questions or a cool use‑case? Leave a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

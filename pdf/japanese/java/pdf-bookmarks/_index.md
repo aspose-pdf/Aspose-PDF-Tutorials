@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFブックマーク
-
 
 PDFドキュメントの操作において、ブックマークはナビゲーションとユーザーエクスペリエンスを向上させる非常に重要な機能です。Aspose.PDF for Javaのチュートリアルでは、インタラクティブなPDFブックマークの作成方法を解説します。これにより、情報提供だけでなく、アクセス性も向上します。これらのチュートリアルでは、ブックマークの作成、階層の定義、そしてPDF内の特定のコンテンツへのリンク設定を実践的に学ぶことができます。
 
@@ -40,11 +33,3 @@ Aspose.PDF for Java を使用して、PDF 内の拡張ブックマークを表�
 この包括的なガイドでは、Aspose.PDF for Java を使用して PDF ブックマークを効率的に取得する方法を学びます。
 ### [PDFのブックマークを更新する](./update-bookmarks-pdfs/)
 Aspose.PDF for Java を使用して PDF のブックマークを効率的に更新する方法を学びましょう。ステップバイステップのガイドで手順を簡素化します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

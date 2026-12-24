@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη λίστας με ταξινόμηση HTML σε έγγραφα σε Java
-
 
 Σε αυτό το σεμινάριο, θα σας καθοδηγήσουμε στη διαδικασία προσθήκης μιας ταξινομημένης λίστας HTML σε έγγραφα χρησιμοποιώντας το Aspose.PDF για Java. Το Aspose.PDF για Java είναι μια ισχυρή βιβλιοθήκη που σας επιτρέπει να δημιουργείτε, να χειρίζεστε και να μετατρέπετε έγγραφα PDF σε εφαρμογές Java. 
 
@@ -92,11 +85,3 @@ pdfDocument.save("output.pdf");
 ### Υπάρχουν άλλες δυνατότητες που παρέχονται από το Aspose.PDF για Java;
 
 Ναι, το Aspose.PDF για Java προσφέρει ένα ευρύ φάσμα λειτουργιών για την εργασία με έγγραφα PDF, όπως εξαγωγή κειμένου, μετατροπή PDF και πολλά άλλα. Μπορείτε να εξερευνήσετε την τεκμηρίωση στη διεύθυνση [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) για λεπτομερείς πληροφορίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

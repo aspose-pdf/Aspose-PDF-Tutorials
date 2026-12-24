@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إدراج صفحات في ملف PDF باستخدام Aspose.PDF لـ .NET: دليل شامل للتعامل السلس مع المستندات
 
 ## مقدمة
@@ -161,12 +154,3 @@ pdfEditor.Insert(sourcePdf, 1, insertPdf, 2, 5, outputPdf);
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 ابدأ بتطبيق ميزة معالجة ملفات PDF القوية هذه اليوم وانتقل بإدارة مستنداتك إلى المستوى التالي!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

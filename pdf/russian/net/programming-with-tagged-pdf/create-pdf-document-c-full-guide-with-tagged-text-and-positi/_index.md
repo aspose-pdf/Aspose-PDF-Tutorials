@@ -31,10 +31,6 @@ title: Создание PDF‑документа на C# – Полное рук
 url: /ru/net/programming-with-tagged-pdf/create-pdf-document-c-full-guide-with-tagged-text-and-positi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF‑документа C# – Полное руководство с тегированным текстом и позиционированием
 
 Когда‑нибудь задумывались, как **создать PDF‑документ C#**, который выглядит привлекательно и при этом имеет правильную структуру для доступности? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно добавить пустую страницу PDF, внедрить тегированный контент и точно разместить текст — всё в одном процессе.
@@ -185,8 +181,3 @@ using (var doc = new Document())
 
 - [Создание PDF‑документа с Aspose.PDF – Добавление страницы, фигуры и сохранение](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Создание тегированных PDF с Aspose.PDF для .NET: Полное руководство по улучшению доступности и структуры документа](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

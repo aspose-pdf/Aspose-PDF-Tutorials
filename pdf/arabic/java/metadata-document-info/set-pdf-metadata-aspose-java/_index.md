@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين بيانات تعريف PDF باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -156,11 +151,3 @@ license.setLicense("path/to/your/license.lic");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك نحو إدارة PDF بكفاءة مع Aspose.PDF لـ Java اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

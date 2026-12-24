@@ -78,10 +78,6 @@ url: /nl/java/conversion-export/capture-font-substitution-warnings-pdf-html-conv
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF naar HTML-conversie: waarschuwingen voor lettertypevervanging vastleggen met Aspose.PDF voor Java
 
 ## Introductie
@@ -230,11 +226,3 @@ A: De overhead van het loggen van vervangingen is minimaal, meestal slechts enke
 - [PDF naar HTML-conversie met lettertypevervanging met Aspose.PDF voor Java](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
 - [pdf to html java – PDF naar HTML converteren met ingesloten resources met Aspose.PDF voor Java](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 - [PDF naar multipage HTML converteren met Aspose.PDF voor Java: Een volledige gids](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

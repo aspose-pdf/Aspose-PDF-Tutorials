@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 更新 PDF 中的书签标题和样式
 ## 介绍
 通过自定义书签，提升 PDF 文档的视觉吸引力。使用 Aspose.PDF for .NET，您可以无缝更新书签标题并应用斜体、粗体等样式。本教程将指导您使用 Aspose.PDF 高效地更新 PDF 书签。
@@ -141,11 +134,3 @@ A5：在保存逻辑周围实现 try-catch 块，以优雅地管理文件操作�
 - **免费试用：** [Aspose.PDF 免费试用](https://releases.aspose.com/pdf/net/)
 - **临时执照：** [申请临时执照](https://purchase.aspose.com/temporary-license/)
 - **支持论坛：** [加入 Aspose PDF 论坛](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

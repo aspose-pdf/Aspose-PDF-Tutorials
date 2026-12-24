@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание доступных тегированных PDF-файлов с помощью Aspose.PDF для .NET: улучшение заголовков, альтернативного текста и макета
 
 ## Введение
@@ -202,11 +195,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY/TH_out_movedspan.pdf");
 - [Документация](https://reference.aspose.com/pdf/net/)
 - [Скачать](https://releases.aspose.com/pdf/net/)
 - [Лицензия на покупку](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

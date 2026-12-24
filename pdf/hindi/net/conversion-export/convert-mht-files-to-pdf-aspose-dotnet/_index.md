@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके MHT फ़ाइलों को PDF में कैसे बदलें
 
 ## परिचय
@@ -204,11 +197,3 @@ MHT को PDF में परिवर्तित करने के कु�
 - **क्रय लाइसेंस:** लाइसेंसिंग विकल्पों के बारे में यहां जानें [Aspose खरीद](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण एवं अस्थायी लाइसेंस:** पर जाकर बिना किसी सीमा के सुविधाओं को आज़माएँ [Aspose डाउनलोड](https://releases.aspose.com/pdf/net/) और [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** चर्चा में शामिल हों या प्रश्न पूछें [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

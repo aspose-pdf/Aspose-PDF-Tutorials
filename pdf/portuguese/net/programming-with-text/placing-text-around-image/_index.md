@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Colocando texto ao redor da imagem em um arquivo PDF
 
 ## Introdução
@@ -193,11 +187,3 @@ Sim, usando o `MarginInfo` objeto permite que você controle o preenchimento e a
 
 ### É possível adicionar links ao texto?
 Com certeza! Você pode incorporar hiperlinks no texto em formato HTML usando o `<a>` marcação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

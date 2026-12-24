@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη προορισμών υπερσυνδέσμων σε αρχείο PDF
 
 ## Εισαγωγή
@@ -161,11 +155,3 @@ catch (Exception ex)
 
 ### Πού μπορώ να βρω επιπλέον υποστήριξη και τεκμηρίωση;
 Μπορείτε να περιηγηθείτε στο [απόδειξη με έγγραφα](https://reference.aspose.com/pdf/net/) ή το [φόρουμ υποστήριξης](https://forum.aspose.com/c/pdf/10) για βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

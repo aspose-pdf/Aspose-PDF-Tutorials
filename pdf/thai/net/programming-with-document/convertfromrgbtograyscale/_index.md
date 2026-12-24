@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงจาก RGB เป็น Grayscale
 
 ## การแนะนำ
@@ -127,11 +121,3 @@ Aspose.PDF สำหรับ .NET ต้องมีใบอนุญาต �
 ### การแปลงไฟล์ PDF เป็นสีเทามีข้อดีอะไรบ้าง?
 
 การแปลงไฟล์ PDF เป็นเฉดสีเทาช่วยลดการใช้หมึกในการพิมพ์ ลดขนาดไฟล์ และสร้างรูปลักษณ์ที่เป็นมืออาชีพและเรียบง่าย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

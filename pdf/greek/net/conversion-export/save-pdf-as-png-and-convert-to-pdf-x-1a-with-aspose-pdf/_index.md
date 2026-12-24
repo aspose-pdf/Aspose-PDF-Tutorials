@@ -24,10 +24,6 @@ title: Αποθήκευση PDF ως PNG και μετατροπή σε PDF/X‑
 url: /el/net/conversion-export/save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση PDF ως PNG και Μετατροπή σε PDF/X‑1a με Aspose PDF
 
 Έχετε αναρωτηθεί ποτέ πώς να **save PDF as PNG** χωρίς να τρελαίνεστε; Δεν είστε οι μόνοι—οι προγραμματιστές ζητούν συνεχώς έναν γρήγορο τρόπο να rasterize μια σελίδα ενώ διατηρούν το αρχικό PDF ανέπαφο. Σε αυτόν τον οδηγό θα περάσουμε ακριβώς από αυτό, και θα σας δείξουμε επίσης πώς να **export PDF to HTML**, να προσθέσετε ένα **watermark stamp PDF**, και ακόμη **convert PDFX‑1a** για μια ισχυρή **ASP.NET PDF conversion** pipeline.
@@ -242,8 +238,3 @@ class Program
 
 1. **Stream the result** αντί να γράφετε στο δίσκο—χρησιμοποιήστε `MemoryStream` και επιστρέψτε `FileResult`.
 2. **Dispose** `Document` και τα αντικείμενα συσκευής με `using
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

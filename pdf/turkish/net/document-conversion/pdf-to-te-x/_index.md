@@ -7,12 +7,7 @@ weight: 190
 url: /tr/net/document-conversion/pdf-to-te-x/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'den Te X'e
-
 
 Bu eğitimde, Aspose.PDF for .NET kullanarak bir PDF dosyasını TeX formatına dönüştürme sürecinde size yol göstereceğiz. TeX, bilimsel ve matematiksel belgeler oluşturmak için kullanılan bir dizgi dilidir. Aşağıdaki adımları izleyerek, bir PDF dosyasını TeX formatına dönüştürebileceksiniz.
 
@@ -91,9 +86,3 @@ doc.Save(dataDir + "PDFToTeX_out.tex", saveOptions);
 
 ## Çözüm
 Bu eğitimde, Aspose.PDF for .NET kullanarak bir PDF dosyasını TeX formatına dönüştürme sürecini adım adım ele aldık. Yukarıda özetlenen talimatları izleyerek, artık bir PDF dosyasını TeX formatına dönüştürebilmelisiniz. Bu özellik, bilimsel ve matematiksel belgelerle TeX formatında çalışmak istediğinizde kullanışlıdır.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

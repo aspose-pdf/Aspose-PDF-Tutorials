@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين رابط الوجهة في ملف PDF
 
 ## مقدمة
@@ -134,11 +128,3 @@ Aspose.PDF for .NET هي مكتبة قوية لإنشاء وتحرير ومعا�
 
 ### كيف أحصل على الدعم لـ Aspose.PDF؟
 يمكنك الوصول إلى [منتدى الدعم](https://forum.aspose.com/c/pdf/10) للمساعدة والاستفسارات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

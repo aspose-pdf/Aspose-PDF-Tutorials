@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εισαγάγετε σελίδες σε ένα PDF χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -159,11 +152,3 @@ count = pdfEditor.Insert(sourcePdf, 1, pagesToInsertPdf, pagesToInsert, outputPd
 - **Δωρεάν δοκιμή**Δοκιμάστε τις λειτουργίες χωρίς κόστος χρησιμοποιώντας το [σύνδεσμος δωρεάν δοκιμής](https://releases.aspose.com/pdf/net/).
 - **Προσωρινή Άδεια**: Πρόσβαση σε εκτεταμένες δοκιμές με προσωρινή άδεια από [εδώ](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Συμμετέχετε σε συζητήσεις ή υποβάλετε ερωτήσεις στο [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

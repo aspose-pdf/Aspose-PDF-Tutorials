@@ -31,10 +31,6 @@ title: Přidat Batesovo číslování do PDF v C# – Kompletní průvodce krok 
 url: /cs/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidejte Bates číslování do PDF v C# – Kompletní krok‑za‑krokem průvodce
 
 Už jste někdy potřebovali **přidat Bates číslování** do PDF, ale nevedeli jste, kde začít v C#? Nejste sami. V mnoha právních, lékařských nebo archivních pracovních postupech je nutné označit každou stránku jedinečným identifikátorem a provést to programově šetří nekonečné množství ruční práce.
@@ -206,8 +202,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Přidání číslování stránek do PDF s C# – Kompletní krok‑za‑krokem průvodce](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [Jak přidat a přizpůsobit číslování stránek v PDF pomocí Aspose.PDF pro .NET | Průvodce manipulací s dokumenty](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Přidání obrázků a číslování stránek do PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

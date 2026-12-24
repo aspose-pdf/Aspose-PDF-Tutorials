@@ -5,20 +5,12 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET용 PDF 양식 및 주석 튜토리얼
 
 .NET 개발자를 위한 포괄적인 Aspose.PDF 양식 및 주석 튜토리얼을 통해 PDF 대화형 기능을 완벽하게 익혀보세요. 이 실용적인 가이드는 PDF 양식을 만들고 채우는 방법, AcroForms 및 XFA 기능 구현, 주석, 코멘트 및 마크업 요소를 추가하고 관리하는 방법을 보여줍니다. 각 튜토리얼은 사용자 입력, 협업 및 동적 콘텐츠 표현을 지원하는 대화형 PDF 문서를 만드는 데 필요한 자세한 C# 코드 예제를 제공합니다.
 
 ## 사용 가능한 튜토리얼
 
-
-{{< tutorial-card link="./exclude-annotations/" title="Aspose.Pdf for .NET을 사용한 주석 제외 사이드‑바이‑사이드 PDF 비교" imgSrc="./exclude-annotations/images/thumb.png" >}}
 ### [.NET용 Aspose.PDF를 사용하여 PDF에 양식 필드 추가: 포괄적인 가이드](./add-pdf-form-fields-aspose-pdf-dotnet/)
 Aspose.PDF for .NET을 사용하여 PDF에 텍스트, 체크박스, 콤보 상자, 목록 상자 및 여러 줄 필드를 추가하는 방법을 알아보세요. 이 가이드에서는 설정, 코드 예제 및 통합 팁을 다룹니다.
 
@@ -36,7 +28,6 @@ Aspose.PDF Net에 대한 코드 튜토리얼
 
 ### [.NET용 Aspose.PDF를 사용하여 PDF 양식에 텍스트 필드 추가: 포괄적인 가이드](./add-textfields-pdf-aspose-dotnet-guide/)
 Aspose.PDF for .NET을 사용하여 기존 PDF 양식에 동적으로 텍스트 필드를 추가하는 방법을 알아보고, 쉽고 정확하게 문서 관리를 향상시켜 보세요.
-
 
 ### [Aspose.PDF for .NET을 사용하여 XML 데이터로 PDF 양식 채우기 자동화](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Aspose.PDF와 XML 데이터를 사용하여 PDF 양식을 자동으로 작성하는 방법을 알아보세요. 효율적인 구현, 성능 향상 팁, 그리고 실제 적용 사례를 보려면 이 가이드를 참조하세요.
@@ -233,7 +224,6 @@ Aspose.PDF for .NET을 사용하여 PDF 주석을 효율적으로 로드, 액세
 ### [Aspose.PDF for .NET을 사용한 PDF 필드 조작 마스터하기: 개발자를 위한 종합 가이드](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Aspose.PDF for .NET을 사용하여 PDF의 필드 읽기, 추가, 수정 및 삭제를 자동화하는 방법을 알아보세요. 문서 워크플로를 간소화하려는 개발자에게 적합합니다.
 
-
 ### [Aspose.PDF를 사용하여 아랍어 텍스트를 포함한 .NET에서 PDF 양식 조작 마스터하기](./aspose-pdf-net-arabic-text-manipulation/)
 Aspose.PDF for .NET을 사용하여 아랍어 텍스트가 포함된 PDF 양식을 효율적으로 로드하고 수정하는 방법을 알아보세요. 다국어 문서 처리를 간편하게 간소화하세요.
 
@@ -276,7 +266,6 @@ Aspose.PDF for .NET을 사용하여 PDF 필드의 문자 수 제한을 설정하
 ### [.NET용 Aspose.PDF를 사용하여 PDF 주석 업데이트: 포괄적인 가이드](./update-pdf-annotations-aspose-pdf-dotnet/)
 Aspose.PDF for .NET을 사용하여 PDF 주석을 프로그래밍 방식으로 업데이트하는 방법을 알아보세요. 이 가이드는 설정, 구현 및 성능 향상 팁을 다룹니다.
 
-
 ## 추가 자료
 
 - [Net 문서용 Aspose.PDF](https://docs.aspose.com/pdf/net/)
@@ -284,11 +273,3 @@ Aspose.PDF for .NET을 사용하여 PDF 주석을 프로그래밍 방식으로 �
 - [Net용 Aspose.PDF 다운로드](https://releases.aspose.com/pdf/net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

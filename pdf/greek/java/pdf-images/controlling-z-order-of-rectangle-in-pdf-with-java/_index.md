@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος της τάξης Z ενός ορθογωνίου σε PDF με Java
-
 
 ## Εισαγωγή
 
@@ -111,11 +104,3 @@ pdfDocument.save("output.pdf");
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση για το Aspose.PDF για Java;
 
 Μπορείτε να εξερευνήσετε λεπτομερή τεκμηρίωση και περισσότερα παραδείγματα κώδικα στο [Aspose.PDF για τεκμηρίωση Java](https://reference.aspose.com/pdf/java/) σελίδα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

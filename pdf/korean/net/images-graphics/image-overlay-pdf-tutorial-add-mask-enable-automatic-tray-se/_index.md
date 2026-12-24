@@ -77,10 +77,6 @@ title: 이미지 오버레이 PDF 튜토리얼 – 마스크 추가 및 자동 �
 url: /ko/net/images-graphics/image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 오버레이 PDF 튜토리얼 – 마스크 추가 및 자동 트레이 선택 활성화
 
 저수준 PDF 스트림을 만지작거리며 몇 시간을 보내지 않고 **image overlay pdf**를 만드는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 상업 인쇄를 위한 인쇄 준비 파일을 만들든 로고 뒤에 워터마크를 숨기고 싶든, 이미지를 깔끔하게 오버레이하는 방법은 필수 기술입니다.  
@@ -263,8 +259,3 @@ Aspose.Pdf 또는 PDF 인쇄에 대해 추가 질문이 있나요
 - [Aspose.PDF for .NET를 사용하여 PDF에 이미지 스탬프 추가하기: 종합 가이드](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Aspose.PDF for .NET를 사용하여 PDF에 이미지 헤더 추가하기: 단계별 가이드](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [C#에서 Aspose.PDF .NET을 사용하여 PDF에 이미지 푸터 추가하기](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

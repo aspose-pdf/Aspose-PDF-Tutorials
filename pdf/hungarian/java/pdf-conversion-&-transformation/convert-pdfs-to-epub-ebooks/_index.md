@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-ek konvertálása EPUB e-könyvekké
-
 
 ## Bevezetés a PDF-ek EPUB e-könyvekké konvertálásához
 
@@ -111,11 +104,3 @@ Igen, több PDF-fájlt is konvertálhatsz EPUB-ba kötegelve úgy, hogy végigm�
 ### Elérhető technikai támogatás az Aspose.PDF for Java-hoz?
 
 Igen, az Aspose kiváló technikai támogatást nyújt. Ha bármilyen problémába ütközik, vagy kérdése van a könyvtárral kapcsolatban, forduljon ügyfélszolgálatukhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

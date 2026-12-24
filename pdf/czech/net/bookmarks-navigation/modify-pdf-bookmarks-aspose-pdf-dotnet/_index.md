@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak upravit záložky PDF pomocí Aspose.PDF pro .NET: Průvodce pro vývojáře
 
 ## Zavedení
@@ -188,11 +181,3 @@ Jste připraveni udělat další krok? Implementujte tato řešení ve svých pr
 - **Fórum podpory:** [Připojte se ke komunitě](https://forum.aspose.com/c/pdf/10)
 
 S těmito nástroji a znalostmi jste dobře vybaveni k efektivnější správě PDF souborů. Přeji vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

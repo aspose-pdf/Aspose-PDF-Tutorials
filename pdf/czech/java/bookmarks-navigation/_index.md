@@ -51,11 +51,6 @@ url: /cs/java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat PDF záložky v Javě s Aspose.PDF
 
 Přidání PDF záložek programově vám umožní proměnit statický dokument v interaktivní, snadno‑navigovatelný zdroj. V tomto průvodci se naučíte **jak přidat PDF záložky** pomocí Aspose.PDF pro Javu, vytvořit obsah (TOC), upravit nastavení prohlížeče a uložit aktualizovaný soubor — vše bez ručního editování nebo nástrojů třetích stran.
@@ -180,11 +175,3 @@ A: Jedna licence pokrývá všechny aplikace na stejném počítači, ale zkontr
 - [Jak aktualizovat PDF záložky pomocí Aspose.PDF pro Java API: Krok‑za‑krokem průvodce](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Vytvořit obsah (TOC) v PDF pomocí Aspose.PDF pro Java: Průvodce pro vývojáře](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Získat PDF záložky v Javě s Aspose.PDF – Kompletní průvodce](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

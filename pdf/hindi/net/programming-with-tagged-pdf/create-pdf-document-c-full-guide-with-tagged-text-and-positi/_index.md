@@ -28,10 +28,6 @@ title: C# में PDF दस्तावेज़ बनाएं – टै�
 url: /hi/net/programming-with-tagged-pdf/create-pdf-document-c-full-guide-with-tagged-text-and-positi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF Document C# – Full Guide with Tagged Text and Positioning
 
 क्या आपने कभी सोचा है कि **create PDF document C#** कैसे बनाया जाए जो न केवल सुंदर दिखे बल्कि एक्सेसिबिलिटी के लिए उचित संरचना भी रखता हो? आप अकेले नहीं हैं। कई डेवलपर्स को ब्लैंक पेज PDF जोड़ने, टैग्ड कंटेंट एम्बेड करने, और टेक्स्ट को सटीक रूप से पोजिशन करने में दिक्कत होती है—सब एक साथ।
@@ -182,8 +178,3 @@ Happy coding!
 
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Create Tagged PDFs with Aspose.PDF for .NET&#58; A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

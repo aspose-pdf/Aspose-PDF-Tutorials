@@ -80,11 +80,6 @@ url: /el/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή σελιδοδεικτών PDF σε XML με Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -265,17 +260,8 @@ PdfBookmarkEditor είναι μια βοηθητική κλάση στο Aspose.
 **Δοκιμάστηκε με:** Aspose.PDF 24.11 for Java  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Aspose PDF Java Tutorial - Επέκταση Σελιδοδεικτών PDF με χρήση Aspose.PDF](/pdf/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/)
 - [Ανάκτηση Σελιδοδεικτών PDF Java με Aspose.PDF – Πλήρης Οδηγός](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Πώς να Ενημερώσετε Σελιδοδείκτες PDF Χρησιμοποιώντας Aspose.PDF για Java: Οδηγός Βήμα‑Βήμα](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

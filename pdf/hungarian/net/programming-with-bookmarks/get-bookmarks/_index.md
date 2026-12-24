@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvjelzők beszerzése PDF fájlban
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Ideiglenes jogosítványt kérhetsz [itt](https://purchase.aspose.com/temporary-
 
 ### Megvásárolható az Aspose.PDF?
 Igen, megvásárolhatod az Aspose.PDF fájlt a weboldalukról. [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

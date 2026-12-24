@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تدوير النص في ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -190,11 +183,3 @@ A3: يدعم Aspose.PDF مجموعة واسعة من الخطوط، بما في 
 - **يدعم**: [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا لتدوير النصوص في مستندات PDF باستخدام Aspose.PDF لـ .NET بثقة وإبداع. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

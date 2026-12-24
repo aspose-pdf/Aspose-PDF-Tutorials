@@ -7,12 +7,6 @@
 "weight": 480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tìm kiếm văn bản với Dot Net Regex
 
 ## Giới thiệu
@@ -160,11 +154,3 @@ Bạn có thể truy cập hỗ trợ tại [Diễn đàn PDF Aspose](https://fo
 
 ### Có phiên bản dùng thử nào cho Aspose.PDF không?
 Có, bạn có thể tải xuống bản dùng thử miễn phí từ [Trang phát hành Aspose](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

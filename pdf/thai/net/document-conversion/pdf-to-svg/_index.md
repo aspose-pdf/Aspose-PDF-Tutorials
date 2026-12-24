@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง PDF เป็น SVG
 
 ## การแนะนำ
@@ -125,11 +119,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ช
 
 ### ฉันสามารถใช้ Aspose.PDF เพื่อวัตถุประสงค์เชิงพาณิชย์ได้หรือไม่
 ใช่ คุณสามารถซื้อใบอนุญาตสำหรับการใช้งานเชิงพาณิชย์ได้จาก [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

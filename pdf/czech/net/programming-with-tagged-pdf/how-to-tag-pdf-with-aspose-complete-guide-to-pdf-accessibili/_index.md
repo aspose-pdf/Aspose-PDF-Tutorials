@@ -25,12 +25,6 @@ title: Jak přidávat značky do PDF pomocí Aspose – Kompletní průvodce zna
 url: /cs/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak označit PDF pomocí Aspose – Kompletní průvodce tagy přístupnosti PDF
 
 Už jste se někdy zamýšleli **jak označit PDF**, aby jej čtečky obrazovky četly jako knihu? Nejste v tom sami — mnoho vývojářů narazí na problém, když potřebují učinit PDF přístupnými, ale neví, které API volání skutečně vytvoří logickou strukturu. V tomto tutoriálu projdeme praktickým, end‑to‑end příkladem, který vám přesně ukáže, jak označit PDF soubory pomocí Aspose, nastavit pořadí elementů a přidat nadpisový PDF element. Na konci budete mít plně označený dokument připravený k ověření souladu.
@@ -249,8 +243,3 @@ Máte další otázky? Neváhejte zanechat komentář nebo se podívat do ofici�
 ![příklad jak označit pdf](/images/how-to-tag-pdf.png "Snímek obrazovky ukazující osnovu označeného PDF – jak označit pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

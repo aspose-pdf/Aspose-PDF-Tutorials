@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Úprava nastavení zobrazení PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -180,11 +173,3 @@ A: Ano, vždy pečlivě spravujte zdroje, abyste zabránili únikům paměti vho
 - **Podpora**: [Fóra Aspose](https://forum.aspose.com/c/pdf/10)
 
 Nebojte se experimentovat s těmito nastaveními a prozkoumejte, jak mohou vylepšit vaše PDF soubory!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

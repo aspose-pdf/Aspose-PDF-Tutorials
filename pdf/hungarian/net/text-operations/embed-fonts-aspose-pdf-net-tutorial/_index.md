@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni betűtípusok beágyazása PDF-ekbe az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -173,11 +166,3 @@ Mindig teszteld a PDF-fájlokat több megjelenítőben, hogy biztosítsd az egys
 - **Támogatási fórum:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdj el betűtípusokat beágyazni PDF-jeidbe még ma, és vedd át az irányítást a dokumentumod megjelenítése felett!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

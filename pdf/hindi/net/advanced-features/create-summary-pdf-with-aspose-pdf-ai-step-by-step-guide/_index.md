@@ -46,10 +46,6 @@ title: Aspose.Pdf.AI के साथ सारांश PDF बनाएं –
 url: /hi/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf.AI के साथ सारांश PDF बनाएं – चरण‑दर‑चरण गाइड
 
 यदि आपको मौजूदा दस्तावेज़ से **create summary PDF** बनाना है, तो Aspose.Pdf.AI इसे सरल बनाता है। यह ट्यूटोरियल आपको दिखाता है कि **summarize PDF with AI** कैसे करें, plain‑text सारांश प्राप्त करें, और परिणाम को नई PDF फ़ाइल के रूप में सहेजें।
@@ -272,8 +268,3 @@ Summary PDF saved to YOUR_DIRECTORY/Summary_out.pdf
 
 - [How to create OpenAI client and generate a PDF summary in C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

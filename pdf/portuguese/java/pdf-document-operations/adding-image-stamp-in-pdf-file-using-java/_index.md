@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar carimbo de imagem em arquivo PDF usando Java
-
 
 ## Introdução à adição de carimbo de imagem em arquivo PDF usando Java
 
@@ -97,11 +90,3 @@ O Aspose.PDF para Java suporta vários formatos de imagem, como PNG, JPEG, GIF e
 ### Onde posso encontrar mais exemplos e documentação do Aspose.PDF para Java?
 
 Você pode encontrar documentação abrangente e exemplos no site Aspose.PDF para Java em [aqui](https://reference.aspose.com/pdf/java/.)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

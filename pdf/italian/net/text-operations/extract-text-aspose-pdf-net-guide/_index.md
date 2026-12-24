@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Estrarre testo dai PDF utilizzando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -187,11 +180,3 @@ A5: Aspose.PDF supporta Unicode e può estrarre con precisione il testo da docum
 - **Supporto**: Interagisci con la comunità per ottenere aiuto tramite [Forum Aspose](https://forum.aspose.com/c/pdf/10).
 
 Ci auguriamo che questa guida ti consenta di gestire in modo efficace l'estrazione di testo PDF nei tuoi progetti .NET utilizzando Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

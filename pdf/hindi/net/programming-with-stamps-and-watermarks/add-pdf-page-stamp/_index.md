@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में पीडीएफ पेज स्टैम्प जोड़ें
 
 ## परिचय
@@ -158,11 +152,3 @@ Console.WriteLine("\nPdf page stamp added successfully.\nFile saved at " + dataD
 
 ### मैं और अधिक नमूने या दस्तावेज कहां पा सकता हूं?  
 आप इसकी जांच कर सकते हैं [Aspose.PDF दस्तावेज़ीकरण](https://reference.aspose.com/pdf/net/) अधिक जानकारी और उदाहरण के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

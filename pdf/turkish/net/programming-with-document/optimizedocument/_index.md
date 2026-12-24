@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesini Optimize Et
 
 ## giriiş
@@ -117,11 +111,3 @@ Optimizasyondan önce ve sonra dosya boyutlarını karşılaştırabilirsiniz. A
 
 ### Optimizasyonu geri alabilir miyim?
 Hayır, bir PDF optimize edilip kaydedildiğinde, değişiklikler kalıcıdır. Her zaman orijinal dosyanın bir yedeğini tutmalısınız.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

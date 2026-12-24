@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как преобразовать PDF в HTML с пользовательскими URL-адресами изображений с помощью Aspose.PDF .NET
 
 ## Введение
@@ -192,11 +185,3 @@ document.Save("output.html", options);
    - Да, с помощью `CustomResourceSavingStrategy`вы можете определить пользовательскую логику для сохранения и ссылки на изображения в преобразованных HTML-файлах.
 3. **Можно ли использовать Aspose.PDF для .NET с другими языками или платформами?**
    - Хотя в этом руководстве основное внимание уделяется C# и .NET, Aspose.PDF доступен для множества языков программирования и платформ, таких как Java, Python, PHP и т. д., предлагая схожие возможности.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

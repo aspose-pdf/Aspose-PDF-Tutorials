@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java で PDF ページのプロパティを抽出
 
 ## 導入
@@ -170,11 +165,3 @@ Aspose.PDF の使用を開始するには、プロジェクトのビルド フ�
 - **サポートフォーラム:** [Aspose PDF サポート](https://forum.aspose.com/c/pdf/10)
 
 このソリューションを Java プロジェクトに実装し、Aspose.PDF の可能性を最大限に活用してドキュメント管理を強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

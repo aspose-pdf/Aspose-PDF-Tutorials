@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-konvertálás folyamatának nyomon követése az Aspose.PDF for .NET segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -173,11 +166,3 @@ V: Győződjön meg róla, hogy az Ön `CustomProgressHandler` helyesen van beá
 - **Támogatás**Kérdésekért és segítségért látogassa meg a következőt: [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Most, hogy minden szükséges információval rendelkezel, integráld az Aspose.PDF folyamatkövetését a projektjeidbe a dokumentumfeldolgozási képességeid javítása érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

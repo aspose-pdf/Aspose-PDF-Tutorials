@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحديد زر اختيار في ملف PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -133,11 +126,3 @@ A3: تأكد من إعداد الترخيص بشكل صحيح، وتحقق من 
 - **نسخة تجريبية مجانية**:جربه مع النسخة التجريبية المجانية المتاحة [هنا](https://releases.aspose.com/pdf/net/).
 - **رخصة مؤقتة**:طلب لأغراض التطوير في [صفحة الترخيص المؤقت لـ Aspose](https://purchase.aspose.com/temporary-license/).
 - **منتدى الدعم**:انضم إلى المناقشات أو اطلب المساعدة في [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

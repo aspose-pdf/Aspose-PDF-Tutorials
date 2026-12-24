@@ -72,11 +72,6 @@ url: /vi/java/conversion-export/convert-text-files-to-pdf-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển Đổi Tệp Văn Bản Sang PDF Sử Dụng Aspose.PDF trong Java: Hướng Dẫn Toàn Diện
 
 ## Giới thiệu
@@ -269,12 +264,3 @@ Khám phá các liên kết này để nâng cao kiến thức và khám phá c�
 - [Cách Chuyển Đổi PCL Sang PDF Sử Dụng Aspose.PDF cho Java - Hướng Dẫn Từng Bước](/pdf/java/conversion-export/convert-pcl-to-pdf-aspose-java/)
 - [Thêm Văn Bản vào PDF với Aspose.PDF cho Java&#58; Hướng Dẫn Từng Bước](/pdf/java/text-operations/add-text-aspose-pdf-java/)
 - [Triển Khai Giấy Phép Định Mức trong Aspose.PDF cho Java&#58; Hướng Dẫn Từng Bước](/pdf/java/getting-started/implement-metered-license-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.PDF .NET για προσβάσιμα PDF: Επικύρωση και επεξεργασία εγγράφων PDF/UA-1
 
 ## Εισαγωγή
@@ -185,11 +178,3 @@ A5: Το Aspose.PDF προσφέρει εκτεταμένα API που διευ�
 - **Φόρουμ υποστήριξης:** [Υποστήριξη κοινότητας Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε το ταξίδι σας προς την προσβάσιμη και αποτελεσματική διαχείριση PDF με το Aspose.PDF για .NET, διασφαλίζοντας ότι δημιουργείτε ολοκληρωμένες ψηφιακές εμπειρίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

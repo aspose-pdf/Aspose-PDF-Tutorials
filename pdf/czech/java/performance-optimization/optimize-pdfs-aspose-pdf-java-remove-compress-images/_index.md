@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak optimalizovat PDF soubory pomocí Aspose.PDF pro Javu: Podrobný návod
 
 ## Zavedení
@@ -185,11 +180,3 @@ tomto tutoriálu jste se naučili, jak pomocí nástroje Aspose.PDF pro Javu opt
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a maximalizovali potenciál souboru Aspose.PDF ve svých projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

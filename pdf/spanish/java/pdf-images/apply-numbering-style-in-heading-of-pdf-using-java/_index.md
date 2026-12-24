@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar estilo de numeración al encabezado de un PDF usando Java
-
 
 ## Introducción a Aspose.PDF para Java
 
@@ -123,11 +116,3 @@ Sí, Aspose.PDF para Java permite exportar documentos PDF con encabezados numera
 ### ¿Dónde puedo encontrar más ejemplos y documentación de Aspose.PDF para Java?
 
 Puede encontrar documentación completa, ejemplos de código y referencia de API para Aspose.PDF para Java en el sitio web de documentación en [aquí](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

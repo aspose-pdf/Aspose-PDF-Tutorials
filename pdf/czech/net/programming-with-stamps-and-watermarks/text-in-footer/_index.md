@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text v zápatí PDF souboru
 
 ## Zavedení
 
 Hledáte způsob, jak přidat vlastní text do zápatí PDF souboru pomocí Aspose.PDF pro .NET? Jste na správném místě! Ať už chcete zahrnout čísla stránek, data nebo jakýkoli jiný vlastní text, tento tutoriál vás provede celým procesem. S Aspose.PDF, robustní knihovnou pro manipulaci s PDF, je přidání zápatí neuvěřitelně snadné. V tomto článku prozkoumáme podrobný postup přidání textu do zápatí každé stránky ve vašem PDF souboru. Je to rychlé, jednoduché a ideální pro ty, kteří chtějí automatizovat úpravy PDF ve svých .NET aplikacích.
-
 
 ## Předpoklady
 
@@ -143,11 +136,3 @@ Rozhodně! Čísla stránek, na které chcete zápatí umístit, můžete specif
 
 ### Jak mohu odstranit existující zápatí z PDF?  
 Stávající razítka můžete vymazat pomocí `Page.DeleteStampById` metodou nebo pomocí `RemoveStamp` odstranit všechna razítka.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

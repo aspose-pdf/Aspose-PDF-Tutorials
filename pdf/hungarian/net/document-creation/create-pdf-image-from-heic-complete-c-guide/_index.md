@@ -51,10 +51,6 @@ title: PDF-kép létrehozása HEIC-ből – Teljes C# útmutató
 url: /hu/net/document-creation/create-pdf-image-from-heic-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF kép létrehozása HEIC‑ből – Teljes C# útmutató
 
 Valaha is elgondolkodtál azon, hogyan lehet **PDF képet létrehozni** egy HEIC fájlból anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Sok mobil‑első alkalmazásban a kamera HEIC‑t ad ki, míg a régi rendszereknek még mindig egy jó öreg PDF‑re van szükségük. Ez az útmutató pontosan megmutatja, hogyan **konvertáljuk a HEIC‑t PDF‑be**, hogyan adjuk hozzá a képet egy új PDF oldalhoz, és végül hogyan **generáljunk PDF‑t képből** az Aspose.Pdf segítségével.
@@ -286,8 +282,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan adjunk képfelsőlapot PDF‑ekhez az Aspose.PDF for .NET‑vel: Lépésről‑lépésre útmutató](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [Hogyan adjunk képmászkát PDF‑hez az Aspose.PDF for .NET‑vel: Lépésről‑lépésre útmutató](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Képmászka hozzáadása PDF láblaphoz az Aspose.PDF .NET‑vel: Lépésről‑lépésre útmutató](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

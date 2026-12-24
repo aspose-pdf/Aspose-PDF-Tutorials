@@ -6,12 +6,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lập trình với đồ thị
 
 Các hướng dẫn về Lập trình với Đồ thị sẽ hướng dẫn bạn qua các bước khác nhau để tạo và thao tác đồ họa trong các tệp PDF của bạn. Bạn sẽ học cách vẽ các đường thẳng, hình chữ nhật, hình dạng tùy chỉnh, cũng như cách cấu hình màu sắc và tô các mẫu. Ngoài ra, các hướng dẫn sẽ chỉ cho bạn cách kiểm soát thứ tự Z của các đối tượng, tùy chỉnh độ dài của các dấu gạch ngang và sử dụng màu trong suốt. Với kiến thức này, bạn sẽ có thể tạo các bài thuyết trình hấp dẫn về mặt hình ảnh và tương tác trong các tài liệu PDF của mình bằng Aspose.PDF cho .NET.
@@ -29,11 +23,3 @@ Hướng dẫn lập trình với đồ họa từ Aspose.PDF cho .NET được 
 | [Tạo hình chữ nhật với màu Alpha](./create-rectangle-with-alpha-color/) | Tìm hiểu cách tạo hình chữ nhật trong suốt trong PDF bằng Aspose.PDF cho .NET với hướng dẫn từng bước này. Tăng cường PDF của bạn bằng màu alpha một cách dễ dàng. |  
 | [Chiều dài dấu gạch ngang](./dash-length/) Tìm hiểu cách tùy chỉnh các mẫu gạch ngang trong PDF bằng Aspose.PDF cho .NET với hướng dẫn từng bước của chúng tôi. Hoàn hảo để thêm kiểu cho tài liệu của bạn. |  
 | [Đường vẽ](./drawing-line/) | Tìm hiểu cách vẽ các đường trong tài liệu PDF bằng Aspose.PDF cho .NET. Hướng dẫn từng bước này bao gồm thiết lập tài liệu, thêm đường và lưu tệp. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

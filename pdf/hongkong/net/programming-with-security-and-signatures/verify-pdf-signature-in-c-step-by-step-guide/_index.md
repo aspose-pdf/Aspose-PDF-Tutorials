@@ -20,10 +20,6 @@ title: 在 C# 中驗證 PDF 簽名 – 步驟指南
 url: /zh-hant/net/programming-with-security-and-signatures/verify-pdf-signature-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中驗證 PDF 簽名 – 完整程式教學
 
 曾經需要 **在 C# 中驗證 PDF 簽名**，卻不知道從哪裡開始嗎？你並不孤單——大多數開發者在第一次嘗試 *如何驗證 PDF 檔案的簽名* 時，都會卡在同一個地方。好消息是，只要寫幾行 Aspose.Pdf 程式碼，就能驗證數位簽章、列出所有已簽署的欄位，並判斷文件是否可信。
@@ -237,8 +233,3 @@ class PdfSignatureVerifier
 接下來，你可以更深入探討 **驗證數位簽章**，例如擷取簽署者細節、檢查時間戳記，或與 PKI 服務整合。若想了解 **在 C# 中載入 PDF** 的其他應用（如抽取文字、合併文件），歡迎參考我們的其他 Aspose.Pdf 教學。
 
 祝開發順利，願你的 PDF 都保持可信！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo dấu trang trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -180,11 +173,3 @@ A5: Kiểm tra đường dẫn tệp, đảm bảo bạn đang sử dụng phiê
 - **Tùy chọn mua hàng:** [Mua giấy phép Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí và Giấy phép tạm thời:** [Hãy thử Aspose PDF cho .NET](https://releases.aspose.com/pdf/net/), [Thông tin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

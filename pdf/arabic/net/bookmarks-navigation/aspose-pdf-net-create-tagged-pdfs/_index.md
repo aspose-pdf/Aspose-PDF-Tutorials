@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء ملفات PDF مُعلَّمة وسهلة الوصول باستخدام Aspose.PDF لـ .NET: إتقان العناوين وكتل النص
 ## مقدمة
 يُعد إنشاء مستندات سهلة الوصول أمرًا بالغ الأهمية في عالمنا الرقمي اليوم. سواء كنت تُطوّر مواد تعليمية أو تقارير رسمية أو أي مستند يجب أن يكون متاحًا للجميع، فإن ملفات PDF المُعلَّمة تلعب دورًا حيويًا. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.PDF لـ .NET لإنشاء مستندات PDF سهلة الوصول بسهولة، مع التركيز على تحديد العناوين واللغات، وإضافة رؤوس الصفحات من مستويات مختلفة، وإنشاء عناصر الفقرات.
@@ -182,11 +175,3 @@ document.Save(outputPath);
 - [الوصول إلى النسخة التجريبية المجانية](https://releases.aspose.com/pdf/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

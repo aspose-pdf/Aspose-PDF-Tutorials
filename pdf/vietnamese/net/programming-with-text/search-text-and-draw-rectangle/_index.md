@@ -7,12 +7,6 @@
 "weight": 460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tìm kiếm văn bản và vẽ hình chữ nhật
 
 ## Giới thiệu
@@ -60,7 +54,6 @@ using Aspose.Pdf.Facades;
 ```
 
 Điều này giúp bạn dễ dàng truy cập các lớp và phương thức trong thư viện Aspose.PDF cho các tác vụ của mình hơn.
-
 
 Bây giờ bạn đã thiết lập mọi thứ, hãy cùng chia nhỏ quy trình tìm kiếm văn bản trong tệp PDF và vẽ hình chữ nhật xung quanh nó thành các bước dễ quản lý.
 
@@ -200,11 +193,3 @@ Bạn có thể truy cập diễn đàn hỗ trợ Aspose để được trợ g
 
 ### Tôi có thể tải Aspose.PDF cho .NET ở đâu?
 Bạn có thể tải xuống thư viện từ trang web Aspose, [đây](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

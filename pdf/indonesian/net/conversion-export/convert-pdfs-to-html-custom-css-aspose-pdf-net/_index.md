@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konversi PDF ke HTML Interaktif dengan CSS Kustom Menggunakan Aspose.PDF .NET
 
 ## Perkenalan
@@ -207,11 +200,3 @@ Saat bekerja dengan berkas PDF besar, pertimbangkan hal berikut:
 Tutorial ini memandu Anda melalui langkah-langkah untuk mengonversi PDF menjadi HTML interaktif menggunakan Aspose.PDF .NET. Anda mempelajari cara membersihkan direktori target, menginisialisasi dan mengonfigurasi pengaturan konversi dokumen, serta menerapkan strategi CSS khusus untuk presentasi web yang menarik.
 
 Siap untuk mengembangkannya lebih jauh? Jelajahi fitur-fitur tambahan Aspose.PDF dan pertimbangkan untuk mengintegrasikan solusi ini dalam sistem yang lebih luas seperti platform CMS atau situs e-commerce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

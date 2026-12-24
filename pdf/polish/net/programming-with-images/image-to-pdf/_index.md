@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obraz do PDF
 
 ## Wstęp
@@ -181,11 +175,3 @@ Tak, możesz skonfigurować ustawienia, takie jak rozdzielczość i kompresja, a
 
 ### Gdzie mogę uzyskać dalszą pomoc?
 Jeśli masz jakieś konkretne pytania, możesz sprawdzić ich forum wsparcia [Tutaj](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

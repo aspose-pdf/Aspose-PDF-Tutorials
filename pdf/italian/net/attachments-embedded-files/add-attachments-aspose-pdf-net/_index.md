@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere allegati ai PDF utilizzando Aspose.PDF .NET: una guida completa per gli sviluppatori
 
 ## Introduzione
@@ -160,12 +153,3 @@ R: Quando si gestiscono file di grandi dimensioni, eseguire lo streaming dei dat
 - **Forum di supporto e comunità**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Speriamo che questa guida ti sia stata utile. Scopri Aspose.PDF .NET, migliora le tue capacità di gestione dei PDF e semplifica i flussi di lavoro dei tuoi documenti oggi stesso!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

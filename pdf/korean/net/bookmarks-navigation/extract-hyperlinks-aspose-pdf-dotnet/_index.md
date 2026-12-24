@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에서 하이퍼링크를 추출하는 방법
 
 ## 소개
@@ -149,11 +142,3 @@ PDF에서 하이퍼링크를 추출하는 방법을 이해하는 것은 다음�
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 튜토리얼이 도움이 되었기를 바랍니다. 즐거운 코딩 되시고, Aspose.PDF의 다양한 기능을 더 자세히 살펴보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

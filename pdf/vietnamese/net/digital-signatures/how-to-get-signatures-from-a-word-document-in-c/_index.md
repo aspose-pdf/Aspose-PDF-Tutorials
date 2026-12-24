@@ -32,10 +32,6 @@ title: Cách lấy chữ ký từ tài liệu Word trong C#
 url: /vi/net/digital-signatures/how-to-get-signatures-from-a-word-document-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy chữ ký từ tài liệu Word trong C#
 
 Nếu bạn cần **cách lấy chữ ký** từ một tệp Microsoft Word, hướng dẫn này sẽ cho bạn mã chính xác và giải thích lý do mỗi bước quan trọng. Bạn cũng sẽ học cách **đọc chữ ký số** được áp dụng bằng Microsoft Office hoặc công cụ ký của bên thứ ba.
@@ -238,8 +234,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Mở PDF đã ký – Cách đọc chữ ký số của nó](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 - [Cách trích xuất chữ ký từ PDF trong C# – Hướng dẫn từng bước](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrání akce otevření dokumentu ze souboru PDF pomocí Javy
-
 
 ## Úvod do odstranění akce otevření dokumentu ze souboru PDF pomocí Javy
 
@@ -115,11 +108,3 @@ Ne, existují i jiné knihovny a nástroje pro práci s PDF soubory v Javě. Asp
 ### Kde najdu více informací o Aspose.PDF pro Javu?
 
 Komplexní dokumentaci a příklady pro Aspose.PDF pro Javu naleznete na adrese [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

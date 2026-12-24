@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การกรอกแบบฟอร์ม PDF อัตโนมัติด้วยข้อมูล XML โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -159,11 +152,3 @@ using Aspose.Pdf.Facades;
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 การนำข้อมูล XML เข้าในแบบฟอร์ม PDF ด้วย Aspose.PDF สำหรับ .NET เป็นเรื่องง่ายและเพิ่มประสิทธิภาพการทำงานได้อย่างมาก เริ่มทดลองใช้ตั้งแต่วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

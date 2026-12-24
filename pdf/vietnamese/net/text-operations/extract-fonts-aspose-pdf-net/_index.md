@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Trích xuất phông chữ từ PDF bằng Aspose.PDF cho .NET
 
 Trích xuất phông chữ từ tài liệu PDF là rất quan trọng đối với các tác vụ như phân tích tính nhất quán của tài liệu, chuẩn bị tệp để bảo quản kỹ thuật số hoặc khám phá kiểu chữ trong tài liệu của bạn. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách sử dụng Aspose.PDF cho .NET để trích xuất hiệu quả tất cả các phông chữ từ PDF.
@@ -147,11 +140,3 @@ Trích xuất phông chữ từ PDF bằng Aspose.PDF cho .NET là một khả n
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hướng dẫn này cung cấp hướng dẫn toàn diện về cách trích xuất phông chữ từ tệp PDF bằng Aspose.PDF cho .NET, đảm bảo tích hợp chức năng này vào các dự án của bạn một cách trơn tru.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

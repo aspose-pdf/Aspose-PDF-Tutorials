@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить штампы страниц в PDF-файлы с помощью Aspose.PDF для .NET
 
 В современном цифровом ландшафте программная модификация документов PDF имеет важное значение для предприятий и разработчиков. Добавление водяных знаков, логотипов или штампов обеспечивает единообразие документов. Это руководство проведет вас через добавление штампов страниц с помощью Aspose.PDF для .NET, надежной библиотеки для манипуляции PDF.
@@ -154,11 +147,3 @@ fileStamp.Close();
 - **Бесплатная пробная версия**: [Бесплатные пробные версии Aspose](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия**: [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

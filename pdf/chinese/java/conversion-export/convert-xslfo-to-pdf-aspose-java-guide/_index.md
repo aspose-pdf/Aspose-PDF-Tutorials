@@ -57,11 +57,6 @@ url: /zh/java/conversion-export/convert-xslfo-to-pdf-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 将 XSL-FO 转换为 PDF 的分步指南
 
 ## 介绍
@@ -266,11 +261,3 @@ doc.save(outputDir + "/XSL_FO.pdf");
 - [在 Aspose.PDF for Java 中实现计量授权：分步指南](/pdf/java/getting-started/implement-metered-license-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 将 PDF 转换为 Excel 的分步指南](/pdf/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
 - [使用 Aspose.PDF for Java 将 PDF 转换为 JPEG 的分步指南](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

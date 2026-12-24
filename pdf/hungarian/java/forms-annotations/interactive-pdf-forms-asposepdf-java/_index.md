@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Interaktív PDF űrlapok egyszerű létrehozása az Aspose.PDF Java használatával
 
 ## Bevezetés
@@ -267,11 +262,3 @@ doc.save(outputDir + "/RadioButtonTableSample.pdf");
 - Ha a beállítások nem jelennek meg helyesen, ellenőrizze a táblázat és a cella koordinátáit.
 
 Ez az útmutató bemutatja azokat az eszközöket, amelyekre szükséged van interaktív PDF űrlapok létrehozásához az Aspose.PDF for Java használatával. Kísérletezz különböző mezőtípusokkal és konfigurációkkal, hogy a dokumentumokat az adott követelményekhez igazítsd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

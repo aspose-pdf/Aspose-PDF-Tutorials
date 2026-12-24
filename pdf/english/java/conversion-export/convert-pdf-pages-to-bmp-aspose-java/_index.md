@@ -65,11 +65,6 @@ schemas:
       for comprehensive guides, code samples, and API references.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Convert PDF to BMP with Aspose.PDF for Java: A Complete Guide
 
 ## Introduction
@@ -296,12 +291,3 @@ A: Visit the official Aspose documentation at [Aspose Documentation](https://ref
 - [How to Crop PDF Pages and Convert to Images Using Aspose.PDF for Java](/pdf/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/)
 - [Extract Specific Pages from PDF Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/java/document-manipulation/extract-specific-page-aspose-pdf-java/)
 - [PDF Conversion and Export Tutorials with Aspose.PDF Java](/pdf/java/conversion-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

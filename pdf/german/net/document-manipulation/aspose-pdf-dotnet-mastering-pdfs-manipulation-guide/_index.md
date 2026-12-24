@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meistern Sie die PDF-Manipulation mit Aspose.PDF .NET: Handbuch zum Laden, Suchen und Kommentieren
 ## Einführung
 Sie haben Schwierigkeiten, PDFs effektiv zu verwalten? Ob Sie Dateien laden, nach bestimmtem Text suchen oder Anmerkungen wie Durchstreichungen anwenden müssen – Aspose.PDF für .NET bietet leistungsstarke Lösungen. Diese Anleitung behandelt drei wesentliche Funktionen: das Laden eines PDF-Dokuments, die Suche nach Text darin und das Anwenden von Durchstreichungen. Diese Funktionen ermöglichen eine effiziente Dokumentenverarbeitung.
@@ -160,11 +153,3 @@ Durch die Beherrschung der Lade-, Such- und Anmerkungsfunktionen von Aspose.PDF 
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Nutzen Sie noch heute das volle Potenzial von Aspose.PDF .NET in Ihren Anwendungen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

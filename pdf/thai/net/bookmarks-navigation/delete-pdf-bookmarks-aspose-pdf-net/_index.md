@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ลบบุ๊กมาร์ก PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -187,12 +180,3 @@ namespace YourNamespace
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางในการจัดการ PDF ของคุณด้วย Aspose.PDF สำหรับ .NET และปรับปรุงเวิร์กโฟลว์เอกสารของคุณอย่างที่ไม่เคยมีมาก่อน!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

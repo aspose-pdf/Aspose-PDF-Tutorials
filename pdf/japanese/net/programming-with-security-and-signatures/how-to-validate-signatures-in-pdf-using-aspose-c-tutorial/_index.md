@@ -22,10 +22,6 @@ title: Aspose を使用した PDF の署名検証方法 – C# チュートリ�
 url: /ja/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose を使用した PDF の署名検証 – C# チュートリアル
 
 受け取った PDF 内の **署名を検証する方法** を考えたことはありますか？ ファイルが署名されていると主張していても、署名が改ざんされていないか確認したいでしょう。このガイドでは、**PDF デジタル署名** の状態を **チェック** し、**PDF 署名を検証** し、さらに Aspose.PDF を使った **PDF 署名の C# 検証コード** を示す、完全に実行可能な例を順を追って解説します。
@@ -233,8 +229,3 @@ Aspose を使った **署名の検証方法** が分かったので、次のこ�
 
 - **自分で PDF に署名する** – 「Aspose を使用した PDF へのデジタル署名の追加」チュートリアルをご覧ください。  
 - **他のライブラリで PDF デジタル署名をチェック**（例:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

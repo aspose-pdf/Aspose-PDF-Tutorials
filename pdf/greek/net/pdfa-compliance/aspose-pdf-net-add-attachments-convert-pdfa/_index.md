@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να χρησιμοποιήσετε το Aspose.PDF .NET για να προσθέσετε συνημμένα και να μετατρέψετε PDF σε PDF/A
 
 ## Εισαγωγή
@@ -182,11 +175,3 @@ doc.Save("YOUR_OUTPUT_DIRECTORY/ConvertedToPDF_A_out.pdf");
 - [Φόρουμ υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Ακολουθώντας αυτόν τον οδηγό, θα πρέπει να είστε άρτια εξοπλισμένοι για να χειρίζεστε συνημμένα PDF και μετατροπές χρησιμοποιώντας τη βιβλιοθήκη Aspose.PDF για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

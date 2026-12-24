@@ -7,12 +7,6 @@ weight: 200
 url: /net/programming-with-tagged-pdf/tagged-pdf-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tagged PDF Content
 
 ## Introduction
@@ -136,11 +130,3 @@ Yes! You can start with a free trial version by visiting the [Free Trial Link](h
 
 ### How can I get support for Aspose.PDF?
 For any support queries or issues, head to the [Aspose Support Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

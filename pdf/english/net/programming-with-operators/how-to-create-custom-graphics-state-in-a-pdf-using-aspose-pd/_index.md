@@ -36,10 +36,6 @@ title: How to create a custom graphics state in a document using .NET
 url: /net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create a custom graphics state in a PDF using Aspose.Pdf
 
 If you need to **create custom graphics state** in a PDF, this tutorial shows the complete process with Aspose.Pdf for .NET. You will see how to edit the page’s resource dictionary, define transparency and blend mode parameters, and write the updated file back to disk.
@@ -200,15 +196,8 @@ You now know how to **create custom graphics state** in a PDF with Aspose.Pdf, e
 
 Feel free to adapt the code for multi‑page documents, different opacity values, or alternative blend modes. Experimentation will reveal the full potential of custom graphics states in your PDF workflows.
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to create empty graphics state in a PDF with C#](/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

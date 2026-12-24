@@ -31,10 +31,6 @@ title: Как конвертировать PDF с помощью Aspose – П�
 url: /ru/net/document-conversion/how-to-convert-pdf-with-aspose-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать PDF с помощью Aspose – Полное пошаговое руководство
 
 Когда‑нибудь задумывались **как конвертировать PDF** файлы программно без лишних усилий? Вы не одиноки — разработчикам постоянно нужно пакетно обрабатывать счета, архивировать отчёты или обеспечивать соответствие PDF/A по юридическим причинам. Хорошая новость: с Aspose.PDF для .NET вы можете **конвертировать PDF с помощью Aspose**, получить подробный журнал конвертации и, наконец, **сохранить сконвертированный PDF** — всё это в нескольких строках кода.
@@ -210,8 +206,3 @@ PDF/A‑4 saved to: C:\MyFiles\out_pdfa4.pdf
 - [How to Convert PDFs to XML Using Aspose.PDF for Java&#58; Step-by-Step Guide](/pdf/english/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [How to Convert PDF to Excel Using Aspose.PDF for Java | Step-by-Step Guide](/pdf/english/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
 - [How to Convert PDF to EMF Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/english/java/conversion-export/convert-pdf-to-emf-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

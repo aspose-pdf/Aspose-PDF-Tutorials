@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF űrlapmezők áthelyezése .NET-ben az Aspose.PDF használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -189,12 +182,3 @@ További információért és segítségért:
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezen készségek elsajátításával könnyedén elvégezheted a PDF-manipulációs feladatokat. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

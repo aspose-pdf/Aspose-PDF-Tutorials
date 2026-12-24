@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ định khoảng cách dòng trong tệp PDF
 
 ## Giới thiệu
@@ -154,11 +148,3 @@ Có, để có đầy đủ chức năng, bạn sẽ cần giấy phép, bạn c
 
 ### Làm thế nào để thiết lập khoảng cách dòng cho nhiều đoạn văn?  
 Bạn có thể áp dụng `TextFormattingOptions` cho mỗi người `TextFragment` hoặc `TextParagraph` để kiểm soát khoảng cách giữa nhiều dòng hoặc nhiều đoạn văn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

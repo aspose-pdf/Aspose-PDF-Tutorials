@@ -7,12 +7,6 @@ weight: 20
 url: /net/programming-with-stamps-and-watermarks/add-image-stamp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Image Stamp In PDF File
 
 ## Introduction
@@ -141,11 +135,3 @@ You can set the `Rotate` property of the `ImageStamp` object to rotate the image
 
 ### Where can I find more documentation on Aspose.PDF?  
 You can explore the complete API reference and documentation [here](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

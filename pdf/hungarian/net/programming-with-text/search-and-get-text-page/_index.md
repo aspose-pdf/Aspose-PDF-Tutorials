@@ -7,12 +7,6 @@
 "weight": 430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveges oldal keresése és lekérése PDF fájlban
 
 ## Bevezetés
@@ -141,11 +135,3 @@ Igen, az Aspose.PDF lehetővé teszi a szöveg mellett képek kinyerését is. E
 
 ### Mi van, ha további segítségre vagy támogatásra van szükségem?  
 Mindig kérhetsz segítséget a [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

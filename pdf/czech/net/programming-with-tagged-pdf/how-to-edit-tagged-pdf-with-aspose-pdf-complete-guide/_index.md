@@ -29,10 +29,6 @@ title: Jak upravit označený PDF pomocí Aspose.Pdf – kompletní průvodce
 url: /cs/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak upravit označený PDF pomocí Aspose.Pdf – kompletní průvodce
 
 Už jste se někdy zamýšleli **jak upravit označené PDF** soubory, aniž byste narušili jejich strukturu? Možná potřebujete vložit skrytou poznámku, upravit značky přístupnosti nebo jen přemístit kus textu pro soulad s předpisy. Ať už je to jakkoli, jste na správném místě. V tomto tutoriálu projdeme praktickým příkladem s využitím **Aspose.Pdf**, kde vám ukážeme základy *úprav označených PDF* při zachování logického toku dokumentu.
@@ -216,8 +212,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Create Tagged PDFs with Images in .NET Using Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET: An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

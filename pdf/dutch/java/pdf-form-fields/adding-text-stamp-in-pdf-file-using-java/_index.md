@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekststempel toevoegen aan PDF-bestand met behulp van Java
-
 
 ## Inleiding tot het toevoegen van een tekststempel aan een PDF-bestand met behulp van Java
 
@@ -125,11 +118,3 @@ textStamp.setRotation(45);
 ### Waar kan ik meer documentatie en voorbeelden vinden voor Aspose.PDF voor Java?
 
 Uitgebreide documentatie en voorbeelden voor Aspose.PDF voor Java vindt u op de documentatiewebsite: [Aspose.PDF voor Java-documentatie](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

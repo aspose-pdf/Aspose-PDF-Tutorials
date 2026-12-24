@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertieren Sie PDF RGB in Graustufen mit Aspose.PDF für Java: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -154,11 +149,3 @@ Weitere Informationen und Tools zu Aspose.PDF:
 - **Unterstützung**: [Aspose-Foren](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser Anleitung können Sie Ihre PDF-Dateien mit Aspose.PDF für Java effektiv von RGB in Graustufen konvertieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

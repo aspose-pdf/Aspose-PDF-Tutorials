@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tooltip zum Feld hinzufügen
 
 ## Einführung
@@ -119,11 +113,3 @@ Nein, jedes Formularfeld kann nur einen Tooltip enthalten. Wenn Sie weitere Info
 
 ### Erhöht das Hinzufügen von Tooltips die Größe der PDF-Datei?  
 Das Hinzufügen von Tooltips hat nur minimale Auswirkungen auf die Dateigröße, Sie sollten also keinen signifikanten Unterschied bemerken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

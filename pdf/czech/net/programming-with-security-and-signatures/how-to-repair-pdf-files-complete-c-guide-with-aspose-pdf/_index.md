@@ -22,10 +22,6 @@ title: Jak opravit PDF soubory – Kompletní průvodce C# s Aspose.Pdf
 url: /cs/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak opravit PDF soubory – Kompletní průvodce v C# s Aspose.Pdf
 
 Už jste se někdy zamysleli nad tím, **how to repair pdf** soubory, které se odmítají otevřít nebo házejí chyby anotací? Nejste v tom sami — vývojáři neustále narazí na poškozené PDF při automatizaci dokumentových pipeline. V tomto tutoriálu vás provedeme praktickým řešením, které nejen opraví PDF, ale také extrahuje digitální podpisy, převede dokument na PDF/X‑4, vypíše všechny podpisy a nakonec **save processed pdf** soubory připravené pro produkci.
@@ -242,8 +238,3 @@ Další kroky? Zkuste integrovat tuto rutinu do background služby, která sledu
 Máte další otázky ohledně manipulace s PDF, licencování nebo řešení okrajových případů? Zanechte komentář níže nebo otevřete nové téma na fóru Aspose. Šťastné kódování a ať jsou vaše PDF vždy zdravé! 
 
 ![příklad opravy pdf](/images/repair-pdf.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

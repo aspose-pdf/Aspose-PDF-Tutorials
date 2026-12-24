@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt tên phông chữ mặc định
 
 ## Giới thiệu
@@ -141,11 +135,3 @@ Có, bạn có thể lặp qua các trang PDF và hiển thị từng trang riê
 
 ### Tôi có thể chuyển đổi PDF sang các định dạng hình ảnh khác ngoài PNG không?
 Có, Aspose.PDF hỗ trợ hiển thị nhiều định dạng hình ảnh khác nhau như JPEG, BMP và TIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

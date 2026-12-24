@@ -25,10 +25,6 @@ title: Vytvořte prázdnou stránku PDF – Kompletní průvodce přidáváním,
 url: /cs/net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prázdné PDF stránky – Kompletní tutoriál v C#
 
 Už jste někdy potřebovali **vytvořit prázdnou PDF stránku** a poté na ni přidat obrázek, ale nebyli jste si jisti, kde začít? Nejste v tom sami. V mnoha reálných aplikacích – například fakturách, produktových katalozích nebo rychlých generátorech reportů – budete potřebovat čisté PDF plátno, vložit obrázek, možná jej oříznout a nakonec upravit jeho velikost.
@@ -263,8 +259,3 @@ Dále můžete zkoumat přidávání textových anotací, generování tabulek n
 Máte nápad, který vás zajímá? Zanechte komentář a pojďme pokračovat v diskusi. Šťastné programování!  
 
 ![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vízszintesen és függőlegesen választógombok
 
 ## Bevezetés
@@ -141,11 +135,3 @@ Abszolút! Az Aspose.PDF különféle űrlapelemeket támogat, beleértve a szö
 
 ### Hol tudom megvásárolni az Aspose.PDF for .NET fájlt?
 Az Aspose.PDF for .NET fájlt megvásárolhatod a következő címen: [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

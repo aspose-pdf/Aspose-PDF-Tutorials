@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके डुप्लिकेट स्ट्रीम को लिंक करके PDF दस्तावेज़ों को अनुकूलित कैसे करें
 
 ## परिचय
@@ -138,11 +131,3 @@ PDF को अनुकूलित करते समय, इन सर्व�
 - [मुफ्त परीक्षण](https://releases.aspose.com/pdf/net/)
 - [अस्थायी लाइसेंस जानकारी](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

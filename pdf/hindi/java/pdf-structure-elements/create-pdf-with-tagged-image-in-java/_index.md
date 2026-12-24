@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में टैग की गई छवि के साथ पीडीएफ बनाएं
-
 
 ## जावा के लिए Aspose.PDF का उपयोग करके जावा में टैग की गई छवि के साथ पीडीएफ बनाने का परिचय
 
@@ -103,11 +96,3 @@ Aspose.PDF for Java एक व्यावसायिक लाइब्रे�
 ### मैं Java के लिए Aspose.PDF हेतु अधिक दस्तावेज़ कहां पा सकता हूं?
 
 आप Java के लिए Aspose.PDF के लिए व्यापक दस्तावेज़ यहाँ पा सकते हैं [Aspose दस्तावेज़ीकरण वेबसाइट](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

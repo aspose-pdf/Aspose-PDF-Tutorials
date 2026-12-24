@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Création de brochures PDF avec Aspose.PDF pour .NET : un tutoriel complet
 
 ## Introduction
@@ -154,11 +147,3 @@ Ce tutoriel vous permet d'acquérir les compétences nécessaires pour créer et
 - **Licence temporaire**: [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/) 
 
 Grâce à ce guide complet, vous êtes prêt à exploiter la puissance d'Aspose.PDF pour .NET dans vos applications. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

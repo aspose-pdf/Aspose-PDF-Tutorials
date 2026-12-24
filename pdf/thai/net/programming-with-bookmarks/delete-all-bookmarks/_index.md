@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบบุ๊กมาร์กทั้งหมดในไฟล์ PDF
 
 ## การแนะนำ
@@ -114,11 +108,3 @@ Aspose.PDF เสนอให้ทดลองใช้งานฟรี แ�
 
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.PDF ได้จากที่ใด
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมได้ที่ [เว็บไซต์อาโพส](https://reference-aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

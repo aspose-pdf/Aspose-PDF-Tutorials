@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 掌握 PDF 文本替换
 
 ## 介绍
@@ -228,11 +223,3 @@ Aspose.PDF的文本替换功能可以应用于各种场景：
 ## 结论
 
 掌握 Aspose.PDF for Java 的文本替换功能，助您实现文档更新自动化，确保准确性并节省时间。无论您处理发票、报告还是多语言内容，本指南都能提供增强 PDF 管理工作流程所需的工具。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

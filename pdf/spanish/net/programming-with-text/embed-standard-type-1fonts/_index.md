@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incrustar fuentes estándar Type 1 en un archivo PDF
 
 ## Introducción
@@ -133,11 +127,3 @@ Al marcar el `IsEmbedded` propiedad de la fuente en su PDF a través de Aspose.P
 
 ###5. ¿Dónde puedo encontrar ayuda si tengo problemas?
 Puede encontrar soporte para los productos Aspose en su [foro de soporte](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

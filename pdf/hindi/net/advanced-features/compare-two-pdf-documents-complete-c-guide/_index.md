@@ -45,10 +45,6 @@ title: दो PDF दस्तावेज़ों की तुलना क�
 url: /hi/net/advanced-features/compare-two-pdf-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दो PDF दस्तावेज़ों की तुलना – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है कि **दो PDF दस्तावेज़ों की तुलना** कैसे की जाए बिना पेज़‑पेज़ मैन्युअली देखे? आप अकेले नहीं हैं। चाहे आप अनुबंधों का ऑडिट कर रहे हों, डिज़ाइन रिवीजन की जाँच कर रहे हों, या सिर्फ यह सुनिश्चित करना चाहते हों कि दो रिपोर्ट समान हैं, एक भरोसेमंद साइड‑बाय‑साइड PDF तुलना आपके कई घंटे बचा सकती है।
@@ -261,8 +257,3 @@ class PdfDiffDemo
 - [How to Create Multi-Layer PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
 - [How to Append Multiple PDF Files Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
 - [How to Change PDF Passwords Using Aspose.PDF for .NET&#58; Secure Your Documents Easily](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

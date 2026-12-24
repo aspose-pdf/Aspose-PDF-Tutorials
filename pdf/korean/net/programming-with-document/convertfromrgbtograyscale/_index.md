@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # RGB에서 회색조로 변환
 
 ## 소개
@@ -127,11 +121,3 @@ Aspose.PDF for .NET에는 라이선스가 필요합니다. [임시 면허](https
 ### PDF를 회색조로 변환하는 장점은 무엇입니까?
 
 PDF를 회색조로 변환하면 인쇄 시 잉크 사용량이 줄어들고, 파일 크기가 작아지며, 전문적이고 미니멀한 느낌이 납니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

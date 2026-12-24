@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-bladwijzers en navigatiehandleidingen voor Aspose.PDF .NET
 
 Onze tutorials over bladwijzers en navigatie laten zien hoe u de bruikbaarheid van PDF-documenten kunt verbeteren met Aspose.PDF in .NET. Deze stapsgewijze handleidingen behandelen het maken en beheren van bladwijzerhiërarchieën, het implementeren van interne en externe hyperlinks, het bouwen van inhoudsopgavestructuren en het programmatisch optimaliseren van documentnavigatie. Elke tutorial bevat praktische C#-codevoorbeelden voor veelvoorkomende navigatiescenario's, waarmee u gebruiksvriendelijke PDF-documenten kunt bouwen met intuïtieve navigatiesystemen die de leeservaring verbeteren.
@@ -141,11 +135,3 @@ Leer hoe u PDF-links dynamisch kunt bijwerken met Aspose.PDF voor .NET. Deze han
 - [Download Aspose.PDF voor Net](https://releases.aspose.com/pdf/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

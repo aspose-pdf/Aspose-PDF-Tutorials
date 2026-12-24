@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smazat všechny anotace ze stránky
 
 ## Zavedení
@@ -113,11 +107,3 @@ I když můžete knihovnu používat bez licence, podání žádosti o [dočasn�
 
 ### Mohu selektivně odstranit určité typy anotací?
 Ano, Aspose.PDF umožňuje v případě potřeby filtrovat a odstraňovat konkrétní typy anotací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

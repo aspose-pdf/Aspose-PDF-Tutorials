@@ -59,11 +59,6 @@ url: /de/java/bookmarks-navigation/extract-hyperlinks-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose PDF Java Tutorial – PDF-Links aus Seiten extrahieren
 
 ## Einführung
@@ -236,12 +231,3 @@ A: Nach der Extraktion verwenden Sie `HttpURLConnection` oder einen Drittanbiete
 - [Add link to PDF with Aspose.PDF for Java – Quick Guide](/pdf/java/bookmarks-navigation/link-pdfs-aspose-pdf-java/)  
 - [How to Create PDF Bookmarks and Manage Navigation Using Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)  
 - [Extract Images from PDF Files Using Aspose.PDF for Java: A Step-by-Step Guide](/pdf/java/images-graphics/extract-images-pdf-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Append PDFs Using Aspose.PDF in .NET
 
 ## Introduction
@@ -157,11 +150,3 @@ Check the error message details for clues on what went wrong—common issues inc
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 By following this comprehensive guide, you should now have the knowledge and skills needed to append PDF files effectively using Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,12 +39,6 @@ url: /ja/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Java を作成 – Aspose.PDF で注釈を追加
 
 プログラムで **PDF に注釈を追加** したい場合は、ここが最適です。このガイドでは、なぜ Aspose.PDF for Java が PDF 操作のトップチョイスなのかを解説し、すぐに始める方法を示し、PDF の作成からデジタル署名の適用までを網羅した詳細チュートリアルへ案内します。
@@ -221,17 +215,8 @@ Aspose.PDF for Java で PDF 文書にデジタル署名、証明書、署名検�
 ### [パフォーマンス最適化](./performance-optimization/)
 Aspose.PDF for Java でメモリ使用量の最適化、処理速度の向上、大規模 PDF ファイルの取り扱いをステップバイステップで学ぶチュートリアルです。
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.PDF for Java を使用して PDF にフリーテキスト注釈を追加する完全ガイド](/pdf/java/forms-annotations/aspose-pdf-java-free-text-annotations/)
 - [Aspose.PDF for Java を使用して PDF にリンクとフリーテキスト注釈を追加する方法](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
 - [Aspose.PDF Java 用 PDF 文書操作チュートリアル](/pdf/java/document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

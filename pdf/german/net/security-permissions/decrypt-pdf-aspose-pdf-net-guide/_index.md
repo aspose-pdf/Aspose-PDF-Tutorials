@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So entschlüsseln Sie PDFs mit Aspose.PDF für .NET: Eine vollständige Anleitung
 
 ## Einführung
@@ -156,12 +149,3 @@ Um Ihre Fähigkeiten weiter zu verbessern, sollten Sie andere Funktionen von Asp
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Wir hoffen, dieses Tutorial hat Ihnen geholfen. Bei Fragen oder für weitere Hilfe kontaktieren Sie uns gerne über das Support-Forum! Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

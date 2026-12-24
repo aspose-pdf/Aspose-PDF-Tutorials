@@ -48,10 +48,6 @@ title: C#でOpenAIクライアントを作成し、PDFサマリーを生成す�
 url: /ja/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OpenAI クライアントを作成し PDF 要約を生成する方法
 
 .NET アプリケーションで **OpenAI クライアントを作成** したい場合、このチュートリアルで手順をすべて解説します。また、任意の PDF を簡潔な AI 生成要約に変換する方法も紹介します。**PDF を要約に変換** し、テキストを取得し、**要約を新しい PDF ファイルとして保存** するまでを Aspose.Pdf.AI を使って実装します。
@@ -260,8 +256,3 @@ class PdfSummarizer
 - [How to Create PDF in C# – Add Page, Draw Rectangle & Save](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [Learn How to Generate PDF Documents with Aspose.PDF for .NET](/pdf/english/net/document-creation/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET – Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

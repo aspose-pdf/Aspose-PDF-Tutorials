@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างแสตมป์ PDF แบบกำหนดเองด้วย Aspose.PDF ใน .NET: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -225,11 +218,3 @@ Aspose.PDF สำหรับ .NET เปิดโอกาสให้ทำส
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/pdf/10)
 
 หากทำตามคำแนะนำนี้ คุณก็พร้อมที่จะเริ่มใช้ Aspose.PDF สำหรับ .NET ในโปรเจ็กต์ของคุณแล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

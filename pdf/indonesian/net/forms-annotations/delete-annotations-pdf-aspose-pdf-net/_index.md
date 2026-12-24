@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menghapus Anotasi Tertentu dalam PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -149,11 +142,3 @@ Siap untuk menyelami lebih dalam? Terapkan teknik-teknik ini dalam proyek Anda b
 - **Pembelian**: Beli lisensi di [Halaman Pembelian Aspose](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis & Lisensi Sementara**Cobalah Aspose.PDF dengan versi uji coba atau minta lisensi sementara.
 - **Mendukung**: Bergabunglah dengan komunitas dan dapatkan bantuan di [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

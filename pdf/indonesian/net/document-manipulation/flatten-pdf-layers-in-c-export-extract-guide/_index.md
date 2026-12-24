@@ -53,10 +53,6 @@ title: Meratakan Lapisan PDF di C# – Panduan Ekspor & Ekstrak
 url: /id/net/document-manipulation/flatten-pdf-layers-in-c-export-extract-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meratakan Lapisan PDF di C# – Panduan Ekspor & Ekstraksi
 
 Pernah membutuhkan untuk **meratakan lapisan PDF** tetapi tidak tahu harus mulai dari mana? Anda tidak sendirian. Baik Anda sedang membersihkan file desain berlapis‑lapis atau menyiapkan PDF untuk arsip, mempelajari **cara meratakan lapisan** akan menghemat banyak masalah di kemudian hari.
@@ -241,17 +237,10 @@ Siap untuk tantangan berikutnya? Coba tambahkan watermark pada setiap lapisan ya
 
 Jika Anda mengalami kendala
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Tambahkan Lapisan ke File PDF](/pdf/english/net/programming-with-document/addlayers/)
 - [Tambahkan Lapisan Garis Berwarna ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
 - [Cara membuat lapisan PDF dengan Aspose.PDF untuk Java – Panduan Langkah‑demi‑Langkah](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

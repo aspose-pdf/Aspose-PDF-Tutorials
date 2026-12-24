@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Dari RGB Ke Skala Abu-abu
 
 ## Perkenalan
@@ -127,11 +121,3 @@ Aspose.PDF untuk .NET memerlukan lisensi. Anda dapat memperolehnya [lisensi seme
 ### Apa keuntungan mengubah PDF ke skala abu-abu?
 
 Mengubah PDF ke skala abu-abu mengurangi penggunaan tinta dalam pencetakan, memperkecil ukuran file, dan menciptakan tampilan profesional dan minimalis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

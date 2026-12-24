@@ -25,10 +25,6 @@ title: Αποθήκευση εγγράφου PDF – Πώς να προσθέσ�
 url: /el/net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Εγγράφου PDF – Πώς να Προσθέσετε Ellipse και να Μετατρέψετε DOCX σε PDF
 
 Κάποτε χρειάστηκε να **save document pdf** μετά από τροποποίηση ενός αρχείου Word, αλλά δεν ήξερες πώς να προσθέσεις ένα σχήμα στο τελικό PDF; Δεν είσαι μόνος. Σε πολλά έργα – τιμολόγια, συμβάσεις ή mock‑ups σχεδίασης – πρέπει να **convert docx to pdf** *και* να σχεδιάσεις ένα γραφικό στο παραγόμενο αρχείο.  
@@ -198,8 +194,3 @@ Console.WriteLine("DOCX successfully exported to PDF.");
 Μη διστάσετε να τροποποιήσετε τις συντεταγμένες, να αντικαταστήσετε το ellipse με άλλο σχήμα, ή να αλυσίδετε πολλαπλές σελίδες. Ο ουρανός είναι το όριο όταν συνδυάζετε **convert docx to pdf** με προγραμματιστική σχεδίαση.
 
 Έχετε ερωτήσεις; Αφήστε ένα σχόλιο ή δείτε την επίσημη τεκμηρίωση της βιβλιοθήκης για πιο βαθιές προσαρμογές. Καλό coding, και απολαύστε τα νωρίς‑στυλιζαρισμένα PDFs σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

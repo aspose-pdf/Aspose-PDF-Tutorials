@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellenzeile formatieren
 
 ## Einführung
@@ -196,11 +190,3 @@ Absolut! Sie können Daten aus einer Datenbank oder einer anderen Quelle abrufen
 
 ### Ist die Nutzung von Aspose.PDF für .NET kostenlos?  
 Aspose.PDF für .NET ist ein lizenziertes Produkt, aber Sie können es mit einem [kostenlose Testversion](https://releases.aspose.com/) oder erhalten Sie eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

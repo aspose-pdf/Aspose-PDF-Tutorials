@@ -34,10 +34,6 @@ title: วิธีเพิ่มความโปร่งใสให้ก�
 url: /th/net/images-graphics/how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มความโปร่งใสให้กับ PDF ด้วย Aspose.PDF ใน C#
 
 หากคุณต้องการ **เพิ่มความโปร่งใสให้กับไฟล์ PDF** อย่างอัตโนมัติ คู่มือนี้จะแสดงวิธีแก้ไขแบบครบวงจรด้วย Aspose.PDF สำหรับ .NET คุณจะได้เรียนรู้วิธี **แก้ไขทรัพยากร PDF**, สร้างกราฟิกสเตตแบบกำหนดเอง, และ **บันทึก PDF ที่แก้ไขแล้ว** โดยไม่ต้องออกจากโปรเจกต์ C# ของคุณ
@@ -191,8 +187,6 @@ using (var document = new Document(pdfPath))
 
 ## ตัวอย่างที่สมบูรณ์และสามารถรันได้
 
-
-
 ## สิ่งที่คุณควรเรียนต่อไป
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ.
@@ -200,8 +194,3 @@ using (var document = new Document(pdfPath))
 - [เพิ่มความโปร่งใสให้กับ PDF ด้วย Aspose.PDF – คู่มือ C# ฉบับสมบูรณ์](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [วิธีเพิ่มสแตมป์หน้าใน PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [วิธีเพิ่มรูปภาพลงใน PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

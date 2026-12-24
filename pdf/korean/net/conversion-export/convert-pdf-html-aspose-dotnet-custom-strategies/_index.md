@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 종합 가이드: Aspose.PDF .NET을 사용하여 PDF를 HTML로 변환하고 사용자 정의 전략을 적용하는 방법
 
 ## 소개
@@ -229,11 +222,3 @@ private static string CustomSaveOfFontsAndImages(SaveOptions.ResourceSavingInfo 
    - 문제 해결 팁은 Aspose.PDF 설명서에서 확인하고, 지원은 커뮤니티 포럼에서 확인하세요.
 5. **변환된 HTML을 저장하기 전에 미리 볼 수 있는 방법이 있나요?**
    - 직접 미리 볼 수는 없지만 중간 결과를 저장하고 웹 브라우저에서 확인하여 검증할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

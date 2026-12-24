@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modyfikuj pole formularza w dokumencie PDF
 
 ## Wstęp
@@ -128,11 +122,3 @@ Pełną dokumentację Aspose.PDF dla .NET można znaleźć [Tutaj](https://refer
 
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.PDF?
 Jeśli potrzebujesz pomocy, możesz odwiedzić forum pomocy technicznej Aspose [Tutaj](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

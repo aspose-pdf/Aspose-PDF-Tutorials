@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zooma till sidinnehåll i PDF-fil
 
 ## Introduktion
@@ -166,11 +160,3 @@ En tillfällig licens låter dig prova Aspose.PDF med alla funktioner under en b
 
 ### Var kan jag få support för Aspose-produkter?
 Support kan hittas via Aspose-forumet [här](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

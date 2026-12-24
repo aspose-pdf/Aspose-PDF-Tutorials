@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengonversi Halaman PDF ke Gambar EMF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -172,11 +165,3 @@ Dalam tutorial ini, kami telah membahas cara mengonversi halaman PDF menjadi gam
 - **Mendukung**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah menerapkan solusi ini hari ini dan sederhanakan alur kerja pemrosesan dokumen Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

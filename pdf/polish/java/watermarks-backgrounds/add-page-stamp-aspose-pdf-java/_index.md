@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać stempel strony do plików PDF za pomocą Aspose.PDF dla Java
 
 ## Łatwe dodawanie stempli stron do dokumentów PDF
@@ -177,11 +172,3 @@ Aby uzyskać dalsze informacje i narzędzia, zapoznaj się z:
 - Bezpłatna wersja próbna: [Zacznij tutaj](https://releases.aspose.com/pdf/java/)
 - Licencja tymczasowa: [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 - Forum wsparcia: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

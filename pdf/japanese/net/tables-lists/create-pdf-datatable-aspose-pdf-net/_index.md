@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して DataTable からテーブルを含む PDF ドキュメントを作成する方法
 
 ## 導入
@@ -193,12 +186,3 @@ Aspose.PDF for .NET のパワーを活用して、DataTables から動的な PDF
 - [Aspose.PDF ドキュメント](https://reference.aspose.com/pdf/net/)
 - [Aspose.PDF をダウンロード](https://products.aspose.com/pdf/net)
 - [Aspose.PDF 用の NuGet パッケージ](https://www.nuget.org/packages/Aspose.Pdf/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

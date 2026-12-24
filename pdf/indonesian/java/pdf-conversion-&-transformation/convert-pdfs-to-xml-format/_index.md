@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi PDF ke Format XML
-
 
 ## Pengantar Konversi PDF ke Format XML menggunakan Aspose.PDF untuk Java
 
@@ -117,11 +110,3 @@ Mengonversi PDF ke XML menawarkan keuntungan seperti ekstraksi data terstruktur,
 ### Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.PDF untuk Java?
 
 Kunjungi dokumentasi Aspose.PDF untuk Java [Di Sini](https://reference.aspose.com/pdf/java/) untuk sumber daya yang lengkap, tutorial, dan referensi API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

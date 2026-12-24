@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay thế hình ảnh trong tệp PDF hiện có bằng Java
-
 
 ## Giới thiệu về Thay thế Hình ảnh trong Tệp PDF Hiện có bằng Java
 
@@ -114,11 +107,3 @@ Aspose.PDF for Java hỗ trợ nhiều định dạng hình ảnh, bao gồm JPE
 ### Tôi có thể nhận được sự hỗ trợ hoặc trợ giúp thêm bằng cách nào?
 
 Để có thêm hỗ trợ và tài nguyên, bạn có thể truy cập tài liệu về Aspose.PDF cho Java tại [đây](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ganti Halaman Teks Dalam File PDF
 
 ## Perkenalan
@@ -145,11 +139,3 @@ Untuk menghapus teks, cukup ganti dengan string kosong (`""`).
 
 ### Apakah pustaka Aspose.PDF mendukung penggantian teks dalam PDF yang dilindungi kata sandi?
 Ya, tetapi Anda perlu membuka kunci PDF dengan memberikan kata sandi sebelum melakukan penggantian teks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

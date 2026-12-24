@@ -5,20 +5,12 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriales de tablas y listas PDF para Aspose.PDF .NET
 
 Aprenda a crear documentos PDF bien estructurados con nuestros tutoriales de Aspose.PDF .NET para tablas y listas. Estas guías detalladas muestran cómo crear y formatear tablas, implementar listas y contenido con viñetas, extraer datos tabulares y administrar estilos de tabla mediante programación. Cada tutorial incluye ejemplos de código C# que muestran cómo crear documentos PDF profesionales con un formato uniforme y contenido estructurado que mejora la legibilidad y la presentación de los datos.
 
 ## Tutoriales disponibles
 
-
-{{< tutorial-card link="./style-table-cells/" title="Personalizar el fondo, bordes y relleno de celdas de tabla en PDFs con Aspose.Pdf for .NET" imgSrc="./style-table-cells/images/thumb.png" >}}
 ### [Agregar una lista ordenada HTML a un PDF con Aspose.PDF .NET](./add-html-ordered-list-pdf-aspose-net/)
 Un tutorial de código para Aspose.PDF Net
 
@@ -98,11 +90,3 @@ Un tutorial de código para Aspose.PDF Net
 - [Descargar Aspose.PDF para Net](https://releases.aspose.com/pdf/net/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

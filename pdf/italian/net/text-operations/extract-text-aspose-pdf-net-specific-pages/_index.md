@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come estrarre testo da pagine specifiche nei PDF utilizzando Aspose.PDF .NET
 
 ## Introduzione
@@ -190,11 +183,3 @@ Pronti a provarla? Implementate questa soluzione oggi stesso e semplificate il v
 - **Prova gratuita**: [Prove gratuite di Aspose](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea**: [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

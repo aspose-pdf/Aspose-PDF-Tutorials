@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中配置计量许可证密钥
 
 ## 介绍
@@ -117,12 +111,3 @@ Console.WriteLine(doc.Pages.Count);
 
 ### 我可以在 Aspose.PDF 中切换不同的许可证类型吗？  
 是的，Aspose.PDF 允许您通过在应用程序中配置适当的许可证密钥来在不同的许可证类型（如常规和计量）之间切换。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

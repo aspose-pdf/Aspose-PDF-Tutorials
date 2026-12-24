@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u lijst-items uit PDF's verwijdert met Aspose.PDF voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -172,12 +165,3 @@ A5: Zorg ervoor dat het licentiepad correct is en dat u het correct hebt geïnit
 - **Steun**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Ga aan de slag met het beheersen van Aspose.PDF voor .NET door deze bronnen te verkennen en uw mogelijkheden voor documentverwerking te verbeteren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 删除 PDF 文档中的表单字段
 
 ## 介绍
@@ -103,11 +97,3 @@ Aspose.PDF for .NET 是一个库，允许开发人员以编程方式创建、操
 
 ### 我可以在哪里获得 Aspose.PDF 的支持？
 您可以从 Aspose 社区论坛获得支持 [这里](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

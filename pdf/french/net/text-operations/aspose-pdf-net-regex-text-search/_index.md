@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la recherche de texte PDF avec des expressions régulières à l'aide d'Aspose.PDF .NET
 
 **Introduction**
@@ -185,11 +178,3 @@ Les prochaines étapes pourraient inclure l'exploration de fonctionnalités plus
 - **Soutien:** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ce guide complet devrait vous donner les connaissances nécessaires pour intégrer la recherche textuelle par expressions régulières à vos tâches de traitement PDF avec Aspose.PDF pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

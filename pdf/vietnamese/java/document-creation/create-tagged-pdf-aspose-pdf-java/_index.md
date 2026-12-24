@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo PDF có gắn thẻ có thể truy cập được bằng Aspose.PDF cho Java: Hướng dẫn từng bước
 
 Tạo tài liệu PDF có thể truy cập được là điều cần thiết để đảm bảo rằng mọi người, bao gồm cả người dùng khuyết tật, có thể truy cập nội dung của bạn một cách hiệu quả. Hướng dẫn này sẽ hướng dẫn bạn quy trình tạo tài liệu PDF có gắn thẻ bằng Aspose.PDF cho Java. Bằng cách làm theo các bước này, bạn sẽ học cách tăng cường khả năng truy cập và cải thiện cấu trúc tệp PDF của mình.
@@ -179,11 +174,3 @@ Khám phá thêm bằng cách tích hợp các thành phần phức tạp hơn n
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu tạo các tệp PDF có thể truy cập ngay hôm nay và mở rộng phạm vi tiếp cận tài liệu của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

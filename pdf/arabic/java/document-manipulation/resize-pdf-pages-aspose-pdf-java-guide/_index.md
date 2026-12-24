@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تغيير حجم صفحات PDF باستخدام Aspose.PDF Java: دليل المطور لإدارة التخطيط التلقائي
 
 ## مقدمة
@@ -196,11 +191,3 @@ A1: إنها مكتبة قوية تسمح للمطورين بإنشاء ملفا
 
 **س3: كيف أتعامل مع الاستثناءات أثناء معالجة ملف PDF؟**
 A3: استخدم كتل try-catch حول الكود الخاص بك للتعامل بسلاسة مع أي أخطاء محتملة وتوفير رسائل إعلامية لاستكشاف الأخطاء وإصلاحها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้มุมโค้งมนในตารางโดยใช้ Aspose.PDF สำหรับ .NET: คู่มือสำหรับนักพัฒนาที่ครอบคลุม
 
 ## การแนะนำ
@@ -169,11 +162,3 @@ tab1.Border = bInfo;
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 เริ่มนำเทคนิคเหล่านี้ไปใช้งานเพื่อปรับปรุงเวิร์กโฟลว์การประมวลผลเอกสารของคุณด้วย Aspose.PDF สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

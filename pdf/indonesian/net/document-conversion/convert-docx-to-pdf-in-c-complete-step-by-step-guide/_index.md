@@ -23,10 +23,6 @@ title: Mengonversi docx ke pdf dalam C# – Panduan Lengkap Langkah demi Langkah
 url: /id/net/document-conversion/convert-docx-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi docx ke pdf di C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernahkah Anda perlu **convert docx to pdf** dalam aplikasi C# tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—sebagian besar pengembang mengalami kendala ini saat mengotomatisasi laporan atau faktur. Kabar baiknya, dengan beberapa baris kode Anda dapat memuat dokumen Word, mengonfigurasi output PDF/X‑4, dan **save document as pdf** tanpa kesulitan.
@@ -209,8 +205,3 @@ Kami telah membahas seluruh alur kerja untuk **convert docx to pdf** di C#: memu
 Langkah selanjutnya? Coba ganti `PdfFormat.PDF_X_4` dengan `PdfFormat.PDF_A_2b` jika Anda memerlukan PDF tingkat arsip, atau jelajahi penambahan watermark, perlindungan kata sandi, atau metadata khusus. Semua penyesuaian tersebut dibangun di atas pola inti yang baru saja kami tunjukkan.
 
 Silakan bereksperimen, tinggalkan komentar jika ada yang tidak jelas, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

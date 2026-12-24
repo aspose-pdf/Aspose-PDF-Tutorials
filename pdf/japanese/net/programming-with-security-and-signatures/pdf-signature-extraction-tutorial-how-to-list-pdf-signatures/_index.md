@@ -24,10 +24,6 @@ title: PDF署名抽出チュートリアル – C#でPDF署名を一覧表示す
 url: /ja/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf署名抽出チュートリアル – Aspose.PDFでPDF署名を一覧表示
 
 クライアントから署名済みの契約書が送られてきて、どのフィールドが使用されたか分からないときに **pdf signature extraction tutorial** が必要になったことはありませんか？ あなたは一人ではありません。多くのプロジェクトで開発者が最初に尋ねるのは「PDFを開かずに署名を一覧表示し、検証するにはどうすればいいか？」ということです。
@@ -221,8 +217,3 @@ class Program
 ぜひ実験してみてください。コンソール出力を JSON に置き換えて Web サービスに組み込んだり、Azure Function に統合してオンデマンド処理を実装したり、PDF 仕様が許す限り自由に応用できます。
 
 デジタル署名、PDF 操作、または Aspose の他機能について質問があればコメントを残すか、次回の **.NET で PDF 署名を検証する** チュートリアルをご覧ください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la création et la modification de PDF avec Aspose.PDF pour Java
 Créer, modifier et améliorer des documents PDF par programmation peut s'avérer complexe en raison de leur structure complexe. Avec Aspose.PDF pour Java, les développeurs peuvent gérer ces tâches efficacement grâce à des exemples de code robustes. Ce tutoriel vous guide dans la création et l'enregistrement d'un document PDF, l'ajout de pages et l'insertion d'images d'arrière-plan.
 
@@ -184,11 +179,3 @@ Prêt à plonger plus profondément ? Visitez le [Documentation Aspose](https:/
 - **Achat**: Obtenez une licence pour accéder à toutes les fonctionnalités sur [Achat Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit**: Essayez Aspose.PDF avec un essai gratuit à partir de [ici](https://releases.aspose.com/pdf/java/)
 - **Licence temporaire**: Demandez-le via [ce lien](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

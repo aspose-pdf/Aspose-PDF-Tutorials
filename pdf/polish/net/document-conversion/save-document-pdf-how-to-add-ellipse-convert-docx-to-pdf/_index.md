@@ -23,10 +23,6 @@ title: Zapisz dokument PDF – Jak dodać elipsę i konwertować DOCX na PDF
 url: /pl/net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz dokument PDF – Jak dodać elipsę i przekonwertować DOCX na PDF
 
 Czy kiedykolwiek potrzebowałeś **save document pdf** po modyfikacji pliku Word, ale nie wiedziałeś, jak dodać kształt do ostatecznego PDF? Nie jesteś sam. W wielu projektach – fakturach, umowach czy mock‑upach projektowych – musisz **convert docx to pdf** *i* narysować grafikę na powstałym pliku.  
@@ -195,8 +191,3 @@ Zaczęliśmy od problemu: **save document pdf** po dodaniu niestandardowej grafi
 Śmiało modyfikuj współrzędne, zamień elipsę na inny kształt lub połącz wiele stron razem. Nie ma ograniczeń, gdy łączysz **convert docx to pdf** z rysowaniem programowym.
 
 Masz pytania? zostaw komentarz lub sprawdź oficjalną dokumentację biblioteki, aby uzyskać głębsze możliwości dostosowania. Szczęśliwego kodowania i ciesz się nowo stylizowanymi PDF‑ami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wypełnij tekst obrysu w pliku PDF
 
 ## Wstęp
@@ -198,11 +192,3 @@ Możesz uzyskać dostęp do pełnej dokumentacji [Tutaj](https://reference.aspos
 
 ### Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?
 Oczywiście! Możesz uzyskać wsparcie na forum Aspose [Tutaj](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

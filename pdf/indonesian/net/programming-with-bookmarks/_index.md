@@ -6,12 +6,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrograman dengan Bookmark
 
 Tutorial pemrograman dengan bookmark dari Aspose.PDF for .NET memandu Anda melalui langkah-langkah untuk memanipulasi dan mengelola bookmark dalam dokumen PDF Anda. Pelajari cara membuat, mengedit, dan menghapus bookmark untuk mempermudah navigasi dan pengaturan file PDF Anda.
@@ -32,11 +26,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Mewarisi Perbesaran File PDF](./inherit-zoom/) | Pelajari cara mewarisi pembesaran pada file PDF menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah ini. Tingkatkan pengalaman menonton PDF Anda. Bahasa Indonesia:  
 | [Perbarui Bookmark dalam File PDF](./update-bookmarks/) | Pelajari cara memperbarui bookmark dalam file PDF menggunakan Aspose.PDF untuk .NET dengan panduan ini. Sempurna bagi pengembang yang ingin memodifikasi bookmark PDF secara efektif. Bahasa Indonesia:  
 | [Perbarui Bookmark Anak Dalam File PDF](./update-child-bookmarks/) Pelajari cara memperbarui penanda anak dalam file PDF menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah ini. Tingkatkan navigasi PDF Anda. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

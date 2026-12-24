@@ -48,10 +48,6 @@ title: Vytvořte PKCS7 oddělený podepisovač v C# – Kompletní průvodce
 url: /cs/net/programming-with-security-and-signatures/create-pkcs7-detached-signer-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření odděleného podepisovače PKCS7 v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit oddělený podepisovač PKCS7** v C#, ale nevedeli jste, kde začít? Nejste v tom sami. Ať už budujete zabezpečený workflow dokumentů nebo potřebujete souladnou digitální podpis pro právní PDF, ovládnutí odděleného podepisovače PKCS7 je klíčová dovednost pro každého vývojáře .NET.
@@ -204,15 +200,8 @@ openssl pkcs7 -inform DER -in SignedDocument.p7s -print_certs -noout
 
 Níže je kompletní program připravený ke zkopírování a vložení. Kompiluje se s .NET 6+ a nejnovějším balíčkem Aspose.Pdf pro .NET.
 
-
-
 ## Související tutoriály
 
 - [Vytvoření interaktivních PDF formulářů s Aspose.PDF Java: Kompletní průvodce](/pdf/english/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [Vytvoření vlastních PDF razítek Aspose Pdf Net](/pdf/hindi/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
 - [Vytvoření vlastních tabulek v PDF Aspose Pdf Dot Net](/pdf/hindi/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

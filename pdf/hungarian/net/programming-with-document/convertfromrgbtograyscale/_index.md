@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # RGB-ről szürkeárnyalatosra konvertálás
 
 ## Bevezetés
@@ -127,11 +121,3 @@ Az Aspose.PDF .NET-hez licenc szükséges. Szerezhet egyet. [ideiglenes engedél
 ### Milyen előnyei vannak a PDF-ek szürkeárnyalatos konvertálásának?
 
 A PDF-ek szürkeárnyalatosra konvertálása csökkenti a nyomtatás során felhasznált tinta mennyiségét, mérsékli a fájlméretet, és professzionális, minimalista megjelenést kölcsönöz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

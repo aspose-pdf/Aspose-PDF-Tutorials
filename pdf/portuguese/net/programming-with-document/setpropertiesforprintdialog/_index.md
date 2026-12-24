@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir propriedades para caixa de diálogo de impressão
 
 ## Introdução
@@ -128,11 +122,3 @@ Impressão duplex refere-se à impressão em ambos os lados de uma página, o qu
 
 ### Onde posso encontrar suporte para o Aspose.PDF?
 Você pode acessar o suporte através do [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

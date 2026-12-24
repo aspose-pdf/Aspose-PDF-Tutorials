@@ -5,20 +5,12 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET के लिए पीडीएफ टेबल्स और सूचियाँ ट्यूटोरियल
 
 तालिकाओं और सूचियों के लिए हमारे Aspose.PDF .NET ट्यूटोरियल के साथ अच्छी तरह से संरचित PDF दस्तावेज़ बनाना सीखें। ये विस्तृत मार्गदर्शिकाएँ प्रदर्शित करती हैं कि तालिकाएँ कैसे बनाएँ और फ़ॉर्मेट करें, सूचियाँ और बुलेटेड सामग्री लागू करें, सारणीबद्ध डेटा निकालें और प्रोग्रामेटिक रूप से तालिका शैलियों का प्रबंधन करें। प्रत्येक ट्यूटोरियल में काम करने वाले C# कोड उदाहरण शामिल हैं जो दिखाते हैं कि डेटा पठनीयता और प्रस्तुति को बढ़ाने वाले सुसंगत फ़ॉर्मेटिंग और संरचित सामग्री के साथ पेशेवर PDF दस्तावेज़ कैसे बनाएँ।
 
 ## उपलब्ध ट्यूटोरियल
 
-
-{{< tutorial-card link="./style-table-cells/" title="Aspose.Pdf for .NET के साथ PDFs में Table Cell की पृष्ठभूमि, बॉर्डर और पैडिंग को कस्टमाइज़ करें।" imgSrc="./style-table-cells/images/thumb.png" >}}
 ### [Aspose.PDF .NET के साथ HTML ऑर्डर की गई सूची को PDF में जोड़ें](./add-html-ordered-list-pdf-aspose-net/)
 Aspose.PDF नेट के लिए एक कोड ट्यूटोरियल
 
@@ -98,11 +90,3 @@ Aspose.PDF नेट के लिए एक कोड ट्यूटोरि�
 - [नेट के लिए Aspose.PDF डाउनलोड करें](https://releases.aspose.com/pdf/net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

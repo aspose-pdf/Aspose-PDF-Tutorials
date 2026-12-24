@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Конвертируйте SVG в PDF с помощью Aspose.PDF для .NET: пошаговое руководство
 
 ## Введение
@@ -165,12 +158,3 @@ A: Реализуйте блоки try-catch вокруг своего кода,
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Используя Aspose.PDF для .NET, вы можете добиться высококачественного преобразования документов и изучить широкий спектр функций, адаптированных к потребностям вашего проекта. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Utwórz pusty słownik PDF w C# – Kompletny przewodnik Aspose.Pdf
 url: /pl/net/programming-with-operators/create-empty-pdf-dictionary-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie pustego słownika PDF w C# – Kompletny przewodnik Aspose.Pdf
 
 Zastanawiałeś się kiedyś, jak **utworzyć puste wpisy słownika PDF** podczas modyfikacji stanu graficznego PDF? Nie jesteś sam — wielu programistów napotyka ten problem, próbując programowo dostosować przezroczystość lub tryby mieszania. W tym tutorialu przeprowadzimy Cię przez konkretne rozwiązanie z użyciem Aspose.Pdf dla C#, pokazując dokładnie, jak wstrzyknąć nowy stan graficzny do słownika *ExtGState* istniejącego PDF‑a.
@@ -255,8 +251,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 
 - [Jak tworzyć przerywane linie w PDF‑ach przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Tworzenie i wypełnianie prostokątów w PDF‑ach przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Προσθήκη αριθμών Bates σε PDF – αρίθμηση Bates
 url: /el/net/programming-with-text/add-bates-numbers-to-pdf-bates-numbering-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Bates Numbers σε PDF – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **add bates numbers** σε ένα PDF αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι—νομικές ομάδες, ελεγκτές και όποιος ασχολείται με τεράστιες συλλογές εγγράφων αντιμετωπίζει αυτό το πρόβλημα καθημερινά. Τα καλά νέα; Με το Aspose.Pdf για .NET μπορείτε να προσθέσετε αυτούς τους αριθμούς σε κάθε σελίδα με λίγες μόνο γραμμές κώδικα.
@@ -182,8 +178,3 @@ class Program
 Τι ακολουθεί; Δοκιμάστε να αλλάξετε τη θέση `BottomCenter` σε στυλ κεφαλίδας, πειραματιστείτε με δυναμικά προθέματα (π.χ., IDs υποθέσεων από βάση δεδομένων), ή συνδυάστε το με τις δυνατότητες εξαγωγής κειμένου του Aspose για να δημιουργήσετε ένα ευρετήριο αναζήτησης των νέων αριθμημένων εγγράφων σας. Ο ουρανός είναι το όριο, και μόλις αποκτήσατε ένα ισχυρό εργαλείο για τον έλεγχο εγγράφων.
 
 Καλό κώδικα, και εύχομαι τα PDF σας να παραμένουν πάντα τέλεια αριθμημένα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

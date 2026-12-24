@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie barrierefreie getaggte Tabellen in PDFs mit Aspose.PDF für Java
 
 Die Erstellung barrierefreier Dokumente ist entscheidend, um sicherzustellen, dass alle Nutzer, unabhängig von ihren Fähigkeiten, effektiv mit Ihren Inhalten interagieren können. Dieses Tutorial führt Sie durch die Erstellung und Konfiguration von Tabellen in getaggten PDFs mithilfe der leistungsstarken Aspose.PDF-Bibliothek für Java. In diesen Schritten lernen Sie, wie Sie die Barrierefreiheit von Dokumenten verbessern und gleichzeitig die leistungsstarken Funktionen von Aspose.PDF nutzen.
@@ -233,11 +228,3 @@ document.save("AccessibleTaggedTable.pdf");
 ## Abschluss
 
 In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.PDF für Java barrierefreie getaggte Tabellen in PDFs erstellen. Dieser Prozess verbessert nicht nur die Benutzerfreundlichkeit Ihrer Dokumente, sondern gewährleistet auch die Einhaltung der Barrierefreiheitsstandards.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

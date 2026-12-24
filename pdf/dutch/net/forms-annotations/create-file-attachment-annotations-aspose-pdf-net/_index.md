@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u aantekeningen bij bestandsbijlagen in PDF's kunt toevoegen met Aspose.PDF voor .NET
 
 ## Invoering
@@ -160,12 +153,3 @@ Om verder te verkennen, kunt u overwegen deze oplossing te integreren met andere
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Ga op reis met Aspose.PDF voor .NET en ontgrendel de mogelijkheden van dynamische PDF-manipulatie!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

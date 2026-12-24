@@ -5,12 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET için PDF/A Uyumluluk Eğitimleri
 
 .NET'te PDF/A uyumluluğu için kapsamlı Aspose.PDF eğitimlerimizle arşiv kalitesinde PDF belgeleri oluşturmayı öğrenin. Bu ayrıntılı kılavuzlar PDF/A-1b, PDF/A-2b ve PDF/A-3b uyumlu belgelerin nasıl oluşturulacağını, mevcut PDF'lerin uyumluluk standartlarına göre nasıl doğrulanacağını, standart PDF'lerin arşiv formatına nasıl dönüştürüleceğini ve yaygın uyumluluk sorunlarının nasıl giderileceğini gösterir. Her eğitim, uluslararası standartları karşılayan uzun vadeli koruma belgeleri üreten uygulamalar oluşturmanıza yardımcı olarak arşiv belge senaryoları için çalışan C# kod örnekleri sağlar.
@@ -31,13 +25,11 @@ Aspose.PDF for .NET kullanarak erişilebilir etiketli PDF belgelerinin nasıl ol
 ### [Aspose.PDF for .NET Kullanarak PDF'leri PDF/X-4'e Nasıl Dönüştürebilirsiniz: Adım Adım Kılavuz](./convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 Aspose.PDF for .NET kullanarak standart PDF belgelerini sağlam PDF/X-4 formatına nasıl dönüştüreceğinizi öğrenin. Bu kılavuz kurulum, uygulama ve sorun gidermeyi kapsar.
 
-
 ### [.NET için Aspose.PDF ile PDF/A-1a Nasıl Doğrulanır: Kapsamlı Bir Kılavuz](./validate-pdf-a-1a-aspose-pdf-dotnet/)
 .NET için Aspose.PDF kullanarak PDF/A-1a uyumluluğunu nasıl doğrulayacağınızı öğrenin. Bu kılavuz adım adım talimatlar, kod örnekleri ve entegrasyon ipuçları sunar.
 
 ### [C# ile .NET için Aspose.PDF kullanarak PDF/A Doğrulamada Ustalaşın](./master-pdfa-validation-aspose-pdf-net/)
 Aspose.PDF .NET kullanarak PDF belgelerini PDF/A standartlarına göre nasıl doğrulayacağınızı öğrenin. Adım adım kılavuzumuzla uyumluluğu sağlayın ve belge güvenilirliğini artırın.
-
 
 ### [C# ile PDF/A Nasıl Oluşturulur – Adım Adım Aspose Kılavuzu](./how-to-create-pdf-a-in-c-step-by-step-aspose-guide/)
 Aspose.PDF for .NET kullanarak C# ile PDF/A uyumlu belgeler oluşturmayı adım adım öğrenin.
@@ -56,11 +48,3 @@ Aspose.PDF kullanarak PDF dosyalarını PDF/X-4 formatına nasıl kaydedeceğini
 - [Aspose.PDF'yi Net için indirin](https://releases.aspose.com/pdf/net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

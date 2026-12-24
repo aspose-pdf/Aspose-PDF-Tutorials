@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak extrahovat přílohy PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -189,11 +182,3 @@ Aspose.PDF podporuje různé integrace, včetně cloudových služeb jako AWS La
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu byste měli být dobře vybaveni pro efektivní práci s PDF přílohami pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

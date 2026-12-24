@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中添加和搜索隐藏文本
 
 ## 介绍
@@ -167,11 +161,3 @@ Aspose.PDF 提供多种语言支持，包括 C#、Java 和 Python。
 
 ### 如果遇到问题，如何获得支持？  
 如需支持，您可以访问 Aspose 论坛 [这里](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

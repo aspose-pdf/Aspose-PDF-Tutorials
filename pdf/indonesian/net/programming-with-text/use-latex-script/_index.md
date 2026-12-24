@@ -7,12 +7,6 @@
 "weight": 550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gunakan Skrip Latex Dalam File PDF
 
 ## Perkenalan
@@ -175,11 +169,3 @@ Ya, untuk menggunakannya secara penuh, Anda memerlukan lisensi aktif. Namun, And
 
 ### Dapatkah saya mengedit skrip LaTeX setelah ditambahkan ke PDF?
 Setelah skrip LaTeX ditambahkan dan disimpan dalam PDF, Anda perlu memodifikasi kode sumber dan membuat ulang dokumen untuk membuat perubahan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

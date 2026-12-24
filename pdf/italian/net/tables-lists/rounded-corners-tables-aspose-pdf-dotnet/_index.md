@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare angoli arrotondati nelle tabelle utilizzando Aspose.PDF per .NET: una guida completa per sviluppatori
 
 ## Introduzione
@@ -169,11 +162,3 @@ Per continuare a scoprire cosa Aspose.PDF ha da offrire, ti consigliamo di legge
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Inizia subito a implementare queste tecniche per migliorare i flussi di lavoro di elaborazione dei documenti con Aspose.PDF per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

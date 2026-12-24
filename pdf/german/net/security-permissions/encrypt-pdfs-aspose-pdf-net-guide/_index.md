@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-Dateien mit Aspose.PDF .NET verschlüsseln: Ein umfassender Leitfaden zu Sicherheit und Berechtigungen
 
 ## Einführung
@@ -185,11 +178,3 @@ Bereit für den nächsten Schritt? Versuchen Sie noch heute, diese Funktionen in
 - **Unterstützung**: Diskutieren Sie mit auf [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Wenn Sie dieser Anleitung folgen, sind Sie bestens gerüstet, um Ihre PDF-Dateien mit Aspose.PDF für .NET zu sichern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

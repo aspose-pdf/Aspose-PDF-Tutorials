@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meratakan Anotasi PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap
 ## Perkenalan
 Berjuang dengan PDF yang berantakan dan penuh dengan anotasi merupakan tantangan umum bagi banyak profesional. Tutorial komprehensif ini akan menunjukkan kepada Anda cara menggunakan Aspose.PDF untuk .NET guna meratakan semua anotasi dalam dokumen PDF dengan mulus, memastikan berkas Anda bersih, profesional, dan siap untuk distribusi akhir.
@@ -117,11 +110,3 @@ Next steps include experimenting with other features offered by Aspose.PDF, such
 - [Free Trial Download](https://releases.aspose.com/pdf/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

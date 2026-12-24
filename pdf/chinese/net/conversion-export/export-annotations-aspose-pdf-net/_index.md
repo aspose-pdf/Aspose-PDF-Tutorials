@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 导出 PDF 注释
 
 **使用 Aspose.PDF .NET 高效导出 PDF 注释**
@@ -163,12 +156,3 @@ class PdfAnnotationEditor(annotationEditor) {
 - **购买许可证**： [立即购买](https://purchase.aspose.com/buy)
 - **免费试用**： [获取免费试用版](https://releases.aspose.com/pdf/net/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

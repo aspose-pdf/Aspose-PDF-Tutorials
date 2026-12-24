@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 根据 PDF/UA 标准验证 PDF
 
 ## 介绍
@@ -179,12 +172,3 @@ PDF/UA 标准定义了使 PDF 文档可供所有人访问的要求，特别是�
 - **临时执照：** 通过以下方式申请临时执照 [Aspose临时许可证](https://purchase.aspose.com/temporary-license/)
 
 本教程提供了您在 .NET 中使用 Aspose.PDF 验证 PDF 是否符合可访问性标准所需的一切。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

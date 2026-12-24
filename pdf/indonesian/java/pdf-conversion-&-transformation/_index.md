@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi & Transformasi PDF
-
 
 ## Pengantar Aspose.PDF untuk Java
 
@@ -75,11 +68,3 @@ Pelajari cara meningkatkan interaktivitas PDF dengan JavaScript menggunakan Aspo
 Pelajari cara menambahkan lapisan ke berkas PDF menggunakan Java dengan Aspose.PDF untuk Java. Panduan langkah demi langkah ini menyertakan kode sumber dan mencakup manipulasi PDF dengan mudah.
 ### [Menambahkan Daftar Isi ke PDF yang Ada di Java](./add-table-of-contents-to-existing-pdf-in-java/)
 Pelajari cara menambahkan daftar isi ke PDF di Java menggunakan Aspose.PDF untuk Java. Sempurnakan navigasi dokumen dengan panduan langkah demi langkah ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

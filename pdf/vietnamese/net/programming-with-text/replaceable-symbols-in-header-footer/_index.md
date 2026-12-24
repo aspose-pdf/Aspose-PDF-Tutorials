@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Các ký hiệu có thể thay thế trong Header Footer
 
 ## Giới thiệu
@@ -213,11 +207,3 @@ Có, Aspose.PDF cho phép bạn chỉ định các tiêu đề và chân trang k
 
 ### Làm thế nào để điều chỉnh vị trí đầu trang và chân trang?  
 Bạn có thể điều chỉnh lề và thuộc tính căn chỉnh để kiểm soát vị trí của đầu trang và chân trang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تحرير ملفات PDF باستخدام Aspose.PDF .NET: دليل شامل للتعامل الآمن مع المستندات
 
 في العصر الرقمي، يُعدّ التعامل الآمن مع المعلومات الحساسة أمرًا بالغ الأهمية، خاصةً عند التعامل مع مستندات PDF التي تحتوي على بيانات سرية. إذا واجهتَ يومًا تحديًا في تحرير أجزاء محددة من ملف PDF دون تغيير بنيته أو تنسيقه، فهذا الدليل مُصمّم لك. باستخدام Aspose.PDF .NET، يمكنك تطبيق ميزات التحرير بكفاءة لضمان أمان مستنداتك وتوافقها مع المعايير.
@@ -185,11 +178,3 @@ editor.Save(outputDir);
 - [الوصول إلى النسخة التجريبية المجانية](https://releases.aspose.com/pdf/net/)
 - [معلومات الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

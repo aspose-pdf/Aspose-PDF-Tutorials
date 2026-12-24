@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till en textstämpel till en PDF med hjälp av Aspose.PDF för Java
 
 ## Introduktion
@@ -182,11 +177,3 @@ För att utforska Aspose.PDF:s funktioner ytterligare, besök följande länkar:
 - **Ladda ner:** [Hämta Aspose.PDF för Java](https://releases.aspose.com/pdf/java/)
 - **Köpa:** [Köp en licens](https://purchase.aspose.com/buy)
 - **Gratis provperiod:** [Börja med en gratis provperiod](https://releases.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

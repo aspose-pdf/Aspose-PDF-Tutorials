@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegoldal cseréje PDF fájlban
 
 ## Bevezetés
@@ -145,11 +139,3 @@ Szöveg eltávolításához egyszerűen cserélje ki egy üres karakterláncra (
 
 ### Az Aspose.PDF könyvtár támogatja a szöveg cseréjét jelszóval védett PDF fájlokban?
 Igen, de a szövegcsere végrehajtása előtt fel kell oldania a PDF fájl zárolását a jelszó megadásával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

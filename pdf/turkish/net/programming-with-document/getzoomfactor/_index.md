@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Yakınlaştırma Faktörünü Alın
 
 ## giriiş
@@ -119,11 +113,3 @@ Destek almak için şu adresi ziyaret edebilirsiniz: [Aspose destek forumu](http
 
 ### Aspose.PDF'i web uygulamalarında kullanabilir miyim?
 Kesinlikle! Aspose.PDF hem masaüstü hem de web uygulamalarında kullanılabilir, bu da onu çeşitli geliştirme ihtiyaçları için çok yönlü hale getirir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

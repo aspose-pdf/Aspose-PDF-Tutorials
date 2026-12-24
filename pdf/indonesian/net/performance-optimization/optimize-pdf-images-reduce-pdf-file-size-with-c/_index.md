@@ -24,10 +24,6 @@ title: Optimalkan Gambar PDF – Kurangi Ukuran File PDF dengan C#
 url: /id/net/performance-optimization/optimize-pdf-images-reduce-pdf-file-size-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimalkan Gambar PDF – Kurangi Ukuran File PDF dengan C#  
 
 Pernahkah Anda perlu **mengoptimalkan gambar PDF** tetapi dokumen Anda masih sangat besar? Mengoptimalkan gambar PDF dapat mengurangi megabyte dari sebuah file sambil mempertahankan kualitas visual yang Anda harapkan. Dalam tutorial ini Anda akan menemukan cara sederhana untuk **mengurangi ukuran file PDF**, **menyimpan PDF yang dioptimalkan**, dan bahkan menjawab pertanyaan yang terus mengganggu “**bagaimana cara mengompres gambar PDF**” yang banyak ditanyakan oleh pengembang.
@@ -211,8 +207,3 @@ Siap untuk langkah berikutnya? Coba gabungkan pendekatan ini dengan:
 Cobalah, sesuaikan opsi, dan saksikan PDF Anda menyusut tanpa kehilangan kualitas. Selamat coding!  
 
 ![Tangkapan layar yang menunjukkan ukuran file sebelum‑dan‑sesudah saat mengoptimalkan gambar pdf](/images/optimize-pdf-images-example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

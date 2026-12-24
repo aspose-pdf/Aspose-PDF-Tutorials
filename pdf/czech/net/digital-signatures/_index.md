@@ -5,12 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výukové programy pro digitální podpisy PDF pro Aspose.PDF .NET
 
 Naše tutoriály o digitálním podpisu poskytují komplexní návod pro implementaci funkcí podepisování dokumentů pomocí Aspose.PDF v .NET. Tyto podrobné návody zahrnují používání digitálních podpisů, práci s certifikáty, implementaci vizualizace podpisů, ověřování podepsaných dokumentů a implementaci funkce časového razítka. Každý tutoriál obsahuje podrobné příklady kódu C# pro bezpečné pracovní postupy podepisování, které vám pomohou vytvářet aplikace, které dokáží ověřovat původ dokumentů a zaručit integritu obsahu pomocí kryptograficky bezpečných metod.
@@ -102,7 +96,6 @@ Naučte se, jak v C# pomocí Aspose.PDF podepsat PDF soubor a vložit do něj ob
 ### [Ověření podpisu PDF a přidání Batesova číslování – Kompletní průvodce v C#](./verify-pdf-signature-and-add-bates-numbering-complete-c-guid/)
 Naučte se, jak ověřit digitální podpis PDF a přidat Batesovo číslování pomocí Aspose.PDF v C#.
 
-
 ### [Jak získat podpisy z dokumentu Word v C#](./how-to-get-signatures-from-a-word-document-in-c/)
 
 ### [Jak podepsat PDF pomocí certifikátu – Kompletní průvodce C#](./how-to-sign-pdf-using-certificate-complete-c-guide/)
@@ -125,11 +118,3 @@ Naučte se, jak uložit PDF jako HTML a ověřit digitální podpisy PDF pomocí
 - [Stáhnout Aspose.PDF pro Net](https://releases.aspose.com/pdf/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

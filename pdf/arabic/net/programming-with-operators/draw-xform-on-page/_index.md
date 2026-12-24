@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ارسم XForm على الصفحة
 
 ## مقدمة
@@ -199,11 +193,3 @@ XForm هو نموذج قابل لإعادة الاستخدام يمكنه تغل
 
 ### أين يمكنني العثور على المزيد من الوثائق التفصيلية؟
 يمكنك العثور على وثائق Aspose.PDF الكاملة [هنا](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

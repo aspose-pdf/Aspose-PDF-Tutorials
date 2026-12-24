@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 修剪 PDF 頁面周圍的空白
 ## 介紹
 PDF 文件中過多的空白會導致空間利用率低下，尤其是在列印或以數位方式顯示時。和 **Java 版 Aspose.PDF**，您可以輕鬆修剪這些不必要的邊距，以提高文件的專業性和緊湊性。
@@ -114,11 +109,3 @@ document.save(outputFilePath);
 - **免費試用**：開始免費試用，探索功能 [Aspose 免費試用](https://releases.aspose.com/pdf/java/)
 - **臨時執照**：透過申請臨時執照 [Aspose 臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**：從 Aspose 社群獲取幫助 [論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

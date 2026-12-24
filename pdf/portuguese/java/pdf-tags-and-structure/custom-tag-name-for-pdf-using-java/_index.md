@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nome de tag personalizado para PDF usando Java
-
 
 Neste guia passo a passo, mostraremos o processo de configuração de nomes de tags personalizados para documentos PDF usando Java com o Aspose.PDF para Java. Nomes de tags personalizados ajudam a melhorar a acessibilidade dos seus documentos PDF, tornando-os mais fáceis de usar para pessoas com deficiência.
 
@@ -111,11 +104,3 @@ Você pode usar ferramentas de teste de acessibilidade e leitores de tela para a
 
 ### 5. Existem práticas recomendadas para escolher nomes de tags personalizados?
 Escolha nomes de tags que descrevam o conteúdo com precisão e siga as diretrizes de acessibilidade para consistência e clareza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

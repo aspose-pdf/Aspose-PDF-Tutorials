@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter et aligner des tampons de texte dans les fichiers PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -189,11 +182,3 @@ Traiter les fichiers de manière séquentielle et les utiliser `using` instructi
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Grâce à ce guide, vous serez prêt à ajouter et aligner des tampons de texte dans vos documents PDF avec Aspose.PDF pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

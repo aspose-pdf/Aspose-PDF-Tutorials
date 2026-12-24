@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में आयत बनाएं और भरें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -183,11 +176,3 @@ A5: मानक PDF सुविधाओं का उपयोग करे�
 ## संसाधन
 - **दस्तावेज़ीकरण:** [Aspose.PDF .NET दस्तावेज़ीकरण](https://reference.aspose.com/pdf/net/)
 - **डाउनलोड लाइब्रेरी:** [.NET के लिए Aspose.PDF जारी किया गया](https://releases.aspose.com/pdf/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

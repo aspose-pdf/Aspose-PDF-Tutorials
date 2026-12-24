@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thêm trường biểu mẫu vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -200,11 +193,3 @@ Hướng dẫn này cung cấp phương pháp tiếp cận toàn diện để th
 
 **Câu hỏi 4: Tôi có thể thêm trường biểu mẫu theo chương trình mà không cần sửa đổi nội dung hiện có không?**
 - Có, bạn có thể thêm trường biểu mẫu mà không cần thay đổi nội dung hiện có.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

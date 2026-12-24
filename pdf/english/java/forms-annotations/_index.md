@@ -5,11 +5,6 @@ weight: 7
 url: "/java/forms-annotations/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF Forms and Annotations Tutorials for Aspose.PDF Java
 
 Master PDF interactive features with our comprehensive Aspose.PDF forms and annotations tutorials for Java developers. These practical guides show you how to create and populate PDF forms, implement AcroForms and XFA functionality, add and manage annotations, comments, and markup elements. Each tutorial provides detailed Java code examples for creating interactive PDF documents that support user input, collaboration, and dynamic content presentation.
@@ -83,11 +78,3 @@ Learn how to efficiently modify PDF form fields using Aspose.PDF for Java. This 
 - [Download Aspose.PDF for Java](https://releases.aspose.com/pdf/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

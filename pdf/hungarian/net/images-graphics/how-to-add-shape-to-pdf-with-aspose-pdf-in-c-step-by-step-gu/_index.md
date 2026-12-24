@@ -46,10 +46,6 @@ title: Hogyan adjunk hozzá alakzatot a PDF-hez az Aspose.PDF segítségével C#
 url: /hu/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá alakzatot PDF-hez az Aspose.PDF‑vel C#‑ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan adjunk hozzá alakzatot PDF‑hez**, anélkül hogy alacsony szintű bájtfolyamokkal kellene bajlódni? Sok valós alkalmazásban ki kell emelni egy területet, aláhúzni egy bekezdést, vagy egyszerűen csak egy keretet rajzolni egy aláírásmező köré. A jó hír, hogy az Aspose.PDF ezt gyerekjátékra könnyíti. Ebben az útmutatóban betöltünk egy PDF‑dokumentumot C#‑ban, rajzolunk egy téglalapot, és elmentjük az eredményt – semmi több, semmi kevesebb.
@@ -264,8 +260,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [How to Add Hyperlinks in PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

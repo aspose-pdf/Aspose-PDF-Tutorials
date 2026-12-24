@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafische objecten uit een PDF-bestand verwijderen
 
 ## Invoering
@@ -159,11 +153,3 @@ Ja, Aspose.PDF ondersteunt een breed scala aan beeldmanipulatiefuncties, waarond
 ### Hoe neem ik contact op met de ondersteuning voor Aspose.PDF?
 
 Voor technische ondersteuning, bezoek [Aspose.PDF Ondersteuningsforum](https://forum.aspose.com/c/pdf/10) om hulp te krijgen van het team.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

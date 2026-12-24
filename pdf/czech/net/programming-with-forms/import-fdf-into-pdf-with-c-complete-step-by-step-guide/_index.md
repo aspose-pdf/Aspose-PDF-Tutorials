@@ -41,10 +41,6 @@ title: Import FDF do PDF pomocí C# – Kompletní krok‑za‑krokem průvodce
 url: /cs/net/programming-with-forms/import-fdf-into-pdf-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Import FDF do PDF pomocí C# – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamýšleli, jak **importovat FDF do PDF** bez ručního otevírání Acrobat? Nejste v tom sami. V mnoha podnikovém pracovních postupech obdržíte soubor FDF, který obsahuje hodnoty zadané uživatelem, a potřebujete tyto hodnoty vložit přímo do vyplnitelného PDF formuláře. Dobrá zpráva? Několika řádky C# a knihovnou Aspose.PDF pro .NET můžete celý proces automatizovat—žádné GUI není potřeba.
@@ -213,8 +209,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak importovat XFDF data do PDF pomocí Aspose.PDF .NET: Komplexní průvodce](/pdf/english/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
 - [Jak importovat data PDF formuláře pomocí C# a Aspose.PDF pro .NET: Kompletní průvodce](/pdf/english/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
 - [Export dat PDF do FDF pomocí Aspose.PDF pro Java: Komplexní průvodce](/pdf/english/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

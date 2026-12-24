@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 是否受密碼保護
 
 ## 介紹
@@ -124,11 +118,3 @@ Aspose.PDF for .NET 是一個函式庫，可讓開發人員在 .NET 應用程式
 
 ### 如果我需要臨時執照怎麼辦？
 Aspose 提供臨時許可證，您可以申請 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

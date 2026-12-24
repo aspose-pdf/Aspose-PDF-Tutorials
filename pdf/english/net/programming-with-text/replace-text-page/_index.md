@@ -7,12 +7,6 @@ weight: 370
 url: /net/programming-with-text/replace-text-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Replace Text Page In PDF File
 
 ## Introduction
@@ -145,11 +139,3 @@ To remove text, simply replace it with an empty string (`""`).
 
 ### Does the Aspose.PDF library support replacing text in password-protected PDFs?
 Yes, but you need to unlock the PDF by providing the password before performing text replacement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

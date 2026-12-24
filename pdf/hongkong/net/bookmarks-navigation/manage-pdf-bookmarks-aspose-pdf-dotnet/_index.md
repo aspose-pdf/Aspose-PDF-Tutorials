@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 管理 PDF 書籤
 
 ## 介紹
@@ -151,11 +144,3 @@ Document pdfDocument = new Document(Path.Combine(dataDir, "GetBookmarks.pdf"));
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/pdf/10)
 
 透過遵循本指南，您可以使用 Aspose.PDF 將 PDF 書籤管理有效地整合到您的 .NET 應用程式中。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

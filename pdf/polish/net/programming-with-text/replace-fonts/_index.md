@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zamień czcionki w pliku PDF
 
 ## Wstęp
@@ -144,11 +138,3 @@ Tak, ale najpierw musisz odszyfrować plik PDF za pomocą `Document.Decrypt` met
 
 ### Jak mogę uzyskać pomoc, jeśli napotkam problemy?
 Możesz sprawdzić [forum wsparcia](https://forum.aspose.com/c/pdf/10) po pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit vlastní písma v polích formuláře PDF pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -163,11 +158,3 @@ Jste připraveni jít ještě dál? Ponořte se do níže uvedených zdrojů neb
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 touto příručkou budete dobře vybaveni k přizpůsobení PDF souborů pomocí vlastních fontů a vylepšení uživatelského prostředí ve vašich aplikacích. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

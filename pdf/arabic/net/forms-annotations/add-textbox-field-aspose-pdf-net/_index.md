@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة حقل مربع نص باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -168,12 +161,3 @@ Console.WriteLine("\nTextbox field added successfully.\nFile saved at " + dataDi
 - **النسخة التجريبية المجانية والترخيص المؤقت:** ابدأ بالتجارب المجانية أو اطلب ترخيصًا مؤقتًا من خلال [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/pdf/net/)
 
 ابدأ في إتقان التعامل مع ملفات PDF باستخدام Aspose.PDF لـ .NET اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

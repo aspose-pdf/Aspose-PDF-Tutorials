@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFからPDFAへ
 
 ## 導入
@@ -117,7 +111,6 @@ Console.WriteLine("\nPDF file converted to PDF/A-1b compliant PDF.\nFile saved a
 
 Aspose.PDF for .NET を使って PDF を PDF/A 準拠のドキュメントに変換する、分かりやすいステップバイステップのガイドは以上です。わずか数行のコードで、ファイルを長期にわたって信頼できる準拠形式で保存できます。
 
-
 ## よくある質問
 
 ### PDF/A とは何ですか?
@@ -134,11 +127,3 @@ PDF/A は、電子文書のデジタル保存用に特別に設計された PDF 
 
 ### Aspose.PDF のサポートはどこで受けられますか?
 ご不明な点がございましたら、お気軽に [Aspose サポートフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

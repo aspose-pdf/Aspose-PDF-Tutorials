@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการแบบฟอร์ม PDF ใน .NET ด้วยข้อความภาษาอาหรับโดยใช้ Aspose.PDF
 
 ## การแนะนำ
@@ -179,11 +172,3 @@ pdfDocument.Save(outputDir);
 - **ฟอรั่มสนับสนุน**- [เข้าร่วมชุมชน Aspose](https://forum.aspose.com/c/pdf/10)
 
 ตอนนี้ คุณได้เตรียมความรู้สำหรับการทำงานกับ PDF ใน .NET ไว้แล้ว เริ่มต้นนำฟีเจอร์อันทรงพลังเหล่านี้ไปใช้ในโปรเจ็กต์ของคุณได้เลย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

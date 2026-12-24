@@ -24,10 +24,6 @@ title: Cara Merender PDF menjadi PNG di C# – Panduan Langkah demi Langkah
 url: /id/net/printing-rendering/how-to-render-pdf-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Merender PDF menjadi PNG di C# – Panduan Langkah‑ demi‑ Langkah
 
 Pernah bertanya-tanya **bagaimana cara merender PDF** menjadi file PNG yang tajam tanpa harus berurusan dengan panggilan GDI+ tingkat‑rendah? Anda tidak sendirian. Dalam banyak proyek—bayangkan generator faktur, layanan thumbnail, atau pratinjau dokumen otomatis—Anda perlu mengubah PDF menjadi gambar yang dapat ditampilkan secara langsung oleh browser dan aplikasi seluler.
@@ -241,8 +237,3 @@ Punya pertanyaan atau PDF rumit yang tidak mau dirender? Tinggalkan komentar di 
 ---
 
 ![how to render pdf example](image.png){alt="contoh cara merender pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

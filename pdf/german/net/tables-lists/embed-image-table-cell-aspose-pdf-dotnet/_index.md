@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So betten Sie mit Aspose.PDF für .NET ein Bild in eine Tabellenzelle ein: Eine praktische Anleitung
 
 ## Einführung
@@ -199,11 +192,3 @@ A5: Absolut! Passen Sie Rahmenstile und -stärke mit dem `BorderInfo` Klasse.
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Begeben Sie sich auf Ihre Reise zur Beherrschung der PDF-Bearbeitung mit Aspose.PDF und bringen Sie Ihre Anwendungen auf die nächste Stufe!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj tabelę w pliku PDF
 
 ## Wstęp
@@ -144,11 +138,3 @@ Tak, Aspose.PDF pozwala na scalanie komórek w poziomie lub w pionie za pomocą 
 
 ### Czy mogę dodać tabelę do konkretnej strony w pliku PDF?
 Oczywiście! Zamiast `Pages[1]`, możesz określić dowolny numer strony, na której chcesz wstawić tabelę.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

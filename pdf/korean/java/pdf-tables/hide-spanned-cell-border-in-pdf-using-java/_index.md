@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF에서 셀 테두리 숨기기
-
 
 ## Java를 사용하여 PDF에서 셀 테두리 숨기기 소개
 
@@ -118,11 +111,3 @@ Aspose.PDF for Java는 상업용 라이브러리이지만 평가 목적으로 �
 ### 특정 셀의 테두리를 선택적으로 숨길 수 있나요?
 
 물론입니다! 테이블 구조와 디자인에 따라 테두리 숨기기 논리를 선택적으로 적용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

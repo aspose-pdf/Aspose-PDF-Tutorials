@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmniejsz dokumenty PDF
 
 ## Wstęp
@@ -29,7 +23,6 @@ Zanim przejdziemy do konkretów, upewnijmy się, że masz wszystko, czego potrze
 4. Przykładowy plik PDF: Będziesz również potrzebować przykładowego pliku PDF do pracy. W tym samouczku użyjemy pliku „ShrinkDocument.pdf”.
 
 Gdy już to wszystko masz, możesz zacząć kodować!
-
 
 ## Importuj pakiety
 
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 Ten `"YOUR DOCUMENT DIRECTORY"` jest tylko symbolem zastępczym. Zastąp go rzeczywistą ścieżką, w której przechowywany jest dokument PDF.
 
 Określając ścieżkę pliku, upewniasz się, że program wie, gdzie znaleźć dokument, który chcesz zmniejszyć. Bez tego program nie będzie wiedział, który plik zoptymalizować.
-
 
 ## Krok 2: Otwórz dokument PDF
 
@@ -124,11 +116,3 @@ Oczywiście! Możesz przejść przez katalog plików PDF i zastosować metodę o
 
 ### Czy istnieje sposób na dalsze zmniejszenie plików PDF, jeśli ta metoda nie przyniesie wystarczającego efektu?
 Tak, możesz dodatkowo zmniejszyć rozmiar pliku poprzez kompresję obrazów, zmniejszenie rozdzielczości lub usunięcie niepotrzebnych metadanych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

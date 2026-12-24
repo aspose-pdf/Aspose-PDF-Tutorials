@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل ملفات PDF من RGB إلى تدرج الرمادي باستخدام Aspose.PDF لـ Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -154,11 +149,3 @@ document.save(outputDir + "/output.pdf");
 - **يدعم**: [منتديات أسبوزي](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، يمكنك تحويل ملفات PDF بفعالية من RGB إلى تدرج الرمادي باستخدام Aspose.PDF لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

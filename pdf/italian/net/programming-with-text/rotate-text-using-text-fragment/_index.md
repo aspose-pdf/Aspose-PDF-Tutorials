@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ruota il testo utilizzando un frammento di testo nel file PDF
 
 ## Introduzione
@@ -175,11 +169,3 @@ No, puoi aggiungere tutti i frammenti di testo che desideri. Assicurati solo che
 
 ### Posso modificare frammenti di testo dopo averli aggiunti?
 Sì, una volta aggiunto un frammento di testo, puoi comunque aggiornarne le proprietà o rimuoverlo dalla pagina.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # オプション付きラジオボタン
 
 ## 導入
@@ -208,11 +202,3 @@ Aspose.PDF for .NET は、開発者がプログラムで PDF ドキュメント�
 
 ### Aspose.PDF のサポートはどこで受けられますか?
 サポートについては、 [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10) 専門家やコミュニティのメンバーからの支援を受けることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

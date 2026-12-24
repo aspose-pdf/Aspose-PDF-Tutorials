@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí anotací PDF s Aspose.PDF .NET: Přidávání volného textu do dokumentů
 
 ## Zavedení
@@ -184,11 +177,3 @@ Prozkoumejte další funkce, které nabízí Aspose.PDF, jako je přidávání r
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu jste na dobré cestě k vylepšení PDF dokumentů pomocí volně dostupných textových anotací pomocí Aspose.PDF pro .NET. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

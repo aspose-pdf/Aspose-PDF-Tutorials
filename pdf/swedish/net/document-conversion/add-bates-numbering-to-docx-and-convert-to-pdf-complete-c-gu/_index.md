@@ -23,10 +23,6 @@ title: Lägg till Bates-nummerering i DOCX och konvertera till PDF – Komplett 
 url: /sv/net/document-conversion/add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till Bates-nummerering i DOCX och konvertera till PDF – Komplett C#-guide
 
 Har du någonsin behövt **add bates numbering** i ett juridiskt memorandum men varit osäker på hur du automatiserar det? Du är inte ensam. På många byråer är den manuella processen att stämpla varje sida en riktig tidsförbrukare, och risken för ett missat nummer kan bli kostsam.  
@@ -226,8 +222,3 @@ Varje ämne bygger på samma grundkoncept – att läsa in ett dokument, konfigu
 Vi har gått igenom en komplett, end‑to‑end‑lösning för **add bates numbering** i en DOCX‑fil, **convert docx to pdf**, och **save document as pdf** med anpassade, sekventiella sidnummer. Koden är kort, beroendena är minimala, och tillvägagångssättet är tillräckligt flexibelt för både små advokatbyråprojekt och storskaliga företags‑pipelines.
 
 Prova det, justera prefixet, experimentera med nummerformat, så har du ett robust verktyg i din utvecklarverktygslåda. Om du stöter på problem eller har idéer för vidare automation, lämna en kommentar nedan – glad kodning!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF fájlok JavaScript használatával történő fejlesztése az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -172,11 +165,3 @@ Ez az útmutató végigvezetett az Aspose.PDF for .NET hatékony funkcióin, a P
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el PDF-testreszabási útját még ma az Aspose.PDF for .NET segítségével, és tárja fel a dokumentumkezelés új lehetőségeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

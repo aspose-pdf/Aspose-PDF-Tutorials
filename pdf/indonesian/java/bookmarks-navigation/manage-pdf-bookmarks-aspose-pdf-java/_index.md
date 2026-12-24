@@ -65,11 +65,6 @@ url: /id/java/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Buat Outline PDF dan Kelola Bookmark dengan Aspose.PDF untuk Java
 
 ## Pendahuluan
@@ -278,12 +273,3 @@ Silakan [coba mengimplementasikan solusi ini](https://releases.aspose.com/pdf/ja
 - [Tutorial Bookmark PDF dan Navigasi untuk Aspose.PDF Java](/pdf/java/bookmarks-navigation/)  
 - [Tutorial Aspose PDF Java: Cara Mengontrol Aksi Buka PDF – Panduan Lanjutan](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)  
 - [Buat PDF Interaktif - Tambahkan Tautan JavaScript Menggunakan Aspose.PDF untuk Java](/pdf/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,11 +69,6 @@ url: /de/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschung der PDF‑zu‑HTML‑Konvertierung mit Schriftart‑Substitution mithilfe von Aspose.PDF für Java
 
 ## Einführung
@@ -251,11 +246,3 @@ pdf.save(outputDir, options);
 - [PDF‑zu‑HTML‑Konvertierung: Schriftart‑Substitutions‑Warnungen erfassen mit Aspose.PDF für Java](/pdf/java/conversion-export/capture-font-substitution-warnings-pdf-html-conversion-asposepdf-java/)
 - [Wie man PDF nach HTML in Java mit Aspose.PDF konvertiert: Bestimmte Schriftarten ausschließen](/pdf/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose-pdf/)
 - [pdf zu html java – PDF nach HTML mit eingebetteten Ressourcen konvertieren mit Aspose.PDF für Java](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

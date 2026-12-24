@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF頁面操作
-
 
 在 PDF 文件操作領域，控制和優化單一頁面的能力至關重要。使用 Aspose.PDF for Java，這些任務變得簡單。我們的教學將引導您完成 PDF 頁面操作的複雜步驟，讓您輕鬆重新排列、擷取和增強頁面。無論您需要合併多個 PDF、分割文件或新增浮水印，我們的逐步說明和原始程式碼範例都將協助您有效率地實現 PDF 頁面操作目標。
 
@@ -47,11 +40,3 @@
 了解如何使用 Aspose.PDF for Java 程式庫將 HTML 字串新增至 PDF 文件。本逐步指南將透過原始程式碼範例向您展示該過程。
 ### [使用 Java 在 PDF 中新增旋轉文本](./add-rotated-text-in-pdf-using-java/)
 了解如何使用 Java 將旋轉文字插入 PDF 文件。按照包含程式碼範例的詳細逐步指南，使用旋轉文字增強您的 PDF。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

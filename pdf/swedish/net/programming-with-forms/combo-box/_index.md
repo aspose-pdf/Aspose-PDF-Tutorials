@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kombinationsruta
 
 ## Introduktion
@@ -131,11 +125,3 @@ Ja, istället för att skapa ett nytt dokument kan du läsa in en befintlig PDF 
 
 ### Behöver jag en licens för att använda Aspose.PDF för .NET?
 Även om Aspose.PDF för .NET erbjuder en gratis provperiod, behöver du en giltig licens för full funktionalitet. Du kan få en [tillfällig licens](https://purchase.aspose.com/temporary-license/) för att testa alla funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konversi dan Beri Anotasi pada PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap
 
 Mengelola dokumen digital secara efisien sangat penting bagi bisnis dan individu saat ini. Mengonversi file PDF menjadi gambar atau menyorot teks meningkatkan visibilitas dan kegunaan dokumen. Panduan ini menunjukkan cara menggunakan **Aspose.PDF untuk .NET** untuk tugas ini.
@@ -187,11 +180,3 @@ Langkah selanjutnya dapat melibatkan penjelajahan fungsionalitas tambahan yang d
 ## Bagian FAQ
 1. **Bisakah saya mengubah semua halaman PDF menjadi gambar?**
    Ya, ulangi setiap halaman dan terapkan proses konversi untuk mengekstrak gambar dari setiap halaman.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

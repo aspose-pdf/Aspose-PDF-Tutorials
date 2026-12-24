@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat anotaci odkazu
 
 ## Zavedení
@@ -160,11 +154,3 @@ Můžete se podívat na [dokumentace](https://reference.aspose.com/pdf/net/) pro
 
 ### Co dělat, když potřebuji podporu?
 Pokud narazíte na nějaké problémy, můžete vyhledat pomoc na [fórum podpory](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

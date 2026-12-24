@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment supprimer une image spécifique d'une page PDF avec Aspose.PDF pour Java
 
 ## Introduction
@@ -169,11 +164,3 @@ A5 : Utilisez le `decrypt` méthode avec votre mot de passe avant d'effectuer to
 - **Soutien**: [Forum communautaire Aspose](https://forum.aspose.com/c/pdf/10)
 
 Maintenant que vous êtes équipé de ces connaissances, allez-y et essayez de les mettre en œuvre dans vos projets !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

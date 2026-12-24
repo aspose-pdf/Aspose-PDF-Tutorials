@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डायनेमिक XFA फॉर्म को PDF में मानक एक्रोफॉर्म में बदलें
-
 
 ## डायनेमिक XFA फॉर्म को PDF में मानक एक्रोफॉर्म में बदलने का परिचय
 
@@ -94,11 +87,3 @@ pdfDocument.save(dataDir + "output.pdf");
 ### मैं Java के लिए Aspose.PDF कहां से डाउनलोड कर सकता हूं?
 
 आप Java लाइब्रेरी के लिए Aspose.PDF को यहां से डाउनलोड कर सकते हैं [इस लिंक](https://releases.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

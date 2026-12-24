@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea rettangolo riempito
 
 ## Introduzione
@@ -179,11 +173,3 @@ Puoi acquistare Aspose.PDF visitando la pagina di acquisto [Qui](https://purchas
 
 ### Quali tipi di forme posso creare con Aspose.PDF?
 Utilizzando la libreria Aspose.PDF è possibile creare varie forme, tra cui rettangoli, cerchi, linee e altro ancora.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

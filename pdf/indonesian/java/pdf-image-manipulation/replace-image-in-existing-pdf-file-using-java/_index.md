@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengganti Gambar di File PDF yang Ada menggunakan Java
-
 
 ## Pengantar untuk Mengganti Gambar di File PDF yang Ada menggunakan Java
 
@@ -114,11 +107,3 @@ Aspose.PDF untuk Java mendukung berbagai format gambar, termasuk JPEG, PNG, GIF,
 ### Bagaimana saya bisa mendapatkan dukungan atau bantuan lebih lanjut?
 
 Untuk dukungan dan sumber daya tambahan, Anda dapat mengunjungi dokumentasi Aspose.PDF untuk Java di [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

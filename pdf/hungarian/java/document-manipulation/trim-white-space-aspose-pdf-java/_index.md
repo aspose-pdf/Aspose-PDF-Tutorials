@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Üres területek vágása PDF oldalak körül Aspose.PDF for Java programmal
 ## Bevezetés
 A PDF dokumentumokban található túlzott üres terület a hely nem hatékony felhasználásához vezethet, különösen nyomtatás vagy digitális megjelenítés esetén. **Aspose.PDF Java-hoz**, könnyedén levághatja ezeket a felesleges margókat, hogy javítsa dokumentumai professzionalizmusát és tömörségét.
@@ -114,11 +109,3 @@ Az Aspose.PDF for Java használatával PDF dokumentumokban az oldalak körüli �
 - **Ingyenes próbaverzió**: Kezdje ingyenes próbaverzióval, hogy felfedezhesse a funkciókat a következő címen: [Aspose ingyenes próbaverziók](https://releases.aspose.com/pdf/java/)
 - **Ideiglenes engedély**Ideiglenes engedély igénylése a következőn keresztül: [Aspose ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Kérjen segítséget az Aspose közösségtől a következő címen: [Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

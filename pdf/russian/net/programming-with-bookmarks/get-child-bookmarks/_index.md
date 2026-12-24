@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить детские закладки в PDF-файле
 
 ## Введение
@@ -132,11 +126,3 @@ Aspose.PDF для .NET — это мощная библиотека, котор�
 
 ### Что делать, если мне нужна поддержка?
 Если у вас есть вопросы или вам нужна помощь, вы можете посетить форум поддержки Aspose. [здесь](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

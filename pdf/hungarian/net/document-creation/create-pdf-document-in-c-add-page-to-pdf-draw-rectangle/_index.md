@@ -26,10 +26,6 @@ title: PDF dokumentum létrehozása C#‑ban – Oldal hozzáadása a PDF‑hez 
 url: /hu/net/document-creation/create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum létrehozása C#‑ban – Oldal hozzáadása a PDF‑hez és téglalap rajzolása
 
 Valaha is szükséged volt **pdf dokumentum létrehozására** C#‑ban, de nem tudtad, hol kezdjed? Nem vagy egyedül – a legtöbb fejlesztő ugyanebben a helyzetben van, amikor először próbálkozik programozott PDF‑generálással. A jó hír, hogy az Aspose.Pdf‑vel néhány sor kóddal fel tudsz hozni egy PDF‑et, hozzáadhatsz egy oldalt, elhelyezhetsz rajta egy téglalapot, majd elmentheted a PDF‑et fájlba.
@@ -217,8 +213,3 @@ Ha érdekelnek a haladóbb stílusok – például gradientek, forgatások vagy 
 Mindent lefedtünk, ami a **pdf dokumentum létrehozásához** C#‑ban az Aspose.Pdf‑vel szükséges: a dokumentum inicializálása, **oldal hozzáadása a pdf‑hez**, téglalap rajzolása **hogyan adjunk hozzá téglalapot**, és végül **pdf mentése fájlba**. A teljes példa azonnal futtatható, és a fenti tippek segítenek elkerülni a leggyakoribb fejfájásokat.
 
 Próbáld ki
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

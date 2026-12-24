@@ -51,11 +51,6 @@ url: /hi/java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java में Aspose.PDF के साथ PDF बुकमार्क कैसे जोड़ें
 
 PDF बुकमार्क को प्रोग्रामेटिकली जोड़ने से आप एक स्थिर दस्तावेज़ को एक इंटरैक्टिव, आसानी से नेविगेट करने योग्य संसाधन में बदल सकते हैं। इस गाइड में आप Aspose.PDF for Java का उपयोग करके **PDF बुकमार्क कैसे जोड़ें**, Table of Contents (TOC) बनाना, व्यूअर प्रेफ़रेंसेज़ को संपादित करना, और अपडेटेड फ़ाइल को सहेजना सीखेंगे—बिना मैन्युअल एडिटिंग या थर्ड‑पार्टी टूल्स के।
@@ -181,11 +176,3 @@ A: एक ही लाइसेंस एक ही मशीन पर सभ�
 - [Aspose.PDF for Java API का उपयोग करके PDF बुकमार्क अपडेट करना&#58; एक चरण‑दर‑चरण गाइड](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Aspose.PDF for Java का उपयोग करके PDFs में Table of Contents (TOC) बनाना&#58; एक डेवलपर गाइड](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Aspose.PDF के साथ PDF बुकमार्क पुनः प्राप्त करना Java – पूर्ण गाइड](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

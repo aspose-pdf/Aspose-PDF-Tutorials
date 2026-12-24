@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un fichier PDF multicouche Deuxième approche
 
 ## Introduction
@@ -153,11 +147,3 @@ Oui, vous pouvez modifier l'opacité en ajustant le `Alpha` composant de la `Col
 
 ### Comment puis-je déplacer des éléments vers différentes positions dans le PDF ?  
 Vous pouvez ajuster le `Left` et `Top` propriétés du `FloatingBox` pour repositionner n'importe quel élément.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

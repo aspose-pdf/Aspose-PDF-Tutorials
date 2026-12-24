@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověřit PDF soubor
 
 ## Zavedení
@@ -142,11 +136,3 @@ Zkontrolujte výstupní soubor protokolu (`ua-20.xml`) pro konkrétní problémy
 
 ### Mohu získat zkušební verzi souboru Aspose.PDF?  
 Ano! Zkušební verzi zdarma si můžete stáhnout z [Stránka s vydáním Aspose](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: วิธีลบฟอนต์ฝังใน PDF – คู่มื�
 url: /th/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีลบฟอนต์ที่ฝังอยู่ใน PDF – คำแนะนำเต็มด้วย C#
 
 เคยสงสัย **วิธีลบฟอนต์ที่ฝังอยู่ใน PDF** ที่ทำให้ไฟล์ขยายใหญ่ขึ้นหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่น ตัวสร้างรายงานอัตโนมัติหรือสายงานประมวลผลเป็นชุด—สตรีมฟอนต์ที่ซ่อนอยู่เหล่านั้นอาจเพิ่มขนาดเป็นเมกะไบต์โดยไม่มีเหตุผลที่ดี ข่าวดีคือ ด้วยไม่กี่บรรทัดของ C# และ Aspose.Pdf คุณสามารถลบฟอนต์เหล่านั้นได้อย่างสะอาด และผลลัพธ์คือเอกสารที่บางลงและพกพาง่ายขึ้น
@@ -233,8 +229,3 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.pdf"))
 - [Unembed Fonts in PDFs Using Aspose.PDF for .NET&#58; Reduce File Size and Improve Performance](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [How to Embed and Subset Fonts in PDFs Using Aspose.PDF for .NET - A Comprehensive Guide](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [How to Remove All Attachments from a PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

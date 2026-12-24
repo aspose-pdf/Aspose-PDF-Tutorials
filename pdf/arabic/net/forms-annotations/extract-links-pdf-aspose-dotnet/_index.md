@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحميل مستند PDF وتكراره واستخراج الروابط باستخدام Aspose.PDF لـ .NET
 
 في عصرنا الرقمي، تُعدّ إدارة المعلومات واستخراجها بكفاءة من ملفات PDF أمرًا بالغ الأهمية للشركات والمطورين على حد سواء. سيرشدك هذا البرنامج التعليمي الشامل خطوة بخطوة حول كيفية تحميل مستند PDF، وتصفح صفحاته، واستخراج تعليقات الروابط التشعبية باستخدام Aspose.PDF لـ .NET.
@@ -170,12 +163,3 @@ public static void ExtractLinkAnnotations(Page page)
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، ستكتسب المهارات اللازمة لإدارة مستندات PDF بفعالية باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

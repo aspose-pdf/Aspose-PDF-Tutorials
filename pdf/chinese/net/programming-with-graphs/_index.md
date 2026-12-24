@@ -6,12 +6,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用图形进行编程
 
 图形编程教程将指导您完成在 PDF 文件中创建和操作图形的各个步骤。您将学习如何绘制线条、矩形和自定义形状，以及如何配置颜色和填充图案。此外，本教程还将向您展示如何控制对象的 Z 轴顺序、自定义虚线长度以及如何使用透明色。掌握这些知识后，您将能够使用 Aspose.PDF for .NET 在 PDF 文档中创建视觉上引人入胜且具有交互性的演示文稿。
@@ -29,11 +23,3 @@ Aspose.PDF for .NET 的图形编程教程面向各个级别的开发人员，从
 | [创建具有 Alpha 颜色的矩形](./create-rectangle-with-alpha-color/) 通过本分步教程学习如何使用 Aspose.PDF for .NET 在 PDF 中创建透明矩形。轻松使用 Alpha 颜色增强您的 PDF。|  
 | [划线长度](./dash-length/) 学习如何使用 Aspose.PDF for .NET 自定义 PDF 中的虚线图案，并遵循我们的分步指南。非常适合为您的文档添加样式。|  
 | [绘制线](./drawing-line/) 学习如何使用 Aspose.PDF for .NET 在 PDF 文档中绘制线条。本分步指南涵盖了如何设置文档、添加线条以及保存文件。|  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

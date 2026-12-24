@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกหน้าเฉพาะจาก PDF โดยใช้ Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -173,11 +168,3 @@ extractedPageDocument.save("YOUR_OUTPUT_DIRECTORY/extracted_pages.pdf");
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/pdf/java/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

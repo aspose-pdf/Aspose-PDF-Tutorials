@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके अनुलग्नक कैसे जोड़ें और PDF को PDF/A में कैसे बदलें
 
 ## परिचय
@@ -182,11 +175,3 @@ Aspose.PDF का उपयोग करते समय प्रदर्श�
 - [सहायता फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड का पालन करके, आपको .NET लाइब्रेरी के लिए Aspose.PDF का उपयोग करके PDF अनुलग्नकों और रूपांतरणों को संभालने के लिए अच्छी तरह से सुसज्जित होना चाहिए। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

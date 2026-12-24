@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriales de tablas y listas PDF para Aspose.PDF Java
 
 Aprenda a crear documentos PDF bien estructurados con nuestros tutoriales de Java de Aspose.PDF para tablas y listas. Estas guías detalladas muestran cómo crear y formatear tablas, implementar listas y contenido con viñetas, extraer datos tabulares y administrar estilos de tabla mediante programación. Cada tutorial incluye ejemplos de código Java que muestran cómo crear documentos PDF profesionales con un formato consistente y contenido estructurado que mejora la legibilidad y la presentación de los datos.
@@ -53,11 +48,3 @@ Aprenda a agregar y ajustar tablas en documentos PDF sin problemas con Aspose.PD
 - [Descargar Aspose.PDF para Java](https://releases.aspose.com/pdf/java/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

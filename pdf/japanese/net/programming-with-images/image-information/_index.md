@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルの画像情報
 
 ## 導入
@@ -150,7 +144,6 @@ else if (opDo != null)
 
 おめでとうございます！Aspose.PDF for .NET を使用してPDFファイルから画像情報を抽出する実用的な例を作成しました。この機能は、レポート作成、データ抽出、カスタムPDFビューアなど、様々なアプリケーションでPDFドキュメントを分析または操作する必要がある開発者にとって非常に役立ちます。 
 
-
 ## よくある質問
 
 ### Aspose.PDF ライブラリとは何ですか?
@@ -167,11 +160,3 @@ Aspose.PDF ライブラリは、.NET アプリケーションで PDF ファイ�
 
 ### Aspose のサポートを受けるにはどうすればよいですか?
 サポートフォーラムにアクセスできます [ここ](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

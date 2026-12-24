@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแรกในการสร้างไฟล์ PDF หลายชั้น
 
 ## การแนะนำ
@@ -160,11 +154,3 @@ pdf.Save(dataDir + "CreateMultiLayerPdf_out.pdf");
 
 ### มีวิธีดูตัวอย่าง PDF ก่อนบันทึกหรือไม่  
 ตัว Aspose.PDF เองไม่มีฟีเจอร์แสดงตัวอย่าง แต่คุณสามารถเปิดไฟล์ที่บันทึกในโปรแกรมดู PDF เพื่อตรวจสอบผลลัพธ์ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

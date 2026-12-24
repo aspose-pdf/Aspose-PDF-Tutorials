@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie ekstrakcji plików PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -238,11 +231,3 @@ Opanowałeś już wyodrębnianie tekstu i obrazów z plików PDF za pomocą Aspo
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę z efektywną obsługą plików PDF dzięki Aspose.PDF dla platformy .NET i przenieś możliwości przetwarzania danych na wyższy poziom!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

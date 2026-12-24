@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-bilder
-
 
 I PDF-dokumentens värld är bilder ofta avgörande för att förmedla information effektivt. I vår serie handledningar kommer vi att avslöja konsten att manipulera PDF-bilder med Aspose.PDF för Java. Oavsett om du är en utvecklare som strävar efter att förbättra dina bildhanteringsfärdigheter eller helt enkelt vill skapa visuellt tilltalande PDF-filer, kommer dessa handledningar att vara din guide till att bemästra konsten att arbeta med bilder i Java-baserade PDF-filer.
 
@@ -47,11 +40,3 @@ Lär dig hur du extraherar bildegenskaper från PDF-filer i Java med Aspose.PDF 
 Lär dig hur du extraherar bilder från en PDF-fil med Java och Aspose.PDF för Java. Steg-för-steg-guide med källkod. Lås upp PDF-bildextrahering nu.
 ### [Hämta namn på bilder inbäddade i PDF-fil med hjälp av Java](./get-name-of-images-embedded-in-pdf-file-using-java/)
 Lär dig hur du extraherar namn på inbäddade bilder från PDF-filer med Java och Aspose.PDF för Java. Steg-för-steg-guide med källkod för effektiv PDF-datautvinning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

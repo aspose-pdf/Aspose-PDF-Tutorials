@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Update Bookmark Titles & Styles in PDFs Using Aspose.PDF for .NET
 ## Introduction
 Enhance the visual appeal of your PDF documents by customizing bookmarks. With Aspose.PDF for .NET, updating bookmark titles and applying styles like italics and bold is seamless. This tutorial guides you through using Aspose.PDF to update PDF bookmarks efficiently.
@@ -146,11 +139,3 @@ A5: Implement try-catch blocks around your save logic to gracefully manage any e
 - **Free Trial:** [Aspose.PDF Free Trials](https://releases.aspose.com/pdf/net/)
 - **Temporary License:** [Apply for Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum:** [Join the Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

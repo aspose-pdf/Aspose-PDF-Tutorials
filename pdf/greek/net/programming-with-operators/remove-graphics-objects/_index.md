@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση γραφικών αντικειμένων σε αρχείο PDF
 
 ## Εισαγωγή
@@ -159,11 +153,3 @@ doc.Save(dataDir + "No_Graphics_out.pdf");
 ### Πώς μπορώ να επικοινωνήσω με την υποστήριξη για το Aspose.PDF;
 
 Για τεχνική υποστήριξη, επισκεφθείτε την ιστοσελίδα [Φόρουμ υποστήριξης Aspose.PDF](https://forum.aspose.com/c/pdf/10) για να λάβω βοήθεια από την ομάδα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

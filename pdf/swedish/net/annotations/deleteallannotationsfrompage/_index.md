@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort alla anteckningar från sidan
 
 ## Introduktion
@@ -113,11 +107,3 @@ Nej, bara anteckningarna tas bort. Resten av PDF-innehållet förblir oförändr
 
 ### Kan jag selektivt ta bort vissa typer av annoteringar?
 Ja, Aspose.PDF låter dig filtrera och ta bort specifika annoteringstyper om det behövs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

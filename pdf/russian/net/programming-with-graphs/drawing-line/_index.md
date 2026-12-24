@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Линия рисования
 
 ## Введение
@@ -155,11 +149,3 @@ Console.WriteLine("\nLine drawn successfully across the page.\nFile saved at " +
 
 ### Что делать, если я хочу добавить строки в существующий PDF-файл вместо создания нового?
 Вы можете загрузить существующий PDF-файл, используя `Document` а затем используйте аналогичные методы для добавления строк на существующие страницы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

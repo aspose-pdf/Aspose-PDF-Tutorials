@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ongebruikte objecten uit een PDF-bestand verwijderen
 
 ## Invoering
@@ -120,11 +114,3 @@ Nadat u de geoptimaliseerde PDF hebt opgeslagen, kunt u de wijzigingen niet meer
 
 ### Is er een licentie vereist om Aspose.PDF voor .NET te gebruiken?
 Ja, Aspose.PDF voor .NET vereist een licentie om alle functies te ontgrendelen. U kunt een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) of koop een volledige licentie [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

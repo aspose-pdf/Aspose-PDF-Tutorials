@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mit Smartcard unterschreiben und dabei das Signaturfeld verwenden
 
 ## Einführung
@@ -197,11 +191,3 @@ Sie können die `PdfFileSignature` Klasse in Aspose.PDF, um die Signaturen in Ih
 
 ### Wo finde ich weitere Dokumentation zu Aspose.PDF?
 Sie können die [Aspose.PDF-Dokumentation](https://reference.aspose.com/pdf/net/) für weitere Details und Beispiele.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

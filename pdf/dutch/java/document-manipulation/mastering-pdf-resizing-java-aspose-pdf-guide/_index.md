@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-inhoud in Java formaat wijzigen met Aspose.PDF: een stapsgewijze handleiding
 
 ## Invoering
@@ -209,11 +204,3 @@ A5: Controleer regelmatig de Maven- of Gradle-repositories en werk uw afhankelij
 - **Aankoop:** [Koop Aspose-producten](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Probeer Aspose PDF](https://releases.aspose.com/pdf/java/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

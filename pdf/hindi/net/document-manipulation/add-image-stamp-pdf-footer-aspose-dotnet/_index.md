@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF के फ़ुटर में इमेज स्टैम्प कैसे जोड़ें
 
 ## परिचय
@@ -170,12 +163,3 @@ pdfDocument.Save(outputPath);
 - **सहयता मंच:** [Aspose PDF समुदाय समर्थन](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF के साथ अपने PDF दस्तावेज़ों को बेहतर बनाने की अपनी यात्रा शुरू करें, और आज ही इसकी शक्तिशाली सुविधाओं का लाभ उठाएं!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

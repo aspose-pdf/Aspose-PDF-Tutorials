@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till länk- och fritextanteckningar till en PDF med Aspose.PDF för Java
 
 ## Introduktion
@@ -200,11 +195,3 @@ Om du är redo att prova att implementera dessa lösningar själv, se till att k
 ## Resurser
 - **Dokumentation:** [Aspose.PDF för Java-referens](https://reference.aspose.com/pdf/java/)
 - **Ladda ner:** [Senaste utgåvorna](https://releases.aspose.com/PDF/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

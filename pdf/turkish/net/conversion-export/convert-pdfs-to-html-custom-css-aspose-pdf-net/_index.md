@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak Özel CSS ile PDF'leri Etkileşimli HTML'ye Dönüştürün
 
 ## giriiş
@@ -207,11 +200,3 @@ Büyük PDF dosyalarıyla çalışırken aşağıdakileri göz önünde bulundur
 Bu eğitim, Aspose.PDF .NET kullanarak PDF'leri etkileşimli HTML'ye dönüştürme adımlarında size yol gösterdi. Hedef dizinleri nasıl temizleyeceğinizi, belge dönüştürme ayarlarınızı nasıl başlatacağınızı ve yapılandıracağınızı ve cilalı bir web sunumu için özel CSS stratejileri nasıl uygulayacağınızı öğrendiniz.
 
 Bunu daha da ileri götürmeye hazır mısınız? Aspose.PDF'nin ek özelliklerini keşfedin ve bu çözümleri CMS platformları veya e-ticaret siteleri gibi daha geniş sistemlere entegre etmeyi düşünün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

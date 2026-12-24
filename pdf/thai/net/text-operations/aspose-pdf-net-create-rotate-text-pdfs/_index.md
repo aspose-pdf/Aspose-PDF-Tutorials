@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เชี่ยวชาญการจัดการข้อความ PDF ด้วย Aspose.PDF สำหรับ .NET: หมุนและปรับแต่งข้อความใน PDF
 
 ## การแนะนำ
@@ -201,12 +194,3 @@ A: แน่นอน Aspose.PDF สำหรับ .NET ได้รับก�
 
 ## ทรัพยากร
 - **เอกสารประกอบ**- [Aspose.PDF สำหรับเอกสาร .NET](https://www.aspose.com/docs/display/pdfnet/Home)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

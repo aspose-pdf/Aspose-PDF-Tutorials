@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tetapkan Tautan Tujuan Dalam File PDF
 
 ## Perkenalan
@@ -134,11 +128,3 @@ Anda dapat menemukan dokumentasi yang lebih lengkap [Di Sini](https://reference.
 
 ### Bagaimana cara mendapatkan dukungan untuk Aspose.PDF?
 Anda dapat mengakses [forum dukungan](https://forum.aspose.com/c/pdf/10) untuk bantuan dan pertanyaan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

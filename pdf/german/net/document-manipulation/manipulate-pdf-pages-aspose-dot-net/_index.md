@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effiziente PDF-Seitenbearbeitung mit Aspose.PDF für .NET
 
 ## Einführung
@@ -190,11 +183,3 @@ Sie beherrschen nun die wichtigsten Techniken zur Bearbeitung von PDFs mit Aspos
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Beginnen Sie noch heute mit der effizienten Bearbeitung von PDFs mit Aspose.PDF und erschließen Sie neues Potenzial bei Ihren Dokumentenverarbeitungsaufgaben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

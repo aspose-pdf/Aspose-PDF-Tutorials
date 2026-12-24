@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Элементы структуры текста в файле PDF
 
 ## Введение
@@ -165,11 +159,3 @@ Aspose.PDF для .NET — это библиотека, которая позв�
 
 ### Могу ли я создавать PDF-файлы на других языках программирования с помощью Aspose?  
 Да, Aspose предлагает библиотеки для различных языков программирования, включая Java, Python и другие.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

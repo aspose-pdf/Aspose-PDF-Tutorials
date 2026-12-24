@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Fügen Sie mit Aspose.PDF für .NET lokale Hyperlinks zu PDFs hinzu: Ein umfassender Leitfaden
 
 ## Einführung
@@ -149,12 +142,3 @@ Bereit zur Implementierung? Nutzen Sie diese Schritte, um Ihre Projekte mit den 
 - **Kostenlose Testversion**: [Kostenlose Testversion von Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

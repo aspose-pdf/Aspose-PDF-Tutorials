@@ -7,14 +7,7 @@ weight: 12
 url: /java/pdf-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Bookmarks
-
 
 In the realm of PDF document manipulation, bookmarks are an invaluable feature for enhancing navigation and user experience. With Aspose.PDF for Java, our tutorials will guide you through the art of crafting interactive PDF bookmarks that make your documents not just informative but also highly accessible. In these tutorials, you'll gain hands-on experience in creating bookmarks, defining their hierarchy, and linking them to specific content within your PDFs.
 
@@ -40,11 +33,3 @@ Learn how to view expanded bookmarks in PDFs using Aspose.PDF for Java. Enhance 
 Learn how to retrieve PDF bookmarks efficiently using Aspose.PDF for Java in this comprehensive guide.
 ### [Update Bookmarks in PDFs](./update-bookmarks-pdfs/)
 Learn how to update PDF bookmarks efficiently using Aspose.PDF for Java. Our step-by-step guide simplifies the process.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

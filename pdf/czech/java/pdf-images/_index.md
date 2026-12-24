@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obrázky ve formátu PDF
-
 
 Ve světě PDF dokumentů jsou obrázky často nedílnou součástí efektivního sdělování informací. V naší sérii tutoriálů vám odhalíme umění manipulace s obrázky v PDF pomocí Aspose.PDF pro Javu. Ať už jste vývojář, který si chce zlepšit dovednosti v oblasti práce s obrázky, nebo chcete jednoduše vytvářet vizuálně poutavé PDF soubory, tyto tutoriály vám pomohou zvládnout umění práce s obrázky v PDF souborech založených na Javě.
 
@@ -47,11 +40,3 @@ Naučte se, jak extrahovat vlastnosti obrázků z PDF souborů v Javě pomocí A
 Naučte se, jak extrahovat obrázky ze souboru PDF pomocí Javy s Aspose.PDF pro Javu. Podrobný návod se zdrojovým kódem. Odemkněte extrakci obrázků PDF hned teď.
 ### [Získejte název obrázků vložených do souboru PDF pomocí Javy](./get-name-of-images-embedded-in-pdf-file-using-java/)
 Naučte se, jak extrahovat názvy vložených obrázků ze souborů PDF pomocí Javy a Aspose.PDF pro Javu. Podrobný návod se zdrojovým kódem pro efektivní extrakci dat z PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

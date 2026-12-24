@@ -33,10 +33,6 @@ title: C#でAspose.PDFを使って空のPDFディクショナリを作成する�
 url: /ja/net/programming-with-document/how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for C#で空のPDF辞書を作成する方法
 
 PDFファイルを処理中に **空のPDF辞書を作成** する必要がある場合、本ガイドでは Aspose.PDF for .NET を使用してその手順を正確に示します。透過性やブレンドモード、あるいはカスタムのグラフィックスステートを調整する場合でも、以下の手順で `ExtGState` 辞書を安全かつ効率的に編集できます。
@@ -223,8 +219,3 @@ class Program
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

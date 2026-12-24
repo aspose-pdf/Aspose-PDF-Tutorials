@@ -23,10 +23,6 @@ title: Aspose로 PDF에 태그 지정하는 방법 – PDF 접근성 태그 완�
 url: /ko/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose로 PDF에 태그 지정하기 – PDF 접근성 태그 완전 가이드
 
 스크린 리더가 책처럼 PDF를 읽을 수 있도록 **PDF에 태그를 지정하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 PDF를 접근 가능하게 만들 필요가 있을 때 논리 구조를 실제로 생성하는 API 호출을 몰라 난관에 봉착합니다. 이 튜토리얼에서는 Aspose를 사용해 PDF 파일에 태그를 지정하고, 요소 순서를 설정하며, 헤딩 PDF 요소를 추가하는 실용적인 엔드‑투‑엔드 예제를 단계별로 안내합니다. 마지막까지 하면 규정 준수를 위한 완전 태그가 지정된 문서를 얻게 됩니다.
@@ -245,8 +241,3 @@ namespace AsposeTagPdfDemo
 ![how to tag pdf example](/images/how-to-tag-pdf.png "Screenshot showing a tagged PDF outline – how to tag pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

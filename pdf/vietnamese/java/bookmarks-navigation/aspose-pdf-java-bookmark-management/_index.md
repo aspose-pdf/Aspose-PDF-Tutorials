@@ -75,11 +75,6 @@ url: /vi/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa dấu trang trong PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -261,17 +256,8 @@ A: Truy cập tài liệu chính thức tại [Aspose documentation](https://ref
 **Kiểm tra với:** Aspose.PDF for Java 25.3  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Lấy Dấu trang PDF Java với Aspose.PDF – Hướng dẫn đầy đủ](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Cách tạo Dấu trang PDF và Quản lý Điều hướng bằng Aspose.PDF cho Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Cách cập nhật Dấu trang PDF bằng API Aspose.PDF cho Java: Hướng dẫn từng bước](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

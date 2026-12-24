@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vložit obrázek SVG do buňky tabulky PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -171,12 +164,3 @@ Načtěte PDF soubor pomocí Aspose.PDF, upravte jej podle potřeby přidáním 
 - **Podpora:** [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Tato komplexní příručka si klade za cíl poskytnout vám znalosti a nástroje potřebné k vylepšení vašich PDF souborů pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

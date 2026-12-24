@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の正しいパスワードを決定する
 
 ## 導入
@@ -145,11 +139,3 @@ PDFのロック解除は、コンテンツへのアクセス権がある場合�
 
 ### Aspose.PDF のサポートはどこで受けられますか?
 ご質問やサポートについては、 [Aspose サポートフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

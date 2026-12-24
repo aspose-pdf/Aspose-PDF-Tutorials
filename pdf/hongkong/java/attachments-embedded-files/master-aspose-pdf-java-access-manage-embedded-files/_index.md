@@ -69,11 +69,6 @@ url: /zh-hant/java/attachments-embedded-files/master-aspose-pdf-java-access-mana
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose PDF for Java 提取附件
 
 ## 簡介
@@ -267,12 +262,3 @@ A: 前往 [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10) 或參考官�
 - [如何使用 Aspose.PDF for Java 建立 PDF 嵌入附件 - 開發者指南](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [如何使用 Aspose.PDF for Java 高效移除 PDF 附件](/pdf/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/)
 - [從 PDF Portfolio 中提取嵌入檔案 - Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

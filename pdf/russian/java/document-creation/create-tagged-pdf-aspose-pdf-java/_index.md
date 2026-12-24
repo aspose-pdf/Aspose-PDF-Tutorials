@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание доступных тегированных PDF-файлов с помощью Aspose.PDF для Java: пошаговое руководство
 
 Создание доступных PDF-документов необходимо для того, чтобы все, включая пользователей с ограниченными возможностями, могли эффективно получать доступ к вашему контенту. Это руководство проведет вас через процесс создания тегированного PDF-документа с помощью Aspose.PDF для Java. Выполнив эти шаги, вы узнаете, как улучшить доступность и структуру ваших PDF-файлов.
@@ -179,11 +174,3 @@ document.save(outputDir + "AccessibleTaggedPDF.pdf");
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Начните создавать доступные PDF-файлы уже сегодня и расширьте охват своих документов!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

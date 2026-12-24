@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη HTML χρησιμοποιώντας DOM και Αντικατάσταση Περιεχομένου σε Java
-
 
 ## Εισαγωγή
 
@@ -105,12 +98,3 @@ pdfDocument.save("output.pdf");
 
 ### 5. Υπάρχουν άλλες βιβλιοθήκες Java για εργασία με PDF;
    Ενώ το Aspose.PDF για Java είναι μια αξιόπιστη επιλογή, μπορείτε να εξερευνήσετε εναλλακτικές βιβλιοθήκες όπως το iText και το PDFBox για εργασία με PDF σε Java. Κάθε βιβλιοθήκη έχει τα μοναδικά της χαρακτηριστικά και δυνατότητες, οπότε επιλέξτε αυτήν που ταιριάζει καλύτερα στις ανάγκες του έργου σας.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

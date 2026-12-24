@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 样式和格式
-
 
 PDF 样式和格式是创建美观且专业的 PDF 文档的关键。在本系列教程中，我们将利用 Aspose.PDF for Java 的强大功能深入探讨这些主题。无论您是想提升 PDF 操作技能的开发人员，还是想优化文档美观度的设计师，这些教程都能帮助您掌握使用 Java 进行 PDF 样式和格式设置的技巧。
 
@@ -45,11 +38,3 @@ PDF 样式和格式是创建美观且专业的 PDF 文档的关键。在本系�
 学习如何使用 Aspose.PDF for Java 在 Java 中设置 PDF 表格行的样式。本指南内容全面，可自定义颜色、添加边框等。
 ### [使用 Java 在 PDF 中设置文本结构样式](./style-text-structure-in-pdf-using-java/)
 按照我们的分步指南学习如何使用 Java 设置 PDF 中的文本结构样式。自定义字体、颜色、超链接等，打造专业级的文档。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

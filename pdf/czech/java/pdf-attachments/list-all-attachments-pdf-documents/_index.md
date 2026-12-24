@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seznam všech příloh v dokumentech PDF
-
 
 ## Úvod do seznamu všech příloh v dokumentech PDF
 
@@ -102,11 +95,3 @@ Aspose.PDF pro Javu zvládá PDF soubory různých velikostí, ale výkon se mů
 ### Kde najdu další zdroje a dokumentaci k Aspose.PDF pro Javu?
 
 Komplexní dokumentaci a zdroje pro Aspose.PDF pro Javu naleznete na adrese [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

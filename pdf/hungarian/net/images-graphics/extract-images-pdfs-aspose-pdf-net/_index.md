@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Képek kinyerése PDF-folyamokból az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -180,11 +173,3 @@ V: Igen, a képeket a mentés előtt manipulálhatja .NET könyvtárakkal, péld
 - **Támogatási fórum:** [Aspose PDF-támogatás](https://forum.aspose.com/c/pdf/10)
 
 Böngészd át ezeket az anyagokat részletesebb információkért és segítségért. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

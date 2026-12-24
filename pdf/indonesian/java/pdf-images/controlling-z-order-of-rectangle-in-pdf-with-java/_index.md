@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengontrol Urutan Z Persegi Panjang dalam PDF dengan Java
-
 
 ## Perkenalan
 
@@ -111,11 +104,3 @@ Ya, Aspose.PDF untuk Java bersifat serbaguna dan dapat digunakan untuk tugas PDF
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi untuk Aspose.PDF untuk Java?
 
 Anda dapat menjelajahi dokumentasi terperinci dan contoh kode lebih lanjut di [Dokumentasi Aspose.PDF untuk Java](https://reference.aspose.com/pdf/java/) halaman.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

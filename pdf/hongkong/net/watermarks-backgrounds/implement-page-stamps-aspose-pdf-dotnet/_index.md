@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 中新增頁面印章
 
 在當今的數位環境中，以程式設計方式修改 PDF 文件對於企業和開發人員來說至關重要。新增浮水印、標誌或圖章可確保文件之間的一致性。本教學將指導您使用 Aspose.PDF for .NET（一個強大的 PDF 操作庫）新增頁面戳記。
@@ -154,11 +147,3 @@ fileStamp.Close();
 - **免費試用**： [Aspose 免費試用](https://releases.aspose.com/pdf/net/)
 - **臨時執照**： [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

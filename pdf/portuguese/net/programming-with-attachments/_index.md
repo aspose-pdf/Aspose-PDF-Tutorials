@@ -6,12 +6,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programação com anexos
 
 Os tutoriais do Aspose.PDF para .NET sobre programação com anexos fornecem instruções passo a passo para trabalhar com anexos em documentos PDF. Aprenda a adicionar, extrair e excluir anexos, bem como gerenciar suas propriedades.
@@ -27,11 +21,3 @@ Estes tutoriais guiarão você pelas diferentes etapas para manipular anexos em 
 | [Obtenha todos os anexos em arquivo PDF](./get-all-the-attachments/) | Aprenda como extrair todos os anexos de um arquivo PDF usando o Aspose.PDF para .NET neste tutorial passo a passo. |  
 | [Obter informações do anexo](./get-attachment-info/) | Aprenda como recuperar informações de anexos de arquivos PDF usando o Aspose.PDF para .NET neste tutorial abrangente. |  
 | [Obter anexo individual em arquivo PDF](./get-individual-attachment/) | Aprenda como extrair anexos individuais de arquivos PDF usando o Aspose.PDF para .NET neste tutorial passo a passo. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

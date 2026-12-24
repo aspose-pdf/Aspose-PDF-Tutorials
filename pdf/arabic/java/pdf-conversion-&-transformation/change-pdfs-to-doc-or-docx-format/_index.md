@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير ملفات PDF إلى تنسيق DOC أو DOCX
-
 
 ## 1. المقدمة
 
@@ -87,11 +80,3 @@ Aspose.PDF for Java هي مكتبة تجارية، ولكنها تقدم نسخ�
 ### أين يمكنني العثور على وثائق Aspose.PDF لـ Java؟
 
 يمكنك العثور على وثائق Aspose.PDF لـ Java على [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

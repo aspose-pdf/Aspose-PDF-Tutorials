@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvjelzők frissítése PDF fájlban
 
 ## Bevezetés
@@ -127,11 +121,3 @@ Természetesen! Módosíthatsz más tulajdonságokat is, például `Destination`
 
 ### Szükségem van licencre az Aspose.PDF for .NET használatához?  
 Igen, szükséged lesz licencre a termelési célú felhasználáshoz. Azonban beszerezhetsz egyet [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) fejlesztési célokra vagy a [ingyenes próba](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

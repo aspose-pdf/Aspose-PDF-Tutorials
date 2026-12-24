@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dekripsi File PDF Menggunakan Kata Sandi Pemilik dengan Aspose.PDF untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -180,11 +175,3 @@ Jelajahi fitur tambahan pustaka Aspose.PDF atau pertimbangkan untuk mengintegras
 - [Uji Coba Gratis](https://releases.aspose.com/pdf/java/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

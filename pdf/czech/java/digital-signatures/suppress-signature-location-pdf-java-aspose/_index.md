@@ -68,11 +68,6 @@ url: /cs/java/digital-signatures/suppress-signature-location-pdf-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Potlačení umístění podpisu v PDF pomocí Java a Aspose.PDF
 
 ## Úvod
@@ -278,12 +273,3 @@ A: Ne. Vizuální pole jsou nezávislá na podkladovém kryptografickém haši; 
 - [Vytvoření a podepsání PDF pomocí Aspose.PDF for Java: Kompletní průvodce digitálními podpisy v Javě](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [Mistrovství digitálních podpisů v PDF pomocí Aspose.PDF for Java: Komplexní průvodce](/pdf/java/digital-signatures/master-digital-signatures-pdf-java-guide/)
 - [Jak přidat datum expirace do PDF pomocí Aspose.PDF Java pro zabezpečení dokumentů](/pdf/java/document-manipulation/aspose-pdf-java-expires-pdf-javascript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

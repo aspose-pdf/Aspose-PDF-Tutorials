@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Görünmez Açıklama
 
 ## giriiş
@@ -124,11 +118,3 @@ Eklemek istediğiniz her açıklama için açıklama oluşturma sürecini tekrar
 
 ### PDF belgemin birden fazla sayfası varsa ne olur?  
 Açıklamayı oluştururken sayfa numarasını değiştirerek belirtebilirsiniz. `doc.Pages[1]` istenilen sayfa indeksine.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

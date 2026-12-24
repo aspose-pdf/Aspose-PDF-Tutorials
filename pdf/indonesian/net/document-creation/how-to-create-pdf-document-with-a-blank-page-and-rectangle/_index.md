@@ -51,10 +51,6 @@ title: Cara membuat dokumen PDF dengan halaman kosong dan persegi panjang
 url: /id/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat PDF document dengan halaman kosong dan persegi panjang
 
 Jika Anda perlu **create PDF document** secara programatis, panduan ini menunjukkan solusi lengkap dalam C#. Anda akan belajar cara menambahkan halaman kosong, menggambar persegi panjang pada halaman tersebut, dan akhirnya menyimpan file PDF. Contoh ini menggunakan pustaka Aspose.PDF, yang bekerja dengan .NET 6+ dan .NET Framework 4.5+.
@@ -239,9 +235,3 @@ Selanjutnya, jelajahi topik terkait seperti **adding text**, **embedding images*
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

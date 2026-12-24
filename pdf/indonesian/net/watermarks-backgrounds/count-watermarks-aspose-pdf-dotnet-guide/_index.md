@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menghitung Tanda Air dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -178,12 +171,3 @@ A5: Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk p
 - **Forum Dukungan:** https://forum.aspose.com/c/pdf/10
 
 Terapkan solusi ini dalam proyek Anda hari ini dan sederhanakan proses manajemen dokumen Anda seperti belum pernah sebelumnya!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

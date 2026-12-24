@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में संरचना तत्व बनाएं
 
 इस ट्यूटोरियल में, हम यह पता लगाएंगे कि Aspose.PDF लाइब्रेरी के साथ जावा का उपयोग करके PDF में संरचना तत्व कैसे बनाया जाता है। संरचना तत्व PDF दस्तावेज़ों को सुलभ बनाने और सामग्री के लिए तार्किक संरचना प्रदान करने के लिए आवश्यक हैं।
@@ -93,11 +87,3 @@ Aspose.PDF दस्तावेज़न का अन्वेषण करन
 ### क्या सभी PDF के लिए संरचना तत्व आवश्यक हैं?
 
 यद्यपि संरचना तत्व पहुंच के लिए आवश्यक हैं, उनका उपयोग आपके पीडीएफ दस्तावेज़ों की विशिष्ट आवश्यकताओं पर निर्भर करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

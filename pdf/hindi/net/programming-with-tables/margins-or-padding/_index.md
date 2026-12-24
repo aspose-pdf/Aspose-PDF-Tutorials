@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मार्जिन या पैडिंग
 
 ## परिचय
@@ -207,11 +201,3 @@ Aspose समुदाय उनके माध्यम से विस्त
 
 ### क्या अस्थायी लाइसेंस प्राप्त करने का कोई तरीका है?
 बिलकुल! परीक्षण के उद्देश्य से, आप अस्थायी लाइसेंस के लिए आवेदन कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

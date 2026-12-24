@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar link de aplicativo em arquivo PDF
 
 ## Introdução
@@ -159,11 +153,3 @@ Com certeza! Para qualquer dúvida relacionada ao suporte, visite o [Fórum de S
 
 ### Como obtenho uma licença temporária para o Aspose?  
 Você pode obter uma licença temporária em [esta página](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

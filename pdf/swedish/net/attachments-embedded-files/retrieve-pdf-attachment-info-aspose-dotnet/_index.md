@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här hämtar du information om PDF-bilagor med Aspose.PDF för .NET
 
 ## Introduktion
@@ -161,11 +154,3 @@ Försök att implementera lösningen i ditt nästa projekt för att se själv hu
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Med den här guiden är du nu rustad att hantera PDF-bilagor effektivt med Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

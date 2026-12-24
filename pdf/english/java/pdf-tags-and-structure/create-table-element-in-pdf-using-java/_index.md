@@ -7,15 +7,7 @@ weight: 12
 url: /java/pdf-tags-and-structure/create-table-element-in-pdf-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Table Element in PDF using Java
-
-
 
 Tables are a fundamental part of PDF documents, allowing you to present data in a structured and organized manner. In this comprehensive guide, we will walk you through the process of creating and customizing tables in PDF documents using Java and the powerful Aspose.PDF for Java library. By the end of this tutorial, you'll have a deep understanding of how to create tables that suit your specific needs.
 
@@ -126,11 +118,3 @@ By following these steps, you can create tables that suit your specific requirem
 
 ### Where can I find advanced table customization options?
    Explore the [Aspose.PDF for Java documentation](https://reference.aspose.com/pdf/java/) for a comprehensive list of features and customization options for PDF tables.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

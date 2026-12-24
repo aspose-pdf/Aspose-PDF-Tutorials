@@ -46,10 +46,6 @@ url: /zh/java/document-creation/create-professional-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PDF for Java 设置自定义 PDF 页面尺寸
 
 ## 介绍
@@ -311,11 +307,3 @@ A: 当然；在保存之前调用 `document.convertToPdfA()` 以生成符合 PDF
 - [精通使用 Aspose.PDF for Java 创建和自定义 PDF：轻松创建自定义 PDF](/pdf/java/document-creation/aspose-pdf-java-create-custom-pdfs/)
 - [使用 Aspose.PDF for Java 为 PDF 添加页码：完整指南](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
 - [综合指南：使用 Aspose.PDF for Java 创建和样式化 PDF](/pdf/java/document-creation/create-style-pdfs-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

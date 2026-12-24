@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak Etiketli PDF'ler Oluşturun ve Yönetin
 
 ## giriiş
@@ -189,11 +182,3 @@ Belge oluşturma yeteneklerinizi daha da geliştirmek için Aspose.PDF'nin resim
 - **Geçici Lisans:** [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 
 Belge yönetimi yeteneklerinizi artırmak için bugün bu çözümleri uygulamaya çalışın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

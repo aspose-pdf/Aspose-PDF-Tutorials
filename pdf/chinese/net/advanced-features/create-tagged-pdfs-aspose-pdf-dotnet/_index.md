@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 创建带标签的 PDF：分步指南
 
 ## 介绍
@@ -177,11 +170,3 @@ document.Save(dataDir + "IllustrationStructureElements.pdf");
 - **购买**：购买许可证以获得完整访问权限 [Aspose 购买网站](https://purchase.aspose.com/buy)
 - **免费试用**：立即开始免费试用 [此链接](https://releases.aspose.com/pdf/net/)
 - **临时执照**：从 [这里](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

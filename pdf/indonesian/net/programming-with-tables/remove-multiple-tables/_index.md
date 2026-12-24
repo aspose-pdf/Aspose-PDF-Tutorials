@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Beberapa Tabel Dalam Dokumen PDF
 
 ## Perkenalan
@@ -136,11 +130,3 @@ Ya, Anda dapat menggunakan Aspose.PDF dengan fungsionalitas terbatas, atau menga
 
 ### Bagaimana cara menginstal Aspose.PDF untuk .NET?
 Anda dapat menginstal Aspose.PDF melalui NuGet di Visual Studio atau mengunduhnya dari [Aspose merilis halaman](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

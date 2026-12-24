@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi XML sang PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -211,11 +204,3 @@ Cho phép ghi nhật ký trong ứng dụng của bạn hoặc sử dụng các 
 - **Mua:** Thăm nom [Trang mua hàng Aspose](https://purchase.aspose.com/buy) để biết thêm thông tin.
 - **Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí tại [Bản dùng thử miễn phí của Aspose](https://downloads.aspose.com/pdf/net/).
 - **Giấy phép tạm thời:** Yêu cầu cấp giấy phép tạm thời từ [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

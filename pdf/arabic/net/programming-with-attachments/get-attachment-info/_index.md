@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على معلومات المرفق
 
 ## مقدمة
@@ -127,11 +121,3 @@ Aspose.PDF for .NET هي مكتبة تسمح للمطورين بإنشاء مس�
 
 ### ما هي أنواع الملفات التي يمكنني تضمينها في ملف PDF؟
 يمكنك تضمين أنواع مختلفة من الملفات، بما في ذلك الصور والمستندات وجداول البيانات، طالما أنها مدعومة بتنسيق PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

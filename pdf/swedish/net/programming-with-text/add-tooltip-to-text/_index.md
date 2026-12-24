@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till verktygstips till text i PDF-fil
 
 ## Introduktion
@@ -185,11 +179,3 @@ Absolut! Aspose.PDF låter dig lägga till olika interaktiva element som hyperl�
 
 ### Var kan jag hitta ytterligare dokumentation om Aspose.PDF?
 Du kan kolla in dokumentationen [här](https://reference.aspose.com/pdf/net/) för mer djupgående vägledning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

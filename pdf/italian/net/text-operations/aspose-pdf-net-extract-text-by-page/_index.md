@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Estrarre testo da ogni pagina utilizzando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -171,11 +164,3 @@ Pronti a spingervi oltre? Implementate queste tecniche nel vostro prossimo proge
 - **Licenza temporanea**: Ottieni più tempo di valutazione tramite [Licenze temporanee Aspose](https://purchase.aspose.com/temporary-license/)
 
 Sfrutta la potenza di Aspose.PDF per .NET nel tuo prossimo progetto e scopri subito come estrarre in modo efficiente il testo dai PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

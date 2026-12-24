@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvářet tagované PDF soubory pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -177,11 +170,3 @@ Jste připraveni to vyzkoušet? Využijte to, co jste se dnes naučili, a začn�
 - **Nákup**Kupte si licenci pro plný přístup na [Nákupní web Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí na [tento odkaz](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence**Získejte dočasnou licenci od [zde](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

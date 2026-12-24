@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Remove PDF Annotations Using Aspose.PDF for .NET: A Complete Guide
 
 ## Introduction
@@ -158,12 +151,3 @@ A5: While direct previewing isn't part of this feature, you can programmatically
 - **Support Forum**: [Ask Questions](https://forum.aspose.com/c/pdf/10)
 
 By following this guide, you can enhance your document management process and leverage the power of Aspose.PDF for .NET to its fullest potential. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

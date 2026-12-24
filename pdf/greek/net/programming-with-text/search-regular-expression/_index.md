@@ -7,12 +7,6 @@
 "weight": 440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναζήτηση κανονικής έκφρασης σε αρχείο PDF
 
 ## Εισαγωγή
@@ -154,11 +148,3 @@ foreach (TextFragment textFragment in textFragmentCollection)
 
 ### Πώς μπορώ να χειριστώ σφάλματα εάν δεν βρεθεί το μοτίβο;
 Εάν δεν βρεθούν αντιστοιχίες, το `TextFragmentCollection` θα είναι κενό. Μπορείτε να χειριστείτε αυτό το σενάριο με έναν απλό έλεγχο πριν κάνετε επανάληψη των αποτελεσμάτων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

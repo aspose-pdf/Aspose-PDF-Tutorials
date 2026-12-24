@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild in eine Tabellenzelle einfügen
 
 ## Einführung
@@ -212,11 +206,3 @@ Aspose.PDF bietet eine kostenlose Testversion an, mit der Sie die Funktionen erk
 
 ### Wo finde ich Unterstützung zu Aspose.PDF?  
 Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) für Community-Hilfe und Fehlerbehebung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

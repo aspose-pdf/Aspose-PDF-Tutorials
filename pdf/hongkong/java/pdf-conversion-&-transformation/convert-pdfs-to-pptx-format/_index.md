@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PDF 轉換為 PPTX 格式
-
 
 ## PDF 轉換為 PPTX 格式的簡介
 
@@ -107,11 +100,3 @@ Aspose.PDF for Java 支援各種 Java 版本。查看文件以了解相容性詳
 ### 在哪裡可以找到更多 Aspose.PDF for Java 的範例和文件？
 
 您可以在 Aspose 網站上找到大量文件和程式碼範例 [這裡](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

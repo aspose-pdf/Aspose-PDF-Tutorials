@@ -70,23 +70,11 @@ og_description: Aspose.Pdf for .NET을 사용하여 PDF의 테이블 셀을 사�
 og_image_alt: Aspose.Pdf for .NET을 사용하여 PDF의 테이블 셀 배경색, 테두리 및 패딩을 스타일링하는 방법을 보여주는 가이드
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET을 사용하여 PDF의 테이블 셀 배경, 테두리 및 패딩을 사용자 지정합니다.
 이 튜토리얼에서는 PDF 문서를 생성하고, 두 열 테이블을 추가하며, 각 셀의 모양을 정확히 제어하는 방법을 보여줍니다. 배경색을 설정하고, 테두리를 정의하며, 패딩을 조정함으로써 테이블 데이터를 돋보이게 하고 깔끔하게 만들 수 있습니다. 예제는 Aspose.Pdf Document 및 Table 클래스를 사용하여 각 스타일 옵션을 시연합니다.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -124,12 +112,3 @@ A: 예, 특정 `BorderSide`를 사용하여 `BorderInfo`를 생성하고(예: `n
 
 **Q: 위에 표시된 코드 이후에 테이블에 세 번째 행을 추가하려면 어떻게 해야 하나요?**  
 A: `Row newRow = dataTable.Rows.Add();`와 같이 새 `Row`를 인스턴스화한 뒤, 이전 행과 동일하게 `newRow.Cells`에 셀을 추가합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

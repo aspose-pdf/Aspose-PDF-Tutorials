@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo PDF có thể truy cập được với hình ảnh bằng Aspose.PDF cho Java
 
 **Hướng dẫn đầy đủ về việc tạo PDF có gắn thẻ với các tính năng trợ năng**
@@ -122,11 +117,3 @@ Khám phá thêm nhiều tính năng của Aspose.PDF bằng cách tìm hiểu s
 - [Diễn đàn hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách làm theo hướng dẫn này, bạn đang trên đường tạo ra các tài liệu PDF dễ truy cập và chuyên nghiệp với Aspose.PDF cho Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

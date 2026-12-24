@@ -56,10 +56,6 @@ title: วิธีสร้างไฟล์ PDF สรุปด้วย Aspo
 url: /th/net/programming-with-text/how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง PDF สรุปด้วย Aspose.Pdf.AI ใน C#
 
 หากคุณต้องการ **สร้างไฟล์ PDF สรุป** โดยอัตโนมัติ บทแนะนำนี้จะแสดงให้คุณเห็นอย่างชัดเจน ด้วย Aspose.Pdf.AI คุณสามารถ **สรุป PDF** เอกสาร ดึงสรุปเป็นข้อความธรรมดา และสร้าง PDF ใหม่ที่มีเฉพาะข้อมูลสำคัญที่สุด
@@ -277,8 +273,3 @@ class Program
 
 - [วิธีสร้าง Tagged PDFs ด้วย Aspose.PDF สำหรับ .NET: คู่มือขั้นสูง](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [วิธีสร้าง PDF Portfolio ด้วย Aspose.PDF สำหรับ .NET: คู่มือครบวงจร](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

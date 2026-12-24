@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Forçar renderização de tabela em nova página em PDF usando Java
-
 
 ## Introdução à renderização de tabela de força em nova página em PDF usando Java
 
@@ -132,11 +125,3 @@ Sim, o Aspose.PDF para Java é adequado para geração de PDF em larga escala e 
 ### Posso forçar quebras de página em pontos específicos do documento PDF?
 
 Sim, você pode forçar quebras de página em pontos específicos do documento PDF manipulando o `IsInNewPage` propriedade conforme demonstrado neste artigo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

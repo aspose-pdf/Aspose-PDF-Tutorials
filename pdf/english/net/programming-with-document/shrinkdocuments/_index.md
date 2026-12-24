@@ -7,12 +7,6 @@ weight: 350
 url: /net/programming-with-document/shrinkdocuments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shrink PDF Documents
 
 ## Introduction
@@ -29,7 +23,6 @@ Before we get into the nitty-gritty, let’s make sure you have everything you n
 4. Sample PDF: You’ll also need a sample PDF file to work with. In this tutorial, we’ll use "ShrinkDocument.pdf."
 
 Once you have all these, you’re ready to start coding!
-
 
 ## Import Packages
 
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 The `"YOUR DOCUMENT DIRECTORY"` is just a placeholder. Replace it with the actual path where your PDF document is stored.
 
 By specifying the file path, you make sure the program knows where to find the document you want to shrink. Without this, the program won’t know which file to optimize.
-
 
 ## Step 2: Open the PDF Document
 
@@ -124,11 +116,3 @@ Absolutely! You can loop through a directory of PDFs and apply the optimization 
 
 ### Is there a way to shrink PDFs further if this method doesn’t reduce the size enough?
 Yes, you can further reduce the file size by compressing images, reducing the resolution, or removing unnecessary metadata.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

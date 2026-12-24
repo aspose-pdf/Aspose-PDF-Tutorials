@@ -77,10 +77,6 @@ title: دليل إرشادي لتراكب الصور في PDF – إضافة ق�
 url: /ar/net/images-graphics/image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل تغطية الصورة PDF – إضافة قناع وتفعيل الاختيار التلقائي للدرج
 
 هل تساءلت يوماً كيف تُنشئ **image overlay pdf** دون قضاء ساعات في تعديل تدفقات PDF منخفضة المستوى؟ لست وحدك. سواءً كنت تُعد ملفات جاهزة للطباعة لمطبعة تجارية أو تحتاج فقط إلى إخفاء علامة مائية خلف شعار، فإن طريقة نظيفة لتراكب صورة تُعد مهارة لا غنى عنها.  
@@ -275,8 +271,3 @@ class Program
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [How to Add an Image Header to PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [How to Add Image Footers to PDFs Using Aspose.PDF .NET in C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

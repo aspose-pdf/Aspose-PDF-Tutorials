@@ -77,11 +77,6 @@ url: /zh/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 将 PDF 书签导出为 XML
 
 ## 介绍
@@ -264,17 +259,8 @@ A: API 本身仅导出为 XML；但您可以使用标准转换工具将生成的
 **测试环境：** Aspose.PDF 24.11 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [Aspose PDF Java 教程 - 使用 Aspose.PDF 展开 PDF 书签](/pdf/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/)
 - [检索 PDF 书签 Java 完整指南 – 使用 Aspose.PDF](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [如何使用 Aspose.PDF for Java 更新 PDF 书签：一步步指南](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

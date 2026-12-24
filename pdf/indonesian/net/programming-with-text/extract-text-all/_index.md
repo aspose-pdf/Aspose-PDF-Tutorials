@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Semua Teks Dalam File PDF
 
 ## Perkenalan
@@ -147,11 +141,3 @@ Anda dapat menemukan dukungan dan diskusi komunitas di [Forum Aspose](https://fo
 
 ### Dalam format apa saya dapat menyimpan teks yang diekstrak?
 Anda dapat menyimpan teks ke berbagai format seperti `.txt`Bahasa Indonesia: `.docx`, atau bahkan langsung ke dalam basis data.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

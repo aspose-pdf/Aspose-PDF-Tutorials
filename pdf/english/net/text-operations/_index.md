@@ -5,12 +5,6 @@ weight: 4
 url: "/net/text-operations/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Text Manipulation Tutorials for Aspose.PDF .NET
 
 Our text operations tutorials provide detailed guidance for manipulating text content in PDF documents with .NET. Follow these practical guides to learn how to add, format, replace, and extract text, work with different fonts and text styles, implement text search functionality, and create text-rich PDF documents. These tutorials include complete C# code examples for common text operations, helping you build applications that can precisely control text content in PDF files.
@@ -173,7 +167,6 @@ Learn how to style text in tagged PDF documents with Aspose.PDF for .NET. This g
 ### [How to summarize PDF with Aspose.Pdf.AI – complete guide](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 Learn how to generate concise summaries of PDF documents using Aspose.Pdf.AI with a step-by-step guide.
 
-
 ## Additional Resources
 
 - [Aspose.PDF for Net Documentation](https://docs.aspose.com/pdf/net/)
@@ -181,11 +174,3 @@ Learn how to generate concise summaries of PDF documents using Aspose.Pdf.AI wit
 - [Download Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

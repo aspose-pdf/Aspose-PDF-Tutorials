@@ -23,12 +23,6 @@ title: วิธีสร้าง PDF/A ด้วย C# – คู่มือ 
 url: /th/net/pdfa-compliance/how-to-create-pdf-a-in-c-step-by-step-aspose-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง PDF/A ด้วย C# – คู่มือ Aspose ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีสร้าง PDF/A** โดยไม่ต้องบิดหัวของคุณไหม? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาจำนวนมากเจออุปสรรคเมื่อพวกเขาต้องการไฟล์ PDF/A‑4 ที่พร้อมสำหรับการเก็บถาวร แต่มีเพียง PDF ธรรมดาอยู่ในมือ ข่าวดีคือ? ด้วย Aspose.Pdf คุณสามารถแปลง PDF ธรรมดานั้นให้เป็น PDF/A ที่เป็นไปตามมาตรฐานได้ด้วยเพียงไม่กี่บรรทัดของโค้ด
@@ -234,8 +228,3 @@ using (var outputStream = new System.IO.MemoryStream())
 ### Happy Coding!  
 
 ตอนนี้คุณมีวิธีที่มั่นคงและพร้อมใช้งานในระดับ production เพื่อ **how to create pdf/a** ด้วย Aspose.Pdf แล้ว ปรับเปลี่ยนพาธ, สลับเวอร์ชันคอนเวอร์เตอร์, หรือเชื่อมต่อกับ pipeline การสร้างเอกสารที่ใหญ่ขึ้นได้ตามต้องการ มีคำถามหรือเจอกรณีขอบแปลก ๆ? แสดงความคิดเห็นด้านล่าง—เรามาต่อยอดการสนทนากันต่อ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

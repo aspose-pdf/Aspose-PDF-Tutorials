@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg elhelyezése a kép körül PDF fájlban
 
 ## Bevezetés
@@ -193,11 +187,3 @@ Igen, a `MarginInfo` Az objektum lehetővé teszi az elemek közötti kitöltés
 
 ### Lehet linkeket beilleszteni a szövegbe?
 Határozottan! HTML formátumú szövegbe beágyazhat hiperhivatkozásokat a következő használatával: `<a>` címke.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

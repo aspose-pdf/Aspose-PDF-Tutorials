@@ -52,10 +52,6 @@ title: C# में बेट्स नंबरिंग विकल्प क
 url: /hi/net/programming-with-stamps-and-watermarks/how-to-set-bates-numbering-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Bates नंबरिंग विकल्प कैसे सेट करें – पूर्ण गाइड
 
 यदि आपको C# में **how to set bates numbering options** चाहिए, तो यह गाइड आपको सटीक चरणों के माध्यम से ले जाएगा। आप सीखेंगे कि प्रारंभिक संख्या कैसे कॉन्फ़िगर करें, प्रीफ़िक्स कैसे जोड़ें, और GroupDocs API का उपयोग करके Word दस्तावेज़ को PDF में बदलते समय नंबरिंग कैसे लागू करें।
@@ -244,8 +240,3 @@ viewer.View(viewOptions); // OCR step
 - [C# में Bates नंबरिंग PDF जोड़ें – पूर्ण गाइड](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [Aspose.PDF for .NET का उपयोग करके PDFs में पेज नंबर जोड़ना और कस्टमाइज़ करना | दस्तावेज़ मैनिपुलेशन गाइड](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Aspose.PDF for .NET का उपयोग करके PDFs में टेक्स्ट स्टैम्प फुटर जोड़ना&#58; चरण‑दर‑चरण गाइड](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

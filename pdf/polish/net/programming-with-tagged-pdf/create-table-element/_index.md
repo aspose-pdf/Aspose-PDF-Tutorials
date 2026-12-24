@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz element tabeli
 
 ## Wstęp
@@ -192,11 +186,3 @@ Zgodność ze standardem PDF/UA gwarantuje, że dokument jest dostępny dla uży
 
 ### Jak mogę sprawdzić zgodność pliku Aspose.PDF z PDF/UA?
 Możesz użyć `Validate` metoda sprawdzająca zgodność dokumentu ze standardami PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

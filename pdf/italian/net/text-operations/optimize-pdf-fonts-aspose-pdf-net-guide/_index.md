@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial completo: ottimizzazione dei font PDF con Aspose.PDF .NET
 ## Introduzione
 La gestione dei font nei PDF è fondamentale per ridurre le dimensioni dei file e migliorare l'efficienza. Questa guida si concentra sull'utilizzo di Aspose.PDF .NET per rimuovere i font non necessari, sostituendoli con un font professionale come Arial Bold.
@@ -139,11 +132,3 @@ Seguendo questa guida, hai imparato a ottimizzare i PDF utilizzando Aspose.PDF p
 - [Prova gratuita](https://releases.aspose.com/pdf/net/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

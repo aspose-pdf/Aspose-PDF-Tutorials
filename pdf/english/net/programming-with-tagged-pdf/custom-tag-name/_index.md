@@ -7,12 +7,6 @@ weight: 90
 url: /net/programming-with-tagged-pdf/custom-tag-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Tag Name
 
 ## Introduction
@@ -223,11 +217,3 @@ Yes, you can reach out for support via [the Aspose forum](https://forum.aspose.c
 
 ### Where can I find detailed Aspose.PDF documentation?  
 The complete documentation can be found [here](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

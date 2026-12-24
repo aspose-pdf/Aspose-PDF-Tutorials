@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Első előfordulás cseréje
 
 ## Bevezetés
@@ -154,11 +148,3 @@ Abszolút! Egy objektum számos tulajdonságát manipulálhatod. `TextFragment`,
 
 ### Hol találok további példákat az Aspose.PDF használatára?
 Ellenőrizze a [Aspose oktatóanyag oldal](https://releases.aspose.com/pdf/net/) részletes példákért és kódrészletekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

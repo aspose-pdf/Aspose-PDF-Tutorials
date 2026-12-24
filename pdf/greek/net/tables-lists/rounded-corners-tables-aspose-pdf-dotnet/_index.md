@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε στρογγυλεμένες γωνίες σε πίνακες χρησιμοποιώντας το Aspose.PDF για .NET: Ένας ολοκληρωμένος οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -169,11 +162,3 @@ tab1.Border = bInfo;
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε να εφαρμόζετε αυτές τις τεχνικές για να βελτιώσετε τις ροές εργασίας επεξεργασίας εγγράφων με το Aspose.PDF για .NET σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

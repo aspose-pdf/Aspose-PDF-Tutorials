@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Buklet PDF dengan Aspose.PDF .NET di C#: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -182,11 +175,3 @@ Untuk bacaan dan sumber daya lebih lanjut:
 - **Forum Dukungan**: [Komunitas PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti tutorial ini, Anda kini siap membuat buklet PDF profesional menggunakan Aspose.PDF for .NET dalam proyek C# Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

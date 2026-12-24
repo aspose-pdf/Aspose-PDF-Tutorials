@@ -53,11 +53,6 @@ url: /de/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wie man PDF-Lesezeichen in Java mit Aspose.PDF für Java abruft
 
 ## Einleitung
@@ -227,9 +222,3 @@ A: Verwenden Sie `outlineItem.setTitle("New Title")` und rufen Sie anschließend
 - [Master PDF-Metadatenextraktion und -Speicherung mit Aspose.PDF für Java](/pdf/java/metadata-document-info/aspose-pdf-java-metadata-extraction-saves/)
 - [Wie man PDF-Lesezeichen erstellt und Navigation mit Aspose.PDF für Java verwaltet](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Wie man Lesezeichen in PDFs mit Aspose.PDF für Java importiert](/pdf/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

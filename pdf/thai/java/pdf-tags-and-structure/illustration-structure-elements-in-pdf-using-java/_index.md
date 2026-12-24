@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โครงสร้างองค์ประกอบภาพประกอบใน PDF โดยใช้ Java
-
 
 # โครงสร้างองค์ประกอบภาพประกอบใน PDF โดยใช้ Java
 
@@ -124,11 +117,3 @@ pdfDocument.save("Illustration.pdf");
    ตรวจสอบเอกสาร Aspose.PDF สำหรับ Java API เพื่อดูตัวอย่างและทรัพยากรมากมาย
    
 ตอนนี้คุณพร้อมที่จะสร้างเอกสาร PDF ที่น่าสนใจและให้ข้อมูลด้วย Java และ Aspose.PDF แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 確定 PDF 檔案中的換行符
 
 ## 介紹
@@ -108,11 +102,3 @@ Aspose.PDF 是一個功能強大的程式庫，用於使用 .NET 建立、操作
 
 ### 我可以在購買前試用 Aspose.PDF 嗎？
 當然！您可以請求 [免費試用](https://releases.aspose.com/) 測試該庫的功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

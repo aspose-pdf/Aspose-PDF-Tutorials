@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบแบบอักษรที่ไม่ได้ใช้งานออกจากไฟล์ PDF
 
 ## การแนะนำ
@@ -151,11 +145,3 @@ catch (Exception ex)
 
 ### มีวิธีอื่นในการลบแบบอักษรที่ไม่ได้ใช้งานหรือไม่
 Aspose.PDF สำหรับ .NET มีประสิทธิภาพสูงสำหรับจุดประสงค์นี้ แม้ว่าไลบรารีหรือเครื่องมืออื่นอาจมีฟังก์ชันการทำงานที่คล้ายคลึงกันก็ตาม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

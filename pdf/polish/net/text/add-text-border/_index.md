@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie stylizowanego tekstu z obramowaniami w dokumentach PDF
 
 Aspose.PDF dla .NET to potężny interfejs API do przetwarzania PDF, który umożliwia programistom tworzenie, edytowanie, manipulowanie i konwertowanie dokumentów PDF bez konieczności korzystania z programu Adobe Acrobat. Ten przykład pokazuje, jak utworzyć dokument PDF z fragmentem tekstu o określonym stylu i obramowaniu, co jest szczególnie przydatne do wyróżniania ważnej zawartości w dokumentach.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/add-text-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Instrukcje instalacji
 
@@ -43,11 +31,3 @@ Aspose.PDF dla .NET to potężny interfejs API do przetwarzania PDF, który umo�
 
 - [Aspose.PDF dla dokumentacji .NET](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF dla .NET API Reference](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

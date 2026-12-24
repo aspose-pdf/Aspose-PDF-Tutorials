@@ -71,11 +71,6 @@ url: /zh/java/conversion-export/export-pdf-xml-aspose-pdf-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 将 PDF 导出为 XML：完整指南
 
 ## 介绍
@@ -286,11 +281,3 @@ A: 试用版对页数有限制（通常为 10 页），完整许可证则取�
 - [使用 Aspose.PDF for Java 将 PDF 转换为 XML：分步指南](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [使用 Aspose.PDF for Java 将 PDF 书签导出为 XML：综合指南](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [Aspose.PDF Java 的 PDF 转换与导出教程](/pdf/java/conversion-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

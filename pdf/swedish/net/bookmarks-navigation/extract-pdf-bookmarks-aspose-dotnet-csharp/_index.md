@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahera PDF-bokmärken med Aspose.PDF för .NET
 
 Välkommen till en omfattande guide om hur du extraherar bokmärken från PDF-dokument med hjälp av Aspose.PDF-biblioteket i C#. Den här handledningen är perfekt för utvecklare som vill förbättra sina programs dokumenthanteringsfunktioner eller alla som är intresserade av effektiv dokumenthantering.
@@ -161,12 +154,3 @@ Utforska andra funktioner i Aspose.PDF, som att redigera eller lägga till bokm�
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Utforska dessa resurser för att fördjupa din förståelse och förbättra din implementering av Aspose.PDF för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 检测 PDF 中的表格分页符
 
 ## 介绍
@@ -228,11 +221,3 @@ if ((PageHeight - TotalObjectsHeight) <= 10)
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 掌握这些技能后，您现在就可以使用 Aspose.PDF for .NET 来处理复杂的 PDF 生成任务了。尽情享受制作无缝衔接的专业文档吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

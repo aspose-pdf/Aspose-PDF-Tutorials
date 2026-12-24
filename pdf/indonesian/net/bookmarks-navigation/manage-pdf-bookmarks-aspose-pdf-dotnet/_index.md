@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kelola Bookmark PDF dengan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -151,11 +144,3 @@ Siap untuk mendalami manajemen PDF lebih dalam? Cobalah menerapkan solusi ini da
 - **Forum Dukungan**: [Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan ini, Anda dapat mengintegrasikan manajemen penanda PDF secara efektif ke dalam aplikasi .NET Anda menggunakan Aspose.PDF. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

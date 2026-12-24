@@ -5,12 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Návody na manipulaci s textem v PDF pro Aspose.PDF .NET
 
 Naše tutoriály pro textové operace poskytují podrobný návod pro manipulaci s textovým obsahem v PDF dokumentech pomocí .NET. Postupujte podle těchto praktických návodů a naučte se, jak přidávat, formátovat, nahrazovat a extrahovat text, pracovat s různými fonty a textovými styly, implementovat funkci textového vyhledávání a vytvářet textové PDF dokumenty. Tyto tutoriály obsahují kompletní příklady kódu C# pro běžné textové operace, které vám pomohou vytvářet aplikace, které dokáží přesně ovládat textový obsah v PDF souborech.
@@ -179,11 +173,3 @@ Naučte se, jak pomocí Aspose.Pdf.AI v C# převést PDF dokument na stručný s
 - [Stáhnout Aspose.PDF pro Net](https://releases.aspose.com/pdf/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

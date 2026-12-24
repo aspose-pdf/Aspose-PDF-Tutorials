@@ -66,10 +66,6 @@ title: Как суммировать PDF с помощью Aspose.Pdf.AI – п
 url: /ru/net/text-operations/how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как суммировать PDF с помощью Aspose.Pdf.AI – полное руководство
 
 Если вам нужно **как суммировать PDF** в приложении .NET, этот учебник покажет готовое решение. Вы увидите, как преобразовать PDF в резюме, создать файлы резюме PDF и извлечь резюме из PDF с помощью Aspose.Pdf.AI и сервиса OpenAI.
@@ -270,8 +266,3 @@ var options = OpenAISummaryCopilotOptions.Create()
 - [Как извлечь свойства страниц PDF с помощью Aspose.PDF .NET: пошаговое руководство](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
 - [Как извлечь изображения из PDF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
 - [Как извлечь гиперссылки из PDF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

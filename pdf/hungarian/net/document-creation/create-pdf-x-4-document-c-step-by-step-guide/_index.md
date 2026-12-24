@@ -40,10 +40,6 @@ title: PDF/X‑4 dokumentum létrehozása C#‑ban – lépésről lépésre út
 url: /hu/net/document-creation/create-pdf-x-4-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF/X‑4 dokumentum létrehozása C#‑ban – lépésről‑lépésre útmutató
 
 Ha **PDF/X‑4 dokumentumot kell létrehoznod C#‑ban**, ez az útmutató pontosan megmutatja, hogyan teheted meg. Megmutatjuk, hogyan konvertálj egy szokásos PDF‑et PDFX4‑re, hogyan adj hozzá egy egyedi graphics state‑et, és hogyan generálj AI‑alapú összefoglalót – mindezt az Aspose.Pdf for .NET segítségével.
@@ -281,8 +277,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Címkézett PDF-ek létrehozása Aspose.PDF for .NET‑tel: Teljes útmutató a hozzáférhetőség és a dokumentumszerkezet javításához](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Hogyan konvertáljuk a PDF oldal méretét A4-re az Aspose.PDF .NET segítségével | Dokumentummódosítási útmutató](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

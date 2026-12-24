@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Seitenbearbeitung
-
 
 Bei der Bearbeitung von PDF-Dokumenten ist die Kontrolle und Optimierung einzelner Seiten entscheidend. Mit Aspose.PDF für Java werden diese Aufgaben zum Kinderspiel. Unsere Tutorials führen Sie durch die Feinheiten der PDF-Seitenbearbeitung und ermöglichen Ihnen das einfache Anordnen, Extrahieren und Optimieren von Seiten. Ob Sie mehrere PDFs zusammenführen, ein Dokument teilen oder Wasserzeichen hinzufügen möchten – unsere Schritt-für-Schritt-Anleitungen und Quellcodebeispiele ermöglichen Ihnen, Ihre Ziele bei der PDF-Seitenbearbeitung effizient zu erreichen.
 
@@ -47,11 +40,3 @@ Erfahren Sie, wie Sie HTML-Inhalte in Java mithilfe des DOM (Document Object Mod
 Erfahren Sie, wie Sie mit der Aspose.PDF-Bibliothek für Java HTML-Strings zu PDF-Dokumenten hinzufügen. Diese Schritt-für-Schritt-Anleitung zeigt Ihnen den Vorgang anhand von Quellcodebeispielen.
 ### [Fügen Sie mit Java gedrehten Text in PDF ein](./add-rotated-text-in-pdf-using-java/)
 Erfahren Sie, wie Sie mit Java gedrehten Text in ein PDF-Dokument einfügen. Folgen Sie dieser detaillierten Schritt-für-Schritt-Anleitung mit Codebeispielen, um Ihre PDFs mit gedrehtem Text zu optimieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

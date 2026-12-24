@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.PDF .NET HTML-Inhalte zu PDFs hinzu: Eine vollständige Anleitung
 
 ## Einführung
@@ -205,11 +198,3 @@ Zur weiteren Erkundung und Unterstützung ziehen Sie diese Ressourcen in Betrach
 - **Unterstützung**: Engagieren Sie sich mit der Community auf [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Erstellen Sie dynamische PDFs und entdecken Sie neue Möglichkeiten für Dokumentenverwaltung und -präsentation. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

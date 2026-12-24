@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τελεστές PDF
 
 ## Εισαγωγή
@@ -202,11 +196,3 @@ pdfDocument.Save(dataDir);
 
 ### Τι πρέπει να κάνω εάν αντιμετωπίσω προβλήματα κατά τη χρήση του Aspose.PDF;
 Εάν αντιμετωπίσετε οποιοδήποτε πρόβλημα, μπορείτε να ζητήσετε βοήθεια από την κοινότητα Aspose στο διαδίκτυο. [φόρουμ υποστήριξης](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

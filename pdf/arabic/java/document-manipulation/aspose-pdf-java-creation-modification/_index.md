@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء وتعديل ملفات PDF باستخدام Aspose.PDF لـ Java
 قد يكون إنشاء مستندات PDF وتعديلها وتحسينها برمجيًا أمرًا صعبًا نظرًا لبنيتها المعقدة. مع Aspose.PDF لجافا، يمكن للمطورين إدارة هذه المهام بكفاءة باستخدام أمثلة برمجية قوية. يرشدك هذا البرنامج التعليمي خلال إنشاء وحفظ مستند PDF جديد، وإضافة صفحات، وإدراج صور خلفية.
 
@@ -184,11 +179,3 @@ public class PdfExample {
 - **شراء**:احصل على ترخيص للوصول الكامل للميزات في [شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**:جرب Aspose.PDF مع نسخة تجريبية مجانية من [هنا](https://releases.aspose.com/pdf/java/)
 - **رخصة مؤقتة**: اطلبها عبر [هذا الرابط](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

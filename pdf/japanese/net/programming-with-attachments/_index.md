@@ -6,12 +6,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 添付ファイルを使ったプログラミング
 
 Aspose.PDF for .NET の添付ファイルを使ったプログラミングチュートリアルでは、PDF ドキュメント内の添付ファイルの操作方法をステップバイステップで解説します。添付ファイルの追加、抽出、削除、そしてプロパティの管理方法を学びましょう。
@@ -27,11 +21,3 @@ Aspose.PDF for .NET の添付ファイルを使ったプログラミングチュ
 | [PDFファイル内のすべての添付ファイルを取得する](./get-all-the-attachments/) このステップバイステップのチュートリアルでは、Aspose.PDF for .NET を使用して PDF ファイルからすべての添付ファイルを抽出する方法を学習します。 |  
 | [添付ファイル情報を取得](./get-attachment-info/) この包括的なチュートリアルでは、Aspose.PDF for .NET を使用して PDF ファイルから添付ファイル情報を取得する方法を学習します。 |  
 | [PDFファイル内の個別の添付ファイルを取得する](./get-individual-attachment/) このステップバイステップのチュートリアルでは、Aspose.PDF for .NET を使用して PDF ファイルから個々の添付ファイルを抽出する方法を学習します。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cree archivos PDF transparentes con Aspose.PDF para Java: una guía completa
 
 ## Introducción
@@ -205,11 +200,3 @@ Aprendió a crear un PDF con elementos transparentes usando Aspose.PDF para Java
 - **Prueba gratuita**:Comience con una prueba gratuita en [Página de prueba gratuita](https://releases.aspose.com/pdf/java/).
 - **Licencia temporal**: Obtenga una licencia temporal para probar todas las funciones de este [página](https://purchase.aspose.com/temporary-license/).
 - **Foro de soporte**:Únase a las discusiones y busque ayuda en el [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

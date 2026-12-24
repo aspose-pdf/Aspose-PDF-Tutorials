@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除 PDF 檔案中的圖形對象
 
 ## 介紹
@@ -159,11 +153,3 @@ Aspose.PDF 提供免費試用版，您可以下載 [這裡](https://releases.asp
 ### 如何聯絡 Aspose.PDF 支援？
 
 如需技術支持，請訪問 [Aspose.PDF 支援論壇](https://forum.aspose.com/c/pdf/10) 獲得團隊的幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

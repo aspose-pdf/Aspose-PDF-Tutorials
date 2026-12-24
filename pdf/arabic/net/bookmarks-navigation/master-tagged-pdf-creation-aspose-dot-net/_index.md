@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء ملفات PDF ذات العلامات الرئيسية باستخدام Aspose.PDF .NET: تحسين إمكانية الوصول والتنقل
 
 في عالمنا الرقمي اليوم، يُعدّ ضمان إمكانية الوصول إلى المستندات أمرًا بالغ الأهمية. سواء كنت مطورًا أو مدير محتوى، فإن إنشاء ملفات PDF مُعلّمة أمرٌ بالغ الأهمية لجعل المستندات سهلة التصفح والقراءة بواسطة برامج قراءة الشاشة، مما يعزز الشمولية. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.PDF .NET لإنشاء وتكوين محتوى PDF مُعلّم بكفاءة.
@@ -173,11 +166,3 @@ bool isPdfUaCompliance = document.Validate(logFile, PdfFormat.PDF_UA_1);
 - **الدعم والمنتديات:** [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 استمتع بالبرمجة، وتذكر أن تضع إمكانية الوصول في مقدمة مشاريعك الرقمية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

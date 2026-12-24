@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Akadálymentes PDF-készítés elsajátítása az Aspose.PDF .NET segítségével: Címkézett PDF-ek készítése stílusos táblázatokkal
 
 ## Bevezetés
@@ -156,11 +149,3 @@ Most már elsajátítottad az akadálymentesített, címkézett PDF dokumentumok
 
 ## Kulcsszóajánlások:
 [„Akadálymentesített címkézett PDF”, „Aspose.PDF .NET”, „Stílusos táblázatok PDF-ben”, „PDF/UA megfelelőség”, „Strukturált PDF létrehozása”]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

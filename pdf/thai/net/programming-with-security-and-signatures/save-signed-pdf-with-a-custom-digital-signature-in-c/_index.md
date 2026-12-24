@@ -32,10 +32,6 @@ title: บันทึก PDF ที่ลงนามด้วยลายเ�
 url: /th/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก PDF ที่ลงนามด้วยลายเซ็นดิจิทัลแบบกำหนดเองใน C#
 
 หากคุณต้องการ **save signed PDF** ไฟล์โดยโปรแกรมมิ่ง คู่มือนี้จะแสดงวิธีแก้ไขแบบครบถ้วน คุณจะได้เรียนรู้วิธีเพิ่มลายเซ็นดิจิทัล PDF ด้วย Aspose.PDF, แทรกตรรกะคีย์ส่วนตัวของคุณเอง, และเขียนเอกสารสุดท้ายลงดิสก์. บทแนะนำครอบคลุมทุกอย่างตั้งแต่การโหลด PDF ต้นฉบับไปจนถึงการกำหนดค่าผู้แทนการลงนามแบบกำหนดเอง, การใช้ลายเซ็นบนหน้าที่ระบุ, และสุดท้ายการบันทึกผลลัพธ์ที่ลงนามแล้ว ไม่จำเป็นต้องใช้เครื่องมือภายนอกนอกจากไลบรารี Aspose.PDF และสภาพแวดล้อมการพัฒนา .NET.
@@ -201,8 +197,3 @@ class Program
 - [วิธีตรวจสอบลายเซ็นใน PDF ด้วย C# – คู่มือ Aspose ฉบับสมบูรณ์](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
 - [วิธีดึงข้อมูลลายเซ็น PDF ด้วย Aspose.PDF .NET: คู่มือขั้นตอนต่อขั้นตอน](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [ตรวจสอบความถูกต้องของลายเซ็นดิจิทัล PDF ใน C# – คู่มือ Aspose-Pdf ฉบับสมบูรณ์](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

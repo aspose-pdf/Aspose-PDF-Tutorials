@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกข้อความทั้งหมดลงในไฟล์ PDF
 
 ## การแนะนำ
@@ -147,11 +141,3 @@ Aspose.PDF เน้นที่การแยกข้อความ หา�
 
 ### ฉันสามารถบันทึกข้อความที่แยกออกมาเป็นรูปแบบใดได้บ้าง
 คุณสามารถบันทึกข้อความในรูปแบบต่างๆ เช่น `.txt`- `.docx`หรือแม้กระทั่งลงในฐานข้อมูลโดยตรง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

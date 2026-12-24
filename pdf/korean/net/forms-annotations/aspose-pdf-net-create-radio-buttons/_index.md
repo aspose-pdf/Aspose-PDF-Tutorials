@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 대화형 PDF 라디오 버튼 만들기
 ## 양식 및 주석
 ### Aspose.PDF for .NET을 사용하여 PDF에서 라디오 버튼을 만들고 구성하는 방법
@@ -200,11 +193,3 @@ Aspose.PDF를 사용할 때 최적의 성능을 보장하려면:
    - 네, Aspose.PDF에서는 테두리, 크기, 레이아웃에 대한 세부적인 사용자 정의 옵션을 허용합니다.
 4. **추가할 수 있는 라디오 버튼 필드의 수에 제한이 있나요?**
    - 문서 크기와 복잡성에 따라 실제적인 제한이 있기는 하지만 Aspose.PDF는 광범위한 양식 구성을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

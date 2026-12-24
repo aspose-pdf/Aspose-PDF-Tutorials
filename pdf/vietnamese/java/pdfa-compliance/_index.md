@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn tuân thủ PDF/A cho Aspose.PDF Java
 
 Học cách tạo tài liệu PDF chất lượng lưu trữ với hướng dẫn Aspose.PDF toàn diện của chúng tôi về tuân thủ PDF/A trong Java. Các hướng dẫn chi tiết này trình bày cách tạo tài liệu tuân thủ PDF/A-1b, PDF/A-2b và PDF/A-3b, xác thực PDF hiện có theo các tiêu chuẩn tuân thủ, chuyển đổi PDF chuẩn sang định dạng lưu trữ và khắc phục sự cố tuân thủ phổ biến. Mỗi hướng dẫn cung cấp các ví dụ mã Java hoạt động cho các tình huống tài liệu lưu trữ, giúp bạn xây dựng các ứng dụng tạo ra các tài liệu bảo quản lâu dài đáp ứng các tiêu chuẩn quốc tế.
@@ -32,11 +27,3 @@ Tìm hiểu cách xác thực tài liệu PDF theo tiêu chuẩn PDF/A-1b bằng
 - [Tải xuống Aspose.PDF cho Java](https://releases.aspose.com/pdf/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

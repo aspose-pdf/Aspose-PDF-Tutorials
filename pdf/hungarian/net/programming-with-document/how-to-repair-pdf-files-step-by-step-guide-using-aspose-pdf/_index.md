@@ -24,11 +24,6 @@ title: PDF-fájlok javítása – Lépésről lépésre útmutató az Aspose.Pdf
 url: /hu/net/programming-with-document/how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan javítsuk meg a PDF fájlokat – Teljes Aspose.Pdf útmutató
 
 A PDF fájlok javítása, amelyek nem nyílnak meg, sok fejlesztő számára gyakori fejfájás. Ha már próbált megnyitni egy dokumentumot, és csak egy „a fájl sérült” figyelmeztetést látott, ismeri a frusztrációt. Ebben az útmutatóban lépésről‑lépésre bemutatjuk, hogyan lehet egyszerűen kijavítani a hibás PDF fájlokat az **Aspose.Pdf** könyvtár segítségével, valamint érintjük a sérült PDF konvertálását használható formátumba.
@@ -225,8 +220,3 @@ Futtassa a programot, nyissa meg a `repaired.pdf`‑et, és egy tökéletesen ol
 Használja fel ezt a tudást, kísérletezzen nagyobb kötegekkel, és integrálja a rutinokat a meglévő dokumentum‑feldolgozó csővezetékébe. Következő lépésként felfedezheti a **repair corrupted pdf** lehetőséget beolvasott képekhez, vagy kombinálhatja OCR‑rel a kereshető szöveg kinyeréséhez. A lehetőségek végtelenek – jó programozást!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη HTML χρησιμοποιώντας DOM και PDF Overwrite
 
 ## Εισαγωγή
@@ -157,11 +151,3 @@ doc.Save(dataDir);
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.PDF;
 Μπορείτε να επισκεφθείτε το φόρουμ υποστήριξης του Aspose [εδώ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

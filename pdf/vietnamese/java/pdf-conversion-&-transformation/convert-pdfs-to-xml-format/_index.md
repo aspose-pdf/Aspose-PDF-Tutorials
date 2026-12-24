@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PDF sang định dạng XML
-
 
 ## Giới thiệu về Chuyển đổi PDF sang Định dạng XML bằng Aspose.PDF cho Java
 
@@ -117,11 +110,3 @@ Việc chuyển đổi PDF sang XML có những lợi thế như trích xuất d
 ### Tôi có thể tìm thêm tài nguyên về Aspose.PDF cho Java ở đâu?
 
 Truy cập tài liệu Aspose.PDF cho Java [đây](https://reference.aspose.com/pdf/java/) để có tài nguyên toàn diện, hướng dẫn và tài liệu tham khảo API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

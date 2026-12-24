@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF fájlok hivatkozásainak frissítése az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -135,12 +128,3 @@ További felfedezés céljából érdemes lehet kipróbálni az Aspose.PDF álta
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Reméljük, hogy ez az oktatóanyag segít hatékonyan kezelni és frissíteni a PDF-dokumentumokban található hivatkozásokat az Aspose.PDF for .NET használatával. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

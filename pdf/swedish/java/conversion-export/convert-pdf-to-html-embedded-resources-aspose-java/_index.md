@@ -84,10 +84,6 @@ url: /sv/java/conversion-export/convert-pdf-to-html-embedded-resources-aspose-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så konverterar du PDF till HTML med inbäddade resurser med Aspose.PDF för Java
 
 ## Introduktion
@@ -256,10 +252,3 @@ A: Formulärkonvertering är begränsad; du kan behöva extrahera formulärdata 
 - [Konvertera PDF till flersidig HTML med Aspose.PDF för Java](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [PDF till HTML‑konvertering: Fånga varningar om teckensnittssubstitution med Aspose.PDF för Java](/pdf/java/conversion-export/capture-font-substitution-warnings-pdf-html-conversion-asposepdf-java/)
 - [Hur man konverterar PDF till HTML i Java med Aspose.PDF: Exkludera specifika teckensnitt](/pdf/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yazı Tiplerini Kaldırın ve PDF Dosyalarını Optimize Edin
 
 ## giriiş
@@ -136,11 +130,3 @@ PDF dosyalarınızı optimize etmek için yazı tiplerini kaldırabilir, görsel
 
 ### Aspose.PDF for .NET'i nereden satın alabilirim?
 Lisansı şuradan satın alabilirsiniz: [Aspose satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

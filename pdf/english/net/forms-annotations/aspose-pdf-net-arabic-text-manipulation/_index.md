@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering PDF Form Manipulation in .NET with Arabic Text Using Aspose.PDF
 
 ## Introduction
@@ -184,11 +177,3 @@ Ready to put these skills into practice? Implement this solution today and exper
 - **Support Forum**: [Join the Aspose Community](https://forum.aspose.com/c/pdf/10)
 
 Now that you've equipped yourself with the knowledge to work with PDFs in .NET, go ahead and start implementing these powerful features into your projects!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

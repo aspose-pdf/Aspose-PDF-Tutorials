@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sayfa EMF'ye
 
 ## giriiş
@@ -157,11 +151,3 @@ Aspose.PDF, C#, Java, Python ve daha fazlası dahil olmak üzere birden fazla di
 
 ### Aspose.PDF için desteği nerede bulabilirim?
 Topluluk desteğini şu adreste bulabilirsiniz: [destek forumu](https://forum.aspose.com/c/pdf/10)Sorularınızı sorabileceğiniz ve diğer kullanıcılarla etkileşime girebileceğiniz bir yer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa trường biểu mẫu cụ thể khỏi tài liệu PDF trong Java
-
 
 ## Giới thiệu về Xóa Trường Biểu mẫu Cụ thể khỏi Tài liệu PDF trong Java bằng Aspose.PDF cho Java
 
@@ -94,11 +87,3 @@ Có, bạn có thể ẩn các trường biểu mẫu bằng cách đặt thuộ
 ### Tôi có thể tìm thêm tài nguyên và tài liệu về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu toàn diện và các tài nguyên bổ sung cho Aspose.PDF cho Java trên trang web: [Tài liệu tham khảo API Aspose.PDF cho Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

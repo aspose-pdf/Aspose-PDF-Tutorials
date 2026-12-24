@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial completo: Optimización de fuentes PDF con Aspose.PDF .NET
 ## Introducción
 Gestionar las fuentes en archivos PDF es crucial para reducir el tamaño de los archivos y mejorar la eficiencia. Esta guía se centra en el uso de Aspose.PDF .NET para eliminar fuentes innecesarias y reemplazarlas con una fuente profesional como Arial Bold.
@@ -139,11 +132,3 @@ Siguiendo esta guía, ha aprendido a optimizar archivos PDF con Aspose.PDF para 
 - [Prueba gratuita](https://releases.aspose.com/pdf/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

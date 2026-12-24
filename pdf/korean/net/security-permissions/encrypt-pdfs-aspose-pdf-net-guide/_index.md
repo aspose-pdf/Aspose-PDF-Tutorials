@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF 파일 암호화: 보안 및 권한에 대한 포괄적인 가이드
 
 ## 소개
@@ -185,11 +178,3 @@ PDF 암호화는 다음과 같은 여러 시나리오에서 유용합니다.
 - **지원하다**: 토론에 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 따라 하면 Aspose.PDF for .NET을 사용하여 PDF 파일을 안전하게 보호할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

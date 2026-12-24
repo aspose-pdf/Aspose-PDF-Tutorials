@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ Aspose.PDF Java: การโหลด แก้ไข และบันทึก PDF ได้อย่างง่ายดาย
 
 ## การแนะนำ
@@ -180,11 +175,3 @@ Aspose.PDF สำหรับ Java สามารถใช้ได้ในส
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/pdf/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: C# में Aspose.Pdf.AI के साथ PDF को सारांश
 url: /hi/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf.AI के साथ C# में PDF को सारांश में बदलें
 
 यदि आपको जल्दी से **PDF को सारांश में बदलना** है, तो यह गाइड आपको एक पूर्ण, चलाने योग्य समाधान दिखाता है। आप देखेंगे कि कैसे **बड़े PDF** दस्तावेज़ों का **सारांश बनाना**, **सारांश को PDF के रूप में सहेजना**, और Aspose.Pdf.AI SDK for .NET का उपयोग करके **सारांश कोपिलॉट बनाना**।
@@ -191,8 +187,3 @@ Summary PDF saved to: C:\Path\To\PdfSummaryDemo\summary_out.pdf
 - [Aspose.PDF for .NET का उपयोग करके MHT फ़ाइलों को PDF में बदलने के लिए चरण-दर-चरण गाइड](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
 - [Aspose.PDF for .NET का उपयोग करके CGM फ़ाइलों को PDF में बदलना](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
 - [Aspose.PDF for .NET का उपयोग करके CGM फ़ाइलों को PDF में बदलने के लिए डेवलपर गाइड](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Tekstvak toevoegen aan PDF‑formulier – Complete C#‑gids
 url: /nl/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstvak toevoegen aan PDF‑formulier – Complete C# gids
 
 Heb je ooit een **tekstvak aan een PDF‑formulier** moeten toevoegen maar wist je niet welke API‑aanroepen je moet gebruiken? Je bent niet de enige. Of je nu een feedbackverzamelaar, een contract‑ondertekeningsportaal of een eenvoudig commentaarveld bouwt, een invulbaar tekstvak is de oplossing. In deze gids lopen we de exacte stappen door om **een invulbaar PDF‑tekstvak te maken** en beantwoorden we ook de veelgestelde vraag **hoe voeg je een commentaarveld toe aan PDF** met Aspose.PDF for .NET.
@@ -267,8 +263,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Add TextBox Fields in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [How to Add Tooltips to PDF Text Using Aspose.PDF for .NET ( Forms & Annotations )](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

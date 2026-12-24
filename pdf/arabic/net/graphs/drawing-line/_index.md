@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # ارسم خطوطًا قطرية في PDF باستخدام Aspose.PDF لـ .NET
 
 يتيح Aspose.PDF لـ .NET للمطورين إنشاء مستندات PDF ومعالجتها وتحريرها بسهولة. في هذا المثال، نوضح كيفية رسم خطين قطريين برمجيًا عبر صفحة PDF باستخدام لغة C#. ستتعلم كيفية تهيئة مستند PDF، وتعيين خصائص الصفحة، وإضافة عناصر رسومية، وحفظ الناتج النهائي. يقدم هذا الدليل نهجًا تفصيليًا، مما يُسهّل دمج هذه الوظيفة في تطبيقات .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/graphs/drawing-line" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت:  
 
 لاستخدام Aspose.PDF لـ .NET في مشروعك، اتبع الخطوات التالية:  
@@ -48,11 +37,3 @@ using Aspose.Pdf.Drawing;
 ## روابط مفيدة:  
 - التوثيق: [توثيق Aspose.PDF لـ .NET](https://docs.aspose.com/pdf/net/)  
 - مرجع واجهة برمجة التطبيقات: [مرجع Aspose.PDF لـ API .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

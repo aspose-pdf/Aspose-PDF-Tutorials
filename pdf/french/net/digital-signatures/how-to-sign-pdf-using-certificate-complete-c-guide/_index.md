@@ -41,10 +41,6 @@ title: Comment signer un PDF avec un certificat – Guide complet C#
 url: /fr/net/digital-signatures/how-to-sign-pdf-using-certificate-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment signer un PDF avec un certificat – Guide complet C#
 
 Vous vous êtes déjà demandé **comment signer un pdf avec un certificat** sans vous battre avec des outils en ligne de commande obscurs ? Vous n'êtes pas le seul. De nombreux développeurs doivent intégrer une signature numérique fiable dans un PDF — pensez aux contrats, factures ou rapports de conformité—et ils souhaitent une méthode propre et programmatique pour le faire.  
@@ -255,8 +251,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment signer numériquement des PDF avec Aspose.PDF pour .NET : Guide complet](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
 - [Comment signer numériquement des PDF avec horodatage en utilisant Aspose.PDF .NET | Guide Sécurité & Permissions](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
 - [Signer numériquement un PDF avec une apparence personnalisée en utilisant Aspose.PDF pour .NET : Guide étape par étape](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

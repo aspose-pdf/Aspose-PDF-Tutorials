@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TeX zu PDF
 
 ## Einführung
@@ -121,11 +115,3 @@ Sie können zwar mit einem [kostenlose Testversion](https://releases.aspose.com/
 
 ### Kann ich den Konvertierungsprozess automatisieren?
 Ja, Aspose.PDF für .NET ermöglicht Automatisierung und ist daher ideal für die Stapelverarbeitung und die Integration in größere Anwendungen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

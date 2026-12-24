@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort all text från PDF-filen
 
 ## Introduktion
@@ -136,11 +130,3 @@ Ja, du kan manipulera bilder i en PDF på liknande sätt som text, med hjälp av
 
 ### Hur får jag en tillfällig licens för Aspose.PDF?
 Du kan skaffa en tillfällig licens från Asposes webbplats genom att följa den här länken: [Tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

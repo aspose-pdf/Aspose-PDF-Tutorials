@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF를 사용하여 .NET에서 PDF 권한을 구현하여 보안 강화
 
 ## 소개
@@ -174,11 +167,3 @@ Aspose.PDF에서 제공하는 추가 기능을 자유롭게 탐색해 보세요.
 - **무료 체험**: 무료 체험판으로 시작하세요 [Aspose의 릴리스 페이지](https://releases.aspose.com/pdf/net/)
 - **임시 면허**: 다음을 통해 요청 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: 토론에 참여하거나 질문을 하세요. [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 언어 및 제목 설정
 
 ## 소개
@@ -164,7 +158,6 @@ document.Save(dataDir + "SetupLanguageAndTitle.pdf");
 
 Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF를 만드는 것은 단순히 코딩하는 것이 아닙니다. 모든 사용자가 문서를 쉽게 접근하고 사용하기 편리하게 만드는 것입니다. PDF에 제목과 언어를 설정하고 여러 다국어 단락을 추가하는 방법을 익혔습니다. 이러한 기술을 활용하면 포괄적인 디지털 콘텐츠를 제작하는 데 큰 도움이 될 것입니다. 
 
-
 ## 자주 묻는 질문
 
 ### 태그가 지정된 PDF란 무엇입니까?
@@ -181,11 +174,3 @@ Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF를 만드는 것은 
 
 ### Aspose.PDF에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 Aspose.PDF에 대한 포괄적인 문서와 지원을 찾을 수 있습니다. [여기](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

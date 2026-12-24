@@ -23,10 +23,6 @@ title: Jak optimalizovat PDF v C# – přidat prázdnou stránku, exportovat HTM
 url: /cs/net/performance-optimization/how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak optimalizovat PDF v C# – Přidat prázdnou stránku, exportovat HTML, podepsat
 
 Už jste se někdy zamysleli **jak optimalizovat PDF** soubory v .NET projektu, aniž byste obětovali kvalitu? Nejste jediní. Mnoho vývojářů narazí na problém, když potřebují zmenšit těžké PDF, vložit další stránku nebo přidat digitální podpis navrchu — a přitom stále poskytovat HTML verzi pro prohlížeče.  
@@ -202,8 +198,3 @@ class Program
         var signature = new PdfFileSignature(pdfDocument);
         var pkcs7 = new PKCS7Detached("YOUR_DIRECTORY/mycert.pfx", "pwd", DigestHashAlgorithm.Sha3_256
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

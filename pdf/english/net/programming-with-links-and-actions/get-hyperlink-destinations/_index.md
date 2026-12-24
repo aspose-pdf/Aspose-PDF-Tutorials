@@ -7,12 +7,6 @@ weight: 60
 url: /net/programming-with-links-and-actions/get-hyperlink-destinations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Hyperlink Destinations In PDF File
 
 ## Introduction
@@ -161,11 +155,3 @@ Basic programming skills in C# or another .NET language will help you navigate t
 
 ### Where can I find additional support and documentation?
 You can browse the [documentation](https://reference.aspose.com/pdf/net/) or the [support forum](https://forum.aspose.com/c/pdf/10) for help.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

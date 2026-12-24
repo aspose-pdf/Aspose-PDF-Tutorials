@@ -7,12 +7,6 @@ weight: 80
 url: /net/programming-with-graphs/drawing-line/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drawing Line
 
 ## Introduction
@@ -155,11 +149,3 @@ Yes, you can add text by creating `TextFragment` objects and placing them in the
 
 ### What if I want to add lines to an existing PDF instead of creating a new one?
 You can load an existing PDF using `Document` and then use similar methods to add lines to the existing pages.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заменить текст на регулярное выражение в PDF-файле
 
 ## Введение
@@ -147,11 +141,3 @@ Console.WriteLine("\nText replaced successfully based on a regular expression.\n
 
 ### Можно ли заменить изображения в PDF-файле?
 Да, Aspose.PDF для .NET также поддерживает замену изображений и манипуляции с ними в документах PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

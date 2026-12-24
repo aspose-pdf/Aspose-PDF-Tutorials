@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ισοπέδωση φορμών σε έγγραφο PDF
 
 ## Εισαγωγή
@@ -122,11 +116,3 @@ Console.WriteLine("\nForms flattened successfully.\nFile saved at " + dataDir);
 
 ### Τι γίνεται αν αντιμετωπίσω προβλήματα;
 Εάν αντιμετωπίσετε οποιοδήποτε πρόβλημα, μη διστάσετε να επικοινωνήσετε με την υποστήριξη στο [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

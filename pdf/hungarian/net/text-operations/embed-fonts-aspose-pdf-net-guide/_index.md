@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Betűtípusok beágyazása PDF-ekbe az Aspose.PDF for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -177,11 +170,3 @@ Készen állsz kipróbálni? Alkalmazd ezeket a lépéseket még ma a projektjei
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 A betűtípusok beágyazásának megvalósítása a PDF-fájlokba az Aspose.PDF for .NET segítségével jelentősen javíthatja a dokumentumok megbízhatóságát és a megjelenítés minőségét. Merüljön el a fenti forrásokban, hogy többet megtudjon erről a hatékony könyvtárról!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

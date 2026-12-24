@@ -25,10 +25,6 @@ title: Wie man PDF‑Signaturen in C# überprüft – Vollständiger Leitfaden
 url: /de/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDF‑Signaturen in C# verifiziert – Vollständige Anleitung
 
 Haben Sie sich schon einmal gefragt, **wie man PDF‑Signaturen** verifiziert, ohne sich die Haare zu raufen? Sie sind nicht allein – viele Entwickler stoßen an ihre Grenzen, wenn sie bestätigen müssen, ob das digitale Siegel eines PDFs noch vertrauenswürdig ist. Die gute Nachricht: Mit ein paar Zeilen C# und der richtigen Bibliothek können Sie **PDF‑Signaturdaten** validieren, **digitale Signatur‑PDFs** verifizieren und sogar **PDF‑Signaturen** zu Audit‑Zwecken auslesen.  
@@ -222,8 +218,3 @@ Wir haben Sie von der Frage *„wie man PDF verifiziert“* zu einem produktions
 Probieren Sie es aus, passen Sie das Logging Ihren Audit‑Bedürfnissen an und gehen Sie dann zu verwandten Aufgaben über, etwa **PDF‑Signatur‑Zeitstempel** zu validieren oder die Prüfung über einen REST‑Endpoint bereitzustellen. Wie immer: Bibliotheken aktuell halten und happy coding!
 
 ![Diagramm, das den Verifizierungs‑Flow zeigt](/images/verify-pdf.png){alt="wie man PDF verifiziert"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

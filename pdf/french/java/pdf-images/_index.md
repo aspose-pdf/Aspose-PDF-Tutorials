@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Images PDF
-
 
 Dans l'univers des documents PDF, les images sont souvent essentielles à la transmission efficace d'informations. Dans notre série de tutoriels, nous vous dévoilerons l'art de la manipulation d'images PDF avec Aspose.PDF pour Java. Que vous soyez développeur souhaitant améliorer vos compétences en manipulation d'images ou simplement créer des PDF visuellement attrayants, ces tutoriels vous guideront pour maîtriser l'art de manipuler les images dans les PDF Java.
 
@@ -47,11 +40,3 @@ Apprenez à extraire les propriétés d'une image PDF en Java avec Aspose.PDF po
 Apprenez à extraire des images d'un fichier PDF avec Java grâce à Aspose.PDF pour Java. Guide étape par étape avec code source. Débloquez l'extraction d'images PDF dès maintenant.
 ### [Obtenir le nom des images intégrées dans un fichier PDF à l'aide de Java](./get-name-of-images-embedded-in-pdf-file-using-java/)
 Apprenez à extraire les noms d'images incorporées de fichiers PDF avec Java et Aspose.PDF pour Java. Guide étape par étape avec code source pour une extraction efficace des données PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET 的 PDF/A 合规性教程
 
 学习如何使用我们全面的 Aspose.PDF 教程，在 .NET 中创建符合 PDF/A 标准的档案级 PDF 文档。这些详细的指南演示了如何创建符合 PDF/A-1b、PDF/A-2b 和 PDF/A-3b 标准的文档，如何根据合规性标准验证现有 PDF，如何将标准 PDF 转换为档案格式，以及如何解决常见的合规性问题。每个教程都提供了适用于档案文档场景的 C# 代码示例，帮助您构建能够生成符合国际标准的长期保存文档的应用程序。
@@ -37,18 +31,14 @@ Aspose.PDF Net 代码教程
 ### [Aspose.PDF 将 PDF 保存为 PDF/X-4：分步指南](./aspose-pdf-save-as-pdfx4-step-by-step-guide/)
 了解如何使用 Aspose.PDF 将 PDF 保存为符合 PDF/X-4 标准的文档，提供详细步骤和代码示例。
 
-
 ### [如何使用 Aspose.PDF for .NET 验证 PDF/A-1a：综合指南](./validate-pdf-a-1a-aspose-pdf-dotnet/)
 了解如何使用 Aspose.PDF for .NET 验证 PDF/A-1a 合规性。本指南提供分步说明、代码示例和集成技巧。
 
 ### [使用 C# 中的 Aspose.PDF for .NET 掌握 PDF/A 验证](./master-pdfa-validation-aspose-pdf-net/)
 了解如何使用 Aspose.PDF .NET 根据 PDF/A 标准验证 PDF 文档。遵循我们的分步指南，确保合规性并增强文档可靠性。
 
-
-
 ### [如何在 C# 中创建 PDF/A – Aspose 分步指南](./how-to-create-pdf-a-in-c-step-by-step-aspose-guide/)
 了解如何使用 Aspose.PDF for .NET 在 C# 中创建符合 PDF/A 标准的文档，提供详细的代码示例和步骤说明。
-
 
 ### [如何在 Aspose PDF 中设置 ICC – 完整 C# 指南](./how-to-set-icc-in-aspose-pdf-complete-c-guide/)
 了解如何在 Aspose.PDF 中使用 C# 设置 ICC 配置文件，以确保颜色管理的准确性。
@@ -60,11 +50,3 @@ Aspose.PDF Net 代码教程
 - [下载 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

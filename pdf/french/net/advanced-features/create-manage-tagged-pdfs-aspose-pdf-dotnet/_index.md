@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer et gérer des PDF balisés avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -189,11 +182,3 @@ Explorez des fonctionnalités plus avancées d'Aspose.PDF, comme l'ajout d'image
 - **Licence temporaire :** [Demandez ici](https://purchase.aspose.com/temporary-license/)
 
 Essayez de mettre en œuvre ces solutions dès aujourd’hui pour améliorer vos capacités de gestion de documents !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

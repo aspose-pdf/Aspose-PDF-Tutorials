@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm thụt lề các dòng tiếp theo trong tệp PDF
 
 ## Giới thiệu
@@ -150,11 +144,3 @@ Không có giới hạn cứng nào, nhưng vì mục đích dễ đọc, bạn 
 
 ### Tôi có thể kết hợp điều này với các tùy chọn định dạng văn bản khác không?  
 Vâng! Bạn có thể kết hợp `SubsequentLinesIndent` thuộc tính với các tùy chọn định dạng văn bản khác như kích thước phông chữ, màu sắc và căn chỉnh để tùy chỉnh văn bản của bạn hơn nữa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

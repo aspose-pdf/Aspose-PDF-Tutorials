@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Extract Document Information using Aspose.PDF for .NET
 
 ## Introduction
@@ -199,11 +192,3 @@ A5: Visit [Aspose's official documentation](https://reference.aspose.com/pdf/net
 - **Support:** [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 With this comprehensive guide, you're well-equipped to leverage Aspose.PDF for .NET in your projects. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -79,10 +79,6 @@ title: Návod na překrytí obrázků v PDF – přidat masku a povolit automati
 url: /cs/net/images-graphics/image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # návod na překrytí obrázkem PDF – přidání masky a povolení automatického výběru zásobníku
 
 Už jste se někdy zamýšleli, jak vytvořit **image overlay pdf** bez strávení hodin laděním nízkoúrovňových PDF streamů? Nejste v tom sami. Ať už připravujete tiskové soubory pro komerční tiskárnu nebo jen potřebujete skrýt vodoznak za logem, čistý způsob, jak překrýt obrázek, je nezbytná dovednost.  
@@ -277,8 +273,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [How to Add an Image Header to PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [How to Add Image Footers to PDFs Using Aspose.PDF .NET in C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

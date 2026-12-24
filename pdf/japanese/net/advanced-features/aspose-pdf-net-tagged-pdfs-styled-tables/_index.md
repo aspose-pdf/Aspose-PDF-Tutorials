@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET でアクセシブルな PDF 作成をマスター: スタイル付きテーブルを使ったタグ付き PDF の作成
 
 ## 導入
@@ -156,11 +149,3 @@ Aspose.PDF .NET を使って、アクセシブルなタグ付き PDF ドキュ�
 
 ## キーワードの推奨事項:
 [「アクセシブルなタグ付きPDF」、「Aspose.PDF .NET」、「PDF内のスタイル付きテーブル」、「PDF/UA準拠」、「構造化PDFの作成」]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # หลักการแยกข้อความจาก PDF โดยใช้ Aspose.PDF Java: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -218,11 +213,3 @@ MemoryCleaner.clear();
 - **ฟอรั่มสนับสนุน**- [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 เราหวังว่าบทช่วยสอนนี้จะช่วยให้คุณมีเครื่องมือและความรู้ในการเริ่มใช้ Aspose.PDF สำหรับ Java ในโปรเจ็กต์ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

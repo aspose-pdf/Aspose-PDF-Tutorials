@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajuster automatiquement à la fenêtre
 
 ## Introduction
@@ -166,11 +160,3 @@ Vous pouvez personnaliser davantage les styles de tableau et de cellule en utili
 
 ### Est-il possible d'exporter ce tableau vers d'autres formats que PDF ?  
 Absolument ! Aspose.PDF prend en charge l'exportation vers différents formats tels que HTML, DOCX, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 250
 url: /net/programming-with-forms/select-radio-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Select Radio Button In PDF Document
 
 ## Introduction
@@ -117,11 +111,3 @@ Yes, you can check which radio button is currently selected by reading the `Sele
 
 ### Do I need a license to use Aspose.PDF for .NET?  
 Yes, Aspose.PDF requires a license for full functionality. You can obtain a [temporary license](https://purchase.aspose.com/temporary-license/) or use a [free trial](https://releases.aspose.com/) to get started.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 표를 추가하는 방법
 ## 소개
 .NET을 사용하여 PDF 문서에 표를 삽입하는 데 어려움을 겪고 계신가요? 이 종합 가이드는 Aspose.PDF for .NET을 사용하여 PDF 파일에 표를 손쉽게 추가하는 과정을 안내합니다. 보고서 생성을 자동화하는 개발자든, 문서 표현을 개선해야 하는 개발자든, 이 튜토리얼은 필요한 모든 도구와 유용한 정보를 제공합니다.
@@ -192,12 +185,3 @@ Aspose.PDF의 기능을 더 자세히 알아보려면 설명서를 자세히 살
    - 예, 테두리 스타일, 너비 및 색상을 조정할 수 있습니다. `BorderInfo` 더욱 다양한 사용자 정의를 위한 클래스입니다.
 3. **여러 페이지에 표를 추가할 수 있나요?**
    - 물론입니다! 여러 페이지를 반복하고 필요에 따라 표를 추가할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

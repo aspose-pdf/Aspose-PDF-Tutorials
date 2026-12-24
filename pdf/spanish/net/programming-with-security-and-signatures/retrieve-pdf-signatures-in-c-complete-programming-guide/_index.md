@@ -52,10 +52,6 @@ title: Recuperar firmas PDF en C# – Guía completa de programación
 url: /es/net/programming-with-security-and-signatures/retrieve-pdf-signatures-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar firmas PDF en C# – Guía completa de programación
 
 ¿Alguna vez te has preguntado cómo **retrieve PDF signatures** de un documento firmado sin volverte loco? No eres el único. Ya sea que estés construyendo un panel de cumplimiento o simplemente necesites auditar un lote de PDFs, poder **read pdf digital signatures** es una habilidad útil para cualquier desarrollador .NET.
@@ -307,8 +303,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Verificar firmas PDF en C# – Cómo leer archivos PDF firmados](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Dominar Aspose.PDF .NET: Cómo verificar firmas digitales en archivos PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Cómo eliminar firmas digitales PDF usando Aspose.PDF .NET | Guía completa](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

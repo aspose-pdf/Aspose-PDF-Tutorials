@@ -79,23 +79,11 @@ og_description: Impara a creare un PDF, impostare la sua lingua e il titolo, poi
 og_image_alt: Guida che mostra come aggiungere un'intestazione, impostare la lingua e il titolo in un PDF usando Aspose.PDF per .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi Intestazione, Lingua e Titolo a un PDF usando Aspose.PDF per .NET
 Questo tutorial ti guida nella creazione di un nuovo documento PDF con Aspose.PDF per .NET, assegnando una lingua predefinita e un titolo al documento, e inserendo un'intestazione di livello 1. Vedrai come utilizzare le classi Document, ITaggedContent, StructureElement e HeaderElement per produrre un PDF correttamente taggato, adatto agli strumenti di accessibilità.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -136,12 +124,3 @@ A: `SetTitle` scrive la stringa fornita nel campo titolo dei metadati del docume
 
 **Q: Cosa succede se ometto `rootElement.AppendChild(header)`?**  
 A: L'elemento di intestazione non verrà aggiunto all'albero della struttura logica, quindi non apparirà nell'output PDF né sarà riconosciuto come intestazione dagli strumenti di accessibilità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

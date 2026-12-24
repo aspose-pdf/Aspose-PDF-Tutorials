@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء إشارات مرجعية في ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -180,11 +173,3 @@ A5: تحقق من مسارات الملفات لديك، وتأكد من است�
 - **خيارات الشراء:** [شراء ترخيص Aspose](https://purchase.aspose.com/buy)
 - **النسخة التجريبية المجانية والترخيص المؤقت:** [جرب Aspose PDF لـ .NET](https://releases.aspose.com/pdf/net/)، [معلومات الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [دعم مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

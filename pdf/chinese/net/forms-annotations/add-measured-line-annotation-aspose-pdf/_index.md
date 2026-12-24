@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 向 PDF 添加测量线注释
 
 ## 介绍
@@ -195,11 +188,3 @@ using Aspose.Pdf;
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 我们希望本教程能够帮助您在 PDF 中添加测量线注释。试用 Aspose.PDF .NET 的各种功能，释放您文档的更多潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

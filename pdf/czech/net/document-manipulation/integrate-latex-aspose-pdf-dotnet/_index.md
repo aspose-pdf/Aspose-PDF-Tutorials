@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.PDF .NET: Bezproblémová integrace LaTeXu do tabulek a buněk PDF
 ## Zavedení
 Vytváření profesionálních a dynamických PDF dokumentů je nezbytné, zejména pokud se jedná o složitý obsah, jako jsou matematické výrazy a vědecké vzorce. Tento tutoriál vás provede bezproblémovou integrací LaTeXu do vašich PDF souborů pomocí výkonné knihovny Aspose.PDF pro .NET. Dodržováním tohoto návodu vylepšíte své PDF dokumenty začleněním textu LaTeXu do tabulek a buněk, čímž je učiníte informativnějšími a vizuálně přitažlivějšími.
@@ -148,11 +141,3 @@ Tento tutoriál poskytl komplexní návod, jak pomocí nástroje Aspose.PDF pro 
    - Optimalizujte obsah před vložením a pečlivě spravujte zdroje.
 4. **Jaké typy obsahu LaTeXu lze integrovat?**
    - Jakýkoli text formátovaný v LaTeXu, včetně matematických výrazů a vědeckých notací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

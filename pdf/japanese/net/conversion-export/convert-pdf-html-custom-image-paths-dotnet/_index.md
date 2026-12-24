@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET でカスタム画像パスを使用して PDF を HTML に変換する
 
 ## Aspose.PDF for .NET を使用して PDF をインタラクティブな HTML に変換する
@@ -184,11 +177,3 @@ Aspose.PDF を使用する場合:
 
 ## 結論
 このチュートリアルでは、Aspose.PDF を使用して.NET で PDF を HTML に変換し、画像パスをカスタマイズする方法を学びました。この機能により、効率的なリソース管理とプレゼンテーション品質が確保され、PDF コンテンツを Web アプリケーションに統合しやすくなります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

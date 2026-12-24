@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λάβετε συγκεκριμένη σχολίαση σε αρχείο PDF
 
 ## Εισαγωγή
@@ -126,11 +120,3 @@ Console.WriteLine("Contents : {0} ", textAnnotation.Contents);
 
 ### Μπορώ να επεξεργαστώ τις ιδιότητες μιας σχολίασης μετά την ανάκτησή της;  
 Απολύτως! Μόλις έχετε την σχολίαση, μπορείτε να τροποποιήσετε τις ιδιότητές της, όπως `Title`, `Subject`, και `Contents` πριν αποθηκεύσετε ξανά το έγγραφο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

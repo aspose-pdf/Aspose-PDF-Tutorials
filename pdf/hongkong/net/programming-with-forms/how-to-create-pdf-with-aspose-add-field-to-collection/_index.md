@@ -20,10 +20,6 @@ title: 如何使用 Aspose 建立 PDF – 向集合添加欄位
 url: /zh-hant/net/programming-with-forms/how-to-create-pdf-with-aspose-add-field-to-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 建立 PDF – 將欄位加入集合
 
 有沒有想過 **如何建立 PDF** 檔案，且需要在多個頁面上出現的表單欄位？你並不是唯一有此需求的人。在許多行業應用程式中，我們必須產生發票、合約或報告，讓使用者在多個頁面上填寫相同資訊。好消息是？Aspose.PDF 讓這變得輕而易舉。
@@ -210,8 +206,3 @@ Aspose.PDF 支援多種輸出格式（PDF/A、PDF/E、串流、位元組陣列�
 ## 最後的想法
 
 你現在擁有一個完整、端對端的範例，說明了如何使用 Aspose **建立 PDF** 檔案、如何 **將欄位加入集合**、如何 **加入 widget**，以及如何 **儲存 PDF**。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปสี่เหลี่ยมที่เติมสี
 
 ## การแนะนำ
@@ -179,11 +173,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ช
 
 ### ฉันสามารถสร้างรูปร่างประเภทใดได้บ้างโดยใช้ Aspose.PDF?
 คุณสามารถสร้างรูปทรงต่างๆ รวมถึงรูปสี่เหลี่ยมผืนผ้า วงกลม เส้น และอื่นๆ อีกมากมายได้โดยใช้ไลบรารี Aspose.PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

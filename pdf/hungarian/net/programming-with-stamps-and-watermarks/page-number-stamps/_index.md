@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalszámbélyegzők PDF fájlban
 
 ## Bevezetés
@@ -162,11 +156,3 @@ Az útmutató kódja automatikusan kiszámítja az oldalak teljes számát, így
 
 ### Használhatom az Aspose.PDF-et más programozási nyelveken?  
 Bár ez az útmutató a .NET-re összpontosít, az Aspose Java, Python és más nyelvekhez is kínál könyvtárakat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

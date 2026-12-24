@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # パスワード保護されています
 
 ## 導入
@@ -124,11 +118,3 @@ Aspose.PDF for .NETのライセンスは以下から購入できます。 [こ�
 
 ### 一時ライセンスが必要な場合はどうすればいいですか?
 Asposeは、リクエストできる一時ライセンスを提供しています。 [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

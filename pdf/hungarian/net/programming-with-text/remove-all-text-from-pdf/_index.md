@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az összes szöveg eltávolítása PDF-ből
 
 ## Bevezetés
@@ -136,11 +130,3 @@ Igen, a PDF-ben lévő képeket a szöveghez hasonlóan lehet manipulálni az As
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.PDF fájlhoz?
 Ideiglenes licencet az Aspose weboldaláról szerezhet be az alábbi linken: [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obróć tekst za pomocą fragmentu tekstu w pliku PDF
 
 ## Wstęp
@@ -175,11 +169,3 @@ Nie, możesz dodać tyle fragmentów tekstu, ile potrzebujesz. Upewnij się tylk
 
 ### Czy mogę modyfikować fragmenty tekstu po ich dołączeniu?
 Tak, po dodaniu fragmentu tekstu nadal możesz aktualizować jego właściwości lub usunąć go ze strony.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

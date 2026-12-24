@@ -78,10 +78,6 @@ title: Tutorial overlay gambar PDF – tambahkan masker & aktifkan pemilihan bak
 url: /id/net/images-graphics/image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial overlay gambar pdf – tambahkan masker & aktifkan pemilihan baki otomatis
 
 Pernah bertanya-tanya bagaimana cara membuat **image overlay pdf** tanpa menghabiskan jam berurusan dengan aliran PDF tingkat rendah? Anda tidak sendirian. Baik Anda menyiapkan file siap cetak untuk percetakan komersial atau hanya perlu menyembunyikan watermark di belakang logo, cara bersih untuk menumpangkan gambar adalah keterampilan yang wajib dimiliki.  
@@ -274,8 +270,3 @@ Ada pertanyaan lebih lanjut tentang Aspose.Pdf atau pencetakan PDF?
 - [Cara Menambahkan Stempel Gambar ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Cara Menambahkan Header Gambar ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [Cara Menambahkan Footer Gambar ke PDF Menggunakan Aspose.PDF .NET dalam C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

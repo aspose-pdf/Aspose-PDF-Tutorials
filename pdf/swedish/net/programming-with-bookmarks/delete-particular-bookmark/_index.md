@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort ett visst bokmärke i en PDF-fil
 
 ## Introduktion
@@ -115,11 +109,3 @@ Du kan iterera igenom `Outlines` samling för att hitta titeln på bokmärket du
 
 ### Var kan jag få support för Aspose.PDF?
 Du kan få stöd genom att besöka [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

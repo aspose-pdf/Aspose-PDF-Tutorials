@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # زر الراديو مع الخيارات
 
 ## مقدمة
@@ -208,11 +202,3 @@ Aspose.PDF for .NET هي مكتبة تتيح للمطورين إنشاء مست�
 
 ### أين يمكنني الحصول على الدعم لـ Aspose.PDF؟
 للحصول على الدعم، يمكنك زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10) للحصول على المساعدة من الخبراء وأعضاء المجتمع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

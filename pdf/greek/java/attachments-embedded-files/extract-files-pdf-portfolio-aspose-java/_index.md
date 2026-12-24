@@ -67,11 +67,6 @@ url: /el/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξάγετε ενσωματωμένα αρχεία pdf από ένα PDF portfolio χρησιμοποιώντας το Aspose.PDF Java
 
 ## Εισαγωγή
@@ -294,17 +289,8 @@ A5: Απόλυτα! Βεβαιωθείτε ότι τηρείτε τους όρο
 **Δοκιμάστηκε με:** Aspose.PDF 25.3 for Java  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά tutorials
 
 - [Πώς να δημιουργήσετε ενσωματωμένα συνημμένα PDF με το Aspose.PDF for Java - Οδηγός προγραμματιστή](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Πώς να αφαιρέσετε συνημμένα PDF αποδοτικά χρησιμοποιώντας το Aspose.PDF for Java](/pdf/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/)
 - [Aspose PDF Java Tutorial: Πρόσβαση και διαχείριση ενσωματωμένων αρχείων σε PDFs](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

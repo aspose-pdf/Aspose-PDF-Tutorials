@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera PDF-siddimensioner
 
 ## Introduktion
@@ -162,11 +156,3 @@ Du hittar omfattande dokumentation på Aspose.PDF [här](https://reference.aspos
 
 ### Finns det ett supportforum för Aspose.PDF-användare?
 Ja, Aspose har ett dedikerat supportforum som du kan komma åt [här](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

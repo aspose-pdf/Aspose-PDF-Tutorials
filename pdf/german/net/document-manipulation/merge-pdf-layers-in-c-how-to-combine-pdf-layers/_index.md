@@ -45,10 +45,6 @@ title: PDF‑Ebenen in C# zusammenführen – Wie man PDF‑Ebenen kombiniert
 url: /de/net/document-manipulation/merge-pdf-layers-in-c-how-to-combine-pdf-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF‑Layer in C# zusammenführen – Wie man PDF‑Layer kombiniert
 
 Haben Sie jemals **merge pdf layers** benötigt, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – viele Entwickler stoßen auf dieses Problem, wenn sie ein mehrschichtiges PDF für den Druck oder die Archivierung aufräumen wollen. Die gute Nachricht? Mit ein paar Zeilen C# und Aspose.PDF können Sie Layer in Sekunden zu einem neuen kombinierten Layer zusammenführen und sogar **access first pdf page**, um das Ergebnis zu überprüfen.
@@ -213,8 +209,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Merge PDFs in .NET Using Aspose.PDF: A Comprehensive Guide](/pdf/english/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/)
 - [How to Merge Multiple PDFs Efficiently Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/append-multiple-pdfs-aspose-pdf-dotnet/)
 - [How to Merge PDF Files Using Aspose.PDF for .NET: Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

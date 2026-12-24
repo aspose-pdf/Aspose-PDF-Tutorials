@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo aplanar campos de formulario PDF con Aspose.PDF para .NET: Guía para desarrolladores
 
 ## Introducción
@@ -152,11 +145,3 @@ Por supuesto. Puede funcionar junto con bases de datos y aplicaciones empresaria
 - **Apoyo:** [Foro de PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Explore estos recursos para profundizar su comprensión y mejorar su implementación de Aspose.PDF para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 'Paragraf PDF oluşturma aspose: grafik ekle ve sayfa ekle'
 url: /tr/net/document-creation/create-paragraph-pdf-aspose-add-graphics-and-insert-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paragraf PDF aspose oluşturma: grafik ekleme ve sayfa ekleme
 
 Mevcut PDF'lerle çalışırken **create paragraph PDF aspose** oluşturmanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Grafik pdf eklemeyi, pdf sayfasına paragraf eklemeyi ve belirli bir pdf sayfasına erişmeyi sadece birkaç C# satırıyla göreceksiniz.
@@ -176,8 +172,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Aspose.PDF ile PDF Belgesi Oluşturma – Sayfa Ekle, Şekil & Kaydet](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [C# ile PDF Oluşturma – Sayfa Ekle, Dikdörtgen Çiz & Kaydet](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [Aspose.PDF for .NET Kullanarak PDF'nin Sonuna Boş Sayfa Ekleme | Adım Adım Kılavuz](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

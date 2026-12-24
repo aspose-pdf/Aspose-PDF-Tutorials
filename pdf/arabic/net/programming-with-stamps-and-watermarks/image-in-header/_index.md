@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الصورة في الرأس
 
 ## مقدمة
@@ -153,11 +147,3 @@ Console.WriteLine("\nImage in header added successfully.\nFile saved at " + data
 
 ### كيف أقوم بإدراج النص مع الصورة في العنوان؟
 يمكنك استخدام `TextStamp` الصف بالاشتراك مع `ImageStamp` لإدراج النص والصور في الرأس.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

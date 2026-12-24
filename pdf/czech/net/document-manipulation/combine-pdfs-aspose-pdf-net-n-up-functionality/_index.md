@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte umění kombinování PDF souborů s Aspose.PDF pro .NET
 
 ## Zavedení
@@ -175,12 +168,3 @@ Jste připraveni to vyzkoušet? Ponořte se do našich zdrojů a začněte tato 
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Doufáme, že vám tento tutoriál pomůže zvládnout umění kombinování PDF souborů pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

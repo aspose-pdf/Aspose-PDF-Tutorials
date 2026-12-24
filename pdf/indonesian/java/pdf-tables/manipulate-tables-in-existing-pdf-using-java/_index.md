@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memanipulasi Tabel dalam PDF yang Ada menggunakan Java
-
 
 ## Pengantar untuk Memanipulasi Tabel dalam PDF yang Ada menggunakan Java
 
@@ -140,11 +133,3 @@ Ya, Aspose.PDF untuk Java memungkinkan Anda membuat tabel kompleks dengan sel ya
 ### Apakah Aspose.PDF untuk Java mendukung ekspor tabel PDF ke format lain?
 
 Ya, Aspose.PDF untuk Java mendukung pengeksporan tabel PDF ke format lain seperti Excel dan CSV. Anda dapat mengonversi data tabel ke format ini untuk analisis atau pemrosesan lebih lanjut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

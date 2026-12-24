@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Açık Eylemi Kaldır
 
 ## giriiş
@@ -132,11 +126,3 @@ Kaydedilen PDF dosyasını açın ve daha önce ayarlanmış herhangi bir eylemi
 
 ### Bir sorunla karşılaştığımda nereden destek alabilirim?
 PDF ile ilgili sorunlarda destek almak için Aspose forumunu ziyaret edin [Burada](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

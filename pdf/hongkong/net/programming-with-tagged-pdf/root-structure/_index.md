@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 根結構
 
 ## 介紹
@@ -165,11 +159,3 @@ document.Save(dataDir + "TaggedPdfDocument.pdf");
 
 5. Aspose.PDF 是否與所有版本的 .NET 相容？  
    是的，Aspose.PDF for .NET 與 .NET Core 和 .NET Framework 相容。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

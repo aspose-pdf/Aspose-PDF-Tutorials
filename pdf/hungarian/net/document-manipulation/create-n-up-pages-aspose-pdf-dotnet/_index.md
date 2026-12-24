@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # N-Up oldalak létrehozása .NET-ben az Aspose.PDF használatával
 
 ## Bevezetés
@@ -183,11 +176,3 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatba is átültesd? Merülj el 
 - Ingyenes próbaverzió: [Kezdés](https://releases.aspose.com/pdf/net/)
 - Ideiglenes engedély: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - Támogatás: [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

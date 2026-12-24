@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Digitally Sign a PDF with Custom Appearance Using Aspose.PDF for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -188,11 +181,3 @@ A: Double-check your PFX credentials and ensure all paths to files are correct. 
 - [Free Trial](https://releases.aspose.com/pdf/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forums](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

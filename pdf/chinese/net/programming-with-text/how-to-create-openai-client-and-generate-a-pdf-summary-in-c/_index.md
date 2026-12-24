@@ -34,10 +34,6 @@ title: 如何在 C# 中创建 OpenAI 客户端并生成 PDF 摘要
 url: /zh/net/programming-with-text/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建 OpenAI 客户端并生成 PDF 摘要
 
 如果您需要 **create OpenAI client**（创建 OpenAI 客户端）来读取 PDF 并返回简洁的摘要，本教程将准确演示如何操作。完成本指南后，您将能够 **convert PDF to summary**（将 PDF 转换为摘要），生成 **generate PDF summary**（生成 PDF 摘要）文档，并 **save summary PDF**（保存摘要 PDF）到磁盘——全部使用 Aspose.Pdf.AI。
@@ -250,8 +246,3 @@ This document outlines the quarterly performance metrics, highlighting a 12% inc
 
 - [如何在 C# 中使用 Aspose.Pdf.AI 将 PDF 转换为摘要](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 - [使用 Aspose.PDF .NET 创建 PDF 小册子：完整指南](/pdf/english/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

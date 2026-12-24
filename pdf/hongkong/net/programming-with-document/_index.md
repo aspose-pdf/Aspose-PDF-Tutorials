@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用文件進行編程
 
 此資源包括 Aspose.PDF for .NET 庫的文件功能編程的教學課程。它是一份詳細的指南，說明如何使用 Aspose.PDF for .NET 程式庫以程式設計方式建立和操作 PDF 文件。教程涵蓋了廣泛的主題，包括在 PDF 文件中添加文字、圖像、表格和圖形、使用書籤、連結和註釋、為文件添加安全性和數位簽章以及優化 PDF 文件的大小和品質。對於希望使用 Aspose.PDF for .NET 程式庫以程式設計方式處理 PDF 文件的開發人員來說，這些教學是寶貴的資源。
@@ -63,11 +57,3 @@
 | [在 C# 中讀取 Word 文件並提取特定頁面](./how-to-read-word-document-and-extract-specific-page-from-wor/) |了解如何使用 Aspose.Words for .NET 在 C# 中讀取 Word 文件並提取指定頁面。 |  
 | [如何使用 Aspose.PDF 在 C# 中建立空的 PDF 字典](./how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/) |了解如何使用 Aspose.PDF for .NET 在 C# 中建立空的 PDF 字典，以便自訂 PDF 結構。 |  
 | [如何使用 Aspose.PDF 在 C# 中建立空的 PDF 字典並編輯 PDF 資源](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) |了解如何在 C# 中使用 Aspose.PDF 建立空的 PDF 字典並修改 PDF 資源的步驟指南。 |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

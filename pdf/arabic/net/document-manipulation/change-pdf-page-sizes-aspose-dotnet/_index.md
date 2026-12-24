@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تغيير أحجام صفحات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -178,12 +171,3 @@ Console.WriteLine($"New Page Size: {size}");
 
 **5. كيف أتعامل مع مشكلات الترخيص عند استخدام Aspose.PDF؟**
 - اتبع الخطوات للحصول على ترخيص مؤقت أو كامل من [أسبوزي](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

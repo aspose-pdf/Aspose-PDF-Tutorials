@@ -37,10 +37,6 @@ title: PDF/X‑4 belgesi oluşturma C# – adım adım rehber
 url: /tr/net/document-creation/create-pdf-x-4-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF/X‑4 Belgesi Oluşturma C# – adım adım kılavuz
 
 Eğer **PDF/X‑4 belgesi oluşturmanız** gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Normal bir PDF'yi PDFX4'e nasıl dönüştüreceğinizi, özel bir grafik durumunu nasıl ekleyeceğinizi ve AI destekli bir özet nasıl oluşturacağınızı göreceksiniz — tüm bunlar Aspose.Pdf for .NET ile.
@@ -280,8 +276,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 
 - [Aspose.PDF for .NET ile Etiketli PDF'ler Oluşturma: Erişilebilirliği ve Belge Yapısını Geliştirmek İçin Tam Kılavuz](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Aspose.PDF .NET ile PDF Sayfa Boyutunu A4'e Dönüştürme | Belge Manipülasyon Kılavuzu](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

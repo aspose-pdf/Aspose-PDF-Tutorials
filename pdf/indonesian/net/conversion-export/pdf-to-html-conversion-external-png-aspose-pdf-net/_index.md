@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengonversi Dokumen PDF ke HTML Menggunakan Aspose.PDF .NET: Menyimpan Gambar sebagai PNG Eksternal
 
 ## Perkenalan
@@ -170,12 +163,3 @@ Langkah selanjutnya termasuk bereksperimen dengan konfigurasi berbeda atau mengi
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan ini, Anda akan dapat mengonversi PDF menjadi HTML dengan gambar eksternal menggunakan Aspose.PDF for .NET secara efektif. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

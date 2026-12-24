@@ -41,10 +41,6 @@ title: 如何为 PDF 添加水印 – 使用 Aspose 添加文字覆盖 PDF
 url: /zh/net/programming-with-stamps-and-watermarks/how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PDF 中添加水印 – 使用 Aspose 添加文本覆盖 PDF
 
 是否曾想过 **如何在 PDF 中添加水印** 而不必寻找笨重的编辑器？你并不是唯一有此需求的人。在许多项目中——比如自动化报告生成或批量处理发票——细微的水印或自定义文本覆盖可以决定交付物是专业的还是一堆杂乱的页面。
@@ -282,8 +278,3 @@ var customStamp = new TextStamp("Confidential – For Internal Use Only")
 - [如何在 PDF 中使用 Aspose.PDF for .NET 添加和对齐文本印章 | 水印与背景](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [如何使用 Aspose.PDF for .NET 为 PDF 添加旋转图片水印](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
 - [如何使用 Aspose.PDF .NET 为 PDF 添加文本印章：完整指南](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

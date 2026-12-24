@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tùy chỉnh chú thích cuối trang và chú thích cuối trang PDF trong Java bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -184,11 +179,3 @@ A5: Có, luôn quản lý tài nguyên hiệu quả bằng cách đóng tài li�
 - **Dùng thử miễn phí**: [Dùng thử Aspose PDF miễn phí](https://releases.aspose.com/pdf/java/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF'yi Aspose.PDF for .NET ile PPTX'e Dönüştürme: Adım Adım Kılavuz
 
 ## giriiş
@@ -191,11 +184,3 @@ Denemeye hazır mısınız? Dalın [Aspose.PDF belgeleri](https://reference.aspo
 - **Satın Alma ve Lisanslama**: Ziyaret etmek [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: Aspose.PDF özelliklerini ücretsiz deneme sürümüyle deneyin [İndirme Sayfası](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans**: Tam özellik erişimi için geçici bir lisans talep edin [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm văn bản trong suốt vào tệp PDF
 
 ## Giới thiệu
@@ -163,11 +157,3 @@ Chỉ cần sửa đổi các giá trị RGB trong `FromArgb` phương pháp đ�
 
 ### Tôi có thể thêm nhiều đoạn văn bản trong suốt không?  
 Chắc chắn rồi! Bạn có thể tạo và thêm nhiều `TextFragment` các trường hợp có mức độ trong suốt và nội dung văn bản khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

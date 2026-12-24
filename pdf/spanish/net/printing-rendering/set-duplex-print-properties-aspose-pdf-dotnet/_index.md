@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo configurar las propiedades de impresión dúplex en archivos PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -174,11 +167,3 @@ Para obtener ejemplos más detallados y funcionalidades avanzadas, visite el [Do
 - **Apoyo:** [Foro de PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Embárquese en su viaje hacia el dominio de las manipulaciones de PDF con Aspose.PDF para .NET y mejore sus capacidades de manejo de documentos hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

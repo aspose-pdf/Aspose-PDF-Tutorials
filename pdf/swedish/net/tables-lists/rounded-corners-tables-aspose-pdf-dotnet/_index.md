@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar rundade hörn i tabeller med Aspose.PDF för .NET: En omfattande utvecklarguide
 
 ## Introduktion
@@ -169,11 +162,3 @@ För att fortsätta utforska vad Aspose.PDF har att erbjuda, överväg att förd
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Börja implementera dessa tekniker för att förbättra dina dokumentbehandlingsarbetsflöden med Aspose.PDF för .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

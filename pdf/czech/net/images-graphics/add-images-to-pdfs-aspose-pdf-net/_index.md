@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidávat obrázky do PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -225,13 +218,3 @@ Zkontrolujte hodnoty souřadnic a ujistěte se, že odpovídají rozměrům PDF;
 - **Zakoupit licenci**: [Nákup Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Zkušební verze PDF Aspose zdarma](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence**: [Zakoupení dočasné licence Aspose](https://purchase.aspose.com/temporary-license)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

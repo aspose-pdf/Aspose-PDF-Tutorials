@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tavolo angolare arrotondato in documento PDF
 
 ## Introduzione
@@ -172,11 +166,3 @@ Puoi acquistarlo direttamente dal [Pagina di acquisto di Aspose](https://purchas
 
 ### Cosa succede se ho bisogno di supporto?
 Per assistenza, puoi visitare i forum di supporto di Aspose all'indirizzo [Supporto Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

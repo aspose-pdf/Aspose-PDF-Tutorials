@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF ファイル内の注釈をフラット化
 
 ## 導入
@@ -125,11 +119,3 @@ PDFファイル内の注釈をフラット化するのは複雑な作業に思�
 
 ### フラット化された注釈をインタラクティブに戻すことはできますか?
 いいえ、注釈はフラット化されると静的コンテンツの一部となり、インタラクティブな形式に戻すことはできません。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

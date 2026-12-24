@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF의 구조 요소의 자식 요소에 액세스
-
 
 ## Java를 사용하여 PDF의 구조 요소의 자식 요소에 액세스하는 방법 소개
 
@@ -125,11 +118,3 @@ Aspose.PDF와 같은 라이브러리를 사용하여 Java에서 PDF 문서 처�
 ### Java용 Aspose.PDF 작업에 대한 더 많은 예제와 리소스는 어디에서 찾을 수 있나요?
 
 Java용 Aspose.PDF 사용에 대한 추가 예제, 문서 및 리소스를 보려면 다음을 방문하세요. [Java 설명서용 Aspose.PDF](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

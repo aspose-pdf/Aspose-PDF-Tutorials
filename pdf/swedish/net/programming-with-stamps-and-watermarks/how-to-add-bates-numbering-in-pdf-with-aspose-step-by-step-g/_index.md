@@ -46,10 +46,6 @@ title: Hur man lägger till Bates-nummerering i PDF med Aspose – Steg‑för�
 url: /sv/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till Bates‑numrering i PDF med Aspose – Steg‑för‑steg‑guide
 
 Har du någonsin undrat **hur man lägger till bates‑numrering** i ett juridiskt dokument utan att spendera timmar i ett GUI? Du är inte ensam. På många advokatbyråer, myndigheter och även stora företag är det en daglig uppgift att stämpla varje sida med en unik identifierare—men en enda rad C# kan göra det till en barnlek.
@@ -273,8 +269,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man lägger till sidstämplar i PDF‑filer med Aspose.PDF för .NET: En komplett guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Hur man lägger till sidnummerstämplar i PDF‑filer med Aspose.PDF för .NET | Vattenstämplar & bakgrunder](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [Hur man lägger till och anpassar sidnummer i PDF‑filer med Aspose.PDF för .NET | Guide för dokumentmanipulation](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บล็อกข้อความที่ซ่อนอยู่ในไฟล์ PDF
 
 ## การแนะนำ
@@ -197,11 +191,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่แ
 
 ### จะเกิดอะไรขึ้นหากฉันต้องการความช่วยเหลือเกี่ยวกับ Aspose.PDF?  
 รู้สึกอิสระที่จะขอความช่วยเหลือได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10) สำหรับคำถามหรือปัญหาใด ๆ ที่คุณอาจประสบ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

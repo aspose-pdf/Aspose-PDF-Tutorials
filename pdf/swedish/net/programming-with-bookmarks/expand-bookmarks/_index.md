@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Expandera bokmärken i PDF-fil
 
 ## Introduktion
@@ -131,11 +125,3 @@ Absolut! Du kan få stöd från Aspose-communityn [här](https://forum.aspose.co
 
 ### Hur köper jag en licens för Aspose.PDF?
 Du kan köpa en licens för Aspose.PDF [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

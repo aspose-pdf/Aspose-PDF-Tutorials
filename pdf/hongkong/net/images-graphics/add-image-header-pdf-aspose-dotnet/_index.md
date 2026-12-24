@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 為 PDF 新增圖像標題：全面的逐步指南
 ## 介紹
 對 PDF 文件進行品牌化和格式化可能具有挑戰性，尤其是當您需要在每一頁上添加圖像標題（例如公司徽標或標題）時。本指南將引導您使用 Aspose.PDF for .NET 有效地為您的 PDF 新增影像標題。
@@ -122,11 +115,3 @@ A5：可以免費試用。考慮購買商業用途許可證。
 - **免費試用：** [免費試用 Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **臨時執照：** [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

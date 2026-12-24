@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come concatenare e inserire pagine vuote nei PDF utilizzando .NET e Aspose.PDF
 
 ## Introduzione
@@ -177,11 +170,3 @@ Vi invitiamo a implementare questa soluzione nei vostri progetti e a scoprire co
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Questo tutorial ti fornirà le conoscenze necessarie per implementare in modo efficiente la concatenazione di PDF e l'inserimento di pagine vuote utilizzando Aspose.PDF per .NET. Esplora altre funzionalità, personalizza i tuoi flussi di lavoro e potenzia le tue capacità di elaborazione dei documenti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

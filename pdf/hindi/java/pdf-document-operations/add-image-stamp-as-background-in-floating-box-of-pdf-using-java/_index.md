@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ के फ्लोटिंग बॉक्स में पृष्ठभूमि के रूप में इमेज स्टैम्प जोड़ें
-
 
 ## छवि टिकटों का परिचय
 
@@ -114,11 +107,3 @@ Aspose.PDF for Java इमेज स्टैम्प और PDF दस्त�
 ### मैं Java के लिए Aspose.PDF के अधिक उदाहरण और दस्तावेज़ कहां पा सकता हूं?
 
 आप Aspose.PDF for Java दस्तावेज़ीकरण पृष्ठ पर व्यापक दस्तावेज़ीकरण और उदाहरण पा सकते हैं: [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

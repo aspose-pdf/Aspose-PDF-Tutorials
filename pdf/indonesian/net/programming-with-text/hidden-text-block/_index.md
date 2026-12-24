@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Blok Teks Tersembunyi Dalam File PDF
 
 ## Perkenalan
@@ -197,11 +191,3 @@ Tentu saja! Anda bisa mendapatkan uji coba gratis dari [Aspose merilis halaman](
 
 ### Bagaimana jika saya butuh bantuan dengan Aspose.PDF?  
 Jangan ragu untuk mencari dukungan di [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk pertanyaan atau masalah apa pun yang mungkin Anda hadapi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

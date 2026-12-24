@@ -69,10 +69,6 @@ url: /th/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งหน้าที่คั่นหน้า PDF ด้วย Aspose.PDF สำหรับ Java: คู่มือขั้นตอนโดยละเอียด
 
 ## บทนำ
@@ -277,10 +273,3 @@ A: มี [free trial](https://releases.aspose.com/pdf/java/) พร้อมฟ
 - [วิธีสร้างคั่นหน้า PDF และจัดการการนำทางโดยใช้ Aspose.PDF สำหรับ Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [ดึงคั่นหน้า PDF ด้วย Java และ Aspose.PDF – คู่มือเต็ม](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [ส่งออกคั่นหน้า PDF ไปยัง XML ด้วย Aspose.PDF สำหรับ Java: คู่มือเชิงลึก](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

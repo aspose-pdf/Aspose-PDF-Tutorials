@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 在 PDF 浮动框中添加图像背景
 
 ## 介绍
@@ -154,11 +149,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/AddImageStampAsBackgroundInFloatingBox_out.pdf")
 - **免费试用**： [免费试用 Aspose.PDF](https://releases.aspose.com/pdf/java/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML hozzáadása DOM használatával
 
 ## Bevezetés
@@ -145,11 +139,3 @@ Természetesen! Megismételheted a létrehozás és a hozzáadás folyamatát. `
 
 ### Milyen típusú HTML-címkék támogatottak?
 A legtöbb szabványos HTML-címke, mint például `<p>`, `<b>`, `<i>`, `<table>`, és mások is támogatottak, így rugalmasan használható a különféle tartalomtípusokhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

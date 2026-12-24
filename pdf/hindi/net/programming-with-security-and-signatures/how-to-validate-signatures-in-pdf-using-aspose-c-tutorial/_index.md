@@ -24,10 +24,6 @@ title: Aspose का उपयोग करके PDF में हस्ता�
 url: /hi/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF में हस्ताक्षरों को वैध करने का तरीका Aspose – C# ट्यूटोरियल
 
 क्या आपने कभी सोचा है **हस्ताक्षरों को वैध करने का तरीका** उस PDF के अंदर जो आपको मिला है? शायद फ़ाइल कहती है कि वह साइन की गई है, लेकिन आपको यह सुनिश्चित करना है कि हस्ताक्षर में कोई छेड़छाड़ नहीं हुई है। इस गाइड में हम एक पूर्ण, तैयार‑चलाने योग्य उदाहरण के माध्यम से चलेंगे जो **PDF डिजिटल हस्ताक्षर** की स्थिति को **जाँचता** है, **PDF हस्ताक्षरों को वैध करता** है, और यहाँ तक कि दिखाता है कि **PDF हस्ताक्षर C#** कोड को Aspose.PDF के साथ **कैसे सत्यापित करें**।
@@ -223,8 +219,3 @@ dotnet run
 
 - **PDF को स्वयं साइन करना** – हमारा “Add a Digital Signature to PDF using Aspose” ट्यूटोरियल देखें।  
 - **PDF डिजिटल हस्ताक्षर की जाँच** अन्य लाइब्रेरीज़ के साथ (जैसे,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

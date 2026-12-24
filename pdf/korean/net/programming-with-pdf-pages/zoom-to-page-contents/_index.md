@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 페이지 내용 확대
 
 ## 소개
@@ -166,11 +160,3 @@ Aspose.PDF의 다양한 기능을 마음껏 살펴보세요. PDF 편집 실력�
 
 ### Aspose 제품에 대한 지원은 어디서 받을 수 있나요?
 지원은 Aspose 포럼을 통해 찾을 수 있습니다. [여기](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

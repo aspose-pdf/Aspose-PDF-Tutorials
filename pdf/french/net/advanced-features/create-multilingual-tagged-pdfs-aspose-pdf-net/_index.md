@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créez des PDF balisés multilingues avec Aspose.PDF pour .NET : un guide complet
 
 ## Introduction
@@ -212,11 +205,3 @@ Pour améliorer davantage vos compétences, explorez d’autres fonctionnalités
 - **Forum d'assistance**: [Assistance communautaire Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Commencez à implémenter ces fonctionnalités dès aujourd'hui pour améliorer vos flux de travail de documents avec Aspose.PDF pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

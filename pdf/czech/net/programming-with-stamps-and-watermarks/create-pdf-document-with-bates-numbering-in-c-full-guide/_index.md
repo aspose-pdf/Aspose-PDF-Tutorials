@@ -24,10 +24,6 @@ title: Vytvořte PDF dokument s Batesovým číslováním v C# – Kompletní pr
 url: /cs/net/programming-with-stamps-and-watermarks/create-pdf-document-with-bates-numbering-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF dokumentu s Bates číslováním v C#
 
 Už jste někdy potřebovali **create PDF document** v C# a přemýšleli, jak přidat Bates číslo, aniž byste si trhali vlasy? Nejste v tom sami — advokátní kanceláře, soudy i některé týmy pro firemní soulad čelí tomuto problému každý den. Dobrá zpráva? S několika řádky kódu Aspose.Pdf můžete vytvořit zcela nový PDF, přidat prázdnou stránku a otisknout správné Bates číslo v jednom plynulém postupu.
@@ -175,8 +171,3 @@ Právě jsme ukázali, jak **create PDF document**, **add blank page pdf** a **a
 - Přidání zabezpečení (ochrana heslem) pomocí `pdfDocument.Encrypt(...)`.
 
 Neváhejte experimentovat, zkoušet nové věci a klást otázky v komentářích. Šťastné programování a ať jsou vaše PDF vždy perfektně razítkovaná!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

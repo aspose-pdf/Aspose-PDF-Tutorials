@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur XMPMetadata dalam File PDF
 
 ## Perkenalan
@@ -109,7 +103,6 @@ Baris ini akan mencetak pesan pada konsol yang memberi tahu Anda bahwa metadata 
 
 Nah, itu dia! Hanya dalam beberapa langkah sederhana, kita telah mempelajari cara mengatur metadata XMP dalam file PDF menggunakan Aspose.PDF untuk .NET. Ini adalah cara yang bagus untuk menambahkan informasi tambahan ke file PDF Anda, baik itu tanggal pembuatan, properti khusus, atau metadata lain yang penting bagi dokumen Anda.
 
-
 ## Pertanyaan yang Sering Diajukan
 
 ### Apa metadata XMP dalam berkas PDF?  
@@ -126,11 +119,3 @@ Jika jalur berkas tidak benar, program akan menampilkan kesalahan yang menyataka
 
 ### Bisakah saya mengubah metadata PDF yang dienkripsi?  
 Jika PDF dienkripsi, Anda harus mendekripsinya terlebih dahulu sebelum mengubah metadata.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Export PDF Bookmarks to XML Using Aspose.PDF .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -182,11 +175,3 @@ Next steps include experimenting with different methods available in Aspose.PDF 
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 By following this guide, you should now be equipped to export PDF bookmarks to XML effectively using Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

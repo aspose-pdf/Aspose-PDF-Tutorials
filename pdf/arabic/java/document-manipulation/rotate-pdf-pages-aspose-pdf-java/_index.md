@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تدوير صفحات PDF إلى الوضع الأفقي باستخدام Aspose.PDF لـ Java: دليل شامل
 
 ## مقدمة
@@ -158,11 +153,3 @@ double newWidth = r.getWidth() * (r.getHeight() / r.getWidth());
 - **يدعم**: [منتدى مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
 
 نأمل أن يكون هذا الدليل مفيدًا لك في البدء باستخدام Aspose.PDF لجافا. إذا كانت لديك أي أسئلة، فلا تتردد في التواصل معنا عبر قنوات الدعم المذكورة أعلاه. نتمنى لك برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

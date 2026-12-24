@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF oldalinformációk kinyerése és képek renderelése az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -243,12 +236,3 @@ V: Igen, megadhatja az oldaltartományt a dokumentum betöltésekor és a tartal
 
 **K: Milyen képformátumokat támogat az Aspose.PDF for .NET?**
 A: Az olyan elterjedt formátumok, mint a PNG, JPEG, BMP és TIFF támogatottak. A teljes listát a hivatalos dokumentációban találja.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

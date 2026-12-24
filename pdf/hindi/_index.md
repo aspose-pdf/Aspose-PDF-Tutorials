@@ -10,12 +10,6 @@ url: /hi/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF Visual Tutorials के साथ PDF बनाएं  
 
 Aspose.PDF Visual Tutorials आपको **Aspose.PDF के साथ PDF बनाने** का व्यावहारिक तरीका प्रदान करते हैं, चाहे आप इनवॉइस, रिपोर्ट या इंटरैक्टिव फ़ॉर्म बना रहे हों। ये चरण‑दर‑चरण गाइड स्पष्ट व्याख्याएँ, हाई‑रिज़ॉल्यूशन स्क्रीनशॉट और तैयार‑चलाने योग्य C# स्निपेट्स को मिलाते हैं ताकि आप लो‑लेवल PDF विवरणों से जूझने के बजाय वास्तविक व्यापार समस्याओं को हल करने पर ध्यान केंद्रित कर सकें।  
@@ -36,42 +30,16 @@ Aspose.PDF के साथ PDF बनाना `Document` क्लास क�
 
 Aspose.PDF for .NET विज़ुअल ट्यूटोरियल्स व्यापक, चरण‑दर‑चरण गाइड प्रदान करते हैं जो डेवलपर्स को C# का उपयोग करके PDF प्रोसेसिंग में महारत हासिल करने में मदद करते हैं। चाहे आपको PDF बनाना, संपादित करना, कनवर्ट करना, या मैनिपुलेट करना हो, ये ट्यूटोरियल स्पष्ट व्याख्याएँ और व्यावहारिक कोड उदाहरण देते हैं। वास्तविक‑दुनिया के परिदृश्यों पर केंद्रित, ये जटिल PDF कार्यों को सरल और कुशल बनाते हैं।  
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## [Aspose.PDF for .NET का उपयोग करके PDF में ग्राफ़ बनाना](./net/graphs/)
 
 Aspose.PDF for .NET का उपयोग करके PDF में ग्राफ़ बनाना और कस्टमाइज़ करना सीखें। C# कोड उदाहरणों के साथ लाइन, बार और पाई चार्ट को आसानी से जोड़ें।  
 
-{{< tutorial-card link="./net/graphs/add-drawing/" title="Create a PDF with Transparent Graphs Using Aspose.PDF" imgSrc="./net/graphs/add-drawing/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/graphs/control-rectangle-z-order/" title="Create and Customize PDF with Rectangles in .NET" imgSrc="./net/graphs/control-rectangle-z-order/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/graphs/create-rectangle-with-alpha-color/" title="Create PDF with Rectangles & Alpha Colors in Aspose.PDF" imgSrc="./net/graphs/create-rectangle-with-alpha-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/graphs/drawing-line/" title="Draw Diagonal Lines in PDF Using Aspose.PDF for .NET" imgSrc="./net/graphs/drawing-line/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
 ## PDF में लाइन ड्रॉ करें
 सीधी या डायगोनल लाइन्स ड्रॉ करना फ़ॉर्म, सिग्नेचर और विज़ुअल गाइड्स के लिए सामान्य आवश्यकता है। “Draw Diagonal Lines” ट्यूटोरियल दिखाता है कि किसी भी PDF पेज पर सटीक लाइन ऑब्जेक्ट जोड़ने के लिए आवश्यक API कॉल्स क्या हैं।  
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## [Aspose.PDF for .NET का उपयोग करके PDF से इमेज जनरेट करें](./net/images/)
 
 Aspose.PDF for .NET का उपयोग करके PDF फ़ाइलों से इमेज जनरेट करना सीखें। C# में हाई क्वालिटी के साथ PDF पेजेज को JPEG, PNG, या BMP में आसानी से कनवर्ट करें।  
-
-{{< tutorial-card link="./net/images/extract-image/" title="Extract Images from PDF in C# using Aspose.PDF" imgSrc="./net/images/extract-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/images/resize-image/" title="Optimize PDF Images with Aspose.PDF for .NET" imgSrc="./net/images/resize-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/images/set-image-size/" title="Create and Modify a PDF with Images Using Aspose.PDF" imgSrc="./net/images/set-image-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/images/shrink-image/" title="Optimize PDF by Compressing Images in Aspose.PDF" imgSrc="./net/images/shrink-image/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
 
 ## PDF से इमेज एक्सट्रैक्ट करें
 “Extract Images” ट्यूटोरियल दिखाता है कि मौजूदा PDF से रास्टर एसेट्स को कैसे निकाला जाए, जो कंटेंट रीउस या माइग्रेशन प्रोजेक्ट्स के लिए उपयोगी तकनीक है।  
@@ -82,48 +50,16 @@ Aspose.PDF for .NET का उपयोग करके PDF फ़ाइलो�
 ## PDF इमेज को कंप्रेस करें
 स्टोरेज‑सीमित वातावरण के लिए, “Shrink Image” ट्यूटोरियल ऐसे कंप्रेशन सेटिंग्स दिखाता है जो PDF का आकार बहुत कम कर देते हैं बिना दृश्य गुणवत्ता में उल्लेखनीय कमी के।  
 
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## [Aspose.PDF for .NET में व्यापक टेबल ट्यूटोरियल्स](./net/tables/)
 
 Aspose.PDF for .NET का उपयोग करके PDF दस्तावेज़ों में टेबल बनाना, फॉर्मेट करना और मैनिपुलेट करना सीखें, चरण‑दर‑चरण ट्यूटोरियल्स और कोड उदाहरणों के साथ।  
 
-{{< tutorial-card link="./net/tables/add-table/" title="Add Table to an Existing PDF Using Aspose.PDF for .NET" imgSrc="./net/tables/add-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/tables/insert-page-break/" title="Create a PDF with Tables and Pagination Using Aspose.PDF" imgSrc="./net/tables/insert-page-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/tables/render-table/" title="Create a PDF with Tables using Aspose.PDF for .NET" imgSrc="./net/tables/render-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/tables/set-border/" title="Create PDF with Double-Bordered Table using Aspose.PDF" imgSrc="./net/tables/set-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/tables/text-alignment-for-table-row-content/" title="Create a PDF with Text Alignment for Table Row Content" imgSrc="./net/tables/text-alignment-for-table-row-content/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
 ## PDF में टेबल जोड़ें
 रिपोर्ट और इनवॉइस के लिए टेबल आवश्यक हैं। यह सेक्शन टेबल‑संबंधित ट्यूटोरियल्स को एकत्रित करता है, जिससे आपको PDF में टेबल जोड़ने, स्टाइल करने और पेजिनेट करने के लिए एक ही रेफ़रेंस मिलती है।  
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## [Aspose.PDF for .NET में व्यापक टेक्स्ट हैंडलिंग ट्यूटोरियल्स](./net/text/)
 
 Aspose.PDF for .NET का उपयोग करके PDF दस्तावेज़ों में टेक्स्ट बनाना, फॉर्मेट करना और मैनिपुलेट करना सीखें, चरण‑दर‑चरण ट्यूटोरियल्स और कोड उदाहरणों के साथ।  
-
-{{< tutorial-card link="./net/text/add-text/" title="Adding Text to PDF Documents with Aspose.PDF" imgSrc="./net/text/add-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/add-text-border/" title="Creating Styled Text with Borders in PDF Documents using Aspose.PDF" imgSrc="./net/text/add-text-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/add-transparent-text/" title="Creating Transparent Text Effects in PDF with Aspose.PDF" imgSrc="./net/text/add-transparent-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/add-underline-text/" title="Adding Underlined Text in PDF with Aspose.PDF" imgSrc="./net/text/add-underline-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/create-multi-column/" title="Create a Multi-Column PDF Using Aspose.PDF for .NET" imgSrc="./net/text/create-multi-column/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/multicolumn-paragraphs/" title="Multi-Column Paragraphs in PDF using Aspose.PDF" imgSrc="./net/text/multicolumn-paragraphs/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ये कुछ उपयोगी संसाधनों के लिंक हैं:
 - [शुरू करना](./net/getting-started/)
@@ -155,9 +91,8 @@ Aspose.PDF for .NET का उपयोग करके PDF दस्ताव�
 
 ## Aspose.PDF प्रोसेसिंग API for Java
 
-{{% alert color="primary" %}}
-व्यापक ट्यूटोरियल्स के साथ Aspose.PDF for Java में महारत हासिल करें। PDFs को आसानी से बनाएं, संपादित करें, और ऑप्टिमाइज़ करें। आज ही अपने PDF विकास कौशल को उन्नत करें!  
-{{% /alert %}}
+> [!NOTE]
+> व्यापक ट्यूटोरियल्स के साथ Aspose.PDF for Java में महारत हासिल करें। PDFs को आसानी से बनाएं, संपादित करें, और ऑप्टिमाइज़ करें। आज ही अपने PDF विकास कौशल को उन्नत करें!  
 
 ये कुछ उपयोगी संसाधनों के लिंक हैं:
 - [शुरू करना](./java/getting-started/)	
@@ -215,11 +150,3 @@ Aspose.PDF for .NET का उपयोग करके PDF दस्ताव�
 **अंतिम अपडेट:** 2026-02-14  
 **परीक्षित संस्करण:** Aspose.PDF 24.11 for .NET & Aspose.PDF 24.11 for Java  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

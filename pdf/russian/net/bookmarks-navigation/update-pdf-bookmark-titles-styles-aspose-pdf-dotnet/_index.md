@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как обновить заголовки и стили закладок в PDF-файлах с помощью Aspose.PDF для .NET
 ## Введение
 Улучшите визуальную привлекательность ваших PDF-документов, настроив закладки. С Aspose.PDF для .NET обновление заголовков закладок и применение стилей, таких как курсив и полужирный, происходит гладко. Это руководство проведет вас через использование Aspose.PDF для эффективного обновления PDF-закладок.
@@ -141,11 +134,3 @@ A5: Реализуйте блоки try-catch вокруг логики сохр
 - **Бесплатная пробная версия:** [Бесплатные пробные версии Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия:** [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Присоединяйтесь к форуму Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

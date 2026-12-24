@@ -23,10 +23,6 @@ title: Vytvořit PDF dokument – přidat prázdnou stránku, nakreslit obdéln�
 url: /cs/net/document-creation/create-pdf-document-add-blank-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF dokumentu – Přidání prázdné stránky, kreslení obdélníku a uložení
 
 Už jste někdy potřebovali **create PDF document** v C# a nebyli jste si jisti, kde začít? Nejste v tom sami — mnoho vývojářů narazí na stejnou překážku, když poprvé automatizují generování reportů. Dobrá zpráva je, že s Aspose.PDF můžete během několika řádků vytvořit PDF, přidat prázdnou stránku, nakreslit obdélníkový PDF tvar a nakonec soubor PDF uložit.
@@ -205,8 +201,3 @@ Ukázali jsme vám, jak **create PDF document**, **add blank page**, **draw rect
 Od semene můžete dále zkoušet přidávat text, obrázky nebo dokonce tabulky na stejnou stránku — každý krok následuje stejný vzor „vytvořit → přidat → ověřit → kreslit → uložit“. Experimentujte s různými barvami, šířkami čar nebo orientacemi stránek, aby byl PDF opravdu váš.
 
 Pokud narazíte na problémy, zkontrolujte, že verze Aspose.PDF NuGet balíčku odpovídá vašemu cílovému frameworku, a ujistěte se, že výstupní složka existuje před voláním `Save`. Šťastné tvoření PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

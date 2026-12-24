@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 从 PDF 包中提取文件
 ## 介绍
 您是否正在为提取 PDF 文件包中嵌入的文件而苦恼？无论是发票、图片还是 PDF 中隐藏的文档，如果没有合适的工具，管理这些文件都会非常繁琐。本指南将指导您如何使用 Aspose.PDF for .NET 高效地提取这些文件。Aspose.PDF for .NET 是一个功能强大的库，可以简化使用 C# 处理 PDF 的操作。利用 Aspose.PDF 的功能，您可以简化工作流程并节省宝贵的时间。
@@ -149,12 +142,3 @@ foreach (FileSpecification fileSpecification in embeddedFiles)
 - **支持论坛：** [Aspose PDF 支持](https://forum.aspose.com/c/pdf/10)
 
 有了本指南，您将能够充分运用 Aspose.PDF for .NET 并简化您的文档处理任务。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

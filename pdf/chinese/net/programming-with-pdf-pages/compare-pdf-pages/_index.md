@@ -46,23 +46,11 @@ og_description: 通过快速的逐页差异比较，准确查看两个 PDF 之�
 og_image_alt: 指南展示如何使用 Aspose.Pdf for .NET 并排比较 PDF 页面并生成差异报告
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Pdf for .NET 逐页比较 PDF 页面
 本教程展示如何使用 Aspose.Pdf 的 TextPdfComparer 对两个 PDF 文档进行逐页比较。您将学习如何检测每页的差异并生成突出显示这些更改的差异报告 PDF。示例演示了加载源 PDF、执行比较以及保存生成的报告的全过程。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdf-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -100,12 +88,3 @@ A: 示例相对于当前工作目录检查文件是否存在；请确保路径�
 
 **Q: 我可以使用此代码比较受密码保护的 PDF 吗？**  
 A: 可以，但必须在调用比较器之前使用包含密码的 LoadOptions 对象加载每个 Document（例如 `new Document(path, new LoadOptions { Password = "pwd" })`）。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

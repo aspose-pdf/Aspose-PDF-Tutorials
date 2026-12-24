@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية حذف تعليقات توضيحية محددة في ملف PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -149,11 +142,3 @@ Document pdfDocument = new Document("path/to/your/document.pdf");
 - **شراء**: شراء ترخيص في [صفحة شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية وترخيص مؤقت**:جرب Aspose.PDF مع الإصدارات التجريبية أو اطلب التراخيص المؤقتة.
 - **يدعم**:انضم إلى المجتمع واحصل على المساعدة بشأن [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

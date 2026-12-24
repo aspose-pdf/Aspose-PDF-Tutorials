@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hyperlinks uit PDF's extraheren met Aspose.PDF voor .NET
 
 ## Invoering
@@ -149,11 +142,3 @@ A: Controleer of uw document correct is geladen en controleer de geldigheid van 
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 We hopen dat deze tutorial nuttig is geweest. Veel plezier met coderen en ontdek wat Aspose.PDF voor jou kan betekenen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

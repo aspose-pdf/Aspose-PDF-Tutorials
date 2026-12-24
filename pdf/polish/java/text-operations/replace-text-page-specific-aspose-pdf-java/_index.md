@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zamień tekst na określonych stronach PDF za pomocą Aspose.PDF dla Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -201,11 +196,3 @@ Dlaczego nie spróbować i przekonać się, jak można usprawnić edycję dokume
 - **Kup licencję:** Zabezpiecz swoją licencję za pośrednictwem [Strona zakupu](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa:** Poznaj funkcje dzięki bezpłatnej wersji próbnej lub uzyskaj tymczasową licencję na stronie [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/pdf/java/) I [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie:** Dołącz do społeczności lub poszukaj pomocy na [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

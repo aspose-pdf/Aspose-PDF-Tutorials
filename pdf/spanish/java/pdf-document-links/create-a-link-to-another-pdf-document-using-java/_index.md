@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un enlace a otro documento PDF usando Java
-
 
 ## Introducción a la creación de un enlace a otro documento PDF mediante Java
 
@@ -106,11 +99,3 @@ Puedes utilizar el `GoToAction` Clase en Aspose.PDF para Java para crear enlaces
 ### ¿Puedo personalizar aún más la apariencia del enlace?
 
 ¡Por supuesto! Aspose.PDF para Java ofrece amplias opciones para personalizar la apariencia de los enlaces, incluyendo color, estilo y más. Consulta la documentación para obtener información sobre técnicas de personalización avanzadas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

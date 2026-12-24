@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में पृष्ठ पृष्ठभूमि के रूप में छवि सेट करें
 
 ## परिचय
@@ -126,11 +120,3 @@ Aspose.PDF में कोई सख्त सीमा नहीं है, �
 
 ### क्या मैं पृष्ठभूमि पर पाठ या अन्य सामग्री जोड़ सकता हूँ?
 हां, पृष्ठभूमि छवि पीछे रहती है, जिससे आप इसके ऊपर पाठ, तालिकाएं या अन्य तत्व जोड़ सकते हैं, ठीक फोटोशॉप में परतों की तरह।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

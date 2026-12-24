@@ -6,12 +6,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmering med bokmärken
 
 Aspose.PDF för .NET:s handledningar om programmering med bokmärken guidar dig genom stegen för att manipulera och hantera bokmärken i dina PDF-dokument. Lär dig hur du skapar, redigerar och tar bort bokmärken för att göra det enklare att navigera och organisera dina PDF-filer.
@@ -32,11 +26,3 @@ Dessutom visar dessa handledningar hur du anpassar bokmärkesegenskaper, såsom 
 | [Ärv zoom in PDF-fil](./inherit-zoom/) | Lär dig hur du ärver zoom i PDF-filer med Aspose.PDF för .NET med den här steg-för-steg-guiden. Förbättra din PDF-visningsupplevelse. |  
 | [Uppdatera bokmärken i PDF-fil](./update-bookmarks/) | Lär dig hur du uppdaterar bokmärken i en PDF-fil med Aspose.PDF för .NET med den här guiden. Perfekt för utvecklare som vill modifiera PDF-bokmärken effektivt. |  
 | [Uppdatera underordnade bokmärken i PDF-filen](./update-child-bookmarks/) Lär dig hur du uppdaterar underordnade bokmärken i PDF-filer med Aspose.PDF för .NET med den här steg-för-steg-guiden. Förbättra din PDF-navigering. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

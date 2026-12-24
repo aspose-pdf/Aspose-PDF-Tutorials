@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nén giải mã phẳng
 
 ## Giới thiệu
@@ -116,11 +110,3 @@ Có, đối với mục đích thương mại, bạn có thể mua giấy phép 
 
 ### Tôi có thể làm việc với những loại tài liệu nào trong Aspose?  
 Aspose.PDF có thể xử lý nhiều loại tài liệu PDF, bao gồm văn bản, hình ảnh và bố cục phức tạp hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

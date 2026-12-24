@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 建立和自訂 PDF 表格
 
 在當今的數位環境中，有效地建立文件對於企業和開發人員來說至關重要。無論您是產生報告還是自動建立文檔，表格都可以顯著提高 PDF 的可讀性和專業性。本教學將指導您使用 Aspose.PDF for Java 輕鬆建立和自訂 PDF 文件中的表格。
@@ -206,11 +201,3 @@ row2.getCells().add("item3");
 - [文件](https://reference.aspose.com/pdf/java/)
 - [Aspose PDF for Java GitHub 儲存庫](https://github.com/aspose-pdf/Aspose.Pdf-for-Java)
 - [Maven 中央儲存庫 - Aspose.PDF for Java](https://search.maven.org/artifact/com.aspose/aspose-pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

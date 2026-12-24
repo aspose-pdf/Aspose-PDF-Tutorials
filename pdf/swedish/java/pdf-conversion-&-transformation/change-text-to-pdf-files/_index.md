@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra text till PDF-filer
-
 
 ## Introduktion till att ändra text till PDF-filer
 
@@ -112,11 +105,3 @@ Aspose.PDF för Java stöder konvertering av olika filformat till PDF, inklusive
 ### Hur hanterar jag fel när jag använder Aspose.PDF för Java?
 
 Du kan implementera felhantering i ditt Java-program för att hantera eventuella undantag som kan uppstå under PDF-bearbetning. Se dokumentationen för bästa praxis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

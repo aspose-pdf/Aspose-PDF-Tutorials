@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET을 사용하여 다중 열 PDF 만들기  
 
 Aspose.PDF for .NET은 PDF 문서를 프로그래밍 방식으로 생성, 편집 및 조작할 수 있는 강력한 라이브러리입니다. 이 튜토리얼에서는 Aspose.PDF for .NET을 사용하여 여러 열로 구성된 PDF 문서를 만드는 방법을 보여줍니다. 여백 설정, HTML로 서식 있는 텍스트 추가, 가로줄 그리기, 콘텐츠를 여러 열로 구성하는 방법을 다룹니다. 이 예제를 통해 콘텐츠가 전문적으로 구성되도록 하여 잡지, 기사 또는 보고서에 적합합니다.  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/create-multi-column" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 설치 지침  
 
@@ -49,11 +37,3 @@ using Aspose.Pdf.Text;
 ## 자세한 문서는 
 [.NET 설명서용 Aspose.PDF](https://docs.aspose.com/pdf/net/)  
 [API 참조](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

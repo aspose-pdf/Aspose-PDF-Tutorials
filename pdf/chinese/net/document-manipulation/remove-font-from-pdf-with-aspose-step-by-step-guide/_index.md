@@ -20,10 +20,6 @@ title: 使用 Aspose 从 PDF 中删除字体 – 步骤指南
 url: /zh/net/document-manipulation/remove-font-from-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 PDF 中移除字体 – 完整 C# 教程
 
 是否曾经需要**从 PDF 中移除字体**，因为它们会使文档体积膨胀，或者你根本没有相应的许可证？你并不是唯一遇到这种情况的人。  
@@ -255,8 +251,3 @@ foreach (Page page in pdfDocument.Pages)
 我们刚刚演示了一种简洁、可用于生产的方式，使用 Aspose.Pdf for .NET **从 PDF 中移除字体**。通过加载文档、访问页面资源、使用 `DictionaryEditor`，最后保存结果，你可以在几秒钟内删除不需要的字体数据。同样的模式还能让你**编辑 PDF 资源**、**删除 PDF 字体**，甚至在整个文档集合中**移除嵌入字体**。
 
 在示例文件上试一试，调整循环以覆盖所有页面，你会看到文件大小立刻缩减，而文本仍可阅读。对边缘情况有疑问或需要字体替换帮助？在下方留言——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,20 +5,12 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET の PDF フォームと注釈のチュートリアル
 
 .NET開発者向けの包括的なAspose.PDFフォームと注釈チュートリアルで、PDFのインタラクティブ機能をマスターしましょう。これらの実践的なガイドでは、PDFフォームの作成と入力、AcroFormsとXFA機能の実装、注釈、コメント、マークアップ要素の追加と管理の方法を説明します。各チュートリアルでは、ユーザー入力、共同作業、動的なコンテンツ表示をサポートするインタラクティブなPDFドキュメントを作成するための詳細なC#コード例を提供しています。
 
 ## 利用可能なチュートリアル
 
-
-{{< tutorial-card link="./exclude-annotations/" title="Aspose.Pdf for .NET を使用した注釈除外のサイドバイサイド PDF 比較" imgSrc="./exclude-annotations/images/thumb.png" >}}
 ### [Aspose.PDF for .NET を使用して PDF にフォームフィールドを追加する: 包括的なガイド](./add-pdf-form-fields-aspose-pdf-dotnet/)
 Aspose.PDF for .NET を使用して、PDF にテキスト、チェックボックス、コンボボックス、リストボックス、複数行フィールドを追加する方法を学びます。このガイドでは、セットアップ、コード例、統合のヒントについて説明します。
 
@@ -36,7 +28,6 @@ Aspose.PDF Net のコードチュートリアル
 
 ### [Aspose.PDF for .NET を使用して PDF フォームにテキストフィールドを追加する: 包括的なガイド](./add-textfields-pdf-aspose-dotnet-guide/)
 Aspose.PDF for .NET を使用して既存の PDF フォームにテキスト フィールドを動的に追加し、ドキュメント管理を簡単かつ正確に強化する方法を学習します。
-
 
 ### [Aspose.PDF for .NET を使用して XML データによる PDF フォームの入力を自動化する](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Aspose.PDFとXMLデータを使用してPDFフォームへの入力を自動化する方法を学びましょう。このガイドでは、効率的な実装、パフォーマンス向上のヒント、そして実際のアプリケーション例をご紹介します。
@@ -233,7 +224,6 @@ Aspose.PDF for .NET を使用して、PDF 注釈を効率的に読み込み、�
 ### [Aspose.PDF for .NET で PDF フィールド操作をマスター: 開発者向け総合ガイド](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Aspose.PDF for .NET を使用して、PDF のフィールドの読み取り、追加、変更、削除を自動化する方法を学びます。ドキュメントワークフローの効率化を目指す開発者に最適です。
 
-
 ### [Aspose.PDF を使用してアラビア語テキストを含む .NET での PDF フォーム操作をマスターする](./aspose-pdf-net-arabic-text-manipulation/)
 Aspose.PDF for .NET を使用して、アラビア語テキストを含むPDFフォームを効率的に読み込み、変更する方法を学びましょう。多言語ドキュメントの取り扱いを効率化できます。
 
@@ -276,7 +266,6 @@ Aspose.PDF for .NET を使用して、PDF フィールドの文字数制限を�
 ### [Aspose.PDF for .NET で PDF 注釈を更新する: 包括的なガイド](./update-pdf-annotations-aspose-pdf-dotnet/)
 Aspose.PDF for .NET を使用して、プログラムでPDF注釈を更新する方法を学びます。このガイドでは、セットアップ、実装、パフォーマンスに関するヒントを紹介します。
 
-
 ## 追加リソース
 
 - [Aspose.PDF for Net ドキュメント](https://docs.aspose.com/pdf/net/)
@@ -284,11 +273,3 @@ Aspose.PDF for .NET を使用して、プログラムでPDF注釈を更新する
 - [Aspose.PDF for Net をダウンロード](https://releases.aspose.com/pdf/net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

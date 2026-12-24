@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立多列 PDF
 
 ## 介紹
@@ -186,11 +180,3 @@ Console.WriteLine("\nMulti-column PDF file created successfully.\nFile saved at 
 
 ### 如何新增更多具有相同列佈局的頁面？
 您可以使用以下方式新增其他頁面 `doc.Pages.Add()` 並重複為每個頁面新增列和內容的過程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

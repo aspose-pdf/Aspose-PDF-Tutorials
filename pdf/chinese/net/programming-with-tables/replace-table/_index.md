@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 替换 PDF 文档中的表格
 
 ## 介绍
@@ -164,11 +158,3 @@ Aspose.PDF for .NET 是一个功能强大的库，允许开发人员以各种方
 
 ### 如何获得临时执照？  
 您可以在购买前申请临时许可证来评估产品 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

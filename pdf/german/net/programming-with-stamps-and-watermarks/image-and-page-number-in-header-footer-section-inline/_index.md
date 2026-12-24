@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild und Seitenzahl im Kopf-/Fußzeilenbereich Inline
 
 ## Einführung
@@ -166,11 +160,3 @@ Ja, Sie können die `TextState` Objekt, um Schriftart, Größe und Stil des Text
 
 ### Benötige ich eine Lizenz, um Aspose.PDF für .NET zu verwenden?
 Ja, Aspose.PDF erfordert eine Lizenz für den Produktionseinsatz, aber Sie können mit einer [kostenlose Testversion hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

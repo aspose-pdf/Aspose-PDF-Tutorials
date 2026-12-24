@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover ação aberta
 
 ## Introdução
@@ -132,11 +126,3 @@ Abra o arquivo PDF salvo e verifique se alguma ação definida anteriormente oco
 
 ### Onde posso encontrar suporte se tiver algum problema?
 Visite o fórum Aspose para obter suporte em questões relacionadas a PDF [aqui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

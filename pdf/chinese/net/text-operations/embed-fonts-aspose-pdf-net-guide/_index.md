@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 将字体嵌入 PDF：综合教程
 
 ## 介绍
@@ -177,11 +170,3 @@ doc.Save(outputDir);
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 使用 Aspose.PDF for .NET 在 PDF 中嵌入字体可以显著提升文档的可靠性和显示质量。深入了解以上资源，了解更多关于这个强大库的信息！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

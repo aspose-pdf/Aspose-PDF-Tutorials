@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.PDF .NET: Kiểm tra trạng thái công việc in và sử dụng tính năng mạo danh để in an toàn
 
 Trong môi trường kỹ thuật số phát triển nhanh như hiện nay, các doanh nghiệp thường phải đối mặt với những thách thức trong việc quản lý các công việc in ấn theo chương trình trong các ứng dụng doanh nghiệp. Hướng dẫn toàn diện này trình bày cách tận dụng Aspose.PDF .NET để kiểm tra trạng thái của công việc in ấn và thực hiện in ấn trong các bối cảnh người dùng khác nhau bằng cách sử dụng tính năng mạo danh. Các tính năng này rất cần thiết để tăng cường bảo mật và tính linh hoạt.
@@ -178,12 +171,3 @@ Hãy thực hiện các bước này xa hơn bằng cách khám phá các tính 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Khám phá các tài nguyên này để tìm hiểu sâu hơn về khả năng của Aspose.PDF và cải thiện quy trình xử lý tài liệu của bạn. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

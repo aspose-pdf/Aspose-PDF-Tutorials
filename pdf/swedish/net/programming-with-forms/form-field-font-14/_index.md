@@ -7,18 +7,11 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formulärfältstypsnitt 14
 
 ## Introduktion
 
 När man arbetar med PDF-dokument är det vanligt att man interagerar med formulärfält som textrutor, rullgardinsmenyer eller kryssrutor. Men vad händer när man behöver ändra utseendet på dessa formulärfält? Vad händer om man till exempel vill uppdatera teckensnittet på en textruta i ett PDF-formulär för att förbättra läsbarheten eller ge det ett professionellt utseende? Aspose.PDF för .NET gör den här uppgiften till en barnlek. 
-
 
 ## Förkunskapskrav
 
@@ -124,11 +117,3 @@ Ja, du kan använda teckensnittsstilar som fetstil eller kursiv stil genom att �
 
 ### Hur kontrollerar jag det aktuella teckensnittet i ett formulärfält innan jag gör ändringar?
 Du kan hämta de aktuella teckensnittsinställningarna genom att öppna `DefaultAppearance` egenskapen för formulärfältet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

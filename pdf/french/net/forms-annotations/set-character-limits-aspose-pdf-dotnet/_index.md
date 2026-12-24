@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Définir des limites de caractères pour les champs PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -192,11 +185,3 @@ A5 : Utilisez les fonctionnalités de cryptage fournies par Aspose.PDF pour sé
 - **Essai gratuit**: [Commencez par un essai gratuit](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**: [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Rejoignez le forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 子要素にアクセスする
 
 ## 導入
@@ -178,11 +172,3 @@ Aspose.PDF for .NET を使えば、タグ付き PDF ドキュメント内の子�
 
 ### Aspose.PDF に関する詳細なドキュメントはどこで入手できますか?
 追加の資料については、 [Aspose ドキュメントページ](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

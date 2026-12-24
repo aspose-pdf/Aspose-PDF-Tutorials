@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące tabel i list PDF dla Aspose.PDF Java
 
 Dowiedz się, jak tworzyć dobrze ustrukturyzowane dokumenty PDF dzięki naszym samouczkom Aspose.PDF Java dla tabel i list. Te szczegółowe przewodniki pokazują, jak tworzyć i formatować tabele, wdrażać listy i treści punktowane, wyodrębniać dane tabelaryczne i programowo zarządzać stylami tabel. Każdy samouczek zawiera działające przykłady kodu Java, które pokazują, jak tworzyć profesjonalne dokumenty PDF ze spójnym formatowaniem i ustrukturyzowaną treścią, która zwiększa czytelność i prezentację danych.
@@ -53,11 +48,3 @@ Dowiedz się, jak bezproblemowo dodawać i dostosowywać tabele w dokumentach PD
 - [Pobierz Aspose.PDF dla Java](https://releases.aspose.com/pdf/java/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

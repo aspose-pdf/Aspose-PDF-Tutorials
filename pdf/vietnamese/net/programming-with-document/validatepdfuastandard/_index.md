@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác thực PDF UA Standard
 
 ## Giới thiệu
@@ -103,7 +97,6 @@ Thao tác này sẽ in ra thông báo trên bảng điều khiển để thông 
 
 Xác thực PDF để có thể truy cập là rất quan trọng trong môi trường ưu tiên kỹ thuật số ngày nay. Bằng cách đảm bảo PDF của bạn đáp ứng tiêu chuẩn PDF/UA, bạn làm cho nội dung của mình có thể truy cập được đối với mọi người, bao gồm cả những người khuyết tật. Sử dụng Aspose.PDF cho .NET, quy trình này rất đơn giản và hiệu quả, cho phép bạn nhanh chóng xác minh tài liệu của mình.
 
-
 ## Câu hỏi thường gặp
 
 ### PDF/UA là gì và tại sao nó lại quan trọng?  
@@ -120,11 +113,3 @@ Bạn có thể tham khảo [tài liệu](https://reference.aspose.com/pdf/net/)
 
 ### Định dạng đầu ra của kết quả xác thực là gì?  
 Kết quả xác thực được lưu trong tệp XML, cung cấp thông tin chi tiết về mọi vấn đề tuân thủ tiêu chuẩn PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

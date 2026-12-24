@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать прозрачные прямоугольники в PDF-файлах с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -187,12 +180,3 @@ doc.Save(dataDir);
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/pdf/10)
 
 Освоив эти приемы, вы будете на пути к созданию динамичных и визуально насыщенных PDF-документов. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

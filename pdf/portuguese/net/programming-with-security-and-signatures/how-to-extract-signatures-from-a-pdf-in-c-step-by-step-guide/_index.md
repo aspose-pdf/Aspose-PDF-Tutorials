@@ -36,10 +36,6 @@ title: Como extrair assinaturas de um PDF em C# – guia passo a passo
 url: /pt/net/programming-with-security-and-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como extrair assinaturas de um PDF em C# – guia passo a passo
 
 Se você precisa **how to extract signatures** de um arquivo PDF em C#, este tutorial mostra o código exato que você deve escrever. Você aprenderá como **load pdf document c#**, recuperar cada assinatura digital e **print signature names** no console.
@@ -245,8 +241,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como implementar assinaturas digitais em .NET com Aspose.PDF: Um guia abrangente](/pdf/english/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
 - [Dominando Aspose.PDF .NET: Como verificar assinaturas digitais em arquivos PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Como remover assinaturas digitais de PDF usando Aspose.PDF .NET | Guia completo](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

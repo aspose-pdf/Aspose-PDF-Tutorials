@@ -24,10 +24,6 @@ title: PDF Belgesi Oluşturma C# – Bates Numaralandırma Kılavuzu
 url: /tr/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesi Oluşturma C# – Bates Numaralandırma Rehberi
 
 Her sayfada zaten benzersiz bir tanımlayıcı taşıyan **create PDF document C#** nasıl yapılır hiç merak ettiniz mi? Bu, yasal dosyaları, mahkeme dosyalarını veya numara ile aranabilir olması gereken PDF topluluklarını izlemek zorunda olduğunuzda sıkça karşılaşılan bir sorundur. İyi haber? Aspose.PDF ile sadece birkaç satır kod yazarak Bates numaraları ekleyebilirsiniz—manuel düzenleme gerekmez.
@@ -207,8 +203,3 @@ Az önce **create PDF document C#** ve Aspose.PDF kullanarak **add bates numberi
 Bu temeli alıp deneyin: farklı departmanlar için farklı önekler deneyin, numaralandırmayı birden fazla dosya arasında zincirleyin veya ek izlenebilirlik için Bates numaralarının yanına QR kodları ekleyin. Temel iş akışını kavradığınızda sınır yoktur.
 
 Bu öğreticiyi faydalı bulduysanız, paylaşın, bir yorum bırakın veya C# ile PDF manipülasyonu üzerine diğer rehberlerimizi keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

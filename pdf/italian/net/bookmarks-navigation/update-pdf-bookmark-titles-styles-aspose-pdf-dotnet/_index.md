@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiornare i titoli e gli stili dei segnalibri nei PDF utilizzando Aspose.PDF per .NET
 ## Introduzione
 Migliora l'aspetto visivo dei tuoi documenti PDF personalizzando i segnalibri. Con Aspose.PDF per .NET, aggiornare i titoli dei segnalibri e applicare stili come corsivo e grassetto è semplicissimo. Questo tutorial ti guida all'utilizzo di Aspose.PDF per aggiornare i segnalibri PDF in modo efficiente.
@@ -141,11 +134,3 @@ A5: Implementa blocchi try-catch attorno alla logica di salvataggio per gestire 
 - **Prova gratuita:** [Prove gratuite di Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Unisciti al forum PDF di Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF डिस्प्ले सेटिंग्स को अनुकूलित करें: एक व्यापक गाइड
 
 ## परिचय
@@ -180,11 +173,3 @@ Aspose.PDF के साथ काम करते समय प्रदर्�
 - **सहायता**: [Aspose फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 इन सेटिंग्स के साथ प्रयोग करने में संकोच न करें और पता लगाएं कि वे आपकी पीडीएफ को कैसे बेहतर बना सकते हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här tar du bort PDF-formulärfält med Aspose.PDF i .NET: Steg-för-steg-guide
 
 ## Introduktion
@@ -195,11 +188,3 @@ För mer information, kolla in dessa resurser:
 - **Stöd**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Utforska och utnyttja gärna Aspose.PDF för .NET för att förbättra dina PDF-hanteringsmöjligheter!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Melléklet hozzáadása PDF fájlhoz
 
 ## Bevezetés
@@ -127,11 +121,3 @@ Igen, több fájlt is hozzáadhat a PDF mellékletgyűjteményéhez.
 
 ### Hogyan kaphatok támogatást az Aspose.PDF fájlhoz?
 Támogatást kaphatsz, ha ellátogatsz a következő oldalra: [Aspose fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

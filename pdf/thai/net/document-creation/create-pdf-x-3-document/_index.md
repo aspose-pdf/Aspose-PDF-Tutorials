@@ -53,23 +53,11 @@ og_description: คู่มือขั้นตอนต่อขั้นต�
 og_image_alt: แนวทางแสดงวิธีสร้าง PDF, เพิ่มสามหน้า, แปลงเป็น PDF/X‑3 และบันทึกโดยใช้ Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร PDF/X‑3 ที่มีสามหน้าโดยใช้ Aspose.Pdf
 ในบทแนะนำนี้คุณจะได้เรียนรู้วิธีสร้างเอกสาร PDF ใหม่ด้วย Aspose.Pdf for .NET, แทรกหน้าว่างสามหน้า, แปลงไฟล์ให้เป็นมาตรฐาน PDF/X‑3 พร้อมบันทึกข้อผิดพลาดการแปลง, และสุดท้ายเขียนผลลัพธ์ลงดิสก์ วิธีนี้เป็นประโยชน์เมื่อคุณต้องการสร้างไฟล์ PDF/X‑3 มาตรฐานอุตสาหกรรมตั้งแต่ต้น.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-creation/create-pdf-x-3-document" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -107,12 +95,3 @@ A: ใช่, เมธอด `pdfDoc.Convert` จะสร้างหรือ
 
 **Q: จะเกิดอะไรขึ้นหากเอกสารไม่สามารถทำให้เป็นไปตามมาตรฐาน PDF/X‑3 ได้แม้หลังจากลบอ็อบเจกต์ที่เป็นปัญหาแล้ว?**  
 A: หากการแปลงยังล้มเหลว, Aspose.Pdf จะโยนข้อยกเว้น; บล็อก `using` จะยังคงกำจัด `Document` อยู่, และผลลัพธ์บางส่วนจะไม่ถูกบันทึกเนื่องจาก `pdfDoc.Save` จะถูกเรียกใช้เฉพาะเมื่อการแปลงสำเร็จ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية التحقق من كلمات مرور ملفات PDF وإدارتها باستخدام Aspose.PDF لـ Java
 
 هل تتعامل مع مستندات PDF آمنة في عملياتك التجارية أو تحتاج إلى أتمتة عمليات التحقق من الوصول؟ سيوضح لك هذا الدليل الشامل كيفية استخدام Aspose.PDF لجافا لتحديد ما إذا كان ملف PDF محميًا بكلمة مرور، واسترجاع تفاصيل الأمان، وتحديد كلمة المرور الصحيحة من مصفوفة.
@@ -174,11 +169,3 @@ import com.aspose.pdf.exceptions.InvalidPasswordException;
 - [نسخة تجريبية مجانية](https://releases.aspose.com/pdf/java/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

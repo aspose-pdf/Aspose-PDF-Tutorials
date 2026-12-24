@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Προσθήκη σφραγίδων ημερομηνίας και ώρας σε PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -182,11 +175,3 @@ document.Save(outputDir);
 Η ενσωμάτωση του Aspose.PDF για .NET σάς επιτρέπει να προσθέτετε λειτουργίες σήμανσης ημερομηνίας και σχολιασμού σε έγγραφα PDF, βελτιώνοντας τη λειτουργικότητα. Αυτά τα εργαλεία βελτιώνουν την ακεραιότητα των δεδομένων και βελτιστοποιούν τη διαχείριση εγγράφων.
 
 Πειραματιστείτε με διαφορετικές διαμορφώσεις και εξερευνήστε πρόσθετες λειτουργίες που παρέχονται από το Aspose.PDF για να καλύψετε τις συγκεκριμένες ανάγκες σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

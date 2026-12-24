@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # حذف صفحة من PDF باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -148,11 +143,3 @@ pdfDocument1.save(outputDir + "/Updated_document.pdf");
 - **رخصة مؤقتة**: [التقدم بطلب للحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 قم بالتعمق في معالجة ملفات PDF باستخدام Aspose.PDF وقم بتحسين تطبيقاتك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

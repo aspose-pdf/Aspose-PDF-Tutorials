@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.PDF .NET 在 PDF 中新增和自訂註腳
 
 建立動態且資訊豐富的 PDF 文件通常需要腳註可以提供的額外上下文或參考。無論是引用來源、提供解釋或添加補充數據，腳註都是詳細文件的必要元素。本教學將引導您完成使用流程 **Aspose.PDF for .NET** 輕鬆在 PDF 中新增和自訂腳註。
@@ -232,11 +225,3 @@ public void CreateEndNotes()
 ### 其他資源
 - [Aspose.PDF文檔](https://docs.aspose.com/pdf/net/)
 - [Aspose 社群論壇](https://forum.aspose.com/c/pdf/9) 尋求支持和討論。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में अप्रयुक्त स्ट्रीम हटाएं
 
 ## परिचय
@@ -27,7 +21,6 @@
 2. .NET फ्रेमवर्क: सुनिश्चित करें कि आपके पास .NET फ्रेमवर्क स्थापित है। .NET के लिए Aspose.PDF .NET के विभिन्न संस्करणों के साथ सहजता से काम करता है।
 3. C# की बुनियादी समझ: कोड स्निपेट और स्पष्टीकरण के साथ-साथ समझने के लिए आपके पास C# और ऑब्जेक्ट-ओरिएंटेड प्रोग्रामिंग की बुनियादी समझ होनी चाहिए।
 4. अस्थायी लाइसेंस (वैकल्पिक): बिना किसी सीमा के उन्नत कार्यक्षमताओं के लिए, आप अनुरोध कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
-
 
 ## पैकेज आयात करें
 
@@ -116,11 +109,3 @@ Aspose.PDF for .NET सीमित कार्यक्षमता के स
 
 ### मैं अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूँ?
 आप आसानी से अनुरोध कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) खरीदारी करने से पहले .NET के लिए Aspose.PDF की पूर्ण क्षमताओं का परीक्षण करने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

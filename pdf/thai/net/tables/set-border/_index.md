@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่มีตารางขอบคู่โดยใช้ Aspose.PDF
 
 ตัวอย่างนี้สาธิตวิธีการสร้างเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ .NET โดยมีตารางที่มีเส้นขอบสองชั้นที่ด้านบนและด้านล่างของเซลล์ ปฏิบัติตามคำแนะนำทีละขั้นตอนเพื่อนำฟีเจอร์นี้ไปใช้ในแอปพลิเคชันของคุณได้อย่างราบรื่น
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/set-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## คำแนะนำในการติดตั้ง
 หากต้องการเริ่มต้นใช้งาน Aspose.PDF สำหรับ .NET โปรดปฏิบัติตามคำแนะนำในการติดตั้งต่อไปนี้:
@@ -46,11 +34,3 @@
 ## หากต้องการรายละเอียดเพิ่มเติม:  
 [Aspose.PDF สำหรับเอกสาร .NET](https://docs.aspose.com/pdf/net/)  
 [เอกสารอ้างอิง Aspose.PDF สำหรับ API ของ .NET](https://reference.aspose.com/pdf/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

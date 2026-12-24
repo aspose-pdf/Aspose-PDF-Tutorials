@@ -46,10 +46,6 @@ title: Powielanie strony PDF przy użyciu Aspose.Pdf – Kompletny przewodnik
 url: /pl/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Duplikowanie strony PDF przy użyciu Aspose.Pdf – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **duplicate pdf page** w dokumencie, ale nie wiedziałeś, które wywołanie API to umożliwi? Nie jesteś sam — programiści często pytają, jak skopiować, przenieść lub dodać strony bez psucia istniejącej paginacji. W tym samouczku przeprowadzimy praktyczny przykład, który pokaże, jak **duplicate a page**, **insert page into pdf**, **add blank page pdf**, **reorder pdf pages**, a na koniec **save modified pdf** z powrotem na dysk.
@@ -247,8 +243,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Insert an Empty Page in PDF using Aspose.PDF .NET: A Comprehensive Guide](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Add Page Breaks in PDF Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

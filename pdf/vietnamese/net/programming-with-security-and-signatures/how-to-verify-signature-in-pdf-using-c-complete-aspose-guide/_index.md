@@ -24,10 +24,6 @@ title: Cách xác minh chữ ký trong PDF bằng C# – Hướng dẫn đầy �
 url: /vi/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xác thực chữ ký trong PDF bằng C# – Hướng dẫn đầy đủ của Aspose
 
 Bạn đã bao giờ tự hỏi **cách xác thực chữ ký** trong một PDF mà không làm rối tóc chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần **pdf signature verification** vì lý do tuân thủ hoặc kiểm toán, và cách tiếp cận “chỉ cần tin vào thư viện” thường gây rủi ro.  
@@ -190,8 +186,3 @@ Tất cả những điều này là các mở rộng đơn giản của đoạn 
 **Tóm lại**, bạn hiện đã biết chính xác **how to verify signature** trong PDF bằng C# và Aspose, cách phát hiện chữ ký bị xâm phạm, và cách xử lý khi xác thực thất bại. Cách tiếp cận này mạnh mẽ, hoạt động với nhiều chữ ký, và có thể tích hợp vào các pipeline xử lý tài liệu lớn.
 
 Có tình huống nào khác? Có thể bạn cần ký PDF thay vì xác thực, hoặc bạn đang làm việc với PDF được mã hoá. Hãy để lại bình luận, chúng tôi sẽ cùng khám phá. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

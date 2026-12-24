@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cree archivos PDF etiquetados y optimizados para SEO con Aspose.PDF para .NET: una guía completa
 
 Crear documentos accesibles y bien estructurados es crucial en el panorama digital actual, especialmente al trabajar con archivos PDF. Esta guía completa le guiará a través del proceso de creación de PDF etiquetados con Aspose.PDF para .NET, centrándose en la accesibilidad para optimizar el SEO y la usabilidad de sus documentos en diferentes plataformas.
@@ -199,11 +192,3 @@ Ya has aprendido a crear PDF etiquetados con Aspose.PDF para .NET, lo que mejora
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Con estos recursos, podrás profundizar tus conocimientos y mejorar tus habilidades para crear documentos PDF accesibles con Aspose.PDF para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

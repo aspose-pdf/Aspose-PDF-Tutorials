@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中添加文本边框
 
 ## 介绍
@@ -161,11 +155,3 @@ Aspose.PDF for .NET 是一个功能强大的库，允许开发人员使用 .NET 
 
 ### 如果我需要临时执照怎么办？
 Aspose 提供 [临时执照](https://purchase.aspose.com/temporary-license/) 适合需要在有限时间内评估库的开发人员的选项。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

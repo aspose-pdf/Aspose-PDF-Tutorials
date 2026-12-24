@@ -7,12 +7,6 @@
 "weight": 520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alinhamento de texto para conteúdo de caixa flutuante em arquivo PDF
 
 ## Introdução
@@ -140,11 +134,3 @@ Com certeza! Você pode adicionar vários tipos de conteúdo, incluindo imagens,
 
 ### Onde posso encontrar mais informações sobre o Aspose.PDF?  
 Documentação detalhada pode ser encontrada [aqui](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: How to add stamp pdf – Complete guide with auto‑fit text
 url: /net/programming-with-stamps-and-watermarks/how-to-add-stamp-pdf-complete-guide-with-auto-fit-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to add stamp pdf – Complete Guide with Auto‑Fit Text
 
 How to add stamp pdf is a frequent question whenever you need to annotate a document without opening a GUI editor. Ever tried to drop a long label onto a PDF page and watched it spill over the edges? In this tutorial we’ll solve that problem by using **Aspose.PDF for .NET** and showing you how to **adjust font size to fit** automatically.
@@ -193,17 +189,10 @@ What’s next? Try combining this technique with data‑driven workflows—pull 
 
 Got a twist you’d like to share? Drop a comment, or fire up a new project and let the auto‑fit magic do its work. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Add a Text Stamp to PDFs Using Aspose.PDF for .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
 - [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

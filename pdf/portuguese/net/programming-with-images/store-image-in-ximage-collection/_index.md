@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Armazenar imagem na coleção XImage
 
 ## Introdução
@@ -169,11 +163,3 @@ Você pode buscar ajuda na comunidade Aspose [aqui](https://forum.aspose.com/c/p
 
 ### Existe uma maneira de aplicar compactação às imagens adicionadas ao PDF?
 Sim, ao adicionar imagens ao PDF, você pode especificar o tipo de filtro de imagem para usar métodos de compactação como Flate.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

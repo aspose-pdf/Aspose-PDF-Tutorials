@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Incorporare HTML nelle tabelle PDF utilizzando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -210,12 +203,3 @@ Per ulteriori approfondimenti e supporto:
 - **Prova gratuita:** [Inizia con la prova gratuita](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Fai domande e ricevi aiuto](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечь границу в файл PDF
 
 ## Введение
@@ -42,7 +36,6 @@ using Aspose.Pdf.Annotations;
 ```
 
 Теперь, когда мы изучили основы, давайте перейдем к пошаговому руководству, в котором мы подробно разберем каждую часть кода.
-
 
 ## Шаг 1: Загрузка PDF-документа
 
@@ -77,7 +70,6 @@ System.Drawing.Color strokeColor = System.Drawing.Color.FromArgb(0, 0, 0);
 - Матрица определяет, как будет преобразована графика; нам нужна матрица инверсии, поскольку PDF и .NET имеют разные системы координат.
 
 ## Шаг 3: Обработка содержимого PDF-файла
-
 
 Файл PDF представляет собой серию команд рисования, и нам необходимо обработать каждую из этих команд, чтобы определить и извлечь информацию о границах.
 
@@ -172,11 +164,3 @@ bitmap.Save(dataDir, ImageFormat.Png);
 
 ### Могу ли я сохранить вывод в форматах, отличных от PNG?  
 Да, просто измените `ImageFormat.Png` в другой поддерживаемый формат, такой как `ImageFormat.Jpeg`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

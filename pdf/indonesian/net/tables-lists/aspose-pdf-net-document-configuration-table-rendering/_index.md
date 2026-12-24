@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Konfigurasi Dokumen dan Pembuatan Tabel dengan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -225,11 +218,3 @@ Jelajahi fitur Aspose.PDF yang lebih canggih dengan mempelajari lebih dalam [dok
    - Kompatibel dengan .NET Framework 2.0 dan yang lebih baru, serta proyek .NET Core dan .NET Standard.
 5. **Apa sajakah kasus penggunaan umum untuk Aspose.PDF di lingkungan perusahaan?**
    - Mengotomatiskan pembuatan dokumen, mengintegrasikan pemrosesan PDF dalam aplikasi bisnis, dan meningkatkan kemampuan pelaporan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

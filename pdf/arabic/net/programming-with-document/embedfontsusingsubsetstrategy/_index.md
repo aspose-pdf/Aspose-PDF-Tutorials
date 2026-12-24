@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تضمين الخطوط في ملف PDF باستخدام استراتيجية المجموعة الفرعية
 
 ## مقدمة
@@ -123,11 +117,3 @@ doc.Save(dataDir + "Output_out.pdf");
 
 ### ماذا لو واجهت مشاكل؟
 إذا واجهت أي مشاكل، يمكنك طلب المساعدة في منتدى دعم Aspose [هنا](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

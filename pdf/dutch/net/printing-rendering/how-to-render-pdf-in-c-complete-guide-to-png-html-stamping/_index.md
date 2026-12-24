@@ -23,10 +23,6 @@ title: Hoe PDF te renderen in C# – Complete gids voor PNG, HTML en stempelen
 url: /nl/net/printing-rendering/how-to-render-pdf-in-c-complete-guide-to-png-html-stamping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF te Renderen in C# – Complete Gids voor PNG, HTML & Stempeling
 
 Heb je je ooit afgevraagd **hoe je PDF** kunt renderen in een .NET‑applicatie zonder een enkel glyf te verliezen? Misschien heb je een snelle `PdfRenderer` geprobeerd en zag je ontbrekende tekens, of je hebt een scherpe PNG nodig voor een thumbnail maar de output ziet er gekarteld uit. Naar mijn ervaring maakt de juiste combinatie van render‑opties en font‑afhandeling het verschil tussen een kapotte preview en een pixel‑perfecte afbeelding.  
@@ -270,8 +266,3 @@ A: Een beetje, omdat Aspose elke font‑stream scant. De afweging is meestal de 
 A: Zeker. Loop gewoon over `sourcePdf.Pages` en roep `pngDevice.Process(page, $"page{page.Number}.png")` aan. Vergeet niet elke `Document` vrij te geven als je ze afzonderlijk opent.
 
 **V: Wat als
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

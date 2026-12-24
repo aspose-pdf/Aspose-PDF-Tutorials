@@ -59,11 +59,6 @@ url: /hu/java/attachments-embedded-files/extract-embedded-files-pdf-aspose-java-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan vonjunk ki beágyazott fájlokat PDF-ekből az Aspose.PDF for Java segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -195,8 +190,6 @@ try (java.io.InputStream input = fileSpecification.getContents();
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String fileName = fileSpecification.getName();
 String description = fileSpecification.getDescription();
@@ -208,10 +201,3 @@ String mimeType = fileSpecification.getMIMEType();
 - [Hogyan hozzunk létre beágyazott PDF mellékleteket az Aspose.PDF for Java segítségével – Fejlesztői útmutató](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Hogyan vonjunk ki beágyazott fájlokat PDF portfólióból az Aspose.PDF Java használatával](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [Mesteri Aspose.PDF Java: Beágyazott fájlok elérése és kezelése PDF‑ekben](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

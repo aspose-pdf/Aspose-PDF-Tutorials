@@ -59,10 +59,6 @@ title: Aspose.Pdf के साथ PDF को टैग कैसे करे�
 url: /hi/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf के साथ PDF को टैग कैसे करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी सोचा है **PDF को टैग कैसे करें** ताकि स्क्रीन रीडर इसे मूल दस्तावेज़ की तरह पढ़ सके? आप अकेले नहीं हैं। एक्सेसिबिलिटी अब कोई वैकल्पिक सुविधा नहीं रही; यह आधुनिक ऐप्स के लिए अनिवार्य हो गई है, और वहाँ तक पहुँचने का सबसे तेज़ तरीका है प्रोग्रामेटिक रूप से **PDF में टैग जोड़ना**। इस ट्यूटोरियल में हम **एक्सेसिबल PDF** फ़ाइलें बनाने और **एक्सेसिबल PDF** आउटपुट को सहेजने के लिए आवश्यक कदमों को Aspose.Pdf लाइब्रेरी for .NET का उपयोग करके दिखाएंगे।
@@ -267,8 +263,3 @@ for (int i = 1; i <= pdfDocument.Pages.Count; i++)
 - [Aspose.PDF for Java के साथ PDF को टैग कैसे करें - एक्सेसिबल PDFs](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
 - [Java में Aspose.PDF का उपयोग करके PDF को टैग करना: एक्सेसिबिलिटी और स्ट्रक्चरिंग के लिए पूर्ण गाइड](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
 - [Java के लिए Aspose.PDF का उपयोग करके इमेजेज़ के साथ एक्सेसिबल PDFs बनाना](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

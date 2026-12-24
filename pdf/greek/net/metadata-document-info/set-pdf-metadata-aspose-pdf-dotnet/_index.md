@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ορισμός μεταδεδομένων εγγράφου PDF χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -148,12 +141,3 @@ fileInfo.SaveNewInfo(outputDir + "/SetFileInfo_out.pdf");
 - **Φόρουμ Υποστήριξης**: [Κάντε ερωτήσεις](https://forum.aspose.com/c/pdf/10)
 
 Ακολουθώντας αυτόν τον οδηγό, θα πρέπει να είστε άρτια εξοπλισμένοι για να εφαρμόσετε τη διαχείριση μεταδεδομένων PDF στις εφαρμογές .NET σας χρησιμοποιώντας το Aspose.PDF. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

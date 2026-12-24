@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF टेक्स्ट मैनिपुलेशन में महारत हासिल करें: PDF में टेक्स्ट को घुमाएँ और कस्टमाइज़ करें
 
 ## परिचय
@@ -201,12 +194,3 @@ Aspose.PDF की और भी उन्नत सुविधाओं का 
 
 ## संसाधन
 - **प्रलेखन**: [.NET दस्तावेज़ीकरण के लिए Aspose.PDF](https://www.aspose.com/docs/display/pdfnet/Home)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

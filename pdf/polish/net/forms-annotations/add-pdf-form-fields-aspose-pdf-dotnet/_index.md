@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dodawanie pól formularzy do plików PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -200,11 +193,3 @@ Ten przewodnik przedstawia kompleksowe podejście do dodawania różnych pól fo
 
 **P4: Czy mogę dodawać pola formularza programowo, nie modyfikując istniejącej zawartości?**
 - Tak, możesz dodawać pola formularza, nie zmieniając ich istniejącej zawartości.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

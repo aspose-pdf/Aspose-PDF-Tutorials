@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar metadatos de PDF con Aspose.PDF para Java
 
 ## Introducción
@@ -156,11 +151,3 @@ A continuación, considere explorar las funciones avanzadas de Aspose.PDF o inte
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Embárquese hoy mismo en su viaje hacia una gestión eficiente de PDF con Aspose.PDF para Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So extrahieren Sie Hyperlinks aus PDFs mit Aspose.PDF für .NET
 
 ## Einführung
@@ -149,11 +142,3 @@ A: Stellen Sie sicher, dass Ihr Dokument ordnungsgemäß geladen wurde, und übe
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Wir hoffen, dieses Tutorial war hilfreich. Viel Spaß beim Programmieren und entdecken Sie mehr darüber, was Aspose.PDF für Sie tun kann!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

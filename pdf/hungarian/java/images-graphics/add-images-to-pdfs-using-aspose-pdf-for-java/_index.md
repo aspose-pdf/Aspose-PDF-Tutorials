@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képintegráció elsajátítása PDF-ekben: Lépésről lépésre útmutató az Aspose.PDF Java-hoz való használatához
 
 ## Bevezetés
@@ -212,11 +207,3 @@ Ez az útmutató azt vizsgálta, hogyan adhatsz hozzá képeket meglévő vagy �
 
 4. **Hogyan kezeljem a kivételeket az Aspose.PDF fájllal való munka során?**
    - A try-catch blokkokkal kezelheti az IOException-öket vagy más, a fájlműveletek során felmerülő kivételeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

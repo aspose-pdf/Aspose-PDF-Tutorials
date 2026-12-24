@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تكامل JavaScript في ملفات PDF باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -174,11 +169,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/afterPrintingAndSaving.pdf");
 
 ## خاتمة
 في هذا البرنامج التعليمي، تعلمت كيفية تطبيق ميزات ديناميكية في مستندات PDF باستخدام Aspose.PDF لجافا. بدءًا من إضافة إجراءات JavaScript على مستويات مختلفة من المستند، وصولًا إلى تحسين حقول النماذج بالتنسيق والتحقق، تُحسّن هذه الإمكانيات تفاعلية ووظائف ملفات PDF بشكل ملحوظ. لاستكشاف إمكانات Aspose.PDF بشكل أكبر، جرّب وظائف إضافية مثل التوقيعات الرقمية أو التشفير.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

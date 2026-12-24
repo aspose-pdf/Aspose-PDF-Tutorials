@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till text med skuggningsfärger i PDF-fil
 
 ## Introduktion
@@ -124,7 +118,6 @@ Den modifierade PDF-filen sparas med namnet `"text_out.pdf"` i katalogen du anga
 
 Och där har du det! Med bara några få enkla steg har du lyckats skugga text i en PDF med Aspose.PDF för .NET. Den här funktionen hjälper inte bara till att markera specifik text, utan ger också dina dokument en polerad och professionell touch. Oavsett om du skapar visuellt tilltalande rapporter eller helt enkelt behöver få vissa delar av din text att sticka ut, är den här tekniken banbrytande.
 
-
 ## Vanliga frågor
 
 ### Kan jag använda skuggning på flera textfragment samtidigt?
@@ -141,11 +134,3 @@ Du kan ändra egenskaper som teckenstorlek, stil och vikt via TextState-objektet
 
 ### Kan jag lägga till skuggning på nytillagd text?
 Ja, du kan lägga till ny text i en PDF och använda skuggning med samma metod som beskrivs i den här guiden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

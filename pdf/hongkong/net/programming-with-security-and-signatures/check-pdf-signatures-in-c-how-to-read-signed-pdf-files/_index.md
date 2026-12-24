@@ -17,10 +17,6 @@ title: 在 C# 中檢查 PDF 簽名 – 如何讀取已簽署的 PDF 檔案
 url: /zh-hant/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 檢查 PDF 簽章於 C# – 如何讀取已簽署的 PDF 檔案
 
 有沒有想過如何在不抓狂的情況下**檢查 PDF 簽章**？你並不是唯一有此困擾的人。許多開發者在需要驗證 PDF 是否包含數位簽章以及這些簽章的名稱時，常會卡關。好消息是？只要幾行 C# 程式碼，加上 **Aspose.Pdf** 函式庫，就能快速**讀取已簽署的 PDF**文件。
@@ -219,8 +215,3 @@ bool isValid = signature.Validate();
 歡迎自行嘗試——例如加入日誌，或將邏輯封裝成可重複使用的服務類別。可能性與您將會處理的 PDF 數量一樣廣闊。
 
 如果您有任何問題、遇到障礙，或想分享您如何擴充此片段，請在下方留言。祝程式開發愉快，並享受清楚了解 PDF 內簽章狀況所帶來的安心感！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

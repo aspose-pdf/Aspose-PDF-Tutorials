@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie odstępów między znakami w plikach PDF przy użyciu Aspose.PDF dla .NET
 
 ## Wstęp
@@ -221,11 +214,3 @@ Aspose.PDF oferuje wszechstronne funkcje i łatwość obsługi, dzięki czemu je
 
 **4. Czy korzystanie z Aspose.PDF w przypadku dużych dokumentów ma wpływ na wydajność?**
 Chociaż Aspose.PDF jest zoptymalizowany pod kątem wydajności, obsługa bardzo dużych dokumentów może wymagać dodatkowych czynników, takich jak zarządzanie pamięcią.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

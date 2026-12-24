@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके किसी अन्य PDF दस्तावेज़ का लिंक बनाएं
-
 
 ## जावा का उपयोग करके किसी अन्य पीडीएफ दस्तावेज़ के लिए लिंक बनाने का परिचय
 
@@ -106,11 +99,3 @@ Java और Aspose.PDF for Java का उपयोग करके किसी
 ### क्या मैं लिंक के स्वरूप को और अधिक अनुकूलित कर सकता हूँ?
 
 बिलकुल! Aspose.PDF for Java लिंक के स्वरूप को अनुकूलित करने के लिए व्यापक विकल्प प्रदान करता है, जिसमें रंग, शैली और बहुत कुछ शामिल है। उन्नत अनुकूलन तकनीकों के लिए दस्तावेज़ देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

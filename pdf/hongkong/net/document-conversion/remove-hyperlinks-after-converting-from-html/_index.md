@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HTML 轉換後刪除超鏈接
 
 ## 介紹
@@ -171,11 +165,3 @@ Aspose.PDF 提供免費試用，但要使用全部功能，您需要購買授權
 
 ### 哪裡可以下載 Aspose.PDF for .NET？
 您可以從 [下載連結](https://releases。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

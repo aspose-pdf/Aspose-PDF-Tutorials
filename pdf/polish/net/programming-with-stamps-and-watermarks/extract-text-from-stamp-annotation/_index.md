@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij tekst z adnotacji stempla
 
 ## Wstęp
@@ -128,11 +122,3 @@ Aspose.PDF dla platformy .NET oferuje szeroką gamę funkcji, w tym manipulację
 
 ### Czy Aspose.PDF dla .NET jest darmowy?  
 Aspose.PDF dla .NET oferuje bezpłatną wersję próbną, ale aby uzyskać dostęp do pełnego zestawu funkcji, musisz kupić licencję. Możesz również ubiegać się o [licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

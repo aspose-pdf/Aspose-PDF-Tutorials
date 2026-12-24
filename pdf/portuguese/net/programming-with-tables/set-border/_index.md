@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir borda em PDF para tabela
 
 ## Introdução
@@ -184,11 +178,3 @@ Sim! Você pode criar e adicionar quantas tabelas precisar na mesma página, rep
 
 ### Existe uma maneira de aplicar estilos às células da tabela?  
 Claro! Você pode definir várias propriedades, como cor de fundo, estilo de texto e alinhamento no `Cell` objeto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

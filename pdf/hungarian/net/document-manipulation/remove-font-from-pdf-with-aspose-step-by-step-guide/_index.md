@@ -24,10 +24,6 @@ title: Betűtípus eltávolítása PDF-ből az Aspose segítségével – Lépé
 url: /hu/net/document-manipulation/remove-font-from-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus eltávolítása PDF‑ből – Teljes C# oktatóanyag
 
 Volt már szükséged arra, hogy **remove font from PDF** fájlokat távolíts el, mert megnövelik a dokumentum méretét, vagy egyszerűen nincs megfelelő licenced? Nem vagy egyedül. Sok vállalati folyamatban a PDF terhelés feleslegesen nő, ha a betűtípusok beágyazva maradnak, és azok eltávolítása megkönnyítheti a fájl méretét megabájtokkal.  
@@ -252,8 +248,3 @@ Ezekben az esetekben fontold meg a betűtípusok **compressing** tömörítésé
 Most egy tömör, termelés‑kész módot mutattunk be a **remove font from PDF** végrehajtására az Aspose.Pdf for .NET használatával. A dokumentum betöltésével, az oldal erőforrásainak elérésével, egy `DictionaryEditor` alkalmazásával és végül az eredmény mentésével másodpercek alatt törölheted a nem kívánt betűtípus‑adatokat. Ugyanaz a minta lehetővé teszi a **edit PDF resources**, **delete PDF fonts**, és akár a **remove embedded fonts** végrehajtását egy teljes dokumentumgyűjteményen.
 
 Próbáld ki egy mintafájlon, módosítsd a ciklust, hogy minden oldalt lefedjen, és azonnali méretcsökkenést fogsz látni anélkül, hogy a olvasható szöveg szenvedne. Van kérdésed a széljegyekkel kapcsolatban vagy segítségre van szükséged a betűtípus‑helyettesítéshez? Hagyj egy megjegyzést alább—boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

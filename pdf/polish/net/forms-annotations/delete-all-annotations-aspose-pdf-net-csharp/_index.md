@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak usunąć wszystkie adnotacje PDF za pomocą Aspose.PDF dla .NET w C#
 
 ## Wstęp
@@ -187,11 +180,3 @@ Zachęcamy do wypróbowania tych rozwiązań i eksploracji dalszych możliwości
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, możesz skutecznie zarządzać i usprawnić proces adnotacji plików PDF za pomocą Aspose.PDF dla platformy .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

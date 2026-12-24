@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het aantal pagina's in een PDF ophalen met Aspose.PDF Java: een uitgebreide stapsgewijze handleiding
 
 ## Invoering
@@ -157,11 +152,3 @@ In deze handleiding hebt u geleerd hoe u paginaaantallen uit PDF-documenten kunt
 - **Steun:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Duik in de wereld van PDF-verwerking met Aspose.PDF voor Java en transformeer de manier waarop u documentgerelateerde taken in uw projecten afhandelt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

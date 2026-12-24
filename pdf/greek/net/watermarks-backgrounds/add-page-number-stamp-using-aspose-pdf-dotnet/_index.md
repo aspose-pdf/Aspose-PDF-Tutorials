@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε σφραγίδες αριθμού σελίδας σε PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 Στη σημερινή ψηφιακή εποχή, η αποτελεσματική διαχείριση εγγράφων είναι ζωτικής σημασίας για τις επιχειρήσεις. Η προσθήκη αριθμών σελίδων σε PDF βελτιώνει τόσο την αναγνωσιμότητα όσο και την οργάνωση. Αυτός ο οδηγός θα σας δείξει πώς να προσθέσετε απρόσκοπτα μια σφραγίδα αριθμού σελίδας στα έγγραφά σας PDF χρησιμοποιώντας το Aspose.PDF για .NET.
@@ -161,11 +154,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY/PageNumberStamp_out.pdf");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Ακολουθώντας αυτόν τον οδηγό, θα πρέπει να είστε άρτια εξοπλισμένοι για να εφαρμόσετε και να προσαρμόσετε σφραγίδες αρίθμησης σελίδας στα έγγραφά σας PDF χρησιμοποιώντας το Aspose.PDF για .NET. Εξερευνήστε περαιτέρω για να ξεκλειδώσετε πιο ισχυρές δυνατότητες επεξεργασίας εγγράφων με το Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

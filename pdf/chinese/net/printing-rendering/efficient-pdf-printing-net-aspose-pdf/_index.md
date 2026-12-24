@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF 掌握 .NET PDF 打印：默认和自定义打印机设置
 
 ## 介绍
@@ -191,12 +184,3 @@ if (printDialog.ShowDialog() == DialogResult.OK)
 - **支持**： [Aspose 社区论坛](https://forum.aspose.com/c/pdf/10)
 
 利用 Aspose.PDF 的强大功能，您可以根据自己的需求定制强大的 PDF 打印功能，从而增强您的 .NET 应用程序。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как оптимизировать изображения PDF с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -186,11 +179,3 @@ Console.WriteLine($"Image optimization completed in {elapsedTime} ms.");
 - **Бесплатная пробная версия**: [Бесплатная пробная версия Aspose PDF](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

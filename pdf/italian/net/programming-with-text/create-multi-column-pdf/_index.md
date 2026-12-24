@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF multicolonna
 
 ## Introduzione
@@ -186,11 +180,3 @@ Sì, puoi utilizzare i tag HTML all'interno `HtmlFragment` oggetti per formattar
 
 ### Come posso aggiungere altre pagine con lo stesso layout di colonne?
 Puoi aggiungere pagine aggiuntive utilizzando `doc.Pages.Add()` e ripetere il processo di aggiunta di colonne e contenuti per ogni pagina.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

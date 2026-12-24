@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에서 첨부 파일 제거
-
 
 ## PDF에서 첨부 파일 제거 소개
 
@@ -94,11 +87,3 @@ Aspose.PDF for Java는 상업용 라이브러리이지만, 기능을 평가해 �
 ### Java용 Aspose.PDF에 대한 추가 도움말은 어떻게 얻을 수 있나요?
 
 Java 설명서의 Aspose.PDF는 다음에서 볼 수 있습니다. [여기](https://reference.aspose.com/pdf/java/) 자세한 정보와 예를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

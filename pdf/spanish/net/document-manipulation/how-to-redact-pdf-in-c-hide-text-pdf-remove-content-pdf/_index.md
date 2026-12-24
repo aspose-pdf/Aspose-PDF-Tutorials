@@ -24,10 +24,6 @@ title: Cómo redactar PDF en C# – Ocultar texto PDF y eliminar contenido PDF
 url: /es/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo redactar PDF en C# – Ocultar texto PDF y eliminar contenido PDF
 
 ¿Alguna vez te has preguntado **cómo redactar pdf** sin pasar horas jugando con herramientas de terceros? No estás solo. En muchos proyectos con alta carga de cumplimiento necesitas ocultar texto pdf, eliminar datos confidenciales y mantener intacto el resto del documento.  
@@ -209,8 +205,3 @@ Ahora tienes una respuesta sólida y lista para producción a **cómo redactar p
 Pruébalo con tus propios archivos, experimenta con múltiples rectángulos y quizá incluso automatiza el proceso para pipelines de redacción por lotes. Si encuentras algún problema, deja un comentario abajo – ¡feliz codificación!
 
 ![ejemplo de cómo redactar pdf](redaction-example.png){: .align-center alt="ejemplo de cómo redactar pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

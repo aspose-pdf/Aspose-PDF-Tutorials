@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utbytbara symboler i sidhuvudets sidfot
 
 ## Introduktion
@@ -213,11 +207,3 @@ Ja, Aspose.PDF låter dig ange olika sidhuvuden och sidfot för udda och jämna 
 
 ### Hur justerar jag positionen för sidhuvud och sidfot?  
 Du kan justera marginaler och justeringsegenskaper för att styra positionen för dina sidhuvuden och sidfot.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

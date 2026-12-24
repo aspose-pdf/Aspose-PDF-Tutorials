@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF कॉम्बोबॉक्स फ़ील्ड कैसे बनाएं: एक व्यापक डेवलपर गाइड
 
 ## परिचय
@@ -167,11 +160,3 @@ doc.Save(dataDir);
 - **मुफ्त परीक्षण**Aspose.PDF की क्षमताओं का परीक्षण करने के लिए निःशुल्क परीक्षण से शुरुआत करें
 - **अस्थायी लाइसेंस**: बिना किसी सीमा के विस्तारित पहुँच प्राप्त करें
 - **सहायता**: सामुदायिक मंच पर सहायता प्राप्त करें और मुद्दों पर चर्चा करें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

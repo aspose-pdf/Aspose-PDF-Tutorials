@@ -53,10 +53,6 @@ title: Πώς να ορίσετε τις επιλογές αρίθμησης Bat
 url: /el/net/programming-with-stamps-and-watermarks/how-to-set-bates-numbering-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε επιλογές αρίθμησης Bates σε C# – πλήρης οδηγός
 
 Αν χρειάζεστε **πώς να ορίσετε επιλογές αρίθμησης Bates** σε C#, αυτός ο οδηγός σας οδηγεί βήμα προς βήμα. Θα μάθετε πώς να ρυθμίσετε τον αριθμό εκκίνησης, να προσθέσετε πρόθεμα και να εφαρμόσετε την αρίθμηση κατά τη μετατροπή ενός εγγράφου Word σε PDF χρησιμοποιώντας το GroupDocs API.
@@ -247,8 +243,3 @@ viewer.View(viewOptions); // OCR step
 - [Προσθήκη αρίθμησης Bates σε PDF σε C# – Πλήρης Οδηγός](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [Πώς να προσθέσετε και να προσαρμόσετε αριθμούς σελίδων σε PDF χρησιμοποιώντας Aspose.PDF για .NET | Οδηγός Διαχείρισης Εγγράφων](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Πώς να προσθέσετε υποσέλιδο σήματος κειμένου σε PDF χρησιμοποιώντας Aspose.PDF για .NET&#58; Οδηγός βήμα‑βήμα](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

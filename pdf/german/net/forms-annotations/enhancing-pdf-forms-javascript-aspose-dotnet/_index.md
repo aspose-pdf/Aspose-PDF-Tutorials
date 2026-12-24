@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verbessern Sie PDF-Formulare mit JavaScript mithilfe von Aspose.PDF für .NET
 ## Einführung
 Möchten Sie Ihre PDF-Formulare mit Funktionen wie Eingabevalidierung oder benutzerdefinierter Formatierung interaktiver gestalten? Viele Entwickler stoßen bei der Implementierung dynamischer Verhaltensweisen in PDF-Formularfeldern auf Herausforderungen. Diese Anleitung hilft Ihnen, JavaScript-Aktionen für PDF-Formularfelder mithilfe der leistungsstarken Bibliothek Aspose.PDF für .NET festzulegen und Ihre Dokumente interaktiver und benutzerfreundlicher zu gestalten.
@@ -153,11 +146,3 @@ Versuchen Sie, diese Techniken in Ihren Projekten zu implementieren, um zu sehen
 - **Kostenlose Testversion**: [Kostenlose Testversion von Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz**: [Erhalten Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum-Support](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

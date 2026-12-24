@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Fügen Sie mit Aspose.PDF für .NET lokale Links in PDFs hinzu: Ein Entwicklerhandbuch
 
 ## Einführung
@@ -185,12 +178,3 @@ Aspose.PDF ist in allen Windows-Umgebungen mit .NET Framework 4.5 und höher kom
 - **Unterstützung**: [Aspose-Foren](https://forum.aspose.com/c/pdf/10)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und Ihre Fähigkeiten mit Aspose.PDF für .NET zu verbessern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

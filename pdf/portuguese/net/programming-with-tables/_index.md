@@ -6,12 +6,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programação com Tabelas
 
 Os tutoriais de Programação com Tabelas guiam você pelos conceitos e técnicas essenciais para trabalhar com tabelas no Aspose.PDF. Estes tutoriais ajudarão você a entender como criar e personalizar tabelas, adicionar células, definir estilos e formatar dados. Você também aprenderá a mesclar e dividir células, adicionar cabeçalhos de coluna e linha e aplicar cálculos aos dados da tabela. Exemplos de código claros e explicações passo a passo ajudarão você a dominar rapidamente a manipulação de tabelas no Aspose.PDF para .NET.
@@ -42,11 +36,3 @@ Seja você um desenvolvedor iniciante ou experiente, os tutoriais de Programaç�
 | [Mesa de canto arredondado em documento PDF](./rounded-corner-table/) | Aprenda a criar uma linda tabela com cantos arredondados em seus documentos PDF usando o Aspose.PDF para .NET com este guia passo a passo. |  
 | [Definir borda em PDF para tabela](./set-border/) | Aprenda a definir bordas em uma tabela PDF usando o Aspose.PDF para .NET com nosso guia passo a passo. Melhore a aparência do seu documento facilmente. |  
 | [Alinhamento de texto para conteúdo de linha de tabela](./text-alignment-for-table-row-content/) Aprenda a alinhar texto em linhas de tabela usando o Aspose.PDF para .NET. Guia passo a passo com exemplos de código para criar documentos PDF profissionais. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

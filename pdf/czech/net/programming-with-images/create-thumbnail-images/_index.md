@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit miniatury obrázků v souboru PDF
 
 ## Zavedení
@@ -153,11 +147,3 @@ Ano, zpracování větších souborů může trvat déle v závislosti na rozli�
 
 ### Kde mohu najít další zdroje a podporu?  
 Další zdroje a podporu komunity naleznete na [Fóra Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать элемент структуры в PDF с помощью Java
 
 В этом уроке мы рассмотрим, как создать элемент структуры в PDF с помощью Java с библиотекой Aspose.PDF. Элементы структуры необходимы для обеспечения доступности PDF-документов и предоставления логической структуры для контента.
@@ -93,11 +87,3 @@ pdfDocument.save("structured_document.pdf");
 ### Являются ли структурные элементы обязательными для всех PDF-файлов?
 
 Хотя структурные элементы необходимы для обеспечения доступности, их использование зависит от конкретных требований ваших PDF-документов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

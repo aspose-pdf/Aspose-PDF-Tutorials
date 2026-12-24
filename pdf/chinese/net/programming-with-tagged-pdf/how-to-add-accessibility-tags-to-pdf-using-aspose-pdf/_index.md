@@ -61,10 +61,6 @@ title: 如何使用 Aspose.PDF 为 PDF 添加可访问性标签
 url: /zh/net/programming-with-tagged-pdf/how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PDF 为 PDF 添加可访问性标签
 
 如果您需要**为 PDF 添加可访问性标签**，本指南将展示使用 Aspose.PDF for .NET 的完整解决方案。无论您是在准备法律文档、电子书还是必须符合 PDF/UA 标准的报告，您都将学习如何创建带标签的 PDF，使屏幕阅读器能够解释其内容。
@@ -259,8 +255,3 @@ namespace PdfTagger
 - [使用 Aspose.PDF for .NET 创建带标签的 PDF：提升可访问性和文档结构的完整指南](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [使用 Aspose.PDF for .NET 创建和管理带标签的 PDF：提升可访问性和 SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET：通过标签提升 PDF 可访问性](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

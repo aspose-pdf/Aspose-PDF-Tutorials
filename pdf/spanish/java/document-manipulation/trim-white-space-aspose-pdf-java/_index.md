@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recortar espacios en blanco alrededor de páginas PDF con Aspose.PDF para Java
 ## Introducción
 El exceso de espacio en blanco en los documentos PDF puede provocar un uso ineficiente del espacio, especialmente al imprimirlos o visualizarlos digitalmente. Con **Aspose.PDF para Java**Puede recortar fácilmente estos márgenes innecesarios para mejorar la profesionalidad y la compacidad de sus documentos.
@@ -114,11 +109,3 @@ Recortar los espacios en blanco alrededor de las páginas de documentos PDF con 
 - **Prueba gratuita**:Comience con una prueba gratuita para explorar las funciones en [Pruebas gratuitas de Aspose](https://releases.aspose.com/pdf/java/)
 - **Licencia temporal**:Solicitar una licencia temporal a través de [Licencias temporales de Aspose](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: Obtenga ayuda de la comunidad Aspose en su [Foro](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

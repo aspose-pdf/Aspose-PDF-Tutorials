@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie manipulacji plikami PDF: wyodrębnianie i konwertowanie określonych obszarów stron PDF na obrazy za pomocą Aspose.PDF .NET
 
 ## Wstęp
@@ -204,11 +197,3 @@ Gotowy, aby przenieść swoje umiejętności przetwarzania PDF na wyższy poziom
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Wykorzystaj potencjał platformy Aspose.PDF .NET, aby zwiększyć możliwości obsługi plików PDF i usprawnić przepływ pracy związany z przetwarzaniem dokumentów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

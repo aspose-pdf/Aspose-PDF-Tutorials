@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके सुलभ संरचित टैग किए गए PDF बनाएं
 
 आज के डिजिटल परिदृश्य में, यह सुनिश्चित करना महत्वपूर्ण है कि दस्तावेज़ सुलभ हों। यह ट्यूटोरियल आपको .NET के लिए Aspose.PDF का उपयोग करके संरचित टैग किए गए PDF दस्तावेज़ बनाने के बारे में मार्गदर्शन करता है, जो आपके PDF की पहुँच और पठनीयता को बढ़ाता है।
@@ -230,11 +223,3 @@ document.Save(Path.Combine(dataDir, "NestedDivisionsInArticles.pdf"));
 
 **प्रश्न 3: क्या मैं Aspose.PDF का निःशुल्क उपयोग कर सकता हूँ?**
 हां, आप इसकी विशेषताओं का मूल्यांकन करने के लिए एक अस्थायी लाइसेंस से शुरुआत कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

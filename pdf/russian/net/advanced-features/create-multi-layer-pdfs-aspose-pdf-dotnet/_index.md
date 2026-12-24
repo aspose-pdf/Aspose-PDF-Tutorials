@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать многослойный PDF-файл с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -170,11 +163,3 @@ pdf.Save("path\to\your\CreateMultiLayerPdf_out.pdf");
 - **Бесплатная пробная версия**: Тестируйте функции с помощью пробной версии на [Бесплатная пробная версия Aspose](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия**: Получите временную лицензию от [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: Посетите [Форум Aspose](https://forum.aspose.com/c/pdf/10) для помощи
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

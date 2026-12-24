@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF mit getaggtem Text erstellen
 
 ## Einführung
@@ -181,11 +175,3 @@ Ja, Aspose.PDF ist für die Verwendung auf verschiedenen .NET-Plattformen konzip
 
 ### Wo finde ich Unterstützung für Aspose.PDF?  
 Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) für alle Fragen oder Probleme, die auftreten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 140
 url: /net/programming-with-pdf-pages/split-to-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Split To Pages
 
 ## Introduction
@@ -128,11 +122,3 @@ Aspose.PDF is optimized for performance, providing faster processing compared to
 
 ### Can I use Aspose.PDF in Azure Functions?
 Absolutely! As a .NET library, you can use it within Azure Functions seamlessly.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

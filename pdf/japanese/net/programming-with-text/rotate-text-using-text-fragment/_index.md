@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のテキストフラグメントを使用してテキストを回転する
 
 ## 導入
@@ -175,11 +169,3 @@ PDF内のテキストを回転すると、ドキュメントにプロフェッ�
 
 ### テキストフラグメントを追加した後に変更できますか?
 はい、テキストフラグメントを追加した後でも、そのプロパティを更新したり、ページから削除したりすることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

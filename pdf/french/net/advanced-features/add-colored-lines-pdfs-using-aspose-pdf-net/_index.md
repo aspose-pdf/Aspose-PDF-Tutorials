@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ajouter des calques de lignes colorées aux fichiers PDF avec Aspose.PDF pour .NET : guide complet
 
 ## Introduction
@@ -197,11 +190,3 @@ Vous savez maintenant comment ajouter des calques de lignes rouges, vertes et bl
 - « Améliorer les documents PDF »
 - « Ajouter des lignes au PDF »
 - « Techniques de visualisation PDF »
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

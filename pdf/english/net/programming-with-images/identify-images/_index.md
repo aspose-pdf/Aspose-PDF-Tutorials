@@ -7,12 +7,6 @@ weight: 150
 url: /net/programming-with-images/identify-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identify Images In PDF File
 
 ## Introduction
@@ -155,11 +149,3 @@ Yes, Aspose.PDF supports other color spaces such as CMYK.
 
 ### Can I use Aspose.PDF to extract images and convert them to another format?  
 Yes, you can extract images and save them in different formats like PNG, JPEG, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

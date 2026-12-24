@@ -41,10 +41,6 @@ title: C#로 FDF를 PDF에 가져오기 – 완전한 단계별 가이드
 url: /ko/net/programming-with-forms/import-fdf-into-pdf-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용한 FDF를 PDF에 가져오기 – 완전 단계별 가이드
 
 Acrobat를 수동으로 열지 않고 **FDF를 PDF에 가져오는** 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 기업 워크플로우에서 사용자가 입력한 값을 담은 FDF 파일을 받고, 그 값을 바로 채울 수 있는 PDF 양식에 삽입해야 합니다. 좋은 소식은? 몇 줄의 C# 코드와 Aspose.PDF for .NET 라이브러리만 있으면 전체 과정을 자동화할 수 있습니다—GUI가 필요 없습니다.
@@ -213,8 +209,3 @@ foreach (var fdfFile in fdfFiles)
 - [Aspose.PDF .NET을 사용하여 XFDF 데이터를 PDF에 가져오는 방법: 종합 가이드](/pdf/english/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
 - [C#와 Aspose.PDF for .NET을 사용하여 PDF 양식 데이터를 가져오는 방법: 완전 가이드](/pdf/english/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
 - [Aspose.PDF for Java를 사용하여 PDF 데이터를 FDF로 내보내는 방법: 종합 가이드](/pdf/english/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -144,13 +144,6 @@ url: /ja/java/advanced-features/java-pdf-tagging-aspose-pdf-enhancement/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # Aspose.PDF を使用した Java PDF タグ付けの実装：アクセシビリティの向上
 
 ## はじめに
@@ -364,10 +357,3 @@ A: もちろんです。タグ付け後に `document.convertToPdfA()` を呼び�
 - [Aspose.PDF for Java を使用してタグ付き PDF を作成・管理：文書のアクセシビリティを向上](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Aspose.PDF を使用した Java のタグ付きコンテンツでアクセシブル PDF を作成](/pdf/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspose-pdf/)
 - [Aspose.PDF Java で PDF/UA-1 準拠のアクセシビリティをチェックする方法](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nahradit tabulku v dokumentu PDF
 
 ## Zavedení
@@ -164,11 +158,3 @@ Podporu můžete získat prostřednictvím fóra Aspose [zde](https://forum.aspo
 
 ### Jak získám dočasnou licenci?  
 Před nákupem si můžete vyžádat dočasnou licenci k otestování produktu. [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

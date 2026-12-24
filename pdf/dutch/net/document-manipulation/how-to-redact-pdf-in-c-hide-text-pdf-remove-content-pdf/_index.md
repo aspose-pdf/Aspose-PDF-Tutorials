@@ -24,10 +24,6 @@ title: Hoe PDF te redigeren in C# – Tekst in PDF verbergen & Inhoud uit PDF ve
 url: /nl/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF te redigeren in C# – Tekst verbergen in PDF & Inhoud verwijderen uit PDF
 
 Heb je je ooit afgevraagd **hoe je pdf kunt redigeren** zonder uren te verspillen aan het knoeien met tools van derden? Je bent niet de enige. In veel compliance‑intensieve projecten moet je tekst in pdf verbergen, vertrouwelijke gegevens verwijderen, en toch de rest van het document intact houden.  
@@ -209,8 +205,3 @@ Je hebt nu een solide, productie‑klare oplossing voor **hoe je pdf kunt redige
 Probeer het op je eigen bestanden, experimenteer met meerdere rechthoeken, en automatiseer eventueel het proces voor batch‑redactiepijplijnen. Als je tegen problemen aanloopt, laat dan een reactie achter – happy coding!
 
 ![voorbeeld van pdf redigeren](redaction-example.png){: .align-center alt="voorbeeld van pdf redigeren"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

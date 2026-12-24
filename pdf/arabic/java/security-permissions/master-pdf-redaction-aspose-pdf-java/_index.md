@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تحرير ملفات PDF باستخدام Aspose.PDF في Java
 
 ## مقدمة
@@ -183,11 +178,3 @@ editor.save(outputDirectory);
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/pdf/java/)
 
 استكشف هذه الموارد لتعميق فهمك لتحرير ملفات PDF والقدرات القوية لبرنامج Aspose.PDF لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

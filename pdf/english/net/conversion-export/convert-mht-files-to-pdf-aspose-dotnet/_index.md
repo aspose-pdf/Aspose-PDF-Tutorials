@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Convert MHT Files to PDF Using Aspose.PDF for .NET
 
 ## Introduction
@@ -209,11 +202,3 @@ Ready to try it out? Dive into the code and start converting your MHT files toda
 - **Purchase License:** Learn about licensing options at [Aspose Purchase](https://purchase.aspose.com/buy)
 - **Free Trial & Temporary License:** Try out features without limitations by visiting [Aspose Downloads](https://releases.aspose.com/pdf/net/) and [Temporary Licenses](https://purchase.aspose.com/temporary-license/)
 - **Support Forum:** Join discussions or ask questions at the [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

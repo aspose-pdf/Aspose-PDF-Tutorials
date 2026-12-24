@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة تعليقات توضيحية إلى ملفات PDF في Java باستخدام التعليقات التوضيحية المشطوبة باستخدام Aspose.PDF
 
 استغل كامل إمكانات معالجة ملفات PDF باستخدام Aspose.PDF لجافا من خلال تعلم كيفية إضافة التعليقات التوضيحية وحفظ ملفات PDF مع الشطب. سيرشدك هذا الدليل الشامل خلال تهيئة المستند، والبحث عن أجزاء النص، وإنشاء التعليقات التوضيحية، وحفظ المستند المُعلّق.
@@ -193,11 +188,3 @@ document.save(outputDir + "/StrikeOut.pdf");
 
 **2. هل يمكنني التعليق على ملفات PDF بطريقة أخرى غير الشطب باستخدام Aspose.PDF لـ Java؟**
 نعم، يمكنك إنشاء تعليقات توضيحية مختلفة مثل التمييزات والتسطير وغير ذلك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

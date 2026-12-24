@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 向 PDF 文件中的文本添加工具提示
 
 ## 介绍
@@ -185,11 +179,3 @@ Aspose.PDF for .NET 是一个库，使开发人员能够在 .NET 应用程序中
 
 ### 在哪里可以找到有关 Aspose.PDF 的更多文档？
 您可以查看文档 [这里](https://reference.aspose.com/pdf/net/) 以获得更深入的指导。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

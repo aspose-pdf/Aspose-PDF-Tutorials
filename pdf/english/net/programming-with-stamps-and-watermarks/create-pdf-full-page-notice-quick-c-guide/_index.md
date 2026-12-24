@@ -22,10 +22,6 @@ title: Create PDF full-page notice – Quick C# Guide
 url: /net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF full-page notice – Quick C# Guide
 
 Need to **create PDF full-page notice** quickly? In this tutorial we’ll walk you through adding a large text overlay to any PDF page using C#.  
@@ -63,7 +59,6 @@ Document document = new Document("YOUR_DIRECTORY/input.docx");
 
 **Why this matters:**  
 The `Document` class abstracts the underlying file format, letting you work with pages, annotations, and stamps in a unified way. If you try to manipulate the raw PDF bytes yourself, you’ll quickly run into encoding headaches.
-
 
 ## Step 2: Create a TextStamp with the notice text
 
@@ -187,8 +182,3 @@ You now know **how to create PDF full-page notice** using C# and Aspose.PDF, and
 Ready for the next challenge? Try combining this technique with dynamic data—pull the notice text from a database, apply different colors per department, or generate a batch of stamped PDFs in parallel. The possibilities are endless, and the same pattern you just learned will serve you well.
 
 If you found this guide helpful, give it a thumbs‑up, share it with teammates, or drop a comment with your own variations. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

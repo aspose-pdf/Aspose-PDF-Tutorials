@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างคู่มือ SEO ที่อุดมไปด้วย: การเพิ่มรายการเรียงลำดับ HTML ลงในเอกสาร PDF โดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -219,11 +212,3 @@ doc.Save(outFile);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 หากทำตามคำแนะนำนี้ คุณจะเพิ่มรายการเรียงลำดับ HTML ลงในเอกสาร PDF ได้อย่างมั่นใจ และสำรวจความสามารถอันหลากหลายของ Aspose.PDF สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF에 노트 구조 요소 만들기
-
 
 ## Java를 사용하여 PDF에 노트 구조 요소 생성 소개
 
@@ -111,11 +104,3 @@ Aspose.PDF for Java는 무료 평가판을 제공하는 상용 라이브러리�
 ### 메모에 파일을 첨부할 수 있나요?
 
 네, 메모에 파일을 첨부하여 추가 자료나 참고 자료를 제공할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

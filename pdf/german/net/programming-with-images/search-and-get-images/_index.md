@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suchen und Abrufen von Bildern in PDF-Dateien
 
 ## Einführung
@@ -127,11 +121,3 @@ Es gibt keine feste Grenze; es hängt von der PDF-Datei selbst ab.
 
 ### Kann ich die extrahierten Bilder auf der Festplatte speichern?  
 Ja, Sie können die Bilder auf der Festplatte speichern, indem Sie `XImage` Objekt in Ihrem Code.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

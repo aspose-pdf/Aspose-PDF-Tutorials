@@ -5,12 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn chữ ký số PDF cho Aspose.PDF .NET
 
 Hướng dẫn về chữ ký số của chúng tôi cung cấp hướng dẫn toàn diện để triển khai khả năng ký tài liệu bằng Aspose.PDF trong .NET. Các hướng dẫn từng bước này bao gồm việc áp dụng chữ ký số, làm việc với chứng chỉ, triển khai trực quan hóa chữ ký, xác thực tài liệu đã ký và triển khai chức năng dấu thời gian. Mỗi hướng dẫn đều bao gồm các ví dụ mã C# chi tiết cho quy trình ký an toàn, giúp bạn xây dựng các ứng dụng có thể xác thực nguồn gốc tài liệu và đảm bảo tính toàn vẹn của nội dung bằng các phương pháp bảo mật bằng mật mã.
@@ -99,8 +93,6 @@ Hướng dẫn chi tiết cách ký tài liệu PDF và chèn hình ảnh vào c
 ### [Xác thực chữ ký PDF và Thêm số Bates – Hướng dẫn C# đầy đủ](./verify-pdf-signature-and-add-bates-numbering-complete-c-guid/)
 Hướng dẫn chi tiết cách xác thực chữ ký PDF và thêm số Bates vào tài liệu bằng C# với Aspose.PDF.
 
-
-
 ### [Cách lấy chữ ký từ tài liệu Word trong C#](./how-to-get-signatures-from-a-word-document-in-c/)
 
 ### [Cách ký PDF bằng chứng chỉ – Hướng dẫn C# toàn diện](./how-to-sign-pdf-using-certificate-complete-c-guide/)
@@ -125,11 +117,3 @@ Hướng dẫn chi tiết cách lưu PDF thành HTML và xác thực chữ ký P
 - [Tải xuống Aspose.PDF cho Net](https://releases.aspose.com/pdf/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: PDF-Dokument mit mehreren Textfeld‑Widgets erstellen – Schritt‑für
 url: /de/net/programming-with-forms/create-pdf-document-with-multiple-textbox-widgets-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Dokument mit mehreren TextBox-Widgets erstellen – Vollständiges Tutorial
 
 Haben Sie jemals ein **PDF-Dokument erstellen** müssen, das ein Formular mit mehr als einem Textbox-Widget enthält? Sie sind nicht allein – Entwickler fragen häufig, *„Wie füge ich Textbox-PDF-Felder hinzu, die an zwei Stellen erscheinen?“* Die gute Nachricht ist, dass Aspose.Pdf das Kinderspiel macht. In diesem Leitfaden führen wir Sie durch das Erstellen eines PDFs, das Hinzufügen einer leeren PDF-Seite, das Erstellen eines Formularfeldes und schließlich das **wie man Textbox-PDF hinzufügt**‑Widgets programmgesteuert.
@@ -208,8 +204,3 @@ Jeder dieser Punkte baut auf derselben Grundlage auf, die wir behandelt haben, s
 ---
 
 *Viel Spaß beim Coden! Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar oder stöbern Sie in der Aspose.Pdf‑Dokumentation für weiterführende Informationen. Denken Sie daran, dass der beste Weg, PDF‑Erstellung zu meistern, das Experimentieren ist – passen Sie also die Koordinaten an, fügen Sie weitere Widgets hinzu und sehen Sie zu, wie Ihr Formular zum Leben erwacht.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

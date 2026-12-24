@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Signer avec une carte à puce à l'aide d'une signature de fichier PDF
 
 ## Introduction
@@ -174,11 +168,3 @@ Vous pouvez obtenir un certificat numérique auprès d’une autorité de certif
 
 ### Existe-t-il une version d'essai d'Aspose.PDF disponible ?
 Oui, vous pouvez télécharger une version d'essai gratuite à partir du [Site Web d'Aspose](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar sello de página PDF en archivo PDF
 
 ## Introducción
@@ -158,11 +152,3 @@ Sí, puedes crear tantos como quieras. `PdfPageStamp` objetos según sus necesid
 
 ### ¿Dónde puedo encontrar más muestras o documentación?  
 Puedes consultar el [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/) para más detalles y ejemplos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

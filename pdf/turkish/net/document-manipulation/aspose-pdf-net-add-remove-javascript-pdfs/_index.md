@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak PDF'lere JavaScript Fonksiyonları Nasıl Eklenir ve Kaldırılır
 
 ## giriiş
@@ -188,12 +181,3 @@ A5: Öncelikle etkileşim için olsa da, bir PDF içindeki verileri işlemek iç
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET ile ilgili anlayışınızı derinleştirmek ve becerilerinizi geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

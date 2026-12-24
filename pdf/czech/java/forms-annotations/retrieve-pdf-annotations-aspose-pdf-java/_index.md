@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst anotace PDF pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -159,11 +154,3 @@ Dodržováním této příručky jste se naučili, jak načítat a manipulovat s
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose PDF pro Javu](https://releases.aspose.com/pdf/java/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

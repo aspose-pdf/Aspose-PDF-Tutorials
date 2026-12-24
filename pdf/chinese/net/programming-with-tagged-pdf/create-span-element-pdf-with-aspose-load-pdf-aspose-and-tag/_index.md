@@ -50,10 +50,6 @@ title: 使用 Aspose 创建 Span 元素 PDF – 加载 PDF 并标记内容
 url: /zh/net/programming-with-tagged-pdf/create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 创建 Span 元素 PDF – 加载 PDF aspose 并标记内容
 
 是否曾想过在使用 Aspose.Pdf 时**以编程方式创建 span element pdf**？你并不孤单。许多开发者在需要为已有文档的某些部分添加可访问性标签或进行自定义处理时会卡住，而去“搜索文档”往往是一条漫长的兔子洞。
@@ -243,8 +239,3 @@ namespace AsposeSpanDemo
 - [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
 - [Create and Manage Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility and SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Create & Validate Tagged PDFs for Accessibility with Aspose.PDF for .NET](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

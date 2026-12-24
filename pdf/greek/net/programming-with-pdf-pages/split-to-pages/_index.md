@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαίρεση σε σελίδες
 
 ## Εισαγωγή
@@ -128,11 +122,3 @@ foreach (Page pdfPage in pdfDocument.Pages)
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.PDF σε συναρτήσεις Azure;
 Απολύτως! Ως βιβλιοθήκη .NET, μπορείτε να τη χρησιμοποιήσετε απρόσκοπτα μέσα στις συναρτήσεις Azure.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

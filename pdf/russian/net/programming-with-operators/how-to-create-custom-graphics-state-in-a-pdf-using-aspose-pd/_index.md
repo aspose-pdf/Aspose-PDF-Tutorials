@@ -39,10 +39,6 @@ title: Как создать пользовательское графическ
 url: /ru/net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать пользовательское графическое состояние в PDF с помощью Aspose.Pdf
 
 Если вам нужно **создать пользовательское графическое состояние** в PDF, этот учебник показывает полный процесс с Aspose.Pdf для .NET. Вы увидите, как редактировать словарь ресурсов страницы, задавать параметры прозрачности и режима наложения, а также записать обновлённый файл обратно на диск.
@@ -208,8 +204,3 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы реализации в собственных проектах.
 
 - [Как создать пустое графическое состояние в PDF с C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

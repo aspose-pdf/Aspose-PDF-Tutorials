@@ -5,12 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriels de manipulation de texte PDF pour Aspose.PDF .NET
 
 Nos tutoriels sur les opérations textuelles fournissent des instructions détaillées pour manipuler le contenu textuel des documents PDF avec .NET. Suivez ces guides pratiques pour apprendre à ajouter, formater, remplacer et extraire du texte, à utiliser différentes polices et styles de texte, à implémenter la recherche textuelle et à créer des documents PDF riches en texte. Ces tutoriels incluent des exemples complets de code C# pour les opérations textuelles courantes, vous aidant à créer des applications capables de contrôler précisément le contenu textuel des fichiers PDF.
@@ -166,7 +160,6 @@ Un tutoriel de code pour Aspose.PDF Net
 
 ### [Styliser le texte dans les PDF balisés avec Aspose.PDF pour .NET | Guide pour la création de PDF accessibles et esthétiques](./style-text-tagged-pdfs-aspose-pdf-net/)
 
-
 ### [Comment résumer un PDF avec Aspose.Pdf.AI – guide complet](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 Apprenez à résumer automatiquement le contenu d'un PDF à l'aide d'Aspose.Pdf.AI grâce à ce guide complet.
 
@@ -179,11 +172,3 @@ Apprenez à résumer automatiquement le contenu d'un PDF à l'aide d'Aspose.Pdf.
 - [Télécharger Aspose.PDF pour Internet](https://releases.aspose.com/pdf/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

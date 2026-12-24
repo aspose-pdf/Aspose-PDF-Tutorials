@@ -34,10 +34,6 @@ title: Vytvořte vlastní grafický stav v PDF pomocí Aspose.Pdf
 url: /cs/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření vlastního grafického stavu v PDF pomocí Aspose.Pdf
 
 Pokud potřebujete **vytvořit vlastní grafický stav** v PDF, tento návod vám přesně ukáže, jak to provést pomocí Aspose.Pdf pro .NET. Na konci tutoriálu budete schopni **upravit PDF zdroje**, vložit nový slovník grafických stavů a **přidat transparentní PDF** obsah, aniž byste opustili svůj C# projekt.
@@ -238,15 +234,9 @@ class Program
             extGStateDict.Add(graphicsStateName, newGraphics
 ```
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která navazují na techniky předvedené v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Jak vytvořit vlastní tabulky v PDF pomocí Aspose.PDF .NET](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Vytvořit vlastní PDF razítka Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

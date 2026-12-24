@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hộp kết hợp
 
 ## Giới thiệu
@@ -131,11 +125,3 @@ Có, thay vì tạo một tài liệu mới, bạn có thể tải tệp PDF hi�
 
 ### Tôi có cần giấy phép để sử dụng Aspose.PDF cho .NET không?
 Trong khi Aspose.PDF cho .NET cung cấp bản dùng thử miễn phí, bạn sẽ cần giấy phép hợp lệ để có đầy đủ chức năng. Bạn có thể nhận được [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để kiểm tra tất cả các tính năng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

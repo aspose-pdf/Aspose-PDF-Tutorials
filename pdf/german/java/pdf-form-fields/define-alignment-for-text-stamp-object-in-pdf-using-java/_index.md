@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definieren Sie die Ausrichtung für Textstempelobjekte in PDF mit Java
-
 
 ## Einführung
 
@@ -117,11 +110,3 @@ Sie können die Schriftart und Farbe eines Textstempels ändern, indem Sie desse
 ### Gibt es erweiterte Ausrichtungsoptionen?
 
 Ja, Aspose.PDF für Java bietet erweiterte Ausrichtungsoptionen, darunter die horizontale und vertikale Zentrierung von Textstempeln, die Ausrichtung an bestimmten Kanten und vieles mehr. Detaillierte Beispiele finden Sie in der Dokumentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

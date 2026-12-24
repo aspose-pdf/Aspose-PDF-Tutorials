@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # องค์ประกอบตารางสไตล์
 
 ## การแนะนำ
@@ -198,11 +192,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ### ประโยชน์ของการใช้เนื้อหาที่ถูกแท็กคืออะไร
 เนื้อหาที่แท็กช่วยปรับปรุงการเข้าถึงเอกสารและช่วยให้มั่นใจได้ว่าเป็นไปตามมาตรฐานเช่น PDF/UA
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

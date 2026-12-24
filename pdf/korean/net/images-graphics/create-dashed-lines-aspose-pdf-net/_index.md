@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 점선을 만드는 방법: 단계별 가이드
 
 ## 소개
@@ -170,11 +163,3 @@ PDF로 작업할 때 성능이 매우 중요합니다.
 - **지원 포럼:** [Aspose PDF 지원](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET을 계속 사용하면서 더 자세한 정보와 지원을 얻으려면 다음 리소스를 자유롭게 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo incrustar fuentes personalizadas en archivos PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -173,11 +166,3 @@ Pruebe siempre sus archivos PDF en varios visores para garantizar una visualizac
 - **Foro de soporte:** [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Comience hoy mismo a incorporar fuentes en sus archivos PDF y tome el control de la presentación de sus documentos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

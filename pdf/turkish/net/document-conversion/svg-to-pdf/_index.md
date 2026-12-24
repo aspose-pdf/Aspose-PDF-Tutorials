@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG'den PDF'e
 
 ## giriiş
@@ -105,11 +99,3 @@ Aspose.PDF ücretsiz deneme sunuyor ancak tüm özellikler için bir lisans sat�
 
 ### Aspose.PDF için desteği nerede bulabilirim?
 Aspose topluluğundan destek alabilirsiniz [destek forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

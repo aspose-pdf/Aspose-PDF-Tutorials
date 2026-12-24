@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo dibujar formas transparentes en archivos PDF con Aspose.PDF .NET
 
 ## Introducción
@@ -226,11 +219,3 @@ Siguiendo este tutorial, aprendiste a dibujar formas transparentes en páginas P
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
 
 Al explorar estos recursos, podrá profundizar su comprensión y ampliar sus capacidades con Aspose.PDF para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: İmzalı PDF'yi Aç – Dijital İmzalarını Nasıl Okursunuz
 url: /tr/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İmzalı PDF Açma – Dijital İmzaları Okuma İçin Tam Kılavuz
 
 İmzalı PDF dosyalarını **açmanız** ve bir imzanın gerçekten mevcut olup olmadığını merak etmeniz hiç oldu mu? Tek başınıza değilsiniz. Birçok kurumsal iş akışında—sözleşmeler, faturalar veya uyumluluk raporları gibi—bir PDF'nin dijital imza taşıyıp taşımadığını bilmek, içindeki veri kadar kritiktir. Neyse ki, birkaç satır C# ve Aspose.Pdf kütüphanesi ile **PDF'de imza kontrolü yapabilir**, **PDF imzalarını okuyabilir** ve hatta **PDF imzalarını alabilirsiniz** kodunuzdan çıkmadan.
@@ -212,8 +208,3 @@ Artık bu mantığı herhangi bir C# backend'ine entegre edebilirsiniz—belge y
 Kodla denemeler yapın, iş akışınıza uyarlayın ve karşılaştığınız zorlukları paylaşın. İyi kodlamalar, ve PDF'leriniz her zaman güvenli bir şekilde imzalı kalsın!  
 
 ![open signed pdf example](open-signed-pdf.png "open signed pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

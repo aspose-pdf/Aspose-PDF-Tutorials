@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή EPUB σε μορφή PDF
-
 
 ## Εισαγωγή στη μετατροπή μορφής EPUB σε PDF
 
@@ -96,11 +89,3 @@ doc.save("output.pdf");
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση για το Aspose.PDF για Java;
 
 Για περισσότερα παραδείγματα και λεπτομερή τεκμηρίωση, επισκεφθείτε το Aspose.PDF για την τεκμηρίωση Java στη διεύθυνση [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

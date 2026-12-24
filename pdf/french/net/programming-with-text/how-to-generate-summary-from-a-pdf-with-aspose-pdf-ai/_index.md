@@ -51,10 +51,6 @@ title: Comment générer un résumé à partir d'un PDF avec Aspose.Pdf.AI
 url: /fr/net/programming-with-text/how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer un résumé à partir d'un PDF avec Aspose.Pdf.AI
 
 Générer un résumé à partir d'un PDF est un besoin fréquent lorsque vous devez extraire l'essence de rapports volumineux, de contrats ou d'articles de recherche. Ce guide vous montre **comment générer un résumé** en utilisant le copilot de résumé d'Aspose.Pdf.AI, transformant n'importe quel PDF en un document texte brut ou PDF concis. Vous apprendrez également **comment résumer des pdf**, **convertir pdf en résumé**, et **créer des objets summary copilot** qui prennent en charge le travail lourd pour vous.
@@ -240,8 +236,3 @@ N'hésitez pas à modifier la température, la taille des morceaux ou le format 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
 - [Comment convertir un PDF en résumé avec Aspose.Pdf.AI en C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

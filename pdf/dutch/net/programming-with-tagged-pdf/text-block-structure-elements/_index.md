@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstblokstructuurelementen
 
 ## Invoering
@@ -162,11 +156,3 @@ U kunt het gratis uitproberen met een [tijdelijke licentie](https://purchase.asp
 
 ### Hoe kan ik de toegankelijkheid van mijn PDF verder verbeteren?
 U kunt de toegankelijkheid verbeteren door meer gedetailleerde tags, alt-tekst voor afbeeldingen en semantische structuurelementen toe te voegen om zo een rijkere ervaring te bieden met ondersteunende technologieën.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

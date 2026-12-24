@@ -36,10 +36,6 @@ title: Jak uložit upravený PDF a přidat Batesovo číslování v C#
 url: /cs/net/document-manipulation/how-to-save-modified-pdf-and-add-bates-numbering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit upravený PDF a přidat Batesovo číslování v C#
 
 Pokud potřebujete **uložit upravené PDF** soubory po aplikaci právního stylu Batesova číslování, řešení je právě zde. Tento tutoriál vás provede načtením PDF dokumentu v C#, přidáním Batesových čísel, vložením vlastního tvaru a nakonec **uložením upraveného PDF** pomocí Aspose.PDF. Ať už připravujete soudní spisy nebo automatizujete pracovní postupy s dokumenty, získáte kompletní, spustitelný příklad.
@@ -247,8 +243,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak přidat tvar do PDF pomocí Aspose.PDF v C# – průvodce krok za krokem](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Vytvořit PDF dokument pomocí Aspose.PDF – přidat stránku, tvar a uložit](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

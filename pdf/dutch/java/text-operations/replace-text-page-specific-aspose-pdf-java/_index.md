@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekst op specifieke PDF-pagina's vervangen met Aspose.PDF voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -201,11 +196,3 @@ Probeer het eens uit en ontdek hoe u uw documentbewerkingstaken kunt stroomlijne
 - **Licentie kopen:** Beveilig uw licentie via [Aankooppagina](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie:** Ontdek de functies met een gratis proefperiode of verkrijg een tijdelijke licentie op [Aspose gratis proefperiode](https://releases.aspose.com/pdf/java/) En [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun:** Sluit je aan bij de community of zoek hulp op de [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

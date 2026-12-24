@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การแปลงเอกสาร PDF เป็น HTML โดยใช้ Aspose.PDF .NET: บันทึกรูปภาพเป็น PNG ภายนอก
 
 ## การแนะนำ
@@ -170,12 +163,3 @@ doc.Save(YOUR_OUTPUT_DIRECTORY + "/SaveImages_out.html", saveOptions);
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถแปลงไฟล์ PDF เป็น HTML ที่มีรูปภาพภายนอกโดยใช้ Aspose.PDF สำหรับ .NET ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.PDF .NET: бесшовная интеграция LaTeX в таблицы и ячейки PDF
 ## Введение
 Создание профессиональных и динамичных PDF-документов имеет важное значение, особенно когда речь идет о сложном контенте, таком как математические выражения и научные формулы. Это руководство поможет вам без проблем интегрировать LaTeX в ваши PDF-файлы с помощью мощной библиотеки Aspose.PDF для .NET. Следуя этому руководству, вы улучшите свои PDF-документы, включив текст LaTeX в таблицы и ячейки, сделав их более информативными и визуально привлекательными.
@@ -148,11 +141,3 @@ document.Save("YOUR_DOCUMENT_DIRECTORY/LatextScriptInPdf_withTable_out.pdf");
    - Оптимизируйте контент перед встраиванием и тщательно управляйте ресурсами.
 4. **Какие типы контента LaTeX можно интегрировать?**
    - Любой текст в формате LaTeX, включая математические выражения и научные обозначения.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

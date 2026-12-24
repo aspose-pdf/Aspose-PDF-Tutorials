@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Định dạng HTML sang PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước
 ## Giới thiệu
 Bạn có muốn chuyển đổi văn bản HTML thành tài liệu PDF được định dạng chuyên nghiệp bằng C# không? Nhiều nhà phát triển gặp khó khăn trong việc duy trì kiểu dáng nhất quán trong quá trình chuyển đổi này. Hướng dẫn này giới thiệu tính năng mạnh mẽ của Aspose.PDF cho .NET, giúp đơn giản hóa việc định dạng nội dung HTML trong PDF của bạn.
@@ -121,11 +114,3 @@ Bạn đã học cách định dạng chuỗi HTML trong tài liệu PDF của m
 - **Dùng thử miễn phí:** [Bắt đầu](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời:** [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** Tham gia cộng đồng tại [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để giải đáp thắc mắc hoặc vấn đề.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

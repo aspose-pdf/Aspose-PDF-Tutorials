@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahování záložek PDF pomocí Aspose.PDF pro .NET
 
 Vítejte v komplexním průvodci extrakcí záložek z PDF dokumentů pomocí knihovny Aspose.PDF v jazyce C#. Tento tutoriál je ideální pro vývojáře, kteří chtějí vylepšit možnosti své aplikace pro práci s dokumenty, nebo pro kohokoli, kdo se zajímá o efektivní správu dokumentů.
@@ -161,12 +154,3 @@ Prozkoumejte další funkce Aspose.PDF, jako je úprava nebo přidávání zálo
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a vylepšili implementaci Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

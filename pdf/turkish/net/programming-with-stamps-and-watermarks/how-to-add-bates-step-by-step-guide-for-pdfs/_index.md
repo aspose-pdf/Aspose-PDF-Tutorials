@@ -23,11 +23,6 @@ title: Bates Numarası Nasıl Eklenir – PDF'ler İçin Adım Adım Rehber
 url: /tr/net/programming-with-stamps-and-watermarks/how-to-add-bates-step-by-step-guide-for-pdfs/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates Nasıl Eklenir – Tam PDF Rehberi
 
 Bir yasal PDF'e **how to add bates** eklerken aranabilir metni bozmaktan hiç endişelendiniz mi? Tek başınıza değilsiniz. Birçok hukuk firması ve e‑discovery projesinde, Bates numarası zorunlu bir altbilgi olmakla birlikte, OCR araçları tarafından görünmez olmasını da istersiniz. Bu öğreticide **how to add bates**'i Aspose.Pdf for .NET kullanarak gösteriyoruz ve aynı zamanda **add bates number pdf**, **add custom stamp pdf**, **add invisible watermark pdf** ve hatta **add page footer pdf** konularını tek bir çözümde ele alacağız.
@@ -217,8 +212,3 @@ Başlangıçtan sona **how to add bates**'i bir PDF'e eklemeyi ele aldık, **add
 Sonraki adımlar? Metin damgasını bir görüntü damgasıyla değiştirmeyi deneyin, farklı artifact türleriyle deney yapın veya bu mantığı bir klasördeki her belgeyi otomatik olarak Bates‑numaralandıran toplu‑işlem hizmetine entegre edin. Olasılıklar sınırsızdır ve artık üzerine inşa edebileceğiniz sağlam bir temele sahipsiniz.
 
 Kodlamaktan keyif alın, ve PDF'leriniz her zaman mükemmel numaralandırılmış olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 주석 병합
 
 ## 소개
@@ -125,11 +119,3 @@ PDF 파일의 주석을 병합하는 것은 복잡한 작업처럼 보일 수 �
 
 ### 평면화된 주석을 다시 대화형으로 되돌릴 수 있나요?
 아니요. 주석이 평면화되면 정적 콘텐츠의 일부가 되어 대화형 형태로 되돌릴 수 없습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

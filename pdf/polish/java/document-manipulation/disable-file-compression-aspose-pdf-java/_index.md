@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyłączanie kompresji plików w plikach PDF za pomocą Aspose.PDF dla Java: przewodnik krok po kroku
 
 ## Wstęp
@@ -136,11 +131,3 @@ Poznaj więcej funkcji Aspose.PDF, eksperymentując z różnymi konfiguracjami l
 - **Bezpłatna wersja próbna:** [Pobierz bezpłatną wersję próbną](https://releases.aspose.com/pdf/java/)
 - **Licencja tymczasowa:** [Złóż wniosek tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

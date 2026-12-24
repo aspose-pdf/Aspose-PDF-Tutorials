@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать PDF с таблицей с двойными границами с помощью Aspose.PDF
 
 В этом примере показано, как создать PDF-документ с помощью Aspose.PDF для .NET, содержащий таблицу с двойными границами сверху и снизу ячеек. Следуйте пошаговым инструкциям, чтобы легко реализовать эту функцию в своих приложениях.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/set-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Инструкция по установке
 Чтобы начать работу с Aspose.PDF для .NET, следуйте этим инструкциям по установке:
@@ -46,11 +34,3 @@
 ## Для более подробной информации:  
 [Документация Aspose.PDF для .NET](https://docs.aspose.com/pdf/net/)  
 [Справочник по API Aspose.PDF для .NET](https://reference.aspose.com/pdf/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-таблицы и списки Учебники для Aspose.PDF Java
 
 Узнайте, как создавать хорошо структурированные документы PDF с помощью наших учебных пособий Aspose.PDF Java для таблиц и списков. Эти подробные руководства показывают, как создавать и форматировать таблицы, внедрять списки и маркированный контент, извлекать табличные данные и программно управлять стилями таблиц. Каждое учебное пособие включает рабочие примеры кода Java, которые показывают, как создавать профессиональные документы PDF с последовательным форматированием и структурированным контентом, что улучшает читаемость и представление данных.
@@ -53,11 +48,3 @@
 - [Загрузить Aspose.PDF для Java](https://releases.aspose.com/pdf/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

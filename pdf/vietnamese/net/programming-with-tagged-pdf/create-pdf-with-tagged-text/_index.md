@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF với văn bản được gắn thẻ
 
 ## Giới thiệu
@@ -181,11 +175,3 @@ Có, Aspose.PDF được thiết kế để hoạt động trên nhiều nền t
 
 ### Tôi có thể tìm hỗ trợ cho Aspose.PDF ở đâu?  
 Bạn có thể ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10) cho bất kỳ thắc mắc hoặc vấn đề nào bạn gặp phải.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

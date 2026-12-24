@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till verktygstips till PDF-formulärfält med Java
-
 
 ## Introduktion till att lägga till verktygstips i PDF-formulärfält med Java
 
@@ -101,11 +94,3 @@ Verktygstips är en standardfunktion i PDF-format och stöds av de flesta modern
 ### Kan jag lägga till verktygstips till icke-formulärelement i en PDF?
 
 Nej, verktygstips är vanligtvis associerade med formulärfält i PDF-dokument. Om du behöver lägga till verktygstips till element som inte är formulär kan du behöva utforska andra PDF-redigeringstekniker.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

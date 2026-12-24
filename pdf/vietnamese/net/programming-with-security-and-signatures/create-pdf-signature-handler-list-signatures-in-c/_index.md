@@ -21,10 +21,6 @@ title: Tạo Trình Xử Lý Chữ Ký PDF – Liệt Kê Các Chữ Ký trong C
 url: /vi/net/programming-with-security-and-signatures/create-pdf-signature-handler-list-signatures-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Signature Handler – Liệt kê các chữ ký trong C#
 
 Bạn đã bao giờ cần **create pdf signature handler** cho một tài liệu đã ký nhưng không biết bắt đầu từ đâu chưa? Bạn không cô đơn. Trong nhiều quy trình doanh nghiệp—như phê duyệt hoá đơn hoặc hợp đồng pháp lý—khả năng trích xuất mọi chữ ký số từ một PDF là yêu cầu hàng ngày. Tin tốt? Với Aspose.Pdf, bạn có thể tạo một handler, liệt kê mọi tên chữ ký, và thậm chí xác thực người ký, chỉ trong vài dòng mã.
@@ -219,8 +215,3 @@ Tiếp theo bạn có thể khám phá:
 Hãy thử những điều trên, và bạn sẽ sớm có một bộ công cụ ký PDF đầy đủ tính năng trong tay. Có câu hỏi hoặc gặp trường hợp PDF lạ? Để lại bình luận bên dưới—chúc lập trình vui!  
 
 ![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

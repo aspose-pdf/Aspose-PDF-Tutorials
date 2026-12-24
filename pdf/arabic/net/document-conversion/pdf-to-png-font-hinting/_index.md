@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تلميحات حول تحويل الخط من PDF إلى PNG
 
 ## مقدمة
@@ -134,11 +128,3 @@ imageStream.Close();
 
 ### أين يمكنني الحصول على الدعم لـ Aspose.PDF؟
 يمكنك العثور على الدعم ومناقشات المجتمع [هنا](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

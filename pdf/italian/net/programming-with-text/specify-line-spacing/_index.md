@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specificare l'interlinea nel file PDF
 
 ## Introduzione
@@ -154,11 +148,3 @@ Sì, per la piena funzionalità avrai bisogno di una licenza, che puoi ottenere 
 
 ### Come faccio a impostare la spaziatura delle righe per più paragrafi?  
 Puoi applicare `TextFormattingOptions` a ciascuno `TextFragment` O `TextParagraph` per controllare la spaziatura tra più righe o paragrafi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /hi/java/advanced-features/create-tagged-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java pdf accessibility – Aspose.PDF for Java के साथ टैग्ड PDFs बनाएं
 
 ## परिचय
@@ -275,11 +271,3 @@ A: हाँ। यह Spring, Apache POI, और PDFBox जैसे फ़्�
 - [Aspose.PDF for Java का उपयोग करके टैग्ड PDFs बनाएं और प्रबंधित करें: अपने दस्तावेज़ों में एक्सेसिबिलिटी बढ़ाएँ](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Aspose.PDF for Java का उपयोग करके इमेज के साथ सुलभ PDFs बनाएं: टैग्ड PDF निर्माण के लिए पूर्ण गाइड](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Aspose.PDF for Java का उपयोग करके PDFs में सुलभ टैग्ड टेबल्स बनाएं](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

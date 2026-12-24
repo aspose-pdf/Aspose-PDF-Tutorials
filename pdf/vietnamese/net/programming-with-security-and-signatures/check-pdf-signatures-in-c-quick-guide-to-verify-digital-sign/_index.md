@@ -19,10 +19,6 @@ title: Kiểm tra chữ ký PDF trong C# – Hướng dẫn nhanh để xác th�
 url: /vi/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-quick-guide-to-verify-digital-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm tra Chữ ký PDF trong C# – Hướng dẫn nhanh để Xác minh Chữ ký số
 
 Bạn đã bao giờ tự hỏi làm sao để **check PDF signatures** mà không rối bời không? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần **extract digital signature pdf** thông tin một cách nhanh chóng, đặc biệt khi tự động hoá quy trình tài liệu. Trong hướng dẫn này, bạn sẽ thấy một giải pháp hoàn chỉnh, sẵn sàng chạy, tải một PDF, lấy ra tên của mọi chữ ký và in chúng ra console. Không có những tham chiếu mơ hồ—chỉ có mã cụ thể và giải thích rõ ràng.
@@ -225,8 +221,3 @@ Hãy nhớ, liệt kê chữ ký chỉ là bước đầu; để xác thực đ�
 Có câu hỏi, hoặc gặp trường hợp đặc biệt mà chúng tôi chưa đề cập? Hãy để lại bình luận bên dưới hoặc nhắn tin cho tôi trên GitHub. Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn được ký đúng cách!
 
 ![Check PDF signatures example](/images/check-pdf-signatures.png "Screenshot showing console output of check pdf signatures")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

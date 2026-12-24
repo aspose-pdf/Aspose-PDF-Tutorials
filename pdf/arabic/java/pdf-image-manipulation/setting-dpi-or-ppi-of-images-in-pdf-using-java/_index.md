@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط DPI أو PPI للصور في PDF باستخدام Java
-
 
 ## مقدمة لضبط DPI أو PPI للصور في PDF باستخدام Java
 
@@ -91,11 +84,3 @@ imagePlacement.setResolution(150); // نقطة لكل بوصة
 ### ما هي بعض قيم DPI/PPI الموصى بها لصور PDF؟
 
 تعتمد قيم DPI/PPI الموصى بها على الاستخدام المقصود لملف PDF. لعرض الويب، غالبًا ما يكون 72 نقطة في البوصة كافيًا. للطباعة عالية الجودة، يُنصح بدقة 300 نقطة في البوصة أو أعلى.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

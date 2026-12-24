@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose ile Java PDF Oluşturma: Dinamik Görüntü Yönlendirme Kılavuzu
 
 ## giriiş
@@ -195,11 +188,3 @@ C: Kesinlikle, bu kılavuz zaten her görüntü için dinamik yönelimi destekli
 - **Ücretsiz Deneme**: [Aspose PDF Ücretsiz Deneme](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans**: [Geçici Lisans Başvurusu Yapın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

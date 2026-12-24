@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 将 PDF 页面转换为 PNG 图像
 
 ## 介绍
@@ -171,12 +164,3 @@ pngDevice.Process(document.Pages[1], imageStream);
 - **社区支持：** [Aspose 论坛](https://forum.aspose.com/c/pdf/10)
 
 利用 Aspose.PDF for .NET，您可以高效地将 PDF 页面转换为 PNG 图像，并将此功能集成到您的应用程序中。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

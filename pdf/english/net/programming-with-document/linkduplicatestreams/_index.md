@@ -7,12 +7,6 @@ weight: 230
 url: /net/programming-with-document/linkduplicatestreams/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link Duplicate Streams
 
 ## Introduction
@@ -129,11 +123,3 @@ Duplicate streams are identical data streams within a PDF file. Linking them can
 
 ### Where can I find more documentation?
 You can find comprehensive documentation on Aspose.PDF for .NET [here](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

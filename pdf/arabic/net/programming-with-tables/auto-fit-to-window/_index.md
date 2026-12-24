@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ملاءمة تلقائية للنافذة
 
 ## مقدمة
@@ -166,11 +160,3 @@ doc.Save(dataDir);
 
 ### هل من الممكن تصدير هذا الجدول إلى تنسيقات أخرى غير PDF؟  
 بالتأكيد! يدعم Aspose.PDF التصدير إلى صيغ مختلفة مثل HTML وDOCX وغيرها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

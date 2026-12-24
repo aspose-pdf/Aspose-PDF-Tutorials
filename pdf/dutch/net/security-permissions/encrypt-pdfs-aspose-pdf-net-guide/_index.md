@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-bestanden versleutelen met Aspose.PDF .NET: een uitgebreide handleiding over beveiliging en machtigingen
 
 ## Invoering
@@ -185,11 +178,3 @@ Klaar voor de volgende stap? Implementeer deze functies vandaag nog in uw projec
 - **Steun**: Doe mee aan de discussie op [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, bent u goed toegerust om uw PDF-bestanden te beveiligen met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,23 +76,11 @@ og_description: Получите чёткий JSON‑отчёт и визуал�
 og_image_alt: Руководство, показывающее, как сравнивать PDF‑формы и создавать JSON‑отчёт о различиях и визуальный diff бок о бок с использованием Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сравнение PDF‑форм и генерация JSON и визуального diff с использованием Aspose.Pdf
 Этот учебный материал демонстрирует, как сравнивать два PDF‑документа, содержащие поля формы, с помощью Aspose.Pdf for .NET. Он автоматически оценивает значения каждого поля, создает подробный JSON‑отчёт о любых различиях и генерирует визуальный diff PDF бок о бок, чтобы вы могли увидеть изменения сразу.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdf-forms" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -130,12 +118,3 @@ A: Убедитесь, что файлы успешно загружены (пр
 
 **Q: Сохранит ли PDF‑diff бок о бок оригинальные поля формы?**  
 A: Визуальный diff, генерируемый `SideBySidePdfComparer.Compare`, представляет собой новый документ, показывающий различия бок о бок, и не сохраняет интерактивные поля формы из исходных PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка DPI или PPI изображений в PDF с помощью Java
-
 
 ## Введение в настройку DPI или PPI изображений в PDF с помощью Java
 
@@ -91,11 +84,3 @@ Aspose.PDF для Java предлагает такие методы, как `set
 ### Каковы рекомендуемые значения DPI/PPI для изображений PDF?
 
 Рекомендуемые значения DPI/PPI зависят от предполагаемого использования PDF. Для веб-отображения часто достаточно 72 DPI. Для высококачественной печати рекомендуется 300 DPI или выше.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

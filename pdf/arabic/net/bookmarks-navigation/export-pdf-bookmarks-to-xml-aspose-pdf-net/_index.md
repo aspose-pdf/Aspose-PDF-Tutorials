@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تصدير إشارات مرجعية من PDF إلى XML باستخدام Aspose.PDF .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -175,11 +168,3 @@ bookmarkEditor.Save(dataDir + "ExportToXML_out.pdf");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، ستتمكن الآن من تصدير إشارات PDF المرجعية إلى XML بفعالية باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

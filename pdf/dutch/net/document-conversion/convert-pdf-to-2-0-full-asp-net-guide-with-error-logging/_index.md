@@ -55,10 +55,6 @@ title: Converteer PDF naar 2.0 – Volledige ASP.NET-gids met foutlogboek
 url: /nl/net/document-conversion/convert-pdf-to-2-0-full-asp-net-guide-with-error-logging/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF naar 2.0 converteren – Complete ASP.NET Tutorial
 
 Heb je je ooit afgevraagd **hoe je PDF‑bestanden** naar de nieuwste PDF 2.0‑standaard kunt converteren zonder kwaliteit te verliezen? Als je documenten verwerkt in een ASP.NET‑applicatie, vind je hier het antwoord. In deze gids lopen we stap voor stap door het converteren van een PDF naar 2.0, vervolgens naar PDF/A‑4‑conformiteit, vangen we eventuele conversiefouten op in een XML‑logboek en **slaan we het PDF‑document** op schijf – alles met Aspose.Pdf.
@@ -257,8 +253,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe PDF naar XML converteren met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [Hoe PDF‑pagina’s naar afbeeldingen converteren met Aspose.PDF voor .NET (stapsgewijze gids)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
 - [Hoe PDF naar TIFF converteren met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

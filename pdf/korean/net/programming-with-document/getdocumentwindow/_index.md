@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서 가져오기 창
 
 # 소개
 
 PDF 작업을 하면서 PDF를 열었을 때 표시되는 방식을 더욱 세부적으로 제어하고 싶으신가요? Aspose.PDF for .NET은 메뉴 막대를 숨기거나 첫 페이지에 맞게 창 크기를 조정하는 등 PDF가 뷰어에서 열릴 때의 동작을 사용자 지정하는 데 필요한 모든 도구를 제공합니다. 이 튜토리얼에서는 Aspose.PDF for .NET에서 문서 창 설정을 가져오고 조정하는 방법을 자세히 알아보겠습니다.
-
 
 # 필수 조건
 
@@ -184,11 +177,3 @@ Console.WriteLine("PageMode : {0}", pdfDocument.PageMode);
 
 ### 문서 창을 열 때 가운데에 배치할 수 있나요?
 네, 다음을 설정하여 제어할 수 있습니다. `CenterWindow` 재산.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

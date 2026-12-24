@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahera textsegment från PDF-filer med Aspose.PDF för Java: En steg-för-steg-guide
 
 ## Introduktion
@@ -201,11 +196,3 @@ Försök att implementera den här lösningen i ett av dina projekt! Om du har f
 
 5. **Hur kan jag förbättra prestandan för mitt PDF-bearbetningsprogram?**  
    Optimera minnesanvändningen, bearbeta i batchar och överväg asynkrona operationer om tillämpligt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

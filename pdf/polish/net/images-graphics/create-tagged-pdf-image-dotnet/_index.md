@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć oznaczone pliki PDF z obrazami w .NET przy użyciu Aspose.PDF
 
 ## Wstęp
@@ -154,12 +147,3 @@ Poznaj dodatkowe funkcje programu Aspose.PDF, takie jak edytowanie istniejących
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, możesz pewnie tworzyć dostępne dokumenty PDF, które są przeznaczone dla wszystkich użytkowników, zapewniając tym samym inkluzywność i zgodność ze standardami dostępności. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

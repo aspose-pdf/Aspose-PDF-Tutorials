@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF مع الجداول والترقيم الصفحي
  
 Aspose.PDF لـ .NET هي مكتبة فعّالة تُمكّن المطورين من إنشاء مستندات PDF وتعديلها وتحويلها برمجيًا. في هذا المثال، نوضح كيفية إنشاء ملف PDF، وإضافة جدول بحدود حمراء، وتعبئته بـ 200 صف، وإدراج فواصل صفحات تلقائية بعد كل 10 صفوف. يضمن هذا النهج تنسيقًا منظمًا للمحتوى وتقسيمًا سلسًا للصفحات لمجموعات البيانات الكبيرة.  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/insert-page-break/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## تعليمات التثبيت  
 للبدء في استخدام Aspose.PDF لـ .NET، اتبع الخطوات التالية:  
@@ -52,11 +40,3 @@ Aspose.PDF لـ .NET هي مكتبة فعّالة تُمكّن المطورين 
 ## لمزيد من التفاصيل
 التوثيق، الزيارة [توثيق Aspose.PDF لـ .NET](https://docs.aspose.com/pdf/net/).  
 قم بالاطلاع على مرجع واجهة برمجة التطبيقات في [مرجع Aspose.PDF لـ API .NET](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

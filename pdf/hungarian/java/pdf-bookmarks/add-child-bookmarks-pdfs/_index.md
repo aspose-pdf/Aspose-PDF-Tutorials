@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gyermekkönyvjelzők hozzáadása PDF-ekhez
-
 
 ## Bevezetés a PDF-ekhez tartozó gyermekkönyvjelzők hozzáadásához
 
@@ -199,11 +192,3 @@ A „GoTo” műveletek mellett hozzáadhat olyan műveleteket is, mint az „UR
 ### Alkalmas-e az Aspose.PDF for Java kereskedelmi projektekhez?
 
 Igen, az Aspose.PDF for Java alkalmas mind személyes, mind kereskedelmi projektekhez, és számos funkciót kínál a PDF-ek kezeléséhez és létrehozásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用したPDFのテキストブロック構造要素
-
 
 ## Javaを使用したPDFのテキストブロック構造要素の紹介
 
@@ -94,11 +87,3 @@ Aspose.PDF for Java を使用して、フォント サイズ、スタイル、�
 ### Aspose.PDF for Java に関するその他のリソースやドキュメントはどこで入手できますか?
 
 Aspose.PDF for Javaの包括的なドキュメントとリソースは以下からアクセスできます。 [ここ](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

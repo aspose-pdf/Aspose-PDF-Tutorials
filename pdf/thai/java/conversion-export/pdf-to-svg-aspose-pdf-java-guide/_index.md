@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คู่มือการแปลง PDF เป็น SVG โดยใช้ Aspose.PDF สำหรับ Java
 
 ในยุคดิจิทัลทุกวันนี้ การแปลงเอกสารเป็นรูปแบบต่างๆ อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับนักพัฒนาและธุรกิจ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการแปลงไฟล์ PDF เป็นกราฟิกเวกเตอร์ที่ปรับขนาดได้ (SVG) โดยใช้ **Aspose.PDF สำหรับ Java**เพื่อเพิ่มประสิทธิภาพและความสามารถในการปรับขนาดให้กับแอปพลิเคชันของคุณ
@@ -133,11 +128,3 @@ document.save(outFileName, saveOptions);
 - **ทดลองใช้งานฟรี:** [เริ่มต้นด้วยการทดลองใช้ฟรี](https://releases.aspose.com/pdf/java/)
 - **ใบอนุญาตชั่วคราว:** [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [รองรับ Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

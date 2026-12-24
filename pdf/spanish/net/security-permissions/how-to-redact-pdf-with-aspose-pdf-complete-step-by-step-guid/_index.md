@@ -29,10 +29,6 @@ title: Cómo redactar PDF con Aspose.Pdf – Guía completa paso a paso
 url: /es/net/security-permissions/how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo redactar PDF con Aspose.Pdf – Guía completa paso a paso
 
 ¿Alguna vez te has preguntado **cómo redactar PDF** sin despeinarte? Ya sea que estés borrando identificaciones personales de un contrato o eliminando tablas confidenciales antes de compartir, la necesidad de remover datos sensibles de PDFs es una realidad diaria para muchos desarrolladores.  
@@ -239,8 +235,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo eliminar anotaciones PDF usando Aspose.PDF para .NET: Guía completa](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
 - [Cómo eliminar metadatos específicos de PDFs usando Aspose.PDF para Java: Guía exhaustiva](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
 - [Cómo eliminar todos los archivos adjuntos de un PDF usando Aspose.PDF .NET: Guía exhaustiva](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,11 +55,6 @@ url: /ko/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java를 사용하여 첨부 파일 없이 PDF를 효율적으로 저장하는 방법
 
 ## 소개
@@ -226,17 +221,8 @@ Aspose.PDF for Java는 개발자가 Adobe Acrobat 없이도 프로그래밍 방�
 **테스트 환경:** Aspose.PDF for Java 25.3  
 **작성자:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [마스터 Aspose.PDF Java: PDF에서 임베디드 파일 접근 및 관리](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [Aspose.PDF Java를 사용하여 PDF 포트폴리오에서 임베디드 파일 추출하는 방법](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [Aspose.PDF for Java로 PDF 파일을 빠르게 최적화하기: 종합 가이드](/pdf/java/performance-optimization/master-aspose-pdf-java-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

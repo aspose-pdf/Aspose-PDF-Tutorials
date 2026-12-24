@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So ändern Sie die PDF-Viewer-Einstellungen mit Aspose.PDF für Java: Eine umfassende Anleitung
 
 ## Einführung
@@ -176,11 +171,3 @@ In dieser Anleitung haben wir untersucht, wie Sie die Einstellungen des PDF-View
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um die Einstellungen Ihres PDF-Viewers mit Aspose.PDF für Java zu ändern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

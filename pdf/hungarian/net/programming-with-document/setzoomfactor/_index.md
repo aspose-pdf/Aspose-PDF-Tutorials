@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nagyítási tényező beállítása PDF fájlban
 
 ## Bevezetés
@@ -135,11 +129,3 @@ Az Aspose.PDF ingyenes próbaverziót kínál, de a teljes funkcionalitás elér
 
 ### Mi van, ha problémákba ütközöm az Aspose.PDF használata során?
 Ha bármilyen problémába ütközik, segítséget kérhet a [Aspose támogatói fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

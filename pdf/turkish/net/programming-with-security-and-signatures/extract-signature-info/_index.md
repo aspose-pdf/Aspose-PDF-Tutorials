@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İmza Bilgilerini Çıkar
 
 ## giriiş
@@ -148,11 +142,3 @@ Evet, Aspose.PDF yalnızca imza alanlarına değil, PDF'deki çeşitli form alan
 
 ### Çıkarılan sertifikanın detaylarını nasıl görebilirim?
 Sertifika bir kez kaydedildiğinde `.cer` Dosyayı herhangi bir sertifika görüntüleyicisini kullanarak açabilir veya daha detaylı inceleme için bir sistem sertifika deposuna aktarabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

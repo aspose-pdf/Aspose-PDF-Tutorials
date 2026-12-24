@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como escapar tags HTML e caracteres especiais usando Aspose.PDF para Java
 
 ## Introdução
@@ -149,11 +144,3 @@ Para aprimorar suas habilidades com o Aspose.PDF para Java, explore recursos adi
 - **Compra ou teste gratuito**Saiba mais sobre como adquirir uma licença através de [Aspose Compra](https://purchase.aspose.com/buy) e comece com um [Teste grátis](https://releases.aspose.com/pdf/java/).
 
 Caso tenha alguma dúvida, entre em contato através do [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

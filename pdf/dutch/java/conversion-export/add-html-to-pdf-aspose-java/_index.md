@@ -68,11 +68,6 @@ url: /nl/java/conversion-export/add-html-to-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe HTML-inhoud aan een PDF toe te voegen met Aspose.PDF voor Java
 
 ## Inleiding
@@ -298,16 +293,8 @@ A: Basis‑inline‑CSS wordt ondersteund; voor geavanceerde lay‑outs moet u d
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [PDF-conversie- en exporttutorials met Aspose.PDF Java](/pdf/java/conversion-export/)
 - [HTML‑naar‑PDF-conversie beheersen met Aspose.PDF voor Java: Een uitgebreide gids](/pdf/java/conversion-export/html-to-pdf-aspose-java-tutorial/)
 - [Hoe Aspose.PDF‑licentie in te stellen met een stream in Java: Een uitgebreide gids](/pdf/java/getting-started/aspose-pdf-license-setup-java-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -46,23 +46,11 @@ og_description: Néhány sor Aspose.PDF for .NET kóddal gyorsan fejjel lefelé 
 og_image_alt: Útmutató, amely bemutatja, hogyan lehet 180 fokkal elforgatni egy PDF harmadik oldalát az Aspose.PDF for .NET használatával.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyetlen PDF oldal 180 fokos elforgatása az Aspose.PDF for .NET segítségével
 Ebben a bemutatóban megtanulja, hogyan lehet elforgatni egy PDF-dokumentum harmadik oldalát 180 fokkal az Aspose.PDF for .NET használatával. A példa bemutatja a PDF betöltését, a 3. oldal kiválasztását, a forgatás alkalmazását és a módosított fájl mentését. Ez a megközelítés lehetővé teszi egy adott oldal megfordítását anélkül, hogy a többi oldal tájolását megváltoztatná.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pdf-page" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -100,12 +88,3 @@ A: A forgatás csak a memóriában lévő `PdfDocument`-re kerül alkalmazásra;
 
 **Q: Mi történik a megjegyzésekkel vagy űrlapmezőkkel a lap elforgatása után?**  
 A: A SDK automatikusan újraszámítja a megjegyzések és űrlapmezők pozícióit, hogy azok helyesen legyenek igazítva az új tájoláshoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

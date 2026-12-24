@@ -5,12 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn về hình mờ và hình nền PDF cho Aspose.PDF .NET
 
 Làm chủ thương hiệu và bảo vệ tài liệu với hướng dẫn về hình mờ và nền Aspose.PDF của chúng tôi dành cho các nhà phát triển .NET. Những hướng dẫn thực tế này trình bày cách thêm hình mờ văn bản và hình ảnh, triển khai hình nền tùy chỉnh, áp dụng các thành phần trang trí trang và kiểm soát độ trong suốt và vị trí. Mỗi hướng dẫn bao gồm các ví dụ mã C# hoạt động cho thấy cách nâng cao tài liệu PDF của bạn bằng hình mờ và nền trông chuyên nghiệp để chỉ ra trạng thái, quyền sở hữu hoặc tính bảo mật của tài liệu trong khi vẫn duy trì khả năng đọc.
@@ -54,11 +48,3 @@ Tìm hiểu cách trích xuất hình mờ từ tệp PDF dễ dàng bằng Aspo
 - [Tải xuống Aspose.PDF cho Net](https://releases.aspose.com/pdf/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

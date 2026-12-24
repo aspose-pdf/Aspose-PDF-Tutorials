@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texte dans le pied de page du fichier PDF
 
 ## Introduction
 
 Vous souhaitez ajouter du texte personnalisé au pied de page d'un fichier PDF avec Aspose.PDF pour .NET ? Vous êtes au bon endroit ! Que vous souhaitiez inclure des numéros de page, des dates ou tout autre texte personnalisé, ce tutoriel vous guidera tout au long du processus. Avec Aspose.PDF, une bibliothèque de manipulation PDF performante, ajouter un pied de page est incroyablement simple. Dans cet article, nous allons explorer la procédure étape par étape pour ajouter du texte au pied de page de chaque page de votre fichier PDF. C'est rapide, simple et idéal pour ceux qui souhaitent automatiser les personnalisations PDF dans leurs applications .NET.
-
 
 ## Prérequis
 
@@ -143,11 +136,3 @@ Absolument ! Vous pouvez spécifier les numéros de page où vous souhaitez pla
 
 ### Comment puis-je supprimer un pied de page existant d'un PDF ?  
 Vous pouvez effacer les tampons existants en utilisant le `Page.DeleteStampById` méthode ou en utilisant `RemoveStamp` pour supprimer tous les timbres.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

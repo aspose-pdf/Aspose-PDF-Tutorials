@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ratakan Anotasi Dalam File PDF
 
 ## Perkenalan
@@ -125,11 +119,3 @@ Anda bisa mendapatkan uji coba gratis dengan mengunjungi [Di Sini](https://relea
 
 ### Bisakah saya mengembalikan anotasi yang diratakan menjadi interaktif?
 Tidak, setelah anotasi diratakan, anotasi tersebut menjadi bagian dari konten statis dan tidak dapat dikembalikan ke bentuk interaktifnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

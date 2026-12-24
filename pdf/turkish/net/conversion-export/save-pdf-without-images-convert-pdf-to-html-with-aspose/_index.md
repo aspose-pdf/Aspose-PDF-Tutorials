@@ -41,10 +41,6 @@ title: Görselleri olmadan PDF kaydet – Aspose ile PDF'yi HTML'ye dönüştür
 url: /tr/net/conversion-export/save-pdf-without-images-convert-pdf-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görseller Olmadan PDF Kaydet – Aspose ile PDF'yi HTML'ye Dönüştür
 
 Bir hafif web sayfası için HTML sürümüne ihtiyacınız olduğunda **PDF'yi görseller olmadan kaydetmeyi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, PDF'nin gömülü resimlerinin çıktıyı şişirdiği durumlarda, özellikle mobil‑öncelikli sitelerde, sorunla karşılaşıyor.  
@@ -246,8 +242,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [PDF to HTML Conversion Using Aspose.PDF .NET&#58; Save Images as External PNGs](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
 - [Convert PDF to HTML in .NET with Custom Image Paths Using Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
 - [Comprehensive Guide&#58; Convert PDF to HTML Using Aspose.PDF .NET with Custom Strategies](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

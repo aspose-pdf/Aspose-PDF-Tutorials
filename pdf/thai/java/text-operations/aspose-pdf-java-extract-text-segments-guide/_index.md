@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แยกส่วนข้อความจาก PDF โดยใช้ Aspose.PDF สำหรับ Java: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -201,11 +196,3 @@ for (TextFragment textFragment : (Iterable<TextFragment>) textFragmentCollection
 
 5. **ฉันจะปรับปรุงประสิทธิภาพของแอพพลิเคชั่นประมวลผล PDF ของฉันได้อย่างไร**  
    เพิ่มประสิทธิภาพการใช้หน่วยความจำ ประมวลผลแบบชุด และพิจารณาการทำงานแบบอะซิงโครนัสหากสามารถใช้ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

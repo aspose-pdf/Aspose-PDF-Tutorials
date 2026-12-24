@@ -71,23 +71,11 @@ og_description: Bảo vệ PDF của bạn bằng mã hóa AES‑256 và đảm 
 og_image_alt: Ảnh chụp màn hình hiển thị mã Aspose.PDF for .NET mã hóa PDF và vô hiệu hoá việc in.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã hóa PDF không cho phép in bằng Aspose.PDF
 Hướng dẫn này cho thấy cách mở một PDF hiện có bằng Aspose.PDF for .NET, áp dụng mã hóa AES‑256 mà không cấp bất kỳ quyền nào — thực tế vô hiệu hoá việc in — lưu tài liệu đã bảo mật và xác nhận bảo vệ bằng cách mở nó với mật khẩu xem. Thực hiện mã từng bước để đảm bảo PDF của bạn không thể in sau khi được mã hóa.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-no-print" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -128,12 +116,3 @@ A: Mở tệp được bảo vệ bằng mật khẩu xem (`new Document(secured
 
 **Q: Lỗi nào sẽ được ném nếu `original.pdf` không tồn tại, và tôi nên xử lý như thế nào?**  
 A: Mã kiểm tra `File.Exists(sourceFile)` và ghi lỗi vào `Console.Error` trước khi trả về, ngăn không cho `FileNotFoundException` được ném bởi hàm khởi tạo `Document`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

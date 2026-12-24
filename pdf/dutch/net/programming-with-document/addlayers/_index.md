@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lagen toevoegen aan PDF-bestand
 
 ## Invoering
@@ -157,11 +151,3 @@ Ja, u kunt een gratis proefversie gebruiken [hier](https://releases.aspose.com/)
 
 ### Waar kan ik ondersteuning vinden voor Aspose.PDF?
 U kunt om hulp vragen op het Aspose-ondersteuningsforum [hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

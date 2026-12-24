@@ -47,10 +47,6 @@ url: /zh-hant/java/advanced-features/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 PDF 層 java – 進階 Aspose.PDF 功能
 
 如果您想 **在 Java 中建立 PDF 層**，您來對地方了。本中心匯集了最完整的 Aspose.PDF for Java 教學，帶您深入了解高階 PDF 技術——從可選內容群組（層）到 PDF/UA 可及性驗證、文件集等。無論您在構建互動文件、可及性 PDF 或豐富媒體套件，這些指南都提供可直接執行的 Java 程式碼與清晰的逐步說明。Aspose.PDF 支援 **50+ 輸入與輸出格式**，讓您幾乎可以處理任何文件類型，同時保持應用程式輕量化。
@@ -124,17 +120,8 @@ A: 當然可以。您可以為每個層的內容加上標記，讓螢幕閱讀�
 **測試環境：** Aspose.PDF for Java 24.11  
 **作者：** Aspose
 
-
-
 ## 相關教學
 
 - [使用 Aspose.PDF Java 將 PDF 轉換為 HTML 並渲染層](/pdf/java/advanced-features/aspose-pdf-java-layer-rendering-guide/)
 - [Aspose PDF Java 教學：如何控制 PDF 開啟動作 – 進階指南](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [如何使用 Aspose.PDF Java 檢查 PDF 可及性以符合 PDF/UA-1 標準](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

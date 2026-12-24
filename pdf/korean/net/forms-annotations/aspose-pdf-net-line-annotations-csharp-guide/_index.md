@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용한 라인 주석 마스터링: 포괄적인 C# 가이드
 
 C#을 사용하여 PDF에서 줄 주석 속성을 추출하고 관리하는 데 어려움을 겪고 계신가요? Aspose.PDF for .NET의 강력한 기능을 활용하는 방법에 대한 포괄적인 가이드를 살펴보세요. 이 튜토리얼에서는 줄 주석을 효율적으로 읽고 배율, 단위 레이블, 변환 계수, 분수 구분 기호와 같은 속성을 활용하는 방법을 안내합니다. 환경 설정, 기능 구현, 실용적인 응용 프로그램 탐색, 성능 최적화 방법을 살펴보세요.
@@ -160,11 +153,3 @@ Aspose.PDF는 문서 변환, 편집, 병합 등 다양한 기능을 지원합니
 - **무료 체험**: [무료 체험판으로 시작하세요](https://releases.aspose.com/pdf/net/)
 - **임시 면허**: [임시 면허를 취득하다](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼에 가입하세요](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

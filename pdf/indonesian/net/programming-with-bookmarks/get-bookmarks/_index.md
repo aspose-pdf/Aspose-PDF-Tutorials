@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Bookmark dalam File PDF
 
 ## Perkenalan
@@ -114,11 +108,3 @@ Anda dapat meminta lisensi sementara [Di Sini](https://purchase.aspose.com/tempo
 
 ### Apakah mungkin untuk membeli Aspose.PDF?
 Ya, Anda dapat membeli Aspose.PDF dari situs web mereka [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء أزرار راديو PDF تفاعلية باستخدام Aspose.PDF لـ .NET
 ## النماذج والتعليقات التوضيحية
 ### كيفية إنشاء أزرار الراديو وتكوينها في ملفات PDF باستخدام Aspose.PDF لـ .NET
@@ -200,11 +193,3 @@ public class FeatureSavePDFDocument
    - نعم، يسمح Aspose.PDF بخيارات تخصيص مفصلة للحدود والأحجام والتخطيطات.
 4. **هل هناك حد لعدد حقول أزرار الاختيار التي يمكنني إضافتها؟**
    - على الرغم من وجود قيود عملية تعتمد على حجم المستند وتعقيده، فإن Aspose.PDF يدعم تكوينات النماذج المكثفة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

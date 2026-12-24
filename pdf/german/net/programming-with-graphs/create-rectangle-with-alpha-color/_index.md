@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechteck mit Alphafarbe erstellen
 
 ## Einführung
@@ -139,11 +133,3 @@ Aspose.PDF für .NET bietet eine kostenlose Testversion an. Für den vollen Zugr
 ### Wie kann ich Unterstützung erhalten, wenn ich auf Probleme stoße?
 
 Für Unterstützung besuchen Sie bitte die [Aspose Forum](https://forum.aspose.com/c/pdf/10) Hier können Sie Fragen stellen und Antworten auf häufige Probleme finden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Uložte optimalizovaný PDF v C# – Snižte velikost a vyčistěte strá
 url: /cs/net/performance-optimization/save-optimized-pdf-in-c-reduce-size-clean-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení optimalizovaného PDF – kompletní tutoriál v C#  
 
 Už jste se někdy zamysleli, jak **uložit optimalizované PDF** bez strávení hodin laděním nastavení? Nejste v tom sami. Mnoho vývojářů narazí na problém, když vygenerované PDF nabobtná na několik megabajtů, nebo když zbylé zdroje zanechají soubor nafouknutý. Dobrá zpráva? S několika řádky kódu můžete vyčistit stránku PDF, zmenšit soubor a získat štíhlý, připravený dokument pro produkci.  
@@ -206,8 +202,3 @@ Dodržováním těchto kroků budete konzistentně **optimalizovat velikost PDF*
 **Další kroky**, které můžete prozkoumat, zahrnují hromadné zpracování celých složek, integraci optimalizátoru do ASP.NET API, nebo experimentování s ochranou heslem po kompresi. Každé z těchto témat přirozeně rozšiřuje probírané koncepty—tak neváhejte experimentovat a sdílet své poznatky.  
 
 Máte otázky nebo obtížné PDF, které se nechce zmenšit? Zanechte komentář níže a pojďme to společně vyřešit. Šťastné programování a užívejte si ty štíhlejší PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF Yer İşaretleri Nasıl Değiştirilir: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -188,11 +181,3 @@ Bir sonraki adımı atmaya hazır mısınız? Bu çözümleri projelerinize uygu
 - **Destek Forumu:** [Topluluğa Katılın](https://forum.aspose.com/c/pdf/10)
 
 Bu araçlar ve bilgilerle PDF'lerinizi daha etkili bir şekilde yönetmek için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

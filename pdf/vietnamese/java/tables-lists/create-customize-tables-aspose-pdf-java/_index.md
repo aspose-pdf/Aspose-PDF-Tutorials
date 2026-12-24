@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và tùy chỉnh bảng PDF với Aspose.PDF cho Java
 
 Trong môi trường kỹ thuật số ngày nay, việc cấu trúc tài liệu hiệu quả là rất quan trọng đối với các doanh nghiệp và nhà phát triển. Cho dù bạn đang tạo báo cáo hay tự động hóa việc tạo tài liệu, các bảng có thể cải thiện đáng kể khả năng đọc và tính chuyên nghiệp của tệp PDF của bạn. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.PDF cho Java để dễ dàng tạo và tùy chỉnh các bảng trong tài liệu PDF.
@@ -206,11 +201,3 @@ Tại sao không thử? Cải thiện PDF của bạn ngay hôm nay với các b
 - [Tài liệu](https://reference.aspose.com/pdf/java/)
 - [Aspose PDF cho Java Kho lưu trữ GitHub](https://github.com/aspose-pdf/Aspose.Pdf-for-Java)
 - [Kho lưu trữ Maven Central - Aspose.PDF cho Java](https://search.maven.org/artifact/com.aspose/aspose-pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

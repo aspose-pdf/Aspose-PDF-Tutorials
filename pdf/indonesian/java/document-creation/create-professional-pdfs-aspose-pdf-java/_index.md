@@ -50,10 +50,6 @@ url: /id/java/document-creation/create-professional-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur ukuran halaman PDF khusus dengan Aspose.PDF untuk Java
 
 ## Pendahuluan
@@ -313,12 +309,3 @@ Untuk pertanyaan lebih lanjut atau panduan detail, lihat [forum dukungan](https:
 - [Menguasai Pembuatan dan Kustomisasi PDF dengan Aspose.PDF untuk Java: Membuat PDF Kustom dengan Mudah](/pdf/java/document-creation/aspose-pdf-java-create-custom-pdfs/)
 - [Cara Menambahkan Nomor Halaman ke PDF Menggunakan Aspose.PDF untuk Java: Panduan Lengkap](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
 - [Panduan Komprehensif: Membuat dan Menata PDF dengan Aspose.PDF untuk Java](/pdf/java/document-creation/create-style-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa tất cả chú thích PDF bằng Aspose.PDF cho .NET trong C#
 
 ## Giới thiệu
@@ -187,11 +180,3 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này và 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể quản lý và sắp xếp hợp lý quy trình chú thích PDF của mình một cách hiệu quả bằng Aspose.PDF cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

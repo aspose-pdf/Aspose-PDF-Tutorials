@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFFからPDFへのパフォーマンス向上
 
 ## 導入
@@ -205,11 +199,3 @@ Aspose.PDF は複数ページの TIFF 画像を扱うことができます。TIF
 
 ### 生成された PDF に透かしを追加することは可能ですか?  
 はい、Aspose.PDF では PDF に透かしを追加できます。これは、ドキュメントにすべての画像を追加した後に実行できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

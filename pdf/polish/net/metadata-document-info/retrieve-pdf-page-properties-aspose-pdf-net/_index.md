@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak pobrać właściwości strony PDF za pomocą Aspose.PDF dla .NET (przewodnik krok po kroku)
 
 ## Wstęp
@@ -207,12 +200,3 @@ Gotowy wdrożyć to, czego się nauczyłeś? Zanurz się głębiej, eksplorując
 - **Forum wsparcia**: [Zadaj pytanie na forum](https://forum.aspose.com/c/pdf/10)
 
 Dzięki tym narzędziom i wiedzy będziesz dobrze wyposażony do efektywnego zarządzania właściwościami stron PDF przy użyciu Aspose.PDF dla .NET. Udanego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

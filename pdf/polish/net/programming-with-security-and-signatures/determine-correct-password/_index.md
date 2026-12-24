@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określ prawidłowe hasło w pliku PDF
 
 ## Wstęp
@@ -145,11 +139,3 @@ Odblokowanie pliku PDF jest legalne tylko wtedy, gdy masz prawo dostępu do tre�
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.PDF?
 W przypadku pytań i pomocy możesz odwiedzić stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

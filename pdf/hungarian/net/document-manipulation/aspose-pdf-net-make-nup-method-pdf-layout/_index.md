@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Aspose.PDF .NET MakeNUp metódusának elsajátítása a hatékony PDF-elrendezésekhez
 
 ## Bevezetés
@@ -151,11 +144,3 @@ Használja ezt a tudást, és kezdje el átalakítani PDF-munkafolyamatait még 
 - **Vásárlás:** Szerezzen be licencet a teljes funkcióhozzáféréshez a következő címen: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió:** Kezdje egy ingyenes próbaverzióval, hogy kiértékelhesse a funkciókat a következő címen: [letöltési oldal](https://releases.aspose.com/pdf/net/).
 - **Ideiglenes engedély:** Szerezzen ideiglenes jogosítványt ezen keresztül [link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

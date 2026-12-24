@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 헤더의 이미지
 
 ## 소개
@@ -153,11 +147,3 @@ Aspose.PDF for .NET을 사용하면 PDF 헤더에 이미지를 추가하는 작�
 
 ### 헤더에 이미지와 함께 텍스트를 삽입하려면 어떻게 해야 하나요?
 당신은 사용할 수 있습니다 `TextStamp` 와 함께 수업 `ImageStamp` 헤더에 텍스트와 이미지를 모두 삽입합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

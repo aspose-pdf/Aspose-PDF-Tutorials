@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 中內嵌結構元素
-
 
 ## 使用 Java 實作 PDF 中的內嵌結構元素簡介
 
@@ -220,11 +213,3 @@ textFragment.getTextState().setStructureElement(inlineTextElement);
 ### 如何在 PDF 中建立超連結？
 
 要在 PDF 中建立超鏈接，請使用 Aspose.PDF for Java 建立 `LinkAnnotation` 並將其與所需的文字或元素關聯起來。指定超連結的目標 URL 或操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

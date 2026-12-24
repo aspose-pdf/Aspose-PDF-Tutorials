@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF kullanarak Belge Bilgileri Nasıl Çıkarılır
 
 ## giriiş
@@ -192,11 +185,3 @@ A5: Ziyaret [Aspose'un resmi belgeleri](https://reference.aspose.com/pdf/net/) v
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kapsamlı rehberle, projelerinizde Aspose.PDF for .NET'i kullanmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

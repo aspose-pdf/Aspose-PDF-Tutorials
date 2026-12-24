@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converti PDF in HTML in .NET senza salvare le immagini utilizzando Aspose.PDF
 
 ## Introduzione
@@ -159,11 +152,3 @@ R: Sì, è progettato per applicazioni di livello aziendale, garantendo affidabi
 - **Prova gratuita**: Inizia con una prova a [releases.aspose.com/pdf/net/](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea**: Richiedi una licenza temporanea a [acquisto.aspose.com/licenza-temporanea/](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: Unisciti alla community e fai domande su [forum.aspose.com/c/pdf/10](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

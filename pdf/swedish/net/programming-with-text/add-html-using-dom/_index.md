@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till HTML med DOM
 
 ## Introduktion
@@ -145,11 +139,3 @@ Absolut! Du kan upprepa processen med att skapa och lägga till `HtmlFragment` o
 
 ### Vilka typer av HTML-taggar stöds?
 De flesta vanliga HTML-taggar som `<p>`, `<b>`, `<i>`, `<table>`och andra stöds, vilket gör den flexibel för olika innehållstyper.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

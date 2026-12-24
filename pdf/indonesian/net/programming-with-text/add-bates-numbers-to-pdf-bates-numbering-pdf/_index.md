@@ -24,10 +24,6 @@ title: Tambahkan Nomor Bates ke PDF – penomoran bates pdf
 url: /id/net/programming-with-text/add-bates-numbers-to-pdf-bates-numbering-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Bates Numbers ke PDF – Panduan Lengkap
 
 Pernah perlu **menambahkan bates numbers** ke PDF tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—tim hukum, auditor, dan siapa saja yang menangani kumpulan dokumen besar menghadapi masalah ini setiap hari. Kabar baik? Dengan Aspose.Pdf untuk .NET Anda dapat menaburkan nomor‑nomor itu ke setiap halaman hanya dengan beberapa baris kode.
@@ -182,8 +178,3 @@ Anda kini memiliki resep lengkap,‑end, tentang cara **menambahkan bates number
 Apa selanjutnya? Coba ganti penempatan `BottomCenter` dengan gaya header, bereksperimen dengan prefix dinamis (misalnya, ID kasus dari basis data), atau gabungkan ini dengan fitur ekstraksi teks Aspose untuk menghasilkan indeks yang dapat dicari dari dokumen yang baru saja Anda beri nomor. Tidak ada batasan, dan Anda kini memiliki alat yang kuat untuk kontrol dokumen.
 
 Selamat coding, semoga PDF Anda selalu ternomori dengan sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

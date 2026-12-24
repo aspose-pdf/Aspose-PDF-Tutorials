@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية حساب عدد الصفحات في ملف PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -179,11 +172,3 @@ namespace Aspose.Pdf.Examples.CSharp.AsposePDF.Pages
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 بفضل هذا الدليل الشامل، أصبحتَ الآن جاهزًا تمامًا للتعامل مع مهام عدّ صفحات PDF بسهولة باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

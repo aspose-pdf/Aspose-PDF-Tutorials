@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir licença usando recurso incorporado
 
 ## Introdução
@@ -112,11 +106,3 @@ A documentação pode ser encontrada [aqui](https://reference.aspose.com/pdf/net
 
 ### O que devo fazer se tiver problemas?
 Se você enfrentar algum problema, pode procurar ajuda no [Fórum de suporte Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從文件載入許可證
 
 ## 介紹
@@ -111,11 +105,3 @@ Console.WriteLine("License set successfully.");
 
 ### 可以申請計量許可證嗎？  
 是的，Aspose.PDF 支援計量許可，您只需為消耗的資源付費。可以透過類似方式進行設置，初始化 `Metered` 類別並設定鍵。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

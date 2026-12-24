@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में सुरक्षित लाइसेंस
 
 ## परिचय
@@ -68,7 +62,6 @@ using (Stream zip = new SecureLicense().GetType().Assembly.GetManifestResourceSt
 }
 ```
 
-
 - स्ट्रीम ज़िप: यह लाइन असेंबली में एम्बेडेड लाइसेंस फ़ाइल को पढ़ने के लिए एक स्ट्रीम को आरंभीकृत करती है।
 - ZipFile zf: यहाँ, हम एक नया उदाहरण बनाते हैं `ZipFile` ज़िप फ़ाइल की सामग्री को पढ़ने के लिए.
 - मेमोरीस्ट्रीम ms: यह मेमोरी स्ट्रीम निकाली गई लाइसेंस फ़ाइल को रखेगी.
@@ -121,11 +114,3 @@ Aspose एक निःशुल्क परीक्षण संस्कर�
 
 ### यदि मेरे लाइसेंस में कोई समस्या आती है तो मुझे क्या करना चाहिए?
 यदि आपको कोई समस्या आती है तो आप सहायता ले सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Hur man redigerar taggad PDF med Aspose.Pdf – Komplett guide
 url: /sv/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man redigerar taggad PDF med Aspose.Pdf – Komplett guide
 
 Har du någonsin funderat **hur man redigerar taggade PDF**‑filer utan att förstöra strukturen? Kanske behöver du infoga en dold anteckning, justera tillgänglighetstaggar eller helt enkelt flytta en textbit för att uppfylla krav. Oavsett vad du behöver är du på rätt plats. I den här handledningen går vi igenom ett praktiskt exempel med **Aspose.Pdf**, och visar dig grunderna i *taggad PDF‑redigering* samtidigt som dokumentets logiska flöde bevaras.
@@ -209,17 +205,10 @@ Känn dig fri att justera rektangelkoordinaterna, byta den dolda texten mot ett 
 
 Lycka till med kodandet, och må dina PDF‑er alltid vara både vackra och tillgängliga!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Create Tagged PDFs with Images in .NET Using Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET: An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

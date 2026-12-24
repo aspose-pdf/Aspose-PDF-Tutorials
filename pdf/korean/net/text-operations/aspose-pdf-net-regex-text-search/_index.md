@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 정규 표현식을 사용한 PDF 텍스트 검색 마스터하기
 
 **소개**
@@ -185,11 +178,3 @@ using Aspose.Pdf;
 - **지원하다:** [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 종합 가이드는 Aspose.PDF for .NET을 사용하여 PDF 처리 작업에 정규식 기반 텍스트 검색을 통합하는 방법을 알려드립니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

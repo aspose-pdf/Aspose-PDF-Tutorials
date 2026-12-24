@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la manipulation PDF en Java avec Aspose.PDF : un guide complet
 
 ## Introduction
@@ -197,11 +192,3 @@ Envie de mettre ces compétences en pratique ? Essayez d'implémenter cette sol
 - **Options d'achat :** En savoir plus sur les licences et les achats [ici](https://purchase.aspose.com/buy).
 - **Essai gratuit :** Commencez par un essai gratuit sur [Téléchargements gratuits d'Aspose](https://releases.aspose.com/pdf/java/).
 - **Licence temporaire :** Obtenez un accès complet avec une licence temporaire via [ce lien](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้ Aspose.PDF .NET: การนำใบอนุญาตไปใช้โดยใช้ FileStream
 
 ## การแนะนำ
@@ -188,11 +181,3 @@ public class LoadLicenseFromStreamObject
 - **สนับสนุน**:มีส่วนร่วมกับชุมชนที่ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 หากปฏิบัติตามคำแนะนำที่ครอบคลุมนี้ คุณก็จะสามารถใช้งาน Aspose.PDF .NET ได้อย่างเชี่ยวชาญและใช้ประโยชน์จากชุดคุณลักษณะทั้งหมดได้ในแอปพลิเคชันของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

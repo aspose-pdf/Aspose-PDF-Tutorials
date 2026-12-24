@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 向 PDF 添加文本标记
 
 ## 介绍
@@ -208,11 +201,3 @@ fileStamp.Close();
 - **支持论坛**： [Aspose PDF 社区论坛](https://forum.aspose.com/c/pdf/10)
 
 通过掌握这些技巧，您可以增强文档工作流程，并交付符合特定需求的专业标记 PDF。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

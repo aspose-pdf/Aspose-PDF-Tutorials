@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beágyazott fájlok megnyitása és kinyerése PDF-ből az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -182,12 +175,3 @@ V5: Igen, széles körben kompatibilis, de mindig ellenőrizze az adott verzió 
 - **Támogatási fórum:** [Aspose PDF-támogatás](https://forum.aspose.com/c/pdf/10)
 
 Kezdje útját még ma az Aspose.PDF for .NET segítségével, és egyszerűsítse dokumentumkezelési folyamatait!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF テーブルセルに SVG 画像を埋め込む方法
 
 ## 導入
@@ -171,12 +164,3 @@ Aspose.PDF を使用して PDF を読み込み、必要に応じて画像を追�
 - **サポート：** [Aspose PDF フォーラム](https://forum.aspose.com/c/pdf/10)
 
 この包括的なガイドは、Aspose.PDF for .NET を使用して PDF を強化するために必要な知識とツールを提供することで、読者の皆様を支援することを目的としています。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

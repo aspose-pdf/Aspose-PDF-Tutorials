@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incorporar fontes padrão tipo 1 em arquivo PDF
 
 ## Introdução
@@ -133,11 +127,3 @@ Sim! O Aspose.PDF suporta a incorporação de vários tipos de fonte além do Ti
 
 ###5. Onde posso encontrar suporte se tiver problemas?
 Você pode encontrar suporte para produtos Aspose em seu [fórum de suporte](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

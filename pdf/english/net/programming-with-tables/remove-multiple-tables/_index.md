@@ -7,12 +7,6 @@ weight: 150
 url: /net/programming-with-tables/remove-multiple-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Multiple Tables In PDF Document
 
 ## Introduction
@@ -136,11 +130,3 @@ Yes, you can use Aspose.PDF with limited functionality, or apply for a [temporar
 
 ### How do I install Aspose.PDF for .NET?
 You can install Aspose.PDF via NuGet in Visual Studio or download it from the [Aspose releases page](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

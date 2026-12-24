@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurer les clés de licence mesurées dans un fichier PDF
 
 ## Introduction
@@ -117,12 +111,3 @@ Si la licence mesurée n'est pas définie correctement, votre application risque
 
 ### Puis-je basculer entre différents types de licence dans Aspose.PDF ?  
 Oui, Aspose.PDF vous permet de basculer entre différents types de licence (comme standard et mesurée) en configurant les clés de licence appropriées dans votre application.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

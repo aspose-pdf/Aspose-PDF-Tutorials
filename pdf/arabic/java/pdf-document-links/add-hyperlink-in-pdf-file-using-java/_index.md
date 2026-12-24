@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ارتباط تشعبي في ملف PDF باستخدام Java
-
 
 ## مقدمة لإضافة ارتباط تشعبي في ملف PDF باستخدام Java
 
@@ -107,11 +100,3 @@ pdfDocument.save("hyperlink_example.pdf");
 ### كيف يمكنني تخصيص مظهر الارتباطات التشعبية في ملف PDF؟
 
 يمكنك تعيين خصائص مختلفة للارتباطات التشعبية، مثل اللون، ونمط الحدود، والتمييز، لتخصيص مظهرها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

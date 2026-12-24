@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahera text från PDF-filer med Aspose.PDF för .NET: En omfattande C#-guide
 
 ## Introduktion
@@ -185,11 +178,3 @@ I den här handledningen utforskade vi hur man använder Aspose.PDF för .NET f�
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Med den här guiden är du nu redo att implementera och optimera textutvinning från PDF-filer med Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

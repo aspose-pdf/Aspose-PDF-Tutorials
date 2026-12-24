@@ -22,14 +22,6 @@ title: حفظ مستند PDF – كيفية إضافة إهليلج وتحويل
 url: /ar/net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ مستند PDF – كيفية إضافة إهليلج وتحويل DOCX إلى PDF
 
 هل احتجت يومًا إلى **حفظ مستند pdf** بعد تعديل ملف Word، لكنك لم تكن متأكدًا من كيفية إضافة شكل إلى ملف PDF النهائي؟ لست وحدك. في العديد من المشاريع – الفواتير، العقود، أو نماذج التصميم – عليك **تحويل docx إلى pdf** *و* رسم رسم بياني على الملف الناتج.  
@@ -199,8 +191,3 @@ Console.WriteLine("DOCX successfully exported to PDF.");
 لا تتردد في تعديل الإحداثيات، أو استبدال الإهليلج بشكل آخر، أو ربط عدة صفحات معًا. السماء هي الحد عندما تجمع **تحويل docx إلى pdf** مع الرسم البرمجي.
 
 هل لديك أسئلة؟ اترك تعليقًا، أو راجع الوثائق الرسمية للمكتبة لمزيد من التخصيص. برمجة سعيدة، واستمتع بملفات PDF ذات التصميم الجديد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

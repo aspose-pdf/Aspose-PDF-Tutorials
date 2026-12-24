@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TeX в PDF
 
 ## Введение
@@ -121,11 +115,3 @@ catch (Exception ex)
 
 ### Могу ли я автоматизировать процесс конвертации?
 Да, Aspose.PDF для .NET допускает автоматизацию, что делает его идеальным для пакетной обработки и интеграции в более крупные приложения.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

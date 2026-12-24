@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra textrotation i PDF-filer med Aspose.PDF för .NET
 
 ## Introduktion
@@ -202,11 +195,3 @@ Genom att följa den här guiden har du lärt dig hur du skapar och manipulerar 
 - **Gratis provperiod:** [Få din gratis provperiod](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens:** [Ansök om en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose PDF-stöd](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

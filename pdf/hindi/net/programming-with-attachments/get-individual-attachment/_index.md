@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में व्यक्तिगत अनुलग्नक प्राप्त करें
 
 ## परिचय
@@ -141,12 +135,3 @@ Aspose.PDF निःशुल्क परीक्षण प्रदान क
 
 ### मैं Aspose.PDF के लिए समर्थन कैसे प्राप्त करूं?
 आप Aspose फ़ोरम के माध्यम से सहायता प्राप्त कर सकते हैं [यहाँ](https://forum.aspose.com/c/pdf/10).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

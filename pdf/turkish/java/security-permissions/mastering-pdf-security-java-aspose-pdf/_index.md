@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da PDF Güvenliğinde Ustalaşma: Aspose.PDF ile Belge Ayrıcalıklarını Yönetme
 
 ## giriiş
@@ -213,11 +208,3 @@ Bir sonraki projenizde Aspose.PDF kullanarak belge ayrıcalıklarını uygulamay
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kapsamlı kılavuz, Aspose.PDF for Java kullanarak PDF belgelerini yönetme ve güvenliğini sağlama konusunda size bilgi sağlar. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

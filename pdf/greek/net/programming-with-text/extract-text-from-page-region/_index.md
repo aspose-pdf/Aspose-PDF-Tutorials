@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου από περιοχή σελίδας σε αρχείο PDF
 
 ## Εισαγωγή
@@ -131,11 +125,3 @@ tw.Close();
 
 ### Πώς μπορώ να εξαγάγω κείμενο από ένα κρυπτογραφημένο PDF;
 Θα χρειαστεί πρώτα να αποκρυπτογραφήσετε το PDF παρέχοντας τον σωστό κωδικό πρόσβασης και, στη συνέχεια, να προχωρήσετε στην εξαγωγή κειμένου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,11 +37,6 @@ url: /zh-hant/java/advanced-features/create-tagged-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF 標記 PDF（Java）— 可及性與 SEO
 
 ## 簡介
@@ -268,17 +263,8 @@ A: 使用 `document.optimizeResources()` 優化記憶體使用，並考慮將文
 **測試環境：** Aspose.PDF for Java 25.3  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.PDF for Java 建立與管理標記 PDF：提升文件可及性](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 建立可及性標記表格於 PDF](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [如何使用 Aspose.PDF Java 檢查 PDF 可及性以符合 PDF/UA-1 標準](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

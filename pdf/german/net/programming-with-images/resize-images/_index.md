@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Größe von Bildern in PDF-Dateien ändern
 
 ## Einführung
@@ -167,11 +161,3 @@ Nein, Aspose.PDF ist für eine Vielzahl von Plattformen verfügbar, darunter unt
 
 ### Wo erhalte ich Unterstützung bei Aspose.PDF-Problemen?
 Support finden Sie im Aspose-Forum [Hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

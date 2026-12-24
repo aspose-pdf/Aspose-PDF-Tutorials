@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hantera PDF-metadata i Java med Aspose.PDF: En omfattande guide
 
 **Introduktion**
@@ -200,11 +195,3 @@ För ytterligare utforskning kan du överväga att fördjupa dig i andra funktio
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din resa mot att bemästra PDF-metadatahantering i Java idag.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

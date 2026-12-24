@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη σελιδοδεικτών παιδιών σε αρχείο PDF
 
 ## Εισαγωγή
@@ -132,11 +126,3 @@ if (outlineItem.Count > 0)
 
 ### Τι γίνεται αν χρειαστώ υποστήριξη;
 Εάν έχετε οποιεσδήποτε ερωτήσεις ή χρειάζεστε βοήθεια, μπορείτε να επισκεφθείτε το φόρουμ υποστήριξης του Aspose. [εδώ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

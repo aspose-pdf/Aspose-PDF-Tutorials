@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener el ancho del texto dinámicamente
 
 ## Introducción
@@ -135,11 +129,3 @@ Sí, puede utilizar cualquier fuente TrueType u OpenType disponible en su sistem
 
 ### ¿Dónde puedo buscar ayuda con respecto a Aspose.PDF?
 Puede obtener apoyo y ayuda de la [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

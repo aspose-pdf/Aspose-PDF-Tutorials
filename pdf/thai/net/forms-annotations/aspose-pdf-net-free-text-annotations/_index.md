@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใส่คำอธิบายประกอบ PDF ด้วย Aspose.PDF .NET: เพิ่มข้อความอิสระลงในเอกสารของคุณ
 
 ## การแนะนำ
@@ -184,11 +177,3 @@ public static void AddFreeTextAnnotation()
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถปรับปรุงเอกสาร PDF ด้วยคำอธิบายประกอบข้อความฟรีโดยใช้ Aspose.PDF สำหรับ .NET ได้อย่างดี ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

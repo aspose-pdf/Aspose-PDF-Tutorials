@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sidnummer i sidhuvudsfot med flytande ruta
 
 ## Introduktion
@@ -153,11 +147,3 @@ Du kan loopa igenom alla sidor i ditt dokument och tillämpa den flytande rutan 
 
 ### Vad händer om jag behöver support för ytterligare funktioner?  
 För ytterligare frågor eller support kan du besöka [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

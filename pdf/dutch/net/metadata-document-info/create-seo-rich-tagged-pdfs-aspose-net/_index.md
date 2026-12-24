@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maak SEO-geoptimaliseerde, getagde PDF's met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 Het creëren van toegankelijke en goed gestructureerde documenten is cruciaal in het huidige digitale landschap, vooral bij het werken met PDF-bestanden. Deze uitgebreide handleiding begeleidt u door het proces van het maken van getagde PDF's met Aspose.PDF voor .NET, met de nadruk op toegankelijkheid om de SEO-mogelijkheden en bruikbaarheid van uw document op alle platforms te verbeteren.
@@ -199,11 +192,3 @@ Klaar om het uit te proberen? Pas toe wat je hebt geleerd en zie hoe het je PDF-
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Met deze bronnen kunt u uw kennis verdiepen en uw vaardigheden verder verbeteren in het maken van toegankelijke PDF-documenten met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में फ़ॉर्म फ़ील्ड जोड़ें: एक व्यापक गाइड
 
 ## परिचय
@@ -200,11 +193,3 @@ using Aspose.Pdf.Facades;
 
 **प्रश्न 4: क्या मैं मौजूदा सामग्री को संशोधित किए बिना प्रोग्रामेटिक रूप से फ़ॉर्म फ़ील्ड जोड़ सकता हूँ?**
 - हां, आप मौजूदा सामग्री में बदलाव किए बिना फॉर्म फ़ील्ड जोड़ सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java: PDF-zoomniveaus instellen en verkrijgen voor verbeterde documentpresentatie
 
 ## Invoering
@@ -185,11 +180,3 @@ De openactie past de zoom toe wanneer het document wordt geopend. Paginaspecifie
 - **Download Aspose.PDF**: Download de nieuwste versie van [Aspose-releases](https://releases.aspose.com/pdf/java/).
 - **Aankoop en gratis proefperiode**: Begin met een proefversie of koop een licentie via [Aspose Aankooppagina](https://purchase.aspose.com/buy).
 - **Steun**: Doe mee aan discussies en krijg hulp op de [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建带有标记文本的 PDF
 
 ## 介绍
@@ -181,11 +175,3 @@ document.Save(dataDir + "PDFwithTaggedText.pdf");
 
 ### 在哪里可以找到对 Aspose.PDF 的支持？  
 您可以访问 [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10) 对于您遇到的任何疑问或问题。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

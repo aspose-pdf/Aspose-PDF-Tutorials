@@ -24,10 +24,6 @@ title: Buat Dokumen PDF C# – Panduan Penomoran Bates
 url: /id/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen PDF C# – Panduan Penambahan Penomoran Bates
 
 Pernah bertanya-tanya bagaimana cara **create PDF document C#** yang sudah memiliki identifier unik pada setiap halaman? Itu adalah masalah umum ketika Anda harus melacak berkas hukum, pengajuan ke pengadilan, atau kumpulan PDF yang harus dapat dicari berdasarkan nomor. Kabar baik? Dengan Aspose.PDF Anda dapat menambahkan nomor Bates hanya dengan beberapa baris kode—tanpa perlu penyuntingan manual.
@@ -207,8 +203,3 @@ Kami baru saja mendemonstrasikan cara **create PDF document C#** dan langsung **
 Gunakan fondasi ini dan bereksperimenlah: coba prefix berbeda untuk departemen yang berbeda, rangkaikan penomoran lintas beberapa file, atau sematkan kode QR di samping nomor Bates untuk jejak tambahan. Langit adalah batasnya setelah Anda menguasai alur kerja inti.
 
 Jika Anda menemukan tutorial ini berguna, bagikan, tinggalkan komentar, atau jelajahi panduan lain kami tentang manipulasi PDF dengan C#. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

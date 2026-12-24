@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera signaturinformation
 
 ## Introduktion
@@ -148,11 +142,3 @@ Ja, Aspose.PDF låter dig komma åt och manipulera olika typer av formulärfält
 
 ### Hur kan jag se detaljerna i det extraherade certifikatet?
 När certifikatet har sparats som en `.cer` filen kan du öppna den med valfri certifikatvisare eller importera den till ett systemcertifikatarkiv för vidare inspektion.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

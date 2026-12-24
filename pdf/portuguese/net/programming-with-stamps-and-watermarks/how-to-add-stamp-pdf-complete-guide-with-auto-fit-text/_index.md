@@ -47,10 +47,6 @@ title: Como adicionar selo PDF – Guia completo com ajuste automático de texto
 url: /pt/net/programming-with-stamps-and-watermarks/how-to-add-stamp-pdf-complete-guide-with-auto-fit-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como adicionar selo PDF – Guia completo com texto Auto‑Fit
 
 Como adicionar selo PDF é uma pergunta frequente sempre que você precisa anotar um documento sem abrir um editor GUI. Já tentou colocar um rótulo longo em uma página PDF e viu ele transbordar as bordas? Neste tutorial vamos resolver esse problema usando **Aspose.PDF for .NET** e mostrando como **ajustar o tamanho da fonte automaticamente**.
@@ -200,8 +196,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Add a Text Stamp to PDFs Using Aspose.PDF for .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
 - [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

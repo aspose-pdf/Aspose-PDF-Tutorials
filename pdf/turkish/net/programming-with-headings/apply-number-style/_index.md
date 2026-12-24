@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasına Sayı Stili Uygula
 
 ## giriiş
@@ -177,11 +171,3 @@ Kesinlikle! Yazı tipi, boyut, kalın ve italik gibi özellikleri değiştirerek
 
 ### Aspose.PDF için geçici lisansı nasıl alabilirim?  
 Geçici lisansı şuradan alabilirsiniz: [Burada](https://purchase.aspose.com/temporary-license/) Aspose.PDF'yi kısıtlama olmaksızın test etmek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Velden uit regio ophalen in PDF-bestand
 
 ## Invoering
@@ -169,11 +163,3 @@ Aspose.PDF is primair bedoeld voor .NET-toepassingen, maar kan worden gebruikt m
 
 ### Waar kan ik documentatie en ondersteuning vinden?
 Gedetailleerde documentatie vindt u hier [hier](https://reference.aspose.com/pdf/net/) en sluit je aan bij de community voor ondersteuning [hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

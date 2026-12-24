@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF HTML-be konvertálás mesteri lépései betűtípus-kezeléssel az Aspose.PDF for .NET használatával
 ## Bevezetés
 PDF dokumentumok HTML-be konvertálása a pontos betűtípus-megjelenítés megőrzése mellett gyakori kihívás a fejlesztők számára. Ez az oktatóanyag átfogó útmutatást nyújt az Aspose.PDF for .NET használatához a betűtípusok hatékony kezeléséhez a konvertálás során, biztosítva a HTML-kimenet egységes stílusát és olvashatóságát.
@@ -173,11 +166,3 @@ A következő lépések magukban foglalhatják az Aspose.PDF által biztosított
 - **Támogatási fórum**: [Kérdések feltevése az Aspose fórumon](https://forum.aspose.com/c/pdf/10)
 
 Tegye meg a következő lépést a dokumentumkonverziós folyamatában ezen stratégiák megvalósításával és további funkciók felfedezésével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

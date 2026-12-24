@@ -23,10 +23,6 @@ title: C# में टैग्ड PDF बनाएं – चरण-दर-च
 url: /hi/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में टैग्ड PDF बनाएं – चरण‑दर‑चरण गाइड
 
 यदि आपको जल्दी से **create tagged PDF** बनाना है, तो यह गाइड आपको बिल्कुल बताता है कैसे। PDF में पैराग्राफ जोड़ते समय दस्तावेज़ को सुलभ रखने में कठिनाई हो रही है? हम कोड की हर पंक्ति को समझेंगे, यह बताएँगे कि प्रत्येक भाग क्यों महत्वपूर्ण है, और अंत में एक तैयार‑चलाने‑योग्य उदाहरण देंगे जिसे आप अपने प्रोजेक्ट में जोड़ सकते हैं।
@@ -241,8 +237,3 @@ paragraph.Segments.Add(tf);
 अगले चरण के लिए तैयार हैं? इस विधि को टेबल्स, इमेजेज़, या कस्टम हेडिंग टैग्स के साथ मिलाकर एक पूरी तरह से संरचित रिपोर्ट बनाएं। या Aspose के *PdfConverter* का उपयोग करके मौजूदा PDFs को स्वचालित रूप से टैग्ड वर्ज़न में बदलें।
 
 कोडिंग का आनंद लें, और आपके PDFs सुंदर **और** सुलभ हों!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaszyfruj plik PDF
 
 ## Wstęp
@@ -120,11 +114,3 @@ Podczas szyfrowania możesz określić poziomy uprawnień, zezwalając lub ogran
 
 ### Gdzie mogę znaleźć dalszą pomoc i wsparcie?
 W razie pytań lub chęci uzyskania pomocy, zapraszamy na stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

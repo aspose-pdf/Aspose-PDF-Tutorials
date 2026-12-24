@@ -7,12 +7,6 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ค้นหาและรับข้อความทั้งหมด
 
 ## การแนะนำ
@@ -145,11 +139,3 @@ Aspose.PDF ไม่รองรับ OCR สำหรับ PDF ที่ส�
 
 ### ฉันจะจัดการไฟล์ PDF ที่เข้ารหัสได้อย่างไร  
 หาก PDF ของคุณได้รับการป้องกันด้วยรหัสผ่าน คุณสามารถปลดล็อคได้โดยใช้ Aspose.PDF โดยระบุรหัสผ่านเมื่อโหลดเอกสาร
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

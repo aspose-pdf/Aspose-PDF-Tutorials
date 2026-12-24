@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.PDF के साथ पीडीएफ टेक्स्ट के टुकड़े कैसे निकालें: एक व्यापक गाइड
 
 ## परिचय
@@ -219,11 +214,3 @@ Aspose.PDF के साथ काम करते समय इष्टतम 
    - निःशुल्क परीक्षण उपलब्ध है, लेकिन पूर्ण कार्यक्षमता के लिए लाइसेंस खरीदने या अस्थायी लाइसेंस प्राप्त करने पर विचार करें।
 5. **मैं Aspose.PDF के लिए अतिरिक्त संसाधन और समर्थन कहां पा सकता हूं?**
    - आधिकारिक वेबसाइट पर जाएँ [Aspose दस्तावेज़ीकरण](https://docs.aspose.com/pdf/java/) अधिक जानकारी और सहायता के लिए कृपया सामुदायिक मंचों पर जाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF文件中的圓角表格
 
 ## 介紹
@@ -172,11 +166,3 @@ Aspose.PDF for .NET 是一個允許 .NET 應用程式輕鬆建立和操作 PDF �
 
 ### 如果我需要支援怎麼辦？
 如需協助，您可以造訪 Aspose 支援論壇 [Aspose 支援](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

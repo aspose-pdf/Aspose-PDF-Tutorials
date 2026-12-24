@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF oldal vágása és képpé konvertálása az Aspose.PDF for .NET segítségével
 
 ## Bevezetés
@@ -175,11 +168,3 @@ További információkért és támogatásért:
 - **Támogatási fórum:** [Aspose közösségi fórumok](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével hatékonyan használhatod az Aspose.PDF-et a dokumentumfeldolgozási feladatok javítására.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

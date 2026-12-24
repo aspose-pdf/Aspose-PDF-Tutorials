@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη συμβολοσειράς HTML χρησιμοποιώντας DOM σε Java
-
 
 # Εισαγωγή
 Σε αυτό το σεμινάριο, θα εξερευνήσουμε πώς να προσθέτουμε συμβολοσειρές HTML σε έγγραφα PDF χρησιμοποιώντας τη βιβλιοθήκη Aspose.PDF για Java. Το Aspose.PDF είναι ένα ισχυρό εργαλείο για την εργασία με αρχεία PDF σε εφαρμογές Java. Η προσθήκη περιεχομένου HTML σε ένα PDF μπορεί να είναι χρήσιμη σε περιπτώσεις όπου θέλετε να συμπεριλάβετε δυναμικό ή μορφοποιημένο κείμενο στο έγγραφο PDF σας. Θα σας καθοδηγήσουμε στη διαδικασία με παραδείγματα κώδικα, οπότε ας ξεκινήσουμε.
@@ -89,11 +82,3 @@ pdfDocument.save("output.pdf");
 
 ### Μπορώ να προσθέσω εικόνες μαζί με περιεχόμενο HTML στο PDF;
    Ναι, μπορείτε να συμπεριλάβετε εικόνες στο περιεχόμενο HTML και το Aspose.PDF θα τις αποδώσει στο έγγραφο PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

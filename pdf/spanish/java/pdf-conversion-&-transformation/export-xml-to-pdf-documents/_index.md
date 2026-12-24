@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar XML a documentos PDF
-
 
 ## Exportar XML a documentos PDF usando Aspose.PDF para Java
 
@@ -87,11 +80,3 @@ Sí, Aspose.PDF para Java ofrece funciones de cifrado y seguridad para proteger 
 ### ¿Puedo convertir archivos XML con estructuras complejas a PDF?
 
 ¡Por supuesto! Aspose.PDF para Java puede gestionar archivos XML con estructuras complejas. Puedes asignar elementos XML a elementos PDF y crear diseños PDF altamente personalizados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

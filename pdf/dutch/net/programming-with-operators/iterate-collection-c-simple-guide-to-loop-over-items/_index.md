@@ -23,10 +23,6 @@ title: Itereren over collectie C# – Eenvoudige gids voor het doorlopen van ite
 url: /nl/net/programming-with-operators/iterate-collection-c-simple-guide-to-loop-over-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterate Collection C# – Hoe je Items Doorloopt met een Foreach‑Loop Voorbeeld
 
 Heb je ooit **iterate collection C#** moeten doen, maar wist je niet welke constructie de netste code oplevert? Je bent niet de enige. In veel projecten schrijven we omslachtige `for`‑loops alleen maar om een paar strings af te drukken—tijdverspilling en minder leesbaarheid. Het goede nieuws? Eén enkele `foreach`‑loop kan elke naam uit een object halen en **display string list** in enkele seconden.
@@ -221,8 +217,3 @@ Van hieruit kun je verder gaan met:
 - `IAsyncEnumerable<T>` gebruiken voor asynchrone streams
 
 Probeer die opties eens uit, en je zult zien hoe veelzijdig het `foreach`‑construct echt is. Vragen over randgevallen of performance? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

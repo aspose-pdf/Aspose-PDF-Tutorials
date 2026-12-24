@@ -54,10 +54,6 @@ title: Convalida della firma PDF in C# – guida completa Aspose.Pdf
 url: /it/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convalida della firma PDF in C# – guida completa Aspose.Pdf
 
 Se hai bisogno di **convalidare la firma PDF** in un’applicazione .NET, questo tutorial ti mostra esattamente come farlo. Imparerai a **verificare la firma digitale PDF** usando Aspose.Pdf, a scegliere l’algoritmo di hash corretto e a **controllare la validità della firma PDF** per una o più firme.
@@ -254,14 +250,6 @@ Padroneggiando queste estensioni, trasformerai uno script di convalida semplice 
 
 ---
 
-
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API ed esplorare approcci alternativi di implementazione nei tuoi progetti.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

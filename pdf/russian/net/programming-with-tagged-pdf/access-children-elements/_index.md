@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к дочерним элементам
 
 ## Введение
@@ -178,11 +172,3 @@ document.Save(dataDir + "AccessChildrenElements.pdf");
 
 ### Где я могу найти дополнительную документацию по Aspose.PDF?
 Дополнительную документацию вы можете найти на [Страница документации Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

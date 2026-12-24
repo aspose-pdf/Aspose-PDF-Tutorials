@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 인쇄 대화 상자의 속성 설정
 
 ## 소개
@@ -128,11 +122,3 @@ Aspose.PDF for .NET을 사용하여 인쇄 대화 상자의 속성을 설정하�
 
 ### Aspose.PDF에 대한 지원은 어디에서 찾을 수 있나요?
 다음을 통해 지원에 액세스할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come eliminare un segnalibro in un PDF utilizzando Aspose.PDF .NET: una guida passo passo
 
 ## Introduzione
@@ -188,11 +181,3 @@ R: Valuta la possibilità di crittografare i tuoi PDF o di impostare autorizzazi
 - **Supporto:** [Forum della comunità PDF di Aspose](https://forum.aspose.com/c/pdf/10)
 
 Con questa guida completa, sarai pronto a gestire efficacemente i segnalibri nei tuoi documenti PDF utilizzando Aspose.PDF per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إضافة عناصر القائمة إلى نماذج PDF باستخدام Aspose.PDF .NET: دليل كامل
 ## مقدمة
 في العصر الرقمي، يُعدّ تحسين نماذج PDF بإضافة خيارات قائمة ديناميكية أمرًا أساسيًا لأتمتة سير عمل المستندات، وتحديث نماذج الاستبيانات، وزيادة التفاعل. يُعلّمك هذا الدليل كيفية إضافة عناصر قائمة إلى نموذج PDF موجود باستخدام Aspose.PDF لـ .NET.
@@ -138,11 +131,3 @@ form.Save("YOUR_OUTPUT_DIRECTORY\\AddListItem_out.pdf");
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 استكشف هذه الموارد لتعميق فهمك وتوسيع قدراتك مع Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

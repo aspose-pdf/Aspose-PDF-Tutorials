@@ -65,11 +65,6 @@ url: /ko/java/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java를 사용한 PDF 개요 생성 및 북마크 관리
 
 ## 소개
@@ -274,12 +269,3 @@ A: `document.save(...)`를 `IOException`과 `AsposeException`에 대한 try‑ca
 - [Aspose.PDF Java용 PDF 북마크 및 탐색 튜토리얼](/pdf/java/bookmarks-navigation/)
 - [Aspose PDF Java 튜토리얼: PDF 열기 동작 제어 방법 – 고급 가이드](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [인터랙티브 PDF 만들기 - Aspose.PDF for Java를 사용한 JavaScript 링크 추가](/pdf/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

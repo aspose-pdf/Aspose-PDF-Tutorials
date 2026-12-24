@@ -7,12 +7,6 @@
 "weight": 460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyhledat text a nakreslit obdélník
 
 ## Zavedení
@@ -60,7 +54,6 @@ using Aspose.Pdf.Facades;
 ```
 
 Díky tomu je pro vaše úkoly snazší přístup ke třídám a metodám v knihovně Aspose.PDF.
-
 
 Nyní, když máte vše nastavené, si rozdělme proces vyhledávání textu v PDF a nakreslení obdélníku kolem něj na zvládnutelné kroky.
 
@@ -200,11 +193,3 @@ Fórum podpory Aspose vám může pomoci s jakýmkoli problémem nebo dotazem. N
 
 ### Kde si stáhnu Aspose.PDF pro .NET?
 Knihovnu si můžete stáhnout z webových stránek Aspose, [zde](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

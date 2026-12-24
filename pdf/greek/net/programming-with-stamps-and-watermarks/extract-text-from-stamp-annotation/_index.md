@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου από σχολιασμό σφραγίδας
 
 ## Εισαγωγή
@@ -128,11 +122,3 @@ Console.WriteLine(ta.Text);
 
 ### Είναι το Aspose.PDF για .NET δωρεάν;  
 Το Aspose.PDF για .NET προσφέρει μια δωρεάν δοκιμαστική έκδοση, αλλά για να αποκτήσετε πρόσβαση σε όλες τις λειτουργίες, θα χρειαστεί να αγοράσετε μια άδεια χρήσης. Μπορείτε επίσης να υποβάλετε αίτηση για [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

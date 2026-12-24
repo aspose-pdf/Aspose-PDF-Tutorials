@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificar el interlineado en un archivo PDF
 
 ## Introducción
@@ -154,11 +148,3 @@ Sí, para una funcionalidad completa, necesitará una licencia, que puede obtene
 
 ### ¿Cómo configuro el interlineado para varios párrafos?  
 Puedes aplicar `TextFormattingOptions` a cada uno `TextFragment` o `TextParagraph` para controlar el espaciado de múltiples líneas o párrafos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

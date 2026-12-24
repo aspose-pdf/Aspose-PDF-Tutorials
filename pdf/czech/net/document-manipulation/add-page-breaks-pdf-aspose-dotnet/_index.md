@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat zalomení stránek do PDF dokumentů pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -200,12 +193,3 @@ Pro další zkoumání zvažte hlubší ponoření se do celé řady funkcí, kt
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 S tímto komplexním průvodcem jste připraveni vylepšit své schopnosti práce s PDF pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

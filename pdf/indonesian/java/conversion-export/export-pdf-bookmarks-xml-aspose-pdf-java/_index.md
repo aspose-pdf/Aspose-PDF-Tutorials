@@ -81,11 +81,6 @@ url: /id/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ekspor Penanda PDF ke XML dengan Aspose.PDF untuk Java
 
 ## Pendahuluan
@@ -268,17 +263,8 @@ A: API secara native mengekspor ke XML; namun, Anda dapat mengubah XML yang diha
 **Tested With:** Aspose.PDF 24.11 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Tutorial Aspose PDF Java - Memperluas Penanda PDF Menggunakan Aspose.PDF](/pdf/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/)
 - [Mengambil Penanda PDF Java dengan Aspose.PDF – Panduan Lengkap](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Cara Memperbarui Penanda PDF Menggunakan Aspose.PDF untuk Java: Panduan Langkah demi Langkah](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

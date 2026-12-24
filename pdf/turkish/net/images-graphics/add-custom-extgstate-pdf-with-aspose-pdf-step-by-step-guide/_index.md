@@ -38,10 +38,6 @@ title: Aspose.PDF ile Özel ExtGState PDF Ekleme – Adım Adım Rehber
 url: /tr/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF ile Özel ExtGState PDF Ekleme – adım adım kılavuz
 
 Eğer opaklık ve karışım modlarını kontrol etmek için **özel ExtGState PDF** eklemeniz gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Aspose.PDF for .NET kullanarak **PDF şeffaflığını nasıl ayarlayacağınızı** gösteren tam, çalıştırılabilir bir örnek göreceksiniz.
@@ -292,8 +288,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [PDF'lere Sayfa Damgası Ekleme Aspose.PDF for Java ile (2023 Kılavuzu)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [PDF'ye Metin Damgası Ekleme Aspose.PDF for Java ile: Kapsamlı Kılavuz](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

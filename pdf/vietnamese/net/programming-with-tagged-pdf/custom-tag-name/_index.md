@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tên thẻ tùy chỉnh
 
 ## Giới thiệu
@@ -223,11 +217,3 @@ Có, bạn có thể liên hệ để được hỗ trợ qua [diễn đàn Aspo
 
 ### Tôi có thể tìm tài liệu chi tiết về Aspose.PDF ở đâu?  
 Tài liệu đầy đủ có thể được tìm thấy [đây](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

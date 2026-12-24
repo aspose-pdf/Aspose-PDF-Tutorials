@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'de Belirli Sayfa Bölgesini Görüntüye Dönüştürme
-
 
 ## Java kullanarak PDF'de Belirli Sayfa Bölgesini Görüntüye Dönüştürmeye Giriş
 
@@ -97,11 +90,3 @@ Java için Aspose.PDF, PDF oluşturma, düzenleme, metin çıkarma ve daha fazla
 ### Java için Aspose.PDF'i kullanmak için herhangi bir lisanslama gereksinimi var mı?
 
 Evet, Aspose.PDF for Java ticari bir kütüphanedir ve üretim uygulamalarında kullanmak için geçerli bir lisansa ihtiyacınız olacak. Lisansı Aspose web sitesinden edinebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

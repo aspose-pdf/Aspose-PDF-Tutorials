@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imagem no cabeçalho
 
 ## Introdução
@@ -153,11 +147,3 @@ Com certeza! O `ImageStamp` A classe suporta vários formatos como JPG, PNG e BM
 
 ### Como faço para inserir texto junto com a imagem no cabeçalho?
 Você pode usar o `TextStamp` classe em conjunto com `ImageStamp` para inserir texto e imagens no cabeçalho.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

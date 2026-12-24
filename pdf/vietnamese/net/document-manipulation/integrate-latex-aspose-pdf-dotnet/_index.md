@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.PDF .NET: Tích hợp LaTeX liền mạch vào các bảng và ô PDF
 ## Giới thiệu
 Tạo tài liệu PDF chuyên nghiệp và năng động là điều cần thiết, đặc biệt là khi liên quan đến nội dung phức tạp như biểu thức toán học và công thức khoa học. Hướng dẫn này sẽ hướng dẫn bạn cách tích hợp LaTeX vào PDF một cách liền mạch bằng thư viện Aspose.PDF mạnh mẽ cho .NET. Bằng cách làm theo hướng dẫn này, bạn sẽ cải thiện tài liệu PDF của mình bằng cách kết hợp văn bản LaTeX vào các bảng và ô, giúp chúng có nhiều thông tin hơn và hấp dẫn hơn về mặt hình ảnh.
@@ -148,11 +141,3 @@ Hướng dẫn này cung cấp hướng dẫn toàn diện về cách sử dụn
    - Tối ưu hóa nội dung trước khi nhúng và quản lý tài nguyên cẩn thận.
 4. **Có thể tích hợp những loại nội dung LaTeX nào?**
    - Bất kỳ văn bản định dạng LaTeX nào, bao gồm các biểu thức toán học và ký hiệu khoa học.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

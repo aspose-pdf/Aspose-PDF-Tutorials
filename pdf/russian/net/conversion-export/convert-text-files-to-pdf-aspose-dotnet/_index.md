@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Конвертируйте текстовые файлы в PDF с помощью Aspose.PDF для .NET: пошаговое руководство
 
 ## Введение
@@ -182,11 +175,3 @@ doc.Save(outputDir + "/TexttoPDF_out.pdf");
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии на [Бесплатные пробные версии Aspose](https://releases.aspose.com/pdf/net/).
 - **Временная лицензия**: Получите временную лицензию для полнофункциональной оценки по адресу [Получить временную лицензию](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Для получения помощи ознакомьтесь с [Форум Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

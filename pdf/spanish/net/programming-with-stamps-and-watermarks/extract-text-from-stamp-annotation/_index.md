@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto de la anotación del sello
 
 ## Introducción
@@ -128,11 +122,3 @@ Aspose.PDF para .NET ofrece una amplia gama de funciones que incluyen manipulaci
 
 ### ¿Aspose.PDF para .NET es gratuito?  
 Aspose.PDF para .NET ofrece una prueba gratuita, pero para acceder a todas sus funciones, deberá adquirir una licencia. También puede solicitar una [licencia temporal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

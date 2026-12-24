@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menggabungkan File PDF Menggunakan Aspose.PDF untuk .NET: Penggabungan Aliran dan Pelestarian Struktur Logika
 
 ## Perkenalan
@@ -190,11 +183,3 @@ Dalam tutorial ini, Anda telah mempelajari cara menggabungkan file PDF menggunak
 
 3. **Apa yang harus saya lakukan jika saya menemukan kesalahan selama penggabungan?**
    - Pastikan file masukan Anda tidak rusak dan semua jalur file ditentukan dengan benar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

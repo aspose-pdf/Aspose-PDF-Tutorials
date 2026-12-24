@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép címkézése meglévő PDF-ben
 
 ## Bevezetés
@@ -165,11 +159,3 @@ Igen, az Aspose.PDF lehetővé teszi a táblázatok, átfedések és más strukt
 
 ### Hol tudom letölteni az Aspose.PDF fájlt .NET-hez?
 Letöltheti az Aspose.PDF legújabb verzióját .NET-hez [itt](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

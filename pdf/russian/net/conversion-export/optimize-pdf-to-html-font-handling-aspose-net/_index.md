@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер-преобразование PDF в HTML с обработкой шрифтов с помощью Aspose.PDF для .NET
 ## Введение
 Конвертация PDF-документов в HTML с сохранением точного отображения шрифтов — это распространенная проблема, с которой сталкиваются разработчики. Это руководство содержит всеобъемлющее руководство по использованию Aspose.PDF для .NET для эффективного управления шрифтами во время конвертации, обеспечивая единообразный стиль и читаемость в вашем HTML-выводе.
@@ -173,11 +166,3 @@ private static string CustomResourcesProcessing(SaveOptions.ResourceSavingInfo r
 - **Форум поддержки**: [Задавайте вопросы на форуме Aspose](https://forum.aspose.com/c/pdf/10)
 
 Сделайте следующий шаг в процессе преобразования документов, внедрив эти стратегии и изучив дополнительные функции.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

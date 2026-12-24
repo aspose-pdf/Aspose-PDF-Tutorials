@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie tabelas com tags acessíveis em PDFs usando Aspose.PDF para Java
 
 Criar documentos acessíveis é crucial para garantir que todos os usuários, independentemente de suas habilidades, possam interagir efetivamente com seu conteúdo. Este tutorial guiará você na criação e configuração de tabelas em PDFs marcados usando a poderosa biblioteca Aspose.PDF para Java. Seguindo esses passos, você aprenderá como aprimorar a acessibilidade de documentos, aproveitando os recursos robustos do Aspose.PDF.
@@ -233,11 +228,3 @@ document.save("AccessibleTaggedTable.pdf");
 ## Conclusão
 
 Seguindo este tutorial, você aprendeu a criar tabelas com tags acessíveis em PDFs usando o Aspose.PDF para Java. Esse processo não apenas melhora a usabilidade dos seus documentos, como também garante a conformidade com os padrões de acessibilidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

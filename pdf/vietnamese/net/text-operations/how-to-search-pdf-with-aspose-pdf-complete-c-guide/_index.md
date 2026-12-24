@@ -46,10 +46,6 @@ title: Cách tìm kiếm PDF với Aspose.Pdf – Hướng dẫn C# đầy đủ
 url: /vi/net/text-operations/how-to-search-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tìm Kiếm PDF với Aspose.Pdf – Hướng Dẫn Đầy Đủ C#
 
 Bạn đã bao giờ tự hỏi **cách tìm kiếm PDF** cho các cụm từ cụ thể mà không cần tải toàn bộ tài liệu vào bộ nhớ? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như xử lý hoá đơn tự động hoặc kiểm toán tuân thủ—bạn cần một cách nhanh chóng, đáng tin cậy để xác định văn bản trong PDF.
@@ -266,8 +262,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Extract Text from Specific Regions in PDFs Using Aspose.PDF for .NET](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
 - [How to Extract Highlighted Text from PDFs Using Aspose.PDF for .NET](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
 - [How to Extract PDF Metadata Using Aspose.PDF for .NET (C# Tutorial)](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

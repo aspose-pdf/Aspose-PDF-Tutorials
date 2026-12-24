@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع ملفات PDF في .NET باستخدام Aspose.PDF
 
 ## مقدمة
@@ -226,12 +219,3 @@ namespace PdfExamples
 - تنفيذ التدابير الأمنية مثل التشفير والتوقيعات الرقمية
 
 من خلال إتقان Aspose.PDF لـ .NET، يمكنك تحسين سير عمل معالجة المستندات لديك بشكل كبير.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

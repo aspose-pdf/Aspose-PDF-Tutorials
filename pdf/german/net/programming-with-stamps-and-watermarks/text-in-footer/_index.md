@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text in der Fußzeile einer PDF-Datei
 
 ## Einführung
 
 Möchten Sie mit Aspose.PDF für .NET benutzerdefinierten Text in die Fußzeile einer PDF-Datei einfügen? Dann sind Sie hier richtig! Ob Seitenzahlen, Datumsangaben oder anderer benutzerdefinierter Text – dieses Tutorial führt Sie durch den gesamten Prozess. Mit Aspose.PDF, einer robusten PDF-Bearbeitungsbibliothek, ist das Hinzufügen einer Fußzeile kinderleicht. In diesem Artikel erfahren Sie Schritt für Schritt, wie Sie Text in die Fußzeile jeder Seite Ihrer PDF-Datei einfügen. Es ist schnell, einfach und perfekt für alle, die PDF-Anpassungen in ihren .NET-Anwendungen automatisieren möchten.
-
 
 ## Voraussetzungen
 
@@ -143,11 +136,3 @@ Absolut! Sie können die Seitenzahlen angeben, auf denen die Fußzeile erscheine
 
 ### Wie kann ich eine vorhandene Fußzeile aus einer PDF-Datei entfernen?  
 Sie können vorhandene Stempel löschen, indem Sie `Page.DeleteStampById` Methode oder durch die Verwendung `RemoveStamp` um alle Stempel zu entfernen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

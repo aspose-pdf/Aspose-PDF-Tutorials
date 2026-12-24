@@ -58,23 +58,11 @@ og_description: すべての注釈マークをスキップするサイドバイ�
 og_image_alt: Aspose.Pdf for .NET を使用して注釈領域を除外したサイドバイサイド PDF 比較を示すガイド
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET を使用した注釈除外のサイドバイサイド PDF 比較
 このチュートリアルでは、Aspose.Pdf for .NET を使用して任意の注釈コンテンツを無視しながら 2 つの PDF ファイルを比較する方法を示します。各ドキュメントからすべての注釈のバウンディングボックスを抽出し、それらの領域を SideBySideComparisonOptions に渡してサイドバイサイド比較を実行します。結果は、注釈以外の変更のみをハイライトした diff PDF です。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/forms-annotations/exclude-annotations" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -115,12 +103,3 @@ A: はい、`compareOpts.ExcludeTables = true;` を設定します。このフ�
 
 **Q: 注釈の `Rect` プロパティが null の場合、コードは例外をスローしますか？**  
 A: コードはリストに追加する前に `if (a != null && a.Rect != null)` をチェックしているので、null の矩形は単にスキップされ、例外はスローされません。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

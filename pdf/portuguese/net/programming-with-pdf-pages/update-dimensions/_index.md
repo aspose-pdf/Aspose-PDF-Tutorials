@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atualizar dimensões da página PDF
 
 ## Introdução
@@ -162,11 +156,3 @@ Você pode encontrar documentação completa em Aspose.PDF [aqui](https://refere
 
 ### Existe um fórum de suporte para usuários do Aspose.PDF?
 Sim, o Aspose tem um fórum de suporte dedicado que você pode acessar [aqui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

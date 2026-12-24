@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'den SVG'ye
 
 ## giriiş
@@ -125,11 +119,3 @@ Yardım isteyebilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/pdf/1
 
 ### Aspose.PDF'yi ticari amaçlarla kullanabilir miyim?
 Evet, ticari kullanım için bir lisans satın alabilirsiniz. [Aspose satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

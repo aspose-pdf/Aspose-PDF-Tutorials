@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak PDF Yer İmlerini XML'e Nasıl Aktarırsınız: Adım Adım Kılavuz
 
 ## giriiş
@@ -175,11 +168,3 @@ Sonraki adımlar, belge yönetimi yeteneklerinizi geliştirmek için Aspose.PDF'
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu takip ederek, artık Aspose.PDF for .NET kullanarak PDF yer imlerini XML'e etkili bir şekilde aktarabilecek donanıma sahip olmalısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

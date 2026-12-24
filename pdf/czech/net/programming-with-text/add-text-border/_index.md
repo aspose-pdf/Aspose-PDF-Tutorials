@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat textový okraj do PDF souboru
 
 ## Zavedení
@@ -161,11 +155,3 @@ Rozhodně! Podporu můžete získat na adrese [Fórum podpory Aspose](https://fo
 
 ### Co když potřebuji dočasný řidičský průkaz?
 Aspose poskytuje [dočasná licence](https://purchase.aspose.com/temporary-license/) možnost pro vývojáře, kteří potřebují knihovnu po omezenou dobu vyzkoušet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

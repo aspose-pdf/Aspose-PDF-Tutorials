@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将书签设置为 PDF 页面的开头
-
 
 ## 将书签设置为 PDF 页面开头的简介
 
@@ -106,11 +99,3 @@ Aspose.PDF for Java 与 Java 1.6 或更高版本兼容。请确保您的 Java �
 ### 在哪里可以找到更多 Aspose.PDF for Java 教程？
 
 您可以在 Aspose 网站上找到更多 Aspose.PDF for Java 教程和文档。此外，您还可以浏览 Aspose.PDF 文档，详细了解其功能和用法。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

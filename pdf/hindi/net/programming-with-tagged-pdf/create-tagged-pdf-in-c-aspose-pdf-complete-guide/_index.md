@@ -24,10 +24,6 @@ title: C# में टैग्ड PDF बनाएं – Aspose PDF पूर
 url: /hi/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Tagged PDF बनाएं – Aspose PDF पूर्ण गाइड
 
 क्या आपको कभी **create tagged PDF** फ़ाइलें बनानी पड़ी हैं लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? कई अनुपालन परिदृश्यों में—जैसे PDF/UA या Section 508—आपको **how to tag PDF** करना पड़ेगा ताकि स्क्रीन‑रीडर सामग्री को नेविगेट कर सके।  
@@ -198,8 +194,3 @@ Document
 अगला कदम? स्पैन को `/P` (पैराग्राफ) टैग से बदलें, बहुभाषी टेक्स्ट के साथ प्रयोग करें, या एक टेबल ऑफ़ कंटेंट बनाएँ जो टैग पदानुक्रम का भी सम्मान करे। जितना अधिक आप **create tagged pdf** API के साथ खेलेंगे, आपके दस्तावेज़ उतने ही एक्सेसिबल बनेंगे—कोई अतिरिक्त लागत नहीं, बस कुछ अतिरिक्त कोड लाइनें।
 
 कोडिंग का आनंद लें, और यदि कोई समस्या आए तो टिप्पणी करके बताएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

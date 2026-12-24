@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-kibontás elsajátítása az Aspose.PDF for .NET segítségével
 
 ## Bevezetés
@@ -238,11 +231,3 @@ Most már elsajátítottad a szöveg és képek kinyerését PDF-ekből az Aspos
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el az útját a PDF-ek hatékony kezelésében az Aspose.PDF for .NET segítségével, és emelje adatfeldolgozási képességeit a következő szintre!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

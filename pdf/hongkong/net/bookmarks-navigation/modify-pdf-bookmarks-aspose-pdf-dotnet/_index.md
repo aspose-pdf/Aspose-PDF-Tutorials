@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 修改 PDF 書籤：開發人員指南
 
 ## 介紹
@@ -188,11 +181,3 @@ Aspose.PDF for .NET 提供多種應用程式：
 - **支援論壇：** [加入社區](https://forum.aspose.com/c/pdf/10)
 
 有了這些工具和知識，您就可以更有效地管理您的 PDF。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

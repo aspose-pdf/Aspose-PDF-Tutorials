@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # صندوق المجموعة
 
 ## مقدمة
@@ -131,11 +125,3 @@ Console.WriteLine("\nCombobox field added successfully.\nFile saved at " + dataD
 
 ### هل أحتاج إلى ترخيص لاستخدام Aspose.PDF لـ .NET؟
 مع أن Aspose.PDF لـ .NET يقدم نسخة تجريبية مجانية، ستحتاج إلى ترخيص صالح للاستفادة من جميع وظائفه. يمكنك الحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) لاختبار كافة الميزات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

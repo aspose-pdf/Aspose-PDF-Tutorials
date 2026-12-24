@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar HTML usando DOM y sobrescritura de PDF
 
 ## Introducción
@@ -157,11 +151,3 @@ Sí, Aspose.PDF le permite insertar fácilmente imágenes junto con texto y cont
 
 ### ¿Dónde puedo encontrar soporte para Aspose.PDF?
 Puedes visitar el foro de soporte de Aspose [aquí](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

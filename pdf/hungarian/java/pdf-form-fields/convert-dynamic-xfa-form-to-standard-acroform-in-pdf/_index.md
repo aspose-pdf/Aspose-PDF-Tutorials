@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dinamikus XFA űrlap konvertálása szabványos AcroForm formátumba PDF formátumban
-
 
 ## Bevezetés a dinamikus XFA űrlapok szabványos AcroForm formátumúvá konvertálásához PDF formátumban
 
@@ -94,11 +87,3 @@ Természetesen! Több XFA űrlapot is konvertálhatsz egyetlen PDF dokumentumon 
 ### Hol tudom letölteni az Aspose.PDF-et Java-hoz?
 
 Az Aspose.PDF for Java könyvtárat letöltheted innen: [ezt a linket](https://releases.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

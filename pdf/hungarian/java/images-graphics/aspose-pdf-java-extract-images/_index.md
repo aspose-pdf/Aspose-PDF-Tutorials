@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képek kinyerése és listázása PDF-ekből az Aspose.PDF for Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -167,11 +162,3 @@ V5: Az Aspose.PDF fájlt úgy tervezték, hogy zökkenőmentesen működjön a n
 - **Támogatás**: [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el utazását még ma az Aspose.PDF-fel, és vegye át az irányítást PDF-feldolgozási feladatai felett Java nyelven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

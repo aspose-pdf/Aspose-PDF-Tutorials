@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 创建 PDF 文件包
 
 ## 介绍
@@ -168,12 +161,3 @@ doc.Save("YOUR_OUTPUT_DIRECTORY/CreatePDFPortfolio_out.pdf");
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 本指南内容全面，将帮助您掌握使用 Aspose.PDF for .NET 高效创建和管理 PDF 文件包所需的技能。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

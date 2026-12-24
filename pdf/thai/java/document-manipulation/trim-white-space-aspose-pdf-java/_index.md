@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ตัดช่องว่างสีขาวรอบหน้า PDF ด้วย Aspose.PDF สำหรับ Java
 ## การแนะนำ
 พื้นที่ว่างที่มากเกินไปในเอกสาร PDF อาจทำให้ใช้พื้นที่อย่างไม่มีประสิทธิภาพ โดยเฉพาะเมื่อพิมพ์หรือแสดงในรูปแบบดิจิทัล **Aspose.PDF สำหรับ Java**คุณสามารถตัดระยะขอบที่ไม่จำเป็นเหล่านี้ได้อย่างง่ายดายเพื่อปรับปรุงความเป็นมืออาชีพและความกะทัดรัดของเอกสารของคุณ
@@ -114,11 +109,3 @@ document.save(outputFilePath);
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อสำรวจฟีเจอร์ต่างๆ ที่ [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/pdf/java/)
 - **ใบอนุญาตชั่วคราว**:ยื่นขอใบอนุญาตชั่วคราวผ่าน [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**:รับความช่วยเหลือจากชุมชน Aspose บน [ฟอรั่ม](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

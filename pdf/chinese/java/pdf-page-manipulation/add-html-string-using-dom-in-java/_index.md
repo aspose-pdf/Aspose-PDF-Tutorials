@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 DOM 添加 HTML 字符串
-
 
 # 介绍
 在本教程中，我们将探索如何使用 Aspose.PDF for Java 库向 PDF 文档添加 HTML 字符串。Aspose.PDF 是一款功能强大的工具，可用于在 Java 应用程序中处理 PDF 文件。在您想要在 PDF 文档中包含动态或格式化文本的情况下，向 PDF 添加 HTML 内容非常有用。我们将通过代码示例引导您完成整个过程，现在就开始吧。
@@ -89,11 +82,3 @@ pdfDocument.save("output.pdf");
 
 ### 我可以在 PDF 中添加图像和 HTML 内容吗？
    是的，您可以在 HTML 内容中包含图像，Aspose.PDF 会在 PDF 文档中呈现它们。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

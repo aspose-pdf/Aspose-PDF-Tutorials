@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesindeki Formları Düzleştir
 
 ## giriiş
@@ -122,11 +116,3 @@ Aspose.PDF ücretsiz deneme sunuyor ancak tüm özellikler için bir lisans sat�
 
 ### Ya sorunlarla karşılaşırsam?
 Herhangi bir sorunla karşılaşırsanız, destek almak için bizimle iletişime geçmekten çekinmeyin. [Aspose forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

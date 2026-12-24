@@ -56,10 +56,6 @@ title: PDF'yi 2.0'a Dönüştür – Tam ASP.NET Rehberi ve Hata Günlüğü
 url: /tr/net/document-conversion/convert-pdf-to-2-0-full-asp-net-guide-with-error-logging/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'yi 2.0'a Dönüştür – Tam ASP.NET Öğreticisi
 
 Hiç **PDF dosyalarını** en yeni PDF 2.0 standardına kalite kaybı olmadan nasıl dönüştürebileceğinizi merak ettiniz mi? ASP.NET uygulamanızda belgelerle uğraşıyorsanız, cevap burada. Bu rehberde bir PDF'yi 2.0'a dönüştürmeyi, ardından PDF/A‑4 uyumluluğuna yükseltmeyi, dönüşüm sırasında oluşan hataları bir XML günlüğüne kaydetmeyi ve son olarak **PDF belgesini** diske **kaydetmeyi** Aspose.Pdf ile adım adım göstereceğiz.
@@ -258,8 +254,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.PDF for .NET Kullanarak PDF'yi XML'e Dönüştürme: Adım Adım Kılavuz](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [Aspose.PDF for .NET (Adım Adım Kılavuz) Kullanarak PDF Sayfalarını Görsellere Dönüştürme](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
 - [Aspose.PDF for .NET Kullanarak PDF'yi TIFF'e Dönüştürme: Adım Adım Kılavuz](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εικόνας σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στην Προσθήκη Εικόνας σε PDF χρησιμοποιώντας Java
 
@@ -118,11 +111,3 @@ pdfDocument.save("output.pdf");
 ### Μπορώ να προσθέσω εικόνες σε συγκεκριμένες θέσεις στη σελίδα PDF;
 
 Ναι, μπορείτε να καθορίσετε την ακριβή θέση της εικόνας μέσα στη σελίδα PDF ορίζοντας το επάνω και το αριστερό περιθώριο, όπως φαίνεται στο Βήμα 4.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

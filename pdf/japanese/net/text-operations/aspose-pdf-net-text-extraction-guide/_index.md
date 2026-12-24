@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET で PDF テキスト抽出をマスターする: 開発者ガイド
 
 ## 導入
@@ -148,11 +141,3 @@ PDF 変換や操作などの追加機能を検討したり、抽出したデー�
 - [無料トライアルアクセス](https://releases.aspose.com/pdf/net/)
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 - [サポートとフォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

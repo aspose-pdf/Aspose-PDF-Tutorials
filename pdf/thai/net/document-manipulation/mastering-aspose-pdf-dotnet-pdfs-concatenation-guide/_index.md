@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การเชื่อมโยง PDF ของ .NET ด้วย Aspose.PDF: คู่มือที่ครอบคลุมของคุณ
 
 ## การแนะนำ
@@ -164,11 +157,3 @@ string[] fileEntries = Directory.GetFiles(dataDir, "*.pdf");
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/pdf/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

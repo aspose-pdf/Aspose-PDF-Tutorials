@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تلميح الأدوات إلى الحقل
 
 ## مقدمة
@@ -119,11 +113,3 @@ Console.WriteLine("\nTooltip added successfully.\nFile saved at " + dataDir);
 
 ### هل إضافة تلميحات الأدوات تزيد من حجم ملف PDF؟  
 إن إضافة تلميحات الأدوات لها تأثير ضئيل على حجم الملف، لذا لن تلاحظ أي فرق كبير.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

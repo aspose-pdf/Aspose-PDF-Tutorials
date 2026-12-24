@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan keressünk és kinyerjünk szöveget reguláris kifejezésekkel az Aspose.PDF for Java segítségével
 
 ## Bevezetés
@@ -174,11 +169,3 @@ Bár az Aspose.PDF hatékony fájl, néhány összetett elrendezés vagy nem sza
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kísérletezz az Aspose.PDF for Java programmal még ma, és egyszerűsítsd a PDF-feldolgozási feladataidat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

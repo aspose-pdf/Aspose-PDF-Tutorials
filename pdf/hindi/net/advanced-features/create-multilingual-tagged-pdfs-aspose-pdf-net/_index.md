@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ बहुभाषी टैग की गई PDF बनाएं: एक व्यापक गाइड
 
 ## परिचय
@@ -212,11 +205,3 @@ document.Save(outputDirectory + "/MultilingualParagraphs.pdf");
 - **सहयता मंच**: [Aspose PDF समुदाय समर्थन](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF के साथ अपने दस्तावेज़ वर्कफ़्लो को बढ़ाने के लिए आज ही इन सुविधाओं को लागू करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

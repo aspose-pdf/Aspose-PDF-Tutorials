@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF को कैसे अनुकूलित करें: पेज मार्जिन सेट करें और रेखाएँ बनाएँ
 
 ## परिचय
@@ -175,11 +168,3 @@ Aspose.PDF के साथ काम करते समय, निम्नल
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF के साथ पीडीएफ निर्माण और अनुकूलन में महारत हासिल करने के लिए अपनी यात्रा शुरू करें, और आज ही इसकी मजबूत सुविधाओं का लाभ उठाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

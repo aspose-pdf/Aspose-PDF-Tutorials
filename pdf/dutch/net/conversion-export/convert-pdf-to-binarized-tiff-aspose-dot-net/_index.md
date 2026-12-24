@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF converteren naar gebinariseerde TIFF met Aspose.PDF .NET
 
 ## Invoering
@@ -206,12 +199,3 @@ Door deze tutorial te volgen, hebt u geleerd hoe u een PDF kunt converteren naar
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Probeer deze oplossing in uw projecten te implementeren om documentverwerking en -analyse te stroomlijnen. Mocht u problemen ondervinden, neem dan gerust contact op via de Aspose-ondersteuningsforums.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

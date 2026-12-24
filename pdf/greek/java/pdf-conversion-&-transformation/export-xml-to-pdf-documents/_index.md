@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή XML σε έγγραφα PDF
-
 
 ## Εξαγωγή εγγράφων XML σε PDF χρησιμοποιώντας το Aspose.PDF για Java
 
@@ -87,11 +80,3 @@ doc.save("output.pdf");
 ### Μπορώ να μετατρέψω αρχεία XML με σύνθετες δομές σε PDF;
 
 Σίγουρα! Το Aspose.PDF για Java μπορεί να χειριστεί αρχεία XML με σύνθετες δομές. Μπορείτε να αντιστοιχίσετε στοιχεία XML σε στοιχεία PDF και να δημιουργήσετε ιδιαίτερα προσαρμοσμένες διατάξεις PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

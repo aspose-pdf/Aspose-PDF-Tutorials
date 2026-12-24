@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CGM을 PDF 파일로
 
 ## 소개
@@ -109,11 +103,3 @@ CGM은 Computer Graphics Metafile의 약자로, 2D 벡터 그래픽을 저장하
 
 ### Aspose.PDF 라이선스를 어떻게 구매하나요?
 라이센스는 다음에서 구매할 수 있습니다. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

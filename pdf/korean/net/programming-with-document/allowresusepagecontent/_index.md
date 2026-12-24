@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 페이지 콘텐츠 재사용 허용
 
 ## 소개
@@ -117,11 +111,3 @@ PDF 파일을 최적화하면 파일 크기가 줄어들어 공유하고 저장�
 
 ### Aspose.PDF에 대한 지원은 어디에서 찾을 수 있나요?
 지원을 찾고 질문할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání čárového objektu do PDF pomocí Javy
-
 
 ## Úvod do přidání čárového objektu do PDF pomocí Javy
 
@@ -128,11 +121,3 @@ Ano, do dokumentu PDF můžete přidat zakřivené čáry. Aspose.PDF pro Javu p
 ### Kde najdu více informací o Aspose.PDF pro Javu?
 
 Komplexní dokumentaci a příklady pro Aspose.PDF pro Javu naleznete na stránce s dokumentací. [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

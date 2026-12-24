@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF oldalkezelés
-
 
 A PDF dokumentumok manipulációjának területén kiemelkedő fontosságú az egyes oldalak szabályozása és optimalizálása. Az Aspose.PDF for Java segítségével ezek a feladatok egyszerűvé válnak. Oktatóanyagaink végigvezetik Önt a PDF oldalak manipulálásának bonyolultságain, lehetővé téve az oldalak egyszerű átrendezését, kinyerését és javítását. Akár több PDF dokumentumot kell egyesítenie, akár egy dokumentumot felosztania, akár vízjeleket kell hozzáadnia, lépésről lépésre bemutatott utasításaink és forráskódpéldáink segítségével hatékonyan elérheti PDF oldal manipulációs céljait.
 
@@ -47,11 +40,3 @@ Tanuld meg, hogyan manipulálhatod a HTML tartalmat Java nyelven a DOM (Document
 Tanuld meg, hogyan adhatsz HTML karakterláncokat PDF dokumentumokhoz az Aspose.PDF for Java könyvtár segítségével. Ez a lépésről lépésre bemutatja a folyamatot forráskód példákkal.
 ### [Elforgatott szöveg hozzáadása PDF-hez Java használatával](./add-rotated-text-in-pdf-using-java/)
 Ismerje meg, hogyan szúrhat be elforgatott szöveget egy PDF dokumentumba Java használatával. Kövesse ezt a részletes, lépésről lépésre szóló útmutatót kódpéldákkal, hogy elforgatott szöveggel gazdagítsa PDF-fájljait.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Добавляйте прямоугольники и настраивайте страницы с помощью Aspose.PDF .NET
 
 ## Освоение манипуляций с PDF-файлами: пошаговое руководство
@@ -208,12 +201,3 @@ doc.Save(outputFilePath);
 - [Документация Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [Справочник по API Aspose.PDF для .NET](https://apireference.aspose.com/pdf/net) 
 - [Информация о лицензировании Aspose.PDF](https://purchase.aspose.com/buy-pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

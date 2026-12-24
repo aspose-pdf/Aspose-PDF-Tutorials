@@ -51,11 +51,6 @@ url: /ru/java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить закладки PDF в Java с помощью Aspose.PDF
 
 Добавление закладок PDF программно позволяет превратить статический документ в интерактивный, легко‑навигационный ресурс. В этом руководстве вы узнаете **как добавить закладки PDF** с помощью Aspose.PDF for Java, создать оглавление (TOC), изменить параметры просмотра и сохранить обновлённый файл — всё без ручного редактирования или сторонних инструментов.
@@ -179,11 +174,3 @@ A: Одна лицензия покрывает все приложения на
 - [Как обновить закладки PDF с помощью Aspose.PDF for Java API: пошаговое руководство](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Создать оглавление (TOC) в PDF с помощью Aspose.PDF for Java: руководство разработчика](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Получить закладки PDF на Java с Aspose.PDF – полное руководство](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

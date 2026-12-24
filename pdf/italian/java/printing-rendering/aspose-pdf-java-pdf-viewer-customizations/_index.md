@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.PDF Java per personalizzazioni avanzate del visualizzatore PDF
 ## Introduzione
 Nell'attuale panorama digitale, gestire in modo efficiente le presentazioni dei documenti è fondamentale sia per le aziende che per i privati. Che tu stia preparando una presentazione o condividendo documenti online, garantire che i tuoi PDF siano visivamente accattivanti e intuitivi può fare la differenza. Questa guida illustra come sfruttare la potenza di Aspose.PDF Java per personalizzare senza sforzo le impostazioni del tuo visualizzatore PDF. Dalla centratura delle finestre dei documenti sullo schermo all'impostazione della direzione di lettura, questo tutorial ti fornirà competenze pratiche per migliorare i tuoi PDF.
@@ -224,11 +219,3 @@ Aspose.PDF Java offre una gamma di funzionalità di personalizzazione che posson
 3. **Documenti di e-commerce**Visualizza i titoli dei documenti sulla barra del titolo per un migliore riconoscimento.
 
 Seguendo questa guida, puoi sfruttare Aspose.PDF Java per creare un'esperienza di visualizzazione PDF personalizzata che soddisfi le tue esigenze specifiche.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

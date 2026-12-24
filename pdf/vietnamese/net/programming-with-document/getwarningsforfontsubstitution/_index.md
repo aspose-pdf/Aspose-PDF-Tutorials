@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận cảnh báo khi thay thế phông chữ
 
 ## Giới thiệu
@@ -122,11 +116,3 @@ Bạn có thể tìm thấy tài liệu chi tiết về Aspose.PDF cho .NET [đ�
 
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.PDF?
 Bạn có thể nhận được hỗ trợ bằng cách truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

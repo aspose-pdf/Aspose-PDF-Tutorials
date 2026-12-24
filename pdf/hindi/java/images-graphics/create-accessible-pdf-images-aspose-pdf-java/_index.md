@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF का उपयोग करके छवियों के साथ सुलभ PDF बनाएँ
 
 **एक्सेसिबिलिटी सुविधाओं के साथ टैग किए गए पीडीएफ निर्माण के लिए एक संपूर्ण गाइड**
@@ -122,11 +117,3 @@ Aspose.PDF की अधिक विशेषताओं का अन्व�
 - [Aspose समुदाय समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड का पालन करके, आप Aspose.PDF for Java के साथ सुलभ और पेशेवर PDF दस्तावेज़ बनाने की दिशा में आगे बढ़ रहे हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

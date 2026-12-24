@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить коэффициент масштабирования в файле PDF
 
 ## Введение
@@ -119,11 +113,3 @@ else
 
 ### Могу ли я использовать Aspose.PDF в веб-приложениях?
 Конечно! Aspose.PDF можно использовать как в настольных, так и в веб-приложениях, что делает его универсальным для различных нужд разработки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

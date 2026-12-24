@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj styl numeracji w pliku PDF
 
 ## Wstęp
@@ -177,11 +171,3 @@ Oczywiście! Możesz dostosować style nagłówków, modyfikując właściwości
 
 ### Jak uzyskać tymczasową licencję na Aspose.PDF?  
 Możesz uzyskać tymczasową licencję od [Tutaj](https://purchase.aspose.com/temporary-license/) aby przetestować Aspose.PDF bez ograniczeń.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

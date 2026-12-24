@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके एक पीडीएफ फाइल में विभिन्न हेडर जोड़ना
-
 
 ## जावा का उपयोग करके एक पीडीएफ फाइल में विभिन्न हेडर जोड़ने का परिचय
 
@@ -118,11 +111,3 @@ pdfDocument.save("output.pdf");
 ### मैं Java के लिए Aspose.PDF के अधिक उदाहरण और दस्तावेज़ कहां पा सकता हूं?
 
 आप यहां पर विस्तृत दस्तावेज और उदाहरण देख सकते हैं [जावा एपीआई संदर्भ के लिए Aspose.PDF](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

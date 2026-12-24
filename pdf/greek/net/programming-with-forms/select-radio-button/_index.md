@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επιλογή κουμπιού επιλογής σε έγγραφο PDF
 
 ## Εισαγωγή
@@ -117,11 +111,3 @@ Console.WriteLine("\nRadioButton from group selected successfully.\nFile saved a
 
 ### Χρειάζομαι άδεια χρήσης για να χρησιμοποιήσω το Aspose.PDF για .NET;  
 Ναι, το Aspose.PDF απαιτεί άδεια χρήσης για πλήρη λειτουργικότητα. Μπορείτε να αποκτήσετε μια [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) ή χρησιμοποιήστε ένα [δωρεάν δοκιμή](https://releases.aspose.com/) για να ξεκινήσετε.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

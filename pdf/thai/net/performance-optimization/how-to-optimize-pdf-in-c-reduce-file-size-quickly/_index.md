@@ -22,10 +22,6 @@ title: วิธีเพิ่มประสิทธิภาพ PDF ใน C
 url: /th/net/performance-optimization/how-to-optimize-pdf-in-c-reduce-file-size-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการเพิ่มประสิทธิภาพ PDF ใน C# – ลดขนาดไฟล์อย่างรวดเร็ว
 
 เคยสงสัยไหมว่า **how to optimize pdf** ที่ไฟล์ขยายขนาดขึ้นเรื่อย ๆ? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต่างต่อสู้กับ PDF ที่ใหญ่เกินความจำเป็น โดยเฉพาะเมื่อรูปภาพและฟอนต์ถูกฝังในความละเอียดเต็ม ข่าวดีคือ? เพียงไม่กี่บรรทัดของ C# คุณก็สามารถย่อไฟล์ PDF ขนาดใหญ่ ลดแบนด์วิธ และทำให้พื้นที่จัดเก็บเป็นระเบียบ
@@ -152,8 +148,3 @@ You now have a complete, copy‑and‑paste solution for **how to optimize pdf**
 ขั้นตอนต่อไป? ลองประมวลผลโฟลเดอร์ PDF ทั้งหมด, ทดลองกับ `OptimizationOptions` ต่าง ๆ, หรือรวม optimizer กับ OCR เพื่อทำให้ PDF สแกนได้ค้นหาได้—ทั้งหมดนี้พร้อมกับไฟล์ที่เบา
 
 มีคำถามเกี่ยวกับกรณีขอบหรือการตั้งค่าเฉพาะของไลบรารี? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: C#でPDFドキュメントを作成 – タグ付きテキストと位置
 url: /ja/net/programming-with-tagged-pdf/create-pdf-document-c-full-guide-with-tagged-text-and-positi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFドキュメント作成 C# – タグ付きテキストと位置指定の完全ガイド
 
 PDF が見た目だけでなく、アクセシビリティのための適切な構造も持つ **PDFドキュメント作成 C#** をやったことがありますか？ あなた一人ではありません。多くの開発者が、blank page pdf を追加し、タグ付きコンテンツを埋め込み、テキストを正確に配置しようとすると壁にぶつかります。
@@ -179,8 +175,3 @@ Happy coding!
 
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Create Tagged PDFs with Aspose.PDF for .NET&#58; A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtrisez la conversion PDF en HTML avec la gestion des polices grâce à Aspose.PDF pour .NET
 ## Introduction
 Convertir des documents PDF en HTML tout en conservant un rendu précis des polices est un défi courant pour les développeurs. Ce tutoriel propose un guide complet sur l'utilisation d'Aspose.PDF pour .NET afin de gérer efficacement les polices lors de la conversion, garantissant ainsi un style et une lisibilité cohérents dans votre sortie HTML.
@@ -173,11 +166,3 @@ Les prochaines étapes pourraient impliquer l’exploration d’autres fonctionn
 - **Forum d'assistance**: [Posez vos questions sur le forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Passez à l’étape suivante de votre parcours de conversion de documents en mettant en œuvre ces stratégies et en explorant davantage de fonctionnalités.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

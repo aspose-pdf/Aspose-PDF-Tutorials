@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro metadata PDF a informace o dokumentech pro Aspose.PDF v Javě
 
 Naše tutoriály o metadatech a informacích o dokumentech vám ukážou, jak spravovat vlastnosti dokumentů PDF pomocí Aspose.PDF v Javě. Tyto praktické průvodce vás provedou přístupem k standardním metadatům dokumentů a jejich úpravou, vytvářením vlastních polí metadat, implementací metadat XMP a prací se slovníky informací o dokumentech. Každý tutoriál obsahuje podrobné příklady kódu Java pro manipulaci s metadaty v souladu se standardy PDF, což vám pomůže vytvářet aplikace, které zachovávají správnou atribuci a klasifikaci dokumentů.
@@ -53,11 +48,3 @@ Naučte se, jak snadno spravovat metadata PDF pomocí Aspose.PDF pro Javu. Tato 
 - [Stáhnout Aspose.PDF pro Javu](https://releases.aspose.com/pdf/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

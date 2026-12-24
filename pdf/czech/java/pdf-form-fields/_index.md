@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pole formuláře PDF
-
 
 Formuláře PDF jsou nezbytným nástrojem pro shromažďování a zpracování dat. S Aspose.PDF pro Javu můžete snadno vytvářet, upravovat a manipulovat s poli formulářů ve vašich dokumentech PDF. V této sérii tutoriálů vás provedeme složitostmi správy polí formulářů PDF pomocí Javy. Naše tutoriály pokrývají vše od základních polí formulářů, jako jsou textová pole a tlačítka, až po pokročilejší prvky, jako jsou digitální podpisy.
 
@@ -51,11 +44,3 @@ Naučte se, jak ovládat kvalitu obrazu při přidávání obrazových razítek 
 Naučte se, jak přesně zarovnat objekty textového razítka v PDF pomocí Javy s Aspose.PDF pro Javu. Vylepšete vzhled a čitelnost dokumentu.
 ### [Extrahování textu z anotace razítka v PDF pomocí Javy](./extract-text-from-stamp-annotation-in-pdf-using-java/)
 Naučte se, jak extrahovat text z anotací razítek v PDF pomocí Javy s tímto komplexním průvodcem. Pro efektivní zpracování dokumentů PDF použijte Aspose.PDF pro Javu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

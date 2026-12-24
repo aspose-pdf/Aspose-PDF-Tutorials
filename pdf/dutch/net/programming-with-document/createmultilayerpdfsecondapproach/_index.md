@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een meerlaags PDF-bestand Tweede aanpak
 
 ## Invoering
@@ -153,11 +147,3 @@ Ja, u kunt de dekking aanpassen door de `Alpha` onderdeel van de `Color` voorwer
 
 ### Hoe kan ik elementen naar andere posities in de PDF verplaatsen?  
 U kunt de `Left` En `Top` eigenschappen van de `FloatingBox` om een element te verplaatsen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

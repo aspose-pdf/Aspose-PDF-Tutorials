@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een tekststempel toevoegen aan een PDF met Aspose.PDF voor Java
 
 ## Invoering
@@ -182,11 +177,3 @@ Voor meer informatie over de mogelijkheden van Aspose.PDF kunt u de volgende lin
 - **Downloaden:** [Download Aspose.PDF voor Java](https://releases.aspose.com/pdf/java/)
 - **Aankoop:** [Koop een licentie](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Begin met een gratis proefperiode](https://releases.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

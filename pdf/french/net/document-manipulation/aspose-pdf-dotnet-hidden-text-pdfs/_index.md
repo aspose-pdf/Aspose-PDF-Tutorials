@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter du texte masqué et consultable dans les fichiers PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -188,11 +181,3 @@ Pour plus d'informations et d'assistance :
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Lancez-vous dans votre voyage avec Aspose.PDF pour .NET et libérez tout le potentiel de manipulation PDF dans vos applications !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

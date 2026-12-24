@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 텍스트에 도구 설명을 추가하는 방법
 
 ## 소개
@@ -186,11 +179,3 @@ PDF를 최적화하면 원활한 사용자 상호 작용이 보장됩니다.
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET을 사용하여 이러한 기능을 PDF 애플리케이션에 통합하고 사용자 경험을 향상시켜 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

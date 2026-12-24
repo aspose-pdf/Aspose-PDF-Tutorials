@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تدوير صفحات PDF واسترداد الأبعاد باستخدام Aspose.PDF لـ .NET
 
 ### مقدمة
@@ -159,12 +152,3 @@ var doc = new Document();
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 لا تتردد في استكشاف هذه الموارد للحصول على معلومات أكثر تفصيلاً ودعم أثناء عملك مع Aspose.PDF في مشاريعك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

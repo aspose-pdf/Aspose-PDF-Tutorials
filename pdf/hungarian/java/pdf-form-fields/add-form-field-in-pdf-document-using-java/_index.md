@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Űrlapmező hozzáadása PDF dokumentumhoz Java használatával
-
 
 ## Bevezetés
 
@@ -217,11 +210,3 @@ PDF űrlapon keresztül beküldött adatok kinyeréséhez a szerveren vagy az al
 ### Dinamikusan generálhatok PDF űrlapokat a felhasználói bevitel alapján?
 
 Igen, dinamikusan generálhat PDF űrlapokat felhasználói bevitel alapján az Aspose.PDF for Java segítségével. A felhasználói beviteltől vagy az alkalmazás logikájától függően különböző űrlapmezőkkel és elrendezésekkel rendelkező PDF dokumentumokat hozhat létre. Ez a rugalmasság lehetővé teszi testreszabott űrlapok létrehozását, amelyek az adott felhasználói igényekhez vagy forgatókönyvekhez igazodnak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C#-ban címkézett PDF létrehozása – Fejléc és akadálymentes szöv
 url: /hu/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessible-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#‑ban címkézett PDF létrehozása – Fejléc és hozzáférhető szöveg hozzáadása
 
 Valaha is szükséged volt **címkézett PDF** fájlok létrehozására, de nem tudtad, hol kezdjed? Ebben az útmutatóban lépésről‑lépésre bemutatjuk, hogyan adhatunk fejlécet a PDF‑hez, állíthatunk be hozzáférhető szöveget, és akár új oldalt is beszúrhatunk – mindezt az Aspose.Pdf for .NET segítségével.
@@ -192,8 +188,3 @@ Mindezek a fenti alapokra épülnek, így most már képes vagy **create tagged 
 ### TL;DR
 
 Most már tudod, hogyan **create tagged pdf**‑t készíts az Aspose.Pdf‑vel, hogyan **add heading to pdf**, hogyan **set accessible text**, és hogyan **add page to pdf** szükség esetén. A fenti, teljesen futtatható példa beilleszthető bármely .NET projektbe. Kísérletezz különböző fejlécszintekkel, betűtípusokkal és további címkékkel – a következő hozzáférhető PDF csak néhány sor kódra van. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

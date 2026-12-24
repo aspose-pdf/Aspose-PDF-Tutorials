@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment concaténer des documents PDF avec des pages vierges avec Aspose.PDF pour .NET
 
 Dans le paysage numérique actuel, une gestion efficace des documents PDF est essentielle pour les entreprises comme pour les particuliers. Qu'il s'agisse de fusionner des rapports, de combiner des présentations ou de préparer des fichiers pour soumission, la concaténation de PDF peut considérablement simplifier votre flux de travail. Ce guide complet vous explique comment utiliser Aspose.PDF pour .NET pour ajouter des pages vierges lors de la concaténation de documents PDF, garantissant ainsi une mise en forme cohérente entre les fichiers combinés.
@@ -174,12 +167,3 @@ Pour une exploration plus approfondie, envisagez d'approfondir d'autres fonction
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Grâce à ce guide, vous êtes prêt à utiliser Aspose.PDF pour .NET dans vos projets. Essayez ces étapes dès aujourd'hui et constatez la différence dans la gestion de vos documents PDF !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

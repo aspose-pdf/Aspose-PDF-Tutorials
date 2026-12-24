@@ -5,24 +5,12 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทช่วยสอนเกี่ยวกับความปลอดภัยและการอนุญาต PDF สำหรับ Aspose.PDF .NET
 
 บทช่วยสอนด้านความปลอดภัยและการอนุญาตสิทธิ์ของเราจะแสดงวิธีการปกป้องเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ .NET คำแนะนำทีละขั้นตอนเหล่านี้จะสอนคุณถึงวิธีการนำการป้องกันด้วยรหัสผ่านมาใช้ การใช้ลายเซ็นดิจิทัล การกำหนดค่าการอนุญาตสิทธิ์ในเอกสาร การแก้ไขเนื้อหาที่ละเอียดอ่อน และการควบคุมการเข้าถึงไฟล์ PDF ของคุณโดยใช้โปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# ที่สมบูรณ์สำหรับสถานการณ์ความปลอดภัยทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่รักษาความลับและความสมบูรณ์ของเอกสารได้
 
 ## บทช่วยสอนที่พร้อมใช้งาน
 
-
-{{< tutorial-card link="./encrypt-pdf-form-filling/" title="เข้ารหัส PDF เพื่ออนุญาตให้กรอกแบบฟอร์มเท่านั้นโดยใช้ Aspose.Pdf for .NET" imgSrc="./encrypt-pdf-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-form-filling/" title="เข้ารหัส PDF สำหรับการกรอกแบบฟอร์มเท่านั้นด้วย AES‑256 โดยใช้ Aspose.Pdf for .NET" imgSrc="./encrypt-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-pdf-no-print/" title="เข้ารหัส PDF ด้วยการปิดการพิมพ์โดยใช้ Aspose.PDF for .NET" imgSrc="./encrypt-pdf-no-print/images/thumb.png" >}}
 ### [เปลี่ยนรหัสผ่าน PDF ด้วย Aspose.PDF สำหรับ .NET](./change-pdf-password-aspose-pdf-net-guide/)
 บทช่วยสอนเกี่ยวกับโค้ดสำหรับ Aspose.PDF Net
 
@@ -59,7 +47,6 @@
 ### [วิธีการตั้งวันที่หมดอายุในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET (บทช่วยสอน C#)](./set-pdf-expiry-date-aspose-dotnet/)
 เรียนรู้วิธีกำหนดวันหมดอายุในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET ใน C# บทช่วยสอนนี้ครอบคลุมถึงการติดตั้ง การกำหนดค่า และการนำไปใช้งาน พร้อมด้วยตัวอย่างโค้ดโดยละเอียด
 
-
 ### [เรียนรู้การลงนามและการยืนยัน PDF ใน .NET โดยใช้ Aspose.PDF: คู่มือฉบับสมบูรณ์](./master-pdf-signing-verification-net-aspose-pdf/)
 เรียนรู้วิธีการนำลายเซ็นดิจิทัลที่ปลอดภัยและการยืนยันไปใช้กับ PDF ใน .NET ด้วย Aspose.PDF การลงนามหลัก การยืนยัน และการปรับแต่งเวิร์กโฟลว์เอกสารของคุณ
 
@@ -82,11 +69,3 @@
 - [ดาวน์โหลด Aspose.PDF สำหรับ Net](https://releases.aspose.com/pdf/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عناصر هيكل التوضيح في PDF باستخدام Java
-
 
 # عناصر هيكل التوضيح في PDF باستخدام Java
 
@@ -124,11 +117,3 @@ pdfDocument.save("Illustration.pdf");
    قم بإلقاء نظرة على ملف Aspose.PDF الخاص بوثائق واجهة برمجة التطبيقات Java للحصول على مجموعة كبيرة من الأمثلة والموارد.
    
 أنت الآن جاهز لإنشاء مستندات PDF شيقة ومفيدة باستخدام Java وAspose.PDF. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

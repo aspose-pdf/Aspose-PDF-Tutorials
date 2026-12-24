@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF megnyitási műveletek eltávolítása az Aspose.PDF for .NET használatával: Teljes útmutató
 
 ## Bevezetés
@@ -168,12 +161,3 @@ Az iTextSharp vagy a PDFsharp szóba jöhet, de előfordulhat, hogy hiányoznak 
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezt az útmutatót követve magabiztosan manipulálhatod a PDF fájlokat az Aspose.PDF for .NET használatával, hogy megfeleljenek az igényeidnek. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

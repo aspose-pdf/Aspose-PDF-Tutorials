@@ -6,12 +6,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programación con texto
 
 Los tutoriales de "Programación con Texto" de Aspose.PDF para .NET ofrecen una amplia gama de instrucciones para trabajar con texto en sus documentos PDF. Aprenderá a agregar texto, formatearlo con fuentes y estilos, editar contenido existente y extraer información textual. Los tutoriales también abarcan temas avanzados como la gestión de alineaciones, tablas de texto y la búsqueda de palabras clave. Estos recursos paso a paso le ayudarán a dominar todos los aspectos de la manipulación de texto con Aspose.PDF para .NET.
@@ -78,11 +72,3 @@ Los tutoriales de "Programación con Texto" de Aspose.PDF para .NET ofrecen una 
 | [Cómo crear un PDF de resumen con Aspose.Pdf.AI en C#](./how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/) | Aprenda a generar un PDF de resumen utilizando Aspose.Pdf.AI en C# con este tutorial paso a paso. |
 | [Cómo crear cliente OpenAI y generar un resumen PDF en C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/) | Aprenda a crear un cliente OpenAI y generar un resumen de PDF usando Aspose.PDF para .NET y la API de OpenAI en C#. |
 | [Cómo crear cliente OpenAI y resumir PDF con IA](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Aprenda a crear un cliente OpenAI y generar un resumen de PDF usando IA con Aspose.PDF para .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: 比较两个 PDF 文档 – 完整 C# 指南
 url: /zh/net/advanced-features/compare-two-pdf-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 比较两个 PDF 文档 – 完整 C# 指南
 
 是否曾想过在不手动翻页的情况下 **比较两个 PDF 文档**？你并不是唯一有此需求的人。无论是审计合同、检查设计修订，还是仅仅确认两份报告是否一致，可靠的并排 PDF 比较都能为你节省数小时的工作时间。
@@ -258,8 +254,3 @@ class PdfDiffDemo
 - [如何使用 Aspose.PDF for .NET 创建多层 PDF：完整指南](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
 - [如何使用 Aspose.PDF for .NET 追加多个 PDF 文件：分步指南](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
 - [如何使用 Aspose.PDF for .NET 更改 PDF 密码：轻松保护文档](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

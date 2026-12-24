@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear marcadores anidados con Aspose.PDF para .NET: una guía completa
 
 ## Introducción
@@ -196,11 +189,3 @@ Para explorar más a fondo las capacidades de Aspose.PDF, considere sumergirse e
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Si tienes más preguntas o necesitas ayuda, no dudes en contactarnos en el foro de soporte. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

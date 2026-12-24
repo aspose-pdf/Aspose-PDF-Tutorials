@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเส้นขอบข้อความในไฟล์ PDF
 
 ## การแนะนำ
@@ -161,11 +155,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีอันท
 
 ### หากฉันต้องการใบอนุญาตชั่วคราวจะทำอย่างไร?
 Aspose ให้บริการ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) ตัวเลือกสำหรับนักพัฒนาที่ต้องการประเมินไลบรารีเป็นเวลาจำกัด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

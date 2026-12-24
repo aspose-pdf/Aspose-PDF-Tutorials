@@ -32,10 +32,6 @@ title: Jak získat podpisy z dokumentu Word v C#
 url: /cs/net/digital-signatures/how-to-get-signatures-from-a-word-document-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak získat podpisy z dokumentu Word v C#
 
 Pokud potřebujete **how to get signatures** z souboru Microsoft Word, tento tutoriál vám ukáže přesný kód a vysvětlí, proč je každý krok důležitý. Také se naučíte, jak **read digital signatures**, které byly aplikovány pomocí Microsoft Office nebo nástroje třetí strany pro podepisování.
@@ -238,8 +234,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Open Signed PDF – How to Read Its Digital Signatures](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 - [How to Extract Signatures from a PDF in C# – Step‑by‑Step Guide](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

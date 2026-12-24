@@ -7,12 +7,6 @@ weight: 130
 url: /net/programming-with-forms/get-fields-from-region/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Fields From Region In PDF File
 
 ## Introduction
@@ -169,11 +163,3 @@ Aspose.PDF primarily targets .NET applications but can be used with any .NET-com
 
 ### Where can I find documentation and support?
 You can find detailed documentation [here](https://reference.aspose.com/pdf/net/) and join the community for support [here](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

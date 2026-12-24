@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra manipulering av PDF-sidräkning med Aspose.PDF för .NET
 
 I dagens digitala landskap är det viktigt att hantera dokument effektivt. Om du arbetar med PDF-filer – oavsett om du automatiserar processen att räkna eller ändra sidor – hittar du en kraftfull lösning i Aspose.PDF för .NET. Den här guiden hjälper dig att smidigt hämta och förbereda för att ändra sidantal i PDF-dokument.
@@ -153,11 +146,3 @@ Utforska ytterligare funktioner i Aspose.PDF genom att fördjupa dig i dokumenta
 - **Gratis provperiod**: [Starta en gratis provperiod](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

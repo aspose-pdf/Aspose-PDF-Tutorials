@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取 PDF 文件的页数
 
 ## 介绍
@@ -114,11 +108,3 @@ Aspose 提供了一个全面的支持论坛，您可以在此提问并获得帮�
 
 ### 我可以申请临时驾照吗？
 当然！您可以访问以下链接申请临时许可证，试用 Aspose.PDF 的全部功能： [临时执照页面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

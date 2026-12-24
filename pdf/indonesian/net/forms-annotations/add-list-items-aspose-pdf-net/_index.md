@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menambahkan Item Daftar ke Formulir PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap
 ## Perkenalan
 Di era digital, menyempurnakan formulir PDF dengan menambahkan opsi daftar dinamis sangat penting untuk mengotomatiskan alur kerja dokumen, memperbarui formulir survei, atau meningkatkan interaktivitas. Panduan ini mengajarkan Anda cara menambahkan item daftar ke formulir PDF yang sudah ada menggunakan Aspose.PDF for .NET.
@@ -138,11 +131,3 @@ Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya dan lihat
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan memperluas kemampuan Anda dengan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

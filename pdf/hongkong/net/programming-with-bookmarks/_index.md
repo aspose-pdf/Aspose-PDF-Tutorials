@@ -6,12 +6,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用書籤進行編程
 
 Aspose.PDF for .NET 的使用書籤程式教學將引導您完成操作和管理 PDF 文件中的書籤的步驟。了解如何建立、編輯和刪除書籤，以便更輕鬆地瀏覽和組織 PDF 文件。
@@ -32,11 +26,3 @@ Aspose.PDF for .NET 的使用書籤程式教學將引導您完成操作和管理
 | [繼承 PDF 檔案的縮放功能](./inherit-zoom/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 繼承 PDF 檔案的縮放功能。增強您的 PDF 檢視體驗。 |  
 | [更新 PDF 文件中的書籤](./update-bookmarks/) |透過本指南了解如何使用 Aspose.PDF for .NET 更新 PDF 檔案中的書籤。非常適合希望有效修改 PDF 書籤的開發人員。 |  
 | [更新 PDF 文件中的子書籤](./update-child-bookmarks/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 更新 PDF 檔案中的子書籤。增強您的 PDF 導航。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

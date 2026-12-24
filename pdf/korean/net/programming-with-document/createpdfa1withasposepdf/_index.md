@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Pdf로 A1 PDF 만들기
 
 ## 소개
@@ -134,11 +128,3 @@ PDF/A-1은 장기간 문서 보존을 위해 설계된 표준화된 형식으로
 
 ### PDF/A-1을 사용하면 어떤 이점이 있나요?  
 PDF/A-1은 문서 무결성을 보장하고, 보관에 널리 사용되며, 미래에도 문서에 계속 접근할 수 있도록 보장합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

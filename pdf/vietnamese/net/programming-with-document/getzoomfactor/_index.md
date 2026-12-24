@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận Hệ số Phóng to trong Tệp PDF
 
 ## Giới thiệu
@@ -119,11 +113,3 @@ Bạn có thể nhận được hỗ trợ bằng cách truy cập [Diễn đàn
 
 ### Tôi có thể sử dụng Aspose.PDF trong các ứng dụng web không?
 Chắc chắn rồi! Aspose.PDF có thể được sử dụng trong cả ứng dụng máy tính để bàn và web, giúp nó trở nên linh hoạt cho nhiều nhu cầu phát triển khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

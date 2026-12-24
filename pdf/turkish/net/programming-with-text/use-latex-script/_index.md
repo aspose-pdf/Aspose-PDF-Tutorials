@@ -7,12 +7,6 @@
 "weight": 550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Latex Komut Dosyasını Kullan
 
 ## giriiş
@@ -175,11 +169,3 @@ Evet, tam olarak kullanmak için aktif bir lisansa ihtiyacınız olacak. Ancak, 
 
 ### LaTeX betikleri PDF'e eklendikten sonra bunları düzenleyebilir miyim?
 Bir LaTeX betiği eklenip PDF'e kaydedildikten sonra, değişiklik yapmak için kaynak kodunu değiştirmeniz ve belgeyi yeniden oluşturmanız gerekecektir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Agregar marcas de fecha y hora a archivos PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -182,11 +175,3 @@ Para un rendimiento óptimo al utilizar Aspose.PDF para .NET:
 La integración de Aspose.PDF para .NET permite añadir funciones de fechado y anotación a los documentos PDF, lo que mejora su funcionalidad. Estas herramientas mejoran la integridad de los datos y agilizan la gestión de documentos.
 
 Experimente con diferentes configuraciones y explore las características adicionales proporcionadas por Aspose.PDF para satisfacer sus necesidades específicas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

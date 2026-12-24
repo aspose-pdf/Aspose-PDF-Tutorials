@@ -7,12 +7,6 @@ weight: 60
 url: /net/programming-with-graphs/create-rectangle-with-alpha-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Rectangle With Alpha Color
 
 ## Introduction
@@ -139,11 +133,3 @@ Aspose.PDF for .NET offers a free trial. For full access, you need to purchase a
 ### How can I get support if I face issues?
 
 For support, you can visit the [Aspose Forum](https://forum.aspose.com/c/pdf/10) where you can ask questions and find answers to common issues.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

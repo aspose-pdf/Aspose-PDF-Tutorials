@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man sammanfogar PDF-formulär med unika fält-ID:n med hjälp av Aspose.PDF .NET
 
 ## Introduktion
@@ -170,11 +163,3 @@ Som nästa steg, utforska mer avancerade funktioner i Aspose.PDF för .NET och �
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Genom att använda Aspose.PDF för .NET kan du effektivisera dina processer för hantering av PDF-formulär och säkerställa datanoggrannhet i alla applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

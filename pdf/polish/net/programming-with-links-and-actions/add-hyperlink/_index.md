@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj hiperłącze w pliku PDF
 
 ## Wstęp
@@ -159,11 +153,3 @@ Możesz uzyskać tymczasową licencję, odwiedzając stronę [ten link](https://
 
 ### Gdzie mogę znaleźć więcej samouczków Aspose.PDF?  
 Więcej poradników znajdziesz w [dokumentacja](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

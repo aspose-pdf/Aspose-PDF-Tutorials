@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como copiar campos de texto em PDF usando Aspose.PDF para .NET: um guia passo a passo
 
 ## Introdução
@@ -167,11 +160,3 @@ Dê o salto para automatizar seus fluxos de trabalho de PDF aplicando essas téc
 - **Teste grátis**: Teste os recursos do Aspose.PDF com um teste gratuito em [Teste gratuito do Aspose](https://releases.aspose.com/pdf/net/).
 - **Licença Temporária**: Solicite uma licença temporária para explorar todos os recursos.
 - **Apoiar**: Junte-se à discussão em [Fórum Aspose](https://forum.aspose.com/c/pdf/10) para obter ajuda e dicas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,12 +26,6 @@ title: Comment baliser un PDF avec Aspose – Guide complet des balises d'access
 url: /fr/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment baliser un PDF avec Aspose – Guide complet des balises d’accessibilité PDF
 
 Vous vous êtes déjà demandé **comment baliser un PDF** afin que les lecteurs d’écran le lisent comme un livre ? Vous n’êtes pas seul — de nombreux développeurs se heurtent à un mur lorsqu’ils doivent rendre les PDF accessibles sans savoir quelles appels d’API créent réellement la structure logique. Dans ce tutoriel, nous parcourrons un exemple pratique, de bout en bout, qui montre exactement comment baliser des fichiers PDF avec Aspose, définir l’ordre des éléments et ajouter un élément PDF de titre. À la fin, vous disposerez d’un document entièrement balisé, prêt pour les contrôles de conformité.
@@ -250,8 +244,3 @@ Des questions supplémentaires ? N’hésitez pas à laisser un commentaire ou
 ![exemple de balisage PDF](/images/how-to-tag-pdf.png "Capture d’écran montrant le plan d’un PDF balisé – comment baliser un PDF")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

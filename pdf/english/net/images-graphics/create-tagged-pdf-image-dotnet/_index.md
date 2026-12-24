@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create Tagged PDFs with Images in .NET Using Aspose.PDF
 
 ## Introduction
@@ -159,12 +152,3 @@ Explore additional features of Aspose.PDF, such as manipulating existing documen
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 By following this guide, you can confidently create accessible PDF documents that cater to all users, thereby ensuring inclusivity and compliance with accessibility standards. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

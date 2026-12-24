@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwertuj i dodawaj adnotacje do plików PDF za pomocą Aspose.PDF dla platformy .NET: kompleksowy przewodnik
 
 Efektywne zarządzanie dokumentami cyfrowymi jest dziś niezbędne dla firm i osób prywatnych. Konwersja plików PDF na obrazy lub wyróżnianie tekstu poprawia widoczność i użyteczność dokumentu. Ten przewodnik pokazuje, jak używać **Aspose.PDF dla .NET** do tych zadań.
@@ -187,11 +180,3 @@ Kolejne kroki mogą obejmować eksplorację dodatkowych funkcjonalności udostę
 ## Sekcja FAQ
 1. **Czy mogę przekonwertować wszystkie strony pliku PDF na obrazy?**
    Tak, przejrzyj każdą stronę i zastosuj proces konwersji, aby wyodrębnić obrazy z każdej strony.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

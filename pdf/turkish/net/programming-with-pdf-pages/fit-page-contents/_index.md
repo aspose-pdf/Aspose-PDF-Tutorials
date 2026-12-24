@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sayfa İçeriğini PDF Dosyasına Sığdır
 
 ## giriiş
@@ -135,11 +129,3 @@ PDF belgeleri oluşturabilir, düzenleyebilir, dönüştürebilir ve güvenli ha
 
 ### Aspose.PDF için destek talebinde nasıl bulunabilirim?
 Destek forumuna erişebilirsiniz [Burada](https://forum.aspose.com/c/pdf/10) Herhangi bir sorunuz varsa yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में टेक्स्ट संरचना को स्टाइल करें
-
 
 ## परिचय
 
@@ -211,11 +204,3 @@ PDF में पृष्ठ विराम को संभालने क�
 ### मैं Java के लिए Aspose.PDF के बारे में अधिक जानकारी और दस्तावेज़ कहां पा सकता हूं?
 
 आप Java के लिए Aspose.PDF का विस्तृत दस्तावेज़ीकरण यहां पा सकते हैं [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

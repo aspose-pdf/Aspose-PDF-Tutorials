@@ -24,10 +24,6 @@ title: Wie man PDFs in C# redigiert – Text in PDFs ausblenden & Inhalte aus PD
 url: /de/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF in C# redigieren – Text in PDF ausblenden & Inhalt aus PDF entfernen
 
 Haben Sie sich jemals gefragt, **wie man PDF redigiert**, ohne Stunden mit Drittanbieter‑Tools zu verbringen? Sie sind nicht allein. In vielen compliance‑intensiven Projekten müssen Sie Text in PDF ausblenden, vertrauliche Daten entfernen und dennoch den Rest des Dokuments intakt lassen.  
@@ -209,8 +205,3 @@ Sie haben nun eine solide, produktionsreife Lösung für **wie man PDF redigiert
 Probieren Sie es an Ihren eigenen Dateien aus, experimentieren Sie mit mehreren Rechtecken und automatisieren Sie den Vorgang eventuell für Stapel‑Redaktions‑Pipelines. Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar – happy coding!
 
 ![Beispiel für das Redigieren von PDF](redaction-example.png){: .align-center alt="Beispiel für das Redigieren von PDF"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية التحقق من صحة ملف PDF/A-1a باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -136,11 +129,3 @@ pdfDocument.Validate(validationResultPath, PdfFormat.PDF_A_1A);
 - [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/pdf/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

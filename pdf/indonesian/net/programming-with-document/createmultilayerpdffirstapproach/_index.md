@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat File PDF Multilayer Pendekatan Pertama
 
 ## Perkenalan
@@ -160,11 +154,3 @@ Anda dapat menggunakan format gambar populer seperti PNG, JPEG, BMP, dan GIF.
 
 ### Apakah ada cara untuk melihat pratinjau PDF sebelum menyimpannya?  
 Aspose.PDF sendiri tidak menyediakan fitur pratinjau, tetapi Anda dapat membuka file yang disimpan di penampil PDF mana pun untuk memeriksa hasilnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

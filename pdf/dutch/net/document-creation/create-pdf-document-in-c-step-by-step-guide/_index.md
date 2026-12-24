@@ -25,10 +25,6 @@ title: PDF-document maken in C# – Stapsgewijze handleiding
 url: /nl/net/document-creation/create-pdf-document-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-document maken in C# – Stapsgewijze handleiding
 
 Heb je ooit een **pdf-document moeten maken** in C# maar wist je niet waar je moest beginnen? Je bent niet de enige—ontwikkelaars vragen constant hoe ze PDFs on‑the‑fly kunnen genereren voor facturen, rapporten of interactieve formulieren. In deze tutorial lopen we een volledig, uitvoerbaar voorbeeld door dat laat zien hoe je pagina’s toevoegt aan een pdf, velden over die pagina’s heen koppelt, en uiteindelijk **pdf c# opslaat** naar schijf.
@@ -247,8 +243,3 @@ namespace PdfDemo
 
             // Step 6: Save the PDF document
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

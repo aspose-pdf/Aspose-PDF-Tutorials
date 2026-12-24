@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập phông chữ tùy chỉnh trong các trường biểu mẫu PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ Sẵn sàng để tiến xa hơn? Hãy khám phá các tài nguyên bên dưới
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Với hướng dẫn này, bạn sẽ được trang bị đầy đủ để tùy chỉnh tệp PDF của mình bằng phông chữ tùy chỉnh và nâng cao trải nghiệm người dùng trong ứng dụng của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

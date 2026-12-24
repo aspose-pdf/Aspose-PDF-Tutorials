@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ustawić miejsca docelowe linków PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -179,11 +172,3 @@ Gotowy na podjęcie kolejnych wyzwań? Wdróż to rozwiązanie już dziś!
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Przeglądaj te zasoby, aby pogłębić swoją wiedzę i umiejętności z Aspose.PDF dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

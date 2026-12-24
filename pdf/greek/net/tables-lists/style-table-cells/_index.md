@@ -91,23 +91,11 @@ og_description: Μορφοποιήστε γρήγορα τα κελιά του �
 og_image_alt: Οδηγός που δείχνει πώς να μορφοποιήσετε το χρώμα φόντου, το περίγραμμα και το padding των κελιών πίνακα σε PDF χρησιμοποιώντας το Aspose.Pdf for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμόστε το φόντο, τα περιγράμματα και το padding των κελιών πίνακα σε PDF με το Aspose.Pdf
 Σε αυτό το σεμινάριο θα δείτε πώς να δημιουργήσετε ένα έγγραφο PDF, να προσθέσετε έναν πίνακα δύο στηλών και να ελέγξετε με ακρίβεια την εμφάνιση κάθε κελιού. Ορίζοντας χρώματα φόντου, ορίζοντας περιγράμματα και ρυθμίζοντας το padding, μπορείτε να κάνετε τα δεδομένα του πίνακα να ξεχωρίζουν και να φαίνονται επαγγελματικά. Το παράδειγμα χρησιμοποιεί τις κλάσεις Aspose.Pdf Document και Table για να επιδείξει κάθε επιλογή μορφοποίησης.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -145,12 +133,3 @@ A: Ναι, δημιουργήστε ένα `BorderInfo` με ένα συγκεκ
 
 **Q: Πώς μπορώ να προσθέσω μια τρίτη γραμμή στον πίνακα μετά τον κώδικα που φαίνεται;**  
 A: Δημιουργήστε ένα νέο `Row` με `Row newRow = dataTable.Rows.Add();` και στη συνέχεια προσθέστε κελιά στο `newRow.Cells` όπως στις προηγούμενες γραμμές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

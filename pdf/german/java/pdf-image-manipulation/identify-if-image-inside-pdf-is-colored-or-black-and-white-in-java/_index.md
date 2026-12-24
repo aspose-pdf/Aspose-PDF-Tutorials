@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifizieren Sie in Java, ob das Bild in der PDF-Datei farbig oder schwarzweiß ist
-
 
 ## Einführung
 
@@ -129,11 +122,3 @@ Ja, Aspose.PDF für Java bietet Funktionen zur Bildbearbeitung, einschließlich 
 ### Wo finde ich weitere Ressourcen und Dokumentation für Aspose.PDF für Java?
 
 Sie können auf umfassende Dokumentation und Ressourcen für Aspose.PDF für Java zugreifen unter [Hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

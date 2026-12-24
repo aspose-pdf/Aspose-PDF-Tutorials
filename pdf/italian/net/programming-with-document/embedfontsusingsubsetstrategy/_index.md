@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incorpora i font nel file PDF con la strategia del sottoinsieme
 
 ## Introduzione
@@ -123,11 +117,3 @@ Sì, Aspose offre una prova gratuita che puoi utilizzare per testare la libreria
 
 ### Cosa succede se riscontro dei problemi?
 Se riscontri problemi, puoi cercare aiuto sul forum di supporto di Aspose [Qui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

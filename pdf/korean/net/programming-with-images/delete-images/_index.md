@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 이미지 삭제
 
 ## 소개
@@ -117,11 +111,3 @@ PDF 뷰어에서 PDF를 열어 시각적으로 확인할 수 있습니다. 또�
 
 ### 이미지 삭제를 취소할 수 있나요?
 아니요, 이미지를 삭제하고 PDF를 저장한 후에는 작업을 취소할 수 없습니다. 원본 PDF 파일을 항상 백업해 두는 것이 좋습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

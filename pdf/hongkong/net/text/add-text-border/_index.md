@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中建立帶有邊框的樣式文本
 
 Aspose.PDF for .NET 是一個強大的 PDF 處理 API，允許開發人員無需 Adobe Acrobat 即可建立、編輯、操作和轉換 PDF 文件。此範例示範如何建立具有特定樣式和邊框的文字片段的 PDF 文檔，這對於突出顯示文檔中的重要內容特別有用。
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/add-text-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 安裝說明
 
@@ -43,11 +31,3 @@ Aspose.PDF for .NET 是一個強大的 PDF 處理 API，允許開發人員無需
 
 - [Aspose.PDF for .NET 文檔](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF for .NET API參考](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเขียนโปรแกรมด้วย PDF ที่มีแท็ก
 
 บทช่วยสอน "การเขียนโปรแกรมด้วย PDF ที่ติดแท็ก" ของ Aspose.PDF สำหรับ .NET จะแนะนำคุณเกี่ยวกับการใช้ไลบรารีนี้เพื่อจัดการและสร้าง PDF ที่ติดแท็ก เรียนรู้วิธีการสร้างโครงสร้างเนื้อหา จัดการองค์ประกอบที่ติดแท็ก ตรวจสอบการปฏิบัติตามมาตรฐาน PDF/UA และปรับปรุงการเข้าถึงเอกสาร PDF บทช่วยสอนเหล่านี้จะช่วยให้คุณเข้าใจการเขียนโปรแกรมด้วย PDF ที่ติดแท็กอย่างลึกซึ้ง และช่วยให้คุณใช้ประโยชน์จาก Aspose.PDF สำหรับ .NET ได้อย่างเต็มประสิทธิภาพ
@@ -51,11 +45,3 @@
 - [วิธีเพิ่มแท็กการเข้าถึงให้ PDF ด้วย Aspose.PDF](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) | เรียนรู้วิธีการเพิ่มแท็กการเข้าถึงให้ไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET อย่างละเอียด
 
 - [วิธีการแท็ก PDF ด้วย Aspose – คู่มือฉบับสมบูรณ์สำหรับแท็กการเข้าถึง PDF](./how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/) | เรียนรู้ขั้นตอนการแท็ก PDF เพื่อเพิ่มการเข้าถึงด้วย Aspose.PDF สำหรับ .NET อย่างละเอียด  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

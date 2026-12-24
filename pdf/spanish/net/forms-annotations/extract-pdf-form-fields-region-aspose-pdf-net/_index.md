@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo extraer campos de formulario PDF de una región específica usando Aspose.PDF .NET
 
 ## Introducción
@@ -166,12 +159,3 @@ A5: Las alternativas incluyen iTextSharp y PDFium. Sin embargo, Aspose.PDF ofrec
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Embárquese en su viaje con Aspose.PDF y agilice sus tareas de procesamiento de PDF hoy mismo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

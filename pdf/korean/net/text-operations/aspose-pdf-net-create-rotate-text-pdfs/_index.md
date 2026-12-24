@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용한 PDF 텍스트 조작 마스터하기: PDF에서 텍스트 회전 및 사용자 지정
 
 ## 소개
@@ -201,12 +194,3 @@ A: 다시 한번 확인해 보세요 `Position` 좌표를 확인하고 페이지
 
 ## 자원
 - **선적 서류 비치**: [.NET 설명서용 Aspose.PDF](https://www.aspose.com/docs/display/pdfnet/Home)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

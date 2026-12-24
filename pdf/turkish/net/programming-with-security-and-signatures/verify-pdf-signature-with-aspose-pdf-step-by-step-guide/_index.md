@@ -22,10 +22,6 @@ title: Aspose.Pdf ile PDF İmzasını Doğrulama – Adım Adım Rehber
 url: /tr/net/programming-with-security-and-signatures/verify-pdf-signature-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF İmzasını Doğrula – Tam Programlama Öğreticisi
 
 Hiç **PDF imzasını doğrulama** ihtiyacı duydunuz mu, ancak hangi API çağrısının imzanın hâlâ güvenilir olduğunu size söyleyeceğinden emin değildiniz mi? Tek başınıza değilsiniz. Birçok kurumsal iş akışında imzalı bir PDF son adımdır ve kırık bir imza tüm süreci durdurabilir.  
@@ -257,8 +253,3 @@ Aspose.Pdf for .NET kullanarak **PDF imzasını doğrulama** bütünlüğünü g
 Bu bilgiyle, imza doğrulamayı otomatik belge iş akışlarına, uyumluluk hatlarına ya da PDF’lere güvenmesi gereken herhangi bir C# uygulamasına entegre edebilirsiniz. Sonraki adımda **imza zaman damgalarını nasıl doğrularsınız**, bir PKI servisiyle entegrasyon ya da lisans maliyetleri bir sorun ise Aspose yerine açık kaynak bir alternatifle değiştirme konularını keşfedebilirsiniz.
 
 Kenar durumlarıyla ilgili sorularınız mı var, yoksa bir web API’da **dijital pdf imzasını nasıl doğrularsınız** görmek mi istiyorsunuz? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

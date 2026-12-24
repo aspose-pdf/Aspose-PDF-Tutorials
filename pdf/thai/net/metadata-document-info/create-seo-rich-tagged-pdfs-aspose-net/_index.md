@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้าง PDF ที่ติดแท็กที่ได้รับการเพิ่มประสิทธิภาพ SEO ด้วย Aspose.PDF สำหรับ .NET: คู่มือที่ครอบคลุม
 
 การสร้างเอกสารที่สามารถเข้าถึงได้และมีโครงสร้างที่ดีถือเป็นสิ่งสำคัญในโลกดิจิทัลในปัจจุบัน โดยเฉพาะอย่างยิ่งเมื่อต้องจัดการกับไฟล์ PDF คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับกระบวนการสร้าง PDF ที่ติดแท็กโดยใช้ Aspose.PDF สำหรับ .NET โดยเน้นที่การเข้าถึงได้เพื่อเพิ่มศักยภาพ SEO ของเอกสารและความสามารถในการใช้งานบนแพลตฟอร์มต่างๆ
@@ -199,11 +192,3 @@ PDF ที่มีแท็กสามารถรวมเข้าในร�
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 ด้วยทรัพยากรเหล่านี้ คุณจะสามารถเจาะลึกความเข้าใจของคุณ และพัฒนาทักษะของคุณในการสร้างเอกสาร PDF ที่สามารถเข้าถึงได้โดยใช้ Aspose.PDF สำหรับ .NET ได้อย่างมีประสิทธิภาพ เขียนโค้ดอย่างมีความสุข!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

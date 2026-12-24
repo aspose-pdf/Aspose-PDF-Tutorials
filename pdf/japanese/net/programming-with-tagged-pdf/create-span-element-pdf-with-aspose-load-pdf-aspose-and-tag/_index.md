@@ -49,10 +49,6 @@ title: Asposeでスパン要素PDFを作成 – PDFをロードしタグコン�
 url: /ja/net/programming-with-tagged-pdf/create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Asposeでスパン要素PDFを作成 – PDF aspose のロードとタグ付け
 
 Aspose.Pdf を使用してプログラムで **create span element pdf** を作成する方法を考えたことはありますか？ あなただけではありません。多くの開発者が、アクセシビリティやカスタム処理のために既存ドキュメントの一部にタグ付けする必要があると壁にぶつかります。通常の「ドキュメント検索」も手間がかかります。
@@ -243,8 +239,3 @@ namespace AsposeSpanDemo
 - [Aspose.PDF for .NET でタグ付き PDF を作成する方法：アクセシビリティを強化](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
 - [Aspose.PDF for .NET でタグ付き PDF を作成・管理する方法：アクセシビリティと SEO を向上](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Aspose.PDF for .NET でアクセシビリティ用タグ付き PDF を作成・検証する方法](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

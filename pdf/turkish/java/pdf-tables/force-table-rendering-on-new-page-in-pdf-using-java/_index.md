@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'de Yeni Sayfada Tablo Oluşturmayı Zorla
-
 
 ## Java kullanarak PDF'de Yeni Sayfada Tablo Oluşturmayı Zorlamaya Giriş
 
@@ -132,11 +125,3 @@ Evet, Java için Aspose.PDF büyük ölçekli PDF üretimi için uygundur ve bü
 ### PDF belgesinde belirli noktalara sayfa sonu eklemeyi zorlayabilir miyim?
 
 Evet, PDF belgesinde belirli noktalarda sayfa sonları oluşturmak için şu adımları izleyin: `IsInNewPage` Bu makalede gösterildiği gibi mülkiyet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

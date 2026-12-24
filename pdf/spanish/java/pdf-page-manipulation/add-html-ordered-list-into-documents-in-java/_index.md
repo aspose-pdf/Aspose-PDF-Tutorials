@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar una lista ordenada HTML a documentos en Java
-
 
 En este tutorial, le guiaremos en el proceso de agregar una lista ordenada HTML a documentos usando Aspose.PDF para Java. Aspose.PDF para Java es una potente biblioteca que le permite crear, manipular y convertir documentos PDF en aplicaciones Java. 
 
@@ -92,11 +85,3 @@ Aspose.PDF para Java es una biblioteca comercial, por lo que podría requerir un
 ### ¿Aspose.PDF ofrece otras funciones para Java?
 
 Sí, Aspose.PDF para Java ofrece una amplia gama de funciones para trabajar con documentos PDF, como la extracción de texto, la conversión a PDF y más. Puede consultar la documentación en [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) para obtener información detallada.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

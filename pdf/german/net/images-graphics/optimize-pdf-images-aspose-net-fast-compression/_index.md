@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Schnelles Verkleinern von Bildern in PDFs mit Aspose.PDF .NET: Ein umfassender Leitfaden
 ## Einführung
 Kämpfen Sie mit aufgeblähten PDF-Dateien, deren Laden ewig dauert oder zu viel Speicherplatz beansprucht? Dieser Leitfaden stellt die Leistungsfähigkeit von Aspose.PDF für .NET vor, einer Bibliothek, die Ihre PDF-Verwaltung durch effizientes Verkleinern der Bildgröße optimiert. Dank schneller Komprimierungstechniken reduzieren Sie die Dateigröße deutlich und erhalten gleichzeitig die hohe Bildqualität.
@@ -120,11 +113,3 @@ Entdecken Sie als Nächstes erweiterte Funktionen der Aspose.PDF-Bibliothek, um 
 - **Kaufen**: Kaufen Sie eine Lizenz für den vollständigen Zugriff [Hier](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion**: Beginnen Sie mit einer temporären Lizenz [Hier](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Nehmen Sie an Diskussionen teil und erhalten Sie Hilfe in der [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

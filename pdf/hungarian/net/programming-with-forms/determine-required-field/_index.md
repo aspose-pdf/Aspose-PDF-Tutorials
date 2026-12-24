@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kötelező mező meghatározása PDF űrlapon
 
 ## Bevezetés
@@ -111,11 +105,3 @@ A kód egyszerűen lefut anélkül, hogy bármit is kinyomtatna, mivel nincsenek
 
 ### Megállapíthatom, hogy egy mező kitöltése kötelező-e a teljes PDF betöltése nélkül?
 Nem, a PDF-et be kell töltenie a memóriába ahhoz, hogy az Aspose.PDF for .NET segítségével hozzáférhessen és elemezhesse a mezőit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

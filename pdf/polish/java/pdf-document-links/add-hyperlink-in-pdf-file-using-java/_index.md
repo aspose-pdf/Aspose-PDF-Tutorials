@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj hiperłącze w pliku PDF za pomocą Java
-
 
 ## Wprowadzenie do dodawania hiperłącza w pliku PDF za pomocą języka Java
 
@@ -107,11 +100,3 @@ Tak, istnieją inne biblioteki, takie jak iText i PDFBox, których można używa
 ### Jak mogę dostosować wygląd hiperłączy w pliku PDF?
 
 Można ustawić różne właściwości hiperłączy, takie jak kolor, styl obramowania i wyróżnianie, aby dostosować ich wygląd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

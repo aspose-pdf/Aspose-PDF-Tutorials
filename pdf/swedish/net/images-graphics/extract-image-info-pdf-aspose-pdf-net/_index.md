@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar bildinformation från PDF-filer med Aspose.PDF för .NET
 
 ## Introduktion
@@ -163,13 +156,3 @@ Om en bild är namnlös kommer den inte att inkluderas i `doc.Pages[1].Resources
 
 ## Resurser
 - **Dokumentation**Omfattande guider och API-referenser finns på [Aspose.PDF för .NET-dokumentation](https://docs.aspose.com/pdf/net/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

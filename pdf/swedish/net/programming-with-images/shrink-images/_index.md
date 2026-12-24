@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Krympa bilder i PDF-fil
 
 ## Introduktion
@@ -161,11 +155,3 @@ Aspose.PDF erbjuder en gratis testversion, men kontinuerlig användning kräver 
 
 ### Var kan jag hitta ytterligare stöd eller dokumentation?  
 Du kan hitta omfattande resurser på [Aspose PDF-dokumentationssida](https://reference.aspose.com/pdf/net/) och ställa frågor om [Aspose Supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

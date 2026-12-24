@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ملفات PDF إلى كتب إلكترونية بصيغة EPUB
-
 
 ## مقدمة لتحويل ملفات PDF إلى كتب إلكترونية بصيغة EPUB
 
@@ -111,11 +104,3 @@ pdfDocument.save("output.epub", saveOptions);
 ### هل يتوفر الدعم الفني لـ Aspose.PDF لـ Java؟
 
 نعم، تقدم Aspose دعمًا فنيًا ممتازًا. يمكنك التواصل مع فريق الدعم إذا واجهت أي مشاكل أو لديك أي استفسارات حول المكتبة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Remove Font from PDF with Aspose – Step‑by‑Step Guide
 url: /net/document-manipulation/remove-font-from-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Font from PDF – Complete C# Tutorial
 
 Ever needed to **remove font from PDF** files because they bloat your document size or you simply don’t have the right license? You’re not the only one. In many enterprise pipelines the PDF payload grows unnecessarily when fonts stay embedded, and stripping them out can shave megabytes off the final file.  
@@ -280,8 +276,3 @@ All of these build on the core idea of **remove embedded fonts** and give you a 
 We’ve just walked through a concise, production‑ready way to **remove font from PDF** using Aspose.Pdf for .NET. By loading the document, accessing the page resources, employing a `DictionaryEditor`, and finally saving the result, you can delete unwanted font data in seconds. The same pattern lets you **edit PDF resources**, **delete PDF fonts**, and even **remove embedded fonts** across an entire document collection.
 
 Give it a try on a sample file, tweak the loop to cover all pages, and you’ll see immediate size reductions without sacrificing the readable text. Got questions about edge cases or need help with font substitution? Drop a comment below—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

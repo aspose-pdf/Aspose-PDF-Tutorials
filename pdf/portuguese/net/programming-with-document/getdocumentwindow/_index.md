@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter janela de documento
 
 # Introdução
 
 Você trabalha com PDFs e quer ter mais controle sobre como eles aparecem quando abertos? Seja ocultando a barra de menus ou redimensionando a janela para caber na primeira página, o Aspose.PDF para .NET oferece todas as ferramentas necessárias para personalizar o comportamento de um PDF quando aberto em um visualizador. Neste tutorial, vamos explicar como recuperar e manipular as configurações da janela do documento no Aspose.PDF para .NET.
-
 
 # Pré-requisitos
 
@@ -184,11 +177,3 @@ Com certeza, você pode ocultar as barras de rolagem configurando o `HideWindowU
 
 ### Posso centralizar a janela do documento quando aberta?
 Sim, você pode controlar isso configurando o `CenterWindow` propriedade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

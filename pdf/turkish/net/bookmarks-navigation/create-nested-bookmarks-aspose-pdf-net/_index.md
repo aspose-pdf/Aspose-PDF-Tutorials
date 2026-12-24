@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak İç İçe Yer İmleri Nasıl Oluşturulur: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -196,11 +189,3 @@ Aspose.PDF'nin yeteneklerini daha fazla keşfetmek için, bunlara göz atmayı d
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Daha fazla soru veya yardım için destek forumuna ulaşmaktan çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

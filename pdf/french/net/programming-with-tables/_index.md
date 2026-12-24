@@ -6,12 +6,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmation avec des tables
 
 Les tutoriels de programmation avec tableaux vous guident à travers les concepts et techniques essentiels pour travailler avec des tableaux dans Aspose.PDF. Ces tutoriels vous aideront à comprendre comment créer et personnaliser des tableaux, ajouter des cellules, définir des styles et mettre en forme des données. Vous apprendrez également à fusionner et fractionner des cellules, ajouter des en-têtes de colonnes et de lignes, et appliquer des calculs aux données des tableaux. Des exemples de code clairs et des explications étape par étape vous aideront à maîtriser rapidement la manipulation des tableaux dans Aspose.PDF pour .NET.
@@ -42,11 +36,3 @@ Que vous soyez débutant ou développeur expérimenté, les tutoriels « Progra
 | [Table à coins arrondis en document PDF](./rounded-corner-table/) | Apprenez à créer un magnifique tableau aux coins arrondis dans vos documents PDF à l'aide d'Aspose.PDF pour .NET avec ce guide étape par étape. |  
 | [Définir la bordure du PDF sur un tableau](./set-border/) | Apprenez à définir des bordures dans un tableau PDF avec Aspose.PDF pour .NET grâce à notre guide étape par étape. Améliorez facilement l'apparence de votre document. |  
 | [Alignement du texte pour le contenu des lignes du tableau](./text-alignment-for-table-row-content/) Apprenez à aligner du texte dans les lignes d'un tableau avec Aspose.PDF pour .NET. Guide étape par étape avec exemples de code pour créer des documents PDF professionnels. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

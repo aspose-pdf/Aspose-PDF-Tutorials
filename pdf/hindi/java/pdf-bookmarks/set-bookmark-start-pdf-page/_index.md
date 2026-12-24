@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बुकमार्क को PDF पृष्ठ के आरंभ में सेट करें
-
 
 ## पीडीएफ पेज के आरंभ में बुकमार्क सेट करने का परिचय
 
@@ -106,11 +99,3 @@ Aspose.PDF for Java, Java 1.6 या उच्चतर के साथ सं�
 ### मैं जावा के लिए Aspose.PDF के अधिक ट्यूटोरियल कहां पा सकता हूं?
 
 आप Aspose.PDF for Java के लिए और अधिक ट्यूटोरियल और दस्तावेज़ Aspose वेबसाइट पर पा सकते हैं। इसके अतिरिक्त, आप Aspose.PDF दस्तावेज़ों को देख सकते हैं और इसकी क्षमताओं और उपयोग के बारे में विस्तार से जान सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

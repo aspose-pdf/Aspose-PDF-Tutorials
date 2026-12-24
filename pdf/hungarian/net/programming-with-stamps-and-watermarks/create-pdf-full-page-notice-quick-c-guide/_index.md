@@ -24,10 +24,6 @@ title: PDF teljes oldalas értesítés létrehozása – Gyors C# útmutató
 url: /hu/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF teljesoldalas értesítés létrehozása – Gyors C# útmutató
 
 Gyorsan szeretnél **PDF teljesoldalas értesítést** létrehozni? Ebben az útmutatóban végigvezetünk a nagy szöveges átfedés hozzáadásán bármely PDF oldalhoz C#-ban.  
@@ -192,8 +188,3 @@ Most már tudod, hogyan **hozz létre PDF teljesoldalas értesítést** C# és A
 Készen állsz a következő kihívásra? Próbáld meg kombinálni ezt a technikát dinamikus adatokkal – húzd be az értesítési szöveget egy adatbázisból, alkalmazz különböző színeket osztályonként, vagy generálj párhuzamosan egy csomó pecséttel ellátott PDF-et. A lehetőségek végtelenek, és az általad most megtanult minta jól fog szolgálni.
 
 Ha hasznosnak találtad ezt az útmutatót, adj egy lájkot, oszd meg a csapattagokkal, vagy hagyj egy megjegyzést a saját változataiddal. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

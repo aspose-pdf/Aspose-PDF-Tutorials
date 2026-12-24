@@ -70,10 +70,6 @@ url: /vi/java/digital-signatures/master-digital-signatures-pdf-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách ký PDF java bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -313,10 +309,3 @@ A: Có, bạn có thể đọc và ghi tới AWS S3, Azure Blob Storage, hoặc 
 - [Tạo và ký PDF với Aspose.PDF cho Java: Hướng dẫn toàn diện về chữ ký số trong Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [Cách triển khai chữ ký số PDF tùy chỉnh bằng Aspose.PDF cho Java](/pdf/java/digital-signatures/custom-pdf-digital-signatures-aspose-java/)
 - [Làm chủ chữ ký số trong PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện](/pdf/java/digital-signatures/master-digital-signatures-pdf-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

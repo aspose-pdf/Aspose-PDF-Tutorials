@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.PDF .NET 的 MakeNUp 方法以实现高效的 PDF 布局
 
 ## 介绍
@@ -151,11 +144,3 @@ pdfEditor.Dispose();
 - **购买：** 获取完整功能访问权限的许可证 [Aspose的购买网站](https://purchase。aspose.com/buy).
 - **免费试用：** 访问以下网址开始免费试用，评估功能 [下载页面](https://releases。aspose.com/pdf/net/).
 - **临时执照：** 通过此方式获得临时许可证 [关联](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

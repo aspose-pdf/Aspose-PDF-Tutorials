@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit paginagebied in PDF-bestand extraheren
 
 ## Invoering
@@ -131,11 +125,3 @@ Ja, je kunt gebruiken `TextFragmentAbsorber` voor op trefwoorden gebaseerde teks
 
 ### Hoe haal ik tekst uit een versleutelde PDF?
 Eerst moet u het PDF-bestand ontsleutelen door het juiste wachtwoord in te voeren. Vervolgens kunt u de tekst eruit halen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

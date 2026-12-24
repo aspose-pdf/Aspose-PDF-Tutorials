@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 掌握标记 PDF 创建：增强可访问性和导航
 
 在当今的数字时代，确保文档的可访问性至关重要。无论您是开发人员还是内容管理员，创建带标签的 PDF 都至关重要，因为它能够使文档易于导航并被屏幕阅读器读取，从而提升文档的包容性。本教程将指导您使用 Aspose.PDF .NET 高效地创建和配置带标签的 PDF 内容。
@@ -173,11 +166,3 @@ bool isPdfUaCompliance = document.Validate(logFile, PdfFormat.PDF_UA_1);
 - **支持和论坛：** [Aspose PDF 论坛](https://forum.aspose.com/c/pdf/10)
 
 祝您编码愉快，并记住将可访问性放在数字项目的首位！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

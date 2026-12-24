@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 PDF에서 이미지를 바꾸는 방법: 단계별 가이드
 
 ## 소개
@@ -160,11 +155,3 @@ Aspose.PDF for Java를 사용하여 PDF 내 이미지를 효율적으로 바꾸�
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 따라 하면 PDF에서 이미지를 완벽하게 교체할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

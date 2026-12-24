@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie ein PDF mit Tabellen und Seitennummerierung
  
 Aspose.PDF für .NET ist eine leistungsstarke Bibliothek, mit der Entwickler PDF-Dokumente programmgesteuert erstellen, bearbeiten und konvertieren können. In diesem Beispiel zeigen wir, wie Sie eine PDF-Datei generieren, eine Tabelle mit roten Rändern hinzufügen, sie mit 200 Zeilen füllen und nach jeweils 10 Zeilen automatische Seitenumbrüche einfügen. Dieser Ansatz gewährleistet strukturierte Inhaltsformatierung und nahtlose Paginierung für große Datensätze.  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/insert-page-break/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Installationsanweisungen  
 Um mit Aspose.PDF für .NET zu beginnen, folgen Sie diesen Schritten:  
@@ -52,11 +40,3 @@ Um mit Aspose.PDF für .NET zu beginnen, folgen Sie diesen Schritten:
 ## Detaillierte
 Dokumentation, Besuch [Aspose.PDF für .NET-Dokumentation](https://docs.aspose.com/pdf/net/).  
 Schauen Sie sich die API-Referenz an unter [Aspose.PDF für .NET API-Referenz](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

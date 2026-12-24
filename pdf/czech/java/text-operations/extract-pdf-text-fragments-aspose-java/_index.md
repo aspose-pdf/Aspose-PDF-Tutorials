@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat fragmenty textu z PDF pomocí Aspose.PDF pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -219,11 +214,3 @@ Dodržováním tohoto návodu nyní máte dovednosti extrahovat a tisknout fragm
    - K dispozici je bezplatná zkušební verze, ale pro plnou funkčnost zvažte zakoupení licence nebo pořízení dočasné.
 5. **Kde najdu další zdroje a podporu pro Aspose.PDF?**
    - Navštivte úředníka [Dokumentace Aspose](https://docs.aspose.com/pdf/java/) a komunitní fóra pro více informací a pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

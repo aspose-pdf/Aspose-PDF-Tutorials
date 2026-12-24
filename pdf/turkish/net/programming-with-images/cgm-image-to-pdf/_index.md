@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CGM Görüntüsünü PDF'e Dönüştür
 
 ## giriiş
@@ -134,11 +128,3 @@ Tüm belgeleri inceleyebilirsiniz [Burada](https://reference.aspose.com/pdf/net/
 
 ### Aspose.PDF için deneme sürümü mevcut mu?  
 Evet, Aspose.PDF for .NET'in tüm özelliklerini test etmek için ücretsiz deneme sürümünü kullanabilirsiniz. İndirin [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ फाइल में हाइपरलिंक जोड़ें
-
 
 ## जावा का उपयोग करके पीडीएफ फाइल में हाइपरलिंक जोड़ने का परिचय
 
@@ -107,11 +100,3 @@ pdfDocument.save("hyperlink_example.pdf");
 ### मैं पीडीएफ में हाइपरलिंक के स्वरूप को कैसे अनुकूलित कर सकता हूं?
 
 आप हाइपरलिंक के विभिन्न गुण, जैसे रंग, बॉर्डर शैली और हाइलाइटिंग, को उनके स्वरूप को अनुकूलित करने के लिए सेट कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

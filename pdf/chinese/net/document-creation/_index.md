@@ -5,24 +5,11 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF for .NET 创建 PDF 文档教程
 
 我们的文档创建教程提供了在 .NET 中以编程方式生成 PDF 文件的全面指导。按照这些分步指南，学习如何从头开始创建 PDF 文档、使用模板、从其他格式转换以及实现文档级属性。这些实用教程包含各种文档创建场景的完整代码示例，可帮助您在 .NET 应用程序中构建强大的 PDF 生成功能。
 
 ## 可用教程
-
-
-
-{{< tutorial-card link="./create-pdf-x-3-document/" title="使用 Aspose.Pdf for .NET 创建带有三页的 PDF/X‑3 文档" imgSrc="./create-pdf-x-3-document/images/thumb.png" >}}
-{{< tutorial-card link="./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/" title="使用 Aspose.PDF for .NET 创建 PDF/X‑1 文档" imgSrc="./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/images/thumb.png" >}}
-{{< tutorial-card link="./how-to-create-openai-client-and-generate-pdf-summary-in-c/" title="如何在 C# 中创建 OpenAI 客户端并生成 PDF 摘要" imgSrc="./how-to-create-openai-client-and-generate-pdf-summary-in-c/images/thumb.png" >}}
-{{< tutorial-card link="./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/" title="如何使用 Aspose.Pdf.AI 和 OpenAI 创建摘要 PDF" imgSrc="./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/images/thumb.png" >}}
 
 ### [使用 Aspose.PDF for .NET 创建 PDF 小册子：分步指南](./aspose-pdf-net-create-booklets-tutorial/)
 学习如何使用 Aspose.PDF for .NET 创建专业的 PDF 小册子。本教程涵盖设置、实施和实际应用。
@@ -104,7 +91,6 @@ Aspose.PDF Net 代码教程
 ### [使用 Aspose.Pdf 创建 PDF 文档 – 完整分步指南](./create-pdf-document-with-aspose-pdf-full-step-by-step-guide/)
 学习如何使用 Aspose.Pdf 在 .NET 中完整创建 PDF 文档，涵盖从初始化到保存的每一步。
 
-
 ### [使用 Aspose.PDF for .NET 在 C# 中创建 PDF/X‑4 文档：分步指南](./create-pdf-x-4-document-c-step-by-step-guide/)
 学习如何使用 Aspose.PDF for .NET 在 C# 中创建符合 PDF/X‑4 标准的 PDF 文档，涵盖设置、属性配置和保存步骤。
 ### [如何创建带空白页和矩形的 PDF 文档](./how-to-create-pdf-document-with-a-blank-page-and-rectangle/)
@@ -124,11 +110,3 @@ Aspose.PDF Net 代码教程
 - [下载 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

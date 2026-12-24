@@ -5,12 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET 的 PDF 浮水印和背景教學課程
 
 使用我們為 .NET 開發人員提供的 Aspose.PDF 浮水印和背景教學來掌握文件品牌和保護。這些實用指南示範如何添加文字和圖像浮水印、實現自訂背景、應用頁面裝飾元素以及控制透明度和定位。每個教學課程都包含可用的 C# 程式碼範例，展示如何使用專業浮水印和背景增強 PDF 文檔，以指示文檔狀態、所有權或機密性，同時保持可讀性。
@@ -54,11 +48,3 @@ Aspose.PDF Net 程式碼教學
 - [下載 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

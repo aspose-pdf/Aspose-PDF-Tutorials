@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rádiógombok hozzáadása PDF-ekhez az Aspose.PDF for .NET használatával (C# útmutató)
 
 ## Bevezetés
@@ -187,11 +180,3 @@ Készen állsz a következő lépésre? Próbáld ki ezt egy valós projektben m
 - **Támogatás**: [Aspose Fórum - PDF Szekció](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével jó úton haladsz afelé, hogy elsajátítsd a rádiógombok PDF-ekben való megvalósítását az Aspose.PDF for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

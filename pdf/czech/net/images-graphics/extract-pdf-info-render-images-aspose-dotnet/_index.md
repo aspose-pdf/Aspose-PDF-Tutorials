@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak extrahovat informace o stránkách PDF a vykreslit obrázky pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -243,12 +236,3 @@ A: Ano, rozsah stránek můžete zadat při načítání dokumentu a procházen�
 
 **Otázka: Jaké obrazové formáty podporuje Aspose.PDF pro .NET?**
 A: Jsou podporovány běžné formáty jako PNG, JPEG, BMP a TIFF. Úplný seznam naleznete v oficiální dokumentaci.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

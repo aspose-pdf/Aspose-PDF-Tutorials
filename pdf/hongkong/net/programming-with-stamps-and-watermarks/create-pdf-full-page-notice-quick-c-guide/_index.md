@@ -20,10 +20,6 @@ title: 製作 PDF 全頁通知 – 快速 C# 指南
 url: /zh-hant/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 PDF 全頁通知 – 快速 C# 指南
 
 需要快速 **建立 PDF 全頁通知** 嗎？在本教學中，我們將帶您了解如何使用 C# 在任何 PDF 頁面上加入大型文字覆蓋。  
@@ -188,8 +184,3 @@ class Program
 準備好接受下一個挑戰了嗎？試著將此技巧與動態資料結合——從資料庫取得通知文字、依部門套用不同顏色，或平行產生一批已蓋印的 PDF。可能性無窮，而您剛學會的模式將大有幫助。
 
 如果您覺得本指南有幫助，請給予讚賞、與同事分享，或留下您自己的變化評論。祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

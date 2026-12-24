@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ में फ़ील्ड से मान प्राप्त करें
 
 ## परिचय
@@ -111,11 +105,3 @@ The `PartialName` प्रॉपर्टी आपको फ़ील्ड �
 
 ### क्या Aspose.PDF .NET कोर के साथ संगत है?  
 बिल्कुल! .NET के लिए Aspose.PDF .NET फ्रेमवर्क और .NET कोर दोनों के साथ पूरी तरह से संगत है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

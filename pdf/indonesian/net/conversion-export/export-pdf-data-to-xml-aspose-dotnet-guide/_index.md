@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ekspor Data Formulir PDF ke XML Menggunakan Aspose.PDF untuk .NET
 ## Perkenalan
 Apakah Anda ingin mengonversi data formulir PDF ke format XML? Apa pun tujuan Anda, baik mengotomatiskan alur kerja, mengintegrasikan data ke dalam basis data, atau meningkatkan aksesibilitas data, mengekspor data PDF ke XML dapat menjadi tugas yang sangat penting. Panduan lengkap ini akan menunjukkan cara melakukannya menggunakan Aspose.PDF untuk .NET—pustaka tangguh yang dirancang khusus untuk manipulasi PDF yang lancar.
@@ -162,11 +155,3 @@ Siap menerapkan solusi ini? Cobalah di proyek Anda berikutnya dan lihat bagaiman
 - **Uji Coba Gratis**: [Cobalah Aspose](https://releases.aspose.com/pdf/net/)
 - **Lisensi Sementara**: [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

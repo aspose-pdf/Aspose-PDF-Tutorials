@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamisch XFA-formulier converteren naar standaard AcroForm in PDF
-
 
 ## Inleiding tot het converteren van dynamische XFA-formulieren naar standaard AcroForm in PDF
 
@@ -94,11 +87,3 @@ Absoluut! Je kunt meerdere XFA-formulieren in één PDF-document converteren met
 ### Waar kan ik Aspose.PDF voor Java downloaden?
 
 U kunt de Aspose.PDF voor Java-bibliotheek downloaden van [deze link](https://releases.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

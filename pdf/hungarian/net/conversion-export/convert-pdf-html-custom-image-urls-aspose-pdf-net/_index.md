@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF konvertálása HTML-be egyéni kép URL-ekkel az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -192,11 +185,3 @@ Javasoljuk, hogy próbálja meg megvalósítani ezt a megoldást a projektjeiben
    - Igen, a `CustomResourceSavingStrategy`egyéni logikát definiálhat a képek mentéséhez és hivatkozásához a konvertált HTML-fájlokban.
 3. **Használható az Aspose.PDF for .NET más nyelvekkel vagy platformokkal?**
    - Bár ez az oktatóanyag a C#-ra és a .NET-re összpontosít, az Aspose.PDF több programozási nyelven és platformon is elérhető, például Java, Python, PHP stb., hasonló képességeket kínálva.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

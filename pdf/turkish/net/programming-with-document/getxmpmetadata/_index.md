@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMP Meta Verilerini Alın
 
 ## giriiş
@@ -155,11 +149,3 @@ PDF'de mevcut olduğu sürece hem standart hem de özel meta veri özelliklerini
 
 ### Toplu PDF meta verisi çıkarma işlemini gerçekleştirmek için Aspose.PDF for .NET'i kullanabilir miyim?
 Evet, Aspose.PDF for .NET toplu işlemeyi destekler ve böylece birden fazla PDF'yi bir döngü içinde işlemenize ve her dosyadan meta verileri çıkarmanıza olanak tanır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

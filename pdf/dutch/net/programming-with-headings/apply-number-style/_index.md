@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nummerstijl toepassen in PDF-bestand
 
 ## Invoering
@@ -177,11 +171,3 @@ Absoluut! U kunt koptekststijlen aanpassen door eigenschappen zoals lettertype, 
 
 ### Hoe krijg ik een tijdelijke licentie voor Aspose.PDF?  
 U kunt een tijdelijke vergunning verkrijgen bij [hier](https://purchase.aspose.com/temporary-license/) om Aspose.PDF zonder beperkingen te testen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar un campo de cuadro de texto con Aspose.PDF para .NET: guía paso a paso
 
 ## Introducción
@@ -168,12 +161,3 @@ Aprendió a agregar un campo TextBox a un PDF con Aspose.PDF para .NET. Esta gu�
 - **Prueba gratuita y licencia temporal:** Comience con pruebas gratuitas o solicite una licencia temporal a través de [Prueba gratuita de Aspose](https://releases.aspose.com/pdf/net/)
 
 ¡Empiece hoy mismo a dominar la manipulación de PDF con Aspose.PDF para .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

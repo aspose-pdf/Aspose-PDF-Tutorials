@@ -6,12 +6,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programování s PDF stránkami
 
 Dokumentace „Programování s PDF stránkami“ pro Aspose.PDF pro .NET poskytuje podrobné návody, které vám pomohou zvládnout manipulaci a správu stránek v souboru PDF. Naučíte se, jak přidávat, odebírat, extrahovat a měnit pořadí stránek a také jak konfigurovat vlastnosti stránky, jako je velikost, orientace a okraje. Tyto návody vás provedou praktickými příklady a poskytnou vám znalosti pro efektivní práci s PDF stránkami ve vašich .NET aplikacích.
@@ -19,16 +13,6 @@ Dokumentace „Programování s PDF stránkami“ pro Aspose.PDF pro .NET poskyt
 Návody obsahují podrobné pokyny, podrobné příklady kódu a jasná vysvětlení pro snadné pochopení. Ať už jste začátečník nebo zkušený vývojář, tyto zdroje vám pomohou zvládnout funkce manipulace se stránkami PDF, které nabízí Aspose.PDF pro .NET, a otevřou vám tak nové možnosti pro vaše projekty vývoje aplikací.
 
 ## Návody
-
-{{< tutorial-card link="./rotate-pdf-page/" title="Otočte jednu stránku PDF o 180 stupňů pomocí Aspose.PDF pro .NET" imgSrc="./rotate-pdf-page/images/thumb.png" >}}
-
-{{< tutorial-card link="./split-pdf/" title="Rozdělení PDF po desáté stránce pomocí Aspose.Pdf pro .NET" imgSrc="./split-pdf/images/thumb.png" >}}
-
-{{< tutorial-card link="./rotate-pages/" title="Otočte každou stránku PDF o 180° pomocí Aspose.Pdf pro .NET" imgSrc="./rotate-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-pages/" title="Porovnávejte stránky PDF stránka po stránce pomocí Aspose.Pdf pro .NET" imgSrc="./compare-pdf-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdfs/" title="Porovnejte PDF soubory s různými velikostmi stránek pomocí Aspose.PDF pro .NET" imgSrc="./compare-pdfs/images/thumb.png" >}}
 
 | Název | Popis |
 | --- | --- | 
@@ -59,10 +43,3 @@ Návody obsahují podrobné pokyny, podrobné příklady kódu a jasná vysvětl
 | [Jak upravit zdroje stránky PDF pomocí Aspose.PDF v C#](./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/) | Naučte se upravovat zdroje stránky PDF, jako jsou fonty a obrázky, pomocí Aspose.PDF pro .NET v C#. |
 
 | [Přidat Batesovo číslování PDF pomocí Aspose – Kompletní průvodce](./add-bates-numbering-pdf-with-aspose-complete-guide/) | Kompletní průvodce přidáním Batesova číslování do PDF souborů pomocí Aspose.PDF pro .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

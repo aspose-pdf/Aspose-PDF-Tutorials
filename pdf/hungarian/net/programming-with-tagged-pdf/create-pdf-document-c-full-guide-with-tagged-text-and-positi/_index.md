@@ -30,10 +30,6 @@ title: PDF dokumentum létrehozása C# – Teljes útmutató címkézett szöveg
 url: /hu/net/programming-with-tagged-pdf/create-pdf-document-c-full-guide-with-tagged-text-and-positi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum létrehozása C# – Teljes útmutató címkézett szöveggel és pozicionálással
 
 Gondolkodtál már azon, hogyan **hozz létre PDF dokumentumot C#‑ban**, amely nem csak jól néz ki, hanem megfelelő struktúrával is rendelkezik a hozzáférhetőség érdekében? Nem vagy egyedül. Sok fejlesztő akad el, amikor üres oldal PDF‑et, címkézett tartalmat kell beágyazni, és pontosan pozicionálni a szöveget – mindezt egy lépésben.
@@ -184,8 +180,3 @@ Boldog kódolást!
 
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Create Tagged PDFs with Aspose.PDF for .NET&#58; A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

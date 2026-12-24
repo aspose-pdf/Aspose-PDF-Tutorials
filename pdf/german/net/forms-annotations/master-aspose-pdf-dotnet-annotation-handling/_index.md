@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effiziente Handhabung von PDF-Anmerkungen mit Aspose.PDF .NET
 
 ## Einführung
@@ -169,12 +162,3 @@ A5: Stellen Sie sicher, dass der Dateipfad korrekt ist, und suchen Sie nach Ausn
 - **Unterstützung**: [Aspose Forum-Support](https://forum.aspose.com/c/pdf/10)
 
 Dieser umfassende Leitfaden soll Ihnen den Einstieg in Aspose.PDF für .NET erleichtern und Ihnen helfen, die Vorteile der PDF-Anmerkungsverarbeitung zu nutzen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

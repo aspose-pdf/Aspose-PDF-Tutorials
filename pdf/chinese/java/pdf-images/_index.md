@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 图像
-
 
 在 PDF 文档领域，图像通常是有效传达信息不可或缺的一部分。在我们的系列教程中，我们将揭秘使用 Aspose.PDF for Java 进行 PDF 图像处理的艺术。无论您是想提升图像处理技能的开发人员，还是只想创建视觉上有吸引力的 PDF 文件，这些教程都将指导您掌握在基于 Java 的 PDF 中处理图像的艺术。
 
@@ -47,11 +40,3 @@
 学习如何使用 Aspose.PDF for Java 从 PDF 文件中提取图像。分步指南，包含源代码。立即解锁 PDF 图像提取功能。
 ### [使用 Java 获取 PDF 文件中嵌入图像的名称](./get-name-of-images-embedded-in-pdf-file-using-java/)
 学习如何使用 Java 和 Aspose.PDF for Java 从 PDF 文件中提取嵌入图像名称。高效 PDF 数据提取的分步指南，包含源代码。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

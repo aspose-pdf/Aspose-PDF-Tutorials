@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man effektivt tar bort specifika sidor från en PDF med hjälp av Aspose.PDF för .NET
 
 ## Introduktion
@@ -170,12 +163,3 @@ Testa gärna att implementera den här lösningen i din nästa .NET-applikation!
 - **Supportforum**: [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10)
 
 Med dessa resurser är du väl rustad att börja använda Aspose.PDF för .NET i dina projekt. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

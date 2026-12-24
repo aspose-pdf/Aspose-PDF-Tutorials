@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programación con sellos y marcas de agua
-
 
 Los tutoriales de Aspose.PDF "Programación con sellos y marcas de agua" para .NET te guían paso a paso para añadir sellos y marcas de agua a tus documentos PDF. Aprenderás a personalizar sellos, aplicar marcas de agua de texto y gráficos, y gestionar su posición y apariencia. Estos tutoriales te ayudarán a añadir una capa de seguridad e identificación a sus archivos PDF de forma sencilla y eficaz.
 
@@ -47,11 +40,3 @@ Los tutoriales de Aspose.PDF "Programación con sellos y marcas de agua" para .N
 | [Cambiar la opacidad del PDF con Aspose.PDF – Guía completa en C#](./change-pdf-opacity-with-aspose-pdf-complete-c-guide/) | Aprenda a modificar la opacidad de un PDF usando Aspose.PDF en C# con esta guía paso a paso. |
 | [Agregar transparencia a PDF con Aspose.PDF – Guía completa en C#](./add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/) | Aprenda a aplicar transparencia a sus documentos PDF usando Aspose.PDF para .NET con esta guía completa en C#. |
 | [Cómo establecer opciones de numeración Bates en C# – guía completa](./how-to-set-bates-numbering-options-in-c-complete-guide/) | Aprenda a configurar opciones de numeración Bates en PDFs usando Aspose.PDF para .NET con esta guía paso a paso. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

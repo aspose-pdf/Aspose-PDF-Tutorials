@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # विशेष पेज प्राप्त करें
 
 ## परिचय
@@ -142,11 +136,3 @@ Aspose.PDF को पूर्ण कार्यक्षमता के ल�
 
 ### क्या मेरे द्वारा निकाले जा सकने वाले पृष्ठों की संख्या की कोई सीमा है?  
 नहीं, आप जितने पृष्ठों को निकाल सकते हैं या जिन पर काम कर सकते हैं, उसकी कोई सीमा नहीं है, बशर्ते आपका लाइसेंस इसका समर्थन करता हो।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

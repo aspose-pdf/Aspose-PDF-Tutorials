@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.PDF के साथ PDF निर्माण और संशोधन में महारत हासिल करें
 प्रोग्रामेटिक रूप से PDF दस्तावेज़ बनाना, संशोधित करना और बढ़ाना उनकी जटिल संरचना के कारण चुनौतीपूर्ण हो सकता है। Aspose.PDF for Java के साथ, डेवलपर्स मज़बूत कोड उदाहरणों का उपयोग करके इन कार्यों को कुशलतापूर्वक प्रबंधित कर सकते हैं। यह ट्यूटोरियल आपको एक नया PDF दस्तावेज़ बनाने और सहेजने, पृष्ठ जोड़ने और पृष्ठभूमि छवियाँ डालने के बारे में मार्गदर्शन करता है।
 
@@ -184,11 +179,3 @@ PDF को संभालते समय संसाधनों का क�
 - **खरीदना**: पूर्ण सुविधा तक पहुंच के लिए लाइसेंस प्राप्त करें [Aspose खरीद](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: Aspose.PDF को निःशुल्क परीक्षण के साथ आज़माएँ [यहाँ](https://releases.aspose.com/pdf/java/)
 - **अस्थायी लाइसेंस**: इसके माध्यम से अनुरोध करें [इस लिंक](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

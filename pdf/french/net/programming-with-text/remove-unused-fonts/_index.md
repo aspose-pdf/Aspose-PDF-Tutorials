@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les polices inutilisées dans un fichier PDF
 
 ## Introduction
@@ -151,11 +145,3 @@ Cela pourrait se produire, en fonction des polices supprimées et de la manière
 
 ### Existe-t-il une méthode alternative pour supprimer les polices inutilisées ?
 Aspose.PDF pour .NET est très efficace à cet effet, bien que d'autres bibliothèques ou outils puissent offrir des fonctionnalités similaires.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

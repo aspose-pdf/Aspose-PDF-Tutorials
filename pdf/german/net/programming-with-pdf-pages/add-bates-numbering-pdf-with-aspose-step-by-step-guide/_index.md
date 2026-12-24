@@ -49,10 +49,6 @@ title: Bates-Nummerierung zu PDF mit Aspose hinzufügen – Schritt‑für‑Sch
 url: /de/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates-Nummerierung zu PDF hinzufügen mit Aspose – Schritt‑für‑Schritt‑Anleitung
 
 Bates-Nummerierung zu PDF hinzufügen mit Aspose.Pdf ist einfach, sobald Sie die grundlegenden Schritte verstehen. Wenn Sie zusätzlich ein leeres PDF hinzufügen oder PDF programmgesteuert erzeugen möchten, deckt dieser Leitfaden alles ab, was Sie benötigen.
@@ -259,17 +255,10 @@ Nächste Schritte, die Sie erkunden könnten:
 
 * **create pdf as
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man Seitenzahlen in PDFs mit Aspose.PDF für .NET hinzufügt und anpasst | Dokumenten‑Manipulations‑Leitfaden](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Wie man am Ende eines PDFs eine leere Seite mit Aspose.PDF für .NET hinzufügt | Schritt‑für‑Schritt‑Leitfaden](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [PDF‑Dokument mit Aspose.PDF erstellen – Seite, Form hinzufügen & speichern](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

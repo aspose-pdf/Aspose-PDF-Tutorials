@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเชื่อมไฟล์ PDF ใน Java โดยใช้ Aspose.PDF
 ## คู่มือทีละขั้นตอนอย่างครอบคลุม
 
@@ -157,11 +152,3 @@ A5: ใช้บล็อก try-catch เพื่อจัดการข้�
 - **ทดลองใช้งานฟรี**- [Aspose เวอร์ชัน PDF ฟรี](https://releases.aspose.com/pdf/java/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

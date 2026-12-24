@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-strukturelement
-
 
 ## Utforska grunderna i PDF-struktur
 
@@ -44,11 +37,3 @@ Lär dig hur du skapar taggade PDF-filer i Java med Aspose.PDF för Java. Vår s
 Strukturelement för PDF-textblock i Java – en steg-för-steg-guide med Aspose.PDF för Java.
 ### [Textstrukturelement i PDF med Java](./text-structure-elements-in-pdf-using-java/)
 Lär dig hur du manipulerar PDF-textstrukturer i Java med Aspose.PDF för Java. Utforska steg-för-steg-guider med källkod för effektiv hantering av PDF-text.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

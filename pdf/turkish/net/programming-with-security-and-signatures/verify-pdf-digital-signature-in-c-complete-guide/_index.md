@@ -26,15 +26,6 @@ title: C#'te PDF Dijital İmzasını Doğrulama – Tam Kılavuz
 url: /tr/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-complete-guide/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta PDF Dijital İmzasını Doğrulama – Tam Kılavuz
 
 PDF dijital imzasını **doğrulamanız** gerektiğinde ama nereden başlayacağınızı bilemediğiniz oldu mu? Tek başınıza değilsiniz. Birçok geliştirici, imzalı bir PDF'nin hâlâ güvenilir olup olmadığını, özellikle belge birden fazla sistem arasında dolaştığında, doğrulamak zorunda kaldığında bir engelle karşılaşıyor.  
@@ -278,8 +269,3 @@ Deney yapmaktan çekinmeyin—dosya yolunu değiştirin, daha fazla imza ekleyin
 ---
 
 ![PDF dijital imza doğrulama diyagramı](verify-pdf-signature.png "PDF dijital imza doğrulama")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

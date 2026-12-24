@@ -21,10 +21,6 @@ title: 创建空白 PDF 页面 – 添加、裁剪与调整图像大小的完整
 url: /zh/net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建空白 PDF 页面 – 完整 C# 教程
 
 是否曾经需要 **创建空白 PDF 页面**，随后在其上放置一张图片，却不知从何入手？你并不孤单。在许多实际应用中——比如发票、产品目录或快速报表生成器——你会需要一个全新的 PDF 画布，放入图片，可能还要裁剪它，最后调整大小。
@@ -259,8 +255,3 @@ class CreatePdfWithCroppedImage
 有什么新需求想尝试？欢迎留言讨论，保持交流。祝编码愉快！  
 
 ![使用 C# 创建带裁剪图像的空白 PDF 页面](https://example.com/placeholder-image.png "使用 C# 创建带裁剪图像的空白 PDF 页面")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

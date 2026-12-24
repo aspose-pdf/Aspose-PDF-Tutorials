@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Convert PDF to PDF/A-3B Using Aspose.PDF for .NET
 
 ## Introduction
@@ -147,8 +140,6 @@ In this tutorial, we explored how to convert PDF files to PDF/A-3B format using 
 1. **What is PDF/A-3B?**
    - PDF/A-3B is an ISO-standardized version of PDF specialized for long-term digital preservation.
    
-   
-   
 4. **Where can I find more resources on Aspose.PDF for .NET?**
    - Visit the [Aspose Documentation](https://reference.aspose.com/pdf/net/).
    
@@ -165,11 +156,3 @@ In this tutorial, we explored how to convert PDF files to PDF/A-3B format using 
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 With this guide, you're well-equipped to start converting your PDF files to PDF/A-3B using Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

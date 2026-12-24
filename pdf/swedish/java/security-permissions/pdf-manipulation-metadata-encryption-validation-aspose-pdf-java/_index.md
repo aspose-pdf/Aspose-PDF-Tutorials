@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master PDF Manipulation: Extrahera metadata och validera kryptering med Aspose.PDF för Java
 
 ## Introduktion
@@ -185,11 +180,3 @@ Du har nu bemästrat hur man extraherar metadata och validerar kryptering med As
 - **Gratis provperiod:** Testa funktioner med en gratis provperiod som finns tillgänglig på [Sida med gratis provperioder](https://releases.aspose.com/pdf/java/)
 
 Känn dig bemyndigad att utforska och implementera dessa lösningar i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

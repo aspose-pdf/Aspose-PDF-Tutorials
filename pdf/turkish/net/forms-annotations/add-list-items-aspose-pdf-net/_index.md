@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak PDF Formlarına Liste Öğeleri Ekleme: Eksiksiz Bir Kılavuz
 ## giriiş
 Dijital çağda, PDF formlarını dinamik liste seçenekleri ekleyerek geliştirmek, belge iş akışlarını otomatikleştirmek, anket formlarını güncellemek veya etkileşimi artırmak için önemlidir. Bu kılavuz, .NET için Aspose.PDF kullanarak mevcut bir PDF formuna liste öğelerinin nasıl ekleneceğini öğretir.
@@ -138,11 +131,3 @@ Denemeye hazır mısınız? Bu çözümleri bir sonraki projenizde uygulayın ve
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 Aspose.PDF for .NET ile ilgili anlayışınızı derinleştirmek ve yeteneklerinizi genişletmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

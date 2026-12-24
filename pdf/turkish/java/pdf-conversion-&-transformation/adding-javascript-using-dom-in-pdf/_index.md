@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'e DOM kullanarak JavaScript ekleme
-
 
 ## giriiş
 
@@ -126,11 +119,3 @@ PDF'lerdeki JavaScript desteği, PDF görüntüleyicisine ve betiklerinizin karm
 ### PDF'ler için daha gelişmiş JavaScript örneklerini nerede bulabilirim?
 
 PDF'lerde JavaScript ile ilgili gelişmiş örnekler ve kullanım durumları için Aspose.PDF for Java belgelerini inceleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

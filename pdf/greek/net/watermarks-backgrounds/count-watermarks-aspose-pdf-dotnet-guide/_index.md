@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Καταμέτρηση υδατογραφημάτων σε PDF χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -178,12 +171,3 @@ A5: Επισκεφθείτε το [Τεκμηρίωση Aspose](https://referenc
 - **Φόρουμ υποστήριξης:** https://forum.aspose.com/c/pdf/10
 
 Εφαρμόστε αυτήν τη λύση στα έργα σας σήμερα και βελτιστοποιήστε τη διαδικασία διαχείρισης εγγράφων σας όπως ποτέ άλλοτε!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

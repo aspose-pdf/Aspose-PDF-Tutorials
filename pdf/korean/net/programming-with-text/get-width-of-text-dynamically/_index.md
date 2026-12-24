@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 동적으로 텍스트 너비 가져오기
 
 ## 소개
@@ -135,11 +129,3 @@ Visual Studio의 NuGet 패키지 관리자를 통해 설치하거나 다음에�
 
 ### Aspose.PDF와 관련하여 어디에서 도움을 받을 수 있나요?
 당신은 지원과 도움을 받을 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

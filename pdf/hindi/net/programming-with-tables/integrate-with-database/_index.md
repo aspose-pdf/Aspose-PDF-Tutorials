@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में डेटाबेस के साथ एकीकृत करें
 
 ## परिचय
@@ -164,7 +158,6 @@ doc.Save(dataDir);
 Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDir);
 ```
 
-
 ## निष्कर्ष
 
 और अब यह हो गया! आपने सीखा है कि .NET के लिए Aspose.PDF का उपयोग करके डेटाबेस से डेटा को PDF फ़ाइल में कैसे एकीकृत किया जाए। इन चरणों का पालन करके, आप ऐसे गतिशील दस्तावेज़ बना सकते हैं जो न केवल कार्यात्मक हैं बल्कि दिखने में भी आकर्षक हैं। इसलिए, अगली बार जब आपको रिपोर्ट या कोई ऐसा दस्तावेज़ बनाने की आवश्यकता हो जिसके लिए संरचित डेटा की आवश्यकता हो, तो इस ट्यूटोरियल को याद रखें।
@@ -185,11 +178,3 @@ Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDi
 
 ### क्या पीडीएफ में डेटा प्रारूप अनुकूलन योग्य है?
 हाँ! Aspose.PDF तालिकाओं के लिए विभिन्न अनुकूलन विकल्प प्रदान करता है, जिसमें सेल फ़ॉर्मेटिंग, फ़ॉन्ट, रंग और बहुत कुछ शामिल है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

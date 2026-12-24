@@ -48,23 +48,11 @@ og_description: 一步步指南，构建 PDF，添加页面，转换为 PDF/X‑
 og_image_alt: 指南展示如何创建 PDF，添加三页，转换为 PDF/X‑3 并使用 Aspose.Pdf for .NET 保存。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Pdf for .NET 创建带有三页的 PDF/X‑3 文档
 在本教程中，你将学习如何使用 Aspose.Pdf for .NET 生成全新的 PDF 文档，插入三页空白页，将文件转换为符合 PDF/X‑3 标准并捕获任何转换错误，最后将结果写入磁盘。当需要从头生成行业标准的 PDF/X‑3 文件时，此方法非常实用。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-creation/create-pdf-x-3-document" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -102,12 +90,3 @@ A: 会的，`pdfDoc.Convert` 方法会创建或覆盖 `conversionLog` 指定的�
 
 **Q: 如果即使删除了有问题的对象后文档仍无法符合 PDF/X‑3 标准，会发生什么？**  
 A: 如果转换仍然失败，Aspose.Pdf 会抛出异常；`using` 块仍会释放 `Document`，且由于 `pdfDoc.Save` 仅在转换成功后才调用，任何部分输出都不会被保存。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

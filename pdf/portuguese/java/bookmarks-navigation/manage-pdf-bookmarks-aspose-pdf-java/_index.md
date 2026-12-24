@@ -65,11 +65,6 @@ url: /pt/java/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criar Estrutura de PDF e Gerenciar Marcadores com Aspose.PDF para Java
 
 ## Introdução
@@ -278,12 +273,3 @@ Sinta‑se à vontade para [experimentar implementar esta solução](https://rel
 - [Tutoriais de Marcadores e Navegação PDF para Aspose.PDF Java](/pdf/java/bookmarks-navigation/)
 - [Tutorial Aspose PDF Java: Como Controlar Ações de Abertura de PDF – Guia Avançado](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Criar PDF Interativo - Adicionar Links JavaScript Usando Aspose.PDF para Java](/pdf/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

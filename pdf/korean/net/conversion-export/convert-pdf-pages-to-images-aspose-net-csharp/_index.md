@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 페이지를 이미지로 변환하는 방법
 
 ## 소개
@@ -192,11 +185,3 @@ PDF 페이지를 이미지로 변환하는 실제 응용 프로그램은 다음�
 - **지원 포럼**: [Aspose PDF 지원](https://forum.aspose.com/c/pdf/10)
 
 이 튜토리얼을 따라 하면 Aspose.PDF for .NET을 사용하여 PDF-이미지 변환 기능을 애플리케이션에 통합할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

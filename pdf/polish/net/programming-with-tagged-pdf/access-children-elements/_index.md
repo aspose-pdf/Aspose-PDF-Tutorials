@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do elementów dziecięcych
 
 ## Wstęp
@@ -178,11 +172,3 @@ Tak, Aspose.PDF obsługuje platformę .NET Core oraz inne wersje platformy .NET 
 
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.PDF?
 Dodatkową dokumentację można znaleźć na stronie [Strona dokumentacji Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

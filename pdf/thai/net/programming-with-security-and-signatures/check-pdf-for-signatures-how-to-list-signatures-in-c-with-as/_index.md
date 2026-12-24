@@ -21,10 +21,6 @@ title: ตรวจสอบ PDF สำหรับลายเซ็น – ว
 url: /th/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบ PDF สำหรับลายเซ็น – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้อง **ตรวจสอบ PDF สำหรับลายเซ็น** แต่ไม่แน่ใจว่า API ใดจะเปิดเผยลายเซ็นได้จริงหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาหลายคนเจออุปสรรคเมื่อสัญญาหรือรายงานมาพร้อมลายเซ็นดิจิทัลที่ไม่รู้จักและต้องตรวจสอบการมีอยู่ของมันโดยโปรแกรม  
@@ -257,8 +253,3 @@ class Program
 - ผสานตรรกะนี้กับการเรนเดอร์ PDF เพื่อไฮไลท์ฟิลด์ที่ลงนามใน UI  
 
 ลองใช้งาน ปรับโค้ดให้เหมาะกับสถานการณ์ของคุณ แล้วให้ลายเซ็นพูดแทนตัวเอง ขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

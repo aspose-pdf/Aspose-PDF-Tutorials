@@ -45,10 +45,6 @@ title: Zwei PDF‑Dokumente vergleichen – Vollständiger C#‑Leitfaden
 url: /de/net/advanced-features/compare-two-pdf-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zwei PDF-Dokumente vergleichen – Vollständiger C# Leitfaden
 
 Haben Sie sich schon einmal gefragt, wie man **zwei PDF-Dokumente** vergleichen kann, ohne die Seiten manuell umzublättern? Sie sind nicht allein. Ob Sie Verträge prüfen, Design‑Revisionen kontrollieren oder einfach sicherstellen wollen, dass zwei Berichte übereinstimmen – ein zuverlässiger Nebeneinander‑Vergleich von PDFs kann Ihnen Stunden sparen.
@@ -254,17 +250,10 @@ Mögliche nächste Schritte:
 
 - Integrieren Sie die Diff‑Erstellung in eine CI‑Pipeline, sodass bei jedem Build automatisch PDF‑Ausgaben validiert werden.
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Create Multi-Layer PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
 - [How to Append Multiple PDF Files Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
 - [How to Change PDF Passwords Using Aspose.PDF for .NET&#58; Secure Your Documents Easily](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

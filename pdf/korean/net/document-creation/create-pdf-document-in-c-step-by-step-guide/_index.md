@@ -23,10 +23,6 @@ title: C#에서 PDF 문서 만들기 – 단계별 가이드
 url: /ko/net/document-creation/create-pdf-document-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 문서 만들기 – 단계별 가이드
 
 C#에서 **create pdf document**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 청구서, 보고서, 인터랙티브 폼 등을 위해 실시간으로 PDF를 생성하는 방법을 지속적으로 묻습니다. 이 튜토리얼에서는 페이지를 PDF에 추가하고, 페이지 간에 필드를 연결하며, 마지막으로 **save pdf c#**를 디스크에 저장하는 전체 실행 가능한 예제를 단계별로 살펴보겠습니다.
@@ -241,8 +237,3 @@ namespace PdfDemo
 
             // Step 6: Save the PDF document
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

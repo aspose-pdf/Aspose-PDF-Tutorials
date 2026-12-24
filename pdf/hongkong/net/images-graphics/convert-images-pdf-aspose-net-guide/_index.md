@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 將影像轉換為 PDF：逐步指南
 
 ## 介紹
@@ -173,12 +166,3 @@ Console.WriteLine("\nImage converted to PDF successfully.\nFile saved at " + out
 - [免費試用和臨時許可證](https://releases.aspose.com/pdf/net/)
 
 透過遵循本指南，您將能夠使用 Aspose.PDF for .NET 將影像到 PDF 的轉換整合到您的專案中。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

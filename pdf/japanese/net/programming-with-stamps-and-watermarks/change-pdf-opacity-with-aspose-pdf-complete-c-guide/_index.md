@@ -20,10 +20,6 @@ title: Aspose.PDFでPDFの不透明度を変更する – 完全なC#ガイド
 url: /ja/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF の不透明度を変更 – 実践的な C# チュートリアル
 
 PDF の **不透明度を変更** したいと思ったことはありますか、でもどの API 呼び出しを使えばいいか分からなかったことはありませんか？ あなただけではありません。PDF 仕様はグラフィックステートの微調整を、ほとんどの開発者が触れないいくつかの辞書の背後に隠しています。  
@@ -200,8 +196,3 @@ PDF/A でも同様の手法が機能しますが、いくつかのバリデー�
 次のステップとして、**ストローク不透明度の設定**、**線幅の調整**、さらには **ソフトマスク画像の適用** といった、より高度なグラフィックステートの調整に挑戦してみてください。これらすべては数行の辞書エントリで実現でき、PDF 仕様と Aspose の .NET API の柔軟性のおかげです。
 
 別のユースケース、例えば透かしやカラー変更のために **PDF リソースを編集** したい場合でも、パターンは同じです：対象の辞書を見つけるか作成し、キー／バリューを追加して保存するだけです。コーディングを楽しみながら、PDF の外観に対する新たなコントロールを体感してください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

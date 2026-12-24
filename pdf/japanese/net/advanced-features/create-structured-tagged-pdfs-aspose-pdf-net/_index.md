@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して、アクセス可能な構造化タグ付き PDF を作成する
 
 今日のデジタル環境において、ドキュメントのアクセシビリティを確保することは極めて重要です。このチュートリアルでは、Aspose.PDF for .NET を使用して構造化タグ付きPDFドキュメントを作成し、PDFのアクセシビリティと読みやすさを向上させる方法について説明します。
@@ -230,11 +223,3 @@ document.Save(Path.Combine(dataDir, "NestedDivisionsInArticles.pdf"));
 
 **Q3: Aspose.PDF は無料で使用できますか?**
 はい、一時ライセンスから始めて機能を評価することができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

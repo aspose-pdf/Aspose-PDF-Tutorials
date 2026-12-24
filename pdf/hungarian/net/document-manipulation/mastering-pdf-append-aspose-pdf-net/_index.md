@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-ek hozzáfűzése Aspose.PDF használatával .NET-ben
 
 ## Bevezetés
@@ -158,11 +151,3 @@ A hibaüzenet részleteiben találhatsz tippeket arra vonatkozóan, hogy mi ment
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ennek az átfogó útmutatónak a követésével most már rendelkezned kell a szükséges ismeretekkel és készségekkel ahhoz, hogy hatékonyan hozzáfűzhesd PDF fájlokat az Aspose.PDF for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

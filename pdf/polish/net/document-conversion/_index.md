@@ -6,12 +6,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja dokumentów
 
 W samouczkach konwersji dokumentów Aspose.PDF dla .NET nauczysz się, jak konwertować różne typy dokumentów, takie jak Word, Excel, HTML, obrazy itp. do plików PDF. Dowiesz się, jak konwertować istniejący dokument, korzystając z zaawansowanych opcji konwersji, takich jak układ, czcionki, obrazy, tabele i inne. Samouczki poprowadzą Cię również przez konwersję dokumentów PDF do innych formatów, takich jak Word, Excel, HTML, obrazy itp. 
@@ -73,9 +67,6 @@ Dowiesz się, jak określać ustawienia konwersji, wyodrębniać tekst i obrazy,
 | [Samouczek konwersji PDF/X‑4 – ustaw standard PDF i konwertuj PDF przy użyciu Aspose](./pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/) | Dowiedz się, jak ustawić standard PDF/X‑4 i konwertować pliki PDF przy użyciu Aspose.PDF dla .NET. |
 | [Konwersja Aspose PDF w C# – Przewodnik krok po kroku](./aspose-pdf-conversion-in-c-step-by-step-guide/) | Dowiedz się, jak konwertować pliki PDF przy użyciu Aspose.PDF w C# dzięki szczegółowemu przewodnikowi krok po kroku. |
 
-
-
-
 | [Konwertuj docx do pdf w C# – Kompletny przewodnik krok po kroku](./convert-docx-to-pdf-in-c-complete-step-by-step-guide/) | Dowiedz się, jak konwertować pliki DOCX do PDF w C# przy użyciu Aspose.PDF dla .NET w tym kompletnym przewodniku krok po kroku. |  
 | [Dodaj profil ICC i konwertuj PDF do PDF/X‑4 – przewodnik C#](./add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/) | Dowiedz się, jak dodać profil ICC i konwertować PDF do PDF/X‑4 w C# przy użyciu Aspose.PDF. |
 | [Jak zapisać PDF przy użyciu Aspose – Kompletny przewodnik konwersji C#](./how-to-save-pdf-with-aspose-complete-c-conversion-guide/) | Dowiedz się, jak zapisać PDF przy użyciu Aspose w pełnym przewodniku konwersji C#, krok po kroku. |
@@ -83,10 +74,3 @@ Dowiesz się, jak określać ustawienia konwersji, wyodrębniać tekst i obrazy,
 | [Dodaj numerację Bates do DOCX i konwertuj do PDF – Kompletny przewodnik C#](./add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/) | Dowiedz się, jak dodać numerację Bates do dokumentu DOCX i przekonwertować go na PDF przy użyciu Aspose.PDF dla .NET w pełnym przewodniku C#. |
 | [Jak ustawić ICC w konwersji Aspose PDF – kompletny przewodnik](./how-to-set-icc-in-aspose-pdf-conversion-complete-guide/) | Dowiedz się, jak skonfigurować profil ICC podczas konwersji PDF przy użyciu Aspose.PDF dla .NET w tym szczegółowym przewodniku krok po kroku. |
 | [Jak używać Aspose do konwersji PDF do PDF/X‑1A z ICC](./how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/) | Dowiedz się, jak konwertować pliki PDF do formatu PDF/X‑1A z użyciem profilu ICC przy pomocy Aspose.PDF dla .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

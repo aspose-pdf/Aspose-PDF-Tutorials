@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro zabezpečení a oprávnění PDF v Aspose.PDF v Javě
 
 Naše tutoriály o zabezpečení a oprávněních ukazují, jak chránit dokumenty PDF pomocí nástroje Aspose.PDF pro Javu. Tyto podrobné návody vás naučí, jak implementovat ochranu heslem, používat digitální podpisy, konfigurovat oprávnění dokumentů, redigovat citlivý obsah a programově řídit přístup k vašim souborům PDF. Každý tutoriál obsahuje kompletní příklady kódu Java pro běžné scénáře zabezpečení, které vám pomohou vytvářet aplikace, jež zachovávají důvěrnost a integritu dokumentů.
@@ -44,11 +39,3 @@ Výukový program pro Aspose.PDF v Javě
 - [Stáhnout Aspose.PDF pro Javu](https://releases.aspose.com/pdf/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

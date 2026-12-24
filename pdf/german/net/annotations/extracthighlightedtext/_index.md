@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markierten Text in PDF-Datei extrahieren
 
 ## Einführung
@@ -120,11 +114,3 @@ Ja, Sie können den Code problemlos ändern, um den extrahierten Text in einer T
 
 ### Unterstützt Aspose.PDF neben .NET auch andere Plattformen?  
 Ja, Aspose.PDF unterstützt auch Java und andere Plattformen und bietet ähnliche Funktionen in verschiedenen Umgebungen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

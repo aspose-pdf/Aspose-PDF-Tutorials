@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come annotare i PDF in Java con annotazioni barrate utilizzando Aspose.PDF
 
 Sfrutta appieno il potenziale della manipolazione dei PDF con Aspose.PDF per Java imparando ad annotare e salvare i file PDF con annotazioni barrate. Questa guida completa ti guiderà nell'inizializzazione di un documento, nella ricerca di frammenti di testo, nella creazione di annotazioni e nel salvataggio del documento annotato.
@@ -193,11 +188,3 @@ Puoi aggiungerlo tramite dipendenze Maven o Gradle, come mostrato in questo tuto
 
 **2. Posso annotare i PDF in modo diverso dalle annotazioni barrate utilizzando Aspose.PDF per Java?**
 Sì, puoi creare varie annotazioni come evidenziazioni, sottolineature e altro ancora.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

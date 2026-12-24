@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在一個 PDF 檔案中新增不同的標題
-
 
 ## 使用 Java 在一個 PDF 檔案中新增不同頁首的簡介
 
@@ -118,11 +111,3 @@ pdfDocument.save("output.pdf");
 ### 在哪裡可以找到更多 Aspose.PDF for Java 的範例和文件？
 
 您可以在以下位置探索全面的文件和範例 [Aspose.PDF for Java API 參考](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

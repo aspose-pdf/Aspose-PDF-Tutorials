@@ -46,10 +46,6 @@ url: /ja/java/document-creation/create-professional-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for JavaでカスタムPDFページサイズを設定する方法
 
 ## はじめに
@@ -307,12 +303,3 @@ A: もちろんです。保存前に `document.convertToPdfA()` を呼び出す�
 - [Aspose.PDF for JavaでPDF作成とカスタマイズをマスターする：カスタムPDFを簡単に作成](/pdf/java/document-creation/aspose-pdf-java-create-custom-pdfs/)
 - [Aspose.PDF for Javaを使用してPDFにページ番号を追加する完全ガイド](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
 - [包括的ガイド：Aspose.PDF for JavaでPDFを作成・スタイル設定](/pdf/java/document-creation/create-style-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

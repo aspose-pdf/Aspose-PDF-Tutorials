@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML เป็น PDF
 
 ## การแนะนำ
@@ -141,11 +135,3 @@ Aspose.PDF ต้องมีใบอนุญาตจึงจะใช้ง
 
 ### ฉันจะจัดการไฟล์ XML ขนาดใหญ่ได้อย่างไร
 สำหรับไฟล์ XML ขนาดใหญ่ คุณสามารถใช้คุณลักษณะการจัดการหน่วยความจำที่มีประสิทธิภาพของ Aspose.PDF และประมวลผล XML เป็นกลุ่มเพื่อหลีกเลี่ยงปัญหาด้านประสิทธิภาพการทำงาน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

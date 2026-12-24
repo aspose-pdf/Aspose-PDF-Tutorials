@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak przekonwertować stronę PDF na obraz EMF przy użyciu Aspose.PDF dla .NET
 
 ## Wstęp
@@ -172,11 +165,3 @@ W tym samouczku omówiliśmy, jak przekonwertować stronę PDF na obraz EMF przy
 - **Wsparcie**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Zacznij wdrażać to rozwiązanie już dziś i usprawnij obieg dokumentów w swoich firmach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

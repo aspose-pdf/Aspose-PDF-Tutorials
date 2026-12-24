@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java का उपयोग करके आसानी से इंटरैक्टिव PDF फ़ॉर्म बनाएँ
 
 ## परिचय
@@ -267,11 +262,3 @@ doc.save(outputDir + "/RadioButtonTableSample.pdf");
 - यदि विकल्प सही ढंग से प्रदर्शित नहीं हो रहे हों तो तालिका और कक्ष निर्देशांक की दोबारा जांच करें।
 
 यह गाइड आपको Aspose.PDF for Java का उपयोग करके इंटरैक्टिव PDF फ़ॉर्म बनाने के लिए आवश्यक उपकरण प्रदान करता है। अपने दस्तावेज़ों को विशिष्ट आवश्यकताओं के अनुरूप बनाने के लिए विभिन्न फ़ील्ड प्रकारों और कॉन्फ़िगरेशन के साथ प्रयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 通过 JavaScript 增强 PDF
 
 ## 介绍
@@ -172,11 +165,3 @@ doc.Save(outputPath);
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 立即使用 Aspose.PDF for .NET 踏上您的 PDF 定制之旅，开启文档管理的新可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie manipulacji formularzami PDF w .NET z tekstem arabskim przy użyciu Aspose.PDF
 
 ## Wstęp
@@ -179,11 +172,3 @@ Gotowy, aby wykorzystać te umiejętności w praktyce? Wdróż to rozwiązanie j
 - **Forum wsparcia**: [Dołącz do społeczności Aspose](https://forum.aspose.com/c/pdf/10)
 
 Teraz, gdy posiadasz wiedzę na temat pracy z plikami PDF w środowisku .NET, możesz zacząć wdrażać te zaawansowane funkcje w swoich projektach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

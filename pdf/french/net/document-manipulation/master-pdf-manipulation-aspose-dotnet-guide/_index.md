@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtrisez la manipulation PDF avec Aspose.PDF .NET : un guide complet pour l'automatisation des documents
 
 ## Introduction
@@ -213,11 +206,3 @@ Les prochaines étapes incluent l’exploration de fonctionnalités plus avancé
 - **Licence temporaire :** [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 
 N'hésitez pas à explorer ces ressources et à exploiter tout le potentiel d'Aspose.PDF pour .NET dans vos projets !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

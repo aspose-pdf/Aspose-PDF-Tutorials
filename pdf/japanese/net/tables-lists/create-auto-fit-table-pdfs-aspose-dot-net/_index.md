@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET で自動調整 PDF テーブルを作成する方法
 
 ## 導入
@@ -189,11 +182,3 @@ Aspose.PDF for .NET を使用して、自動調整された表を含む PDF ド�
 - **ライブラリをダウンロード**： [NuGet リリース](https://releases.aspose.com/pdf/net/)
 - **ライセンスを購入**： [Aspose 購入ページ](https://purchase.aspose.com/buy)
 - **無料トライアルとライセンス**： [臨時免許申請](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

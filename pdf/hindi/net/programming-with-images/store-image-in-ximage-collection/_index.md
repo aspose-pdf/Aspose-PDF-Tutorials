@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि को XImage संग्रह में संग्रहीत करें
 
 ## परिचय
@@ -169,11 +163,3 @@ Aspose एक निःशुल्क परीक्षण और विभि
 
 ### क्या पीडीएफ में जोड़े गए चित्रों पर संपीड़न लागू करने का कोई तरीका है?
 हां, पीडीएफ में छवियां जोड़ते समय, आप फ़्लैट जैसी संपीड़न विधियों का उपयोग करने के लिए छवि फ़िल्टर प्रकार निर्दिष्ट कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

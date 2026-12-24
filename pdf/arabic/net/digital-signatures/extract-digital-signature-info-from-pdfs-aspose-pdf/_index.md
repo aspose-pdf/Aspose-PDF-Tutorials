@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخراج معلومات التوقيع الرقمي من ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -238,11 +231,3 @@ if (!string.IsNullOrEmpty(sigName))
 - [منتدى دعم المجتمع](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا لاستخراج التوقيعات الرقمية والتحقق منها بثقة في مستندات PDF باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

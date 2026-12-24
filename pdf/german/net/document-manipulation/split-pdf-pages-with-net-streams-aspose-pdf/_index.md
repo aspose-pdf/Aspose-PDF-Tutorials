@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Teilen Sie PDF-Seiten von einer bestimmten Seite mithilfe von .NET-Streams mit Aspose.PDF
 
 ## Einführung
@@ -155,12 +148,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie PDF-Dateien ab einer bestimmten S
 - **Kostenlose Testversion**: Beginnen Sie mit einer kostenlosen Testversion, um alle Funktionen zu testen: [Kostenlose Testversion herunterladen](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz**: Beantragen Sie eine vorläufige Lizenz [Hier](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**Brauchen Sie Hilfe? Besuchen Sie das Aspose-Supportforum unter [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

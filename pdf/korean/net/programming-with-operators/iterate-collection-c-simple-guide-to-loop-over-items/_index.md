@@ -22,10 +22,6 @@ title: C# 컬렉션 반복 – 항목을 순회하는 간단 가이드
 url: /ko/net/programming-with-operators/iterate-collection-c-simple-guide-to-loop-over-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 컬렉션 반복 C# – Foreach 루프 예제로 항목을 순회하는 방법
 
 컬렉션을 **iterate collection C#** 해야 하는데 어떤 구문이 가장 깔끔한 코드를 제공하는지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트에서 우리는 몇 개의 문자열을 출력하기 위해 장황한 `for` 루프를 작성하곤 합니다—시간도 낭비하고 가독성도 떨어집니다. 좋은 소식은? 단 하나의 `foreach` 루프만으로 객체에서 모든 이름을 추출하고 **display string list** 를 몇 초 만에 보여줄 수 있다는 것입니다.
@@ -220,8 +216,3 @@ System.Threading.Tasks.Parallel.ForEach(signatureNames, name =>
 - 비동기 스트림을 위한 `IAsyncEnumerable<T>` 사용하기
 
 한 번 직접 해보고 `foreach` 구문의 다재다능함을 체감해 보세요. 엣지 케이스나 성능에 대한 질문이 있으면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

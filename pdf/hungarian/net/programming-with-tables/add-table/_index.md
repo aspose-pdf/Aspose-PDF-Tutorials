@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat hozzáadása PDF fájlban
 
 ## Bevezetés
@@ -144,11 +138,3 @@ Igen, az Aspose.PDF lehetővé teszi a cellák vízszintes vagy függőleges egy
 
 ### Hozzáadhatok egy táblázatot egy adott oldalhoz a PDF-ben?
 Abszolút! Ahelyett, hogy `Pages[1]`, megadhatja bármely oldalszámot, ahová a táblázatot be szeretné szúrni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

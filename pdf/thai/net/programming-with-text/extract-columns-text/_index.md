@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกคอลัมน์ข้อความในไฟล์ PDF
 
 ## การแนะนำ
@@ -139,11 +133,3 @@ Console.WriteLine("\nColumns text extracted successfully from Pages of PDF Docum
 
 ### ฉันจะจัดการไฟล์ PDF ขนาดใหญ่ที่มีจำนวนหลายพันหน้าได้อย่างไร  
 สำหรับ PDF ขนาดใหญ่ ควรประมวลผลเอกสารเป็นส่วนๆ โดยแยกข้อความจากหน้าหลายๆ หน้าในแต่ละครั้งเพื่อหลีกเลี่ยงการใช้หน่วยความจำสูง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

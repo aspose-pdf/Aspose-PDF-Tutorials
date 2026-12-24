@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här lägger du till en bildrubrik till PDF-filer med Aspose.PDF för .NET: En omfattande steg-för-steg-guide
 ## Introduktion
 Att skapa varumärken och formatera PDF-dokument kan vara utmanande, särskilt när du behöver lägga till bildrubriker som företagslogotyper eller titlar på varje sida. Den här guiden guidar dig genom att använda Aspose.PDF för .NET för att effektivt lägga till en bildrubrik i dina PDF-filer.
@@ -122,11 +115,3 @@ A5: En gratis provperiod är tillgänglig. Överväg att köpa en licens för ko
 - **Gratis provperiod:** [Testa Aspose.PDF gratis](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens:** [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

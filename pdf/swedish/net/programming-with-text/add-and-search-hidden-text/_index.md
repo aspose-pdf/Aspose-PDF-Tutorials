@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till och sök efter dold text i PDF-fil
 
 ## Introduktion
@@ -167,11 +161,3 @@ Du kan komma åt dokumentationen [här](https://reference.aspose.com/pdf/net/).
 
 ### Hur kan jag få support om jag stöter på problem?  
 För support kan du besöka Aspose-forumen [här](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

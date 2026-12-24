@@ -23,10 +23,6 @@ title: Ověření digitálního podpisu PDF v C# – Kompletní průvodce Aspose
 url: /cs/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověření digitálního podpisu PDF – Kompletní průvodce v C#
 
 Už jste se někdy zamýšleli **jak ověřit digitální podpis PDF** souborů, které přicházejí od partnera nebo klienta? Možná jste dostali podepsanou smlouvu a potřebujete mít jistotu, že podpis nebyl pozměněn. Dobrou zprávou je, že nemusíte psát kryptografický kód od nuly — Aspose.PDF to udělá za vás. V tomto tutoriálu uvidíte přesně **jak ověřit podpis PDF** pomocí několika řádků C# a proč je každý krok důležitý.
@@ -216,8 +212,3 @@ Probrali jsme **jak validovat digitální podpis PDF** soubory pomocí Aspose.PD
 - Kombinovat tuto kontrolu s OCR (Aspose.OCR) pro extrakci podepsaného textu pro auditní stopy.  
 
 Vyzkoušejte to, upravte cestu tak, aby ukazovala na vaše vlastní podepsané PDF a nechte kód udělat těžkou práci. Pokud narazíte na problémy, zanechte komentář — šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

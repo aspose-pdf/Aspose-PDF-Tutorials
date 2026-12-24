@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ khoảng cách ký tự trong PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -221,11 +214,3 @@ Aspose.PDF cung cấp các tính năng toàn diện và dễ sử dụng, khiế
 
 **4. Có ảnh hưởng gì đến hiệu suất khi sử dụng Aspose.PDF cho các tài liệu lớn không?**
 Mặc dù Aspose.PDF được tối ưu hóa về hiệu suất, việc xử lý các tài liệu rất lớn có thể đòi hỏi những cân nhắc bổ sung như quản lý bộ nhớ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

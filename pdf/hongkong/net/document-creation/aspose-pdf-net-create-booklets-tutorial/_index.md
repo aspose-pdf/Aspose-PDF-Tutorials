@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 建立 PDF 小冊子：綜合教學課程
 
 ## 介紹
@@ -154,11 +147,3 @@ public class Feature2_MakeBookletFromPDF
 - **臨時執照**： [申請臨時執照](https://purchase.aspose.com/temporary-license/) 
 
 透過這份全面的指南，您可以在應用程式中利用 Aspose.PDF for .NET 的強大功能。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

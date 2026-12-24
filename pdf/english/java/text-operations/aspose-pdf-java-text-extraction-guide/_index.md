@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Text Extraction from PDFs Using Aspose.PDF Java: A Comprehensive Guide
 
 ## Introduction
@@ -223,11 +218,3 @@ To further enhance your skills, explore additional features of Aspose.PDF and co
 - **Support Forum**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 We hope this tutorial has equipped you with the tools and knowledge to start leveraging Aspose.PDF for Java in your projects. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

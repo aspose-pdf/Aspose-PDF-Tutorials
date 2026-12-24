@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 向 PDF 文档添加删除 Javascript
 
 ## 介绍
@@ -148,11 +142,3 @@ Console.WriteLine("Javascript added/removed successfully.");
 
 ### 删除 JavaScript 是否会影响 PDF 的其余内容？
 不会，删除 JavaScript 只会影响脚本本身。PDF 的内容保持不变。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

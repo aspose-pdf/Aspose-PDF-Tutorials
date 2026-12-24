@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera bilder från PDF-fil
 
 ## Introduktion
@@ -135,11 +129,3 @@ Ja, så länge du anger rätt lösenord kan Aspose.PDF för .NET öppna kryptera
 
 ### Hur kan jag installera Aspose.PDF för .NET?
 Du kan ladda ner den från [Aspose.PDF för .NET-sida](https://releases.aspose.com/pdf/net/) eller installera den med NuGet i Visual Studio.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

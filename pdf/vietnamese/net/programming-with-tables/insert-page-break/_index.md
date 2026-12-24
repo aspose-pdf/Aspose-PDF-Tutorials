@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn ngắt trang vào tệp PDF
 
 ## Giới thiệu
@@ -160,11 +154,3 @@ Chắc chắn rồi! Bạn có thể chèn ngắt trang bằng cách thêm các 
 
 ### Có thể quản lý bố cục PDF một cách linh hoạt không?  
 Có, Aspose.PDF cung cấp nhiều công cụ khác nhau để quản lý bố cục một cách linh hoạt, bao gồm xử lý ngắt trang, lề và nhiều chức năng khác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

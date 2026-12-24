@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać stemple z numerami stron w plikach PDF za pomocą Aspose.PDF dla .NET
 
 W dzisiejszej erze cyfrowej skuteczne zarządzanie dokumentami jest kluczowe dla firm. Dodawanie numerów stron do plików PDF poprawia zarówno czytelność, jak i organizację. Ten przewodnik pokaże Ci, jak bezproblemowo dodać stempel z numerem strony do dokumentów PDF za pomocą Aspose.PDF dla .NET.
@@ -161,11 +154,3 @@ Aby lepiej poznać możliwości pliku Aspose.PDF, zapoznaj się z jego obszerną
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, powinieneś być dobrze wyposażony do implementacji i dostosowywania stempli numeracji stron w dokumentach PDF przy użyciu Aspose.PDF dla .NET. Poznaj więcej, aby odblokować bardziej zaawansowane funkcje przetwarzania dokumentów dzięki Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Comment utiliser Aspose pour convertir un PDF en PDF/X‑1A avec ICC
 url: /fr/net/document-conversion/how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser Aspose pour convertir un PDF en PDF/X‑1A avec ICC
 
 Si vous avez besoin de **how to use Aspose** pour une conversion PDF fiable, ce guide vous montre exactement comment convertir un PDF ordinaire en fichier PDF/X‑1A tout en **spécifiant un profil ICC**. L'approche fonctionne avec la dernière version d'Aspose.Pdf pour .NET et ne nécessite que quelques lignes de code.
@@ -143,8 +139,6 @@ L’objet **pdf conversion options** est celui où vous indiquez à Aspose quel 
 
 Assembler les trois étapes donne un programme autonome que vous pouvez copier‑coller dans Visual Studio, Rider ou tout éditeur .NET.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -152,8 +146,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment définir l’ICC dans la conversion PDF Aspose – Guide complet](/pdf/english/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
 - [Comment convertir des PDF en PDF/A avec Aspose.PDF pour Java : guide étape par étape](/pdf/english/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
 - [Comment suivre la progression de la conversion PDF avec Aspose.PDF pour .NET : guide étape par étape](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

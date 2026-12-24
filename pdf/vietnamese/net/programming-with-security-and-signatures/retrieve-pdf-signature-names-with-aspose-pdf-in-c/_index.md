@@ -51,10 +51,6 @@ title: Lấy tên chữ ký PDF bằng Aspose.PDF trong C#
 url: /vi/net/programming-with-security-and-signatures/retrieve-pdf-signature-names-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy xuất tên chữ ký PDF với Aspose.PDF trong C#
 
 Bạn đã bao giờ **truy xuất tên chữ ký PDF** nhưng không chắc nên gọi API nào? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn này khi làm việc với các PDF đã ký. Tin tốt là gì? Với Aspose.PDF cho .NET, bạn có thể tải một tài liệu PDF trong C# và lấy ra mọi tên trường chữ ký chỉ trong vài dòng mã.
@@ -251,8 +247,3 @@ Hãy thoải mái thử nghiệm, tùy chỉnh đầu ra console, hoặc tích h
 - [Extract Digital Signature Info from PDFs with Aspose.PDF](/pdf/english/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

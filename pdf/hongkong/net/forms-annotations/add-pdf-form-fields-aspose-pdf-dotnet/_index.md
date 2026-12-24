@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Pdf for .NET 向 PDF 新增表單欄位：綜合指南
 
 ## 介紹
@@ -200,11 +193,3 @@ using Aspose.Pdf.Facades;
 
 **問題 4：我可以以程式設計方式新增表單欄位而不修改現有內容嗎？**
 - 是的，您可以新增表單欄位而不改變現有內容。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

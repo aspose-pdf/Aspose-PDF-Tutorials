@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-beveiliging en machtigingen tutorials voor Aspose.PDF Java
 
 Onze tutorials over beveiliging en machtigingen laten zien hoe u PDF-documenten kunt beveiligen met Aspose.PDF voor Java. Deze stapsgewijze handleidingen leren u hoe u wachtwoordbeveiliging implementeert, digitale handtekeningen toepast, documentmachtigingen configureert, gevoelige inhoud redigeert en de toegang tot uw PDF-bestanden programmatisch beheert. Elke tutorial bevat complete Java-codevoorbeelden voor veelvoorkomende beveiligingsscenario's, waarmee u applicaties kunt bouwen die de vertrouwelijkheid en integriteit van documenten waarborgen.
@@ -44,11 +39,3 @@ Een codetutorial voor Aspose.PDF Java
 - [Download Aspose.PDF voor Java](https://releases.aspose.com/pdf/java/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

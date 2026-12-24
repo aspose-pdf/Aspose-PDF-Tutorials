@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi PDF: Ekstrak Metadata & Validasi Enkripsi Menggunakan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -185,11 +180,3 @@ Anda kini telah menguasai ekstraksi metadata dan validasi enkripsi menggunakan A
 - **Uji Coba Gratis:** Cobalah fitur dengan uji coba gratis yang tersedia di [Halaman Uji Coba Gratis](https://releases.aspose.com/pdf/java/)
 
 Merasa berdaya untuk mengeksplorasi dan menerapkan solusi ini dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

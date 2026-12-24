@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átlátszó PDF fájlok létrehozása az Aspose.PDF segítségével Java-ban: Teljes körű útmutató
 
 ## Bevezetés
@@ -205,11 +200,3 @@ Megtanultad, hogyan hozhatsz létre átlátszó elemekkel rendelkező PDF-eket a
 - **Ingyenes próbaverzió**: Kezdje el egy ingyenes próbaverzióval a következő címen: [Ingyenes próbaoldal](https://releases.aspose.com/pdf/java/).
 - **Ideiglenes engedély**: Szerezzen be ideiglenes licencet a teljes funkcionalitás teszteléséhez ezen a készüléken [oldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatási fórum**: Csatlakozz a beszélgetésekhez és kérj segítséget a következő oldalon: [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

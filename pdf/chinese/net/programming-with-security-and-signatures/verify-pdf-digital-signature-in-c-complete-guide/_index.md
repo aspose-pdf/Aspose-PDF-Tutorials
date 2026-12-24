@@ -22,10 +22,6 @@ title: 在 C# 中验证 PDF 数字签名 – 完整指南
 url: /zh/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中验证 PDF 数字签名 – 完整指南
 
 是否曾经需要**验证 PDF 数字签名**却不知从何入手？你并不孤单。许多开发者在需要确认已签名的 PDF 是否仍然可信时会卡住，尤其是当文档在多个系统之间流转时。  
@@ -269,8 +265,3 @@ Log.Information("Signature {Name} status: {Status}", sigName, compromised ? "Com
 ---
 
 ![Verify PDF digital signature diagram](verify-pdf-signature.png "Verify PDF digital signature")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

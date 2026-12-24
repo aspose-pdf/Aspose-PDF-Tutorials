@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak převést PDF do HTML s vlastními URL adresami obrázků pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -192,11 +185,3 @@ Doporučujeme vám vyzkoušet implementaci tohoto řešení ve vašich projektec
    - Ano, s použitím `CustomResourceSavingStrategy`můžete definovat vlastní logiku pro ukládání a odkazování na obrázky v převedených souborech HTML.
 3. **Je možné použít Aspose.PDF pro .NET s jinými jazyky nebo platformami?**
    - Ačkoli se tento tutoriál zaměřuje na C# a .NET, Aspose.PDF je k dispozici pro více programovacích jazyků a platforem, jako je Java, Python, PHP atd., a nabízí podobné funkce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: เพิ่มความโปร่งใสให้กับ PDF �
 url: /th/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มความโปร่งใสให้กับ PDF ด้วย Aspose PDF ใน C# – บทเรียนเต็ม
 
 เคยสงสัย **วิธีเพิ่มความโปร่งใสให้กับไฟล์ PDF** โดยไม่ต้องต่อสู้กับไวยากรณ์ระดับต่ำของ PDF หรือไม่? คุณไม่ได้เป็นคนเดียวที่ต้องการวิธีรวดเร็วในการทำให้รูปทรงหรือข้อความเป็นกึ่ง‑โปร่งใส—เช่นลายน้ำ, กราฟิกซ้อน, หรือเคล็ดลับ UI ที่ละเอียดภายในเอกสาร  
@@ -241,8 +237,3 @@ class AddTransparencyDemo
 
 ### ทำงานกับโปรแกรมอ่าน PDF รุ่นเก่าได้หรือไม่?
 โปรแกรมอ่านสมัยใหม่ส่วนใหญ่ (Adobe Reader, Foxit, Chrome) รองรับคีย์ `ca`/`CA` พื้นฐาน โปรแกรมอ่านที่เก่ามากอาจละเลยคีย์เหล่านี้และแสดงรูปทรงเป็นทึบเต็ม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

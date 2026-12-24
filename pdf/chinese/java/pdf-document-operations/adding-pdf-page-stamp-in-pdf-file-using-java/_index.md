@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 文件中添加 PDF 页面标记
-
 
 ## 使用 Java 在 PDF 文件中添加 PDF 页面图章的简介
 
@@ -128,11 +121,3 @@ Aspose.PDF for Java 是一个商业库，但您可以使用免费试用许可证
 ### 在哪里可以找到更多文档和示例？
 
 您可以在 Aspose.PDF for Java 文档页面上找到全面的文档和示例： [这里](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

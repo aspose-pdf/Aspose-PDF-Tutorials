@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak PDF'den Paragraflar Nasıl Çıkarılır: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -173,11 +166,3 @@ A5: Sağlanan örnek metne odaklanmaktadır. Görüntü çıkarma için, aşağ�
 - **Belgeleme**: [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)
 - **İndirmek**: [Son Sürümler](https://releases.aspose.com/pdf/net/)
 - **Satın almak**: [Lisans satın al](https://purchase.aspose.com/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

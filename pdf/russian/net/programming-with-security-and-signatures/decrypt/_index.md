@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расшифровать PDF-файл
 
 ## Введение
@@ -140,11 +134,3 @@ Aspose.PDF не бесплатен, но вы можете попробоват�
 
 ### Где я могу получить помощь, если она мне понадобится?
 Вы можете посетить [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10) за помощь.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

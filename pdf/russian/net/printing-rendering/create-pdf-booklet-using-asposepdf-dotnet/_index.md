@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать PDF-буклет с помощью Aspose.PDF .NET
 
 ## Введение
@@ -152,12 +145,3 @@ pdfEditor.MakeBooklet(inputFilePath, outputFilePath, PageSize.A5);
 - **Поддерживать**: Присоединяйтесь к обсуждениям и получайте помощь на [Форум Aspose](https://forum.aspose.com/c/pdf/10). 
 
 Мы надеемся, что это руководство поможет вам улучшить ваши PDF-документы с помощью профессионального форматирования брошюр с помощью Aspose.PDF .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara Menyensor PDF di C# dengan Aspose PDF – Panduan Lengkap
 url: /id/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyensor PDF di C# dengan Aspose PDF – Panduan Lengkap
 
 Pernah bertanya‑tanya **cara menyensor PDF** tanpa harus berkeringat? Mungkin Anda menerima kontrak yang menyembunyikan logo rahasia, atau laporan yang masih menampilkan gambar placeholder yang perlu dihapus. Pada saat‑saat seperti itu Anda pasti menginginkan cara programatis yang dapat diandalkan untuk menghilangkan konten tersebut—tanpa harus mengutak‑atik Acrobat secara manual.  
@@ -243,8 +239,3 @@ Jika Anda ingin melangkah lebih jauh, pertimbangkan mengeksplorasi:
 - **Menyisipkan watermark** setelah penyensoran untuk menandakan “sanitized”.
 
 Cobalah, sesuaikan logika nama gambar untuk file Anda sendiri,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

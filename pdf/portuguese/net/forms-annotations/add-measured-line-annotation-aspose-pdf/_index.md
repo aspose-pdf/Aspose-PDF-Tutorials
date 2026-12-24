@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar uma anotação de linha medida a um PDF com Aspose.PDF .NET
 
 ## Introdução
@@ -195,11 +188,3 @@ Explore outros recursos oferecidos pelo Aspose.PDF .NET, como anotações de tex
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
 
 Esperamos que este tutorial tenha sido útil na sua busca por anotações de linhas medidas em PDFs. Experimente os diversos recursos do Aspose.PDF .NET para liberar ainda mais potencial para seus documentos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

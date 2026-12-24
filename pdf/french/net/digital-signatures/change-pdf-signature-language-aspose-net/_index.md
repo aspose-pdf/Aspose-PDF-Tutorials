@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment modifier la langue de signature PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -186,11 +179,3 @@ A5 : Aspose.PDF prend en charge plusieurs versions de .NET. Vérifier [Document
 - **Documentation**: [Documentation officielle](https://reference.aspose.com/pdf/net/)
 - **Télécharger**: [Dernières sorties](https://releases.aspose.com/pdf/net/)
 - **Achat**: [Acheter une licence](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

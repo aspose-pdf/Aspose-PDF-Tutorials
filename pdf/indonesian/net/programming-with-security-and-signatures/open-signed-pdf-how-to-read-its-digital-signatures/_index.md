@@ -24,10 +24,6 @@ title: Buka PDF yang Ditandatangani – Cara Membaca Tanda Tangan Digitalnya
 url: /id/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buka PDF yang Ditandatangani – Panduan Lengkap Membaca Tanda Tangan Digital
 
 Pernahkah Anda perlu **membuka PDF yang ditandatangani** dan bertanya-tanya apakah tanda tangan sebenarnya ada? Anda tidak sendirian. Dalam banyak alur kerja perusahaan—seperti kontrak, faktur, atau laporan kepatuhan—mengetahui *apakah* sebuah PDF memiliki tanda tangan digital sama pentingnya dengan data di dalamnya. Untungnya, dengan beberapa baris C# dan perpustakaan Aspose.Pdf Anda dapat **memeriksa PDF untuk tanda tangan**, **membaca tanda tangan PDF**, dan bahkan **mengambil tanda tangan PDF** tanpa meninggalkan kode Anda.
@@ -211,8 +207,3 @@ Sekarang Anda dapat menyematkan logika ini ke dalam backend C# mana pun—baik i
 Feel free to experiment, adapt the code to your own workflow, and share any pitfalls you encounter. Happy coding, and may your PDFs always stay securely signed!  
 
 ![contoh membuka pdf yang ditandatangani](open-signed-pdf.png "open signed pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

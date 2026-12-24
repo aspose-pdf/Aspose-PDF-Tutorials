@@ -37,11 +37,6 @@ url: /th/java/advanced-features/create-tagged-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีทำเครื่องหมาย PDF Java ด้วย Aspose.PDF – การเข้าถึงและ SEO
 
 ## บทนำ
@@ -268,17 +263,8 @@ A: ปรับการใช้หน่วยความจำด้วย `
 **ทดสอบด้วย:** Aspose.PDF for Java 25.3  
 **ผู้เขียน:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [สร้างและจัดการ PDF ที่ทำเครื่องหมายโดยใช้ Aspose.PDF for Java: ปรับปรุงการเข้าถึงในเอกสารของคุณ](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [สร้างตารางที่ทำเครื่องหมายที่เข้าถึงได้ใน PDF ด้วย Aspose.PDF for Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [วิธีตรวจสอบการเข้าถึง PDF ด้วย Aspose.PDF Java สำหรับการปฏิบัติตาม PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

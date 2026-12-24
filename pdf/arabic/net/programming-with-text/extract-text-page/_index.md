@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج صفحة نصية في ملف PDF
 
 ## مقدمة
@@ -140,11 +134,3 @@ Console.WriteLine("\nText extracted successfully from Pages of PDF Document.\nFi
 
 ### أين يمكنني العثور على الدعم الفني لـ Aspose.PDF؟
 يمكنك طلب المساعدة والدعم [هنا](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

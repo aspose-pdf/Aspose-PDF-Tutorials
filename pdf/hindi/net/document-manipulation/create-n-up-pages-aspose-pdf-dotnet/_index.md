@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF का उपयोग करके .NET में N-Up पेज बनाएँ
 
 ## परिचय
@@ -183,11 +176,3 @@ pdfEditor.MakeNUp(inputStream, outputStream, columns, rows);
 - मुफ्त परीक्षण: [शुरू हो जाओ](https://releases.aspose.com/pdf/net/)
 - अस्थायी लाइसेंस: [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - सहायता: [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

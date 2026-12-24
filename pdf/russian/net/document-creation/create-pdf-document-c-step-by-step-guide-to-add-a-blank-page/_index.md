@@ -26,10 +26,6 @@ title: Создание PDF‑документа на C# – Пошаговое 
 url: /ru/net/document-creation/create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF документа C# – Полный пошаговый гид
 
 Когда‑нибудь вам нужно было **create PDF document C#** для функции отчётности, но вы не знали, с чего начать? Вы не одиноки. Во многих проектах первая преграда — получить чистый PDF с пустой страницей, а затем нарисовать простую графику, например прямоугольник.  
@@ -174,8 +170,3 @@ namespace PdfRectangleDemo
 ---
 
 *Happy coding!* Если возникнут проблемы, оставляйте комментарий ниже. И помните — как только вы освоите основы, генерация сложных PDF станет проще простого.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

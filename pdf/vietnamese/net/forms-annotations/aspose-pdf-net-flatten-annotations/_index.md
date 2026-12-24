@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm phẳng chú thích PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện
 ## Giới thiệu
 Vật lộn với các tệp PDF lộn xộn chứa đầy chú thích là một thách thức phổ biến đối với nhiều chuyên gia. Hướng dẫn toàn diện này sẽ chỉ cho bạn cách sử dụng Aspose.PDF cho .NET để làm phẳng liền mạch tất cả các chú thích trong tài liệu PDF, đảm bảo các tệp của bạn sạch sẽ, chuyên nghiệp và sẵn sàng để phân phối cuối cùng.
@@ -117,11 +110,3 @@ Next steps include experimenting with other features offered by Aspose.PDF, such
 - [Free Trial Download](https://releases.aspose.com/pdf/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

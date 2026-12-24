@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إضافة نصوص وتعليقات توضيحية غير مرئية إلى ملفات PDF باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -170,11 +165,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/Invisible_Annotation.pdf");
 - **منتدى الدعم:** [منتدى دعم Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 بفضل هذا الدليل، أصبحتَ الآن مُجهّزًا لتحسين تطبيقات Java لديك باستخدام إمكانيات مُتقدّمة لإضافة تعليقات توضيحية إلى ملفات PDF باستخدام Aspose.PDF. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Metin Paragrafı ve Oluşturucu Kullanarak Metni Döndürme
 
 ## giriiş
@@ -161,11 +155,3 @@ Evet, destek bulabilir ve sorularınızı şurada yayınlayabilirsiniz: [Aspose 
 
 ### Aspose.PDF için geçici lisansı nasıl alabilirim?
 Test amaçlı geçici lisansınızı aşağıdaki adresten alabilirsiniz: [Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Převod PDF na 2.0 – Kompletní průvodce ASP.NET s logováním chyb
 url: /cs/net/document-conversion/convert-pdf-to-2-0-full-asp-net-guide-with-error-logging/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod PDF na 2.0 – Kompletní ASP.NET tutoriál
 
 Už jste se někdy zamysleli **jak převést PDF** soubory na nejnovější standard PDF 2.0 bez ztráty kvality? Pokud pracujete s dokumenty v aplikaci ASP.NET, odpověď je zde. V tomto průvodci vás provedeme převodem PDF na 2.0, následným zvýšením na shodu s PDF/A‑4, zachycením případných chyb převodu do XML protokolu a nakonec **uložením PDF dokumentu** na disk – vše pomocí Aspose.Pdf.
@@ -257,8 +253,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést PDF na XML pomocí Aspose.PDF pro .NET: Průvodce krok za krokem](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [Jak převést stránky PDF na obrázky pomocí Aspose.PDF pro .NET (průvodce krok za krokem)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
 - [Jak převést PDF na TIFF pomocí Aspose.PDF pro .NET: Průvodce krok za krokem](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 PDF에서 접근 가능한 태그가 지정된 테이블 만들기
 
 접근성 높은 문서를 만드는 것은 모든 사용자가 능력에 관계없이 콘텐츠와 효과적으로 상호 작용할 수 있도록 하는 데 매우 중요합니다. 이 튜토리얼에서는 강력한 Aspose.PDF for Java 라이브러리를 사용하여 태그가 지정된 PDF 내에서 표를 만들고 구성하는 방법을 안내합니다. 다음 단계를 따라 Aspose.PDF의 강력한 기능을 활용하면서 문서 접근성을 향상시키는 방법을 배우게 될 것입니다.
@@ -233,11 +228,3 @@ document.save("AccessibleTaggedTable.pdf");
 ## 결론
 
 이 튜토리얼을 따라오시면 Aspose.PDF for Java를 사용하여 PDF에 접근성이 높은 태그가 지정된 표를 만드는 방법을 배우실 수 있습니다. 이 과정은 문서의 사용성을 향상시킬 뿐만 아니라 접근성 표준을 준수하는 데에도 도움이 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

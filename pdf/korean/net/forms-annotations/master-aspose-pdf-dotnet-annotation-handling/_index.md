@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용한 효율적인 PDF 주석 처리
 
 ## 소개
@@ -169,12 +162,3 @@ A5: 파일 경로가 올바른지 확인하고, 파일 누락이나 권한 오�
 - **지원하다**: [Aspose 포럼 지원](https://forum.aspose.com/c/pdf/10)
 
 이 종합 가이드는 Aspose.PDF for .NET을 시작하고 PDF 주석 처리의 강력한 기능을 활용하는 데 도움이 될 것입니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

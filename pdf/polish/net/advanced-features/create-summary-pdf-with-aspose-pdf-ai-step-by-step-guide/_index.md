@@ -47,10 +47,6 @@ title: Utwórz podsumowujący PDF za pomocą Aspose.Pdf.AI – przewodnik krok p
 url: /pl/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz podsumowanie PDF przy użyciu Aspose.Pdf.AI – przewodnik krok po kroku
 
 Jeśli potrzebujesz **utworzyć podsumowanie PDF** z istniejącego dokumentu, Aspose.Pdf.AI ułatwia to zadanie. Ten tutorial pokazuje, jak **streszczyć PDF przy użyciu AI**, pobrać podsumowanie w formie zwykłego tekstu i zapisać wynik jako nowy plik PDF.
@@ -273,8 +269,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 
 - [Jak utworzyć klienta OpenAI i wygenerować podsumowanie PDF w C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Jak przekonwertować PDF na podsumowanie przy użyciu Aspose.Pdf.AI w C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

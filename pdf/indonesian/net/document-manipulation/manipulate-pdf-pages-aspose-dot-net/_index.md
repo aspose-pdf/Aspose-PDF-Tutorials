@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manipulasi Halaman PDF yang Efisien dengan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -190,11 +183,3 @@ Anda kini telah menguasai teknik penting untuk memanipulasi PDF menggunakan Aspo
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Mulailah memanipulasi PDF secara efisien dengan Aspose.PDF hari ini dan buka potensi baru dalam tugas penanganan dokumen Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

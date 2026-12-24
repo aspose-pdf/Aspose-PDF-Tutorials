@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como implementar numeração de páginas em PDFs usando FloatingBox com Aspose.PDF para .NET
 
 ## Introdução
@@ -173,12 +166,3 @@ Para mais informações e recursos avançados:
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
 
 Este tutorial equipou você com o conhecimento necessário para aprimorar seus documentos PDF usando os poderosos recursos do Aspose.PDF. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa tillgängliga taggade PDF-filer med Aspose.PDF för .NET: Bemästra rubriker och textblock
 ## Introduktion
 Att skapa tillgängliga dokument är avgörande i dagens digitala värld. Oavsett om du utvecklar utbildningsmaterial, officiella rapporter eller andra dokument som måste vara universellt tillgängliga, spelar taggade PDF-filer en viktig roll. Den här handledningen guidar dig genom att använda Aspose.PDF för .NET för att enkelt skapa dessa tillgängliga PDF-dokument, med fokus på att ange titlar och språk, lägga till rubriker på olika nivåer och skapa styckeelement.
@@ -182,11 +175,3 @@ Redo att skapa dina egna taggade PDF-filer? Testa att implementera lösningen id
 - [Gratis provperiod](https://releases.aspose.com/pdf/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

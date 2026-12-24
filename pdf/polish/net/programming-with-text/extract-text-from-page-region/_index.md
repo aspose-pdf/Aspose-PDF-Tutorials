@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij tekst z obszaru strony w pliku PDF
 
 ## Wstęp
@@ -131,11 +125,3 @@ Tak, możesz użyć `TextFragmentAbsorber` do ekstrakcji tekstu na podstawie sł
 
 ### Jak wyodrębnić tekst z zaszyfrowanego pliku PDF?
 Najpierw musisz odszyfrować plik PDF, podając prawidłowe hasło, a następnie przystąpić do wyodrębniania tekstu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

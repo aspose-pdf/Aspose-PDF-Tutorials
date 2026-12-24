@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manipulación eficiente de páginas PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -190,11 +183,3 @@ Ya domina las técnicas esenciales para manipular archivos PDF con Aspose.PDF pa
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
 
 ¡Comience hoy mismo a manipular archivos PDF de manera eficiente con Aspose.PDF y descubra un nuevo potencial en sus tareas de manejo de documentos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

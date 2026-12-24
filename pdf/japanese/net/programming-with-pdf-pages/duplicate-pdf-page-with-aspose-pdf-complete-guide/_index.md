@@ -44,10 +44,6 @@ title: Aspose.PdfでPDFページを複製する – 完全ガイド
 url: /ja/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf で PDF ページを複製する – 完全ガイド
 
 ドキュメント内で **duplicate pdf page**（PDF ページの複製）が必要だったのに、どの API 呼び出しを使えばいいのか分からなかったことはありませんか？ 開発者は、ページをコピー、移動、追加する方法で、既存のページ番号付けを壊さないようにしたいと常に質問しています。このチュートリアルでは、ページを複製し、PDF にページを挿入し、空白ページを追加し、PDF ページの順序を入れ替え、最後に **save modified pdf**（変更した PDF を保存）する一連のハンズオン例を順に解説します。
@@ -245,8 +241,3 @@ PDF manipulation completed. Check YOUR_DIRECTORY/updated.pdf
 - [Insert an Empty Page in PDF using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Add Page Breaks in PDF Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

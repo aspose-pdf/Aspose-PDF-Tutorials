@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apakah Dilindungi Kata Sandi?
 
 ## Perkenalan
@@ -124,11 +118,3 @@ Anda dapat membeli lisensi untuk Aspose.PDF untuk .NET dari [Di Sini](https://pu
 
 ### Bagaimana jika saya memerlukan lisensi sementara?
 Aspose menawarkan lisensi sementara yang dapat Anda minta [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

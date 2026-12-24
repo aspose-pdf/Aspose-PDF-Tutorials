@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στοιχεία Δομής Εικονογράφησης σε PDF χρησιμοποιώντας Java
-
 
 # Στοιχεία Δομής Εικονογράφησης σε PDF χρησιμοποιώντας Java
 
@@ -124,11 +117,3 @@ pdfDocument.save("Illustration.pdf");
    Ανατρέξτε στην τεκμηρίωση του Aspose.PDF για το Java API για μια πληθώρα παραδειγμάτων και πόρων.
    
 Τώρα είστε έτοιμοι να δημιουργήσετε ενδιαφέροντα και ενημερωτικά έγγραφα PDF με Java και Aspose.PDF. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

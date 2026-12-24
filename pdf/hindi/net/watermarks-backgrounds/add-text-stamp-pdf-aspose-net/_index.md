@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में टेक्स्ट स्टैम्प कैसे जोड़ें
 
 ## परिचय
@@ -208,11 +201,3 @@ Aspose.PDF के साथ काम करते समय इष्टतम 
 - **सहयता मंच**: [Aspose PDF समुदाय मंच](https://forum.aspose.com/c/pdf/10)
 
 इन तकनीकों में महारत हासिल करके, आप अपने दस्तावेज़ वर्कफ़्लो को बेहतर बना सकते हैं और विशिष्ट आवश्यकताओं के अनुरूप पेशेवर रूप से चिह्नित PDF प्रदान कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,11 +56,6 @@ url: /pt/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criar Marcadores PDF Java – Navegação com Aspose.PDF
 
 ## Introdução
@@ -232,12 +227,3 @@ A5: Otimize seu ambiente usando I/O em streaming, processando arquivos em lotes 
 - [Como Atualizar Marcadores PDF Usando Aspose.PDF para Java: Um Guia Passo a Passo](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Recuperar Marcadores PDF Java com Aspose.PDF – Guia Completo](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Criar um Sumário (TOC) em PDFs Usando Aspose.PDF para Java: Guia do Desenvolvedor](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Thêm dấu vào PDF – Áp dụng watermark PDF trên trang đầu
 url: /vi/net/programming-with-stamps-and-watermarks/add-stamp-to-pdf-apply-watermark-pdf-on-first-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm con dấu vào PDF – Áp dụng Watermark PDF trên Trang Đầu
 
 Bạn đã bao giờ cần **thêm con dấu vào PDF** nhưng không biết bắt đầu từ đâu? Có thể bạn cũng muốn **áp dụng watermark PDF** trên cùng một trang, hoặc chỉ muốn nhanh chóng **thêm ghi chú vào PDF** cho người xem. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ C# hoàn chỉnh, sẵn sàng chạy, thực hiện đúng những việc trên, và giải thích “tại sao” cho mỗi dòng để bạn có thể áp dụng vào bất kỳ kịch bản nào.
@@ -229,8 +225,3 @@ Có trường hợp sử dụng khác, như dán nhãn “confidential” cho h�
 Chúc lập trình vui vẻ, và hy vọng PDF của bạn luôn được dán dấu đúng như mong muốn!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

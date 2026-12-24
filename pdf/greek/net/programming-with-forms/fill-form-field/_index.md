@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συμπλήρωση πεδίου φόρμας PDF
 
 ## Εισαγωγή
@@ -130,11 +124,3 @@ Console.WriteLine("\nForm field filled successfully.\nFile saved at " + dataDir)
 
 ### Πού μπορώ να αγοράσω το Aspose.PDF για .NET;
 Μπορείτε να αγοράσετε το Aspose.PDF για .NET από το [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

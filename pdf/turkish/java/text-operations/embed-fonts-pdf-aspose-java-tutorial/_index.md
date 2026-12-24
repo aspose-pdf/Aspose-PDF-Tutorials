@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF Kullanarak PDF Dosyalarına Fontlar Nasıl Gömülür: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -178,11 +173,3 @@ Bu eğitimde, Java için Aspose.PDF kullanarak PDF dosyalarına fontların nası
 - **Destek**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Bu kaynaklarla, her türlü zorluğun üstesinden gelmek ve Aspose.PDF for Java'nın geniş yeteneklerini keşfetmek için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

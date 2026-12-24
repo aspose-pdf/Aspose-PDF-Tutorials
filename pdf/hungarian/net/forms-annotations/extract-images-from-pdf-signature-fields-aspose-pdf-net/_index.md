@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Képek kinyerése PDF aláírás mezőkből az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -170,11 +163,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet képeket kinyerni PDF
 - [Ingyenes próbaverzió](https://releases.aspose.com/pdf/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

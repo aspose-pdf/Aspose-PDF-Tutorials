@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 将 PDF 转换为带有自定义 CSS 的交互式 HTML
 
 ## 介绍
@@ -207,11 +200,3 @@ private static string Strategy_5_CSS_MAKING_CUSTOM_URL_FOR_MULTIPAGING(HtmlSaveO
 本教程指导您使用 Aspose.PDF .NET 将 PDF 转换为交互式 HTML 的步骤。您学习了如何清理目标目录、初始化和配置文档转换设置，以及如何应用自定义 CSS 策略来制作精美的网页演示文稿。
 
 准备好更进一步了吗？探索 Aspose.PDF 的更多功能，并考虑将这些解决方案集成到更广泛的系统中，例如 CMS 平台或电子商务网站。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

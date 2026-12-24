@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvoření záložek PDF v .NET pomocí Aspose.PDF: Kompletní průvodce
 
 ## Zavedení
@@ -166,11 +159,3 @@ A5: Navštivte úředníka [Dokumentace k Aspose.PDF .NET](https://reference.asp
 - **Bezplatná zkušební verze:** [Vyzkoušejte Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Podpora fóra Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

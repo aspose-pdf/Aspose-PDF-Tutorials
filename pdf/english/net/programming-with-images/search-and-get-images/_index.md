@@ -7,12 +7,6 @@ weight: 260
 url: /net/programming-with-images/search-and-get-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Search And Get Images In PDF File
 
 ## Introduction
@@ -127,11 +121,3 @@ There is no hard limit; it depends on the PDF file itself.
 
 ### Can I save the extracted images to disk?  
 Yes, you can save the images to disk using the `XImage` object in your code.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

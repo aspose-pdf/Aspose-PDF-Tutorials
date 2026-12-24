@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bağlantı Yapısı Elemanları
 
 ## giriiş
@@ -208,11 +202,3 @@ Evet, span elemanlarını kullanarak metin stilleri uygulayabilirsiniz.
 
 ### Dahili doküman bağlantıları oluşturmak mümkün müdür?  
 Kesinlikle! Aynı belge içerisinde belirli bölümlere bağlantı verebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

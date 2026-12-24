@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Văn bản ở chân trang của tệp PDF
 
 ## Giới thiệu
 
 Bạn có muốn thêm văn bản tùy chỉnh vào chân trang của tệp PDF bằng Aspose.PDF cho .NET không? Bạn đã đến đúng nơi rồi! Cho dù bạn muốn đưa số trang, ngày tháng hay bất kỳ văn bản tùy chỉnh nào khác, hướng dẫn này sẽ hướng dẫn bạn thực hiện toàn bộ quy trình. Với Aspose.PDF, một thư viện thao tác PDF mạnh mẽ, việc thêm chân trang trở nên vô cùng dễ dàng. Trong bài viết này, chúng ta sẽ khám phá quy trình từng bước để thêm văn bản vào chân trang của mọi trang trong tệp PDF của bạn. Quy trình này nhanh chóng, đơn giản và hoàn hảo cho những ai muốn tự động tùy chỉnh PDF trong các ứng dụng .NET của họ.
-
 
 ## Điều kiện tiên quyết
 
@@ -143,11 +136,3 @@ Chắc chắn rồi! Bạn có thể chỉ định số trang mà bạn muốn �
 
 ### Làm thế nào để xóa chân trang hiện có khỏi tệp PDF?  
 Bạn có thể xóa các tem hiện có bằng cách sử dụng `Page.DeleteStampById` phương pháp hoặc bằng cách sử dụng `RemoveStamp` để xóa hết tem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

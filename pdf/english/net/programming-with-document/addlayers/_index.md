@@ -7,12 +7,6 @@ weight: 20
 url: /net/programming-with-document/addlayers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Layers To PDF File
 
 ## Introduction
@@ -157,11 +151,3 @@ Yes, you can access a free trial version [here](https://releases.aspose.com/).
 
 ### Where can I find support for Aspose.PDF?
 You can ask for help in the Aspose support forum [here](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

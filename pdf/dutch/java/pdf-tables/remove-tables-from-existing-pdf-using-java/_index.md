@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellen uit een bestaand PDF-bestand verwijderen met Java
-
 
 ## Invoering
 
@@ -97,11 +90,3 @@ Ja, Aspose.PDF voor Java is ontworpen om PDF-documenten van verschillende groott
 ### Waar kan ik meer bronnen en documentatie voor Aspose.PDF voor Java vinden?
 
 Uitgebreide documentatie en bronnen voor Aspose.PDF voor Java vindt u op [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

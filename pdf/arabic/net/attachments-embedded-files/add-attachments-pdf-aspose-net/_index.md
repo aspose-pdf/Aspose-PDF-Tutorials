@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة مرفقات إلى ملفات PDF باستخدام Aspose.PDF لـ .NET في C#
 
 في العالم الرقمي، تُعدّ إدارة المستندات بكفاءة أمرًا بالغ الأهمية للاستخدام الشخصي والمهني على حد سواء. غالبًا ما يواجه المطورون تحديات عند إضافة مرفقات إلى ملفات PDF دون الاعتماد على برامج خارجية مثل Adobe Acrobat. يوضح هذا البرنامج التعليمي كيفية إضافة مرفقات برمجيًا إلى ملف PDF باستخدام مكتبة Aspose.PDF for .NET بلغة C#، مما يُبسّط عملية إدارة المستندات.
@@ -160,12 +153,3 @@ contentEditor.Save(dataDir + "AddAttachment-Stream_out.pdf");
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 يُفترض أن يكون هذا الدليل نقطة انطلاق شاملة لأي شخص يتطلع إلى تحسين قدراته في إدارة ملفات PDF باستخدام Aspose.PDF في .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

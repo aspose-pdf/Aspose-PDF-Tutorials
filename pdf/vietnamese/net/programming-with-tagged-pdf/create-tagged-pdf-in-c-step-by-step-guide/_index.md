@@ -22,10 +22,6 @@ title: Tạo PDF Đánh Thẻ trong C# – Hướng Dẫn Từng Bước
 url: /vi/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có Tag trong C# – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ cần **create tagged PDF** trong C# nhưng không biết bắt đầu từ đâu chưa? Bạn không phải là người duy nhất; khả năng truy cập là điều bắt buộc hiện nay, và một PDF có tag là nền tảng của tài liệu tuân thủ. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ thực tế mà **adds image to PDF**, đặt vị trí của hình và cho thấy **how to tag PDF** bằng cách sử dụng Aspose.Pdf. Khi kết thúc, bạn sẽ có một PDF đã được gắn tag đầy đủ mà bạn có thể gửi cho bất kỳ ai.  
@@ -253,8 +249,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử thêm bảng với các tag
 Nếu bạn gặp khó khăn hoặc có trường hợp sử dụng chưa được đề cập ở đây, hãy để lại bình luận bên dưới. Chúc bạn gắn tag vui vẻ, và tận hưởng việc xây dựng PDF mà mọi người đều có thể đọc!
 
 ![Sơ đồ cho thấy PDF với tag Figure và hình ảnh – minh họa cách tạo tagged pdf](placeholder-image.png "ví dụ tạo tagged pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

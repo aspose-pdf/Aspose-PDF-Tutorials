@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como nivelar campos de formulário PDF usando Aspose.PDF para .NET: um guia para desenvolvedores
 
 ## Introdução
@@ -152,11 +145,3 @@ Com certeza. Ele pode funcionar em conjunto com bancos de dados e aplicativos co
 - **Apoiar:** [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Explore estes recursos para aprofundar seu conhecimento e aprimorar sua implementação do Aspose.PDF para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

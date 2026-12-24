@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 更新 PDF 文件中的鏈接
 
 ## 介紹
@@ -135,12 +128,3 @@ Console.WriteLine("\nLinks updated successfully.\nFile saved at " + dataDir);
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 我們希望本教學能幫助您使用 Aspose.PDF for .NET 有效地管理和更新 PDF 文件中的連結。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

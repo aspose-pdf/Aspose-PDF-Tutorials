@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar JavaScript usando DOM em PDF
-
 
 ## Introdução
 
@@ -126,11 +119,3 @@ suporte a JavaScript em PDFs pode ter algumas limitações, dependendo do visual
 ### Onde posso encontrar exemplos mais avançados de JavaScript para PDFs?
 
 Você pode explorar a documentação do Aspose.PDF para Java para obter exemplos avançados e casos de uso relacionados a JavaScript em PDFs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

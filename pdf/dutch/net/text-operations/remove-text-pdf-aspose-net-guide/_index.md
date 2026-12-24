@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Uitgebreide handleiding voor het verwijderen van alle tekst uit PDF's met Aspose.PDF voor .NET
 
 ## Invoering
@@ -178,11 +171,3 @@ A5: Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10) vo
 - **Koop een licentie:** Beveilig uw licentie [hier](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licenties:** Verkrijgbaar bij [Aspose gratis proefversies](https://releases.aspose.com/pdf/net/) En [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - **Steun:** Hulp nodig? Neem contact op via de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

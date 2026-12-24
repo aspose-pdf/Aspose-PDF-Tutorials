@@ -24,10 +24,6 @@ title: Přidat Batesova čísla do PDF – Bates číslování PDF
 url: /cs/net/programming-with-text/add-bates-numbers-to-pdf-bates-numbering-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání Batesových čísel do PDF – Kompletní průvodce
 
 Už jste někdy potřebovali **přidat Batesova čísla** do PDF, ale nevedeli ste, kde začít? Nejste sami – právní týmy, auditoři a všich pracují s obrovskými sadami dokumentů, se s tímto problémem setkávají denně. Dobrá zpráva? S Aspose.Pdf pro .NET můžete tato čísla nasypat na každou stránku během několika řádků kódu.
@@ -182,8 +178,3 @@ Nyní máte kompletní recept, jak **add bates numbers** do libovolného PDF pom
 Co dál? Vyzkoušejte výměnu umístění `BottomCenter` za styl záhlaví, experimentujte s dynamickými předponami (např. ID případů z databáze) nebo kombinujte s funkcemi Aspose pro extrakci textu a vytvořte prohledávatelný index vašich nově očíslovaných dokumentů. Možnosti jsou neomezené a právě jste získali výkonný nástroj pro kontrolu dokumentů.
 
 Šťastné programování a ať jsou vaše PDF vždy perfektně očíslovaná!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan rajzoljunk átlós vonalakat egy PDF oldalon az Aspose.PDF for Java segítségével
 
 ## Bevezetés
@@ -176,11 +171,3 @@ Megtanultad, hogyan használhatod az Aspose.PDF for Java programot PDF dokumentu
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose Kiadási Központ](https://releases.aspose.com/pdf/java/).
 - **Vásárlás és próba**Látogatás [Aspose vásárlás](https://purchase.aspose.com/buy) licencekért és próbaverziókért.
 - **Támogatás**Csatlakozzon a beszélgetésekhez, vagy kérjen segítséget a következő címen: [Aspose Fórumok](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

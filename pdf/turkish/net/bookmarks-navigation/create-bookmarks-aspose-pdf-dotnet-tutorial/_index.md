@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'lerde Yer İşaretleri Nasıl Oluşturulur: Adım Adım Kılavuz
 
 ## giriiş
@@ -180,11 +173,3 @@ Daha fazla okuma ve kaynak için:
 - **Satın Alma Seçenekleri:** [Aspose Lisansı Satın Al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme ve Geçici Lisans:** [.NET için Aspose PDF'yi deneyin](https://releases.aspose.com/pdf/net/), [Geçici Lisans Bilgileri](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose Topluluk Desteği](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

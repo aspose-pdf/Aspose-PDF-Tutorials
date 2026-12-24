@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มแสตมป์หน้าในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -153,11 +146,3 @@ license.SetLicense("path_to_your_license_file.lic");
 - **ทดลองใช้งานฟรี**: เริ่มทดลองด้วย [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/pdf/net/) 
 
 เราหวังว่าคู่มือนี้จะช่วยให้คุณผสานการประทับหน้าลงในแอปพลิเคชันของคุณได้อย่างราบรื่น หากคุณพบว่าคู่มือนี้มีประโยชน์ โปรดพิจารณาแบ่งปันให้ผู้อื่นที่อาจได้รับประโยชน์!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

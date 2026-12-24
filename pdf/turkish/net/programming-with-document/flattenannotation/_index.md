@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Açıklamayı Düzleştir
 
 ## giriiş
@@ -125,11 +119,3 @@ Hayır, düzleştirme yalnızca açıklamaları etkiler. Belgenin geri kalanı d
 
 ### Düzleştirilmiş açıklamaları tekrar etkileşimli hale getirebilir miyim?
 Hayır, açıklamalar bir kez düzleştirildiğinde statik içeriğin bir parçası haline gelir ve etkileşimli biçimlerine geri döndürülemezler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

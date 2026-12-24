@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มคำอธิบายเครื่องมือลงในช่องฟอร์ม PDF ด้วย Java
-
 
 ## การแนะนำการเพิ่มคำอธิบายเครื่องมือลงในช่องฟอร์ม PDF ด้วย Java
 
@@ -101,11 +94,3 @@ pdfDocument.save("sample.pdf");
 ### ฉันสามารถเพิ่มคำแนะนำเครื่องมือให้กับองค์ประกอบที่ไม่ใช่แบบฟอร์มใน PDF ได้หรือไม่
 
 ไม่ คำแนะนำเครื่องมือมักจะเชื่อมโยงกับฟิลด์ฟอร์มในเอกสาร PDF หากคุณจำเป็นต้องเพิ่มคำแนะนำเครื่องมือลงในองค์ประกอบที่ไม่ใช่ฟอร์ม คุณอาจต้องสำรวจเทคนิคการแก้ไข PDF อื่นๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

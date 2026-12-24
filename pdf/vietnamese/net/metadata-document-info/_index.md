@@ -5,12 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn về siêu dữ liệu PDF và thông tin tài liệu cho Aspose.PDF .NET
 
 Hướng dẫn về siêu dữ liệu và thông tin tài liệu của chúng tôi sẽ chỉ cho bạn cách quản lý các thuộc tính tài liệu PDF bằng Aspose.PDF trong .NET. Các hướng dẫn thực tế này hướng dẫn cách truy cập và sửa đổi siêu dữ liệu tài liệu chuẩn, tạo các trường siêu dữ liệu tùy chỉnh, triển khai siêu dữ liệu XMP và làm việc với các từ điển thông tin tài liệu. Mỗi hướng dẫn đều bao gồm các ví dụ mã C# chi tiết để thao tác siêu dữ liệu theo tiêu chuẩn PDF, giúp bạn xây dựng các ứng dụng duy trì việc phân loại và ghi nhận tài liệu phù hợp.
@@ -66,11 +60,3 @@ Tìm hiểu cách thiết lập siêu dữ liệu như tác giả, tiêu đề v
 - [Tải xuống Aspose.PDF cho Net](https://releases.aspose.com/pdf/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

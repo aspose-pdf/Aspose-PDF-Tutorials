@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 보이지 않는 주석
 
 ## 소개
@@ -124,11 +118,3 @@ Aspose.PDF는 텍스트, 링크, 강조 표시, 스탬프 주석 등 다양한 �
 
 ### PDF 문서가 여러 페이지인 경우는 어떻게 되나요?  
 주석을 생성할 때 페이지 번호를 지정하려면 다음을 변경하세요. `doc.Pages[1]` 원하는 페이지 인덱스로 이동합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

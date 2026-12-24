@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tetapkan Tautan Target Dalam File PDF
 
 ## Perkenalan
@@ -164,11 +158,3 @@ Anda dapat membuat, mengedit, dan memanipulasi dokumen PDF, termasuk menambahkan
 
 ### Di mana saya dapat menemukan lebih banyak contoh atau dukungan untuk Aspose.PDF?
 Anda dapat menemukan dokumentasi yang luas dan dukungan komunitas di [Halaman Dokumentasi PDF Aspose](https://reference.aspose.com/pdf/net/) dan [Forum Dukungan](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

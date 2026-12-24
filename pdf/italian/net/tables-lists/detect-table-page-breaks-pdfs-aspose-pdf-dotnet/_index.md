@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come rilevare le interruzioni di pagina nelle tabelle nei PDF utilizzando Aspose.PDF .NET
 
 ## Introduzione
@@ -228,11 +221,3 @@ Seguendo questo tutorial, hai imparato a rilevare le interruzioni di pagina nell
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Acquisendo queste competenze, sarai pronto ad affrontare complesse attività di generazione di PDF utilizzando Aspose.PDF per .NET. Divertiti a creare documenti impeccabili e professionali!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

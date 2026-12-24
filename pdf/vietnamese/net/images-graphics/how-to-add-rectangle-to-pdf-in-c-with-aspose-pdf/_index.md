@@ -33,10 +33,6 @@ title: Cách thêm hình chữ nhật vào PDF trong C# với Aspose.Pdf
 url: /vi/net/images-graphics/how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm rectangle to PDF trong C# với Aspose.Pdf
 
 Nếu bạn cần **add rectangle to PDF** trong một ứng dụng C#, hướng dẫn này sẽ chỉ ra các bước chính xác. Bạn sẽ tải một tài liệu PDF, truy cập trang đầu tiên, tạo một hình chữ nhật và ghi các thay đổi trở lại đĩa. Giải pháp hoạt động với Aspose.Pdf .NET 2024‑R2 và không yêu cầu công cụ bên ngoài.
@@ -211,9 +207,3 @@ Bạn bây giờ đã biết cách **add rectangle to PDF** trong C# bằng các
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

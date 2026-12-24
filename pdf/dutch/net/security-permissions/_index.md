@@ -5,24 +5,12 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-beveiligings- en machtigingshandleidingen voor Aspose.PDF .NET
 
 Onze tutorials over beveiliging en machtigingen laten zien hoe u PDF-documenten kunt beveiligen met Aspose.PDF voor .NET. Deze stapsgewijze handleidingen leren u hoe u wachtwoordbeveiliging implementeert, digitale handtekeningen toepast, documentmachtigingen configureert, gevoelige inhoud redigeert en de toegang tot uw PDF-bestanden programmatisch beheert. Elke tutorial bevat complete C#-codevoorbeelden voor veelvoorkomende beveiligingsscenario's, waarmee u applicaties kunt bouwen die de vertrouwelijkheid en integriteit van documenten waarborgen.
 
 ## Beschikbare tutorials
 
-
-{{< tutorial-card link="./encrypt-pdf-form-filling/" title="PDF versleutelen om alleen formulierinvulling toe te staan met Aspose.Pdf for .NET" imgSrc="./encrypt-pdf-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-form-filling/" title="PDF versleutelen voor alleen formulierinvulling met AES‑256 met behulp van Aspose.Pdf voor .NET" imgSrc="./encrypt-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-pdf-no-print/" title="PDF versleutelen zonder afdrukrechten met Aspose.PDF for .NET" imgSrc="./encrypt-pdf-no-print/images/thumb.png" >}}
 ### [PDF-wachtwoorden wijzigen met Aspose.PDF voor .NET](./change-pdf-password-aspose-pdf-net-guide/)
 Een codetutorial voor Aspose.PDF Net
 
@@ -59,7 +47,6 @@ Leer hoe u PDF-machtigingen instelt en beheert met Aspose.PDF voor .NET, zodat u
 ### [Een vervaldatum instellen voor PDF's met Aspose.PDF voor .NET (C#-zelfstudie)](./set-pdf-expiry-date-aspose-dotnet/)
 Leer hoe u een vervaldatum instelt voor een PDF met Aspose.PDF voor .NET in C#. Deze tutorial behandelt de installatie, configuratie en implementatie met gedetailleerde codevoorbeelden.
 
-
 ### [PDF-ondertekening en -verificatie in .NET onder de knie krijgen met Aspose.PDF: een uitgebreide handleiding](./master-pdf-signing-verification-net-aspose-pdf/)
 Leer hoe u veilige digitale handtekeningen en verificatie voor PDF's in .NET implementeert met Aspose.PDF. Beheers het ondertekenen, verifiëren en optimaliseren van uw documentworkflows.
 
@@ -82,11 +69,3 @@ Leer hoe u PDF-wachtwoorden kunt verifiëren met Aspose.PDF voor .NET in C#. Dez
 - [Download Aspose.PDF voor Net](https://releases.aspose.com/pdf/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

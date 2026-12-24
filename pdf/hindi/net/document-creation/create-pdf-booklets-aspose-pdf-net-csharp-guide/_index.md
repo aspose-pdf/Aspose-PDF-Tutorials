@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# में Aspose.PDF .NET के साथ PDF बुकलेट कैसे बनाएं: चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -182,11 +175,3 @@ pdfEditor.MakeBooklet(inputStream, outputStream, PageSize.A5, leftPages, rightPa
 - **सहयता मंच**: [Aspose PDF समुदाय](https://forum.aspose.com/c/pdf/10)
 
 इस ट्यूटोरियल का पालन करके, अब आप अपने C# प्रोजेक्ट में .NET के लिए Aspose.PDF का उपयोग करके पेशेवर PDF पुस्तिकाएँ बनाने के लिए तैयार हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

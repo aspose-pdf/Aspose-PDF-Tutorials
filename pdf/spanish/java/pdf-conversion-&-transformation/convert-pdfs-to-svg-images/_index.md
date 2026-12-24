@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir archivos PDF a imágenes SVG
-
 
 ## Introducción a la conversión de archivos PDF a imágenes SVG con Aspose.PDF para Java
 
@@ -129,11 +122,3 @@ Puede personalizar la salida SVG configurando el `SvgSaveOptions`. Consulte la d
 ### ¿Es Aspose.PDF para Java adecuado para el procesamiento de PDF por lotes?
 
 Sí, Aspose.PDF para Java es adecuado para tareas de procesamiento de PDF por lotes, lo que lo hace eficiente para gestionar múltiples documentos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

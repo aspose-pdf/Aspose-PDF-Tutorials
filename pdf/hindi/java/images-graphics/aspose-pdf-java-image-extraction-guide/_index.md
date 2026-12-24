@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java के साथ PDF से छवि निष्कर्षण में निपुणता
 
 ## परिचय
@@ -159,11 +154,3 @@ output.close();
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड का पालन करके, अब आप Java के लिए Aspose.PDF का उपयोग करके आत्मविश्वास के साथ PDF छवि निष्कर्षण कार्यों को संभालने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Gambar Dengan Isian Gradien
 
 ## Perkenalan
@@ -139,11 +133,3 @@ Anda dapat membeli pustaka Aspose.PDF melalui [tautan pembelian](https://purchas
 
 ### Bagaimana jika saya butuh bantuan menggunakan Aspose.PDF?
 Jika Anda mengalami masalah, Anda dapat mencari bantuan di [Forum dukungan Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

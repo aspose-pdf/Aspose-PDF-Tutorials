@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF AB 표준 검증
 
 ## 소개
@@ -20,7 +14,6 @@
 오늘날처럼 빠르게 변화하는 디지털 세상에서 PDF 준수 표준은 디지털 문서의 수명, 접근성, 그리고 신뢰성을 보장하는 데 중요한 역할을 합니다. PDF를 자주 사용하신다면 전자 문서의 내용과 모양을 장기간 보존하는 방식으로 보관하도록 설계된 PDF/A 표준을 접해 보셨을 것입니다. 하지만 PDF가 이 표준을 충족하는지 어떻게 검증할 수 있을까요?
 
 Aspose.PDF for .NET을 사용하면 PDF/A 표준 준수 여부를 확인하는 것이 생각보다 쉽습니다. 몇 줄의 코드만으로 PDF/A 표준을 준수하는지 확인하는 방법을 자세히 살펴보겠습니다. 
-
 
 ## 필수 조건
 
@@ -106,11 +99,3 @@ PDF/A는 전자 문서의 보관 및 장기 보존을 위해 설계된 PDF 형�
 
 ### 내 PDF가 PDF/A 검증을 통과하지 못하면 어떻게 되나요?
 PDF가 유효성 검사에 실패하면 XML 결과 파일에 특정 문제에 대한 세부 정보가 표시됩니다. 그런 다음 Aspose.PDF의 강력한 편집 기능을 사용하여 문서를 적절하게 수정할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

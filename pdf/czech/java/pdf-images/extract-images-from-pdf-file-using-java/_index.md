@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrakce obrázků ze souboru PDF pomocí Javy
-
 
 V tomto podrobném návodu se podíváme na to, jak extrahovat obrázky ze souboru PDF pomocí Javy a knihovny Aspose.PDF pro Javu. Extrakce obrázků z PDF může být cenným úkolem v různých aplikacích, od analýzy obsahu až po manipulaci s obrázky. Po absolvování tohoto tutoriálu budete schopni efektivně extrahovat obrázky z PDF pomocí Javy.
 
@@ -88,11 +81,3 @@ Aspose.PDF pro Javu podporuje různé formáty PDF a je kompatibilní s širokou
 ### Kde najdu další zdroje a dokumentaci?
 
 Rozsáhlou dokumentaci, návody a příklady pro Aspose.PDF pro Javu naleznete na webových stránkách: [Aspose.PDF pro dokumentaci k Javě](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

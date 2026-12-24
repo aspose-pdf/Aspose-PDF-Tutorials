@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een PDF-pagina bijsnijden en converteren naar een afbeelding met Aspose.PDF voor .NET
 
 ## Invoering
@@ -175,11 +168,3 @@ Voor verdere verkenning en ondersteuning:
 - **Ondersteuningsforum:** [Aspose Community Forums](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, kunt u Aspose.PDF effectief gebruiken om uw documentverwerkingstaken te verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een PDF met tabellen en paginering
  
 Aspose.PDF voor .NET is een krachtige bibliotheek waarmee ontwikkelaars programmatisch PDF-documenten kunnen maken, bewerken en converteren. In dit voorbeeld laten we zien hoe u een PDF-bestand genereert, een tabel met rode randen toevoegt, deze vult met 200 rijen en automatisch pagina-einden invoegt na elke 10 rijen. Deze aanpak garandeert een gestructureerde opmaak van de inhoud en naadloze paginering voor grote datasets.  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/insert-page-break/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Installatie-instructies  
 Om aan de slag te gaan met Aspose.PDF voor .NET, volgt u deze stappen:  
@@ -52,11 +40,3 @@ Om aan de slag te gaan met Aspose.PDF voor .NET, volgt u deze stappen:
 ## Voor gedetailleerde
 documentatie, bezoek [Aspose.PDF voor .NET-documentatie](https://docs.aspose.com/pdf/net/).  
 Bekijk de API-referentie op [Aspose.PDF voor .NET API-referentie](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

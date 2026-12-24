@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Sayfa Sayısını Al
 
 ## giriiş
@@ -114,11 +108,3 @@ Aspose, soru sorabileceğiniz ve yardım alabileceğiniz kapsamlı bir destek fo
 
 ### Geçici lisans başvurusunda bulunabilir miyim?
 Kesinlikle! Aspose.PDF'nin tüm özelliklerini denemek için geçici bir lisans talebinde bulunabilirsiniz. [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Esportare i dati del modulo PDF in XML utilizzando Aspose.PDF per .NET
 ## Introduzione
 Desideri convertire i dati di un modulo PDF in formato XML? Che il tuo obiettivo sia automatizzare i flussi di lavoro, integrare i dati nei database o migliorarne l'accessibilità, esportare i dati PDF in XML può essere un'attività fondamentale. Questa guida completa ti mostrerà come raggiungere questo obiettivo utilizzando Aspose.PDF per .NET, una libreria robusta e ottimizzata per la manipolazione fluida dei PDF.
@@ -162,11 +155,3 @@ Pronto a implementare questa soluzione? Provala nel tuo prossimo progetto e scop
 - **Prova gratuita**: [Prova Aspose](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea**: [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

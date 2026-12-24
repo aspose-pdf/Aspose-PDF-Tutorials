@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo extraer información de firma de PDF con Aspose.PDF .NET: guía paso a paso
 
 ## Introducción
@@ -176,11 +169,3 @@ Ahora sabe cómo extraer información de firma de archivos PDF con Aspose.PDF pa
 - **Prueba gratuita**: [Comience su prueba gratuita](https://releases.aspose.com/pdf/net/)
 - **Licencia temporal**: [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή PDF σε HTML σε .NET χωρίς αποθήκευση εικόνων χρησιμοποιώντας το Aspose.PDF
 
 ## Εισαγωγή
@@ -159,11 +152,3 @@ pdfDocument.Save(dataDir + "/AvoidSavingImages_out.html", saveOptions);
 - **Δωρεάν δοκιμή**: Ξεκινήστε με μια δοκιμή στο [releases.aspose.com/pdf/net/](https://releases.aspose.com/pdf/net/)
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για προσωρινή άδεια στο [purchase.aspose.com/temporary-license/](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**Γίνετε μέλος της κοινότητας και κάντε ερωτήσεις στο [forum.aspose.com/c/pdf/10](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

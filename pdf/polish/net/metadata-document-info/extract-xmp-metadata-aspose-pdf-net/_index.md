@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić metadane XMP z plików PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -205,11 +198,3 @@ Gotowy, aby wykorzystać swoją nowo zdobytą wiedzę w praktyce? Zanurz się g�
 - [Bezpłatna wersja próbna](https://releases.aspose.com/pdf/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

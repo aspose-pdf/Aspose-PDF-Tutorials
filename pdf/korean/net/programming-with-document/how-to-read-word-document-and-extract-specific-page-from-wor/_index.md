@@ -22,10 +22,6 @@ title: Word 문서를 읽고 특정 페이지를 추출하는 방법 – C# 가�
 url: /ko/net/programming-with-document/how-to-read-word-document-and-extract-specific-page-from-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서를 읽고 특정 페이지를 추출하는 방법 – 완전한 C# 튜토리얼  
 
 프로그래밍으로 **Word 문서를 읽는 방법**을 궁금해 본 적 있나요? 예를 들어, 법률 브리프의 2페이지에서 Bates 번호를 가져와야 하는 사건 관리 시스템을 구축하고 있다면, 매번 전체 파일을 메모리에 로드하지 않고 **Word에서 특정 페이지 추출**해야 합니다.  
@@ -204,8 +200,3 @@ namespace WordPageExtractor
 
 * **전문가 팁:** 배치로 많은 문서를 처리할 경우, 단일 `Annotation` 라이선스 인스턴스를 재사용하여 라이선스 검사를 반복하지 않도록 합니다.  
 * **주의할 점:** 숨겨진 섹션(예: 각주)을 포함한 Word 파일  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Как проверить подпись в PDF с помощью C# – 
 url: /ru/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как проверить подпись в PDF с помощью C# – Полное руководство Aspose
 
 Когда‑то задумывались **как проверить подпись** в PDF, не теряя волосы? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда им нужна **pdf signature verification** для соответствия требованиям или аудита, а обычный подход «просто довериться библиотеке» может обернуться проблемами.  
@@ -192,8 +188,3 @@ using (var pdfDocument = new Document(pdfPath))
 **В двух словах**, теперь вы точно знаете **how to verify signature** в PDF с помощью C# и Aspose, как обнаружить поддельную подпись и что делать, если проверка не прошла. Подход надёжен, работает с несколькими подписями и может быть интегрирован в более крупные конвейеры обработки документов.
 
 Есть свои варианты использования? Может, вам нужно подписывать PDF, а не проверять их, или вы работаете с зашифрованными PDF. Оставьте комментарий, и мы разберём эти сценарии вместе. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

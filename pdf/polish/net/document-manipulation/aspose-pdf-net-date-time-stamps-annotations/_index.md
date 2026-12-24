@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dodawanie znaczników daty i godziny do plików PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -182,11 +175,3 @@ Aby uzyskać optymalną wydajność podczas korzystania z Aspose.PDF dla .NET:
 Zintegrowanie Aspose.PDF dla .NET umożliwia dodawanie funkcji datowania i adnotacji do dokumentów PDF, zwiększając funkcjonalność. Te narzędzia poprawiają integralność danych i usprawniają zarządzanie dokumentami.
 
 Eksperymentuj z różnymi konfiguracjami i odkryj dodatkowe funkcje udostępniane przez Aspose.PDF, które spełnią Twoje potrzeby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

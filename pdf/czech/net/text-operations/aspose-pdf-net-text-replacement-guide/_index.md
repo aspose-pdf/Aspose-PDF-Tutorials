@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí nahrazování textu v PDF pomocí Aspose.PDF .NET: Průvodce pro vývojáře
 
 ## Zavedení
@@ -171,11 +164,3 @@ A5: Navštivte fóra Aspose na adrese [Podpora Aspose](https://forum.aspose.com/
 - **Bezplatná zkušební verze a dočasná licence**Začněte s bezplatnou zkušební verzí nebo si požádejte o dočasnou licenci [zde](https://releases.aspose.com/pdf/net/) nebo [zde](https://purchase.aspose.com/temporary-license/)
 
 Doufáme, že vám tento návod pomohl. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

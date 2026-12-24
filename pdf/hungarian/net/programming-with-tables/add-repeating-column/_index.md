@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ismétlődő oszlop hozzáadása PDF dokumentumban
 
 ## Bevezetés
@@ -185,11 +179,3 @@ Igen, az Aspose.PDF for .NET támogatja különféle típusú tartalmak, beleér
 
 ### Testreszabhatom a táblázat elrendezését tovább?
 Abszolút! Az Aspose.PDF kiterjedt funkciókat kínál a táblázatstílusok testreszabásához, beleértve a szegélyeket, a kitöltést, az igazítást és egyebeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

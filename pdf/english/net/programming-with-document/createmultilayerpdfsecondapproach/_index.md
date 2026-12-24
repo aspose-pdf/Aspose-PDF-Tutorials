@@ -7,12 +7,6 @@ weight: 80
 url: /net/programming-with-document/createmultilayerpdfsecondapproach/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Multilayer PDF File Second Approach
 
 ## Introduction
@@ -153,11 +147,3 @@ Yes, you can modify the opacity by adjusting the `Alpha` component of the `Color
 
 ### How can I move elements to different positions in the PDF?  
 You can adjust the `Left` and `Top` properties of the `FloatingBox` to reposition any element.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

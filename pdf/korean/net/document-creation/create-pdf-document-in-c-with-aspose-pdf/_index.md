@@ -34,10 +34,6 @@ title: Aspose.Pdf를 사용하여 C#에서 PDF 문서 만들기
 url: /ko/net/document-creation/create-pdf-document-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.Pdf로 PDF 문서 만들기
 
 프로그램matically **create pdf document**가 필요하다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. .NET용 Aspose.Pdf를 사용하면 빈 페이지 PDF를 추가하고, PDF에 단락을 삽입하며, 픽셀 단위 정확도로 PDF에 텍스트를 배치할 수 있습니다—모두 몇 줄의 C# 코드로 가능합니다.
@@ -226,8 +222,3 @@ PDF created successfully at: C:\YourProject\bin\Debug\net6.0\output.pdf
 - [Aspose.PDF로 PDF 문서 만들기 – 페이지, 도형 추가 및 저장](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Aspose.PDF for .NET을 사용해 PDF 끝에 빈 페이지 추가하기 | 단계별 가이드](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Aspose.PDF .NET으로 PDF에 텍스트 스탬프 추가하기: 종합 가이드](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

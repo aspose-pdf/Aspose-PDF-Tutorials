@@ -5,24 +5,11 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس تعليمية حول معالجة مستندات PDF باستخدام Aspose.PDF .NET
 
 أتقن التعامل مع مستندات PDF مع دروسنا التعليمية المفصلة حول Aspose.PDF .NET. توضح هذه الأدلة خطوة بخطوة كيفية التعامل مع بنية المستندات، وتعديل ملفات PDF الحالية، وتقسيم المستندات ودمجها، وإضافة الصفحات وحذفها، وتنظيم محتوى PDF برمجيًا. يتضمن كل درس أمثلة عملية على أكواد C#، وملاحظات تطبيقية، وأفضل الممارسات لمساعدتك في بناء تطبيقات تُعالج مستندات PDF بكفاءة باستخدام أكواد واضحة وسهلة الصيانة.
 
 ## البرامج التعليمية المتاحة
-
-
-{{< tutorial-card link="./compare-pdfs/" title="قارن ملفات PDF وأنشئ مستند فرق مُبرز باستخدام Aspose.PDF for .NET" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-forms/" title="قارن نماذج PDF وأنشئ فرقًا بصريًا وتقرير JSON باستخدام Aspose.Pdf for .NET" imgSrc="./compare-pdf-forms/images/thumb.png" >}}
-
-{{< tutorial-card link="./exclude-areas/" title="قارن ملفات PDF مع تجاهل مناطق محددة باستخدام Aspose.Pdf for .NET" imgSrc="./exclude-areas/images/thumb.png" >}}
 
 ### [إضافة طوابع التاريخ والوقت إلى ملفات PDF باستخدام Aspose.PDF لـ .NET](./aspose-pdf-net-date-time-stamps-annotations/)
 تعرّف على كيفية إضافة التاريخ والوقت أو التعليقات التوضيحية بكفاءة إلى مستندات PDF باستخدام Aspose.PDF لـ .NET. حسّن إدارة مستنداتك باتباع هذه الخطوات السهلة.
@@ -44,7 +31,6 @@
 
 ### [إضافة مستطيلات وتكوين صفحات PDF باستخدام Aspose.PDF .NET: دليل شامل](./aspose-pdf-net-add-rectangles-configure-pages/)
 أتقن إضافة المستطيلات وتكوين الصفحات في ملفات PDF باستخدام Aspose.PDF لـ .NET. اتبع هذا الدليل لتعلم تقنيات معالجة المستندات بفعالية.
-
 
 ### [Aspose.PDF .NET: تعيين هوامش PDF وتخصيص الرؤوس والتذييلات](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
 أتقن فن ضبط هوامش الصفحات وتخصيص الرؤوس والتذييلات في ملفات PDF باستخدام Aspose.PDF لـ .NET. اتبع هذا الدليل المفصل لتحسين تناسق تخطيط المستند.
@@ -276,7 +262,6 @@
 ### [إتقان ربط ملفات PDF باستخدام Aspose.PDF .NET: دليل شامل](./mastering-pdf-concatenation-aspose-net-guide/)
 تعرّف على كيفية ربط ملفات PDF متعددة بسلاسة باستخدام Aspose.PDF .NET. يغطي هذا الدليل الإعداد والربط ومعالجة الملفات التالفة.
 
-
 ### [إتقان التعامل مع ملفات PDF: دليل شامل لاستخدام Aspose.PDF .NET](./aspose-pdf-net-manipulation-guide/)
 تعرّف على كيفية التعامل بكفاءة مع ملفات PDF باستخدام Aspose.PDF .NET. يغطي هذا الدليل كل ما تحتاجه لأتمتة المستندات، بدءًا من الإعداد وحتى الميزات المتقدمة.
 
@@ -328,7 +313,6 @@
 
 ### [كيفية إخفاء محتوى PDF في C# باستخدام Aspose PDF – دليل شامل](./how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/)
 
-
 ### [كيفية مقارنة ملفات PDF باستخدام Aspose – دليل خطوة بخطوة](./how-to-compare-pdfs-with-aspose-step-by-step-guide/)
 ### [تسوية طبقات PDF في C# – دليل التصدير والاستخراج](./flatten-pdf-layers-in-c-export-extract-guide/)
 
@@ -340,7 +324,6 @@
 تعرف على خطوات إصلاح ملفات PDF التالفة باستخدام Aspose.Pdf في دليل شامل يغطي جميع الجوانب العملية.
 ### [كيفية حفظ ملف PDF معدل وإضافة ترقيم Bates في C#](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 
-
 ## موارد إضافية
 
 - [توثيق Aspose.PDF للشبكة](https://docs.aspose.com/pdf/net/)
@@ -348,11 +331,3 @@
 - [تنزيل Aspose.PDF للشبكة](https://releases.aspose.com/pdf/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

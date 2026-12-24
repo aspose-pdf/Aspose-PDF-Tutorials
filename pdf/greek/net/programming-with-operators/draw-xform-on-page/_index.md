@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σχεδίαση XForm στη σελίδα
 
 ## Εισαγωγή
@@ -199,11 +193,3 @@ doc.Save(outFile);
 
 ### Πού μπορώ να βρω πιο λεπτομερή τεκμηρίωση;
 Μπορείτε να βρείτε την πλήρη τεκμηρίωση του Aspose.PDF [εδώ](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

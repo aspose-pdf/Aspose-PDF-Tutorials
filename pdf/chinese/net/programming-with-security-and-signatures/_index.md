@@ -6,12 +6,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用安全和签名进行编程
 
 安全和签名编程教程将引导您了解 PDF 文档的安全和签名功能。您将学习如何使用密码保护 PDF 文件、添加数字签名以及验证签名文档的完整性。
@@ -20,8 +14,6 @@
 
 ## 教程
 标题 | 描述 |
-
-{{< tutorial-card link="./encrypt-pdf/" title="使用 Aspose.PDF for .NET 通过用户和所有者密码加密 PDF" imgSrc="./encrypt-pdf/images/thumb.png" >}}
 
 | --- | --- | 
 | [更改 PDF 文件中的密码](./change-password/) 学习如何使用 Aspose.PDF for .NET 轻松更改 PDF 密码。我们的分步指南将引导您安全地完成整个过程。|  
@@ -82,10 +74,3 @@
 | [使用 Aspose.Pdf 验证 PDF 签名 – 分步指南](./verify-pdf-signature-with-aspose-pdf-step-by-step-guide/) 了解如何使用 Aspose.PDF for .NET 验证 PDF 签名，确保文档完整性和真实性。|  
 | [如何验证 PDF – 完整的 C# 数字签名指南](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) 了解如何使用 Aspose.PDF for .NET 在 C# 中验证 PDF 的数字签名，确保文档完整性和真实性的完整分步指南。|  
 | [在 C# 中验证 PDF 签名 – 完整 Aspose.Pdf 指南](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) 了解如何使用 Aspose.PDF for .NET 在 C# 中完整验证 PDF 签名的指南。|  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

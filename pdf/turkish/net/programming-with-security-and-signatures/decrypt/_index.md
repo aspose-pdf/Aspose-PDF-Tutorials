@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasını Şifrele
 
 ## giriiş
@@ -140,11 +134,3 @@ Evet, PDF'lerin yanı sıra DOC, XML ve resim gibi çeşitli formatları destekl
 
 ### İhtiyacım olduğunda nereden yardım alabilirim?
 Ziyaret edebilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/pdf/10) yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

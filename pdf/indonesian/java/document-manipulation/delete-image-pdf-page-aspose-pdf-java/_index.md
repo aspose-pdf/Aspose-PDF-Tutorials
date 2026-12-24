@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghapus Gambar Tertentu dari Halaman PDF Menggunakan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -169,11 +164,3 @@ A5: Gunakan `decrypt` metode dengan kata sandi Anda sebelum melakukan modifikasi
 - **Mendukung**: [Forum Komunitas Aspose](https://forum.aspose.com/c/pdf/10)
 
 Sekarang Anda telah dibekali dengan pengetahuan ini, lanjutkan dan coba terapkan pada proyek Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

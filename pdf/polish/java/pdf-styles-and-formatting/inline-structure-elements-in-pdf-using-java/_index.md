@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elementy struktury inline w PDF przy użyciu Java
-
 
 ## Wprowadzenie do elementów struktury liniowej w PDF przy użyciu Java
 
@@ -220,11 +213,3 @@ Dostępne pliki PDF przynoszą korzyści użytkownikom niepełnosprawnym, poniew
 ### Jak mogę utworzyć hiperłącza w pliku PDF?
 
 Aby utworzyć hiperłącza w pliku PDF, należy użyć Aspose.PDF dla języka Java w celu utworzenia `LinkAnnotation` i skojarz go z żądanym tekstem lub elementem. Określ docelowy adres URL lub działanie dla hiperłącza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

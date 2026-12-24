@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서에 주석 추가
-
 
 ## PDF 문서에 주석 추가 소개
 
@@ -91,11 +84,3 @@ PDF 문서에 추가할 수 있는 주석의 수는 문서의 복잡성, 사용 
 ### 프로그래밍 방식으로 PDF에서 주석을 추출하려면 어떻게 해야 하나요?
 
 Java용 Aspose.PDF를 사용하면 문서의 주석을 반복하여 PDF 문서에서 주석을 추출할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

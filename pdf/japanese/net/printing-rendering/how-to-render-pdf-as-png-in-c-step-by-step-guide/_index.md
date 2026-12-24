@@ -21,10 +21,6 @@ title: C#でPDFをPNGに変換する方法 – ステップバイステップガ
 url: /ja/net/printing-rendering/how-to-render-pdf-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF を PNG に変換する方法 – ステップバイステップガイド
 
 **PDF をページ単位で鮮明な PNG ファイルに変換**したいと思ったことはありませんか？低レベルの GDI+ 呼び出しをいじる必要はありません。請求書ジェネレータ、サムネイルサービス、ドキュメントプレビュー自動化など、多くのプロジェクトで PDF を画像に変換し、ブラウザやモバイルアプリで即座に表示できるようにする必要があります。
@@ -238,8 +234,3 @@ namespace PdfToPngDemo
 ---
 
 ![how to render pdf example](image.png){alt="how to render pdf example"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

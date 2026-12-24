@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add a Rotating Image Watermark to PDFs Using Aspose.PDF for .NET
 
 ## Introduction
@@ -180,12 +173,3 @@ To deepen your understanding, refer to these resources:
 - **Support**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
 
 With this guide, you're well-equipped to implement rotating image watermarks in your PDFs using Aspose.PDF for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

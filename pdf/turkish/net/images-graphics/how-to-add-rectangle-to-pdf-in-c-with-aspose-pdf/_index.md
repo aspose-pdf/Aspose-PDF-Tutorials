@@ -32,10 +32,6 @@ title: C# ve Aspose.Pdf ile PDF'e dikdörtgen nasıl eklenir
 url: /tr/net/images-graphics/how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.Pdf'de PDF'ye dikdörtgen ekleme
 
 Eğer bir C# uygulamasında **PDF'ye dikdörtgen eklemeniz** gerekiyorsa, bu kılavuz tam adımları gösterir. Bir PDF belgesi yükleyecek, ilk sayfaya erişecek, bir dikdörtgen şekli oluşturacak ve değişiklikleri diske yazacaksınız. Çözüm Aspose.Pdf .NET 2024‑R2 ile çalışır ve harici araç gerektirmez.
@@ -210,9 +206,3 @@ Artık C#'ta **PDF'ye dikdörtgen ekleme**'yi bir PDF yükleyerek nasıl yapaca�
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

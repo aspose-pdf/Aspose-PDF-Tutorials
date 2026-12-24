@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 PCL 转换为 PDF
-
 
 在本分步指南中，我们将探索如何使用强大的 Aspose.PDF for Java API 将 PCL（打印机命令语言）文件转换为 PDF。无论您使用的是旧版 PCL 文件，还是需要将其转换为现代文档管理格式，本教程都将通过详细的代码示例引导您完成整个转换过程。
 
@@ -127,11 +120,3 @@ pdfDocument.save("output.pdf");
 ### 如何获得 Aspose.PDF for Java 的技术支持？
 
 您可以在 Aspose 网站上访问 Aspose.PDF for Java 的技术支持和文档。此外，您还可以找到实用资源和社区论坛，帮助解决常见问题。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

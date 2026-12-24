@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment supprimer les espaces vides des fichiers PDF avec Aspose.PDF pour .NET : guide complet
 
 ## Introduction
@@ -197,11 +190,3 @@ R : Aspose propose une version d'essai qui inclut toutes les fonctionnalités av
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 Essayez d'implémenter la solution dès aujourd'hui et découvrez un traitement PDF simplifié avec Aspose.PDF pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

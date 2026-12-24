@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aangepaste lettertypen in PDF's insluiten met Aspose.PDF voor .NET
 
 ## Invoering
@@ -173,11 +166,3 @@ Test uw PDF-bestanden altijd in meerdere viewers om een consistente weergave op 
 - **Ondersteuningsforum:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met het insluiten van lettertypen in uw PDF's en neem de presentatie van uw document in eigen hand!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

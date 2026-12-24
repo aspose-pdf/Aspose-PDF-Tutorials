@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz miejsca docelowe hiperłączy w pliku PDF
 
 ## Wstęp
@@ -161,11 +155,3 @@ Podstawowe umiejętności programowania w języku C# lub innym języku .NET pomo
 
 ### Gdzie mogę znaleźć dodatkową pomoc i dokumentację?
 Możesz przeglądać [dokumentacja](https://reference.aspose.com/pdf/net/) lub [forum wsparcia](https://forum.aspose.com/c/pdf/10) po pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

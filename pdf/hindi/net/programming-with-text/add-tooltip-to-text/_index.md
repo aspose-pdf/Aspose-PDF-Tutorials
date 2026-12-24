@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में टेक्स्ट में टूलटिप जोड़ें
 
 ## परिचय
@@ -185,11 +179,3 @@ document.Save(outputFile);
 
 ### मैं Aspose.PDF पर आगे का दस्तावेज़ कहां पा सकता हूं?
 आप दस्तावेज़ देख सकते हैं [यहाँ](https://reference.aspose.com/pdf/net/) अधिक गहन मार्गदर्शन के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Resim Bilgileri
 
 ## giriiş
@@ -150,7 +144,6 @@ Burada, operatörün bir görüntü çizmekten sorumlu olup olmadığını kontr
 
 Tebrikler! Aspose.PDF for .NET kullanarak bir PDF dosyasından görüntü bilgilerinin nasıl çıkarılacağına dair çalışan bir örnek oluşturdunuz. Bu yetenek, raporlama, veri çıkarma veya hatta özel PDF görüntüleyicileri gibi çeşitli uygulamalar için PDF belgelerini analiz etmesi veya düzenlemesi gereken geliştiriciler için inanılmaz derecede yararlı olabilir. 
 
-
 ## SSS
 
 ### Aspose.PDF kütüphanesi nedir?
@@ -167,11 +160,3 @@ Evet, Aspose ürünlerini ticari olarak kullanabilirsiniz. Lisanslama için şu 
 
 ### Aspose için nasıl destek alabilirim?
 Destek forumuna erişebilirsiniz [Burada](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

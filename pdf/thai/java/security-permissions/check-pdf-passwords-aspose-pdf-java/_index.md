@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการตรวจสอบและจัดการรหัสผ่าน PDF โดยใช้ Aspose.PDF สำหรับ Java
 
 คุณกำลังจัดการกับเอกสาร PDF ที่ปลอดภัยในกระบวนการทางธุรกิจของคุณอยู่หรือไม่ หรือจำเป็นต้องทำการตรวจสอบการเข้าถึงโดยอัตโนมัติ คู่มือฉบับสมบูรณ์นี้จะแสดงวิธีการใช้ Aspose.PDF สำหรับ Java เพื่อตรวจสอบว่า PDF ได้รับการปกป้องด้วยรหัสผ่านหรือไม่ ดึงข้อมูลรายละเอียดด้านความปลอดภัย และระบุรหัสผ่านที่ถูกต้องจากอาร์เรย์
@@ -174,11 +169,3 @@ import com.aspose.pdf.exceptions.InvalidPasswordException;
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/pdf/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

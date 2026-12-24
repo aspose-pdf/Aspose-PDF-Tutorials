@@ -36,10 +36,6 @@ title: Egyéni grafikai állapot létrehozása PDF-ben az Aspose.Pdf használat�
 url: /hu/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi grafikai állapot létrehozása PDF-ben az Aspose.Pdf segítségével
 
 Ha **egyedi grafikai állapotot** kell létrehoznod egy PDF-ben, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg az Aspose.Pdf for .NET segítségével. A tutorial végére képes leszel **PDF erőforrások szerkesztésére**, egy új graphics‑state szótár beszúrására, és **átlátszó PDF** tartalom hozzáadására anélkül, hogy elhagynád a C# projektedet.
@@ -200,16 +196,9 @@ Amikor megnyitod az `output_with_custom_gs.pdf` fájlt egy PDF megjelenítőben,
 
 ## Teljes működő példa
 
-
-
 ## Mit érdemes legközelebb megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Hogyan hozzunk létre egyedi táblázatokat PDF-ekben az Aspose.PDF .NET használatával](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Egyedi PDF pecsétek létrehozása Aspose Pdf .NET‑ben](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

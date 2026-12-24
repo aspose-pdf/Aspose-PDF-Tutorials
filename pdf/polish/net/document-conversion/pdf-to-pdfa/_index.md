@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF do PDFA
 
 ## Wstęp
@@ -117,7 +111,6 @@ Ten komunikat oznacza po prostu, że proces został ukończony i że nowy plik m
 
 oto masz — prosty, krok po kroku przewodnik konwersji pliku PDF do dokumentu zgodnego ze standardem PDF/A przy użyciu Aspose.PDF dla .NET. Za pomocą zaledwie kilku linijek kodu możesz zapewnić, że Twoje pliki zostaną zachowane w zgodnym formacie, który przetrwa próbę czasu.
 
-
 ## Najczęściej zadawane pytania
 
 ### Czym jest PDF/A?
@@ -134,11 +127,3 @@ Możesz wybrać rejestrowanie błędów, zgłaszanie wyjątków lub ich pomijani
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.PDF?
 razie potrzeby pomocy prosimy o odwiedzenie strony [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

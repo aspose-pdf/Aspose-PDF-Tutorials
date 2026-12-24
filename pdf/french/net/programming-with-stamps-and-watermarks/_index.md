@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmation avec tampons et filigranes
-
 
 Les tutoriels « Programmation avec tampons et filigranes » d'Aspose.PDF pour .NET vous guident pas à pas pour ajouter des tampons et des filigranes à vos documents PDF. Vous apprendrez à personnaliser les tampons, à appliquer des filigranes textuels et graphiques, et à gérer leur position et leur apparence. Ces tutoriels vous aideront à ajouter une couche de sécurité et d'identification à vos fichiers PDF de manière simple et efficace.
 
@@ -60,11 +53,3 @@ Les tutoriels « Programmation avec tampons et filigranes » d'Aspose.PDF pour
 | [Ajouter de la transparence à un PDF avec Aspose.PDF – Guide complet C#](./add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/) | Apprenez à appliquer la transparence aux éléments d'un PDF avec Aspose.PDF pour .NET grâce à ce guide complet en C#. |
 | [Comment ajouter une numérotation Bates dans un PDF avec Aspose – Guide étape par étape](./how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/) | Apprenez à ajouter une numérotation Bates à vos fichiers PDF avec Aspose.PDF pour .NET grâce à ce guide détaillé étape par étape. |
 | [Comment définir les options de numérotation Bates en C# – guide complet](./how-to-set-bates-numbering-options-in-c-complete-guide/) | Apprenez à configurer les options de numérotation Bates dans vos PDF avec Aspose.PDF pour .NET en C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

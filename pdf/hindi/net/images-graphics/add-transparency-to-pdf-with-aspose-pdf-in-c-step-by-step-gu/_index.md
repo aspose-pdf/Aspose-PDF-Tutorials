@@ -21,10 +21,6 @@ title: C# में Aspose PDF के साथ PDF में पारदर्
 url: /hi/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Transparency to PDF with Aspose PDF in C# – Complete Tutorial
 
 क्या आपने कभी **PDF फ़ाइलों में पारदर्शिता जोड़ने** के बारे में सोचा है बिना लो‑लेवल PDF सिंटैक्स से जूझे? आप अकेले नहीं हैं। कई डेवलपर्स को शीप्स या टेक्स्ट को अर्ध‑पारदर्शी बनाने का तेज़ तरीका चाहिए—जैसे वॉटरमार्क, ओवरले ग्राफ़िक्स, या दस्तावेज़ के अंदर सूक्ष्म UI संकेत।  
@@ -241,8 +237,3 @@ class AddTransparencyDemo
 
 ### Does this work with older PDF viewers?
 अधिकांश आधुनिक व्यूअर्स (Adobe Reader, Foxit, Chrome) बेसिक `ca`/`CA` ओपेसिटी कीज़ को सपोर्ट करते हैं। बहुत पुराने रीडर्स इन्हें अनदेखा कर सकते हैं और शेप को पूरी तरह अपारदर्शी रेंडर कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # حذف التعليقات التوضيحية من ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -157,11 +150,3 @@ pdfDocument.Save(dataDir);
 - **نسخة تجريبية مجانية**: [جرب Aspose.PDF مجانًا](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้การจัดการ PDF: แยกและแปลงหน้า PDF เฉพาะเป็นรูปภาพโดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -204,11 +197,3 @@ ms.Close();
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 ใช้พลังของ Aspose.PDF .NET เพื่อยกระดับความสามารถในการจัดการ PDF และปรับปรุงเวิร์กโฟลว์การประมวลผลเอกสารของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

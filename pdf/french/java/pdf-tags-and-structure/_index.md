@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Balises et structure PDF
 
 Les balises et la structure PDF jouent un rôle essentiel dans la création de documents PDF accessibles et bien organisés. Dans cette série de tutoriels, nous explorerons comment exploiter la puissance d'Aspose.PDF pour Java afin de travailler efficacement avec les balises et les éléments de structure PDF. Ces tutoriels sont conçus pour aider les développeurs débutants comme expérimentés à comprendre l'importance de l'accessibilité PDF et à la mettre en œuvre de manière fluide avec Java.
@@ -42,11 +36,3 @@ Découvrez comment créer et personnaliser des tableaux dans vos documents PDF a
 Découvrez comment définir des noms de balises personnalisés pour les documents PDF à l’aide de Java avec Aspose.PDF pour Java.
 ### [Éléments de structure d'illustration dans un PDF à l'aide de Java](./illustration-structure-elements-in-pdf-using-java/)
 Apprenez à créer des illustrations et des éléments de structure dans des fichiers PDF à l'aide de Java avec Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

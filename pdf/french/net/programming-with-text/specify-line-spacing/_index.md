@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spécifier l'espacement des lignes dans le fichier PDF
 
 ## Introduction
@@ -154,11 +148,3 @@ Oui, pour bénéficier de toutes les fonctionnalités, vous aurez besoin d'une l
 
 ### Comment définir l'interligne pour plusieurs paragraphes ?  
 Vous pouvez postuler `TextFormattingOptions` à chacun `TextFragment` ou `TextParagraph` pour contrôler l'espacement de plusieurs lignes ou paragraphes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

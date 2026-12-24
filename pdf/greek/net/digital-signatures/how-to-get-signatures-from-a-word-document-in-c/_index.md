@@ -33,10 +33,6 @@ title: Πώς να λάβετε υπογραφές από ένα έγγραφο 
 url: /el/net/digital-signatures/how-to-get-signatures-from-a-word-document-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να λάβετε υπογραφές από ένα έγγραφο Word σε C#
 
 Αν χρειάζεστε **how to get signatures** από ένα αρχείο Microsoft Word, αυτό το tutorial σας δείχνει τον ακριβή κώδικα και εξηγεί γιατί κάθε βήμα είναι σημαντικό. Θα μάθετε επίσης πώς να **read digital signatures** που εφαρμόστηκαν με το Microsoft Office ή ένα εργαλείο υπογραφής τρίτου μέρους.
@@ -241,8 +237,3 @@ class SignatureReader
 
 - [Άνοιγμα Υπογεγραμμένου PDF – Πώς να Διαβάσετε τις Ψηφιακές του Υπογραφές](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 - [Πώς να Εξάγετε Υπογραφές από PDF σε C# – Οδηγός Βήμα‑Βήμα](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

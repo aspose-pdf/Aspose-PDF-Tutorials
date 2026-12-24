@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงไฟล์ HTML เป็นไฟล์ PDF
-
 
 ## บทนำสู่การแปลงไฟล์ HTML เป็นไฟล์ PDF
 
@@ -108,11 +101,3 @@ Aspose.PDF สำหรับ Java ช่วยให้คุณสามาร
 ### มีข้อจำกัดใด ๆ ในการแปลง HTML เป็น PDF หรือไม่?
 
 แม้ว่า Aspose.PDF สำหรับ Java จะมีความยืดหยุ่น แต่หน้าเว็บที่มีความซับซ้อนพร้อมเนื้อหาแบบไดนามิกอาจต้องมีการกำหนดค่าเพิ่มเติมเพื่อการแปลงที่เหมาะสมที่สุด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

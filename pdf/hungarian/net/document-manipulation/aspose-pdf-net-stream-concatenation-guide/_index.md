@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-folyamok összefűzése Aspose.PDF for .NET használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -157,12 +150,3 @@ A5: Fedezze fel az Aspose átfogó könyvtárát, amely különféle dokumentumf
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével most már egy robusztus megoldást kell kapnia PDF-ek összefűzésére adatfolyamok használatával `Aspose.PDF for .NET`Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

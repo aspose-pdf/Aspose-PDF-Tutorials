@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobieranie zakładek z dokumentów PDF
-
 
 ## Wstęp
 
@@ -121,11 +114,3 @@ Tak, Aspose.PDF dla Java może wymagać ważnej licencji w niektórych przypadka
 ### Gdzie mogę uzyskać dostęp do dalszej dokumentacji i pomocy?
 
 Pełną dokumentację i pomoc techniczną dla Aspose.PDF dla języka Java można znaleźć pod adresem [Tutaj](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

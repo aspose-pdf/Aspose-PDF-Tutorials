@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XFA-Formularautomatisierung mit Aspose.PDF für .NET meistern: Ein umfassender Leitfaden
 
 ## Einführung
@@ -176,11 +169,3 @@ A: Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/
 - **Unterstützung:** Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/pdf/10) um Hilfe.
 
 Mit dieser Anleitung verfügen Sie über eine solide Grundlage für die effektive Verwendung von Aspose.PDF zum Ausfüllen von XFA-Feldern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Miniaturbilder in PDF-Dateien erstellen
 
 ## Einführung
@@ -153,11 +147,3 @@ Ja, die Verarbeitung größerer Dateien kann je nach Auflösung und Seitenanzahl
 
 ### Wo finde ich weitere Ressourcen und Unterstützung?  
 Weitere Ressourcen und Community-Support finden Sie auf der [Aspose-Foren](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

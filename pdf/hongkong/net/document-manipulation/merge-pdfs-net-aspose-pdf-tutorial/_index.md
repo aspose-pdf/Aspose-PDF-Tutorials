@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 .NET 中使用 Aspose.PDF 和文件數組合並 PDF
 
 ## 介紹
@@ -161,11 +154,3 @@ A5：檢查檔案路徑、權限，並確保所有輸入檔案均可存取且未
 - **支援論壇：** [Aspose 支持社區](https://forum.aspose.com/c/pdf/10)
 
 透過本指南，您可以使用 Aspose.PDF for .NET 合併 PDF。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

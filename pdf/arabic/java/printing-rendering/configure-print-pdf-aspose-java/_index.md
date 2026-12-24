@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تكوين ملفات PDF وطباعتها باستخدام Aspose.PDF لـ Java: دليل شامل
 ## مقدمة
 إدارة ملفات PDF بكفاءة أمر بالغ الأهمية للشركات التي تعتمد على التوثيق. هل تواجه صعوبة في طباعة أو تهيئة مستندات PDF؟ سيساعدك هذا الدليل على إتقان هذه المهام باستخدام Aspose.PDF لـ Java، وهي مكتبة تُسهّل إنشاء ملفات PDF وإدارتها في بيئة Java.
@@ -138,11 +133,3 @@ viewer.closePdfFile();  // إغلاق ملف PDF بعد الطباعة
 - **نسخة تجريبية مجانية**:جرب الميزات مع [نسخة تجريبية مجانية](https://releases.aspose.com/pdf/java/).
 - **رخصة مؤقتة**:احصل على ترخيص مؤقت للوصول الكامل إلى [هذا الرابط](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المناقشات أو اطرح الأسئلة على [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Εκμάθηση Java: Άνοιγμα, Φόρτωση PDF και Αποτελεσματική Πρόσβαση σε Μεταδεδομένα XMP
 ## Εισαγωγή
 Δυσκολεύεστε να διαχειριστείτε αποτελεσματικά αρχεία PDF; Είτε πρόκειται για εξαγωγή πληροφοριών είτε για τροποποίηση μεταδεδομένων, η διαχείριση PDF μπορεί να είναι μια δυσκίνητη εργασία χωρίς τα κατάλληλα εργαλεία. Εισαγάγετε το Aspose.PDF για Java—μια ισχυρή βιβλιοθήκη που απλοποιεί τις εργασίες χειρισμού PDF με τις ισχυρές λειτουργίες της. Σε αυτό το σεμινάριο, θα εξερευνήσουμε πώς να ανοίγετε και να φορτώνετε έγγραφα PDF και να αποκτάτε πρόσβαση σε μεταδεδομένα XMP χρησιμοποιώντας το Aspose.PDF σε Java.
@@ -136,11 +131,3 @@ String customProperty = pdfDocument.getMetadata().get_Item("xmp:CustomProperty")
 - [Δωρεάν Δοκιμαστική Λήψη](https://releases.aspose.com/pdf/java/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un élément de structure de note dans un PDF à l'aide de Java
-
 
 ## Introduction à la création d'un élément de structure de note dans un PDF à l'aide de Java
 
@@ -111,11 +104,3 @@ Vous pouvez spécifier les coordonnées et les dimensions de la note lors de sa 
 ### Puis-je joindre des fichiers à la note ?
 
 Oui, vous pouvez joindre des fichiers à la note, en fournissant des ressources ou des références supplémentaires.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

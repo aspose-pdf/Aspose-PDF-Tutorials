@@ -21,10 +21,6 @@ title: Utwórz obsługę podpisu PDF – lista podpisów w C#
 url: /pl/net/programming-with-security-and-signatures/create-pdf-signature-handler-list-signatures-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz obsługę podpisu PDF – Lista podpisów w C#
 
 Kiedykolwiek potrzebowałeś **create pdf signature handler** dla podpisanego dokumentu, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam. W wielu procesach korporacyjnych — pomyśl o zatwierdzaniu faktur lub umowach prawnych — możliwość wyciągnięcia każdego cyfrowego podpisu z PDF-a jest codziennym wymogiem. Dobra wiadomość? Z Aspose.Pdf możesz szybko utworzyć obsługę, wyliczyć wszystkie nazwy podpisów i nawet zweryfikować podpisującego, wszystko w kilku linijkach.
@@ -219,8 +215,3 @@ Następnie możesz zbadać:
 Spróbuj tego, a wkrótce będziesz mieć w pełni funkcjonalny zestaw narzędzi do podpisywania PDF pod ręką. Masz pytania lub napotykasz dziwny przypadek PDF? Dodaj komentarz poniżej — miłego kodowania!  
 
 ![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

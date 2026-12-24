@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับข้อมูลฟิลด์จากภูมิภาคในไฟล์ PDF
 
 ## การแนะนำ
@@ -169,11 +163,3 @@ Aspose.PDF มุ่งเป้าไปที่แอปพลิเคชั
 
 ### ฉันสามารถหาเอกสารและการสนับสนุนได้ที่ไหน
 คุณสามารถค้นหาเอกสารรายละเอียดได้ [ที่นี่](https://reference.aspose.com/pdf/net/) และเข้าร่วมชุมชนเพื่อรับการสนับสนุน [ที่นี่](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поиск текста и рисование прямоугольника
 
 ## Введение
@@ -60,7 +54,6 @@ using Aspose.Pdf.Facades;
 ```
 
 Это упрощает доступ к классам и методам в библиотеке Aspose.PDF для ваших задач.
-
 
 Теперь, когда у вас все готово, давайте разберем процесс поиска текста в PDF-файле и рисования вокруг него прямоугольника на простые шаги.
 
@@ -200,11 +193,3 @@ Aspose.PDF для .NET предназначен для использовани�
 
 ### Где можно скачать Aspose.PDF для .NET?
 Вы можете загрузить библиотеку с сайта Aspose, [здесь](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

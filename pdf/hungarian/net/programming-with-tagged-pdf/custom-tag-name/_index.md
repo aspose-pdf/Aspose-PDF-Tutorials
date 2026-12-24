@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni címke neve
 
 ## Bevezetés
@@ -223,11 +217,3 @@ Igen, kérhet támogatást a következő elérhetőségeken keresztül: [az Aspo
 
 ### Hol találok részletes Aspose.PDF dokumentációt?  
 A teljes dokumentáció megtalálható [itt](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

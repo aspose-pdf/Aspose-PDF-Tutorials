@@ -22,10 +22,6 @@ title: Cara Menyimpan PDF dengan Aspose – Panduan Lengkap Konversi C#
 url: /id/net/document-conversion/how-to-save-pdf-with-aspose-complete-c-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan PDF dengan Aspose – Panduan Konversi C# Lengkap
 
 Pernah bertanya-tanya **cara menyimpan PDF** setelah Anda mengubahnya dalam kode? Mungkin Anda sedang membangun mesin penagihan, arsip dokumen, atau hanya membutuhkan cara yang andal untuk menghasilkan file PDF/X‑4 tanpa meninggalkan IDE. Kabar baiknya, Aspose.Pdf membuatnya sangat mudah. Dalam tutorial ini kami akan memandu Anda melalui langkah‑langkah tepat untuk **mengonversi PDF** ke standar PDF/X‑4 dan kemudian **menyimpan PDF** ke disk, semuanya dalam cuplikan C# yang bersih. Pada akhir tutorial, Anda akan mengetahui tidak hanya *bagaimana* tetapi juga *mengapa* setiap baris penting, dan Anda akan memiliki pola yang dapat digunakan kembali untuk skenario “mengonversi PDF secara programatik” apa pun.
@@ -190,8 +186,3 @@ Kami baru saja membahas **cara menyimpan pdf** setelah melakukan **aspose pdf co
 Siap untuk langkah selanjutnya? Coba ganti `PdfFormat.PDF_X_4` dengan `PdfFormat.PDF_A_2B` dan lihat bagaimana output berubah, atau integrasikan cuplikan kode ke dalam controller ASP.NET Core untuk menawarkan “convert PDF programmatically” sebagai layanan web. Kemungkinannya tak terbatas, dan ide inti—**cara menyimpan PDF** secara andal—tetap sama.
 
 Selamat coding, semoga PDF Anda selalu tampil persis seperti yang Anda harapkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

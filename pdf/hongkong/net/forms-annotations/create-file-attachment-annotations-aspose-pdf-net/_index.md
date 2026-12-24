@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 中新增文件附件註釋
 
 ## 介紹
@@ -160,12 +153,3 @@ Replace "YOUR_OUTPUT_DIRECTORY\\PdfWith_Transparent_Annotation_out.pdf" with you
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 踏上 Aspose.PDF for .NET 之旅，釋放動態 PDF 操作的潛力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

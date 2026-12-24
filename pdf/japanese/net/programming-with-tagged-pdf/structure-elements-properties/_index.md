@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF ファイル内の構造要素のプロパティ
 
 ## 導入
@@ -172,11 +166,3 @@ Aspose.PDFは一部機能制限付きで無料でご利用いただけます。�
 
 ### Aspose.PDF の使い方について詳しく知るにはどうすればよいですか?
 チェックしてください [ドキュメント](https://reference.aspose.com/pdf/net/) 詳細なガイダンスと追加機能については、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

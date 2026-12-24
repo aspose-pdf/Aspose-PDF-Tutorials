@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание закладок в PDF-документах
-
 
 ## Введение
 
@@ -107,11 +100,3 @@ pdfDocument.save("output.pdf");
 ### Где я могу найти больше документации и примеров?
 
 Вы можете получить доступ к полной документации и широкому спектру примеров на сайте документации Aspose. [здесь](https://reference.aspose.com/pdf/java/). Это ценный ресурс для освоения Aspose.PDF для Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

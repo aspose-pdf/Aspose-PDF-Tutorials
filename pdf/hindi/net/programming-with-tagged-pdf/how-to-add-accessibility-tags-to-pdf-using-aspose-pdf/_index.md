@@ -62,10 +62,6 @@ title: Aspose.PDF का उपयोग करके PDF में एक्स
 url: /hi/net/programming-with-tagged-pdf/how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF का उपयोग करके PDF में एक्सेसिबिलिटी टैग कैसे जोड़ें
 
 यदि आपको **PDF फ़ाइलों में एक्सेसिबिलिटी टैग जोड़ने** की आवश्यकता है, तो यह गाइड Aspose.PDF for .NET के साथ एक पूर्ण समाधान दिखाता है। चाहे आप कानूनी दस्तावेज़, ई‑बुक या रिपोर्ट तैयार कर रहे हों जिन्हें PDF/UA अनुपालन चाहिए, आप सीखेंगे कि कैसे एक टैग्ड PDF बनाएं जिसे स्क्रीन रीडर समझ सके।
@@ -260,8 +256,3 @@ namespace PdfTagger
 - [Create Tagged PDFs with Aspose.PDF for .NET: A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Create and Manage Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility and SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: Enhancing PDF Accessibility through Tagging](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

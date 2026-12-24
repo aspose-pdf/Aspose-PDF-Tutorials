@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFの境界線を表に設定する
 
 ## 導入
@@ -184,11 +178,3 @@ doc.Save(dataDir);
 
 ### 表のセルにスタイルを適用する方法はありますか?  
 もちろんです！背景色、テキストスタイル、配置など、さまざまなプロパティを設定できます。 `Cell` 物体。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

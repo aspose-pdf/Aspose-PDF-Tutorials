@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # देखते समय पृष्ठ निर्दिष्ट करें
 
 ## परिचय
@@ -174,11 +168,3 @@ doc.Save(dataDir + "goto2page_out.pdf");
 
 ### क्या .NET के लिए Aspose.PDF का निःशुल्क परीक्षण उपलब्ध है?
 हाँ! आप Aspose.PDF का निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

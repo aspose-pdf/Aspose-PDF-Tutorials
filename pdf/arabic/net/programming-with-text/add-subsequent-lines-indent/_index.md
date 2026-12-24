@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مسافة بادئة للأسطر اللاحقة في ملف PDF
 
 ## مقدمة
@@ -150,11 +144,3 @@ document.Save(dataDir + "SubsequentIndent_out.pdf", Aspose.Pdf.SaveFormat.Pdf);
 
 ### هل يمكنني دمج هذا مع خيارات تنسيق النص الأخرى؟  
 نعم! يمكنك الجمع بين `SubsequentLinesIndent` يمكنك تخصيص النص الخاص بك مع خيارات تنسيق النص الأخرى مثل حجم الخط واللون والمحاذاة لتخصيص النص الخاص بك بشكل أكبر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

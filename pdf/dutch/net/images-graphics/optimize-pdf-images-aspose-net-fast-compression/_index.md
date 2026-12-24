@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Snel afbeeldingen verkleinen in PDF's met Aspose.PDF .NET: een uitgebreide handleiding
 ## Invoering
 Heb je last van opgeblazen PDF-bestanden die eindeloos lang duren om te laden of te veel opslagruimte innemen? Deze handleiding introduceert de kracht van Aspose.PDF voor .NET, een bibliotheek die is ontworpen om je PDF-beheer te stroomlijnen door de afbeeldingsgrootte efficiënt te verkleinen. Met snelle compressietechnieken verklein je de bestandsgrootte aanzienlijk, terwijl de afbeeldingen van hoge kwaliteit behouden blijven.
@@ -120,11 +113,3 @@ Ontdek vervolgens de geavanceerdere functies van de Aspose.PDF-bibliotheek om uw
 - **Aankoop**: Koop een licentie voor volledige toegang [hier](https://purchase.aspose.com/buy).
 - **Gratis proefperiode**: Begin met een tijdelijke licentie [hier](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Doe mee aan discussies en krijg hulp in de [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

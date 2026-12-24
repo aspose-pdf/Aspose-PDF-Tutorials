@@ -39,10 +39,6 @@ title: Como assinar PDF usando certificado – Guia completo em C#
 url: /pt/net/digital-signatures/how-to-sign-pdf-using-certificate-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Assinar PDF Usando Certificado – Guia Completo em C#
 
 Já se perguntou **como assinar pdf usando certificado** sem lutar com ferramentas de linha de comando obscuras? Você não está sozinho. Muitos desenvolvedores precisam incorporar uma assinatura digital confiável em um PDF — pense em contratos, notas fiscais ou relatórios de conformidade — e desejam uma forma limpa e programática de fazê‑lo.  
@@ -261,7 +257,6 @@ Tem dúvidas ou um cenário complicado? Deixe um comentário abaixo e feliz codi
 
 ![como assinar pdf usando certificado](/images/how-to-sign-pdf-using-certificate.png "como assinar pdf usando certificado")
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -269,8 +264,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Digitally Sign PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
 - [How to Digitally Sign PDFs with Timestamps using Aspose.PDF .NET | Security & Permissions Guide](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
 - [Digitally Sign a PDF with Custom Appearance Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

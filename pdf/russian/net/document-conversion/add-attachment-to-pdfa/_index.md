@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить вложение в PDFA
 
 ## Введение
@@ -131,11 +125,3 @@ PDF/A — это версия PDF, оптимизированная для ар�
 
 ### Можно ли удалить вложение из PDF-документа?  
 Да, вы можете удалить вложение из PDF-документа с помощью Aspose.PDF, перейдя по ссылке `EmbeddedFiles` сбор и удаление конкретных `FileSpecification`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

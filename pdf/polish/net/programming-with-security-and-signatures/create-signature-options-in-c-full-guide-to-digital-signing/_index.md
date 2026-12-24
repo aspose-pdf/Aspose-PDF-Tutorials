@@ -49,10 +49,6 @@ title: Tworzenie opcji podpisu w C# – pełny przewodnik po podpisie cyfrowym
 url: /pl/net/programming-with-security-and-signatures/create-signature-options-in-c-full-guide-to-digital-signing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz opcje podpisu w C# – pełny przewodnik po podpisie cyfrowym
 
 Utwórz opcje podpisu w C#, aby skonfigurować przepływ pracy podpisu cyfrowego. Ten samouczek pokazuje, jak zastosować podpis cyfrowy, zaimplementować własną funkcję skrótu oraz podpisać dokument przy użyciu klasy `SignatureOptions`. Jeśli kiedykolwiek musiałeś podpisać PDF, XML lub dowolny binarny ładunek z aplikacji .NET, poniższe kroki dostarczą gotowego rozwiązania.
@@ -305,8 +301,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zmienić język podpisu PDF przy użyciu Aspose.PDF for .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

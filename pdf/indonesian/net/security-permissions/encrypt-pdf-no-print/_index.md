@@ -72,23 +72,11 @@ og_description: Amankan PDF Anda dengan enkripsi AES‑256 dan pastikan tidak da
 og_image_alt: Tangkapan layar yang menampilkan kode Aspose.PDF untuk .NET yang mengenkripsi PDF dan menonaktifkan pencetakan.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enkripsi PDF dengan Izin Tanpa Cetak Menggunakan Aspose.PDF untuk .NET
 Tutorial ini menunjukkan cara membuka PDF yang sudah ada dengan Aspose.PDF untuk .NET, menerapkan enkripsi AES‑256 sambil tidak memberikan izin apa pun—yang secara efektif menonaktifkan pencetakan—menyimpan dokumen yang diamankan, dan mengonfirmasi perlindungan dengan membukanya menggunakan kata sandi viewer. Ikuti kode langkah demi langkah untuk memastikan PDF Anda tidak dapat dicetak setelah enkripsi.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-no-print" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -129,12 +117,3 @@ A: Buka file yang dilindungi dengan kata sandi viewer (`new Document(securedFile
 
 **Q: Error apa yang dilemparkan jika `original.pdf` tidak ada, dan bagaimana cara menanganinya?**  
 A: Kode memeriksa `File.Exists(sourceFile)` dan menulis error ke `Console.Error` sebelum kembali, sehingga mencegah `FileNotFoundException` dilemparkan oleh konstruktor `Document`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

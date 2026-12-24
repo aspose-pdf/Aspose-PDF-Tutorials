@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maak een PDF-boekje met Aspose.PDF .NET met behulp van Streams: een stapsgewijze handleiding
 
 ## Invoering
@@ -170,11 +163,3 @@ Klaar om je eigen PDF-boekjes te maken? Duik in de onderstaande bronnen en ga aa
 - **Steun**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met het beheersen van Aspose.PDF voor .NET en verbeter uw oplossingen voor documentbeheer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отобразить таблицу в PDF-документе
 
 ## Введение
@@ -181,11 +175,3 @@ Aspose.PDF предлагает бесплатную пробную версию
 
 ### Где я могу найти более подробную информацию о возможностях Aspose.PDF?  
 Вы можете изучить доступную исчерпывающую документацию [здесь](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

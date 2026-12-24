@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak Kaynak Yerleştirme ile PDF'yi HTML'ye Dönüştürmede Ustalaşma
 
 ## giriiş
@@ -184,11 +177,3 @@ C5: Uygulamanızın profilini çıkarın, belleği verimli bir şekilde yönetin
 - **Destek Forumu**: [Aspose Destek Topluluğu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu takip ederek, Aspose.PDF for .NET kullanarak gömülü kaynaklarla PDF'yi HTML'ye dönüştürmede ustalaşma yolunda iyi bir mesafe kat edeceksiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบตารางออกจากเอกสาร PDF
 
 ## การแนะนำ
@@ -140,11 +134,3 @@ pdfDocument.Save(dataDir + "Table_out.pdf");
 
 ### ฉันต้องมีใบอนุญาตแบบชำระเงินเพื่อใช้ Aspose.PDF สำหรับ .NET หรือไม่  
 Aspose.PDF เสนอให้ทดลองใช้งานฟรี แต่หากต้องการฟังก์ชันครบถ้วน คุณจะต้องซื้อ [ใบอนุญาต](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

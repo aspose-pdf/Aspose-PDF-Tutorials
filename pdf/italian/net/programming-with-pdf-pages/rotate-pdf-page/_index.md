@@ -48,23 +48,11 @@ og_description: Capovolgi rapidamente la terza pagina del tuo PDF sottosopra con
 og_image_alt: Guida che mostra il codice che ruota la terza pagina di un PDF di 180 gradi usando Aspose.PDF for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ruota una singola pagina PDF di 180 gradi con Aspose.PDF
 In questo tutorial imparerai come ruotare la terza pagina di un documento PDF di 180 gradi usando Aspose.PDF for .NET. L'esempio mostra come caricare un PDF, selezionare la pagina 3, applicare la rotazione e salvare il file aggiornato. Questo approccio ti consente di capovolgere una pagina specifica senza modificare l'orientamento delle altre pagine.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pdf-page" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -102,12 +90,3 @@ A: La rotazione viene applicata solo al `PdfDocument` in memoria; devi chiamare 
 
 **Q: Cosa succede alle annotazioni o ai campi modulo dopo che la pagina è stata ruotata?**  
 A: L'SDK ricalcola automaticamente le posizioni delle annotazioni e dei campi modulo in modo che rimangano correttamente allineati con la nuova orientazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

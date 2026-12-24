@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Taggat PDF-innehåll
 
 ## Introduktion
@@ -136,11 +130,3 @@ Ja! Du kan börja med en gratis provversion genom att besöka [Länk för gratis
 
 ### Hur kan jag få support för Aspose.PDF?
 För eventuella supportfrågor eller problem, gå till [Aspose Supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

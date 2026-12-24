@@ -7,12 +7,6 @@
 "weight": 360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sostituisci il testo con un'espressione regolare nel file PDF
 
 ## Introduzione
@@ -147,11 +141,3 @@ Assolutamente! Invece di applicare l'assorbitore a una singola pagina, puoi scor
 
 ### Posso sostituire le immagini in un file PDF?
 Sì, Aspose.PDF per .NET supporta anche la sostituzione e la manipolazione delle immagini nei documenti PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.PDF를 활용한 이미지 배치 최적화 마스터링
 
 ## 소개
@@ -185,12 +178,3 @@ Aspose.PDF 기능을 대규모 프로젝트에 통합하거나 다양한 문서 
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET을 사용하여 PDF의 이미지 배치를 최적화하는 여정을 자신 있게 시작해 보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

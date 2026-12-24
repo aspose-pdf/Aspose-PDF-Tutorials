@@ -7,12 +7,6 @@
 "weight": 430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyhledávání a získávání textové stránky v souboru PDF
 
 ## Zavedení
@@ -141,11 +135,3 @@ Ano, Aspose.PDF umožňuje extrahovat obrázky kromě textu. Zaškrtněte [dokum
 
 ### Co když budu potřebovat další pomoc nebo podporu?  
 Vždycky můžete získat pomoc od [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

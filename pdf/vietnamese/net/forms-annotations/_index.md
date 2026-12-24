@@ -5,20 +5,12 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn về biểu mẫu PDF và chú thích cho Aspose.PDF .NET
 
 Làm chủ các tính năng tương tác PDF với hướng dẫn toàn diện về biểu mẫu và chú thích Aspose.PDF dành cho các nhà phát triển .NET. Các hướng dẫn thực tế này chỉ cho bạn cách tạo và điền biểu mẫu PDF, triển khai chức năng AcroForms và XFA, thêm và quản lý chú thích, bình luận và các thành phần đánh dấu. Mỗi hướng dẫn cung cấp các ví dụ mã C# chi tiết để tạo tài liệu PDF tương tác hỗ trợ đầu vào của người dùng, cộng tác và trình bày nội dung động.
 
 ## Hướng dẫn có sẵn
 
-
-{{< tutorial-card link="./exclude-annotations/" title="So sánh PDF Side‑by‑Side loại trừ chú thích với Aspose.Pdf for .NET" imgSrc="./exclude-annotations/images/thumb.png" >}}
 ### [Thêm trường biểu mẫu vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện](./add-pdf-form-fields-aspose-pdf-dotnet/)
 Tìm hiểu cách thêm văn bản, hộp kiểm, hộp kết hợp, hộp danh sách và trường nhiều dòng vào PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, ví dụ về mã và mẹo tích hợp.
 
@@ -36,7 +28,6 @@ Hướng dẫn mã cho Aspose.PDF Net
 
 ### [Thêm TextFields vào biểu mẫu PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện](./add-textfields-pdf-aspose-dotnet-guide/)
 Tìm hiểu cách thêm trường văn bản động vào biểu mẫu PDF hiện có bằng Aspose.PDF cho .NET, giúp bạn quản lý tài liệu dễ dàng và chính xác hơn.
-
 
 ### [Tự động điền biểu mẫu PDF bằng dữ liệu XML bằng Aspose.PDF cho .NET](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Tìm hiểu cách tự động điền biểu mẫu PDF bằng Aspose.PDF và dữ liệu XML. Thực hiện theo hướng dẫn này để triển khai hiệu quả, mẹo về hiệu suất và ứng dụng thực tế.
@@ -233,7 +224,6 @@ Tìm hiểu cách tải, truy cập và thao tác hiệu quả các chú thích 
 ### [Làm chủ thao tác trường PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện dành cho nhà phát triển](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Học cách tự động đọc, thêm, sửa đổi và xóa các trường trong PDF bằng Aspose.PDF cho .NET. Hoàn hảo cho các nhà phát triển muốn hợp lý hóa quy trình làm việc của tài liệu.
 
-
 ### [Làm chủ việc xử lý biểu mẫu PDF trong .NET với văn bản tiếng Ả Rập bằng Aspose.PDF](./aspose-pdf-net-arabic-text-manipulation/)
 Tìm hiểu cách tải và sửa đổi hiệu quả các biểu mẫu PDF có chứa văn bản tiếng Ả Rập bằng Aspose.PDF cho .NET. Đơn giản hóa việc xử lý tài liệu đa ngôn ngữ của bạn một cách dễ dàng.
 
@@ -276,7 +266,6 @@ Tìm hiểu cách thiết lập và truy xuất giới hạn ký tự trong các
 ### [Cập nhật chú thích PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện](./update-pdf-annotations-aspose-pdf-dotnet/)
 Tìm hiểu cách cập nhật chú thích PDF theo chương trình bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm các mẹo thiết lập, triển khai và hiệu suất.
 
-
 ## Tài nguyên bổ sung
 
 - [Aspose.PDF cho Tài liệu Net](https://docs.aspose.com/pdf/net/)
@@ -284,11 +273,3 @@ Tìm hiểu cách cập nhật chú thích PDF theo chương trình bằng Aspos
 - [Tải xuống Aspose.PDF cho Net](https://releases.aspose.com/pdf/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

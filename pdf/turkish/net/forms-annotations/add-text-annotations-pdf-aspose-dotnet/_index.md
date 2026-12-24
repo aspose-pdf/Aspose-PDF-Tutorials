@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanılarak PDF Belgesine Metin Açıklamaları Nasıl Eklenir
 
 ## giriiş
@@ -175,11 +168,3 @@ A5: Evet, Aspose.PDF hem kişisel hem de ticari projeler için uygundur. Seçti�
 - **Ücretsiz Deneme:** Özellikleri test etmek için ücretsiz denemeyle başlayın [Bültenler Sayfası](https://releases.aspose.com/pdf/net/).
 - **Geçici Lisans:** Tam özellik erişimi için geçici bir lisans edinin [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
 - **Destek:** Tartışmalara katılın veya sorular sorun [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσδιορίστε εάν η εικόνα μέσα στο PDF είναι έγχρωμη ή ασπρόμαυρη σε Java
-
 
 ## Εισαγωγή
 
@@ -129,11 +122,3 @@ for (XImage image : images) {
 ### Πού μπορώ να βρω περισσότερους πόρους και τεκμηρίωση για το Aspose.PDF για Java;
 
 Μπορείτε να αποκτήσετε πρόσβαση σε ολοκληρωμένη τεκμηρίωση και πόρους για το Aspose.PDF για Java στη διεύθυνση [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

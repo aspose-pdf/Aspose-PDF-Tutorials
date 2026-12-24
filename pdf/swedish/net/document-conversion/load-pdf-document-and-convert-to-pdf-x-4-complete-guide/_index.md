@@ -58,10 +58,6 @@ title: Ladda PDF-dokument och konvertera till PDF/X‑4 – Komplett guide
 url: /sv/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda PDF‑dokument och konvertera till PDF/X‑4 – Komplett guide
 
 Har du någonsin behövt **ladda PDF‑dokument** i en .NET‑app och inte vetat hur du får det i PDF/X‑4‑kompatibilitet? Du är inte ensam – många utvecklare stöter på detta när de försöker uppfylla tryckstandarder. I den här handledningen går vi igenom exakt **hur man konverterar pdfx4**, och visar koden för att **spara konverterad pdf** i slutet av processen.  
@@ -221,8 +217,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 
 - [How to Convert PDFs to PDF/X-4 Using Aspose.PDF for .NET: Step-by-Step Guide](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step‑By‑Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

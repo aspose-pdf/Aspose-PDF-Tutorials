@@ -21,10 +21,6 @@ title: Změna průhlednosti PDF pomocí Aspose.PDF – Kompletní průvodce v C#
 url: /cs/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna opacity PDF – Praktický tutoriál v C#
 
 Už jste někdy potřebovali **změnit opacity PDF**, ale nebyli jste si jisti, kterou API volání použít? Nejste v tom sami; specifikace PDF skrývá úpravy grafického stavu za několika slovníky, ke kterým se většina vývojářů nikdy nedostane.  
@@ -201,8 +197,3 @@ Probrali jsme vše, co potřebujete k **change PDF opacity** pomocí Aspose.PDF:
 Dále můžete zkoumat pokročilejší úpravy grafického stavu, jako **set stroke opacity**, **adjust line width** nebo dokonce **apply soft‑mask images**. Všechny tyto úpravy jsou jen několik položek slovníku daleko, díky flexibilitě specifikace PDF a API Aspose pro .NET.
 
 Máte jiný případ použití — třeba **edit PDF resources** pro vodoznak nebo změnu barvy? Vzorec zůstává stejný: najděte nebo vytvořte příslušný slovník, přidejte své klíč/hodnota páry a uložte. Šťastné kódování a užívejte si nově získanou kontrolu nad vzhledem PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF가 암호로 보호되어 있는지 확인하는 방법
 
 ## 소개
@@ -169,11 +162,3 @@ Aspose.PDF의 기능을 더 자세히 알아보려면 PDF 편집, 변환 또는 
 - **무료 체험**: 체험판을 시작하세요 [Aspose 무료 다운로드](https://releases.aspose.com/pdf/net/)
 - **임시 면허**: 다음을 통해 신청하세요. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: 커뮤니티 토론에 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

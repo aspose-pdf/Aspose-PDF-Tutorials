@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení licence pomocí vloženého zdroje
 
 ## Zavedení
@@ -112,11 +106,3 @@ Dokumentaci lze nalézt [zde](https://reference.aspose.com/pdf/net/).
 
 ### Co mám dělat, když narazím na problémy?
 Pokud narazíte na jakékoli problémy, můžete vyhledat pomoc na [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

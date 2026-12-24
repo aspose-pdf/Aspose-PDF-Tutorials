@@ -23,10 +23,6 @@ title: C# के साथ PDF में आयत कैसे बनाएं 
 url: /hi/net/images-graphics/how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ PDF में आयत कैसे बनाएं – चरण‑दर‑चरण गाइड
 
 क्या आपने कभी **PDF में आयत कैसे बनाएं** के बारे में सोचा है बिना लो‑लेवल PDF सिंटैक्स से जूझे? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें जनरेटेड दस्तावेज़ में बाउंडिंग बॉक्स, हाइलाइट एरिया, या एक साधारण सजावटी तत्व दिखाना होता है। अच्छी खबर? Aspose.Pdf for .NET के साथ यह प्रक्रिया बहुत आसान है।
@@ -223,8 +219,3 @@ Aspose.Pdf संस्करण 23.9 (early 2026 में रिलीज�
 अगले चरण में आप **draw shape on pdf** को आयतों से आगे बढ़ाकर देख सकते हैं—जैसे सर्कल, पॉलीलाइन, या कस्टम SVG पाथ्स। या टेक्स्ट रेंडरिंग, इमेज इन्सर्शन, और PDF फ़ॉर्म मैनीपुलेशन में डुबकी लगाकर फुल‑फ़ीचर रिपोर्ट बना सकते हैं। Aspose.Pdf लाइब्रेरी एक समृद्ध API देती है, और यहाँ कवर किए गए मूलभूत ज्ञान के साथ आप प्रयोग करने के लिए तैयार हैं।
 
 हैप्पी कोडिंग, और आपके PDF हमेशा वैसा ही दिखें जैसा आप कल्पना करते हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

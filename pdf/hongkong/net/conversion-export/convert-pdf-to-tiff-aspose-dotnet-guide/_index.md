@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 綜合指南：使用 Aspose.PDF .NET 將 PDF 轉換為 TIFF
 
 ## 介紹
@@ -171,12 +164,3 @@ pdfConverter.Close();
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
 
 如有任何疑問，請隨時透過論壇提出，或分享您實施此解決方案的經驗。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

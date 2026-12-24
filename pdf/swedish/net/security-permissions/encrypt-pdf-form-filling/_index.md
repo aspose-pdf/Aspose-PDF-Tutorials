@@ -74,23 +74,11 @@ og_description: Säkra din PDF med AES‑256 och låt användare fylla i formul�
 og_image_alt: Skärmdump som visar Aspose.Pdf för .NET‑kod som krypterar en PDF och begränsar den till endast formulärifyllning
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kryptera PDF för att endast tillåta formulärifyllning med Aspose.Pdf för .NET
 I den här handledningen kommer du att lära dig hur du öppnar en befintlig PDF med Aspose.Pdf för .NET, tillämpar AES‑256‑kryptering, anger visnings- och ägarlösenord och begränsar dokumentets behörigheter så att mottagarna endast kan fylla i formulärfält. Detta tillvägagångssätt är användbart när du behöver skydda innehållet samtidigt som du tillåter användare att fylla i interaktiva formulär. Koden går igenom varje steg och sparar den säkrade PDF‑filen klar för distribution.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -128,12 +116,3 @@ A: Ja. Det första argumentet är användar‑ (visnings‑) lösenordet som ger
 
 **Q: Vad händer om käll‑PDF‑filen redan är lösenordsskyddad?**  
 A: Aspose.Pdf kommer att kasta ett undantag när du försöker öppna en redan krypterad fil; du måste först öppna den med dess befintliga lösenord, ta bort eller ändra skyddet och sedan tillämpa de nya krypteringsinställningarna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

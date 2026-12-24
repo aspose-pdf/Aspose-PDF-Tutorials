@@ -36,10 +36,6 @@ title: สร้างพจนานุกรม PDF ว่างใน C# – 
 url: /th/net/programming-with-operators/create-empty-pdf-dictionary-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างพจนานุกรม PDF ว่างใน C# – คู่มือ Aspose.Pdf ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าจะแทรก **create empty PDF dictionary** อย่างไรเมื่อปรับเปลี่ยนสถานะกราฟิกของ PDF? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องปรับความทึบหรือโหมดการผสมแบบโปรแกรม ในบทแนะนำนี้เราจะพาคุณผ่านวิธีแก้ปัญหาโดยใช้ Aspose.Pdf สำหรับ C# โดยแสดงอย่างชัดเจนว่าจะแทรกสถานะกราฟิกใหม่เข้าไปในพจนานุกรม *ExtGState* ของ PDF ที่มีอยู่
@@ -254,8 +250,3 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
 
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

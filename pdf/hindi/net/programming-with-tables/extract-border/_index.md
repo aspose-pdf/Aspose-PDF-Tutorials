@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में बॉर्डर निकालें
 
 ## परिचय
@@ -42,7 +36,6 @@ using Aspose.Pdf.Annotations;
 ```
 
 अब जबकि हमने मूल बातें समझ ली हैं, तो चलिए चरण-दर-चरण मार्गदर्शिका की ओर बढ़ते हैं, जहां हम कोड के प्रत्येक भाग को विस्तृत रूप से समझाएंगे।
-
 
 ## चरण 1: पीडीएफ दस्तावेज़ लोड करना
 
@@ -77,7 +70,6 @@ System.Drawing.Color strokeColor = System.Drawing.Color.FromArgb(0, 0, 0);
 - मैट्रिक्स यह परिभाषित करता है कि ग्राफिक्स को कैसे रूपांतरित किया जाएगा; हमें व्युत्क्रम मैट्रिक्स की आवश्यकता है क्योंकि PDF और .NET में अलग-अलग निर्देशांक प्रणालियां हैं।
 
 ## चरण 3: पीडीएफ सामग्री का प्रसंस्करण
-
 
 पीडीएफ फाइल ड्राइंग कमांडों की एक श्रृंखला है, और हमें सीमा संबंधी जानकारी की पहचान करने और उसे निकालने के लिए इनमें से प्रत्येक कमांड को संसाधित करने की आवश्यकता है।
 
@@ -172,11 +164,3 @@ bitmap.Save(dataDir, ImageFormat.Png);
 
 ### क्या मैं आउटपुट को PNG के अलावा अन्य प्रारूपों में सहेज सकता हूँ?  
 हाँ, बस बदलो `ImageFormat.Png` किसी अन्य समर्थित प्रारूप जैसे `ImageFormat.Jpeg`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

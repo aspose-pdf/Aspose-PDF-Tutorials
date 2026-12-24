@@ -29,10 +29,6 @@ title: Cómo reparar archivos PDF con Aspose.Pdf – Guía completa
 url: /es/net/document-manipulation/how-to-fix-pdf-files-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo reparar archivos PDF con Aspose.Pdf – Guía completa
 
 Arreglar archivos PDF que se niegan a abrir puede ser un verdadero dolor de cabeza, especialmente cuando el documento es crítico. Afortunadamente, con Aspose.Pdf para .NET puedes abrir PDFs corruptos, reparar PDFs corruptos y obtener una copia limpia sin esfuerzo. En este tutorial recorreremos **cómo reparar PDF** paso a paso, desde cargar el archivo dañado hasta guardar una versión reparada que cualquier lector de PDF aceptará.
@@ -202,8 +198,6 @@ Ser consciente de estos escenarios te ahorra perseguir errores fantasma más ade
 
 A continuación se muestra el programa completo que incorpora todas las mejores prácticas que hemos discutido. Copia‑pega este código en un nuevo proyecto de consola y ejecútalo – verás en la consola una salida que indica éxito o fracaso.
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -211,8 +205,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Repair PDF Files – Complete C# Guide with Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
 - [How to Merge PDF Files Using Aspose.PDF for .NET&#58; Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
 - [How to Append PDF Files Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

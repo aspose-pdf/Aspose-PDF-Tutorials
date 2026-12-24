@@ -7,12 +7,6 @@ weight: 550
 url: /net/programming-with-text/use-latex-script/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Use Latex Script In PDF File
 
 ## Introduction
@@ -175,11 +169,3 @@ Yes, to use it fully, you’ll need an active license. However, you can try it o
 
 ### Can I edit LaTeX scripts once they are added to the PDF?
 Once a LaTeX script is added and saved in the PDF, you’ll need to modify the source code and regenerate the document to make changes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XMP-metadatamanipulatie onder de knie krijgen met Aspose.PDF voor .NET: uw uitgebreide gids
 
 ## Invoering
@@ -178,12 +171,3 @@ U zou nu een gedegen begrip moeten hebben van hoe u XMP-metadata in PDF's kunt b
 - **Steun**: Krijg toegang tot ondersteuning en communityforums op [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Met deze uitgebreide handleiding bent u nu in staat om XMP-metadata in PDF-bestanden efficiënt te beheren met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

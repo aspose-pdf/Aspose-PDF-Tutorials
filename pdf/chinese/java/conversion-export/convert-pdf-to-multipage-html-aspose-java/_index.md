@@ -56,11 +56,6 @@ url: /zh/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # pdf to html java – 使用 Aspose.PDF for Java 将 PDF 转换为多页 HTML
 
 ## 介绍
@@ -225,11 +220,3 @@ doc.save(outputDir, htmlOptions);
 - [使用 Aspose.PDF for Java 将 PDF 转换为带嵌入资源的 HTML](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 - [使用 Aspose.PDF for Java 进行字体替换的 PDF 到 HTML 转换](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
 - [使用 Aspose.PDF 在 Java 中将 PDF 转换为带嵌入 PNG 图像的 HTML](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

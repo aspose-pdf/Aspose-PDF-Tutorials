@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF ile Java'da PDF Meta Verilerini Yönetme: Kapsamlı Bir Kılavuz
 
 **giriiş**
@@ -200,11 +195,3 @@ Daha detaylı araştırma için Aspose.PDF'nin sunduğu diğer özellikleri daha
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bugün Java'da PDF meta veri yönetiminde ustalaşmak için yolculuğunuza başlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

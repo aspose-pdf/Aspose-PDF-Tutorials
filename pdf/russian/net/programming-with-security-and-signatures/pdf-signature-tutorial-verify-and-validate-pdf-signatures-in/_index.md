@@ -23,10 +23,6 @@ title: Учебник по подписи PDF – проверка и вали�
 url: /ru/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf signature tutorial – проверка и валидация PDF‑подписей в C#
 
 Когда‑нибудь задумывались, как **check signature validity** PDF‑файла, полученного от клиента? Возможно, вы смотрели на подписанный документ и думали: «Действительно ли он подписан правильным органом?» Это распространённая проблема, особенно когда нужно автоматизировать проверки соответствия. В этом **pdf signature tutorial** мы пройдём через **digital signature example**, который покажет, как именно **verify pdf signature** и **validate pdf signature** против сервера удостоверяющего центра (CA) — без догадок.
@@ -246,8 +242,3 @@ validationContext.CrlFilePath = "path/to/crl.pem";
 Экспериментируйте — меняйте URL CA, пробуйте разные имена подписей или даже подписывайте собственные PDF, чтобы увидеть весь цикл в действии. Если возникнут проблемы, комментарии в коде подскажут путь, а сообщество всегда на расстоянии одного поиска.
 
 Happy coding, and may all your PDFs stay tamper‑proof!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

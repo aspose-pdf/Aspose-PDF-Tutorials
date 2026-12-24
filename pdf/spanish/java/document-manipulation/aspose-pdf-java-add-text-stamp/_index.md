@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo añadir un sello de texto a un PDF con Aspose.PDF para Java
 
 ## Introducción
@@ -182,11 +177,3 @@ Para explorar más a fondo las capacidades de Aspose.PDF, visite los siguientes 
 - **Descargar:** [Obtener Aspose.PDF para Java](https://releases.aspose.com/pdf/java/)
 - **Compra:** [Comprar una licencia](https://purchase.aspose.com/buy)
 - **Prueba gratuita:** [Comience con una prueba gratuita](https://releases.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

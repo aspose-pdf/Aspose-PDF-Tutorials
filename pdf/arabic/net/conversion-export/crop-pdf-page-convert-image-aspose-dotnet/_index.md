@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # قص صفحة PDF وتحويلها إلى صورة باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -175,11 +168,3 @@ ms.Close();
 - **منتدى الدعم:** [منتديات مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
 
 من خلال اتباع هذا الدليل، يمكنك الاستفادة بشكل فعال من Aspose.PDF لتحسين مهام معالجة المستندات الخاصة بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルで表の区切りを決定する
 
 ## 導入
@@ -200,11 +194,3 @@ Asposeコミュニティでは役立つ情報やサポートを見つけるこ�
 
 ### Aspose.PDF ライブラリはどこで購入できますか?
 ライブラリは以下から購入できます。 [購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

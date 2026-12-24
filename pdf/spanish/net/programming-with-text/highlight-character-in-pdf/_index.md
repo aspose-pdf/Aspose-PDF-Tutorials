@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resaltar carácter en archivo PDF
 
 ## Introducción
@@ -167,11 +161,3 @@ Sí, se requiere una licencia válida para uso comercial, pero puede adquirir un
 
 ### ¿Dónde puedo encontrar más documentación?
 Puedes consultar el [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/) para obtener información más detallada sobre la implementación y las características.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hoe PDF te optimaliseren in C# – lege pagina toevoegen, HTML exporteren
 url: /nl/net/performance-optimization/how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF te optimaliseren in C# – Lege pagina toevoegen, HTML exporteren, ondertekenen
 
 Heb je je ooit afgevraagd **hoe PDF te optimaliseren** in een .NET‑project zonder kwaliteit op te offeren? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze zware PDF‑bestanden moeten verkleinen, een extra pagina moeten toevoegen, of een digitale handtekening erop moeten plaatsen—terwijl ze nog steeds een HTML‑versie aan browsers kunnen leveren.  
@@ -202,8 +198,3 @@ class Program
         var signature = new PdfFileSignature(pdfDocument);
         var pkcs7 = new PKCS7Detached("YOUR_DIRECTORY/mycert.pfx", "pwd", DigestHashAlgorithm.Sha3_256
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

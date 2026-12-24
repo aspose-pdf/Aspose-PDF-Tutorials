@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルのページ数を取得する
 
 ## 導入
@@ -114,11 +108,3 @@ Asposeは、質問したりサポートを受けたりできる包括的なサ�
 
 ### 一時ライセンスを申請できますか?
 もちろんです！Aspose.PDFの全機能を試すための一時ライセンスをリクエストするには、 [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

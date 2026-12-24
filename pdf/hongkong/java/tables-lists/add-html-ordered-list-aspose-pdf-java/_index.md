@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 將 HTML 有序清單新增至 PDF
 ## 介紹
 在當今的數位環境中，創建動態且具有視覺吸引力的 PDF 文件至關重要。本教學課程將指導您使用 Aspose.PDF for Java 將 HTML 有序清單新增至新的 PDF 文件的過程，從而增強您的文件工作流程。
@@ -111,11 +106,3 @@ doc.save(outputDir + "/AddHTMLOrderedListIntoDocuments_out.pdf");
 - **購買**： [購買 Aspose 許可證](https://purchase.aspose.com/buy)
 - **免費試用**： [免費試用 Aspose](https://releases.aspose.com/pdf/java/)
 - **臨時執照**： [申請臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

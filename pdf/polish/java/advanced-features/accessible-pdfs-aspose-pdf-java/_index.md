@@ -75,10 +75,6 @@ url: /pl/java/advanced-features/accessible-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak otagować PDF w Javie przy użyciu Aspose.PDF – pełny przewodnik
 
 W tym kompleksowym samouczku nauczysz się **jak otagować PDF** dokumenty przy użyciu Aspose.PDF dla Javy, tworząc w pełni dostępne pliki spełniające wymagania dostępności PDF wg WCAG. Przejdziemy przez ustawianie tytułu PDF, definiowanie języka dokumentu oraz budowanie **otagowanego PDF** z odpowiednimi nagłówkami (H1‑H6) i strukturą akapitów, aby czytniki ekranu mogły łatwo nawigować po Twoich plikach. Na koniec dowiesz się także, jak **dodać tekst alternatywny pdf** do obrazów i **dodać akapit pdf java**, aby uzyskać bogatą, dostępną treść.
@@ -309,10 +305,3 @@ O: Absolutnie. API jest kompatybilne wstecz z JDK 8 i działa bezproblemowo na
 - [Utwórz dostępne otagowane PDF przy użyciu Aspose.PDF dla Javy: Przewodnik krok po kroku](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [Utwórz dostępne PDF z obrazami przy użyciu Aspose.PDF dla Javy: Kompletny przewodnik tworzenia otagowanego PDF](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Tworzenie i zarządzanie otagowanymi PDF przy użyciu Aspose.PDF dla Javy: Zwiększ dostępność w dokumentach](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

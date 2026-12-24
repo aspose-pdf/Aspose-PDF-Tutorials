@@ -7,12 +7,6 @@ weight: 440
 url: /net/programming-with-text/search-regular-expression/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Search Regular Expression In PDF File
 
 ## Introduction
@@ -154,11 +148,3 @@ Yes, Aspose.PDF allows you to highlight or even replace the text once it’s fou
 
 ### How do I handle errors if the pattern isn’t found?
 If no matches are found, the `TextFragmentCollection` will be empty. You can handle this scenario with a simple check before looping through the results.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

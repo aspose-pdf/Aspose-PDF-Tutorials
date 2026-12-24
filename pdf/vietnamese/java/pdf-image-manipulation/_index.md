@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉnh sửa hình ảnh PDF
-
 
 Trong lĩnh vực thao tác tài liệu PDF, hình ảnh có tầm quan trọng đáng kể. Với Aspose.PDF cho Java, bạn có thể mở khóa một thế giới khả năng cho thao tác hình ảnh PDF. Trong loạt bài hướng dẫn của chúng tôi, chúng tôi sẽ hướng dẫn bạn qua những phức tạp của việc thao tác hình ảnh trong các tệp PDF bằng Java. Cho dù bạn muốn trích xuất, chỉnh sửa, thay thế hay tối ưu hóa hình ảnh, các bài hướng dẫn này sẽ trang bị cho bạn kiến thức và kinh nghiệm thực tế để đạt được mục tiêu của mình một cách hiệu quả.
 
@@ -49,11 +42,3 @@ Tìm hiểu cách nhận dạng hình ảnh màu hoặc đen trắng bên trong 
 Tìm hiểu cách thay thế hình ảnh trong tệp PDF bằng Java bằng Aspose.PDF cho Java. Hướng dẫn từng bước với các ví dụ mã để thay thế hình ảnh liền mạch.
 ### [Thiết lập DPI hoặc PPI của hình ảnh trong PDF bằng Java](./setting-dpi-or-ppi-of-images-in-pdf-using-java/)
 Tối ưu hóa chất lượng hình ảnh PDF với hướng dẫn từng bước của chúng tôi về cách thiết lập DPI/PPI trong PDF bằng Java. Tìm hiểu cách cải thiện tài liệu của bạn để in và hiển thị kỹ thuật số.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

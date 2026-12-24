@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML إلى PDF
 
 ## مقدمة
@@ -141,11 +135,3 @@ doc.Save(dataDir + "XMLToPDF_out.pdf");
 
 ### كيف أتعامل مع ملفات XML الكبيرة؟
 بالنسبة لملفات XML الكبيرة، يمكنك استخدام ميزات إدارة الذاكرة الفعالة في Aspose.PDF ومعالجة XML في أجزاء لتجنب مشكلات الأداء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: تحميل مستند PDF وتحويله إلى PDF/X‑4 – دليل ك
 url: /ar/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل مستند PDF وتحويله إلى PDF/X‑4 – دليل كامل
 
 هل احتجت يومًا إلى **تحميل مستند PDF** في تطبيق .NET ولم تكن متأكدًا من كيفية جعله متوافقًا مع PDF/X‑4؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحاولون الالتزام بمعايير الطباعة. في هذا البرنامج التعليمي سنستعرض خطوة بخطوة **كيفية تحويل pdfx4**، مع عرض الكود لـ **حفظ PDF المحول** في نهاية العملية.  
@@ -221,8 +217,3 @@ Conversion complete! File saved to YOUR_DIRECTORY\converted-pdfx4.pdf
 
 - [How to Convert PDFs to PDF/X-4 Using Aspose.PDF for .NET: Step-by-Step Guide](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step‑By‑Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

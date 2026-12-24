@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ดึงข้อความจาก PDF ด้วย Aspose.PDF สำหรับ .NET
 
 ในยุคดิจิทัล การแยกข้อความจากเอกสาร PDF ถือเป็นข้อกำหนดทั่วไปในอุตสาหกรรมต่างๆ เช่น การเงิน การจัดพิมพ์ และบริการด้านกฎหมาย ไม่ว่าคุณจะทำงานกับใบแจ้งหนี้ รายงาน หรือต้นฉบับ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.PDF สำหรับ .NET เพื่อแยกข้อความอย่างมีประสิทธิภาพ
@@ -145,11 +138,3 @@ using (TextWriter tw = new StreamWriter(dataDir))
 - **ทดลองใช้งานฟรี**- [เริ่มต้นด้วยการทดลองใช้ฟรี](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

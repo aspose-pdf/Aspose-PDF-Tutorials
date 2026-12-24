@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF का उपयोग करके टैग किए गए PDF बनाएं और प्रबंधित करें: अपने दस्तावेज़ों में पहुँच क्षमता बढ़ाएँ
 
 ## परिचय
@@ -195,11 +190,3 @@ Aspose.PDF for Java के साथ टैग किए गए PDF बनान
 
 ## संसाधन
 - [Aspose.PDF दस्तावेज़ीकरण](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

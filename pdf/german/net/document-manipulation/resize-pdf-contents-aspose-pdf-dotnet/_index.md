@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So ändern Sie die Größe von PDF-Seiteninhalten mit Aspose.PDF für .NET
 
 Willkommen zu dieser umfassenden Anleitung zur Größenanpassung von PDF-Seiten mit Aspose.PDF für .NET. Egal, ob Sie Ihre Dokumenten-Workflows optimieren oder Ihre PDFs professioneller gestalten möchten – das Verständnis der Anpassung der Inhaltsränder ist entscheidend. In diesem Tutorial führen wir Sie Schritt für Schritt durch den Prozess und sorgen dafür, dass Sie Klarheit und Sicherheit bei der Umsetzung dieser Änderungen gewinnen.
@@ -182,11 +175,3 @@ Die nächsten Schritte könnten das Erkunden anderer Funktionen von Aspose.PDF o
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Vielen Dank, dass Sie diese Anleitung zur Größenänderung von PDF-Inhalten mit Aspose.PDF für .NET befolgt haben. Bei Fragen oder für weitere Unterstützung wenden Sie sich bitte an das Support-Forum. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

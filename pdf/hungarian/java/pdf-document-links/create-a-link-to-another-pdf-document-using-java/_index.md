@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hivatkozás létrehozása egy másik PDF dokumentumra Java használatával
-
 
 ## Bevezetés egy másik PDF dokumentumra mutató hivatkozás létrehozásához Java használatával
 
@@ -106,11 +99,3 @@ Használhatod a `GoToAction` osztály az Aspose.PDF-ben Java-hoz, hogy hivatkoz�
 ### Testreszabhatom a link megjelenését?
 
 Abszolút! Az Aspose.PDF for Java kiterjedt lehetőségeket kínál a linkek megjelenésének testreszabására, beleértve a színt, a stílust és egyebeket. A speciális testreszabási technikákat lásd a dokumentációban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

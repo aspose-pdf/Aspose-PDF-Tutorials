@@ -6,17 +6,11 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trích xuất văn bản từ PDF bằng Aspose.PDF Java: Hướng dẫn toàn diện dành cho nhà phát triển
 
 ## Giới thiệu
 
 Bạn có thấy mệt mỏi khi phải trích xuất văn bản thủ công từ các tệp PDF không? Tự động hóa quy trình này có thể tiết kiệm thời gian và giảm lỗi, đặc biệt là với các tài liệu lớn. Với **Aspose.PDF cho Java**, bạn có thể dễ dàng trích xuất văn bản từ các trang cụ thể hoặc toàn bộ tài liệu theo cách hợp lý.
-
 
 Trong hướng dẫn này, chúng ta sẽ khám phá cách sử dụng Aspose.PDF cho Java để trích xuất văn bản hiệu quả từ các tệp PDF. Đến cuối hướng dẫn này, bạn sẽ biết:
 - Cách thiết lập môi trường với Aspose.PDF cho Java.
@@ -200,11 +194,3 @@ Bước tiếp theo, hãy khám phá các tính năng bổ sung do Aspose.PDF cu
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/pdf/java/)
 
 Hãy thoải mái khám phá thêm các tài nguyên này khi bạn phát triển kỹ năng thao tác PDF của mình với Aspose.PDF cho Java. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

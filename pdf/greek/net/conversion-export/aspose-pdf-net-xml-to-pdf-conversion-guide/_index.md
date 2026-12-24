@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.PDF .NET: Μετατροπή εγγράφων XML σε PDF
 
 ## Εισαγωγή
@@ -190,11 +183,3 @@ doc.Save(dataDir + outFile);
    - Ναι, μπορείτε να φορτώσετε ένα υπάρχον PDF και να εφαρμόσετε αλλαγές χρησιμοποιώντας παρόμοιες μεθόδους που παρουσιάζονται εδώ.
 3. **Ποιες είναι οι επιλογές αδειοδότησης για το Aspose.PDF;**
    - Μπορείτε να αποκτήσετε μια δωρεάν δοκιμαστική έκδοση για να δοκιμάσετε λειτουργίες ή να αγοράσετε μια άδεια χρήσης για χρήση παραγωγής.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

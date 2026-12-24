@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spłaszcz formularze w dokumencie PDF
 
 ## Wstęp
@@ -122,11 +116,3 @@ Pełną dokumentację Aspose.PDF dla .NET można znaleźć [Tutaj](https://refer
 
 ### Co zrobić, jeśli wystąpią problemy?
 Jeśli napotkasz jakiekolwiek problemy, możesz skontaktować się z pomocą techniczną na stronie [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF 상호 작용성 향상: .NET용 Aspose.PDF를 사용하여 JavaScript 링크 추가
 
 ## 소개
@@ -168,12 +161,3 @@ Aspose.PDF의 기능을 계속 탐색하려면 다양한 유형의 JavaScript �
 - [무료 체험 정보](https://releases.aspose.com/pdf/net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

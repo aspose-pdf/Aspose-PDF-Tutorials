@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF पृष्ठ की जानकारी कैसे निकालें और छवियाँ कैसे प्रस्तुत करें
 
 ## परिचय
@@ -243,12 +236,3 @@ Aspose.PDF का उपयोग करते समय इष्टतम प�
 
 **प्रश्न: .NET के लिए Aspose.PDF द्वारा कौन से छवि प्रारूप समर्थित हैं?**
 उत्तर: PNG, JPEG, BMP और TIFF जैसे सामान्य प्रारूप समर्थित हैं। पूरी सूची के लिए आधिकारिक दस्तावेज़ देखें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

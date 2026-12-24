@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF naar HTML converteren met lettertypevervanging
-
 
 In deze stapsgewijze handleiding leggen we uit hoe je een PDF-document naar HTML kunt converteren met lettertypevervanging met Aspose.PDF voor Java. Lettertypevervanging is een cruciale functie bij PDF-documenten die lettertypen gebruiken die niet direct beschikbaar zijn in HTML. Aan het einde van deze tutorial kun je naadloze conversies uitvoeren met behoud van de integriteit van het document.
 
@@ -120,11 +113,3 @@ Hoewel lettertypevervanging een waardevolle functie is, komt het mogelijk niet p
 ### Is Aspose.PDF voor Java geschikt voor grootschalige PDF naar HTML-conversies?
 
 Ja, Aspose.PDF voor Java is zeer geschikt voor zowel kleinschalige als grootschalige PDF-naar-HTML-conversies. De robuuste prestaties en aanpassingsmogelijkheden maken het een betrouwbare keuze voor diverse projecten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

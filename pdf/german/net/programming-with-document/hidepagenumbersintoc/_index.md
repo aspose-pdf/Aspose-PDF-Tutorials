@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seitenzahlen im Inhaltsverzeichnis ausblenden
 
 ## Einführung
@@ -43,7 +37,6 @@ Nachdem Ihre Umgebung nun bereit ist und die Pakete importiert wurden, analysier
 ## Schritt 1: Initialisieren Sie Ihr PDF-Dokument
 
 Als Erstes müssen wir ein neues PDF-Dokument erstellen und eine Seite für das Inhaltsverzeichnis (TOC) hinzufügen.
-
 
 ```csharp
 // Der Pfad zum Dokumentenverzeichnis.
@@ -157,11 +150,3 @@ Ja, Sie können jeden Inhaltsverzeichniseintrag mit einem bestimmten Abschnitt i
 
 ### Benötige ich eine Lizenz für Aspose.PDF?
 Ja, für den produktiven Einsatz ist eine gültige Lizenz erforderlich. Sie können eine temporäre Lizenz erhalten [Hier](https://purchase.aspose.com/temporary-license/) um die Funktionen zu testen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

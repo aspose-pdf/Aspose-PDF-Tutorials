@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvořte průvodce bohatý na SEO: Přidání seřazeného seznamu HTML do dokumentu PDF pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -219,11 +212,3 @@ Jste připraveni to vyzkoušet? Implementujte řešení a uvidíte, jak vylepš�
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu můžete s jistotou přidávat do PDF dokumentů seřazené seznamy HTML a prozkoumávat rozsáhlé možnosti Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

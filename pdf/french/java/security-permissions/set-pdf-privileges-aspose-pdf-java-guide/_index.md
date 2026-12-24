@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir des privilèges PDF avec Aspose.PDF Java : un guide sécurisé pour la gestion de documents
 
 ## Introduction
@@ -152,11 +147,3 @@ En suivant ce guide, vous avez appris à définir les privilèges des documents 
 - **Essai gratuit :** [Essayez Aspose PDF pour Java](https://releases.aspose.com/pdf/java/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Communauté de soutien Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

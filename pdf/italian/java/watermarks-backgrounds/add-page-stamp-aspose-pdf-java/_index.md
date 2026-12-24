@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere un timbro di pagina ai PDF utilizzando Aspose.PDF per Java
 
 ## Aggiungi timbri di pagina ai tuoi documenti PDF con facilità
@@ -177,11 +172,3 @@ Per ulteriori letture e strumenti, fare riferimento a:
 - Prova gratuita: [Inizia qui](https://releases.aspose.com/pdf/java/)
 - Licenza temporanea: [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - Forum di supporto: [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

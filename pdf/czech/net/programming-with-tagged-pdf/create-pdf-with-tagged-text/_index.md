@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit PDF s tagovaným textem
 
 ## Zavedení
@@ -181,11 +175,3 @@ Ano, Aspose.PDF je navržen pro práci na různých platformách .NET, včetně 
 
 ### Kde najdu podporu pro Aspose.PDF?  
 Můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10) pro jakékoli dotazy nebo problémy, se kterými se setkáte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

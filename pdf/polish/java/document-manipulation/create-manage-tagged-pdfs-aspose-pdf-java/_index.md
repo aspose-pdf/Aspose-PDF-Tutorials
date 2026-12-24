@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i zarządzanie oznaczonymi plikami PDF za pomocą Aspose.PDF dla Java: Zwiększ dostępność swoich dokumentów
 
 ## Wstęp
@@ -195,11 +190,3 @@ Tworzenie oznaczonych plików PDF za pomocą Aspose.PDF dla Java to skuteczny sp
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

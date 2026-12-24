@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversione e trasformazione PDF
-
 
 ## Introduzione ad Aspose.PDF per Java
 
@@ -75,11 +68,3 @@ Scopri come migliorare l'interattività dei PDF con JavaScript utilizzando Aspos
 Scopri come aggiungere livelli a un file PDF utilizzando Java con Aspose.PDF per Java. Questa guida passo passo include il codice sorgente e illustra come manipolare i PDF con semplicità.
 ### [Aggiungere un indice a un PDF esistente in Java](./add-table-of-contents-to-existing-pdf-in-java/)
 Scopri come aggiungere un indice a un PDF in Java utilizzando Aspose.PDF per Java. Migliora la navigazione nei documenti con questa guida passo passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء جداول PDF وتصميمها باستخدام Aspose.PDF لـ Java: دليل شامل
 
 ## مقدمة
@@ -214,11 +209,3 @@ A3: تسمح الفواصل الرأسية باستمرار محتوى الجد�
 **س5: هل يمكنني إضافة صور إلى جداول PDF الخاصة بي؟**
 
 ج٥: نعم، يمكنك إدراج صور في خلايا الجدول باستخدام واجهة برمجة تطبيقات Aspose.PDF. راجع وثائقهم للاطلاع على تعليمات مفصلة حول إضافة الصور.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

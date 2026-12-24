@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto de la anotación del sello en un PDF usando Java
-
 
 ## Introducción a la extracción de texto de la anotación de sello en PDF con Java
 
@@ -115,11 +108,3 @@ Aspose.PDF para Java está diseñado para gestionar documentos PDF de varios tam
 ### ¿Cómo puedo acceder a recursos y documentación adicionales para Aspose.PDF para Java?
 
 Para obtener documentación completa y recursos adicionales, visite la documentación de Aspose.PDF para Java en [aquí](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

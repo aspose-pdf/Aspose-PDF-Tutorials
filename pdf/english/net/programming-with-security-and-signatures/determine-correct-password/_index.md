@@ -7,12 +7,6 @@ weight: 30
 url: /net/programming-with-security-and-signatures/determine-correct-password/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Determine Correct Password In PDF File
 
 ## Introduction
@@ -145,11 +139,3 @@ Unlocking a PDF is legal only if you have the right to access the content. Alway
 
 ### Where can I get support for Aspose.PDF?
 For queries and support, you can visit the [Aspose Support Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

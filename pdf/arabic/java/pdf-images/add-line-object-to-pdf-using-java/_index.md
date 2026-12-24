@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة كائن خطي إلى ملف PDF باستخدام Java
-
 
 ## مقدمة لإضافة كائن خطي إلى ملف PDF باستخدام Java
 
@@ -128,11 +121,3 @@ line.setDashArray(new float[] { 3, 2 }); // إنشاء خط متقطع
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.PDF لـ Java؟
 
 يمكنك العثور على وثائق وأمثلة شاملة لـ Aspose.PDF لـ Java على صفحة الوثائق [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

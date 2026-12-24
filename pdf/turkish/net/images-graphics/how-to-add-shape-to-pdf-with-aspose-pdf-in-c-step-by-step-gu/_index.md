@@ -44,10 +44,6 @@ title: C# ile Aspose.PDF Kullanarak PDF'e Şekil Ekleme – Adım Adım Rehber
 url: /tr/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Aspose.PDF ile PDF’e Şekil Ekleme – Tam Kılavuz
 
 Düşük seviyeli bayt akışlarıyla uğraşmadan **PDF’e şekil nasıl eklenir** diye hiç merak ettiniz mi? Gerçek dünyadaki birçok uygulamada bir bölgeyi vurgulamanız, bir maddeyi altını çizmeniz ya da sadece bir imza alanı için bir sınırlayıcı kutu çizmeniz gerekir. İyi haber, Aspose.PDF bu işi çocuk oyuncağı haline getiriyor. Bu rehberde bir PDF belgesini C#’ta nasıl yükleyeceğimizi, bir dikdörtgen çizeceğimizi ve sonucu nasıl kaydedeceğimizi adım adım göstereceğiz—başka bir şey eklemeden, eksiksiz.
@@ -262,8 +258,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgil
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [How to Add Hyperlinks in PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

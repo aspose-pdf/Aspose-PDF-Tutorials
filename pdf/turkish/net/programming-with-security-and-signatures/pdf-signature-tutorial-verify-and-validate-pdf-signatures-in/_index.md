@@ -23,10 +23,6 @@ title: pdf imza öğreticisi – C#'ta PDF İmzalarını Doğrulama ve Geçerlil
 url: /tr/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf imza öğreticisi – C#'ta PDF İmzalarını Doğrulama ve Onaylama
 
 Hiç bir müşteriden aldığınız PDF'nin **check signature validity** kontrol etmenin nasıl olduğunu merak ettiniz mi? Belki imzalı bir belgeye bakıp “Bu gerçekten doğru yetkili tarafından imzalanmış mı?” diye düşündünüz. Bu, özellikle uyumluluk kontrollerini otomatikleştirmeniz gerektiğinde yaygın bir sıkıntıdır. Bu **pdf signature tutorial** içinde **digital signature example** üzerinden **verify pdf signature** ve **validate pdf signature**'ı bir Sertifika Yetkilisi (CA) sunucusuna karşı nasıl yapacağınızı adım adım göstereceğiz—tahminlere yer yok.
@@ -244,8 +240,3 @@ Artık herhangi bir .NET uygulamasında **verify pdf signature** ve **validate p
 Denemekten çekinmeyin—CA URL'sini değiştirin, farklı imza adlarını deneyin ya da kendi PDF'lerinizi imzalayarak tüm döngüyü izleyin. Bir sorunla karşılaşırsanız, kod içindeki yorumlar sizi doğru yöne yönlendirecek ve topluluk her zaman bir arama uzakta.
 
 Kodlamaktan keyif alın, ve tüm PDF'lerinizin güvenli kalmasını dileriz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

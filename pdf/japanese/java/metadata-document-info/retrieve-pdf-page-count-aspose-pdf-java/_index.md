@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java を使用して PDF のページ数を取得する方法: 包括的なステップバイステップガイド
 
 ## 導入
@@ -157,11 +152,3 @@ Aspose.PDF を使用する場合は、次のパフォーマンスのヒントを
 - **サポート：** [Aspose PDF フォーラム](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for Java で PDF 処理の世界に飛び込み、プロジェクトでのドキュメント関連タスクの処理方法を変革しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

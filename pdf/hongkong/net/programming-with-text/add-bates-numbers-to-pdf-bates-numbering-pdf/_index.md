@@ -20,10 +20,6 @@ title: 在 PDF 中添加 Bates 編號 – Bates 編號 PDF
 url: /zh-hant/net/programming-with-text/add-bates-numbers-to-pdf-bates-numbering-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 為 PDF 添加 Bates 編號 – 完整指南
 
 是否曾需要**add bates numbers**到 PDF，但不知從何開始？你並不孤單——法律團隊、審計師以及所有處理大量文件集的人每天都會遇到這個問題。好消息是？使用 Aspose.Pdf for .NET，你只需幾行程式碼就能在每頁上添加這些編號。
@@ -178,8 +174,3 @@ class Program
 接下來可以做什麼？嘗試將 `BottomCenter` 放置方式改為頁首樣式，實驗動態前綴（例如從資料庫取得的案件 ID），或結合 Aspose 的文字擷取功能，為新編號的文件產生可搜尋的索引。沒有任何限制，而你已獲得一個強大的文件控制工具。
 
 祝開發愉快，願你的 PDF 永遠保持正確的編號！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

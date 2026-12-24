@@ -38,10 +38,6 @@ title: Cara membuat state grafis kustom dalam PDF menggunakan Aspose.Pdf
 url: /id/net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat custom graphics state dalam PDF menggunakan Aspose.Pdf
 
 Jika Anda perlu **membuat custom graphics state** dalam PDF, tutorial ini menunjukkan proses lengkap dengan Aspose.Pdf untuk .NET. Anda akan melihat cara mengedit kamus sumber daya halaman, mendefinisikan parameter transparansi dan mode pencampuran, serta menulis file yang diperbarui kembali ke disk.
@@ -207,8 +203,3 @@ Silakan sesuaikan kode untuk dokumen multi‑halaman, nilai opacity yang berbeda
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara membuat empty graphics state dalam PDF dengan C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: PDF mentése képek nélkül – PDF konvertálása HTML-re az Aspose-sza
 url: /hu/net/conversion-export/save-pdf-without-images-convert-pdf-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF mentése képek nélkül – PDF konvertálása HTML-re az Aspose-szal
 
 Gondolkodtál már azon, hogyan **menthetsz PDF-et képek nélkül**, amikor egy könnyű weboldalhoz HTML verzióra van szükség? Nem vagy egyedül. Sok fejlesztő szembesül a problémával, amikor egy PDF beágyazott képei felrobbantják a kimenetet, különösen a mobil‑első oldalak esetén.  
@@ -233,8 +229,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [PDF to HTML Conversion Using Aspose.PDF .NET&#58; Save Images as External PNGs](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
 - [Convert PDF to HTML in .NET with Custom Image Paths Using Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
 - [Comprehensive Guide&#58; Convert PDF to HTML Using Aspose.PDF .NET with Custom Strategies](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

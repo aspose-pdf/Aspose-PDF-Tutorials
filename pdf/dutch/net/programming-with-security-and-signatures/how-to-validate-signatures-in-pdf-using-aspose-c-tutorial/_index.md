@@ -24,10 +24,6 @@ title: Hoe handtekeningen in PDF te valideren met Aspose – C#‑tutorial
 url: /nl/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe handtekeningen in PDF te valideren met Aspose – C# Tutorial
 
 Heb je je ooit afgevraagd **hoe je handtekeningen** in een PDF die je net hebt ontvangen kunt valideren? Misschien beweert het bestand ondertekend te zijn, maar moet je er zeker van zijn dat de handtekening niet is gemanipuleerd. In deze gids lopen we een compleet, kant‑klaar voorbeeld door dat **de status van PDF digitale handtekening** controleert, **PDF‑handtekeningen valideert**, en zelfs laat zien hoe je **PDF‑handtekening C#** code kunt **verifiëren** met Aspose.PDF.
@@ -223,8 +219,3 @@ Nu je weet **hoe je handtekeningen** met Aspose kunt valideren, wil je misschien
 
 - **Zelf PDF’s ondertekenen** – zie onze tutorial “Add a Digital Signature to PDF using Aspose”.  
 - **PDF digitale handtekening controleren** met andere bibliotheken (bijv.,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

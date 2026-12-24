@@ -6,14 +6,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเขียนโปรแกรมด้วยภาพ
-
 
 บทช่วยสอน "การเขียนโปรแกรมด้วยรูปภาพ" ของ Aspose.PDF สำหรับ .NET จะแนะนำคุณเกี่ยวกับขั้นตอนต่างๆ ในการจัดการและปรับแต่งรูปภาพในเอกสาร PDF เรียนรู้วิธีการแทรก แยก ปรับขนาด และแก้ไขรูปภาพเพื่อสร้างเอกสาร PDF ที่สวยงาม บทช่วยสอนแบบทีละขั้นตอนเหล่านี้มีตัวอย่างโค้ดที่ชัดเจนและคำอธิบายเชิงลึกเพื่อช่วยให้คุณเชี่ยวชาญคุณสมบัติที่เกี่ยวข้องกับรูปภาพของ Aspose.PDF สำหรับ .NET พัฒนาทักษะการเขียนโปรแกรม PDF ของคุณด้วยบทช่วยสอนที่เป็นประโยชน์เหล่านี้ และเพิ่มความสมบูรณ์ให้กับเอกสารของคุณด้วยรูปภาพที่น่าดึงดูดและให้ข้อมูล
 
@@ -51,11 +44,3 @@
 - [จัดเก็บภาพในคอลเลคชัน XImage](./store-image-in-ximage-collection/) | เรียนรู้วิธีจัดเก็บรูปภาพในคอลเลคชัน XImage โดยใช้ Aspose.PDF สำหรับ .NET ในคู่มือทีละขั้นตอนฉบับสมบูรณ์นี้  
 - [สร้างหน้า PDF ว่าง – คู่มือเต็มสำหรับการเพิ่ม, ครอบตัดและปรับขนาดรูปภาพ](./create-blank-pdf-page-full-guide-to-adding-cropping-resizing/) | เรียนรู้วิธีสร้างหน้า PDF ว่างและจัดการรูปภาพด้วยการเพิ่ม, ครอบตัดและปรับขนาดใน Aspose.PDF สำหรับ .NET
 - [การครอบตัดรูปภาพใน PDF ด้วย Aspose.PDF – คู่มือฉบับสมบูรณ์](./crop-image-in-pdf-with-aspose-pdf-complete-guide/) | เรียนรู้วิธีครอบตัดรูปภาพในไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET ผ่านคู่มือขั้นตอนเต็มรูปแบบที่เข้าใจง่าย  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

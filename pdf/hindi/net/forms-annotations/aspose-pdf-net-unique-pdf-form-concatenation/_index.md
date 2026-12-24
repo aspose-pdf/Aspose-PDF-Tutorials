@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF फॉर्म को अद्वितीय फ़ील्ड आईडी के साथ कैसे संयोजित करें
 
 ## परिचय
@@ -170,11 +163,3 @@ Install-Package Aspose.PDF
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF का लाभ उठाकर, आप अपनी PDF फ़ॉर्म प्रबंधन प्रक्रियाओं को सुव्यवस्थित कर सकते हैं और सभी अनुप्रयोगों में डेटा सटीकता सुनिश्चित कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

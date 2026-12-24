@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF'yi PDF/A-3B'ye Nasıl Dönüştürebilirsiniz
 
 ## giriiş
@@ -164,11 +157,3 @@ Bu eğitimde, Aspose.PDF for .NET kullanarak PDF dosyalarını PDF/A-3B formatı
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzla, Aspose.PDF for .NET kullanarak PDF dosyalarınızı PDF/A-3B'ye dönüştürmeye başlamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF dokumentumok PDF/A-1b megfelelőségének ellenőrzése Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -156,11 +151,3 @@ Az Aspose.PDF funkcióinak további felfedezéséhez érdemes lehet kipróbálni
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el a PDF-validáció elsajátításának útját az Aspose.PDF for Java segítségével, és növelje digitális dokumentumai megbízhatóságát még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

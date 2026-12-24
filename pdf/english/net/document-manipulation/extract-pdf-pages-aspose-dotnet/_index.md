@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Extract Specific Pages from a PDF Using Aspose.PDF for .NET
 
 ## Introduction
@@ -193,11 +186,3 @@ Explore these resources for more information and support:
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 We hope you found this guide helpful. Happy coding, and enjoy exploring the powerful features of Aspose.PDF for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

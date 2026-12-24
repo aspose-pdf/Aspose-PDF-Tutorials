@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lesezeichen in PDF-Dokumenten erstellen
-
 
 ## Einführung
 
@@ -107,11 +100,3 @@ Ja, Sie können Lesezeichen erstellen, die auf bestimmte Abschnitte einer Seite 
 ### Wo finde ich weitere Dokumentation und Beispiele?
 
 Auf der Aspose-Dokumentationsseite können Sie auf umfassende Dokumentation und zahlreiche Beispiele zugreifen. [Hier](https://reference.aspose.com/pdf/java/). Es ist eine wertvolle Ressource zum Erlernen von Aspose.PDF für Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

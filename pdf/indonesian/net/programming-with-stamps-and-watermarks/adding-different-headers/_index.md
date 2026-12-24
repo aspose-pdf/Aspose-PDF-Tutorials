@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Header Berbeda Dalam File PDF
 
 ## Perkenalan
@@ -149,11 +143,3 @@ Anda dapat menggunakan `VerticalAlignment.Center` untuk itu, memastikannya selar
 
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.PDF?  
 Anda dapat memeriksa [dokumentasi](https://reference.aspose.com/pdf/net/) untuk panduan dan contoh terperinci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

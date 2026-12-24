@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 액세스 가능한 태그가 지정된 PDF 만들기: 헤더 및 텍스트 블록 마스터링
 ## 소개
 오늘날 디지털 세상에서 접근성 높은 문서를 만드는 것은 매우 중요합니다. 교육 자료, 공식 보고서 또는 누구나 접근할 수 있어야 하는 문서를 개발할 때 태그가 지정된 PDF는 매우 중요한 역할을 합니다. 이 튜토리얼에서는 Aspose.PDF for .NET을 사용하여 접근성 높은 PDF 문서를 쉽게 만드는 방법을 안내합니다. 특히 제목과 언어 설정, 다양한 수준의 머리글 추가, 단락 요소 생성에 중점을 둡니다.
@@ -182,11 +175,3 @@ document.Save(outputPath);
 - [무료 체험판 액세스](https://releases.aspose.com/pdf/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

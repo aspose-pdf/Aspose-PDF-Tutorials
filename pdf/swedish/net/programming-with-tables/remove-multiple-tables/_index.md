@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort flera tabeller i PDF-dokument
 
 ## Introduktion
@@ -136,11 +130,3 @@ Ja, du kan använda Aspose.PDF med begränsad funktionalitet, eller ansöka om e
 
 ### Hur installerar jag Aspose.PDF för .NET?
 Du kan installera Aspose.PDF via NuGet i Visual Studio eller ladda ner det från [Aspose-utgåvorsida](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

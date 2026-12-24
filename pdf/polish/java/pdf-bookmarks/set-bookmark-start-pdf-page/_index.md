@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw zakładkę na początku strony PDF
-
 
 ## Wprowadzenie do ustawiania zakładki na początku strony PDF
 
@@ -106,11 +99,3 @@ Aspose.PDF for Java jest zgodny z Java 1.6 lub nowszym. Upewnij się, że Twoje 
 ### Gdzie mogę znaleźć więcej samouczków Aspose.PDF dla języka Java?
 
 Więcej samouczków i dokumentacji Aspose.PDF for Java znajdziesz na stronie internetowej Aspose. Dodatkowo możesz przejrzeć dokumentację Aspose.PDF, aby dowiedzieć się więcej o jego możliwościach i zastosowaniu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

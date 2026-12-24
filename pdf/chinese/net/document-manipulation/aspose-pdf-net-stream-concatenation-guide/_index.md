@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 连接 PDF 流：完整指南
 
 ## 介绍
@@ -157,12 +150,3 @@ A5：探索 Aspose 的综合库，它支持各种文档格式，包括 Word 和 
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/pdf/10)
 
 通过遵循本指南，您现在应该有一个强大的解决方案，可以使用流连接 PDF `Aspose.PDF for .NET`.祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

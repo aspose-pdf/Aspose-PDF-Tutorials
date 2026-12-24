@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الصفحة إلى PNG
 
 ## مقدمة
@@ -143,11 +137,3 @@ Aspose.PDF for .NET هي مكتبة قوية مصممة لإنشاء ملفات 
 
 ### كيف يمكنني استكشاف الأخطاء وإصلاحها أثناء استخدام Aspose.PDF؟  
 للحصول على الدعم، يمكنك زيارة منتدى Aspose [هنا](https://forum.aspose.com/c/pdf/10)حيث يناقش أعضاء المجتمع والمطورون القضايا والحلول.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

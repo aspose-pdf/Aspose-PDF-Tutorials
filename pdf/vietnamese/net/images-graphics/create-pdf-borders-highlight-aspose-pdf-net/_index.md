@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo tài liệu PDF hấp dẫn trực quan với viền nổi bật bằng Aspose.PDF .NET
 ## Giới thiệu
 Trong thế giới kỹ thuật số ngày nay, việc tạo ra các tài liệu có cấu trúc và hấp dẫn về mặt hình ảnh là điều cần thiết để giao tiếp hiệu quả. Cho dù bạn đang chuẩn bị báo cáo, hóa đơn hay bài thuyết trình, thì việc đảm bảo nội dung của bạn nổi bật là điều quan trọng. Với thư viện Aspose.PDF .NET, bạn có thể trích xuất các đoạn văn từ PDF một cách liền mạch và làm nổi bật chúng bằng các đường viền tùy chỉnh, giúp tài liệu của bạn hấp dẫn và chuyên nghiệp hơn. Hướng dẫn này sẽ hướng dẫn bạn triển khai tính năng này bằng C#.
@@ -153,11 +146,3 @@ A5: Hoàn toàn được. Bạn có thể xuất PDF đã chỉnh sửa hoặc t
 - Vẽ đường viền xung quanh văn bản
 - Tùy chỉnh giao diện PDF
 - Thao tác PDF hiệu quả
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

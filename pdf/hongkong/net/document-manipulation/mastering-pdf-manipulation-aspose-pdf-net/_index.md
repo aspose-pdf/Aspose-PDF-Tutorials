@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 掌握 PDF 頁數操作
 
 在當今的數位環境中，有效地管理文件至關重要。如果您正在使用 PDF（無論是自動執行計數還是修改頁面的過程），您都會在 Aspose.PDF for .NET 中找到強大的解決方案。本指南將協助您無縫檢索並準備修改 PDF 文件中的頁數。
@@ -153,11 +146,3 @@ pdfDocument.Save(outputDir);
 - **免費試用**： [開始免費試用](https://releases.aspose.com/pdf/net/)
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose PDF 論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

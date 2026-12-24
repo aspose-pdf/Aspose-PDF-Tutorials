@@ -7,12 +7,6 @@ weight: 40
 url: /net/programming-with-document/addtoc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add TOC To PDF File
 
 ## Introduction
@@ -161,11 +155,3 @@ Yes, you can use hyperlinks to link TOC entries to external PDFs or URLs.
 
 ### Does Aspose.PDF support multi-level TOCs?  
 Yes, Aspose.PDF supports multi-level TOCs for complex documents with sub-sections.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

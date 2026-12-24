@@ -5,12 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Portfolio- und Paket-Tutorials für Aspose.PDF .NET
 
 Meistern Sie die Erstellung von PDF-Portfolios mit unseren ausführlichen Aspose.PDF-Tutorials für .NET-Entwickler. Diese umfassenden Anleitungen zeigen Ihnen, wie Sie PDF-Portfolios mit mehreren Dateien erstellen, Portfolio-Layouts und -Navigation anpassen, eingebettete Dokumente extrahieren und bearbeiten sowie erweiterte Portfolio-Funktionen programmatisch implementieren. Jedes Tutorial bietet funktionierende C#-Codebeispiele zum Erstellen anspruchsvoller Dokumentpakete, die mehrere Dateien in einem einzigen, navigierbaren PDF-Container zusammenfassen – ideal für die Verteilung zusammenhängender Dokumente als zusammenhängende Einheit.
@@ -30,11 +24,3 @@ Erfahren Sie, wie Sie PDF-Portfolios mit Aspose.PDF für .NET effizient verwalte
 - [Laden Sie Aspose.PDF für Net herunter](https://releases.aspose.com/pdf/net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

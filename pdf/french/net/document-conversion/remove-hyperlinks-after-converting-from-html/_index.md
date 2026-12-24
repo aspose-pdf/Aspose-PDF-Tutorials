@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les hyperliens après la conversion depuis HTML
 
 ## Introduction
@@ -171,11 +165,3 @@ Oui, Aspose prend en charge différents formats de fichiers pour la conversion e
 
 ### Où puis-je télécharger Aspose.PDF pour .NET ?
 Vous pouvez le télécharger à partir du [lien de téléchargement](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

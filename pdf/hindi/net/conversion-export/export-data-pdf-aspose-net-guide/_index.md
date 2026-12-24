@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके डेटा को PDF में कैसे निर्यात करें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -153,11 +146,3 @@ form.Save(dataDir + "ExportDataToPdf_out.pdf");
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/pdf/net/)
 
 अधिक सहायता के लिए कृपया यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10) अन्य डेवलपर्स से जुड़ने या Aspose की सहायता टीम से मदद लेने के लिए। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

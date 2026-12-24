@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF दस्तावेज़ के प्रत्येक पृष्ठ पर फ़ुटर कैसे जोड़ें
 
 ## परिचय
@@ -187,11 +180,3 @@ fileStamp.Close();
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
 
 अपनी समझ को गहरा करने और .NET के लिए Aspose.PDF के अपने उपयोग को बढ़ाने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

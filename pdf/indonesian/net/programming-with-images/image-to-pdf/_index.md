@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gambar ke PDF
 
 ## Perkenalan
@@ -181,11 +175,3 @@ Ya, Anda dapat mengonfigurasi pengaturan, seperti resolusi dan kompresi, untuk m
 
 ### Di mana saya bisa mendapatkan dukungan lebih lanjut?
 Jika Anda memiliki pertanyaan khusus, jangan ragu untuk memeriksa forum dukungan mereka [Di Sini](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

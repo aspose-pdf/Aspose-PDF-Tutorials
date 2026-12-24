@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج محتوى PDF المُعَلَّم باستخدام Java
-
 
 ملفات PDF المُعلَّمة مُصمَّمة بطريقة تُسهِّل الوصول إليها للأشخاص ذوي الإعاقة، وتُسهِّل استخراج المحتوى تلقائيًا. في هذا الدليل المُفصَّل، سنستكشف كيفية استخراج المحتوى من ملفات PDF المُعلَّمة باستخدام جافا ومكتبة Aspose.PDF لجافا. سنُقدِّم أمثلةً على الكود المصدري لجعل العملية واضحةً وسهلةَ المنال.
 
@@ -93,7 +86,6 @@ public class TaggedPDFExtractor {
 
 يُعد استخراج المحتوى من ملفات PDF المُعلَّمة باستخدام جافا وAspose.PDF لجافا أمرًا ضروريًا لتطبيقات متنوعة، بما في ذلك توافق إمكانية الوصول وتحليل البيانات. باتباع هذا الدليل المفصل واستخدام الكود المصدري المُقدَّم، يمكنك بسهولة دمج استخراج محتوى PDF المُعلَّم في تطبيقات جافا.
 
-
 ## الأسئلة الشائعة
 
 ### ما هو ملف PDF المُعَلَّم؟
@@ -110,11 +102,3 @@ public class TaggedPDFExtractor {
 
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.PDF لـ Java؟
    راجع وثائق API على [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) لمزيد من المعلومات والأمثلة التفصيلية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer un portfolio PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -168,12 +161,3 @@ Pour explorer davantage les fonctionnalités d'Aspose.PDF, pensez à expériment
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Ce guide complet devrait vous permettre d'acquérir les compétences nécessaires pour créer et gérer efficacement des portfolios PDF avec Aspose.PDF pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

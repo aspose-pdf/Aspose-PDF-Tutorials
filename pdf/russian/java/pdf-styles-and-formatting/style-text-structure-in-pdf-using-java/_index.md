@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Стилизуйте структуру текста в PDF с помощью Java
-
 
 ## Введение
 
@@ -211,11 +204,3 @@ textFragment.getTextState().setFont(FontRepository.findFont("Arial"));
 ### Где я могу найти дополнительную информацию и документацию по Aspose.PDF для Java?
 
 Подробную документацию по Aspose.PDF для Java можно найти по адресу [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

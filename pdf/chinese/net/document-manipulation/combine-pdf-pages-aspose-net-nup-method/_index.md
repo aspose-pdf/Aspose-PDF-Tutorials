@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 高效合并 PDF 页面：N-Up 方法指南
 
 ## 介绍
@@ -148,11 +141,3 @@ Console.WriteLine("Output will be saved to: " + outputDirectory);
 - **购买**：通过以下方式获取 Aspose 产品的许可证 [购买页面](https://purchase。aspose.com/buy).
 - **免费试用**：免费试用 Aspose.PDF 功能 [发布页面](https://releases。aspose.com/pdf/net/).
 - **支持**：获取帮助并分享疑问 [Aspose 论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

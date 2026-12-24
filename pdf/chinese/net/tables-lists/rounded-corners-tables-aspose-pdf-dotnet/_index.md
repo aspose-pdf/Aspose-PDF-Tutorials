@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Pdf for .NET 在表格中实现圆角：全面的开发人员指南
 
 ## 介绍
@@ -169,11 +162,3 @@ tab1.Border = bInfo;
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 立即开始实施这些技术，使用 Aspose.PDF for .NET 增强您的文档处理工作流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

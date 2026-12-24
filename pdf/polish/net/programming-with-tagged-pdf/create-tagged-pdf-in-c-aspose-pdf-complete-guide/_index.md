@@ -22,10 +22,6 @@ title: Tworzenie PDF z tagami w C# – Kompletny przewodnik Aspose PDF
 url: /pl/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz oznaczony PDF w C# – Kompletny przewodnik Aspose PDF
 
 Kiedykolwiek potrzebowałeś **utworzyć oznaczony PDF**, ale nie wiedziałeś od czego zacząć? W wielu scenariuszach zgodności — pomyśl o PDF/UA lub Section 508 — będziesz musiał **oznaczyć PDF**, aby czytniki ekranu mogły nawigować po zawartości.  
@@ -196,8 +192,3 @@ Teraz wiesz, jak **utworzyć oznaczony PDF** przy użyciu Aspose.PDF, **oznaczy�
 Co dalej? Spróbuj zamienić span na znacznik `/P` (akapit), poeksperymentuj z tekstem wielojęzycznym lub wygeneruj spis treści, który również respektuje hierarchię znaczników. Im więcej bawisz się **create tagged pdf** API, tym bardziej dostępne stają się Twoje dokumenty — bez dodatkowych kosztów, tylko kilka dodatkowych linii kodu.
 
 Miłego kodowania i śmiało zostaw komentarz, jeśli napotkasz jakiekolwiek problemy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

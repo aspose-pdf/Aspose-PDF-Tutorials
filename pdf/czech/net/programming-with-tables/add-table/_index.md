@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat tabulku do PDF souboru
 
 ## Zavedení
@@ -144,11 +138,3 @@ Ano, Aspose.PDF umožňuje slučování buněk horizontálně nebo vertikálně 
 
 ### Mohu přidat tabulku na konkrétní stránku v PDF?
 Rozhodně! Místo `Pages[1]`, můžete zadat libovolné číslo stránky, kam chcete tabulku vložit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

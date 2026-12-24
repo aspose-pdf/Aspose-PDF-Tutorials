@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat razítka stránek do PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce
 
 ## Zavedení
@@ -153,11 +146,3 @@ této příručce jsme prozkoumali, jak přidat razítka stránek pomocí Aspose
 - **Bezplatná zkušební verze**Začněte experimentovat s [Bezplatné zkušební verze Aspose](https://releases.aspose.com/pdf/net/) 
 
 Doufáme, že vám tento průvodce pomůže bezproblémově integrovat razítkování stránek do vašich aplikací. Pokud vám pomohl, zvažte jeho sdílení s ostatními, kterým by mohl být prospěch!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

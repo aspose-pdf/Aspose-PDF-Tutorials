@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kiemelt szöveg kinyerése PDF-ekből az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -203,11 +196,3 @@ A: A csomag telepítéséhez használd a NuGet-et, majd add hozzá a szükséges
 - **Támogatás**: [Aspose Közösségi Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el ezen funkciók bevezetését még ma, és használja ki a PDF-manipuláció teljes erejét az Aspose.PDF for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

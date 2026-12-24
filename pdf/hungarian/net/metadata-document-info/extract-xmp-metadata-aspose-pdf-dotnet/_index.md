@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XMP metaadatok kinyerése PDF-ekből az Aspose.PDF for .NET használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -159,11 +152,3 @@ V5: Igen, az Aspose.PDF kompatibilis az ASP.NET alkalmazásokkal, és zökkenőm
 - **Támogatási fórum**: [Aspose PDF-támogatás](https://forum.aspose.com/c/pdf/10)
 
 Reméljük, hogy ez az oktatóanyag segített megérteni, hogyan kell dolgozni az XMP metaadatokkal az Aspose.PDF fájlban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Create PDF Document C# – Step‑by‑Step Guide to Add a Blank Page and
 url: /net/document-creation/create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF Document C# – Full Walkthrough
 
 Ever needed to **create PDF document C#** for a reporting feature but weren’t sure where to start? You’re not alone. In many projects the first hurdle is getting a clean, blank page PDF and then drawing simple graphics like a rectangle.  
@@ -190,8 +186,3 @@ All of these topics naturally extend from the **add rectangle to pdf** foundatio
 ---
 
 *Happy coding!* If you run into any hiccups, feel free to drop a comment below. And remember—once you master the basics, generating complex PDFs becomes a piece of cake.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

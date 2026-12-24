@@ -44,10 +44,6 @@ title: Tạo tài liệu PDF với Aspose.Pdf – Hướng dẫn chi tiết từ
 url: /vi/net/document-creation/create-pdf-document-with-aspose-pdf-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài liệu PDF với Aspose.Pdf – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create pdf document** một cách lập trình mà không phải vật lộn với các luồng byte cấp thấp? Bạn không phải là người duy nhất. Dù bạn đang tự động hoá hoá đơn, tạo báo cáo, hay chỉ cần một cách nhanh chóng để đặt một hình dạng lên trang, việc nắm vững quy trình này sẽ tiết kiệm cho bạn hàng giờ.
@@ -224,8 +220,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Cách Thêm và Tùy Chỉnh Số Trang trong PDF bằng Aspose.PDF cho .NET \| Hướng Dẫn Manipulation Tài Liệu](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Cách Chuyển Đổi Kích Thước Trang PDF sang A4 bằng Aspose.PDF .NET \| Hướng Dẫn Manipulation Tài Liệu](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

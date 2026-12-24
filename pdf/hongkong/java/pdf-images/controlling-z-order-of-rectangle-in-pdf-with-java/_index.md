@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 控制 PDF 中矩形的 Z 順序
-
 
 ## 介紹
 
@@ -111,11 +104,3 @@ pdfDocument.save("output.pdf");
 ### 在哪裡可以找到更多 Aspose.PDF for Java 的範例和文件？
 
 您可以在 [Aspose.PDF for Java 文檔](https://reference.aspose.com/pdf/java/) 頁。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

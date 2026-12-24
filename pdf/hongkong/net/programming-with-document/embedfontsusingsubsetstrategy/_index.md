@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用子集策略在 PDF 檔案中嵌入字體
 
 ## 介紹
@@ -123,11 +117,3 @@ doc.Save(dataDir + "Output_out.pdf");
 
 ### 如果我遇到問題怎麼辦？
 如果遇到任何問題，可以在 Aspose 支援論壇尋求協助 [這裡](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

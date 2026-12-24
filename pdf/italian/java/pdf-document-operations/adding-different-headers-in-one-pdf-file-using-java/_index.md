@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere intestazioni diverse in un file PDF utilizzando Java
-
 
 ## Introduzione all'aggiunta di diverse intestazioni in un file PDF utilizzando Java
 
@@ -118,11 +111,3 @@ Sì, Aspose.PDF per Java richiede una licenza valida per l'utilizzo in un ambien
 ### Dove posso trovare altri esempi e documentazione per Aspose.PDF per Java?
 
 Puoi esplorare la documentazione completa e gli esempi su [Riferimenti API Aspose.PDF per Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

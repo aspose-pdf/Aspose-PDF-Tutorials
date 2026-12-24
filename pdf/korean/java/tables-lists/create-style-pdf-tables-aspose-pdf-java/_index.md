@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 PDF 테이블을 만들고 스타일을 지정하는 방법
 
 ## 소개
@@ -188,11 +183,3 @@ Aspose.PDF를 사용하여 Java에서 PDF를 생성할 때 성능을 최적화�
    - 루프 내에서 데이터 구조를 최적화하고 작업을 최소화하는 것을 고려하세요.
 3. **다국어 PDF에 대한 지원이 있나요?**
    - 네, Aspose.PDF는 여러 언어를 지원합니다. 텍스트 인코딩이 올바르게 설정되어 있는지 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

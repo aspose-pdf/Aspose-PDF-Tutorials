@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определить изображения в PDF-файле
 
 ## Введение
@@ -155,11 +149,3 @@ Console.WriteLine("Total RGB Images: " + rgd);
 
 ### Могу ли я использовать Aspose.PDF для извлечения изображений и преобразования их в другой формат?  
 Да, вы можете извлекать изображения и сохранять их в различных форматах, таких как PNG, JPEG и т. д.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

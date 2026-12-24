@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu trúc gốc
 
 ## Giới thiệu
@@ -165,11 +159,3 @@ Tạo PDF có gắn thẻ bằng Aspose.PDF cho .NET không phức tạp như b�
 
 5. Aspose.PDF có tương thích với tất cả các phiên bản .NET không?  
    Có, Aspose.PDF cho .NET tương thích với .NET Core và .NET Framework.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

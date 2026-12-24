@@ -22,10 +22,6 @@ title: فتح مستند PDF C# – التحويل إلى PDF/X‑4 للطباع
 url: /ar/net/document-conversion/open-pdf-document-c-convert-to-pdf-x-4-for-printing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح مستند PDF C# – التحويل إلى PDF/X‑4 للطباعة
 
 هل احتجت يومًا إلى **open PDF document C#** ثم إرساله إلى مطبعة دون القلق بشأن عدم تطابق ألوان الفضاء أو الخطوط المفقودة؟ لست الوحيد. في العديد من خطوط الإنتاج، الخطوة الأولى هي ببساطة تحميل ملف PDF المصدر، لكن السحر الحقيقي يحدث عندما **convert PDF for printing** إلى تنسيق جاهز للطباعة مثل PDF/X‑4.  
@@ -182,8 +178,3 @@ namespace PdfX4ConversionDemo
 الخطوة التالية، جرّب أتمتة تحويل مجلد كامل أو جرب صيغ PDF/X أخرى. المهارات التي اكتسبتها هنا—**how to convert PDF to PDFX‑4** ولماذا PDF/X‑4 مهم—ستخدمك جيدًا كلما احتجت إلى ملفات PDF جاهزة للطباعة في .NET.
 
 برمجة سعيدة، ولتكن طباعاتك دائمًا دقيقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

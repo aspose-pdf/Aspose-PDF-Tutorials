@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvářet a konfigurovat anotace křivek v PDF pomocí Aspose.PDF .NET
 
 Programové vytváření a konfigurace anotací křivek může výrazně vylepšit funkčnost dokumentů PDF. Tento tutoriál vás provede používáním knihovny Aspose.PDF pro .NET, což je výkonná knihovna, která vývojářům umožňuje bezproblémově manipulovat s PDF soubory.
@@ -172,12 +165,3 @@ A5: Aspose.PDF podporuje různé integrace, včetně cloudových služeb a syst�
 - **Podpora:** [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Využitím Aspose.PDF pro .NET můžete zefektivnit zpracování dokumentů a vytvářet dynamičtější a informativnější PDF soubory. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

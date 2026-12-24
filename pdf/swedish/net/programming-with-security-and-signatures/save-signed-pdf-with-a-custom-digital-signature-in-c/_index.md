@@ -32,10 +32,6 @@ title: Spara signerat PDF med en anpassad digital signatur i C#
 url: /sv/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara signerad PDF med en anpassad digital signatur i C#
 
 Om du behöver **save signed PDF** filer programatiskt, visar den här guiden en komplett lösning. Du kommer att lära dig hur du lägger till en digital signatur PDF med Aspose.PDF, injicerar din egen private‑key‑logik och skriver det slutliga dokumentet till disk.
@@ -209,8 +205,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man verifierar signatur i PDF med C# – Komplett Aspose Guide](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
 - [Hur man extraherar PDF‑signaturinformation med Aspose.PDF .NET&#58; En steg‑för‑steg‑guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Validera digital signatur PDF i C# – Komplett Aspose‑Pdf Guide](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

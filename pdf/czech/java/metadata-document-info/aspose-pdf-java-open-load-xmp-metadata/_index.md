@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukový program Aspose.PDF v Javě: Efektivní otevírání, načítání PDF a přístup k metadatům XMP
 ## Zavedení
 Máte potíže s efektivní správou PDF souborů? Ať už jde o extrakci informací nebo úpravu metadat, manipulace s PDF soubory může být bez správných nástrojů těžkopádný úkol. Představujeme Aspose.PDF pro Javu – robustní knihovnu, která díky svým výkonným funkcím zjednodušuje úlohy manipulace s PDF. V tomto tutoriálu se podíváme na to, jak otevírat a načítat PDF dokumenty a přistupovat k metadatům XMP pomocí Aspose.PDF v Javě.
@@ -136,11 +131,3 @@ V tomto tutoriálu jsme se zabývali tím, jak otevírat a načítat PDF soubory
 - [Stáhnout zkušební verzi zdarma](https://releases.aspose.com/pdf/java/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

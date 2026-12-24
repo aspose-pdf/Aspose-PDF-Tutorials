@@ -38,10 +38,6 @@ title: Aspose.Pdf kullanarak PDF'de özel grafik durumu nasıl oluşturulur
 url: /tr/net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf kullanarak bir PDF'de özel grafik durumu oluşturma
 
 Bir PDF'de **özel grafik durumu oluşturmanız** gerekiyorsa, bu öğretici Aspose.Pdf for .NET ile tam süreci gösterir. Sayfanın kaynak sözlüğünü nasıl düzenleyeceğinizi, şeffaflık ve karıştırma modu parametrelerini nasıl tanımlayacağınızı ve güncellenen dosyayı diske nasıl yazacağınızı göreceksiniz.
@@ -207,8 +203,3 @@ Kodları çok sayfalı belgeler, farklı opaklık değerleri veya alternatif kar
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [C# ile PDF'de boş grafik durumu oluşturma](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

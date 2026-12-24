@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengoptimalkan Dokumen PDF untuk Web Menggunakan Aspose.PDF .NET: Tutorial Lengkap
 
 ## Perkenalan
@@ -125,12 +118,3 @@ Mengoptimalkan PDF menggunakan Aspose.PDF untuk .NET adalah proses mudah yang me
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan meningkatkan keterampilan pengoptimalan PDF Anda menggunakan Aspose.PDF for .NET. Selamat mengoptimalkan!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

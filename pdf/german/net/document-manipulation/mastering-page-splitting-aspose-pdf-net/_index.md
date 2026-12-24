@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Seitenaufteilung in PDFs mit Aspose.PDF .NET meistern
 
 ## Einführung
@@ -184,11 +177,3 @@ A: Überprüfen Sie Dateipfade und Berechtigungen und stellen Sie sicher, dass d
 - **Unterstützung**: Treten Sie der Community bei und stellen Sie Fragen - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit Aspose.PDF für .NET verfügen Sie über ein robustes Toolset für die effektive Verarbeitung von PDFs. Starten Sie noch heute und transformieren Sie Ihre Dokumenten-Workflows!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να μετατρέψετε PDF σε TIFF πολλαπλών σελίδων χρησιμοποιώντας το Aspose.PDF .NET
 
 ## Εισαγωγή
@@ -183,11 +176,3 @@ A: Τα 300 DPI είναι ιδανικά για εκτυπώσεις υψηλή
 - **Υποστήριξη**: [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Βυθιστείτε στον κόσμο της μετατροπής εγγράφων με το Aspose.PDF για .NET και μεταμορφώστε τον τρόπο που χειρίζεστε τα PDF σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

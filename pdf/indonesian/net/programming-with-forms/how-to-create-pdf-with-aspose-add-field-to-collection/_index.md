@@ -22,10 +22,6 @@ title: Cara Membuat PDF dengan Aspose – Menambahkan Field ke Koleksi
 url: /id/net/programming-with-forms/how-to-create-pdf-with-aspose-add-field-to-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat PDF dengan Aspose – Tambahkan Field ke Koleksi
 
 Pernah bertanya-tanya **how to create PDF** secara programatis dan membutuhkan field formulir yang muncul di beberapa halaman? Anda tidak sendirian. Dalam banyak aplikasi line‑of‑business kami harus menghasilkan faktur, kontrak, atau laporan yang memungkinkan pengguna mengisi informasi yang sama pada beberapa halaman. Kabar baik? Aspose.PDF membuatnya sangat mudah.
@@ -227,8 +223,3 @@ Setiap hal ini dibangun di atas dasar yang kami bahas, jadi silakan bereksperime
 ## Pemikiran Akhir
 
 Anda sekarang memiliki contoh lengkap yang solid tentang **how to create PDF** dengan Aspose, cara **add field to collection**, cara **add widget**, dan cara **save PDF**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

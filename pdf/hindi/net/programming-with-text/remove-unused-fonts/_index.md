@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में अप्रयुक्त फ़ॉन्ट्स हटाएं
 
 ## परिचय
@@ -151,11 +145,3 @@ catch (Exception ex)
 
 ### क्या अप्रयुक्त फ़ॉन्ट्स को हटाने का कोई वैकल्पिक तरीका है?
 .NET के लिए Aspose.PDF इस उद्देश्य के लिए अत्यधिक कुशल है, हालांकि अन्य लाइब्रेरी या उपकरण समान कार्यक्षमताएं प्रदान कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การบีบอัดถอดรหัส Flate
 
 ## การแนะนำ
@@ -116,11 +110,3 @@ Flate Decode Compression เป็นวิธีการบีบอัดข�
 
 ### ฉันสามารถทำงานกับเอกสารประเภทใดได้บ้างใน Aspose?  
 Aspose.PDF สามารถจัดการเอกสาร PDF ได้หลากหลายประเภท รวมถึงข้อความ รูปภาพ และเค้าโครงที่ซับซ้อนมากขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

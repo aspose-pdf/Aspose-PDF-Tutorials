@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 中新增頁碼標記
 
 在當今數位時代，有效的文件管理對於企業至關重要。在 PDF 中加入頁碼可以增強可讀性和組織性。本指南將向您展示如何使用 Aspose.PDF for .NET 將頁碼戳鍵新增至您的 PDF 文件。
@@ -161,11 +154,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY/PageNumberStamp_out.pdf");
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 透過遵循本指南，您應該能夠使用 Aspose.PDF for .NET 在 PDF 文件中實作和自訂頁碼戳記。進一步探索使用 Aspose.PDF 解鎖更強大的文件處理功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

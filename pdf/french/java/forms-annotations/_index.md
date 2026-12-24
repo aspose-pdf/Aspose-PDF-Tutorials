@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels sur les formulaires PDF et les annotations pour Aspose.PDF Java
 
 Maîtrisez les fonctionnalités interactives des PDF grâce à nos tutoriels complets sur les formulaires et les annotations Aspose.PDF destinés aux développeurs Java. Ces guides pratiques vous expliquent comment créer et remplir des formulaires PDF, implémenter les fonctionnalités AcroForms et XFA, et ajouter et gérer des annotations, des commentaires et des éléments de balisage. Chaque tutoriel fournit des exemples de code Java détaillés pour la création de documents PDF interactifs prenant en charge la saisie utilisateur, la collaboration et la présentation dynamique du contenu.
@@ -83,11 +78,3 @@ Apprenez à modifier efficacement les champs de formulaire PDF avec Aspose.PDF p
 - [Télécharger Aspose.PDF pour Java](https://releases.aspose.com/pdf/java/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Doorhalen van tekst met behulp van annotaties
-
 
 ## Inleiding tot het doorhalen van tekst met behulp van annotaties
 
@@ -103,11 +96,3 @@ Ja, Aspose.PDF voor Java ondersteunt verschillende soorten annotaties, waaronder
 ### Waar kan ik meer bronnen en documentatie vinden voor Aspose.PDF voor Java?
 
 Voor uitgebreide documentatie en verdere bronnen, bezoek de Aspose.PDF voor Java-documentatiepagina: [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

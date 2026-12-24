@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So löschen Sie ein Lesezeichen in PDF mit Aspose.PDF .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -188,11 +181,3 @@ A: Erwägen Sie, Ihre PDFs zu verschlüsseln oder Berechtigungen mithilfe der Si
 - **Unterstützung:** [Aspose PDF Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit diesem umfassenden Leitfaden sind Sie bestens gerüstet, um Lesezeichen in Ihren PDF-Dokumenten mit Aspose.PDF für .NET effektiv zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

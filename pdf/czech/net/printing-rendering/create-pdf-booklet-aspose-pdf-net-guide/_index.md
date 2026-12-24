@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit brožuru PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -174,12 +167,3 @@ A: Přestože je Aspose PDF robustní, extrémně velké dokumenty mohou vyžado
 - **Podpora:** [Fóra Aspose](https://forum.aspose.com/c/pdf/10)
 
 A teď se pusťte do implementace těchto technik ve vašich .NET projektech. Přeji vám šťastné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

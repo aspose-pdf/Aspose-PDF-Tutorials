@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kelola Metadata PDF dengan Aspose.PDF untuk .NET: Panduan Pengembang yang Komprehensif
 
 ## Perkenalan
@@ -170,11 +163,3 @@ Anda telah berhasil mempelajari cara mengelola metadata PDF menggunakan Aspose.P
 - **Mendukung**:Akses dukungan komunitas di [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10).
 
 Ambil langkah berikutnya dalam menguasai Aspose.PDF untuk .NET dan tingkatkan kemampuan manajemen dokumen Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

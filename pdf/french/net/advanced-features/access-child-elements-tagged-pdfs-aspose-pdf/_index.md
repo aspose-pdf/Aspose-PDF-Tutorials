@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Accès et modification des éléments enfants dans les PDF balisés à l'aide d'Aspose.PDF pour .NET
 
 ## Introduction
@@ -178,12 +171,3 @@ R : Oui, vous pouvez accéder à l'assistance via les forums Aspose ou contacter
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 En suivant ce guide, vous serez sur la bonne voie pour gérer et améliorer efficacement vos PDF balisés avec Aspose.PDF pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

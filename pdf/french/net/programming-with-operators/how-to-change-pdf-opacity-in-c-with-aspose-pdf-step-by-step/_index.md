@@ -67,10 +67,6 @@ title: Comment modifier l'opacité d'un PDF en C# avec Aspose.Pdf – guide éta
 url: /fr/net/programming-with-operators/how-to-change-pdf-opacity-in-c-with-aspose-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment modifier l'opacité d'un PDF en C# avec Aspose.Pdf – guide étape par étape
 
 Si vous avez besoin de **modifier l'opacité d'un PDF** pour des éléments spécifiques, ce tutoriel montre une solution complète et exécutable. Vous verrez comment modifier le dictionnaire ExtGState, définir à la fois l'opacité du trait et du remplissage, et choisir un mode de fusion — le tout en quelques lignes claires de code C#.
@@ -248,8 +244,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 
 - [Modifier l'opacité d'un PDF avec Aspose.PDF – Guide complet C#](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [Comment changer la transparence d'un PDF en C# avec Aspose.Pdf](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

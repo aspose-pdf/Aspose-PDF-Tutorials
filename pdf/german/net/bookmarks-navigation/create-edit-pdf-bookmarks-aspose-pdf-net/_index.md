@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen und Bearbeiten von PDF-Lesezeichen mit Aspose.PDF für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -184,11 +177,3 @@ A: Optimieren Sie Dateipfade und verwalten Sie den Speicher effizient mit `using
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Begeben Sie sich noch heute auf die Reise zur Meisterung der PDF-Lesezeichenverwaltung mit Aspose.PDF für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

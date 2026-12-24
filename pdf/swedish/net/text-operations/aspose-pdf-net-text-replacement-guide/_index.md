@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra textersättning i PDF-filer med Aspose.PDF .NET: En utvecklarguide
 
 ## Introduktion
@@ -171,11 +164,3 @@ A5: Besök Aspose-forumen på [Aspose-stöd](https://forum.aspose.com/c/pdf/10) 
 - **Gratis provperiod och tillfällig licens**Börja med den kostnadsfria provperioden eller ansök om en tillfällig licens [här](https://releases.aspose.com/pdf/net/) eller [här](https://purchase.aspose.com/temporary-license/)
 
 Vi hoppas att du tyckte att den här guiden var hjälpsam. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자유 텍스트 PDF 주석 업데이트
 
 ## 소개
@@ -123,11 +117,3 @@ Aspose.PDF는 다음에서 구매하실 수 있습니다. [구매 페이지](htt
 
 ### 문제가 발생하면 어떻게 해야 하나요?
 문제가 발생하면 Aspose 지원 포럼에서 도움을 요청할 수 있습니다. [여기](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create & Rotate Text in PDFs Using Aspose.PDF .NET: A Comprehensive Guide for Developers
 
 ## Introduction
@@ -226,11 +219,3 @@ In this tutorial, you've learned how to create and manipulate text within PDFs u
 - **Documentation**: Explore comprehensive API documentation at [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/).
 - **Download**: Get the latest library version from [Aspose Downloads](https://downloads.aspose.com/pdf/net).
 - **Support Forum**: Join discussions and ask questions on the [Aspose Support Forum](https://forum.aspose.com/c/pdf/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

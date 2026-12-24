@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmieren mit Stempeln und Wasserzeichen
-
 
 Die Tutorials „Programmieren mit Stempeln und Wasserzeichen“ von Aspose.PDF für .NET führen Sie Schritt für Schritt durch das Hinzufügen von Stempeln und Wasserzeichen zu Ihren PDF-Dokumenten. Sie lernen, wie Sie Stempel anpassen, Text- und Grafikwasserzeichen anwenden und deren Position und Aussehen verwalten. Diese Tutorials helfen Ihnen, Ihren PDF-Dateien einfach und effektiv mehr Sicherheit und Identifikation zu verleihen.
 
@@ -58,10 +51,3 @@ Die Tutorials „Programmieren mit Stempeln und Wasserzeichen“ von Aspose.PDF 
 | [Wie man Bates-Nummerierung in PDF mit Aspose hinzufügt – Schritt‑für‑Schritt‑Anleitung](./how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET Bates‑Nummern zu PDF‑Dokumenten hinzufügen, um die Dokumentenverwaltung zu verbessern. |
 | [Bates-Nummerierungsoptionen in C# festlegen – Komplettanleitung](./how-to-set-bates-numbering-options-in-c-complete-guide/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET die Optionen der Bates-Nummerierung in C# konfigurieren. |
 | [Bates-Nummerierung zu PDF hinzufügen – Vollständige Anleitung mit Aspose](./add-bates-numbering-pdf-complete-guide-with-aspose/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET eine Bates-Nummerierung zu Ihren PDF-Dokumenten hinzufügen. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

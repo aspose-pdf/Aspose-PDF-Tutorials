@@ -58,11 +58,6 @@ url: /it/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Conversione da PDF a Excel in Java con Aspose.PDF – Guida passo passo
 
 ## Introduzione
@@ -185,12 +180,3 @@ Aspose.PDF per Java funziona con JDK 8 fino a 17 ed è pienamente compatib
 - [Come convertire PDF in XML usando Aspose.PDF per Java: Guida passo passo](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [Esporta dati PDF in FDF usando Aspose.PDF per Java: Guida completa](/pdf/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)
 - [Converti PDF in PNG usando Aspose.PDF per Java – Guida completa](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить объект Line в PDF с помощью Aspose.PDF для .NET: пошаговое руководство
 Создание визуально привлекательных документов PDF часто включает добавление графических элементов, таких как линии или фигуры. Это пошаговое руководство поможет вам создавать и добавлять линейные объекты в ваши файлы PDF с помощью Aspose.PDF для .NET, что позволит вам эффективно улучшать ваши документы с помощью пользовательской графики.
 
@@ -143,11 +136,3 @@ A: Следуйте инструкциям на [Страница лицензи
 - **Бесплатная пробная версия**: https://releases.aspose.com/pdf/net/
 - **Временная лицензия**: https://purchase.aspose.com/temporary-license/
 - **Поддерживать**: https://forum.aspose.com/c/pdf/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

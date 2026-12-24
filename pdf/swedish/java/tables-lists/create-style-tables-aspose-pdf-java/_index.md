@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa och formatera PDF-tabeller med Aspose.PDF för Java: En omfattande guide
 
 ## Introduktion
@@ -214,11 +209,3 @@ A4: Använd metoder som `setColSpan()` och `setBackgroundColor()` för att forma
 **F5: Kan jag lägga till bilder i mina PDF-tabeller?**
 
 A5: Ja, du kan infoga bilder i tabellceller med hjälp av Aspose.PDF:s API. Se deras dokumentation för detaljerade instruktioner om hur du lägger till bilder.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

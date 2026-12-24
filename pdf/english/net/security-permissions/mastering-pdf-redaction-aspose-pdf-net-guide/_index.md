@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering PDF Redaction with Aspose.PDF .NET: A Comprehensive Guide for Secure Document Handling
 
 In the digital age, handling sensitive information securely is paramount, especially when dealing with PDF documents containing confidential data. If you've ever faced the challenge of redacting specific areas in a PDF without altering its structure or format, this guide is for you. By leveraging Aspose.PDF .NET, you can efficiently implement redaction features that ensure your documents remain secure and compliant.
@@ -190,11 +183,3 @@ Next steps could include automating redaction processes in larger systems or int
 - [Free Trial Access](https://releases.aspose.com/pdf/net/)
 - [Temporary License Information](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

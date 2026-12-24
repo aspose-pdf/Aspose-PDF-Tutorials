@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Paginanummers toevoegen aan PDF's met Aspose.PDF voor Java
 
 ## Invoering
@@ -152,11 +147,3 @@ hebt geleerd hoe u paginanummers aan PDF-documenten kunt toevoegen met Aspose.PD
 - [Gratis proeftoegang](https://releases.aspose.com/pdf/java/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

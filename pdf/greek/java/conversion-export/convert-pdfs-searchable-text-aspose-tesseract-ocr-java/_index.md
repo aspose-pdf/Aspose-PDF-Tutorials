@@ -44,11 +44,6 @@ url: /el/java/conversion-export/convert-pdfs-searchable-text-aspose-tesseract-oc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία Αναζητήσιμου PDF με Aspose.PDF & Tesseract OCR σε Java
 
 ## Εισαγωγή
@@ -264,17 +259,8 @@ doc.save(outputDir + "/output971.pdf");
 **Δοκιμάστηκε Με:** Aspose.PDF 24.11 for Java  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Εξαγωγή Κειμένου από PDF χρησιμοποιώντας Aspose.PDF Java: Αναλυτικός Οδηγός για Προγραμματιστές](/pdf/java/text-operations/aspose-pdf-java-extract-text-pdfs/)
 - [Πώς να Μετατρέψετε PDF σε XPS με Επιλέξιμο Κείμενο Χρησιμοποιώντας Aspose.PDF για Java](/pdf/java/conversion-export/convert-pdf-to-xps-aspose-pdf-java-selectable-text/)
 - [Πώς να Μετατρέψετε PDF σε XML Χρησιμοποιώντας Aspose.PDF για Java: Οδηγός Βήμα‑Βήμα](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή XPS σε PDF χρησιμοποιώντας το Aspose.PDF .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -144,12 +137,3 @@ document.Save(outputDir + "/XPSToPDF_out.pdf");
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.PDF σήμερα και βελτιστοποιήστε τις διαδικασίες μετατροπής εγγράφων σας!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

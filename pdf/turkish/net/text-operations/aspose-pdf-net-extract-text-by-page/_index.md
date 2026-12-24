@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak Her Sayfadan Metin Çıkarma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -171,11 +164,3 @@ Daha ileri gitmeye hazır mısınız? Bu teknikleri bir sonraki projenizde uygul
 - **Geçici Lisans**: Daha fazla değerlendirme süresi elde edin [Aspose Geçici Lisanslar](https://purchase.aspose.com/temporary-license/)
 
 Bir sonraki projenizde Aspose.PDF for .NET'in gücünü kullanın ve bugün verimli PDF metin çıkarma özelliğinin kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

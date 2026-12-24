@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء ملفات PDF مع الجداول وأزرار الاختيار باستخدام Aspose.PDF .NET
 ## دليل خطوة بخطوة
 ### مقدمة
@@ -150,11 +143,3 @@ license.SetLicense("path/to/your/license/file");
 - **رخصة مؤقتة**: [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 ابدأ بتطبيق هذه الميزات في مشاريعك اليوم واكتشف الإمكانات الكاملة لمعالجة ملفات PDF باستخدام Aspose.PDF لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

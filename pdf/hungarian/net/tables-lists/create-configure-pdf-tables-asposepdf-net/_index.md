@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF táblázatok létrehozása és konfigurálása az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -146,11 +139,3 @@ Készen állsz arra, hogy PDF-kezelési készségeidet a következő szintre eme
 - **Aspose.PDF letöltése**https://releases.aspose.com/pdf/net/
 - **Licencek vásárlása**https://purchase.aspose.com/buy
 - **Ingyenes próbaverzió és ideiglenes licenc**https://releases.aspose.com/pdf/net/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

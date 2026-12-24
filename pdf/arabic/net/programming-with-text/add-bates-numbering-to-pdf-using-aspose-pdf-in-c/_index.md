@@ -33,10 +33,6 @@ title: إضافة ترقيم باتس إلى ملف PDF باستخدام Aspose.
 url: /ar/net/programming-with-text/add-bates-numbering-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ترقيم بايتس إلى PDF باستخدام Aspose.PDF في C#
 
 إذا كنت بحاجة إلى **إضافة ترقيم بايتس** إلى ملف PDF، يوضح لك هذا الدليل حلاً كاملاً وجاهزًا للتنفيذ. ستتعرف على كيفية **تحميل مستند PDF**، وتكوين خيارات ترقيم بايتس، وكتابة الملف المرقم مرة أخرى إلى القرص—كل ذلك باستخدام Aspose.PDF لـ .NET.
@@ -213,8 +209,3 @@ static void ApplyBatesNumbering(string src, string dst, string prefix, int start
 
 - [إنشاء مستند PDF C# – إضافة ترقيم بايتس](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
 - [إضافة ترقيم بايتس PDF – دليل خطوة بخطوة لترقيم صفحات PDF](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

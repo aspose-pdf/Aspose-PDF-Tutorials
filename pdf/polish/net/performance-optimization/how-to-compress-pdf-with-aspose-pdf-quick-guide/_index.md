@@ -24,10 +24,6 @@ title: jak skompresować PDF przy użyciu Aspose.Pdf – szybki przewodnik
 url: /pl/net/performance-optimization/how-to-compress-pdf-with-aspose-pdf-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak kompresować pdf przy użyciu Aspose.Pdf – szybki przewodnik
 
 Zastanawiałeś się kiedyś **jak kompresować pdf** bez zamieniania go w rozmytą masę? Nie jesteś sam. Większość programistów napotyka problem, gdy muszą **zmniejszyć rozmiar pliku pdf** do załączników e‑mail, uploadów na stronę lub limitów przechowywania, a jednocześnie obawiają się utraty jakości obrazów.  
@@ -198,8 +194,3 @@ Omówiliśmy **jak kompresować pdf** przy użyciu wbudowanego optymalizatora As
 Gotowy na kolejny wyzwanie? Spróbuj połączyć ten optymalizator ze skryptem wsadowym, aby przetworzyć cały folder, lub poeksperymentuj z opcjonalnym `OptimizationOptions`, aby wycisnąć ostatnie kilobajty. Te same zasady działają, czy tworzysz narzędzie desktopowe, API webowe, czy wsadową pracę po stronie serwera.
 
 Masz więcej pytań o obsługę PDF, ciekawostki Aspose.Pdf lub I/O w .NET? Zostaw komentarz poniżej i kontynuujmy dyskusję. Szczęśliwej kompresji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

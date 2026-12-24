@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Faire pivoter le texte à l'aide d'un paragraphe dans un fichier PDF
 
 ## Introduction
@@ -180,11 +174,3 @@ Absolument ! Vous pouvez nous contacter. [Support Aspose](https://forum.aspose.c
 
 ### Comment puis-je obtenir une licence temporaire pour Aspose.PDF ?
 Vous pouvez acheter une licence temporaire auprès de [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/) pour tester toutes les fonctionnalités de la bibliothèque.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

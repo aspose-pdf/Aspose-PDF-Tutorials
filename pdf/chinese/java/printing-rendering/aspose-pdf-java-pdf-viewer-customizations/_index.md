@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.PDF Java 实现增强型 PDF 查看器自定义功能
 ## 介绍
 在当今的数字时代，高效管理文档演示文稿对企业和个人都至关重要。无论您是在准备演示文稿还是在线共享文档，确保您的 PDF 具有视觉吸引力和用户友好性至关重要。本指南将深入讲解如何利用 Aspose.PDF Java 的强大功能轻松自定义 PDF 查看器设置。从将文档窗口居中到设置阅读方向，本教程将为您提供实用技能，助您提升 PDF 的体验。
@@ -224,11 +219,3 @@ Aspose.PDF Java 提供了一系列可应用于各种场景的自定义功能，�
 3. **电子商务文件**：在标题栏上显示文档标题，以便于识别。
 
 通过遵循本指南，您可以利用 Aspose.PDF Java 创建满足您特定需求的定制 PDF 查看体验。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

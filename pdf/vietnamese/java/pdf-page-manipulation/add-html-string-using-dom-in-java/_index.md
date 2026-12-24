@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm chuỗi HTML bằng DOM trong Java
-
 
 # Giới thiệu
 Trong hướng dẫn này, chúng ta sẽ khám phá cách thêm chuỗi HTML vào tài liệu PDF bằng thư viện Aspose.PDF cho Java. Aspose.PDF là một công cụ mạnh mẽ để làm việc với các tệp PDF trong các ứng dụng Java. Việc thêm nội dung HTML vào PDF có thể hữu ích trong các tình huống mà bạn muốn đưa văn bản động hoặc có định dạng vào tài liệu PDF của mình. Chúng tôi sẽ hướng dẫn bạn thực hiện quy trình này bằng các ví dụ mã, vì vậy hãy bắt đầu thôi.
@@ -89,11 +82,3 @@ Nếu bạn có bất kỳ câu hỏi nào hoặc cần hỗ trợ thêm, vui l�
 
 ### Tôi có thể thêm hình ảnh cùng với nội dung HTML vào PDF không?
    Có, bạn có thể đưa hình ảnh vào nội dung HTML và Aspose.PDF sẽ hiển thị chúng trong tài liệu PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

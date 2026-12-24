@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licenc betöltése adatfolyam-objektumból
 
 ## Bevezetés
@@ -128,11 +122,3 @@ Egy érvényes licenc általában verziófüggetlen, de mindig érdemes az Aspos
 
 ### Hogyan tudom ellenőrizni, hogy a licenc igénylése sikeresen megtörtént-e?  
 A licenc sikeres alkalmazását általában a kimeneti dokumentumokban található vízjelek hiánya alapján lehet megállapítani. Ezenkívül a `SetLicense` A metódus nem dob kivételt, ha sikeres.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

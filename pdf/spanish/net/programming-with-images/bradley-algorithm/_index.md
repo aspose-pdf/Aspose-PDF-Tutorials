@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Algoritmo de Bradley
 
 ## Introducción
@@ -161,11 +155,3 @@ Para imágenes de alta calidad, generalmente se recomiendan 300 DPI. Sin embargo
 
 ### ¿Es el algoritmo Bradley adecuado para OCR?
 Sí, el algoritmo Bradley se utiliza a menudo en el preprocesamiento de OCR porque mejora el contraste del texto en los documentos escaneados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

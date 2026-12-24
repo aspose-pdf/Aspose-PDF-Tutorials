@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF文書にブックマークを作成する
-
 
 ## 導入
 
@@ -107,11 +100,3 @@ Aspose.PDF for Javaのインストールは簡単です。ダウンロードペ�
 ### さらに詳しいドキュメントや例はどこで見つかりますか?
 
 Aspose ドキュメントサイトでは、包括的なドキュメントと幅広い例にアクセスできます。 [ここ](https://reference.aspose.com/pdf/java/)Aspose.PDF for Java を習得するための貴重なリソースです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

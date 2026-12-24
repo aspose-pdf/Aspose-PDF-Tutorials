@@ -35,10 +35,6 @@ title: كيفية استخراج التوقيعات من ملف PDF باستخد
 url: /ar/net/programming-with-security-and-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج التوقيعات من ملف PDF باستخدام C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **how to extract signatures** من ملف PDF باستخدام C#، فإن هذا الدليل يوضح الشيفرة الدقيقة التي يجب عليك كتابتها. ستتعلم كيفية **load pdf document c#**، استرجاع كل توقيع رقمي، و**print signature names** إلى وحدة التحكم.
@@ -244,8 +240,3 @@ class Program
 - [كيفية تنفيذ التوقيعات الرقمية في .NET باستخدام Aspose.PDF: دليل شامل](/pdf/english/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
 - [إتقان Aspose.PDF .NET: كيفية التحقق من التوقيعات الرقمية في ملفات PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [كيفية إزالة التوقيعات الرقمية من PDF باستخدام Aspose.PDF .NET | دليل كامل](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

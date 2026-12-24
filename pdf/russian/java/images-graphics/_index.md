@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по изображениям и графике в формате PDF с помощью Aspose.PDF для Java
 
 Узнайте, как улучшить PDF-документы с помощью визуальных элементов, используя наши комплексные руководства по Java Aspose.PDF. Эти пошаговые руководства научат вас вставлять, извлекать и обрабатывать изображения, создавать и изменять векторную графику, реализовывать прозрачность и эффекты, а также работать с цветовыми пространствами. Каждое руководство содержит практические примеры кода Java для распространенных графических операций, помогая вам создавать визуально насыщенные PDF-документы, которые эффективно объединяют текст и графические элементы.
@@ -83,11 +78,3 @@
 - [Загрузить Aspose.PDF для Java](https://releases.aspose.com/pdf/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

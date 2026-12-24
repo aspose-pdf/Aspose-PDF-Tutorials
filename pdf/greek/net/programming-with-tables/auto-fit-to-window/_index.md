@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αυτόματη προσαρμογή στο παράθυρο
 
 ## Εισαγωγή
@@ -166,11 +160,3 @@ doc.Save(dataDir);
 
 ### Είναι δυνατή η εξαγωγή αυτού του πίνακα σε μορφή διαφορετική από PDF;  
 Απολύτως! Το Aspose.PDF υποστηρίζει εξαγωγή σε διάφορες μορφές όπως HTML, DOCX και άλλες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

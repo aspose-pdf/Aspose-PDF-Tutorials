@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose के साथ Java PDF निर्माण: एक गतिशील छवि अभिविन्यास गाइड
 
 ## परिचय
@@ -195,11 +188,3 @@ doc.save(outputDir + File.separator + "SetPageOrientation_out.pdf");
 - **मुफ्त परीक्षण**: [Aspose PDF निःशुल्क परीक्षण](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

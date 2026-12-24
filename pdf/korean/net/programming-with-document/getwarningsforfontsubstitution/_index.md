@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 글꼴 대체에 대한 경고 받기
 
 ## 소개
@@ -122,11 +116,3 @@ PDF 문서에서 글꼴 대체 경고를 감지하는 것은 파일의 시각적
 
 ### Aspose.PDF에 대한 지원은 어떻게 받을 수 있나요?
 방문하시면 지원을 받으실 수 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

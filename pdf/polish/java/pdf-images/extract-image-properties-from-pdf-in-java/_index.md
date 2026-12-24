@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij właściwości obrazu z pliku PDF w Javie
-
 
 Aspose.PDF for Java to potężna biblioteka, która umożliwia pracę z dokumentami PDF w aplikacjach Java. W tym przewodniku krok po kroku pokażemy, jak wyodrębnić właściwości obrazu z dokumentu PDF za pomocą Aspose.PDF for Java. Udostępnimy Ci przykłady kodu źródłowego, aby ułatwić zrozumienie procesu.
 
@@ -111,12 +104,3 @@ Tak, możesz modyfikować właściwości obrazu, takie jak zmiana rozmiaru, komp
 ### Gdzie mogę znaleźć więcej dokumentacji i przykładów dla Aspose.PDF dla Java?
 
 Pełną dokumentację i przykłady można znaleźć na stronie internetowej dokumentacji Aspose.PDF dla interfejsu API Java: [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

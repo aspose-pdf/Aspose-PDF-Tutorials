@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo añadir varios archivos PDF con Aspose.PDF para .NET: guía paso a paso
 
 ## Introducción
@@ -176,12 +169,3 @@ Has aprendido a anexar varios archivos PDF con la biblioteca .NET de Aspose.PDF.
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Siguiendo esta guía, adquirirás los conocimientos necesarios para anexar archivos PDF de forma eficaz con Aspose.PDF en .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

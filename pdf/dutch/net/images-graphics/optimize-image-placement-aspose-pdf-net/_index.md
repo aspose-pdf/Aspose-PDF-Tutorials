@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalisatie van afbeeldingsplaatsing onder de knie krijgen met Aspose.PDF voor .NET
 
 ## Invoering
@@ -185,12 +178,3 @@ Ontdek meer door Aspose.PDF-functionaliteiten te integreren in grotere projecten
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Begin vol vertrouwen aan uw reis om de plaatsing van afbeeldingen in PDF's te optimaliseren met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

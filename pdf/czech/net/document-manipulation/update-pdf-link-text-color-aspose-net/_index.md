@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak aktualizovat barvu textu odkazu PDF pomocí Aspose.PDF .NET: Kompletní průvodce
 
 ## Zavedení
@@ -159,11 +152,3 @@ Jako další kroky zvažte prozkoumání dalších funkcí Aspose.PDF, jako je m
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.PDF zdarma](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fóra Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание и управление тегированными PDF-файлами с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -189,11 +182,3 @@ document.Save(outputDirectory + "/TaggedPDFContent.pdf");
 - **Временная лицензия:** [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 
 Попробуйте внедрить эти решения сегодня, чтобы расширить свои возможности управления документами!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

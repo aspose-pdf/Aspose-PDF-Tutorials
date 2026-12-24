@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 將 PDF 頁面轉換為 EMF 影像
 
 ## 介紹
@@ -172,11 +165,3 @@ emfDevice.Process(pdfDocument.Pages[1], imageStream);
 - **支援**： [Aspose PDF 論壇](https://forum.aspose.com/c/pdf/10)
 
 立即開始實施此解決方案並簡化您的文件處理工作流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

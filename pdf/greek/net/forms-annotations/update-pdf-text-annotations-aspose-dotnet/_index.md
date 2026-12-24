@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ενημερώσετε σχολιασμούς ελεύθερου κειμένου σε PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -179,12 +172,3 @@ Console.WriteLine($"Number of Annotations on First Page: {firstPage.Annotations.
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/pdf/net/)
 
 Για περαιτέρω βοήθεια, εγγραφείτε στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

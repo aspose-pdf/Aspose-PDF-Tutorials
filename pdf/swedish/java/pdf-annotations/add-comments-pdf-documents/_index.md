@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till kommentarer till PDF-dokument
-
 
 ## Introduktion till att lägga till kommentarer i PDF-dokument
 
@@ -91,11 +84,3 @@ Antalet kommentarer du kan lägga till i ett PDF-dokument beror på olika faktor
 ### Hur kan jag extrahera kommentarer från en PDF programmatiskt?
 
 Du kan extrahera kommentarer från ett PDF-dokument med Aspose.PDF för Java genom att iterera igenom dokumentets anteckningar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

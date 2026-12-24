@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تسجيل الدخول رقميًا إلى ملف PDF
 
 ## مقدمة
@@ -177,11 +171,3 @@ catch (Exception ex)
 
 ### كيف يمكنني الحصول على الدعم إذا واجهت مشاكل؟
 للحصول على الدعم، يمكنك زيارة [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

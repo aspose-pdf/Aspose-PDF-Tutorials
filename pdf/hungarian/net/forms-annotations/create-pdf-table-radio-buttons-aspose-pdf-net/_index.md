@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF fájlok létrehozása táblázatokkal és választógombokkal az Aspose.PDF .NET használatával
 ## Lépésről lépésre útmutató
 ### Bevezetés
@@ -150,11 +143,3 @@ A: Győződjön meg arról, hogy a fájlelérési utak helyesek, és ellenőrizz
 - **Ideiglenes engedély**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 Kezdje el bevezetni ezeket a funkciókat projektjeibe még ma, és aknázza ki a PDF-manipuláció teljes potenciálját az Aspose.PDF for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

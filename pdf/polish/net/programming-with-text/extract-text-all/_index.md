@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij cały tekst z pliku PDF
 
 ## Wstęp
@@ -147,11 +141,3 @@ Wsparcie i dyskusje społecznościowe można znaleźć na stronie [Forum Aspose]
 
 ### jakich formatach mogę zapisać wyodrębniony tekst?
 Możesz zapisać tekst w różnych formatach, takich jak: `.txt`, `.docx`lub bezpośrednio do bazy danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

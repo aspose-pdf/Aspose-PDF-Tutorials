@@ -5,12 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczki dotyczące portfolio PDF i pakietów dla Aspose.PDF .NET
 
 Opanuj tworzenie portfolio PDF dzięki naszym szczegółowym samouczkom Aspose.PDF dla programistów .NET. Te kompleksowe przewodniki pokazują, jak tworzyć portfolio PDF zawierające wiele plików, dostosowywać układy i nawigację portfolio, wyodrębniać i manipulować osadzonymi dokumentami oraz programowo wdrażać zaawansowane funkcje portfolio. Każdy samouczek zawiera działające przykłady kodu C# do tworzenia zaawansowanych pakietów dokumentów, które łączą wiele plików w pojedynczy, nawigowalny kontener PDF, idealny do dystrybucji powiązanych dokumentów jako spójnej jednostki.
@@ -30,11 +24,3 @@ Dowiedz się, jak efektywnie zarządzać portfolio PDF i je optymalizować, korz
 - [Pobierz Aspose.PDF dla Net](https://releases.aspose.com/pdf/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

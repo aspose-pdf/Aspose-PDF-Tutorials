@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Add Date & Time Stamps to PDFs Using Aspose.PDF for .NET
 
 ## Introduction
@@ -187,11 +180,3 @@ For optimal performance when using Aspose.PDF for .NET:
 Integrating Aspose.PDF for .NET allows you to add date stamping and annotation features to PDF documents, enhancing functionality. These tools improve data integrity and streamline document management.
 
 Experiment with different configurations and explore additional features provided by Aspose.PDF to meet your specific needs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

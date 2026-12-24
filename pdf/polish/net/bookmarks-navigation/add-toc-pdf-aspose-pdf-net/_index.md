@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie manipulacji plikami PDF: Jak dodać spis treści za pomocą Aspose.PDF .NET
 
 ## Wstęp
@@ -169,12 +162,3 @@ Gotowy, aby to wypróbować? Przejdź do zasobów poniżej, aby uzyskać więcej
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Zacznij wdrażać te rozwiązania już dziś i przenieś zarządzanie dokumentami na wyższy poziom!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

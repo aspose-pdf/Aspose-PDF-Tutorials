@@ -6,12 +6,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmation avec PDF balisé
 
 Les tutoriels « Programmation avec des PDF balisés » d'Aspose.PDF pour .NET vous guident dans l'utilisation de cette bibliothèque pour manipuler et générer des PDF balisés. Apprenez à créer des structures de contenu, à gérer les éléments balisés, à valider la conformité PDF/UA et à améliorer l'accessibilité des documents PDF. Ces tutoriels vous offrent une compréhension approfondie de la programmation avec des PDF balisés et vous aident à exploiter pleinement la puissance d'Aspose.PDF pour .NET.
@@ -53,11 +47,3 @@ Les tutoriels « Programmation avec des PDF balisés » d'Aspose.PDF pour .NET
 
 | [Comment baliser un PDF avec Aspose – Guide complet des balises d'accessibilité PDF](./how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/) | Apprenez à baliser vos PDF pour l'accessibilité avec Aspose grâce à ce guide complet étape par étape. |  
 | [Créer un PDF balisé en C# – Ajouter un titre et du texte accessible](./create-tagged-pdf-in-c-add-heading-accessible-text/) | Apprenez à créer un PDF balisé en C# avec un titre et du texte accessible à l'aide d'Aspose.PDF pour .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

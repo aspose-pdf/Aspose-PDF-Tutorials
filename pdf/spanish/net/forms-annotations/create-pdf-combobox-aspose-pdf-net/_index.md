@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear un campo de cuadro combinado PDF con Aspose.PDF para .NET: una guía completa para desarrolladores
 
 ## Introducción
@@ -167,11 +160,3 @@ Experimente añadiendo más elementos de formulario o integrando sus soluciones 
 - **Prueba gratuita**:Comience con una prueba gratuita para probar las capacidades de Aspose.PDF
 - **Licencia temporal**: Obtenga acceso extendido sin limitaciones
 - **Apoyo**: Obtenga ayuda y discuta problemas en el foro de la comunidad
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ url: /el/java/advanced-features/aspose-pdf-java-create-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επισημάνετε PDF χρησιμοποιώντας προσωρινή άδεια Aspose.PDF σε Java
 
 ## Εισαγωγή
@@ -291,10 +287,3 @@ document.save(outputDir + "/StructureElementsTree.pdf");
 - [Δημιουργία και Διαχείριση Επισημασμένων PDF με Aspose.PDF για Java: Βελτιώστε την Προσβασιμότητα στα Έγγραφά σας](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Δημιουργία Προσβάσιμων PDF με Εικόνες χρησιμοποιώντας Aspose.PDF για Java: Ολοκληρωμένος Οδηγός Δημιουργίας Επισημασμένων PDF](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Δημιουργία Προσβάσιμων Επισημασμένων Πινάκων σε PDF χρησιμοποιώντας Aspose.PDF για Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

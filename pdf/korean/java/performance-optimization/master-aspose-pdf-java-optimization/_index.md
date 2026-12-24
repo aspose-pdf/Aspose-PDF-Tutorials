@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java를 사용하여 PDF 파일을 빠르게 최적화하기: 포괄적인 가이드
 
 ## 소개
@@ -151,11 +146,3 @@ Aspose.PDF의 최적화 방법을 사용하기 전과 후의 파일 크기를 �
 - **라이센스 구매:** 전체 기능을 보려면 다음을 방문하세요. [구매 페이지](https://purchase.aspose.com/buy)
 - **무료 체험판 및 임시 라이센스:** Aspose.PDF를 무료로 사용해보시거나 임시 라이선스를 요청하세요. [여기](https://releases.aspose.com/pdf/java/) 그리고 [여기](https://purchase.aspose.com/temporary-license/)각각.
 - **지원하다:** 커뮤니티와 교류하세요 [Aspose 포럼](https://forum.aspose.com/c/pdf/10) 문의사항이나 도움이 필요하시면 연락주세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

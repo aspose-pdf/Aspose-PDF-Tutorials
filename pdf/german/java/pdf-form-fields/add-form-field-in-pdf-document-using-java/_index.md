@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formularfeld mit Java in PDF-Dokument einfügen
-
 
 ## Einführung
 
@@ -217,11 +210,3 @@ Um über ein PDF-Formular übermittelte Daten zu extrahieren, müssen Sie die Fo
 ### Kann ich PDF-Formulare dynamisch auf Grundlage von Benutzereingaben generieren?
 
 Ja, Sie können mit Aspose.PDF für Java dynamisch PDF-Formulare basierend auf Benutzereingaben generieren. Abhängig von Benutzereingaben oder Anwendungslogik können Sie PDF-Dokumente mit unterschiedlichen Formularfeldern und Layouts erstellen. Diese Flexibilität ermöglicht die Erstellung maßgeschneiderter Formulare, die auf spezifische Benutzeranforderungen oder Szenarien zugeschnitten sind.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

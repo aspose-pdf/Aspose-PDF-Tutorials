@@ -24,10 +24,6 @@ title: Comment vérifier un PDF – Guide complet C# pour les signatures numéri
 url: /fr/net/programming-with-security-and-signatures/how-to-verify-pdf-complete-c-guide-for-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment vérifier un PDF – Guide complet C# pour les signatures numériques
 
 Vous êtes‑vous déjà demandé **comment vérifier les fichiers PDF** qui proviennent d’un partenaire ou d’un client ? Peut‑être avez‑vous reçu un contrat et vous devez vous assurer que la signature numérique intégrée est toujours fiable. **C’est un problème fréquent** pour quiconque travaille avec des PDF signés dans un flux de travail automatisé.
@@ -255,8 +251,3 @@ Nous avons couvert **comment vérifier les signatures PDF** de bout en bout avec
 Si ce tutoriel vous a été utile, donnez‑lui une étoile sur GitHub, partagez‑le avec vos collègues, ou laissez un commentaire ci‑dessous avec vos propres astuces. Bon codage, et que vos PDF restent fiables !  
 
 ![how to verify pdf example](/images/verify-pdf.png "how to verify pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

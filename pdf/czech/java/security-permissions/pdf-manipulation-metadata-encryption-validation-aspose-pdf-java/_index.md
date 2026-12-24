@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipulace s hlavním PDF: Extrakce metadat a ověření šifrování pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -185,11 +180,3 @@ Nyní jste zvládli extrakci metadat a ověřování šifrování pomocí Aspose
 - **Bezplatná zkušební verze:** Vyzkoušejte si funkce s bezplatnou zkušební verzí dostupnou na [Stránka s bezplatnými zkušebními verzemi](https://releases.aspose.com/pdf/java/)
 
 Cítíte se vděční za prozkoumání a implementaci těchto řešení ve vašich projektech. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

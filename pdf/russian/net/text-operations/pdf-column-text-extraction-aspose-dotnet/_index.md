@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Извлечение текста из столбцов PDF с помощью Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -204,12 +197,3 @@ public static void UsingScaleFactor()
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Начните использовать весь потенциал Aspose.PDF для .NET уже сегодня и измените способ обработки PDF-данных в своих приложениях!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सीजीएम छवि को पीडीएफ में बदलें
 
 ## परिचय
@@ -134,11 +128,3 @@ Console.WriteLine("\nCGM file converted to pdf successfully.\nFile saved at " + 
 
 ### क्या Aspose.PDF के लिए कोई परीक्षण संस्करण उपलब्ध है?  
 हां, आप .NET के लिए Aspose.PDF की सभी सुविधाओं का परीक्षण करने के लिए निःशुल्क परीक्षण संस्करण का उपयोग कर सकते हैं। इसे डाउनलोड करें [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

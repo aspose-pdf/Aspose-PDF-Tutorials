@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Lebar Tabel Dalam File PDF
 
 ## Perkenalan
@@ -140,11 +134,3 @@ Anda dapat membeli lisensi melalui [halaman pembelian](https://purchase.aspose.c
 
 ### Apa persyaratan sistem untuk Aspose.PDF?  
 Anda memerlukan lingkungan pengembangan yang kompatibel dengan .NET. Persyaratan khusus dapat ditemukan di [Halaman dokumentasi Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

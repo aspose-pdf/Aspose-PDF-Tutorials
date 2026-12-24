@@ -33,10 +33,6 @@ title: C#でAspose.Pdf.AIを使用してPDFを要約に変換する方法
 url: /ja/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf.AI を使用した C# で PDF を要約に変換する方法
 
 PDF を迅速に **convert PDF to summary** したい場合、このガイドでは完全で実行可能なソリューションを示します。**summarize large PDF** ドキュメントの方法、**save summary as PDF**、そして **create summary copilot** を Aspose.Pdf.AI SDK for .NET を使用して行う方法が分かります。
@@ -191,8 +187,3 @@ Summary PDF saved to: C:\Path\To\PdfSummaryDemo\summary_out.pdf
 - [Aspose.PDF for .NET を使用して MHT ファイルを PDF に変換する方法 - ステップバイステップガイド](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
 - [Aspose.PDF for .NET を使用して CGM ファイルを PDF に変換する方法](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
 - [Aspose.PDF for .NET を使用して CGM ファイルを PDF に変換する方法: 開発者ガイド](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

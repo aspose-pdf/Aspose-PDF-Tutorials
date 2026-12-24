@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tag HTML Di Dalam Tabel Dalam File PDF
 
 ## Perkenalan
@@ -159,11 +153,3 @@ Jika konten melampaui sel, tabel akan otomatis menyesuaikan, tetapi Anda dapat m
 
 ### Bisakah saya menambahkan lebih dari satu tabel ke dokumen PDF?  
 Ya, Anda dapat menambahkan beberapa tabel ke dokumen PDF hanya dengan mengulangi langkah-langkah penambahan tabel, masing-masing pada halaman atau bagian baru PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

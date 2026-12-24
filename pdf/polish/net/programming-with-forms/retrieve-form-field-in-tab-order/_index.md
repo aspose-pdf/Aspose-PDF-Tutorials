@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz pole formularza w kolejności kart
 
 ## Wstęp
@@ -148,11 +142,3 @@ Jeśli nie ustawisz kolejności kart, pola zostaną ustawione w kolejności domy
 
 ### Czy można programowo dodać nowe pola formularza?  
 Tak, Aspose.PDF pozwala na programowe tworzenie i dodawanie nowych pól formularzy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

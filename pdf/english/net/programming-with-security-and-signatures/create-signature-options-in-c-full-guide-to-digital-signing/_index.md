@@ -48,10 +48,6 @@ title: Create signature options in C# – full guide to digital signing
 url: /net/programming-with-security-and-signatures/create-signature-options-in-c-full-guide-to-digital-signing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create signature options in C# – full guide to digital signing
 
 Create signature options in C# to configure a digital‑signature workflow. This tutorial shows how to apply digital signature, implement a custom hash function, and sign a document using the `SignatureOptions` class. If you have ever needed to sign a PDF, XML, or any binary payload from a .NET application, the steps below give you a ready‑to‑run solution.
@@ -297,17 +293,10 @@ You now know how to **create signature options** in C#, attach a **custom hash f
 
 Feel free to adapt the code for your own security policies, and share your experience in the comments. Happy signing!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Change PDF Signature Language with Aspose.PDF for .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

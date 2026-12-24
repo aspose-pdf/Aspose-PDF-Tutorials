@@ -7,12 +7,6 @@
 "weight": 360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zamień tekst na wyrażenie regularne w pliku PDF
 
 ## Wstęp
@@ -147,11 +141,3 @@ Możesz zmodyfikować wyrażenie regularne, tak aby nie uwzględniało wielkośc
 
 ### Czy mogę zastąpić obrazy w pliku PDF?
 Tak, Aspose.PDF dla platformy .NET obsługuje również zastępowanie i manipulację obrazami w dokumentach PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Hämta PDF med inbäddade signaturer i C# – Komplett guide
 url: /sv/net/programming-with-security-and-signatures/get-embedded-signatures-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta inbäddade signaturer PDF i C# – Komplett guide
 
 Har du någonsin undrat hur man **get embedded signatures PDF** utan att gräva i otydlig dokumentation? Du är inte ensam. Oavsett om du bygger en efterlevnadskontroller eller bara behöver granska signerade kontrakt, är det en vanlig smärta att extrahera de dolda signaturfälten.
@@ -315,8 +311,3 @@ Har du frågor eller stöter på problem? Lämna en kommentar nedan, och lycka t
 
 - [Hur man verifierar PDF‑signaturer med Aspose.PDF för .NET&#58; En omfattande guide](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [Hur man tar bort digitala PDF‑signaturer med Aspose.PDF .NET | Komplett guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

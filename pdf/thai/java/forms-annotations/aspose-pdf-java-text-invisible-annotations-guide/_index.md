@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มข้อความและคำอธิบายประกอบที่มองไม่เห็นใน PDF โดยใช้ Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ A: ข้อมูลเหล่านี้จะยังคงมองเ�
 - **ฟอรั่มการสนับสนุน:** [ฟอรั่มสนับสนุน Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ด้วยคู่มือนี้ คุณจะพร้อมแล้วที่จะปรับปรุงแอปพลิเคชัน Java ของคุณด้วยความสามารถในการใส่คำอธิบายประกอบ PDF ขั้นสูงโดยใช้ Aspose.PDF ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

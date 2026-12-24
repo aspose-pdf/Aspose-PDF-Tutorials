@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la substitution de polices dans les PDF avec Aspose.PDF pour .NET : un guide complet
 
 ## Introduction
@@ -163,12 +156,3 @@ Expérimentez davantage de fonctionnalités offertes par Aspose.PDF pour amélio
 - **Forum d'assistance :** [Prise en charge d'Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 En suivant ce guide, vous serez parfaitement équipé pour gérer les substitutions de polices dans vos applications .NET avec Aspose.PDF. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание SEO-оптимизированных тегированных PDF-файлов с помощью Aspose.PDF для .NET: подробное руководство
 
 Создание доступных и хорошо структурированных документов имеет решающее значение в сегодняшнем цифровом ландшафте, особенно при работе с файлами PDF. Это всеобъемлющее руководство проведет вас через процесс создания тегированных PDF-файлов с помощью Aspose.PDF для .NET, уделяя особое внимание доступности для повышения SEO-потенциала вашего документа и удобства использования на разных платформах.
@@ -199,11 +192,3 @@ document.Save("PDFwithTaggedText.pdf");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 С помощью этих ресурсов вы сможете углубить свои знания и еще больше улучшить свои навыки в создании доступных PDF-документов с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

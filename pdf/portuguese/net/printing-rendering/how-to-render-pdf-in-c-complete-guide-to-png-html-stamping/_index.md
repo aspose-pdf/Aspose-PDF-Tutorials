@@ -23,10 +23,6 @@ title: Como Renderizar PDF em C# – Guia Completo para PNG, HTML e Marcação
 url: /pt/net/printing-rendering/how-to-render-pdf-in-c-complete-guide-to-png-html-stamping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Renderizar PDF em C# – Guia Completo para PNG, HTML e Carimbos
 
 Já se perguntou **como renderizar PDF** em uma aplicação .NET sem perder nenhum glifo? Talvez você tenha experimentado um rápido `PdfRenderer` apenas para ver caracteres ausentes, ou precise de um PNG nítido para uma miniatura, mas a saída parece serrilhada. Na minha experiência, a combinação correta de opções de renderização e tratamento de fontes faz a diferença entre uma pré‑visualização quebrada e uma imagem pixel‑perfeita.  
@@ -270,8 +266,3 @@ A: Um pouco, porque a Aspose escaneia cada fluxo de fonte. O trade‑off geralme
 A: Absolutamente. Basta iterar sobre `sourcePdf.Pages` e chamar `pngDevice.Process(page, $"page{page.Number}.png")`. Lembre‑se de descartar cada `Document` se você os abrir separadamente.
 
 **Q: E se
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

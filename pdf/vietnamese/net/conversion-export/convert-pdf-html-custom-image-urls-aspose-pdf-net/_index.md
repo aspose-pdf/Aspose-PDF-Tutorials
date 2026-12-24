@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi PDF sang HTML với URL hình ảnh tùy chỉnh bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -192,11 +185,3 @@ Chúng tôi khuyến khích bạn thử triển khai giải pháp này vào các
    - Có, sử dụng `CustomResourceSavingStrategy`bạn có thể xác định logic tùy chỉnh để lưu và tham chiếu hình ảnh trong các tệp HTML đã chuyển đổi của mình.
 3. **Có thể sử dụng Aspose.PDF cho .NET với các ngôn ngữ hoặc nền tảng khác không?**
    - Trong khi hướng dẫn này tập trung vào C# và .NET, Aspose.PDF có sẵn cho nhiều ngôn ngữ lập trình và nền tảng khác nhau như Java, Python, PHP, v.v., cung cấp các khả năng tương tự.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

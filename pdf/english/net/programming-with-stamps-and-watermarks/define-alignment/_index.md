@@ -7,12 +7,6 @@ weight: 70
 url: /net/programming-with-stamps-and-watermarks/define-alignment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Define Alignment In PDF File
 
 ## Introduction
@@ -183,11 +177,3 @@ Absolutely! You can access a free trial version of Aspose.PDF from [here](https:
 
 ### Where can I find support for Aspose.PDF?  
 You can find help and support at the [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

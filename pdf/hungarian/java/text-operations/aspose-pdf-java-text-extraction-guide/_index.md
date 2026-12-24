@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szövegkinyerés mesterfokon PDF-ekből Aspose.PDF Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -218,11 +213,3 @@ Készségeid további fejlesztéséhez fedezd fel az Aspose.PDF további funkci�
 - **Támogatási fórum**: [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Reméljük, hogy ez az oktatóanyag felvértezte Önt azokkal az eszközökkel és ismeretekkel, amelyekkel elkezdheti használni az Aspose.PDF for Java-t projektjeiben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

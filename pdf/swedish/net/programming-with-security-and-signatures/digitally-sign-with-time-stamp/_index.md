@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digital signering med tidsstämpel i PDF-fil
 
 ## Introduktion
@@ -149,11 +143,3 @@ Du får ett undantag om lösenordet är fel, så se till att det är korrekt ang
 
 ### Kan jag göra signaturen osynlig?  
 Ja, du kan passera `false` till `Sign` metodens visibility-parameter för att göra signaturen osynlig.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

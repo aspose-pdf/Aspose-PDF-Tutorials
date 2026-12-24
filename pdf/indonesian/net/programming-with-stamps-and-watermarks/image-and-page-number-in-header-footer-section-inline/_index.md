@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gambar dan Nomor Halaman di Bagian Header dan Footer Sebaris
 
 ## Perkenalan
@@ -166,11 +160,3 @@ Ya, Anda bisa menggunakan `TextState` objek untuk mengubah font, ukuran, dan gay
 
 ### Apakah saya memerlukan lisensi untuk menggunakan Aspose.PDF untuk .NET?
 Ya, Aspose.PDF memerlukan lisensi untuk penggunaan produksi, tetapi Anda dapat memulai dengan [uji coba gratis di sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir XML a PDF en C# con Aspose.PDF para .NET: una guía completa
 
 ## Introducción
@@ -178,12 +171,3 @@ Ya domina la conversión de archivos XML a documentos PDF con Aspose.PDF para .N
 - **Prueba gratuita**:Empieza con una prueba gratuita [aquí](https://releases.aspose.com/pdf/net/)
 - **Licencia temporal**:Solicitalo [ahora](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**:Únete a la conversación en el [Foro de Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

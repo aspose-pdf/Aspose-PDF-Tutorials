@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sửa đổi trường biểu mẫu trong tài liệu PDF
 
 ## Giới thiệu
@@ -128,11 +122,3 @@ Bạn có thể tìm thấy tài liệu toàn diện về Aspose.PDF cho .NET [�
 
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.PDF?
 Nếu bạn cần trợ giúp, bạn có thể truy cập diễn đàn hỗ trợ Aspose [đây](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

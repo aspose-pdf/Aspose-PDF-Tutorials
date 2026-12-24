@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear archivos PDF interactivos con botones de opción usando Aspose.PDF para .NET
 
 ## Introducción
@@ -178,11 +171,3 @@ Crear y configurar documentos PDF con botones de opción en .NET con Aspose.PDF 
 - **Prueba gratuita:** [Comience una prueba gratuita](https://releases.aspose.com/pdf/net/)
 - **Licencia temporal:** [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foros de Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

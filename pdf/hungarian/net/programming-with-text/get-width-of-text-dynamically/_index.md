@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg szélességének dinamikus lekérése
 
 ## Bevezetés
@@ -135,11 +129,3 @@ Természetesen! Az Aspose.PDF-et ingyenesen kipróbálhatod az alábbi lépések
 
 ### Hol kérhetek segítséget az Aspose.PDF fájllal kapcsolatban?
 Segítséget és támogatást kaphatsz a [Aspose támogatói fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

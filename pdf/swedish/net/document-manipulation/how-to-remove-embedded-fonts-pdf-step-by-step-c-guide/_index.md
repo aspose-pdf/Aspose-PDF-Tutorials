@@ -47,10 +47,6 @@ title: Hur du tar bort inbäddade teckensnitt i PDF – Steg‑för‑steg C#‑
 url: /sv/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man tar bort inbäddade teckensnitt i PDF – Komplett C#-handledning
 
 Har du någonsin undrat **how to remove embedded fonts PDF** filer som fortsätter växa i storlek? Du är inte ensam. I många projekt—tänk automatiska rapportgeneratorer eller batch‑processpipelines—kan de dolda teckensnittströmmarna lägga till megabyte utan någon bra anledning. Den goda nyheten? Med några rader C# och Aspose.Pdf kan du rensa bort dessa teckensnitt på ett rent sätt, och resultatet blir ett smalare, mer portabelt dokument.
@@ -231,8 +227,3 @@ Har du ett annat användningsfall? Kanske behöver du behålla vissa teckensnitt
 - [Ta bort inbäddade teckensnitt i PDF‑filer med Aspose.PDF för .NET&#58; Minska filstorlek och förbättra prestanda](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [Hur man bäddar in och delmängdar teckensnitt i PDF‑filer med Aspose.PDF för .NET - En omfattande guide](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [Hur man tar bort alla bilagor från en PDF med Aspose.PDF .NET&#58; En omfattande guide](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

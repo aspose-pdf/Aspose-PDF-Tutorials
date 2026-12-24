@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sayfadan Tüm Açıklamaları Sil
 
 ## giriiş
@@ -113,11 +107,3 @@ Kütüphaneyi lisans olmadan kullanabilmenize rağmen, lisans başvurusunda bulu
 
 ### Belirli türdeki açıklamaları seçici olarak kaldırabilir miyim?
 Evet, Aspose.PDF gerektiğinde belirli açıklama türlerini filtrelemenize ve kaldırmanıza olanak tanır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

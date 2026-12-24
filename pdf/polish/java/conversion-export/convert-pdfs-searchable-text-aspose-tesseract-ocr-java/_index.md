@@ -44,11 +44,6 @@ url: /pl/java/conversion-export/convert-pdfs-searchable-text-aspose-tesseract-oc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Utwórz przeszukiwalny PDF przy użyciu Aspose.PDF i Tesseract OCR w Javie
 
 ## Wprowadzenie
@@ -264,17 +259,8 @@ Metoda `save` zapisuje PDF do pliku, opcjonalnie określając format wyjściowy.
 **Tested With:** Aspose.PDF 24.11 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Wyodrębnianie tekstu z PDF‑ów przy użyciu Aspose.PDF Java: Kompletny przewodnik dla programistów](/pdf/java/text-operations/aspose-pdf-java-extract-text-pdfs/)
 - [Jak konwertować PDF do XPS z wybieralnym tekstem przy użyciu Aspose.PDF dla Java](/pdf/java/conversion-export/convert-pdf-to-xps-aspose-pdf-java-selectable-text/)
 - [Jak konwertować PDF‑y do XML przy użyciu Aspose.PDF dla Java: Przewodnik krok po kroku](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

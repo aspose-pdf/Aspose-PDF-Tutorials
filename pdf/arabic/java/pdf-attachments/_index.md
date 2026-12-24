@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مرفقات PDF
-
 
 تُعد مرفقات PDF ميزة قيّمة لتحسين محتوى مستندات PDF وتفاعليتها. في سلسلة دروسنا التعليمية، المدعومة بـ Aspose.PDF لجافا، سنرشدك خلال عملية إدارة مرفقات PDF بسهولة. سواءً كنت ترغب في إضافة ملفات أو صور أو بيانات أخرى إلى ملفات PDF أو استخراج المرفقات من مستندات موجودة، ستزودك هذه الدروس التعليمية بالمهارات اللازمة للقيام بذلك بكفاءة.
 
@@ -35,11 +28,3 @@
 تعرّف على كيفية استرداد مرفقات PDF في جافا باستخدام Aspose.PDF. دليل خطوة بخطوة مع أمثلة برمجية لإدارة مرفقات مستندات PDF.
 ### [قائمة جميع المرفقات في مستندات PDF](./list-all-attachments-pdf-documents/)
 اكتشف كيفية إدراج المرفقات في ملفات PDF باستخدام Aspose.PDF لجافا. دليل خطوة بخطوة لاستخراج مرفقات PDF بسهولة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

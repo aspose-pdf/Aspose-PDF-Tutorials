@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 中实现隐藏和可搜索文本
 
 ## 介绍
@@ -188,11 +181,3 @@ foreach (TextFragment fragment in absorber.TextFragments)
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 踏上 Aspose.PDF for .NET 之旅，释放应用程序中 PDF 操作的全部潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

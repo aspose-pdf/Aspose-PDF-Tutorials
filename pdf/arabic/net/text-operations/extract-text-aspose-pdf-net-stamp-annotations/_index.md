@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # استخراج النص من تعليقات الطوابع باستخدام Aspose.PDF .NET: دليل شامل لمطوري C#
 
 ## مقدمة
@@ -153,11 +146,3 @@ public static string GetDataDir_AsposePdf_StampsWatermarks()
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

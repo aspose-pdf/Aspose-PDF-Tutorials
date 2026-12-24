@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat všechny anotace ze stránky
 
 ## Zavedení
@@ -98,11 +92,3 @@ Ano, soubor Aspose.PDF si můžete zdarma vyzkoušet stažením zkušební verze
 
 ### Kde najdu podporu pro Aspose.PDF?
 Podporu a dotazy můžete najít na [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

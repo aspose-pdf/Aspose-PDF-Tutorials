@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Gambar Dalam File PDF
 
 ## Perkenalan
@@ -181,11 +175,3 @@ Ya, Anda dapat memuat dan menyisipkan gambar secara dinamis dengan menyediakan j
 
 ### Apakah Aspose.PDF memungkinkan penambahan gambar secara massal ke beberapa halaman?  
 Ya, Anda dapat mengulang halaman dalam satu dokumen dan menambahkan gambar ke beberapa halaman menggunakan pendekatan yang sama.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

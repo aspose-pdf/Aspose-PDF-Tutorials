@@ -82,11 +82,6 @@ url: /de/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-Lesezeichen nach XML exportieren mit Aspose.PDF für Java
 
 ## Einleitung
@@ -269,17 +264,8 @@ A: Die API exportiert nativ nach XML; Sie können das resultierende XML jedoch m
 **Getestet mit:** Aspose.PDF 24.11 für Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Aspose PDF Java Tutorial – PDF-Lesezeichen erweitern mit Aspose.PDF](/pdf/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/)
 - [PDF-Lesezeichen in Java mit Aspose.PDF abrufen – Vollständige Anleitung](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Wie man PDF-Lesezeichen mit Aspose.PDF für Java aktualisiert: Schritt‑für‑Schritt‑Anleitung](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

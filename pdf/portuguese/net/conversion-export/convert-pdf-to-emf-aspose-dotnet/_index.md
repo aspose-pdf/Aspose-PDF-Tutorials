@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como converter uma página PDF em uma imagem EMF usando Aspose.PDF para .NET
 
 ## Introdução
@@ -172,11 +165,3 @@ Neste tutorial, abordamos como converter uma página PDF em uma imagem EMF usand
 - **Apoiar**: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Comece a implementar esta solução hoje mesmo e simplifique seus fluxos de trabalho de processamento de documentos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

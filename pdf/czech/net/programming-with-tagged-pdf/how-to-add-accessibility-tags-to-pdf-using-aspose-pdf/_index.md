@@ -63,10 +63,6 @@ title: Jak přidat značky přístupnosti do PDF pomocí Aspose.PDF
 url: /cs/net/programming-with-tagged-pdf/how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat značky přístupnosti do PDF pomocí Aspose.PDF
 
 Pokud potřebujete **přidat značky přístupnosti do PDF** souborů, tento průvodce vám ukáže kompletní řešení s Aspose.PDF pro .NET. Ať už připravujete právní dokumenty, e‑knihy nebo zprávy, které musí splňovat požadavky PDF/UA, naučíte se vytvořit označené PDF, které dokážou interpretovat čtečky obrazovky.
@@ -261,8 +257,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořte označená PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce zlepšováním přístupnosti a struktury dokumentu](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Vytvořte a spravujte označená PDF pomocí Aspose.PDF pro .NET: Zlepšete přístupnost a SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: Zlepšování přístupnosti PDF pomocí tagování](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

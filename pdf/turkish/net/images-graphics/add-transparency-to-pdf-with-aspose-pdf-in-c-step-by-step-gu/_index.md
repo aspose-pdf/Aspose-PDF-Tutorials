@@ -21,10 +21,6 @@ title: C# ile Aspose PDF Kullanarak PDF'ye Şeffaflık Ekle – Adım Adım Rehb
 url: /tr/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'ye Aspose PDF ile Şeffaflık Ekle – Tam Kılavuz
 
 Hiç **PDF dosyalarına şeffaflık eklemenin** düşük seviyeli PDF sözdizimiyle uğraşmadan nasıl yapılacağını merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, şekilleri veya metni yarı şeffaf hâle getirmek istiyor—örneğin filigranlar, üst üste bindirilmiş grafikler veya bir belge içindeki ince UI ipuçları.  
@@ -241,8 +237,3 @@ class AddTransparencyDemo
 
 ### Bu eski PDF görüntüleyicilerde çalışır mı?
 Çoğu modern görüntüleyici (Adobe Reader, Foxit, Chrome) temel `ca`/`CA` opaklık anahtarlarını destekler. Çok eski okuyucular bunları görmezden gelebilir ve şekli tamamen opak olarak render edebilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

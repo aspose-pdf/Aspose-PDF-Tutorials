@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szövegkinyerés elsajátítása PDF-ekből: Teljes körű útmutató az Aspose.PDF for .NET használatához C#-ban
 
 ## Bevezetés
@@ -155,12 +148,3 @@ Javasoljuk, hogy alkalmazza ezt a megoldást a projektjeiben. Ha kérdése van, 
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/pdf/net/) 
 
 Kezdje el az útját a PDF dokumentumok hatékony kezeléséhez az Aspose.PDF for .NET segítségével. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

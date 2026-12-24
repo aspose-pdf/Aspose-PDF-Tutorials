@@ -21,10 +21,6 @@ title: 使用 Aspose.PDF 建立 PDF 文件 – 完整 C# 指南
 url: /zh-hant/net/document-creation/create-pdf-document-with-aspose-pdf-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 PDF 文件使用 Aspose.PDF – 完整 C# 指南
 
 有沒有曾經需要在 .NET 專案中 **建立 PDF 文件**，卻不知道從哪裡開始？你並不孤單；許多開發者在第一個需求寫著「產生一個可填寫的 PDF，且同一個文字方塊出現在三頁」時，常會卡在起點。好消息是：只要使用 Aspose.PDF，你只需幾行程式碼就能產出外觀專業的 PDF。
@@ -226,8 +222,3 @@ namespace AsposePdfDemo
 - **欄位命名衝突：** 兩個欄位不能使用相同的完整限定名稱。若收到重複名稱錯誤，請檢查傳給 `Form.Add` 的字串。  
 - **授權 vs. 評估版：** 評估版會在每頁加上浮水印。上線前請部署正式授權以移除浮水印。  
 - **效能考量：** 在迴圈中加入數百頁通常沒問題，但若需產生上千頁的大型 PDF，建議改用  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # النص في تذييل ملف PDF
 
 ## مقدمة
 
 هل ترغب في إضافة نص مخصص في تذييل ملف PDF باستخدام Aspose.PDF لـ .NET؟ أنت في المكان المناسب! سواءً كنت ترغب في تضمين أرقام الصفحات أو التواريخ أو أي نص مخصص آخر، سيرشدك هذا البرنامج التعليمي خلال العملية بأكملها. مع Aspose.PDF، مكتبة معالجة PDF فعّالة، تُصبح إضافة التذييل غاية في السهولة. في هذه المقالة، سنستكشف خطوة بخطوة عملية إضافة نص إلى تذييل كل صفحة في ملف PDF. إنها عملية سريعة وبسيطة ومثالية لمن يرغبون في أتمتة تخصيصات PDF في تطبيقات .NET.
-
 
 ## المتطلبات الأساسية
 
@@ -143,11 +136,3 @@ Console.WriteLine("\nText in footer added successfully.\nFile saved at " + dataD
 
 ### كيف يمكنني إزالة تذييل موجود من ملف PDF؟  
 يمكنك مسح الطوابع الموجودة باستخدام `Page.DeleteStampById` الطريقة أو باستخدام `RemoveStamp` لإزالة كافة الطوابع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

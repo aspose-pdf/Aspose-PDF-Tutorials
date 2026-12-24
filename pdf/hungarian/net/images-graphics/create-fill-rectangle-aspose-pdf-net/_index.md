@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Téglalapok létrehozása és kitöltése PDF-ekben az Aspose.PDF for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -183,11 +176,3 @@ V5: Ragaszkodjon a PDF szabványos funkcióihoz, és tesztelje dokumentumait kü
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)
 - **Könyvtár letöltése:** [Kiadja az Aspose.PDF fájlt .NET-hez](https://releases.aspose.com/pdf/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

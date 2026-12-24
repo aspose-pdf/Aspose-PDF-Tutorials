@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.PDF .NET: настройка URL-адресов кнопки «Отправить PDF» в C#
 
 ## Введение
@@ -172,11 +165,3 @@ form.Save("path/to/SetSubmitButtonURL_out.pdf");
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Воспользуйтесь возможностями Aspose.PDF для .NET, чтобы оптимизировать свои процессы документооборота уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

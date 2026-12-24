@@ -23,10 +23,6 @@ title: C# में PDF में वॉटरमार्क जोड़ें
 url: /hi/net/programming-with-stamps-and-watermarks/add-watermark-pdf-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF में वॉटरमार्क जोड़ें – Aspose के साथ पूर्ण गाइड
 
 क्या आपको कभी रिपोर्ट, अनुबंध, या इनवॉइस में **PDF में वॉटरमार्क जोड़ें** की जरूरत पड़ी लेकिन शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में यह आवश्यकता PDF जनरेट होने के तुरंत बाद आती है, और C# में इसे सबसे तेज़ी से पूरा करने का तरीका Aspose.Pdf के `TextStamp` के साथ है।  
@@ -276,8 +272,3 @@ Document pdfDocument = new Document(sourcePath, loadOptions);
 अगली चुनौती के लिए तैयार हैं? इस तकनीक को **add text stamp pdf** के साथ डायनामिक रूप से जनरेट किए गए इनवॉइस में जोड़ें, या **load pdf document c#** का उपयोग करके कई PDFs को मर्ज करने के बाद स्टैम्प लगाएँ। संभावनाएँ अनंत हैं, और यहाँ कवर किए गए मूल सिद्धांतों से आप .NET में किसी भी PDF‑संबंधित कार्य को आत्मविश्वास से संभाल पाएँगे।
 
 कोई प्रश्न हैं, या कोई चतुर शॉर्टकट पाया? नीचे कमेंट करें – मुझे पसंद है जब डेवलपर्स इन स्निपेट्स को आगे बढ़ाते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

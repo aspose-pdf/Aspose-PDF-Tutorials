@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SWF fájl hozzáadása PDF jegyzetként
 
 ## Bevezetés
@@ -126,11 +120,3 @@ Az SWF fájl mérete befolyásolhatja a PDF dokumentum teljes méretét, de az A
 
 ### Eltávolíthatok vagy lecserélhetek egy meglévő SWF jegyzetet egy PDF-ben?
 Igen, eltávolíthatja vagy lecserélheti a megjegyzéseket a következő eléréssel: `Annotations` egy oldal gyűjteménye és a megfelelő módszerek használata.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

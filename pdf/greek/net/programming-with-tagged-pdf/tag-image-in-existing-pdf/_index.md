@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ετικέτα εικόνας σε υπάρχον PDF
 
 ## Εισαγωγή
@@ -165,11 +159,3 @@ Console.WriteLine(String.Format("PDF/UA compliance: {0}", isPdfUaCompliance));
 
 ### Πού μπορώ να κατεβάσω το Aspose.PDF για .NET;
 Μπορείτε να κατεβάσετε την τελευταία έκδοση του Aspose.PDF για .NET [εδώ](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

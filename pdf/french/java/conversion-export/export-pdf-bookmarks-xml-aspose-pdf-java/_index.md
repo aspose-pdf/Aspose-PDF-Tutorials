@@ -82,11 +82,6 @@ url: /fr/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exporter les signets PDF vers XML avec Aspose.PDF pour Java
 
 ## Introduction
@@ -270,17 +265,8 @@ R : L’API exporte nativement en XML ; cependant, vous pouvez transformer l
 **Testé avec :** Aspose.PDF 24.11 for Java  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Tutoriel Aspose PDF Java - Développer les signets PDF avec Aspose.PDF](/pdf/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/)
 - [Récupérer les signets PDF Java avec Aspose.PDF – Guide complet](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Comment mettre à jour les signets PDF avec Aspose.PDF pour Java : Guide étape par étape](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

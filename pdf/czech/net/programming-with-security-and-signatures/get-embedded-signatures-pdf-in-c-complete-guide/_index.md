@@ -55,10 +55,6 @@ title: Získání PDF s vloženými podpisy v C# – kompletní průvodce
 url: /cs/net/programming-with-security-and-signatures/get-embedded-signatures-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání vložených podpisů PDF v C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **získat vložené podpisy PDF** bez prohrabování se v nejasné dokumentaci? Nejste v tom sami. Ať už vytváříte kontrolu souladu nebo jen potřebujete auditovat podepsané smlouvy, získání těch skrytých polí podpisů je častý problém.
@@ -317,8 +313,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak ověřit PDF podpisy pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [Jak odstranit digitální podpisy PDF pomocí Aspose.PDF .NET | Kompletní průvodce](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

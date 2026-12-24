@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation PDF avec Aspose.PDF .NET : Guide de chargement, de recherche et d'annotation
 ## Introduction
 Vous avez du mal à gérer efficacement vos PDF ? Que vous ayez besoin de charger des fichiers, de rechercher du texte spécifique ou d'appliquer des annotations telles que des annotations barrées, Aspose.PDF pour .NET offre des solutions performantes. Ce guide présente trois fonctionnalités essentielles : charger un document PDF, rechercher du texte et appliquer des annotations barrées. Ces fonctionnalités permettent un traitement efficace des documents.
@@ -160,11 +153,3 @@ En maîtrisant les fonctionnalités de chargement, de recherche et d'annotation 
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 Commencez dès aujourd’hui à exploiter tout le potentiel d’Aspose.PDF .NET dans vos applications !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

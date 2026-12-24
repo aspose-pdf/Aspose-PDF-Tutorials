@@ -76,10 +76,6 @@ url: /pl/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak tworzyć dostępne PDF w Javie przy użyciu przewodnika tagowania Aspose.PDF
 
 ## Wprowadzenie
@@ -300,17 +296,8 @@ Masz teraz kompletną, krok po kroku mapę drogową dla projektów **create acce
 **Tested With:** Aspose.PDF for Java 25.5  
 **Author:** Aspose  
 
-
-
 ## Powiązane samouczki
 
 - [Tworzenie i zarządzanie otagowanymi PDF‑ami przy użyciu Aspose.PDF dla Javy: zwiększ dostępność w swoich dokumentach](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Tworzenie dostępnych PDF‑ów z obrazami przy użyciu Aspose.PDF dla Javy: kompletny przewodnik po tworzeniu otagowanych PDF‑ów](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Tworzenie dostępnych otagowanych tabel w PDF przy użyciu Aspose.PDF dla Javy](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

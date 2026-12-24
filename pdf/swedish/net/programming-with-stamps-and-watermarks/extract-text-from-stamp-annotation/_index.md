@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från stämpelannotering
 
 ## Introduktion
@@ -128,11 +122,3 @@ Aspose.PDF för .NET erbjuder ett brett utbud av funktioner, inklusive textmanip
 
 ### Är Aspose.PDF för .NET gratis?  
 Aspose.PDF för .NET erbjuder en gratis provperiod, men för att få tillgång till alla funktioner måste du köpa en licens. Du kan också ansöka om en [tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

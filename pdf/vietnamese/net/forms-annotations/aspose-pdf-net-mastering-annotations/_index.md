@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác chú thích PDF với Aspose.PDF .NET
 
 ## Giới thiệu
@@ -213,12 +206,3 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách sử dụng
 Để khám phá thêm các tính năng của Aspose.PDF, hãy tham khảo trang web chính thức [Tài liệu Aspose.PDF](https://docs.aspose.com/pdf/net/).
 
 **Từ khóa:** Làm chủ chú thích PDF với Aspose.PDF .NET, thao tác chú thích PDF, tải và truy cập PDF trong .NET
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create an N-up PDF Layout Using Aspose.PDF .NET
 
 ## Introduction
@@ -169,11 +162,3 @@ To deepen your understanding of Aspose.PDF's capabilities, consider exploring ad
 - **Support**: Get help from the community on the Aspose forum [here](https://forum.aspose.com/c/pdf/10). 
 
 Start implementing your N-up PDF layouts today and streamline your document management processes with Aspose.PDF for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

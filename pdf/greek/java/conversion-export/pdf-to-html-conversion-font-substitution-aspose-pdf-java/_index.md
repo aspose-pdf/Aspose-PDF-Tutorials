@@ -69,11 +69,6 @@ url: /el/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατάκτηση της μετατροπής PDF σε HTML με αντικατάσταση γραμματοσειρών χρησιμοποιώντας το Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -251,11 +246,3 @@ pdf.save(outputDir, options);
 - [Μετατροπή PDF σε HTML: Καταγραφή προειδοποιήσεων αντικατάστασης γραμματοσειρών χρησιμοποιώντας το Aspose.PDF για Java](/pdf/java/conversion-export/capture-font-substitution-warnings-pdf-html-conversion-asposepdf-java/)
 - [Πώς να μετατρέψετε PDF σε HTML σε Java χρησιμοποιώντας το Aspose.PDF: Εξαίρεση συγκεκριμένων γραμματοσειρών](/pdf/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose-pdf/)
 - [pdf σε html java – Μετατροπή PDF σε HTML με ενσωματωμένους πόρους χρησιμοποιώντας το Aspose.PDF για Java](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

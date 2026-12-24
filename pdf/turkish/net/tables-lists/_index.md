@@ -5,20 +5,12 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET için PDF Tablolar ve Listeler Eğitimleri
 
 Tablolar ve listeler için Aspose.PDF .NET eğitimlerimizle iyi yapılandırılmış PDF belgelerinin nasıl oluşturulacağını öğrenin. Bu ayrıntılı kılavuzlar, tabloların nasıl oluşturulacağını ve biçimlendirileceğini, listelerin ve madde işaretli içeriklerin nasıl uygulanacağını, tablo verilerinin nasıl çıkarılacağını ve tablo stillerinin programatik olarak nasıl yönetileceğini gösterir. Her eğitim, tutarlı biçimlendirme ve veri okunabilirliğini ve sunumunu geliştiren yapılandırılmış içerikle profesyonel PDF belgelerinin nasıl oluşturulacağını gösteren çalışan C# kod örnekleri içerir.
 
 ## Mevcut Eğitimler
 
-
-{{< tutorial-card link="./style-table-cells/" title="Aspose.Pdf for .NET ile PDF'lerde Tablo Hücresi Arka Planı, Kenarlıkları ve Dolguyu Özelleştirin" imgSrc="./style-table-cells/images/thumb.png" >}}
 ### [Aspose.PDF .NET ile PDF'e HTML Sıralı Liste Ekleme](./add-html-ordered-list-pdf-aspose-net/)
 Aspose.PDF Net için bir kod öğreticisi
 
@@ -98,11 +90,3 @@ Aspose.PDF Net için bir kod öğreticisi
 - [Aspose.PDF'yi Net için indirin](https://releases.aspose.com/pdf/net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

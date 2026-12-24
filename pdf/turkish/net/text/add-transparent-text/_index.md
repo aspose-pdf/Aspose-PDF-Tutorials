@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET ile PDF'de Şeffaf Metin Efektleri Oluşturma
 
 Aspose.PDF for .NET kullanarak PDF belgelerinizi şeffaf metin ve şekillerle geliştirin. Bu güçlü kitaplık, hem metne hem de grafiksel öğelere şeffaflık efektleri uygulayarak görsel olarak çekici belgeler oluşturmanıza olanak tanır; filigranlar, kaplamalar ve yaratıcı belge tasarımları için mükemmeldir.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/add-transparent-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Kurulum Talimatları
 
@@ -50,11 +38,3 @@ Aspose.PDF for .NET kullanarak PDF belgelerinizi şeffaf metin ve şekillerle ge
 - [.NET için Aspose.PDF Belgeleri](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF for .NET API Referansı](https://reference.aspose.com/pdf/net/)
 - [En Son Sürümü İndirin](https://releases.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

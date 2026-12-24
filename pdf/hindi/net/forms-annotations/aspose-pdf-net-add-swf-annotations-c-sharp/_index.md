@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF हेरफेर में महारत हासिल करना: Aspose.PDF .NET का उपयोग करके SWF एनोटेशन जोड़ना
 
 ## परिचय
@@ -234,11 +227,3 @@ public class FeatureSavePDF
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF के साथ आज ही अपने PDF में गतिशील मल्टीमीडिया सामग्री को एकीकृत करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

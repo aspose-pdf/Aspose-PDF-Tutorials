@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中新增註釋
-
 
 ## 在 PDF 文件中添加註釋的介紹
 
@@ -91,11 +84,3 @@ Aspose.PDF for Java 可讓您以程式設計方式管理註解。您可以根據
 ### 如何以程式設計方式從 PDF 中提取註釋？
 
 您可以使用 Aspose.PDF for Java 透過遍歷文件的註解從 PDF 文件中提取註解。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

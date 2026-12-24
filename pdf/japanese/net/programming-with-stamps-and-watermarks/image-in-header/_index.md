@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ヘッダー内の画像
 
 ## 導入
@@ -153,11 +147,3 @@ Aspose.PDF for .NET を使えば、PDF ヘッダーに画像を追加するの�
 
 ### ヘッダーに画像と一緒にテキストを挿入するにはどうすればいいですか?
 使用することができます `TextStamp` と連携したクラス `ImageStamp` ヘッダーにテキストと画像の両方を挿入します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

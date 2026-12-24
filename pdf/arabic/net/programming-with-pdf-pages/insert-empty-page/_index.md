@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج صفحة فارغة في ملف PDF
 
 ## مقدمة
@@ -127,7 +121,6 @@ System.Console.WriteLine("\nEmpty page inserted successfully.\nFile saved at " +
 
 وهذا كل شيء! لقد نجحت في إضافة صفحة فارغة إلى مستند PDF باستخدام Aspose.PDF لـ .NET. سواءً كنت تُؤتمت المستندات، أو تُضيف فواصل، أو تُعدّل ملفات PDF بشكل فوري، يُوفر Aspose.PDF طريقة بسيطة وفعّالة للقيام بذلك.
 
-
 ## الأسئلة الشائعة
 
 ### هل يمكنني إدراج صفحات متعددة في وقت واحد؟
@@ -144,11 +137,3 @@ System.Console.WriteLine("\nEmpty page inserted successfully.\nFile saved at " +
 
 ### كيف يمكنني اختبار الكود دون قيود؟
 يمكنك طلب [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) للحصول على إصدار وظيفي كامل من Aspose.PDF لأغراض الاختبار.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

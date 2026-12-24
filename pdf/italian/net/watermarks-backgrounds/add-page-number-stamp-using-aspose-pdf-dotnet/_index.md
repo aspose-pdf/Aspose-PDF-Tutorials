@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere timbri numerici di pagina nei PDF utilizzando Aspose.PDF per .NET
 
 Nell'era digitale odierna, una gestione efficace dei documenti è fondamentale per le aziende. L'aggiunta di numeri di pagina ai PDF ne migliora la leggibilità e l'organizzazione. Questa guida vi mostrerà come aggiungere senza problemi un timbro con i numeri di pagina ai vostri documenti PDF utilizzando Aspose.PDF per .NET.
@@ -161,11 +154,3 @@ Per esplorare ulteriormente le capacità di Aspose.PDF, consulta la sua ampia do
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Seguendo questa guida, sarai pronto a implementare e personalizzare i timbri dei numeri di pagina nei tuoi documenti PDF utilizzando Aspose.PDF per .NET. Scopri di più per sbloccare funzionalità di elaborazione dei documenti ancora più potenti con Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać pustą stronę na końcu pliku PDF za pomocą Aspose.PDF dla platformy .NET
 
 ## Wstęp
@@ -127,11 +120,3 @@ W celu dalszych poszukiwań i uzyskania wsparcia:
 - **Bezpłatna wersja próbna:** [Wypróbuj Aspose PDF za darmo](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Wsparcie Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

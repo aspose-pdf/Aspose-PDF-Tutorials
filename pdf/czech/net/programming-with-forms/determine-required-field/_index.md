@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Určení povinného pole ve formuláři PDF
 
 ## Zavedení
@@ -111,11 +105,3 @@ Kód se jednoduše spustí bez jakéhokoli výpisu, protože neexistují žádn�
 
 ### Mohu zjistit, zda je pole povinné, aniž bych načetl celý PDF soubor?
 Ne, pro přístup k polím PDF a jejich analýzu pomocí Aspose.PDF pro .NET musíte soubor PDF načíst do paměti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

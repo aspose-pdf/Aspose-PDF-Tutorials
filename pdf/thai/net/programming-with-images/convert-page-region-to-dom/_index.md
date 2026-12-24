@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงภูมิภาคหน้าเป็น DOM
 
 ## การแนะนำ
@@ -149,11 +143,3 @@ Aspose.PDF รองรับ .NET Framework, .NET Core และ .NET Standard 
 
 ### ฉันจะได้รับการสนับสนุนได้อย่างไรหากประสบปัญหา?  
 คุณสามารถเข้าถึงการสนับสนุนได้ผ่านทาง [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)ซึ่งคุณสามารถถามคำถามและแบ่งปันข้อมูลเชิงลึกกับผู้ใช้รายอื่นได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

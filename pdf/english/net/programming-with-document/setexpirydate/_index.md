@@ -7,12 +7,6 @@ weight: 300
 url: /net/programming-with-document/setexpirydate/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Expiry Date In PDF File
 
 ## Introduction
@@ -142,11 +136,3 @@ If you have any questions or need assistance, you can visit the [Aspose support 
 
 ### Can I get a temporary license for Aspose.PDF?
 Yes, you can request a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

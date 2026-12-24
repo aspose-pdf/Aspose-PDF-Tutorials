@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 轉 DOC
 
 ## 介紹
@@ -100,11 +94,3 @@ Aspose.PDF 提供免費試用，但要使用全部功能，您需要購買授權
 
 ### 如何取得 Aspose.PDF 的臨時授權？
 您可以透過 [臨時許可證連結](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

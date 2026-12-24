@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar el tamaño de las imágenes en un archivo PDF
 
 ## Introducción
@@ -167,11 +161,3 @@ No, Aspose.PDF está disponible para una variedad de plataformas, incluidas Java
 
 ### ¿Dónde puedo obtener ayuda para problemas con Aspose.PDF?
 Puede encontrar ayuda en el foro de Aspose [aquí](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

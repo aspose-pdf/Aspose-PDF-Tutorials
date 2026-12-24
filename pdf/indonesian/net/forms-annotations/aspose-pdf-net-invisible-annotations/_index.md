@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat dan Mengelola Anotasi Tak Terlihat dalam PDF Menggunakan Aspose.PDF .NET
 
 ## Perkenalan
@@ -178,11 +171,3 @@ Cobalah menerapkan konsep ini dalam proyek Anda untuk melihat bagaimana konsep i
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Dengan panduan ini, Anda siap untuk memasukkan anotasi tak terlihat ke dalam tugas pemrosesan PDF Anda menggunakan Aspose.PDF for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

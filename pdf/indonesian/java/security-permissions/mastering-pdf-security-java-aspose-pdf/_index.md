@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Keamanan PDF di Java: Memanipulasi Hak Istimewa Dokumen dengan Aspose.PDF
 
 ## Perkenalan
@@ -213,11 +208,3 @@ Cobalah menerapkan hak istimewa dokumen pada proyek Anda berikutnya menggunakan 
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Panduan lengkap ini membekali Anda dengan pengetahuan untuk mengelola dan mengamankan dokumen PDF menggunakan Aspose.PDF untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

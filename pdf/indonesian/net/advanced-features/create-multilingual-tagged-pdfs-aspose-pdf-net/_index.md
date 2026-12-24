@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Buat PDF Bertag Multibahasa dengan Aspose.PDF untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -212,11 +205,3 @@ Untuk lebih meningkatkan keterampilan Anda, jelajahi fitur lain seperti tanda ta
 - **Forum Dukungan**: [Dukungan Komunitas Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Mulailah menerapkan fitur-fitur ini hari ini untuk menyempurnakan alur kerja dokumen Anda dengan Aspose.PDF untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

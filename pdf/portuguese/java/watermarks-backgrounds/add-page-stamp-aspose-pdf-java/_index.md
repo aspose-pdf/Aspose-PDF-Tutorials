@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar um carimbo de página a PDFs usando Aspose.PDF para Java
 
 ## Adicione carimbos de página aos seus documentos PDF com facilidade
@@ -177,11 +172,3 @@ Para leitura adicional e ferramentas, consulte:
 - Teste gratuito: [Comece aqui](https://releases.aspose.com/pdf/java/)
 - Licença temporária: [Solicite aqui](https://purchase.aspose.com/temporary-license/)
 - Fórum de suporte: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

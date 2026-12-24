@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κουμπί επιλογής με επιλογές
 
 ## Εισαγωγή
@@ -208,11 +202,3 @@ Console.WriteLine("\nRadio button field with three options added successfully.\n
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.PDF;
 Για υποστήριξη, μπορείτε να επισκεφθείτε την [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10) για βοήθεια από ειδικούς και μέλη της κοινότητας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange destinationslänk i PDF-fil
 
 ## Introduktion
@@ -134,11 +128,3 @@ Du kan hitta mer omfattande dokumentation [här](https://reference.aspose.com/pd
 
 ### Hur får jag support för Aspose.PDF?
 Du kan komma åt [supportforum](https://forum.aspose.com/c/pdf/10) för hjälp och frågor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

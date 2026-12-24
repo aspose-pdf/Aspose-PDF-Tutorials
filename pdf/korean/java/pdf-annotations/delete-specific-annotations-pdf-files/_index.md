@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 특정 주석 삭제
-
 
 ## PDF 파일에서 특정 주석 삭제 소개
 
@@ -97,11 +90,3 @@ Aspose.PDF for Java는 다른 Java 라이브러리와 원활하게 연동됩니�
 ### Java용 Aspose.PDF에 대한 추가 문서와 리소스는 어디에서 찾을 수 있나요?
 
 Java용 Aspose.PDF에 대한 포괄적인 문서 및 리소스에 액세스할 수 있습니다. [여기](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

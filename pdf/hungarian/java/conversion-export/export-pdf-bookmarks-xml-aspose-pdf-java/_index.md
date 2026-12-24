@@ -82,11 +82,6 @@ url: /hu/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF könyvjelzők exportálása XML-be az Aspose.PDF for Java segítségével
 
 ## Bevezetés
@@ -269,17 +264,8 @@ A: Az API natívan XML‑be exportál; azonban a kapott XML-t átalakíthatja JS
 **Tesztelve:** Aspose.PDF 24.11 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Aspose PDF Java oktató - PDF könyvjelzők kibontása az Aspose.PDF használatával](/pdf/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/)
 - [PDF könyvjelzők lekérése Java-val az Aspose.PDF – Teljes útmutató](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [PDF könyvjelzők frissítése az Aspose.PDF for Java használatával: Lépésről‑lépésre útmutató](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

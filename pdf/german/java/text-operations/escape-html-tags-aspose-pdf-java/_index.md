@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So entkommen Sie HTML-Tags und Sonderzeichen mit Aspose.PDF für Java
 
 ## Einführung
@@ -149,11 +144,3 @@ Um Ihre Kenntnisse mit Aspose.PDF für Java zu verbessern, erkunden Sie zusätzl
 - **Kauf oder kostenlose Testversion**Erfahren Sie mehr über den Erwerb einer Lizenz über [Aspose Kauf](https://purchase.aspose.com/buy) und beginnen Sie mit einem [Kostenlose Testversion](https://releases.aspose.com/pdf/java/).
 
 Wenn Sie Fragen haben, wenden Sie sich bitte an die [Aspose Support Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

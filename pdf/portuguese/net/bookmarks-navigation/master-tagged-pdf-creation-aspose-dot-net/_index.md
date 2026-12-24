@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Criação de PDF com tags Master com Aspose.PDF .NET: Aprimore a acessibilidade e a navegação
 
 No cenário digital atual, garantir a acessibilidade dos documentos é vital. Seja você um desenvolvedor ou um gerente de conteúdo, criar PDFs marcados é crucial para tornar os documentos navegáveis e legíveis por leitores de tela, promovendo assim a inclusão. Este tutorial guiará você pelo uso do Aspose.PDF .NET para criar e configurar conteúdo PDF marcado de forma eficiente.
@@ -173,11 +166,3 @@ R: Utilize práticas eficientes de gerenciamento de memória e mantenha as estru
 - **Suporte e Fóruns:** [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Boa codificação e lembre-se de manter a acessibilidade em primeiro lugar nos seus projetos digitais!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

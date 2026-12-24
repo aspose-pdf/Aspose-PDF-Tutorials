@@ -30,10 +30,6 @@ title: 如何在 C# 中使用 Validator – 检查签名有效性的完整指南
 url: /zh/net/programming-with-security-and-signatures/how-to-use-validator-in-c-complete-guide-to-checking-signatu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Validator – 检查签名有效性的完整指南
 
 有没有想过 **如何使用 validator** 来确保 Word 文档的数字签名仍然可信？你并不是唯一有此疑问的人。在许多合规性要求严格的项目中，破损或伪造的签名会导致整个工作流停摆。好消息是，只需几行 C# 代码，你就可以加载 DOCX，指向 `SignatureValidator` 到 CA 服务器，并立即知道签名是否通过。
@@ -255,8 +251,3 @@ Press any key to exit...
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

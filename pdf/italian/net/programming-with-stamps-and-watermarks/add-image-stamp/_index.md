@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi timbro immagine nel file PDF
 
 ## Introduzione
@@ -141,11 +135,3 @@ Puoi impostare il `Rotate` proprietà del `ImageStamp` oggetto per ruotare l'imm
 
 ### Dove posso trovare ulteriore documentazione su Aspose.PDF?  
 Puoi esplorare il riferimento API completo e la documentazione [Qui](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

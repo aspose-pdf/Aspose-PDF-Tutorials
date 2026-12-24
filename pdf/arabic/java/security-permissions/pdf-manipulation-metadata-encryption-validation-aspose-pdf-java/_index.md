@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة ملفات PDF: استخراج البيانات الوصفية والتحقق من صحة التشفير باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -185,11 +180,3 @@ if (isEncrypted) {
 - **نسخة تجريبية مجانية:** جرب الميزات المتوفرة من خلال النسخة التجريبية المجانية المتوفرة على [صفحة التجارب المجانية](https://releases.aspose.com/pdf/java/)
 
 اشعر بالتمكين لاستكشاف هذه الحلول وتطبيقها في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

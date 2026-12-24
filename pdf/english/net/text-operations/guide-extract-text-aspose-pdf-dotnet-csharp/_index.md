@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Text Extraction from PDFs: A Complete Guide Using Aspose.PDF for .NET in C#
 
 ## Introduction
@@ -160,12 +153,3 @@ We encourage you to implement this solution in your projects. If you have questi
 - [Free Trial and Temporary License](https://releases.aspose.com/pdf/net/) 
 
 Embark on your journey to efficiently manage PDF documents with Aspose.PDF for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

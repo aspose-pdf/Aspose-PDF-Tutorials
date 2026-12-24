@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Quản lý danh mục PDF trong .NET với Aspose.PDF
 
 ## Giới thiệu
@@ -178,11 +171,3 @@ Bạn đã sẵn sàng áp dụng kiến thức này vào thực tế chưa? Hã
 - **Dùng thử miễn phí:** Kiểm tra các tính năng thông qua bản dùng thử miễn phí có sẵn tại [Trang phát hành miễn phí của Aspose](https://releases.aspose.com/pdf/net/).
 - **Giấy phép tạm thời:** Xin giấy phép đánh giá từ [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ:** Để được giải đáp thắc mắc và hỗ trợ, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

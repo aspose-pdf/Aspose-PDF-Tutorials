@@ -55,10 +55,6 @@ title: Получить PDF с внедрёнными подписями в C# 
 url: /ru/net/programming-with-security-and-signatures/get-embedded-signatures-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить встроенные подписи PDF в C# – Полное руководство
 
 Задумывались когда‑нибудь, как **получить встроенные подписи PDF** без копания в непонятной документации? Вы не одиноки. Независимо от того, создаёте ли вы проверку соответствия или просто нужно проанализировать подписанные контракты, извлечение скрытых полей подписи — распространённая проблема.
@@ -327,8 +323,3 @@ class SignatureExtractor
 
 - [How to Verify PDF Signatures Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

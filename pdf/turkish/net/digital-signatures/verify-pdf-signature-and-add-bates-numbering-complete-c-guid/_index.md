@@ -23,10 +23,6 @@ title: PDF İmzasını Doğrula ve Bates Numaralandırması Ekle – Tam C# Rehb
 url: /tr/net/digital-signatures/verify-pdf-signature-and-add-bates-numbering-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF İmzasını Doğrulama ve Bates Numaralandırma – Tam C# Kılavuzu
 
 Sözleşmeyi göndermeden önce **PDF imzasını doğrulamanız** gerektiğinde, hangi API çağrısını kullanacağınızdan emin olmadınız mı? Yalnız değilsiniz—çok sayıda geliştirici, yasal bağlayıcı PDF'lerle çalışırken bu engelle karşılaşıyor. Bu öğreticide, Aspose.Pdf ile **PDF imzasını doğrulama** adımlarını gösterecek ve ardından **bates numaralandırma ekleme** yöntemini göstererek dosyalarınızın denetim‑hazır kalmasını sağlayacağız.  
@@ -198,8 +194,3 @@ Artık Aspose.Pdf ile **PDF imzasını nasıl doğrulayacağınızı** biliyor, 
 İleride, **imzanın nasıl doğrulanacağını** güvenilir bir kök mağazasıyla karşılaştırmayı keşfedebilir veya diyagonal damgalar ya da bölüm‑bazlı önekler gibi özel **bates numaralandırma** stilleriyle deneyler yapabilirsiniz. Her iki konu da yeni edindiğiniz temelin üzerine inşa edilir ve belge‑işleme hattınızı daha da sağlamlaştırır.  
 
 Kodlamanın tadını çıkarın ve unutmayın—doğru kod elinizde olduğunda imzaları kontrol etmek ve sayfaları numaralandırmak çocuk oyuncağı! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

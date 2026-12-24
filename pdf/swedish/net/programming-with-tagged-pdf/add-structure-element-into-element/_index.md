@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till strukturelement i element
 
 ## Introduktion
@@ -199,11 +193,3 @@ Du hittar omfattande dokumentation för Aspose.PDF [här](https://reference.aspo
 
 ### Hur köper jag en licens för Aspose.PDF?
 Du kan köpa en licens direkt från Asposes webbplats [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

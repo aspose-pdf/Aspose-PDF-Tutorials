@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में टेक्स्ट पेज बदलें
 
 ## परिचय
@@ -145,11 +139,3 @@ pdfDocument.Save(dataDir + "ReplaceTextPage_out.pdf");
 
 ### क्या Aspose.PDF लाइब्रेरी पासवर्ड-संरक्षित PDF में पाठ बदलने का समर्थन करती है?
 हां, लेकिन आपको पाठ प्रतिस्थापन करने से पहले पासवर्ड प्रदान करके पीडीएफ को अनलॉक करना होगा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

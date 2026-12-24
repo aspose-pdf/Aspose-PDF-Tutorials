@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'deki Kenarlığı Tabloya Ayarla
 
 ## giriiş
@@ -184,11 +178,3 @@ Evet! Tablo oluşturma adımlarını tekrarlayarak aynı sayfada ihtiyacınız k
 
 ### Tablo hücrelerine stil uygulamanın bir yolu var mı?  
 Elbette! Arka plan rengi, metin stili ve hizalama gibi çeşitli özellikleri ayarlayabilirsiniz. `Cell` nesne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

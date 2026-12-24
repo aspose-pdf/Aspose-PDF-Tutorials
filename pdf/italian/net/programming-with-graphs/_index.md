@@ -6,12 +6,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmazione con grafici
 
 I tutorial di "Programmazione con Grafici" ti guideranno attraverso i diversi passaggi per creare e manipolare grafici nei tuoi file PDF. Imparerai a disegnare linee, rettangoli e forme personalizzate, nonché a configurare colori e motivi di riempimento. Inoltre, i tutorial ti mostreranno come controllare l'ordine Z degli oggetti, personalizzare la lunghezza dei trattini e utilizzare colori trasparenti. Grazie a queste conoscenze, sarai in grado di creare presentazioni visivamente accattivanti e interattive nei tuoi documenti PDF utilizzando Aspose.PDF per .NET.
@@ -29,11 +23,3 @@ tutorial di programmazione con grafica di Aspose.PDF per .NET sono pensati per s
 | [Crea un rettangolo con colore alfa](./create-rectangle-with-alpha-color/) | Scopri come creare rettangoli trasparenti in un PDF usando Aspose.PDF per .NET con questo tutorial passo passo. Migliora i tuoi PDF con colori alfa senza sforzo. |  
 | [Lunghezza del trattino](./dash-length/) Scopri come personalizzare i pattern di tratteggio nei PDF utilizzando Aspose.PDF per .NET con la nostra guida passo passo. Perfetto per aggiungere stile ai tuoi documenti. |  
 | [Disegno della linea](./drawing-line/) | Scopri come disegnare linee in un documento PDF usando Aspose.PDF per .NET. Questa guida passo passo illustra come impostare il documento, aggiungere linee e salvare il file. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

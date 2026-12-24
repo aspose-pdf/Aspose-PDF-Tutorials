@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل TeX إلى PDF
 
 ## مقدمة
@@ -121,11 +115,3 @@ catch (Exception ex)
 
 ### هل يمكنني أتمتة عملية التحويل؟
 نعم، يسمح Aspose.PDF لـ .NET بالأتمتة، مما يجعله مثاليًا للمعالجة الدفعية والتكامل مع التطبيقات الأكبر حجمًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

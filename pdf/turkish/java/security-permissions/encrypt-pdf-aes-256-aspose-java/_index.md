@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF ile AES-256 Şifrelemesi Kullanarak Bir PDF Belgesini Şifreleyin
 
 ## giriiş
@@ -33,7 +28,6 @@ Devam etmeden önce aşağıdaki kurulumların yapıldığından emin olun:
 
 - **Java için Aspose.PDF**: 25.3 veya üzeri bir sürüm kullanın.
   
-
 ### Çevre Kurulum Gereksinimleri
 
 - Sisteminize Java Geliştirme Kitini (JDK) yükleyin
@@ -100,11 +94,3 @@ import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

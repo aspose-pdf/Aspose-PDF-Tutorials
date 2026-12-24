@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer des PDF balisés accessibles avec Aspose.PDF pour Java : guide étape par étape
 
 Créer des documents PDF accessibles est essentiel pour garantir à tous, y compris aux personnes en situation de handicap, un accès efficace à votre contenu. Ce tutoriel vous guidera dans la création d'un document PDF balisé avec Aspose.PDF pour Java. En suivant ces étapes, vous apprendrez à améliorer l'accessibilité et la structure de vos fichiers PDF.
@@ -179,11 +174,3 @@ Explorez davantage en intégrant des éléments plus complexes, comme des listes
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Commencez à créer des PDF accessibles dès aujourd’hui et améliorez la portée de vos documents !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

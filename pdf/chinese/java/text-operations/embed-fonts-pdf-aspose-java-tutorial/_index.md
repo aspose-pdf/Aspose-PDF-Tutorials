@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 在 PDF 文件中嵌入字体：综合指南
 
 ## 介绍
@@ -178,11 +173,3 @@ doc.save(outputDir + "/FormFontEmbedded_output.pdf");
 - **支持**： [Aspose PDF 论坛](https://forum.aspose.com/c/pdf/10)
 
 有了这些资源，您将能够应对任何挑战，并探索 Aspose.PDF for Java 的强大功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

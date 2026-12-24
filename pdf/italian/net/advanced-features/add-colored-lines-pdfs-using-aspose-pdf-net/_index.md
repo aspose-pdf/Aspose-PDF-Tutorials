@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aggiungere livelli di linee colorate ai PDF utilizzando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -197,11 +190,3 @@ Ora hai imparato come aggiungere livelli di linee rosse, verdi e blu a un PDF ut
 - "Migliora i documenti PDF"
 - "Aggiungi righe al PDF"
 - "Tecniche di visualizzazione PDF"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

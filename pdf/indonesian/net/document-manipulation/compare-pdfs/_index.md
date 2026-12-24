@@ -69,23 +69,11 @@ og_description: Buat PDF diff yang disorot untuk melihat perubahan antara dua do
 og_image_alt: Panduan yang menunjukkan cara membandingkan dua PDF dan menghasilkan PDF diff yang menyoroti perubahan menggunakan Aspose.PDF untuk .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bandingkan PDF dan Hasilkan Dokumen Diff yang Disorot Menggunakan Aspose.PDF untuk .NET
 Tutorial ini menunjukkan cara menggunakan Aspose.Pdf.Comparison untuk membandingkan dua file PDF dan menghasilkan PDF diff yang secara jelas menyoroti perbedaannya. Anda akan belajar cara memuat dokumen asli dan yang dimodifikasi, menjalankan perbandingan, dan menyimpan file diff yang dihasilkan. Kode langkah demi langkah memperlihatkan proses tepat untuk menghasilkan laporan perbandingan visual.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -123,12 +111,3 @@ A: `TextPdfComparer.CompareFlatDocuments(sourceDoc, targetDoc, compareOpts, outp
 
 **Q: Apakah saya perlu membuang (dispose) objek `Document` secara manual?**  
 A: Pernyataan `using` secara otomatis memanggil `Dispose` pada `sourceDoc` dan `targetDoc` ketika blok berakhir, jadi tidak diperlukan kode disposal tambahan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

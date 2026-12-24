@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo eliminar un marcador en un PDF con Aspose.PDF .NET: guía paso a paso
 
 ## Introducción
@@ -188,11 +181,3 @@ R: Considere cifrar sus archivos PDF o configurar permisos utilizando las funcio
 - **Apoyo:** [Foro de la comunidad Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Con esta guía completa, estarás bien preparado para gestionar eficazmente los marcadores de tus documentos PDF con Aspose.PDF para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

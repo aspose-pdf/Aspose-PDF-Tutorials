@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa dokumentlänk
 
 ## Introduktion
@@ -160,11 +154,3 @@ Du kan nå ut på [Aspose Supportforum](https://forum.aspose.com/c/pdf/10) för 
 
 ### Hur får jag en tillfällig licens?
 Du kan få en tillfällig licens via [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

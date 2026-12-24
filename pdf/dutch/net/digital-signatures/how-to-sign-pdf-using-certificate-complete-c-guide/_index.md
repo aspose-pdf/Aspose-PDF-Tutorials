@@ -41,10 +41,6 @@ title: Hoe PDF te ondertekenen met een certificaat – Complete C#‑gids
 url: /nl/net/digital-signatures/how-to-sign-pdf-using-certificate-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF te ondertekenen met certificaat – Complete C#‑gids
 
 Heb je je ooit afgevraagd **hoe je pdf ondertekent met certificaat** zonder te worstelen met obscure command‑line tools? Je bent niet de enige. Veel ontwikkelaars moeten een betrouwbare digitale handtekening in een PDF opnemen — denk aan contracten, facturen of compliance‑rapporten — en ze willen een nette, programmeerbare manier om dat te doen.  
@@ -263,17 +259,10 @@ Vragen of een lastig scenario? Laat een reactie achter, en happy coding!
 
 ![how to sign pdf using certificate](/images/how-to-sign-pdf-using-certificate.png "how to sign pdf using certificate")
 
-
 ## Wat kun je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Hoe PDF’s digitaal ondertekenen met Aspose.PDF voor .NET: Een uitgebreide gids](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
 - [Hoe PDF’s digitaal ondertekenen met tijdstempels met Aspose.PDF .NET | Beveiliging‑ & permissiegids](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
 - [PDF digitaal ondertekenen met aangepaste weergave met Aspose.PDF voor .NET: Een stapsgewijze handleiding](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

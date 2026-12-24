@@ -52,10 +52,6 @@ title: 'Aspose.pdf spara som PDF/X‑4: steg‑för‑steg‑guide'
 url: /sv/net/pdfa-compliance/aspose-pdf-save-as-pdfx4-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.pdf spara som pdfx4: steg‑för‑steg guide
 
 Om du behöver **aspose.pdf save as pdfx4**, visar den här handledningen exakt kod som du kan kopiera‑klistra in i ett .NET‑projekt. Att konvertera en PDF till PDF/X‑4 är vanligt när en skrivare eller ett förtryck‑arbetsflöde kräver en standard‑kompatibel fil, och Aspose.Pdf gör konverteringen trivial.
@@ -225,8 +221,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [pdfx4 conversion tutorial – set PDF standard and convert PDF using Aspose](/pdf/english/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
 - [Aspose PDF Conversion in C#: Load, Convert to PDF/X-4, Save](/pdf/english/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

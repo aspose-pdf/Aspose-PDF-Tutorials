@@ -40,10 +40,6 @@ url: /de/java/advanced-features/aspose-pdf-java-tagged-pdfs-creation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Aspose PDF Maven verwendet, um PDFs mit Aspose.PDF für Java zu taggen
 
 ## Einführung
@@ -185,10 +181,3 @@ A: Sehen Sie in der offiziellen Aspose.PDF‑Dokumentation für Java im Abschnit
 - [Erstellen und Verwalten von getaggten PDFs mit Aspose.PDF für Java : Barrierefreiheit in Ihren Dokumenten verbessern](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Barrierefreie PDFs mit Bildern erstellen mit Aspose.PDF für Java : Ein vollständiger Leitfaden zur Erstellung getaggter PDFs](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Barrierefreie getaggte Tabellen in PDFs mit Aspose.PDF für Java erstellen](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

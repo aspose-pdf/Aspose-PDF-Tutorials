@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rand in PDF instellen op tabel
 
 ## Invoering
@@ -184,11 +178,3 @@ Ja! U kunt zoveel tabellen maken en toevoegen als u nodig hebt op dezelfde pagin
 
 ### Is er een manier om stijlen toe te passen op de tabelcellen?  
 Zeker! Je kunt verschillende eigenschappen instellen, zoals achtergrondkleur, tekststijl en uitlijning op de `Cell` voorwerp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

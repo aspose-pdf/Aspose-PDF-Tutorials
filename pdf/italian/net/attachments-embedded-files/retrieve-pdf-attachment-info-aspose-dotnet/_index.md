@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come recuperare le informazioni dagli allegati PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -161,11 +154,3 @@ Prova a implementare la soluzione nel tuo prossimo progetto per vedere in prima 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Con questa guida, ora sei pronto a gestire efficacemente gli allegati PDF utilizzando Aspose.PDF per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

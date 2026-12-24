@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo establecer una fecha de caducidad en archivos PDF con Aspose.PDF para .NET (Tutorial de C#)
 
 ## Introducción
@@ -196,12 +189,3 @@ Ya domina cómo establecer una fecha de caducidad en un PDF con Aspose.PDF para 
 - **Foro de soporte:** [Foro de soporte de Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Esperamos que este tutorial te haya sido útil. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

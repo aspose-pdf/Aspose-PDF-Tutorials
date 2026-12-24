@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-ből adott oldalak nyomtatása az Aspose.PDF for .NET használatával C#-ban
 
 ## Bevezetés
@@ -179,12 +172,3 @@ Fedezze fel az Aspose.PDF egyéb funkcióit, például a dokumentumok szerkeszt�
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
 
 Fedezze fel ezeket az erőforrásokat, hogy elmélyítse ismereteit és fejlessze PDF-nyomtatási képességeit az Aspose.PDF for .NET segítségével.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ एक्सट्रेक्ट एनोटेशन को कैसे लागू करें: एक डेवलपर गाइड
 
 ## परिचय
@@ -163,11 +156,3 @@ Aspose.PDF का उपयोग करते समय प्रदर्श�
 - **मुफ्त परीक्षण**: निःशुल्क परीक्षण के साथ लाइब्रेरी का आनंद लें [एस्पोज रिलीज](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस**: से एक अस्थायी लाइसेंस प्राप्त करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: अतिरिक्त सहायता के लिए, यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

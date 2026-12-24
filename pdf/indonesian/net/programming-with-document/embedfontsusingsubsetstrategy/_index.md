@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menanamkan Font Dalam File PDF Dengan Strategi Subset
 
 ## Perkenalan
@@ -123,11 +117,3 @@ Anda dapat mengakses dokumentasi lengkap untuk Aspose.PDF untuk .NET [Di Sini](h
 
 ### Bagaimana jika saya mengalami masalah?
 Jika Anda mengalami masalah, Anda dapat mencari bantuan di forum dukungan Aspose [Di Sini](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

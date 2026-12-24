@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET에서 Aspose.PDF를 사용하여 페이지 추출
 
 ## 소개
@@ -154,12 +147,3 @@ Aspose.PDF를 사용하여 .NET에서 PDF 작업을 수행할 때 다음 팁을 
 - **지원 포럼**: [Aspose 커뮤니티 지원](https://forum.aspose.com/c/pdf/10)
 
 지금 당장 Aspose.PDF for .NET으로 문서 워크플로를 간소화하는 여정을 시작하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

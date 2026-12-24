@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Dateien verketten
 
 ## Einführung
@@ -117,7 +111,6 @@ Feedback ist in jeder Anwendung wichtig. Diese Meldung bestätigt, dass der Zusa
 
 Herzlichen Glückwunsch! Sie haben gerade gelernt, wie Sie PDF-Dateien mit Aspose.PDF für .NET verketten! Diese leistungsstarke Bibliothek macht Aufgaben wie das Zusammenführen von Dokumenten einfach und effizient. Ob Sie Ihren Workflow optimieren oder Dokumente für die gemeinsame Nutzung vorbereiten – das Wissen, wie Sie PDFs programmgesteuert bearbeiten, ist zweifellos hilfreich.
 
-
 ## Häufig gestellte Fragen
 
 ### Was ist Aspose.PDF für .NET?  
@@ -134,11 +127,3 @@ Absolut! Unterstützung erhalten Sie von der [Aspose-Forum](https://forum.aspose
 
 ### Kann ich eine temporäre Lizenz für Aspose.PDF erhalten?  
 Ja, Aspose bietet eine temporäre Lizenz an, die Sie anfordern können [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

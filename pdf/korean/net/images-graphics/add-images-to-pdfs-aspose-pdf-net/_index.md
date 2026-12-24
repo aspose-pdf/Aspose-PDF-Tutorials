@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 이미지를 추가하는 방법: 단계별 가이드
 
 ## 소개
@@ -225,13 +218,3 @@ Aspose.PDF는 JPEG, PNG, BMP, GIF, TIFF 등을 지원합니다.
 - **라이센스 구매**: [Aspose 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [Aspose PDF 무료 체험판](https://releases.aspose.com/pdf/net/)
 - **임시 면허**: [Aspose 구매 임시 라이센스](https://purchase.aspose.com/temporary-license)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

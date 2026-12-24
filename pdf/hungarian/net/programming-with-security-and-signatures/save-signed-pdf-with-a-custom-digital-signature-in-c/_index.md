@@ -34,10 +34,6 @@ title: Aláírt PDF mentése egyedi digitális aláírással C#-ban
 url: /hu/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aláírt PDF mentése egy egyedi digitális aláírással C#-ban
 
 Ha programozott módon **aláírt PDF** fájlokat kell menteni, ez az útmutató egy teljes megoldást mutat be. Megtanulja, hogyan adjon hozzá digitális aláírást a PDF-hez az Aspose.PDF segítségével, hogyan injektálja saját privát kulcs logikáját, és hogyan írja a végső dokumentumot lemezre.
@@ -211,8 +207,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan ellenőrizze az aláírást PDF-ben C#-ban – Teljes Aspose útmutató](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
 - [Hogyan nyerje ki a PDF aláírás információkat az Aspose.PDF .NET használatával: lépésről lépésre útmutató](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Digitális aláírás PDF validálása C#-ban – Teljes Aspose-Pdf útmutató](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

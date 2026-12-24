@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Cap Teks ke PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -175,12 +168,3 @@ Anda kini telah mempelajari cara menambahkan stempel teks ke PDF menggunakan Asp
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan panduan ini, Anda kini siap untuk menyempurnakan dokumen PDF Anda dengan stempel teks menggunakan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة نصوص PDF في Java باستخدام Aspose.PDF
 
 ## مقدمة
@@ -199,11 +194,3 @@ implementation 'com.aspose:aspose-pdf:25.3'
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 ابدأ اليوم بتنفيذ تقنيات معالجة نصوص PDF القوية هذه وقم بتبسيط سير عمل معالجة المستندات لديك باستخدام Aspose.PDF لـ Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

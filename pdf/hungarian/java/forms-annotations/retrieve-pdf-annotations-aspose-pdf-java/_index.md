@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-jegyzetek lekérése az Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -159,11 +154,3 @@ Az útmutató követésével megtanultad, hogyan kérhetsz le és kezelhetsz meg
 - **Ingyenes próbaverzió**: [Próbáld ki az Aspose PDF-et Java-hoz](https://releases.aspose.com/pdf/java/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

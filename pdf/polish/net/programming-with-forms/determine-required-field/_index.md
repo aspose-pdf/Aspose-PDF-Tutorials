@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określ wymagane pole w formularzu PDF
 
 ## Wstęp
@@ -111,11 +105,3 @@ Kod zostanie po prostu uruchomiony i nie wyświetli żadnych wymaganych pól.
 
 ### Czy mogę sprawdzić, czy pole jest wymagane, nie wczytując całego pliku PDF?
 Nie, musisz wczytać plik PDF do pamięci, aby uzyskać dostęp do jego pól i analizować je za pomocą Aspose.PDF dla .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

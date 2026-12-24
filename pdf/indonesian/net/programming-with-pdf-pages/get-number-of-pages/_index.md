@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Jumlah Halaman Dalam File PDF
 
 ## Perkenalan
@@ -114,11 +108,3 @@ Aspose menyediakan forum dukungan komprehensif tempat Anda dapat mengajukan pert
 
 ### Bisakah saya mengajukan permohonan lisensi sementara?
 Tentu saja! Anda dapat meminta lisensi sementara untuk mencoba fitur lengkap Aspose.PDF dengan mengunjungi [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

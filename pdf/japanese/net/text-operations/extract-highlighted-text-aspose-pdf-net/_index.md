@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF から強調表示されたテキストを抽出する方法
 
 ## 導入
@@ -203,11 +196,3 @@ A: NuGet を使用してパッケージをインストールし、コード フ�
 - **サポート**： [Aspose コミュニティフォーラム](https://forum.aspose.com/c/pdf/10)
 
 今すぐこれらの機能を実装し、Aspose.PDF for .NET による PDF 操作のパワーを最大限に活用しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

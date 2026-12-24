@@ -21,10 +21,6 @@ title: 儲存最佳化 PDF（C#）– 減少檔案大小並清理頁面
 url: /zh-hant/net/performance-optimization/save-optimized-pdf-in-c-reduce-size-clean-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 儲存最佳化 PDF – 完整 C# 教程
 
 有沒有想過如何 **save optimized PDF** 而不需要花上數小時調整設定？你並非唯一遇到這種情況的人。許多開發者在產生的 PDF 膨脹到數兆位元組，或因為遺留資源導致檔案過大時卡住。好消息是，只要幾行程式碼就能清理 PDF 頁面、縮小檔案，最終得到精簡、可直接上線的文件。
@@ -207,8 +203,3 @@ class PdfOptimizer
 **接下來的步驟** 可能包括批次處理整個資料夾、將最佳化器整合至 ASP.NET API，或在壓縮後嘗試密碼保護。上述主題皆自然延伸自我們討論的概念——歡迎自行實驗並分享你的發現。
 
 有任何問題或遇到難以縮小的 PDF 嗎？在下方留言，我們一起排除故障。祝開發愉快，享受更精簡的 PDF！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

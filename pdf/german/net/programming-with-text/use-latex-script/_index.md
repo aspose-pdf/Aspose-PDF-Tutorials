@@ -7,12 +7,6 @@
 "weight": 550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Latex-Skript in PDF-Datei verwenden
 
 ## Einführung
@@ -175,11 +169,3 @@ Ja, um es vollständig nutzen zu können, benötigen Sie eine aktive Lizenz. Sie
 
 ### Kann ich LaTeX-Skripte bearbeiten, nachdem sie dem PDF hinzugefügt wurden?
 Sobald ein LaTeX-Skript hinzugefügt und im PDF gespeichert wurde, müssen Sie den Quellcode ändern und das Dokument neu generieren, um Änderungen vorzunehmen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

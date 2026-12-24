@@ -24,10 +24,6 @@ title: Créer un avis PDF plein page – Guide rapide C#
 url: /fr/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un avis plein‑page PDF – Guide rapide C#
 
 Besoin de **créer un avis plein‑page PDF** rapidement ? Dans ce tutoriel, nous vous guidons pas à pas pour ajouter une grande superposition de texte à n’importe quelle page PDF avec C#.  
@@ -192,8 +188,3 @@ Vous savez maintenant **comment créer un avis plein‑page PDF** avec C# et Asp
 Prêt pour le prochain défi ? Essayez de combiner cette technique avec des données dynamiques — récupérez le texte de l’avis depuis une base de données, appliquez des couleurs différentes selon le service, ou générez un lot de PDFs tamponnés en parallèle. Les possibilités sont infinies, et le même schéma que vous venez d’apprendre vous servira bien.
 
 Si ce guide vous a été utile, donnez‑lui un pouce‑en‑haut, partagez‑le avec vos collègues, ou laissez un commentaire avec vos propres variantes. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

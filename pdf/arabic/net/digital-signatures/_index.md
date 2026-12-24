@@ -5,12 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس تعليمية حول التوقيعات الرقمية بصيغة PDF لـ Aspose.PDF .NET
 
 تقدم دروسنا التعليمية حول التوقيع الرقمي إرشادات شاملة لتطبيق إمكانيات توقيع المستندات باستخدام Aspose.PDF في .NET. تغطي هذه الأدلة خطوة بخطوة تطبيق التوقيعات الرقمية، والعمل مع الشهادات، وتنفيذ تصور التوقيعات، والتحقق من صحة المستندات الموقعة، وتطبيق وظيفة الطابع الزمني. يتضمن كل درس أمثلة مفصلة لأكواد C# لسير عمل التوقيع الآمن، مما يساعدك على بناء تطبيقات قادرة على مصادقة أصل المستندات وضمان سلامة المحتوى بطرق تشفير آمنة.
@@ -75,7 +69,6 @@
 دليل شامل للتحقق من صحة توقيع PDF باستخدام C# و Aspose.PDF.
 ### [كيفية الحصول على التوقيعات من مستند Word في C#](./how-to-get-signatures-from-a-word-document-in-c/)
 
-
 ## موارد إضافية
 
 - [توثيق Aspose.PDF للشبكة](https://docs.aspose.com/pdf/net/)
@@ -83,11 +76,3 @@
 - [تنزيل Aspose.PDF للشبكة](https://releases.aspose.com/pdf/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

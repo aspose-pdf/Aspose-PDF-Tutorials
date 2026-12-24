@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Horizontale und vertikale Optionsfelder
 
 ## Einführung
@@ -141,11 +135,3 @@ Absolut! Aspose.PDF unterstützt verschiedene Formularelemente, darunter Textfel
 
 ### Wo kann ich Aspose.PDF für .NET kaufen?
 Sie können Aspose.PDF für .NET kaufen von der [Kaufseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

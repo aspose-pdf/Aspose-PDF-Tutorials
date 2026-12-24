@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment personnaliser les champs d'un formulaire PDF avec Aspose.PDF pour .NET : guide étape par étape
 
 ## Introduction
@@ -168,11 +161,3 @@ Essayez d’implémenter ces techniques dans votre prochain projet et voyez comm
 - **Licence temporaire**: [Demandez ici](https://purchase.aspose.com/temporary-license/)
 
 Explorez ces ressources pour approfondir votre compréhension et étendre vos compétences avec Aspose.PDF pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Cách xác thực chữ ký trong PDF bằng Aspose – Hướng dẫn C#
 url: /vi/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Kiểm Tra Chữ Ký trong PDF bằng Aspose – Hướng Dẫn C#
 
 Bạn đã bao giờ tự hỏi **cách kiểm tra chữ ký** trong một PDF mà bạn vừa nhận được chưa? Có thể tệp nói rằng đã được ký, nhưng bạn cần chắc chắn chữ ký không bị giả mạo. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ hoàn chỉnh, sẵn sàng chạy, **kiểm tra trạng thái chữ ký số PDF**, **xác thực chữ ký PDF**, và thậm chí cho bạn thấy cách **xác minh chữ ký PDF C#** bằng Aspose.PDF.
@@ -234,8 +230,3 @@ Bây giờ bạn đã biết **cách kiểm tra chữ ký** với Aspose, bạn 
 
 - **Tự ký PDF** – xem hướng dẫn “Thêm Chữ Ký Số vào PDF bằng Aspose”.  
 - **Kiểm tra chữ ký số PDF** bằng các thư viện khác (ví dụ,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aangepaste lettertypen instellen in PDF-formuliervelden met Aspose.PDF voor Java
 
 ## Invoering
@@ -163,11 +158,3 @@ Klaar om verder te gaan? Duik in de onderstaande bronnen of neem deel aan onze c
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Met deze handleiding bent u goed toegerust om uw PDF's te personaliseren met aangepaste lettertypen en de gebruikerservaring in uw applicaties te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

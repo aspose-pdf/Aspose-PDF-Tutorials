@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Delete Images from a PDF Using Aspose.PDF .NET: A Comprehensive Guide
 
 ## Introduction
@@ -196,11 +189,3 @@ A5: Join the [Aspose Forum](https://forum.aspose.com/c/pdf/10) for support and t
 - **Free Trial**: Start with a free trial to evaluate features at [Aspose Free Trial](https://releases.aspose.com/pdf/net/) 
 
 Embrace the power of Aspose.PDF for .NET and enhance your document processing capabilities today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

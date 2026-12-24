@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη αριθμού σελίδων σε αρχείο PDF
 
 ## Εισαγωγή
@@ -119,11 +113,3 @@ Console.WriteLine("Number of pages in document = " + doc.Pages.Count);
 
 ### Χρειάζομαι άδεια χρήσης για να χρησιμοποιήσω το Aspose.PDF για .NET;  
 Μπορείτε να το δοκιμάσετε με ένα [δωρεάν δοκιμή](https://releases.aspose.com/), αλλά για πλήρη λειτουργικότητα, θα χρειαστείτε μια άδεια χρήσης. Μπορείτε επίσης να αποκτήσετε μια [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) για σκοπούς αξιολόγησης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

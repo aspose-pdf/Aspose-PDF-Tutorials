@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create Accessible Tagged PDFs with Aspose.PDF for Java: Step-by-Step Guide
 
 Creating accessible PDF documents is essential for ensuring that everyone, including users with disabilities, can access your content effectively. This tutorial will guide you through the process of creating a tagged PDF document using Aspose.PDF for Java. By following these steps, you'll learn how to enhance accessibility and improve the structure of your PDF files.
@@ -184,11 +179,3 @@ Explore further by integrating more complex elements like lists or tables into y
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Start creating accessible PDFs today and enhance the reach of your documents!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

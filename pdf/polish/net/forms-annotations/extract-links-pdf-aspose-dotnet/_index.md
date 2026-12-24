@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ładować i iterować dokument PDF oraz wyodrębniać linki za pomocą Aspose.PDF dla .NET
 
 W dzisiejszej erze cyfrowej efektywne zarządzanie i wyodrębnianie informacji z plików PDF jest niezbędne zarówno dla firm, jak i deweloperów. Ten kompleksowy samouczek krok po kroku przeprowadzi Cię przez proces ładowania dokumentu PDF, przeglądania jego stron i wyodrębniania adnotacji hiperłączy za pomocą Aspose.PDF dla .NET.
@@ -170,12 +163,3 @@ A: Używaj bloków try-catch w kodzie i rejestruj szczegóły błędów w celu r
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dzięki temu przewodnikowi zyskasz umiejętności efektywnego zarządzania dokumentami PDF przy użyciu Aspose.PDF dla .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 中新增頁面印章：完整指南
 
 ## 介紹
@@ -153,11 +146,3 @@ license.SetLicense("path_to_your_license_file.lic");
 - **免費試用**：開始嘗試 [Aspose 免費試用](https://releases.aspose.com/pdf/net/) 
 
 我們希望本指南可以幫助您將頁面標記無縫整合到您的應用程式中。如果您發現它有用，請考慮與其他可能受益的人分享！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

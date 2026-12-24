@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 從 PDF 文件中提取文字：全面的 C# 指南
 
 ## 介紹
@@ -185,11 +178,3 @@ Console.WriteLine("\nText extracted successfully using text device from page of 
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 透過本指南，您現在可以使用 Aspose.PDF for .NET 實作和最佳化從 PDF 中提取文字。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

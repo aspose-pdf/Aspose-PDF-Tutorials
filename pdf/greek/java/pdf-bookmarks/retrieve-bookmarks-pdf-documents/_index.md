@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση σελιδοδεικτών από έγγραφα PDF
-
 
 ## Εισαγωγή
 
@@ -121,11 +114,3 @@ for (OutlineItem bookmark : bookmarks)
 ### Πού μπορώ να έχω πρόσβαση σε περαιτέρω τεκμηρίωση και υποστήριξη;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και υποστήριξη για το Aspose.PDF για Java στη διεύθυνση [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

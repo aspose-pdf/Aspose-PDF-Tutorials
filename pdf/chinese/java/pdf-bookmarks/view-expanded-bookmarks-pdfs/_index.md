@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 查看 PDF 中的扩展书签
-
 
 ## 介绍
 
@@ -90,11 +83,3 @@ pdfDocument.save("output.pdf");
 ### 有适用于 Java 的 Aspose.PDF 试用版吗？
 
 是的，您可以在做出购买决定之前试用 Aspose.PDF for Java 的免费评估版。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

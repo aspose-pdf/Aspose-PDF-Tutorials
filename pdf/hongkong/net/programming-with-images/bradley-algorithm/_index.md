@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bradley演算法
 
 ## 介紹
@@ -161,11 +155,3 @@ Bradley 演算法是一種二值化技術，它透過根據周圍環境確定每
 
 ### Bradley演算法適合OCR嗎？
 是的，Bradley 演算法經常用於 OCR 預處理，因為它可以增強掃描文件中文字的對比度。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí integrace obrázků v PDF: Podrobný návod k použití Aspose.PDF pro Javu
 
 ## Zavedení
@@ -212,11 +207,3 @@ Tato příručka se zabývala tím, jak přidávat obrázky do stávajících ne
 
 4. **Jak mám zpracovat výjimky při práci s Aspose.PDF?**
    - Použijte bloky try-catch ke správě IOExceptions nebo jiných výjimek, které mohou nastat během operací se soubory.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

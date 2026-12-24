@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 접근 가능한 태그가 지정된 PDF 만들기: 단계별 가이드
 
 접근성이 뛰어난 PDF 문서를 만드는 것은 장애가 있는 사용자를 포함한 모든 사람이 콘텐츠에 효과적으로 접근할 수 있도록 하는 데 필수적입니다. 이 튜토리얼에서는 Aspose.PDF for Java를 사용하여 태그가 지정된 PDF 문서를 만드는 과정을 안내합니다. 다음 단계를 따라 하면 접근성을 향상시키고 PDF 파일의 구조를 개선하는 방법을 배울 수 있습니다.
@@ -179,11 +174,3 @@ Aspose.PDF로 작업할 때:
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 오늘부터 접근 가능한 PDF를 만들어 문서의 도달 범위를 넓혀보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

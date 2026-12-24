@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyalarından Yer İşaretlerini Sil
-
 
 ## Java için Aspose.PDF kullanarak PDF Dosyalarından Yer İşaretlerini Silme Girişi
 
@@ -154,11 +147,3 @@ Java için Aspose.PDF ticari bir kütüphanedir ve belirli kullanımlar için li
 ### Aspose.PDF for Java ile ilgili daha fazla doküman ve kaynağı nerede bulabilirim?
 
 Java için Aspose.PDF'e ilişkin kapsamlı dokümanları ve kaynakları Aspose dokümantasyon bağlantısında bulabilirsiniz: [Java Belgeleri için Aspose.PDF](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

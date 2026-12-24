@@ -24,10 +24,6 @@ title: Thêm Đánh số Bates vào PDF bằng C# – Hướng dẫn đầy đ�
 url: /vi/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdfs-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Số Bates vào PDF bằng C# – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ cần **thêm số bates** vào một PDF nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—các đội ngũ pháp lý, kiểm toán viên và bất kỳ ai xử lý một lượng lớn tài liệu đều gặp khó khăn này thường xuyên. Tin tốt là gì? Chỉ với vài dòng C# bạn có thể tự động dán tem mỗi trang với một định danh tùy chỉnh, và bạn cũng sẽ học **cách thêm số trang tùy chỉnh** trong quá trình.
@@ -217,8 +213,3 @@ Chúng ta vừa khám phá cách **add bates numbering** vào PDF bằng C#. B�
 Bước tiếp theo? Hãy thử kết hợp với một bộ xử lý batch để duyệt qua một thư mục chứa nhiều PDF, hoặc thử nghiệm các tiền tố khác nhau cho mỗi loại vụ án. Bạn cũng có thể khám phá việc hợp nhất nhiều PDF sau khi đã đánh số—rất hữu ích cho việc tạo các bộ hồ sơ vụ án toàn diện.
 
 Có câu hỏi về các trường hợp đặc biệt, hoặc muốn biết cách nhúng các số vào chân trang thay vì đầu trang? Để lại bình luận, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

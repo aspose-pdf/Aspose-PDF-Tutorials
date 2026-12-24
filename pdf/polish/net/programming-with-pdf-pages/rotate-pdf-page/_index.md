@@ -46,23 +46,11 @@ og_description: Szybko odwróć trzecią stronę swojego PDF do góry nogami za 
 og_image_alt: Poradnik prezentujący kod, który obraca trzecią stronę PDF o 180 stopni przy użyciu Aspose.PDF for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obróć pojedynczą stronę PDF o 180 stopni przy użyciu Aspose.PDF
 W tym samouczku dowiesz się, jak obrócić trzecią stronę dokumentu PDF o 180 stopni przy użyciu Aspose.PDF for .NET. Przykład prowadzi przez wczytanie pliku PDF, wybranie strony 3, zastosowanie obrotu oraz zapis zaktualizowanego pliku. Takie podejście pozwala odwrócić wybraną stronę bez zmiany orientacji pozostałych stron.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pdf-page" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -100,12 +88,3 @@ A: Obrót jest stosowany wyłącznie do obiektu `PdfDocument` w pamięci; musisz
 
 **Q: Co się dzieje z adnotacjami lub polami formularza po obróceniu strony?**  
 A: SDK automatycznie przelicza pozycje adnotacji i pól formularza, aby pozostały prawidłowo wyrównane do nowej orientacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

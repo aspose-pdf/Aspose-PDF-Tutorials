@@ -5,20 +5,12 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorials zu PDF-Formularen und Anmerkungen für Aspose.PDF .NET
 
 Meistern Sie interaktive PDF-Funktionen mit unseren umfassenden Aspose.PDF-Tutorials zu Formularen und Anmerkungen für .NET-Entwickler. Diese praktischen Anleitungen zeigen Ihnen, wie Sie PDF-Formulare erstellen und ausfüllen, AcroForms- und XFA-Funktionen implementieren sowie Anmerkungen, Kommentare und Markup-Elemente hinzufügen und verwalten. Jedes Tutorial enthält detaillierte C#-Codebeispiele zum Erstellen interaktiver PDF-Dokumente, die Benutzereingaben, Zusammenarbeit und dynamische Inhaltspräsentation unterstützen.
 
 ## Verfügbare Tutorials
 
-
-{{< tutorial-card link="./exclude-annotations/" title="Side‑by‑Side‑PDF‑Vergleich ohne Anmerkungen mit Aspose.Pdf für .NET" imgSrc="./exclude-annotations/images/thumb.png" >}}
 ### [Hinzufügen von Formularfeldern zu PDFs mit Aspose.PDF für .NET: Ein umfassender Leitfaden](./add-pdf-form-fields-aspose-pdf-dotnet/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET Text, Kontrollkästchen, Kombinationsfelder, Listenfelder und mehrzeilige Felder zu PDFs hinzufügen. Diese Anleitung umfasst die Einrichtung, Codebeispiele und Integrationstipps.
 
@@ -36,7 +28,6 @@ Ein Code-Tutorial für Aspose.PDF Net
 
 ### [Textfelder zu PDF-Formularen hinzufügen mit Aspose.PDF für .NET: Ein umfassender Leitfaden](./add-textfields-pdf-aspose-dotnet-guide/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET dynamisch Textfelder zu vorhandenen PDF-Formularen hinzufügen und so Ihr Dokumentenmanagement einfach und präzise verbessern.
-
 
 ### [Automatisieren Sie das Ausfüllen von PDF-Formularen mit XML-Daten mithilfe von Aspose.PDF für .NET](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Erfahren Sie, wie Sie das Ausfüllen von PDF-Formularen mit Aspose.PDF und XML-Daten automatisieren. Folgen Sie dieser Anleitung für eine effiziente Implementierung, Leistungstipps und praktische Anwendungen.
@@ -278,7 +269,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET Zeichenbegrenzungen in PDF-Felder
 ### [PDF-Anmerkungen mit Aspose.PDF für .NET aktualisieren: Ein umfassender Leitfaden](./update-pdf-annotations-aspose-pdf-dotnet/)
 Erfahren Sie, wie Sie PDF-Anmerkungen mit Aspose.PDF für .NET programmgesteuert aktualisieren. Diese Anleitung enthält Tipps zur Einrichtung, Implementierung und Leistung.
 
-
 ## Weitere Ressourcen
 
 - [Aspose.PDF für Net-Dokumentation](https://docs.aspose.com/pdf/net/)
@@ -286,11 +276,3 @@ Erfahren Sie, wie Sie PDF-Anmerkungen mit Aspose.PDF für .NET programmgesteuert
 - [Laden Sie Aspose.PDF für Net herunter](https://releases.aspose.com/pdf/net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

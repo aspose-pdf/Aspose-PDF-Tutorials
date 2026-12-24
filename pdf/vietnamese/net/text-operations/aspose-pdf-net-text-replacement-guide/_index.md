@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc thay thế văn bản trong PDF với Aspose.PDF .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -171,11 +164,3 @@ A5: Truy cập diễn đàn Aspose tại [Hỗ trợ Aspose](https://forum.aspos
 - **Dùng thử miễn phí và Giấy phép tạm thời**: Bắt đầu dùng thử miễn phí hoặc đăng ký giấy phép tạm thời [đây](https://releases.aspose.com/pdf/net/) hoặc [đây](https://purchase.aspose.com/temporary-license/)
 
 Chúng tôi hy vọng bạn thấy hướng dẫn này hữu ích. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

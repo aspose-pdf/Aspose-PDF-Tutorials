@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # BMPに変換
 
 ## 導入
@@ -47,7 +41,6 @@ using System;
 
 まず最初に、PDFドキュメントへのパスを定義します。これにより、残りの処理がスムーズに進むようになります。ファイルの保存先ディレクトリは、シンプルな変数に格納します。
 
-
 ```csharp
 // ドキュメント ディレクトリへのパス。
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -59,7 +52,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 ファイルパスを定義したので、Aspose.PDFの `Document` オブジェクト。このオブジェクトを使用すると、PDF を操作して画像形式に変換できます。
 
-
 ```csharp
 // ドキュメントを開く
 Document pdfDocument = new Document(dataDir + "AddImage.pdf");
@@ -70,7 +62,6 @@ Document pdfDocument = new Document(dataDir + "AddImage.pdf");
 ## ステップ3: PDFページをループする
 
 PDFは複数のページを持つことができますよね？そこで、各ページをループ処理して、個別にBMP画像に変換する必要があります。こうすることで、ページごとに別々の画像が得られます。
-
 
 ```csharp
 for (int pageCount = 1; pageCount <= pdfDocument.Pages.Count; pageCount++)
@@ -85,7 +76,6 @@ for (int pageCount = 1; pageCount <= pdfDocument.Pages.Count; pageCount++)
 
 次に、各ページごとに、 `FileStream` 出力BMPファイルを処理します。各画像にはページ番号に基づいて動的に名前が付けられます。
 
-
 ```csharp
 using (FileStream imageStream = new FileStream("image" + pageCount + "_out" + ".bmp", FileMode.Create))
 {
@@ -99,7 +89,6 @@ using (FileStream imageStream = new FileStream("image" + pageCount + "_out" + ".
 
 PDFをBMPに変換する前に、出力画像の解像度を定義する必要があります。画質とファイルサイズのバランスが取れた300DPI（ドット/インチ）に設定します。
 
-
 ```csharp
 // 解決オブジェクトを作成する
 Resolution resolution = new Resolution(300);
@@ -110,7 +99,6 @@ Resolution resolution = new Resolution(300);
 ## ステップ6: BMPデバイスを作成する
 
 さあ、魔法のパートです！ `BmpDevice` 解像度をパラメータとして受け取るオブジェクトです。このデバイスはPDFページをBMP画像に変換する役割を担います。
-
 
 ```csharp
 // 指定された属性を持つBMPデバイスを作成する
@@ -123,7 +111,6 @@ BmpDevice bmpDevice = new BmpDevice(resolution);
 
 すべての設定が完了したら、PDFページをBMP画像に変換して保存します。 `FileStream`. このステップですべてのアクションが起こります。
 
-
 ```csharp
 // 特定のページを変換し、画像をストリームに保存します
 bmpDevice.Process(pdfDocument.Pages[pageCount], imageStream);
@@ -134,7 +121,6 @@ bmpDevice.Process(pdfDocument.Pages[pageCount], imageStream);
 ## ステップ8: ストリームを閉じる
 
 BMP画像を保存したら、 `FileStream` すべてのデータがファイルに書き込まれ、リソースが適切に解放されることを確認します。
-
 
 ```csharp
 // ストリームを閉じる
@@ -163,11 +149,3 @@ Aspose.PDFは無料版でも一部機能制限付きでご利用いただけま�
 
 ### 暗号化された PDF をどのように処理すればよいですか?
 Aspose.PDF では、ドキュメントを読み込む際に正しいパスワードを入力すると、暗号化された PDF を開くことができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

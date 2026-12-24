@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان البحث عن نصوص PDF باستخدام التعبيرات العادية باستخدام Aspose.PDF .NET
 
 **مقدمة**
@@ -185,11 +178,3 @@ using Aspose.Pdf;
 - **يدعم:** [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 سيزودك هذا الدليل الشامل بالمعرفة اللازمة لدمج عمليات البحث النصية القائمة على التعابير العادية في مهام معالجة ملفات PDF باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 将 Excel 工作表转换为 PDF 表格
 
 在当今数据驱动的世界中，将 Excel 工作表转换为更易于访问和移植的格式（例如 PDF）对于跨平台和设备无缝共享信息至关重要。本指南将指导您使用 Aspose.PDF for .NET 将 Excel 工作表数据导出到 PDF 表。Aspose.PDF for .NET 是一个功能强大的库，可简化 .NET 环境中的文档创建和操作。
@@ -190,12 +183,3 @@ pdfDocument.Save("Exceldata_toPdf_table.pdf");
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 通过利用这些资源和本教程中的知识，您将能够将 Excel 转 PDF 功能集成到您的 .NET 应用程序中。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

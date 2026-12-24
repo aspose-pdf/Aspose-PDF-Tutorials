@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση γλώσσας και τίτλου
 
 ## Εισαγωγή
@@ -164,7 +158,6 @@ document.Save(dataDir + "SetupLanguageAndTitle.pdf");
 
 Η δημιουργία PDF με ετικέτες με το Aspose.PDF για .NET δεν αφορά μόνο τον προγραμματισμό. Πρόκειται για το να κάνετε τα έγγραφά σας προσβάσιμα και φιλικά προς όλους τους αναγνώστες. Έχετε μάθει πώς να ορίζετε τίτλους, γλώσσες, ακόμη και πώς να προσθέτετε αρκετές πολύγλωσσες παραγράφους στο PDF σας. Με αυτές τις δεξιότητες, είστε σε καλό δρόμο για την παραγωγή ψηφιακού περιεχομένου χωρίς αποκλεισμούς. 
 
-
 ## Συχνές ερωτήσεις
 
 ### Τι είναι ένα PDF με ετικέτες;
@@ -181,11 +174,3 @@ document.Save(dataDir + "SetupLanguageAndTitle.pdf");
 
 ### Πού μπορώ να βρω περισσότερες πληροφορίες για το Aspose.PDF;
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και υποστήριξη για το Aspose.PDF [εδώ](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

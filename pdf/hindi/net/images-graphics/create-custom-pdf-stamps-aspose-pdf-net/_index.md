@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET में Aspose.PDF के साथ कस्टम PDF स्टैम्प बनाएं: एक डेवलपर गाइड
 
 ## परिचय
@@ -225,11 +218,3 @@ fileStamp.Close(); // PdfFileStamp ऑब्जेक्ट को बंद क
 - **सहयता मंच**: [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड का पालन करके, आप अपनी परियोजनाओं में .NET के लिए Aspose.PDF का उपयोग शुरू करने के लिए अच्छी तरह से सुसज्जित हो जाएंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,11 +53,6 @@ url: /fr/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment récupérer les signets PDF Java avec Aspose.PDF pour Java
 
 ## Introduction
@@ -229,9 +224,3 @@ A : Utilisez `outlineItem.setTitle("New Title")` puis appelez `document.save("up
 - [Maîtriser l’extraction et l’enregistrement des métadonnées PDF avec Aspose.PDF pour Java](/pdf/java/metadata-document-info/aspose-pdf-java-metadata-extraction-saves/)
 - [Comment créer des signets PDF et gérer la navigation avec Aspose.PDF pour Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Comment importer des signets dans des PDF avec Aspose.PDF pour Java](/pdf/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

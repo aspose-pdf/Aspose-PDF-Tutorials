@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elemento della tabella di stile
 
 ## Introduzione
@@ -198,11 +192,3 @@ Sì, puoi personalizzare singole righe o celle regolandone le `TextState` O `Bac
 
 ### Qual è il vantaggio di utilizzare contenuti taggati?
 I contenuti taggati migliorano l'accessibilità dei documenti e contribuiscono a garantire la conformità con standard come PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

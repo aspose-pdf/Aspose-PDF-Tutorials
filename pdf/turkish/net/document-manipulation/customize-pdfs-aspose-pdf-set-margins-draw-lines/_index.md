@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF ile PDF'leri Özelleştirme: Sayfa Kenar Boşluklarını Ayarlama ve Çizgiler Çizme
 
 ## giriiş
@@ -175,11 +168,3 @@ Aspose.PDF ile çalışırken aşağıdakileri göz önünde bulundurun:
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET ile PDF oluşturma ve özelleştirme konusunda ustalaşma yolculuğunuza çıkın ve bugün güçlü özelliklerinden yararlanın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

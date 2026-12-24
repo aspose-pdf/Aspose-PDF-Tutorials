@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF フォーム データを XML にエクスポートする
 ## 導入
 PDFフォームデータをXML形式に変換したいとお考えですか？ワークフローの自動化、データベースへのデータ統合、データアクセシビリティの向上など、目的が何であれ、PDFデータをXMLにエクスポートすることは極めて重要なタスクです。この包括的なガイドでは、シームレスなPDF操作に特化した堅牢なライブラリであるAspose.PDF for .NETを使用して、これを実現する方法を説明します。
@@ -162,11 +155,3 @@ Aspose.PDF for .NET を使用する場合は、パフォーマンスを向上さ
 - **無料トライアル**： [Aspose を試してみる](https://releases.aspose.com/pdf/net/)
 - **一時ライセンス**： [リクエストはこちら](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: حفظ ملف PDF مُحسّن في C# – تقليل الحجم وتنظ
 url: /ar/net/performance-optimization/save-optimized-pdf-in-c-reduce-size-clean-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ PDF مُحسّن – دليل C# كامل
 
 هل تساءلت يومًا كيف **تحفظ PDF مُحسّن** دون قضاء ساعات في تعديل الإعدادات؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يصبح ملف PDF المُولد بحجم عدة ميغابايت، أو عندما تترك الموارد المتبقية الملف منتفخًا. الخبر السار؟ ببضع أسطر يمكنك تنظيف صفحة PDF، تقليل حجم الملف، والحصول على مستند خفيف وجاهز للإنتاج.
@@ -210,8 +206,3 @@ class PdfOptimizer
 **الخطوات التالية** التي قد تستكشفها تشمل معالجة دفعات من المجلدات بالكامل، دمج المحسّن في API لـ ASP.NET، أو تجربة حماية كلمة المرور بعد الضغط. كل هذه المواضيع توسّع المفاهيم التي ناقشناها—فلا تتردد في التجربة ومشاركة ما توصلت إليه.
 
 هل لديك أسئلة أو ملف PDF صعب يرفض الانخفاض؟ اترك تعليقًا أدناه، ولنحل المشكلة معًا. برمجة سعيدة، واستمتع بملفات PDF الأخف!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

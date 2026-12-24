@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Search and Extract Text Using Regular Expressions with Aspose.PDF for Java
 
 ## Introduction
@@ -179,11 +174,3 @@ While Aspose.PDF is powerful, some complex layouts or non-standard fonts may pos
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Experiment with Aspose.PDF for Java today and streamline your PDF processing tasks!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

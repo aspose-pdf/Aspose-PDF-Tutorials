@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.PDF를 사용하여 JavaScript로 PDF 양식 개선
 ## 소개
 입력 유효성 검사나 사용자 지정 서식과 같은 기능을 사용하여 PDF 양식에 상호 작용 기능을 추가하고 싶으신가요? 많은 개발자가 PDF 양식 필드에 동적 동작을 구현하는 데 어려움을 겪습니다. 이 가이드는 강력한 Aspose.PDF for .NET 라이브러리를 사용하여 PDF 양식 필드에 JavaScript 동작을 설정하는 방법을 안내하여 문서를 더욱 상호 작용적이고 사용자 친화적으로 만들어 줍니다.
@@ -153,11 +146,3 @@ PDF 내에서 더욱 구체적인 사용자 정의 및 자동화를 위해 Aspos
 - **무료 체험**: [Aspose.PDF 무료 평가판](https://releases.aspose.com/pdf/net/)
 - **임시 면허**: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼 지원](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

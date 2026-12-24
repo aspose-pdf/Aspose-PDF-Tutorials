@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add an Image Stamp to the Footer of a PDF Using Aspose.PDF .NET
 
 ## Introduction
@@ -175,12 +168,3 @@ We encourage you to try implementing this solution in your projects and explore 
 - **Support Forum:** [Aspose PDF Community Support](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey to enhance your PDF documents with Aspose.PDF for .NET, and take advantage of its powerful features today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

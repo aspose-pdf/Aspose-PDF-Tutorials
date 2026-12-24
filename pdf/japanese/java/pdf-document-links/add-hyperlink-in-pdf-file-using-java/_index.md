@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFファイルにハイパーリンクを追加する
-
 
 ## Javaを使用してPDFファイルにハイパーリンクを追加する方法の紹介
 
@@ -107,11 +100,3 @@ Aspose.PDF for Java には、無料試用版と、追加機能とサポートが
 ### PDF 内のハイパーリンクの外観をカスタマイズするにはどうすればよいですか?
 
 ハイパーリンクの色、境界線のスタイル、強調表示などのさまざまなプロパティを設定して、ハイパーリンクの外観をカスタマイズできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

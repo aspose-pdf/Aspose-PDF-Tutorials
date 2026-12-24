@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách trích xuất văn bản được tô sáng từ PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -203,11 +196,3 @@ A: Sử dụng NuGet để cài đặt gói, sau đó thêm các lệnh using c�
 - **Ủng hộ**: [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu triển khai các tính năng này ngay hôm nay và khai thác toàn bộ sức mạnh của thao tác PDF với Aspose.PDF cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

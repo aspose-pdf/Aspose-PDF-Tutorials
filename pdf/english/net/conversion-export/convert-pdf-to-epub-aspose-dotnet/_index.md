@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Convert PDF to EPUB with Aspose.PDF for .NET: Developer's Guide
 
 ## Introduction
@@ -156,11 +149,3 @@ Ready to give it a try? Implement the solution today!
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Happy converting! If you have further questions, feel free to explore the resources and join the community discussions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

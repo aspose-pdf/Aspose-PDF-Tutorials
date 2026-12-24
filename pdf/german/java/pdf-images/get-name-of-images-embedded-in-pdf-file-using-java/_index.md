@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abrufen der Namen von in PDF-Dateien eingebetteten Bildern mithilfe von Java
 
 ## Einführung
@@ -106,11 +100,3 @@ Wenn Sie auf Probleme stoßen oder Fragen zur Verwendung von Aspose.PDF für Jav
 ### Ist die Verwendung von Aspose.PDF für Java kostenlos?
 
 Aspose.PDF für Java ist eine kommerzielle Bibliothek mit einer kostenlosen Testversion. Sie können die Funktionen während der Testphase testen und anschließend den Erwerb einer Lizenz für die weitere Nutzung in Erwägung ziehen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

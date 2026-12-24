@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 PDF 문서에서 테이블 만들기 및 스타일 지정
 
 ## 소개
@@ -212,11 +207,3 @@ A: 네, 사용하세요 `setColSpan` 여러 열에 걸쳐 테이블 헤더나 �
 
 **질문 5: Aspose.PDF for Java를 사용하여 PDF로 표를 만들 때 대용량 데이터 세트를 어떻게 처리합니까?**
 답변: 필요한 경우 데이터를 페이지별로 나누고 효율적인 메모리 관리 기술을 활용하여 성능을 최적화합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guide to Removing Hyperlinks from PDFs Using Aspose.PDF for .NET
 
 ## Introduction
@@ -207,11 +200,3 @@ A5: Double-check that annotations are correctly identified and deleted before sa
 - **Free Trial:** [Get Started](https://releases.aspose.com/pdf/net/)
 - **Temporary License:** [Obtain Temporarily](https://purchase.aspose.com/temporary-license/)
 - **Support Forum:** [Ask Questions](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

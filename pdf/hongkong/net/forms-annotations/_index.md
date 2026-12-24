@@ -5,20 +5,12 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET 的 PDF 表單和註解教學
 
 透過我們為 .NET 開發人員提供的全面的 Aspose.PDF 表單和註解教學掌握 PDF 互動功能。這些實用指南向您展示如何建立和填充 PDF 表單、實現 AcroForms 和 XFA 功能、新增和管理註釋、評論和標記元素。每個教學課程都提供了詳細的 C# 程式碼範例，用於建立支援使用者輸入、協作和動態內容呈現的互動式 PDF 文件。
 
 ## 可用教程
 
-
-{{< tutorial-card link="./exclude-annotations/" title="使用 Aspose.Pdf for .NET 進行排除註解的並排 PDF 比較" imgSrc="./exclude-annotations/images/thumb.png" >}}
 ### [使用 Aspose.Pdf for .NET 向 PDF 新增表單欄位：綜合指南](./add-pdf-form-fields-aspose-pdf-dotnet/)
 了解如何使用 Aspose.PDF for .NET 為 PDF 新增文字、核取方塊、組合方塊、列錶框和多行欄位。本指南涵蓋設定、程式碼範例和整合技巧。
 
@@ -36,7 +28,6 @@ Aspose.PDF Net 程式碼教學
 
 ### [使用 Aspose.PDF for .NET 將文字欄位新增至 PDF 表單：綜合指南](./add-textfields-pdf-aspose-dotnet-guide/)
 了解如何使用 Aspose.PDF for .NET 動態地將文字欄位新增至現有 PDF 表單，輕鬆、精確地增強文件管理。
-
 
 ### [使用 Aspose.PDF for .NET 自動填入 XML 數據](./import-xml-data-pdf-forms-aspose-pdf-net/)
 了解如何使用 Aspose.PDF 和 XML 資料自動填入 PDF 表單。遵循本指南可獲得高效實施、效能提示和實際應用。
@@ -233,7 +224,6 @@ Aspose.PDF Net 程式碼教學
 ### [使用 Aspose.PDF for .NET 掌握 PDF 欄位操作：開發人員綜合指南](./aspose-pdf-net-mastering-field-manipulation-guide/)
 學習使用 Aspose.PDF for .NET 自動讀取、新增、修改和刪除 PDF 中的欄位。非常適合希望簡化文件工作流程的開發人員。
 
-
 ### [使用 Aspose.PDF 掌握 .NET 中阿拉伯文字的 PDF 表單操作](./aspose-pdf-net-arabic-text-manipulation/)
 了解如何使用 Aspose.PDF for .NET 有效率地載入和修改包含阿拉伯文本的 PDF 表單。輕鬆簡化您的多語言文件處理。
 
@@ -276,7 +266,6 @@ Aspose.PDF Net 程式碼教學
 ### [使用 Aspose.PDF for .NET 更新 PDF 註解：綜合指南](./update-pdf-annotations-aspose-pdf-dotnet/)
 了解如何使用 Aspose.PDF for .NET 以程式設計方式更新 PDF 註解。本指南涵蓋設定、實作和效能技巧。
 
-
 ## 其他資源
 
 - [Aspose.PDF 用於網頁文檔](https://docs.aspose.com/pdf/net/)
@@ -284,11 +273,3 @@ Aspose.PDF Net 程式碼教學
 - [下載 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

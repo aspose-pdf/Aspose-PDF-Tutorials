@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekstrak Bookmark dari PDF menggunakan Aspose.PDF .NET: Panduan Pengembang
 
 ## Perkenalan
@@ -174,11 +167,3 @@ Siap untuk menyelami lebih dalam? Terapkan solusi ini dalam proyek Anda hari ini
 - **Forum Dukungan**: [Ajukan pertanyaan atau laporkan masalah](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda untuk menguasai ekstraksi penanda PDF hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

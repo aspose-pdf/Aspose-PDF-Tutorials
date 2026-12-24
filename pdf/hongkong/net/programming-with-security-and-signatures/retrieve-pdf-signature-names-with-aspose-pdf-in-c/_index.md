@@ -49,10 +49,6 @@ title: 在 C# 中使用 Aspose.PDF 取得 PDF 簽名名稱
 url: /zh-hant/net/programming-with-security-and-signatures/retrieve-pdf-signature-names-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用 Aspose.PDF 取得 PDF 簽名名稱
 
 是否曾需要 **取得 PDF 簽名名稱**，卻不確定要使用哪個 API 呼叫？你並不孤單——許多開發者在處理已簽署的 PDF 時都會碰到這個問題。好消息是，使用 Aspose.PDF for .NET，你可以在 C# 中載入 PDF 文件，僅用幾行程式碼就把所有簽名欄位名稱抓出來。
@@ -249,8 +245,3 @@ foreach (var name in signatureNames)
 - [從 PDF 中擷取數位簽章資訊（Aspose.PDF）](/pdf/english/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [從 PDF 中擷取數位簽章資訊（Aspose Pdf）](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [從 PDF 中擷取數位簽章資訊（Aspose Pdf）](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

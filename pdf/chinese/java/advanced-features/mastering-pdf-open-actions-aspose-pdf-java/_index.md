@@ -63,11 +63,6 @@ url: /zh/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose PDF Java 控制 PDF 打开行为 – 高级指南
 
 控制 PDF 打开时的行为——即 **PDF open behavior**——可以显著提升终端用户体验。在本 **aspose pdf java tutorial** 中，您将学习如何加载 PDF、删除其默认打开动作，并使用 **Aspose.PDF for Java** 保存结果。无论您是在构建自定义查看器、自动化报告流水线，还是电子学习平台，掌握 PDF 打开行为都能让您对文档呈现进行精确控制。
@@ -231,16 +226,8 @@ A: Apache PDFBox 和 iText 可以操作打开动作，但可能需要更底层�
 **测试环境：** Aspose.PDF for Java 25.3  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [Aspose.PDF Java 教程：打开、加载 PDF 并有效访问 XMP 元数据](/pdf/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/)
 - [使用 Aspose.PDF for Java 在 PDF 中创建目录（TOC）：开发者指南](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [使用 Aspose.PDF for Java 通过 AES-256 加密 PDF：分步指南](/pdf/java/security-permissions/encrypt-pdf-aes-256-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

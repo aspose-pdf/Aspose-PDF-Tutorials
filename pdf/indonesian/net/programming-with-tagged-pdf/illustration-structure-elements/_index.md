@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elemen Struktur Ilustrasi
 
 ## Perkenalan
@@ -141,11 +135,3 @@ Ya, Aspose.PDF adalah pustaka berbayar, tetapi Anda bisa mendapatkannya [lisensi
 
 ### Apakah mungkin untuk mengubah elemen gambar setelah membuat PDF?
 Setelah PDF disimpan, Anda tidak dapat mengubahnya secara langsung, tetapi Anda dapat membuka kembali dokumen tersebut, membuat perubahan, dan menyimpannya lagi menggunakan Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

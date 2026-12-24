@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εξαγάγετε πληροφορίες σελίδας PDF και να αποδώσετε εικόνες χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -243,12 +236,3 @@ using (Bitmap bitmap = new Bitmap(595, 842))
 
 **Ε: Ποιες μορφές εικόνας υποστηρίζονται από το Aspose.PDF για .NET;**
 Α: Υποστηρίζονται κοινές μορφές όπως PNG, JPEG, BMP και TIFF. Ανατρέξτε στην επίσημη τεκμηρίωση για μια πλήρη λίστα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

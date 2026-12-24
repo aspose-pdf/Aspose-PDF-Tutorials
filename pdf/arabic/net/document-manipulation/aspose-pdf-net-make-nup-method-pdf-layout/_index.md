@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان أسلوب MakeNUp في Aspose.PDF .NET لإنشاء تخطيطات PDF فعّالة
 
 ## مقدمة
@@ -151,11 +144,3 @@ pdfEditor.Dispose();
 - **شراء:** احصل على ترخيص للوصول الكامل للميزات في [موقع شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية:** ابدأ بفترة تجريبية مجانية لتقييم الميزات من خلال زيارة [صفحة التحميل](https://releases.aspose.com/pdf/net/).
 - **رخصة مؤقتة:** احصل على ترخيص مؤقت من خلال هذا [وصلة](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

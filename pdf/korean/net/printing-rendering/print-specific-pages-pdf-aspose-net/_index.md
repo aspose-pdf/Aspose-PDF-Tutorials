@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C#에서 Aspose.PDF for .NET을 사용하여 PDF에서 특정 페이지를 인쇄하는 방법
 
 ## 소개
@@ -179,12 +172,3 @@ Aspose.PDF의 다른 기능(문서 편집이나 병합 등)을 살펴보고 응�
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET을 사용하여 PDF 인쇄 기능을 더욱 심화하고 향상시킬 수 있는 리소스를 살펴보세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

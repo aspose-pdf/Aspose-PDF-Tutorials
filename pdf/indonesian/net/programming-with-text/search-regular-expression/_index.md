@@ -7,12 +7,6 @@
 "weight": 440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cari Ekspresi Reguler Dalam File PDF
 
 ## Perkenalan
@@ -154,11 +148,3 @@ Ya, Aspose.PDF memungkinkan Anda untuk menyorot atau bahkan mengganti teks setel
 
 ### Bagaimana cara menangani kesalahan jika pola tidak ditemukan?
 Jika tidak ada kecocokan yang ditemukan, `TextFragmentCollection` akan kosong. Anda dapat menangani skenario ini dengan pemeriksaan sederhana sebelum mengulang hasil.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

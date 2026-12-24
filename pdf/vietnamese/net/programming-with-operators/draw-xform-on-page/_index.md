@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vẽ XForm Trên Trang
 
 ## Giới thiệu
@@ -199,11 +193,3 @@ Trong khi Aspose.PDF cung cấp bản dùng thử miễn phí, nó yêu cầu gi
 
 ### Tôi có thể tìm tài liệu chi tiết hơn ở đâu?
 Bạn có thể tìm thấy tài liệu Aspose.PDF đầy đủ [đây](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Umfassender Leitfaden zum PDF-Splitting in .NET mit Aspose.PDF
 
 Im digitalen Zeitalter ist effizientes Dokumentenmanagement für Unternehmen und Privatpersonen gleichermaßen entscheidend. Ob umfangreiche Berichte oder segmentierte Daten: Das Aufteilen von PDF-Dateien in kleinere Abschnitte kann die Produktivität deutlich steigern. Diese Anleitung führt Sie durch die Handhabung von Dateiströmen und das Aufteilen von Seiten in PDFs mit Aspose.PDF .NET.
@@ -148,11 +141,3 @@ Sind Sie bereit, Ihr Dokumentenmanagement auf die nächste Stufe zu heben? Imple
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Begeben Sie sich noch heute auf die Reise, um mit Aspose.PDF für .NET ein Experte für die PDF-Bearbeitung zu werden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

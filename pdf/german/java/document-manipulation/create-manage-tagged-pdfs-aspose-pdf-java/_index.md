@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und Verwalten getaggter PDFs mit Aspose.PDF für Java: Verbessern Sie die Zugänglichkeit Ihrer Dokumente
 
 ## Einführung
@@ -195,11 +190,3 @@ Das Erstellen getaggter PDFs mit Aspose.PDF für Java ist eine leistungsstarke M
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

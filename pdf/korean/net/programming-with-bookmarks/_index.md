@@ -6,12 +6,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 북마크를 사용한 프로그래밍
 
 Aspose.PDF for .NET의 북마크 프로그래밍 튜토리얼은 PDF 문서에서 북마크를 조작하고 관리하는 방법을 단계별로 안내합니다. PDF 파일을 더 쉽게 탐색하고 정리할 수 있도록 북마크를 생성, 편집 및 삭제하는 방법을 알아보세요.
@@ -32,11 +26,3 @@ Aspose.PDF for .NET의 북마크 프로그래밍 튜토리얼은 PDF 문서에�
 | [PDF 파일 확대/축소 상속](./inherit-zoom/) | Aspose.PDF for .NET을 사용하여 PDF 파일에서 확대/축소를 상속하는 방법을 단계별 가이드를 통해 알아보세요. PDF 보기 환경을 더욱 개선해 보세요. |  
 | [PDF 파일의 북마크 업데이트](./update-bookmarks/) | 이 가이드를 통해 Aspose.PDF for .NET을 사용하여 PDF 파일의 북마크를 업데이트하는 방법을 알아보세요. PDF 북마크를 효과적으로 수정하려는 개발자에게 적합합니다. |  
 | [PDF 파일에서 자식 북마크 업데이트](./update-child-bookmarks/) Aspose.PDF for .NET을 사용하여 PDF 파일의 자식 북마크를 업데이트하는 방법을 단계별 가이드를 통해 알아보세요. PDF 탐색 기능을 향상시켜 보세요. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

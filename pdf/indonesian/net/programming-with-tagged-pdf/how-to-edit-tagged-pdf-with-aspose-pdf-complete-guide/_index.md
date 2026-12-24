@@ -30,10 +30,6 @@ title: Cara Mengedit PDF Ber‑tag dengan Aspose.Pdf – Panduan Lengkap
 url: /id/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengedit PDF Ber‑tag dengan Aspose.Pdf – Panduan Lengkap
 
 Pernah bertanya‑tanya **bagaimana cara mengedit PDF ber‑tag** tanpa merusak strukturnya? Mungkin Anda perlu menyisipkan catatan tersembunyi, menyesuaikan tag aksesibilitas, atau sekadar memindahkan sepotong teks untuk kepatuhan. Apa pun kebutuhannya, Anda berada di tempat yang tepat. Pada tutorial ini kami akan menunjukkan contoh praktis menggunakan **Aspose.Pdf**, memperlihatkan esensi *pengeditan PDF ber‑tag* sambil menjaga alur logis dokumen tetap utuh.
@@ -217,8 +213,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Membuat PDF Ber‑tag dengan Gambar di .NET Menggunakan Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
 - [Cara Membuat PDF Ber‑tag dengan Aspose.PDF untuk .NET: Panduan Lanjutan](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [Cara Membuat PDF Ber‑tag dengan Aspose.PDF untuk .NET: Tingkatkan Aksesibilitas](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

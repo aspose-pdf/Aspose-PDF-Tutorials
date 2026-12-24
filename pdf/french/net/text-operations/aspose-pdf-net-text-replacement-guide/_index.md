@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser le remplacement de texte dans les PDF avec Aspose.PDF .NET : Guide du développeur
 
 ## Introduction
@@ -171,11 +164,3 @@ A5 : Visitez les forums Aspose à l'adresse [Assistance Aspose](https://forum.a
 - **Essai gratuit et licence temporaire**: Commencez avec l'essai gratuit ou demandez une licence temporaire [ici](https://releases.aspose.com/pdf/net/) ou [ici](https://purchase.aspose.com/temporary-license/)
 
 Nous espérons que ce guide vous a été utile. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

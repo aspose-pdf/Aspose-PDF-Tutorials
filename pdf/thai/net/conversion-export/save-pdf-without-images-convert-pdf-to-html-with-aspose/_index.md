@@ -39,10 +39,6 @@ title: บันทึก PDF โดยไม่มีรูปภาพ – แ
 url: /th/net/conversion-export/save-pdf-without-images-convert-pdf-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก PDF โดยไม่มีรูปภาพ – แปลง PDF เป็น HTML ด้วย Aspose
 
 เคยสงสัยไหมว่า **บันทึก PDF โดยไม่มีรูปภาพ** อย่างไรเมื่อคุณต้องการเวอร์ชัน HTML สำหรับหน้าเว็บที่เบา? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาจำนวนมากเจออุปสรรคเมื่อรูปภาพที่ฝังใน PDF ทำให้ผลลัพธ์บวมโดยเฉพาะสำหรับเว็บไซต์แบบ mobile‑first  
@@ -242,8 +238,3 @@ class PdfToHtmlWithoutImages
 - [การแปลง PDF เป็น HTML ด้วย Aspose.PDF .NET&#58; บันทึกรูปภาพเป็น PNG ภายนอก](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
 - [แปลง PDF เป็น HTML ใน .NET พร้อมเส้นทางรูปภาพที่กำหนดเองโดยใช้ Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
 - [คู่มือฉบับสมบูรณ์&#58; แปลง PDF เป็น HTML ด้วย Aspose.PDF .NET พร้อมกลยุทธ์กำหนดเอง](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

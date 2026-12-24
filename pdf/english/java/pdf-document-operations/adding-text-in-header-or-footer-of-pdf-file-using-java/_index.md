@@ -7,14 +7,7 @@ weight: 14
 url: /java/pdf-document-operations/adding-text-in-header-or-footer-of-pdf-file-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adding Text in Header or Footer of PDF File using Java
-
 
 ## Introduction to Adding Text in Header or Footer of PDF File using Java
 
@@ -94,11 +87,3 @@ Absolutely! Aspose.PDF for Java allows you to add dynamic content like page numb
 ### Where can I find more information and examples for Aspose.PDF for Java?
 
 You can explore the Aspose.PDF for Java documentation at [here](https://reference.aspose.com/pdf/java/) for in-depth information and code samples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

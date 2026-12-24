@@ -75,10 +75,6 @@ url: /th/java/advanced-features/accessible-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำแท็ก PDF ใน Java ด้วย Aspose.PDF – คู่มือเต็ม
 
 ในบทแนะนำที่ครอบคลุมนี้ คุณจะได้เรียนรู้ **วิธีทำแท็ก PDF** ด้วย Aspose.PDF สำหรับ Java เพื่อสร้างไฟล์ที่เข้าถึงได้เต็มรูปแบบซึ่งสอดคล้องกับข้อกำหนดการเข้าถึง PDF ของ WCAG เราจะอธิบายการตั้งชื่อเรื่อง PDF, การกำหนดภาษาของเอกสาร, และการสร้าง **PDF ที่มีแท็ก** พร้อมโครงสร้างหัวข้อ (H1‑H6) และย่อหน้าที่เหมาะสมเพื่อให้โปรแกรมอ่านหน้าจอสามารถนำทางไฟล์ของคุณได้อย่างราบรื่น ในตอนท้ายคุณจะทราบวิธี **เพิ่มข้อความแทนภาพ pdf** สำหรับรูปภาพและ **เพิ่มย่อหน้า pdf java** เพื่อสร้างเนื้อหาที่สมบูรณ์และเข้าถึงได้
@@ -309,10 +305,3 @@ document.save(outputDir + "/InlineStructureElements.pdf");
 - [สร้าง PDF ที่มีแท็กและเข้าถึงได้ด้วย Aspose.PDF สำหรับ Java: คู่มือขั้นตอนต่อขั้นตอน](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [สร้าง PDF ที่เข้าถึงได้พร้อมภาพโดยใช้ Aspose.PDF สำหรับ Java: คู่มือครบถ้วนสำหรับการสร้าง PDF ที่มีแท็ก](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [สร้างและจัดการ PDF ที่มีแท็กด้วย Aspose.PDF สำหรับ Java: ปรับปรุงการเข้าถึงในเอกสารของคุณ](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

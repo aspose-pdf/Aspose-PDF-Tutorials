@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat anotaci PDF
 
 ## Zavedení
@@ -134,11 +128,3 @@ Ano, anotace lze odstranit pomocí `Annotations.Delete` metoda poskytnutá soubo
 
 ### Potřebuji licenci k používání Aspose.PDF pro .NET?
 Ano, abyste odemkli všechny funkce a vyhnuli se jakýmkoli omezením, budete potřebovat [licence](https://purchase.aspose.com/buy)Můžete také získat [dočasná licence](https://purchase.aspose.com/temporary-license/) pro hodnocení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

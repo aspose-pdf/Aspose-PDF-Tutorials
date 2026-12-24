@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Különböző fejlécek hozzáadása egy PDF fájlhoz Java használatával
-
 
 ## Bevezetés a különböző fejlécek hozzáadásához egy PDF fájlhoz Java használatával
 
@@ -118,11 +111,3 @@ Igen, az Aspose.PDF for Java érvényes licencet igényel a termelési környeze
 ### Hol találok további példákat és dokumentációt az Aspose.PDF for Java-hoz?
 
 A részletes dokumentációt és példákat itt tekintheti meg: [Aspose.PDF Java API referenciákhoz](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

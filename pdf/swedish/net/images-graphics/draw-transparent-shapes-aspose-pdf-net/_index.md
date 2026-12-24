@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man ritar genomskinliga former i PDF-filer med Aspose.PDF .NET
 
 ## Introduktion
@@ -226,11 +219,3 @@ Genom att följa den här handledningen har du lärt dig hur du ritar transparen
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Genom att utforska dessa resurser kan du fördjupa din förståelse och utöka dina möjligheter med Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,23 +50,11 @@ og_description: 使用 Aspose.Pdf for .NET 的 AES‑256 加密和密码，确�
 og_image_alt: 截图显示使用 Aspose.Pdf for .NET 加密 PDF 并将其限制为仅表单填写的步骤
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Pdf for .NET 对 PDF 进行仅表单填写的 AES‑256 加密
 本教程展示如何保护已有的 PDF，使用户只能填写表单。它演示了使用 Aspose.Pdf for .NET 打开文档、将权限限制为表单填写、应用 AES‑256 加密、设置查看者密码和所有者密码，最后保存安全文件的过程。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -104,12 +92,3 @@ A: 查看者密码（`readPass`）用于打开 PDF 并强制执行指定的权�
 
 **Q: 如果我省略 `permissionSet` 参数或传入 `Permissions.None`，加密后 PDF 会有什么权限？**  
 A: 传入 `Permissions.None`（或省略该参数）会生成一个没有特殊限制的 PDF，意味着查看者密码仍然保护文件，但用户可以执行所有标准操作，如打印和复制。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

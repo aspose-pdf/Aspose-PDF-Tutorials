@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルから画像を削除する
 
 ## 導入
@@ -117,11 +111,3 @@ PDFビューアで開いてPDFを視覚的に確認することもできます�
 
 ### 画像の削除を元に戻す事は可能ですか？
 いいえ、画像を削除してPDFを保存すると、元に戻すことはできません。元のPDFファイルのバックアップを必ず保管することをお勧めします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

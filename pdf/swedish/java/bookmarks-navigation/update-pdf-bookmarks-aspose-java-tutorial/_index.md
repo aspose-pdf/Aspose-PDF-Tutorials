@@ -69,10 +69,6 @@ url: /sv/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in PDF-bokmärkes sida med Aspose.PDF för Java: steg‑för‑steg guide
 
 ## Introduktion
@@ -277,11 +273,3 @@ Redo att prova? Ladda ner biblioteket från länkarna nedan och börja uppdatera
 - [Hur man skapar PDF‑bokmärken och hanterar navigering med Aspose.PDF för Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Hämta PDF‑bokmärken Java med Aspose.PDF – Fullständig guide](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Exportera PDF‑bokmärken till XML med Aspose.PDF för Java: En omfattande guide](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

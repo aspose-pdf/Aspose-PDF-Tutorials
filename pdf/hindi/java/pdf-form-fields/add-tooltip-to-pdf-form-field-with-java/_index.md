@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ पीडीएफ फॉर्म फ़ील्ड में टूलटिप जोड़ें
-
 
 ## जावा के साथ पीडीएफ फॉर्म फ़ील्ड में टूलटिप जोड़ने का परिचय
 
@@ -101,11 +94,3 @@ pdfDocument.save("sample.pdf");
 ### क्या मैं पीडीएफ में गैर-फॉर्म तत्वों में टूलटिप्स जोड़ सकता हूं?
 
 नहीं, टूलटिप्स आमतौर पर PDF दस्तावेज़ों में फ़ॉर्म फ़ील्ड से जुड़े होते हैं। यदि आपको गैर-फ़ॉर्म तत्वों में टूलटिप्स जोड़ने की आवश्यकता है, तो आपको अन्य PDF संपादन तकनीकों का पता लगाने की आवश्यकता हो सकती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

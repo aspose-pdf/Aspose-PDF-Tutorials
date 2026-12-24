@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF से हाइपरलिंक कैसे निकालें
 
 ## परिचय
@@ -149,11 +142,3 @@ foreach (LinkAnnotation link in list)
 - **सहायता:** [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 हमें उम्मीद है कि यह ट्यूटोरियल आपके लिए मददगार रहा होगा। कोडिंग का आनंद लें, और जानें कि Aspose.PDF आपके लिए क्या कर सकता है!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

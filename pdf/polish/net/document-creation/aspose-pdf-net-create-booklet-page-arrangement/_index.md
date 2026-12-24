@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tytuł: Jak utworzyć broszurę PDF za pomocą Aspose.PDF .NET: Opanowanie układu stron
 
 ## Wstęp
@@ -185,11 +178,3 @@ Aby jeszcze lepiej wykorzystać możliwości Aspose.PDF, rozważ skorzystanie z 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Życzymy przyjemnego kodowania i mamy nadzieję, że ten przewodnik pomoże Ci usprawnić proces tworzenia broszur w formacie PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

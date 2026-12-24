@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat podřízenou záložku do PDF souborů pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -153,11 +146,3 @@ Jste připraveni vylepšit své PDF soubory? Zkuste tyto změny implementovat ve
 - [Bezplatný zkušební přístup](https://releases.aspose.com/pdf/net/)
 - [Informace o dočasné licenci](https://purchase.aspose.com/temporary-license/)
 - [Fóra podpory](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

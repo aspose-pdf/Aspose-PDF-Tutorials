@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 最佳化 PDF 表單 Tab 順序
 
 ## 介紹
@@ -196,11 +189,3 @@ foreach (Field field in fields)
 
 4. **Aspose.PDF 可以免費使用嗎？**
    雖然有免費試用版，但要使用完整功能，需要購買許可證或從 [Aspose 的網站](https://purchase。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

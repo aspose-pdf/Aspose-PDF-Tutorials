@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare PDF con pulsanti di opzione in .NET utilizzando Aspose.PDF
 
 ## Introduzione
@@ -227,11 +220,3 @@ Pronti a mettere in pratica queste conoscenze? Provate a creare i vostri PDF int
 - **Supporto**: [Forum Aspose per il supporto](https://forum.aspose.com/c/pdf/10)
 
 Seguendo questa guida, sarai pronto per iniziare a integrare pulsanti di scelta interattivi nei tuoi PDF utilizzando Aspose.PDF in .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

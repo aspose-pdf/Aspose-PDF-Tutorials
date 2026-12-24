@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Gambar Dalam Koleksi XImage
 
 ## Perkenalan
@@ -169,11 +163,3 @@ Anda dapat mencari bantuan dari komunitas Aspose [Di Sini](https://forum.aspose.
 
 ### Apakah ada cara untuk menerapkan kompresi pada gambar yang ditambahkan ke PDF?
 Ya, saat menambahkan gambar ke PDF, Anda dapat menentukan jenis filter gambar untuk menggunakan metode kompresi seperti Flate.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

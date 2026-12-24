@@ -77,11 +77,6 @@ url: /hu/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan töröljük a könyvjelzőket PDF-ben az Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -264,17 +259,8 @@ A: Látogasd meg a hivatalos [Aspose dokumentációt](https://reference.aspose.c
 **Tesztelve a következővel:** Aspose.PDF for Java 25.3  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [PDF könyvjelzők lekérése Java-val az Aspose.PDF – Teljes útmutató](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [PDF könyvjelzők létrehozása és a navigáció kezelése az Aspose.PDF for Java használatával](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [PDF könyvjelzők frissítése az Aspose.PDF for Java API-val: Lépésről‑lépésre útmutató](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

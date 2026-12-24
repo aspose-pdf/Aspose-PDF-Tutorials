@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF के साथ PDF गुणों तक कैसे पहुँचें और उन्हें संशोधित करें
 
 ## परिचय
@@ -260,11 +255,3 @@ Aspose.PDF कॉन्फ़िगर होने के बाद, अब ह
 इस गाइड ने आपको Aspose.PDF for Java का उपयोग करके PDF प्रॉपर्टी तक पहुँचने और उन्हें संशोधित करने की प्रक्रिया के बारे में बताया है। इन क्षमताओं का लाभ उठाकर, आप अपने एप्लिकेशन की PDF फ़ाइलों के साथ सहभागिता को बेहतर बना सकते हैं, जिससे उपयोगकर्ताओं के लिए अधिक अनुकूलित अनुभव प्रदान किया जा सकता है।
 
 आगे की खोज के लिए, Aspose.PDF के व्यापक दस्तावेज़ीकरण में गोता लगाने और अतिरिक्त सुविधाओं की खोज करने पर विचार करें जो आपकी परियोजनाओं को लाभान्वित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

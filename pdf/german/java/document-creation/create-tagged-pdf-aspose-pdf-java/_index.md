@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie barrierefreie getaggte PDFs mit Aspose.PDF für Java: Schritt-für-Schritt-Anleitung
 
 Die Erstellung barrierefreier PDF-Dokumente ist unerlässlich, um sicherzustellen, dass alle, auch Menschen mit Behinderungen, effektiv auf Ihre Inhalte zugreifen können. Dieses Tutorial führt Sie durch die Erstellung eines getaggten PDF-Dokuments mit Aspose.PDF für Java. In diesen Schritten erfahren Sie, wie Sie die Barrierefreiheit verbessern und die Struktur Ihrer PDF-Dateien optimieren.
@@ -179,11 +174,3 @@ Integrieren Sie komplexere Elemente wie Listen oder Tabellen in Ihre getaggten D
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Beginnen Sie noch heute mit der Erstellung barrierefreier PDFs und erhöhen Sie die Reichweite Ihrer Dokumente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

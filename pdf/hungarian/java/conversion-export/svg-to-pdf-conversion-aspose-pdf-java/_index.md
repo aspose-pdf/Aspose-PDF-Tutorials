@@ -74,11 +74,6 @@ url: /hu/java/conversion-export/svg-to-pdf-conversion-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF generálása SVG-ből zökkenőmentesen az Aspose.PDF for Java segítségével
 
 ## Bevezetés
@@ -291,16 +286,7 @@ A: Igen – mentés után hívd meg a `doc.convertToPdfA(PdfAStandard.PdfA1b)` m
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [How to Convert XSL-FO to PDF Using Aspose.PDF for Java: A Step-by-Step Guide](/pdf/java/conversion-export/convert-xslfo-to-pdf-aspose-java-guide/)
 - [Convert PDF to JPEG using Aspose.PDF for Java: Step-by-Step Guide](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

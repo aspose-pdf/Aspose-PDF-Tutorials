@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την προσαρμογή κεφαλίδων PDF με το Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -191,11 +186,3 @@ implementation 'com.aspose:aspose-pdf:25.3'
 - **Δωρεάν δοκιμή**Δοκιμάστε το Aspose.PDF με μια δωρεάν δοκιμαστική έκδοση διαθέσιμη στον ιστότοπό τους.
 - **Προσωρινή Άδεια**Αποκτήστε μια προσωρινή άδεια χρήσης για να ξεκλειδώσετε όλες τις λειτουργίες κατά την ανάπτυξη.
 - **Υποστήριξη**: Για οποιεσδήποτε ερωτήσεις, επισκεφθείτε το [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/) για υποστήριξη και βοήθεια από την κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

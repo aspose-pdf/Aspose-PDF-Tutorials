@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine la búsqueda de texto en PDF y los hipervínculos con Aspose.PDF para .NET
 
 ## Introducción
@@ -180,11 +173,3 @@ Ya domina los fundamentos de la búsqueda de texto y la adición de hipervíncul
 - **Licencia temporal**: [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 
 ¡Da el siguiente paso en tu recorrido de gestión de PDF hoy mismo implementando estas potentes funciones con Aspose.PDF para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

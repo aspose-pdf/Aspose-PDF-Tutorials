@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie tekstu w nagłówku lub stopce pliku PDF za pomocą Java
-
 
 ## Wprowadzenie do dodawania tekstu w nagłówku lub stopce pliku PDF za pomocą języka Java
 
@@ -94,11 +87,3 @@ Oczywiście! Aspose.PDF dla Javy pozwala na dodawanie dynamicznej zawartości, t
 ### Gdzie mogę znaleźć więcej informacji i przykładów dla pliku Aspose.PDF dla języka Java?
 
 Dokumentację języka Java w formacie Aspose.PDF można przejrzeć pod adresem [Tutaj](https://reference.aspose.com/pdf/java/) aby uzyskać szczegółowe informacje i przykłady kodu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

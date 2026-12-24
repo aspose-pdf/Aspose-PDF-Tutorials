@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF in XML
 
 ## Introduzione
@@ -88,11 +82,3 @@ Sì, Aspose.PDF supporta anche la conversione dei file XML nel formato PDF.
 
 ### Come posso ottenere supporto per Aspose.PDF?
 Puoi ottenere supporto visitando il forum Aspose [Qui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

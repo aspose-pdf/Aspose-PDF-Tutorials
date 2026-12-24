@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertera PDF-filer till HTML med anpassade bildsökvägar i .NET
 
 ## Omvandla dina PDF-filer till interaktiv HTML med Aspose.PDF för .NET
@@ -184,11 +177,3 @@ När du arbetar med Aspose.PDF:
 
 ## Slutsats
 I den här handledningen har du lärt dig hur du konverterar PDF-filer till HTML i .NET med hjälp av Aspose.PDF samtidigt som du anpassar bildsökvägar. Denna funktion förbättrar integrationen av PDF-innehåll i webbapplikationer genom att säkerställa effektiv resurshantering och presentationskvalitet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

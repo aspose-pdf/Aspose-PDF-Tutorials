@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заменить весь текст в PDF-файле
 
 ## Введение
@@ -170,11 +164,3 @@ Aspose.PDF поддерживает различные версии, включ�
 
 ### Будет ли взиматься плата за использование Aspose.PDF после окончания пробной версии?
 Да, Aspose.PDF — платный продукт. Вы можете просмотреть варианты покупки [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

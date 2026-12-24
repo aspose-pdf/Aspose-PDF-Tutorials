@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον χειρισμό PDF: Εξαγωγή και μετατροπή συγκεκριμένων περιοχών σελίδας PDF σε εικόνες χρησιμοποιώντας το Aspose.PDF .NET
 
 ## Εισαγωγή
@@ -204,11 +197,3 @@ ms.Close();
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Αγκαλιάστε τη δύναμη του Aspose.PDF .NET για να βελτιώσετε τις δυνατότητες χειρισμού PDF και να βελτιστοποιήσετε τις ροές εργασίας επεξεργασίας εγγράφων!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání tabulky do existujícího PDF pomocí Aspose.PDF
 
 Přidání tabulky do existujícího PDF dokumentu je běžným požadavkem pro generování sestav, faktur nebo strukturovaných datových prezentací. S Aspose.PDF pro .NET můžete snadno vytvořit a vložit tabulku do PDF dokumentu a zároveň přizpůsobit její vzhled a strukturu.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/add-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instalace  
 
 Chcete-li použít Aspose.PDF pro .NET, postupujte takto:  
@@ -41,11 +30,3 @@ Chcete-li použít Aspose.PDF pro .NET, postupujte takto:
 3. Viz dokumentace  
    - [Dokumentace k souboru Aspose.PDF pro .NET](https://docs.aspose.com/pdf/net/)  
    - [Referenční příručka k API Aspose.PDF](https://reference.aspose.com/pdf/net/)  
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

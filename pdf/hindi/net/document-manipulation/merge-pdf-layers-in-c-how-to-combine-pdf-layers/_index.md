@@ -43,10 +43,6 @@ title: C# में PDF लेयर्स को मर्ज करें – 
 url: /hi/net/document-manipulation/merge-pdf-layers-in-c-how-to-combine-pdf-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF लेयर्स को मर्ज करें – PDF लेयर्स को कैसे संयोजित करें
 
 क्या आपको कभी **merge pdf layers** करने की ज़रूरत पड़ी लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं—कई डेवलपर्स को यह समस्या आती है जब वे प्रिंटिंग या आर्काइविंग के लिए मल्टी‑लेयर्ड PDF को साफ़ करना चाहते हैं। अच्छी खबर? कुछ ही लाइनों के C# और Aspose.PDF कोड से आप सेकंडों में लेयर्स को एक नए combined लेयर में मर्ज कर सकते हैं, और यहाँ तक कि **access first pdf page** करके परिणाम की जाँच कर सकते हैं।
@@ -231,8 +227,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Merge PDFs in .NET Using Aspose.PDF: A Comprehensive Guide](/pdf/english/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/)
 - [How to Merge Multiple PDFs Efficiently Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/append-multiple-pdfs-aspose-pdf-dotnet/)
 - [How to Merge PDF Files Using Aspose.PDF for .NET: Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

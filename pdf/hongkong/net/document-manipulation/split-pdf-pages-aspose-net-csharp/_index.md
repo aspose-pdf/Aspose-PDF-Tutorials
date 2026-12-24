@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 將 PDF 頁面分割為單一文件
 
 ## 介紹
@@ -199,12 +192,3 @@ inputStream.Close();
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 本指南旨在幫助您掌握有效處理 PDF 的知識。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

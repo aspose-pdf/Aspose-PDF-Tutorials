@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มสารบัญพร้อมหมายเลขหน้าในไฟล์ PDF โดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -167,12 +160,3 @@ doc.Save(outFile);
 - **ฟอรั่มสนับสนุน**- [เข้าร่วมชุมชน Aspose](https://forum.aspose.com/c/pdf/10)
 
 เราหวังว่าคู่มือนี้จะเป็นประโยชน์ในการปรับปรุงความสามารถในการจัดการเอกสาร PDF ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

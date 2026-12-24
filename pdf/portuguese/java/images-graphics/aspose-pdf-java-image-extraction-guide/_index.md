@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a extração de imagens de PDFs com Aspose.PDF Java
 
 ## Introdução
@@ -159,11 +154,3 @@ Pronto para experimentar? Implemente essas técnicas no seu próximo projeto e v
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este guia, você estará preparado para lidar com tarefas de extração de imagens em PDF com confiança usando o Aspose.PDF para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

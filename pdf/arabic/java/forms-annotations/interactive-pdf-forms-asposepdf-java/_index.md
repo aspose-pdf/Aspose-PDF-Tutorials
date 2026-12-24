@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء نماذج PDF تفاعلية بسهولة باستخدام Aspose.PDF Java
 
 ## مقدمة
@@ -267,11 +262,3 @@ doc.save(outputDir + "/RadioButtonTableSample.pdf");
 - تأكد من إعادة التحقق من إحداثيات الجدول والخلية إذا لم يتم عرض الخيارات بشكل صحيح.
 
 يوفر لك هذا الدليل الأدوات اللازمة لإنشاء نماذج PDF تفاعلية باستخدام Aspose.PDF لجافا. جرّب أنواعًا وتكوينات مختلفة للحقول لتخصيص مستنداتك وفقًا لمتطلباتك الخاصة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके टेक्स्ट बॉर्डर के साथ PDF बनाएं: एक व्यापक गाइड
 
 सॉफ्टवेयर डेवलपमेंट में प्रोफेशनल और कस्टमाइज्ड पीडीएफ डॉक्यूमेंट बनाना बहुत जरूरी है। यह ट्यूटोरियल आपको स्क्रैच से पीडीएफ डॉक्यूमेंट बनाने में मदद करता है **.NET के लिए Aspose.PDF**अपने पीडीएफ पृष्ठों में बॉर्डर के साथ पाठ जोड़ने पर ध्यान केंद्रित करें।
@@ -178,11 +171,3 @@ document.Save(outputDir + "PDFWithTextBorder_out.pdf");
 - **मुफ्त परीक्षण:** [Aspose.PDF आज़माएँ](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस:** [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [एस्पोज समुदाय](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

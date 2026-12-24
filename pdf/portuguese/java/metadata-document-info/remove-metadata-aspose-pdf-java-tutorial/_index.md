@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como remover metadados específicos de um PDF usando Aspose.PDF para Java
 
 ## Introdução
@@ -132,11 +127,3 @@ Neste tutorial, você aprendeu a remover metadados específicos de arquivos PDF 
 - **Teste gratuito:** Comece com um teste gratuito disponível em [página de lançamento](https://releases.aspose.com/pdf/java/).
 - **Licença temporária:** Solicite um para testes estendidos através do [página de licença temporária](https://purchase.aspose.com/temporary-license/).
 - **Fórum de suporte:** Para qualquer dúvida, visite o [Fórum de suporte Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

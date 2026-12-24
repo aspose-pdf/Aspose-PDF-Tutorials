@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่ม HTML โดยใช้ DOM และเขียนทับเนื้อหาใน Java
-
 
 ## การแนะนำ
 
@@ -105,12 +98,3 @@ pdfDocument.save("output.pdf");
 
 ### 5. มีไลบรารี Java อื่นสำหรับทำงานกับ PDF หรือไม่
    แม้ว่า Aspose.PDF สำหรับ Java จะเป็นตัวเลือกที่มีประสิทธิภาพ แต่คุณยังสามารถลองใช้ไลบรารีอื่น ๆ เช่น iText และ PDFBox สำหรับการทำงานกับ PDF ใน Java ได้ ไลบรารีแต่ละแห่งมีคุณลักษณะและความสามารถเฉพาะตัว ดังนั้น ให้เลือกไลบรารีที่เหมาะกับความต้องการของโครงการของคุณมากที่สุด
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

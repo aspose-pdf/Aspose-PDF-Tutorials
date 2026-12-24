@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create a PDF Document with a Table from DataTable Using Aspose.PDF for .NET
 
 ## Introduction
@@ -198,12 +191,3 @@ You've now seen how to harness the power of Aspose.PDF for .NET to create dynami
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)
 - [Download Aspose.PDF](https://products.aspose.com/pdf/net)
 - [NuGet Package for Aspose.PDF](https://www.nuget.org/packages/Aspose.Pdf/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

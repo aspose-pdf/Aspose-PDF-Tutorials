@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar um carimbo e configurar propriedades de documentos em PDFs usando Aspose.PDF para .NET
 
 ## Introdução
@@ -182,11 +175,3 @@ Os próximos passos podem incluir explorar outros recursos de manipulação de d
 - **Teste grátis**: Comece com um teste gratuito em [Testes gratuitos do Aspose](https://releases.aspose.com/pdf/net/).
 - **Licença Temporária**: Obtenha uma licença temporária para avaliação de [Licenças Temporárias Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**Precisa de ajuda? Visite o fórum de suporte do Aspose em [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

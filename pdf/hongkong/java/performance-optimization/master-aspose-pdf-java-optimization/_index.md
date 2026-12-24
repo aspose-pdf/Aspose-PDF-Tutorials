@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 快速優化 PDF 檔案：綜合指南
 
 ## 介紹
@@ -151,11 +146,3 @@ pdfDocument.save(outputDir + "/Optimized_output.pdf");
 - **購買許可證：** 如需了解完整功能，請訪問 [購買頁面](https://purchase.aspose.com/buy)
 - **免費試用和臨時許可證：** 免費試用 Aspose.PDF 或申請臨時許可證 [這裡](https://releases.aspose.com/pdf/java/) 和 [這裡](https://purchase.aspose.com/temporary-license/)， 分別。
 - **支持：** 與社區互動 [Aspose 論壇](https://forum.aspose.com/c/pdf/10) 如有任何疑問或需要協助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

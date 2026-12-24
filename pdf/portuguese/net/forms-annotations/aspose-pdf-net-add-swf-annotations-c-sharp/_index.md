@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a manipulação de PDF: adicionando anotações SWF usando Aspose.PDF .NET
 
 ## Introdução
@@ -234,11 +227,3 @@ Pronto para levar suas habilidades com PDF para o próximo nível? Comece a impl
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Comece a integrar conteúdo multimídia dinâmico em seus PDFs hoje mesmo com o Aspose.PDF para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

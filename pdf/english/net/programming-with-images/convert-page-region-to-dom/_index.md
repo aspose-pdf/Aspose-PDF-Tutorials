@@ -7,12 +7,6 @@ weight: 80
 url: /net/programming-with-images/convert-page-region-to-dom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Page Region To DOM
 
 ## Introduction
@@ -149,11 +143,3 @@ You can find comprehensive tutorials and examples in the [documentation](https:/
 
 ### How can I get support if I encounter issues?  
 You can access support through the [Aspose forum](https://forum.aspose.com/c/pdf/10), where you can ask questions and share insights with other users.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

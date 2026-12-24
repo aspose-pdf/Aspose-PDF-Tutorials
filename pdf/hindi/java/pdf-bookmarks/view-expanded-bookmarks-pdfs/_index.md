@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # विस्तारित बुकमार्क को PDF में देखें
-
 
 ## परिचय
 
@@ -90,11 +83,3 @@ pdfDocument.save("output.pdf");
 ### क्या Java के लिए Aspose.PDF का कोई परीक्षण संस्करण उपलब्ध है?
 
 हां, आप खरीद निर्णय लेने से पहले Java के लिए Aspose.PDF का निःशुल्क मूल्यांकन संस्करण आज़मा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Verify PDF Passwords Using Aspose.PDF .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -169,11 +162,3 @@ Ready to put this into action? Try implementing the solution in your projects to
 - **Free Trial**: [Aspose Free Trials](https://releases.aspose.com/pdf/net/)
 - **Temporary License**: [Apply for a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose PDF Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

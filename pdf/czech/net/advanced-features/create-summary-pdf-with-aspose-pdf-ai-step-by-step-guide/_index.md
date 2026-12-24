@@ -47,10 +47,6 @@ title: Vytvořte souhrnný PDF pomocí Aspose.Pdf.AI – průvodce krok za kroke
 url: /cs/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření souhrnného PDF pomocí Aspose.Pdf.AI – krok za krokem
 
 Pokud potřebujete **vytvořit souhrnné PDF** z existujícího dokumentu, Aspose.Pdf.AI to usnadňuje. Tento tutoriál vám ukáže, jak **shrnit PDF pomocí AI**, získat čistý textový souhrn a výsledek uložit jako nový PDF soubor.
@@ -271,8 +267,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak vytvořit OpenAI klienta a vygenerovat PDF souhrn v C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Jak převést PDF na souhrn s Aspose.Pdf.AI v C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

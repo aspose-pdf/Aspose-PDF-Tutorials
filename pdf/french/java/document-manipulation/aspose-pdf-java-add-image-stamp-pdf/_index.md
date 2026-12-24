@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la manipulation des PDF : ajout d'un tampon d'image avec Aspose.PDF Java
 
 ## Introduction
@@ -195,11 +190,3 @@ Prêt à essayer ? Appliquez ces techniques à vos projets et améliorez votre 
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/pdf/java/)
 
 Explorez ces ressources pour approfondir votre compréhension et exploiter tout le potentiel d'Aspose.PDF. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

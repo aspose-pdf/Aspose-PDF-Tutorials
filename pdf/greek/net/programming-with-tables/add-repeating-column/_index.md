@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη επαναλαμβανόμενης στήλης σε έγγραφο PDF
 
 ## Εισαγωγή
@@ -185,11 +179,3 @@ doc.Save(outFile);
 
 ### Μπορώ να προσαρμόσω περαιτέρω τη διάταξη του πίνακα;
 Απολύτως! Το Aspose.PDF παρέχει εκτεταμένες δυνατότητες για την προσαρμογή στυλ πίνακα, όπως περιγράμματα, συμπλήρωση, στοίχιση και πολλά άλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

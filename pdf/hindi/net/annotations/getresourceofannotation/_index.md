@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एनोटेशन का संसाधन प्राप्त करें
 
 ## परिचय
@@ -195,11 +189,3 @@ Aspose.PDF for .NET एक लाइब्रेरी है जिसे .NET 
 
 ### क्या मैं सीधे Aspose.PDF खरीद सकता हूँ?
 बिल्कुल! आप इस उत्पाद को यहाँ से खरीद सकते हैं [खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

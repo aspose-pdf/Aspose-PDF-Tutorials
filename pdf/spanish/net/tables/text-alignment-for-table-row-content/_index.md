@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un PDF con alineación de texto para el contenido de las filas de la tabla
 
 Aspose.PDF para .NET ofrece una potente API para crear, editar y manipular documentos PDF mediante programación. Este ejemplo muestra cómo generar un archivo PDF con una tabla estructurada de 10 filas y 3 columnas. Cada fila se rellena dinámicamente con contenido y la tabla tiene bordes gris claro. La guía paso a paso le guía paso a paso en la inicialización del documento, la definición de la tabla, la configuración de propiedades y, finalmente, el guardado del PDF resultante. Aspose.PDF para .NET simplifica la generación de PDF en aplicaciones C#, lo que lo hace ideal para la generación automatizada de informes, la creación de facturas y la presentación de datos estructurados.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/text-alignment-for-table-row-content" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación:  
 Para utilizar Aspose.PDF para .NET en su proyecto, siga estos pasos:  
 
@@ -45,11 +34,3 @@ Para utilizar Aspose.PDF para .NET en su proyecto, siga estos pasos:
 ## Para más detalles
 - Documentación: [Documentación de Aspose.PDF para .NET](https://docs.aspose.com/pdf/net/)  
 - Referencia API: [Referencia de la API de Aspose.PDF para .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

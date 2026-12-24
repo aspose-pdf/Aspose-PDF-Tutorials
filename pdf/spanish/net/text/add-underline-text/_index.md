@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo añadir texto subrayado en PDF con Aspose.PDF para .NET
 
 Aspose.PDF para .NET es una potente biblioteca de procesamiento de PDF que permite a los desarrolladores crear, modificar y manipular documentos PDF sin necesidad de Adobe Acrobat. Este ejemplo muestra cómo crear un nuevo documento PDF y añadir texto subrayado mediante las clases TextBuilder y TextFragment. El código crea un PDF simple con un mensaje de prueba en fuente Arial y subrayado, posicionándolo en coordenadas específicas dentro de la página.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/text/add-underline-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación
 
 1: Instalar Aspose.PDF para .NET
@@ -57,11 +46,3 @@ using Aspose.Pdf.Text;
 
 - [Documentación de Aspose.PDF para .NET](https://docs.aspose.com/pdf/net/)
 - [Referencia de la API de Aspose.PDF para .NET](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

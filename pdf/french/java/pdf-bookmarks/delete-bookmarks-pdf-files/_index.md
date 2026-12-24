@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les signets des fichiers PDF
-
 
 ## Introduction à la suppression des signets des fichiers PDF avec Aspose.PDF pour Java
 
@@ -154,11 +147,3 @@ Aspose.PDF pour Java est une bibliothèque commerciale et peut nécessiter une l
 ### Où puis-je trouver plus de documentation et de ressources sur Aspose.PDF pour Java ?
 
 Vous pouvez trouver une documentation complète et des ressources pour Aspose.PDF pour Java sur le lien de documentation Aspose : [Documentation Aspose.PDF pour Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

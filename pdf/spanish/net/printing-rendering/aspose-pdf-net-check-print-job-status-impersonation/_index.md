@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.PDF .NET: Verificar el estado del trabajo de impresión y usar la suplantación para una impresión segura
 
 En el acelerado entorno digital actual, las empresas suelen enfrentarse a retos a la hora de gestionar trabajos de impresión mediante programación en aplicaciones empresariales. Esta guía completa muestra cómo aprovechar Aspose.PDF .NET para comprobar el estado de un trabajo de impresión y ejecutar la impresión en diferentes contextos de usuario mediante suplantación de identidad. Estas funciones son esenciales para mejorar la seguridad y la flexibilidad.
@@ -178,12 +171,3 @@ Lleve estos pasos más allá explorando funciones adicionales en la biblioteca A
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
 
 Explora estos recursos para profundizar en las capacidades de Aspose.PDF y optimizar tus flujos de trabajo de procesamiento de documentos. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thêm hình ảnh và số trang vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ
 
 Trong thế giới kỹ thuật số ngày nay, việc tạo các tài liệu PDF trông chuyên nghiệp là điều cần thiết cho dù bạn đang soạn thảo báo cáo, bản tin hay bất kỳ tài liệu kinh doanh nào. Thêm các nét cá nhân hóa như hình ảnh và số trang có thể cải thiện đáng kể cách trình bày tài liệu của bạn. Hướng dẫn này sẽ hướng dẫn bạn cách tích hợp liền mạch các tính năng này vào PDF của bạn bằng Aspose.PDF cho .NET.
@@ -174,11 +167,3 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã biết cách 
 - [Dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

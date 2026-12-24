@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 자동 맞춤 PDF 테이블을 만드는 방법
 
 ## 소개
@@ -189,11 +182,3 @@ Aspose.PDF for .NET의 자동 맞춤 기능은 다양한 시나리오에서 유�
 - **라이브러리 다운로드**: [NuGet 릴리스](https://releases.aspose.com/pdf/net/)
 - **라이센스 구매**: [Aspose 구매 페이지](https://purchase.aspose.com/buy)
 - **무료 평가판 및 라이센스**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

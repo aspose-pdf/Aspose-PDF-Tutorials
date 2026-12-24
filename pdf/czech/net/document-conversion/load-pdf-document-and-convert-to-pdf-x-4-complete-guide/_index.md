@@ -58,10 +58,6 @@ title: Načtěte PDF dokument a převeďte na PDF/X‑4 – Kompletní průvodce
 url: /cs/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení PDF dokumentu a konverze na PDF/X‑4 – Kompletní průvodce
 
 Už jste někdy potřebovali **načíst PDF dokument** v .NET aplikaci a nebyli jste si jisti, jak jej dostat do souladu s PDF/X‑4? Nejste sami – mnoho vývojářů narazí na tuto překážku, když se snaží splnit tiskové standardy. V tomto tutoriálu vás provedeme přesně **jak převést pdfx4**, a ukážeme vám kód pro **uložení převedeného pdf** na konci procesu.  
@@ -221,8 +217,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak převést PDF na PDF/X-4 pomocí Aspose.PDF pro .NET: krok za krokem](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [Jak převést stránky PDF na obrázky pomocí Aspose.PDF pro .NET (průvodce krok za krokem)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルのページ背景に画像を設定する
 
 ## 導入
@@ -126,11 +120,3 @@ Aspose.PDF には厳密な制限はありませんが、最適なパフォーマ
 
 ### 背景にテキストやその他のコンテンツを追加できますか?
 はい、背景画像は後ろに残り、Photoshop のレイヤーのように、その上にテキスト、表、その他の要素を追加できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

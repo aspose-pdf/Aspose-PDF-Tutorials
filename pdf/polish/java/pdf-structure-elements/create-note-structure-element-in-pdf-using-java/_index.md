@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz element struktury notatki w pliku PDF za pomocą Java
-
 
 ## Wprowadzenie do tworzenia elementów struktury notatek w formacie PDF przy użyciu języka Java
 
@@ -111,11 +104,3 @@ Podczas tworzenia notatki możesz określić jej współrzędne i wymiary, co um
 ### Czy mogę dołączyć pliki do notatki?
 
 Tak, do notatki możesz dołączyć pliki zawierające dodatkowe zasoby lub odniesienia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

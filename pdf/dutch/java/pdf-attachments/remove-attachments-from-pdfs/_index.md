@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bijlagen uit PDF's verwijderen
-
 
 ## Inleiding tot het verwijderen van bijlagen uit PDF's
 
@@ -94,11 +87,3 @@ Ja, Aspose.PDF is beschikbaar voor meerdere programmeertalen, waardoor het gesch
 ### Hoe kan ik meer hulp krijgen met Aspose.PDF voor Java?
 
 U kunt de Aspose.PDF voor Java-documentatie bezoeken op [hier](https://reference.aspose.com/pdf/java/) voor gedetailleerde informatie en voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

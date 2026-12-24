@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Poprawa dostępności plików PDF dzięki Aspose.PDF .NET
 
 W cyfrowym krajobrazie tworzenie dostępnych dokumentów jest niezbędne. Niezależnie od tego, czy pracujesz nad oficjalnymi raportami, czy materiałami edukacyjnymi, zapewnienie dostępności plików PDF może być skomplikowane bez odpowiednich narzędzi. Ten przewodnik wyjaśnia, jak używać Aspose.PDF .NET do skutecznego oznaczania dokumentów PDF pod kątem dostępności. Wykonując te kroki, nauczysz się ustawiać tytuły i języki dokumentów, tworzyć logiczne struktury i nie tylko.
@@ -177,11 +170,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak używać Aspose.PDF .NET, aby z
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Integrując te techniki ze swoim procesem pracy, możesz mieć pewność, że Twoje pliki PDF nie tylko będą zgodne ze standardami dostępności, ale także będą wygodniejsze dla każdego użytkownika.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

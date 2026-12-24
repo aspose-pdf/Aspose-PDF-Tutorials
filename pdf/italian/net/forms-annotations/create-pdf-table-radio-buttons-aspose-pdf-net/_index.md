@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crea PDF con tabelle e pulsanti di scelta utilizzando Aspose.PDF .NET
 ## Guida passo passo
 ### Introduzione
@@ -150,11 +143,3 @@ A: Assicurarsi che i percorsi dei file siano corretti e controllare eventuali pr
 - **Licenza temporanea**: [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10)
 Inizia subito a implementare queste funzionalità nei tuoi progetti e sfrutta appieno il potenziale della manipolazione dei PDF con Aspose.PDF per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie manipulacji PDF w .NET: łączenie stron PDF z MakeNUp przy użyciu Aspose.PDF
 
 ## Wstęp
@@ -186,12 +179,3 @@ Gotowy, aby to wypróbować? Zacznij od pobrania bezpłatnej wersji próbnej Asp
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Zacznij stosować te techniki już dziś i przenieś swoje umiejętności edycji plików PDF na wyższy poziom dzięki Aspose.PDF dla platformy .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

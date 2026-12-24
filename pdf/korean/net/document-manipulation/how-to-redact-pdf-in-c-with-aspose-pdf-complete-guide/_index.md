@@ -22,10 +22,6 @@ title: C#와 Aspose PDF로 PDF를 가리는 방법 – 완전 가이드
 url: /ko/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose PDF를 사용한 PDF 레드랙 방법 – 완전 가이드
 
 땀 한 방울 흘리지 않고 **PDF를 레드랙하는 방법**을 궁금해 본 적 있나요? 아마도 기밀 로고가 숨겨진 계약서나, 지워야 할 자리 표시자 이미지가 남아 있는 보고서를 받았을 수도 있습니다. 이런 경우에는 수동 Acrobat 마법 없이도 해당 콘텐츠를 프로그램matically 제거할 수 있는 신뢰할 만한 방법이 필요합니다.
@@ -237,8 +233,3 @@ foreach (Page page in pdfDocument.Pages)
 - 레드랙 후 **워터마크 삽입**하여 “정제됨”을 표시.
 
 한 번 시도해 보고, 자신의 파일에 맞게 이미지 이름 로직을 조정해 보세요,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text i sidhuvudet på PDF-filen
 
 ## Introduktion
@@ -150,11 +144,3 @@ Du kan rikta in dig på specifika sidor genom att använda villkor i din loop ö
 
 ### Var kan jag hitta fler exempel och handledningar?
 De [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/) har gott om exempel och handledningar som hjälper dig att dyka djupare!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

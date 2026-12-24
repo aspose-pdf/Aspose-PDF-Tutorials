@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm đối tượng SVG vào tệp PDF
 
 ## Giới thiệu
@@ -198,11 +192,3 @@ Bạn có thể bắt đầu bằng bản dùng thử miễn phí để đánh g
 
 ### Aspose.PDF có tương thích với tất cả các phiên bản .NET không?
 Aspose.PDF hỗ trợ nhiều nền tảng .NET; hãy kiểm tra tài liệu để biết thông tin tương thích cụ thể.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

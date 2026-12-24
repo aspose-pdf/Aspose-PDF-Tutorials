@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFAに添付ファイルを追加する
 
 ## 導入
@@ -131,11 +125,3 @@ Adobe Acrobat や Aspose.PDF などのさまざまな PDF ツールを使用し�
 
 ### PDF ドキュメントから添付ファイルを削除することは可能ですか?  
 はい、Aspose.PDFを使用してPDFドキュメントから添付ファイルを削除するには、 `EmbeddedFiles` 収集と特定の `FileSpecification`。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

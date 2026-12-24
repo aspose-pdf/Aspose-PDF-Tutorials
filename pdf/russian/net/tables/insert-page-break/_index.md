@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать PDF-файл с таблицами и пагинацией
  
 Aspose.PDF для .NET — это мощная библиотека, которая позволяет разработчикам программно создавать, изменять и конвертировать PDF-документы. В этом примере мы демонстрируем, как сгенерировать PDF-файл, добавить таблицу с красными границами, заполнить ее 200 строками и вставить автоматические разрывы страниц после каждых 10 строк. Такой подход обеспечивает структурированное форматирование контента и бесшовную пагинацию для больших наборов данных.  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/insert-page-break/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Инструкция по установке  
 Чтобы начать работу с Aspose.PDF для .NET, выполните следующие действия:  
@@ -52,11 +40,3 @@ Aspose.PDF для .NET — это мощная библиотека, котор�
 ## Для подробной информации
 документация, визит [Документация Aspose.PDF для .NET](https://docs.aspose.com/pdf/net/).  
 Ознакомьтесь со справочником API по адресу [Справочник по API Aspose.PDF для .NET](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

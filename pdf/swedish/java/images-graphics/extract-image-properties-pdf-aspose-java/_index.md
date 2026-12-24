@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar bildegenskaper från PDF-filer med Aspose.PDF för Java: En omfattande guide
 
 ## Introduktion
@@ -166,11 +161,3 @@ Du har lärt dig hur du konfigurerar din miljö med Aspose.PDF för Java och ext
 - [Gratis provperiod](https://releases.aspose.com/pdf/java/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

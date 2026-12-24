@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มตราประทับหมายเลขหน้าในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ในยุคดิจิทัลทุกวันนี้ การจัดการเอกสารอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับธุรกิจ การเพิ่มหมายเลขหน้าลงใน PDF จะช่วยให้ทั้งอ่านง่ายและเป็นระเบียบมากขึ้น คู่มือนี้จะแสดงวิธีการเพิ่มหมายเลขหน้าลงในเอกสาร PDF ของคุณได้อย่างราบรื่นโดยใช้ Aspose.PDF สำหรับ .NET
@@ -161,11 +154,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY/PageNumberStamp_out.pdf");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 หากทำตามคำแนะนำนี้ คุณจะพร้อมที่จะใช้และปรับแต่งตราประทับหมายเลขหน้าในเอกสาร PDF ของคุณโดยใช้ Aspose.PDF สำหรับ .NET สำรวจเพิ่มเติมเพื่อปลดล็อกคุณสมบัติการประมวลผลเอกสารที่มีประสิทธิภาพมากขึ้นด้วย Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

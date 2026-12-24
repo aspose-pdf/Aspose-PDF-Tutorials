@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z anotace razítka v PDF pomocí Javy
-
 
 ## Úvod do extrakce textu z anotace razítka v PDF pomocí Javy
 
@@ -115,11 +108,3 @@ Aspose.PDF pro Javu je navržen pro práci s PDF dokumenty různých velikostí.
 ### Jak mohu získat přístup k dalším zdrojům a dokumentaci k Aspose.PDF pro Javu?
 
 Úplnou dokumentaci a další zdroje naleznete v souboru Aspose.PDF pro dokumentaci k Javě na adrese [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

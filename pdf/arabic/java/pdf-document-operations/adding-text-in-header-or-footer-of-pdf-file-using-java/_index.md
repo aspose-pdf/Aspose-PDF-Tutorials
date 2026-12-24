@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة نص في رأس أو تذييل ملف PDF باستخدام Java
-
 
 ## مقدمة لإضافة نص في رأس أو تذييل ملف PDF باستخدام Java
 
@@ -94,11 +87,3 @@ pdfDocument.save("output.pdf");
 ### أين يمكنني العثور على مزيد من المعلومات والأمثلة لـ Aspose.PDF لـ Java؟
 
 يمكنك استكشاف ملف Aspose.PDF الخاص بوثائق Java على [هنا](https://reference.aspose.com/pdf/java/) للحصول على معلومات متعمقة وعينات التعليمات البرمجية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

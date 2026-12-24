@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra dokumentkonfiguration och tabellrendering med Aspose.PDF för .NET
 
 ## Introduktion
@@ -225,11 +218,3 @@ Utforska mer avancerade funktioner i Aspose.PDF genom att fördjupa dig i dess o
    - Den är kompatibel med .NET Framework 2.0 och senare, samt .NET Core- och .NET Standard-projekt.
 5. **Vilka är några vanliga användningsområden för Aspose.PDF i företagsmiljöer?**
    - Automatisera dokumentgenerering, integrera PDF-behandling i affärsapplikationer och förbättra rapporteringsmöjligheter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

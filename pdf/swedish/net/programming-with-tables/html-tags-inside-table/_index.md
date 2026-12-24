@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-taggar inuti tabell i PDF-fil
 
 ## Introduktion
@@ -159,11 +153,3 @@ Om innehållet överskrider cellen justeras tabellen automatiskt, men du kan anp
 
 ### Kan jag lägga till mer än en tabell i ett PDF-dokument?  
 Ja, du kan lägga till flera tabeller i ett PDF-dokument genom att helt enkelt upprepa stegen för att lägga till tabeller, var och en på en ny sida eller i ett nytt avsnitt i PDF-filen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

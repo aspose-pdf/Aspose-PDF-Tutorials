@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Açıklamaları Kullanarak Metnin Üzerini Çizin
-
 
 ## Açıklamalar Kullanarak Metnin Üzerini Çizmeye Giriş
 
@@ -103,11 +96,3 @@ Evet, Java için Aspose.PDF, metin, vurgulama, altı çizili ve daha fazlası da
 ### Java için Aspose.PDF hakkında daha fazla kaynak ve belgeyi nerede bulabilirim?
 
 Kapsamlı dokümantasyon ve daha fazla kaynak için Aspose.PDF for Java dokümantasyon sayfasını ziyaret edin: [Burada](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

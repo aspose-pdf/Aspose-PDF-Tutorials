@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή ιδιοτήτων σελίδας PDF με το Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -170,11 +165,3 @@ System.out.printf("\n Rotate :-" + pdfPage.getRotate());
 - **Φόρουμ υποστήριξης:** [Υποστήριξη PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε την εφαρμογή αυτής της λύσης στα έργα Java που διαθέτετε και αξιοποιήστε πλήρως τις δυνατότητες του Aspose.PDF για βελτιωμένη διαχείριση εγγράφων!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

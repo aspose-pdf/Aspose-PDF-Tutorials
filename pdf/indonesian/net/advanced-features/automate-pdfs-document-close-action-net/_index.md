@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otomatiskan PDF dalam .NET dengan Menambahkan Tindakan Penutupan Dokumen dengan Aspose.PDF
 
 ## Perkenalan
@@ -138,11 +131,3 @@ Langkah selanjutnya termasuk mengeksplorasi fitur interaktif lain yang ditawarka
 - [Akses Uji Coba Gratis](https://releases.aspose.com/pdf/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

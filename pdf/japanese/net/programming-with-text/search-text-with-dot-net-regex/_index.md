@@ -7,12 +7,6 @@
 "weight": 480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドットネット正規表現でテキストを検索する
 
 ## 導入
@@ -160,11 +154,3 @@ Aspose.PDF は、開発者がプログラムで PDF ドキュメントを作成�
 
 ### Aspose.PDF の試用版はありますか?
 はい、無料トライアルは以下からダウンロードできます。 [Aspose リリースページ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

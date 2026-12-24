@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-ek konvertálása SVG képekké
-
 
 ## Bevezetés a PDF-ek SVG képekké konvertálásához az Aspose.PDF for Java segítségével
 
@@ -129,11 +122,3 @@ Az SVG kimenetet testreszabhatja a következő konfigurálásával: `SvgSaveOpti
 ### Alkalmas az Aspose.PDF Java-ban kötegelt PDF-feldolgozásra?
 
 Igen, az Aspose.PDF for Java jól alkalmazható kötegelt PDF-feldolgozási feladatokhoz, így hatékonyan kezel több dokumentumot egyszerre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

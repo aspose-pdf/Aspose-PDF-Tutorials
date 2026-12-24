@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij akapity w pliku PDF
 
 ## Wstęp
@@ -149,11 +143,3 @@ Możesz szukać pomocy na forum pomocy technicznej Aspose [Tutaj](https://forum.
 
 ### Czy jest dostępna bezpłatna wersja próbna Aspose.PDF?
 Tak, możesz pobrać bezpłatną wersję próbną ze strony internetowej Aspose [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

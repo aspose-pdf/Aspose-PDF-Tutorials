@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Update Free Text Annotations in PDFs Using Aspose.PDF for .NET
 
 ## Introduction
@@ -184,12 +177,3 @@ Ready to put this knowledge into practice? Try implementing these solutions in y
 - [Free Trial and Temporary License](https://releases.aspose.com/pdf/net/)
 
 For further assistance, join the [Aspose Support Forum](https://forum.aspose.com/c/pdf/10). Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

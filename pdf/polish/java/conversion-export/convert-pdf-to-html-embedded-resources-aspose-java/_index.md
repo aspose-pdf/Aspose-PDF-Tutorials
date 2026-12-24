@@ -86,10 +86,6 @@ url: /pl/java/conversion-export/convert-pdf-to-html-embedded-resources-aspose-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować PDF na HTML z osadzonymi zasobami przy użyciu Aspose.PDF dla Javy
 
 ## Wprowadzenie
@@ -255,11 +251,3 @@ A: Konwersja formularzy jest ograniczona; może być konieczne osobne wyodrębni
 - [Konwertuj PDF do wielostronicowego HTML przy użyciu Aspose.PDF dla Javy](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [Konwersja PDF do HTML: przechwytywanie ostrzeżeń o podstawianiu czcionek przy użyciu Aspose.PDF dla Javy](/pdf/java/conversion-export/capture-font-substitution-warnings-pdf-html-conversion-asposepdf-java/)
 - [Jak przekonwertować PDF na HTML w Javie przy użyciu Aspose.PDF: wyklucz konkretne czcionki](/pdf/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

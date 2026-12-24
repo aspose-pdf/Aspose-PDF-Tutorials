@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convierta hojas de cálculo de Excel en tablas PDF con Aspose.PDF para .NET
 
 En el mundo actual, dominado por los datos, convertir hojas de cálculo de Excel a un formato más accesible y portátil como PDF es crucial para compartir información fluidamente entre plataformas y dispositivos. Esta guía completa le guiará en la exportación de datos de hojas de cálculo de Excel a una tabla PDF con Aspose.PDF para .NET, una potente biblioteca que simplifica la creación y manipulación de documentos en el entorno .NET.
@@ -190,12 +183,3 @@ Siguiendo esta guía, ha aprendido a exportar datos de una hoja de cálculo de E
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Al aprovechar estos recursos y los conocimientos de este tutorial, estará bien preparado para integrar la conversión de Excel a PDF en sus aplicaciones .NET. ¡Que disfrute programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

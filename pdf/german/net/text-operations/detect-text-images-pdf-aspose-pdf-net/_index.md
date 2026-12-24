@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erkennen Sie Text und Bilder in PDFs mit Aspose.PDF für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -183,11 +176,3 @@ Aspose.PDF unterstützt die Konvertierung in verschiedene Formate wie DOCX, HTML
 - **Kostenlose Testversion**: Beginnen Sie mit einer 30-tägigen Testversion unter [Kostenlose Aspose-Testversion](https://releases.aspose.com/pdf/net/).
 - **Temporäre Lizenz**: Beantragen Sie eine vorläufige Lizenz, um Ihre Testphase zu verlängern.
 - **Unterstützung**: Treten Sie der Community bei auf der [Aspose Forum](https://forum.aspose.com/c/pdf/10) für Hilfe und Diskussionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak převést soubory MHT do PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -204,11 +197,3 @@ Jste připraveni to vyzkoušet? Ponořte se do kódu a začněte převádět sv�
 - **Licence k zakoupení:** Informace o možnostech licencování naleznete na [Nákup Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence:** Vyzkoušejte funkce bez omezení na webu [Soubory ke stažení Aspose](https://releases.aspose.com/pdf/net/) a [Dočasné licence](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** Zapojte se do diskusí nebo se zeptejte na [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

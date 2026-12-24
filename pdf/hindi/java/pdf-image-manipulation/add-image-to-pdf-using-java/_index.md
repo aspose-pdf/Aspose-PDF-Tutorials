@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके छवि को पीडीएफ में जोड़ें
-
 
 ## जावा का उपयोग करके पीडीएफ में छवि जोड़ने का परिचय
 
@@ -118,11 +111,3 @@ Java के लिए Aspose.PDF PNG, JPEG, GIF, और BMP सहित छव�
 ### क्या मैं पीडीएफ पृष्ठ पर विशिष्ट स्थानों पर चित्र जोड़ सकता हूँ?
 
 हां, आप ऊपरी और बाएं मार्जिन को सेट करके पीडीएफ पृष्ठ में छवि की सटीक स्थिति निर्दिष्ट कर सकते हैं, जैसा कि चरण 4 में दिखाया गया है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

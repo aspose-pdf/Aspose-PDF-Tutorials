@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nummeringsstijl toepassen in koptekst van PDF met behulp van Java
-
 
 ## Inleiding tot Aspose.PDF voor Java
 
@@ -123,11 +116,3 @@ Ja, Aspose.PDF voor Java biedt de mogelijkheid om PDF-documenten met genummerde 
 ### Waar kan ik meer voorbeelden en documentatie voor Aspose.PDF voor Java vinden?
 
 U kunt uitgebreide documentatie, codevoorbeelden en API-referenties voor Aspose.PDF voor Java vinden op de documentatiewebsite op [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

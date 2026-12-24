@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrograman dengan Stempel dan Tanda Air
-
 
 Tutorial "Pemrograman dengan Stempel dan Tanda Air" Aspose.PDF untuk .NET memandu Anda melalui langkah-langkah untuk menambahkan stempel dan tanda air ke dokumen PDF Anda. Anda akan mempelajari cara menyesuaikan stempel, menerapkan tanda air teks dan grafik, serta mengelola posisi dan tampilannya. Tutorial ini akan membantu Anda menambahkan lapisan keamanan dan identifikasi ke berkas PDF Anda dengan cara yang mudah dan efektif.
 
@@ -55,11 +48,3 @@ Tutorial "Pemrograman dengan Stempel dan Tanda Air" Aspose.PDF untuk .NET memand
 | [Tambahkan Transparansi ke PDF dengan Aspose.PDF – Panduan Lengkap C#](./add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/) | Pelajari cara menambahkan transparansi ke file PDF menggunakan Aspose.PDF untuk .NET dengan panduan lengkap C# ini. Bahasa Indonesia:  
 | [Cara Menambahkan Penomoran Bates dalam PDF dengan Aspose – Panduan Langkah‑per‑Langkah](./how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/) | Pelajari cara menambahkan penomoran Bates ke file PDF menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah. |
 | [Cara Mengatur Opsi Penomoran Bates di C# – Panduan Lengkap](./how-to-set-bates-numbering-options-in-c-complete-guide/) | Pelajari cara mengatur opsi penomoran Bates dalam file PDF menggunakan Aspose.PDF untuk .NET dengan contoh kode lengkap dalam C#. Bahasa Indonesia:  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

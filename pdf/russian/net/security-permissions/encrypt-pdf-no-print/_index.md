@@ -71,23 +71,11 @@ og_description: Защитите ваш PDF с помощью шифровани
 og_image_alt: Снимок экрана, показывающий код Aspose.PDF for .NET, который шифрует PDF и отключает печать.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Шифрование PDF без разрешения на печать с использованием Aspose.PDF
 В этом учебнике показано, как открыть существующий PDF с помощью Aspose.PDF for .NET, применить шифрование AES‑256, не предоставляя никаких разрешений — фактически отключая печать — сохранить защищённый документ и подтвердить защиту, открыв его с паролем просмотра. Следуйте пошаговому коду, чтобы убедиться, что ваш PDF нельзя распечатать после шифрования.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-no-print" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -128,12 +116,3 @@ A: Откройте защищённый файл с паролем просмо
 
 **Q: Какую ошибку генерирует система, если `original.pdf` не существует, и как её следует обработать?**  
 A: Код проверяет `File.Exists(sourceFile)` и записывает ошибку в `Console.Error` перед возвратом, предотвращая выброс `FileNotFoundException` конструктором `Document`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

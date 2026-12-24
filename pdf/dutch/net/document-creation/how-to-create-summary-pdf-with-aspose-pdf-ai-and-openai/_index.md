@@ -35,10 +35,6 @@ title: Hoe een samenvattende PDF te maken met Aspose.Pdf.AI en OpenAI
 url: /nl/net/document-creation/how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een samenvattende PDF te maken met Aspose.Pdf.AI en OpenAI
 
 Als je **samenvattende PDF**‑bestanden automatisch wilt **maken**, maakt Aspose.Pdf.AI het eenvoudig. Deze tutorial leidt je door het instellen van de OpenAI API‑sleutel, het configureren van samenvatting, en het genereren van een PDF‑samenvatting in C#. Aan het einde weet je **hoe je PDF‑documenten kunt samenvatten**, **hoe je samenvattende bestanden maakt**, en **hoe je de OpenAI API‑sleutel veilig instelt**.
@@ -249,16 +245,9 @@ class Program
 
 **Verwachte output**
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to create OpenAI client and generate a PDF summary in C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Generate a summary PDF with Aspose.Pdf.AI API in C# – step‑by‑step guide](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

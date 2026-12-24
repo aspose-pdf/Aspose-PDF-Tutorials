@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программирование с документом
 
 Ресурс включает в себя учебные пособия по программированию библиотеки Aspose.PDF for .NET с функцией документа. Это подробное руководство, в котором объясняется, как программно создавать и обрабатывать документы PDF с помощью библиотеки Aspose.PDF for .NET. Учебники охватывают широкий спектр тем, включая добавление текста, изображений, таблиц и графиков в документы PDF, работу с закладками, ссылками и аннотациями, добавление безопасности и цифровых подписей в документы, а также оптимизацию размера и качества документов PDF. Учебники являются бесценным ресурсом для разработчиков, желающих работать с документами PDF программно с помощью библиотеки Aspose.PDF for .NET.
@@ -63,11 +57,3 @@
 | [Открыть PDF-файл C# – Как за несколько минут восстановить повреждённый PDF](./open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/) | Узнайте, как быстро восстановить повреждённый PDF-файл с помощью Aspose.PDF для .NET на C#. |  
 | [Как создать пустой PDF-словарь с Aspose.PDF на C#](./how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/) | Узнайте, как создать пустой словарь PDF с помощью Aspose.PDF для .NET на C#. |
 | [Как создать пустой словарь PDF и редактировать ресурсы PDF с помощью Aspose.PDF в C#](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) | Узнайте, как создать пустой словарь PDF и изменить ресурсы PDF с помощью Aspose.PDF в C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

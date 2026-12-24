@@ -7,12 +7,6 @@
 "weight": 360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 정규 표현식의 텍스트 바꾸기
 
 ## 소개
@@ -147,11 +141,3 @@ Aspose.PDF for .NET을 사용하여 정규 표현식을 기반으로 PDF 파일�
 
 ### PDF 파일의 이미지를 바꿀 수 있나요?
 네, Aspose.PDF for .NET도 PDF 문서 내에서 이미지 교체 및 조작을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

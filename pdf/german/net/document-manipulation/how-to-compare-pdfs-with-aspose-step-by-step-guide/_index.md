@@ -23,10 +23,6 @@ title: Wie man PDFs mit Aspose vergleicht – Schritt‑für‑Schritt‑Anleitu
 url: /de/net/document-manipulation/how-to-compare-pdfs-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDFs mit Aspose vergleicht – Vollständiger C#‑Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man PDFs** vergleicht, ohne die Seiten manuell umzublättern? Sie sind nicht der Einzige. In vielen Projekten – juristische Dokumentenprüfung, QA‑Tests oder Versionskontrolle für Verträge – benötigen Sie einen zuverlässigen visuellen Diff, der selbst die kleinste Änderung erkennt. Die gute Nachricht? Aspose.Pdf’s `GraphicalPdfComparer` übernimmt die schwere Arbeit, und Sie können **pdf diff speichern** mit nur ein paar Zeilen.
@@ -184,8 +180,3 @@ Wenn Sie auf Randfälle stoßen – z. B. beim Vergleich gescannter PDFs oder 
 ---
 
 *Bereit, das in die Produktion zu bringen? Holen Sie sich das neueste Aspose.Pdf NuGet‑Paket, fügen Sie den Code in Ihr Projekt ein und beginnen Sie noch heute mit der Automatisierung Ihres PDF‑Vergleichs.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

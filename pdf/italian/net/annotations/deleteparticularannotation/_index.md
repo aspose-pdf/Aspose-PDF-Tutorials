@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elimina un'annotazione specifica nel file PDF
 
 ## Introduzione
@@ -101,12 +95,3 @@ Puoi visitare il [Forum di supporto di Aspose](https://forum.aspose.com/c/pdf/10
 
 ### Come posso ottenere una licenza temporanea per Aspose.PDF?
 È possibile richiedere una licenza temporanea tramite [Pagina di acquisto di Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

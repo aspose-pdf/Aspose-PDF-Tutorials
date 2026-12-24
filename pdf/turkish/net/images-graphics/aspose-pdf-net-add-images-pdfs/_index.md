@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak PDF'lere Resim Ekleme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -179,12 +172,3 @@ A5: Dosya yollarınızın doğru olduğundan, resimlerin desteklenen formatlarda
 - **Belgeleme**: [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)
 - **İndirmek**: [Aspose.PDF Sürümleri](https://releases.aspose.com/pdf/net/)
 - **Forum**:Destek ve tartışmalar için Aspose topluluk forumuna katılın.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

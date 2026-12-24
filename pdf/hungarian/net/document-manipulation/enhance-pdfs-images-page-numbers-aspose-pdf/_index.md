@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Képek és oldalszámok hozzáadása PDF-ekhez az Aspose.PDF for .NET használatával: Teljes körű útmutató
 
 A mai digitális világban elengedhetetlen a professzionális megjelenésű PDF dokumentumok létrehozása, akár jelentéseket, hírleveleket vagy bármilyen üzleti dokumentumot tervez. Személyre szabott részletek, például képek és oldalszámok hozzáadása jelentősen javíthatja dokumentumai megjelenését. Ez az útmutató végigvezeti Önt ezen funkciók zökkenőmentes integrálásán PDF fájljaiba az Aspose.PDF for .NET használatával.
@@ -174,11 +167,3 @@ Részletesebb információkért és további funkciókért:
 - [Ingyenes próbaverzió](https://releases.aspose.com/pdf/net/)
 - [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

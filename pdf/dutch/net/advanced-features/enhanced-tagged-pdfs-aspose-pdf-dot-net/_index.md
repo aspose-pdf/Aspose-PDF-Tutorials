@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maak toegankelijke, gelabelde PDF's met Aspose.PDF voor .NET: verbeter titels, alternatieve tekst en lay-out
 
 ## Invoering
@@ -202,11 +195,3 @@ Probeer deze verbeteringen uit op verschillende documenttypen en verken extra mo
 - [Documentatie](https://reference.aspose.com/pdf/net/)
 - [Download](https://releases.aspose.com/pdf/net/)
 - [Licentie kopen](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort all text i PDF-filen
 
 ## Introduktion
@@ -148,11 +142,3 @@ Ja! Du kan börja med en gratis provperiod [här](https://releases.aspose.com/).
 
 ### Var kan jag köpa Aspose.PDF?
 Du kan köpa den [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

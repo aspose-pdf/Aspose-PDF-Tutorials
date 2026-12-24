@@ -47,11 +47,6 @@ url: /ja/java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaでAspose.PDFを使用してPDFブックマークを追加する方法
 
 PDFブックマークをプログラムで追加すると、静的なドキュメントをインタラクティブでナビゲートしやすいリソースに変えることができます。このガイドでは、Aspose.PDF for Java を使用して **PDFブックマークの追加方法** を学び、目次（TOC）を作成し、ビューア設定を編集し、更新されたファイルを保存します—手動編集やサードパーティツールは不要です。
@@ -177,11 +172,3 @@ A: 同一マシン上のすべてのアプリケーションは単一ライセ�
 - [Aspose.PDF for Java API を使用した PDF ブックマークの更新方法：ステップバイステップガイド](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Aspose.PDF for Java を使用した PDF の目次（TOC）作成：開発者ガイド](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Aspose.PDF を使用した PDF ブックマークの取得（Java） – 完全ガイド](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

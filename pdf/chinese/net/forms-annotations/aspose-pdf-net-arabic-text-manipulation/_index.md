@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF 掌握 .NET 中阿拉伯语文本的 PDF 表单操作
 
 ## 介绍
@@ -179,11 +172,3 @@ pdfDocument.Save(outputDir);
 - **支持论坛**： [加入Aspose社区](https://forum.aspose.com/c/pdf/10)
 
 现在您已经掌握了在 .NET 中处理 PDF 的知识，请继续开始将这些强大的功能实现到您的项目中！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

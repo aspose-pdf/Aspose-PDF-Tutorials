@@ -53,10 +53,6 @@ title: Mengambil Tanda Tangan PDF di C# – Panduan Pemrograman Lengkap
 url: /id/net/programming-with-security-and-signatures/retrieve-pdf-signatures-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengambil Tanda Tangan PDF di C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya bagaimana cara **mengambil tanda tangan PDF** dari dokumen yang ditandatangani tanpa membuat Anda stres? Anda bukan satu-satunya. Baik Anda sedang membangun dasbor kepatuhan atau hanya perlu mengaudit sekumpulan PDF, kemampuan untuk **membaca tanda tangan digital pdf** adalah keterampilan berguna bagi setiap pengembang .NET.
@@ -298,8 +294,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Periksa Tanda Tangan PDF di C# – Cara Membaca File PDF yang Ditandatangani](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Menguasai Aspose.PDF .NET&#58; Cara Memverifikasi Tanda Tangan Digital dalam File PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Cara Menghapus Tanda Tangan Digital PDF Menggunakan Aspose.PDF .NET | Panduan Lengkap](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

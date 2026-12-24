@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF Dosyalarından Metin Çıkarma: Kapsamlı Bir C# Kılavuzu
 
 ## giriiş
@@ -185,11 +178,3 @@ Bu eğitimde, PDF dosyalarından metni etkili bir şekilde çıkarmak için Aspo
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzla artık Aspose.PDF for .NET kullanarak PDF'lerden metin çıkarmayı uygulamaya ve optimize etmeye hazırsınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Vytvořte možnosti podpisu v C# – kompletní průvodce digitálním po
 url: /cs/net/programming-with-security-and-signatures/create-signature-options-in-c-full-guide-to-digital-signing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření možností podpisu v C# – kompletní průvodce digitálním podepisováním
 
 Vytvořte možnosti podpisu v C# pro konfiguraci workflow digitálního podpisu. Tento tutoriál ukazuje, jak aplikovat digitální podpis, implementovat vlastní hashovací funkci a podepsat dokument pomocí třídy `SignatureOptions`. Pokud jste někdy potřebovali podepsat PDF, XML nebo jakýkoli binární payload z .NET aplikace, níže uvedené kroky vám poskytnou připravené řešení.
@@ -305,8 +301,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Change PDF Signature Language with Aspose.PDF for .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

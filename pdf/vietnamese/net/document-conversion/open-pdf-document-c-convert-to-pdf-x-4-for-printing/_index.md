@@ -22,10 +22,6 @@ title: Mở tài liệu PDF C# – Chuyển đổi sang PDF/X‑4 để in
 url: /vi/net/document-conversion/open-pdf-document-c-convert-to-pdf-x-4-for-printing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở Tài liệu PDF C# – Chuyển đổi sang PDF/X‑4 để In ấn
 
 Bạn đã bao giờ cần **open PDF document C#** và sau đó gửi nó tới một cửa hàng in mà không lo lắng về sự không khớp màu sắc hay thiếu phông chữ? Bạn không phải là người duy nhất. Trong nhiều quy trình sản xuất, bước đầu tiên chỉ đơn giản là tải PDF nguồn, nhưng phép màu thực sự xảy ra khi bạn **convert PDF for printing** sang định dạng sẵn sàng in như PDF/X‑4.  
@@ -182,8 +178,3 @@ Chúng tôi vừa trình diễn một cách ngắn gọn, sẵn sàng cho sản 
 Tiếp theo, hãy thử tự động hoá việc chuyển đổi toàn bộ thư mục hoặc thử nghiệm các biến thể PDF/X khác. Những kỹ năng bạn đã học ở đây—**how to convert PDF to PDFX‑4** và lý do PDF/X‑4 quan trọng—sẽ hỗ trợ bạn tốt mỗi khi cần các PDF sẵn sàng in trong .NET.
 
 Chúc lập trình vui vẻ, và mong các bản in của bạn luôn đạt chuẩn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

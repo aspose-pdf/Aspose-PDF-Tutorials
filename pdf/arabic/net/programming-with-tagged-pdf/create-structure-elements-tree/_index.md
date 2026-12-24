@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شجرة عناصر الهيكل
 
 ## مقدمة
@@ -208,11 +202,3 @@ Aspose.PDF for .NET هي مكتبة قوية تستخدم لإنشاء مستن�
 
 ### كيف يمكنني التقدم بطلب للحصول على ترخيص مؤقت؟
 يمكنك التقدم بطلب للحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

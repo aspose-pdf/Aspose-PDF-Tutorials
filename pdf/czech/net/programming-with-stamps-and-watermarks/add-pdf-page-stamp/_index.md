@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat razítko stránky PDF do souboru PDF
 
 ## Zavedení
@@ -158,11 +152,3 @@ Ano, můžete jich vytvořit libovolný počet `PdfPageStamp` objekty podle pot�
 
 ### Kde najdu další ukázky nebo dokumentaci?  
 Můžete se podívat na [Dokumentace Aspose.PDF](https://reference.aspose.com/pdf/net/) pro více podrobností a příkladů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

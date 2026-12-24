@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiare lo spazio colore del documento PDF utilizzando Java
-
 
 ## Introduzione alla modifica dello spazio colore del documento PDF tramite Java
 
@@ -122,11 +115,3 @@ Per utilizzare efficacemente Aspose.PDF per Java sono necessarie competenze di p
 ### Posso convertire più documenti PDF in batch?
 
 Sì, è possibile automatizzare l'elaborazione in batch di più documenti PDF utilizzando Aspose.PDF per Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

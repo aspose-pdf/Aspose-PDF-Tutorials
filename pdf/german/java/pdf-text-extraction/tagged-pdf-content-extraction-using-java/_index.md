@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraktion getaggter PDF-Inhalte mit Java
-
 
 Markierte PDFs sind so strukturiert, dass sie für Menschen mit Behinderungen zugänglich sind und die automatische Inhaltsextraktion unterstützen. In dieser Schritt-für-Schritt-Anleitung erfahren Sie, wie Sie mit Java und der Bibliothek Aspose.PDF für Java Inhalte aus markierten PDFs extrahieren. Wir stellen Quellcodebeispiele zur Verfügung, um den Prozess verständlich und zugänglich zu machen.
 
@@ -93,7 +86,6 @@ Kompilieren Sie Ihr Java-Projekt und führen Sie es aus. Der extrahierte getaggt
 
 Das Extrahieren von Inhalten aus getaggten PDFs mit Java und Aspose.PDF für Java ist für verschiedene Anwendungen unerlässlich, darunter die Einhaltung von Barrierefreiheitsanforderungen und die Datenanalyse. Mit dieser Schritt-für-Schritt-Anleitung und dem bereitgestellten Quellcode können Sie die Extraktion getaggter PDF-Inhalte problemlos in Ihre Java-Anwendungen integrieren.
 
-
 ## FAQs
 
 ### Was ist ein getaggtes PDF?
@@ -110,11 +102,3 @@ Das Extrahieren von Inhalten aus getaggten PDFs mit Java und Aspose.PDF für Jav
 
 ### Wo finde ich weitere Informationen zu Aspose.PDF für Java?
    Weitere Informationen finden Sie in der API-Dokumentation unter [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) für detaillierte Informationen und Beispiele.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF Java 從 PDF 中提取文字：綜合指南
 
 ## 介紹
@@ -218,11 +213,3 @@ MemoryCleaner.clear();
 - **支援論壇**： [Aspose PDF 論壇](https://forum.aspose.com/c/pdf/10)
 
 我們希望本教學能為您提供在專案中開始利用 Aspose.PDF for Java 的工具和知識。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

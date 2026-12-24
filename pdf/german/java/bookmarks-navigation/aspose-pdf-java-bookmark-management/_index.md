@@ -76,11 +76,6 @@ url: /de/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wie man Lesezeichen in PDF mit Aspose.PDF für Java löscht
 
 ## Einführung
@@ -262,17 +257,8 @@ A: Besuchen Sie die offizielle [Aspose documentation](https://reference.aspose.c
 **Getestet mit:** Aspose.PDF for Java 25.3  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [PDF-Lesezeichen in Java mit Aspose.PDF abrufen – Vollständige Anleitung](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Wie man PDF-Lesezeichen erstellt und die Navigation mit Aspose.PDF für Java verwaltet](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Wie man PDF-Lesezeichen mit Aspose.PDF für Java API aktualisiert: Schritt‑für‑Schritt‑Anleitung](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

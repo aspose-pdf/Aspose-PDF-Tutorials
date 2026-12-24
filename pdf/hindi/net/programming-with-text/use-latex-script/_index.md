@@ -7,12 +7,6 @@
 "weight": 550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में लेटेक्स स्क्रिप्ट का उपयोग करें
 
 ## परिचय
@@ -175,11 +169,3 @@ LaTeX एक टाइपसेटिंग सिस्टम है जिस�
 
 ### क्या मैं पीडीएफ में जोड़ने के बाद LaTeX स्क्रिप्ट को संपादित कर सकता हूँ?
 एक बार जब LaTeX स्क्रिप्ट को PDF में जोड़ दिया जाता है और सहेज दिया जाता है, तो आपको परिवर्तन करने के लिए स्रोत कोड को संशोधित करना होगा और दस्तावेज़ को पुनः तैयार करना होगा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

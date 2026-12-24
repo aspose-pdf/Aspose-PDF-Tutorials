@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić i zapisać określone strony PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -157,11 +150,3 @@ Dzięki zrozumieniu tych aspektów będziesz mógł jeszcze bardziej zwiększyć
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Zanurz się w tych zasobach, aby poszerzyć swoją wiedzę i możliwości dzięki Aspose.PDF dla .NET, zapewniając, że jesteś dobrze wyposażony, aby stawić czoła każdemu wyzwaniu PDF. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

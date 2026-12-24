@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen barrierefreier getaggter PDFs mit Aspose.PDF für .NET: Beherrschen von Überschriften und Textblöcken
 ## Einführung
 Die Erstellung barrierefreier Dokumente ist in der heutigen digitalen Welt unerlässlich. Ob Sie Lehrmaterialien, offizielle Berichte oder andere Dokumente entwickeln, die universell zugänglich sein müssen – getaggte PDFs spielen eine entscheidende Rolle. Dieses Tutorial führt Sie durch die Verwendung von Aspose.PDF für .NET, um diese barrierefreien PDF-Dokumente mühelos zu erstellen. Dabei konzentrieren Sie sich auf das Festlegen von Titeln und Sprachen, das Hinzufügen von Überschriften verschiedener Ebenen und das Erstellen von Absatzelementen.
@@ -182,11 +175,3 @@ Bereit, Ihre eigenen getaggten PDFs zu erstellen? Probieren Sie die Implementier
 - [Kostenloser Testzugang](https://releases.aspose.com/pdf/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

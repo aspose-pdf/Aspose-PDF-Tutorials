@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa strukturelementträd i PDF med Java
 
 den här handledningen guidar vi dig genom processen att skapa ett strukturelementträd i ett PDF-dokument med hjälp av Aspose.PDF för Java. Strukturelementträd är viktiga för att göra PDF-dokument tillgängliga och välstrukturerade, särskilt för synskadade användare som förlitar sig på skärmläsare. Vi ger dig steg-för-steg-instruktioner och Java-källkod för att uppnå detta.
@@ -105,11 +99,3 @@ Ja, Aspose.PDF för Java erbjuder funktioner för att programmatiskt tagga befin
 ### Vilka är några bästa metoder för att skapa tillgängliga PDF-dokument?
 
 Några goda metoder inkluderar att lägga till alternativ text till bilder, använda korrekt rubrikstruktur, tillhandahålla beskrivande länkar och säkerställa en logisk läsordning för innehållet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

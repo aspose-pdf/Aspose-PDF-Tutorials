@@ -40,10 +40,6 @@ title: Uložit PDF bez obrázků – převést PDF na HTML pomocí Aspose
 url: /cs/net/conversion-export/save-pdf-without-images-convert-pdf-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte PDF bez obrázků – Převod PDF do HTML pomocí Aspose
 
 Už jste se někdy zamysleli, jak **uložit PDF bez obrázků**, když potřebujete HTML verzi pro lehkou webovou stránku? Nejste v tom sami. Mnoho vývojářů narazí na problém, když vložené obrázky v PDF nafouknou výstup, zejména pro mobilně‑první stránky.  
@@ -245,8 +241,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod PDF do HTML pomocí Aspose.PDF .NET&#58; Uložit obrázky jako externí PNG](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
 - [Převést PDF do HTML v .NET s vlastními cestami k obrázkům pomocí Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
 - [Komplexní průvodce&#58; Převod PDF do HTML pomocí Aspose.PDF .NET s vlastními strategiemi](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

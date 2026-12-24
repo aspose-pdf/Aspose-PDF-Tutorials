@@ -24,10 +24,6 @@ title: PDF-document maken – Lege pagina toevoegen, rechthoek tekenen en opslaa
 url: /nl/net/document-creation/create-pdf-document-add-blank-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-document maken – lege pagina toevoegen, rechthoek tekenen & opslaan
 
 Heb je ooit een **PDF-document moeten maken** in C# en wist je niet waar je moest beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen dezelfde muur aan wanneer ze voor het eerst rapportgeneratie automatiseren. Het goede nieuws is dat je met Aspose.PDF een PDF kunt aanmaken, een lege pagina kunt toevoegen, een rechthoekige PDF‑vorm kunt tekenen, en uiteindelijk het PDF‑bestand kunt opslaan in slechts een handvol regels.
@@ -210,8 +206,3 @@ We hebben je net laten zien hoe je een **create PDF document**, **add blank page
 Vanaf hier kun je verkennen hoe je tekst, afbeeldingen, of zelfs tabellen aan dezelfde pagina toevoegt—elk volgt hetzelfde patroon van “create → add → verify → draw → save.” Experimenteer met verschillende kleuren, lijndiktes, of paginapositities om de PDF echt van jou te maken.
 
 Als je tegen problemen aanloopt, controleer dan dubbel of het Aspose.PDF NuGet‑pakket overeenkomt met je doel‑framework, en zorg ervoor dat de uitvoermap bestaat voordat je `Save` aanroept. Veel plezier met het bouwen van PDF’s!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

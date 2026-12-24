@@ -7,14 +7,7 @@ weight: 11
 url: /java/pdf-attachments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Attachments
-
 
 PDF attachments are a valuable feature for enhancing the content and interactivity of your PDF documents. In our series of tutorials, powered by Aspose.PDF for Java, we'll guide you through the process of managing PDF attachments with ease. Whether you want to add files, images, or other data to your PDFs or extract attachments from existing documents, these tutorials will equip you with the skills to do so efficiently.
 
@@ -35,11 +28,3 @@ Learn how to remove attachments from PDFs in Java with Aspose.PDF. Step-by-step 
 Learn how to retrieve PDF attachments in Java using Aspose.PDF. Step-by-step guide with code examples for managing PDF document attachments.
 ### [List All Attachments in PDF Documents](./list-all-attachments-pdf-documents/)
 Discover How to List Attachments in PDFs using Aspose.PDF for Java. Step-by-Step Guide for Extracting PDF Attachments with Ease.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

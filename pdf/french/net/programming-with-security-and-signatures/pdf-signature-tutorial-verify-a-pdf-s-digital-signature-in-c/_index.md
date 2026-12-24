@@ -25,10 +25,6 @@ title: 'Tutoriel sur la signature PDF : Vérifier la signature numérique d’un
 url: /fr/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-a-pdf-s-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutoriel de signature PDF – Vérifier la signature numérique d'un PDF en C#
 
 Vous avez déjà eu besoin d'un **pdf signature tutorial** parce que vous n'étiez pas sûr qu'un PDF signé était toujours fiable ? Vous n'êtes pas seul. Dans de nombreux projets très réglementés, nous devons **check pdf signature** avant de laisser un document passer en aval.  
@@ -247,8 +243,3 @@ Nous venons de parcourir un **pdf signature tutorial** concis qui montre exactem
 N’hésitez pas à ajuster l’exemple – peut‑être passer à `ValidationMode.Integrity` pour une vérification plus légère, ou intégrer le code dans un point de terminaison ASP.NET qui valide les téléchargements à la volée. Les concepts de base restent les mêmes, et vous disposez maintenant d’une base solide pour tout défi **validate pdf digital signature** que vous pourriez rencontrer.
 
 Des questions ou un PDF difficile ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks yang Disorot Dalam File PDF
 
 ## Perkenalan
@@ -120,11 +114,3 @@ Ya, Anda dapat dengan mudah memodifikasi kode untuk menyimpan teks yang diekstra
 
 ### Apakah Aspose.PDF mendukung platform lain selain .NET?  
 Ya, Aspose.PDF juga mendukung Java dan platform lainnya, menawarkan fungsionalitas serupa di berbagai lingkungan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

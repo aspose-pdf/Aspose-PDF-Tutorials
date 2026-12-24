@@ -40,11 +40,6 @@ url: /fr/java/bookmarks-navigation/master-aspose-pdf-java-open-save-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ouvrir des PDF Java et créer des signets avec Aspose.PDF pour Java
 
 Dans ce tutoriel, vous découvrirez comment **ouvrir des PDF Java**, **enregistrer des documents PDF Java**, et **générer des PDF avec des signets** en utilisant Aspose.PDF pour Java. Que vous construisiez un système de gestion de contenu, un générateur d'e‑books ou un portail de documents juridiques, ces étapes vous donnent un contrôle complet sur la navigation et la sortie des PDF.
@@ -232,17 +227,8 @@ R : Consultez la [Documentation Aspose](https://reference.aspose.com/pdf/java/
 **Testé avec :** Aspose.PDF 25.3 for Java  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment créer des signets PDF et gérer la navigation avec Aspose.PDF pour Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Comment supprimer des signets dans un PDF avec Aspose.PDF pour Java](/pdf/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/)
 - [Tutoriel Aspose PDF Java : comment contrôler les actions d’ouverture de PDF – Guide avancé](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

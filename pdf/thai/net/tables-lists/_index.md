@@ -5,20 +5,12 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทช่วยสอนเกี่ยวกับตารางและรายการ PDF สำหรับ Aspose.PDF .NET
 
 เรียนรู้วิธีการสร้างเอกสาร PDF ที่มีโครงสร้างที่ดีด้วยบทช่วยสอน Aspose.PDF .NET สำหรับตารางและรายการ คำแนะนำโดยละเอียดเหล่านี้จะแสดงวิธีการสร้างและจัดรูปแบบตาราง การนำรายการและเนื้อหาแบบหัวข้อไปใช้ การแยกข้อมูลแบบตาราง และการจัดการรูปแบบตารางด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# ที่ใช้งานได้จริง ซึ่งจะแสดงวิธีการสร้างเอกสาร PDF ระดับมืออาชีพที่มีการจัดรูปแบบที่สม่ำเสมอและเนื้อหาที่มีโครงสร้างซึ่งช่วยเพิ่มความสามารถในการอ่านและการนำเสนอข้อมูล
 
 ## บทช่วยสอนที่พร้อมใช้งาน
 
-
-{{< tutorial-card link="./style-table-cells/" title="ปรับแต่งพื้นหลัง, เส้นขอบ, และระยะห่างของเซลล์ตารางใน PDF ด้วย Aspose.Pdf for .NET" imgSrc="./style-table-cells/images/thumb.png" >}}
 ### [เพิ่มรายการเรียงลำดับ HTML ลงใน PDF ด้วย Aspose.PDF .NET](./add-html-ordered-list-pdf-aspose-net/)
 บทช่วยสอนเกี่ยวกับโค้ดสำหรับ Aspose.PDF Net
 
@@ -98,11 +90,3 @@
 - [ดาวน์โหลด Aspose.PDF สำหรับ Net](https://releases.aspose.com/pdf/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

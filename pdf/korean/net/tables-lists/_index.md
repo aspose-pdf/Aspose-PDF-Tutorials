@@ -5,20 +5,12 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET용 PDF 표 및 목록 튜토리얼
 
 Aspose.PDF .NET 튜토리얼을 통해 표와 목록을 위한 체계적인 PDF 문서를 만드는 방법을 알아보세요. 이 상세한 가이드는 표를 만들고 서식을 지정하고, 목록과 글머리 기호 콘텐츠를 구현하고, 표 데이터를 추출하고, 프로그래밍 방식으로 표 스타일을 관리하는 방법을 보여줍니다. 각 튜토리얼에는 일관된 서식과 데이터 가독성과 표현을 향상시키는 체계적인 콘텐츠를 갖춘 전문적인 PDF 문서를 만드는 방법을 보여주는 C# 코드 예제가 포함되어 있습니다.
 
 ## 사용 가능한 튜토리얼
 
-
-{{< tutorial-card link="./style-table-cells/" title="Aspose.Pdf for .NET을 사용하여 PDF의 테이블 셀 배경, 테두리 및 패딩을 사용자 지정합니다." imgSrc="./style-table-cells/images/thumb.png" >}}
 ### [Aspose.PDF .NET을 사용하여 PDF에 HTML 순서 목록 추가](./add-html-ordered-list-pdf-aspose-net/)
 Aspose.PDF Net에 대한 코드 튜토리얼
 
@@ -98,11 +90,3 @@ Aspose.PDF Net에 대한 코드 튜토리얼
 - [Net용 Aspose.PDF 다운로드](https://releases.aspose.com/pdf/net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

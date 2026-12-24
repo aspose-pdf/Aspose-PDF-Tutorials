@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere una filigrana con immagine rotante ai PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -175,12 +168,3 @@ Per approfondire la tua comprensione, consulta queste risorse:
 - **Supporto**: [Forum della comunità Aspose](https://forum.aspose.com/c/pdf/10)
 
 Con questa guida, sarai pronto a implementare filigrane con immagini rotanti nei tuoi PDF utilizzando Aspose.PDF per .NET. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

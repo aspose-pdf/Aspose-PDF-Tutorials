@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm soát chất lượng hình ảnh khi thêm tem hình ảnh vào PDF bằng Java
-
 
 ## Giới thiệu về Kiểm soát Chất lượng Hình ảnh khi Thêm Dấu ảnh vào PDF bằng Java
 
@@ -102,11 +95,3 @@ Bạn có thể tích hợp quy trình đóng dấu hình ảnh này vào ứng 
 ### Tôi có thể tìm thêm tài liệu về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể tham khảo tài liệu Aspose.PDF cho Java [đây](https://reference.aspose.com/pdf/java/) để biết thông tin chi tiết về tính năng và cách sử dụng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

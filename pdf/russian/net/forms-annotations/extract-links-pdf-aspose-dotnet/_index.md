@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как загрузить и просмотреть PDF-документ, а также извлечь ссылки с помощью Aspose.PDF для .NET
 
 В сегодняшнюю цифровую эпоху эффективное управление и извлечение информации из PDF-файлов имеет важное значение как для предприятий, так и для разработчиков. Это всеобъемлющее руководство шаг за шагом проведет вас по загрузке PDF-документа, итерации по его страницам и извлечению гиперссылок с помощью Aspose.PDF для .NET.
@@ -170,12 +163,3 @@ A: Используйте блоки try-catch вокруг своего код�
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы вооружились навыками эффективного управления PDF-документами с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

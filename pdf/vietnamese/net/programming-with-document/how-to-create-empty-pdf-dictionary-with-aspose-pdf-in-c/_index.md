@@ -34,10 +34,6 @@ title: Cách tạo từ điển PDF trống bằng Aspose.PDF trong C#
 url: /vi/net/programming-with-document/how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo từ điển PDF trống với Aspose.PDF trong C#
 
 Nếu bạn cần **tạo từ điển PDF trống** khi xử lý tệp PDF, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác bằng Aspose.PDF cho .NET. Dù bạn đang điều chỉnh độ trong suốt, chế độ hòa trộn, hay bất kỳ trạng thái đồ họa tùy chỉnh nào, các bước dưới đây sẽ giúp bạn chỉnh sửa từ điển `ExtGState` một cách an toàn và hiệu quả.
@@ -217,17 +213,10 @@ Bây giờ bạn đã biết cách **tạo từ điển PDF trống** với Aspo
 
 Tiếp theo, khám phá các chủ đề liên quan như **PDF manipulation C#**, thêm các mục **ExtGState dictionary** tùy chỉnh cho các hiệu ứng trong suốt nâng cao, hoặc sử dụng **CosPdfDictionary** để chỉnh sửa các loại tài nguyên khác như phông chữ hoặc XObject. Thử nghiệm với nhiều trạng thái đồ họa để xây dựng các hiệu ứng hình ảnh tinh vi trong PDF của bạn.
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

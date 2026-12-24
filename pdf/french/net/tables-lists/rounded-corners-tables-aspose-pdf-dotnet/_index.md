@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter des coins arrondis dans les tableaux avec Aspose.PDF pour .NET : Guide complet du développeur
 
 ## Introduction
@@ -169,11 +162,3 @@ Pour continuer à explorer ce qu'Aspose.PDF a à offrir, pensez à approfondir s
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 Commencez à mettre en œuvre ces techniques pour améliorer vos flux de traitement de documents avec Aspose.PDF pour .NET dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

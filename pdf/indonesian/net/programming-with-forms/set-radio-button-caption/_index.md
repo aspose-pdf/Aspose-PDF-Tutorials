@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Judul Tombol Radio
 
 ## Perkenalan
@@ -156,11 +150,3 @@ Aspose.PDF mendukung berbagai versi .NET. Pastikan Anda memeriksa kompatibilitas
 
 ### Bisakah saya memanipulasi kolom formulir lainnya dengan cara yang sama?
 Ya, teknik serupa dapat diterapkan pada jenis bidang formulir lain dalam dokumen PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

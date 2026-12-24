@@ -45,10 +45,6 @@ title: Aspose.Pdf के साथ C# में खाली PDF डिक्श
 url: /hi/net/programming-with-operators/create-empty-pdf-dictionary-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.Pdf के साथ खाली PDF शब्दकोश बनाएं
 
 यदि आपको PDF फ़ाइलों के साथ काम करते समय **खाली PDF शब्दकोश** ऑब्जेक्ट बनाने की आवश्यकता है, तो यह गाइड आपको C# में Aspose.Pdf लाइब्रेरी का उपयोग करके इसे कैसे करें, बिल्कुल दिखाता है। चाहे आप एक कस्टम ग्राफ़िक्स स्टेट बना रहे हों, नया रिसोर्स जोड़ रहे हों, या बाद में उपयोग के लिए टेम्प्लेट तैयार कर रहे हों, नीचे दिए गए चरण आपको एक पूर्ण, चलाने योग्य समाधान प्रदान करते हैं।
@@ -266,8 +262,3 @@ class Program
 - [Aspose.PDF for .NET का उपयोग करके PDFs में डैश्ड लाइन्स कैसे बनाएं: एक चरण‑दर‑चरण गाइड](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Aspose.PDF .NET का उपयोग करके PDFs से ग्राफ़िक्स कैसे हटाएं: एक पूर्ण गाइड](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [Aspose.PDF for .NET का उपयोग करके मल्टी‑लेयर PDFs कैसे बनाएं: एक व्यापक गाइड](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

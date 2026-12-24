@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF를 PDF/A-3B로 변환하는 방법
 
 ## 소개
@@ -164,11 +157,3 @@ Aspose.PDF를 사용할 때 성능을 최적화하려면:
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 통해 Aspose.PDF for .NET을 사용하여 PDF 파일을 PDF/A-3B로 변환하는 방법을 익힐 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

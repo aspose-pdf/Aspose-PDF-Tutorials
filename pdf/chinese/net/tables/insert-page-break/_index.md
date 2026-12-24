@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建带有表格和分页的 PDF
  
 Aspose.Pdf for .NET 是一个功能强大的库，允许开发人员以编程方式创建、操作和转换 PDF 文档。在本例中，我们演示了如何生成一个 PDF 文件，添加一个带有红色边框的表格，填充 200 行数据，并每 10 行插入自动分页符。这种方法可确保结构化的内容格式和大型数据集的无缝分页。  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/insert-page-break/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 安装说明  
 要开始使用 Aspose.PDF for .NET，请按照以下步骤操作：  
@@ -52,11 +40,3 @@ Aspose.Pdf for .NET 是一个功能强大的库，允许开发人员以编程方
 ## 详细
 文档，访问 [Aspose.PDF for .NET 文档](https://docs。aspose.com/pdf/net/).  
 查看 API 参考 [Aspose.PDF for .NET API参考](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

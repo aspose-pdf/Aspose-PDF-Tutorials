@@ -22,10 +22,6 @@ title: Create Blank PDF Page – Full Guide to Adding, Cropping & Resizing Image
 url: /net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Blank PDF Page – Complete C# Tutorial
 
 Ever needed to **create blank PDF page** and then sprinkle an image onto it, but weren’t sure where to start? You’re not the only one. In many real‑world apps—think invoices, product catalogs, or quick report generators—you’ll end up needing a fresh PDF canvas, drop an image in, maybe trim it, and finally adjust its size.  
@@ -260,8 +256,3 @@ Next, you might explore adding text annotations, generating tables, or merging m
 Got a twist you’re curious about? Drop a comment, and let’s keep the conversation going. Happy coding!  
 
 ![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

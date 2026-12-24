@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET: Ορισμός περιθωρίων PDF και προσαρμογή κεφαλίδων/υποσέλιδων
 
 ## Εισαγωγή
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### Σύναψη
 Αυτός ο οδηγός περιγράφει λεπτομερώς τη ρύθμιση των περιθωρίων σελίδας, την προσθήκη κεφαλίδων/υποσέλιδων και την προσαρμογή πινάκων σε PDF χρησιμοποιώντας το Aspose.PDF για .NET. Ακολουθώντας αυτά τα βήματα, μπορείτε να βελτιώσετε τη διάταξη των εγγράφων και την παρουσίαση του περιεχομένου PDF σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

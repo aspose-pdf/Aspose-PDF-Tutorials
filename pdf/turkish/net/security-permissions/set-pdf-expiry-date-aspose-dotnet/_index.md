@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanılarak PDF'lere Son Kullanma Tarihi Nasıl Ayarlanır (C# Eğitimi)
 
 ## giriiş
@@ -196,12 +189,3 @@ Denemeye hazır mısınız? Bu çözümü bugün uygulamaya başlayın!
 - **Destek Forumu:** [Aspose PDF Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Umarız bu eğitim faydalı olmuştur. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer un document PDF avec un tableau de données à l'aide d'Aspose.PDF pour .NET
 
 ## Introduction
@@ -193,12 +186,3 @@ Vous savez maintenant comment exploiter la puissance d'Aspose.PDF pour .NET pour
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Télécharger Aspose.PDF](https://products.aspose.com/pdf/net)
 - [Paquet NuGet pour Aspose.PDF](https://www.nuget.org/packages/Aspose.Pdf/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

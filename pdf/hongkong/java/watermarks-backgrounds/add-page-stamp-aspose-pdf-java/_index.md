@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 為 PDF 新增頁面圖章
 
 ## 輕鬆為 PDF 文件新增頁面圖章
@@ -177,11 +172,3 @@ pdfDocument.save(outputDir + "/output_rotated_stamp.pdf");
 - 免費試用： [從這裡開始](https://releases.aspose.com/pdf/java/)
 - 臨時執照： [在此請求](https://purchase.aspose.com/temporary-license/)
 - 支援論壇： [Aspose PDF 論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

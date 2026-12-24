@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF से XMP मेटाडेटा कैसे निकालें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -159,11 +152,3 @@ A5: हां, Aspose.PDF ASP.NET अनुप्रयोगों के स�
 - **सहयता मंच**: [Aspose PDF समर्थन](https://forum.aspose.com/c/pdf/10)
 
 हमें उम्मीद है कि यह ट्यूटोरियल Aspose.PDF का उपयोग करके XMP मेटाडेटा के साथ काम करने के तरीके को समझने में मददगार रहा होगा। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa strukturelementträd
 
 ## Introduktion
@@ -208,11 +202,3 @@ För support, besök [Aspose-forumet](https://forum.aspose.com/c/pdf/10) där du
 
 ### Hur kan jag ansöka om en tillfällig licens?
 Du kan ansöka om ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

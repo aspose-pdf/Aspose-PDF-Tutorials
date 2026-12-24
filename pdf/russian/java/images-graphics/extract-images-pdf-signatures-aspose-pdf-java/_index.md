@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Извлечение изображений из подписей PDF-файлов с помощью Aspose.PDF Java: подробное руководство
 
 Автоматизация извлечения изображений из полей подписи в документах PDF с использованием Java может значительно повысить эффективность рабочего процесса для управления контрактами, юридическими документами или любой формой, которая включает электронные подписи. Это всеобъемлющее руководство проведет вас через использование библиотеки Aspose.PDF в Java для эффективного извлечения этих встроенных изображений.
@@ -169,11 +164,3 @@ implementation 'com.aspose:aspose-pdf:25.3'
 - [Бесплатная пробная версия](https://releases.aspose.com/pdf/java/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум сообщества Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

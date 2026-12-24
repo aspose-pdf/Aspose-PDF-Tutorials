@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képminőség-szabályozás elsajátítása PDF-ekben Aspose.PDF Java segítségével
 
 ## Bevezetés
@@ -174,11 +169,3 @@ Fedezz fel többet különböző képminőségekkel kísérletezve, vagy integr�
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/pdf/10)
 
 Merülj el a PDF-manipuláció világában, és fejleszd Java-alkalmazásaidat az Aspose.PDF segítségével még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

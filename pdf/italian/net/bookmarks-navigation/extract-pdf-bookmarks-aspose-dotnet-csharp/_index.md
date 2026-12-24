@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Estrazione dei segnalibri PDF con Aspose.PDF per .NET
 
 Benvenuti a una guida completa sull'estrazione di segnalibri da documenti PDF utilizzando la libreria Aspose.PDF in C#. Questo tutorial è perfetto per gli sviluppatori che desiderano migliorare le funzionalità di gestione dei documenti delle proprie applicazioni o per chiunque sia interessato a una gestione efficiente dei documenti.
@@ -161,12 +154,3 @@ Esplora altre funzionalità di Aspose.PDF, come la modifica o l'aggiunta di segn
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Esplora queste risorse per approfondire la tua comprensione e migliorare l'implementazione di Aspose.PDF per .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

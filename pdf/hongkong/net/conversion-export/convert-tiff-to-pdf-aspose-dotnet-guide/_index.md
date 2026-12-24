@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 將多個 TIFF 影像轉換為單一 PDF：綜合指南
 
 ## 介紹
@@ -164,11 +157,3 @@ A5：檢查您的頁面尺寸並確保它們與 TIFF 影像的解析度相符。
 - **支援論壇**： [Aspose PDF 社群論壇](https://forum.aspose.com/c/pdf/10)
 
 快樂編碼，並使用 Aspose.PDF for .NET 讓您的文件管理流程更有效率！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

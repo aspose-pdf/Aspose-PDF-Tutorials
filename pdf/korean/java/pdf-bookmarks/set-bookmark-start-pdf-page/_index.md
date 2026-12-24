@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 페이지 시작 부분에 책갈피 설정
-
 
 ## PDF 페이지 시작 부분에 북마크 설정 소개
 
@@ -106,11 +99,3 @@ Aspose.PDF for Java는 Java 1.6 이상과 호환됩니다. Java 환경이 설명
 ### Java 튜토리얼을 위한 Aspose.PDF를 더 어디서 찾을 수 있나요?
 
 Aspose 웹사이트에서 더 많은 Aspose.PDF for Java 튜토리얼과 문서를 확인하실 수 있습니다. 또한, Aspose.PDF 문서를 통해 기능과 사용법을 자세히 알아보실 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

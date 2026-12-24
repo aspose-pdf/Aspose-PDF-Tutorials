@@ -33,10 +33,6 @@ title: Hoe OpenAI-client te initialiseren en PDF samen te vatten met AI
 url: /nl/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OpenAI-client te initialiseren en PDF samen te vatten met AI
 
 Als je **OpenAI-client moet initialiseren** in een .NET‑project en **PDF moet samenvatten met AI**, biedt deze gids een complete, uitvoerbare oplossing. Je leert hoe je de client instelt, een samenvattings‑copilot maakt, een beknopte samenvatting uit een PDF haalt, en uiteindelijk **samenvatting naar PDF converteert**—alles met duidelijke code en uitleg.
@@ -207,8 +203,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [PDF‑regio’s extraheren en converteren naar afbeeldingen met Aspose.PDF](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [PDF‑regio’s extraheren en converteren Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [PDF‑regio’s extraheren en converteren Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

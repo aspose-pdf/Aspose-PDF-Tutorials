@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här uppdaterar du PDF-länkannoteringar med Aspose.PDF för .NET: Steg-för-steg-guide
 
 ## Introduktion
@@ -156,12 +149,3 @@ A: Vanliga problem inkluderar felaktig indexering av sidor/anteckningar och att 
 - **Supportforum**: [Ställ frågor](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här omfattande guiden bör du vara väl rustad för att hantera länkannoteringar i PDF-filer med Aspose.PDF för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

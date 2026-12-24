@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の目に見えない注釈
 
 ## 導入
@@ -124,11 +118,3 @@ Aspose.PDF は、テキスト、リンク、ハイライト、スタンプ注釈
 
 ### PDF ドキュメントに複数のページがある場合はどうなりますか?  
 注釈を作成するときにページ番号を指定するには、 `doc.Pages[1]` 目的のページ インデックスに移動します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

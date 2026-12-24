@@ -64,11 +64,6 @@ url: /it/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre file pdf incorporati da un portfolio PDF usando Aspose.PDF Java
 
 ## Introduzione
@@ -295,17 +290,8 @@ A5: Assolutamente! Assicurati di rispettare i termini di licenza quando lo utili
 **Testato con:** Aspose.PDF 25.3 for Java  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come creare allegati PDF incorporati con Aspose.PDF per Java - Guida per sviluppatori](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Come rimuovere gli allegati PDF in modo efficiente usando Aspose.PDF per Java](/pdf/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/)
 - [Tutorial Aspose PDF Java: Accedere e gestire i file incorporati nei PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

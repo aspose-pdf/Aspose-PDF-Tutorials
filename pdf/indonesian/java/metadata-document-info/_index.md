@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Metadata PDF dan Informasi Dokumen untuk Aspose.PDF Java
 
 Tutorial metadata dan informasi dokumen kami menunjukkan kepada Anda cara mengelola properti dokumen PDF menggunakan Aspose.PDF di Java. Panduan praktis ini membahas cara mengakses dan memodifikasi metadata dokumen standar, membuat bidang metadata khusus, menerapkan metadata XMP, dan bekerja dengan kamus informasi dokumen. Setiap tutorial menyertakan contoh kode Java terperinci untuk memanipulasi metadata sesuai dengan standar PDF, membantu Anda membangun aplikasi yang mempertahankan atribusi dan klasifikasi dokumen yang tepat.
@@ -53,11 +48,3 @@ Pelajari cara mengelola metadata PDF dengan mudah menggunakan Aspose.PDF untuk J
 - [Unduh Aspose.PDF untuk Java](https://releases.aspose.com/pdf/java/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.PDF .NET：检查打印作业状态并使用模拟进行安全打印
 
 在当今快节奏的数字环境中，企业在企业应用程序中以编程方式管理打印作业时经常面临挑战。本指南全面演示了如何利用 Aspose.PDF .NET 检查打印作业的状态，并使用模拟功能在不同用户环境下执行打印。这些功能对于增强安全性和灵活性至关重要。
@@ -178,12 +171,3 @@ using (new Impersonator("OwnerUserName", "SomeDomain", "OwnerUserNamePassword"))
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 探索这些资源，深入了解 Aspose.PDF 的功能，并增强您的文档处理工作流程。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

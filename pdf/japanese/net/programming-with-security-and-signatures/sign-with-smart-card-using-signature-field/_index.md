@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 署名フィールドを使用してスマートカードで署名する
 
 ## 導入
@@ -197,11 +191,3 @@ Aspose.PDFは無料トライアルを提供しており、ダウンロードで�
 
 ### Aspose.PDF に関する詳細なドキュメントはどこで入手できますか?
 確認するには [Aspose.PDF ドキュメント](https://reference.aspose.com/pdf/net/) 詳細と例についてはこちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

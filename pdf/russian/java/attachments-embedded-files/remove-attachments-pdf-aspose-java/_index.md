@@ -56,11 +56,6 @@ url: /ru/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как эффективно сохранить PDF без вложений, используя Aspose.PDF для Java
 
 ## Введение
@@ -228,17 +223,8 @@ A: Размещайте вопросы или сообщения об ошибк
 **Тестировано с:** Aspose.PDF for Java 25.3  
 **Автор:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Мастер Aspose.PDF Java: доступ и управление встроенными файлами в PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [Как извлечь встроенные файлы из PDF‑портфолио с помощью Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [Быстрая оптимизация PDF‑файлов с Aspose.PDF for Java: полное руководство](/pdf/java/performance-optimization/master-aspose-pdf-java-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

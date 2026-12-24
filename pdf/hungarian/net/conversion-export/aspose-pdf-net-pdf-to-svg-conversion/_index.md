@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF konvertálása SVG-vé az Aspose.PDF for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -155,12 +148,3 @@ Ezután fedezze fel az Aspose.PDF további funkcióit, vagy próbáljon meg kül
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Most, hogy minden szükséges erőforrással és tudással rendelkezel, magabiztosan kezdheted el PDF-fájljaid SVG-vé konvertálása!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

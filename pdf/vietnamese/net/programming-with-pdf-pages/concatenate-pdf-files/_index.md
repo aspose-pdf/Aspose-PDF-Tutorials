@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nối các tập tin PDF
 
 ## Giới thiệu
@@ -117,7 +111,6 @@ Trong bất kỳ ứng dụng nào, phản hồi đều quan trọng. Thông bá
 
 Xin chúc mừng! Bạn vừa học cách nối các tệp PDF bằng Aspose.PDF cho .NET! Thư viện mạnh mẽ này giúp các tác vụ như hợp nhất tài liệu trở nên đơn giản và hiệu quả. Cho dù bạn đang sắp xếp hợp lý quy trình làm việc hay chuẩn bị tài liệu để chia sẻ, việc biết cách thao tác PDF theo chương trình chắc chắn sẽ hữu ích.
 
-
 ## Câu hỏi thường gặp
 
 ### Aspose.PDF dành cho .NET là gì?  
@@ -134,11 +127,3 @@ Chắc chắn rồi! Bạn có thể nhận được sự hỗ trợ từ [Diễ
 
 ### Tôi có thể nhận được giấy phép tạm thời cho Aspose.PDF không?  
 Có, Aspose cung cấp giấy phép tạm thời mà bạn có thể yêu cầu [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

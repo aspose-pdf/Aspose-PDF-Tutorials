@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение заменяемых символов в файле PDF
 
 ## Введение
@@ -185,11 +179,3 @@ Aspose.PDF в первую очередь поддерживает языки .N
 
 ### Где я могу найти дополнительную документацию по Aspose.PDF?
 Подробную документацию вы можете найти на [Сайт Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

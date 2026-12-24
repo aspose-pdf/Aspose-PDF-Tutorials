@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gambar PDF
-
 
 Dalam dunia dokumen PDF, gambar sering kali menjadi bagian penting dalam menyampaikan informasi secara efektif. Dalam rangkaian tutorial kami, kami akan mengungkap seni manipulasi gambar PDF menggunakan Aspose.PDF untuk Java. Apakah Anda seorang pengembang yang ingin meningkatkan keterampilan penanganan gambar atau sekadar ingin membuat PDF yang menarik secara visual, tutorial ini akan menjadi panduan Anda untuk menguasai seni bekerja dengan gambar dalam PDF berbasis Java.
 
@@ -47,11 +40,3 @@ Pelajari cara mengekstrak properti gambar dari PDF di Java menggunakan Aspose.PD
 Pelajari cara mengekstrak gambar dari file PDF menggunakan Java dengan Aspose.PDF untuk Java. Panduan langkah demi langkah dengan kode sumber. Buka kunci ekstraksi gambar PDF sekarang.
 ### [Dapatkan Nama Gambar yang Tertanam dalam File PDF menggunakan Java](./get-name-of-images-embedded-in-pdf-file-using-java/)
 Pelajari cara mengekstrak nama gambar tertanam dari file PDF menggunakan Java dan Aspose.PDF untuk Java. Panduan langkah demi langkah dengan kode sumber untuk ekstraksi data PDF yang efisien
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

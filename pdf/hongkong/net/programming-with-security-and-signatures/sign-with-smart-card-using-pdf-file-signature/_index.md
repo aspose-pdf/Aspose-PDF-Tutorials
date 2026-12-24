@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 PDF 檔案簽名透過智慧卡進行簽名
 
 ## 介紹
@@ -174,11 +168,3 @@ Aspose.PDF for .NET 是一個功能強大的程式庫，可讓開發人員在 .N
 
 ### 有 Aspose.PDF 的試用版嗎？
 是的，您可以從 [Aspose 網站](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

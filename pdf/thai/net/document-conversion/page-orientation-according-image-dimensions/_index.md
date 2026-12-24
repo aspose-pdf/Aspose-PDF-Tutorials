@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การวางแนวหน้าตามขนาดรูปภาพ
 
 ## การแนะนำ
@@ -149,11 +143,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ช
 
 ### ฉันสามารถแปลงไฟล์ประเภทใดเป็น PDF โดยใช้ Aspose ได้บ้าง
 Aspose.PDF รองรับรูปแบบไฟล์ต่างๆ มากมาย รวมถึงรูปภาพ เอกสาร Word สเปรดชีต Excel และอื่นๆ อีกมากมาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

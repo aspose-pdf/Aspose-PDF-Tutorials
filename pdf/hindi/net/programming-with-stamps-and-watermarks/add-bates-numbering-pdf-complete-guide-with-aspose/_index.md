@@ -52,10 +52,6 @@ title: Bates नंबरिंग PDF जोड़ें – Aspose के स�
 url: /hi/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates नंबरिंग PDF जोड़ें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी **add bates numbering pdf** करने की जरूरत पड़ी लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? यदि आपने कभी *how to add bates* को एक कानूनी दस्तावेज़ में जोड़ने के बारे में सोचा है, तो आप सही जगह पर हैं। इस ट्यूटोरियल में हम एक व्यावहारिक, अंत‑से‑अंत उदाहरण के माध्यम से चलेंगे जो न केवल Bates नंबर जोड़ता है बल्कि आपको दिखाता है कि कैसे **add page numbers pdf**, **add sequential numbers pdf** किया जाता है, और यहाँ तक कि एक तैयार‑चलाने योग्य **bates number pdf example** भी प्रदान करता है।
@@ -242,8 +238,3 @@ bates.Separator = "-";
 - [Aspose.PDF for .NET का उपयोग करके PDFs में पेज नंबर जोड़ना और कस्टमाइज़ करना | दस्तावेज़ हेरफेर गाइड](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Aspose.PDF for .NET का उपयोग करके PDFs में पेज नंबर स्टैम्प जोड़ना | वॉटरमार्क्स और बैकग्राउंड](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: FloatingBox का उपयोग करके PDFs में पेज नंबर जोड़ना](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

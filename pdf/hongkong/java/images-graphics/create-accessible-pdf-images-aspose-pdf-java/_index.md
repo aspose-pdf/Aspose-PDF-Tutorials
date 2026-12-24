@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 建立具有影像的可存取 PDF
 
 **使用輔助使用建立標籤 PDF 的完整指南**
@@ -122,11 +117,3 @@ implementation 'com.aspose:aspose-pdf:25.3'
 - [Aspose 社群支援論壇](https://forum.aspose.com/c/pdf/10)
 
 透過遵循本指南，您可以順利使用 Aspose.PDF for Java 建立可存取且專業的 PDF 文件。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

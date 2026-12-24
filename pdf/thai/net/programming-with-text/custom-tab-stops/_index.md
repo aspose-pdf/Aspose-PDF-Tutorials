@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แท็บหยุดแบบกำหนดเองในไฟล์ PDF
 
 ## การแนะนำ
@@ -169,11 +163,3 @@ Console.WriteLine("\nCustom tab stops setup successfully.\nFile saved at " + dat
 
 ### ฉันสามารถปรับแต่งตำแหน่งของแท็บหยุดได้หรือไม่  
 ใช่ คุณสามารถกำหนดตำแหน่งพิกเซลที่แน่นอนสำหรับแท็บสต็อปแต่ละอันเพื่อให้เหมาะกับเค้าโครงของคุณได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

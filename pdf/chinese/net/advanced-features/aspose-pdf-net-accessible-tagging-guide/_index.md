@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 增强 PDF 可访问性
 
 在数字领域，创建可访问的文档至关重要。无论您处理的是官方报告还是教育材料，如果没有合适的工具，确保您的 PDF 文档可访问可能非常复杂。本指南讲解如何使用 Aspose.PDF .NET 有效地标记 PDF 文档以实现可访问性。通过以下步骤，您将学习如何设置文档标题和语言、创建逻辑结构等等。
@@ -177,11 +170,3 @@ document.Save(outputDirectory + "CustomTag.pdf");
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 通过将这些技术集成到您的工作流程中，您可以确保您的 PDF 不仅符合可访问性标准，而且还能为每个人提供更好的用户体验。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

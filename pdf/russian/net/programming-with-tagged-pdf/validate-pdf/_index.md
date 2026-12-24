@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверить PDF-файл
 
 ## Введение
@@ -142,11 +136,3 @@ PDF/UA означает универсальную доступность PDF �
 
 ### Могу ли я получить пробную версию Aspose.PDF?  
 Да! Вы можете скачать бесплатную пробную версию с сайта [Страница релизов Aspose](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

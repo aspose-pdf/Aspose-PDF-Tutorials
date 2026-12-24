@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تضمين صورة SVG في خلية جدول PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -171,12 +164,3 @@ doc.Save(outputPath); // حفظ المستند مع إضافة كائن SVG
 - **يدعم:** [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 يهدف هذا الدليل الشامل إلى تزويدك بالمعرفة والأدوات اللازمة لتحسين ملفات PDF الخاصة بك باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

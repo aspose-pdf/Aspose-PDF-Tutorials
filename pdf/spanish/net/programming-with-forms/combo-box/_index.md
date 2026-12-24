@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cuadro combinado
 
 ## Introducción
@@ -131,11 +125,3 @@ Sí, en lugar de crear un nuevo documento, puedes cargar un PDF existente y agre
 
 ### ¿Necesito una licencia para usar Aspose.PDF para .NET?
 Aunque Aspose.PDF para .NET ofrece una prueba gratuita, necesitará una licencia válida para disfrutar de todas sus funciones. Puede obtener una [licencia temporal](https://purchase.aspose.com/temporary-license/) para probar todas las funciones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

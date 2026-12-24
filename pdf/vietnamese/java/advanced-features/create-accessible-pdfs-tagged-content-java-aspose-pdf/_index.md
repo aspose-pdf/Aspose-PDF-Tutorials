@@ -57,11 +57,6 @@ url: /vi/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Gắn Thẻ PDF: Tạo PDF Truy Cập Được trong Java Sử Dụng Aspose.PDF
 
 Việc tạo tài liệu **PDF truy cập được** là rất quan trọng để đảm bảo mọi người dùng, bao gồm cả những người dựa vào công nghệ hỗ trợ, có thể đọc và tương tác với nội dung của bạn. Trong hướng dẫn này, bạn sẽ học **cách gắn thẻ PDF** với cấu trúc logic, tạo bảng có kiểu dáng, đặt ngôn ngữ tài liệu và thêm văn bản thay thế để trình đọc màn hình diễn giải PDF một cách chính xác.
@@ -288,17 +283,8 @@ Bạn hiện đã có một hướng dẫn đầy đủ, từng bước về **c
 **Đã kiểm tra với:** Aspose.PDF for Java 25.3  
 **Tác giả:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo PDF Truy cập được với Hình ảnh Sử dụng Aspose.PDF cho Java: Hướng dẫn toàn diện về Tạo PDF Gắn Thẻ](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Tạo Bảng Gắn Thẻ Truy cập được trong PDF Sử dụng Aspose.PDF cho Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [Tạo và Quản lý PDF Gắn Thẻ Sử dụng Aspose.PDF cho Java: Nâng cao khả năng truy cập trong Tài liệu của bạn](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

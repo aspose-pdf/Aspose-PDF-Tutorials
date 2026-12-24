@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como atualizar títulos e estilos de marcadores em PDFs usando Aspose.PDF para .NET
 ## Introdução
 Melhore o apelo visual dos seus documentos PDF personalizando os marcadores. Com o Aspose.PDF para .NET, atualizar títulos de marcadores e aplicar estilos como itálico e negrito é fácil. Este tutorial orienta você a usar o Aspose.PDF para atualizar marcadores de PDF com eficiência.
@@ -141,11 +134,3 @@ A5: Implemente blocos try-catch em torno da sua lógica de salvamento para geren
 - **Teste gratuito:** [Testes gratuitos do Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Licença temporária:** [Solicitar licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** [Participe do Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rimuovere in modo efficiente più tabelle dai PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -177,11 +170,3 @@ Pronti a fare il passo successivo? Esplorate le altre funzionalità di Aspose.PD
 - **Prova gratuita**: Inizia con la prova gratuita disponibile su [Rilasci di Aspose](https://releases.aspose.com/pdf/net/).
 - **Licenza temporanea**: Ottienilo da [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Partecipa alle discussioni o chiedi aiuto su [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 200
 url: /net/document-conversion/pdf-to-xls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF To XLS
 
 ## Introduction
@@ -105,12 +99,3 @@ You can seek help from the Aspose support forum [here](https://forum.aspose.com/
 
 ### Where can I purchase Aspose.PDF for .NET?
 You can buy Aspose.PDF for .NET [here](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

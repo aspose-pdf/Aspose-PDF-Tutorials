@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment supprimer des métadonnées spécifiques d'un PDF avec Aspose.PDF pour Java
 
 ## Introduction
@@ -132,11 +127,3 @@ Dans ce tutoriel, vous avez appris à supprimer des métadonnées spécifiques d
 - **Essai gratuit :** Commencez par un essai gratuit disponible sur le [page de sortie](https://releases.aspose.com/pdf/java/).
 - **Licence temporaire :** Demandez-en un pour des tests prolongés via le [page de licence temporaire](https://purchase.aspose.com/temporary-license/).
 - **Forum d'assistance :** Pour toute question, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

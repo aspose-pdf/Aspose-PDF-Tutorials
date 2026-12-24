@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera stycken i PDF-fil
 
 ## Introduktion
@@ -149,11 +143,3 @@ Du kan söka hjälp på Aspose supportforum [här](https://forum.aspose.com/c/pd
 
 ### Finns det en gratis testversion av Aspose.PDF?
 Ja, du kan ladda ner en gratis testversion från Asposes webbplats [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

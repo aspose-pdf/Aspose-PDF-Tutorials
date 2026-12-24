@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Propojení duplicitních streamů
 
 ## Zavedení
@@ -129,11 +123,3 @@ Duplicitní streamy jsou identické datové streamy v souboru PDF. Jejich propoj
 
 ### Kde najdu další dokumentaci?
 Komplexní dokumentaci pro .NET naleznete na Aspose.PDF. [zde](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

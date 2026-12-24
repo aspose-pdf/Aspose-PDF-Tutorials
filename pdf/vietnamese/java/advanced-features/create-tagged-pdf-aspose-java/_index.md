@@ -38,11 +38,6 @@ url: /vi/java/advanced-features/create-tagged-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Gắn Thẻ PDF Java với Aspose.PDF – Khả năng Truy cập & SEO
 
 ## Giới thiệu
@@ -271,17 +266,8 @@ Bằng cách làm theo hướng dẫn này, bạn hiện đã biết **how to ta
 **Kiểm tra với:** Aspose.PDF for Java 25.3  
 **Tác giả:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo và Quản lý PDF có Gắn Thẻ bằng Aspose.PDF cho Java: Nâng cao Khả năng Truy cập trong Tài liệu của Bạn](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Tạo Bảng có Gắn Thẻ Truy cập trong PDF bằng Aspose.PDF cho Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [Cách kiểm tra khả năng truy cập PDF với Aspose.PDF Java cho tuân thủ PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

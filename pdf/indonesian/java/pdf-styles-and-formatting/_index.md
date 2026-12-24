@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gaya dan Pemformatan PDF
-
 
 Gaya dan Pemformatan PDF merupakan aspek penting dalam menciptakan dokumen PDF yang menarik secara visual dan tampak profesional. Dalam rangkaian tutorial ini, kita akan mendalami topik-topik ini secara mendalam, dengan memanfaatkan kekuatan Aspose.PDF untuk Java. Baik Anda seorang pengembang yang ingin meningkatkan keterampilan manipulasi PDF atau seorang desainer yang ingin menyempurnakan estetika dokumen, tutorial ini merupakan gerbang Anda untuk menguasai gaya dan pemformatan PDF dengan Java.
 
@@ -45,11 +38,3 @@ Pelajari cara menata tabel dalam dokumen PDF menggunakan Java dengan Aspose.PDF.
 Pelajari cara menata baris tabel PDF di Java menggunakan Aspose.PDF untuk Java. Sesuaikan warna, tambahkan batas, dan banyak lagi dalam panduan lengkap ini.
 ### [Struktur Teks Gaya dalam PDF menggunakan Java](./style-text-structure-in-pdf-using-java/)
 Pelajari cara menata struktur teks dalam PDF menggunakan Java dengan panduan langkah demi langkah kami. Sesuaikan font, warna, hyperlink, dan lainnya untuk dokumen yang tampak profesional.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

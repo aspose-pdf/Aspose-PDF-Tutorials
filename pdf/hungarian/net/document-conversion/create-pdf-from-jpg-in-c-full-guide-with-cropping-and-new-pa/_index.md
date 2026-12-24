@@ -22,10 +22,6 @@ title: PDF létrehozása JPG‑ből C#‑ban – Teljes útmutató vágással é
 url: /hu/net/document-conversion/create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása JPG-ből C#‑ban – Teljes útmutató vágással és új oldalakkal
 
 Valaha szükséged volt **PDF létrehozása JPG-ből**, de nem tudtad, hogyan tartsd meg csak a ténylegesen kívánt részt? Nem vagy egyedül. Sok alkalmazásban—gondolj csak számlákra, nyugtákra vagy fénykötőkre—a fejlesztőknek képet kell PDF‑vé alakítaniuk, miközben eldobják a nem kívánt széleket.  
@@ -256,8 +252,3 @@ Próbáld ki: cseréld le a vágási logikát, kísérletezz A4 oldalakkal, vagy
 - **Több PDF egyesítése** a `pdfDocument.Pages.AddRange(otherDoc.Pages);` használatával.  
 
 Ezek a témák mind a most elsajátított alapokra épülnek, így jól felkészült vagy a további felfedezésükre
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

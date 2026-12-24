@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar información sobre herramientas al texto PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -186,11 +179,3 @@ Siguiendo esta guía, ha aprendido a crear un documento PDF y a mejorarlo con in
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
 
 ¡Comience a integrar estas funciones en sus aplicaciones PDF y mejore la experiencia del usuario con Aspose.PDF para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

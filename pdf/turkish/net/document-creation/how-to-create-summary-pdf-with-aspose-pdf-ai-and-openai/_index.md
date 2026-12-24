@@ -36,10 +36,6 @@ title: Aspose.Pdf.AI ve OpenAI ile özet PDF nasıl oluşturulur
 url: /tr/net/document-creation/how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf.AI ve OpenAI ile özet PDF oluşturma
 
 Eğer **özet PDF** dosyalarını otomatik olarak oluşturmanız gerekiyorsa, Aspose.Pdf.AI bunu basit hale getirir. Bu öğreticide OpenAI API anahtarını ayarlamayı, özetlemeyi yapılandırmayı ve C# içinde bir PDF özeti oluşturmayı adım adım gösteriyoruz. Sonunda **PDF belgelerini nasıl özetleyeceğinizi**, **özet dosyalarını nasıl oluşturacağınızı** ve **OpenAI API anahtarını nasıl güvenli bir şekilde ayarlayacağınızı** öğreneceksiniz.
@@ -258,16 +254,9 @@ Summary PDF saved to: C:\Path\To\Data\Summary_out.pdf
 Summary PDF with page numbers saved to: C:\Path\To\Data\
 ```
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [C#'ta OpenAI istemcisi oluşturma ve PDF özeti üretme](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [C#'ta Aspose.Pdf.AI API ile özet PDF oluşturma – adım adım kılavuz](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

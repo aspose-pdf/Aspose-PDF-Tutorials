@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz liczbę stron w pliku PDF
 
 ## Wstęp
@@ -119,11 +113,3 @@ Tak, Aspose.PDF oferuje kilka technik optymalizacji, takich jak kompresja obraz�
 
 ### Czy potrzebuję licencji, aby używać Aspose.PDF na platformie .NET?  
 Możesz to wypróbować z [bezpłatny okres próbny](https://releases.aspose.com/), ale do pełnej funkcjonalności potrzebna będzie licencja. Możesz również uzyskać [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) w celach ewaluacyjnych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

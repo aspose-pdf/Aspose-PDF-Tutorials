@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come esportare i segnalibri PDF in XML utilizzando Aspose.PDF .NET: una guida passo passo
 
 ## Introduzione
@@ -175,11 +168,3 @@ prossimi passi includono la sperimentazione di diversi metodi disponibili in Asp
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguendo questa guida, dovresti essere in grado di esportare efficacemente i segnalibri PDF in XML utilizzando Aspose.PDF per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

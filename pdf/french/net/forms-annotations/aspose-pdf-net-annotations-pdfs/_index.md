@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Améliorez vos PDF avec des annotations grâce à Aspose.PDF pour .NET : un guide complet
 ## Introduction
 Enrichir vos documents PDF d'annotations informatives et visuellement attrayantes peut grandement améliorer leur clarté et leur utilité. Que vous souhaitiez souligner des points clés ou apporter un contexte supplémentaire, les annotations de légende sont une solution efficace. Dans ce tutoriel, nous vous guiderons dans l'utilisation d'Aspose.PDF pour .NET pour créer des annotations FreeText avec des légendes et importer des annotations XFDF.
@@ -161,12 +154,3 @@ Dans ce tutoriel, nous avons découvert comment ajouter des annotations de lége
 ## Section FAQ
 **Q : Quel est l’objectif principal de l’utilisation d’Aspose.PDF pour .NET ?**
 R : Il permet aux développeurs de créer, de manipuler et d’annoter des fichiers PDF par programmation.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

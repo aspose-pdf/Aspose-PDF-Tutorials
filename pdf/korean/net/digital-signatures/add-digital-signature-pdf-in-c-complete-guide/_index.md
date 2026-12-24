@@ -22,10 +22,6 @@ title: C#에서 PDF에 디지털 서명 추가 – 완전 가이드
 url: /ko/net/digital-signatures/add-digital-signature-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 디지털 서명 PDF 추가 – 완전 가이드
 
 .NET 프로젝트에서 **add digital signature PDF**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다 – 많은 개발자들이 처음으로 인증서로 PDF에 서명하려 할 때 같은 장벽에 부딪힙니다. 좋은 소식은? 올바른 구성 요소만 갖추면 꽤 간단하며, 몇 줄의 코드만으로 **sign PDF with certificate**를 할 수 있다는 것입니다.
@@ -202,8 +198,3 @@ PDF/A‑1b 또는 PDF/A‑2b 준수가 필요할 때는 서명 전에 `PdfFileSi
 다음 단계가 준비되셨나요? 웹 API에서 PDF 서명을 구현해 사용자가 문서를 업로드하면 즉시 서명된 사본을 반환하도록 해 보세요. 혹은 타임스탬프 서비스를 활용해 서명에 신뢰할 수 있는 시간 정보를 삽입하는 방법도 탐구해 보세요. 두 주제 모두 여기서 다룬 **sign PDF with certificate**와 **create PKCS7 detached signature** 개념을 자연스럽게 확장합니다.
 
 궁금한 점이 있거나 문제가 발생하면 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

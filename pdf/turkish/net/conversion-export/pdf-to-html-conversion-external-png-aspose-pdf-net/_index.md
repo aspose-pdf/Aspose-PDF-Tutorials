@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak PDF Belgelerini HTML'ye Dönüştürme: Görüntüleri Harici PNG'ler Olarak Kaydetme
 
 ## giriiş
@@ -170,12 +163,3 @@ Sonraki adımlar arasında farklı konfigürasyonları denemek veya bu çözüm�
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu takip ederek, Aspose.PDF for .NET'i kullanarak PDF'leri harici resimlerle HTML'ye etkili bir şekilde dönüştürebilirsiniz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cree sellos PDF personalizados con Aspose.PDF en .NET: Guía para desarrolladores
 
 ## Introducción
@@ -225,11 +218,3 @@ Para más información y soporte:
 - **Foro de soporte**: [Soporte comunitario de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Siguiendo esta guía, estarás bien preparado para empezar a usar Aspose.PDF para .NET en tus proyectos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

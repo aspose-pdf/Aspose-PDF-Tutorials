@@ -49,10 +49,6 @@ title: 如何建立包含空白頁與矩形的 PDF 文件
 url: /zh-hant/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PDF 文件中建立空白頁面與矩形
 
 如果您需要以程式方式 **create PDF document**，本指南提供了完整的 C# 解決方案。您將學習如何新增空白頁面、在該頁面上繪製矩形，最後儲存 PDF 檔案。範例使用 Aspose.PDF 函式庫，支援 .NET 6+ 與 .NET Framework 4.5+。
@@ -239,9 +235,3 @@ class Program
 ## 接下來該學什麼？
 
 以下教學與本指南所示技巧緊密相關，能進一步深化您的能力。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索替代實作方式。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

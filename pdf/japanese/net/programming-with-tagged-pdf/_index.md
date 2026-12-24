@@ -6,12 +6,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # タグ付きPDFを使ったプログラミング
 
 Aspose.PDF for .NET の「タグ付き PDF を使ったプログラミング」チュートリアルでは、このライブラリを使ってタグ付き PDF を操作および生成する方法を詳しく説明します。コンテンツ構造の作成、タグ付き要素の管理、PDF/UA 準拠の検証、PDF ドキュメントのアクセシビリティ向上の方法を学びます。これらのチュートリアルは、タグ付き PDF を使ったプログラミングを深く理解し、Aspose.PDF for .NET のパワーを最大限に活用するのに役立ちます。
@@ -54,11 +48,3 @@ Aspose.PDF for .NET の「タグ付き PDF を使ったプログラミング」�
 | [AsposeでPDFにタグ付けする方法 – PDFアクセシビリティタグ完全ガイド](./how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/) Aspose.PDF を使用して PDF にアクセシビリティタグを付与し、PDF/UA 準拠のドキュメントを作成する手順を詳しく解説します。 |  
 
 | [C# でタグ付き PDF を作成 – 見出しとアクセシブルテキストの追加](./create-tagged-pdf-in-c-add-heading-accessible-text/) Aspose.PDF for .NET を使用して、C# で見出しとアクセシブルなテキストを含むタグ付き PDF を作成する方法を学びます。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

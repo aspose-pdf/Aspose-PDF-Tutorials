@@ -35,10 +35,6 @@ title: 'Buat paragraf PDF Aspose: tambahkan grafik dan sisipkan halaman'
 url: /id/net/document-creation/create-paragraph-pdf-aspose-add-graphics-and-insert-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat paragraf PDF aspose: tambahkan grafik dan sisipkan halaman
 
 Jika Anda perlu **create paragraph PDF aspose** saat bekerja dengan PDF yang sudah ada, panduan ini menunjukkan secara tepat cara melakukannya. Anda akan melihat cara menambahkan graphics pdf, menambahkan paragraf ke halaman pdf, dan mengakses halaman pdf tertentu hanya dengan beberapa baris C#.
@@ -178,8 +174,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Create PDF in C# – Add Page, Draw Rectangle & Save](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

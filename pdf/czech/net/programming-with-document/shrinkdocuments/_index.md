@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmenšit PDF dokumenty
 
 ## Zavedení
@@ -29,7 +23,6 @@ Než se pustíme do detailů, ujistěte se, že máte vše potřebné ke zmenše
 4. Ukázkový PDF: Budete také potřebovat ukázkový PDF soubor, se kterým budete pracovat. V tomto tutoriálu použijeme soubor „ShrinkDocument.pdf“.
 
 Jakmile toto všechno budete mít, můžete začít programovat!
-
 
 ## Importovat balíčky
 
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 Ten/Ta/To `"YOUR DOCUMENT DIRECTORY"` je pouze zástupný symbol. Nahraďte ho skutečnou cestou, kde je uložen váš PDF dokument.
 
 Zadáním cesty k souboru zajistíte, že program bude vědět, kde má najít dokument, který chcete zmenšit. Bez této cesty program nebude vědět, který soubor má optimalizovat.
-
 
 ## Krok 2: Otevřete dokument PDF
 
@@ -124,11 +116,3 @@ Rozhodně! Můžete procházet adresář PDF souborů a na každý soubor apliko
 
 ### Existuje způsob, jak dále zmenšit PDF soubory, pokud tato metoda dostatečně nezmenší velikost?
 Ano, velikost souboru můžete dále zmenšit kompresí obrázků, snížením rozlišení nebo odstraněním nepotřebných metadat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

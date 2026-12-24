@@ -54,10 +54,6 @@ title: 如何在 C# 中使用 Aspose.Pdf.AI 创建摘要 PDF
 url: /zh/net/programming-with-text/how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.Pdf.AI 创建摘要 PDF
 
 如果您需要 **自动创建摘要 PDF** 文件，本教程将手把手教您实现。使用 Aspose.Pdf.AI，您可以 **对 PDF 文档进行摘要**，获取纯文本摘要，并生成仅包含关键信息的新 PDF。
@@ -277,8 +273,3 @@ class Program
 
 - [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [How to Create a PDF Portfolio Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

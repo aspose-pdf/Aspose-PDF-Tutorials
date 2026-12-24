@@ -25,10 +25,6 @@ title: Crea documento PDF con più widget TextBox – Guida passo passo
 url: /it/net/programming-with-forms/create-pdf-document-with-multiple-textbox-widgets-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea documento PDF con più widget TextBox – Tutorial completo
 
 Hai mai avuto bisogno di **create pdf document** che contenga un modulo con più di un widget textbox? Non sei solo—gli sviluppatori chiedono spesso, *“come aggiungere campi textbox pdf che appaiono in due posti?”* La buona notizia è che Aspose.Pdf lo rende un gioco da ragazzi. In questa guida vedremo come creare un PDF, aggiungere una pagina vuota pdf, costruire un campo modulo e, infine, mostrare **how to add textbox pdf** widget programmaticamente.
@@ -210,8 +206,3 @@ Ognuna di queste si basa sulla stessa base che abbiamo trattato, così sei ben p
 ---
 
 *Buon coding! Se incontri problemi, lascia un commento qui sotto o esplora la documentazione di Aspose.Pdf per approfondimenti. Ricorda, il modo migliore per padroneggiare la generazione di PDF è sperimentare—quindi modifica le coordinate, aggiungi più widget e guarda il tuo modulo prendere vita.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

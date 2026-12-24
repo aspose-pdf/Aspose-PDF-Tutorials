@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menyusut Gambar dengan Cepat dalam PDF dengan Aspose.PDF .NET: Panduan Lengkap
 ## Perkenalan
 Apakah Anda kesulitan dengan file PDF yang membengkak dan butuh waktu lama untuk memuat atau menghabiskan terlalu banyak ruang penyimpanan? Panduan ini memperkenalkan kekuatan Aspose.PDF untuk .NET, pustaka yang dirancang untuk menyederhanakan pengelolaan PDF Anda dengan mengecilkan ukuran gambar secara efisien. Dengan teknik kompresi cepat, Anda akan mengurangi ukuran file secara signifikan sambil mempertahankan gambar berkualitas tinggi.
@@ -120,11 +113,3 @@ Berikutnya, jelajahi fitur-fitur yang lebih canggih dari pustaka Aspose.PDF untu
 - **Pembelian**: Beli lisensi untuk akses penuh [Di Sini](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis**:Mulailah dengan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**: Bergabunglah dalam diskusi dan dapatkan bantuan dalam [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать скругленные углы в таблицах с помощью Aspose.PDF для .NET: полное руководство разработчика
 
 ## Введение
@@ -169,11 +162,3 @@ tab1.Border = bInfo;
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Начните внедрять эти методы для улучшения рабочих процессов обработки документов с помощью Aspose.PDF для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Περιστροφή σελίδων PDF σε οριζόντια διάταξη με το Aspose.PDF για Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -158,11 +153,3 @@ double newWidth = r.getWidth() * (r.getHeight() / r.getWidth());
 - **Υποστήριξη**: [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ελπίζουμε ότι αυτός ο οδηγός σας βοήθησε να ξεκινήσετε με το Aspose.PDF για Java. Εάν έχετε οποιεσδήποτε ερωτήσεις, μη διστάσετε να επικοινωνήσετε μαζί μας μέσω των καναλιών υποστήριξης που αναφέρονται παραπάνω. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

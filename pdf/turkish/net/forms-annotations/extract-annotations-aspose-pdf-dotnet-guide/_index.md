@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF ile Çıkarım Açıklamaları Nasıl Uygulanır: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -163,11 +156,3 @@ Bir sonraki adım olarak, PDF oluşturma veya düzenleme gibi Aspose.PDF'nin di�
 - **Ücretsiz Deneme**: Kütüphaneyi ücretsiz deneme sürümüyle deneyin [Aspose Sürümleri](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans**: Geçici bir lisans edinin [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - **Destek**: Ek yardım için şurayı ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

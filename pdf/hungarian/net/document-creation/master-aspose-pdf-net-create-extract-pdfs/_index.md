@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF elsajátítása .NET-hez: PDF dokumentumok létrehozása és kibontása
 
 ## Bevezetés
@@ -172,11 +165,3 @@ Készen állsz ezen hatékony funkciók bevezetésére? Merülj el a játékban,
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Merülj el a PDF-manipuláció világában az Aspose.PDF for .NET segítségével, és fejleszd dokumentumkezelési képességeidet még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

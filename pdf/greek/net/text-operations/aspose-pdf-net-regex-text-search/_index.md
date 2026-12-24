@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τις αναζητήσεις κειμένου PDF με κανονικές εκφράσεις χρησιμοποιώντας το Aspose.PDF .NET
 
 **Εισαγωγή**
@@ -185,11 +178,3 @@ using Aspose.Pdf;
 - **Υποστήριξη:** [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Αυτός ο ολοκληρωμένος οδηγός θα σας εξοπλίσει με τις γνώσεις για την ενσωμάτωση αναζητήσεων κειμένου που βασίζονται σε regex στις εργασίες επεξεργασίας PDF χρησιμοποιώντας το Aspose.PDF για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

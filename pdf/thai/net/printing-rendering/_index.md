@@ -5,12 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทช่วยสอนการพิมพ์และการเรนเดอร์ PDF สำหรับ Aspose.PDF .NET
 
 เรียนรู้การสร้างเอกสาร PDF ที่พร้อมพิมพ์และนำความสามารถในการเรนเดอร์ไปใช้ด้วยบทช่วยสอน Aspose.PDF สำหรับนักพัฒนา .NET คำแนะนำที่ครอบคลุมเหล่านี้จะสาธิตวิธีการควบคุมพารามิเตอร์การพิมพ์ การเรนเดอร์หน้า PDF เป็นรูปแบบต่างๆ การนำคุณลักษณะการแบ่งหน้าและเค้าโครงไปใช้ และสร้างเอกสารที่ปรับให้เหมาะกับการพิมพ์ด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# ที่ใช้งานได้จริงสำหรับสถานการณ์การพิมพ์ทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่มีความสามารถในการแสดงผลระดับมืออาชีพสำหรับการแจกจ่ายเอกสารทั้งในรูปแบบดิจิทัลและทางกายภาพ
@@ -55,7 +49,6 @@
 ### [วิธีแปลง PDF เป็น PNG ด้วย C# – คู่มือทีละขั้นตอน](./how-to-render-pdf-as-png-in-c-step-by-step-guide/)
 เรียนรู้วิธีแปลงไฟล์ PDF เป็นรูปภาพ PNG ด้วย C# โดยใช้ Aspose.PDF พร้อมตัวอย่างโค้ดและขั้นตอนละเอียด
 
-
 ## แหล่งข้อมูลเพิ่มเติม
 
 - [Aspose.PDF สำหรับเอกสารประกอบ Net](https://docs.aspose.com/pdf/net/)
@@ -63,11 +56,3 @@
 - [ดาวน์โหลด Aspose.PDF สำหรับ Net](https://releases.aspose.com/pdf/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

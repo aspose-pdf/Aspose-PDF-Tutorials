@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document
 
 ## Introduction
@@ -188,11 +182,3 @@ Visitez le [forum d'assistance](https://fouum.aspose.com/c/pdf/10) or [télécha
 
 ### Comment acheter Aspose.PDF ?
 Vous pouvez acheter la bibliothèque directement auprès du [page d'achat](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 링크와 동작을 사용한 프로그래밍
 
 Aspose.PDF for .NET의 "링크 및 액션 프로그래밍" 튜토리얼 페이지는 PDF 문서에서 링크와 액션을 생성하고 관리하는 방법을 익히고자 하는 개발자에게 유용한 자료를 제공합니다. 이 심층적인 튜토리얼은 코드 예제와 단계별 설명을 제공하여 PDF 문서에 하이퍼링크, 폼 액션 등을 추가하는 데 도움을 줍니다. 초보자든 숙련된 사용자든 이 튜토리얼을 통해 Aspose.PDF for .NET의 링크 및 액션 기능을 효과적으로 활용하여 인터랙티브하고 동적인 PDF 문서를 제작할 수 있습니다.
@@ -30,11 +24,3 @@ Aspose.PDF for .NET의 "링크 및 액션 프로그래밍" 튜토리얼 페이�
 | [보기 시 페이지 지정](./specify-page-when-viewing/) | Aspose.PDF for .NET을 사용하여 PDF에서 표시할 페이지를 지정하는 방법을 알아보세요. 이 간단한 가이드를 통해 사용자 탐색 기능을 향상시키세요. |  
 | [PDF 파일의 링크 업데이트](./update-links/) Aspose.PDF for .NET을 사용하여 PDF 파일의 링크 텍스트 색상을 업데이트하는 방법을 알아보세요. 이 단계별 가이드는 따라 하기 쉬운 예제를 통해 모든 세부 사항을 안내합니다. |  
 | [PDF 파일의 링크 텍스트 색상 업데이트](./update-link-text-color/) | Aspose.PDF for .NET을 사용하여 PDF 파일의 링크를 손쉽게 업데이트하는 포괄적인 단계별 가이드를 소개합니다. PDF 편집을 간소화하세요. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

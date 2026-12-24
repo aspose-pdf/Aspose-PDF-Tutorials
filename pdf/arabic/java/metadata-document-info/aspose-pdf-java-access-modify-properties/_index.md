@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الوصول إلى خصائص PDF وتعديلها باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -260,11 +255,3 @@ public class PdfPropertiesExample {
 يشرح هذا الدليل عملية الوصول إلى خصائص PDF وتعديلها باستخدام Aspose.PDF لجافا. باستخدام هذه الإمكانيات، يمكنك تحسين تفاعل تطبيقاتك مع ملفات PDF، مما يوفر تجربة أكثر ملاءمة للمستخدمين.
 
 لمزيد من الاستكشاف، فكر في الغوص في الوثائق الشاملة لـ Aspose.PDF واستكشاف الميزات الإضافية التي يمكن أن تفيد مشاريعك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

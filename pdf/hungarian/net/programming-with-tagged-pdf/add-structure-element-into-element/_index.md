@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szerkezeti elem hozzáadása az elemhez
 
 ## Bevezetés
@@ -199,11 +193,3 @@ Az Aspose.PDF fájlhoz átfogó dokumentációt talál. [itt](https://reference.
 
 ### Hogyan vásárolhatok licencet az Aspose.PDF fájlhoz?
 Licenc közvetlenül az Aspose weboldaláról vásárolható meg. [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

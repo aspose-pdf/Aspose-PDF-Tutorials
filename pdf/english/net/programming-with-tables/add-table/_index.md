@@ -7,12 +7,6 @@ weight: 40
 url: /net/programming-with-tables/add-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Table In PDF File
 
 ## Introduction
@@ -144,11 +138,3 @@ Yes, Aspose.PDF allows merging cells horizontally or vertically using the `ColSp
 
 ### Can I add a table to a specific page in the PDF?
 Absolutely! Instead of `Pages[1]`, you can specify any page number where you want the table to be inserted.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

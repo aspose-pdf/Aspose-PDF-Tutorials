@@ -20,10 +20,6 @@ title: 如何验证 PDF – 完整的 C# 数字签名指南
 url: /zh/net/programming-with-security-and-signatures/how-to-verify-pdf-complete-c-guide-for-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何验证 PDF – 完整的 C# 数字签名指南
 
 是否曾经想过 **how to verify PDF** 文件是从合作伙伴或客户那里收到的？也许你收到了一份合同，需要确保嵌入的数字签名仍然可信。**这是一大常见痛点**，对于任何在自动化工作流中处理已签名 PDF 的人来说。
@@ -233,8 +229,3 @@ Signature 'Signature1' validation result: True
 如果你觉得本教程有帮助，请在 GitHub 上给它加星，分享给团队成员，或在下方留下你的技巧评论。祝编码愉快，愿你的 PDF 保持可信！  
 
 ![how to verify pdf example](/images/verify-pdf.png "how to verify pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

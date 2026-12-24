@@ -78,23 +78,11 @@ og_description: Obtenha um relatório JSON claro e um diff visual lado a lado de
 og_image_alt: Guia que mostra como comparar formulários PDF e produzir um relatório JSON de diff e um diff visual lado a lado usando Aspose.Pdf para .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compare Formulários PDF e Gere JSON & Diff Visual Usando Aspose.Pdf para .NET
 Este tutorial demonstra como comparar dois documentos PDF que contêm campos de formulário com Aspose.Pdf para .NET. Ele avalia automaticamente os valores de cada campo, produz um relatório JSON detalhado de quaisquer diferenças e cria um PDF de diff visual lado a lado para que você possa ver as alterações de forma rápida.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdf-forms" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -132,12 +120,3 @@ A: Certifique-se de que os arquivos foram carregados com sucesso (a verificaçã
 
 **Q: O PDF de diff lado a lado preservará os campos de formulário originais?**  
 A: O diff visual gerado por `SideBySidePdfComparer.Compare` é um novo documento que mostra as diferenças lado a lado e não mantém os campos de formulário interativos dos PDFs de origem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

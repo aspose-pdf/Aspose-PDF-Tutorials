@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF ポートフォリオからファイルを抽出する
 ## 導入
 PDFポートフォリオに埋め込まれたファイルの抽出に苦労していませんか？請求書、画像、文書など、PDF内に埋め込まれたファイルは、適切なツールがないと管理が大変です。この包括的なガイドでは、C#でのPDF操作を簡素化する強力なライブラリ、Aspose.PDF for .NETを使用して、これらのファイルを効率的に抽出する方法を詳しく説明します。Aspose.PDFの機能を活用することで、ワークフローを効率化し、貴重な時間を節約できます。
@@ -149,12 +142,3 @@ A: 環境設定を確認し、すべての依存関係が正しくインスト�
 - **サポートフォーラム:** [Aspose PDF サポート](https://forum.aspose.com/c/pdf/10)
 
 このガイドを読めば、Aspose.PDF for .NET を活用し、ドキュメント処理タスクを効率化するための準備が整います。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

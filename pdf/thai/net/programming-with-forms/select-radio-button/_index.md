@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เลือกปุ่มตัวเลือกในเอกสาร PDF
 
 ## การแนะนำ
@@ -117,11 +111,3 @@ Console.WriteLine("\nRadioButton from group selected successfully.\nFile saved a
 
 ### ฉันต้องมีใบอนุญาตเพื่อใช้ Aspose.PDF สำหรับ .NET หรือไม่?  
 ใช่ Aspose.PDF ต้องมีใบอนุญาตจึงจะใช้งานได้เต็มรูปแบบ คุณสามารถขอรับ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) หรือใช้ [ทดลองใช้งานฟรี](https://releases.aspose.com/) เพื่อเริ่มต้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

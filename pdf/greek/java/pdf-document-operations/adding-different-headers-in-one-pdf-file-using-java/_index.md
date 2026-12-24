@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη διαφορετικών κεφαλίδων σε ένα αρχείο PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στην προσθήκη διαφορετικών κεφαλίδων σε ένα αρχείο PDF χρησιμοποιώντας Java
 
@@ -118,11 +111,3 @@ pdfDocument.save("output.pdf");
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση για το Aspose.PDF για Java;
 
 Μπορείτε να εξερευνήσετε την ολοκληρωμένη τεκμηρίωση και τα παραδείγματα στη διεύθυνση [Aspose.PDF για αναφορές API Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

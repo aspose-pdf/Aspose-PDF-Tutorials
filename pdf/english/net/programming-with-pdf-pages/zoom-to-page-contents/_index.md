@@ -7,12 +7,6 @@ weight: 160
 url: /net/programming-with-pdf-pages/zoom-to-page-contents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoom To Page Contents In PDF File
 
 ## Introduction
@@ -166,11 +160,3 @@ A temporary license allows you to try Aspose.PDF with full features for a limite
 
 ### Where can I get support for Aspose products?
 Support can be found through the Aspose forum [here](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

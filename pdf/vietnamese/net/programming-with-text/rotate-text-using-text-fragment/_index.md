@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xoay văn bản bằng cách sử dụng đoạn văn bản trong tệp PDF
 
 ## Giới thiệu
@@ -175,11 +169,3 @@ Không, bạn có thể thêm bao nhiêu đoạn văn bản tùy ý. Chỉ cần
 
 ### Tôi có thể chỉnh sửa các đoạn văn bản sau khi thêm chúng vào không?
 Có, sau khi thêm một đoạn văn bản, bạn vẫn có thể cập nhật thuộc tính của đoạn văn bản đó hoặc xóa nó khỏi trang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

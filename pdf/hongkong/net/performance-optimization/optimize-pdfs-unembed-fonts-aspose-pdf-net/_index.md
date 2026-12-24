@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 取消嵌入 PDF 中的字體
 
 ## 介紹
@@ -172,12 +165,3 @@ pdfDocument.Save(dataDir + "OptimizeDocument_out.pdf");
 - **支援**： [Aspose 社群論壇](https://forum.aspose.com/c/pdf/10)
 
 遵循本教學課程，您可以使用 Aspose.PDF for .NET 有效地最佳化您的 PDF 檔案。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF文書にコメントを追加する
-
 
 ## PDF文書にコメントを追加する方法の紹介
 
@@ -91,11 +84,3 @@ PDF ドキュメントに追加できるコメントの数は、ドキュメン�
 ### プログラムで PDF からコメントを抽出するにはどうすればよいですか?
 
 Aspose.PDF for Java を使用してドキュメントの注釈を反復処理することで、PDF ドキュメントからコメントを抽出できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

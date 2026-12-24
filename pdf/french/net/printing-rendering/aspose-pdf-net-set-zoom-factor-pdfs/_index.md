@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation PDF : définir un facteur de zoom personnalisé avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -139,11 +132,3 @@ R : Oui, parcourez les fichiers d’un répertoire et appliquez la même logique
 - **Essai gratuit**: [Commencez votre essai gratuit](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Posez des questions et obtenez de l'aide](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

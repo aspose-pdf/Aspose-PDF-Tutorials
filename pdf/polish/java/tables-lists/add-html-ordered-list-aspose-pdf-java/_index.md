@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać uporządkowaną listę HTML do pliku PDF za pomocą Aspose.PDF dla języka Java
 ## Wstęp
 Tworzenie dynamicznych i wizualnie atrakcyjnych dokumentów PDF jest niezbędne w dzisiejszym cyfrowym krajobrazie. Ten samouczek przeprowadzi Cię przez proces dodawania uporządkowanej listy HTML do nowego dokumentu PDF przy użyciu Aspose.PDF dla Java, co usprawni Twój przepływ pracy nad dokumentacją.
@@ -111,11 +106,3 @@ Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie! Poznaj różne fo
 - **Zakup**: [Kup licencję Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose za darmo](https://releases.aspose.com/pdf/java/)
 - **Licencja tymczasowa**: [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

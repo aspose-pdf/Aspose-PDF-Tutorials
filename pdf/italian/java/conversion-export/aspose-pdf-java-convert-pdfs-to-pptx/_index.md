@@ -65,11 +65,6 @@ url: /it/java/conversion-export/aspose-pdf-java-convert-pdfs-to-pptx/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Conversione di Aspose PDF in PPTX con Java – Guida completa
 
 ## Introduzione
@@ -238,12 +233,3 @@ Sfrutta la potenza di Aspose.PDF per Java e inizia a convertire PDF in PPTX senz
 - [Come convertire PDF in XML usando Aspose.PDF per Java: Guida passo‑a‑passo](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [Come convertire PDF in Excel usando Aspose.PDF per Java | Guida passo‑a‑passo](/pdf/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
 - [Convertire PDF in JPEG in Java usando Aspose.PDF: Guida completa](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

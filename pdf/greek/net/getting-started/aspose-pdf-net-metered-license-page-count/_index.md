@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.PDF .NET: Εφαρμογή άδειας χρήσης με ογκοχρέωση και ανάκτηση αριθμού σελίδων PDF
 
 ## Εισαγωγή
@@ -179,11 +172,3 @@ Console.WriteLine(doc.Pages.Count);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Αυτό το σεμινάριο στοχεύει να παρέχει έναν ολοκληρωμένο οδηγό για προγραμματιστές που επιθυμούν να αξιοποιήσουν τις δυνατότητες του Aspose.PDF στις εφαρμογές .NET τους. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

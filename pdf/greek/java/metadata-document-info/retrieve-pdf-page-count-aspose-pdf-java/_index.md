@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ανακτήσετε τον αριθμό σελίδων PDF χρησιμοποιώντας το Aspose.PDF Java: Ένας ολοκληρωμένος οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -157,11 +152,3 @@ System.out.printf("Simulated Page Count :- " + simulatedPageCount);
 - **Υποστήριξη:** [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Βυθιστείτε στον κόσμο της επεξεργασίας PDF με το Aspose.PDF για Java και μεταμορφώστε τον τρόπο που χειρίζεστε εργασίες που σχετίζονται με έγγραφα στα έργα σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

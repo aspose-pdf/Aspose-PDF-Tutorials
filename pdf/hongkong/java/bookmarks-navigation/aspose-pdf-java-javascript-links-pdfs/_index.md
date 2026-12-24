@@ -55,11 +55,6 @@ url: /zh-hant/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 PDF 中使用 Aspose.PDF for Java 添加互動式 JavaScript 連結
 
 ## 簡介
@@ -231,11 +226,3 @@ JavaScript 連結可將靜態 PDF 轉變為互動文件，允許在不離開檔�
 - [精通 Aspose.PDF for Java 在 PDF 中的 JavaScript 整合：完整指南](/pdf/java/forms-annotations/master-javascript-integration-aspose-pdf-java/)  
 - [使用 Aspose.PDF Java 建立互動式 PDF 表單：完整指南](/pdf/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)  
 - [如何使用 Aspose.PDF for Java 建立 PDF 書籤與管理導覽](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

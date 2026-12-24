@@ -45,10 +45,6 @@ title: Aspose.PDF를 사용한 PDF 서명 유효성 검사 – 완전한 C# 가�
 url: /ko/net/programming-with-security-and-signatures/check-pdf-signature-validity-with-aspose-pdf-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF를 사용한 PDF 서명 유효성 검사 – 완전한 C# 가이드
 
 머리카락을 뽑지 않고 **PDF 서명 유효성을 검사**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. **digital signature pdf 검증**, **pdf 서명 검증**, 혹은 단순히 **signed pdf 로드**하여 검토하고 싶을 때, 과정이 다소 신비롭게 느껴질 수 있습니다.  
@@ -243,13 +239,7 @@ Aspose.PDF와 C#을 사용해 **PDF 서명 유효성 검사**를 완전하게 �
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [C#에서 PDF 서명 검증 – 디지털 서명 PDF 검증 완전 가이드](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose.PDF .NET으로 PDF 서명 정보 추출하기: 단계별 가이드](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

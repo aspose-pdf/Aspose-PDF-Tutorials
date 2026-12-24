@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Atualizar anotações em PDF com Aspose.PDF para .NET: um guia completo
 
 ## Introdução
@@ -187,11 +180,3 @@ Agora você aprendeu a usar o Aspose.PDF para .NET para atualizar anotações em
 - **Teste grátis**: [Teste grátis do Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Licença Temporária**: [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

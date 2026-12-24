@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективная обработка аннотаций PDF с помощью Aspose.PDF .NET
 
 ## Введение
@@ -169,12 +162,3 @@ A5: Убедитесь, что путь к файлу указан правил�
 - **Поддерживать**: [Поддержка форума Aspose](https://forum.aspose.com/c/pdf/10)
 
 Это всеобъемлющее руководство должно помочь вам начать работу с Aspose.PDF для .NET и раскрыть мощь обработки аннотаций PDF. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

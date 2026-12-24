@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erweitern Sie alle Lesezeichen in PDFs mit Aspose.PDF für .NET
 
 Die effektive Verwaltung von Dokumenten ist in der heutigen digitalen Landschaft entscheidend, insbesondere bei PDF-Dateien mit mehreren Lesezeichen. Dieses Tutorial führt Sie durch die Verwendung von Aspose.PDF für .NET, um alle Lesezeichen mühelos zu erweitern, Zeit zu sparen und Ihren Workflow zu optimieren.
@@ -150,11 +143,3 @@ Mit dieser Anleitung können Sie Aspose.PDF für .NET effektiv nutzen, um Leseze
 - [Kostenlose Testversion](https://releases.aspose.com/pdf/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

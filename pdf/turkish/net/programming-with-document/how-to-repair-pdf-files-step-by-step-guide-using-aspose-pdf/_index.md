@@ -23,10 +23,6 @@ title: PDF Dosyalarını Nasıl Onarılır – Aspose.Pdf Kullanarak Adım Adım
 url: /tr/net/programming-with-document/how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyalarını Onarma – Tam Aspose.Pdf Öğreticisi
 
 PDF dosyalarını açmayı reddeden dosyaları onarmak birçok geliştirici için yaygın bir baş ağrısıdır. Bir belgeyi açmaya çalışıp “dosya bozuk” uyarısı gördüyseniz, hayal kırıklığını biliyorsunuz. Bu öğreticide, **Aspose.Pdf** kütüphanesini kullanarak bozuk PDF dosyalarını düzeltmenin pratik, laf kalabalığı olmayan bir yolunu adım adım göstereceğiz ve ayrıca bozuk PDF'yi kullanılabilir bir formata dönüştürmeye de değineceğiz.
@@ -221,8 +217,3 @@ Programı çalıştırın, `repaired.pdf` dosyasını açın ve tamamen okunabil
 **PDF dosyalarını nasıl onaracağınızı** Aspose.Pdf ile, paketin kurulumundan yüzlerce belgeyi toplu işleme kadar ele aldık. `document.Repair()` metodunu çağırarak **bozuk PDF'i düzeltebilir**, **bozuk PDF'i** kullanılabilir bir sürüme **dönüştürebilir** ve **aspose pdf repair** gibi daha ileri dönüşümler için temel oluşturabilirsiniz.  
 
 Bu bilgiyi kullanın, daha büyük toplularla deneyler yapın ve rutini mevcut belge‑işleme hattınıza entegre edin. Sonraki adımda taranmış görüntüler için **bozuk PDF'i onarmayı** keşfedebilir veya OCR ile birleştirerek aranabilir metin çıkarabilirsiniz. Olanaklar sınırsız—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

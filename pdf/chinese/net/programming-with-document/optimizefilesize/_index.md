@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 优化 PDF 文件中的文件大小
 
 ## 介绍
@@ -137,11 +131,3 @@ Aspose.PDF for .NET 是一个强大的库，允许开发人员以编程方式创
 
 ### 如何获得 Aspose.PDF 的支持？
 如果您需要帮助，可以访问 Aspose 支持论坛 [这里](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

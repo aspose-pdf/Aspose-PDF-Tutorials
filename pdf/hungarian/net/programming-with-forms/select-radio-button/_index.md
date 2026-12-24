@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Választógomb kiválasztása PDF dokumentumban
 
 ## Bevezetés
@@ -117,11 +111,3 @@ Igen, ellenőrizheti, hogy melyik rádiógomb van jelenleg kiválasztva, ha elol
 
 ### Szükségem van licencre az Aspose.PDF for .NET használatához?  
 Igen, az Aspose.PDF fájl teljes funkcionalitásához licenc szükséges. [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) vagy használjon egy [ingyenes próba](https://releases.aspose.com/) hogy elkezdhessük.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

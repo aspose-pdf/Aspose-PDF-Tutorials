@@ -26,10 +26,6 @@ title: pdf-handtekening extractie tutorial – Hoe PDF-handtekeningen te lijsten
 url: /nl/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf handtekening extractie tutorial – Lijst PDF-handtekeningen met Aspose.PDF
 
 Heb je ooit een **pdf signature extraction tutorial** nodig gehad omdat een klant je een ondertekend contract stuurde en je niet zeker wist welke velden werden gebruikt? Je bent niet de enige. In veel projecten is de eerste vraag van ontwikkelaars: “Hoe kan ik PDF-handtekeningen opsommen en verifiëren zonder het bestand te openen?”
@@ -223,8 +219,3 @@ Nu je handtekeningen kunt enumereren, kun je doorgaan naar het verifiëren van d
 Voel je vrij om te experimenteren—vervang de console‑output door een JSON‑payload als je een webservice bouwt, of integreer de code in een Azure Function voor on‑demand verwerking. De mogelijkheden zijn net zo open als de PDF‑specificatie zelf.
 
 Heb je meer vragen over digitale handtekeningen, PDF‑manipulatie, of andere functies van Aspose? Laat een reactie achter of bekijk onze volgende tutorial over **validating PDF signatures in .NET**. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

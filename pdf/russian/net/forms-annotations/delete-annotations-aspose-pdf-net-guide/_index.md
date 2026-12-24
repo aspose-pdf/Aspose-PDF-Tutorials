@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как удалить аннотации PDF с помощью Aspose.PDF для .NET: полное руководство
 
 ## Введение
@@ -153,12 +146,3 @@ A5: Хотя прямой предварительный просмотр не �
 - **Форум поддержки**: [Задавайте вопросы](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы сможете улучшить процесс управления документами и использовать весь потенциал Aspose.PDF для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

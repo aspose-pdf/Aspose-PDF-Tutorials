@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में तत्व में संरचना तत्व जोड़ें
-
 
 ## जावा का उपयोग करके पीडीएफ में एलिमेंट में संरचना तत्व जोड़ने का परिचय
 
@@ -125,11 +118,3 @@ Aspose.PDF for Java एक व्यावसायिक लाइब्रे�
 ### मैं Java के लिए Aspose.PDF पर अधिक दस्तावेज़ कहां पा सकता हूं?
 
 आप Java के लिए Aspose.PDF के दस्तावेज़ों तक यहां पहुंच सकते हैं [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

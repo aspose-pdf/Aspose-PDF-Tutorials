@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.PDF .NET 建立可存取的 PDF：使用樣式表製作標籤的 PDF
 
 ## 介紹
@@ -156,11 +149,3 @@ for (int colIndex = 0; colIndex < 3; colIndex++) {
 
 ## 關鍵字建議：
 [「可存取的標籤 PDF」、「Aspose.PDF .NET」、「PDF 中的樣式表」、「PDF/UA 合規性」、「結構化 PDF 建立」]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

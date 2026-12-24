@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Átfogó útmutató: PDF HTML-be konvertálása valós idejű folyamatfrissítésekkel az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -197,11 +190,3 @@ Az útmutató követésével megtanulta, hogyan konvertálhat PDF dokumentumokat
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Merülj el a játékban, kezdj el kísérletezni az Aspose.PDF for .NET-tel, és tárj fel új lehetőségeket PDF-dokumentumaid számára!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

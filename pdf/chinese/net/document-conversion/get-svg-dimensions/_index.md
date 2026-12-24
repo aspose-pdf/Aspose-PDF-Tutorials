@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取 SVG 尺寸
 
 ## 介绍
@@ -121,11 +115,3 @@ Aspose.PDF for .NET 是一个库，允许开发人员以编程方式创建、编
 
 ### 如何获得 Aspose.PDF 的临时许可证？
 您可以请求 [临时执照](https://purchase.aspose.com/temporary-license/) 来自 Aspose 网站。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

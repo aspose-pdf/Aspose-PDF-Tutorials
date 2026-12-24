@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer un PDF multicouche avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -170,11 +163,3 @@ Prêt à approfondir vos connaissances ? Commencez à expérimenter dès aujour
 - **Essai gratuit**: Testez les fonctionnalités avec un essai à [Essai gratuit d'Aspose](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**: Obtenez un permis temporaire auprès de [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: Visitez le [Forum Aspose](https://forum.aspose.com/c/pdf/10) pour obtenir de l'aide
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

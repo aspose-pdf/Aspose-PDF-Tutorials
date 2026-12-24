@@ -39,10 +39,6 @@ title: كيفية توقيع ملف PDF باستخدام الشهادة – دل
 url: /ar/net/digital-signatures/how-to-sign-pdf-using-certificate-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية توقيع PDF باستخدام شهادة – دليل C# كامل
 
 هل تساءلت يومًا **كيفية توقيع PDF باستخدام شهادة** دون الحاجة إلى أدوات سطر أوامر غامضة؟ لست وحدك. يحتاج العديد من المطورين إلى دمج توقيع رقمي موثوق به داخل ملف PDF—مثل العقود، الفواتير، أو تقارير الامتثال—ويرغبون في طريقة برمجية نظيفة للقيام بذلك.  
@@ -268,8 +264,3 @@ Console.WriteLine(isValid ? "Signature is valid." : "Signature failed validation
 - [كيفية توقيع ملفات PDF رقمياً باستخدام Aspose.PDF لـ .NET: دليل شامل](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
 - [كيفية توقيع ملفات PDF رقمياً مع طوابع زمنية باستخدام Aspose.PDF .NET | دليل الأمان والأذونات](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
 - [توقيع PDF رقمياً بمظهر مخصص باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

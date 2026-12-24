@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFフォームフィールドにツールヒントを追加する
-
 
 ## Javaを使用してPDFフォームフィールドにツールヒントを追加する方法の紹介
 
@@ -101,11 +94,3 @@ Aspose.PDF for JavaはAsposeのウェブサイトからダウンロードでき�
 ### PDF 内のフォーム以外の要素にツールヒントを追加できますか?
 
 いいえ、ツールチップは通常、PDF文書のフォームフィールドに関連付けられています。フォーム以外の要素にツールチップを追加する必要がある場合は、他のPDF編集テクニックを検討する必要があるかもしれません。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

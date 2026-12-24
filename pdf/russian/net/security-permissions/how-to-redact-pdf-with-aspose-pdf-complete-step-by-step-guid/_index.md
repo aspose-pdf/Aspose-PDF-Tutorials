@@ -32,10 +32,6 @@ title: Как замаскировать PDF с помощью Aspose.Pdf – �
 url: /ru/net/security-permissions/how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как редактировать PDF с помощью Aspose.Pdf – Полное пошаговое руководство
 
 Когда‑нибудь задумывались **как редактировать PDF**‑файлы без усилий? Будь то удаление личных идентификаторов из контракта или стирание конфиденциальных таблиц перед распространением, необходимость удалять чувствительные данные из PDF – ежедневная реальность для многих разработчиков.  
@@ -242,8 +238,3 @@ namespace PdfRedactionDemo
 - [How to Remove PDF Annotations Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
 - [How to Remove Specific Metadata from PDFs Using Aspose.PDF for Java&#58; A Comprehensive Guide](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
 - [How to Remove All Attachments from a PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

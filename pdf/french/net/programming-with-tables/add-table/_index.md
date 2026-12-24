@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un tableau dans un fichier PDF
 
 ## Introduction
@@ -144,11 +138,3 @@ Oui, Aspose.PDF permet de fusionner des cellules horizontalement ou verticalemen
 
 ### Puis-je ajouter un tableau à une page spécifique du PDF ?
 Absolument ! Au lieu de `Pages[1]`, vous pouvez spécifier n'importe quel numéro de page où vous souhaitez que le tableau soit inséré.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

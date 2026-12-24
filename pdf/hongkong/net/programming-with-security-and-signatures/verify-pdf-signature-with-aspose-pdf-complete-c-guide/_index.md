@@ -48,10 +48,6 @@ title: 使用 Aspose.PDF 驗證 PDF 簽名 – 完整 C# 指南
 url: /zh-hant/net/programming-with-security-and-signatures/verify-pdf-signature-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF 驗證 PDF 簽章 – 完整 C# 指南
 
 是否曾需要在合約上 **驗證 PDF 簽章**，卻不確定要使用哪個 API 呼叫？你並不孤單。許多開發者在嘗試 **驗證 PDF 數位簽章** 時會卡住，因為缺少完整的端對端範例。本教學將一步步示範實作方案，不僅 **檢查 PDF 簽章有效性**，還會說明每一行程式碼的意義。完成後，你將清楚知道 **如何在實務 C# 專案中驗證 PDF 簽章**。
@@ -251,8 +247,3 @@ Signature2 – valid? True
 
 - [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

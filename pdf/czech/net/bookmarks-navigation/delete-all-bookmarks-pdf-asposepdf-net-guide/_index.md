@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní mazání všech záložek z PDF souborů pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -144,12 +137,3 @@ A: Problémy mohou nastat v důsledku nesprávných cest k souborům nebo pokusu
 - **Fórum podpory:** [Podpora komunity Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu k zvládnutí Aspose.PDF pro .NET a zefektivnite své procesy správy dokumentů ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

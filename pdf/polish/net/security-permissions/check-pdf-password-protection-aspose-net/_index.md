@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak sprawdzić, czy plik PDF jest chroniony hasłem za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -169,11 +162,3 @@ Zachęcamy Cię do wypróbowania rozwiązania, o którym tutaj mowa, i przekonan
 - **Bezpłatna wersja próbna**:Rozpocznij okres próbny na [Darmowe pobieranie Aspose](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa**:Złóż wniosek za pośrednictwem [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**:Dołącz do dyskusji społeczności na temat [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

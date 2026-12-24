@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání seřazeného seznamu HTML do dokumentů v Javě
-
 
 V tomto tutoriálu vás provedeme procesem přidávání seřazeného seznamu HTML do dokumentů pomocí knihovny Aspose.PDF pro Javu. Aspose.PDF pro Javu je výkonná knihovna, která umožňuje vytvářet, manipulovat a převádět dokumenty PDF v aplikacích Java. 
 
@@ -92,11 +85,3 @@ Aspose.PDF pro Javu je komerční knihovna a pro určité scénáře použití m
 ### Nabízí Aspose.PDF pro Javu nějaké další funkce?
 
 Ano, Aspose.PDF pro Javu nabízí širokou škálu funkcí pro práci s PDF dokumenty, včetně extrakce textu, konverze PDF a dalších. Dokumentaci si můžete prohlédnout na adrese [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) pro podrobné informace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

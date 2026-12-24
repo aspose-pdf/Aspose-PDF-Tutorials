@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Achatar anotações em PDF usando Aspose.PDF para .NET: um guia completo
 ## Introdução
 Lidar com PDFs desorganizados e cheios de anotações é um desafio comum para muitos profissionais. Este tutorial completo mostrará como usar o Aspose.PDF para .NET para simplificar perfeitamente todas as anotações em um documento PDF, garantindo que seus arquivos fiquem limpos, profissionais e prontos para distribuição final.
@@ -117,11 +110,3 @@ Next steps include experimenting with other features offered by Aspose.PDF, such
 - [Free Trial Download](https://releases.aspose.com/pdf/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

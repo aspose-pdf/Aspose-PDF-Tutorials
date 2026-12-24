@@ -23,15 +23,6 @@ title: Как создать PDF в C# – добавить страницу, н
 url: /ru/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать PDF в C# – Полный пошаговый обзор
 
 Когда‑нибудь задумывались **как создать PDF**‑файлы напрямую из кода C# без использования внешних утилит? Вы не одиноки. Во многих проектах — будь то счета‑фактуры, отчёты или простые сертификаты — требуется «на лету» создать PDF, добавить новую страницу, нарисовать фигуры и, наконец, **сохранить PDF в файл**.  
@@ -248,8 +239,3 @@ namespace PdfDemo
 Попробуйте, измените размеры прямоугольника, добавьте текст и наблюдайте, как ваш PDF оживает. Если столкнётесь с трудностями, форумы и документация Aspose станут отличными помощниками, но большинство типовых сценариев покрыты шаблонами, показанными здесь.
 
 Счастливого кодинга, и пусть ваши PDF всегда отображаются точно так, как вы задумали!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat číslování stránek v PDF pomocí FloatingBoxu s Aspose.PDF pro .NET
 
 ## Zavedení
@@ -173,12 +166,3 @@ Pro více informací a pokročilé funkce:
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Tento tutoriál vám poskytl znalosti pro vylepšení vašich PDF dokumentů pomocí výkonných funkcí Aspose.PDF. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

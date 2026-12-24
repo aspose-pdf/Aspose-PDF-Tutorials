@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء وتدوير النص في ملفات PDF باستخدام Aspose.PDF .NET: دليل شامل للمطورين
 
 ## مقدمة
@@ -221,11 +214,3 @@ using Aspose.Pdf;
 - **التوثيق**:استكشف وثائق واجهة برمجة التطبيقات الشاملة على [وثائق Aspose.PDF .NET](https://reference.aspose.com/pdf/net/).
 - **تحميل**:احصل على أحدث إصدار للمكتبة من [تنزيلات Aspose](https://downloads.aspose.com/pdf/net).
 - **منتدى الدعم**:انضم إلى المناقشات واطرح الأسئلة على [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

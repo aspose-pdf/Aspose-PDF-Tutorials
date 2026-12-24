@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Ekstraksi Gambar dari PDF dengan Aspose.PDF Java
 
 ## Perkenalan
@@ -159,11 +154,3 @@ Siap untuk mencobanya? Terapkan teknik ini pada proyek Anda berikutnya dan lihat
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan ini, Anda kini siap menangani tugas ekstraksi gambar PDF dengan percaya diri menggunakan Aspose.PDF untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

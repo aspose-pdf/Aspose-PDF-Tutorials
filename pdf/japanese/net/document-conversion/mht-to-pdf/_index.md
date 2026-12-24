@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHTからPDFへ
 
 ## 導入
@@ -114,11 +108,3 @@ Asposeサポートフォーラムでサポートをご確認ください。 [こ
 
 ### Aspose.PDF を他のファイル形式に使用できますか?
 もちろんです！Aspose.PDF は HTML、DOCX など、さまざまな形式をサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

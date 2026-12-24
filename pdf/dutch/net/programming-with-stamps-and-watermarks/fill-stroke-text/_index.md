@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vul lijntekst in PDF-bestand
 
 ## Invoering
@@ -198,11 +192,3 @@ U kunt de volledige documentatie raadplegen [hier](https://reference.aspose.com/
 
 ### Is er ondersteuning beschikbaar als ik problemen ondervind?
 Absoluut! Je kunt ondersteuning krijgen op het Aspose-forum. [hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

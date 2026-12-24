@@ -23,10 +23,6 @@ title: إنشاء مستند PDF باستخدام Aspose.PDF – دليل C# ا�
 url: /ar/net/document-creation/create-pdf-document-with-aspose-pdf-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF باستخدام Aspose.PDF – دليل C# الكامل
 
 هل احتجت يومًا إلى **إنشاء مستند pdf** من الصفر في مشروع .NET وتساءلت من أين تبدأ؟ لست وحدك؛ كثير من المطورين يواجهون نفس العقبة عندما تكون المتطلبات الأولى “إنشاء PDF قابل للملء مع نفس مربع النص على ثلاث صفحات”. الخبر السار؟ باستخدام Aspose.PDF يمكنك إنشاء PDF بمظهر احترافي في بضع أسطر فقط.
@@ -228,8 +224,3 @@ namespace AsposePdfDemo
 - **تصادم أسماء الحقول:** لا يمكن لحقلين مشاركة نفس الاسم المؤهل بالكامل. إذا واجهت خطأ بخصوص أسماء مكررة، راجع السلسلة التي تمررها إلى `Form.Add`.  
 - **الرخصة مقابل التقييم:** نسخة التقييم تضيف علامة مائية على كل صفحة. استخدم رخصة صالحة لإزالتها في بيئة الإنتاج.  
 - **الأداء:** إضافة مئات الصفحات داخل حلقة أمر مقبول، لكن إذا كنت تحتاج لتوليد PDFs ضخمة (آلاف الصفحات)، فكر في استخدام  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Cách thêm trạng thái đồ họa vào PDF bằng Aspose.PDF trong C#
 url: /vi/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm graphics state pdf bằng Aspose.PDF trong C#
 
 Nếu bạn cần **add graphics state pdf** để kiểm soát độ trong suốt hoặc chế độ hòa trộn, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Với Aspose.PDF, bạn có thể chỉnh sửa từ điển tài nguyên của một trang và chèn một graphics state tùy chỉnh chỉ trong vài dòng mã.
@@ -197,7 +193,6 @@ Hãy thoải mái thử nghiệm với các giá trị độ trong suốt khác 
 
 ---
 
-
 ## What Should You Learn Next?
 
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -205,8 +200,3 @@ Các tutorial dưới đây đề cập đến các chủ đề liên quan chặ
 - [How to Add Stamp to PDF with Aspose.Pdf – Step‑by‑Step Guide](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
 - [How to Add Images to PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
 - [How to Remove Graphics from PDFs Using Aspose.PDF .NET&#58; A Complete Guide](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

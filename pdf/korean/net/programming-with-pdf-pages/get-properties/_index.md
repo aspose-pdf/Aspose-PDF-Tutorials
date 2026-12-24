@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 속성 가져오기
 
 ## 소개
@@ -149,11 +143,3 @@ Visual Studio의 NuGet 패키지 관리자를 통해 설치하거나 Aspose 웹�
 
 ### 임시면허가 있나요?  
 예, 평가를 위해 임시 라이센스를 요청하려면 여기를 방문하세요. [이 링크](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

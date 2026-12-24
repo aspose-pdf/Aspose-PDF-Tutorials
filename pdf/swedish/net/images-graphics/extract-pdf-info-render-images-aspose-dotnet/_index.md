@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar PDF-sidinformation och renderar bilder med Aspose.PDF för .NET
 
 ## Introduktion
@@ -243,12 +236,3 @@ A: Ja, du kan ange sidintervallet när du laddar dokumentet och itererar igenom 
 
 **F: Vilka bildformat stöds av Aspose.PDF för .NET?**
 A: Vanliga format som PNG, JPEG, BMP och TIFF stöds. Se den officiella dokumentationen för en komplett lista.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

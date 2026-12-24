@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 頁首中的圖片
 
 ## 介紹
@@ -153,11 +147,3 @@ Console.WriteLine("\nImage in header added successfully.\nFile saved at " + data
 
 ### 如何在頁首中插入文字和圖像？
 您可以使用 `TextStamp` 課程結合 `ImageStamp` 在頁首中插入文字和圖像。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

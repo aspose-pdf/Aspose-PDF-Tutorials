@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على تحذيرات بشأن استبدال الخط
 
 ## مقدمة
@@ -122,11 +116,3 @@ private void OnFontSubstitution(object sender, Document.FontSubstitutionEventArg
 
 ### كيف أحصل على الدعم لـ Aspose.PDF؟
 يمكنك الحصول على الدعم من خلال زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

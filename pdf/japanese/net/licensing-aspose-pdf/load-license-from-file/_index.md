@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ファイルからライセンスを読み込む
 
 ## 導入
@@ -111,11 +105,3 @@ Aspose.PDF for .NET でファイルからライセンスを読み込むのは簡
 
 ### 従量制ライセンスを適用することは可能ですか?  
 はい、Aspose.PDFは従量制ライセンスをサポートしており、使用したリソースに対してのみ料金を支払うことができます。同様に、 `Metered` クラスとキーの設定。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
